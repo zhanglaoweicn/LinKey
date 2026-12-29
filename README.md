@@ -2,7 +2,15 @@
 
 # LinKey
 
-当前候选版 0.3.105 仅供内部验收。[使用、备份与发布说明](docs/release-105.md)
+Windows 用户只需下载 LinKey-Setup.exe。0.3.105 内置离线视频工具和 WebView2 安装程序。在线服务仍需本人凭据。暂未提供 Windows 发布者代码签名，请核对发行页校验值。
+
+开发者在桌面仓库根目录执行以下 PowerShell 命令取得配套内核。
+
+    $pin = Get-Content -Raw vendor-revision.json | ConvertFrom-Json
+    git clone $pin.repository vendor/DeepTutor
+    git -C vendor/DeepTutor checkout --detach $pin.commit
+
+[下载 Windows x64 完整安装包](https://github.com/zhanglaoweicn/linkey-release/releases/latest) · [教学内核](https://github.com/zhanglaoweicn/LinKey-core) · [使用、备份与发布说明](docs/release-105.md)
 
 基于 [Tauri v2 + Rust](https://v2.tauri.app/) 的 [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) 桌面发行版：Rust 编排层拉起内置的 FastAPI 后端与 Next.js 前端，WebView2 窗口承载 UI，双击即用、无需用户安装 Python/Node。
 
@@ -25,7 +33,7 @@ LinKey.exe (Tauri 壳)
 ## 目录
 
 - `src-tauri/` — Tauri 壳：`src/sidecar.rs`（进程编排）、`splash/`（启动等待页）
-- `vendor/DeepTutor/` — 上游内核源码（固定 tag v1.7.2，2026-11-10 同步；分支 linkey-local-v1.7.2（6 补丁重放 + 品牌清理），能力分支 linkey-camera-3d）
+- vendor/DeepTutor/ — 按 vendor-revision.json 锁定的 LinKey-core 源码。
 - `scripts/` — 运行时组装与便携版打包脚本
 - `data-home/` — 开发模式数据目录（DEEPTUTOR_HOME）
 
@@ -70,6 +78,8 @@ npm run tauri dev
 ## 打包（生产模式）
 
 ```bash
+# 先将 scripts/redistribution/LinKey-Media-Source.zip 解压到 .build-cache/media
+# 在 MSYS2 MINGW64 中进入该目录运行 bash build-rc6.sh，再回到桌面工程根目录
 python scripts/prepare_runtime.py   # 组装 src-tauri/runtime/（PBS Python + node.exe + 前端产物）
 npm run tauri build                 # NSIS 安装包
 ```

@@ -1,3 +1,5 @@
+[0.3.106 RC2 试用指南](docs/rc2.md) · [预发行下载](https://github.com/zhanglaoweicn/linkey-release/releases/tag/v0.3.106-rc2)
+
 [0.3.106 迭代与验收计划](docs/iteration-106.md)
 
 > **LinKey 0.3.105** · [自有代码 AGPL-3.0-only 与上游许可说明](DISTRIBUTION.md)

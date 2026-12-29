@@ -1,0 +1,229 @@
+{
+  "title": "共轭与模的关系：用 z̄ 与 |z|² 打通复数运算",
+  "definition": "设 z=a+bi（a、b 为实数），它的共轭 z̄=a−bi 只改虚部符号，模 |z|=√(a²+b²) 表示大小，两者由 z·z̄=|z|² 紧密相连，可把复数问题化为实数计算。",
+  "key_points": [
+    "共轭只把虚部变号，实部不变。",
+    "|z|=|z̄|，共轭不改变模。",
+    "核心恒等式：z·z̄=|z|²=a²+b²。",
+    "求商时分子分母同乘分母的共轭。",
+    "模满足乘除幂关系，可先求模再化简。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "写出共轭",
+      "detail": "把任意复数写成 z=a+bi（a、b 为实数），在表中分清实部 a 与虚部 b；共轭就是虚部取相反数，得到 z̄=a−bi。",
+      "visual": "formula",
+      "id": "step_sxp-math-b210ebea08a2_01"
+    },
+    {
+      "step": "推出核心等式",
+      "detail": "计算 z·z̄=(a+bi)(a−bi)=a²−b²i²=a²+b²，发现结果是实数；这正好等于 |z|²，形成“乘积—模”的第一条通道。",
+      "visual": "flow",
+      "id": "step_sxp-math-b210ebea08a2_02"
+    },
+    {
+      "step": "比较模的大小",
+      "detail": "由 |z|=√(a²+b²)，而 |z̄|=√(a²+(−b)²)，可得 |z|=|z̄|；在复平面看，z 与 z̄ 关于实轴对称，离原点一样远。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b210ebea08a2_03"
+    },
+    {
+      "step": "处理复数除法",
+      "detail": "遇到分式 z₁/z₂，先找分母 z₂ 的共轭 z̄₂（z₂≠0），再把分子分母同时乘 z̄₂；分母变成 |z₂|²，虚部被消掉。",
+      "visual": "flow",
+      "id": "step_sxp-math-b210ebea08a2_04"
+    },
+    {
+      "step": "选用模的关系",
+      "detail": "只求模时，可用 |z₁z₂|=|z₁||z₂|、|z₁/z₂|=|z₁|/|z₂|、|zⁿ|=|z|ⁿ；先判断目标是化简式子还是求大小。",
+      "visual": "table",
+      "id": "step_sxp-math-b210ebea08a2_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 3−2i 的共轭写成 −3−2i。",
+      "why": "共轭只改虚部符号，不能改实部符号。",
+      "fix": "先写成 a+bi，再用 z̄=a−bi，所以结果是 3+2i。",
+      "id": "mistake_sxp-math-b210ebea08a2_01"
+    },
+    {
+      "wrong": "认为 |z|²=z²。",
+      "why": "z²=(a²−b²)+2abi，常含虚部；|z|²=a²+b² 是非负实数。",
+      "fix": "求模的平方时优先用 z·z̄。",
+      "id": "mistake_sxp-math-b210ebea08a2_02"
+    },
+    {
+      "wrong": "算 (2+i)/(1−i) 时只给分子乘 1+i。",
+      "why": "分数变形必须分子分母同乘同一个数，否则值改变。",
+      "fix": "分子分母同乘分母的共轭 1+i，再化简。",
+      "id": "mistake_sxp-math-b210ebea08a2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把复数统一写成 a+bi，标清实部、虚部和要求的量。",
+    "方法：若题目出现共轭或模，优先尝试 z·z̄=|z|² 与 |z|=|z̄|。",
+    "关键步：求商时分母取共轭，分子分母同步乘；化简后再按目标取模或比较实虚部。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 z=3−4i，求 z̄、|z| 和 z·z̄。",
+      "answer": "z̄=3+4i，|z|=5，z·z̄=25。",
+      "steps": [
+        "写出 a=3，b=−4。",
+        "共轭为 z̄=a−bi=3−(−4)i=3+4i。",
+        "模为 |z|=√(3²+(−4)²)=√25=5。",
+        "由 z·z̄=|z|²，得 z·z̄=5²=25。"
+      ],
+      "check": "验算：直接乘 (3−4i)(3+4i)=9−16i²=25；且 |z̄|=√(3²+4²)=5，与 |z| 相同。",
+      "variants": [
+        "若 z=5+12i，求 |z| 与 z·z̄。（|z|=13，z·z̄=169）"
+      ],
+      "id": "example_sxp-math-b210ebea08a2_01"
+    },
+    {
+      "question": "计算 (2+i)/(1−i)，并写出结果的实部和虚部。",
+      "answer": "1/2+(3/2)i，实部为 1/2，虚部为 3/2。",
+      "steps": [
+        "分母 1−i 的共轭为 1+i。",
+        "分子分母同乘 1+i：(2+i)/(1−i)=((2+i)(1+i))/((1−i)(1+i))。",
+        "分子 (2+i)(1+i)=2+2i+i+i²=1+3i。",
+        "分母 (1−i)(1+i)=1−i²=2。",
+        "所以原式 =(1+3i)/2=1/2+(3/2)i。"
+      ],
+      "check": "验算：把结果乘回分母，(1/2+(3/2)i)(1−i)=1/2−1/2i+3/2i−3/2i²=2+i；模也满足 √5/√2=√10/2。",
+      "variants": [
+        "计算 (3−2i)/(1+i)。（1/2−(5/2)i）"
+      ],
+      "id": "example_sxp-math-b210ebea08a2_02"
+    },
+    {
+      "question": "已知复数 z 满足 z+z̄=6，z·z̄=13，求 z。",
+      "answer": "z=3+2i 或 z=3−2i。",
+      "steps": [
+        "设 z=a+bi，则 z̄=a−bi，其中 a、b 为实数。",
+        "由 z+z̄=2a=6，化系数得 a=3。",
+        "由 z·z̄=a²+b²=13，代入 a=3 得 9+b²=13。",
+        "移项得 b²=4，开方得 b=2 或 b=−2。",
+        "因此 z=3+2i 或 z=3−2i。"
+      ],
+      "check": "验算：两数分别与共轭相加都得 6；与共轭相乘都得 3²+2²=13。",
+      "variants": [
+        "若 z+z̄=−4，z·z̄=13，求 z。（−2+3i 或 −2−3i）"
+      ],
+      "id": "example_sxp-math-b210ebea08a2_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据复数的四则运算、人教版普通高中教科书数学必修第二册第12章复数12.2复数的运算",
+  "id": "sxp-math-b210ebea08a2",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第12章 复数 · 12.2 复数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:05:20",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 12:05",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb2",
+        "book_title": "普通高中教科书·数学选择性必修第二册",
+        "chapter_title": "第五章 一元函数的导数及其应用",
+        "section_id": "pep_math_xb2:2.2",
+        "section_title": "5.2 导数的运算",
+        "pages": [
+          77,
+          88
+        ],
+        "score": 1.181,
+        "quote": "在例2中，当 $ p_0 = 5 $ 时，$ p(t) = 5 \\times 1.05^t $。这时，求 $ p $ 关于 $ t $ 的导数可以看成求函数 $ f(t) = 5 $ 与 $ g(t) = 1.05^t $ 乘积的导数。一般地，如何求两个函数的和、差、积、商的导数呢？（p.81）思考设 $f(x) = x^{2}$, $g(x) = x$, 计算 $[f(x)g(x)]'$ 与 $f'(x)g'(x)$, 它们是否相等?$f(x)$ 与 $g(x)$ 商的导数是否等于它们导数的商呢?通过计算可知，…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：共轭只把虚部变号，实部不变。",
+    "能在题目情境中运用：|z|=|z̄|，共轭不改变模。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 z=3−4i，求 z̄、|z| 和 z·z̄。",
+    "response_levels": {
+      "gap": "出现典型错误：把 3−2i 的共轭写成 −3−2i。（原因：共轭只改虚部符号，不能改实部符号。）",
+      "partial": "能复述部分结论（如：共轭只把虚部变号，实部不变。），但步骤不完整或缺少依据与检查。",
+      "full": "z̄=3+4i，|z|=5，z·z̄=25。；并能说明依据：写出 a=3，b=−4。；检查：验算：直接乘 (3−4i)(3+4i)=9−16i²=25；且 |z̄|=√(3²+4²)=5，与 |z| 相同。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b210ebea08a2_01",
+        "pattern": "把 3−2i 的共轭写成 −3−2i。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 3−2i 的共轭写成 −3−2i。",
+        "next_move": "先写成 a+bi，再用 z̄=a−bi，所以结果是 3+2i。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b210ebea08a2_02",
+        "pattern": "认为 |z|²=z²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 |z|²=z²。",
+        "next_move": "求模的平方时优先用 z·z̄。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b210ebea08a2_03",
+        "pattern": "算 (2+i)/(1−i) 时只给分子乘 1+i。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算 (2+i)/(1−i) 时只给分子乘 1+i。",
+        "next_move": "分子分母同乘分母的共轭 1+i，再化简。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb2",
+      "section_id": "pep_math_xb2:2.2",
+      "page": 77,
+      "book_title": "普通高中教科书·数学选择性必修第二册",
+      "chapter_title": "第五章 一元函数的导数及其应用",
+      "section_title": "5.2 导数的运算",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.181,
+      "review": "mapped"
+    }
+  ]
+}

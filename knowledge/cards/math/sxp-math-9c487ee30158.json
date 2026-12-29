@@ -1,0 +1,186 @@
+{
+  "title": "相交线（相交线与平行线的引入、对顶角、邻补角的概念）：从交点出发辨角",
+  "definition": "同一平面内，两条不同直线要么相交形成四个角，要么不相交而成为平行线；相交处有公共顶点且共用一边、另两边反向的两角互为邻补角，两边分别反向的两角互为对顶角且相等。",
+  "key_points": [
+    "判断位置先看是否同一平面：相交有唯一公共点；不相交叫平行线。",
+    "邻补角：顶点相同、共用一边，另两边互为反向延长线，和为180°。",
+    "对顶角：顶点相同，两边分别互为反向延长线；对顶角相等。",
+    "识图顺序：先定交点，再给四个角编号，按“相邻/相对”分类。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨位置",
+      "detail": "先限定在同一平面内：两条不同直线有唯一公共点叫相交；没有公共点就引出平行线。用“有无公共点”分流，不急着找角。",
+      "visual": "flow",
+      "id": "step_sxp-math-9c487ee30158_01"
+    },
+    {
+      "step": "建交点模型",
+      "detail": "画直线AB与CD交于O，O在A、B之间也在C、D之间，标出∠AOC、∠COB、∠BOD、∠DOA。四条射线都从O出发。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9c487ee30158_02"
+    },
+    {
+      "step": "认邻补角",
+      "detail": "观察∠AOC与∠COB：顶点同为O，共用边OC；OA与OB反向成直线AB，所以它们互为邻补角，和为180°。",
+      "visual": "angle",
+      "id": "step_sxp-math-9c487ee30158_03"
+    },
+    {
+      "step": "认对顶角",
+      "detail": "观察∠AOC与∠BOD：OA与OB反向，OC与OD反向，两边分别反向，位置相对，是对顶角；对顶角相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9c487ee30158_04"
+    },
+    {
+      "step": "走解题流程",
+      "detail": "解题时按“锁交点—读三字母—找公共边—查反向边—定相等或互补—列式”的顺序，能减少把平角误当普通角的问题。",
+      "visual": "flow",
+      "id": "step_sxp-math-9c487ee30158_05"
+    },
+    {
+      "step": "即时反馈",
+      "detail": "给出∠1=52°的相交图，先让学生说出∠1的相邻角与相对角分别是谁，再口算其余三个角的度数。",
+      "visual": "labeled",
+      "id": "step_sxp-math-9c487ee30158_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两个角挨在一起，就写成和为180°。",
+      "why": "相邻只说明靠在一起，还要检查共用一边且另两边成反向射线。",
+      "fix": "先圈公共顶点和公共边，再看另外两边是否落在同一直线上。",
+      "id": "mistake_sxp-math-9c487ee30158_01"
+    },
+    {
+      "wrong": "把相对的两个角当成邻补角相加。",
+      "why": "对顶角位置相对、没有公共边，通常相等而不是互补。",
+      "fix": "相对判对顶角，相邻且另边反向才判邻补角。",
+      "id": "mistake_sxp-math-9c487ee30158_02"
+    },
+    {
+      "wrong": "越过交点，把不同交点处的两个角说成是对顶角。",
+      "why": "对顶角必须由同两条直线在同一交点形成，换交点就不成立。",
+      "fix": "先锁定同一个交点，再检查两边是否分别反向。",
+      "id": "mistake_sxp-math-9c487ee30158_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把交点标出来，再把角的三条边按顺序读清楚，别只凭图感判断。",
+    "方法：对每个目标角追问三件事：顶点是否相同、是否共用边、另外两边是否反向。",
+    "关键步：先确定已知的相等关系或互补关系，列式时保留“平角是180°”这一条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：直线AB与CD相交于点O，点O在A、B之间，也在C、D之间；已知∠AOC=52°，求∠COB、∠BOD、∠DOA的度数。",
+      "answer": "∠COB=128°，∠BOD=52°，∠DOA=128°。",
+      "steps": [
+        "因为O在A、B之间，射线OA与OB互为反向射线；O在C、D之间，射线OC与OD互为反向射线。",
+        "∠AOC与∠COB共用边OC，另边OA、OB反向，二者互为邻补角，所以∠COB=180°-52°=128°。",
+        "∠BOD与∠AOC的两边分别反向，是对顶角，所以∠BOD=52°。",
+        "∠DOA与∠COB的两边分别反向，是对顶角，所以∠DOA=128°。"
+      ],
+      "check": "验算：围绕O的四个角之和为52°+128°+52°+128°=360°；且52°+128°=180°，符合邻补关系。",
+      "variants": [
+        "变式：同样四条射线从O出发，若∠AOC=37°，求∠COB、∠BOD、∠DOA。（∠COB=143°，∠BOD=37°，∠DOA=143°）"
+      ],
+      "id": "example_sxp-math-9c487ee30158_01"
+    },
+    {
+      "question": "自编题：E、P、F三点共线，P在E、F之间，射线PG在平角∠EPF内部，把它分成∠EPG和∠GPF。已知∠EPG=(3x-20)°，∠GPF=(2x+10)°，求x及两个角的度数。",
+      "answer": "x=38，∠EPG=94°，∠GPF=86°。",
+      "steps": [
+        "由E、P、F共线且P在中间可知，射线PE与PF互为反向射线，∠EPF=180°。",
+        "PG在∠EPF内部，∠EPG与∠GPF共用顶点P和边PG，另边PE、PF反向，所以二者互为邻补角。",
+        "根据邻补角和为180°，列式：(3x-20)+(2x+10)=180。",
+        "合并同类项得5x-10=180；移项得5x=190；化系数得x=38。",
+        "回代得∠EPG=3×38-20=94°，∠GPF=2×38+10=86°。"
+      ],
+      "check": "验算：94°+86°=180°；把x=38代回两个表达式分别仍为94°、86°，两角都在0°到180°之间。",
+      "variants": [
+        "变式：E、P、F共线，P在E、F之间，射线PQ在平角∠EPF内部；若∠EPQ=(2x+15)°，∠QPF=(x+30)°，求x及两角。（x=45，∠EPQ=105°，∠QPF=75°）"
+      ],
+      "id": "example_sxp-math-9c487ee30158_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何·图形的认识、七年级上册数学目录",
+  "id": "sxp-math-9c487ee30158",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第6章 平面图形的初步认识 · 6.3 相交线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:21:24",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 04:21",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判断位置先看是否同一平面：相交有唯一公共点；不相交叫平行线。",
+    "能在题目情境中运用：邻补角：顶点相同、共用一边，另两边互为反向延长线，和为180°。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：直线AB与CD相交于点O，点O在A、B之间，也在C、D之间；已知∠AOC=52°，求∠COB、∠BOD、∠DOA的度数。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两个角挨在一起，就写成和为180°。（原因：相邻只说明靠在一起，还要检查共用一边且另两边成反向射线。）",
+      "partial": "能复述部分结论（如：判断位置先看是否同一平面：相交有唯一公共点；不相交叫平行线。），但步骤不完整或缺少依据与检查。",
+      "full": "∠COB=128°，∠BOD=52°，∠DOA=128°。；并能说明依据：因为O在A、B之间，射线OA与OB互为反向射线；O在C、D之间，射线OC与OD互为反向射线。；检查：验算：围绕O的四个角之和为52°+128°+52°+128°=360°；且52°+128°=180°，符合邻补关系。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9c487ee30158_01",
+        "pattern": "看到两个角挨在一起，就写成和为180°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个角挨在一起，就写成和为180°。",
+        "next_move": "先圈公共顶点和公共边，再看另外两边是否落在同一直线上。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9c487ee30158_02",
+        "pattern": "把相对的两个角当成邻补角相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把相对的两个角当成邻补角相加。",
+        "next_move": "相对判对顶角，相邻且另边反向才判邻补角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9c487ee30158_03",
+        "pattern": "越过交点，把不同交点处的两个角说成是对顶角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：越过交点，把不同交点处的两个角说成是对顶角。",
+        "next_move": "先锁定同一个交点，再检查两边是否分别反向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

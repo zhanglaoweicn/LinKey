@@ -1,0 +1,261 @@
+{
+  "title": "能源：用能量转化与效率做定量核算",
+  "definition": "能源是能提供可用能量的物质或自然过程；按补充快慢分可再生与不可再生，利用时要核算能量转化、效率与可持续性。",
+  "key_points": [
+    "按能否短期内自然补充，分为可再生与不可再生；可再生也要节约。",
+    "用能伴随能量转移和转化，总量守恒，但可用能量品质会下降。",
+    "定量核算常用 W=Pt、W=Gh；电能换算 1 kW·h=3.6×10^6 J。",
+    "效率 η=有用能量/总能量×100%，节能要减总量、提效率。",
+    "可持续利用重在开发清洁能源、减少污染和杜绝浪费。"
+  ],
+  "prerequisites": [
+    "physics-040",
+    "physics-041",
+    "physics-070"
+  ],
+  "teaching_steps": [
+    {
+      "step": "情境导入",
+      "detail": "列举家庭中的煤、电、天然气和太阳能热水器，提问“这些能量从哪里来、用后还能补上吗”，引出能源与能量转化。",
+      "visual": "illustration",
+      "id": "step_physics-082_01"
+    },
+    {
+      "step": "分类辨析",
+      "detail": "用分类表判断煤、石油、天然气、水能、风能、太阳能、生物质能：看短期内能否自然补充，区分可再生与不可再生。",
+      "visual": "table",
+      "id": "step_physics-082_02"
+    },
+    {
+      "step": "能量转化链",
+      "detail": "以火力发电为例画出“燃料化学能→内能→机械能→电能”的转化链，说明每一步都有能量损耗，不是全部变成电能。",
+      "visual": "flow",
+      "id": "step_physics-082_03"
+    },
+    {
+      "step": "定量核算方法",
+      "detail": "明确 W=Pt 用于电能核算，P 用 kW、t 用 h 时 W 得 kW·h；若用 J，则先统一为 W、s，并用 1 kW·h=3.6×10^6 J 换算。",
+      "visual": "formula",
+      "id": "step_physics-082_04"
+    },
+    {
+      "step": "效率计算",
+      "detail": "写出 η=有用能量/总能量×100%；先算总能量，再按效率取有用部分，不能把效率乘在有用能量上重复计算。",
+      "visual": "formula",
+      "id": "step_physics-082_05"
+    },
+    {
+      "step": "抽水蓄能示范",
+      "detail": "用抽水蓄能情境示范：先由 W=Gh=mgh 求重力做功，再乘转化效率得电能，最后除以 3.6×10^6 J/(kW·h) 换成千瓦时；强调不用势能公式。",
+      "visual": "illustration",
+      "id": "step_physics-082_06"
+    },
+    {
+      "step": "节能电路实例",
+      "detail": "展示白炽灯与 LED 灯电路，先求每盏省下的功率，再求总省功率，用 W=Pt 算每月省电，注意 kW 与 h 配套。",
+      "visual": "circuit",
+      "id": "step_physics-082_07"
+    },
+    {
+      "step": "小结与可持续",
+      "detail": "用柱状图对比不同发电方式的污染与可再生性，归纳“减总量、提效率、用清洁能源”三条可持续措施。",
+      "visual": "chart",
+      "id": "step_physics-082_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为“可再生”就是取之不尽，所以不需要节约。",
+      "why": "把可再生等同于无限，忽略自然补充速率有限。",
+      "fix": "可再生有补充快慢，过度使用仍会枯竭或破坏生态，必须节约。",
+      "id": "mistake_physics-082_01"
+    },
+    {
+      "wrong": "算电能时把 kW 和 s 直接相乘，或把 W 和 h 混用。",
+      "why": "功率单位与时间单位不配套，导致结果单位混乱。",
+      "fix": "先统一单位：P 用 kW、t 用 h 得 kW·h；P 用 W、t 用 s 得 J。",
+      "id": "mistake_physics-082_02"
+    },
+    {
+      "wrong": "认为效率高就一定总耗能少。",
+      "why": "效率只表示有用部分占总能量的比例，总耗能还取决于功率和时间。",
+      "fix": "同时看总能量 W=Pt 和效率 η，节能要减总量、提效率。",
+      "id": "mistake_physics-082_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目问“能量多少”还是“省钱/节能”，圈出功率、时间、质量、高度或效率。",
+    "方法：能量核算用 W=Pt 或 W=Gh；涉及效率用 η=有用/总，单位先统一。",
+    "关键步：先算总能量或总电能，再按效率取有用部分；电能与 kW·h 换算用 3.6×10^6 J/(kW·h)。"
+  ],
+  "example_problems": [
+    {
+      "question": "某抽水蓄能电站，水库水位差20 m，一次放水质量1.5×10^6 kg，g取10 N/kg，水的重力做功的60%转化为电能。求可发电多少焦耳？合多少千瓦时？",
+      "answer": "1.8×10^8 J，合50 kW·h。",
+      "steps": [
+        "重力做功 W=Gh=mgh=1.5×10^6×10×20=3.0×10^8 J。",
+        "转化为电能 E=ηW=0.60×3.0×10^8=1.8×10^8 J。",
+        "换算成千瓦时：E=1.8×10^8÷(3.6×10^6)=50 kW·h。"
+      ],
+      "check": "W=3.0×10^8 J 量纲为 J；50 kW·h×3.6×10^6 J/(kW·h)=1.8×10^8 J，与效率乘积一致。",
+      "variants": "若水位差15 m、质量2.4×10^6 kg、转化效率50%，可发电多少千瓦时？（50 kW·h）",
+      "id": "example_physics-082_01"
+    },
+    {
+      "question": "学校有10盏白炽灯，每盏功率60 W，每天开4 h，每月按30天计。若换成每盏10 W的LED灯，电价0.5元/(kW·h)，每月可省多少电费？",
+      "answer": "30元。",
+      "steps": [
+        "每盏省功率：60 W-10 W=50 W=0.05 kW。",
+        "10盏共省功率：0.05 kW×10=0.5 kW。",
+        "每月省电：W=Pt=0.5 kW×4 h×30=60 kW·h。",
+        "省电费：60 kW·h×0.5元/(kW·h)=30元。"
+      ],
+      "check": "60 kW·h=60×3.6×10^6 J=2.16×10^8 J；0.5元/(kW·h)×60 kW·h=30元，单位与钱数吻合。",
+      "variants": "若20盏灯每盏每天可省7 W，每天开5 h，每月30天，可省多少电能？（21 kW·h）",
+      "id": "example_physics-082_02"
+    }
+  ],
+  "visual_needs": [
+    "illustration",
+    "circuit",
+    "flow",
+    "formula",
+    "table",
+    "chart"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准“能量与能源”条目、人教版九年级物理下册“能源与可持续发展”章目录",
+  "id": "physics-082",
+  "subject": "physics",
+  "grade": "九年级下",
+  "chapter": "能源与可持续发展",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:25",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：按能否短期内自然补充，分为可再生与不可再生；可再生也要节约。",
+    "能在题目情境中运用：用能伴随能量转移和转化，总量守恒，但可用能量品质会下降。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某抽水蓄能电站，水库水位差20 m，一次放水质量1.5×10^6 kg，g取10 N/kg，水的重力做功的60%转化为电能。求可发电多少焦耳？合多少千瓦时？",
+    "response_levels": {
+      "gap": "出现典型错误：认为“可再生”就是取之不尽，所以不需要节约。（原因：把可再生等同于无限，忽略自然补充速率有限。）",
+      "partial": "能复述部分结论（如：按能否短期内自然补充，分为可再生与不可再生；可再生也要节约。），但步骤不完整或缺少依据与检查。",
+      "full": "1.8×10^8 J，合50 kW·h。；并能说明依据：重力做功 W=Gh=mgh=1.5×10^6×10×20=3.0×10^8 J。；检查：W=3.0×10^8 J 量纲为 J；50 kW·h×3.6×10^6 J/(kW·h)=1.8×10^8 J，与效率乘积一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-082_01",
+        "pattern": "认为“可再生”就是取之不尽，所以不需要节约。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为“可再生”就是取之不尽，所以不需要节约。",
+        "next_move": "可再生有补充快慢，过度使用仍会枯竭或破坏生态，必须节约。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-082_02",
+        "pattern": "算电能时把 kW 和 s 直接相乘，或把 W 和 h 混用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算电能时把 kW 和 s 直接相乘，或把 W 和 h 混用。",
+        "next_move": "先统一单位：P 用 kW、t 用 h 得 kW·h；P 用 W、t 用 s 得 J。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-082_03",
+        "pattern": "认为效率高就一定总耗能少。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为效率高就一定总耗能少。",
+        "next_move": "同时看总能量 W=Pt 和效率 η，节能要减总量、提效率。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-040",
+      "strength": "hard",
+      "reason": "教研通过：效率=有用功/总功",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：效率=有用功/总功",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-041",
+      "strength": "soft",
+      "reason": "教研通过：间接相关",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：间接相关",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-070",
+      "strength": "soft",
+      "reason": "教研通过：用电核算相关",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：用电核算相关",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:10.4",
+      "page": 185,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第二十二章 能源与可持续发展",
+      "section_title": "第4节 能源与可持续发展",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.388,
+      "review": "mapped"
+    }
+  ]
+}

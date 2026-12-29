@@ -1,0 +1,223 @@
+{
+  "title": "量词命题的否定：换量词、否结论、留范围",
+  "definition": "写出含一个量词的命题的否定时，保持论域不变，把全称量词与存在量词互换，并把原结论改为它的否定。",
+  "key_points": [
+    "全称命题的否定：存在反例使原结论不成立。",
+    "存在命题的否定：论域内每个对象都不满足原结论。",
+    "论域不能改，‘∈M’中的M要原样保留。",
+    "先换量词，再否结论；‘均为’否为‘至少一个不’。",
+    "常用否定：“>”对“≤”，“≥”对“<”，“=”对“≠”。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "拆命题",
+      "detail": "先把命题拆成三段：量词、范围、结论。圈出‘任意/所有’或‘存在/至少有一个’，不要把范围混进结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-efc24c19227b_01"
+    },
+    {
+      "step": "判类型",
+      "detail": "若量词是全称，就沿‘全称→存在’流程走；若量词是存在，就沿‘存在→全称’流程走；范围始终跟原命题一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-efc24c19227b_02"
+    },
+    {
+      "step": "处理全称",
+      "detail": "全称情形要找范围中的一个对象使原结论失败，所以新命题用‘存在’，并把结论换成它的否定。",
+      "visual": "flow",
+      "id": "step_sxp-math-efc24c19227b_03"
+    },
+    {
+      "step": "处理存在",
+      "detail": "存在情形要否定‘有一个满足’，就要让范围内所有对象都不满足；新命题用‘全称’，结论照样取否定。",
+      "visual": "flow",
+      "id": "step_sxp-math-efc24c19227b_04"
+    },
+    {
+      "step": "回读检查",
+      "detail": "把新命题读回原范围，检查它与原命题是否真假相反；若能同时成立或同时不成立，说明某一步写错。",
+      "visual": "flow",
+      "id": "step_sxp-math-efc24c19227b_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把‘∀x∈M，p(x)’写成‘∀x∈M，¬p(x)’。",
+      "why": "只否结论却没换量词，新说法仍要求所有对象都满足否定结论，与原命题不一定真假相反。",
+      "fix": "全称改存在，并把 p(x) 改为 ¬p(x)。",
+      "id": "mistake_sxp-math-efc24c19227b_01"
+    },
+    {
+      "wrong": "把‘∃x∈M，p(x)’写成‘∃x∈M，¬p(x)’。",
+      "why": "只找一个不满足者，不能否定‘至少有一个满足’；必须覆盖整个范围。",
+      "fix": "存在改全称，并把 p(x) 改为 ¬p(x)。",
+      "id": "mistake_sxp-math-efc24c19227b_02"
+    },
+    {
+      "wrong": "把‘x∈M’也改成‘x∉M’。",
+      "why": "否定针对结论，不针对限定范围；改范围会偷换讨论对象。",
+      "fix": "‘∈M’照抄，只改量词和结论。",
+      "id": "mistake_sxp-math-efc24c19227b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别改字，找出命题中的量词、范围和结论三块。",
+    "方法：画一条流程线，依次检查量词是否交换、结论是否取反、范围是否保留。",
+    "关键步：用范围中一个对象或全体对象回读新说法，确认它与原说法不会同时成立。"
+  ],
+  "example_problems": [
+    {
+      "question": "写出命题 P：‘对任意 x∈{1,2,3,4}，x+1>2’的否定，并判断否定命题的真假。",
+      "answer": "∃x∈{1,2,3,4}，x+1≤2；该否定命题为真命题。",
+      "steps": [
+        "原命题含全称量词‘对任意’，论域是 {1,2,3,4}，结论是 x+1>2。",
+        "全称命题的否定要改量词为‘存在’，论域不动，结论 x+1>2 取否定为 x+1≤2。",
+        "因此否定命题为 ∃x∈{1,2,3,4}，x+1≤2。",
+        "取 x=1，得 1+1=2，满足 2≤2，所以否定命题为真。"
+      ],
+      "check": "原命题在 x=1 时得到 2>2 不成立；否定命题取 x=1 得到 2≤2 成立。验算显示二者真假相反；本类命题无单位，不涉及量纲。",
+      "variants": [
+        "写出‘任意 x∈{2,3,4}，x-1≥1’的否定（存在 x∈{2,3,4}，使 x-1<1）",
+        "写出‘所有 x∈{5,6}，x+2=8’的否定（存在 x∈{5,6}，使 x+2≠8）"
+      ],
+      "id": "example_sxp-math-efc24c19227b_01"
+    },
+    {
+      "question": "写出命题 Q：‘存在 x∈{2,4,6}，使 x-3=1’的否定，并判断否定命题的真假。",
+      "answer": "∀x∈{2,4,6}，x-3≠1；该否定命题为假命题。",
+      "steps": [
+        "原命题含存在量词‘存在’，论域是 {2,4,6}，结论是 x-3=1。",
+        "存在命题的否定要改量词为‘任意’，论域不动，结论 x-3=1 取否定为 x-3≠1。",
+        "否定命题为 ∀x∈{2,4,6}，x-3≠1。",
+        "取 x=4，4-3=1，否定命题不成立，所以它是假命题。"
+      ],
+      "check": "原命题取 x=4 得到 4-3=1 成立；否定命题在同一对象上得到 1≠1 不成立。验算显示二者真假相反；本类命题无单位，不涉及量纲。",
+      "variants": [
+        "写出‘存在 x∈{-1,0,1}，使 x²=1’的否定（对任意 x∈{-1,0,1}，x²≠1）",
+        "写出‘有 x∈{3,5,7}，使 x+1<5’的否定（对任意 x∈{3,5,7}，x+1≥5）"
+      ],
+      "id": "example_sxp-math-efc24c19227b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow"
+  ],
+  "source": "自写讲义；依据全称量词与存在量词、普通高中教科书·数学必修第一册·第一章 集合与常用逻辑用语·1.5 全称量词与存在量词",
+  "id": "sxp-math-efc24c19227b",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:54:05",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.5",
+        "section_title": "1.5 全称量词与存在量词",
+        "pages": [
+          33,
+          43
+        ],
+        "score": 3.328,
+        "quote": "下面，我们学习利用存在量词对全称量词命题进行否定，以及利用全称量词对存在量词命题进行否定。一个命题和它的否定不能同时为真命题，也不能同时为假命题，只能一真一假.（p.35）对于含有一个量词的全称量词命题的否定，有下面的结论：全称量词命题：$$\\forall x \\in M, p (x),$$它的否定：$$\\exists x \\in M, \\neg p (x).$$也就是说，全称量词命题的否定是存在量词命题.例 3 写出下列全称量词命题的否定:（p.36）存在量词命题：$$\\exists x \\in M, p (x)…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.4",
+        "section_title": "1.4 充分条件与必要条件",
+        "pages": [
+          24,
+          32
+        ],
+        "score": 1.963,
+        "quote": "(4) 若平面内两条直线 a 和 b 均垂直于直线 l，则  $ a \\parallel b $ .在命题（1）（4）中，由条件 $p$ 通过推理可以得出结论 $q$ ，所以它们是真命题。在命题（2）（3）中，由条件 $p$ 不能得出结论 $q$ ，所以它们是假命题。（p.24）举反例是判断一个命题是假命题的重要方法.思考例 1 中命题（1）给出了“四边形是平行四边形”的一个充分条件，即“四边形的两组对角分别相等”。这样的充分条件唯一吗？如果不唯一，那么你能再给出几个不同的充分条件吗？我们说 $p$ 是 $q$ 的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：全称命题的否定：存在反例使原结论不成立。",
+    "能在题目情境中运用：存在命题的否定：论域内每个对象都不满足原结论。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "写出命题 P：‘对任意 x∈{1,2,3,4}，x+1>2’的否定，并判断否定命题的真假。",
+    "response_levels": {
+      "gap": "出现典型错误：把‘∀x∈M，p(x)’写成‘∀x∈M，¬p(x)’。（原因：只否结论却没换量词，新说法仍要求所有对象都满足否定结论，与原命题不一定真假相反。）",
+      "partial": "能复述部分结论（如：全称命题的否定：存在反例使原结论不成立。），但步骤不完整或缺少依据与检查。",
+      "full": "∃x∈{1,2,3,4}，x+1≤2；该否定命题为真命题。；并能说明依据：原命题含全称量词‘对任意’，论域是 {1,2,3,4}，结论是 x+1>2。；检查：原命题在 x=1 时得到 2>2 不成立；否定命题取 x=1 得到 2≤2 成立。验算显示二者真假相反；本类命题无单位，不涉及量纲。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-efc24c19227b_01",
+        "pattern": "把‘∀x∈M，p(x)’写成‘∀x∈M，¬p(x)’。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把‘∀x∈M，p(x)’写成‘∀x∈M，¬p(x)’。",
+        "next_move": "全称改存在，并把 p(x) 改为 ¬p(x)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-efc24c19227b_02",
+        "pattern": "把‘∃x∈M，p(x)’写成‘∃x∈M，¬p(x)’。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把‘∃x∈M，p(x)’写成‘∃x∈M，¬p(x)’。",
+        "next_move": "存在改全称，并把 p(x) 改为 ¬p(x)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-efc24c19227b_03",
+        "pattern": "把‘x∈M’也改成‘x∉M’。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把‘x∈M’也改成‘x∉M’。",
+        "next_move": "‘∈M’照抄，只改量词和结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.5",
+      "page": 33,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.5 全称量词与存在量词",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.328,
+      "review": "mapped"
+    }
+  ]
+}

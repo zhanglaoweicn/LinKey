@@ -1,0 +1,169 @@
+{
+  "title": "从速度模型得到路程函数并检验假设：用乘积关系建模",
+  "definition": "把匀速行程中的速度模型写成v=s/t，再依据给定的速度和时间把路程表示成关于所选变量的函数，并用数值、单位和变化趋势检验假设。",
+  "key_points": [
+    "先定常量与变量：速度、时间、路程分别代表什么。",
+    "匀速时s=vt，等价写成v=s/t；若s固定，则v与t成反比例。",
+    "由已知量先求常量，再代入时间表达式，化简得到路程函数。",
+    "定义域要符合实际：时间不能为0，速度为正，变量取值要让式子有意义。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题圈变量",
+      "detail": "圈出“匀速”“速度模型”“持续时间”“要判断的假设”，把x、速度v、时间t、路程s分别列出，先说明采用匀速假设。",
+      "visual": "flow",
+      "id": "step_sxp-math-a3c6ba0347eb_01"
+    },
+    {
+      "step": "写速度模型",
+      "detail": "在匀速条件下用v=s/t，等价于s=vt。若题目给出v=常量/x，要先确认x的实际意义与取值限制。",
+      "visual": "formula",
+      "id": "step_sxp-math-a3c6ba0347eb_02"
+    },
+    {
+      "step": "代入时间表达式",
+      "detail": "用题目给出的持续时间t(x)与速度v(x)相乘，列s(x)=v(x)·t(x)，不要看到速度式中的数字就直接当路程。",
+      "visual": "formula",
+      "id": "step_sxp-math-a3c6ba0347eb_03"
+    },
+    {
+      "step": "化简成函数",
+      "detail": "按乘法分配律逐项化简，把结果写成s(x)=…的形式，并在后面注明x的实际范围。",
+      "visual": "formula",
+      "id": "step_sxp-math-a3c6ba0347eb_04"
+    },
+    {
+      "step": "线段图核对结构",
+      "detail": "画一条总线段表示运动过程，上方标速度v(x)，下方标总时间t(x)，路程对应二者乘积，检查是否漏乘时间。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a3c6ba0347eb_05"
+    },
+    {
+      "step": "检验假设",
+      "detail": "把函数与题中的假设比较：可代入一个具体值检查，再用等式变形判断是否恒成立，同时核对单位和增减趋势。",
+      "visual": "flow",
+      "id": "step_sxp-math-a3c6ba0347eb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把v=12/x中的12直接写成路程s=12。",
+      "why": "速度模型里的常量不一定表示全程，它还要与时间相乘。",
+      "fix": "先写s=vt，再代入完整时间表达式。",
+      "id": "mistake_sxp-math-a3c6ba0347eb_01"
+    },
+    {
+      "wrong": "计算(12/x)(x+2)时漏乘后面的2，写成12+2/x。",
+      "why": "分配时只把12/x乘了x，没有乘2。",
+      "fix": "逐项相乘，第二项应为12/x×2=24/x。",
+      "id": "mistake_sxp-math-a3c6ba0347eb_02"
+    },
+    {
+      "wrong": "检验时只取一个x值就下结论。",
+      "why": "一个数值只能验证该点，不能证明“恒为”或“不为”。",
+      "fix": "代数化简看是否矛盾，再用数值、单位、趋势辅助判断。",
+      "id": "mistake_sxp-math-a3c6ba0347eb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目中哪个量被设为x，速度模型和时间分别是什么。",
+    "方法：用路程=速度×时间建立函数，再按乘法分配律化简。",
+    "关键步：检验“路程不变”时，让所得函数与这个常量相等，看化简后是否矛盾。"
+  ],
+  "example_problems": [
+    {
+      "question": "某模型车测试中按速度模型v=12/x米/分匀速行驶x+2分，其中x>0。甲同学说：“式子中有12，所以路程恒为12米。”求路程关于x的函数，并判断甲的说法。",
+      "answer": "s=12+24/x（米，x>0），路程不恒为12米，甲的说法错误。",
+      "steps": [
+        "设路程函数为s(x)。由匀速关系“路程=速度×时间”，得s(x)=v(x)·t(x)。",
+        "题目给出v=12/x，t=x+2，代入得s(x)=(12/x)(x+2)。",
+        "逐项相乘：s(x)=12/x·x+12/x·2=12+24/x，故路程函数为s=12+24/x（米）。",
+        "检验“恒为12米”：令12+24/x=12，两边减12得24/x=0；因x>0，两边乘x得24=0，矛盾，所以不恒为12。"
+      ],
+      "check": "取x=3，速度v=4米/分，时间t=5分，按乘积得20米；代入函数得12+24/3=20米。单位为“米/分×分=米”，x>0保证速度式有意义且速度为正。",
+      "variants": [
+        "若速度模型改为v=18/x米/分，仍行驶x+2分，则路程函数为（s=18+36/x米，x>0）。",
+        "若速度模型为v=20/x米/分，恰好行驶x分，则路程为（s=20米，路程保持不变）。"
+      ],
+      "id": "example_sxp-math-a3c6ba0347eb_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据反比例函数及其应用、九年级上册第三章《反比例函数》",
+  "id": "sxp-math-a3c6ba0347eb",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第三章 反比例函数 · 3 反比例函数的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:17:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定常量与变量：速度、时间、路程分别代表什么。",
+    "能在题目情境中运用：匀速时s=vt，等价写成v=s/t；若s固定，则v与t成反比例。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某模型车测试中按速度模型v=12/x米/分匀速行驶x+2分，其中x>0。甲同学说：“式子中有12，所以路程恒为12米。”求路程关于x的函数，并判断甲的说法。",
+    "response_levels": {
+      "gap": "出现典型错误：把v=12/x中的12直接写成路程s=12。（原因：速度模型里的常量不一定表示全程，它还要与时间相乘。）",
+      "partial": "能复述部分结论（如：先定常量与变量：速度、时间、路程分别代表什么。），但步骤不完整或缺少依据与检查。",
+      "full": "s=12+24/x（米，x>0），路程不恒为12米，甲的说法错误。；并能说明依据：设路程函数为s(x)。由匀速关系“路程=速度×时间”，得s(x)=v(x)·t(x)。；检查：取x=3，速度v=4米/分，时间t=5分，按乘积得20米；代入函数得12+24/3=20米。单位为“米/分×分=米”，x>0保证速度式有意义且速度为正。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a3c6ba0347eb_01",
+        "pattern": "把v=12/x中的12直接写成路程s=12。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把v=12/x中的12直接写成路程s=12。",
+        "next_move": "先写s=vt，再代入完整时间表达式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a3c6ba0347eb_02",
+        "pattern": "计算(12/x)(x+2)时漏乘后面的2，写成12+2/x。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：计算(12/x)(x+2)时漏乘后面的2，写成12+2/x。",
+        "next_move": "逐项相乘，第二项应为12/x×2=24/x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a3c6ba0347eb_03",
+        "pattern": "检验时只取一个x值就下结论。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：检验时只取一个x值就下结论。",
+        "next_move": "代数化简看是否矛盾，再用数值、单位、趋势辅助判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

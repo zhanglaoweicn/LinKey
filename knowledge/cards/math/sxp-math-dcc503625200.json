@@ -1,0 +1,250 @@
+{
+  "title": "用一组对应值确定正比例系数：代入设式求 k",
+  "definition": "若正比例函数 y=kx 经过一组对应值 (a,b) 且 a≠0，把 b=ak 中 k 的系数化为1就能确定 k=b/a，进而写出函数关系。",
+  "key_points": [
+    "正比例函数设为 y=kx，其中 k≠0。",
+    "所选对应值要满足 x≠0，原点一组不能定 k。",
+    "把横坐标作 x、纵坐标作 y 代入设式。",
+    "得到形如 b=ak 的方程，化系数为1求 k。",
+    "把 k 代回设式，并用所给对应值验算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别关系",
+      "detail": "看到“成正比例”或“正比例函数”，先设关系为 y=kx，并提醒自己 k 不能为0。",
+      "visual": "formula",
+      "id": "step_sxp-math-dcc503625200_01"
+    },
+    {
+      "step": "筛选对应值",
+      "detail": "从表格、图象或文字中找一组 x,y。若只有 x=0,y=0，换一组 x≠0 的值；否则方程不能定 k。",
+      "visual": "flow",
+      "id": "step_sxp-math-dcc503625200_02"
+    },
+    {
+      "step": "代入设式",
+      "detail": "把对应值 (a,b) 按 x=a、y=b 放进 y=kx，得到 b=ak；必要时先把 k 的系数写在左边，即 ak=b。",
+      "visual": "formula",
+      "id": "step_sxp-math-dcc503625200_03"
+    },
+    {
+      "step": "解出系数",
+      "detail": "由 ak=b，方程两边同除以 a，因为 a≠0，所以 k 的系数化为1，得到 k 的值。",
+      "visual": "formula",
+      "id": "step_sxp-math-dcc503625200_04"
+    },
+    {
+      "step": "写出解析式",
+      "detail": "把求得的 k 代回 y=kx，写出完整关系；若题目还问某个量，再代入新的 x 求 y。",
+      "visual": "flow",
+      "id": "step_sxp-math-dcc503625200_05"
+    },
+    {
+      "step": "数形核对",
+      "detail": "在坐标系中标出所给点和原点，正比例函数图象应是过这两点的直线；再把点坐标代回解析式核验。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-dcc503625200_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "用 (0,0) 代入后说 k=0。",
+      "why": "0=0 对任意 k 都成立，且正比例函数要求 k≠0。",
+      "fix": "换用 x≠0 的一组对应值，再代入求 k。",
+      "id": "mistake_sxp-math-dcc503625200_01"
+    },
+    {
+      "wrong": "把 (4,12) 代入写成 4=12k。",
+      "why": "混淆了 x 和 y 的位置，y=kx 中左边应放 y=12。",
+      "fix": "先标出横坐标 x=4、纵坐标 y=12，再写 12=4k。",
+      "id": "mistake_sxp-math-dcc503625200_02"
+    },
+    {
+      "wrong": "算出 k=3 后只写答案 k=3。",
+      "why": "题目要确定函数关系，系数只是中间结果。",
+      "fix": "把 k 代回设式，补全为 y=3x。",
+      "id": "mistake_sxp-math-dcc503625200_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清这组对应值中哪个数是 x，哪个数是 y，并看 x 是否不为0。",
+    "方法：正比例函数只差一个未知系数，可设 y=kx，再把对应值代入。",
+    "关键步：若对应值是 (a,b)，代入后得到 b=ak；下一步把 k 的系数化为1。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：已知正比例函数经过点 (3,12)，求它的解析式。",
+      "answer": "k=4，函数解析式为 y=4x。",
+      "steps": [
+        "设函数为 y=kx（k≠0）。",
+        "点 (3,12) 表示一组对应值 x=3，y=12。",
+        "代入得 12=3k，即 3k=12。",
+        "两边同除以3，k=4。",
+        "把 k=4 代回设式，得 y=4x。"
+      ],
+      "check": "把 x=3 代入 y=4x，得 y=12，与所给点一致；k=4≠0，符合正比例函数。",
+      "variants": [
+        "经过点 (5,-15) 的正比例函数解析式是？（y=-3x）",
+        "若 y=kx 且 x=2 时 y=14，求 k。（k=7）"
+      ],
+      "id": "example_sxp-math-dcc503625200_01"
+    },
+    {
+      "question": "某打印店按页收费，费用 y（元）与页数 x（页）成正比例。已知打印8页需4元，求 y 与 x 的关系式，并求打印20页的费用。",
+      "answer": "y=x/2；打印20页需10元。",
+      "steps": [
+        "设 y=kx（k≠0）。",
+        "8页需4元给出对应值 x=8，y=4。",
+        "代入得 4=8k，即 8k=4。",
+        "两边同除以8，k=1/2。",
+        "把 k=1/2 代回，得 y=x/2。",
+        "当 x=20 时，y=20/2=10。"
+      ],
+      "check": "k 的单位是元/页，1/2元/页；8页费用为8×1/2=4元，数量关系自洽。",
+      "variants": [
+        "6支同款笔共18元，总价 y 与支数 x 成正比例，求关系式。（y=3x）",
+        "若 y=kx，x=12 时 y=3，求 x=20 时的 y。（y=5）"
+      ],
+      "id": "example_sxp-math-dcc503625200_02"
+    },
+    {
+      "question": "辨析并求解：一组对应值是 (0,0)，另一组对应值是 (-2,10)。只用 (0,0) 能确定正比例系数吗？若不能，请利用另一组值求解析式。",
+      "answer": "只用 (0,0) 不能确定 k；利用 (-2,10) 得 k=-5，解析式 y=-5x。",
+      "steps": [
+        "设函数为 y=kx（k≠0）。",
+        "把 (0,0) 代入，得 0=k×0，也就是 0=0。",
+        "这个等式对任意 k 都成立，所以不能只用原点确定 k。",
+        "改用 (-2,10)，即 x=-2，y=10。",
+        "代入得 10=-2k，即 -2k=10。",
+        "两边同除以 -2，k=-5。",
+        "把 k=-5 代回设式，得 y=-5x。"
+      ],
+      "check": "当 x=-2 时 y=(-5)×(-2)=10；当 x=0 时 y=0，两组值都满足。",
+      "variants": [
+        "已知正比例函数过 (0,0) 和 (4,-6)，求解析式。（y=-3/2x）",
+        "若只用对应值 (0,0) 求 k，会得到唯一答案吗？（不会）"
+      ],
+      "id": "example_sxp-math-dcc503625200_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据正比例函数、义务教育教科书·数学八年级下册·第十九章 一次函数",
+  "id": "sxp-math-dcc503625200",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第25章 一次函数 · 25.2 正比例函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:19:31",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十九章 一次函数",
+        "section_id": "pep_math_8b:4.2",
+        "section_title": "19.2 一次函数",
+        "pages": [
+          92,
+          107
+        ],
+        "score": 1.182,
+        "quote": "$$解方程组得$$\\left\\{ \\begin{array}{l} k = 2, \\\\ b = - 1. \\end{array} \\right.$$这个一次函数的解析式为 y=2x-1.像例 4 这样先设出函数解析式，再根据条件确定解析式中未知的系数，从而得出函数解析式的方法，叫做待定系数法.（p.100）由于一次函数  $ y=kx+b $  中有 k 和 b 两个待定系数，因此用待定系数法时需要根据两个条件列二元一次方程组（以 k 和 b 为未知数）。解方程组后就能具体写出一次函数的解析式。例 3 与例 4 从…"
+      },
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十九章 一次函数",
+        "section_id": "pep_math_8b:4.3",
+        "section_title": "19.3 课题学习 选择方案",
+        "pages": [
+          108,
+          116
+        ],
+        "score": 1.151,
+        "quote": "正比例函数 $ y = kx $ ($ k \\neq 0 $) 是一次函数的特例。一次函数的图象是一条直线，利用图象可以直观地分析函数 $ y = kx + b $ ($ k \\neq 0 $) 的增减性。观察发现，当 $ k > 0 $ ($ k < 0 $) 时，图象从左向右上升（下降）。（p.112）这表明，函数 $ y $ 的值随自变量 $ x $ 的增大而增大（减小）。利用图象研究函数的方法体现了数形结合的思想。利用函数解决问题时，关键在于分析问题中变量之间的对应关系，并考虑如何表示这种关系，从而将实际问…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：正比例函数设为 y=kx，其中 k≠0。",
+    "能在题目情境中运用：所选对应值要满足 x≠0，原点一组不能定 k。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：已知正比例函数经过点 (3,12)，求它的解析式。",
+    "response_levels": {
+      "gap": "出现典型错误：用 (0,0) 代入后说 k=0。（原因：0=0 对任意 k 都成立，且正比例函数要求 k≠0。）",
+      "partial": "能复述部分结论（如：正比例函数设为 y=kx，其中 k≠0。），但步骤不完整或缺少依据与检查。",
+      "full": "k=4，函数解析式为 y=4x。；并能说明依据：设函数为 y=kx（k≠0）。；检查：把 x=3 代入 y=4x，得 y=12，与所给点一致；k=4≠0，符合正比例函数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dcc503625200_01",
+        "pattern": "用 (0,0) 代入后说 k=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用 (0,0) 代入后说 k=0。",
+        "next_move": "换用 x≠0 的一组对应值，再代入求 k。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dcc503625200_02",
+        "pattern": "把 (4,12) 代入写成 4=12k。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把 (4,12) 代入写成 4=12k。",
+        "next_move": "先标出横坐标 x=4、纵坐标 y=12，再写 12=4k。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dcc503625200_03",
+        "pattern": "算出 k=3 后只写答案 k=3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出 k=3 后只写答案 k=3。",
+        "next_move": "把 k 代回设式，补全为 y=3x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:4.3",
+      "page": 108,
+      "quote": "正比例函数 $ y = kx $ ($ k \\neq 0 $) 是一次函数的特例。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.35
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "title": "内能改变与热力学第一定律：符号约定与能量账本法",
+  "definition": "热力学第一定律把系统内能增量记为吸收热量与外界对系统做功之和，说明做功和热传递都能改变内能。",
+  "key_points": [
+    "约定Q>0为系统吸热，Q<0为系统放热。",
+    "约定W>0为外界对系统做功，W<0为系统对外做功。",
+    "第一定律写成ΔU=Q+W，计算的是内能的变化量。",
+    "同一物体温度升高内能增大；一定质量理想气体内能只看温度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：确定系统边界",
+      "detail": "先画系统边界，把气体定为系统，把活塞、热源和大气划到外界；只追踪穿过边界的能量。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-5a7bdb5c4722_01"
+    },
+    {
+      "step": "步骤2：辨认能量流向",
+      "detail": "用箭头标出热量流向和力的作用方向：热流入系统Q为正，外界推动活塞压缩气体W为正。",
+      "visual": "forces",
+      "id": "step_sxp-physics-5a7bdb5c4722_02"
+    },
+    {
+      "step": "步骤3：建立能量账本",
+      "detail": "把内能当成账户余额，吸热和外界做功是收入，放热和系统对外做功是支出，得到ΔU=Q+W。",
+      "visual": "flow",
+      "id": "step_sxp-physics-5a7bdb5c4722_03"
+    },
+    {
+      "step": "步骤4：分类判断正负",
+      "detail": "给出四类过程：吸热压缩、放热压缩、吸热膨胀、放热膨胀，让学生先判正负再比较代数和。",
+      "visual": "table",
+      "id": "step_sxp-physics-5a7bdb5c4722_04"
+    },
+    {
+      "step": "步骤5：规范代入计算",
+      "detail": "统一单位到焦耳，按Q、W、ΔU顺序列式；ΔU>0说内能增加，ΔU<0说内能减少。",
+      "visual": "formula",
+      "id": "step_sxp-physics-5a7bdb5c4722_05"
+    },
+    {
+      "step": "步骤6：反向检查符号",
+      "detail": "回看箭头检验：若活塞向外运动，系统对外做功，W不能写正；若向外放热，Q不能写正。",
+      "visual": "forces",
+      "id": "step_sxp-physics-5a7bdb5c4722_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "膨胀时气体对外做功，所以把W写成正值代入ΔU=Q+W。",
+      "why": "本卡约定W表示外界对系统做功，膨胀时做功主体是系统，符号应相反。",
+      "fix": "先问“谁对谁做功”；系统对外做功则W<0，外界压缩系统则W>0。",
+      "id": "mistake_sxp-physics-5a7bdb5c4722_01"
+    },
+    {
+      "wrong": "气体放热50 J，就直接写Q=50 J。",
+      "why": "Q的正负表示热量流向，放热表示系统失去热量，不能只抄数值。",
+      "fix": "吸热记正，放热记负，因此放热50 J应写成Q=-50 J。",
+      "id": "mistake_sxp-physics-5a7bdb5c4722_02"
+    },
+    {
+      "wrong": "算出ΔU<0后，就说气体温度一定很低。",
+      "why": "ΔU描述的是内能变化量，不直接表示末态温度高低。",
+      "fix": "只比较过程前后温度；对一定质量理想气体，ΔU<0表示温度降低。",
+      "id": "mistake_sxp-physics-5a7bdb5c4722_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定研究对象，明确哪些能量跨过系统边界。",
+    "方法：把热传递和做功分别记账：流入内能记正，流出内能记负。",
+    "关键步：先定Q、W符号，再代入ΔU=Q+W；最后用ΔU正负判断增减。"
+  ],
+  "example_problems": [
+    {
+      "question": "某气缸内气体被活塞缓慢压缩，活塞对气体做功120 J，同时气体向外放热45 J。求气体内能变化量，并说明内能增减。",
+      "answer": "ΔU=+75 J，气体内能增加75 J。",
+      "steps": [
+        "取气体为系统；压缩表示外界对系统做功，W=+120 J。",
+        "向外放热表示系统失去热量，Q=-45 J。",
+        "代入ΔU=Q+W=-45 J+120 J=+75 J。"
+      ],
+      "check": "单位为J；W正、Q负符合能量流向，代数和为正，所以内能增加。",
+      "variants": [
+        "若气体膨胀对外做功120 J，同时吸热45 J，求ΔU。（Q=+45 J，W=-120 J，ΔU=-75 J，内能减少75 J）",
+        "若压缩做功120 J，同时吸热45 J，求ΔU。（Q=+45 J，W=+120 J，ΔU=+165 J，内能增加165 J）"
+      ],
+      "id": "example_sxp-physics-5a7bdb5c4722_01"
+    },
+    {
+      "question": "某竖直气缸活塞截面积为20 cm²，活塞上方受大气压强p0=1.0×10^5 Pa，活塞上放一质量5 kg的物体，活塞在物体和大气压作用下缓慢下移4 cm，气体向外放热12 J。不计活塞重力和摩擦，取g=10 N/kg。求气体内能变化量。",
+      "answer": "ΔU=-2 J，气体内能减少2 J。",
+      "steps": [
+        "先换算：S=20 cm²=2.0×10^-3 m²，s=4 cm=4.0×10^-2 m，m=5 kg，g=10 N/kg。",
+        "活塞缓慢下移，外界对活塞向下总力F=p0S+mg=1.0×10^5×2.0×10^-3+5×10=250 N。",
+        "外界对气体做功W=Fs=250×4.0×10^-2=10 J；气体向外放热Q=-12 J。",
+        "代入ΔU=Q+W=-12 J+10 J=-2 J。"
+      ],
+      "check": "p0S和mg都是力，单位N；N·m=J。压缩对应W>0，放热对应Q<0，结果为负，量纲为J。",
+      "variants": [
+        "若活塞上移4 cm，气体对外做功10 J且吸热12 J，求ΔU。（Q=+12 J，W=-10 J，ΔU=+2 J，内能增加2 J）",
+        "若活塞下移且其他不变，气体改为向外放热8 J，求ΔU。（Q=-8 J，W=+10 J，ΔU=+2 J，内能增加2 J）"
+      ],
+      "id": "example_sxp-physics-5a7bdb5c4722_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据<热力学定律>、<普通高中教科书·物理选择性必修第三册·第三章 热力学定律>",
+  "id": "sxp-physics-5a7bdb5c4722",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "第十二章 热力学定律 · 第二节 能量的转化与守恒",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:24:46",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb3",
+        "book_title": "普通高中教科书·物理选择性必修第三册",
+        "chapter_title": "第三章 热力学定律",
+        "section_id": "pep_physics_xb3:3.1",
+        "section_title": "第三章 热力学定律",
+        "pages": [
+          50,
+          70
+        ],
+        "score": 2.924,
+        "quote": "值，说明系统向外界传递递的热量与外界对它所做的功的和。这个关系叫作热力学热量；若求出W 为负值，第一定律（first law of thermodynamics）。说明系统对外界做功。可见，“问题”栏目中的汽缸内气体内能的变化量等于活塞对气体所做的功与通过加热向汽缸内气体传递的热量（p.55）思考与讨论一定质量的气体，膨胀过程中是外界对气体做功还是气体对外界做功？如果膨胀时气体对外做的功是135 J，同时向外放热85 J，气体内能的变化量是多少？内能是增加了还是减少了？请你通过这个例子总结功和热量取正、负值的物理意…"
+      },
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十二章 电能 能量守恒定律",
+        "section_id": "pep_physics_bx3:4.1",
+        "section_title": "第十二章 电能 能量守恒定律",
+        "pages": [
+          83,
+          107
+        ],
+        "score": 1.505,
+        "quote": "电路中有哪种类型的用电器。电流通过电热水器中的电热元件做功时，电能全部转化为导体的内能（图12.1-2）。电流在这段电路中做的功 W等于这段电路产生的热量Q，即Q＝W＝UIt由欧姆定律U＝IR，可以得到热量Q 的表达式Q ＝I 2Rt即，电流通过导体产生的热量跟电流的二次方成正比，跟（p.85）在推导P热 ＝I 2R的过程中，我们用到了W＝Q这个条 这说明不同的运动形式件，它要求电流做的功“全部变成热”，其中的电功率P热 在相互转化的过程中有数是指电流通过导体发热的功率。量上的确定关系。电路中的能量转化焦耳定律讨论…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：约定Q>0为系统吸热，Q<0为系统放热。",
+    "能在题目情境中运用：约定W>0为外界对系统做功，W<0为系统对外做功。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某气缸内气体被活塞缓慢压缩，活塞对气体做功120 J，同时气体向外放热45 J。求气体内能变化量，并说明内能增减。",
+    "response_levels": {
+      "gap": "出现典型错误：膨胀时气体对外做功，所以把W写成正值代入ΔU=Q+W。（原因：本卡约定W表示外界对系统做功，膨胀时做功主体是系统，符号应相反。）",
+      "partial": "能复述部分结论（如：约定Q>0为系统吸热，Q<0为系统放热。），但步骤不完整或缺少依据与检查。",
+      "full": "ΔU=+75 J，气体内能增加75 J。；并能说明依据：取气体为系统；压缩表示外界对系统做功，W=+120 J。；检查：单位为J；W正、Q负符合能量流向，代数和为正，所以内能增加。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-5a7bdb5c4722_01",
+        "pattern": "膨胀时气体对外做功，所以把W写成正值代入ΔU=Q+W。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：膨胀时气体对外做功，所以把W写成正值代入ΔU=Q+W。",
+        "next_move": "先问“谁对谁做功”；系统对外做功则W<0，外界压缩系统则W>0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-5a7bdb5c4722_02",
+        "pattern": "气体放热50 J，就直接写Q=50 J。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：气体放热50 J，就直接写Q=50 J。",
+        "next_move": "吸热记正，放热记负，因此放热50 J应写成Q=-50 J。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-5a7bdb5c4722_03",
+        "pattern": "算出ΔU<0后，就说气体温度一定很低。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出ΔU<0后，就说气体温度一定很低。",
+        "next_move": "只比较过程前后温度；对一定质量理想气体，ΔU<0表示温度降低。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:3.1",
+      "page": 50,
+      "quote": "说明系统对外界做功。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.37
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "title": "二元一次方程组：代入消元与加减消元",
+  "definition": "把两个含相同两个未知数的一次方程联立，求同时满足它们的一对未知数值；核心方法是消元，把二元转化为一元。",
+  "key_points": [
+    "二元一次方程：整式方程中只含两个未知数，且含未知数项的次数都是1。",
+    "方程组的解是一对数，必须同时满足两个方程，通常写成x=…，y=…。",
+    "代入消元：从一个方程解出一个未知数，再整体代入另一个方程。",
+    "加减消元：把同一未知数的系数化成相同或相反，再相减或相加。",
+    "求出解后要回代两个原方程检验，实际问题还要检查是否符合实际。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别方程与方程组",
+      "detail": "先看每个方程是否只含两个未知数、含未知数项次数是否为1；两个这样的方程联立，才组成二元一次方程组。",
+      "visual": "formula",
+      "id": "step_math-025_01"
+    },
+    {
+      "step": "理解“解”是一对数",
+      "detail": "方程组的一个解不是单个数值，而是一对数值；把它同时代入两个方程，两个等式都成立才算解。",
+      "visual": "table",
+      "id": "step_math-025_02"
+    },
+    {
+      "step": "用代入消元",
+      "detail": "选系数简单的方程，把一个未知数用另一个未知数表示，整体代入另一方程，得到一元一次方程；解出后再回代。",
+      "visual": "formula",
+      "id": "step_math-025_03"
+    },
+    {
+      "step": "用加减消元",
+      "detail": "观察同一未知数的系数：相同就相减，相反就相加；若不相同，可先给某个方程两边乘以适当数，把系数化相同或相反。",
+      "visual": "formula",
+      "id": "step_math-025_04"
+    },
+    {
+      "step": "回代并检验",
+      "detail": "求出一个未知数后，回代到较简单的原方程求另一个未知数；再把这一对数代入两个原方程，检查左右两边是否相等。",
+      "visual": "table",
+      "id": "step_math-025_05"
+    },
+    {
+      "step": "用方程组解决实际问题",
+      "detail": "先设两个未知数，再从题中找两个独立等量关系列方程组；解完后检验数值是否符合题意和实际背景。",
+      "visual": "flow",
+      "id": "step_math-025_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "两式相减时只把第一个项变号，后面的项照抄。",
+      "why": "减去一个方程要减去整个方程，学生常漏掉后面各项的符号变化。",
+      "fix": "把被减方程整体加括号，逐项变号后再合并；或改用加法消元。",
+      "id": "mistake_math-025_01"
+    },
+    {
+      "wrong": "解出一个未知数后直接写答案，忘记求另一个未知数。",
+      "why": "方程组的解是一对数，只求出一个未知数还不是完整答案。",
+      "fix": "求出x或y后，必须回代原方程求出另一个未知数，写成一对数值。",
+      "id": "mistake_math-025_02"
+    },
+    {
+      "wrong": "代入时把2x+y=5中的x换成y+1，写成2y+1+y=5。",
+      "why": "没有把x整体替换并加括号，导致2(y+1)被错写成2y+1。",
+      "fix": "代入含x的项时，把表达式整体加括号，再按分配律展开。",
+      "id": "mistake_math-025_03"
+    }
+  ],
+  "hints_ladder": [
+    "先观察两个方程中哪个未知数的系数更简单，确定优先消去谁。",
+    "若一个方程容易写成x=…或y=…，优先代入；若同一未知数系数接近，优先加减。",
+    "消元后先解一元一次方程，再回代求另一个未知数，最后代回两个原方程检验。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程组：x+y=7，2x-y=5。",
+      "answer": "x=4，y=3。",
+      "steps": [
+        "两式相加：左边(x+y)+(2x-y)=3x，右边7+5=12，得3x=12。",
+        "化系数：两边除以3，得x=4。",
+        "把x=4代入x+y=7，得4+y=7；移项得y=3。",
+        "所以方程组的解为x=4，y=3。"
+      ],
+      "check": "把x=4，y=3代入：4+3=7，2×4-3=5，两个方程都成立。",
+      "variants": [
+        "解方程组：x+y=5，2x-y=4。（答案：x=3，y=2）"
+      ],
+      "id": "example_math-025_01"
+    },
+    {
+      "question": "解方程组：y=2x-1，3x+2y=12。",
+      "answer": "x=2，y=3。",
+      "steps": [
+        "由y=2x-1，把第二式中的y整体换成(2x-1)，得3x+2(2x-1)=12。",
+        "展开合并：3x+4x-2=12，即7x-2=12。",
+        "移项：7x=14；化系数：x=2。",
+        "回代y=2×2-1=3；所以方程组的解为x=2，y=3。"
+      ],
+      "check": "把x=2，y=3代入：y=4-1=3，3×2+2×3=12，均成立。",
+      "variants": [
+        "解方程组：y=3x-2，2x+3y=16。（答案：x=2，y=4）"
+      ],
+      "id": "example_math-025_02"
+    },
+    {
+      "question": "成人票每张x元，学生票每张y元。已知1张成人票比1张学生票贵10元，2张成人票和3张学生票共100元，求两种票的单价。",
+      "answer": "成人票26元，学生票16元。",
+      "steps": [
+        "设成人票x元、学生票y元；由“成人票比学生票贵10元”得x-y=10。",
+        "由2张成人票和3张学生票共100元得2x+3y=100。",
+        "由x-y=10移项得x=y+10，整体代入2x+3y=100：2(y+10)+3y=100。",
+        "展开合并：2y+20+3y=100，即5y+20=100；移项5y=80，化系数y=16。",
+        "回代x=16+10=26；所以成人票26元，学生票16元。"
+      ],
+      "check": "检验：26-16=10；2×26+3×16=52+48=100，符合题意。",
+      "variants": [
+        "成人票比学生票贵8元，3张成人票和2张学生票共124元，求单价。（答案：成人票28元，学生票20元）"
+      ],
+      "id": "example_math-025_03"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）方程与方程组、人教版七年级下册二元一次方程组目录",
+  "id": "math-025",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "二元一次方程组",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：二元一次方程：整式方程中只含两个未知数，且含未知数项的次数都是1。",
+    "能在题目情境中运用：方程组的解是一对数，必须同时满足两个方程，通常写成x=…，y=…。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程组：x+y=7，2x-y=5。",
+    "response_levels": {
+      "gap": "出现典型错误：两式相减时只把第一个项变号，后面的项照抄。（原因：减去一个方程要减去整个方程，学生常漏掉后面各项的符号变化。）",
+      "partial": "能复述部分结论（如：二元一次方程：整式方程中只含两个未知数，且含未知数项的次数都是1。），但步骤不完整或缺少依据与检查。",
+      "full": "x=4，y=3。；并能说明依据：两式相加：左边(x+y)+(2x-y)=3x，右边7+5=12，得3x=12。；检查：把x=4，y=3代入：4+3=7，2×4-3=5，两个方程都成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-025_01",
+        "pattern": "两式相减时只把第一个项变号，后面的项照抄。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：两式相减时只把第一个项变号，后面的项照抄。",
+        "next_move": "把被减方程整体加括号，逐项变号后再合并；或改用加法消元。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-025_02",
+        "pattern": "解出一个未知数后直接写答案，忘记求另一个未知数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出一个未知数后直接写答案，忘记求另一个未知数。",
+        "next_move": "求出x或y后，必须回代原方程求出另一个未知数，写成一对数值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-025_03",
+        "pattern": "代入时把2x+y=5中的x换成y+1，写成2y+1+y=5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：代入时把2x+y=5中的x换成y+1，写成2y+1+y=5。",
+        "next_move": "代入含x的项时，把表达式整体加括号，再按分配律展开。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:4.2",
+      "page": 97,
+      "quote": "二元一次方程组中有两个未知数，如果消去其中一个未知数，那么就把二元一次方程组转化为我们熟悉的一元一次方程。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.333
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:4.1",
+      "page": 94,
+      "quote": "这个方程组中有两个未知数，含有每个未知数的项的次数都是1，并且一共有两个方程，像这样的方程组叫做二元一次方程组（system of linear equations in two unknowns）。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.3
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:4.2",
+      "page": 97,
+      "quote": "我们可以先求出一个未知数，然后再求另一个未知数。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.324
+    }
+  ]
+}

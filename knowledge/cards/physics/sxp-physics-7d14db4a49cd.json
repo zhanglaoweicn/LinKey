@@ -1,0 +1,184 @@
+{
+  "title": "用高铁速度与时间分析研学行程：先统一单位再串联时刻",
+  "definition": "把高铁全程拆成若干行驶段，先把路程、速度、时间统一成国际单位制，再用s=vt或t=s/v逐段计算，并按起止时刻排出行程。",
+  "key_points": [
+    "建模：每段看成匀速运动，标出起点、终点、时刻和速度。",
+    "换算：km/h÷3.6得m/s，min×60得s，km×1000得m。",
+    "计算：已知其中两个量，用s=vt、t=s/v、v=s/t求第三个。",
+    "核查：把各段时间相加，与到站时刻和总路程相互校对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题建流程",
+      "detail": "让学生在研学路线图上按顺序圈出出发、换乘、参观、返程等节点，记录每段已知的路程、速度、时间，未知量用问号标记。",
+      "visual": "flow",
+      "id": "step_sxp-physics-7d14db4a49cd_01"
+    },
+    {
+      "step": "统一单位",
+      "detail": "把km/h换成m/s，把min换成s，把km换成m；先写在草稿表内，再代入公式，避免单位混用。",
+      "visual": "table",
+      "id": "step_sxp-physics-7d14db4a49cd_02"
+    },
+    {
+      "step": "建立计算式",
+      "detail": "按每段匀速处理：求路程用s=vt，求时间用t=s/v，求速度用v=s/t；同一段内三个量必须对应同一时间区间。",
+      "visual": "formula",
+      "id": "step_sxp-physics-7d14db4a49cd_03"
+    },
+    {
+      "step": "串联时刻",
+      "detail": "把首段出发时刻作为起点，依次加上各段行驶时间和停留时间，得到到达各站和集合时刻。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-7d14db4a49cd_04"
+    },
+    {
+      "step": "图像核对",
+      "detail": "用路程—时间图检查：水平线表示停留，斜线越陡表示速度越大；图线终点应与计算的总路程一致。",
+      "visual": "motion-graph",
+      "id": "step_sxp-physics-7d14db4a49cd_05"
+    },
+    {
+      "step": "受力提醒",
+      "detail": "只作定性判断：高铁进站减速、出站加速时速度变化；可画牵引方向和阻力方向辅助理解，本卡不计算力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-7d14db4a49cd_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把240 km/h直接当成240 m/s代入s=vt。",
+      "why": "速度单位未统一，时间若用秒会使路程放大3.6倍。",
+      "fix": "先除以3.6换成m/s，再与时间秒、路程米配套代入。",
+      "id": "mistake_sxp-physics-7d14db4a49cd_01"
+    },
+    {
+      "wrong": "把停留参观的30 min也乘速度算成行驶路程。",
+      "why": "停留时路程不变，不能用行驶速度计算路程增加量。",
+      "fix": "把停留时间单独加入时刻表，路程增加量记为0。",
+      "id": "mistake_sxp-physics-7d14db4a49cd_02"
+    },
+    {
+      "wrong": "用全程路程除以某一段的速度求下一段到达时刻。",
+      "why": "各段速度可能不同，路程、速度、时间没有对应同一段。",
+      "fix": "逐段列出s、v、t，只在同段内使用速度公式。",
+      "id": "mistake_sxp-physics-7d14db4a49cd_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先画行程流程，标出每一段的起点、终点、速度和时间。",
+    "方法：把km/h、min、km分别换成m/s、s、m，再逐段选公式。",
+    "关键步：先算各段行驶时间，再加上停留时间，最后核对总路程和到达时刻。"
+  ],
+  "example_problems": [
+    {
+      "question": "研学小组8:20从甲城站出发，高铁匀速行驶270 km到乙城站，速度为180 km/h；到站后参观50 min。求到达乙城站时刻和参观结束时刻。",
+      "answer": "9:50到达乙城站，10:40参观结束。",
+      "steps": [
+        "速度：180 km/h=180÷3.6=50 m/s；路程：270 km=270000 m。",
+        "行驶时间：t=s/v=270000 m÷50 m/s=5400 s=90 min。",
+        "8:20加90 min为9:50；参观50 min=3000 s=50 min，结束时刻为10:40。"
+      ],
+      "check": "50 m/s×5400 s=270000 m=270 km；5400 s=90 min，时刻相加正确；参观时间未计入行驶路程。",
+      "variants": [
+        "若路程改为216 km、速度仍为180 km/h，行驶时间是多少？（4320 s=72 min）"
+      ],
+      "id": "example_sxp-physics-7d14db4a49cd_01"
+    },
+    {
+      "question": "研学列车7:40从A站出发，先以216 km/h匀速行驶40 min到B站，停留20 min；再以180 km/h匀速行驶180 km到C站。求两段行驶路程合计、全程经历时间和到达C站时刻。",
+      "answer": "两段行驶路程合计324 km；全程经历7200 s=2 h；到达C站时刻为9:40。",
+      "steps": [
+        "第一段：216 km/h=60 m/s，40 min=2400 s，s1=vt=60 m/s×2400 s=144000 m=144 km。",
+        "停留：20 min=1200 s，列车静止，路程增量为0。",
+        "第二段：180 km=180000 m，180 km/h=50 m/s，t2=s/v=180000 m÷50 m/s=3600 s=60 min。",
+        "总时间=2400 s+1200 s+3600 s=7200 s=2 h；7:40加2 h为9:40。",
+        "总路程=144000 m+180000 m=324000 m=324 km。"
+      ],
+      "check": "60 m/s×2400 s=144000 m，50 m/s×3600 s=180000 m，合计324000 m=324 km；7200 s=2 h，时刻相加一致。",
+      "variants": [
+        "若第一段行驶时间改为30 min，其他条件不变，到达C站时刻为多少？（9:30）"
+      ],
+      "id": "example_sxp-physics-7d14db4a49cd_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "table",
+    "motion-graph"
+  ],
+  "source": "自写讲义；依据速度描述与简单行程计算、八年级全一册第一章运动的世界目录",
+  "id": "sxp-physics-7d14db4a49cd",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第一章 运动的世界 · 实践活动：设计一个研学旅行方案",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:30:44",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：建模：每段看成匀速运动，标出起点、终点、时刻和速度。",
+    "能在题目情境中运用：换算：km/h÷3.6得m/s，min×60得s，km×1000得m。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "研学小组8:20从甲城站出发，高铁匀速行驶270 km到乙城站，速度为180 km/h；到站后参观50 min。求到达乙城站时刻和参观结束时刻。",
+    "response_levels": {
+      "gap": "出现典型错误：把240 km/h直接当成240 m/s代入s=vt。（原因：速度单位未统一，时间若用秒会使路程放大3.6倍。）",
+      "partial": "能复述部分结论（如：建模：每段看成匀速运动，标出起点、终点、时刻和速度。），但步骤不完整或缺少依据与检查。",
+      "full": "9:50到达乙城站，10:40参观结束。；并能说明依据：速度：180 km/h=180÷3.6=50 m/s；路程：270 km=270000 m。；检查：50 m/s×5400 s=270000 m=270 km；5400 s=90 min，时刻相加正确；参观时间未计入行驶路程。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-7d14db4a49cd_01",
+        "pattern": "把240 km/h直接当成240 m/s代入s=vt。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把240 km/h直接当成240 m/s代入s=vt。",
+        "next_move": "先除以3.6换成m/s，再与时间秒、路程米配套代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-7d14db4a49cd_02",
+        "pattern": "把停留参观的30 min也乘速度算成行驶路程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把停留参观的30 min也乘速度算成行驶路程。",
+        "next_move": "把停留时间单独加入时刻表，路程增加量记为0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-7d14db4a49cd_03",
+        "pattern": "用全程路程除以某一段的速度求下一段到达时刻。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用全程路程除以某一段的速度求下一段到达时刻。",
+        "next_move": "逐段列出s、v、t，只在同段内使用速度公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "title": "两条短边之和与第三边的关系：先排序再比短边和",
+  "definition": "判断三条线段能否围成三角形时，先找出最长边，再看另外两条较短边的长度和是否大于它；大于就能围成，等于或小于就不能。",
+  "key_points": [
+    "三条线段中，最长边决定关键比较。",
+    "先把两条短边相加，再与最长边比大小。",
+    "短边和大于最长边，三条线段能围成三角形。",
+    "短边和等于或小于最长边，就围不成三角形。",
+    "遇到单位不同，要先统一单位再比较。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 动手感受围成条件",
+      "detail": "观察三条线段或小棒能否首尾相接。若中间有缺口，或只能排成一条直线，就说明围不出三角形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f4a6b91b5035_01"
+    },
+    {
+      "step": "2. 找出最长边",
+      "detail": "把三条线段按长度从短到长排队，先认清哪一条最长，后面只拿它和另外两条的和比较。",
+      "visual": "bars",
+      "id": "step_sxp-math-f4a6b91b5035_02"
+    },
+    {
+      "step": "3. 建立比较方法",
+      "detail": "用“较短边一＋较短边二”表示两条短边的长度和，再把这个和与最长边比大小。",
+      "visual": "flow",
+      "id": "step_sxp-math-f4a6b91b5035_03"
+    },
+    {
+      "step": "4. 分清三种结果",
+      "detail": "结果分三类：和大于最长边，可以围成；和等于最长边，只能排直；和小于最长边，两头接不上。",
+      "visual": "flow",
+      "id": "step_sxp-math-f4a6b91b5035_04"
+    },
+    {
+      "step": "5. 规范记录判断",
+      "detail": "记录判断时写清三步：排序、相加、比较。不要只看最长边是不是比每一条短边长。",
+      "visual": "formula",
+      "id": "step_sxp-math-f4a6b91b5035_05"
+    },
+    {
+      "step": "6. 注意单位一致",
+      "detail": "做练习时，如果题目给出不同单位，先化成同一种单位，再按上面的顺序判断。",
+      "visual": "labeled",
+      "id": "step_sxp-math-f4a6b91b5035_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要最长边比另外每一条边都长，就能围成三角形。",
+      "why": "这只能说明长短顺序，没有检查两条短边接起来够不够长。",
+      "fix": "先找出最长边，再算另外两边之和并比较。",
+      "id": "mistake_sxp-math-f4a6b91b5035_01"
+    },
+    {
+      "wrong": "两条短边相加正好等于最长边，也算能围成。",
+      "why": "正好相等时只能排成一条直线，形成不了三角形的拐角。",
+      "fix": "把“等于”也归到不能围成的一类。",
+      "id": "mistake_sxp-math-f4a6b91b5035_02"
+    },
+    {
+      "wrong": "看到 1 米、40 厘米、50 厘米，就直接算 1＋40 与 50 比较。",
+      "why": "单位不同，数字不能直接相加或比较。",
+      "fix": "先统一成厘米：1 米＝100 厘米，再比较 40＋50 与 100。",
+      "id": "mistake_sxp-math-f4a6b91b5035_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先给三条线段按长短排队，找出最长的那一条。",
+    "方法：把另外两条较短线段的长度相加，得到要比较的那个数。",
+    "关键步：看这个和与最长边的大小关系，再按三种情况分类判断。"
+  ],
+  "example_problems": [
+    {
+      "question": "三条线段长分别是 4 cm、5 cm、9 cm。它们能围成三角形吗？",
+      "answer": "不能围成三角形。",
+      "steps": [
+        "先按长短排列：4 cm、5 cm、9 cm，最长边是 9 cm。",
+        "两条短边相加：4＋5＝9（cm）。",
+        "短边和 9 cm 与最长边 9 cm 相等，不能围成三角形。"
+      ],
+      "check": "把 4 cm 和 5 cm 首尾接起，长度刚好与 9 cm 一样，排不成有拐角的三角形；单位一致，结论一致。",
+      "variants": [
+        "6 cm、7 cm、12 cm 三条线段能围成三角形吗？（能）",
+        "3 cm、4 cm、7 cm 三条线段能围成三角形吗？（不能）"
+      ],
+      "id": "example_sxp-math-f4a6b91b5035_01"
+    },
+    {
+      "question": "有四根小棒，长度分别是 4 cm、5 cm、6 cm、10 cm。每次选三根，能围成三角形的组合有哪些？",
+      "answer": "能围成的组合是：4 cm、5 cm、6 cm；5 cm、6 cm、10 cm。",
+      "steps": [
+        "列出四种选法：4、5、6；4、5、10；4、6、10；5、6、10。",
+        "看 4、5、6：4＋5＝9，9＞6，能围成。",
+        "看 4、5、10：4＋5＝9，9＜10，不能围成。",
+        "看 4、6、10：4＋6＝10，10＝10，不能围成。",
+        "看 5、6、10：5＋6＝11，11＞10，能围成。"
+      ],
+      "check": "四种选法都已比较，单位都是 cm；其中两次短边和大于最长边，和答案中的两组对应。",
+      "variants": [
+        "3 cm、5 cm、7 cm、9 cm 中任选三根，能围成的组合有哪些？（3、5、7；3、7、9；5、7、9）"
+      ],
+      "id": "example_sxp-math-f4a6b91b5035_02"
+    },
+    {
+      "question": "已有两根小棒 7 cm 和 11 cm，再从 3 cm、4 cm、6 cm、18 cm 中选一根，哪一根能围成三角形？",
+      "answer": "选 6 cm 的小棒。",
+      "steps": [
+        "选 3 cm：3＋7＝10，10＜11，不能围成。",
+        "选 4 cm：4＋7＝11，11＝11，不能围成。",
+        "选 6 cm：6＋7＝13，13＞11，能围成。",
+        "选 18 cm：7＋11＝18，18＝18，不能围成。"
+      ],
+      "check": "四个选项都试过，单位都是 cm；只有 6 cm 这一组满足两条短边和大于最长边。",
+      "variants": [
+        "已有 5 cm 和 12 cm，再从 6 cm、7 cm、10 cm 中选一根，哪根合适？（10 cm）"
+      ],
+      "id": "example_sxp-math-f4a6b91b5035_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "bars",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何—图形的认识与测量、义务教育教科书·数学四年级下册·5 三角形·5 三角形",
+  "id": "sxp-math-f4a6b91b5035",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "二 三角形和四边形 · 三角形和四边形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 07:16:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "5 三角形",
+        "section_id": "pep_math_4b:5.1",
+        "section_title": "5 三角形",
+        "pages": [
+          62,
+          73
+        ],
+        "score": 1.685,
+        "quote": "1 说一说三角形有几条边，几个角，几个顶点。顶点角边 边角 角顶点 边 顶点由3条线段围成的图形（每相邻两条线段的端点相连）叫作三角形。从三角形的一个顶点到它的对边作一条垂线，顶点和垂足之间的线段叫作三角形的高，这条对边叫作三角形的底。A 一个三角形可以（p.63）3 小明上学走哪条路最近？邮局小明家 学校商店两点间所有连线中线段最短，这条线段的长度叫作两点间的距离。想一想：三角形的三边之间有怎样的关系呢？三角形任意两边的和大于第三边。4 什么样的3条线段能围成三角形呢？我们来做个实验。剪出下面4组纸条（单位：cm…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：三条线段中，最长边决定关键比较。",
+    "能在题目情境中运用：先把两条短边相加，再与最长边比大小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "三条线段长分别是 4 cm、5 cm、9 cm。它们能围成三角形吗？",
+    "response_levels": {
+      "gap": "出现典型错误：只要最长边比另外每一条边都长，就能围成三角形。（原因：这只能说明长短顺序，没有检查两条短边接起来够不够长。）",
+      "partial": "能复述部分结论（如：三条线段中，最长边决定关键比较。），但步骤不完整或缺少依据与检查。",
+      "full": "不能围成三角形。；并能说明依据：先按长短排列：4 cm、5 cm、9 cm，最长边是 9 cm。；检查：把 4 cm 和 5 cm 首尾接起，长度刚好与 9 cm 一样，排不成有拐角的三角形；单位一致，结论一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f4a6b91b5035_01",
+        "pattern": "只要最长边比另外每一条边都长，就能围成三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要最长边比另外每一条边都长，就能围成三角形。",
+        "next_move": "先找出最长边，再算另外两边之和并比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f4a6b91b5035_02",
+        "pattern": "两条短边相加正好等于最长边，也算能围成。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两条短边相加正好等于最长边，也算能围成。",
+        "next_move": "把“等于”也归到不能围成的一类。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f4a6b91b5035_03",
+        "pattern": "看到 1 米、40 厘米、50 厘米，就直接算 1＋40 与 50 比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 1 米、40 厘米、50 厘米，就直接算 1＋40 与 50 比较。",
+        "next_move": "先统一成厘米：1 米＝100 厘米，再比较 40＋50 与 100。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:5.1",
+      "page": 62,
+      "quote": "4 什么样的3条线段能围成三角形呢？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.5
+    }
+  ]
+}

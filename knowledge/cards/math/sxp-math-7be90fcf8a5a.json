@@ -1,0 +1,183 @@
+{
+  "title": "二进制计数与十进制的简单转换：用位值和除二取余互转",
+  "definition": "二进制是只用0和1记数、满2向前一位进1的记数法；转换时按每左一位变2倍读值，或用除2取余倒读写成二进制。",
+  "key_points": [
+    "十进制满10进1，二进制满2进1，二进制每位只写0或1。",
+    "二进制从右往左的位值是1、2、4、8、16，每左移一位乘2。",
+    "二进制转十进制时，把1所在位值相加，0所在位不计。",
+    "十进制转二进制时，反复除以2取余数，最后倒着读余数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "先比较规则：十进制用0到9，满10向前一位进1；二进制只用0和1，满2就向前一位进1。",
+      "visual": "table",
+      "id": "step_sxp-math-7be90fcf8a5a_01"
+    },
+    {
+      "step": "2",
+      "detail": "画位值表：把二进制数从右往左分别与1、2、4、8、16对齐，越往左一位，表示的数量越扩大2倍。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-7be90fcf8a5a_02"
+    },
+    {
+      "step": "3",
+      "detail": "读二进制数时，先看每一位是0还是1：是1就取它的位值，是0就跳过，再把取到的位值相加。",
+      "visual": "flow",
+      "id": "step_sxp-math-7be90fcf8a5a_03"
+    },
+    {
+      "step": "4",
+      "detail": "写十进制数的二进制形式时，反复除以2：记录余数，再用商继续除，直到商为0。",
+      "visual": "flow",
+      "id": "step_sxp-math-7be90fcf8a5a_04"
+    },
+    {
+      "step": "5",
+      "detail": "余数记录完后，按与计算相反的顺序排列：最后得到的余数放最左边，最早得到的余数放最右边。",
+      "visual": "flow",
+      "id": "step_sxp-math-7be90fcf8a5a_05"
+    },
+    {
+      "step": "6",
+      "detail": "互转后做回查：二进制转十进制可再除2取余；十进制转二进制可按位值展开相加，检验是否回到原数。",
+      "visual": "flow",
+      "id": "step_sxp-math-7be90fcf8a5a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把二进制101读成一百零一。",
+      "why": "把十进制的读法直接套过来，没有看二进制位值。",
+      "fix": "按位值读：从右到左是1、2、4，所以101表示4+1，即5。",
+      "id": "mistake_sxp-math-7be90fcf8a5a_01"
+    },
+    {
+      "wrong": "把13转成二进制时，把除得的余数按计算顺序写成1011。",
+      "why": "把余数正着读了，忘记最先出现的余数应在最右边。",
+      "fix": "除到商为0后，从最后一个余数开始往前读，结果应倒过来排列。",
+      "id": "mistake_sxp-math-7be90fcf8a5a_02"
+    },
+    {
+      "wrong": "在二进制数里写2，例如把“10”后面的数写成“12”。",
+      "why": "二进制每一位只能是0或1，满2就必须向前一位进1。",
+      "fix": "遇到满2，把当前位改0，并向左相邻位进1。",
+      "id": "mistake_sxp-math-7be90fcf8a5a_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看清题目给的是0、1组成的数，还是普通十进制数；前者要展开，后者要除2取余。",
+    "展开时从右往左写1、2、4、8……；除2取余时把每次余数按出现顺序记在旁边。",
+    "除到商为0才停，排列余数时从最后一个开始往前写，并补查首位不能为0。"
+  ],
+  "example_problems": [
+    {
+      "question": "把二进制数10110转成十进制数。",
+      "answer": "22",
+      "steps": [
+        "从右往左写出位值：1、2、4、8、16。",
+        "把每位数字与位值对齐：0×1，1×2，1×4，0×8，1×16。",
+        "把值为1的位相加：16+4+2=22。"
+      ],
+      "check": "用22反复除以2：商和余数依次为11余0、5余1、2余1、1余0、0余1；余数倒读为10110，与题目一致。",
+      "variants": [
+        "把二进制1101转成十进制数。（13）",
+        "把二进制10001转成十进制数。（17）"
+      ],
+      "id": "example_sxp-math-7be90fcf8a5a_01"
+    },
+    {
+      "question": "把十进制数29转成二进制数。",
+      "answer": "11101₂",
+      "steps": [
+        "29÷2=14余1，把余数1记下。",
+        "继续除：14÷2=7余0，7÷2=3余1，3÷2=1余1，1÷2=0余1。",
+        "商已经是0，停止；从最后一个余数往前读，得到11101₂。"
+      ],
+      "check": "按位值验算：11101₂=16+8+4+0+1=29，与原数一致。",
+      "variants": [
+        "把十进制12转成二进制数。（1100₂）",
+        "把十进制25转成二进制数。（11001₂）"
+      ],
+      "id": "example_sxp-math-7be90fcf8a5a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "cell-diagram"
+  ],
+  "source": "自写讲义；依据数的认识与运算、六年级上册数学教材目录",
+  "id": "sxp-math-7be90fcf8a5a",
+  "subject": "math",
+  "grade": "六年级上",
+  "chapter": "二进制的秘密 · 把十进制和逢二进一的记数方法作比较",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 07:35:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：十进制满10进1，二进制满2进1，二进制每位只写0或1。",
+    "能在题目情境中运用：二进制从右往左的位值是1、2、4、8、16，每左移一位乘2。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把二进制数10110转成十进制数。",
+    "response_levels": {
+      "gap": "出现典型错误：把二进制101读成一百零一。（原因：把十进制的读法直接套过来，没有看二进制位值。）",
+      "partial": "能复述部分结论（如：十进制满10进1，二进制满2进1，二进制每位只写0或1。），但步骤不完整或缺少依据与检查。",
+      "full": "22；并能说明依据：从右往左写出位值：1、2、4、8、16。；检查：用22反复除以2：商和余数依次为11余0、5余1、2余1、1余0、0余1；余数倒读为10110，与题目一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7be90fcf8a5a_01",
+        "pattern": "把二进制101读成一百零一。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把二进制101读成一百零一。",
+        "next_move": "按位值读：从右到左是1、2、4，所以101表示4+1，即5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7be90fcf8a5a_02",
+        "pattern": "把13转成二进制时，把除得的余数按计算顺序写成1011。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把13转成二进制时，把除得的余数按计算顺序写成1011。",
+        "next_move": "除到商为0后，从最后一个余数开始往前读，结果应倒过来排列。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7be90fcf8a5a_03",
+        "pattern": "在二进制数里写2，例如把“10”后面的数写成“12”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在二进制数里写2，例如把“10”后面的数写成“12”。",
+        "next_move": "遇到满2，把当前位改0，并向左相邻位进1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "title": "电功、电功率与焦耳热：先判电路再列能量账",
+  "definition": "电功是电场力移动电荷所做的功，等于UIt；电功率表示做功快慢，等于UI；电流通过电阻产生的热由I²Rt决定，纯电阻中电功全部转化为热。",
+  "key_points": [
+    "先判电路类型：纯电阻可用W=Q=UIt=I²Rt；非纯电阻Q≠W。",
+    "电功W=UIt、电功率P=UI；单位统一用V、A、s、J、W。",
+    "串联I相同、分压按R；并联U相同、分流反比R，先化简电路。",
+    "焦耳热Q=I²Rt；求热优先找该电阻的电流和通电时间。",
+    "用电器额定值只在额定电压下成立，实际功率随实际电压变。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "从电热水壶、充电器、小风扇的工作现象出发，让学生把“消耗电能”改写成“电流做功”，再追问能量最后到了哪里，形成电功与发热两条线索。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ad527006c6f0_01"
+    },
+    {
+      "step": "建立电功与电功率",
+      "detail": "用电压推动电荷做功的模型建立W=qU，结合q=It推出W=UIt；再由做功快慢得到P=W/t=UI，强调国际单位制。",
+      "visual": "formula",
+      "id": "step_sxp-physics-ad527006c6f0_02"
+    },
+    {
+      "step": "区分焦耳热",
+      "detail": "观察电阻发热与电流、电阻、时间的关系，给出Q=I²Rt。把纯电阻看成电能全转热，非纯电阻用能量账本处理。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ad527006c6f0_03"
+    },
+    {
+      "step": "电路识别",
+      "detail": "画简化电路：串联先找共同电流，并联先找共同电压；在每个待求电阻旁标出U、I、R、t，再决定用哪个公式。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-ad527006c6f0_04"
+    },
+    {
+      "step": "解题流程",
+      "detail": "按“统一单位—判纯电阻—选公式—代数计算—量纲核对”的流程解题，避免看到“热”就机械套UIt。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ad527006c6f0_05"
+    },
+    {
+      "step": "易混辨析",
+      "detail": "用表格比较额定功率与实际功率：额定电压下P额=U额I额；实际电压改变时，要先由电路关系求实际U或I。",
+      "visual": "table",
+      "id": "step_sxp-physics-ad527006c6f0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把所有用电器都写成Q=UIt。",
+      "why": "电动机、充电器等不是只发热，电功还会转化为机械能、化学能等其他形式。",
+      "fix": "先判纯电阻；非纯电阻写W=UIt、Q=I²Rt，其他能量由W-Q求。",
+      "id": "mistake_sxp-physics-ad527006c6f0_01"
+    },
+    {
+      "wrong": "串联时把总电压代入每个电阻的Q=U²t/R。",
+      "why": "串联电阻电流相同但电压不一定相同，总电压不能直接当作每个电阻的电压。",
+      "fix": "先求串联电流，用I²Rt求各电阻热量，或分别求各电阻两端电压。",
+      "id": "mistake_sxp-physics-ad527006c6f0_02"
+    },
+    {
+      "wrong": "把5 min直接当5 s代入公式。",
+      "why": "公式中使用国际单位制时，时间单位应为秒，直接代入会使结果相差很多。",
+      "fix": "先换算：5 min=300 s，0.5 min=30 s，再代入计算。",
+      "id": "mistake_sxp-physics-ad527006c6f0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目要的是“电功”“电功率”还是“焦耳热”，再找对应能量去向。",
+    "方法：纯电阻可合并公式；非纯电阻先算输入电功，再算线圈热，剩下按能量守恒处理。",
+    "关键步：统一单位后标出待求元件的电流、电阻和时间，检查公式中每个量是否属于同一元件。"
+  ],
+  "example_problems": [
+    {
+      "question": "两个定值电阻R1=10Ω、R2=20Ω串联接在30V电源两端，通电5 min。求电路总电功、总功率和R1产生的焦耳热。",
+      "answer": "总电功9.0×10³ J；总功率30 W；R1焦耳热3.0×10³ J。",
+      "steps": [
+        "t=5 min=300 s。",
+        "串联总电阻R=R1+R2=10Ω+20Ω=30Ω，电流I=U/R=30V/30Ω=1A。",
+        "总电功W=UIt=30V×1A×300s=9.0×10³ J。",
+        "总功率P=UI=30V×1A=30 W。",
+        "R1焦耳热Q1=I²R1t=(1A)²×10Ω×300s=3.0×10³ J。"
+      ],
+      "check": "量纲：V·A·s=J，V·A=W，A²·Ω·s=J；总热Q总=I²R总t=9.0×10³ J，与总电功相等，符合纯电阻串联的能量守恒。",
+      "variants": [
+        "若通电时间改为10 min且电路不变，总电功和R1焦耳热分别是多少？（1.8×10^4 J，6.0×10^3 J）"
+      ],
+      "id": "example_sxp-physics-ad527006c6f0_01"
+    },
+    {
+      "question": "定值电阻R1=12Ω、R2=24Ω并联接在12V电源两端，通电0.5 min。求各支路电流、R2产生的焦耳热和电路总功率。",
+      "answer": "I1=1.0 A，I2=0.50 A；R2焦耳热180 J；总功率18 W。",
+      "steps": [
+        "t=0.5 min=30 s。",
+        "并联支路电压相等，U1=U2=12V。",
+        "I1=U/R1=12V/12Ω=1.0A，I2=U/R2=12V/24Ω=0.50A。",
+        "R2焦耳热Q2=I2²R2t=(0.50A)²×24Ω×30s=180 J。",
+        "总功率P=U(I1+I2)=12V×(1.0A+0.50A)=18 W。"
+      ],
+      "check": "量纲核对：A²·Ω·s=J，V·A=W；R2功率P2=UI2=6 W，P2t=6W×30s=180J，与Q2一致；P1=12W，所以P总=18W。",
+      "variants": [
+        "若把R2换成8Ω，仍并联在12V电源两端30s，R2的焦耳热是多少？（540 J）"
+      ],
+      "id": "example_sxp-physics-ad527006c6f0_02"
+    },
+    {
+      "question": "一台小电动机两端电压为6V，工作电流为0.5A，线圈电阻为2Ω，连续工作10s。忽略摩擦和声等其他能量损耗，求输入电功、线圈焦耳热和转化为机械能的能量。",
+      "answer": "输入电功30 J；焦耳热5 J；机械能25 J。",
+      "steps": [
+        "t=10s，已为国际单位制。",
+        "输入电功W=UIt=6V×0.5A×10s=30 J。",
+        "线圈焦耳热Q=I²Rt=(0.5A)²×2Ω×10s=5 J。",
+        "电动机不是纯电阻，不能把整机看成R=U/I；转化为机械能的能量E机械=W-Q=30J-5J=25 J。"
+      ],
+      "check": "量纲：V·A·s=J，A²·Ω·s=J；30J=5J+25J，能量守恒；且UIt=30J大于I²Rt=5J，符合非纯电阻特征。",
+      "variants": [
+        "若电流变为0.4 A，其他条件不变，输入电功、焦耳热和机械能分别是多少？（24 J，3.2 J，20.8 J）"
+      ],
+      "id": "example_sxp-physics-ad527006c6f0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据电功电功率焦耳定律、普通高中教科书·物理必修第三册·第十一章 电路及其应用",
+  "id": "sxp-physics-ad527006c6f0",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十章 电路及其应用 · 第七节 电功、电功率及焦耳定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:29:15",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 1.395,
+        "quote": "因此U01＋U12＋U23＝φ0 －φ3＝U03即，串联电路两端的总电压等于各部分电路两端电压之和。在图11.4-2的并联电路中，不考虑导线的电阻，0、1、2、3各点之间没有电势差，它们具有相同的电势。同样，几个电阻右边的电势也相同。因此，并联电路的总电压与（p.74）电阻两端电压U1、U2之和，即U＝U1＋U2U由R＝I ，通过这两个电阻的电流I相同，上式两边都除以电流I，即U＝II U1＋IU2可得 R＝R1＋R2 （1）不难证明，如果n个电阻串联，那么R＝R1＋R2＋ … ＋Rn即，串联电路的总电阻等于各部分…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先判电路类型：纯电阻可用W=Q=UIt=I²Rt；非纯电阻Q≠W。",
+    "能在题目情境中运用：电功W=UIt、电功率P=UI；单位统一用V、A、s、J、W。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "两个定值电阻R1=10Ω、R2=20Ω串联接在30V电源两端，通电5 min。求电路总电功、总功率和R1产生的焦耳热。",
+    "response_levels": {
+      "gap": "出现典型错误：把所有用电器都写成Q=UIt。（原因：电动机、充电器等不是只发热，电功还会转化为机械能、化学能等其他形式。）",
+      "partial": "能复述部分结论（如：先判电路类型：纯电阻可用W=Q=UIt=I²Rt；非纯电阻Q≠W。），但步骤不完整或缺少依据与检查。",
+      "full": "总电功9.0×10³ J；总功率30 W；R1焦耳热3.0×10³ J。；并能说明依据：t=5 min=300 s。；检查：量纲：V·A·s=J，V·A=W，A²·Ω·s=J；总热Q总=I²R总t=9.0×10³ J，与总电功相等，符合纯电阻串联的能量守恒。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-ad527006c6f0_01",
+        "pattern": "把所有用电器都写成Q=UIt。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把所有用电器都写成Q=UIt。",
+        "next_move": "先判纯电阻；非纯电阻写W=UIt、Q=I²Rt，其他能量由W-Q求。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ad527006c6f0_02",
+        "pattern": "串联时把总电压代入每个电阻的Q=U²t/R。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：串联时把总电压代入每个电阻的Q=U²t/R。",
+        "next_move": "先求串联电流，用I²Rt求各电阻热量，或分别求各电阻两端电压。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ad527006c6f0_03",
+        "pattern": "把5 min直接当5 s代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把5 min直接当5 s代入公式。",
+        "next_move": "先换算：5 min=300 s，0.5 min=30 s，再代入计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十一章 电路及其应用",
+      "section_title": "第十一章 电路及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.395,
+      "review": "mapped"
+    }
+  ]
+}

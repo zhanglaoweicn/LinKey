@@ -1,0 +1,207 @@
+{
+  "title": "两点间距离/线段最短：拉直折线，量准线段",
+  "definition": "连接两点的所有线中，线段最短；两点间距离就是连接这两点的线段的长度。",
+  "key_points": [
+    "两点之间所有连线中，线段最短，拐弯的折线一定更长。",
+    "两点间距离指连接两点的线段长度，不是路径总长。",
+    "比较路径长短时，先找两端点，再看是否拐弯，把各段长度相加。",
+    "线段有两个端点，可以度量；直线没有端点，不能说“直线最短”。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定两点",
+      "detail": "在纸上取 A、B 两点，用直尺画一条连接它们的线段，并在两端标出 A、B。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp12_01"
+    },
+    {
+      "step": "画折线",
+      "detail": "在 A、B 之间另画一条经过 C 的折线 A-C-B，用不同颜色标出，观察它拐了一个弯。",
+      "visual": "labeled",
+      "id": "step_math-j3-c06-kp12_02"
+    },
+    {
+      "step": "拉直比较",
+      "detail": "把折线想象成一根可拉直的绳子：从 A 拉到 B 时，弯曲部分被拉直，长度变短；拐弯越大，多走的路越多。",
+      "visual": "angle",
+      "id": "step_math-j3-c06-kp12_03"
+    },
+    {
+      "step": "得出结论",
+      "detail": "无论中间加多少个点，连接两点的所有线中，线段 AB 最短，这就是“两点之间线段最短”。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp12_04"
+    },
+    {
+      "step": "定义距离",
+      "detail": "两点间距离就是线段 AB 的长度，用刻度尺量出数值，并写清单位。",
+      "visual": "labeled",
+      "id": "step_math-j3-c06-kp12_05"
+    },
+    {
+      "step": "应用比较",
+      "detail": "比较路径时先找两端点，再看各路径是否拐弯；把折线各段长度相加，与线段长度比较。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp12_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "两点之间直线最短。",
+      "why": "直线没有端点、可以无限延伸，不能度量长度；只有线段有两个端点。",
+      "fix": "改说“两点之间线段最短”，并画出线段 AB。",
+      "id": "mistake_math-j3-c06-kp12_01"
+    },
+    {
+      "wrong": "两点间距离就是沿着路走过去的路径总长。",
+      "why": "距离只指连接两点的线段长度，折线路径总长通常更大。",
+      "fix": "先画线段 AB，再用刻度尺量它，不要量拐弯路径。",
+      "id": "mistake_math-j3-c06-kp12_02"
+    },
+    {
+      "wrong": "折线 A-C-B 一定比线段 AB 长，不用分情况。",
+      "why": "当 C 落在线段 AB 上时，折线退化成线段，AC+CB 与 AB 相等，并不更长。",
+      "fix": "先判断 C 是否在线段 AB 上，再比较 AC+CB 与 AB。",
+      "id": "mistake_math-j3-c06-kp12_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出题目中的两个端点，看看每条路是不是都从同一个点出发、到同一个点结束。",
+    "把拐弯的路径分成几段，逐段量或加长度；没有拐弯的那条就是线段。",
+    "判断依据是“两点之间线段最短”，距离只量线段本身，不把折线总长当距离。"
+  ],
+  "example_problems": [
+    {
+      "question": "学校 A 到图书馆 B 有三条路线：①线段 AB，长 150 m；②A-C-B，AC=80 m，CB=90 m；③A-D-B，AD=100 m，DB=85 m。哪条路线最短？最短是多少米？",
+      "answer": "路线①最短，长 150 m。",
+      "steps": [
+        "路线②总长：80+90=170（m）；路线③总长：100+85=185（m）。",
+        "路线①是连接 A、B 的线段，长 150 m。",
+        "比较：150<170<185，所以路线①最短，最短为 150 m。"
+      ],
+      "check": "验算：170-150=20（m），185-150=35（m），两条折线都比线段长，符合“两点之间线段最短”。",
+      "variants": [
+        "若路线①长 160 m，路线②总长 165 m，哪条短？（路线①，160<165）",
+        "若 C 恰在线段 AB 上，AC=80 m，CB=70 m，则 AB 是多少米？（150 m）"
+      ],
+      "id": "example_math-j3-c06-kp12_01"
+    },
+    {
+      "question": "已知 A、B 两点间距离为 6 cm，点 C 在线段 AB 上，AC=2 cm。求 CB 的长，并判断 AC+CB 与 AB 的大小关系。",
+      "answer": "CB=4 cm；AC+CB=AB。",
+      "steps": [
+        "因为 C 在线段 AB 上，所以 AC+CB=AB。",
+        "代入 AB=6，AC=2，得 CB=6-2=4（cm）。",
+        "于是 AC+CB=2+4=6（cm），与 AB 相等。"
+      ],
+      "check": "验算：2+4=6，等于 AB；C 在线段上时，折线退化成线段，长度相等。",
+      "variants": [
+        "若 C 在 AB 的延长线上，AB=6 cm，AC=9 cm，求 BC。（3 cm）",
+        "若 AB=10 cm，C 在线段 AB 上且 AC=4 cm，求 CB。（6 cm）"
+      ],
+      "id": "example_math-j3-c06-kp12_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled"
+  ],
+  "source": "自写讲义；依据课标“图形的性质——点、线、面、角”、人教版七年级上册第四章“几何图形初步”",
+  "id": "math-j3-c06-kp12",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "几何图形初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:54",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：两点之间所有连线中，线段最短，拐弯的折线一定更长。",
+    "能在题目情境中运用：两点间距离指连接两点的线段长度，不是路径总长。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "学校 A 到图书馆 B 有三条路线：①线段 AB，长 150 m；②A-C-B，AC=80 m，CB=90 m；③A-D-B，AD=100 m，DB=85 m。哪条路线最短？最短是多少米？",
+    "response_levels": {
+      "gap": "出现典型错误：两点之间直线最短。（原因：直线没有端点、可以无限延伸，不能度量长度；只有线段有两个端点。）",
+      "partial": "能复述部分结论（如：两点之间所有连线中，线段最短，拐弯的折线一定更长。），但步骤不完整或缺少依据与检查。",
+      "full": "路线①最短，长 150 m。；并能说明依据：路线②总长：80+90=170（m）；路线③总长：100+85=185（m）。；检查：验算：170-150=20（m），185-150=35（m），两条折线都比线段长，符合“两点之间线段最短”。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c06-kp12_01",
+        "pattern": "两点之间直线最短。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两点之间直线最短。",
+        "next_move": "改说“两点之间线段最短”，并画出线段 AB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp12_02",
+        "pattern": "两点间距离就是沿着路走过去的路径总长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两点间距离就是沿着路走过去的路径总长。",
+        "next_move": "先画线段 AB，再用刻度尺量它，不要量拐弯路径。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp12_03",
+        "pattern": "折线 A-C-B 一定比线段 AB 长，不用分情况。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：折线 A-C-B 一定比线段 AB 长，不用分情况。",
+        "next_move": "先判断 C 是否在线段 AB 上，再比较 AC+CB 与 AB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.2",
+      "page": 136,
+      "quote": "离”，它是两点的距离连接两点间的线段的长度，叫做这两点的距 的定义（ｄｅｆｉｎｉｔｉｏｎ）．",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.407
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.2",
+      "page": 136,
+      "quote": "离”，它是两点的距离连接两点间的线段的长度，叫做这两点的距 的定义（ｄｅｆｉｎｉｔｉｏｎ）．",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.34
+    }
+  ]
+}

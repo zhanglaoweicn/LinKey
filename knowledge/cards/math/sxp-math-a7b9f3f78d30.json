@@ -1,0 +1,173 @@
+{
+  "title": "最大射门角：用相切圆比较角度：锁定切点与圆外比较",
+  "definition": "把球门两端看成定弦、射门点看成动点，经过两端和动点所作的圆若与射门路线相切，切点处张角最大。",
+  "key_points": [
+    "固定球门两端A、B，射门角就是动点对弦AB的张角。",
+    "过A、B的圆心必在AB的垂直平分线上。",
+    "路线平行球门线时，切点是中点垂线与路线的交点。",
+    "切线上除切点外的点都在圆外，这类点的张角小于切点处。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：场地建模",
+      "detail": "先把球场做成小模型：球门是线段AB，运动员沿与球门线平行的路线移动。从立体场地俯视并压成平面，只研究A、B和动点P形成的∠APB。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-a7b9f3f78d30_01"
+    },
+    {
+      "step": "步骤2：识别变量",
+      "detail": "在平面图中固定A、B。P变化时，∠APB叫对弦AB的张角。问题从“找最优点”转成“比较同一条弦被不同点张开的大小”。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a7b9f3f78d30_02"
+    },
+    {
+      "step": "步骤3：寻找临界圆",
+      "detail": "任取P，作过A、B、P的圆。若这条圆与路线相交于两个点，说明还能换圆比较；当圆与路线只有一个公共点T时，出现临界位置。",
+      "visual": "flow",
+      "id": "step_sxp-math-a7b9f3f78d30_03"
+    },
+    {
+      "step": "步骤4：定位圆心和切点",
+      "detail": "过A、B的圆，圆心在AB中垂线上；路线平行球门线，切点处半径垂直路线，所以切点在中点O到路线的垂足N。可用r²=OA²+OC²定位圆心。",
+      "visual": "formula",
+      "id": "step_sxp-math-a7b9f3f78d30_04"
+    },
+    {
+      "step": "步骤5：比较张角",
+      "detail": "切圆上，T处角为弦AB所对圆周角；切线上其他点都在圆外。沿同一直线比较可知，圆外点对AB的张角小于切点处，故临界点就是最大点。",
+      "visual": "angle",
+      "id": "step_sxp-math-a7b9f3f78d30_05"
+    },
+    {
+      "step": "步骤6：形成模板",
+      "detail": "解题模板：一画中垂线定圆心，二用半径相等列方程，三判切点与其他点内外，四给最大位置。若只要求比较位置，不必求具体角的度数。",
+      "visual": "table",
+      "id": "step_sxp-math-a7b9f3f78d30_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "沿平行线射门时，离球门某一端越近就越容易进，所以视角也越大。",
+      "why": "射门角看的是两端共同张开的角，单看一端距离会漏掉另一端。",
+      "fix": "固定弦AB，统一比较∠APB，不用单端距离下结论。",
+      "id": "mistake_sxp-math-a7b9f3f78d30_01"
+    },
+    {
+      "wrong": "只要A、B、P都在图中，就认为所有位置的∠APB都相等。",
+      "why": "同弦圆周角相等需在同一圆上的对应弧上，动点换圆后不能直接套用。",
+      "fix": "先判断P在圆上、圆内还是圆外，再选圆周角或相切比较。",
+      "id": "mistake_sxp-math-a7b9f3f78d30_02"
+    },
+    {
+      "wrong": "列半径相等时把圆心放在AB旁边，方便算就算。",
+      "why": "过A、B的圆到两端距离相等，圆心只能在AB的垂直平分线上。",
+      "fix": "先作AB中垂线，再结合切线垂直半径确定圆心和切点。",
+      "id": "mistake_sxp-math-a7b9f3f78d30_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把三维球场压成平面图，只保留球门端点A、B和运动员所在动点。",
+    "方法：把AB当固定弦，画过A、B和动点的圆，观察圆与射门路线是相交还是相切。",
+    "关键步：用中垂线和垂线定位圆心，再用半径相等列式；比较时盯住圆上点与圆外点的差别。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：球门AB宽6 m，O为AB中点。射门路线l与AB平行，ON⊥l，ON=8 m。甲站在N，乙站在l上且NQ=8 m。问谁的射门角大？求过A、B、N的相切圆圆心C到O的距离。",
+      "answer": "甲的射门角大，且为这条路线上的最大射门角；OC=55/16 m。",
+      "steps": [
+        "OA=AB/2=3 m，ON=8 m。过A、B、N作圆，因OA=OB，圆心C在AB的垂直平分线ON所在直线上。",
+        "在直线ON上取O为0、N为8，设C的坐标为x，则CN²=(8-x)²；直角三角形AOC中，CA²=3²+x²。",
+        "圆过A、N，所以CA=CN，列式(8-x)²=9+x²；展开得64-16x+x²=9+x²；两边减x²并移项得16x=55；化系数得x=55/16。",
+        "所以C到O的距离为55/16 m。又C、N在ON上且ON⊥l，故CN⊥l，圆与l只在N处相切。",
+        "Q在l上且Q≠N，切线上除切点外的点在圆外；切线上的圆外点对同弦AB的张角小于切点N处，因此甲大。"
+      ],
+      "check": "验算：CN=8-55/16=73/16；CA²=9+(55/16)²=5329/256，所以CA=73/16，半径相等。长度单位为m，切线与圆只在N处相交，比较结论自洽。",
+      "variants": [
+        "球门宽8 m、ON=5 m，仍求相切圆心到球门中点的距离。（9/10 m）",
+        "若乙离N更远到NQ=20 m，射门角怎样变化？（仍小于甲）",
+        "若路线改为不与球门线平行，本卡切点落在中点垂足的结论能否直接套用？（不能直接套用）"
+      ],
+      "id": "example_sxp-math-a7b9f3f78d30_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据<圆的性质与圆周角>、<九年级上册数学目录>",
+  "id": "sxp-math-a7b9f3f78d30",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "综合与实践：生活中的优化问题",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:23:14",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：固定球门两端A、B，射门角就是动点对弦AB的张角。",
+    "能在题目情境中运用：过A、B的圆心必在AB的垂直平分线上。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：球门AB宽6 m，O为AB中点。射门路线l与AB平行，ON⊥l，ON=8 m。甲站在N，乙站在l上且NQ=8 m。问谁的射门角大？求过A、B、N的相切圆圆心C到O的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：沿平行线射门时，离球门某一端越近就越容易进，所以视角也越大。（原因：射门角看的是两端共同张开的角，单看一端距离会漏掉另一端。）",
+      "partial": "能复述部分结论（如：固定球门两端A、B，射门角就是动点对弦AB的张角。），但步骤不完整或缺少依据与检查。",
+      "full": "甲的射门角大，且为这条路线上的最大射门角；OC=55/16 m。；并能说明依据：OA=AB/2=3 m，ON=8 m。过A、B、N作圆，因OA=OB，圆心C在AB的垂直平分线ON所在直线上。；检查：验算：CN=8-55/16=73/16；CA²=9+(55/16)²=5329/256，所以CA=73/16，半径相等。长度单位为m，切线与圆只在N处相交，比较结论自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a7b9f3f78d30_01",
+        "pattern": "沿平行线射门时，离球门某一端越近就越容易进，所以视角也越大。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：沿平行线射门时，离球门某一端越近就越容易进，所以视角也越大。",
+        "next_move": "固定弦AB，统一比较∠APB，不用单端距离下结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a7b9f3f78d30_02",
+        "pattern": "只要A、B、P都在图中，就认为所有位置的∠APB都相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要A、B、P都在图中，就认为所有位置的∠APB都相等。",
+        "next_move": "先判断P在圆上、圆内还是圆外，再选圆周角或相切比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a7b9f3f78d30_03",
+        "pattern": "列半径相等时把圆心放在AB旁边，方便算就算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列半径相等时把圆心放在AB旁边，方便算就算。",
+        "next_move": "先作AB中垂线，再结合切线垂直半径确定圆心和切点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

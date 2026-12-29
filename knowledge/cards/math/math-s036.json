@@ -1,0 +1,200 @@
+{
+  "title": "空间直线、平面的垂直：判定与转化链",
+  "definition": "若一条直线与一个平面内任意一条直线都垂直，则称这条直线垂直于这个平面；线面垂直是连接线线垂直与面面垂直的核心概念。",
+  "key_points": [
+    "线面垂直定义：直线l与平面α内任意直线都垂直，记作l⊥α。",
+    "线面垂直判定：l垂直于α内两条相交直线，则l⊥α。",
+    "线面垂直性质：l⊥α时，l垂直于α内所有直线。",
+    "面面垂直判定：一个平面经过另一平面的垂线，则两平面垂直。",
+    "转化链：线线垂直⇄线面垂直⇄面面垂直，判定与性质各有使用方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "复习线线垂直",
+      "detail": "从两条相交直线成直角入手，把“一条直线与平面内任意直线都垂直”作为线面垂直的定义，强调“任意”不是“某一条”。",
+      "visual": "geometry-2d",
+      "id": "step_math-s036_01"
+    },
+    {
+      "step": "建构线面垂直判定",
+      "detail": "用立体模型演示：在平面α内取两条相交直线m、n，若l⊥m且l⊥n，则l⊥α；板书时圈出“相交”这一条件。",
+      "visual": "solid-3d",
+      "id": "step_math-s036_02"
+    },
+    {
+      "step": "讲线面垂直性质",
+      "detail": "若l⊥α，则l与α内任意直线垂直；把线面垂直转化为线线垂直，常用于证明异面直线垂直。",
+      "visual": "solid-3d",
+      "id": "step_math-s036_03"
+    },
+    {
+      "step": "讲面面垂直判定",
+      "detail": "若平面β经过平面α的垂线l，则β⊥α；反过来，面面垂直时要在交线处作垂线，不能把面内任意直线都判为垂直。",
+      "visual": "solid-3d",
+      "id": "step_math-s036_04"
+    },
+    {
+      "step": "梳理转化链",
+      "detail": "用箭头板书线线垂直→线面垂直→面面垂直；判定定理正向用，性质定理逆向用，解题时先判断目标类型。",
+      "visual": "flow",
+      "id": "step_math-s036_05"
+    },
+    {
+      "step": "正方体示范",
+      "detail": "示范正方体例题：先找底面正方形对角线，再找侧棱垂直底面，最后用线面垂直判定定理完成证明。",
+      "visual": "solid-3d",
+      "id": "step_math-s036_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只证直线与平面内一条直线垂直，就判线面垂直。",
+      "why": "把定义中的“任意”误读为“存在一条”，也忽略判定定理需要两条相交直线。",
+      "fix": "必须找平面内两条相交直线分别与目标直线垂直。",
+      "id": "mistake_math-s036_01"
+    },
+    {
+      "wrong": "看到面面垂直，就认为一个平面内所有直线都垂直另一个平面。",
+      "why": "混淆面面垂直与线面垂直，面面垂直只说明法向关系，不是面内任一直线都垂直。",
+      "fix": "在交线处作垂线，只有垂直于交线的直线才垂直另一平面。",
+      "id": "mistake_math-s036_02"
+    },
+    {
+      "wrong": "证明线面垂直时，选的两条直线平行。",
+      "why": "判定定理要求两条直线相交，平行无法确定平面内的两个方向。",
+      "fix": "先检查两线有公共点且不平行，再写判定过程。",
+      "id": "mistake_math-s036_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先观察图中是否有正方形对角线、矩形边或侧棱，它们常提供垂直关系。",
+    "方法：证线面垂直时，在目标平面内找两条相交直线，分别证明与目标直线垂直。",
+    "关键步：把“侧棱垂直底面”转化为侧棱垂直底面内的目标直线，再确认两条辅助直线相交。"
+  ],
+  "example_problems": [
+    {
+      "question": "在正方体ABCD-A1B1C1D1中，证明AC⊥平面BB1D1D。",
+      "answer": "AC⊥平面BB1D1D。",
+      "steps": [
+        "底面ABCD为正方形，所以AC⊥BD。",
+        "侧棱BB1⊥底面ABCD，AC在底面ABCD内，所以BB1⊥AC。",
+        "BD与BB1都在平面BB1D1D内，且相交于点B。",
+        "由线面垂直判定定理，AC⊥平面BB1D1D。"
+      ],
+      "check": "取A(1,0,0)、B(1,1,0)、C(0,1,0)、D(0,0,0)、B1(1,1,1)，则AC=(-1,1,0)，BD=(-1,-1,0)，BB1=(0,0,1)；AC·BD=0，AC·BB1=0，平面BB1D1D的法向量(-1,1,0)与AC平行，验算成立。",
+      "variants": [
+        "证明BD⊥平面ACC1A1（答案：BD⊥AC，BD⊥AA1，AC与AA1相交于A，故BD⊥平面ACC1A1）",
+        "证明AC⊥B1D1（答案：B1D1⊂平面BB1D1D，由线面垂直定义得AC⊥B1D1）"
+      ],
+      "id": "example_math-s036_01"
+    },
+    {
+      "question": "在正方体ABCD-A1B1C1D1中，证明平面ACC1A1⊥平面BB1D1D。",
+      "answer": "平面ACC1A1⊥平面BB1D1D。",
+      "steps": [
+        "底面正方形中AC⊥BD，侧棱BB1⊥底面，故BB1⊥AC。",
+        "BD与BB1相交于B，所以AC⊥平面BB1D1D。",
+        "AC在平面ACC1A1内。",
+        "平面ACC1A1经过平面BB1D1D的垂线AC，由面面垂直判定定理得两平面垂直。"
+      ],
+      "check": "两平面法向量分别取n1=(1,1,0)与n2=(-1,1,0)，n1·n2=-1+1+0=0，故两平面垂直。",
+      "variants": [
+        "证明平面ABCD⊥平面BB1D1D（答案：BB1⊥平面ABCD且BB1⊂平面BB1D1D，故两平面垂直）"
+      ],
+      "id": "example_math-s036_02"
+    },
+    {
+      "question": "在正方体ABCD-A1B1C1D1中，已知AC⊥平面BB1D1D，求证AC⊥BD1。",
+      "answer": "AC⊥BD1。",
+      "steps": [
+        "BD1在平面BB1D1D内。",
+        "由AC⊥平面BB1D1D及线面垂直定义，AC垂直于该平面内任意直线。",
+        "因此AC⊥BD1。"
+      ],
+      "check": "取坐标同上，AC=(-1,1,0)，BD1=(-1,-1,1)，AC·BD1=1-1+0=0，验算成立。",
+      "variants": [
+        "求证AC⊥B1D1（答案：B1D1⊂平面BB1D1D，由线面垂直定义得AC⊥B1D1）",
+        "求证AC⊥DD1（答案：DD1⊂平面BB1D1D，由线面垂直定义得AC⊥DD1）"
+      ],
+      "id": "example_math-s036_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "solid-3d",
+    "labeled",
+    "flow"
+  ],
+  "source": "自写讲义；依据《普通高中数学课程标准（2017年版2020年修订）》“立体几何初步”、人教版高中数学必修第二册第八章“立体几何初步”目录",
+  "id": "math-s036",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "立体几何初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：线面垂直定义：直线l与平面α内任意直线都垂直，记作l⊥α。",
+    "能在题目情境中运用：线面垂直判定：l垂直于α内两条相交直线，则l⊥α。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在正方体ABCD-A1B1C1D1中，证明AC⊥平面BB1D1D。",
+    "response_levels": {
+      "gap": "出现典型错误：只证直线与平面内一条直线垂直，就判线面垂直。（原因：把定义中的“任意”误读为“存在一条”，也忽略判定定理需要两条相交直线。）",
+      "partial": "能复述部分结论（如：线面垂直定义：直线l与平面α内任意直线都垂直，记作l⊥α。），但步骤不完整或缺少依据与检查。",
+      "full": "AC⊥平面BB1D1D。；并能说明依据：底面ABCD为正方形，所以AC⊥BD。；检查：取A(1,0,0)、B(1,1,0)、C(0,1,0)、D(0,0,0)、B1(1,1,1)，则AC=(-1,1,0)，BD=(-1,-1,0)，BB1=(0,0,1)；AC·BD=0，AC·BB1=0，平面BB1D1D的法向量(-1,1,0)与AC平行，验算成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s036_01",
+        "pattern": "只证直线与平面内一条直线垂直，就判线面垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只证直线与平面内一条直线垂直，就判线面垂直。",
+        "next_move": "必须找平面内两条相交直线分别与目标直线垂直。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s036_02",
+        "pattern": "看到面面垂直，就认为一个平面内所有直线都垂直另一个平面。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：看到面面垂直，就认为一个平面内所有直线都垂直另一个平面。",
+        "next_move": "在交线处作垂线，只有垂直于交线的直线才垂直另一平面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s036_03",
+        "pattern": "证明线面垂直时，选的两条直线平行。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明线面垂直时，选的两条直线平行。",
+        "next_move": "先检查两线有公共点且不平行，再写判定过程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

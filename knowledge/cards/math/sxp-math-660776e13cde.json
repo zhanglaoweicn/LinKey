@@ -1,0 +1,203 @@
+{
+  "title": "向量法证明点共线：同起点向量成比例",
+  "definition": "把待证点取同一起点，写出两个向量；若其中一个向量可由另一个乘实数得到，或坐标交叉相乘相等，即可判定点共线。",
+  "key_points": [
+    "先选公共起点，把“点共线”转成“两个向量共线”。",
+    "坐标差写向量：向量PQ=(x_Q-x_P,y_Q-y_P)。",
+    "成比例可用交叉相乘：u₁v₂=u₂v₁，避免除以0。",
+    "比例系数为正表示同向，为负表示反向，都能共线。",
+    "书写顺序：算向量→列比例→说明公共起点→得结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "在坐标图上放三点A、B、C，让学生观察：只看图形像不像直线不可靠。追问：怎样把三点关系翻译成向量关系？",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-660776e13cde_01"
+    },
+    {
+      "step": "提取判定",
+      "detail": "固定A为公共起点，写成向量AB和向量AC。若向量AB=k向量AC，两个向量方向相同或相反，且都从A出发，所以A、B、C在同一直线上。",
+      "visual": "formula",
+      "id": "step_sxp-math-660776e13cde_02"
+    },
+    {
+      "step": "坐标化表示",
+      "detail": "设A(x1,y1)、B(x2,y2)、C(x3,y3)。用终点减起点得到向量AB=(x2-x1,y2-y1)、向量AC=(x3-x1,y3-y1)。",
+      "visual": "formula",
+      "id": "step_sxp-math-660776e13cde_03"
+    },
+    {
+      "step": "建立比例条件",
+      "detail": "比较坐标时，优先用交叉相乘：(x2-x1)(y3-y1)=(y2-y1)(x3-x1)。这样分母为0时也不用单独讨论。",
+      "visual": "formula",
+      "id": "step_sxp-math-660776e13cde_04"
+    },
+    {
+      "step": "规范书写",
+      "detail": "规范书写：先列两个向量，再写比例或交叉相乘等式，最后点明两向量同起点且成比例，从而三点共线。",
+      "visual": "flow",
+      "id": "step_sxp-math-660776e13cde_05"
+    },
+    {
+      "step": "易错辨析",
+      "detail": "辨析两步：别把起点换来换去；别只凭横坐标判断。比例系数可以是负数，反向也说明在同一直线上。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-660776e13cde_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "算出向量AB=(2,4)、向量AC=(4,8)后，写“两向量相等，所以共线”。",
+      "why": "相等要求对应坐标都相等；这里只是成比例，共线不要求长度相等。",
+      "fix": "改写为向量AC=2向量AB，或验证2×8=4×4。",
+      "id": "mistake_sxp-math-660776e13cde_01"
+    },
+    {
+      "wrong": "把终点减起点写反，向量AB写成(x_A-x_B,y_A-y_B)。",
+      "why": "向量方向弄反，后续比例系数会错，甚至把共线判成不共线。",
+      "fix": "固定“终点坐标减起点坐标”，算完后用图形或坐标差方向核对。",
+      "id": "mistake_sxp-math-660776e13cde_02"
+    },
+    {
+      "wrong": "看到两个横坐标成比例就判定共线。",
+      "why": "只比较一个坐标不能锁定方向，纵坐标也必须同步成比例。",
+      "fix": "必须比较两组坐标；分母可能为0时用交叉相乘等式。",
+      "id": "mistake_sxp-math-660776e13cde_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把“点共线”改写成“同起点的两个向量共线”。",
+    "方法：选一个点作公共起点，分别写出到另外两点的向量坐标。",
+    "关键步：比较两组坐标是否同步成比例；遇到0坐标，改用交叉相乘再判断。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知A(1,2)、B(3,6)、C(5,10)，用向量法证明A、B、C共线。",
+      "answer": "A、B、C共线。",
+      "steps": [
+        "取A为公共起点，向量AB=(3-1,6-2)=(2,4)。",
+        "向量AC=(5-1,10-2)=(4,8)。",
+        "因为(4,8)=2(2,4)，所以向量AC=2向量AB。",
+        "两个向量同起点且成比例，因此A、B、C共线。"
+      ],
+      "check": "验算：交叉相乘2×8=16，4×4=16，相等；坐标差单位一致，比例系数2无单位。",
+      "variants": [
+        "D(2,1)、E(4,5)、F(6,9)，证明三点共线（共线，向量DE=(2,4)，向量DF=(4,8)）。",
+        "D(0,0)、E(2,-1)、F(4,-2)，判断三点是否共线（共线，向量DF=2向量DE）。"
+      ],
+      "id": "example_sxp-math-660776e13cde_01"
+    },
+    {
+      "question": "已知P(-2,1)、Q(0,5)、R(3,10)，判断P、Q、R是否共线。",
+      "answer": "P、Q、R不共线。",
+      "steps": [
+        "取P为公共起点，向量PQ=(0-(-2),5-1)=(2,4)。",
+        "向量PR=(3-(-2),10-1)=(5,9)。",
+        "若共线，应有2×9=4×5；计算得18≠20。",
+        "两组坐标不同步成比例，所以P、Q、R不共线。"
+      ],
+      "check": "验算：用比值核对，2/5≠4/9；坐标差单位一致，判断不受起点选择影响。",
+      "variants": [
+        "A(1,1)、B(2,3)、C(4,7)，判断共线（共线，向量AB=(1,2)，向量AC=(3,6)）。",
+        "A(1,1)、B(2,3)、C(4,6)，判断共线（不共线，1×5≠2×3）。"
+      ],
+      "id": "example_sxp-math-660776e13cde_02"
+    },
+    {
+      "question": "已知A(1,2)、B(3,6)、C(7,m)，若A、B、C共线，求m。",
+      "answer": "m=14。",
+      "steps": [
+        "取A为公共起点，向量AB=(3-1,6-2)=(2,4)，向量AC=(7-1,m-2)=(6,m-2)。",
+        "共线需满足2(m-2)=4×6。",
+        "展开得2m-4=24。",
+        "移项得2m=28。",
+        "化系数得m=14。"
+      ],
+      "check": "验算：代回m=14，向量AC=(6,12)=3(2,4)，与向量AB成比例；比例系数无单位。",
+      "variants": [
+        "A(2,1)、B(4,5)、C(6,t)，若共线求t（t=9）。",
+        "A(0,-1)、B(2,3)、C(s,7)，若共线求s（s=4）。"
+      ],
+      "id": "example_sxp-math-660776e13cde_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据平面向量基本定理及坐标表示、必修第二册第9章平面向量·9.3向量基本定理及坐标表示",
+  "id": "sxp-math-660776e13cde",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.3 向量基本定理及坐标表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:14:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先选公共起点，把“点共线”转成“两个向量共线”。",
+    "能在题目情境中运用：坐标差写向量：向量PQ=(x_Q-x_P,y_Q-y_P)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知A(1,2)、B(3,6)、C(5,10)，用向量法证明A、B、C共线。",
+    "response_levels": {
+      "gap": "出现典型错误：算出向量AB=(2,4)、向量AC=(4,8)后，写“两向量相等，所以共线”。（原因：相等要求对应坐标都相等；这里只是成比例，共线不要求长度相等。）",
+      "partial": "能复述部分结论（如：先选公共起点，把“点共线”转成“两个向量共线”。），但步骤不完整或缺少依据与检查。",
+      "full": "A、B、C共线。；并能说明依据：取A为公共起点，向量AB=(3-1,6-2)=(2,4)。；检查：验算：交叉相乘2×8=16，4×4=16，相等；坐标差单位一致，比例系数2无单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-660776e13cde_01",
+        "pattern": "算出向量AB=(2,4)、向量AC=(4,8)后，写“两向量相等，所以共线”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出向量AB=(2,4)、向量AC=(4,8)后，写“两向量相等，所以共线”。",
+        "next_move": "改写为向量AC=2向量AB，或验证2×8=4×4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-660776e13cde_02",
+        "pattern": "把终点减起点写反，向量AB写成(x_A-x_B,y_A-y_B)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把终点减起点写反，向量AB写成(x_A-x_B,y_A-y_B)。",
+        "next_move": "固定“终点坐标减起点坐标”，算完后用图形或坐标差方向核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-660776e13cde_03",
+        "pattern": "看到两个横坐标成比例就判定共线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个横坐标成比例就判定共线。",
+        "next_move": "必须比较两组坐标；分母可能为0时用交叉相乘等式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

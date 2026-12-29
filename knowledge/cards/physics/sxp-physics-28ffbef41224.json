@@ -1,0 +1,233 @@
+{
+  "title": "记录家用电器功率和时长设计节电方案：用W=Pt估算耗电并比较节电效果",
+  "definition": "把家用电器的功率和使用时长逐项记录，用W=Pt算出一段时间消耗的电能，再比较不同用电习惯的电能差，形成可执行的节电方案。",
+  "key_points": [
+    "先列清电器清单，记录额定功率或短时间测得的功率。",
+    "国际单位制用W和s得J；家庭账可用kW乘h得kW·h。",
+    "月耗电量按W=Pt逐项累计，别漏掉待机时长。",
+    "节电量等于原方案耗电量与改进方案耗电量之差。",
+    "方案要可执行，并说明记录依据和验证办法。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确任务与记录范围",
+      "detail": "确定调查对象为家中常见电器，约定记录周期，如连续7天；只统计自己能确认的电器，不凭印象填数。",
+      "visual": "flow",
+      "id": "step_sxp-physics-28ffbef41224_01"
+    },
+    {
+      "step": "采集功率数据",
+      "detail": "优先查铭牌或说明书获取额定功率；对反复启停的冰箱、空调，可记录较长一段时间电能和时长，再用P=W/t求这段时间的功率。",
+      "visual": "table",
+      "id": "step_sxp-physics-28ffbef41224_02"
+    },
+    {
+      "step": "记录使用时长",
+      "detail": "用生活作息表记录每天开机小时数；把待机、断电分别标注，分钟先化成小时，国际单位制计算时再化成秒。",
+      "visual": "table",
+      "id": "step_sxp-physics-28ffbef41224_03"
+    },
+    {
+      "step": "计算耗电量",
+      "detail": "国际单位制中W=Pt用W和s得J；家庭核算可先记kW和h，用kW·h汇总，再用1 kW·h=3.6×10^6 J核对。",
+      "visual": "formula",
+      "id": "step_sxp-physics-28ffbef41224_04"
+    },
+    {
+      "step": "设计节电措施",
+      "detail": "找出耗电占比高的电器，提出减少无效待机、缩短非必要使用时长、选合适档位等措施，并预估改变后的时长。",
+      "visual": "flow",
+      "id": "step_sxp-physics-28ffbef41224_05"
+    },
+    {
+      "step": "验证与展示方案",
+      "detail": "用同一周期比较改进前后耗电量，列出节电量和执行条件，说明记录误差来源，如功率变化、使用时长估计偏差等。",
+      "visual": "chart",
+      "id": "step_sxp-physics-28ffbef41224_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电器功率150 W直接乘以3 h，写成450 kW·h。",
+      "why": "功率单位没有先换成kW，数值和单位不匹配。",
+      "fix": "先把150 W=0.15 kW，再算0.15 kW×3 h=0.45 kW·h。",
+      "id": "mistake_sxp-physics-28ffbef41224_01"
+    },
+    {
+      "wrong": "看到某电器功率大，就断定它一个月耗电一定最多。",
+      "why": "耗电量由功率和使用时长共同决定。",
+      "fix": "用W=Pt分别算月耗电量后排序。",
+      "id": "mistake_sxp-physics-28ffbef41224_02"
+    },
+    {
+      "wrong": "把冰箱插着电的24 h都按压缩机满功率工作计算。",
+      "why": "冰箱等电器会间歇工作，铭牌功率不等于全天持续功率。",
+      "fix": "用电能表读数差或说明书估算一段时间电能，再除以时长求功率。",
+      "id": "mistake_sxp-physics-28ffbef41224_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先列出电器清单，明确要记录的是功率、使用时长还是电能读数。",
+    "方法：把单位先处理一致，用W=Pt逐项算，再按电器或按周期汇总。",
+    "关键步：比较措施前后同一周期的耗电量，节电量用差值表示，并写明记录依据。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明记录4项电器：电热水壶功率1.8 kW，每天0.25 h；LED灯0.012 kW，每天4 h；电视机0.12 kW，每天2 h；路由器0.006 kW，每天24 h。按30天估算总耗电量。若路由器每天少待机8 h，能节电多少？",
+      "answer": "总耗电量为26.46 kW·h；路由器每天少待机8 h，30天节电1.44 kW·h。",
+      "steps": [
+        "先换成国际单位制：1.8 kW=1800 W，0.25 h=900 s；0.012 kW=12 W，4 h=14400 s；0.12 kW=120 W，2 h=7200 s；0.006 kW=6 W，24 h=86400 s。",
+        "按W=Pt算日耗电：水壶1800×900=1.62×10^6 J，LED灯12×14400=1.728×10^5 J。",
+        "电视机120×7200=8.64×10^5 J，路由器6×86400=5.184×10^5 J，合计3.1752×10^6 J=0.882 kW·h。",
+        "30天耗电：0.882×30=26.46 kW·h。",
+        "路由器少待机8 h=28800 s，节电6×28800=1.728×10^5 J=0.048 kW·h，30天节电1.44 kW·h。"
+      ],
+      "check": "各乘积单位为W·s=J；用1 kW·h=3.6×10^6 J换算，1.44 kW·h小于路由器原月耗电4.32 kW·h，结果合理。",
+      "variants": [
+        "电热水壶改为1.5 kW、每天0.20 h，30天耗电多少？（9 kW·h）",
+        "路由器改为0.008 kW，每天少待机6 h，30天节电多少？（1.44 kW·h）"
+      ],
+      "id": "example_sxp-physics-28ffbef41224_01"
+    },
+    {
+      "question": "某电能表标有500 r/(kW·h)，表示转盘转500转对应消耗1 kW·h。只让一台取暖器工作，10 min内转盘转125转。求这台取暖器的功率；若每天少用0.5 h，30天节电多少？",
+      "answer": "功率为1.5 kW；30天节电22.5 kW·h。",
+      "steps": [
+        "电能表先求消耗电能：125÷500=0.25 kW·h；换成国际单位制为0.25×3.6×10^6=9.0×10^5 J。",
+        "时间换成秒：10 min=600 s。",
+        "用P=W/t得P=9.0×10^5 J÷600 s=1500 W=1.5 kW。",
+        "少用0.5 h=1800 s，月节电1500×1800×30=8.1×10^7 J=22.5 kW·h。"
+      ],
+      "check": "125转小于500转，所以电能0.25 kW·h合理；J/s=W，功率单位正确；22.5 kW·h由8.1×10^7 J除以3.6×10^6得到，量纲一致。",
+      "variants": [
+        "若表常数为1000 r/(kW·h)，10 min转250转，功率是多少？（1.5 kW）",
+        "若这台取暖器每天少用0.2 h，30天节电多少？（9 kW·h）"
+      ],
+      "id": "example_sxp-physics-28ffbef41224_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula",
+    "chart"
+  ],
+  "source": "自写讲义；依据电能与电功率、义务教育教科书·物理九年级全一册目录",
+  "id": "sxp-physics-28ffbef41224",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十七章 电流做功与电功率 · 实践活动：设计一个节能方案",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 07:27:52",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十八章 电功率",
+        "section_id": "pep_physics_9:6.2",
+        "section_title": "第2节 电功率",
+        "pages": [
+          98,
+          102
+        ],
+        "score": 1.597,
+        "quote": "“千瓦时”的来历前面我们讲到电能时曾经提到“千瓦时”这个单位，现在可以知道它的由来了。W将公式P = 变形后，可得到W = Pt，W 是 tt这段时间电流通过用电器所做的功，也是用电器消耗的电能，式中W、P、t 的单位分别是焦、瓦、秒。如果 P 和 t 的单位分别用千瓦、小时，那么它（p.100）（按30天计算）解 P = 150 W = 0.15 kWt = 3 h × 30 = 90 hW 由 P = 变形，得tW = Pt一个月内消耗的电能是W = Pt = 0.15 kW × 90 h = 13.5 kW…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十八章 电功率",
+        "section_id": "pep_physics_9:6.1",
+        "section_title": "第1节 电能 电功",
+        "pages": [
+          94,
+          97
+        ],
+        "score": 1.275,
+        "quote": "电热器把电能转化为内能，可以烧水、使电热孵化器中的小鸡破壳而出；电视机、电脑依靠电能工作，把各种信息加工后传达给我们；人造卫星展开太阳能电池板，把太阳能转化为电能提供给卫星上的用电器……每个家庭都用电。我们使用的电主要由电网提供，不同家庭用电的多少不同。（p.94）时的电流不应超过额定最大在220 V的电路中使用。电流。“600 revs/（kW · h）”表示接在 “50 ~”表示这个电能表在频率这个电能表上的用电器，每消 为50 Hz的交流电路中使用。耗1 kW · h的电能，电能表上的转盘转过600转。（p.…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先列清电器清单，记录额定功率或短时间测得的功率。",
+    "能在题目情境中运用：国际单位制用W和s得J；家庭账可用kW乘h得kW·h。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明记录4项电器：电热水壶功率1.8 kW，每天0.25 h；LED灯0.012 kW，每天4 h；电视机0.12 kW，每天2 h；路由器0.006 kW，每天24 h。按30天估算总耗电量。若路由器每天少待机8 h，能节电多少？",
+    "response_levels": {
+      "gap": "出现典型错误：把电器功率150 W直接乘以3 h，写成450 kW·h。（原因：功率单位没有先换成kW，数值和单位不匹配。）",
+      "partial": "能复述部分结论（如：先列清电器清单，记录额定功率或短时间测得的功率。），但步骤不完整或缺少依据与检查。",
+      "full": "总耗电量为26.46 kW·h；路由器每天少待机8 h，30天节电1.44 kW·h。；并能说明依据：先换成国际单位制：1.8 kW=1800 W，0.25 h=900 s；0.012 kW=12 W，4 h=14400 s；0.12 kW=120 W，2 h=7200 s；0.006 kW=6 W，24 h=86400 s。；检查：各乘积单位为W·s=J；用1 kW·h=3.6×10^6 J换算，1.44 kW·h小于路由器原月耗电4.32 kW·h，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-28ffbef41224_01",
+        "pattern": "把电器功率150 W直接乘以3 h，写成450 kW·h。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电器功率150 W直接乘以3 h，写成450 kW·h。",
+        "next_move": "先把150 W=0.15 kW，再算0.15 kW×3 h=0.45 kW·h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-28ffbef41224_02",
+        "pattern": "看到某电器功率大，就断定它一个月耗电一定最多。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到某电器功率大，就断定它一个月耗电一定最多。",
+        "next_move": "用W=Pt分别算月耗电量后排序。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-28ffbef41224_03",
+        "pattern": "把冰箱插着电的24 h都按压缩机满功率工作计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把冰箱插着电的24 h都按压缩机满功率工作计算。",
+        "next_move": "用电能表读数差或说明书估算一段时间电能，再除以时长求功率。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.2",
+      "page": 98,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第十八章 电功率",
+      "section_title": "第2节 电功率",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.597,
+      "review": "mapped"
+    }
+  ]
+}

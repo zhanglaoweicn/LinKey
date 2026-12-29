@@ -1,0 +1,235 @@
+{
+  "title": "分别计算小车或跑步选手在指定路段的平均速度：分段对应路程与时间",
+  "definition": "分别计算某路段平均速度，就是只取该路段的路程和通过它所用的对应时间，先统一成米和秒，再用 v=s/t 求出该段整体快慢。",
+  "key_points": [
+    "先圈定所求路段，路程与时间必须来自同一段。",
+    "长度换成米，时间换成秒，再代入 v=s/t。",
+    "全程、上半段、下半段不能混用数据。",
+    "累计时刻要先相减，才是某段的用时。",
+    "结果写清单位 m/s，必要时按题目要求换算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：圈定路段",
+      "detail": "用关系图只标出起点、终点、运动方向和所求路段；先看懂题目要算哪一段，避免把全程数据套到分段上。",
+      "visual": "forces",
+      "id": "step_sxp-physics-32987b6b77c0_01"
+    },
+    {
+      "step": "第2步：明确工具与单位",
+      "detail": "列三列：路段、路程、时间。刻度尺或卷尺量路程，停表量时间；记录后先化成米和秒。",
+      "visual": "table",
+      "id": "step_sxp-physics-32987b6b77c0_02"
+    },
+    {
+      "step": "第3步：测小车全程",
+      "detail": "小车题按释放、计时、停止、记录、计算走流程；同一路段用同一组的 s 和 t，算完全程再算指定分段。",
+      "visual": "flow",
+      "id": "step_sxp-physics-32987b6b77c0_03"
+    },
+    {
+      "step": "第4步：处理小车分段",
+      "detail": "在路程线上标出全程和上半段。若求下半段，用 s下=s全-s上、t下=t全-t上，再分别代入公式。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-32987b6b77c0_04"
+    },
+    {
+      "step": "第5步：处理跑步数据",
+      "detail": "跑步题常用累计读数。0到50米用时就是第一次读数；50到100米用时要用后读数减前读数。",
+      "visual": "motion-graph",
+      "id": "step_sxp-physics-32987b6b77c0_05"
+    },
+    {
+      "step": "第6步：验算与表达",
+      "detail": "计算后做两查：单位是否统一，速度乘时间是否还原路程；最后写明路段名称和 m/s。",
+      "visual": "formula",
+      "id": "step_sxp-physics-32987b6b77c0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把全程时间当作下半段时间来算下半段平均速度。",
+      "why": "下半段计时不是从起点开始，起点时刻不同，不能直接用全程时间。",
+      "fix": "用 t下=t全-t上，路程也用 s下=s全-s上，再代入 v=s/t。",
+      "id": "mistake_sxp-physics-32987b6b77c0_01"
+    },
+    {
+      "wrong": "50 cm 直接除以 2 s，写成 v=25 m/s。",
+      "why": "厘米没有换成米，单位不统一，数值会放大。",
+      "fix": "先化成 50 cm=0.50 m，再算 0.50÷2=0.25 m/s。",
+      "id": "mistake_sxp-physics-32987b6b77c0_02"
+    },
+    {
+      "wrong": "前100 m用15 s、前200 m用31 s，就认为后100 m用时31 s。",
+      "why": "31 s 是跑到200 m时的累计时间，不是后100 m的单独用时。",
+      "fix": "后100 m用时为 31-15=16 s，再用 100÷16 求平均速度。",
+      "id": "mistake_sxp-physics-32987b6b77c0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在题图或草稿上圈出要求计算的那个路段，标清起点和终点。",
+    "方法：找出这段的路程和通过这段的用时；遇到累计读数，后段用相邻读数相减。",
+    "关键步：先换成米和秒，再按 v=s/t 代入，并把路段名称和单位写在答案后。"
+  ],
+  "example_problems": [
+    {
+      "question": "小车从斜面顶端滑到底端，全程长 1.20 m，用时 2.0 s；上半段长 0.60 m，用时 1.2 s。分别求全程、上半段、下半段的平均速度。",
+      "answer": "全程平均速度 0.60 m/s；上半段 0.50 m/s；下半段 0.75 m/s。",
+      "steps": [
+        "数据已是米和秒，单位无需换算。",
+        "全程：v全=s全/t全=1.20÷2.0=0.60 m/s。",
+        "上半段：v上=s上/t上=0.60÷1.2=0.50 m/s。",
+        "下半段：s下=1.20-0.60=0.60 m，t下=2.0-1.2=0.8 s，v下=0.60÷0.8=0.75 m/s。"
+      ],
+      "check": "量纲为 m/s；回代：0.60×2.0=1.20 m，0.50×1.2=0.60 m，0.75×0.8=0.60 m，与对应路程一致。",
+      "variants": [
+        "小车全程 2.40 m 用时 3.0 s，上半段 1.20 m 用时 1.8 s，求下半段平均速度（答案：1.0 m/s）。",
+        "小车通过 90 cm 路段用时 1.5 s，求平均速度（答案：0.60 m/s）。"
+      ],
+      "id": "example_sxp-physics-32987b6b77c0_01"
+    },
+    {
+      "question": "跑步选手沿直线跑道经过 50 m、100 m、200 m 标志线时，停表读数分别为 8.0 s、15.0 s、30.0 s。求 0—50 m、50—100 m、100—200 m 三段的平均速度。",
+      "answer": "0—50 m：6.25 m/s；50—100 m：约 7.14 m/s；100—200 m：约 6.67 m/s。",
+      "steps": [
+        "0—50 m：t=8.0 s，v=50÷8.0=6.25 m/s。",
+        "50—100 m：t=15.0-8.0=7.0 s，v=50÷7.0≈7.14 m/s。",
+        "100—200 m：t=30.0-15.0=15.0 s，v=100÷15.0≈6.67 m/s。"
+      ],
+      "check": "量纲为 m/s；回代：6.25×8.0=50 m，7.14×7.0≈50 m，6.67×15.0≈100 m，和段长相符。",
+      "variants": [
+        "选手跑前100 m用15.0 s，后100 m用16.0 s，求后100 m平均速度（答案：6.25 m/s）。",
+        "400 m跑用时80 s，求全程平均速度（答案：5.0 m/s）。"
+      ],
+      "id": "example_sxp-physics-32987b6b77c0_02"
+    },
+    {
+      "question": "一段跑道长 0.36 km，跑步选手用 3 min 20 s 通过。求这段的平均速度，结果用 m/s 表示。",
+      "answer": "1.8 m/s。",
+      "steps": [
+        "换算长度：0.36 km=360 m。",
+        "换算时间：3 min 20 s=3×60+20=200 s。",
+        "代入公式：v=s/t=360÷200=1.8 m/s。"
+      ],
+      "check": "量纲：m÷s=m/s；回代：1.8×200=360 m，等于路段长度。",
+      "variants": [
+        "450 m用时1 min 30 s，求平均速度（答案：5.0 m/s）。",
+        "0.24 km用时40 s，求平均速度（答案：6.0 m/s）。"
+      ],
+      "id": "example_sxp-physics-32987b6b77c0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table",
+    "number-line",
+    "motion-graph"
+  ],
+  "source": "自写讲义；依据平均速度的测量、义务教育教科书·物理八年级上册·第一章 机械运动·第4节 测量平均速度",
+  "id": "sxp-physics-32987b6b77c0",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第二章 机械运动 · 第五节 平均速度的测量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:02:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.4",
+        "section_title": "第4节 测量平均速度",
+        "pages": [
+          28,
+          31
+        ],
+        "score": 2.435,
+        "quote": "实验步骤如下。1. 把小车放在斜面顶端，金属片放在斜面底端，用刻度尺测出小车将要通过的路程s1，把s1和后面测得的数据填入下表中。2. 用停表测量小车从斜面顶端滑下到撞击金属片的时间t1。3. 根据测得的s1、t1，利用公式v1 = s1t1 算出小车通过斜面全程的平均速度v1。（p.28）4. 将金属片移至斜面的中部，测出小车到金属片的距离s2。5. 测出小车从斜面顶端滑过斜面上半段路程s2所用的时间t2，算出小车通过上半段路程的平均速度v2。路程 运动时间 平均速度s1= t1= v1=s2= t2= v2=（…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先圈定所求路段，路程与时间必须来自同一段。",
+    "能在题目情境中运用：长度换成米，时间换成秒，再代入 v=s/t。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小车从斜面顶端滑到底端，全程长 1.20 m，用时 2.0 s；上半段长 0.60 m，用时 1.2 s。分别求全程、上半段、下半段的平均速度。",
+    "response_levels": {
+      "gap": "出现典型错误：把全程时间当作下半段时间来算下半段平均速度。（原因：下半段计时不是从起点开始，起点时刻不同，不能直接用全程时间。）",
+      "partial": "能复述部分结论（如：先圈定所求路段，路程与时间必须来自同一段。），但步骤不完整或缺少依据与检查。",
+      "full": "全程平均速度 0.60 m/s；上半段 0.50 m/s；下半段 0.75 m/s。；并能说明依据：数据已是米和秒，单位无需换算。；检查：量纲为 m/s；回代：0.60×2.0=1.20 m，0.50×1.2=0.60 m，0.75×0.8=0.60 m，与对应路程一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-32987b6b77c0_01",
+        "pattern": "把全程时间当作下半段时间来算下半段平均速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把全程时间当作下半段时间来算下半段平均速度。",
+        "next_move": "用 t下=t全-t上，路程也用 s下=s全-s上，再代入 v=s/t。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-32987b6b77c0_02",
+        "pattern": "50 cm 直接除以 2 s，写成 v=25 m/s。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：50 cm 直接除以 2 s，写成 v=25 m/s。",
+        "next_move": "先化成 50 cm=0.50 m，再算 0.50÷2=0.25 m/s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-32987b6b77c0_03",
+        "pattern": "前100 m用15 s、前200 m用31 s，就认为后100 m用时31 s。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：前100 m用15 s、前200 m用31 s，就认为后100 m用时31 s。",
+        "next_move": "后100 m用时为 31-15=16 s，再用 100÷16 求平均速度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:1.4",
+      "page": 28,
+      "book_title": "义务教育教科书·物理八年级上册",
+      "chapter_title": "第一章 机械运动",
+      "section_title": "第4节 测量平均速度",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.435,
+      "review": "mapped"
+    }
+  ]
+}

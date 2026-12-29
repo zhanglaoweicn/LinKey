@@ -1,0 +1,241 @@
+{
+  "title": "集合包含法判条件关系：把条件翻译成集合包含",
+  "definition": "把满足 p、q 的对象分别组成 P、Q，p⇒q 等价于 P⊆Q；因此 P⊆Q 时 p 是 q 的充分条件、q 是 p 的必要条件，Q⊆P 时反向成立，双向包含为充要，互不包含为两者都不是。",
+  "key_points": [
+    "先把条件 p、q 写成“满足某性质的对象集合”。",
+    "箭头方向按包含判断：P⊆Q 对应 p⇒q。",
+    "真包含给出充分不必要或必要不充分，需看清是谁推谁。",
+    "两边都有反例时，结论是既不充分也不必要。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：定讨论对象",
+      "detail": "先读题确定全集 U，例如实数、整数、某个图形类。条件和结论都必须在同一对象范围内比较，否则集合无法直接包含。",
+      "visual": "flow",
+      "id": "step_sxp-math-ea090ea0a4ca_01"
+    },
+    {
+      "step": "步骤2：把条件集合化",
+      "detail": "设 P={x∈U|p成立}，Q={x∈U|q成立}。把“条件成立”翻译成“元素属于对应集合”，这是包含法的关键起点。",
+      "visual": "venn",
+      "id": "step_sxp-math-ea090ea0a4ca_02"
+    },
+    {
+      "step": "步骤3：比较包含关系",
+      "detail": "用化简、数轴、性质推理或反例判断 P 与 Q 的关系：谁的范围更小，谁就能推出范围更大的那一个。",
+      "visual": "number-line",
+      "id": "step_sxp-math-ea090ea0a4ca_03"
+    },
+    {
+      "step": "步骤4：对应条件关系",
+      "detail": "P⊆Q 得 p⇒q；Q⊆P 得 q⇒p；双向包含为充要；互不为子集时，两边都不能保证推出。",
+      "visual": "flow",
+      "id": "step_sxp-math-ea090ea0a4ca_04"
+    },
+    {
+      "step": "步骤5：反例收尾核验",
+      "detail": "若某方向不成立，找出属于前件集合但不属于后件集合的元素；反例能防止把“有可能”误判成“必然”。",
+      "visual": "table",
+      "id": "step_sxp-math-ea090ea0a4ca_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 P⊆Q 就说 p 是 q 的必要不充分条件。",
+      "why": "把集合被包含的方向和箭头方向记反了。",
+      "fix": "记牢 P⊆Q 表示凡满足 p 必满足 q，所以 p⇒q。",
+      "id": "mistake_sxp-math-ea090ea0a4ca_01"
+    },
+    {
+      "wrong": "只要 P、Q 有交集，就认为 p 是 q 的充分条件。",
+      "why": "有交集只说明可能同时成立，不能保证 p 成立时 q 一定成立。",
+      "fix": "检查 P 是否全在 Q 内；只要有一个反例，就否定该方向。",
+      "id": "mistake_sxp-math-ea090ea0a4ca_02"
+    },
+    {
+      "wrong": "解出两个集合后不说明全集，直接比较范围。",
+      "why": "对象范围不同，集合意义会改变，可能导致包含判断失真。",
+      "fix": "先写明 x∈R、x∈Z 或“四边形”等讨论范围，再比较。",
+      "id": "mistake_sxp-math-ea090ea0a4ca_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着判充分必要，先确定题目讨论的对象和每个条件对应的满足集合。",
+    "方法：把 p、q 分别写成集合 P、Q，再用化简、数轴或性质推理比较二者包含关系。",
+    "关键步：重点找属于 P 却不属于 Q，或属于 Q 却不属于 P 的元素；有一个反例就排除对应方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 p：2x-1<5，q：x<3，讨论对象为实数。判断 p 是 q 的什么条件。",
+      "answer": "p 是 q 的充要条件。",
+      "steps": [
+        "由 p：2x-1<5，移项得 2x<6。",
+        "两边同除以正数 2，得 x<3，所以 P={x∈R|x<3}。",
+        "q 对应 Q={x∈R|x<3}，于是 P=Q。",
+        "双向包含成立，故 p 与 q 互为充要条件。"
+      ],
+      "check": "取 x=2，2×2-1=3<5 且 2<3；取 x=3，5<5 不成立且 3<3 不成立，与 P=Q 一致。",
+      "variants": [
+        "p：2x-1<7，q：x<3（p 是 q 的必要不充分条件）",
+        "p：x<3，q：2x-1<5（p 是 q 的充要条件）"
+      ],
+      "id": "example_sxp-math-ea090ea0a4ca_01"
+    },
+    {
+      "question": "已知 p：x≥1，q：x>0，讨论对象为实数。判断 p 是 q 的什么条件。",
+      "answer": "p 是 q 的充分不必要条件。",
+      "steps": [
+        "P={x∈R|x≥1}，Q={x∈R|x>0}。",
+        "若 x∈P，则 x≥1>0，所以 x∈Q，得 P⊆Q。",
+        "取 x=1/2，满足 q 但不满足 p，故 Q 不是 P 的子集。",
+        "因此 p⇒q 成立，q⇒p 不成立。"
+      ],
+      "check": "数轴核对：P 从 1 起闭合向右，Q 从 0 起开向右，P 完全落在 Q 内，1/2 是反向反例。",
+      "variants": [
+        "p：x>1，q：x>0（p 是 q 的充分不必要条件）",
+        "p：x≥0，q：x≥1（p 是 q 的必要不充分条件）"
+      ],
+      "id": "example_sxp-math-ea090ea0a4ca_02"
+    },
+    {
+      "question": "已知 p：四边形是正方形，q：四边形是矩形。判断 p 是 q 的什么条件。",
+      "answer": "p 是 q 的充分不必要条件。",
+      "steps": [
+        "设 P 为满足 p 的四边形集合，Q 为满足 q 的四边形集合。",
+        "正方形有四个直角，所以任一正方形都是矩形，P⊆Q。",
+        "取长和宽不相等的长方形，它是矩形但不是正方形，Q 不是 P 的子集。",
+        "所以 p⇒q 成立，q⇒p 不成立。"
+      ],
+      "check": "性质核对：矩形要求四角为直角，正方形还要求四边相等；附加条件使 P 比 Q 更小。",
+      "variants": [
+        "p：四边形是菱形，q：四边形是平行四边形（p 是 q 的充分不必要条件）",
+        "p：四边形是矩形，q：四边形是正方形（p 是 q 的必要不充分条件）"
+      ],
+      "id": "example_sxp-math-ea090ea0a4ca_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "venn",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据集合的包含关系与充分必要条件、普通高中教科书数学必修第一册第一章集合与常用逻辑用语",
+  "id": "sxp-math-ea090ea0a4ca",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:01:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.2",
+        "section_title": "1.2 集合间的基本关系",
+        "pages": [
+          14,
+          16
+        ],
+        "score": 2.813,
+        "quote": "$$A \\subseteq B (\\text {或} B \\supseteq A),$$读作 “A 包含于 B”（或 “B 包含 A”）.在数学中，我们经常用平面上封闭曲线的内部代表集合，这种图称为 Venn 图。这样，上述集合 A 与集合 B 的包含关系，可以用图 1.2-1 表示。（p.14）一般地，如果集合 A 的任何一个元素都是集合 B 的元素，同时集合 B 的任何一个元素都是集合 A 的元素，那么集合 A 与集合 B 相等，记作 A = B。图1.2-1请你举出几个具有包含关系、相等关系的集合实例.（p.…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.4",
+        "section_title": "1.4 充分条件与必要条件",
+        "pages": [
+          24,
+          32
+        ],
+        "score": 2.598,
+        "quote": "3. 证明：如图，梯形 ABCD 为等腰梯形的充要条件为 AC = BD.(第3题)习题1.4复习巩固1. 举例说明：(1) p 是 q 的充分不必要条件;(2) p 是 q 的必要不充分条件;(3) p 是 q 的充要条件.2. 在下列各题中，判断 $ p $ 是 $ q $ 的什么条件（请用“充分不必要条件”“必要不充分条件”“充要条件”“既不充分也不必要条件”回答）：（p.29）几何命题与充分条件、必要条件通过前面的学习我们发现，对于一种几何图形或几何图形之间的关系，可以通过充要条件给出它的等价定义，通过充分…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先把条件 p、q 写成“满足某性质的对象集合”。",
+    "能在题目情境中运用：箭头方向按包含判断：P⊆Q 对应 p⇒q。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 p：2x-1<5，q：x<3，讨论对象为实数。判断 p 是 q 的什么条件。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 P⊆Q 就说 p 是 q 的必要不充分条件。（原因：把集合被包含的方向和箭头方向记反了。）",
+      "partial": "能复述部分结论（如：先把条件 p、q 写成“满足某性质的对象集合”。），但步骤不完整或缺少依据与检查。",
+      "full": "p 是 q 的充要条件。；并能说明依据：由 p：2x-1<5，移项得 2x<6。；检查：取 x=2，2×2-1=3<5 且 2<3；取 x=3，5<5 不成立且 3<3 不成立，与 P=Q 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ea090ea0a4ca_01",
+        "pattern": "看到 P⊆Q 就说 p 是 q 的必要不充分条件。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 P⊆Q 就说 p 是 q 的必要不充分条件。",
+        "next_move": "记牢 P⊆Q 表示凡满足 p 必满足 q，所以 p⇒q。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ea090ea0a4ca_02",
+        "pattern": "只要 P、Q 有交集，就认为 p 是 q 的充分条件。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要 P、Q 有交集，就认为 p 是 q 的充分条件。",
+        "next_move": "检查 P 是否全在 Q 内；只要有一个反例，就否定该方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ea090ea0a4ca_03",
+        "pattern": "解出两个集合后不说明全集，直接比较范围。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出两个集合后不说明全集，直接比较范围。",
+        "next_move": "先写明 x∈R、x∈Z 或“四边形”等讨论范围，再比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.2",
+      "page": 14,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.2 集合间的基本关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.813,
+      "review": "mapped"
+    }
+  ]
+}

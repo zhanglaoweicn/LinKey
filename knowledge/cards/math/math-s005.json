@@ -1,0 +1,195 @@
+{
+  "title": "全称量词与存在量词：换量词、否结论、定范围",
+  "definition": "全称量词“任意”断言指定范围内每个对象都满足某性质，存在量词“存在”断言指定范围内至少有一个对象满足该性质；真假分别靠反例或实例判定。",
+  "key_points": [
+    "全称命题∀x∈M,p(x)：范围内找一个反例即假，全部成立才真。",
+    "存在命题∃x∈M,p(x)：范围内找一个实例即真，全部不成立才假。",
+    "写否定：∀与∃互换，结论p(x)取反，范围M保持不变。",
+    "判断真假前先圈定量词和作用范围，不能脱离范围谈真假。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境感知",
+      "detail": "用班级场景：甲说“所有同学都戴眼镜”，乙说“存在同学戴眼镜”。让学生指出两句话的量词、讨论范围，以及各需什么证据支持或推翻。",
+      "visual": "illustration",
+      "id": "step_math-s005_01"
+    },
+    {
+      "step": "符号与范围",
+      "detail": "把“所有/任意”记为∀，“存在/至少一个”记为∃；命题写成∀x∈M,p(x)或∃x∈M,p(x)，M是讨论范围，p(x)是对象满足的性质。",
+      "visual": "table",
+      "id": "step_math-s005_02"
+    },
+    {
+      "step": "真假判定",
+      "detail": "全称命题：在M中找到一个使p(x)不成立的对象，就是反例，命题为假；否则为真。存在命题：在M中找到一个使p(x)成立的对象，就是实例，命题为真；否则为假。",
+      "visual": "grid",
+      "id": "step_math-s005_03"
+    },
+    {
+      "step": "否定转化",
+      "detail": "否定全称命题时，把“所有”改为“存在”，再把结论取反；否定存在命题时，把“存在”改为“所有”，再把结论取反。范围M原样保留。",
+      "visual": "flow",
+      "id": "step_math-s005_04"
+    },
+    {
+      "step": "例题示范",
+      "detail": "判断∀x∈R,x^2-2x+3>0：配方得(x-1)^2+2，最小值2，故为真；其否定为∃x∈R,x^2-2x+3≤0，因左边恒正，否定为假。",
+      "visual": "formula",
+      "id": "step_math-s005_05"
+    },
+    {
+      "step": "解题模板",
+      "detail": "一读量词与范围，二找反例或实例，三按“换量词、否结论、范围不变”写否定，四回代检验真假。",
+      "visual": "flow",
+      "id": "step_math-s005_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "否定∀x∈M,p(x)时写成∀x∈M,¬p(x)。",
+      "why": "只否定了结论，没有改变量词，否定不完整。",
+      "fix": "先写¬p(x)，同时把∀改成∃，范围M不变。",
+      "id": "mistake_math-s005_01"
+    },
+    {
+      "wrong": "判断∃x∈M,p(x)为假时，只举一个不满足p(x)的例子。",
+      "why": "存在命题为假要求M中所有对象都不满足p(x)，一个反例不能说明全部。",
+      "fix": "需说明或证明M中每个x都有¬p(x)。",
+      "id": "mistake_math-s005_02"
+    },
+    {
+      "wrong": "判断∀x∈(0,1),x^2>0时，用x=0作反例。",
+      "why": "0不在讨论范围(0,1)内，反例必须属于M。",
+      "fix": "先确认反例在M中，再代入检验。",
+      "id": "mistake_math-s005_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出“所有/任意”或“存在/至少一个”，再写清讨论范围M，问自己需要找反例还是实例。",
+    "方法：全称命题找反例，存在命题找实例；写否定时用“换量词、否结论、范围不变”的三步口诀。",
+    "关键步：对∀x∈R,x^2-2x+3>0先配方为(x-1)^2+2，观察最小值；若要写否定，只把∀换成∃、把“>”换成“≤”，范围R不动。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断命题p：∀x∈R,x^2-2x+3>0的真假，并写出它的否定。",
+      "answer": "p为真；否定¬p：∃x∈R,x^2-2x+3≤0，且¬p为假。",
+      "steps": [
+        "配方：x^2-2x+3=(x-1)^2+2。",
+        "因为(x-1)^2≥0，所以(x-1)^2+2≥2>0，故p为真。",
+        "写否定：把∀换成∃，把“>”换成“≤”，范围R不变，得∃x∈R,x^2-2x+3≤0。",
+        "由于左边最小值2，不存在x使x^2-2x+3≤0，故否定为假。"
+      ],
+      "check": "取x=1代入得2>0；二次式判别式(-2)^2-4×1×3=-8<0且开口向上，说明恒正。",
+      "variants": "变式：写出∀x∈R,x^2+1>0的否定，并判断原命题真假。（否定：∃x∈R,x^2+1≤0；原命题真）",
+      "id": "example_math-s005_01"
+    },
+    {
+      "question": "已知M={x|-1≤x≤2}，命题q：∃x∈M,x^2-a=0。若q为真，求实数a的取值范围。",
+      "answer": "a∈[0,4]。",
+      "steps": [
+        "由x^2-a=0移项得x^2=a。",
+        "q为真等价于方程x^2=a在M中有解，即a能取到x^2的值。",
+        "当x∈[-1,2]时，x^2的最小值为0（x=0），最大值为4（x=2），且取值连续，所以x^2∈[0,4]。",
+        "故a∈[0,4]。"
+      ],
+      "check": "取a=0，有x=0∈M；取a=4，有x=2∈M；取a=1，有x=1∈M，端点与中间值均可实现。",
+      "variants": "变式：若M={x|1≤x≤3}，q：∃x∈M,x^2-a=0为真，求a的范围。（[1,9]）",
+      "id": "example_math-s005_02"
+    }
+  ],
+  "visual_needs": [
+    "illustration",
+    "flow",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据“常用逻辑用语”课标条目、高中数学必修第一册第一章“集合与常用逻辑用语”目录",
+  "id": "math-s005",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：全称命题∀x∈M,p(x)：范围内找一个反例即假，全部成立才真。",
+    "能在题目情境中运用：存在命题∃x∈M,p(x)：范围内找一个实例即真，全部不成立才假。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断命题p：∀x∈R,x^2-2x+3>0的真假，并写出它的否定。",
+    "response_levels": {
+      "gap": "出现典型错误：否定∀x∈M,p(x)时写成∀x∈M,¬p(x)。（原因：只否定了结论，没有改变量词，否定不完整。）",
+      "partial": "能复述部分结论（如：全称命题∀x∈M,p(x)：范围内找一个反例即假，全部成立才真。），但步骤不完整或缺少依据与检查。",
+      "full": "p为真；否定¬p：∃x∈R,x^2-2x+3≤0，且¬p为假。；并能说明依据：配方：x^2-2x+3=(x-1)^2+2。；检查：取x=1代入得2>0；二次式判别式(-2)^2-4×1×3=-8<0且开口向上，说明恒正。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s005_01",
+        "pattern": "否定∀x∈M,p(x)时写成∀x∈M,¬p(x)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：否定∀x∈M,p(x)时写成∀x∈M,¬p(x)。",
+        "next_move": "先写¬p(x)，同时把∀改成∃，范围M不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s005_02",
+        "pattern": "判断∃x∈M,p(x)为假时，只举一个不满足p(x)的例子。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断∃x∈M,p(x)为假时，只举一个不满足p(x)的例子。",
+        "next_move": "需说明或证明M中每个x都有¬p(x)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s005_03",
+        "pattern": "判断∀x∈(0,1),x^2>0时，用x=0作反例。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断∀x∈(0,1),x^2>0时，用x=0作反例。",
+        "next_move": "先确认反例在M中，再代入检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.5",
+      "page": 33,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.5 全称量词与存在量词",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.588,
+      "review": "mapped"
+    }
+  ]
+}

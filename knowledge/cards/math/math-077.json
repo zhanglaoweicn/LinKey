@@ -1,0 +1,190 @@
+{
+  "title": "反比例函数：借k值与图象判断增减和比较大小",
+  "definition": "形如 y=k/x（k≠0）的函数叫反比例函数，x与y的乘积恒为k，图象是双曲线，两支关于原点对称。",
+  "key_points": [
+    "表达式可写成 y=k/x 或 xy=k，其中 k≠0；k的正负决定图象所在象限。",
+    "k>0时图象在第一、三象限，在每一个象限内y随x增大而减小。",
+    "k<0时图象在第二、四象限，在每一个象限内y随x增大而增大。",
+    "双曲线无限接近坐标轴但不与坐标轴相交，x≠0且y≠0。",
+    "比较函数值先看两点是否在同一象限；异象限先看y的正负。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别反比例函数",
+      "detail": "把 y=k/x 与 y=kx、y=kx+b 区分开；判断时看能否化成 xy=k(k≠0)，分母必须是x的一次式且没有常数项。",
+      "visual": "formula",
+      "id": "step_math-077_01"
+    },
+    {
+      "step": "由点求k并定象限",
+      "detail": "取图象上一点(x0,y0)，用k=x0y0求k；k>0画一、三象限，k<0画二、四象限。注意x、y都不能为0。",
+      "visual": "plot",
+      "id": "step_math-077_02"
+    },
+    {
+      "step": "描点画双曲线",
+      "detail": "列表取x=±1、±2、±3等，算出对应y，描点后用平滑曲线连接；两支分别画，不能跨象限连线。",
+      "visual": "table",
+      "id": "step_math-077_03"
+    },
+    {
+      "step": "观察增减性",
+      "detail": "在每个象限内看变化：k>0时x增大y减小；k<0时x增大y增大。跨象限不能直接套用整体单调性。",
+      "visual": "plot",
+      "id": "step_math-077_04"
+    },
+    {
+      "step": "比较函数值",
+      "detail": "先判断两点是否同象限；同象限用增减性，异象限先看y的正负；必要时代入解析式算值再比较。",
+      "visual": "chart",
+      "id": "step_math-077_05"
+    },
+    {
+      "step": "求解析式并验算",
+      "detail": "设y=k/x，代入已知点求k，写出解析式和x≠0条件；再用另一点的xy乘积是否等于k来验算。",
+      "visual": "formula",
+      "id": "step_math-077_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "k>0时，在整个定义域内y随x增大而减小。",
+      "why": "双曲线分两支，跨象限比较时单调性结论不成立。",
+      "fix": "表述必须限定“在每一个象限内”；异象限先看y的正负。",
+      "id": "mistake_math-077_01"
+    },
+    {
+      "wrong": "反比例函数图象与x轴、y轴有交点。",
+      "why": "x、y都不能为0，图象只能无限接近坐标轴。",
+      "fix": "写清x≠0、y≠0，画图时曲线不碰坐标轴。",
+      "id": "mistake_math-077_02"
+    },
+    {
+      "wrong": "已知点(2,3)在图象上，则k=2+3=5。",
+      "why": "反比例函数满足xy=k，不是x+y=k。",
+      "fix": "用乘积求k：k=2×3=6。",
+      "id": "mistake_math-077_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看式子能否化成xy=k(k≠0)，再确定k的正负。",
+    "画双曲线先取对称点；比较大小先判断两点是否在同一象限。",
+    "同象限用增减性，异象限先看y的正负，必要时代入解析式算值。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知反比例函数 y=k/x 的图象经过点 A(2,-3)。(1)求k并写出解析式；(2)判断点 B(-1,6) 是否在图象上。",
+      "answer": "(1) k=-6，y=-6/x；(2) 点B在图象上。",
+      "steps": [
+        "设 y=k/x，把 A(2,-3) 代入，得 -3=k/2。",
+        "两边乘2，化系数得 k=-6，所以解析式为 y=-6/x。",
+        "把 B(-1,6) 代入，计算 xy=(-1)×6=-6，恰好等于k，故B在图象上。"
+      ],
+      "check": "用A验证：2×(-3)=-6；用B验证：(-1)×6=-6，乘积均等于k。",
+      "variants": "变式1：若点(3,m)在y=-6/x上，求m（-2）。变式2：若y=k/x经过(-2,4)，求k（-8）。",
+      "id": "example_math-077_01"
+    },
+    {
+      "question": "反比例函数 y=4/x 的图象上有两点 P(1,y1)、Q(3,y2)，比较y1与y2的大小；若还有 R(-2,y3)，比较y1、y2、y3。",
+      "answer": "y1>y2>y3。",
+      "steps": [
+        "P、Q都在第一象限，k=4>0，在每个象限内y随x增大而减小。",
+        "因为1<3，所以y1>y2。",
+        "R的横坐标为负，代入得y3=4/(-2)=-2，故y3<0；而y2>0，所以y1>y2>y3。"
+      ],
+      "check": "直接算值：y1=4，y2=4/3，y3=-2，确实有4>4/3>-2。",
+      "variants": "变式：若y=-4/x上有点A(1,a)、B(4,b)，比较a与b（a<b）。",
+      "id": "example_math-077_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "formula",
+    "table",
+    "chart"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准中“函数”主题、人教版九年级下册“反比例函数”章节目录",
+  "id": "math-077",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "反比例函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：表达式可写成 y=k/x 或 xy=k，其中 k≠0；k的正负决定图象所在象限。",
+    "能在题目情境中运用：k>0时图象在第一、三象限，在每一个象限内y随x增大而减小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知反比例函数 y=k/x 的图象经过点 A(2,-3)。(1)求k并写出解析式；(2)判断点 B(-1,6) 是否在图象上。",
+    "response_levels": {
+      "gap": "出现典型错误：k>0时，在整个定义域内y随x增大而减小。（原因：双曲线分两支，跨象限比较时单调性结论不成立。）",
+      "partial": "能复述部分结论（如：表达式可写成 y=k/x 或 xy=k，其中 k≠0；k的正负决定图象所在象限。），但步骤不完整或缺少依据与检查。",
+      "full": "(1) k=-6，y=-6/x；(2) 点B在图象上。；并能说明依据：设 y=k/x，把 A(2,-3) 代入，得 -3=k/2。；检查：用A验证：2×(-3)=-6；用B验证：(-1)×6=-6，乘积均等于k。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-077_01",
+        "pattern": "k>0时，在整个定义域内y随x增大而减小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：k>0时，在整个定义域内y随x增大而减小。",
+        "next_move": "表述必须限定“在每一个象限内”；异象限先看y的正负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-077_02",
+        "pattern": "反比例函数图象与x轴、y轴有交点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：反比例函数图象与x轴、y轴有交点。",
+        "next_move": "写清x≠0、y≠0，画图时曲线不碰坐标轴。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-077_03",
+        "pattern": "已知点(2,3)在图象上，则k=2+3=5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知点(2,3)在图象上，则k=2+3=5。",
+        "next_move": "用乘积求k：k=2×3=6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:1.1",
+      "page": 12,
+      "quote": "(2) 当 k<0 时，双曲线的两支分别位于第二、第四象限，在每一个象限内，y 随 x 的增大而增大.练习1.（1）下列图象中是反比例函数图象的是（ ）.(A)(B)(C)(D)(2) 如图所示的图象对应的函数解析式为（）.(A) y=5x",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.376
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "title": "等式性质与不等式性质：同向变形与变号判断",
+  "definition": "等式性质与不等式性质研究在等式或不等式两边进行同一种合法变形后，关系是否保持不变；它是解方程、解不等式与比较大小的共同依据。",
+  "key_points": [
+    "等式两边同加同减同一个数或式，等式仍成立；同乘同除非零数，等式仍成立。",
+    "不等式两边同加同减同一个数或式，不等号方向不变。",
+    "不等式两边同乘同除同一个正数，方向不变；同乘同除负数，方向反转。",
+    "比较两数大小可用作差法：差为正、零、负分别对应大于、等于、小于。",
+    "含字母的乘除要先判符号或是否为零，必要时分类讨论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 等式性质框架",
+      "detail": "等式两边同加、同减、同乘、同除（除数非零）同一个数或式，等式仍成立；这是移项、合并与解方程的依据。",
+      "visual": "formula",
+      "id": "step_math-s006_01"
+    },
+    {
+      "step": "2. 数轴看不等式",
+      "detail": "把不等式看成数轴上的区间：a>b表示a在b右侧；同加同减相当于整体平移，相对位置不变，所以不等号方向不变。",
+      "visual": "number-line",
+      "id": "step_math-s006_02"
+    },
+    {
+      "step": "3. 乘法符号判断",
+      "detail": "不等式两边同乘正数，数轴整体伸缩且方向保持，不等号不变；同乘负数，相当于关于原点镜像，左右顺序颠倒，必须反转不等号。",
+      "visual": "formula",
+      "id": "step_math-s006_03"
+    },
+    {
+      "step": "4. 作差比较",
+      "detail": "比较两个代数式大小，先作差、化简、配方或因式分解，再由差的正负判断；可把差看成随x变化的函数图象在x轴上方还是下方。",
+      "visual": "plot",
+      "id": "step_math-s006_04"
+    },
+    {
+      "step": "5. 参数讨论",
+      "detail": "遇到除以含参数式子，先令其不等于0；若符号不确定，要分正、负两类讨论，不能默认它是正数。",
+      "visual": "formula",
+      "id": "step_math-s006_05"
+    },
+    {
+      "step": "6. 解不等式流程",
+      "detail": "先移项化为ax<b的形式，再合并同类项；最后除以系数a，若a<0则反转不等号，并在数轴上写出解集。",
+      "visual": "number-line",
+      "id": "step_math-s006_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "由-2x>6得x>-3",
+      "why": "两边同除-2，除数为负数，不等号应反转；仍按正数处理导致方向错误。",
+      "fix": "应得x<-3。",
+      "id": "mistake_math-s006_01"
+    },
+    {
+      "wrong": "由ax>b直接得x>b/a",
+      "why": "未讨论a=0以及a的正负；a=0时不是一元一次不等式，a<0时还要反转不等号。",
+      "fix": "先分a>0、a<0、a=0讨论。",
+      "id": "mistake_math-s006_02"
+    },
+    {
+      "wrong": "比较x^2+1与2x时直接写x^2+1>2x",
+      "why": "作差得(x-1)^2，可能等于0，不能排除相等情形。",
+      "fix": "作差配方得x^2+1-2x=(x-1)^2≥0，故x^2+1≥2x。",
+      "id": "mistake_math-s006_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断变形对等式或不等式两边做了什么：加、减、乘、除。",
+    "若涉及乘除，圈出所乘除的数的符号，再决定不等号是否改变。",
+    "把含参数的除法单独讨论除式是否为零、正还是负，最后回代检验。"
+  ],
+  "example_problems": [
+    {
+      "question": "解不等式：-3x+5<11，并在数轴上表示解集。",
+      "answer": "x>-2，解集为(-2,+∞)。",
+      "steps": [
+        "移项：-3x<11-5。",
+        "合并：-3x<6。",
+        "两边同除以-3，因除数为负数，不等号反转：x>-2。",
+        "解集为(-2,+∞)，数轴上-2处画空心点并向右。"
+      ],
+      "check": "取x=0代入左边得5<11成立；取x=-3代入左边得14<11不成立。",
+      "variants": [
+        "解-3x+5≥11（答案：x≤-2）",
+        "解2x-1<5（答案：x<3）"
+      ],
+      "id": "example_math-s006_01"
+    },
+    {
+      "question": "比较x^2-2x+3与2的大小，并说明等号成立条件。",
+      "answer": "x^2-2x+3≥2，当且仅当x=1时取等号。",
+      "steps": [
+        "作差：(x^2-2x+3)-2=x^2-2x+1。",
+        "配方：x^2-2x+1=(x-1)^2。",
+        "因为平方非负，所以(x-1)^2≥0。",
+        "因此x^2-2x+3≥2，且x=1时差为0。"
+      ],
+      "check": "取x=0得3≥2；取x=1得2=2；取x=3得6≥2，均吻合。",
+      "variants": [
+        "比较x^2+4x+5与1（答案：≥1，x=-2时取等号）",
+        "比较x^2-6x+10与1（答案：≥1，x=3时取等号）"
+      ],
+      "id": "example_math-s006_02"
+    },
+    {
+      "question": "已知a>b，判断下列结论是否一定成立：①a-3>b-3；②ac>bc；③a^2>b^2。若不一定成立，请举反例。",
+      "answer": "①一定成立；②不一定，取决于c的符号；③不一定，如a=1，b=-2。",
+      "steps": [
+        "①由不等式加法性质，两边同减3，不等号方向不变。",
+        "②若c>0，则ac>bc；若c<0，则ac<bc；若c=0，则ac=bc。",
+        "③平方会改变负数的大小关系，取a=1，b=-2，则a>b但a^2<b^2。"
+      ],
+      "check": "①取a=3，b=2，3-3>2-3即0>-1成立；②取c=-1，a=2，b=1时ac=-2<-1=bc；③反例已验算。",
+      "variants": [
+        "若a>b且c<0，判断ac与bc（答案：ac<bc）",
+        "若a>b>0，判断a^2与b^2（答案：a^2>b^2）"
+      ],
+      "id": "example_math-s006_03"
+    }
+  ],
+  "visual_needs": [
+    "number-line",
+    "plot",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据普通高中数学课程标准“相等关系与不等关系”、人教A版普通高中教科书数学必修第一册第二章“一元二次函数、方程和不等式”",
+  "id": "math-s006",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：等式两边同加同减同一个数或式，等式仍成立；同乘同除非零数，等式仍成立。",
+    "能在题目情境中运用：不等式两边同加同减同一个数或式，不等号方向不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解不等式：-3x+5<11，并在数轴上表示解集。",
+    "response_levels": {
+      "gap": "出现典型错误：由-2x>6得x>-3（原因：两边同除-2，除数为负数，不等号应反转；仍按正数处理导致方向错误。）",
+      "partial": "能复述部分结论（如：等式两边同加同减同一个数或式，等式仍成立；同乘同除非零数，等式仍成立。），但步骤不完整或缺少依据与检查。",
+      "full": "x>-2，解集为(-2,+∞)。；并能说明依据：移项：-3x<11-5。；检查：取x=0代入左边得5<11成立；取x=-3代入左边得14<11不成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s006_01",
+        "pattern": "由-2x>6得x>-3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由-2x>6得x>-3",
+        "next_move": "应得x<-3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s006_02",
+        "pattern": "由ax>b直接得x>b/a",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由ax>b直接得x>b/a",
+        "next_move": "先分a>0、a<0、a=0讨论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s006_03",
+        "pattern": "比较x^2+1与2x时直接写x^2+1>2x",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较x^2+1与2x时直接写x^2+1>2x",
+        "next_move": "作差配方得x^2+1-2x=(x-1)^2≥0，故x^2+1≥2x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.3",
+      "page": 57,
+      "quote": "等号没有方向性而不等号具有方向性，这使我们注意到，在不等式两边同乘一个数（式）时，所乘数（式）的符号对不等号方向的影响；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.323
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.1",
+      "page": 44,
+      "quote": "这就是说，不等式两边同乘一个正数，所得不等式与原不等式同向；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.409
+    }
+  ]
+}

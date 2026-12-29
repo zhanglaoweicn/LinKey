@@ -1,0 +1,202 @@
+{
+  "title": "电解池：先定阴阳极，再判放电与写方程",
+  "definition": "电解池是把电能转化为化学能的装置：在外加直流电源作用下，离子定向迁移，并在两极发生氧化还原反应。",
+  "key_points": [
+    "电解池由直流电源、电极、电解质溶液（或熔融电解质）和导线构成，工作时电能转化为化学能。",
+    "与电源负极相连的是阴极，发生还原反应；与电源正极相连的是阳极，发生氧化反应。",
+    "闭合回路中电子经导线从电源负极到阴极、从阳极回正极，溶液中靠离子定向迁移导电。",
+    "判断产物先看电极材料与离子放电顺序，再写电极反应，最后配平原子与电荷。",
+    "定量计算遵循电子守恒：串联回路中两极转移电子的物质的量相等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别装置与电源极性",
+      "detail": "先找外接直流电源：与负极相连的电极是阴极，与正极相连的是阳极；可充电电池充电时也按电解池分析。",
+      "visual": "cell-diagram",
+      "id": "step_chemistry-s036_01"
+    },
+    {
+      "step": "画出闭合回路与电子流向",
+      "detail": "电子只走导线：电源负极→阴极，阳极→电源正极；不能把电子写成穿过电解质溶液。",
+      "visual": "circuit",
+      "id": "step_chemistry-s036_02"
+    },
+    {
+      "step": "分析溶液中的离子迁移",
+      "detail": "阳离子移向阴极、阴离子移向阳极；离子迁移与两极反应共同维持溶液电中性。",
+      "visual": "flow",
+      "id": "step_chemistry-s036_03"
+    },
+    {
+      "step": "判断两极放电产物",
+      "detail": "惰性电极时，阴极按阳离子放电顺序得电子，阳极按阴离子放电顺序失电子；活泼金属作阳极时阳极自身溶解。",
+      "visual": "table",
+      "id": "step_chemistry-s036_04"
+    },
+    {
+      "step": "书写并配平电极反应式",
+      "detail": "先写反应物和产物，再配原子，最后用电子配平电荷；阴极得电子、阳极失电子，总反应保证原子与电荷守恒。",
+      "visual": "chem-eq",
+      "id": "step_chemistry-s036_05"
+    },
+    {
+      "step": "用电子守恒进行定量计算",
+      "detail": "由电极反应找出产物与转移电子的计量关系，按 n(产物) 与 n(e⁻) 的系数换算，并用电子守恒核对。",
+      "visual": "formula",
+      "id": "step_chemistry-s036_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "电解池中电子从阴极穿过溶液到达阳极。",
+      "why": "电子不能在电解质溶液中自由移动，溶液导电靠离子定向迁移。",
+      "fix": "把电子流向限定在导线和电源，溶液中标离子迁移方向。",
+      "id": "mistake_chemistry-s036_01"
+    },
+    {
+      "wrong": "阳极一定发生还原反应，阴极一定发生氧化反应。",
+      "why": "电解池中阳极接正极，失电子发生氧化；阴极接负极，得电子发生还原。",
+      "fix": "先按电源极性定阴阳极，再用“阳氧化、阴还原”核对。",
+      "id": "mistake_chemistry-s036_02"
+    },
+    {
+      "wrong": "写电极反应时只配原子不配电荷。",
+      "why": "电极反应是氧化还原反应，转移电子数必须使两侧电荷代数和相等。",
+      "fix": "配平后检查原子种类与个数、电荷代数和、电子得失总数。",
+      "id": "mistake_chemistry-s036_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看外接电源的正负极，明确哪一极与电源负极相连。",
+    "再沿导线画电子流向，并把溶液中阳、阴离子的迁移方向分别标出。",
+    "最后根据电极材料和离子放电顺序写出半反应，用电子守恒检查配平。"
+  ],
+  "example_problems": [
+    {
+      "question": "用石墨电极电解 CuCl₂ 溶液，阴极增重 3.2 g。已知 M(Cu)=64 g·mol⁻¹，求电解过程中转移电子的物质的量。",
+      "answer": "0.10 mol",
+      "steps": [
+        "阴极反应为 Cu²⁺ + 2e⁻ → Cu，1 mol Cu 对应 2 mol e⁻。",
+        "n(Cu)=3.2 g ÷ 64 g·mol⁻¹=0.050 mol。",
+        "n(e⁻)=2×0.050 mol=0.10 mol。"
+      ],
+      "check": "按质量比核对：0.10 mol e⁻ 对应 0.050 mol Cu，质量 0.050 mol×64 g·mol⁻¹=3.2 g，与题给一致；答案单位 mol。",
+      "variants": [
+        "把阴极增重改为 1.28 g（M(Cu)=64 g·mol⁻¹），求转移电子物质的量。（0.040 mol）",
+        "电解 AgNO₃ 溶液，阴极增重 2.16 g（M(Ag)=108 g·mol⁻¹），求转移电子物质的量。（0.020 mol）"
+      ],
+      "id": "example_chemistry-s036_01"
+    },
+    {
+      "question": "用石墨电极电解饱和食盐水，写出阴极、阳极的电极反应式和总反应式。",
+      "answer": "阴极：2H₂O+2e⁻→H₂↑+2OH⁻；阳极：2Cl⁻−2e⁻→Cl₂↑；总反应：2NaCl+2H₂O=2NaOH+H₂↑+Cl₂↑（条件：通电）。",
+      "steps": [
+        "阳极用石墨（惰性），Cl⁻先于OH⁻失电子：2Cl⁻−2e⁻→Cl₂↑。",
+        "阴极水中的H⁺得电子，H⁺来自水的电离：2H₂O+2e⁻→H₂↑+2OH⁻。",
+        "两半反应相加并约去电子，得总反应 2NaCl+2H₂O=2NaOH+H₂↑+Cl₂↑。"
+      ],
+      "check": "检查原子和电荷：阳极2Cl⁻失2e⁻生成Cl₂，电荷−2→0；阴极2H₂O得2e⁻生成H₂和2OH⁻，电荷0→−2；总式两边Na、Cl、H、O原子数相等。",
+      "variants": [
+        "若把阳极换成铁电极，阳极自身失电子，写出阳极反应式。（Fe−2e⁻→Fe²⁺）",
+        "电解熔融NaCl时，阴极和阳极产物分别是什么？（阴极Na，阳极Cl₂）"
+      ],
+      "id": "example_chemistry-s036_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "flow",
+    "cell-diagram",
+    "chem-eq",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据化学反应与电能课标条目、选择性必修1化学反应与电能目录",
+  "id": "chemistry-s036",
+  "subject": "chemistry",
+  "grade": "选择性必修1",
+  "chapter": "化学反应与电能",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电解池由直流电源、电极、电解质溶液（或熔融电解质）和导线构成，工作时电能转化为化学能。",
+    "能在题目情境中运用：与电源负极相连的是阴极，发生还原反应；与电源正极相连的是阳极，发生氧化反应。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用石墨电极电解 CuCl₂ 溶液，阴极增重 3.2 g。已知 M(Cu)=64 g·mol⁻¹，求电解过程中转移电子的物质的量。",
+    "response_levels": {
+      "gap": "出现典型错误：电解池中电子从阴极穿过溶液到达阳极。（原因：电子不能在电解质溶液中自由移动，溶液导电靠离子定向迁移。）",
+      "partial": "能复述部分结论（如：电解池由直流电源、电极、电解质溶液（或熔融电解质）和导线构成，工作时电能转化为化学能。），但步骤不完整或缺少依据与检查。",
+      "full": "0.10 mol；并能说明依据：阴极反应为 Cu²⁺ + 2e⁻ → Cu，1 mol Cu 对应 2 mol e⁻。；检查：按质量比核对：0.10 mol e⁻ 对应 0.050 mol Cu，质量 0.050 mol×64 g·mol⁻¹=3.2 g，与题给一致；答案单位 mol。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_chemistry-s036_01",
+        "pattern": "电解池中电子从阴极穿过溶液到达阳极。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电解池中电子从阴极穿过溶液到达阳极。",
+        "next_move": "把电子流向限定在导线和电源，溶液中标离子迁移方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s036_02",
+        "pattern": "阳极一定发生还原反应，阴极一定发生氧化反应。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：阳极一定发生还原反应，阴极一定发生氧化反应。",
+        "next_move": "先按电源极性定阴阳极，再用“阳氧化、阴还原”核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s036_03",
+        "pattern": "写电极反应时只配原子不配电荷。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：写电极反应时只配原子不配电荷。",
+        "next_move": "配平后检查原子种类与个数、电荷代数和、电子得失总数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:1.2",
+      "page": 5,
+      "book_title": "普通高中教科书·化学选择性必修第一册",
+      "chapter_title": "第四章 化学反应与电能",
+      "section_title": "第二节 电解池",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.56,
+      "review": "mapped"
+    }
+  ]
+}

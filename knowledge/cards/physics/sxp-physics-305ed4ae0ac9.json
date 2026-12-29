@@ -1,0 +1,236 @@
+{
+  "title": "用单摆测量重力加速度：测周期、求斜率、算 g",
+  "definition": "用单摆测重力加速度，是在小摆角下测准摆长和多个周期总时间，由 T=2π√(l/g) 反推出 g=4π²l/T²，或用 l-T² 图像斜率求 g 的实验方法。",
+  "key_points": [
+    "小摆角不超过5°，摆球近似质点，摆长取悬点到球心。",
+    "从同向通过平衡位置计时，累计30~50次全振动求T。",
+    "单次计算用g=4π²l/T²；长度换m，时间换s再代入。",
+    "作l-T²图时斜率k=l/T²，故g=4π²k。",
+    "大摆角、线长误当摆长、计数错一次是主要误差源。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确实验流程",
+      "detail": "先明确实验任务：测摆长和周期，再用周期公式反推 g。流程为调装置→测 l→测 N 次全振动总时间→算 T→代入或作图。题设重力加速度参考值取 g=10 N/kg。",
+      "visual": "flow",
+      "id": "step_sxp-physics-305ed4ae0ac9_01"
+    },
+    {
+      "step": "确定摆长",
+      "detail": "装置要固定悬点，细线轻且不易伸长，小球尽量小而重。用米尺测悬点到球底和球顶，取平均得球心位置；摆长 l=线长+球半径，厘米先换米。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-305ed4ae0ac9_02"
+    },
+    {
+      "step": "理解小角度条件",
+      "detail": "让摆球偏离平衡位置一个小角度，松手时不推球。受力看重力和线拉力，沿切线方向的分力提供回复作用；小角度下周期才近似与振幅无关。",
+      "visual": "forces",
+      "id": "step_sxp-physics-305ed4ae0ac9_03"
+    },
+    {
+      "step": "测量周期",
+      "detail": "计时从摆球同向通过平衡位置开始，数到第 N 次同向通过停止，得 T=t/N。常取30到50次全振动，避免把反向过最低点误算成一次。",
+      "visual": "flow",
+      "id": "step_sxp-physics-305ed4ae0ac9_04"
+    },
+    {
+      "step": "处理数据",
+      "detail": "单次数据用 g=4π²l/T²。多组数据可作图：若纵轴取 l、横轴取 T²，斜率 k=l/T²，则 g=4π²k；若反向作图，斜率含义要重推。",
+      "visual": "plot",
+      "id": "step_sxp-physics-305ed4ae0ac9_05"
+    },
+    {
+      "step": "检查误差",
+      "detail": "检查误差：摆角过大、摆线松动、悬点移动、漏数或多数一次都会偏离参考值。重复测量取平均，保留与仪器精度匹配的有效数字。",
+      "visual": "table",
+      "id": "step_sxp-physics-305ed4ae0ac9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把摆线长当摆长，忘了加小球半径。",
+      "why": "摆长应是悬点到球心距离，少加半径会使 l 偏小，算出的 g 也偏小。",
+      "fix": "测出线长后加小球半径，并先把厘米换算成米。",
+      "id": "mistake_sxp-physics-305ed4ae0ac9_01"
+    },
+    {
+      "wrong": "摆球每次过最低点都按一次全振动计数。",
+      "why": "相邻两次过最低点方向相反，只隔半个周期，会把周期算小、g 算大。",
+      "fix": "只在同一方向通过最低点时计数，或明确完成 N 次全振动。",
+      "id": "mistake_sxp-physics-305ed4ae0ac9_02"
+    },
+    {
+      "wrong": "摆角拉到十几度仍直接套小角度周期公式。",
+      "why": "大摆角时周期变长，继续用小角度公式会使测得的 g 偏小。",
+      "fix": "控制小摆角，松手时不给初速度，多次测量取平均。",
+      "id": "mistake_sxp-physics-305ed4ae0ac9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断实验要求的是摆长 l、周期 T，还是图像斜率 k 哪一个量最直接。",
+    "方法：时间量先除以全振动次数得到 T；长度量换成 m；多组数据画图时写清横纵坐标。",
+    "关键步：由 T=2π√(l/g) 变形时平方；图像法要对照 T²=(4π²/g)l 或 l=(g/4π²)T² 判断斜率含义。"
+  ],
+  "example_problems": [
+    {
+      "question": "题设重力加速度参考值取 g=10 N/kg（与 10 m/s² 等价）。某小组用单摆测 g，摆长 l=1.00 m。摆球稳定后，从第0次同向通过平衡位置开始计时，到第50次同向通过停止，共99.3 s，即完成50次全振动。求实验测得的 g。",
+      "answer": "T=1.986 s，测得 g≈10.0 m/s²。",
+      "steps": [
+        "摆长已是国际单位：l=1.00 m。",
+        "完成50次全振动，T=t/N=99.3 s÷50=1.986 s。",
+        "由 T=2π√(l/g) 得 g=4π²l/T²。",
+        "代入：g=4×9.87×1.00/(1.986)²≈10.0 m/s²。"
+      ],
+      "check": "T 的单位为 s，l 的单位为 m；4π²l/T² 的单位为 m/s²；结果接近题设参考值10 N/kg。",
+      "variants": [
+        "若同样摆长，50次全振动用时100.0 s，测得 g 约多少？（约9.87 m/s²）",
+        "若累计的是40次全振动而仍用99.3 s，周期应变大还是变小？（变短）"
+      ],
+      "id": "example_sxp-physics-305ed4ae0ac9_01"
+    },
+    {
+      "question": "题设重力加速度参考值取 g=10 N/kg。某小组改变摆长，作 l-T² 图像，纵轴为 l、横轴为 T²，拟合直线斜率 k=0.253 m/s²。求实验测得的 g。",
+      "answer": "g≈9.99 m/s²。",
+      "steps": [
+        "图像纵轴为 l，横轴为 T²，拟合式 l=kT²。",
+        "由 T²=4π²l/g 变形得 l=(g/4π²)T²，所以 k=g/(4π²)。",
+        "k=0.253 m/s²，g=4π²k=4×9.87×0.253≈9.99 m/s²。"
+      ],
+      "check": "k 的单位为 m/s²，乘无量纲4π²后仍为 m/s²；9.99 m/s²与10 m/s²量级一致。",
+      "variants": [
+        "若作 T²-l 图像，斜率 a=3.95 s²/m，则 g 约多少？（约10.0 m/s²）",
+        "若把 l-T² 图像斜率误当成 g，会使结果约变为原来的多少倍？（约为4π²倍）"
+      ],
+      "id": "example_sxp-physics-305ed4ae0ac9_02"
+    },
+    {
+      "question": "题设重力加速度参考值取 g=10 N/kg。某同学测得摆线长80.0 cm、小球直径4.0 cm，完成50次全振动用时90.0 s。求正确摆长下测得的 g；若误把摆线长当摆长，g 会变成多少？",
+      "answer": "正确摆长下 g≈9.99 m/s²；误用线长时 g≈9.75 m/s²。",
+      "steps": [
+        "换算：摆线长80.0 cm=0.800 m，球半径4.0 cm÷2=2.0 cm=0.020 m。",
+        "正确摆长 l=0.800 m+0.020 m=0.820 m；T=90.0 s÷50=1.80 s。",
+        "g=4π²l/T²=4×9.87×0.820/(1.80)²≈9.99 m/s²。",
+        "误用 l=0.800 m 时，g'=4×9.87×0.800/(1.80)²≈9.75 m/s²。"
+      ],
+      "check": "所有长度已换成 m、时间已换成 s；结果单位为 m/s²；少加球半径使 l 偏小，g 也偏小。",
+      "variants": [
+        "若小球直径改为6.0 cm、其他不变，正确 g 约多少？（约10.1 m/s²）",
+        "若把小球半径多加一次，算出的 g 会偏大还是偏小？（偏大）"
+      ],
+      "id": "example_sxp-physics-305ed4ae0ac9_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "plot",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据实验：用单摆测量重力加速度、普通高中教科书物理选择性必修第一册第二章机械振动第三节单摆",
+  "id": "sxp-physics-305ed4ae0ac9",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "第二章 机械振动 · 第三节 单摆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 17:41:04",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 17:41",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb1",
+        "book_title": "普通高中教科书·物理选择性必修第一册",
+        "chapter_title": "第二章 机械振动",
+        "section_id": "pep_physics_xb1:1.1",
+        "section_title": "第二章 机械振动",
+        "pages": [
+          2,
+          17
+        ],
+        "score": 1.716,
+        "quote": "请你根据表中的数据，计算两辆小车碰撞前后的动能，比较此实验中两辆小车碰撞前后动能之和是否不变。再计算两辆小车碰撞前后质量与速度的乘积，比较两辆小车碰撞前后质量与速度的乘积之和是否不变。从实验的数据可以看出，此实验中两辆小车碰撞前后，动能之和并不相等，但是质量与速度的乘积之和却基本不变。（p.9）在冲击、碰撞这类问题中，相互作用的时间很短，力的变化都具有这个特点。动量定理适用于变力作用的过程，因此，可以用动量定理计算球棒对垒球的平均作用力。解 沿垒球飞向球棒时的方向建立坐标轴，垒球的初动量为p＝mv＝0.18×25…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：小摆角不超过5°，摆球近似质点，摆长取悬点到球心。",
+    "能在题目情境中运用：从同向通过平衡位置计时，累计30~50次全振动求T。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "题设重力加速度参考值取 g=10 N/kg（与 10 m/s² 等价）。某小组用单摆测 g，摆长 l=1.00 m。摆球稳定后，从第0次同向通过平衡位置开始计时，到第50次同向通过停止，共99.3 s，即完成50次全振动。求实验测得的 g。",
+    "response_levels": {
+      "gap": "出现典型错误：把摆线长当摆长，忘了加小球半径。（原因：摆长应是悬点到球心距离，少加半径会使 l 偏小，算出的 g 也偏小。）",
+      "partial": "能复述部分结论（如：小摆角不超过5°，摆球近似质点，摆长取悬点到球心。），但步骤不完整或缺少依据与检查。",
+      "full": "T=1.986 s，测得 g≈10.0 m/s²。；并能说明依据：摆长已是国际单位：l=1.00 m。；检查：T 的单位为 s，l 的单位为 m；4π²l/T² 的单位为 m/s²；结果接近题设参考值10 N/kg。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-305ed4ae0ac9_01",
+        "pattern": "把摆线长当摆长，忘了加小球半径。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把摆线长当摆长，忘了加小球半径。",
+        "next_move": "测出线长后加小球半径，并先把厘米换算成米。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-305ed4ae0ac9_02",
+        "pattern": "摆球每次过最低点都按一次全振动计数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：摆球每次过最低点都按一次全振动计数。",
+        "next_move": "只在同一方向通过最低点时计数，或明确完成 N 次全振动。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-305ed4ae0ac9_03",
+        "pattern": "摆角拉到十几度仍直接套小角度周期公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：摆角拉到十几度仍直接套小角度周期公式。",
+        "next_move": "控制小摆角，松手时不给初速度，多次测量取平均。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:1.1",
+      "page": 2,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第二章 机械振动",
+      "section_title": "第二章 机械振动",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.716,
+      "review": "mapped"
+    }
+  ]
+}

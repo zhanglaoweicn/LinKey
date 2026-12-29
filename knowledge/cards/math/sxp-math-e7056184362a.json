@@ -1,0 +1,257 @@
+{
+  "title": "正弦余弦图象与范围：单位圆定范围，五点法搭骨架",
+  "definition": "正弦、余弦函数在单位圆上分别对应交点的纵坐标和横坐标，因此图象周期起伏，sin x与cos x值域均为[-1,1]，可用五点法抓形状。",
+  "key_points": [
+    "单位圆交点(cos x,sin x)给出余弦、正弦的数值。",
+    "sin x、cos x 的值域都是[-1,1]，最小正周期都是2π。",
+    "五点法抓零点、最值点，能快速画出一段周期图象。",
+    "sin x 为奇函数，cos x 为偶函数，图象分别关于原点、y轴对称。",
+    "y=A sin(ωx+φ)+k中，A>0、ω>0时振幅A、周期2π/ω，k改范围中心。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "把角x的终边放到单位圆中，交点记为P，P的横坐标是cos x，纵坐标是sin x；圆半径固定为1，所以两种取值天然受限制。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e7056184362a_01"
+    },
+    {
+      "step": "2",
+      "detail": "由单位圆坐标都在[-1,1]内，得到 -1≤sin x≤1、-1≤cos x≤1；等号分别在圆的最高、最低或最左、最右点出现。",
+      "visual": "formula",
+      "id": "step_sxp-math-e7056184362a_02"
+    },
+    {
+      "step": "3",
+      "detail": "画 y=sin x 时取五个角：0、π/2、π、3π/2、2π，对应值为0、1、0、-1、0；先标点，再用光滑曲线连接。",
+      "visual": "table",
+      "id": "step_sxp-math-e7056184362a_03"
+    },
+    {
+      "step": "4",
+      "detail": "画 y=cos x 仍取同样五个角，对应值为1、0、-1、0、1；与正弦曲线比较，形状相同但起步位置不同。",
+      "visual": "plot",
+      "id": "step_sxp-math-e7056184362a_04"
+    },
+    {
+      "step": "5",
+      "detail": "看全图按流程处理：画一段基本曲线→按2π平移复制→利用奇偶对称补齐；正弦过原点，余弦在y轴处取最高点。",
+      "visual": "flow",
+      "id": "step_sxp-math-e7056184362a_05"
+    },
+    {
+      "step": "6",
+      "detail": "在定义域为R且A>0、ω>0时，y=A sin(ωx+φ)+k的范围由sin部分决定：先乘A，再加k；ω只改变横向疏密。",
+      "visual": "formula",
+      "id": "step_sxp-math-e7056184362a_06"
+    },
+    {
+      "step": "7",
+      "detail": "解题按四步走：认基本函数→找A、ω、φ、k→写取值范围或五点→代入端点与特殊角核对，避免只凭图象猜答案。",
+      "visual": "flow",
+      "id": "step_sxp-math-e7056184362a_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 sin x 和 cos x 的图象都从原点开始画。",
+      "why": "正弦在x=0时取0，余弦在x=0时取1，起点不同。",
+      "fix": "先列五点表，确认sin起点为0、cos起点为1，再连线。",
+      "id": "mistake_sxp-math-e7056184362a_01"
+    },
+    {
+      "wrong": "看到 y=2sin(3x-π/6) 就把周期写成2π。",
+      "why": "x前面的系数3会把图象横向压缩，纵向系数2只影响振幅。",
+      "fix": "用周期2π/ω计算，此处先得到2π/3，再判断振幅。",
+      "id": "mistake_sxp-math-e7056184362a_02"
+    },
+    {
+      "wrong": "求 y=1-2cos x 的范围时直接写成[-1,1]。",
+      "why": "把cos的基本范围当成了整个函数的范围，漏乘系数并漏加常数。",
+      "fix": "由cos x∈[-1,1]出发，乘负数要反向，再整体加1。",
+      "id": "mistake_sxp-math-e7056184362a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目问的是图象形状、周期，还是取值范围。",
+    "方法：从单位圆或基本五点表出发，别凭印象直接画曲线。",
+    "关键步：遇到 A sin(ωx+φ)+k，先锁定sin部分的取值界限，再按顺序做伸缩和平移。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 y=2sin(3x-π/6) 的值域，并写出一个最大值点。",
+      "answer": "值域为[-2,2]；一个最大值点为(2π/9,2)。",
+      "steps": [
+        "设 t=3x-π/6；当x取全体实数时，t也能取全体实数。",
+        "由正弦函数范围可知，-1≤sin t≤1。",
+        "两边同乘2，得 -2≤2sin t≤2，所以原函数值域为[-2,2]。",
+        "最大时 sin t=1，取 t=π/2，即 3x-π/6=π/2。",
+        "移项得 3x=π/2+π/6=2π/3，化系数得 x=2π/9，因此一个最大值点为(2π/9,2)。"
+      ],
+      "check": "代回 x=2π/9，得 3x-π/6=2π/3-π/6=π/2，y=2sin(π/2)=2；端点±2由sin t=±1取得，角度均按弧度计。",
+      "variants": [
+        "求 y=3sin(2x+π/4) 的值域（[-3,3]）",
+        "求 y=-2sin(x/2) 的值域（[-2,2]）"
+      ],
+      "id": "example_sxp-math-e7056184362a_01"
+    },
+    {
+      "question": "求函数 y=1-2cos x 的值域，并求取最小值时 x 的一个值。",
+      "answer": "值域为[-1,3]；取最小值时x的一个值为0。",
+      "steps": [
+        "由余弦函数范围可知，cos x∈[-1,1]。",
+        "两边同乘-2，方向反向，得到 -2≤-2cos x≤2。",
+        "两边再加1，得到 -1≤1-2cos x≤3，所以值域为[-1,3]。",
+        "要使y最小，需要-2cos x最小，即cos x=1。",
+        "取x=0时cos 0=1，此时y=1-2=-1。"
+      ],
+      "check": "代入x=0，y=-1；代入x=π，cosπ=-1，y=3；两个端点均能取得，结果一致。",
+      "variants": [
+        "求 y=4-3cos x 的值域（[1,7]）",
+        "求 y=-1+5cos x 的值域（[-6,4]）"
+      ],
+      "id": "example_sxp-math-e7056184362a_02"
+    },
+    {
+      "question": "在[0,2π]上列出 y=sin x 与 y=cos x 的五点值，并比较两图象在y轴附近的起点。",
+      "answer": "sin x五点值为0、1、0、-1、0；cos x五点值为1、0、-1、0、1；正弦从原点起步，余弦从最高点起步。",
+      "steps": [
+        "取五个关键角：0、π/2、π、3π/2、2π。",
+        "逐一代入 y=sin x，得到 0、1、0、-1、0。",
+        "逐一代入 y=cos x，得到 1、0、-1、0、1。",
+        "描出五点并用光滑曲线连接，可看出两图象振幅和周期相同，但起点不同。"
+      ],
+      "check": "代入x=π/2，sin(π/2)=1、cos(π/2)=0；代入x=π，sinπ=0、cosπ=-1，与五点值一致。",
+      "variants": [
+        "在[0,2π]上，y=2sin x 的五点值为多少（0、2、0、-2、0）",
+        "在[0,2π]上，y=1+cos x 的五点值为多少（2、1、0、1、2）"
+      ],
+      "id": "example_sxp-math-e7056184362a_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "plot",
+    "table"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书数学必修第一册第五章三角函数5.4与5.6",
+  "id": "sxp-math-e7056184362a",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:13:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 2.853,
+        "quote": "的图象. 通过观察两条曲线, 说出它们的异同.2. 用五点法分别画下列函数在$[-π, π]$上的图象：(1) $y = -\\sin x$;(2) $y=2-\\cos x.$3. 想一想函数 $y = |\\sin x|$ 与 $y = \\sin x$ 的图象及其关系，并借助信息技术画出函数的图象进行检验.（p.207）$$\\sin (- x) = - \\sin x, \\cos (- x) = \\cos x$$得到. 所以正弦函数是奇函数，余弦函数是偶函数.思考知道一个函数具有周期性和奇偶性，对研究它的图象与性质有什…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.6",
+        "section_title": "5.6 函数  $ y = A \\sin(\\omega x + \\varphi) $",
+        "pages": [
+          238,
+          248
+        ],
+        "score": 1.829,
+        "quote": "思考你能总结一下从正弦函数图象出发，通过图象变换得到 $ y = A\\sin (\\omega x + \\varphi) (A > 0, \\omega > 0) $ 图象的过程与方法吗？一般地，函数 $ y = A \\sin (\\omega x + \\varphi) (A > 0, \\omega > 0) $ 的图象，可以用下面的方法得到：先画出函数 $ y = \\sin x $ 的图象；（p.243）最后把曲线上各点的纵坐标变为原来的2倍，这时的曲线就是函数 $ y = 2\\sin \\left(3x - \\frac…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：单位圆交点(cos x,sin x)给出余弦、正弦的数值。",
+    "能在题目情境中运用：sin x、cos x 的值域都是[-1,1]，最小正周期都是2π。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 y=2sin(3x-π/6) 的值域，并写出一个最大值点。",
+    "response_levels": {
+      "gap": "出现典型错误：把 sin x 和 cos x 的图象都从原点开始画。（原因：正弦在x=0时取0，余弦在x=0时取1，起点不同。）",
+      "partial": "能复述部分结论（如：单位圆交点(cos x,sin x)给出余弦、正弦的数值。），但步骤不完整或缺少依据与检查。",
+      "full": "值域为[-2,2]；一个最大值点为(2π/9,2)。；并能说明依据：设 t=3x-π/6；当x取全体实数时，t也能取全体实数。；检查：代回 x=2π/9，得 3x-π/6=2π/3-π/6=π/2，y=2sin(π/2)=2；端点±2由sin t=±1取得，角度均按弧度计。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e7056184362a_01",
+        "pattern": "把 sin x 和 cos x 的图象都从原点开始画。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 sin x 和 cos x 的图象都从原点开始画。",
+        "next_move": "先列五点表，确认sin起点为0、cos起点为1，再连线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e7056184362a_02",
+        "pattern": "看到 y=2sin(3x-π/6) 就把周期写成2π。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 y=2sin(3x-π/6) 就把周期写成2π。",
+        "next_move": "用周期2π/ω计算，此处先得到2π/3，再判断振幅。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e7056184362a_03",
+        "pattern": "求 y=1-2cos x 的范围时直接写成[-1,1]。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：求 y=1-2cos x 的范围时直接写成[-1,1]。",
+        "next_move": "由cos x∈[-1,1]出发，乘负数要反向，再整体加1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.4",
+      "page": 203,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.4 三角函数的图象与性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.853,
+      "review": "mapped"
+    }
+  ]
+}

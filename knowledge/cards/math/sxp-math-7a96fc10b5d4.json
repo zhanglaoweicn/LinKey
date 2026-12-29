@@ -1,0 +1,202 @@
+{
+  "title": "整式的乘法-多项式乘多项式：逐项相乘再合并",
+  "definition": "多项式乘多项式时，用一个多项式的每一项分别乘另一个多项式的每一项，得到所有积后再合并同类项。",
+  "key_points": [
+    "先按项拆分，做到不漏乘、不重乘。",
+    "每项相乘时，系数相乘，同底数幂指数相加。",
+    "符号随项一起乘，负项尤其要带着负号。",
+    "最后合并同类项，结果按字母降幂排列更清楚。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "分清每一项",
+      "detail": "先把两个多项式按加减号拆成项，项要带着前面的符号；例如 x-3 的项是 x 和 -3。",
+      "visual": "labeled",
+      "id": "step_sxp-math-7a96fc10b5d4_01"
+    },
+    {
+      "step": "建立配对路线",
+      "detail": "把左边每一项分别连到右边每一项，形成“每项对每项”的配对路线，项数为几就走几条线。",
+      "visual": "flow",
+      "id": "step_sxp-math-7a96fc10b5d4_02"
+    },
+    {
+      "step": "完成单项式相乘",
+      "detail": "每对项按单项式相乘处理：系数相乘，同底数幂相乘时指数相加，只保留一次所有字母因数。",
+      "visual": "formula",
+      "id": "step_sxp-math-7a96fc10b5d4_03"
+    },
+    {
+      "step": "处理正负号",
+      "detail": "遇到负项，把负号作为项的一部分参与相乘；同号得正、异号得负，再写清每个积。",
+      "visual": "table",
+      "id": "step_sxp-math-7a96fc10b5d4_04"
+    },
+    {
+      "step": "合并同类项",
+      "detail": "把所得各积按相同字母部分分组，只合并系数；字母和指数不变，交叉项通常不能乱并。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-7a96fc10b5d4_05"
+    },
+    {
+      "step": "回头检查",
+      "detail": "最后数一数配对是否完整：两项乘两项应有四个积；可用一个简单数值代入原式与结果核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-7a96fc10b5d4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "(x+2)(x-3)=x^2-6",
+      "why": "只乘了首尾两项，漏掉两个交叉积。",
+      "fix": "先列出四个配对积，再合并同类项。",
+      "id": "mistake_sxp-math-7a96fc10b5d4_01"
+    },
+    {
+      "wrong": "(a-2)(a+5)=a^2+7a-10",
+      "why": "把 -2 与 a 相乘的符号看丢了。",
+      "fix": "把 -2 当作带符号的项，算出 -2a 后再与 5a 合并。",
+      "id": "mistake_sxp-math-7a96fc10b5d4_02"
+    },
+    {
+      "wrong": "(2x+y)(x-1)=2x^2-2x-y",
+      "why": "漏掉 y·x 这一对，导致结果少了一项。",
+      "fix": "按配对表补齐四个积；yx 就是 xy，不能与 y 合并。",
+      "id": "mistake_sxp-math-7a96fc10b5d4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着写结果，确认每个多项式分成哪几项，符号跟项走。",
+    "方法：把左边每一项分别乘右边每一项，用配对表记录所有积。",
+    "关键步：合并前先看字母部分是否完全相同，只加系数，剩下的项照写。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：(x+4)(x-2)。",
+      "answer": "x^2+2x-8",
+      "steps": [
+        "把 x+4 的项与 x-2 的项逐项配对。",
+        "列出四个积：x·x=x^2，x·(-2)=-2x，4·x=4x，4·(-2)=-8。",
+        "合并同类项：-2x+4x=2x。",
+        "所以原式=x^2+2x-8。"
+      ],
+      "check": "取 x=1，原式=(1+4)(1-2)=-5；结果=1^2+2·1-8=-5，符合。",
+      "variants": [
+        "(x+5)(x-3)（答案：x^2+2x-15）",
+        "(x-4)(x+2)（答案：x^2-2x-8）"
+      ],
+      "id": "example_sxp-math-7a96fc10b5d4_01"
+    },
+    {
+      "question": "计算：(2a-3)(a+4)。",
+      "answer": "2a^2+5a-12",
+      "steps": [
+        "把 2a-3 看成两项：2a 与 -3；a+4 的项为 a 与 4。",
+        "逐项相乘：2a·a=2a^2，2a·4=8a，(-3)·a=-3a，(-3)·4=-12。",
+        "合并同类项：8a-3a=5a。",
+        "得到结果 2a^2+5a-12。"
+      ],
+      "check": "取 a=2，原式=(4-3)(2+4)=6；结果=2·2^2+5·2-12=6，符合。",
+      "variants": [
+        "(3a-2)(a+5)（答案：3a^2+13a-10）",
+        "(2a+1)(a-4)（答案：2a^2-7a-4）"
+      ],
+      "id": "example_sxp-math-7a96fc10b5d4_02"
+    },
+    {
+      "question": "计算：(m+2n)(3m-n)。",
+      "answer": "3m^2+5mn-2n^2",
+      "steps": [
+        "左式两项为 m、2n，右式两项为 3m、-n。",
+        "配对相乘：m·3m=3m^2，m·(-n)=-mn，2n·3m=6mn，2n·(-n)=-2n^2。",
+        "把 -mn 与 6mn 合并为 5mn。",
+        "结果按字母次序写为 3m^2+5mn-2n^2。"
+      ],
+      "check": "取 m=1,n=2，原式=(1+4)(3-2)=5；结果=3+10-8=5，符合。",
+      "variants": [
+        "(x+3y)(2x-y)（答案：2x^2+5xy-3y^2）",
+        "(2p-q)(p+3q)（答案：2p^2+5pq-3q^2）"
+      ],
+      "id": "example_sxp-math-7a96fc10b5d4_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "cell-diagram",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据整式的乘法、七年级下册第1章 整式的乘法",
+  "id": "sxp-math-7a96fc10b5d4",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第1章 整式的乘法 · 1.1 整式的乘法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:15:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先按项拆分，做到不漏乘、不重乘。",
+    "能在题目情境中运用：每项相乘时，系数相乘，同底数幂指数相加。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：(x+4)(x-2)。",
+    "response_levels": {
+      "gap": "出现典型错误：(x+2)(x-3)=x^2-6（原因：只乘了首尾两项，漏掉两个交叉积。）",
+      "partial": "能复述部分结论（如：先按项拆分，做到不漏乘、不重乘。），但步骤不完整或缺少依据与检查。",
+      "full": "x^2+2x-8；并能说明依据：把 x+4 的项与 x-2 的项逐项配对。；检查：取 x=1，原式=(1+4)(1-2)=-5；结果=1^2+2·1-8=-5，符合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7a96fc10b5d4_01",
+        "pattern": "(x+2)(x-3)=x^2-6",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：(x+2)(x-3)=x^2-6",
+        "next_move": "先列出四个配对积，再合并同类项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7a96fc10b5d4_02",
+        "pattern": "(a-2)(a+5)=a^2+7a-10",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(a-2)(a+5)=a^2+7a-10",
+        "next_move": "把 -2 当作带符号的项，算出 -2a 后再与 5a 合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7a96fc10b5d4_03",
+        "pattern": "(2x+y)(x-1)=2x^2-2x-y",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：(2x+y)(x-1)=2x^2-2x-y",
+        "next_move": "按配对表补齐四个积；yx 就是 xy，不能与 y 合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

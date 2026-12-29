@@ -1,0 +1,174 @@
+{
+  "title": "用直尺圆规移取与叠加线段长度：定长截取与首尾相接",
+  "definition": "用圆规固定已知线段对应的开口，在目标直线上从指定点截取等长线段，并可沿同一方向首尾相接得到总长。",
+  "key_points": [
+    "直尺用来画目标直线，圆规用来保持已知线段的长度。",
+    "截取时先对准起点，再画弧找直线上的落点。",
+    "叠加线段要沿同一方向，前一段终点作下一段起点。",
+    "总长度由各段长度相加得到，位置改变不影响长度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看清任务",
+      "detail": "先看已知线段和目标直线：明确哪一段要搬过去，从哪个点开始，向哪边截取。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8f999b73e793_01"
+    },
+    {
+      "step": "固定开口",
+      "detail": "圆规针尖对准已知线段一端，笔尖调到另一端；移动时保持两脚距离不变。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8f999b73e793_02"
+    },
+    {
+      "step": "截取等长",
+      "detail": "把针尖放到目标直线的指定起点，沿同一方向画弧，弧与直线相交的点就是新线段另一端。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8f999b73e793_03"
+    },
+    {
+      "step": "继续叠加",
+      "detail": "若要叠加两段，先截出第一段；圆规改量第二段后，从第一段终点继续截，得到新的落点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8f999b73e793_04"
+    },
+    {
+      "step": "流程复盘",
+      "detail": "按“定长—定点—画弧—接力—核对”复述操作，并检查每段起点是否接住上一段终点。",
+      "visual": "flow",
+      "id": "step_sxp-math-8f999b73e793_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "移动圆规时捏住笔尖，圆规开口悄悄变了。",
+      "why": "开口一变，带到目标线上的长度就不是原线段长度。",
+      "fix": "只握圆规上端，移动时两脚不动，必要时先在纸上轻试。",
+      "id": "mistake_sxp-math-8f999b73e793_01"
+    },
+    {
+      "wrong": "叠加第二段时，仍从原来的起点画弧。",
+      "why": "两段重叠在同一起点，不能形成首尾相接的总长。",
+      "fix": "把针尖放到第一段终点，再从那里继续截取。",
+      "id": "mistake_sxp-math-8f999b73e793_02"
+    },
+    {
+      "wrong": "画弧时起点没对准指定点，或一会儿向左一会儿向右。",
+      "why": "起点和方向变了，落点就表示不出要搬的长度。",
+      "fix": "先点准起点，再沿同一方向画弧，落点再作新起点。",
+      "id": "mistake_sxp-math-8f999b73e793_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清要把哪一段长度搬到哪条线上，从哪个点开始。",
+    "方法：用圆规先对准已知线段两端，再到目标线上找弧与线的交点。",
+    "关键步：每截完一段，就把下一段的起点移到刚得到的落点，不要回到最开始的点。"
+  ],
+  "example_problems": [
+    {
+      "question": "已有线段AB长4厘米、CD长3厘米。在一条目标直线上从点P起，先截取PQ=AB，再从Q起截取QR=CD，求PR长。",
+      "answer": "7厘米",
+      "steps": [
+        "用圆规量AB，保持开口，在目标直线上从P画弧得Q，所以PQ=4厘米。",
+        "用圆规量CD，保持开口，从Q继续向右画弧得R，所以QR=3厘米。",
+        "P、Q、R依次在同一条线上，PR=PQ+QR=4+3=7厘米。"
+      ],
+      "check": "验算：从P到R经过Q，PR应等于两段相加；4厘米+3厘米=7厘米，单位仍是厘米。",
+      "variants": [
+        "若AB长5厘米、CD长2厘米，按同样方法叠加，PR长多少厘米？（7厘米）"
+      ],
+      "id": "example_sxp-math-8f999b73e793_01"
+    },
+    {
+      "question": "线段AB=2厘米、CD=5厘米、EF=3厘米。在目标直线上从M起依次截取MN=AB、NO=CD、OP=EF，求MP长。",
+      "answer": "10厘米",
+      "steps": [
+        "先截MN=AB=2厘米。",
+        "再从N截NO=CD=5厘米，此时MO=MN+NO=2+5=7厘米。",
+        "再从O截OP=EF=3厘米，MP=MO+OP=7+3=10厘米。"
+      ],
+      "check": "验算：三个落点依次为M、N、O、P，总长应逐段相加；2厘米+5厘米+3厘米=10厘米。",
+      "variants": [
+        "若三段为3厘米、4厘米、1厘米，依次叠加后总长多少厘米？（8厘米）"
+      ],
+      "id": "example_sxp-math-8f999b73e793_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形与几何：线段的测量与比较、二年级上册《长度单位》与三年级下册《角》目录",
+  "id": "sxp-math-8f999b73e793",
+  "subject": "math",
+  "grade": "三年级下",
+  "chapter": "一 角 · 用直尺和圆规在线上截取相同长度",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 14:42:44",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：直尺用来画目标直线，圆规用来保持已知线段的长度。",
+    "能在题目情境中运用：截取时先对准起点，再画弧找直线上的落点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已有线段AB长4厘米、CD长3厘米。在一条目标直线上从点P起，先截取PQ=AB，再从Q起截取QR=CD，求PR长。",
+    "response_levels": {
+      "gap": "出现典型错误：移动圆规时捏住笔尖，圆规开口悄悄变了。（原因：开口一变，带到目标线上的长度就不是原线段长度。）",
+      "partial": "能复述部分结论（如：直尺用来画目标直线，圆规用来保持已知线段的长度。），但步骤不完整或缺少依据与检查。",
+      "full": "7厘米；并能说明依据：用圆规量AB，保持开口，在目标直线上从P画弧得Q，所以PQ=4厘米。；检查：验算：从P到R经过Q，PR应等于两段相加；4厘米+3厘米=7厘米，单位仍是厘米。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8f999b73e793_01",
+        "pattern": "移动圆规时捏住笔尖，圆规开口悄悄变了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：移动圆规时捏住笔尖，圆规开口悄悄变了。",
+        "next_move": "只握圆规上端，移动时两脚不动，必要时先在纸上轻试。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8f999b73e793_02",
+        "pattern": "叠加第二段时，仍从原来的起点画弧。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：叠加第二段时，仍从原来的起点画弧。",
+        "next_move": "把针尖放到第一段终点，再从那里继续截取。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8f999b73e793_03",
+        "pattern": "画弧时起点没对准指定点，或一会儿向左一会儿向右。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：画弧时起点没对准指定点，或一会儿向左一会儿向右。",
+        "next_move": "先点准起点，再沿同一方向画弧，落点再作新起点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

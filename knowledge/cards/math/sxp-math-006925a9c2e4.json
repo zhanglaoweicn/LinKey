@@ -1,0 +1,231 @@
+{
+  "title": "分式基本性质与约分：同乘同除与公因式约去法",
+  "definition": "分式的基本性质是分子、分母同时乘或除以同一个不为0的整式时分式值不变；约分就是用公因式同时去除，化成分子分母没有公因式的最简分式。",
+  "key_points": [
+    "同乘同除的整式必须相同且不为0，原分母不能为0。",
+    "约分前先分解因式，优先找乘积形式中的公因式。",
+    "约去的是整体公因式，不能跨加减号只约字母或数字。",
+    "最简分式的分子、分母没有公因式，负号可提到前方。",
+    "遇到 a-b 与 b-a，先用 b-a=-(a-b) 统一符号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从分数迁移到分式",
+      "detail": "从熟悉分数入手：2/3与2c/3c在c≠0时相等，再让学生把同乘同除不改变值迁移到分子、分母都是整式的式子，形成猜想。",
+      "visual": "flow",
+      "id": "step_sxp-math-006925a9c2e4_01"
+    },
+    {
+      "step": "明确性质条件",
+      "detail": "强调三个条件：分子分母同时做，乘或除的是同一个整式，这个整式不为0；原式分母也不能为0。",
+      "visual": "formula",
+      "id": "step_sxp-math-006925a9c2e4_02"
+    },
+    {
+      "step": "建立约分流程",
+      "detail": "给出流程：分解因式→找公因式→同时约去→检查最简与取值限制，让学生按流程口述每一步。",
+      "visual": "flow",
+      "id": "step_sxp-math-006925a9c2e4_03"
+    },
+    {
+      "step": "示范单项式约分",
+      "detail": "示范 12x^3y^2/(18x^2y)：公因式是6x^2y，同除后得2xy/3，并说明x、y不能为0。",
+      "visual": "formula",
+      "id": "step_sxp-math-006925a9c2e4_04"
+    },
+    {
+      "step": "处理多项式与符号",
+      "detail": "处理多项式时先看整体，a^2-9先写成(a-3)(a+3)；遇b-a与a-b先统一符号再约分。",
+      "visual": "labeled",
+      "id": "step_sxp-math-006925a9c2e4_05"
+    },
+    {
+      "step": "对比辨析巩固",
+      "detail": "安排对比练习：一组能约，一组只是形式相似不能约，让学生说出公因式是否存在。",
+      "visual": "table",
+      "id": "step_sxp-math-006925a9c2e4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 (x+2)/(x+3) 约成 2/3。",
+      "why": "x+2与x+3没有公因式，同名的x和常数不能跨加减号约去。",
+      "fix": "先分解或判断是否互素，只有乘积中的共同因式能约。",
+      "id": "mistake_sxp-math-006925a9c2e4_01"
+    },
+    {
+      "wrong": "把 x^2/(x+1) 约成 x。",
+      "why": "分母x+1是整体，不能拆出x与分子的x约去。",
+      "fix": "先把分子分母写成乘积形式，没有共同因式就不约。",
+      "id": "mistake_sxp-math-006925a9c2e4_02"
+    },
+    {
+      "wrong": "约去含字母因式后，忘记原式分母的限制。",
+      "why": "若被约去的因式为0，原式本来无意义，结果却可能看似有意义。",
+      "fix": "保留原式分母不为0的条件，如约去x-3时写x≠3。",
+      "id": "mistake_sxp-math-006925a9c2e4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把分子、分母看成乘积，目标是找能整体约去的共同因式。",
+    "方法：能分解的先分解因式，列出两边共有的因式，再让分子分母同除以它。",
+    "关键步：检查加减号两边不能拆开约；遇到 a-b 与 b-a，先统一符号再判断公因式。"
+  ],
+  "example_problems": [
+    {
+      "question": "约分：(12x^3y^2)/(18x^2y)，并写出字母取值限制。",
+      "answer": "2xy/3；x≠0，y≠0。",
+      "steps": [
+        "分解系数和幂：12x^3y^2=6x^2y·2xy，18x^2y=6x^2y·3。",
+        "两边共有因式6x^2y；由原分母18x^2y≠0得x≠0且y≠0，所以可同除。",
+        "同除后得到(6x^2y·2xy)/(6x^2y·3)=2xy/3。"
+      ],
+      "check": "还原验算：2xy/3的分子分母同乘6x^2y，回到(12x^3y^2)/(18x^2y)；取值限制保证分母不为0。",
+      "variants": [
+        "约分：(15a^2b)/(25ab^2)。（答案：3a/(5b)，a≠0，b≠0）",
+        "约分：(-8m^3n)/(12mn^2)。（答案：-2m^2/(3n)，m≠0，n≠0）"
+      ],
+      "id": "example_sxp-math-006925a9c2e4_01"
+    },
+    {
+      "question": "约分：(x^2-9)/(x^2-6x+9)，并注明x的限制。",
+      "answer": "(x+3)/(x-3)；x≠3。",
+      "steps": [
+        "分子用平方差分解：x^2-9=(x-3)(x+3)。",
+        "分母用完全平方分解：x^2-6x+9=(x-3)^2。",
+        "共有因式是x-3；原分母不为0得x≠3，同除后得(x+3)/(x-3)。"
+      ],
+      "check": "还原验算：(x+3)/(x-3)的分子分母同乘x-3，得到(x^2-9)/(x-3)^2，即原式；x=3时原式无意义。",
+      "variants": [
+        "约分：(x^2-4)/(x^2+4x+4)。（答案：(x-2)/(x+2)，x≠-2）",
+        "约分：(4a^2-1)/(4a^2+4a+1)。（答案：(2a-1)/(2a+1)，a≠-1/2）"
+      ],
+      "id": "example_sxp-math-006925a9c2e4_02"
+    },
+    {
+      "question": "约分：(5-a)/(a^2-25)，并写出a的限制。",
+      "answer": "-1/(a+5)；a≠5且a≠-5。",
+      "steps": [
+        "分母分解：a^2-25=(a-5)(a+5)。",
+        "分子变号：5-a=-(a-5)。",
+        "共有因式是a-5；原式分母不为0得a≠5且a≠-5，同除后得-1/(a+5)。"
+      ],
+      "check": "还原验算：-1/(a+5)的分子分母同乘-(a-5)，得到(5-a)/[(a+5)(a-5)]，即(5-a)/(a^2-25)。",
+      "variants": [
+        "约分：(7-b)/(b^2-49)。（答案：-1/(b+7)，b≠7且b≠-7）",
+        "约分：(2x-y)/(y-2x)。（答案：-1，y≠2x）"
+      ],
+      "id": "example_sxp-math-006925a9c2e4_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据分式的概念与基本性质、义务教育教科书·数学八年级上册·第十五章 分式",
+  "id": "sxp-math-006925a9c2e4",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第2章 分式 · 2.1 分式的概念及基本性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:45:12",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十五章 分式",
+        "section_id": "pep_math_8a:5.1",
+        "section_title": "第十五章 分式",
+        "pages": [
+          133,
+          170
+        ],
+        "score": 1.941,
+        "quote": "３犪－犫；狓２－１．１５．１．２ 分式的基本性质由分数的基本性质可知，如果数犮≠０，那么分数的基本性质： ２３＝２犮３犮， ４犮５犮＝４５． 一个分数的分子、分母乘（或除以）同 一般地，对于任意一个分数犪犫，有 一个不为０的数，分（ ）， 数的值不变． 犪犫＝犪·犮犫·犮， 犪犫＝犪÷犮犫÷犮 犮≠０（p.136）其中犪，犫，犮是数．Ꮵ类比分数的基本性质，你能猜想分式有什么性质吗？分式的基本性质：分式的分子与分母乘（或除以）同一个不等于０的整式，分式的值不变．上述性质可以用式子表示为犃犅＝犃·犆犅·犆， 犃犅＝犃÷…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同乘同除的整式必须相同且不为0，原分母不能为0。",
+    "能在题目情境中运用：约分前先分解因式，优先找乘积形式中的公因式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "约分：(12x^3y^2)/(18x^2y)，并写出字母取值限制。",
+    "response_levels": {
+      "gap": "出现典型错误：把 (x+2)/(x+3) 约成 2/3。（原因：x+2与x+3没有公因式，同名的x和常数不能跨加减号约去。）",
+      "partial": "能复述部分结论（如：同乘同除的整式必须相同且不为0，原分母不能为0。），但步骤不完整或缺少依据与检查。",
+      "full": "2xy/3；x≠0，y≠0。；并能说明依据：分解系数和幂：12x^3y^2=6x^2y·2xy，18x^2y=6x^2y·3。；检查：还原验算：2xy/3的分子分母同乘6x^2y，回到(12x^3y^2)/(18x^2y)；取值限制保证分母不为0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-006925a9c2e4_01",
+        "pattern": "把 (x+2)/(x+3) 约成 2/3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 (x+2)/(x+3) 约成 2/3。",
+        "next_move": "先分解或判断是否互素，只有乘积中的共同因式能约。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-006925a9c2e4_02",
+        "pattern": "把 x^2/(x+1) 约成 x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 x^2/(x+1) 约成 x。",
+        "next_move": "先把分子分母写成乘积形式，没有共同因式就不约。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-006925a9c2e4_03",
+        "pattern": "约去含字母因式后，忘记原式分母的限制。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：约去含字母因式后，忘记原式分母的限制。",
+        "next_move": "保留原式分母不为0的条件，如约去x-3时写x≠3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:5.1",
+      "page": 133,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十五章 分式",
+      "section_title": "第十五章 分式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.941,
+      "review": "mapped"
+    }
+  ]
+}

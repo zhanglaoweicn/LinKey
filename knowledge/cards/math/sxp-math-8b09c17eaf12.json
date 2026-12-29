@@ -1,0 +1,198 @@
+{
+  "title": "菱形的性质与对称性：用对角线与折叠看结构",
+  "definition": "菱形是有一组邻边相等的平行四边形，因此四边等长、对角线互相垂直平分且平分顶角，并有两条对称轴和一个对称中心。",
+  "key_points": [
+    "边：四边相等，同时保留对边平行、对角相等。",
+    "对角线：互相垂直平分，每条还平分一组对角。",
+    "角度：邻角互补，对角相等，可用对角线拆成等腰三角形。",
+    "对称性：两条对角线所在直线是轴，交点是中心。",
+    "面积：等于对角线乘积的一半，也等于底乘高。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从平行四边形引入",
+      "detail": "先画平行四边形ABCD，再让AB=AD；观察四边由两对相等变成四条都相等，标出已知与结论。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8b09c17eaf12_01"
+    },
+    {
+      "step": "研究对角线关系",
+      "detail": "连接AC、BD交于O。先由平行四边形得AO=CO、BO=DO，再用相邻三角形全等推出AC⊥BD。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8b09c17eaf12_02"
+    },
+    {
+      "step": "推出角的性质",
+      "detail": "用△ABC与△ADC三边对应相等，可得∠BAC=∠CAD；同理说明两条对角线分别平分所在顶角。",
+      "visual": "flow",
+      "id": "step_sxp-math-8b09c17eaf12_03"
+    },
+    {
+      "step": "观察对称性",
+      "detail": "把纸图沿AC、BD分别折叠，看到两侧完全重合；再绕O旋转180°，顶点两两对应，归纳轴对称与中心对称。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8b09c17eaf12_04"
+    },
+    {
+      "step": "推导面积公式",
+      "detail": "把菱形沿对角线分成四个直角三角形，求面积时先取两条对角线的一半作直角边，四块面积相加得到简便公式。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8b09c17eaf12_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "识别菱形→标出对角线中点与直角→求边用勾股、求角用角平分、求面积用对角线公式→回代核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-8b09c17eaf12_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到菱形就把两条对角线写成相等。",
+      "why": "相等是迁移矩形性质造成的错误，菱形保证的是垂直和平分。",
+      "fix": "先标AO=CO、BO=DO和∠AOB=90°，没有依据不写AC=BD。",
+      "id": "mistake_sxp-math-8b09c17eaf12_01"
+    },
+    {
+      "wrong": "沿一条对角线折叠后，就说菱形只有一条对称轴。",
+      "why": "遗漏另一条对角线也能把图形分成镜像两部分。",
+      "fix": "检查AC、BD两条所在直线，对称轴写直线而不是线段。",
+      "id": "mistake_sxp-math-8b09c17eaf12_02"
+    },
+    {
+      "wrong": "面积题中用AC×BD后忘记除以2。",
+      "why": "对角线乘积对应外接长方形面积关系，不是菱形本身面积。",
+      "fix": "把菱形看成四个直角三角形，写成S=AC×BD÷2，并写平方单位。",
+      "id": "mistake_sxp-math-8b09c17eaf12_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目是求边、求角还是求面积，再找菱形中能用相等、垂直、平分的线索。",
+    "方法：连接两条对角线，设交点为O，把问题放进直角三角形或全等三角形中处理。",
+    "关键步：把已知对角线折半，未知量设为一条半对角线；列式后先移项、合并，再化系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "菱形ABCD的两条对角线AC、BD交于点O，AC=16，BD=12，求边长和面积。",
+      "answer": "边长为10，面积为96平方单位。",
+      "steps": [
+        "由对角线互相平分，AO=AC÷2=16÷2=8，BO=BD÷2=12÷2=6。",
+        "由对角线垂直，△AOB为直角三角形，AB²=AO²+BO²=8²+6²=100。",
+        "所以AB=10。",
+        "面积S=AC×BD÷2=16×12÷2=96。"
+      ],
+      "check": "8、6、10满足直角三角形关系；四个直角三角形每个面积为8×6÷2=24，四个共96，面积单位为平方单位。",
+      "variants": [
+        "若AC=18，BD=24，则边长为（15），面积为（216平方单位）。"
+      ],
+      "id": "example_sxp-math-8b09c17eaf12_01"
+    },
+    {
+      "question": "菱形ABCD中，AB=13，AC=10，对角线交于点O，求BD和面积。",
+      "answer": "BD=24，面积为120平方单位。",
+      "steps": [
+        "设BD=x。由对角线互相平分，AO=AC÷2=10÷2=5，BO=BD÷2=x/2。",
+        "在直角三角形AOB中，由勾股定理得5²+(x/2)²=13²。",
+        "移项得(x/2)²=13²-5²=169-25=144。",
+        "长度为正，所以x/2=12，化系数得x=24。",
+        "面积S=AC×BD÷2=10×24÷2=120。"
+      ],
+      "check": "AO=5，BO=12，AB=√(5²+12²)=13，与条件吻合；面积10×24÷2=120平方单位。",
+      "variants": [
+        "若AB=17，AC=16，则BD为（30），面积为（240平方单位）。"
+      ],
+      "id": "example_sxp-math-8b09c17eaf12_02"
+    },
+    {
+      "question": "菱形ABCD中，∠DAB=120°，对角线BD平分∠ABC，求∠ABC和∠ABD。",
+      "answer": "∠ABC=60°，∠ABD=30°。",
+      "steps": [
+        "平行四边形邻角互补，所以∠ABC=180°-120°=60°。",
+        "菱形的对角线BD平分∠ABC。",
+        "所以∠ABD=∠ABC÷2=60°÷2=30°。"
+      ],
+      "check": "在△ABD中，AB=AD，底角∠ABD=∠BDA=30°；内角和为120°+30°+30°=180°，角度单位为度，核对无误。",
+      "variants": [
+        "若∠DAB=100°，则∠ABC为（80°），∠ABD为（40°）。"
+      ],
+      "id": "example_sxp-math-8b09c17eaf12_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形的性质中特殊平行四边形条目、九年级上册第一章目录",
+  "id": "sxp-math-8b09c17eaf12",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第一章 特殊平行四边形 · 2 菱形的性质与判定",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:59:45",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：边：四边相等，同时保留对边平行、对角相等。",
+    "能在题目情境中运用：对角线：互相垂直平分，每条还平分一组对角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "菱形ABCD的两条对角线AC、BD交于点O，AC=16，BD=12，求边长和面积。",
+    "response_levels": {
+      "gap": "出现典型错误：看到菱形就把两条对角线写成相等。（原因：相等是迁移矩形性质造成的错误，菱形保证的是垂直和平分。）",
+      "partial": "能复述部分结论（如：边：四边相等，同时保留对边平行、对角相等。），但步骤不完整或缺少依据与检查。",
+      "full": "边长为10，面积为96平方单位。；并能说明依据：由对角线互相平分，AO=AC÷2=16÷2=8，BO=BD÷2=12÷2=6。；检查：8、6、10满足直角三角形关系；四个直角三角形每个面积为8×6÷2=24，四个共96，面积单位为平方单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8b09c17eaf12_01",
+        "pattern": "看到菱形就把两条对角线写成相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到菱形就把两条对角线写成相等。",
+        "next_move": "先标AO=CO、BO=DO和∠AOB=90°，没有依据不写AC=BD。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8b09c17eaf12_02",
+        "pattern": "沿一条对角线折叠后，就说菱形只有一条对称轴。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：沿一条对角线折叠后，就说菱形只有一条对称轴。",
+        "next_move": "检查AC、BD两条所在直线，对称轴写直线而不是线段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8b09c17eaf12_03",
+        "pattern": "面积题中用AC×BD后忘记除以2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：面积题中用AC×BD后忘记除以2。",
+        "next_move": "把菱形看成四个直角三角形，写成S=AC×BD÷2，并写平方单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

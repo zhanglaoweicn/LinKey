@@ -1,0 +1,238 @@
+{
+  "title": "作差法比较与证明不等式：化差判号",
+  "definition": "比较两个实数式的大小时，先作差、再化简并判断差的符号，最后由差与0的关系确定原来的大小关系。",
+  "key_points": [
+    "作差方向固定：比较 A 与 B 就算 A-B，并始终对应 A 与 B 的大小。",
+    "差的符号决定结论：A-B>0 则 A>B，=0 则相等，<0 则 A<B。",
+    "化简目标是能判号：因式分解、配方、平方差都常用。",
+    "证明不等式时，把待证式移到一边，再证明该式大于0或不小于0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定对象与方向",
+      "detail": "先把要比较的两个式子记为 A、B，明确目标是比较 A 与 B；统一计算 A-B，避免方向混乱。",
+      "visual": "formula",
+      "id": "step_sxp-math-7a1c31b50fef_01"
+    },
+    {
+      "step": "化作差式",
+      "detail": "对差进行去括号、通分、合并同类项，尽量化成乘积、平方和或容易判断正负的形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-7a1c31b50fef_02"
+    },
+    {
+      "step": "判断差的符号",
+      "detail": "按流程判断：先看已知范围，再看因式正负，再看平方项是否非负，必要时联系基本不等式。",
+      "visual": "flow",
+      "id": "step_sxp-math-7a1c31b50fef_03"
+    },
+    {
+      "step": "回写大小结论",
+      "detail": "若 A-B>0 得 A>B；若 A-B=0 得 A=B；若 A-B<0 得 A<B。证明 A≥B 只需证 A-B≥0。",
+      "visual": "flow",
+      "id": "step_sxp-math-7a1c31b50fef_04"
+    },
+    {
+      "step": "核对条件与等号",
+      "detail": "收尾时回看题目是否要求严格不等式；含参数或分母时要写出取值条件，并核对等号能否取到。",
+      "visual": "table",
+      "id": "step_sxp-math-7a1c31b50fef_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "比较 A 与 B 时算出 B-A>0，却直接写 A>B。",
+      "why": "差的方向变了，B-A>0 对应的是 B>A。",
+      "fix": "固定写 A-B，或先把 B-A>0 改写为 A-B<0 后再下结论。",
+      "id": "mistake_sxp-math-7a1c31b50fef_01"
+    },
+    {
+      "wrong": "把 (x-1)²≥0 写成 (x-1)²>0，不检查等号。",
+      "why": "平方可能等于0，漏掉等号条件会误判严格不等式。",
+      "fix": "若要求大于，需排除使平方为0的取值；若证明不小于，保留等号条件。",
+      "id": "mistake_sxp-math-7a1c31b50fef_02"
+    },
+    {
+      "wrong": "作差后不结合已知范围判断因式符号。",
+      "why": "因式正负依赖变量范围，忽略范围容易凭感觉判号。",
+      "fix": "先把已知条件写在旁边，再逐个判断每个因式的正负。",
+      "id": "mistake_sxp-math-7a1c31b50fef_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确定要比较的是哪两个量，统一写成左边减右边。",
+    "方法：把差通分、因式分解或配方，目标是变成能直接判号的形式。",
+    "关键步：结合变量取值范围逐个判断因式符号，再按差与0的关系回写结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 x>4，比较 A=2x+5 与 B=x+9 的大小。",
+      "answer": "A>B。",
+      "steps": [
+        "作差：A-B=(2x+5)-(x+9)=x-4。",
+        "由 x>4 得 x-4>0，所以 A-B>0。",
+        "因此 A>B。"
+      ],
+      "check": "取 x=5，A=15，B=14，确有 A>B；边界 x=4 时差为0，说明条件 x>4 不可丢。",
+      "variants": [
+        "若 x<4，比较 A=2x+5 与 B=x+9。（A<B）",
+        "若 x=4，比较 A=2x+5 与 B=x+9。（A=B）"
+      ],
+      "id": "example_sxp-math-7a1c31b50fef_01"
+    },
+    {
+      "question": "证明：对任意实数 x，x²+3x+5 > x+1。",
+      "answer": "不等式对任意实数 x 成立。",
+      "steps": [
+        "作差：(x²+3x+5)-(x+1)=x²+2x+4。",
+        "配方：x²+2x+4=(x+1)²+3。",
+        "因为 (x+1)²≥0，所以 (x+1)²+3>0，即差恒大于0。",
+        "故 x²+3x+5 > x+1。"
+      ],
+      "check": "取 x=-1，左式为3，右式为0，差为3；配方后差的最小可能值为3，与验算一致。纯数式不涉及量纲。",
+      "variants": [
+        "证明：对任意实数 x，x²+4x+7 > x+3。（成立）",
+        "若把右式改为 x+4，原不等式是否仍恒成立？（不成立）"
+      ],
+      "id": "example_sxp-math-7a1c31b50fef_02"
+    },
+    {
+      "question": "已知 a>0，b>0，证明 a/b+b/a≥2。",
+      "answer": "a/b+b/a≥2，当且仅当 a=b 时取等号。",
+      "steps": [
+        "作差：a/b+b/a-2=(a²+b²-2ab)/(ab)。",
+        "化简分子：a²+b²-2ab=(a-b)²。",
+        "因为 a>0，b>0，所以 ab>0；又 (a-b)²≥0，故 (a-b)²/(ab)≥0。",
+        "因此 a/b+b/a-2≥0，即 a/b+b/a≥2；等号在 a=b 时成立。"
+      ],
+      "check": "取 a=2，b=1，左式为5/2，差为1/2；取 a=b=3，左式为2，等号成立。式子均无单位，量纲一致。",
+      "variants": [
+        "若 a,b>0 且 a≠b，比较 a/b+b/a 与2。（大于）",
+        "若 a,b>0，求 a/b+b/a=2 的条件。（a=b）"
+      ],
+      "id": "example_sxp-math-7a1c31b50fef_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据不等式性质与基本不等式、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式",
+  "id": "sxp-math-7a1c31b50fef",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:37:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 2.991,
+        "quote": "$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {1}$$当且仅当 $a = b$ 时，等号成立.通常称不等式（1）为基本不等式（basic inequality）。其中，$\\frac{a + b}{2}$ 叫做正数 $a, b$ 的算术平均数，$\\sqrt{ab}$ 叫做正数 $a, b$ 的几何平均数。（p.51）$$显然，当且仅当点 C 与圆心重合，即当 a=b 时，上述不等式的等号成立.例 1 已知 x > 0，求  $ x + \\frac{1}{x} $  的…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 2.933,
+        "quote": "为此，我们需要先研究不等式的性质。实际上，在初中我们已经通过具体实例归纳出了一些不等式的性质。那么，这些性质为什么是正确的？还有其他不等式的性质吗？回答这些问题要用到关于两个实数大小关系的基本事实。由于数轴上的点与实数一一对应，所以可以利用数轴上点的位置关系来规定实数的大小关系：如图2.1-2，设 $a, b$ 是两个实数，它们在数轴上所对应的点分别是 $A, B$。（p.45）因此，由两个实数大小关系的基本事实，得  $ a^{2} + b^{2} \\geqslant 2ab $ ，当且仅当 a = b 时，等号…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：作差方向固定：比较 A 与 B 就算 A-B，并始终对应 A 与 B 的大小。",
+    "能在题目情境中运用：差的符号决定结论：A-B>0 则 A>B，=0 则相等，<0 则 A<B。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 x>4，比较 A=2x+5 与 B=x+9 的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：比较 A 与 B 时算出 B-A>0，却直接写 A>B。（原因：差的方向变了，B-A>0 对应的是 B>A。）",
+      "partial": "能复述部分结论（如：作差方向固定：比较 A 与 B 就算 A-B，并始终对应 A 与 B 的大小。），但步骤不完整或缺少依据与检查。",
+      "full": "A>B。；并能说明依据：作差：A-B=(2x+5)-(x+9)=x-4。；检查：取 x=5，A=15，B=14，确有 A>B；边界 x=4 时差为0，说明条件 x>4 不可丢。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7a1c31b50fef_01",
+        "pattern": "比较 A 与 B 时算出 B-A>0，却直接写 A>B。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较 A 与 B 时算出 B-A>0，却直接写 A>B。",
+        "next_move": "固定写 A-B，或先把 B-A>0 改写为 A-B<0 后再下结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7a1c31b50fef_02",
+        "pattern": "把 (x-1)²≥0 写成 (x-1)²>0，不检查等号。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 (x-1)²≥0 写成 (x-1)²>0，不检查等号。",
+        "next_move": "若要求大于，需排除使平方为0的取值；若证明不小于，保留等号条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7a1c31b50fef_03",
+        "pattern": "作差后不结合已知范围判断因式符号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作差后不结合已知范围判断因式符号。",
+        "next_move": "先把已知条件写在旁边，再逐个判断每个因式的正负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.2",
+      "page": 51,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.2 基本不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.991,
+      "review": "mapped"
+    }
+  ]
+}

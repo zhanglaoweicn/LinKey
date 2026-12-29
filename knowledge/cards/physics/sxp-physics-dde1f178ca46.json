@@ -1,0 +1,221 @@
+{
+  "title": "弹力的产生、方向与胡克定律：先判形变再定量",
+  "definition": "弹力是发生弹性形变的物体在恢复原状趋势中，对与它接触并约束其恢复的物体施加的力。",
+  "key_points": [
+    "产生条件：直接接触且接触处发生弹性形变，缺一不可。",
+    "方向判据：支持力、压力垂直接触面；绳拉力沿绳指向收缩方向。",
+    "大小规律：弹性限度内，弹簧弹力与形变量成正比，F=kx。",
+    "x 是形变量而非总长，单位换成米后代入，k 的单位为 N/m。",
+    "受力图先定研究对象，再标作用点、方向和力的符号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "用手压海绵、拉橡皮筋，观察撤去外力后能否恢复；把“能恢复的形变”记为弹性形变，引出恢复趋势。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-dde1f178ca46_01"
+    },
+    {
+      "step": "提炼产生条件",
+      "detail": "用流程图固化判断：两物体接触→接触处被挤压或拉伸→物体有恢复趋势→对接触物体产生弹力。",
+      "visual": "flow",
+      "id": "step_sxp-physics-dde1f178ca46_02"
+    },
+    {
+      "step": "判断弹力方向",
+      "detail": "画受力图时先圈出研究对象。支持力、压力沿接触面法线；绳拉力沿绳，并指向绳收缩方向。",
+      "visual": "forces",
+      "id": "step_sxp-physics-dde1f178ca46_03"
+    },
+    {
+      "step": "辨析作用对象",
+      "detail": "比较物体对桌面的压力和桌面对物体的支持力：大小有关、方向相反，但作用对象不同，不能画在同一受力图上。",
+      "visual": "forces",
+      "id": "step_sxp-physics-dde1f178ca46_04"
+    },
+    {
+      "step": "建立大小关系",
+      "detail": "在弹性限度内整理弹簧的 F 与 x 数据，描点得到近似过原点的直线，说明 F 与 x 成正比，写成 F=kx。",
+      "visual": "plot",
+      "id": "step_sxp-physics-dde1f178ca46_05"
+    },
+    {
+      "step": "规范解题流程",
+      "detail": "解题按“读原长和现长→求形变量→换米→代公式→核对单位与弹性限度”执行，避免把总长当形变量。",
+      "visual": "flow",
+      "id": "step_sxp-physics-dde1f178ca46_06"
+    },
+    {
+      "step": "迁移应用",
+      "detail": "面对非弹簧弹力，不硬套 F=kx；先用接触和形变判断有无，再按题给条件确定大小。",
+      "visual": "forces",
+      "id": "step_sxp-physics-dde1f178ca46_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要两个物体接触就一定有弹力。",
+      "why": "接触处可能没有形变，缺少产生条件。",
+      "fix": "先问接触了吗、挤压或拉伸了吗，两个都满足才判弹力。",
+      "id": "mistake_sxp-physics-dde1f178ca46_01"
+    },
+    {
+      "wrong": "把地面对物体的支持力画成竖直向下。",
+      "why": "混淆了物体对地面的压力和地面对物体的支持力。",
+      "fix": "先定受力物体；支持力作用在物体上，垂直接触面指向被支持物体。",
+      "id": "mistake_sxp-physics-dde1f178ca46_02"
+    },
+    {
+      "wrong": "把弹簧总长当作 x 代入 F=kx。",
+      "why": "胡克定律中的 x 是相对于原长的形变量。",
+      "fix": "先算 x=|l-l0|，厘米换米，再代入并检查单位。",
+      "id": "mistake_sxp-physics-dde1f178ca46_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向先定研究对象：看弹力作用在谁身上，再沿接触面法线或绳的方向想。",
+    "方法按“找接触—找形变—判方向—判大小”四步走，弹簧题再进入计算。",
+    "关键步先求形变量：现长与原长作差取绝对值，把厘米换成米，再看是否满足弹性限度。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：在弹性限度内，用水平外力缓慢拉伸一根轻质弹簧。弹簧原长 12 cm，拉伸后长 17 cm，此时弹力为 5.0 N。求这根弹簧的劲度系数；若伸长量为 6.0 cm，弹力是多少？",
+      "answer": "劲度系数为 100 N/m；伸长 6.0 cm 时弹力为 6.0 N。",
+      "steps": [
+        "原长 l0=12 cm=0.12 m，现长 l=17 cm=0.17 m。",
+        "形变量 x=l-l0=0.17 m-0.12 m=0.050 m。",
+        "由 F=kx 得 k=F/x=5.0 N÷0.050 m=100 N/m。",
+        "第二次 x2=6.0 cm=0.060 m，F2=kx2=100 N/m×0.060 m=6.0 N。"
+      ],
+      "check": "量纲核对：N÷m=N/m，N/m×m=N；比例核对：0.050 m 对应 5.0 N，0.060 m 对应 6.0 N，符合正比关系。",
+      "variants": [
+        "若现长为 15 cm、原长仍为 12 cm，且弹力为 3.0 N，则 k=100 N/m。",
+        "若 k=100 N/m，弹力为 8.0 N，则伸长量为 0.080 m（8.0 cm）。"
+      ],
+      "id": "example_sxp-physics-dde1f178ca46_01"
+    },
+    {
+      "question": "自编题：小球放在水平桌面上，一根水平轻绳向右拉紧它。只分析桌面对小球的支持力和绳对小球的拉力，分别说明方向。",
+      "answer": "桌面对小球的支持力竖直向上；绳对小球的拉力水平向右。",
+      "steps": [
+        "研究对象取小球，箭头表示别的物体对小球的作用。",
+        "桌面是接触面，支持力垂直接触面；水平桌面的法线竖直向上。",
+        "绳只能拉不能推，绳对小球的拉力沿绳并指向绳收缩方向。",
+        "检查箭头：不要把小球对桌面的压力画到小球上，也不要把绳拉力画成向左。"
+      ],
+      "check": "核对无数值量纲；按受力图检查：支持力与水平面垂直，绳拉力沿绳，研究对象始终是小球。",
+      "variants": [
+        "若绳子水平向左拉小球，绳对小球的拉力方向怎样？（沿绳水平向左，指向绳收缩方向）",
+        "若小球放在倾斜支承面上，支承面对小球的支持力方向怎样？（垂直支承面并指向小球）"
+      ],
+      "id": "example_sxp-physics-dde1f178ca46_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "plot",
+    "labeled"
+  ],
+  "source": "自写讲义；依据相互作用——力、普通高中物理必修第一册第三章 相互作用——力",
+  "id": "sxp-physics-dde1f178ca46",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第三章 相互作用——力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 16:59:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第三章 相互作用——力",
+        "section_id": "pep_physics_bx1:3.1",
+        "section_title": "第三章 相互作用——力",
+        "pages": [
+          61,
+          86
+        ],
+        "score": 2.583,
+        "quote": "F原状，对与它接触的物体会产生力的作用，这种力叫作弹力（elastic force）。图3.1-7 弹簧拉力示意图放在地板上的物体，它对地板的压力以及地板对它的支持力，都是弹力，其方向是跟接触面垂直的；绳子的拉力，也是弹力，其方向是沿着绳子而指向绳子收缩的方向。（p.64）数据处理为了找出弹簧弹力与形变量的关系，我们以弹簧的弹力F为纵轴、弹簧伸长的长度x为横轴建立直角坐标系。根据表格中的实验数据，在坐标纸上描点（图3.1-8乙），作出F-x图像。由F-x图像，你得出了什么结论？英国科学家胡克经过研究发现，在弹性限度…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：产生条件：直接接触且接触处发生弹性形变，缺一不可。",
+    "能在题目情境中运用：方向判据：支持力、压力垂直接触面；绳拉力沿绳指向收缩方向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：在弹性限度内，用水平外力缓慢拉伸一根轻质弹簧。弹簧原长 12 cm，拉伸后长 17 cm，此时弹力为 5.0 N。求这根弹簧的劲度系数；若伸长量为 6.0 cm，弹力是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：只要两个物体接触就一定有弹力。（原因：接触处可能没有形变，缺少产生条件。）",
+      "partial": "能复述部分结论（如：产生条件：直接接触且接触处发生弹性形变，缺一不可。），但步骤不完整或缺少依据与检查。",
+      "full": "劲度系数为 100 N/m；伸长 6.0 cm 时弹力为 6.0 N。；并能说明依据：原长 l0=12 cm=0.12 m，现长 l=17 cm=0.17 m。；检查：量纲核对：N÷m=N/m，N/m×m=N；比例核对：0.050 m 对应 5.0 N，0.060 m 对应 6.0 N，符合正比关系。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-dde1f178ca46_01",
+        "pattern": "只要两个物体接触就一定有弹力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要两个物体接触就一定有弹力。",
+        "next_move": "先问接触了吗、挤压或拉伸了吗，两个都满足才判弹力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-dde1f178ca46_02",
+        "pattern": "把地面对物体的支持力画成竖直向下。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把地面对物体的支持力画成竖直向下。",
+        "next_move": "先定受力物体；支持力作用在物体上，垂直接触面指向被支持物体。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-dde1f178ca46_03",
+        "pattern": "把弹簧总长当作 x 代入 F=kx。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把弹簧总长当作 x 代入 F=kx。",
+        "next_move": "先算 x=|l-l0|，厘米换米，再代入并检查单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:3.1",
+      "page": 66,
+      "quote": "英国科学家胡克经过研究发现，在弹性限度内，弹簧发生弹性形变时，弹力F 的大小跟弹簧伸长（或缩短）的长度 x成正比，即F ＝kx这个规律叫作胡克定律（Hooke’s law）。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.326
+    }
+  ]
+}

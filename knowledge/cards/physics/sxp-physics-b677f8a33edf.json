@@ -1,0 +1,225 @@
+{
+  "title": "用电压和电流测电功率：伏安法测小灯泡功率",
+  "definition": "用电压表测出用电器两端电压、电流表测出通过它的电流，再用P=UI求电功率的方法，就是伏安法测功率。",
+  "key_points": [
+    "原理：测出同一元件的U和I，按P=UI计算此时功率。",
+    "电路：电流表串联，电压表并联在被测元件两端。",
+    "连接：开关先断开，滑变置最大阻值，试触选量程。",
+    "单位先换成伏、安，毫安要先除以1000，功率才是瓦。",
+    "改变滑片可测不同实际功率，额定电压下才是额定功率。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "创设问题",
+      "detail": "灯泡亮度不能只凭感觉判断，需要找可测的电压和电流，把“功率大小”转成计算问题。",
+      "visual": "flow",
+      "id": "step_sxp-physics-b677f8a33edf_01"
+    },
+    {
+      "step": "建立原理",
+      "detail": "由P=UI可知，只要测出同一元件同一时刻的U和I，就能算出它此时消耗的电功率。",
+      "visual": "formula",
+      "id": "step_sxp-physics-b677f8a33edf_02"
+    },
+    {
+      "step": "识别电路",
+      "detail": "画电路：电源、开关、滑动变阻器、电流表、待测灯泡串联；电压表并联在灯泡两端。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-b677f8a33edf_03"
+    },
+    {
+      "step": "规范连接",
+      "detail": "连接前断开开关，滑片移到阻值最大处；检查电流表串联、电压表并联，以及正负接线柱和量程。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-b677f8a33edf_04"
+    },
+    {
+      "step": "采集计算",
+      "detail": "闭合后缓慢调滑片，使电压表示数达到目标值，同时读出U和I，代入P=UI并记录结果。",
+      "visual": "flow",
+      "id": "step_sxp-physics-b677f8a33edf_05"
+    },
+    {
+      "step": "比较归纳",
+      "detail": "改变滑片多测几组，比较实际功率与亮暗；超过额定电压过多会使灯泡过热，应及时断开。",
+      "visual": "table",
+      "id": "step_sxp-physics-b677f8a33edf_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电流表并联在灯泡两端，把电压表串联进电路。",
+      "why": "电流表电阻很小，并联近似短路；电压表电阻很大，串联会让电路电流很小，读数失去意义。",
+      "fix": "按“电流表串联、电压表并联”重画电路，再检查量程、正负接线柱和开关状态。",
+      "id": "mistake_sxp-physics-b677f8a33edf_01"
+    },
+    {
+      "wrong": "连接电路时开关闭合，滑片位置随便放。",
+      "why": "刚闭合时可能电流过大，损坏灯泡或电表，也可能使读数偏离目标状态。",
+      "fix": "接线时断开开关，滑片置最大阻值，闭合后从大到小慢慢调节。",
+      "id": "mistake_sxp-physics-b677f8a33edf_02"
+    },
+    {
+      "wrong": "先记录几个电压值，再另一次记录几个电流值，最后任意配对算功率。",
+      "why": "功率描述同一时刻的用电状态，交叉配对会张冠李戴。",
+      "fix": "每调一次滑片，同步记录同一组U、I，再逐组计算。",
+      "id": "mistake_sxp-physics-b677f8a33edf_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定被测元件，明确要测它两端的电压和通过它的电流。",
+    "方法：把电流表串入该元件所在支路，把电压表并接在元件两端，再用P=UI建立计算。",
+    "关键步：每调一次滑片，要在同一状态下同时读U和I，统一单位后再代入。"
+  ],
+  "example_problems": [
+    {
+      "question": "用伏安法测小灯泡功率，电压表并联在灯泡两端，电流表串联在电路中。灯泡标有“2.5 V”，调节滑片后电压表示数为2.5 V、电流表示数为0.32 A，求此时功率并判断名称。",
+      "answer": "0.80 W，额定功率。",
+      "steps": [
+        "确认读数对应同一状态：U=2.5 V，I=0.32 A。",
+        "两数已是国际单位制单位，直接代入P=UI。",
+        "P=2.5 V×0.32 A=0.80 W。",
+        "因电压表示数等于灯泡标注电压2.5 V，所以该功率是额定功率。"
+      ],
+      "check": "量纲核对：V×A=W；验算：0.80 W÷2.5 V=0.32 A，与电流表示数一致。",
+      "variants": [
+        "若电压表示数为2.0 V、电流表示数为0.28 A，此时功率是多少？它是不是额定功率？（答案：0.56 W，实际功率）"
+      ],
+      "id": "example_sxp-physics-b677f8a33edf_01"
+    },
+    {
+      "question": "某同学用伏安法测电热丝功率。电压表使用0~15 V量程，读数为6.0 V；电流表使用0~0.6 A量程，读数为0.24 A。求电热丝此时的电功率。",
+      "answer": "1.44 W。",
+      "steps": [
+        "读出并确认单位：U=6.0 V，I=0.24 A。",
+        "根据P=UI，代入同一时刻的电压和电流。",
+        "P=6.0 V×0.24 A=1.44 W。"
+      ],
+      "check": "量纲核对：V×A=W；验算：1.44 W÷6.0 V=0.24 A，与电流表示数一致。",
+      "variants": [
+        "若指针位置相同但电流表量程是0~3 A，读数为1.20 A，在6.0 V下功率是多少？（答案：7.2 W）"
+      ],
+      "id": "example_sxp-physics-b677f8a33edf_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据电功率的测量、义务教育教科书·物理九年级全一册·第十八章 电功率·第2节 电功率",
+  "id": "sxp-physics-b677f8a33edf",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十三章 电功和电功率 · 第二节 电功率",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:25:19",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十八章 电功率",
+        "section_id": "pep_physics_9:6.2",
+        "section_title": "第2节 电功率",
+        "pages": [
+          98,
+          102
+        ],
+        "score": 2.831,
+        "quote": "额定电压 额定功率大家已经知道，不同用电器的电功率一般不相同。那么，在不同的情况下，比如同一个用电器工作在不同的电压下，它的电功率总是一样的吗？演 示取一个标有“36 V 25 W”的灯泡。把它接在36 V 的电路中，它正常发光；把它接在24 V 的电（p.101）想想议议一种彩色灯泡的额定电压是36 V，要接在220 V 的电路中，要串联多少个这种灯泡才行？电功率的测量测量电功率可以使用专用的功率表，但是在非专业的实验中，常常通过电流和电压的测量来间接得知用电器的电功率。由电功率公式P = UI可以看出，测量出用…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.1",
+        "section_title": "第1节第1节 电流与电压和电流与电压和",
+        "pages": [
+          81,
+          84
+        ],
+        "score": 2.519,
+        "quote": "如果用滑动变阻器，怎样改变电阻两端的电压？在右边方框中画出能够改变电压并可以同时测量电压和电流的电路图。● 进行实验按图连接电路，测量并记下几组电压和电流值。R＝ Ω电压U/V电流I/A● 分析和论证 I/A分析表中的数据，看看在电阻一定时，电流与电（p.82）实 验探究电流与电阻的关系● 设计实验要探究电流与电阻的关系，需要知道电阻的阻值和通过电阻的电流，还需要知道更换电阻后控制电阻两端电压不变的方法。在方框中画出你设计的电路图。● 进行实验按图连接电路，测量并记下几组电阻值和电流值。U＝ V电阻R /Ω（p.8…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：原理：测出同一元件的U和I，按P=UI计算此时功率。",
+    "能在题目情境中运用：电路：电流表串联，电压表并联在被测元件两端。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用伏安法测小灯泡功率，电压表并联在灯泡两端，电流表串联在电路中。灯泡标有“2.5 V”，调节滑片后电压表示数为2.5 V、电流表示数为0.32 A，求此时功率并判断名称。",
+    "response_levels": {
+      "gap": "出现典型错误：把电流表并联在灯泡两端，把电压表串联进电路。（原因：电流表电阻很小，并联近似短路；电压表电阻很大，串联会让电路电流很小，读数失去意义。）",
+      "partial": "能复述部分结论（如：原理：测出同一元件的U和I，按P=UI计算此时功率。），但步骤不完整或缺少依据与检查。",
+      "full": "0.80 W，额定功率。；并能说明依据：确认读数对应同一状态：U=2.5 V，I=0.32 A。；检查：量纲核对：V×A=W；验算：0.80 W÷2.5 V=0.32 A，与电流表示数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-b677f8a33edf_01",
+        "pattern": "把电流表并联在灯泡两端，把电压表串联进电路。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电流表并联在灯泡两端，把电压表串联进电路。",
+        "next_move": "按“电流表串联、电压表并联”重画电路，再检查量程、正负接线柱和开关状态。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-b677f8a33edf_02",
+        "pattern": "连接电路时开关闭合，滑片位置随便放。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：连接电路时开关闭合，滑片位置随便放。",
+        "next_move": "接线时断开开关，滑片置最大阻值，闭合后从大到小慢慢调节。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-b677f8a33edf_03",
+        "pattern": "先记录几个电压值，再另一次记录几个电流值，最后任意配对算功率。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：先记录几个电压值，再另一次记录几个电流值，最后任意配对算功率。",
+        "next_move": "每调一次滑片，同步记录同一组U、I，再逐组计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.2",
+      "page": 102,
+      "quote": "由电功率公式P = UI可以看出，测量出用电器两端的电压和通过用电器的电流，就可以知道用电器实际的电功率。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.368
+    }
+  ]
+}

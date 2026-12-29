@@ -1,0 +1,171 @@
+{
+  "id": "physics-gap-007",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "交变电流",
+  "title": "远距离输电：升压降流，分段算损耗",
+  "definition": "远距离输电用升压变压器减小输电线电流，从而减小 I²R线 的功率损耗；计算必须区分升压端、输电线、降压端三个回路。",
+  "key_points": [
+    "输电功率 P=UI 一定时，升高电压 U 可减小电流 I。",
+    "输电线损耗 P损=I线²R线，电压损失 ΔU=I线R线。",
+    "升压变压器：U1/U2=n1/n2，P1≈P2；降压变压器同理。",
+    "用户得到的功率 P用=P送−P损，用户电压 U用=U2−ΔU（经降压后按匝比换算）。"
+  ],
+  "prerequisites": [
+    "physics-s092"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_physics-gap-007_01",
+      "step": "画出三段电路",
+      "detail": "画升压变压器、输电线、降压变压器、用户四段，标出各段电压、电流、功率。",
+      "visual": "circuit"
+    },
+    {
+      "id": "step_physics-gap-007_02",
+      "step": "升压端求电流",
+      "detail": "由 P=U1I1 和匝比求升压后电压 U2、输电线电流 I线。",
+      "visual": "formula"
+    },
+    {
+      "id": "step_physics-gap-007_03",
+      "step": "算线路损耗",
+      "detail": "用 P损=I线²R线、ΔU=I线R线 求损耗和到达降压端的电压。",
+      "visual": "flow"
+    },
+    {
+      "id": "step_physics-gap-007_04",
+      "step": "降压到用户",
+      "detail": "由降压匝比求用户电压，核对 P用=P送−P损 与用户功率。",
+      "visual": "flow"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_physics-gap-007_01",
+      "wrong": "用升压变压器原线圈电流直接算输电线损耗。",
+      "why": "把升压前电流当成输电线电流。",
+      "fix": "输电线电流由升压后电压和输电功率决定：I线=P/U2。"
+    },
+    {
+      "id": "mistake_physics-gap-007_02",
+      "wrong": "认为升高电压会增大输电线损耗。",
+      "why": "只看到电压升高，忽略电流随电压升高而减小。",
+      "fix": "P损=(P/U)²R线，P、R线一定时 U 越高损耗越小。"
+    }
+  ],
+  "hints_ladder": [
+    "输电功率一定时，电压升高，电流怎么变？",
+    "输电线损耗公式里用的是哪一个电流？",
+    "画出升压、输电线、降压、用户四段，各段功率是否守恒？"
+  ],
+  "example_problems": [
+    {
+      "id": "example_physics-gap-007_01",
+      "question": "某水电站输出功率 P=100 kW，输电线总电阻 R线=10 Ω。若采用 10 kV 高压输电，求输电线电流、损耗功率和到达降压端的电压（升压变压器副线圈电压为 10 kV）。",
+      "answer": "I线=10 A；P损=1 kW；到达降压端电压为 9.9 kV（ΔU=100 V）。",
+      "steps": [
+        "I线=P/U=100000/10000=10 A。",
+        "P损=I线²R线=10²×10=1000 W=1 kW。",
+        "ΔU=I线R线=10×10=100 V，到达降压端 U'=10000−100=9900 V=9.9 kV。"
+      ],
+      "check": "P损=1000 W，占输出 1%；用户可得功率 99 kW；路端电压 9.9 kV，与 E−ΔU 一致。",
+      "variants": [
+        "若输电电压提高到 100 kV，其他不变，输电线电流和损耗功率变为多少？（I线=1 A，P损=10 W）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中物理选择性必修第二册“交变电流”远距离输电；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能区分升压端、输电线、降压端、用户四个回路",
+    "能用 P=UI 与 I线=P/U升 计算输电线电流和损耗",
+    "能解释提高输电电压为何减小损耗"
+  ],
+  "diagnostic": {
+    "prompt": "某水电站输出功率 P=100 kW，输电线总电阻 R线=10 Ω。若采用 10 kV 高压输电，求输电线电流、损耗功率和到达降压端的电压（升压变压器副线圈电压为 10 kV）。",
+    "response_levels": {
+      "gap": "出现典型错误：用升压变压器原线圈电流直接算输电线损耗。（原因：把升压前电流当成输电线电流。）",
+      "partial": "能复述部分结论（如：输电功率 P=UI 一定时，升高电压 U 可减小电流 I。），但步骤不完整或缺少依据与检查。",
+      "full": "I线=10 A；P损=1 kW；到达降压端电压为 9.9 kV（ΔU=100 V）。；并能说明依据：I线=P/U=100000/10000=10 A。；检查：P损=1000 W，占输出 1%；用户可得功率 99 kW；路端电压 9.9 kV，与 E−ΔU 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-gap-007_01",
+        "pattern": "用升压变压器原线圈电流直接算输电线损耗。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用升压变压器原线圈电流直接算输电线损耗。",
+        "next_move": "输电线电流由升压后电压和输电功率决定：I线=P/U2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-gap-007_02",
+        "pattern": "认为升高电压会增大输电线损耗。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为升高电压会增大输电线损耗。",
+        "next_move": "P损=(P/U)²R线，P、R线一定时 U 越高损耗越小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-s092",
+      "strength": "hard",
+      "reason": "远距离输电升压、降压都依赖理想变压器电压比与功率关系。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "远距离输电升压、降压都依赖理想变压器电压比与功率关系。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "远距离输电",
+    "高压输电",
+    "输电线损耗",
+    "电压损失",
+    "升压变压器",
+    "降压变压器",
+    "输送功率",
+    "线损"
+  ]
+}

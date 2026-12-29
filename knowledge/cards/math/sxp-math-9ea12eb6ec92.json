@@ -1,0 +1,204 @@
+{
+  "title": "切线长定理：抓切点、造直角、用全等",
+  "definition": "圆外一点连到两个切点的两条切线段一样长，这条点与圆心的连线还会把两切线形成的夹角分成相等两半。",
+  "key_points": [
+    "先标出圆外点P、切点A、B和圆心O，再连OA、OB、OP。",
+    "半径垂直切线，因此△OAP、△OBP都是直角三角形。",
+    "OA=OB、OP公共，可由HL判定两个直角三角形全等。",
+    "对应边得PA=PB；对应角得∠APO=∠OPB。",
+    "OP还垂直平分AB，求长度时常配勾股使用。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "读图时只把从外点P到切点A、B的线段叫切线段；先标清P在圆外、A/B为接触位置，避免把割线或任意连线混进来。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9ea12eb6ec92_01"
+    },
+    {
+      "step": 2,
+      "detail": "连接OA、OB、OP。因切线与过切点的半径垂直，得OA⊥PA、OB⊥PB，于是两个待比较边都落在直角三角形中。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9ea12eb6ec92_02"
+    },
+    {
+      "step": 3,
+      "detail": "在Rt△OAP与Rt△OBP中，写出OA=OB、OP=OP、两个直角相等，按斜边和直角边判定全等。",
+      "visual": "flow",
+      "id": "step_sxp-math-9ea12eb6ec92_03"
+    },
+    {
+      "step": 4,
+      "detail": "由全等对应边读出PA=PB；由对应角读出∠APO=∠OPB，即OP把外点处两切线夹角均分。",
+      "visual": "formula",
+      "id": "step_sxp-math-9ea12eb6ec92_04"
+    },
+    {
+      "step": 5,
+      "detail": "解题按“找外点—定切点—连半径—造直角—证全等或用勾股”推进，先写关系再代数计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-9ea12eb6ec92_05"
+    },
+    {
+      "step": 6,
+      "detail": "若还给出OP、半径或面积，可在直角三角形中勾股求边；两小直角三角形面积相等，总面积可由底高乘积累加。",
+      "visual": "formula",
+      "id": "step_sxp-math-9ea12eb6ec92_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把外点P到圆上任意一点的距离都当作切线长。",
+      "why": "只有连到切点的线段才与对应半径垂直，才能使用本定理。",
+      "fix": "先标出切点A、B，只比较PA、PB。",
+      "id": "mistake_sxp-math-9ea12eb6ec92_01"
+    },
+    {
+      "wrong": "看到OP经过圆心，就把它也当作圆的半径来参与勾股。",
+      "why": "半径端点必须在圆上，而P在圆外，OP不是半径。",
+      "fix": "只用OA、OB作半径；勾股时把OP放在斜边位置。",
+      "id": "mistake_sxp-math-9ea12eb6ec92_02"
+    },
+    {
+      "wrong": "已知PA=6、OA=2，写成OP=PA+OA=8。",
+      "why": "OA与PA互相垂直，不在同一直线上，不能直接相加。",
+      "fix": "改用OP²=PA²+OA²，先在直角三角形中计算。",
+      "id": "mistake_sxp-math-9ea12eb6ec92_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把外点、切点、圆心标出来，想清楚要比较哪两条线段。",
+    "方法：连接圆心到切点及圆心到外点，利用半径与切线垂直构造直角三角形。",
+    "关键步：在两个直角三角形中找公共斜边和相等半径，证明全等后再读对应边角关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "点P在⊙O外，PA、PB分别与⊙O相切于A、B。已知OA=6，PA=8，求OP的长。",
+      "answer": "OP=10",
+      "steps": [
+        "PA是切线，A为切点，所以OA⊥PA，△OAP是直角三角形，且OP为斜边。",
+        "由勾股关系得OP²=OA²+PA²。",
+        "代入OA=6、PA=8：OP²=6²+8²=36+64=100。",
+        "长度为正，所以OP=10。"
+      ],
+      "check": "6²+8²=10²，符合直角三角形；OP作为斜边大于6和8，长度单位一致。",
+      "variants": [
+        "PA=12，OA=5，求OP（答案：13）",
+        "OP=15，OA=9，求PA（答案：12）"
+      ],
+      "id": "example_sxp-math-9ea12eb6ec92_01"
+    },
+    {
+      "question": "点P引⊙O的两条切线，切点为A、B。若PA=3x+2，PB=2x+7，求x及PA的长。",
+      "answer": "x=5，PA=17",
+      "steps": [
+        "由切线长相等，PA=PB，所以3x+2=2x+7。",
+        "移项：3x-2x=7-2。",
+        "合并同类项，系数已为1，得x=5。",
+        "代回PA=3x+2=3×5+2=17。"
+      ],
+      "check": "代回x=5，PA=17，PB=2×5+7=17，符合切线长相等；两者都是长度且单位一致。",
+      "variants": [
+        "PA=4x-1，PB=3x+5，求x（答案：6）",
+        "PA=2x+9，PB=5x-3，求x（答案：4）"
+      ],
+      "id": "example_sxp-math-9ea12eb6ec92_02"
+    },
+    {
+      "question": "PA、PB是⊙O的两条切线，切点为A、B。已知OP=13，OA=5，求PA的长和四边形OAPB的面积。",
+      "answer": "PA=12，S四边形OAPB=60",
+      "steps": [
+        "OA⊥PA，△OAP为直角三角形，OP=13是斜边，OA=5是一条直角边。",
+        "勾股关系：PA²=OP²-OA²=13²-5²=169-25=144。",
+        "长度为正，PA=12；由切线长相等，PB=12。",
+        "四边形OAPB由△OAP与△OBP组成，两三角形全等，面积相等。",
+        "S=2×1/2×OA×PA=2×1/2×5×12=60。"
+      ],
+      "check": "5²+12²=13²；面积由两个直角三角形相加，单位为平方单位。",
+      "variants": [
+        "OP=17，OA=8，求一条切线长（答案：15）",
+        "OP=10，OA=6，求四边形OAPB面积（答案：48）"
+      ],
+      "id": "example_sxp-math-9ea12eb6ec92_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据圆与切线的位置关系、九年级下册数学第五章《圆》目录",
+  "id": "sxp-math-9ea12eb6ec92",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第五章 圆 · 7 切线长定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:01:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先标出圆外点P、切点A、B和圆心O，再连OA、OB、OP。",
+    "能在题目情境中运用：半径垂直切线，因此△OAP、△OBP都是直角三角形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "点P在⊙O外，PA、PB分别与⊙O相切于A、B。已知OA=6，PA=8，求OP的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把外点P到圆上任意一点的距离都当作切线长。（原因：只有连到切点的线段才与对应半径垂直，才能使用本定理。）",
+      "partial": "能复述部分结论（如：先标出圆外点P、切点A、B和圆心O，再连OA、OB、OP。），但步骤不完整或缺少依据与检查。",
+      "full": "OP=10；并能说明依据：PA是切线，A为切点，所以OA⊥PA，△OAP是直角三角形，且OP为斜边。；检查：6²+8²=10²，符合直角三角形；OP作为斜边大于6和8，长度单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9ea12eb6ec92_01",
+        "pattern": "把外点P到圆上任意一点的距离都当作切线长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把外点P到圆上任意一点的距离都当作切线长。",
+        "next_move": "先标出切点A、B，只比较PA、PB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9ea12eb6ec92_02",
+        "pattern": "看到OP经过圆心，就把它也当作圆的半径来参与勾股。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到OP经过圆心，就把它也当作圆的半径来参与勾股。",
+        "next_move": "只用OA、OB作半径；勾股时把OP放在斜边位置。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9ea12eb6ec92_03",
+        "pattern": "已知PA=6、OA=2，写成OP=PA+OA=8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知PA=6、OA=2，写成OP=PA+OA=8。",
+        "next_move": "改用OP²=PA²+OA²，先在直角三角形中计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

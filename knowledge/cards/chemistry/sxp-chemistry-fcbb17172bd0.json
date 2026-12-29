@@ -1,0 +1,179 @@
+{
+  "title": "分子晶体的作用、堆积与密度：作用判性质，堆积算密度",
+  "definition": "分子晶体是分子作为基本微粒靠分子间作用力有序聚集形成的晶体，作用力影响熔沸点和软硬，堆积空隙与分子质量共同决定密度。",
+  "key_points": [
+    "分子间作用力通常弱于化学键，分子晶体多熔点较低、质软。",
+    "分子间吸引越强，通常熔沸点越高；状态变化一般不断开分子内共价键。",
+    "堆积越紧密、空隙越小，同质量物质占体积越小，密度越大。",
+    "估算密度用ρ=m/V，单个分子质量可用M/N_A表示。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立微粒观",
+      "detail": "先观察干冰、碘、冰的模型：基本微粒可看作一个个分子，分子内部有共价键，晶体中分子之间靠分子间作用力聚集。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-fcbb17172bd0_01"
+    },
+    {
+      "step": "梳理作用与性质",
+      "detail": "用流程图连接“分子种类—分子间作用—熔沸点、软硬”。强调熔化主要克服分子间作用力，通常不断开分子内共价键。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-fcbb17172bd0_02"
+    },
+    {
+      "step": "比较堆积情况",
+      "detail": "比较不同大小的球状分子模型：形状与排列空隙会改变同分子数所占体积；分子质量越大，同体积样品通常越重。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-fcbb17172bd0_03"
+    },
+    {
+      "step": "建立密度算法",
+      "detail": "建立估算式：取同一份样品，求质量再除以体积。若已知分子数n和摩尔质量M，则m=nM/N_A，ρ=m/V。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-fcbb17172bd0_04"
+    },
+    {
+      "step": "规范解题流程",
+      "detail": "按“写对应样品—换质量—读体积—代公式—看单位”完成例题；发现n、m、V不对应同一小区域时要重选对象。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-fcbb17172bd0_05"
+    },
+    {
+      "step": "归纳判断边界",
+      "detail": "回看两类判断：问熔沸点先找分子间作用力；问密度用质量和体积。作用力强不等于密度大，避免把性质判断混在一起。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-fcbb17172bd0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把分子间作用力当成分子内共价键，认为冰熔化时水分子会分解。",
+      "why": "熔化主要克服分子间作用力，H₂O分子内的O—H键通常没有断裂。",
+      "fix": "先分清分子内与分子间，写“状态变化通常不破坏分子内化学键”。",
+      "id": "mistake_sxp-chemistry-fcbb17172bd0_01"
+    },
+    {
+      "wrong": "看到熔沸点高就直接判断密度一定大。",
+      "why": "熔沸点主要看分子间作用力强弱，密度还受分子质量和堆积空隙影响。",
+      "fix": "分别列两类证据：作用力判熔沸点，M和V判密度。",
+      "id": "mistake_sxp-chemistry-fcbb17172bd0_02"
+    },
+    {
+      "wrong": "用摩尔质量M直接除以宏观体积算密度，漏掉N_A或分子数。",
+      "why": "M是一摩尔分子的质量，不是所取样品的质量。",
+      "fix": "先算取样质量，再用ρ=m/V，确保质量与体积对应同一份样品。",
+      "id": "mistake_sxp-chemistry-fcbb17172bd0_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题中问的是熔沸点等性质，还是密度；两类问题需要的证据不同。",
+    "性质比较看分子间作用力；密度比较回到ρ=m/V，找同一份样品的质量和体积。",
+    "把微粒数换成质量或单个分子质量时，统一单位并确认n、m、V对应同一区域。"
+  ],
+  "example_problems": [
+    {
+      "question": "某干冰模型的一个微小区域含4个CO₂分子，体积为2.40×10⁻²² cm³。已知M(CO₂)=44 g·mol⁻¹、N_A=6.02×10²³ mol⁻¹，估算该区域的密度。",
+      "answer": "约 1.22 g·cm⁻³。",
+      "steps": [
+        "4个CO₂分子的质量为m=4×44/(6.02×10²³) g。",
+        "计算得m≈2.92×10⁻²² g。",
+        "代入ρ=m/V，ρ=(2.92×10⁻²²)/(2.40×10⁻²²)≈1.22 g·cm⁻³。"
+      ],
+      "check": "量纲核对：g·mol⁻¹÷mol⁻¹得到g，乘分子数后仍为g，再除以cm³得到g·cm⁻³。反算ρVN_A/4≈44 g·mol⁻¹，与已知M(CO₂)一致。",
+      "variants": "若同模型取含8个CO₂分子、体积为4.80×10⁻²² cm³的小区域，密度是多少？（仍约1.22 g·cm⁻³）",
+      "id": "example_sxp-chemistry-fcbb17172bd0_01"
+    },
+    {
+      "question": "冰、干冰、碘晶体都可归为分子晶体。有人说：“既然它们都靠分子间作用力聚集，熔点高低和密度大小就看同一件事。”请判断并说明。",
+      "answer": "这种说法不正确。熔点主要看分子间作用力强弱；密度由单位体积内的质量决定，还与分子质量和堆积空隙有关。",
+      "steps": [
+        "先找基本微粒：可分别看作H₂O、CO₂、I₂分子。",
+        "熔化时主要克服分子间作用力，分子间吸引越强，一般越难熔化。",
+        "密度按ρ=m/V判断；分子越重、排列越紧密，通常越有利于提高密度。"
+      ],
+      "check": "逻辑核对：结论没有把状态变化说成分子内共价键断裂，也没有由熔点高低直接推出密度大小。",
+      "variants": "若某分子晶体熔点较高但分子很轻、堆积空隙较大，它的密度可能不大吗？（可能）",
+      "id": "example_sxp-chemistry-fcbb17172bd0_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "molecule-3d",
+    "particle",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据认识物质的微观结构与多样性、高中化学必修第一册专题5《微观结构与物质的多样性》目录",
+  "id": "sxp-chemistry-fcbb17172bd0",
+  "subject": "chemistry",
+  "grade": "必修第一册",
+  "chapter": "专题5 微观结构与物质的多样性 · 第三单元 从微观结构看物质的多样性",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 15:33:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：分子间作用力通常弱于化学键，分子晶体多熔点较低、质软。",
+    "能在题目情境中运用：分子间吸引越强，通常熔沸点越高；状态变化一般不断开分子内共价键。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某干冰模型的一个微小区域含4个CO₂分子，体积为2.40×10⁻²² cm³。已知M(CO₂)=44 g·mol⁻¹、N_A=6.02×10²³ mol⁻¹，估算该区域的密度。",
+    "response_levels": {
+      "gap": "出现典型错误：把分子间作用力当成分子内共价键，认为冰熔化时水分子会分解。（原因：熔化主要克服分子间作用力，H₂O分子内的O—H键通常没有断裂。）",
+      "partial": "能复述部分结论（如：分子间作用力通常弱于化学键，分子晶体多熔点较低、质软。），但步骤不完整或缺少依据与检查。",
+      "full": "约 1.22 g·cm⁻³。；并能说明依据：4个CO₂分子的质量为m=4×44/(6.02×10²³) g。；检查：量纲核对：g·mol⁻¹÷mol⁻¹得到g，乘分子数后仍为g，再除以cm³得到g·cm⁻³。反算ρVN_A/4≈44 g·mol⁻¹，与已知M(CO₂)一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-fcbb17172bd0_01",
+        "pattern": "把分子间作用力当成分子内共价键，认为冰熔化时水分子会分解。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把分子间作用力当成分子内共价键，认为冰熔化时水分子会分解。",
+        "next_move": "先分清分子内与分子间，写“状态变化通常不破坏分子内化学键”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-fcbb17172bd0_02",
+        "pattern": "看到熔沸点高就直接判断密度一定大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到熔沸点高就直接判断密度一定大。",
+        "next_move": "分别列两类证据：作用力判熔沸点，M和V判密度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-fcbb17172bd0_03",
+        "pattern": "用摩尔质量M直接除以宏观体积算密度，漏掉N_A或分子数。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：用摩尔质量M直接除以宏观体积算密度，漏掉N_A或分子数。",
+        "next_move": "先算取样质量，再用ρ=m/V，确保质量与体积对应同一份样品。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

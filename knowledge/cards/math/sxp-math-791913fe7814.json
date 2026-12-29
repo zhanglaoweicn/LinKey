@@ -1,0 +1,244 @@
+{
+  "title": "中点四边形的形状与原四边形对角线的关系：用中位线转化为对角线比较",
+  "definition": "把原四边形四边中点依次相连所得的四边形叫中点四边形，它总是平行四边形，是否为矩形、菱形或正方形由原四边形对角线是否垂直、相等或同时具备这两点决定。",
+  "key_points": [
+    "四边中点依次相连，所得中点四边形一定是平行四边形。",
+    "中位线给出：两组邻边分别等于两条对角线的一半。",
+    "原对角线相等，则中点四边形四边相等，为菱形。",
+    "原对角线垂直，则中点四边形有直角，为矩形；两者兼有为正方形。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "画出中点四边形",
+      "detail": "在任意四边形ABCD中，标出四边中点E、F、G、H并依次连接，先不判断形状，只观察它像哪类四边形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-791913fe7814_01"
+    },
+    {
+      "step": "找第一组边和对角线",
+      "detail": "在△ABC中用中位线得EF∥AC且EF=AC/2；在△BCD中用中位线得FG∥BD且FG=BD/2。",
+      "visual": "formula",
+      "id": "step_sxp-math-791913fe7814_02"
+    },
+    {
+      "step": "证明基本形状",
+      "detail": "同理，GH∥AC、HE∥BD，于是EF∥GH、FG∥HE，两组对边分别平行，所以EFGH一定是平行四边形。",
+      "visual": "flow",
+      "id": "step_sxp-math-791913fe7814_03"
+    },
+    {
+      "step": "建立对应关系",
+      "detail": "把两条对角线与中点四边形对应起来：EF、GH由AC决定，FG、HE由BD决定；长度看半量，方向看平行。",
+      "visual": "table",
+      "id": "step_sxp-math-791913fe7814_04"
+    },
+    {
+      "step": "分类判断形状",
+      "detail": "若AC=BD，则邻边相等，平行四边形成菱形；若AC⊥BD，则有直角，成矩形；两者同时出现则成正方形。",
+      "visual": "flow",
+      "id": "step_sxp-math-791913fe7814_05"
+    },
+    {
+      "step": "计算机拖动验证",
+      "detail": "用软件拖动顶点，记录AC、BD的长度和夹角，再测EF、FG与∠EFG，比较数据是否支持分类结论。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-791913fe7814_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到原四边形是矩形，就认定中点四边形也是矩形。",
+      "why": "判断依据放错对象，中点四边形看的是原四边形对角线关系。",
+      "fix": "先比较AC、BD是否相等或垂直，再套形状结论。",
+      "id": "mistake_sxp-math-791913fe7814_01"
+    },
+    {
+      "wrong": "只证明EF∥GH，就说EFGH是平行四边形。",
+      "why": "一组对边平行不足以判定平行四边形。",
+      "fix": "再证FG∥HE，或补证一组对边平行且相等。",
+      "id": "mistake_sxp-math-791913fe7814_02"
+    },
+    {
+      "wrong": "把EF=AC写成EF=2AC。",
+      "why": "中位线长度是第三边的一半，方向由平行关系确定。",
+      "fix": "先写EF=AC/2，再用AC=BD推出EF=FG。",
+      "id": "mistake_sxp-math-791913fe7814_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别盯着原四边形的外形，重点看两条对角线的长度和夹角。",
+    "方法：把四个中点分别放进包含一条对角线的三角形，用中位线找平行和半长关系。",
+    "关键步：比较中点四边形的邻边和邻角，把它们分别还原为原四边形对角线的长度关系和垂直关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "四边形ABCD中，E、F、G、H分别是AB、BC、CD、DA的中点，AC=10cm，BD=10cm，且AC⊥BD。判断EFGH的形状并求周长。",
+      "answer": "EFGH是正方形，周长为20cm。",
+      "steps": [
+        "由三角形中位线，EF=GH=AC/2=10/2=5cm，FG=HE=BD/2=10/2=5cm。",
+        "所以EFGH四边相等。",
+        "又EF∥AC，FG∥BD，而AC⊥BD，所以EF⊥FG，∠EFG=90°。",
+        "四边相等且有直角的平行四边形是正方形，周长=4×5=20cm。"
+      ],
+      "check": "四条边均为5cm，邻边垂直，周长4×5=20cm；边长等于原对角线10cm的一半，数据一致。",
+      "variants": [
+        "若AC=12cm、BD=12cm且AC⊥BD，则EFGH是什么形状，周长是多少？（正方形，24cm）"
+      ],
+      "id": "example_sxp-math-791913fe7814_01"
+    },
+    {
+      "question": "四边形ABCD中，E、F、G、H分别是四边中点，AC=8cm，BD=6cm，且AC⊥BD。求EFGH的形状、两条邻边长和周长。",
+      "answer": "EFGH是矩形，邻边长为4cm和3cm，周长为14cm。",
+      "steps": [
+        "由中位线得EF=GH=AC/2=8/2=4cm，FG=HE=BD/2=6/2=3cm。",
+        "由EF∥AC、FG∥BD且AC⊥BD，得EF⊥FG，所以∠EFG=90°。",
+        "中点四边形本来是平行四边形，有一个直角就是矩形。",
+        "周长=2×(4+3)=14cm。"
+      ],
+      "check": "4cm与3cm分别是8cm、6cm的一半；4≠3，不是菱形；2×(4+3)=14cm，单位为长度单位。",
+      "variants": [
+        "若AC=8cm、BD=8cm但不垂直，则EFGH是什么形状，边长多少？（菱形，4cm）"
+      ],
+      "id": "example_sxp-math-791913fe7814_02"
+    },
+    {
+      "question": "已知E、F、G、H是四边形ABCD四边中点，测得EFGH是菱形且EF=7cm。求原四边形两条对角线的长度和关系。",
+      "answer": "AC=BD=14cm。",
+      "steps": [
+        "由中位线EF=AC/2，代入EF=7cm，得7=AC/2，两边乘2得AC=14cm。",
+        "菱形四边相等，所以FG=EF=7cm。",
+        "由中位线FG=BD/2，代入FG=7cm，得7=BD/2，两边乘2得BD=14cm。",
+        "因此AC=BD=14cm，即原四边形两条对角线相等。"
+      ],
+      "check": "把14cm取一半回到7cm，与测得EF、FG相符；两边长度单位均为cm。",
+      "variants": [
+        "若EFGH是矩形，EF=5cm，FG=9cm，则原两条对角线长度和关系怎样？（AC=10cm，BD=18cm，且AC⊥BD）"
+      ],
+      "id": "example_sxp-math-791913fe7814_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据四边形及其性质与判定、义务教育教科书·数学八年级下册·第十八章 平行四边形·18.1与18.2目录",
+  "id": "sxp-math-791913fe7814",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第1章 四边形 · 现代技术应用：用计算机探究中点四边形的性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:55:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十八章 平行四边形",
+        "section_id": "pep_math_8b:3.1",
+        "section_title": "18.1 平行四边形",
+        "pages": [
+          47,
+          57
+        ],
+        "score": 1.673,
+        "quote": "下面我们利用平行四边形研究三角形的有关问题。如图 18.1-14，在△ABC 中，D，E 分别是 AB，AC 的中点，连接 DE。像 DE 这样，连接三角形两边中点的线段叫做三角形的中位线。（p.53）分析：本题既要证明两条线段所在的直线平行，又要证明其中一条线段的长等于另一条线段长的一半。将 DE 延长一倍后，可以将证明  $ DE=\\frac{1}{2}BC $  转化为证明延长后的线段与 BC 相等。又由于 E 是 AC 的中点，根据对角线互相平分的四边形是平行四边形构造一个平行四边形，利用平行四边形的性质进…"
+      },
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十八章 平行四边形",
+        "section_id": "pep_math_8b:3.2",
+        "section_title": "18.2 特殊的平行四边形",
+        "pages": [
+          58,
+          76
+        ],
+        "score": 1.345,
+        "quote": "矩形的四个角都是直角；矩形的对角线相等.上节我们运用平行四边形的判定和性质研究了三角形的中位线，下面我们用矩形的性质研究直角三角形的一个性质.（p.58）由此，我们得到直角三角形的一个性质：直角三角形斜边上的中线等于斜边的一半.例 1 如图 18.2-4，矩形 ABCD 的对角线 AC，BD 相交于点 O， $ \\angle AOB = 60^{\\circ} $ ，AB = 4。求矩形对角线的长。（p.59）小结一、本章知识结构图二、回顾与思考本章我们主要学习了平行四边形的性质定理、判定定理；探索并证明了三角形的中…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：四边中点依次相连，所得中点四边形一定是平行四边形。",
+    "能在题目情境中运用：中位线给出：两组邻边分别等于两条对角线的一半。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "四边形ABCD中，E、F、G、H分别是AB、BC、CD、DA的中点，AC=10cm，BD=10cm，且AC⊥BD。判断EFGH的形状并求周长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到原四边形是矩形，就认定中点四边形也是矩形。（原因：判断依据放错对象，中点四边形看的是原四边形对角线关系。）",
+      "partial": "能复述部分结论（如：四边中点依次相连，所得中点四边形一定是平行四边形。），但步骤不完整或缺少依据与检查。",
+      "full": "EFGH是正方形，周长为20cm。；并能说明依据：由三角形中位线，EF=GH=AC/2=10/2=5cm，FG=HE=BD/2=10/2=5cm。；检查：四条边均为5cm，邻边垂直，周长4×5=20cm；边长等于原对角线10cm的一半，数据一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-791913fe7814_01",
+        "pattern": "看到原四边形是矩形，就认定中点四边形也是矩形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到原四边形是矩形，就认定中点四边形也是矩形。",
+        "next_move": "先比较AC、BD是否相等或垂直，再套形状结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-791913fe7814_02",
+        "pattern": "只证明EF∥GH，就说EFGH是平行四边形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只证明EF∥GH，就说EFGH是平行四边形。",
+        "next_move": "再证FG∥HE，或补证一组对边平行且相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-791913fe7814_03",
+        "pattern": "把EF=AC写成EF=2AC。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把EF=AC写成EF=2AC。",
+        "next_move": "先写EF=AC/2，再用AC=BD推出EF=FG。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.1",
+      "page": 47,
+      "book_title": "义务教育教科书·数学八年级下册",
+      "chapter_title": "第十八章 平行四边形",
+      "section_title": "18.1 平行四边形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.673,
+      "review": "mapped"
+    }
+  ]
+}

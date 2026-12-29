@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>LinKey 更新</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+    height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at 70% 0%, #123776, transparent 75%), #050921; color: #f4fbff;
+  }
+  .box { width: min(360px, 88vw); }
+  h1 { font-size: 15px; font-weight: 600; margin-bottom: 12px; }
+  #status { font-size: 12px; color: #c1dcff; margin-bottom: 8px; }
+  #hint { font-size: 11px; color: #adc9ec; margin-top: 8px; min-height: 15px; }
+  .bar { height: 8px; background: #91caff30; border-radius: 4px; overflow: hidden; }
+  .bar i {
+    display: block; height: 100%; width: 0%;
+    background: linear-gradient(90deg, #388aff, #77f1ee);
+    border-radius: 4px; transition: width .3s ease;
+  }
+  .err #status { color: #ffab89; }
+</style>
+</head>
+<body>
+  <div class="box" id="box">
+    <h1>正在更新 LinKey</h1>
+    <div id="status" role="status">准备下载…</div>
+    <div class="bar"><i id="fill"></i></div>
+    <div id="hint"></div>
+  </div>
+<script>
+  const statusEl = document.getElementById('status');
+  const hintEl = document.getElementById('hint');
+  const fill = document.getElementById('fill');
+  const box = document.getElementById('box');
+  function fmt(n) { return (n / 1024 / 1024).toFixed(1) + ' MB'; }
+  function fmtSpeed(bps) {
+    if (bps >= 1024 * 1024) return (bps / 1024 / 1024).toFixed(1) + ' MB/s';
+    return Math.max(1, Math.round(bps / 1024)) + ' KB/s';
+  }
+  function fmtEta(secs) {
+    const s = Math.round(secs);
+    if (s <= 1) return '马上就好';
+    if (s < 60) return '约 ' + s + ' 秒';
+    return '约 ' + Math.ceil(s / 60) + ' 分钟';
+  }
+  // 速度用相邻两次进度事件自己算：后端只在每 512KB 发一次事件，
+  // 比在 Rust 里维护一套状态简单，也天然是平滑过的。
+  let lastAt = 0, lastBytes = 0, smooth = 0;
+  function listenEvent(name, cb) {
+    const internals = window.__TAURI_INTERNALS__;
+    if (internals && typeof internals.invoke === "function" && typeof internals.transformCallback === "function") {
+      const handler = internals.transformCallback(cb);
+      return internals.invoke("plugin:event|listen", {
+        event: name,
+        target: { kind: "Any" },
+        handler,
+      });
+    }
+    const tauri = window.__TAURI__;
+    if (tauri && tauri.event && typeof tauri.event.listen === "function") {
+      return tauri.event.listen(name, cb);
+    }
+    return Promise.reject(new Error("Tauri IPC unavailable"));
+  }
+
+  (async () => {
+    try {
+      await listenEvent('update-progress', (e) => {
+      const p = e.payload || {};
+      if (p.phase === 'download') {
+        const what = p.label ? '正在下载' + p.label : '正在下载';
+        const now = performance.now();
+        if (lastAt && p.received > lastBytes) {
+          const inst = (p.received - lastBytes) / ((now - lastAt) / 1000);
+          smooth = smooth ? smooth * 0.7 + inst * 0.3 : inst;
+        }
+        lastAt = now; lastBytes = p.received;
+        if (p.total > 0) {
+          const pct = Math.min(100, Math.round(p.received * 100 / p.total));
+          statusEl.textContent = what + '… ' + pct + '%（' + fmt(p.received) + ' / ' + fmt(p.total) + '）';
+          fill.style.width = pct + '%';
+          // 有了速度和预计时间，用户才知道它在动、还要等多久——
+          // 之前只有一条不动的进度条，5 分钟和 5 秒钟看起来一模一样。
+          if (smooth > 0) {
+            hintEl.textContent = fmtSpeed(smooth) + ' · 预计还要 ' + fmtEta((p.total - p.received) / smooth);
+          }
+        } else {
+          statusEl.textContent = what + '… ' + fmt(p.received);
+          if (smooth > 0) hintEl.textContent = fmtSpeed(smooth);
+        }
+      } else if (p.phase === 'verify') {
+        statusEl.textContent = '下载完成，正在校验签名…';
+        hintEl.textContent = '';
+        fill.style.width = '100%';
+      } else if (p.phase === 'install') {
+        statusEl.textContent = '校验通过，正在安装。若弹出权限请求，请点「是」。';
+        hintEl.textContent = '';
+        fill.style.width = '100%';
+      } else if (p.phase === 'error') {
+        statusEl.textContent = '更新失败，详情见弹窗提示';
+        hintEl.textContent = '已下载的部分会保留，再次更新可从断点继续';
+        box.classList.add('err');
+      }
+      });
+    } catch {
+      statusEl.textContent = 'Tauri IPC 不可用，请重启应用';
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+{
+  "title": "由几何尺度确定抛物线方程：抓准p与开口方向",
+  "definition": "由焦点、准线、焦准距或曲线上一点提供的几何尺度，先定顶点、对称轴和开口方向，再把尺度换成参数p并代入相应标准式求出抛物线方程。",
+  "key_points": [
+    "先找顶点、对称轴和焦点所在侧，再决定标准式与正负号。",
+    "本册口径：y^2=2px焦点(p/2,0)，准线x=-p/2。",
+    "四种式为y^2=±2px、x^2=±2py；符号由开口定。",
+    "焦准距=p，顶点到焦点=p/2；给点时代入求p。",
+    "解出后检查p>0、焦点准线位置和已知点是否满足。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别尺度信息",
+      "detail": "读题时先圈出焦点、准线、焦准距、顶点和已知点。把它们按“位置信息”和“长度信息”分类，避免一上来乱套公式。",
+      "visual": "flow",
+      "id": "step_sxp-math-0e8372ffbb3f_01"
+    },
+    {
+      "step": "确定标准式",
+      "detail": "若顶点在原点、轴在坐标轴上，就看焦点在顶点哪侧：右、左、上、下分别对应四种标准式，开口方向决定符号。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0e8372ffbb3f_02"
+    },
+    {
+      "step": "换算参数p",
+      "detail": "把长度信息换成参数：焦准距=p，顶点到焦点=p/2；若已知焦点坐标，就令对应坐标等于±p/2。",
+      "visual": "formula",
+      "id": "step_sxp-math-0e8372ffbb3f_03"
+    },
+    {
+      "step": "代入点求p",
+      "detail": "若给已知点，先按选定标准式设方程，再代入点坐标；含p的方程先移项、合并、化系数，最后求p。",
+      "visual": "formula",
+      "id": "step_sxp-math-0e8372ffbb3f_04"
+    },
+    {
+      "step": "回代检验",
+      "detail": "回代检验：p必须为正，焦点与准线距离应等于p，已知点代入应使左右相等；草图方向也要一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-0e8372ffbb3f_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把y^2=2px的焦点直接写成(p,0)。",
+      "why": "把另一种参数写法y^2=4ax中的a与本册的p混在一起。",
+      "fix": "记本册口径：焦点横坐标为p/2，准线为x=-p/2。",
+      "id": "mistake_sxp-math-0e8372ffbb3f_01"
+    },
+    {
+      "wrong": "看到焦准距为2，就写成y^2=2x。",
+      "why": "把焦准距与方程右侧系数混淆；右侧系数应是2p。",
+      "fix": "若开口向右，先写p=2，再代入y^2=2px，右侧系数为4。",
+      "id": "mistake_sxp-math-0e8372ffbb3f_02"
+    },
+    {
+      "wrong": "只知道焦点在x轴，就随意选y^2=2px。",
+      "why": "没有用准线或焦点相对顶点的位置判断开口。",
+      "fix": "先画草图，焦点在顶点右侧取正号，在左侧取负号。",
+      "id": "mistake_sxp-math-0e8372ffbb3f_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找顶点、对称轴和焦点所在侧，把开口方向定下来。",
+    "把几何长度翻成参数：焦准距对应p，顶点到焦点对应p/2。",
+    "标准式确定后代入已知点；含p时先移项、合并、化系数，再求p。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：顶点在原点，焦点为F(5,0)，准线为x=-5，求抛物线的标准方程。",
+      "answer": "y^2=20x",
+      "steps": [
+        "焦点与准线关于原点对称，顶点是原点；焦点在x轴正半轴，开口向右。",
+        "设y^2=2px(p>0)。由焦点横坐标p/2=5，两边同乘2得p=10。",
+        "代入系数2p=20，所以方程为y^2=20x。"
+      ],
+      "check": "此时焦点为(5,0)，准线为x=-5，距离为10=p；取通径端点(5,10)，代入得100=20×5，成立。",
+      "variants": [
+        "焦点是F(-4,0)，准线x=4。（答案：y^2=-16x）",
+        "焦点到准线距离是7，开口向右，顶点在原点。（答案：y^2=14x）"
+      ],
+      "id": "example_sxp-math-0e8372ffbb3f_01"
+    },
+    {
+      "question": "自编题：顶点在原点，对称轴为y轴，焦点为F(0,-3)，求抛物线的标准方程。",
+      "answer": "x^2=-12y",
+      "steps": [
+        "焦点在y轴负半轴，开口向下，标准式选x^2=-2py(p>0)。",
+        "由焦点纵坐标-p/2=-3，两边同乘-2得p=6。",
+        "代入2p=12，得方程为x^2=-12y。"
+      ],
+      "check": "准线为y=3，焦点到准线距离为6=p；点(6,-3)代入：36=-12×(-3)，成立。",
+      "variants": [
+        "焦点(0,2)，准线y=-2。（答案：x^2=8y）",
+        "焦点(0,-1/2)，顶点原点。（答案：x^2=-2y）"
+      ],
+      "id": "example_sxp-math-0e8372ffbb3f_02"
+    },
+    {
+      "question": "自编题：顶点在原点，焦点在x轴正半轴，抛物线经过A(4,6)，求标准方程。",
+      "answer": "y^2=9x",
+      "steps": [
+        "焦点在x轴正半轴，标准式设为y^2=2px(p>0)。",
+        "把A(4,6)代入：6^2=2p×4，即36=8p。",
+        "由36=8p，移项得36-8p=0，合并为-8p=-36，化系数得p=9/2。",
+        "因为2p=9，所以方程为y^2=9x。"
+      ],
+      "check": "由p=9/2得焦点(9/4,0)，准线x=-9/4；A代入：36=9×4，成立。",
+      "variants": [
+        "焦点在x轴负半轴，且过点(-2,4)。（答案：y^2=-8x）",
+        "焦点在y轴正半轴，且过点(6,3)。（答案：x^2=12y）"
+      ],
+      "id": "example_sxp-math-0e8372ffbb3f_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<抛物线的标准方程与性质>、<普通高中教科书数学选择性必修第一册第三章圆锥曲线的方程3.3抛物线>",
+  "id": "sxp-math-0e8372ffbb3f",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.3 抛物线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:15:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.3",
+        "section_title": "3.3 抛物线",
+        "pages": [
+          135,
+          154
+        ],
+        "score": 3.635,
+        "quote": "(1)(2)图3.3-3解: 如图 3.3-3 (2), 在接收天线的轴截面所在平面内建立直角坐标系, 使接收天线的顶点 (即抛物线的顶点) 与原点重合, 焦点在 $x$ 轴上.设抛物线的标准方程是  $ y^{2}=2px $  (p>0). 由已知条件得，点 A 的坐标是 (1, 2.4)，代入方程，得（p.137）练习1. 根据下列条件写出抛物线的标准方程：(1) 焦点是  $ F(3, 0) $ ;(2) 准线方程是  $ x = -\\frac{1}{4} $ ;(3) 焦点到准线的距离是 2.2. 求下列…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.2",
+        "section_title": "3.2 双曲线",
+        "pages": [
+          123,
+          134
+        ],
+        "score": 1.302,
+        "quote": "双曲线的离心率刻画了双曲线的“张口”大小.例 3 求双曲线  $ 9y^{2}-16x^{2}=144 $  的实半轴长和虚半轴长、焦点坐标、离心率、渐近线方程.解：把双曲线的方程 $9y^{2} - 16x^{2} = 144$ 化为标准方程（p.129）(2) 焦点在 y 轴上，焦距是 16， $ e=\\frac{4}{3} $ .3. 对称轴都在坐标轴上的等轴双曲线的一个焦点是 $F_{1}(-6,0)$，求双曲线的标准方程和渐近线方程。4. 双曲线的渐近线方程是 $y = \\pm 2x$，虚轴长为 4，求双…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找顶点、对称轴和焦点所在侧，再决定标准式与正负号。",
+    "能在题目情境中运用：本册口径：y^2=2px焦点(p/2,0)，准线x=-p/2。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：顶点在原点，焦点为F(5,0)，准线为x=-5，求抛物线的标准方程。",
+    "response_levels": {
+      "gap": "出现典型错误：把y^2=2px的焦点直接写成(p,0)。（原因：把另一种参数写法y^2=4ax中的a与本册的p混在一起。）",
+      "partial": "能复述部分结论（如：先找顶点、对称轴和焦点所在侧，再决定标准式与正负号。），但步骤不完整或缺少依据与检查。",
+      "full": "y^2=20x；并能说明依据：焦点与准线关于原点对称，顶点是原点；焦点在x轴正半轴，开口向右。；检查：此时焦点为(5,0)，准线为x=-5，距离为10=p；取通径端点(5,10)，代入得100=20×5，成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0e8372ffbb3f_01",
+        "pattern": "把y^2=2px的焦点直接写成(p,0)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把y^2=2px的焦点直接写成(p,0)。",
+        "next_move": "记本册口径：焦点横坐标为p/2，准线为x=-p/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0e8372ffbb3f_02",
+        "pattern": "看到焦准距为2，就写成y^2=2x。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：看到焦准距为2，就写成y^2=2x。",
+        "next_move": "若开口向右，先写p=2，再代入y^2=2px，右侧系数为4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0e8372ffbb3f_03",
+        "pattern": "只知道焦点在x轴，就随意选y^2=2px。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只知道焦点在x轴，就随意选y^2=2px。",
+        "next_move": "先画草图，焦点在顶点右侧取正号，在左侧取负号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.3",
+      "page": 135,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.3 抛物线",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.635,
+      "review": "mapped"
+    }
+  ]
+}

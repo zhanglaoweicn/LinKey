@@ -1,0 +1,187 @@
+{
+  "title": "棱锥的平行截面与棱台：用相似比看截面与棱台",
+  "definition": "用平行于棱锥底面的平面截棱锥，截面与底面相似；截去顶部小棱锥后余下的部分叫棱台，其上下底面平行且相似。",
+  "key_points": [
+    "平行底面截棱锥，所得截面与底面相似。",
+    "对应边比、侧棱比和高比统一记为相似比 k。",
+    "面积比等于相似比的平方，边长比别与面积比混。",
+    "棱台由棱锥截得，侧棱延长交于原顶点。",
+    "判断棱台时，优先看是否由棱锥平行截面截得。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：观察截法",
+      "detail": "画三棱锥 S-ABC，在 SA、SB、SC 上取 A′、B′、C′，使截面 A′B′C′∥底面 ABC。让学生指出顶点、小棱锥和剩余台体。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-a8588c832b8d_01"
+    },
+    {
+      "step": "第2步：转成立面图",
+      "detail": "看侧面三角形 SAB：A′B′∥AB，所以△SA′B′∽△SAB；同理可得三个侧棱方向上的比值相同。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a8588c832b8d_02"
+    },
+    {
+      "step": "第3步：统一相似比",
+      "detail": "统一记小棱锥与原棱锥的相似比 k=SA′/SA=SB′/SB=SC′/SC，也等于顶点到截面距离与原高之比。",
+      "visual": "formula",
+      "id": "step_sxp-math-a8588c832b8d_03"
+    },
+    {
+      "step": "第4步：得到面积关系",
+      "detail": "由△A′B′C′∽△ABC，得 A′B′/AB=k；面积比 S截/S底=k²，强调面积按平方缩放。",
+      "visual": "formula",
+      "id": "step_sxp-math-a8588c832b8d_04"
+    },
+    {
+      "step": "第5步：认识棱台",
+      "detail": "截去小棱锥 S-A′B′C′，剩余部分即棱台 ABC-A′B′C′；其上下底平行相似，侧棱延长回到顶点 S。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-a8588c832b8d_05"
+    },
+    {
+      "step": "第6步：归纳解题流程",
+      "detail": "解题按流程走：确认截面平行底面→找对应点→求 k→按一次方求边、二次方求面积→回看单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-a8588c832b8d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到上下底面平行，就判定该几何体是棱台。",
+      "why": "棱台还要求由棱锥用平行底面的平面截得，侧棱延长应共点。",
+      "fix": "先找原顶点或延长侧棱，再核对上下底对应边是否平行且成比例。",
+      "id": "mistake_sxp-math-a8588c832b8d_01"
+    },
+    {
+      "wrong": "把面积比也写成 k。",
+      "why": "面积是二维量，线性尺寸放大 k 倍，面积放大 k² 倍。",
+      "fix": "先求边长比 k，再平方得到面积比。",
+      "id": "mistake_sxp-math-a8588c832b8d_02"
+    },
+    {
+      "wrong": "把 SP:PA 直接当作小棱锥与原棱锥的相似比。",
+      "why": "SP 是顶点到截面的侧棱段，PA 是台体侧棱段，分母应是 SA。",
+      "fix": "先化 SA=SP+PA，再取 SP/SA。",
+      "id": "mistake_sxp-math-a8588c832b8d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把立体图拆成经过顶点和对应边的一两个三角形。",
+    "方法：利用截面平行底面得到对应边平行，再找相似三角形。",
+    "关键步：统一从顶点写小段与整段的比，面积问题再平方。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：三棱锥 S-ABC 中，平面 PQR 平行底面 ABC，P、Q、R 分别在 SA、SB、SC 上，且 SP:PA=2:3。求截面 PQR 与底面 ABC 的相似比和面积比。",
+      "answer": "相似比为 2:5，面积比为 4:25。",
+      "steps": [
+        "由 SP:PA=2:3，得 SA=SP+PA，共 5 份，所以 SP/SA=2/5。",
+        "因 PQR∥ABC，截面与底面相似，且对应边比等于 SP/SA。",
+        "所以 PQR 与 ABC 的相似比为 2:5。",
+        "面积比为 (2/5)²=4/25。"
+      ],
+      "check": "相似比小于 1，面积比 4/25=0.16 更小，符合截面面积小于底面；比值为面积比，无量纲。",
+      "variants": [
+        "若 SP:PA=3:1，求截面与底面的相似比和面积比（答案：3:4；9:16）。",
+        "若截面与底面面积比为 1:9，求 SP:SA 和 SP:PA（答案：1:3；1:2）。"
+      ],
+      "id": "example_sxp-math-a8588c832b8d_01"
+    },
+    {
+      "question": "自编题：四棱锥 S-ABCD 中，平行于底面的截面 EFGH 截得棱台 ABCD-EFGH，E、F、G、H 分别在 SA、SB、SC、SD 上。原棱锥的高为 12 cm，顶点 S 到截面的高为 9 cm，底面 ABCD 面积为 80 cm²。求截面 EFGH 的面积，并求 AE:SA。",
+      "answer": "截面面积为 45 cm²，AE:SA=1:4。",
+      "steps": [
+        "设小棱锥与原棱锥的线性比为 k。平行截面下，k=9/12=3/4。",
+        "截面 EFGH 与底面 ABCD 相似，面积比为 k²=(3/4)²=9/16。",
+        "所以 S_EFGH=80×9/16=45 cm²。",
+        "AE=SA-SE，故 AE/SA=1-SE/SA=1-3/4=1/4，即 AE:SA=1:4。"
+      ],
+      "check": "45 cm² 小于 80 cm²，符合截面在上、底面在下；SE/SA=3/4 与 AE/SA=1/4 相加为 1，长度分割合理。",
+      "variants": [
+        "若原高 10 cm，顶点到截面高 6 cm，底面积 50 cm²，求截面面积与 AE:SA（答案：18 cm²；2:5）。",
+        "若截面面积为 28 cm²、底面积为 63 cm²，求 SE:SA（答案：2:3）。"
+      ],
+      "id": "example_sxp-math-a8588c832b8d_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据立体几何初步中基本立体图形的结构特征条目、必修第二册第13章立体几何初步·13.1 基本立体图形目录",
+  "id": "sxp-math-a8588c832b8d",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.1 基本立体图形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:06:34",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平行底面截棱锥，所得截面与底面相似。",
+    "能在题目情境中运用：对应边比、侧棱比和高比统一记为相似比 k。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：三棱锥 S-ABC 中，平面 PQR 平行底面 ABC，P、Q、R 分别在 SA、SB、SC 上，且 SP:PA=2:3。求截面 PQR 与底面 ABC 的相似比和面积比。",
+    "response_levels": {
+      "gap": "出现典型错误：看到上下底面平行，就判定该几何体是棱台。（原因：棱台还要求由棱锥用平行底面的平面截得，侧棱延长应共点。）",
+      "partial": "能复述部分结论（如：平行底面截棱锥，所得截面与底面相似。），但步骤不完整或缺少依据与检查。",
+      "full": "相似比为 2:5，面积比为 4:25。；并能说明依据：由 SP:PA=2:3，得 SA=SP+PA，共 5 份，所以 SP/SA=2/5。；检查：相似比小于 1，面积比 4/25=0.16 更小，符合截面面积小于底面；比值为面积比，无量纲。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a8588c832b8d_01",
+        "pattern": "看到上下底面平行，就判定该几何体是棱台。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到上下底面平行，就判定该几何体是棱台。",
+        "next_move": "先找原顶点或延长侧棱，再核对上下底对应边是否平行且成比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a8588c832b8d_02",
+        "pattern": "把面积比也写成 k。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把面积比也写成 k。",
+        "next_move": "先求边长比 k，再平方得到面积比。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a8588c832b8d_03",
+        "pattern": "把 SP:PA 直接当作小棱锥与原棱锥的相似比。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 SP:PA 直接当作小棱锥与原棱锥的相似比。",
+        "next_move": "先化 SA=SP+PA，再取 SP/SA。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

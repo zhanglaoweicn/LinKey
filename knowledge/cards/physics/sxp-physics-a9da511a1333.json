@@ -1,0 +1,207 @@
+{
+  "title": "磁通量与投影面积：先找法线再投影",
+  "definition": "磁通量是描述穿过某一面的磁场多少的量，大小等于磁感应强度B与该面在垂直磁场方向上的投影面积S⊥的乘积，单位Wb。",
+  "key_points": [
+    "磁通量Φ=B S⊥，其中S⊥是受磁面在垂直磁场方向上的投影面积。",
+    "若θ为磁场B与面法线的夹角，则S⊥=S cosθ，Φ=B S cosθ。",
+    "若α为平面与磁场B的夹角，则S⊥=S sinα，别与法线角混用。",
+    "平面垂直B时磁通量最大为BS；平面平行B时磁通量为0。",
+    "先换单位：1 Wb=1 T·m²，cm²要化为m²再代入。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨对象",
+      "detail": "先用流程图定位三件事：磁场方向、受磁面的面积、题目给的是平面角还是法线角；再决定直接乘还是先投影。",
+      "visual": "flow",
+      "id": "step_sxp-physics-a9da511a1333_01"
+    },
+    {
+      "step": "作投影",
+      "detail": "画一个倾斜平面，把它的边界沿磁场方向压到垂直磁场的平面上，得到投影面积；磁场线穿过越多，磁通量越大。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-a9da511a1333_02"
+    },
+    {
+      "step": "建公式",
+      "detail": "用θ表示B与面法线夹角，可写Φ=B S cosθ；若题目给的是平面与B的夹角α，则换成Φ=B S sinα。",
+      "visual": "formula",
+      "id": "step_sxp-physics-a9da511a1333_03"
+    },
+    {
+      "step": "查单位",
+      "detail": "把面积统一成m²、磁感应强度用T，乘积单位自然为Wb；角度只影响有效投影面积，不改变面积本身。",
+      "visual": "table",
+      "id": "step_sxp-physics-a9da511a1333_04"
+    },
+    {
+      "step": "做检验",
+      "detail": "代数值后用边界检查：平面越接近垂直B，Φ越接近BS；越接近平行B，Φ越接近0。",
+      "visual": "flow",
+      "id": "step_sxp-physics-a9da511a1333_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把平面与磁场的夹角直接当θ，写成Φ=B S cosθ。",
+      "why": "θ在公式中对应面法线与B的夹角，平面角与法线角互余。",
+      "fix": "先标出法线；若给平面角α，改用Φ=B S sinα。",
+      "id": "mistake_sxp-physics-a9da511a1333_01"
+    },
+    {
+      "wrong": "把300 cm²直接代入Φ=BS，结果写成60 Wb之类。",
+      "why": "面积单位未换成m²，T·cm²不是Wb，数值会放大很多倍。",
+      "fix": "先算300 cm²=300×10^-4 m²=3.0×10^-2 m²，再代入。",
+      "id": "mistake_sxp-physics-a9da511a1333_02"
+    },
+    {
+      "wrong": "认为线圈平面越平行磁场，穿过磁感线越多，磁通量越大。",
+      "why": "把实际面积和有效投影面积混淆。",
+      "fix": "看成压到垂直磁场方向的影子；平面平行B时投影面积为0。",
+      "id": "mistake_sxp-physics-a9da511a1333_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找磁场方向和受磁面，确认题目给的是平面与B的角，还是法线与B的角。",
+    "把实际面积投影到垂直磁场的平面上，用磁感应强度乘投影面积建立式子。",
+    "统一面积单位为m²，判断该用sin还是cos，再代入乘积，并用最大为零边界核对思路。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：匀强磁场磁感应强度为0.20 T，一个矩形线圈面积为300 cm²，线圈平面与磁场方向垂直，求穿过线圈的磁通量。",
+      "answer": "6.0×10^-3 Wb",
+      "steps": [
+        "面积先换国际单位：S=300 cm²=300×10^-4 m²=3.0×10^-2 m²。",
+        "平面垂直B，投影面积S⊥=S。",
+        "代入Φ=B S⊥=0.20×3.0×10^-2=6.0×10^-3 Wb。"
+      ],
+      "check": "单位核对：T·m²=Wb；边界核对：此时投影面积最大，结果等于B S=6.0×10^-3 Wb。",
+      "variants": [
+        "若面积改为150 cm²、B仍为0.20 T且平面垂直B，求Φ。（3.0×10^-3 Wb）",
+        "若把同一线圈平面转成与B平行，求Φ。（0）"
+      ],
+      "id": "example_sxp-physics-a9da511a1333_01"
+    },
+    {
+      "question": "自编题：匀强磁场磁感应强度为0.40 T，正方形线框面积为0.050 m²，线框平面与磁场方向成30°角，求磁通量。",
+      "answer": "1.0×10^-2 Wb",
+      "steps": [
+        "题中给的是平面与B的夹角α=30°，面法线与B的夹角θ=60°。",
+        "投影面积S⊥=S sinα=0.050×sin30°=0.025 m²。",
+        "代入Φ=B S⊥=0.40×0.025=1.0×10^-2 Wb。"
+      ],
+      "check": "单位核对：B用T、S⊥用m²，乘积为Wb；大小核对：Φ小于BS=2.0×10^-2 Wb，符合倾斜后投影变小。",
+      "variants": [
+        "若线框平面与B成60°，其他不变，求Φ。（1.7×10^-2 Wb）",
+        "若线框平面与B平行，其他不变，求Φ。（0）",
+        "若线框平面与B垂直，其他不变，求Φ。（2.0×10^-2 Wb）"
+      ],
+      "id": "example_sxp-physics-a9da511a1333_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据电磁场与电磁波初步、普通高中教科书·物理必修第三册·第十三章 电磁感应与电磁波初步",
+  "id": "sxp-physics-a9da511a1333",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十一章 电磁场与电磁波初步 · 第三节 磁通量 电磁感应现象",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:51:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十三章 电磁感应与电磁波初步",
+        "section_id": "pep_physics_bx3:5.1",
+        "section_title": "第十三章 电磁感应与电磁波初步",
+        "pages": [
+          108,
+          143
+        ],
+        "score": 1.652,
+        "quote": "圈之间的匀强磁场中，S1和S2两处磁感线的疏密不同，这种不同是如何体现的呢？如果在S1和S2处，在垂直于纸面方向取同样的面积，B穿过相同面积磁感线条数多的就密，磁感应强度就大。设在磁感应强度为B的匀强磁场中，有一个与磁场方向垂直的平面，面积为S（图13.2-5），我们把B与S的乘积 S1 S2（p.116）的方向的投影面积S′与B 的乘积表示磁通量。SB BS Sĉ图13.2-5 磁通量 图13.2-6 平面与B不垂直时的磁通量在国际单位制中，磁通量的单位是韦伯（weber），简称韦，符号是Wb。（p.116）1…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：磁通量Φ=B S⊥，其中S⊥是受磁面在垂直磁场方向上的投影面积。",
+    "能在题目情境中运用：若θ为磁场B与面法线的夹角，则S⊥=S cosθ，Φ=B S cosθ。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：匀强磁场磁感应强度为0.20 T，一个矩形线圈面积为300 cm²，线圈平面与磁场方向垂直，求穿过线圈的磁通量。",
+    "response_levels": {
+      "gap": "出现典型错误：把平面与磁场的夹角直接当θ，写成Φ=B S cosθ。（原因：θ在公式中对应面法线与B的夹角，平面角与法线角互余。）",
+      "partial": "能复述部分结论（如：磁通量Φ=B S⊥，其中S⊥是受磁面在垂直磁场方向上的投影面积。），但步骤不完整或缺少依据与检查。",
+      "full": "6.0×10^-3 Wb；并能说明依据：面积先换国际单位：S=300 cm²=300×10^-4 m²=3.0×10^-2 m²。；检查：单位核对：T·m²=Wb；边界核对：此时投影面积最大，结果等于B S=6.0×10^-3 Wb。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-a9da511a1333_01",
+        "pattern": "把平面与磁场的夹角直接当θ，写成Φ=B S cosθ。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把平面与磁场的夹角直接当θ，写成Φ=B S cosθ。",
+        "next_move": "先标出法线；若给平面角α，改用Φ=B S sinα。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-a9da511a1333_02",
+        "pattern": "把300 cm²直接代入Φ=BS，结果写成60 Wb之类。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把300 cm²直接代入Φ=BS，结果写成60 Wb之类。",
+        "next_move": "先算300 cm²=300×10^-4 m²=3.0×10^-2 m²，再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-a9da511a1333_03",
+        "pattern": "认为线圈平面越平行磁场，穿过磁感线越多，磁通量越大。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：认为线圈平面越平行磁场，穿过磁感线越多，磁通量越大。",
+        "next_move": "看成压到垂直磁场方向的影子；平面平行B时投影面积为0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:5.1",
+      "page": 116,
+      "quote": "1 Wb ＝ 1 T·m2Φ从Φ＝ BS可以得出B＝S ，这表示磁感应强度的大小等于穿过垂直磁场方向的单位面积的磁通量。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.38
+    }
+  ]
+}

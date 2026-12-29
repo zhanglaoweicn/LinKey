@@ -1,0 +1,219 @@
+{
+  "title": "科学记数法表示：定a、数位移、定指数",
+  "definition": "把一个绝对值大于10的数写成 a×10^n（1≤|a|<10，n为正整数）的形式，叫作科学记数法表示。",
+  "key_points": [
+    "先定a：小数点向左移，使整数部分只剩一位非零数字。",
+    "再定n：小数点移动几位，指数n就是几。",
+    "可用整数位数减1核对指数，避免多数或少数一位。",
+    "负数先取绝对值表示，再在a前添负号，负号不参与指数。",
+    "写完检查1≤|a|<10且n为正整数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "复习10的幂与位值",
+      "detail": "10^1=10，10^2=100，10^3=1000；每乘一个10，数就扩大10倍，末尾多一个0。",
+      "visual": "formula",
+      "id": "step_math-j3-c02-kp13_01"
+    },
+    {
+      "step": "把小数点左移定a",
+      "detail": "看原数的整数部分，把小数点向左移到最高位数字后，只留一位非零数字，得到a。例如6800000→6.8。",
+      "visual": "labeled",
+      "id": "step_math-j3-c02-kp13_02"
+    },
+    {
+      "step": "数移动位数定n",
+      "detail": "小数点从原位置移到新位置，移动了几位，指数n就是几；也可用“整数位数减1”核对。",
+      "visual": "flow",
+      "id": "step_math-j3-c02-kp13_03"
+    },
+    {
+      "step": "负数的写法",
+      "detail": "负数的绝对值按上面处理，最后在a前加负号；负号只改变符号，不改变指数。",
+      "visual": "formula",
+      "id": "step_math-j3-c02-kp13_04"
+    },
+    {
+      "step": "还原检验",
+      "detail": "把a的小数点向右移n位，看是否回到原数；也可用10的幂表示的量级帮助检查。",
+      "visual": "number-line",
+      "id": "step_math-j3-c02-kp13_05"
+    },
+    {
+      "step": "规范检查",
+      "detail": "检查1≤|a|<10；若a≥10或|a|<1，说明小数点位置或指数有误，需要调整。",
+      "visual": "table",
+      "id": "step_math-j3-c02-kp13_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把6800000写成68×10^5。",
+      "why": "a没有满足1≤|a|<10，小数点少移了一位。",
+      "fix": "把a调整到6.8，指数相应改为6。",
+      "id": "mistake_math-j3-c02-kp13_01"
+    },
+    {
+      "wrong": "把3050000写成3.05×10^5。",
+      "why": "把移动位数当成整数位数，导致指数少1。",
+      "fix": "用整数位数减1核对，指数应为6。",
+      "id": "mistake_math-j3-c02-kp13_02"
+    },
+    {
+      "wrong": "把-3050000写成-3.05×10^{-6}。",
+      "why": "把负号与指数方向混淆，误以为负号要影响指数。",
+      "fix": "负数先取绝对值表示，再在a前添负号，指数仍为正整数。",
+      "id": "mistake_math-j3-c02-kp13_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看这个数的绝对值有多大，判断它该用10的几次幂来压缩。",
+    "把小数点向左移动，使整数部分只剩一位非零数字，并记下移动了几位。",
+    "写完检查a的绝对值是否在1到10之间，再用整数位数减1核对指数；负号只放在a前。"
+  ],
+  "example_problems": [
+    {
+      "question": "用科学记数法表示 6 800 000。",
+      "answer": "6.8×10^6",
+      "steps": [
+        "原数为6800000，整数部分有7位。",
+        "小数点从末尾向左移6位，得到a=6.8。",
+        "指数n=7-1=6，所以写作6.8×10^6。"
+      ],
+      "check": "6.8×10^6=6.8×1000000=6800000，与原数相等；且1≤6.8<10。",
+      "variants": [
+        "用科学记数法表示 30 500 000。（3.05×10^7）",
+        "把 2.4×10^5 还原成原数。（240000）"
+      ],
+      "id": "example_math-j3-c02-kp13_01"
+    },
+    {
+      "question": "用科学记数法表示 -3 050 000。",
+      "answer": "-3.05×10^6",
+      "steps": [
+        "取绝对值3050000，整数部分有7位。",
+        "小数点向左移6位，得到3.05。",
+        "指数n=7-1=6；负数在a前加负号，得-3.05×10^6。"
+      ],
+      "check": "-3.05×10^6=-3.05×1000000=-3050000；|a|=3.05在1与10之间。",
+      "variants": [
+        "用科学记数法表示 -720 000。（-7.2×10^5）",
+        "把 -1.008×10^7 还原。（-10080000）"
+      ],
+      "id": "example_math-j3-c02-kp13_02"
+    },
+    {
+      "question": "把 4.2×10^5 还原成原数。",
+      "answer": "420000",
+      "steps": [
+        "指数是5，表示小数点要向右移动5位。",
+        "4.2的小数点右移1位得42，右移2位得420，继续右移5位得420000。",
+        "所以原数是420000。"
+      ],
+      "check": "4.2×10^5=4.2×100000=420000；a=4.2满足1≤a<10。",
+      "variants": [
+        "把 3.06×10^4 还原。（30600）",
+        "把 5.07×10^6 还原。（5070000）"
+      ],
+      "id": "example_math-j3-c02-kp13_03"
+    }
+  ],
+  "visual_needs": [
+    "number-line",
+    "formula",
+    "flow",
+    "table",
+    "labeled"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）数与代数领域相关要求、人教版七年级上册第一章《有理数》目录",
+  "id": "math-j3-c02-kp13",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "有理数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:23",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定a：小数点向左移，使整数部分只剩一位非零数字。",
+    "能在题目情境中运用：再定n：小数点移动几位，指数n就是几。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用科学记数法表示 6 800 000。",
+    "response_levels": {
+      "gap": "出现典型错误：把6800000写成68×10^5。（原因：a没有满足1≤|a|<10，小数点少移了一位。）",
+      "partial": "能复述部分结论（如：先定a：小数点向左移，使整数部分只剩一位非零数字。），但步骤不完整或缺少依据与检查。",
+      "full": "6.8×10^6；并能说明依据：原数为6800000，整数部分有7位。；检查：6.8×10^6=6.8×1000000=6800000，与原数相等；且1≤6.8<10。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c02-kp13_01",
+        "pattern": "把6800000写成68×10^5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把6800000写成68×10^5。",
+        "next_move": "把a调整到6.8，指数相应改为6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c02-kp13_02",
+        "pattern": "把3050000写成3.05×10^5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把3050000写成3.05×10^5。",
+        "next_move": "用整数位数减1核对，指数应为6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c02-kp13_03",
+        "pattern": "把-3050000写成-3.05×10^{-6}。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把-3050000写成-3.05×10^{-6}。",
+        "next_move": "负数先取绝对值表示，再在a前添负号，指数仍为正整数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 48,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第一章 有理数",
+      "section_title": "１．５有理数的乘方",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.139,
+      "review": "mapped"
+    }
+  ]
+}

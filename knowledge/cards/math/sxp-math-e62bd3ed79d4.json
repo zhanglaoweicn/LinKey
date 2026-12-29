@@ -1,0 +1,231 @@
+{
+  "title": "y=ax²的图象与系数a：看符号、比宽窄",
+  "definition": "函数 y=ax²（a≠0）的图象是以原点为顶点、y轴为对称轴的抛物线，a的正负决定开口方向，|a|的大小决定开口宽窄。",
+  "key_points": [
+    "a>0：开口向上，原点是最低点，两侧关于y轴对称。",
+    "a<0：开口向下，原点是最高点，除原点外函数值为负。",
+    "同一x处，|a|越大，|y|越大，图象越靠近y轴、开口越窄。",
+    "画图常取关于0对称的x值，先列表再描点，连线要平滑。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察结构",
+      "detail": "先确认 y=ax² 中 a≠0，x只以平方出现，所以x与-x的函数值相同，图象天然关于y轴对称。",
+      "visual": "formula",
+      "id": "step_sxp-math-e62bd3ed79d4_01"
+    },
+    {
+      "step": "取点画图",
+      "detail": "选x=-2,-1,0,1,2列表求值；点左右成对出现，描点后用平滑曲线连接，初步看出顶点在原点。",
+      "visual": "table",
+      "id": "step_sxp-math-e62bd3ed79d4_02"
+    },
+    {
+      "step": "判定开口",
+      "detail": "看a的符号：a>0时除x=0外y>0，曲线向上张开；a<0时除x=0外y<0，曲线向下张开。",
+      "visual": "plot",
+      "id": "step_sxp-math-e62bd3ed79d4_03"
+    },
+    {
+      "step": "确认顶点",
+      "detail": "由x²≥0可知：a>0时y≥0，原点最小；a<0时y≤0，原点最大，顶点都是原点。",
+      "visual": "formula",
+      "id": "step_sxp-math-e62bd3ed79d4_04"
+    },
+    {
+      "step": "比较宽窄",
+      "detail": "固定同一个非零x，|y|=|a|x²；|a|越大，点离x轴越远，所以开口越窄。",
+      "visual": "flow",
+      "id": "step_sxp-math-e62bd3ed79d4_05"
+    },
+    {
+      "step": "归纳口诀",
+      "detail": "审题按‘符号定方向、绝对值定宽窄、对称性定点对’三句话判断，再用特殊点复核。",
+      "visual": "flow",
+      "id": "step_sxp-math-e62bd3ed79d4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到a=-3，就说开口向上，因为负号要取绝对值。",
+      "why": "开口方向由a的正负决定，不由|a|决定。",
+      "fix": "先圈出a的符号：a为负就开口向下，a为正就开口向上。",
+      "id": "mistake_sxp-math-e62bd3ed79d4_01"
+    },
+    {
+      "wrong": "认为|a|越大，抛物线开口越宽。",
+      "why": "把纵向拉伸理解反了；同一非零x处，|a|越大，|y|越大，点离x轴越远。",
+      "fix": "用同一x值代值比较，记住‘绝对值大，开口窄’。",
+      "id": "mistake_sxp-math-e62bd3ed79d4_02"
+    },
+    {
+      "wrong": "画y=-2x²时把顶点写成(0,-2)。",
+      "why": "把系数误当成常数项；当x=0时，y=a×0²=0。",
+      "fix": "求顶点先代x=0；本类函数顶点都是原点。",
+      "id": "mistake_sxp-math-e62bd3ed79d4_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着画完整图象，盯住解析式里a的正负和绝对值。",
+    "取几组互为相反数的x值代入，观察点的位置和左右对应关系。",
+    "比较同一非零x对应的|y|大小，再判断曲线离y轴的远近；最后用x=0核对顶点。"
+  ],
+  "example_problems": [
+    {
+      "question": "不画图，比较 y=3x² 与 y=-1/2x² 的开口方向、顶点、对称轴和开口宽窄。",
+      "answer": "y=3x²：开口向上，顶点(0,0)，对称轴是y轴；y=-1/2x²：开口向下，顶点(0,0)，对称轴是y轴；y=3x²开口更窄。",
+      "steps": [
+        "y=3x²中a=3>0，且x=0时y=0，所以开口向上，顶点为(0,0)，对称轴为y轴。",
+        "y=-1/2x²中a=-1/2<0，且x=0时y=0，所以开口向下，顶点为(0,0)，对称轴为y轴。",
+        "比较宽窄只看|a|：|3|=3，|-1/2|=1/2，3>1/2，所以y=3x²的开口更窄。"
+      ],
+      "check": "取x=2验算：两函数值的绝对值分别为12和2，前者对应|a|更大、开口更窄；x=0时两函数值均为0，顶点判断一致。",
+      "variants": [
+        "y=-4x²的开口方向和顶点分别是什么？（开口向下，顶点为(0,0)）",
+        "y=0.2x²与y=0.6x²哪个开口更窄？（y=0.6x²）"
+      ],
+      "id": "example_sxp-math-e62bd3ed79d4_01"
+    },
+    {
+      "question": "已知 y=ax² 的图象经过点(2,-12)，求a，并写出函数的开口方向和顶点。",
+      "answer": "a=-3，函数为y=-3x²；开口向下，顶点为(0,0)。",
+      "steps": [
+        "把点(2,-12)代入y=ax²，得-12=a·2²=4a。",
+        "两边同除以4，得a=-3，函数式为y=-3x²。",
+        "因为a=-3<0，所以图象开口向下；x=0时y=0，所以顶点为(0,0)。"
+      ],
+      "check": "把x=2代回y=-3x²，得-3×4=-12，与已知点一致；a<0与开口向下相符。",
+      "variants": [
+        "y=ax²经过点(3,18)，求a。（a=2）",
+        "y=ax²经过点(-1,-5)，求a。（a=-5）"
+      ],
+      "id": "example_sxp-math-e62bd3ed79d4_02"
+    },
+    {
+      "question": "对于 y=-2x²，点A(-1,y1)、B(2,y2)、C(0,y3)在图象上，比较y1、y2、y3的大小。",
+      "answer": "y3>y1>y2。",
+      "steps": [
+        "代入x=-1，得y1=-2×(-1)²=-2。",
+        "代入x=2，得y2=-2×2²=-8；代入x=0，得y3=0。",
+        "比较-2、-8、0，得0>-2>-8，所以y3>y1>y2。"
+      ],
+      "check": "(-1)²=1，2²=4，乘-2后为-2、-8；a<0时x=0处最大，与结果一致。",
+      "variants": [
+        "y=2x²中x=-3与x=3的函数值有什么关系？（相等，均为18）",
+        "y=-x²中x=1与x=2哪个函数值大？（x=1时大，分别为-1、-4）"
+      ],
+      "id": "example_sxp-math-e62bd3ed79d4_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "plot"
+  ],
+  "source": "自写讲义；依据二次函数图象与性质、义务教育教科书·数学九年级上册·第二十二章 二次函数",
+  "id": "sxp-math-e62bd3ed79d4",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第27章 二次函数 · 27.2 二次函数的图像与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:28:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十二章 二次函数",
+        "section_id": "pep_math_9a:2.1",
+        "section_title": "第二十二章 二次函数",
+        "pages": [
+          34,
+          64
+        ],
+        "score": 1.325,
+        "quote": "图２２．１４Ꮵ（１）函数狔＝１２狓２，狔＝２狓２的图象与函数狔＝狓２（图２２．１４中的虚线图形）的图象相比，有什么共同点和不同点？（２）当犪＞０时，二次函数狔＝犪狓２的图象有什么特点？一般地，当犪＞０时，抛物线狔＝犪狓２的开口向上，对称轴是狔轴，顶点（p.38）（２）当犪＜０时，二次函数狔＝犪狓２的图象有什么特点？y你画出的图象与图２２．１５中的图象相同吗？O-4 -2 2 4 x-2 一般地，当犪＜０时，抛物线狔＝犪狓２的开口-4向下，对称轴是狔轴，顶点是原点，顶点是抛物 1 y= x2 -6 2线的最高点…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：a>0：开口向上，原点是最低点，两侧关于y轴对称。",
+    "能在题目情境中运用：a<0：开口向下，原点是最高点，除原点外函数值为负。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "不画图，比较 y=3x² 与 y=-1/2x² 的开口方向、顶点、对称轴和开口宽窄。",
+    "response_levels": {
+      "gap": "出现典型错误：看到a=-3，就说开口向上，因为负号要取绝对值。（原因：开口方向由a的正负决定，不由|a|决定。）",
+      "partial": "能复述部分结论（如：a>0：开口向上，原点是最低点，两侧关于y轴对称。），但步骤不完整或缺少依据与检查。",
+      "full": "y=3x²：开口向上，顶点(0,0)，对称轴是y轴；y=-1/2x²：开口向下，顶点(0,0)，对称轴是y轴；y=3x²开口更窄。；并能说明依据：y=3x²中a=3>0，且x=0时y=0，所以开口向上，顶点为(0,0)，对称轴为y轴。；检查：取x=2验算：两函数值的绝对值分别为12和2，前者对应|a|更大、开口更窄；x=0时两函数值均为0，顶点判断一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e62bd3ed79d4_01",
+        "pattern": "看到a=-3，就说开口向上，因为负号要取绝对值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到a=-3，就说开口向上，因为负号要取绝对值。",
+        "next_move": "先圈出a的符号：a为负就开口向下，a为正就开口向上。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e62bd3ed79d4_02",
+        "pattern": "认为|a|越大，抛物线开口越宽。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为|a|越大，抛物线开口越宽。",
+        "next_move": "用同一x值代值比较，记住‘绝对值大，开口窄’。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e62bd3ed79d4_03",
+        "pattern": "画y=-2x²时把顶点写成(0,-2)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：画y=-2x²时把顶点写成(0,-2)。",
+        "next_move": "求顶点先代x=0；本类函数顶点都是原点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:2.1",
+      "page": 34,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十二章 二次函数",
+      "section_title": "第二十二章 二次函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.325,
+      "review": "mapped"
+    }
+  ]
+}

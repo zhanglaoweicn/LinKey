@@ -1,0 +1,233 @@
+{
+  "title": "声速的条件与传播距离：先判条件，再算路程",
+  "definition": "声速是声音每秒在介质中前进的路程，它随介质种类和温度而变，已知声速和时间可用s=vt求传播距离。",
+  "key_points": [
+    "真空中缺少传声物质，声音传不过去；气体、液体、固体都能传声。",
+    "声速主要看介质种类和温度；同一介质温度变，速度也可能变。",
+    "15℃空气中可取340 m/s；题给其他条件时优先用题中数据。",
+    "求传播距离先统一成米、秒，再用s=vt；回声路程要除以2。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：情境引入",
+      "detail": "用“先看见远处敲击，后听到声音”和“水中铃响也能被听见”追问：声音从一处到另一处为何要花时间？引出传播条件和速度两个问题。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-091ae6aa866d_01"
+    },
+    {
+      "step": "步骤2：判断传播条件",
+      "detail": "先找声音所在物质：气体、液体、固体都可传声；若没有传声物质，传播链中断。让学生按“声源—介质—接收”画流程。",
+      "visual": "flow",
+      "id": "step_sxp-physics-091ae6aa866d_02"
+    },
+    {
+      "step": "步骤3：确定声速数值",
+      "detail": "条件定速度：先看介质种类，再看温度；常用空气中15℃对应340 m/s，题目另给数值时以题给为准。",
+      "visual": "table",
+      "id": "step_sxp-physics-091ae6aa866d_03"
+    },
+    {
+      "step": "步骤4：建立计算模型",
+      "detail": "计算传播距离：把时间换成秒、距离换成米，再代入s=vt；若求回声中的单程距离，先用vt求往返总路程再取半。",
+      "visual": "formula",
+      "id": "step_sxp-physics-091ae6aa866d_04"
+    },
+    {
+      "step": "步骤5：图像检查",
+      "detail": "画路程—时间图：同一时间比较纵向距离，线越陡代表速度越大；借图检查“速度大则同时间传播更远”。",
+      "visual": "plot",
+      "id": "step_sxp-physics-091ae6aa866d_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为喊得越响，声音传得越快",
+      "why": "喊得响只改变声音强弱，不改变介质种类和温度。",
+      "fix": "先圈出介质、温度或题给声速，再决定用哪个速度。",
+      "id": "mistake_sxp-physics-091ae6aa866d_01"
+    },
+    {
+      "wrong": "把所有空气中的声速都写成340 m/s",
+      "why": "340 m/s只是15℃空气中的常用取值，温度变了数值可能变。",
+      "fix": "题干若给温度或声速，按题意选取；未说明时用题设条件。",
+      "id": "mistake_sxp-physics-091ae6aa866d_02"
+    },
+    {
+      "wrong": "回声测距时把340×t直接当人到障碍物的距离",
+      "why": "这段时间包含去和回，算式得到的是往返总路程。",
+      "fix": "画往返箭头，单程距离用总路程的一半。",
+      "id": "mistake_sxp-physics-091ae6aa866d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题中声音靠哪种介质传播，有没有给温度或声速。",
+    "方法：把时间、距离统一成秒和米，再按s=vt列式；遇到回声先标出往返。",
+    "关键步：代入前确认求单程还是往返，算完检查单位是否变成米。"
+  ],
+  "example_problems": [
+    {
+      "question": "15℃空气中声速取340 m/s。小琳看到远处烟花闪光后3.0 s听到响声，忽略光传播所用时间，烟花到她约多远？",
+      "answer": "约1020 m。",
+      "steps": [
+        "条件：v=340 m/s，t=3.0 s，米每秒和秒已是国际单位。",
+        "求传播距离：s=vt=340 m/s×3.0 s=1020 m。"
+      ],
+      "check": "单位为(m/s)×s=m；3 s约传播1 km，数量级合理。",
+      "variants": [
+        "若听到响声的时间为2.0 s，其他条件不变，距离是多少？（680 m）",
+        "若时间为0.5 min，其他条件不变，距离是多少？（10200 m）"
+      ],
+      "id": "example_sxp-physics-091ae6aa866d_01"
+    },
+    {
+      "question": "声音在15℃空气中的速度取340 m/s，在某固体中的速度取5000 m/s。若声音在两种介质中各传播0.02 s，分别求传播距离，并比较大小。",
+      "answer": "空气中6.8 m，固体中100 m，固体中传播更远。",
+      "steps": [
+        "两个时间都是秒，速度都是米每秒，可直接代入。",
+        "空气：s=340 m/s×0.02 s=6.8 m。",
+        "固体：s=5000 m/s×0.02 s=100 m。"
+      ],
+      "check": "单位均为米；同一时间下速度较大的固体传播距离更大，100 m>6.8 m。",
+      "variants": [
+        "若固体声速改为4000 m/s、时间仍为0.02 s，固体中距离是多少？（80 m）",
+        "若空气中传播时间为0.01 s，空气传播距离是多少？（3.4 m）"
+      ],
+      "id": "example_sxp-physics-091ae6aa866d_02"
+    },
+    {
+      "question": "小刚面向山崖喊话，2.4 s后听到回声。15℃空气中声速取340 m/s，忽略反应时间，他与山崖约相距多少？",
+      "answer": "约408 m。",
+      "steps": [
+        "2.4 s是声音从人到山崖再返回人的总时间。",
+        "往返总路程：s总=vt=340 m/s×2.4 s=816 m。",
+        "单程距离：s单=816 m÷2=408 m。"
+      ],
+      "check": "408 m×2=816 m，与vt相等；单位为米，符合往返模型。",
+      "variants": [
+        "若回声间隔为1.2 s，人与山崖距离是多少？（204 m）",
+        "若人与山崖相距510 m，听到回声需要多久？（3.0 s）"
+      ],
+      "id": "example_sxp-physics-091ae6aa866d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "plot",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据<声现象>、<义务教育教科书·物理八年级上册·第二章 声现象·第1节 声音的产生与传播>",
+  "id": "sxp-physics-091ae6aa866d",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第二章 声现象 · 1 声音的产生与传播",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:55:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第二章 声现象",
+        "section_id": "pep_physics_8a:2.1",
+        "section_title": "第1节 声音的产生与传播",
+        "pages": [
+          32,
+          36
+        ],
+        "score": 2.842,
+        "quote": "在花样游泳比赛中，运动员在水中也能听到音乐，这些都是因为水能传播声音。大量实验表明：声音的传播需要物质，物理学中把这样的物质叫做介质（medium）；传声的介质既可以是气体、固体，也可以是液体；真空不能传声。声速远处一道闪电划过漆黑的夜空，过一会才会听到隆隆的雷声。（p.34）这个现象表明，远处的声音传到我们的耳朵需要一段时间。声音传播的快慢用声速描述，（p.34）它的大小等于声音在每秒内传播的距离。声速的大小跟介质的种类有关，还跟介质的温度有关。15 °C时空气中的声速是340 m/s。声音在传播过程中，如果遇到…"
+      },
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第二章 声现象",
+        "section_id": "pep_physics_8a:2.4",
+        "section_title": "第4节 噪声的危害和控制",
+        "pages": [
+          47,
+          51
+        ],
+        "score": 1.263,
+        "quote": "控制噪声噪声会严重影响人们的工作和生活，因此控制噪声十分重要。我们知道，声音从产生到引起听觉有这样三个阶段：声源的振动产生声音——空气等介质传播声音——鼓膜的振动引起听觉因此，控制噪声也要从这三个方面着手，即防止噪声产生——阻断噪声传播——防止噪声进入耳朵（p.49）《无声的世界》或类似题目的科学作文。学到了什么1. 声音的产生与传播声音是由物体的振动产生的。声音的传播需要介质，真空不能传声。15 °C时空气中的声速是340 m/s。2. 声音的特性物体振动的频率高，发出声音的音调高。物体振动的振幅大，发出声音的响…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：真空中缺少传声物质，声音传不过去；气体、液体、固体都能传声。",
+    "能在题目情境中运用：声速主要看介质种类和温度；同一介质温度变，速度也可能变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "15℃空气中声速取340 m/s。小琳看到远处烟花闪光后3.0 s听到响声，忽略光传播所用时间，烟花到她约多远？",
+    "response_levels": {
+      "gap": "出现典型错误：认为喊得越响，声音传得越快（原因：喊得响只改变声音强弱，不改变介质种类和温度。）",
+      "partial": "能复述部分结论（如：真空中缺少传声物质，声音传不过去；气体、液体、固体都能传声。），但步骤不完整或缺少依据与检查。",
+      "full": "约1020 m。；并能说明依据：条件：v=340 m/s，t=3.0 s，米每秒和秒已是国际单位。；检查：单位为(m/s)×s=m；3 s约传播1 km，数量级合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-091ae6aa866d_01",
+        "pattern": "认为喊得越响，声音传得越快",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为喊得越响，声音传得越快",
+        "next_move": "先圈出介质、温度或题给声速，再决定用哪个速度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-091ae6aa866d_02",
+        "pattern": "把所有空气中的声速都写成340 m/s",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把所有空气中的声速都写成340 m/s",
+        "next_move": "题干若给温度或声速，按题意选取；未说明时用题设条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-091ae6aa866d_03",
+        "pattern": "回声测距时把340×t直接当人到障碍物的距离",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：回声测距时把340×t直接当人到障碍物的距离",
+        "next_move": "画往返箭头，单程距离用总路程的一半。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:2.1",
+      "page": 32,
+      "quote": "15 °C时空气中的声速是340 m/s。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.419
+    }
+  ]
+}

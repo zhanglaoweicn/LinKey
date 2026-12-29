@@ -1,0 +1,239 @@
+{
+  "title": "平行板电容器的决定因素：用控制变量法判断电容变化",
+  "definition": "平行板电容器的电容由两极板正对面积、板间距离和板间介质决定：正对面积越大、距离越小、介质介电常数越大，电容越大。",
+  "key_points": [
+    "用C=Q/U判断：Q不变时，U变小说明C变大，U变大说明C变小。",
+    "控制变量法：只改变S、d或介质中的一项，其他条件保持不变。",
+    "正对面积S越大，电容越大；板间距离d越大，电容越小。",
+    "插入电介质会使电容增大；介电常数越大，增大效果越明显。",
+    "静电计读的是电势差，不直接读电容，要结合电荷量状态判断。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "从“同样两块金属板，为什么储电本领不同”入手，区分电容C与已带电荷Q、两端电压U：C是结构决定的本领，Q、U是状态量。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-60fb6e317c43_01"
+    },
+    {
+      "step": 2,
+      "detail": "回顾C=Q/U，并用流程呈现：改变结构→静电计读U→若Q不变则反推C→归纳因素。强调静电计不是电容表。",
+      "visual": "flow",
+      "id": "step_sxp-physics-60fb6e317c43_02"
+    },
+    {
+      "step": 3,
+      "detail": "充电后断开电源，保持d和介质不变，只平移极板改变正对面积S。观察U的变化，按C=Q/U推出S对C的影响。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-60fb6e317c43_03"
+    },
+    {
+      "step": 4,
+      "detail": "仍让电容器与电源断开，保持S和介质不变，只改变两板间距d，记录U。用同一判据判断d与C的关系。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-60fb6e317c43_04"
+    },
+    {
+      "step": 5,
+      "detail": "保持S、d不变，插入不同绝缘介质，比较静电计读数。把实验结论收拢到C∝ε_r S/d的比例关系。",
+      "visual": "formula",
+      "id": "step_sxp-physics-60fb6e317c43_05"
+    },
+    {
+      "step": 6,
+      "detail": "做题时先圈连接状态：断开看Q不变，接电源看U不变；再按三因素判C，最后用C=Q/U或Q=CU求Q、U。",
+      "visual": "flow",
+      "id": "step_sxp-physics-60fb6e317c43_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "错开极板后，仍把每块板的完整面积当作正对面积S。",
+      "why": "只有相互正对并参与形成电场的部分才有效。",
+      "fix": "画俯视图，只取两极板重叠区域作为S。",
+      "id": "mistake_sxp-physics-60fb6e317c43_01"
+    },
+    {
+      "wrong": "电容器断开电源后，改变板间距离时还说两极板电压不变。",
+      "why": "断开后电荷量近似不变，改变结构会使电压随电容变化。",
+      "fix": "先判连接状态：断开看Q定，接电源看U定。",
+      "id": "mistake_sxp-physics-60fb6e317c43_02"
+    },
+    {
+      "wrong": "插入电介质后，认为电场被挡住，所以电容变小。",
+      "why": "介质使同等电荷下的电势差减小，按C=Q/U可知电容增大。",
+      "fix": "记三因素方向：S大、d小、介电常数大，C大。",
+      "id": "mistake_sxp-physics-60fb6e317c43_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找题目中改变的是正对面积、板间距离，还是板间介质。",
+    "方法：先判电容器是否仍接电源；断开时把电荷量看作不变，接电源时把电压看作不变。",
+    "关键步：先写C=Q/U，明确不变量，再把静电计读数升降翻译成电容升降，最后只比较改变的那一个因素。"
+  ],
+  "example_problems": [
+    {
+      "question": "平行板电容器充电后与电源断开，静电计读数为6.0 V。保持板间距离和介质不变，只平移一极板使正对面积改变，读数变为3.0 V。正对面积变为原来的多少？",
+      "answer": "变为原来的2倍。",
+      "steps": [
+        "断开电源后，近似认为极板电荷量Q不变。",
+        "由C=Q/U，C1/C0=(Q/3.0 V)/(Q/6.0 V)=2。",
+        "d和介质不变时C与S成正比，所以S1/S0=2。"
+      ],
+      "check": "Q/U单位为F；电压比值同单位可相消，(Q/3.0 V)/(Q/6.0 V)=2，面积倍数与电容倍数一致。",
+      "variants": [
+        "若读数由3.0 V升到6.0 V，其余条件不变，正对面积变为原来的多少？（1/2）"
+      ],
+      "id": "example_sxp-physics-60fb6e317c43_01"
+    },
+    {
+      "question": "平行板电容器始终接在12 V恒压电源上，正对面积和介质不变，板间距离由4.0 mm增大到8.0 mm。电容和极板电荷量分别变为原来的多少？",
+      "answer": "电容变为原来的1/2，电荷量也变为原来的1/2。",
+      "steps": [
+        "换算：4.0 mm=4.0×10^-3 m，8.0 mm=8.0×10^-3 m。",
+        "接恒压电源，U=12 V不变。",
+        "S和介质不变时C∝1/d，C1/C0=d0/d1=(4.0×10^-3)/(8.0×10^-3)=1/2。",
+        "由Q=CU，U不变，Q1/Q0=C1/C0=1/2。"
+      ],
+      "check": "长度均以m代入；F·V=C，电荷量倍数可随电容倍数变化，与电压不变一致。",
+      "variants": [
+        "若改为充电后断开电源，再把d从4.0 mm增大到8.0 mm，Q、C、U分别怎样变？（Q不变，C变为1/2，U变为2倍）"
+      ],
+      "id": "example_sxp-physics-60fb6e317c43_02"
+    },
+    {
+      "question": "平行板电容器充电后与电源断开，静电计读数为9.0 V。保持正对面积和板间距离不变，在两板间插入电介质后读数变为3.0 V。电容变为原来的多少？",
+      "answer": "变为原来的3倍。",
+      "steps": [
+        "断开电源后，近似认为极板电荷量Q不变。",
+        "由C=Q/U，C1/C0=(Q/3.0 V)/(Q/9.0 V)=3。",
+        "S和d不变，读数降低对应电容增大，倍数为3。"
+      ],
+      "check": "Q/U单位为F；3.0 V与9.0 V同为V，可相消，得到无量纲倍数3。",
+      "variants": [
+        "若抽出电介质使读数由3.0 V升到9.0 V，其余条件不变，电容变为原来的多少？（1/3）"
+      ],
+      "id": "example_sxp-physics-60fb6e317c43_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "labeled",
+    "formula"
+  ],
+  "source": "自写讲义；依据静电场中电容器的电容及其决定因素、普通高中教科书物理必修第三册第十章静电场中的能量",
+  "id": "sxp-physics-60fb6e317c43",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第九章 静电场 · 第六节 电容 电容器",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:15:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十章 静电场中的能量",
+        "section_id": "pep_physics_bx3:2.1",
+        "section_title": "第十章 静电场中的能量",
+        "pages": [
+          30,
+          56
+        ],
+        "score": 1.188,
+        "quote": "几乎所有电容器都是平行板电容器的变形。平行板电容器的电容是由哪些因素决定的呢？我们通过以下实验来研究。如图10.4-6，用静电计①测量已经充电的平行板电容器两极板之间的电势差U。1. 保持极板上的电荷量Q不变，两极板间的距离d也不变，改变两极板的正对面积S，通过静（p.46）Q 电计指针的变化得到两极板之间电势差的变化。根据电容的定义式C＝ ，由电势差的变化判断U电容的变化，从而得到正对面积S对电容 C的影响（图10.4-6甲）。2. 保持极板上的电荷量Q不变，两极板的正对面积S也不变，改变两极板间的距离d，通过静…"
+      },
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第九章 静电场及其应用",
+        "section_id": "pep_physics_bx3:1.1",
+        "section_title": "第九章 静电场及其应用",
+        "pages": [
+          6,
+          29
+        ],
+        "score": 1.186,
+        "quote": "哪些因素有关？电荷之间的作用力通过上面的实验可以看到，电荷之间的作用力随着电荷量的增大而增大，随着距离的增大而减小。电荷之间的作用力会不会与万有引力具有相似的形式呢？也就是说，电荷之间的相互作用力，会不会与它们电荷量的乘积成正比，与它们之间距离的二次方成反比？（p.11）0.6 g，求它们各自所带的电荷量。g取10 m/s2。两处，两球之间的静电力为F。现用一个不带电的同样的金属小球C先与A接触，再与B接触，然后移开C，此时A、B 之间的静电力变为多少？若再使A、B之间距离增大为原来的2 F F10 cm倍，则它们…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：用C=Q/U判断：Q不变时，U变小说明C变大，U变大说明C变小。",
+    "能在题目情境中运用：控制变量法：只改变S、d或介质中的一项，其他条件保持不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "平行板电容器充电后与电源断开，静电计读数为6.0 V。保持板间距离和介质不变，只平移一极板使正对面积改变，读数变为3.0 V。正对面积变为原来的多少？",
+    "response_levels": {
+      "gap": "出现典型错误：错开极板后，仍把每块板的完整面积当作正对面积S。（原因：只有相互正对并参与形成电场的部分才有效。）",
+      "partial": "能复述部分结论（如：用C=Q/U判断：Q不变时，U变小说明C变大，U变大说明C变小。），但步骤不完整或缺少依据与检查。",
+      "full": "变为原来的2倍。；并能说明依据：断开电源后，近似认为极板电荷量Q不变。；检查：Q/U单位为F；电压比值同单位可相消，(Q/3.0 V)/(Q/6.0 V)=2，面积倍数与电容倍数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-60fb6e317c43_01",
+        "pattern": "错开极板后，仍把每块板的完整面积当作正对面积S。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：错开极板后，仍把每块板的完整面积当作正对面积S。",
+        "next_move": "画俯视图，只取两极板重叠区域作为S。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-60fb6e317c43_02",
+        "pattern": "电容器断开电源后，改变板间距离时还说两极板电压不变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电容器断开电源后，改变板间距离时还说两极板电压不变。",
+        "next_move": "先判连接状态：断开看Q定，接电源看U定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-60fb6e317c43_03",
+        "pattern": "插入电介质后，认为电场被挡住，所以电容变小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：插入电介质后，认为电场被挡住，所以电容变小。",
+        "next_move": "记三因素方向：S大、d小、介电常数大，C大。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 30,
+      "quote": "通过实验可以得出如下结论：减小平行板电容器两极板的正对面积、增大两极板之间的距离都能减小平行板电容器的电容；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.329
+    }
+  ]
+}

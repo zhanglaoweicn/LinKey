@@ -1,0 +1,188 @@
+{
+  "title": "尺规作图（作等角）：三边对应复制法",
+  "definition": "尺规作等角是在目标射线上用同一半径复制两条截线间的直线距离，借三边对应相等作出与已知角相等的新角。",
+  "key_points": [
+    "先定目标顶点和目标射线，明确新角所在一侧。",
+    "以已知角顶点为圆心画弧，交两边于两点。",
+    "以目标顶点为圆心画同半径弧，交目标射线于一点。",
+    "用圆规搬两交点间直线距离，在新弧上截出第二点。",
+    "连顶点与第二点成射线，并用三边相等说理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确作图任务",
+      "detail": "把已知角记为∠ABC，目标顶点为O、目标射线为OY；任务是在指定一侧作射线OX，使新角与已知角相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4a8ec4489fe2_01"
+    },
+    {
+      "step": "在已知角上取两点",
+      "detail": "以B为圆心取适当半径画弧，交BA、BC于D、E；圆规开口不再改变，记住BD=BE。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4a8ec4489fe2_02"
+    },
+    {
+      "step": "复制同半径弧",
+      "detail": "以O为圆心、同一开口画大弧，交OY于F。此弧与前一弧半径相同，是后续对应的基础。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4a8ec4489fe2_03"
+    },
+    {
+      "step": "转移两交点间距离",
+      "detail": "以F为圆心、DE为半径画小弧，交O处大弧于G；按题意选择射线同侧的交点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4a8ec4489fe2_04"
+    },
+    {
+      "step": "连成新角",
+      "detail": "过O、G作射线OX，角的顶点是O，两边是OY与OX；不要误把F或G当顶点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4a8ec4489fe2_05"
+    },
+    {
+      "step": "说理与流程复盘",
+      "detail": "说理时抓住三组边：BD=OF，BE=OG，DE=FG；于是两个小三角形三边对应相等，角相等。流程可记为定顶点、同半径、搬距离、连射线。",
+      "visual": "flow",
+      "id": "step_sxp-math-4a8ec4489fe2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "第二次画弧时改了圆规开口，觉得只要看起来差不多。",
+      "why": "两角对应边不再同半径，三边全等关系断了，角度会偏。",
+      "fix": "第二次大弧半径必须保持和第一次相同，先固定圆规。",
+      "id": "mistake_sxp-math-4a8ec4489fe2_01"
+    },
+    {
+      "wrong": "把已知角两交点之间的弧长当作直线距离去截取。",
+      "why": "圆规转移的是两点间直线距离，不是弯弯的弧线长度。",
+      "fix": "圆规尖脚分别落在两个交点上，转移线段DE。",
+      "id": "mistake_sxp-math-4a8ec4489fe2_02"
+    },
+    {
+      "wrong": "在目标大弧两边随便取一个交点，不规定在哪侧。",
+      "why": "可能作出镜像位置或反方向的新角，不符合指定位置。",
+      "fix": "先看清题目要求新角在目标射线的哪一侧，再取对应交点。",
+      "id": "mistake_sxp-math-4a8ec4489fe2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把复制角转成复制一个由两条半径和一段直线距离围成的小三角形。",
+    "方法：先画两条同半径大弧，再用圆规把已知角两交点间的直线距离搬到新弧上。",
+    "关键步：逐个配好三条边的对应关系，检查顶点、目标射线和截取点是否处在指定一侧。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知∠ABC和射线OY，要求在新角指定一侧作∠YOX=∠ABC。请写出尺规步骤，并说明为什么成立。",
+      "answer": "作得的射线OX满足∠YOX=∠ABC；依据是△BDE与△OFG三边对应相等，所以对应角相等。",
+      "steps": [
+        "以B为圆心取适当半径画弧，交BA于D，交BC于E。",
+        "保持圆规开口不变，以O为圆心画弧，交OY于F。",
+        "以F为圆心、DE为半径画小弧，交O处大弧于指定一侧的点G。",
+        "作射线OX经过O、G，得到∠YOX。",
+        "因为BD=OF，BE=OG，DE=FG，所以△BDE与△OFG三边对应相等，故∠ABC=∠YOX。"
+      ],
+      "check": "验算：第一次弧和第二次弧半径相同，保证两组边对应相等；圆规截取保证DE=FG；新角顶点确为O，满足作图要求。",
+      "variants": [
+        "若目标射线改为水平向右，要求新角在这条射线的下方，截取交点应放在哪一侧？（下方大弧交点）",
+        "若只给了已知角的一个顶点和一条边，能否直接作等角？（不能，需两条边确定角）"
+      ],
+      "id": "example_sxp-math-4a8ec4489fe2_01"
+    },
+    {
+      "question": "小明作等角时，第一次以B为圆心、3 cm为半径画弧，交BA、BC于D、E；第二次以O为圆心、4 cm为半径画弧，交OY于F；再用DE截取得到G并连OG。他的作图一定能得到等角吗？",
+      "answer": "不一定；两次大弧半径不同，不能推出△BDE与△OFG三边对应相等。",
+      "steps": [
+        "第一次弧给出BD=BE=3 cm。",
+        "第二次弧给出OF=OG=4 cm。",
+        "用DE截取给出FG=DE。",
+        "比较对应边：BD应对应OF，但3 cm≠4 cm；BE应对应OG，但3 cm≠4 cm。",
+        "只有DE=FG不能保证两个小三角形三边对应相等，所以不能保证∠YOG=∠ABC。"
+      ],
+      "check": "长度核对：3 cm和4 cm不相等，说明同半径大弧条件被破坏；因此等角结论不能保证。",
+      "variants": [
+        "若两次大弧都取2 cm，再按DE截取，能否保证等角？（能）",
+        "若第二次半径改为5 cm但仍称“同半径”，说法是否正确？（不正确）"
+      ],
+      "id": "example_sxp-math-4a8ec4489fe2_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "flow",
+    "labeled"
+  ],
+  "source": "自写讲义；依据基本作图与三角形全等条件、七年级上册第一章三角形目录",
+  "id": "sxp-math-4a8ec4489fe2",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第一章 三角形 · 3 探索三角形全等的条件",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:34:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定目标顶点和目标射线，明确新角所在一侧。",
+    "能在题目情境中运用：以已知角顶点为圆心画弧，交两边于两点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知∠ABC和射线OY，要求在新角指定一侧作∠YOX=∠ABC。请写出尺规步骤，并说明为什么成立。",
+    "response_levels": {
+      "gap": "出现典型错误：第二次画弧时改了圆规开口，觉得只要看起来差不多。（原因：两角对应边不再同半径，三边全等关系断了，角度会偏。）",
+      "partial": "能复述部分结论（如：先定目标顶点和目标射线，明确新角所在一侧。），但步骤不完整或缺少依据与检查。",
+      "full": "作得的射线OX满足∠YOX=∠ABC；依据是△BDE与△OFG三边对应相等，所以对应角相等。；并能说明依据：以B为圆心取适当半径画弧，交BA于D，交BC于E。；检查：验算：第一次弧和第二次弧半径相同，保证两组边对应相等；圆规截取保证DE=FG；新角顶点确为O，满足作图要求。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4a8ec4489fe2_01",
+        "pattern": "第二次画弧时改了圆规开口，觉得只要看起来差不多。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：第二次画弧时改了圆规开口，觉得只要看起来差不多。",
+        "next_move": "第二次大弧半径必须保持和第一次相同，先固定圆规。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4a8ec4489fe2_02",
+        "pattern": "把已知角两交点之间的弧长当作直线距离去截取。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把已知角两交点之间的弧长当作直线距离去截取。",
+        "next_move": "圆规尖脚分别落在两个交点上，转移线段DE。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4a8ec4489fe2_03",
+        "pattern": "在目标大弧两边随便取一个交点，不规定在哪侧。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在目标大弧两边随便取一个交点，不规定在哪侧。",
+        "next_move": "先看清题目要求新角在目标射线的哪一侧，再取对应交点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

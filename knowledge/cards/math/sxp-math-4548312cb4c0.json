@@ -1,0 +1,249 @@
+{
+  "title": "由二元基本不等式探索三元、四元算术平均数与几何平均数关系：配对搭桥法",
+  "definition": "对正数，若干个数的算术平均数总不小于几何平均数；二元可用平方解释，四元靠两次配对，三元靠添平均数搭桥。",
+  "key_points": [
+    "二元基础：正数a,b满足(a+b)/2≥√(ab)，等号当a=b。",
+    "四元配对：先两两配对，再把两组平均数接回二元结论。",
+    "三元搭桥：添上m=(a+b+c)/3，把三项变成四项。",
+    "等号条件：每层配对都要取等，最终所有参与数相等。",
+    "使用场景：和定可估积的上界，积定可估和的下界。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "从平方非负出发：对a,b>0，(√a−√b)^2≥0展开得a+b≥2√(ab)，所以(a+b)/2≥√(ab)。这就是后面推广的支点。",
+      "visual": "formula",
+      "id": "step_sxp-math-4548312cb4c0_01"
+    },
+    {
+      "step": 2,
+      "detail": "用二维图看含义：以a+b为直径画半圆，分点为a、b；分点处垂线高表示√(ab)，半径表示(a+b)/2，高不超过半径，形成直观印象。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4548312cb4c0_02"
+    },
+    {
+      "step": 3,
+      "detail": "推四元：设A=(a+b)/2，B=(c+d)/2，则(a+b+c+d)/4=(A+B)/2≥√(AB)。再由A≥√(ab)、B≥√(cd)，得√(AB)≥(abcd)^(1/4)。",
+      "visual": "flow",
+      "id": "step_sxp-math-4548312cb4c0_03"
+    },
+    {
+      "step": 4,
+      "detail": "四元等号需组内a=b、c=d，且两组平均数A=B；由a=b、c=d得A=a、B=c，再由A=B得a=c，合并为a=b=c=d。",
+      "visual": "flow",
+      "id": "step_sxp-math-4548312cb4c0_04"
+    },
+    {
+      "step": 5,
+      "detail": "推三元：设m=(a+b+c)/3，则(a+b+c+m)/4=m。对正数a,b,c,m应用四元结论，得m≥(abcm)^(1/4)。",
+      "visual": "flow",
+      "id": "step_sxp-math-4548312cb4c0_05"
+    },
+    {
+      "step": 6,
+      "detail": "因m>0，将m≥(abcm)^(1/4)两边四次方，得m^4≥abcm；约去正数m，得m^3≥abc，即(a+b+c)/3≥∛(abc)。",
+      "visual": "formula",
+      "id": "step_sxp-math-4548312cb4c0_06"
+    },
+    {
+      "step": 7,
+      "detail": "解题流程：先检验各数为正，再选二元、三元或四元关系；把已知和或积代入，最后检查等号条件是否能在题设中实现。",
+      "visual": "chart",
+      "id": "step_sxp-math-4548312cb4c0_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "不检验正数，看到根式和平均数就直接套用结论。",
+      "why": "推导过程依赖各数为正，负数会使根式或不等式方向失去依据。",
+      "fix": "先写出a>0、b>0等条件，再使用二元、三元或四元结论。",
+      "id": "mistake_sxp-math-4548312cb4c0_01"
+    },
+    {
+      "wrong": "把四元结论的等号只写成a=b、c=d。",
+      "why": "这只保证两组内部相等，还缺两组平均数相等这一步。",
+      "fix": "逐层记录取等条件，最后合并为a=b=c=d。",
+      "id": "mistake_sxp-math-4548312cb4c0_02"
+    },
+    {
+      "wrong": "三元搭桥时随便添一个常数参与四元比较。",
+      "why": "新增数若不等于三项平均数，四项平均数就不会化简回原来的m。",
+      "fix": "取m=(a+b+c)/3，使四项平均数仍然是m。",
+      "id": "mistake_sxp-math-4548312cb4c0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确认能否把多个正数拆成两组，或者补一个数凑成偶数个。",
+    "方法：四元用两次二元配对；三元先设m为三项平均数，再研究a,b,c,m。",
+    "关键步：把四元结论写成四项平均数与四项乘积开四次方的比较，再代入含m的四项。"
+  ],
+  "example_problems": [
+    {
+      "question": "设x,y,z,w均为正数，且xyzw=16，求x+y+z+w的最小值。",
+      "answer": "8",
+      "steps": [
+        "由四元平均数关系，(x+y+z+w)/4≥(xyzw)^(1/4)。",
+        "代入xyzw=16，得(x+y+z+w)/4≥16^(1/4)=2。",
+        "所以x+y+z+w≥8；当x=y=z=w=2时取等。"
+      ],
+      "check": "验算：当x=y=z=w=2时，xyzw=16且x+y+z+w=8；等号条件与题设相容。",
+      "variants": [
+        "若xyzw=81，其他条件不变，求x+y+z+w的最小值（答案：12）。"
+      ],
+      "id": "example_sxp-math-4548312cb4c0_01"
+    },
+    {
+      "question": "设a,b,c均为正数，且a+b+c=12，求abc的最大值。",
+      "answer": "64",
+      "steps": [
+        "由三元平均数关系，(a+b+c)/3≥∛(abc)。",
+        "代入a+b+c=12，得4≥∛(abc)。",
+        "两边立方，得64≥abc，即abc≤64；当a=b=c=4时取等。"
+      ],
+      "check": "验算：当a=b=c=4时，a+b+c=12且abc=64；若增大乘积，∛(abc)>4会与平均数关系矛盾。",
+      "variants": [
+        "若abc=27，求a+b+c的最小值（答案：9）。"
+      ],
+      "id": "example_sxp-math-4548312cb4c0_02"
+    },
+    {
+      "question": "设p,q均为正数，且2p+3q=18，求pq的最大值。",
+      "answer": "27/2",
+      "steps": [
+        "把2p和3q看作两个正数，由二元关系得(2p+3q)/2≥√[(2p)(3q)]=√(6pq)。",
+        "代入2p+3q=18，得9≥√(6pq)。",
+        "两边平方，得81≥6pq，所以pq≤81/6=27/2。",
+        "取等需2p=3q；由3q=2p代入2p+3q=18，合并得4p=18，化系数得p=9/2，再得q=3，此时pq=27/2。"
+      ],
+      "check": "验算：p=9/2、q=3时，2p+3q=9+9=18，pq=27/2；上界由81≥6pq得到。",
+      "variants": [
+        "若5x+2y=20，x,y>0，求xy的最大值（答案：10）。"
+      ],
+      "id": "example_sxp-math-4548312cb4c0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "chart"
+  ],
+  "source": "自写讲义；依据基本不等式及其应用、普通高中数学必修第一册第二章一元二次函数、方程和不等式目录",
+  "id": "sxp-math-4548312cb4c0",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 不等式 · 问题与探究：基本不等式的推广",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:22:44",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 2.401,
+        "quote": "$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {1}$$当且仅当 $a = b$ 时，等号成立.通常称不等式（1）为基本不等式（basic inequality）。其中，$\\frac{a + b}{2}$ 叫做正数 $a, b$ 的算术平均数，$\\sqrt{ab}$ 叫做正数 $a, b$ 的几何平均数。（p.51）基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式.…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 1.295,
+        "quote": "接着，利用不等式的性质研究了基本不等式，并用基本不等式解决了一些最值问题；最后，学习了一元二次不等式，并利用它与二次函数、一元二次方程的联系获得了求解它的一种方法。关于实数大小关系的基本事实是解决等式、不等式问题的逻辑基础。不等式与等式之间既有共性又有差异，所以可以通过类比等式的内容和研究方法，获得关于不等式的内容和研究方法的启发。（p.63）1. 举出一些蕴含不等关系的实际例子，并用不等式描述这些不等关系。2. 你能说说用两个实数大小关系的基本事实解决问题时的基本思路吗？3. 在类比等式的基本性质研究不等式的基本…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：二元基础：正数a,b满足(a+b)/2≥√(ab)，等号当a=b。",
+    "能在题目情境中运用：四元配对：先两两配对，再把两组平均数接回二元结论。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设x,y,z,w均为正数，且xyzw=16，求x+y+z+w的最小值。",
+    "response_levels": {
+      "gap": "出现典型错误：不检验正数，看到根式和平均数就直接套用结论。（原因：推导过程依赖各数为正，负数会使根式或不等式方向失去依据。）",
+      "partial": "能复述部分结论（如：二元基础：正数a,b满足(a+b)/2≥√(ab)，等号当a=b。），但步骤不完整或缺少依据与检查。",
+      "full": "8；并能说明依据：由四元平均数关系，(x+y+z+w)/4≥(xyzw)^(1/4)。；检查：验算：当x=y=z=w=2时，xyzw=16且x+y+z+w=8；等号条件与题设相容。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4548312cb4c0_01",
+        "pattern": "不检验正数，看到根式和平均数就直接套用结论。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不检验正数，看到根式和平均数就直接套用结论。",
+        "next_move": "先写出a>0、b>0等条件，再使用二元、三元或四元结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4548312cb4c0_02",
+        "pattern": "把四元结论的等号只写成a=b、c=d。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把四元结论的等号只写成a=b、c=d。",
+        "next_move": "逐层记录取等条件，最后合并为a=b=c=d。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4548312cb4c0_03",
+        "pattern": "三元搭桥时随便添一个常数参与四元比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：三元搭桥时随便添一个常数参与四元比较。",
+        "next_move": "取m=(a+b+c)/3，使四项平均数仍然是m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.2",
+      "page": 51,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.2 基本不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.401,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "title": "充分必要关系的判定：双向箭头判定法",
+  "definition": "若 p 成立必能推出 q，则 p 是 q 的充分条件、q 是 p 的必要条件；若 p 与 q 互推，则为充要条件。",
+  "key_points": [
+    "判充分：验证 p⇒q；只要一个反例 p真q假，就不充分。",
+    "判必要：验证 q⇒p；只要一个反例 q真p假，就不必要。",
+    "互推为充要：p⇒q 且 q⇒p；否则按方向分别判定。",
+    "集合视角：P⊆Q 对应 p 是 q 的充分条件；Q⊆P 对应 p 是 q 的必要条件。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确两个条件",
+      "detail": "把题干中的两个判断分别记作 p、q，再写出两条箭头：p⇒q 与 q⇒p。后续只围绕这两条箭头收集证据。",
+      "visual": "flow",
+      "id": "step_sxp-math-29e13c39848f_01"
+    },
+    {
+      "step": "判定充分方向",
+      "detail": "查 p⇒q 时，从 p 出发尝试推到 q；若能直接推理就写成链条。若怀疑不成立，只需找一个对象满足 p 却不满足 q。",
+      "visual": "flow",
+      "id": "step_sxp-math-29e13c39848f_02"
+    },
+    {
+      "step": "判定必要方向",
+      "detail": "查 q⇒p 时，把 q 当前件。若 q 真而 p 假的对象存在，就能否定这条箭头；没有反例时给出由 q 到 p 的推理。",
+      "visual": "flow",
+      "id": "step_sxp-math-29e13c39848f_03"
+    },
+    {
+      "step": "按真假分类",
+      "detail": "两向都真：充要；仅 p⇒q 真：充分不必要；仅 q⇒p 真：必要不充分；两向都假：都不成立。先判方向，再贴标签。",
+      "visual": "table",
+      "id": "step_sxp-math-29e13c39848f_04"
+    },
+    {
+      "step": "转为集合语言",
+      "detail": "设 P={x|p(x)}，Q={x|q(x)}。若 P 落在 Q 内，则 p 足够推出 q；若 Q 落在 P 内，则 q 足够推出 p，也就是 p 必要。",
+      "visual": "venn",
+      "id": "step_sxp-math-29e13c39848f_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "固定流程：读题标条件→画两条箭头→逐条证明或举反例→按真假表定性。反例必须满足前件且违背后件，否则无效。",
+      "visual": "flow",
+      "id": "step_sxp-math-29e13c39848f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 p⇒q 成立，就说 p 是 q 的必要条件。",
+      "why": "把箭头方向和目标条件弄反。",
+      "fix": "记住箭头起点是充分条件，箭头终点是必要条件。",
+      "id": "mistake_sxp-math-29e13c39848f_01"
+    },
+    {
+      "wrong": "证明 p⇒q 时，只举一个 p、q 都真的例子。",
+      "why": "一个正例不能覆盖所有满足 p 的对象。",
+      "fix": "证明要用推理或集合包含；否定才用一个反例。",
+      "id": "mistake_sxp-math-29e13c39848f_02"
+    },
+    {
+      "wrong": "认为 p⇒q 不成立时，q⇒p 一定成立。",
+      "why": "两个方向的真假互不相干。",
+      "fix": "分别检验两向，必要时各找反例。",
+      "id": "mistake_sxp-math-29e13c39848f_03"
+    }
+  ],
+  "hints_ladder": [
+    "先把两个条件分别记作 p、q，写出要判断的两条箭头 p⇒q 与 q⇒p。",
+    "每查一条箭头，优先用代数推理；若怀疑不成立，就找一个满足前件却不满足后件的数。",
+    "把反例代回原条件核验：只否定当前箭头，不能顺手推广到另一箭头；最后按两向真假分类。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：已知条件 p：x>2，条件 q：x>1，判断 p 是 q 的什么条件。",
+      "answer": "p 是 q 的充分不必要条件。",
+      "steps": [
+        "写成两条箭头：p⇒q 表示 x>2 能否推出 x>1；q⇒p 表示 x>1 能否推出 x>2。",
+        "若 x>2，则由 2>1 可得 x>1，所以 p⇒q 成立。",
+        "取 x=3/2，有 1<3/2<2，满足 q 但不满足 p，所以 q⇒p 不成立。",
+        "第一向真、第二向假，因此 p 是 q 的充分不必要条件。"
+      ],
+      "check": "验算：3/2 是实数，1<1.5<2；区间 (2,+∞) 落在 (1,+∞) 内，与判断一致。",
+      "variants": [
+        "变式：若 p：x>3，q：x>1，则 p 是 q 的（充分不必要条件）。",
+        "变式：若 p：x>1，q：x>2，则 p 是 q 的（必要不充分条件）。"
+      ],
+      "id": "example_sxp-math-29e13c39848f_01"
+    },
+    {
+      "question": "自编题：已知 p：2x-3=5，q：x=4，判断 p 是 q 的什么条件。",
+      "answer": "p 是 q 的充要条件。",
+      "steps": [
+        "先解 p：2x-3=5，移项得 2x=8，化系数得 x=4。",
+        "所以满足 p 的 x 必满足 q，即 p⇒q 成立。",
+        "再查 q⇒p：把 x=4 代入 p，左边 2×4-3=5，与右边相等，故 q⇒p 成立。",
+        "两向都真，所以 p 是 q 的充要条件。"
+      ],
+      "check": "验算：移项后 5+3=8，8÷2=4；代回 8-3=5，数值一致。",
+      "variants": [
+        "变式：若 p：3x+1=10，q：x=3，则 p 是 q 的（充要条件）。",
+        "变式：若 p：2x=8，q：x=5，则 p 是 q 的（既不充分也不必要条件）。"
+      ],
+      "id": "example_sxp-math-29e13c39848f_02"
+    },
+    {
+      "question": "自编题：已知 p：x²=4，q：x=2，判断 p 是 q 的什么条件。",
+      "answer": "p 是 q 的必要不充分条件。",
+      "steps": [
+        "查 p⇒q：取 x=-2，先算 (-2)²=4，所以 p 真；但 -2≠2，所以 q 假。",
+        "一个满足 p 却不满足 q 的反例，说明 p⇒q 不成立。",
+        "查 q⇒p：若 x=2，则 2²=4，所以 q⇒p 成立。",
+        "第二向真、第一向假，因此 p 是 q 的必要不充分条件。"
+      ],
+      "check": "验算：(-2)²=4 且 -2≠2，反例有效；2²=4，代入无误。",
+      "variants": [
+        "变式：若 p：x²=9，q：x=3，则 p 是 q 的（必要不充分条件）。",
+        "变式：若 p：x=3，q：x²=9，则 p 是 q 的（充分不必要条件）。"
+      ],
+      "id": "example_sxp-math-29e13c39848f_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "venn"
+  ],
+  "source": "自写讲义；依据充分条件与必要条件、普通高中教科书·数学必修第一册·第一章 集合与常用逻辑用语·1.4 充分条件与必要条件",
+  "id": "sxp-math-29e13c39848f",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:39:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.4",
+        "section_title": "1.4 充分条件与必要条件",
+        "pages": [
+          24,
+          32
+        ],
+        "score": 3.077,
+        "quote": "所以，“四边形的两组对边分别相等”“四边形的一组对边平行且相等”“四边形的两条对角线互相平分”都是“四边形是平行四边形”的充分条件.事实上，例1中命题（1）及上述命题①②③均是平行四边形的判定定理。所以，平（p.25）可以发现，“四边形的两组对角分别相等”“四边形的两组对边分别相等”“四边形的一组对边平行且相等”和“四边形的对角线互相平分”既是“四边形是平行四边形”的充分条件，又是必要条件，所以它们都是“四边形是平行四边形”的充要条件。另外，我们再看平行四边形的定义：（p.28）几何命题与充分条件、必要条件通过前面…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.2",
+        "section_title": "1.2 集合间的基本关系",
+        "pages": [
+          14,
+          16
+        ],
+        "score": 2.473,
+        "quote": "(1) $A = \\{1, 2, 3\\}$, $B = \\{x \\mid x$ 是 8 的约数\\};(2) $A = \\{x \\mid x$ 是长方形 $\\}$, $B = \\{x \\mid x$ 是两条对角线相等的平行四边形 $\\}$.解：（1）因为3不是8的约数，所以集合A不是集合B的子集.（p.15）（2）因为若 $x$ 是长方形，则 $x$ 一定是两条对角线相等的平行四边形，所以集合 $A$ 是集合 $B$ 的子集.练习1. 写出集合  $ \\{a, b, c\\} $  的所有子集.2. 用适当的符号填空：…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判充分：验证 p⇒q；只要一个反例 p真q假，就不充分。",
+    "能在题目情境中运用：判必要：验证 q⇒p；只要一个反例 q真p假，就不必要。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：已知条件 p：x>2，条件 q：x>1，判断 p 是 q 的什么条件。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 p⇒q 成立，就说 p 是 q 的必要条件。（原因：把箭头方向和目标条件弄反。）",
+      "partial": "能复述部分结论（如：判充分：验证 p⇒q；只要一个反例 p真q假，就不充分。），但步骤不完整或缺少依据与检查。",
+      "full": "p 是 q 的充分不必要条件。；并能说明依据：写成两条箭头：p⇒q 表示 x>2 能否推出 x>1；q⇒p 表示 x>1 能否推出 x>2。；检查：验算：3/2 是实数，1<1.5<2；区间 (2,+∞) 落在 (1,+∞) 内，与判断一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-29e13c39848f_01",
+        "pattern": "看到 p⇒q 成立，就说 p 是 q 的必要条件。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 p⇒q 成立，就说 p 是 q 的必要条件。",
+        "next_move": "记住箭头起点是充分条件，箭头终点是必要条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-29e13c39848f_02",
+        "pattern": "证明 p⇒q 时，只举一个 p、q 都真的例子。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明 p⇒q 时，只举一个 p、q 都真的例子。",
+        "next_move": "证明要用推理或集合包含；否定才用一个反例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-29e13c39848f_03",
+        "pattern": "认为 p⇒q 不成立时，q⇒p 一定成立。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 p⇒q 不成立时，q⇒p 一定成立。",
+        "next_move": "分别检验两向，必要时各找反例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.4",
+      "page": 24,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.4 充分条件与必要条件",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.077,
+      "review": "mapped"
+    }
+  ]
+}

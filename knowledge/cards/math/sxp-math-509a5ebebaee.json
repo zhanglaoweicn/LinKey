@@ -1,0 +1,246 @@
+{
+  "title": "零点、方程与交点：把求根转化为看零点与交点",
+  "definition": "看到 f(a)=0，就能同时读出三件事：a 是该函数的零点、相应方程的实根、图象与横轴交点的横坐标。",
+  "key_points": [
+    "求 f(x)=0 的实根，就是求 y=f(x) 的零点。",
+    "零点不是点，是横坐标；交点坐标才写成 (a,0)。",
+    "含对数先查定义域，指数先化同底，对数式可转指数式。",
+    "不易直接求解时，用连续性与端点异号定位零点区间。",
+    "验算时既代回方程，也核对交点横纵坐标含义。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：明确任务",
+      "detail": "按“读题→写成 f(x)=0→定定义域→代数求解或区间定位→验算与表述交点”推进，先确定题目问的是零点、方程解还是交点。",
+      "visual": "flow",
+      "id": "step_sxp-math-509a5ebebaee_01"
+    },
+    {
+      "step": "第2步：建立对应关系",
+      "detail": "若 f(a)=0，则 a 是方程的实数解，也是函数零点；图象上对应点为 (a,0)，所以交点横坐标就是方程解。",
+      "visual": "formula",
+      "id": "step_sxp-math-509a5ebebaee_02"
+    },
+    {
+      "step": "第3步：规范解题顺序",
+      "detail": "含 log_a u 时先令 u>0；指数方程尽量化同底；对数方程先用底数幂还原真数；所有变形都要保持等价。",
+      "visual": "formula",
+      "id": "step_sxp-math-509a5ebebaee_03"
+    },
+    {
+      "step": "第4步：指数方程示范",
+      "detail": "例：2^{x+1}-8=0。先移项得 2^{x+1}=8，再化 8=2^3，最后令 x+1=3。",
+      "visual": "formula",
+      "id": "step_sxp-math-509a5ebebaee_04"
+    },
+    {
+      "step": "第5步：对数方程示范",
+      "detail": "例：log_2(x-1)=3。先由 x-1>0 得 x>1，再转指数式 x-1=2^3，移项求 x。",
+      "visual": "formula",
+      "id": "step_sxp-math-509a5ebebaee_05"
+    },
+    {
+      "step": "第6步：处理定位型问题",
+      "detail": "若方程不便公式求解，可设连续函数 f，算端点值；端点异号即可锁定一个零点区间，再按题意缩小范围。",
+      "visual": "flow",
+      "id": "step_sxp-math-509a5ebebaee_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把零点写成坐标，如说零点是 (2,0)。",
+      "why": "零点表示横坐标对应的实数值，不是图象上的点。",
+      "fix": "写成零点为 2 或 f(2)=0；若说交点，再写 (2,0)。",
+      "id": "mistake_sxp-math-509a5ebebaee_01"
+    },
+    {
+      "wrong": "解 log_2(x-1)=3 时直接写 x-1=3。",
+      "why": "混淆对数等式与指数式，未用底数幂还原真数。",
+      "fix": "先注明 x>1，再化为 x-1=2^3。",
+      "id": "mistake_sxp-math-509a5ebebaee_02"
+    },
+    {
+      "wrong": "解 2^{x+1}=8 时写 x+1=8，得到 x=7。",
+      "why": "没有把右边化成同底幂，不能比较指数。",
+      "fix": "先写 8=2^3，再由同底幂指数相等求解。",
+      "id": "mistake_sxp-math-509a5ebebaee_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把方程、零点、交点统一到 f(x)=0 上。",
+    "方法：含对数先查定义域，指数化同底，对数化指数式。",
+    "关键步：移项合并后，把解回代，并把交点写成（解，函数值）。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 f(x)=2^{x+1}-8。求 f(x) 的零点，并写出 y=2^{x+1} 与 y=8 的交点坐标。",
+      "answer": "零点为 2（即 f(2)=0）；交点坐标为 (2,8)。",
+      "steps": [
+        "令 f(x)=0，得 2^{x+1}-8=0。",
+        "移项，得 2^{x+1}=8。",
+        "化同底，8=2^3，所以 2^{x+1}=2^3。",
+        "同底幂相等且底数 2 大于 0 且不等于 1，故 x+1=3。",
+        "移项，得 x=2。",
+        "交点处 y=2^{2+1}=8，故交点为 (2,8)。"
+      ],
+      "check": "验算：2^{2+1}-8=8-8=0；交点的横坐标是 2，纵坐标代回 y=2^{x+1} 得 8，身份核对无误。",
+      "variants": [
+        "变式1：解 3^{x-1}=9。（答案：x=3）",
+        "变式2：求 f(x)=5^x-25 的零点。（答案：x=2）"
+      ],
+      "id": "example_sxp-math-509a5ebebaee_01"
+    },
+    {
+      "question": "解方程 log_2(x-1)=3，并说明它对应 y=log_2(x-1) 与 y=3 的交点横坐标。",
+      "answer": "x=9；交点横坐标为 9。",
+      "steps": [
+        "先看真数条件：x-1>0，得 x>1。",
+        "由 log_2(x-1)=3 化为指数式：x-1=2^3。",
+        "计算 2^3=8，得 x-1=8。",
+        "移项，得 x=8+1=9。",
+        "所以对应图象交点的横坐标就是 9。"
+      ],
+      "check": "验算：9>1 且 log_2(9-1)=log_2 8=3；交点横坐标与方程解一致。",
+      "variants": [
+        "变式1：解 log_3(x+2)=2。（答案：x=7）",
+        "变式2：解 log_{1/2}(2x-1)=-2。（答案：x=5/2）"
+      ],
+      "id": "example_sxp-math-509a5ebebaee_02"
+    },
+    {
+      "question": "设 f(x)=2^x+x-4。判断方程 2^x+x-4=0 是否有零点；若有，写出一个包含零点的整数区间。",
+      "answer": "有零点，且在区间 (1,2) 内；图象与横轴交点的横坐标在 (1,2) 内。",
+      "steps": [
+        "令 f(x)=2^x+x-4，它在实数范围内图象连续。",
+        "计算 f(1)=2^1+1-4=-1，得 f(1)<0。",
+        "计算 f(2)=2^2+2-4=2，得 f(2)>0。",
+        "端点函数值异号，由零点存在定理知 (1,2) 内至少有一个零点。"
+      ],
+      "check": "核对：f(1)=-1，f(2)=2，乘积为 -2<0；结论只说区间内有零点，没有多说唯一性。",
+      "variants": [
+        "变式1：设 f(x)=2^x+x-5，写出一个含零点的整数区间。（答案：(1,2)）",
+        "变式2：设 f(x)=2^x+x-2，写出一个含零点的整数区间。（答案：(0,1)）"
+      ],
+      "id": "example_sxp-math-509a5ebebaee_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot"
+  ],
+  "source": "自写讲义；依据函数的应用、普通高中教科书数学必修第一册第四章指数函数与对数函数（4.4、4.5）",
+  "id": "sxp-math-509a5ebebaee",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:03:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.4",
+        "section_title": "4.5 函数的应用（二）",
+        "pages": [
+          149,
+          174
+        ],
+        "score": 2.122,
+        "quote": "这样，函数 $ y = f(x) $ 的零点就是方程 $ f(x) = 0 $ 的实数解，也就是函数 $ y = f(x) $ 的图象与 $ x $ 轴的公共点的横坐标。所以方程 $f(x) = 0$ 有实数解函数 $ y = f(x) $ 有零点（p.149）函数 $ y = f(x) $ 的图象与 $ x $ 轴有公共点.由此可知，求方程 $ f(x) = 0 $ 的实数解，就是确定函数 $ y = f(x) $ 的零点。一般地，对于不能用公式求解的方程 $ f(x) = 0 $，我们可以把它与相应的函数 $…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 1.917,
+        "quote": "探究选取底数 $a(a > 0$，且 $a \\neq 1)$ 的若干个不同的值，在同一直角坐标系内画出相应的对数函数的图象。观察这些图象的位置、公共点和变化趋势，它们有哪些共性？由此你能概括出对数函数 $y = \\log_a x (a > 0$，且 $a \\neq 1)$ 的值域和性质吗？（p.139）练习1. 在同一直角坐标系中画出函数  $ y=\\log_{3}x $  和  $ y=\\log_{\\frac{1}{3}}x $  的图象，并说明它们的关系.2. 比较下列各题中两个值的大小：(1) lg 0.6,…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：求 f(x)=0 的实根，就是求 y=f(x) 的零点。",
+    "能在题目情境中运用：零点不是点，是横坐标；交点坐标才写成 (a,0)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 f(x)=2^{x+1}-8。求 f(x) 的零点，并写出 y=2^{x+1} 与 y=8 的交点坐标。",
+    "response_levels": {
+      "gap": "出现典型错误：把零点写成坐标，如说零点是 (2,0)。（原因：零点表示横坐标对应的实数值，不是图象上的点。）",
+      "partial": "能复述部分结论（如：求 f(x)=0 的实根，就是求 y=f(x) 的零点。），但步骤不完整或缺少依据与检查。",
+      "full": "零点为 2（即 f(2)=0）；交点坐标为 (2,8)。；并能说明依据：令 f(x)=0，得 2^{x+1}-8=0。；检查：验算：2^{2+1}-8=8-8=0；交点的横坐标是 2，纵坐标代回 y=2^{x+1} 得 8，身份核对无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-509a5ebebaee_01",
+        "pattern": "把零点写成坐标，如说零点是 (2,0)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把零点写成坐标，如说零点是 (2,0)。",
+        "next_move": "写成零点为 2 或 f(2)=0；若说交点，再写 (2,0)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-509a5ebebaee_02",
+        "pattern": "解 log_2(x-1)=3 时直接写 x-1=3。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：解 log_2(x-1)=3 时直接写 x-1=3。",
+        "next_move": "先注明 x>1，再化为 x-1=2^3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-509a5ebebaee_03",
+        "pattern": "解 2^{x+1}=8 时写 x+1=8，得到 x=7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 2^{x+1}=8 时写 x+1=8，得到 x=7。",
+        "next_move": "先写 8=2^3，再由同底幂指数相等求解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.4",
+      "page": 149,
+      "quote": "这样，函数 $ y = f(x) $ 的零点就是方程 $ f(x) = 0 $ 的实数解，也就是函数 $ y = f(x) $ 的图象与 $ x $ 轴的公共点的横坐标。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.316
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "title": "条件概率检验独立性：比较条件概率与原概率",
+  "definition": "若P(A)>0且P(B)>0，比较P(A|B)与P(A)或P(B|A)与P(B)；若相等，等价于P(AB)=P(A)P(B)，称A、B独立，否则不独立。",
+  "key_points": [
+    "分母取已发生事件：P(A|B)=P(AB)/P(B)。",
+    "独立表示B提供的信息不改变A发生概率。",
+    "正概率下，P(A|B)=P(A)⇔P(AB)=P(A)P(B)。",
+    "非零概率互斥时，P(A|B)=0，一定不独立。",
+    "流程：定事件、求交集、算边缘、比条件概率、下结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "创设判断问题",
+      "detail": "设A为“随机选中的学生参加数学社团”，B为“选中男生”。先追问：已知是男生后，参加社团的可能性会不会变？",
+      "visual": "flow",
+      "id": "step_sxp-math-a9769e4d9f85_01"
+    },
+    {
+      "step": "明确条件概率",
+      "detail": "把已知事件B看作新的范围，只在B中找同时属于A的人数，得到P(A|B)=P(AB)/P(B)，其中P(B)>0。",
+      "visual": "formula",
+      "id": "step_sxp-math-a9769e4d9f85_02"
+    },
+    {
+      "step": "推出独立判定",
+      "detail": "若B没有改变A的可能性，就应P(A|B)=P(A)。代入公式可得P(AB)=P(A)P(B)，这就是概率层面的独立判定。",
+      "visual": "formula",
+      "id": "step_sxp-math-a9769e4d9f85_03"
+    },
+    {
+      "step": "表格操作",
+      "detail": "用列联表填出四类人数与合计，先算P(A)、P(A|B)，再比较大小；表格能同时呈现交集和分母来源。",
+      "visual": "table",
+      "id": "step_sxp-math-a9769e4d9f85_04"
+    },
+    {
+      "step": "图像辨析",
+      "detail": "用两个圆看关系：互斥是两圆不重叠；独立不是“没重叠”，而是一个事件的发生比例在另一事件中保持一致。",
+      "visual": "venn",
+      "id": "step_sxp-math-a9769e4d9f85_05"
+    },
+    {
+      "step": "形成流程",
+      "detail": "解题按“定事件—列数据—算原概率—算条件概率—比较并说明含义”走一遍，最后用乘积关系复核。",
+      "visual": "flow",
+      "id": "step_sxp-math-a9769e4d9f85_06"
+    },
+    {
+      "step": "数据对照",
+      "detail": "把P(A)与P(A|B)做成并列柱形图，高度相同支持独立；高度不同说明条件信息改变判断。",
+      "visual": "chart",
+      "id": "step_sxp-math-a9769e4d9f85_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把P(A|B)的分母写成P(A)，认为求A就用A作分母。",
+      "why": "忽视“|”后面的事件才是已知条件，样本空间已被缩小。",
+      "fix": "先读成“在B发生的条件下看A”，分母固定写P(B)。",
+      "id": "mistake_sxp-math-a9769e4d9f85_01"
+    },
+    {
+      "wrong": "算完P(A|B)=P(A)后，又去比较P(A|B)与P(B)。",
+      "why": "比较对象发生偏移，P(B)是条件事件自身的概率。",
+      "fix": "判断B是否影响A，就比P(A|B)与P(A)；判断A是否影响B，就比P(B|A)与P(B)。",
+      "id": "mistake_sxp-math-a9769e4d9f85_02"
+    },
+    {
+      "wrong": "看到两事件互斥，就直接判定它们独立。",
+      "why": "非零概率下，若A发生则B必不发生，A的信息明显改变B的概率。",
+      "fix": "先算P(B|A)与P(B)，或用P(AB)=P(A)P(B)复核。",
+      "id": "mistake_sxp-math-a9769e4d9f85_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出“已知谁发生”，它决定条件概率的分母。",
+    "方法：从表中找P(A)、P(A|B)，必要时再算P(AB)与P(A)P(B)。",
+    "关键步：把两个要比较的数化到同一形式再判断，不要凭事件名称或图形直觉下结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "某校随机调查120名学生，其中男生60人、女生60人；参加数学社团的共45人，其中男生18人。设A为“参加数学社团”，B为“男生”。用条件概率判断A与B是否独立。",
+      "answer": "P(A)=3/8，P(A|B)=3/10，二者不相等，所以A与B不独立。",
+      "steps": [
+        "统计表中已有数据：总人数120，男生人数60，社团人数45，男生且社团人数18。",
+        "先算不附加条件时参加社团的概率：P(A)=45/120=3/8。",
+        "已知是男生时，只在60名男生中看社团人数：P(A|B)=18/60=3/10。",
+        "比较3/10与3/8：3/10=12/40，3/8=15/40，二者不相等，故B的信息改变了A的概率，A与B不独立。"
+      ],
+      "check": "乘法复核：P(AB)=18/120=3/20，P(A)P(B)=3/8×1/2=3/16；3/20≠3/16，与上面结论一致，且各概率均在0到1之间。",
+      "variants": [
+        "（变式）若调查人数仍为120、男生仍为60，参加数学社团改为48人且男女各24人，判断A与B是否独立。（独立；P(A)=48/120=2/5，P(A|B)=24/60=2/5）"
+      ],
+      "id": "example_sxp-math-a9769e4d9f85_01"
+    },
+    {
+      "question": "袋中有5个红球、3个蓝球。每次抽1球，记A为“第一次抽到红球”，B为“第二次抽到红球”。若采用有放回抽取，用条件概率判断A与B是否独立。",
+      "answer": "P(B|A)=5/8=P(B)，所以A与B独立。",
+      "steps": [
+        "袋中共有5+3=8个球，红球5个。",
+        "第一次不影响第二次的袋内构成，因此P(B|A)=5/8。",
+        "第二次抽到红球的总体概率也是P(B)=5/8。",
+        "比较得P(B|A)=P(B)，所以A的发生没有改变B的概率，A与B独立。"
+      ],
+      "check": "乘法复核：P(AB)=5/8×5/8=25/64，P(A)P(B)=5/8×5/8=25/64，两者相等；结果符合有放回抽取的情境。",
+      "variants": [
+        "（变式）若改为不放回抽取，其他条件不变，判断A与B是否独立。（不独立；P(B|A)=4/7，P(B)=5/8）"
+      ],
+      "id": "example_sxp-math-a9769e4d9f85_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "chart",
+    "table",
+    "venn"
+  ],
+  "source": "自写讲义；依据条件概率与随机事件独立性教学要求、选择性必修第二册第8章概率目录",
+  "id": "sxp-math-a9769e4d9f85",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第8章 概率 · 8.1 条件概率",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:59:02",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：分母取已发生事件：P(A|B)=P(AB)/P(B)。",
+    "能在题目情境中运用：独立表示B提供的信息不改变A发生概率。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某校随机调查120名学生，其中男生60人、女生60人；参加数学社团的共45人，其中男生18人。设A为“参加数学社团”，B为“男生”。用条件概率判断A与B是否独立。",
+    "response_levels": {
+      "gap": "出现典型错误：把P(A|B)的分母写成P(A)，认为求A就用A作分母。（原因：忽视“|”后面的事件才是已知条件，样本空间已被缩小。）",
+      "partial": "能复述部分结论（如：分母取已发生事件：P(A|B)=P(AB)/P(B)。），但步骤不完整或缺少依据与检查。",
+      "full": "P(A)=3/8，P(A|B)=3/10，二者不相等，所以A与B不独立。；并能说明依据：统计表中已有数据：总人数120，男生人数60，社团人数45，男生且社团人数18。；检查：乘法复核：P(AB)=18/120=3/20，P(A)P(B)=3/8×1/2=3/16；3/20≠3/16，与上面结论一致，且各概率均在0到1之间。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a9769e4d9f85_01",
+        "pattern": "把P(A|B)的分母写成P(A)，认为求A就用A作分母。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把P(A|B)的分母写成P(A)，认为求A就用A作分母。",
+        "next_move": "先读成“在B发生的条件下看A”，分母固定写P(B)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a9769e4d9f85_02",
+        "pattern": "算完P(A|B)=P(A)后，又去比较P(A|B)与P(B)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算完P(A|B)=P(A)后，又去比较P(A|B)与P(B)。",
+        "next_move": "判断B是否影响A，就比P(A|B)与P(A)；判断A是否影响B，就比P(B|A)与P(B)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a9769e4d9f85_03",
+        "pattern": "看到两事件互斥，就直接判定它们独立。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两事件互斥，就直接判定它们独立。",
+        "next_move": "先算P(B|A)与P(B)，或用P(AB)=P(A)P(B)复核。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

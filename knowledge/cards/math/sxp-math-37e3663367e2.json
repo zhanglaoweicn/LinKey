@@ -1,0 +1,231 @@
+{
+  "title": "余角型诱导公式：单位圆对称与正余互化",
+  "definition": "余角型诱导公式说明 π/2±α 与 α 的正弦、余弦可互换：π/2−α 看关于 y=x 的对称，π/2+α 先看 −α 再对称，读出坐标变化。",
+  "key_points": [
+    "记住两组：sin(π/2−α)=cosα，cos(π/2−α)=sinα。",
+    "另两组：sin(π/2+α)=cosα，cos(π/2+α)=−sinα。",
+    "本质：单位圆坐标 (x,y) 变为 (y,x) 或 (−y,x)。",
+    "解题顺序：判角形、定坐标、换函数、查符号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别角形",
+      "detail": "先观察角的外形：π/2−α 或 π/2+α 才用余角型；把 α 看成整体，不要急着拆成两个角。",
+      "visual": "flow",
+      "id": "step_sxp-math-37e3663367e2_01"
+    },
+    {
+      "step": "建立单位圆模型",
+      "detail": "设 α 的终边交单位圆于 P(cosα, sinα)。横坐标给出 cosα，纵坐标给出 sinα，后面都从这点出发。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-37e3663367e2_02"
+    },
+    {
+      "step": "推导减角公式",
+      "detail": "把 P 关于直线 y=x 对调坐标，得到 (sinα, cosα)。新点的纵坐标、横坐标分别对应 sin(π/2−α)、cos(π/2−α)。",
+      "visual": "formula",
+      "id": "step_sxp-math-37e3663367e2_03"
+    },
+    {
+      "step": "推导加角公式",
+      "detail": "π/2+α 可写成 π/2−(−α)。先把 α 的纵坐标变号，再把坐标对调，得到新坐标为 (−sinα, cosα)。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-37e3663367e2_04"
+    },
+    {
+      "step": "汇总规律",
+      "detail": "函数名由正弦、余弦互换；符号不靠死背，回到坐标看。π/2+α 的余弦坐标带负号。",
+      "visual": "formula",
+      "id": "step_sxp-math-37e3663367e2_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "做题按四步走：识别 π/2±α，写出对应公式，代入已知值，最后合并同类项或化简。",
+      "visual": "flow",
+      "id": "step_sxp-math-37e3663367e2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 cos(π/2+α) 写成 sinα。",
+      "why": "只注意函数名互换，漏看新点横坐标由 α 的纵坐标变号而来。",
+      "fix": "把 π/2+α 先看作 π/2−(−α)，再按坐标对调判断符号。",
+      "id": "mistake_sxp-math-37e3663367e2_01"
+    },
+    {
+      "wrong": "把 sin(π/2−α) 写成 −cosα。",
+      "why": "误以为只要出现 π/2 就一定添负号。",
+      "fix": "还原到 y=x 对称：P(cosα,sinα) 变为 (sinα,cosα)，纵坐标不是相反数。",
+      "id": "mistake_sxp-math-37e3663367e2_02"
+    },
+    {
+      "wrong": "把 π/2+α 当成 π+α 处理。",
+      "why": "旋转 90° 与旋转 180° 的坐标变化不同，角形判断混乱。",
+      "fix": "先圈出 π/2±α 的结构；若是 π+α 再另用半周型公式。",
+      "id": "mistake_sxp-math-37e3663367e2_03"
+    }
+  ],
+  "hints_ladder": [
+    "把目标角写成 π/2 加或减一个整体，先确认属于余角结构。",
+    "在单位圆上取 α 的终点坐标，横看余弦、纵看正弦，再画目标角对应点。",
+    "减号时做坐标对调；加号时先把 α 换成 −α，再盯住会变号的那个坐标。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 sinα=3/5，α 为锐角，求 sin(π/2−α)+cos(π/2+α)。",
+      "answer": "1/5",
+      "steps": [
+        "由 sin²α+cos²α=1，得 cos²α=1−(3/5)²=16/25。",
+        "α 为锐角，cosα>0，所以 cosα=4/5。",
+        "sin(π/2−α)=cosα=4/5，cos(π/2+α)=−sinα=−3/5。",
+        "相加得 4/5−3/5=1/5。"
+      ],
+      "check": "用 3-4-5 直角三角形核对：α 的邻边比对边为 4:3，代入后只剩 4/5−3/5；结果落在 [-2,2] 内。",
+      "variants": [
+        "若 α 为锐角且 sinα=5/13，求 sin(π/2−α)+cos(π/2+α)。（答案：7/13）",
+        "若 α 为锐角且 cosα=8/17，求 sin(π/2−α)+cos(π/2+α)。（答案：−7/17）"
+      ],
+      "id": "example_sxp-math-37e3663367e2_01"
+    },
+    {
+      "question": "已知 cosβ=−1/2，β 为第三象限角，求 sin(π/2+β) 和 cos(π/2−β)。",
+      "answer": "sin(π/2+β)=−1/2，cos(π/2−β)=−√3/2",
+      "steps": [
+        "由 sin²β+cos²β=1，得 sin²β=1−(−1/2)²=3/4。",
+        "β 在第三象限，sinβ<0，所以 sinβ=−√3/2。",
+        "sin(π/2+β)=cosβ=−1/2。",
+        "cos(π/2−β)=sinβ=−√3/2。"
+      ],
+      "check": "取 β 的一个代表 4π/3：π/2+β=11π/6，正弦为 −1/2；π/2−β=−5π/6，余弦为 −√3/2，与结果一致。",
+      "variants": [
+        "若 cosβ=−√2/2 且 β 为第三象限角，求 sin(π/2+β) 和 cos(π/2−β)。（答案：−√2/2，−√2/2）",
+        "若 sinγ=3/5 且 γ 为第二象限角，求 sin(π/2+γ)。（答案：−4/5）"
+      ],
+      "id": "example_sxp-math-37e3663367e2_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据三角函数的诱导公式、普通高中数学必修第一册第五章三角函数",
+  "id": "sxp-math-37e3663367e2",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:37:40",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.3",
+        "section_title": "5.3 诱导公式",
+        "pages": [
+          195,
+          202
+        ],
+        "score": 3.889,
+        "quote": "设 $P_{5}(x_{5},y_{5})$ ，由于 $P_{5}$ 是点 $P_{1}$ 关于直线 $y = x$ 的对称点，可以证明$$x _ {5} = y _ {1}, y _ {5} = x _ {1}. \\tag {①}$$根据三角函数的定义，得（p.199）$$角 $ \\frac{\\pi}{2}+\\alpha $ 的终边与角 $ \\alpha $ 的终边具有怎样的对称性？据此你将如何证明公式六？利用公式五或公式六，可以实现正弦函数与余弦函数的相互转化.公式一～公式六都叫做诱导公式.例 3 证明：（p.…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 1.802,
+        "quote": "由三角函数的定义可知，正弦函数、余弦函数是一对密切关联的函数。下面我们利用这种关系，借助正弦函数的图象画出余弦函数的图象。思考你认为应该利用正弦函数和余弦函数的哪些关系，通过怎样的图形变换，才能将正弦函数的图象变换为余弦函数的图象？对于函数 $ y = \\cos x $，由诱导公式 $ \\cos x = \\sin \\left( x + \\frac{\\pi}{2} \\right) $ 得，（p.205）利用单位圆的性质研究正弦函数、余弦函数的性质根据三角函数的定义可知，“单位圆上点的坐标就是三角函数”。因此，单位圆的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：记住两组：sin(π/2−α)=cosα，cos(π/2−α)=sinα。",
+    "能在题目情境中运用：另两组：sin(π/2+α)=cosα，cos(π/2+α)=−sinα。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 sinα=3/5，α 为锐角，求 sin(π/2−α)+cos(π/2+α)。",
+    "response_levels": {
+      "gap": "出现典型错误：把 cos(π/2+α) 写成 sinα。（原因：只注意函数名互换，漏看新点横坐标由 α 的纵坐标变号而来。）",
+      "partial": "能复述部分结论（如：记住两组：sin(π/2−α)=cosα，cos(π/2−α)=sinα。），但步骤不完整或缺少依据与检查。",
+      "full": "1/5；并能说明依据：由 sin²α+cos²α=1，得 cos²α=1−(3/5)²=16/25。；检查：用 3-4-5 直角三角形核对：α 的邻边比对边为 4:3，代入后只剩 4/5−3/5；结果落在 [-2,2] 内。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-37e3663367e2_01",
+        "pattern": "把 cos(π/2+α) 写成 sinα。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 cos(π/2+α) 写成 sinα。",
+        "next_move": "把 π/2+α 先看作 π/2−(−α)，再按坐标对调判断符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-37e3663367e2_02",
+        "pattern": "把 sin(π/2−α) 写成 −cosα。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 sin(π/2−α) 写成 −cosα。",
+        "next_move": "还原到 y=x 对称：P(cosα,sinα) 变为 (sinα,cosα)，纵坐标不是相反数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-37e3663367e2_03",
+        "pattern": "把 π/2+α 当成 π+α 处理。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 π/2+α 当成 π+α 处理。",
+        "next_move": "先圈出 π/2±α 的结构；若是 π+α 再另用半周型公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.3",
+      "page": 195,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.3 诱导公式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.889,
+      "review": "mapped"
+    }
+  ]
+}

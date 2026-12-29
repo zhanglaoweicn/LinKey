@@ -1,0 +1,219 @@
+{
+  "title": "利用奇偶对称补全函数：先定域，再对称转移",
+  "definition": "在定义域关于原点对称的前提下，利用偶函数 f(-x)=f(x) 或奇函数 f(-x)=-f(x)，把已知一侧的表达式或图象转移到另一侧，从而补全函数。",
+  "key_points": [
+    "先查定义域：不关于原点对称，就不能谈奇偶补全。",
+    "偶函数关于 y 轴对称，左右对应点纵坐标相同。",
+    "奇函数关于原点对称，左右对应点横、纵坐标都变号。",
+    "补式时代 x→-x，再按奇偶关系取等号或相反数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：查定义域",
+      "detail": "先写出定义域，检查每个 x 是否都有 -x 同在集合内；若不对称，就不要套用奇偶关系补全。",
+      "visual": "flow",
+      "id": "step_sxp-math-f25419124cae_01"
+    },
+    {
+      "step": "第2步：定对称类型",
+      "detail": "看题目给的是偶函数还是奇函数，或由已知图象判断：偶图象关于 y 轴对称，奇图象关于原点对称。",
+      "visual": "flow",
+      "id": "step_sxp-math-f25419124cae_02"
+    },
+    {
+      "step": "第3步：选对应等式",
+      "detail": "偶函数用 f(-x)=f(x)，奇函数用 f(-x)=-f(x)；补右侧时也可写 f(x)=f(-x) 或 f(x)=-f(-x)。",
+      "visual": "formula",
+      "id": "step_sxp-math-f25419124cae_03"
+    },
+    {
+      "step": "第4步：代入已知式",
+      "detail": "设待补一侧的自变量为 t，则 -t 落在已知一侧；把 -t 代入已知式，再按所选奇偶关系处理符号。",
+      "visual": "formula",
+      "id": "step_sxp-math-f25419124cae_04"
+    },
+    {
+      "step": "第5步：配对验算",
+      "detail": "写完分段式后取一对相反数验算：偶函数函数值相等，奇函数函数值互为相反数；若含 0，奇函数还需 f(0)=0。",
+      "visual": "plot",
+      "id": "step_sxp-math-f25419124cae_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我直接把 x>0 的式子照抄到 x<0。",
+      "why": "忽视图象的对称规则，偶函数应同值，奇函数应变号。",
+      "fix": "先设 x<0，把 -x 代入已知式，再套 f(x)=f(-x) 或 f(x)=-f(-x)。",
+      "id": "mistake_sxp-math-f25419124cae_01"
+    },
+    {
+      "wrong": "算出 f(-x)=f(x) 后，就说图象关于原点对称。",
+      "why": "把偶、奇对应的图象对称混淆了。",
+      "fix": "相等对应 y 轴对称，互为相反数对应原点对称，结论要配对。",
+      "id": "mistake_sxp-math-f25419124cae_02"
+    },
+    {
+      "wrong": "不看定义域，拿到一侧表达式就补另一侧。",
+      "why": "定义域不关于原点对称时，奇偶关系不能成立。",
+      "fix": "第一步先列定义域，成对检查后再代换。",
+      "id": "mistake_sxp-math-f25419124cae_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看定义域是否成对出现，尤其是端点和 0。",
+    "方法：确定是偶还是奇，再选 f(-x)=f(x) 或 f(-x)=-f(x)。",
+    "关键步：设待补一侧变量为 t，把 -t 代入已知式，最后只处理符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 f(x) 的定义域为 R，且 f 为偶函数。当 x≥0 时，f(x)=x^2-2x+3。求 x<0 时的解析式，并写出完整分段式。",
+      "answer": "x<0 时，f(x)=x^2+2x+3；完整式为：x≥0 时 f(x)=x^2-2x+3，x<0 时 f(x)=x^2+2x+3。",
+      "steps": [
+        "设 x<0，则 -x>0，已知式可以用于 -x。",
+        "因为 f 是偶函数，所以 f(x)=f(-x)。",
+        "代入已知式：f(-x)=(-x)^2-2(-x)+3=x^2+2x+3。",
+        "因此 x<0 时 f(x)=x^2+2x+3；与已知侧合并得完整分段式。"
+      ],
+      "check": "取 x=1 与 x=-1：f(1)=1-2+3=2，f(-1)=1-2+3=2，符合偶函数关于 y 轴同值；定义域 R 关于原点对称。",
+      "variants": "变式：若 f 为偶函数，x≤0 时 f(x)=x^2+4x，则 x>0 时 f(x)=？（x^2-4x）",
+      "id": "example_sxp-math-f25419124cae_01"
+    },
+    {
+      "question": "已知 g(x) 的定义域为 R，且 g 为奇函数。当 x>0 时，g(x)=2x^2-5x+1。求 g(0) 及 x<0 时的解析式。",
+      "answer": "g(0)=0；x<0 时，g(x)=-2x^2-5x-1。完整式为：x>0 时 g(x)=2x^2-5x+1，x=0 时 g(x)=0，x<0 时 g(x)=-2x^2-5x-1。",
+      "steps": [
+        "定义域含 0。由奇函数 g(0)=-g(0)，移项合并得 g(0)+g(0)=0，即 2g(0)=0，化系数得 g(0)=0。",
+        "设 x<0，则 -x>0，已知式可以用于 -x。",
+        "因为 g 是奇函数，所以 g(x)=-g(-x)。",
+        "代入已知式：g(-x)=2(-x)^2-5(-x)+1=2x^2+5x+1。",
+        "所以 g(x)=-(2x^2+5x+1)=-2x^2-5x-1。"
+      ],
+      "check": "取 x=2 与 x=-2：g(2)=8-10+1=-1，g(-2)=-8+10-1=1，二者互为相反数；g(0)=0，符合奇函数原点对称。",
+      "variants": "变式：若 h 为奇函数，x>0 时 h(x)=3x-4，则 x<0 时 h(x)=？（3x+4）",
+      "id": "example_sxp-math-f25419124cae_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot"
+  ],
+  "source": "自写讲义；依据函数的基本性质、普通高中教科书数学必修第一册第三章函数的概念与性质（3.2 函数的基本性质，3.3 幂函数）",
+  "id": "sxp-math-f25419124cae",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:58:02",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.3",
+        "section_title": "3.3 幂函数",
+        "pages": [
+          96,
+          99
+        ],
+        "score": 2.612,
+        "quote": "通常可以先根据函数解析式求出函数的定义域，画出函数的图象；再利用图象和解析式，讨论函数的值域、单调性、奇偶性等问题.在同一坐标系中画出函数 $ y = x $，$ y = x^2 $，$ y = x^3 $，$ y = x^{\\frac{1}{2}} $ 和 $ y = x^{-1} $ 的图象（图3.3-1）.（p.97）图3.3-1探究观察函数图象并结合函数解析式，将你发现的结论写在表3.3-1内.表3.3-1<table><tr><td></td><td>y=x</td><td>y=x2</td><td>y=…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.2",
+        "section_title": "3.2 函数的基本性质",
+        "pages": [
+          83,
+          95
+        ],
+        "score": 2.443,
+        "quote": "奇偶性是函数在它的定义域上的整体性质，所以判断函数的奇偶性应先明确它的定义域.$$f (- x) = (- x) ^ {4} = x ^ {4} = f (x),$$所以，函数 $ f(x) = x^4 $ 为偶函数.(2) 函数  $ f(x)=x^{5} $  的定义域为 R.（p.91）3.（1）从偶函数的定义出发，证明函数 $ y = f(x) $ 是偶函数的充要条件是它的图象关于 $ y $ 轴对称；(2) 从奇函数的定义出发, 证明函数 $ y = f(x) $ 是奇函数的充要条件是它的图象关于原点对称…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先查定义域：不关于原点对称，就不能谈奇偶补全。",
+    "能在题目情境中运用：偶函数关于 y 轴对称，左右对应点纵坐标相同。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 f(x) 的定义域为 R，且 f 为偶函数。当 x≥0 时，f(x)=x^2-2x+3。求 x<0 时的解析式，并写出完整分段式。",
+    "response_levels": {
+      "gap": "出现典型错误：我直接把 x>0 的式子照抄到 x<0。（原因：忽视图象的对称规则，偶函数应同值，奇函数应变号。）",
+      "partial": "能复述部分结论（如：先查定义域：不关于原点对称，就不能谈奇偶补全。），但步骤不完整或缺少依据与检查。",
+      "full": "x<0 时，f(x)=x^2+2x+3；完整式为：x≥0 时 f(x)=x^2-2x+3，x<0 时 f(x)=x^2+2x+3。；并能说明依据：设 x<0，则 -x>0，已知式可以用于 -x。；检查：取 x=1 与 x=-1：f(1)=1-2+3=2，f(-1)=1-2+3=2，符合偶函数关于 y 轴同值；定义域 R 关于原点对称。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f25419124cae_01",
+        "pattern": "我直接把 x>0 的式子照抄到 x<0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我直接把 x>0 的式子照抄到 x<0。",
+        "next_move": "先设 x<0，把 -x 代入已知式，再套 f(x)=f(-x) 或 f(x)=-f(-x)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f25419124cae_02",
+        "pattern": "算出 f(-x)=f(x) 后，就说图象关于原点对称。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：算出 f(-x)=f(x) 后，就说图象关于原点对称。",
+        "next_move": "相等对应 y 轴对称，互为相反数对应原点对称，结论要配对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f25419124cae_03",
+        "pattern": "不看定义域，拿到一侧表达式就补另一侧。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不看定义域，拿到一侧表达式就补另一侧。",
+        "next_move": "第一步先列定义域，成对检查后再代换。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.3",
+      "page": 96,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.3 幂函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.612,
+      "review": "mapped"
+    }
+  ]
+}

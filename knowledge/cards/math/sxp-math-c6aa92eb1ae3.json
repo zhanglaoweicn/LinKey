@@ -1,0 +1,183 @@
+{
+  "title": "连续退位减法与末尾含0的情况：按位借位、遇0续借",
+  "definition": "连续退位减法是从个位起逐位相减，不够减就向高一位借1当10；被减数末尾或中间有0时继续向前借，直到能算完当前位。",
+  "key_points": [
+    "相同数位对齐，从个位算起。",
+    "不够减就借1当10，借走的高一位要少1。",
+    "遇到0，要连续向前找能借的数。",
+    "末尾0也能借，连续借后中间位常按9算。",
+    "可用差+减数=被减数验算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "对齐数位",
+      "detail": "把被减数和减数按个位、十位、百位对齐，先圈出每一位上的数字，确定从个位开始算。",
+      "visual": "table",
+      "id": "step_sxp-math-c6aa92eb1ae3_01"
+    },
+    {
+      "step": "认识借位",
+      "detail": "当前位不够减，就向高一位借1：借来的1在当前位看作10，要先加再减；高一位随即少1。",
+      "visual": "flow",
+      "id": "step_sxp-math-c6aa92eb1ae3_02"
+    },
+    {
+      "step": "遇到0继续借",
+      "detail": "如果高一位是0，说明那里没有数可借，就继续向更高位借；把0所在位先当作10，再借给下一位。",
+      "visual": "flow",
+      "id": "step_sxp-math-c6aa92eb1ae3_03"
+    },
+    {
+      "step": "逐位计算",
+      "detail": "借位完成后按个、十、百的顺序计算，每算完一位就写差；中间位若先借入又被借走，要按9来想。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-c6aa92eb1ae3_04"
+    },
+    {
+      "step": "看清末尾0",
+      "detail": "被减数个位是0时，个位同样能借位；不要跳过0，也不要把0直接改成10后就忘了继续借。",
+      "visual": "flow",
+      "id": "step_sxp-math-c6aa92eb1ae3_05"
+    },
+    {
+      "step": "加法验算",
+      "detail": "用加法验算：把差和减数对齐相加，和应等于被减数；若不相等，重点检查借位是否少减1。",
+      "visual": "table",
+      "id": "step_sxp-math-c6aa92eb1ae3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到十位是0，就把0当10直接减，不去百位借。",
+      "why": "没有把0看成没有十可借，百位也没有减少，数位关系错了。",
+      "fix": "先向百位借1个百，十位变10个十；再借给个位后，十位按9个十算。",
+      "id": "mistake_sxp-math-c6aa92eb1ae3_01"
+    },
+    {
+      "wrong": "个位借位后，十位仍按原来的数去减。",
+      "why": "借出的1个十没有在十位上扣除，会让十位结果偏大。",
+      "fix": "借位后在十位数字上做小标记，计算时先记住这个位已经少1。",
+      "id": "mistake_sxp-math-c6aa92eb1ae3_02"
+    },
+    {
+      "wrong": "验算时只把差和减数随便相加，不对齐数位。",
+      "why": "数位错位会让验算失去作用，不能发现借位中的错误。",
+      "fix": "验算也要个位对个位、十位对十位相加，再比较是否等于被减数。",
+      "id": "mistake_sxp-math-c6aa92eb1ae3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把三个数位对齐，明确从个位开始算。",
+    "方法：哪一位不够减，就向高一位借；高一位是0，就继续往前找。",
+    "关键步：每借一次，高一位都要少1；中间位借走后又借入时，要按9来想。"
+  ],
+  "example_problems": [
+    {
+      "question": "养殖场原有500只鸡，卖出268只，还剩多少只？",
+      "answer": "232只",
+      "steps": [
+        "个位：0减8不够，十位是0，先向百位借1个百，百位5变4，十位得到10个十。",
+        "个位再向十位借1个十，十位10变9，个位0变10；10-8=2。",
+        "十位：9-6=3。",
+        "百位：4-2=2，所以500-268=232。"
+      ],
+      "check": "232+268=500，差加减数等于被减数，结果正确。",
+      "variants": [
+        "养殖场有700枚蛋，运走456枚，还剩多少枚？（244）"
+      ],
+      "id": "example_sxp-math-c6aa92eb1ae3_01"
+    },
+    {
+      "question": "养殖场有732只鸭，卖出485只，还剩多少只？",
+      "answer": "247只",
+      "steps": [
+        "个位：2减5不够，向十位借1个十，个位变12，十位3变2；12-5=7。",
+        "十位：2减8不够，向百位借1个百，百位7变6，十位变12；12-8=4。",
+        "百位：6减4等于2，所以732-485=247。"
+      ],
+      "check": "247+485=732，差加减数等于被减数，结果正确。",
+      "variants": [
+        "养殖场有604枚蛋，装走327枚，还剩多少枚？（277）",
+        "养殖场有813只鸭，卖出576只，还剩多少只？（237）"
+      ],
+      "id": "example_sxp-math-c6aa92eb1ae3_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据数的运算、三年级上册第三单元 大数加与减（二）",
+  "id": "sxp-math-c6aa92eb1ae3",
+  "subject": "math",
+  "grade": "三年级上",
+  "chapter": "第三单元 大数加与减（二） · 小小养殖场",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:21:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：相同数位对齐，从个位算起。",
+    "能在题目情境中运用：不够减就借1当10，借走的高一位要少1。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "养殖场原有500只鸡，卖出268只，还剩多少只？",
+    "response_levels": {
+      "gap": "出现典型错误：看到十位是0，就把0当10直接减，不去百位借。（原因：没有把0看成没有十可借，百位也没有减少，数位关系错了。）",
+      "partial": "能复述部分结论（如：相同数位对齐，从个位算起。），但步骤不完整或缺少依据与检查。",
+      "full": "232只；并能说明依据：个位：0减8不够，十位是0，先向百位借1个百，百位5变4，十位得到10个十。；检查：232+268=500，差加减数等于被减数，结果正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c6aa92eb1ae3_01",
+        "pattern": "看到十位是0，就把0当10直接减，不去百位借。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到十位是0，就把0当10直接减，不去百位借。",
+        "next_move": "先向百位借1个百，十位变10个十；再借给个位后，十位按9个十算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c6aa92eb1ae3_02",
+        "pattern": "个位借位后，十位仍按原来的数去减。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：个位借位后，十位仍按原来的数去减。",
+        "next_move": "借位后在十位数字上做小标记，计算时先记住这个位已经少1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c6aa92eb1ae3_03",
+        "pattern": "验算时只把差和减数随便相加，不对齐数位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：验算时只把差和减数随便相加，不对齐数位。",
+        "next_move": "验算也要个位对个位、十位对十位相加，再比较是否等于被减数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

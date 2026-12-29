@@ -1,0 +1,264 @@
+{
+  "title": "电容器的电容：用Q-U比与平行板公式分析动态变化",
+  "definition": "电容器所带电荷量与两板间电势差的比值叫电容，它反映电容器容纳电荷的本领；平行板电容由正对面积、板间距和相对介电常数决定。",
+  "key_points": [
+    "定义式 C=Q/U：Q 为一个极板所带电荷量的绝对值，U 为两板间电势差；C 由电容器本身决定，与 Q、U 无关。",
+    "单位法拉（F），1 F=1 C/V；μF、pF 须先换算成 F 再代入计算。",
+    "平行板电容 C=ε_r S/(4πkd)：S 为正对面积，d 为板间距，ε_r 为相对介电常数（无量纲）。",
+    "充电后断开电源，极板电荷量 Q 不变；始终接电源，两板间电压 U 不变。",
+    "板间匀强电场 E=U/d，可与 C=Q/U 联立分析电荷、电压、场强的动态变化。"
+  ],
+  "prerequisites": [
+    "physics-058",
+    "physics-s040",
+    "physics-s043"
+  ],
+  "teaching_steps": [
+    {
+      "step": "辨认充放电状态",
+      "detail": "先看电容器是接电源还是已断开：接电源时电压被电源固定，断开后电荷量被保留；这是选择用“U不变”还是“Q不变”分析的起点。",
+      "visual": "circuit",
+      "id": "step_physics-s045_01"
+    },
+    {
+      "step": "建立电容定义",
+      "detail": "用 C=Q/U 计算电容，强调 C 是电容器自身属性；同一电容器在 Q、U 改变时 C 不变，不能由某一组 Q、U 反推结构改变。",
+      "visual": "formula",
+      "id": "step_physics-s045_02"
+    },
+    {
+      "step": "读Q-U图像",
+      "detail": "在 Q-U 图像中，同一电容器对应过原点的直线，斜率等于电容；比较不同电容器时，斜率大的电容大。单位先统一为 C 与 V。",
+      "visual": "plot",
+      "id": "step_physics-s045_03"
+    },
+    {
+      "step": "分析平行板结构",
+      "detail": "用 C=ε_r S/(4πkd) 判断：正对面积越大、板间距越小、相对介电常数越大，电容越大；ε_r 无量纲，代入前把 S、d 换成 m^2、m。",
+      "visual": "labeled",
+      "id": "step_physics-s045_04"
+    },
+    {
+      "step": "处理动态变化",
+      "detail": "断开电源时 Q 不变，由 C 变化得 U=Q/C；接电源时 U 不变，由 C 变化得 Q=CU；再用 E=U/d 判断板间场强，必要时分析电场力。",
+      "visual": "forces",
+      "id": "step_physics-s045_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "由 C=Q/U 得出：电容器带电量越多，电容越大。",
+      "why": "把定义式误当成决定式，忽略了 C 由极板结构、介质决定。",
+      "fix": "记住 C 与 Q、U 无关；比较电容应看正对面积、板间距和介质。",
+      "id": "mistake_physics-s045_01"
+    },
+    {
+      "wrong": "平行板公式中的 ε 取绝对介电常数，单位用 F/m。",
+      "why": "该式在高中按相对介电常数使用，ε_r 无量纲；取 F/m 会与公式量纲不符。",
+      "fix": "本卡公式写 C=ε_r S/(4πkd)，ε_r 只代无量纲数值。",
+      "id": "mistake_physics-s045_02"
+    },
+    {
+      "wrong": "断开电源后改变板间距，认为两板电压 U 仍不变。",
+      "why": "忽略断开后极板电荷量 Q 不变，C 改变会导致 U=Q/C 改变。",
+      "fix": "先标“断电源 Q不变”或“接电源 U不变”，再代公式。",
+      "id": "mistake_physics-s045_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断电容器是接电源还是断开，确定 Q、U 中哪一个保持不变。",
+    "方法：把 C=Q/U 与 C=ε_r S/(4πkd) 联立，涉及面积、间距先换算成 m^2、m。",
+    "关键步：用 U=Q/C 或 Q=CU 求目标量，再用 E=U/d 核对场强，检查单位与数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "某电容器两端电压为 5 V 时，所带电荷量为 5×10^-5 C。求该电容器的电容；若电压升高到 6 V，电荷量变为多少？比原来增加多少电荷量？变式：电压降为 2 V 时，电荷量为多少？",
+      "answer": "C=1.0×10^-5 F；电压 6 V 时 Q=6×10^-5 C，增加 ΔQ=1×10^-5 C；变式 Q=2×10^-5 C。",
+      "steps": [
+        "由定义式 C=Q/U，代入 Q=5×10^-5 C、U=5 V：C=5×10^-5/5=1.0×10^-5 F。",
+        "电压升高到 6 V：Q'=CU'=1.0×10^-5×6=6×10^-5 C；增量 ΔQ=Q'-Q=6×10^-5-5×10^-5=1×10^-5 C。",
+        "变式电压 2 V：Q''=CU''=1.0×10^-5×2=2×10^-5 C。"
+      ],
+      "check": "量纲：C/V=F；1.0×10^-5 F×5 V=5×10^-5 C，与原给电量一致；6 V 时 Q=CU=6×10^-5 C，与 ΔQ=1×10^-5 C 自洽。",
+      "variants": [
+        "若电压为 2 V，求电荷量（2×10^-5 C）",
+        "若电荷量为 1×10^-5 C，求电压（1 V）"
+      ],
+      "id": "example_physics-s045_01"
+    },
+    {
+      "question": "某电容器电容为 1.2×10^-5 F，初始电压为 20 V。求初始电荷量；电压降为 10 V 时，求电荷量及相对初始减少的电荷量。变式：电压为 5 V 时电荷量及相对初始减少量；电压为 4 V 时电荷量及相对初始减少量。",
+      "answer": "Q1=2.4×10^-4 C；Q2=1.2×10^-4 C；减少 1.2×10^-4 C；变式 5 V：Q=6×10^-5 C，减少 1.8×10^-4 C；4 V：Q=4.8×10^-5 C，减少 1.92×10^-4 C。",
+      "steps": [
+        "Q1=CU1=1.2×10^-5×20=2.4×10^-4 C。",
+        "Q2=CU2=1.2×10^-5×10=1.2×10^-4 C；减少量=2.4×10^-4-1.2×10^-4=1.2×10^-4 C。",
+        "变式 5 V：Q=1.2×10^-5×5=6×10^-5 C；减少=2.4×10^-4-6×10^-5=1.8×10^-4 C。",
+        "变式 4 V：Q=1.2×10^-5×4=4.8×10^-5 C；减少=2.4×10^-4-4.8×10^-5=1.92×10^-4 C。"
+      ],
+      "check": "量纲：F×V=C；各减少量均小于初始 2.4×10^-4 C，数量级合理。",
+      "variants": [
+        "电压 5 V 时求 Q 与减少量（6×10^-5 C；1.8×10^-4 C）",
+        "电压 4 V 时求 Q 与减少量（4.8×10^-5 C；1.92×10^-4 C）"
+      ],
+      "id": "example_physics-s045_02"
+    },
+    {
+      "question": "平行板电容器板间距 d=0.02 m，电容 C=5.0×10^-10 F，接电压 8 V 电源充电。求极板电荷量和板间电场强度；充电后断开电源，将板间距减小到 0.01 m，求新电容、电压和场强。变式：若不断开电源而保持 8 V，板间距为 0.01 m 时求电荷量和场强；附加变式：断开后板间距变为 0.04 m，求新电容、电压和场强。",
+      "answer": "初始 Q=4.0×10^-9 C，E=400 V/m；断开后 d'=0.01 m：C'=1.0×10^-9 F，U'=4 V，E'=400 V/m；变式 Q'=8×10^-9 C，E'=800 V/m；附加变式 C'=2.5×10^-10 F，U'=16 V，E'=400 V/m。",
+      "steps": [
+        "初始：Q=CU=5×10^-10×8=4×10^-9 C；E=U/d=8/0.02=400 V/m。",
+        "断开后 d 减半，C 与 d 成反比：C'=2C=1.0×10^-9 F；Q 不变，U'=Q/C'=4×10^-9/1.0×10^-9=4 V；E'=U'/d'=4/0.01=400 V/m。",
+        "变式接电源 U=8 V 不变：C'=1.0×10^-9 F，Q'=C'U=8×10^-9 C；E'=8/0.01=800 V/m。",
+        "附加变式 d'=0.04 m=2d：C'=C/2=2.5×10^-10 F；断开后 Q 不变，U'=4×10^-9/2.5×10^-10=16 V；E'=16/0.04=400 V/m。"
+      ],
+      "check": "量纲：F×V=C，V/m=V·m^-1；板间距减半时电容加倍，板间距加倍时电容减半，且断开后 Q 保持不变。",
+      "variants": [
+        "若不断开电源、板间距减为 0.01 m，求 Q 与 E（8×10^-9 C；800 V/m）",
+        "断开后板间距变为 0.04 m，求 C'、U'、E'（2.5×10^-10 F；16 V；400 V/m）"
+      ],
+      "id": "example_physics-s045_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "plot",
+    "formula",
+    "circuit",
+    "labeled"
+  ],
+  "source": "自写讲义；依据课标条目“静电场中的能量”、人教版必修第三册目录“静电场中的能量”",
+  "id": "physics-s045",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "静电场中的能量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 06:22",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：定义式 C=Q/U：Q 为一个极板所带电荷量的绝对值，U 为两板间电势差；C 由电容器本身决定，与 Q、U 无关。",
+    "能在题目情境中运用：单位法拉（F），1 F=1 C/V；μF、pF 须先换算成 F 再代入计算。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某电容器两端电压为 5 V 时，所带电荷量为 5×10^-5 C。求该电容器的电容；若电压升高到 6 V，电荷量变为多少？比原来增加多少电荷量？变式：电压降为 2 V 时，电荷量为多少？",
+    "response_levels": {
+      "gap": "出现典型错误：由 C=Q/U 得出：电容器带电量越多，电容越大。（原因：把定义式误当成决定式，忽略了 C 由极板结构、介质决定。）",
+      "partial": "能复述部分结论（如：定义式 C=Q/U：Q 为一个极板所带电荷量的绝对值，U 为两板间电势差；C 由电容器本身决定，与 Q、U 无关。），但步骤不完整或缺少依据与检查。",
+      "full": "C=1.0×10^-5 F；电压 6 V 时 Q=6×10^-5 C，增加 ΔQ=1×10^-5 C；变式 Q=2×10^-5 C。；并能说明依据：由定义式 C=Q/U，代入 Q=5×10^-5 C、U=5 V：C=5×10^-5/5=1.0×10^-5 F。；检查：量纲：C/V=F；1.0×10^-5 F×5 V=5×10^-5 C，与原给电量一致；6 V 时 Q=CU=6×10^-5 C，与 ΔQ=1×10^-5 C 自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s045_01",
+        "pattern": "由 C=Q/U 得出：电容器带电量越多，电容越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 C=Q/U 得出：电容器带电量越多，电容越大。",
+        "next_move": "记住 C 与 Q、U 无关；比较电容应看正对面积、板间距和介质。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s045_02",
+        "pattern": "平行板公式中的 ε 取绝对介电常数，单位用 F/m。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：平行板公式中的 ε 取绝对介电常数，单位用 F/m。",
+        "next_move": "本卡公式写 C=ε_r S/(4πkd)，ε_r 只代无量纲数值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s045_03",
+        "pattern": "断开电源后改变板间距，认为两板电压 U 仍不变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：断开电源后改变板间距，认为两板电压 U 仍不变。",
+        "next_move": "先标“断电源 Q不变”或“接电源 U不变”，再代公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-058",
+      "strength": "soft",
+      "reason": "教研通过：U 概念是背景",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：U 概念是背景",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-s040",
+      "strength": "hard",
+      "reason": "教研通过：动态分析用 E=U/d",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：动态分析用 E=U/d",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-s043",
+      "strength": "hard",
+      "reason": "教研通过：Q-U 比与 W=qU",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：Q-U 比与 W=qU",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 30,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十章 静电场中的能量",
+      "section_title": "第十章 静电场中的能量",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.308,
+      "review": "mapped"
+    }
+  ]
+}

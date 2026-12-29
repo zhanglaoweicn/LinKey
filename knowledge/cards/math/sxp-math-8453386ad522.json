@@ -1,0 +1,198 @@
+{
+  "title": "直棱柱、圆锥的侧面展开图：剪开展平，抓对应量",
+  "definition": "把直棱柱沿一条侧棱、圆锥沿一条母线剪开摊平，分别得到长方形或扇形，借底面周长与高或母线建立长度、面积的对应关系。",
+  "key_points": [
+    "直棱柱沿一条侧棱剪开，侧面展成长方形。",
+    "长方形两边对应棱柱的高与底面周长。",
+    "圆锥沿一条母线剪开，侧面展成扇形。",
+    "扇形半径为母线 l，弧长为底面圆周长 2πr。",
+    "侧面积公式：直棱柱 S=Ch，圆锥 S=πrl。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认剪开线",
+      "detail": "拿直棱柱看侧棱，拿圆锥看顶点到底面圆周的母线；先明确剪开后再摊平，不把底面一起算进侧面。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-8453386ad522_01"
+    },
+    {
+      "step": "展开直棱柱",
+      "detail": "沿一条侧棱剪开后，各侧面首尾相接形成长方形：一边是棱柱高 h，另一边是底面周长 C底，故先求周长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8453386ad522_02"
+    },
+    {
+      "step": "推出直棱柱公式",
+      "detail": "长方形面积等于长乘宽，所以 S侧=C底·h；若底面三边或多边形各边已知，先相加得 C底。",
+      "visual": "formula",
+      "id": "step_sxp-math-8453386ad522_03"
+    },
+    {
+      "step": "展开圆锥",
+      "detail": "沿一条母线剪开摊平，得到扇形：扇形半径是母线 l，弧长正好围成底面圆，弧长为 2πr。",
+      "visual": "flow",
+      "id": "step_sxp-math-8453386ad522_04"
+    },
+    {
+      "step": "推出圆锥公式",
+      "detail": "扇形面积可用二分之一乘弧长乘半径，所以 S侧=1/2·2πr·l=πrl；已知 r、h 时先用 l²=r²+h² 求 l。",
+      "visual": "formula",
+      "id": "step_sxp-math-8453386ad522_05"
+    },
+    {
+      "step": "形成解题链",
+      "detail": "解题按“判立体—画展开图—标对应量—求缺失量—代公式—核单位”的顺序，避免把高和母线混用。",
+      "visual": "flow",
+      "id": "step_sxp-math-8453386ad522_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把直棱柱侧面展开图的长看成底面一条边长。",
+      "why": "侧面绕完整底面一圈，展开后的长是底面周长。",
+      "fix": "先数底面各边并求和，再用 C底×h。",
+      "id": "mistake_sxp-math-8453386ad522_01"
+    },
+    {
+      "wrong": "把圆锥扇形半径当成圆锥的高。",
+      "why": "扇形半径来自剪开的母线，不是轴截面里的垂直高。",
+      "fix": "标出顶点到底面圆周的母线 l；已知 r、h 时先算 l。",
+      "id": "mistake_sxp-math-8453386ad522_02"
+    },
+    {
+      "wrong": "计算圆锥侧面积时把 2πr 当半径代入扇形面积。",
+      "why": "2πr 是弧长，扇形半径是 l。",
+      "fix": "用 S=1/2×(2πr)×l=πrl，弧长与半径分工写清。",
+      "id": "mistake_sxp-math-8453386ad522_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断立体沿哪条线剪开，展开后是什么平面图形。",
+    "方法：把展开图的边与原立体的高、底面周长、母线、弧长一一对应。",
+    "关键步：先求需要的底面周长或母线，再代入对应的侧面积模型。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个直三棱柱的底面三角形三边分别为3cm、4cm、5cm，棱柱高为10cm，求它的侧面积。",
+      "answer": "120 cm²",
+      "steps": [
+        "底面周长：C底=3+4+5=12（cm）。",
+        "直棱柱侧面积：S侧=C底·h=12×10=120（cm²）。"
+      ],
+      "check": "展开后是长12cm、宽10cm的长方形，面积12×10=120cm²；单位为面积单位。",
+      "variants": [
+        "底面三边为5cm、5cm、6cm，高为7cm，求侧面积。（112 cm²）",
+        "底面周长为18cm，高为4cm，求侧面积。（72 cm²）"
+      ],
+      "id": "example_sxp-math-8453386ad522_01"
+    },
+    {
+      "question": "一个圆锥的底面半径为5cm，高为12cm，求它的侧面积。",
+      "answer": "65π cm²",
+      "steps": [
+        "母线与半径、高组成直角三角形：l²=5²+12²=25+144=169。",
+        "化得 l=√169=13（cm），长度取正值。",
+        "圆锥侧面积：S侧=πrl=π×5×13=65π（cm²）。"
+      ],
+      "check": "底面周长2π×5=10πcm，扇形面积1/2×10π×13=65πcm²；结果与公式一致。",
+      "variants": [
+        "圆锥底面半径为6cm，高为8cm，求侧面积。（60π cm²）",
+        "圆锥底面半径为9cm，母线为15cm，求侧面积。（135π cm²）"
+      ],
+      "id": "example_sxp-math-8453386ad522_02"
+    },
+    {
+      "question": "把一个圆锥沿母线剪开，展开图是半径10cm、弧长12πcm的扇形，求圆锥底面半径和侧面积。",
+      "answer": "底面半径为6cm，侧面积为60π cm²",
+      "steps": [
+        "扇形弧长等于底面圆周长，所以 2πr=12π。",
+        "两边同除以 2π，化系数得 r=6（cm）。",
+        "扇形面积：S侧=1/2×弧长×半径=1/2×12π×10=60π（cm²）。"
+      ],
+      "check": "底面周长2π×6=12πcm，与扇形弧长相同；扇形半径10cm大于底面半径6cm，量纲为cm²。",
+      "variants": [
+        "扇形半径12cm、弧长10πcm，求圆锥底面半径和侧面积。（5 cm，60π cm²）",
+        "扇形半径8cm、弧长6πcm，求圆锥底面半径和侧面积。（3 cm，24π cm²）"
+      ],
+      "id": "example_sxp-math-8453386ad522_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据图形与几何·投影与视图、九年级下册数学教材目录",
+  "id": "sxp-math-8453386ad522",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第3章 投影与三视图 · 3.2 直棱柱、圆锥的侧面展开图",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:12:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：直棱柱沿一条侧棱剪开，侧面展成长方形。",
+    "能在题目情境中运用：长方形两边对应棱柱的高与底面周长。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个直三棱柱的底面三角形三边分别为3cm、4cm、5cm，棱柱高为10cm，求它的侧面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把直棱柱侧面展开图的长看成底面一条边长。（原因：侧面绕完整底面一圈，展开后的长是底面周长。）",
+      "partial": "能复述部分结论（如：直棱柱沿一条侧棱剪开，侧面展成长方形。），但步骤不完整或缺少依据与检查。",
+      "full": "120 cm²；并能说明依据：底面周长：C底=3+4+5=12（cm）。；检查：展开后是长12cm、宽10cm的长方形，面积12×10=120cm²；单位为面积单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8453386ad522_01",
+        "pattern": "把直棱柱侧面展开图的长看成底面一条边长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把直棱柱侧面展开图的长看成底面一条边长。",
+        "next_move": "先数底面各边并求和，再用 C底×h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8453386ad522_02",
+        "pattern": "把圆锥扇形半径当成圆锥的高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆锥扇形半径当成圆锥的高。",
+        "next_move": "标出顶点到底面圆周的母线 l；已知 r、h 时先算 l。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8453386ad522_03",
+        "pattern": "计算圆锥侧面积时把 2πr 当半径代入扇形面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算圆锥侧面积时把 2πr 当半径代入扇形面积。",
+        "next_move": "用 S=1/2×(2πr)×l=πrl，弧长与半径分工写清。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

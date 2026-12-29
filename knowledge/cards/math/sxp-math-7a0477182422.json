@@ -1,0 +1,272 @@
+{
+  "title": "两位数与两位数相乘：先分乘再合并",
+  "definition": "两位数与两位数相乘，是把一个乘数按个位和十位分成两部分，分别乘另一个乘数，再把两次结果合起来。",
+  "key_points": [
+    "先用乘数个位上的数乘另一个乘数，末位写个位。",
+    "再用乘数十位上的数乘另一个乘数，末位对十位。",
+    "把两次乘得的数相加，得到总积。",
+    "可用方格图分块，检查每一步乘的是哪一部分。",
+    "估算可帮助判断乘积大约在哪一范围。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先读情境：每盒彩纸23张，买12盒，一共多少张？用“每盒张数×盒数”列式，再沿“分开乘—分别算—合起来”的路线观察。",
+      "visual": "flow",
+      "id": "step_sxp-math-7a0477182422_01"
+    },
+    {
+      "step": 2,
+      "detail": "把12盒分成2盒和10盒。先算2盒：23×2=46；再算10盒：23×10=230。方格图能看出两部分合起来就是12盒。",
+      "visual": "grid",
+      "id": "step_sxp-math-7a0477182422_02"
+    },
+    {
+      "step": 3,
+      "detail": "写竖式时，先用个位上的2乘23，得到46，46的末位写在个位；这一步表示2盒彩纸的张数。",
+      "visual": "formula",
+      "id": "step_sxp-math-7a0477182422_03"
+    },
+    {
+      "step": 4,
+      "detail": "再用十位上的1乘23。这个1表示1个十，所以得到23个十，也就是230；竖式中第二行末位对准十位。",
+      "visual": "formula",
+      "id": "step_sxp-math-7a0477182422_04"
+    },
+    {
+      "step": 5,
+      "detail": "把两次结果相加：46+230=276，所以共276张。相加时相同数位对齐，个位对个位，十位对十位。",
+      "visual": "flow",
+      "id": "step_sxp-math-7a0477182422_05"
+    },
+    {
+      "step": 6,
+      "detail": "核对时先估算：23接近20，12接近10，20×10=200，结果应比200大一些；也可换一种顺序再算一遍。",
+      "visual": "table",
+      "id": "step_sxp-math-7a0477182422_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把24×13只算成24×3=72，就当成最终结果。",
+      "why": "十位上的1表示1个十，漏算24×10就少了一大部分。",
+      "fix": "把13分成3和10，分别乘24，再把两次结果相加。",
+      "id": "mistake_sxp-math-7a0477182422_01"
+    },
+    {
+      "wrong": "算36×21时，把十位乘出的72写在个位下面，再算36+72。",
+      "why": "72实际表示72个十，即720，末位没有对准十位。",
+      "fix": "十位乘得数的末位对准十位，或先写720再相加。",
+      "id": "mistake_sxp-math-7a0477182422_02"
+    },
+    {
+      "wrong": "算27×3时，3×7=21进2后，3×2仍写6，得到61。",
+      "why": "进位2没有加到下一位乘积上。",
+      "fix": "进位数要及时加到下一位乘积中，本行算完整再写结果。",
+      "id": "mistake_sxp-math-7a0477182422_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题里是“每份数×份数”，再确定参与相乘的两个两位数。",
+    "方法：把第二个乘数看成几个一和几个十，分两次去乘，再把结果合起来。",
+    "关键步：十位上的数字乘完后，所得数的末位要对准十位，别和个位那行混在一起。"
+  ],
+  "example_problems": [
+    {
+      "question": "手工课上，每包彩纸有24张，老师买了13包。一共买了多少张？",
+      "answer": "312张",
+      "steps": [
+        "求总张数：每包张数×包数=24×13。",
+        "把13分成3和10：24×3=72，24×10=240。",
+        "合起来：72+240=312。"
+      ],
+      "check": "估算：24在20和30之间，20×13=260，30×13=390，312在260和390之间；每包张数×包数的单位核对为张。",
+      "variants": [
+        "每包彩纸有31张，买12包，一共多少张？（372张）",
+        "每包彩纸有24张，买15包，一共多少张？（360张）"
+      ],
+      "id": "example_sxp-math-7a0477182422_01"
+    },
+    {
+      "question": "计算：36×21。",
+      "answer": "756",
+      "steps": [
+        "个位上的1乘36：36×1=36。",
+        "十位上的2表示20：36×20=720。",
+        "把两部分相加：36+720=756。"
+      ],
+      "check": "把21看成20和1：36×20=720，36×1=36，合起来是756；估算40×20=800，结果接近。",
+      "variants": [
+        "计算36×12。（432）",
+        "计算63×21。（1323）"
+      ],
+      "id": "example_sxp-math-7a0477182422_02"
+    },
+    {
+      "question": "一个书架有11层，每层放42本书。这个书架一共能放多少本书？",
+      "answer": "462本",
+      "steps": [
+        "求总本数：每层本数×层数=42×11。",
+        "把11分成1和10：42×1=42，42×10=420。",
+        "合起来：42+420=462。"
+      ],
+      "check": "11层比10层多42本，42×10=420，420+42=462；每层本数×层数的单位核对为本。",
+      "variants": [
+        "每层32本，11层，一共多少本？（352本）",
+        "每层42本，12层，一共多少本？（504本）"
+      ],
+      "id": "example_sxp-math-7a0477182422_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "grid",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据数与运算、义务教育教科书·数学三年级下册·两位数乘两位数",
+  "id": "sxp-math-7a0477182422",
+  "subject": "math",
+  "grade": "三年级下",
+  "chapter": "二 用两位数乘除 · 两位数与两位数相乘",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 07:03:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_3b",
+        "book_title": "义务教育教科书·数学三年级下册",
+        "chapter_title": "4 两位数乘两位数",
+        "section_id": "pep_math_3b:4.1",
+        "section_title": "4 两位数乘两位数",
+        "pages": [
+          43,
+          58
+        ],
+        "score": 2.76,
+        "quote": "2. 笔算乘法1 一套书有14册，王老师买了12套。一共买了多少册？14 × 12 =你会计算吗？把你的方法试着用点子图表示出来。小亮这样想： 小红这样想：套 4套 10套 4套 套 4 214 × 4=56 14× 10=14056 × 3=168 14 × 2=28（p.47）小组讨论：乘数是两位数的乘法怎样计算？1. 先用一个乘数个位上的数去乘另一个乘数，得数的末位与乘数的 位对齐。2. 再用这个乘数十位上的数去乘另一个乘数，得数的末位与乘数的 位对齐。3. 然后把两次乘得的数加起来。做一做2 3 5 4 4…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_3b",
+      "section_id": "pep_math_3b:4.1",
+      "page": 43,
+      "quote": "1. 先用一个乘数个位上的数去乘另一个乘数，得数的末位与乘数的 位对齐。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.571
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_3b",
+      "section_id": "pep_math_3b:4.1",
+      "page": 43,
+      "quote": "2. 再用这个乘数十位上的数去乘另一个乘数，得数的末位与乘数的 位对齐。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.605
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_3b",
+      "section_id": "pep_math_3b:4.1",
+      "page": 43,
+      "quote": "3. 然后把两次乘得的数加起来。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.5
+    }
+  ],
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先用乘数个位上的数乘另一个乘数，末位写个位。",
+    "能在题目情境中运用：再用乘数十位上的数乘另一个乘数，末位对十位。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "手工课上，每包彩纸有24张，老师买了13包。一共买了多少张？",
+    "response_levels": {
+      "gap": "出现典型错误：把24×13只算成24×3=72，就当成最终结果。（原因：十位上的1表示1个十，漏算24×10就少了一大部分。）",
+      "partial": "能复述部分结论（如：先用乘数个位上的数乘另一个乘数，末位写个位。），但步骤不完整或缺少依据与检查。",
+      "full": "312张；并能说明依据：求总张数：每包张数×包数=24×13。；检查：估算：24在20和30之间，20×13=260，30×13=390，312在260和390之间；每包张数×包数的单位核对为张。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7a0477182422_01",
+        "pattern": "把24×13只算成24×3=72，就当成最终结果。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把24×13只算成24×3=72，就当成最终结果。",
+        "next_move": "把13分成3和10，分别乘24，再把两次结果相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7a0477182422_02",
+        "pattern": "算36×21时，把十位乘出的72写在个位下面，再算36+72。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算36×21时，把十位乘出的72写在个位下面，再算36+72。",
+        "next_move": "十位乘得数的末位对准十位，或先写720再相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7a0477182422_03",
+        "pattern": "算27×3时，3×7=21进2后，3×2仍写6，得到61。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算27×3时，3×7=21进2后，3×2仍写6，得到61。",
+        "next_move": "进位数要及时加到下一位乘积中，本行算完整再写结果。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_sxp-math-7a0477182422_01",
+      "claim": "支撑 key_points[0]",
+      "source": "pep_math_3b pep_math_3b:4.1",
+      "book_id": "pep_math_3b",
+      "section_id": "pep_math_3b:4.1",
+      "page": 43,
+      "quote": "1. 先用一个乘数个位上的数去乘另一个乘数，得数的末位与乘数的 位对齐。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    },
+    {
+      "id": "ev_sxp-math-7a0477182422_02",
+      "claim": "支撑 key_points[1]",
+      "source": "pep_math_3b pep_math_3b:4.1",
+      "book_id": "pep_math_3b",
+      "section_id": "pep_math_3b:4.1",
+      "page": 43,
+      "quote": "2. 再用这个乘数十位上的数去乘另一个乘数，得数的末位与乘数的 位对齐。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

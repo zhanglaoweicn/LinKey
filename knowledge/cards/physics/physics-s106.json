@@ -1,0 +1,212 @@
+{
+  "title": "气体的等温变化：pV守恒与图像判别法",
+  "definition": "一定质量的气体在温度保持不变时，压强与体积成反比，即pV保持为常量，这种状态变化叫等温变化。",
+  "key_points": [
+    "适用条件：气体质量不变、温度不变，且过程可视为缓慢、充分换热。",
+    "核心规律：同一气体同一温度下，p1V1=p2V2；p与V成反比，pV乘积不变。",
+    "图像特征：p-V图是双曲线的一支，p-1/V图是过原点的直线，斜率等于pV。",
+    "微观图像：温度不变则分子平均动能不变；体积减小时分子数密度增大，碰撞器壁更频繁，压强增大。",
+    "解题流程：定对象—判等温—列初末p、V—统一国际单位—代入pV守恒。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境与条件",
+      "detail": "用注射器封闭一段空气，缓慢推压：温度可视为不变、空气质量不变，压强随体积减小而增大，引出等温变化。",
+      "visual": "illustration",
+      "id": "step_physics-s106_01"
+    },
+    {
+      "step": "微观解释",
+      "detail": "温度不变，分子平均动能不变；体积变小，单位体积分子数增多，单位时间撞壁次数增加，压强增大。",
+      "visual": "particle",
+      "id": "step_physics-s106_02"
+    },
+    {
+      "step": "建立规律",
+      "detail": "对同一质量、同一温度的气体，任意两状态满足p1V1=p2V2，即pV为常量；压强与体积成反比。",
+      "visual": "formula",
+      "id": "step_physics-s106_03"
+    },
+    {
+      "step": "图像表征",
+      "detail": "p-V图为双曲线的一支；以1/V为横轴，p与1/V成正比，图线为过原点直线，斜率k=pV。",
+      "visual": "plot",
+      "id": "step_physics-s106_04"
+    },
+    {
+      "step": "实验与数据处理",
+      "detail": "用注射器配合压强传感器测多组p、V；先换算单位，再作p-1/V图，用直线检验pV是否恒定。",
+      "visual": "chart",
+      "id": "step_physics-s106_05"
+    },
+    {
+      "step": "解题示范",
+      "detail": "选封闭气体为对象，确认质量和温度不变；把初末态p、V列成表，统一为Pa和m³，代入p1V1=p2V2求未知量。",
+      "visual": "table",
+      "id": "step_physics-s106_06"
+    },
+    {
+      "step": "小结与辨析",
+      "detail": "等温规律不能用于漏气或温度明显变化的过程；p-V图不是直线，注意与p-1/V图区分。",
+      "visual": "plot",
+      "id": "step_physics-s106_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把p-V图像上的等温线画成直线，并认为p随V均匀变化。",
+      "why": "等温变化中p与V成反比，p-V图是双曲线，不是线性关系。",
+      "fix": "先看pV乘积是否恒定，再画p-V双曲线或p-1/V直线。",
+      "id": "mistake_physics-s106_01"
+    },
+    {
+      "wrong": "压缩气体时只要有压强变化就直接用p1V1=p2V2，不检查温度和气体质量是否不变。",
+      "why": "等温规律只适用于一定质量、温度不变的过程；漏气或温度变化会破坏pV守恒。",
+      "fix": "先圈定封闭气体并标明质量、温度不变，再列方程。",
+      "id": "mistake_physics-s106_02"
+    },
+    {
+      "wrong": "计算时把体积的升和压强帕直接相乘，不换算单位。",
+      "why": "不同单位下pV数值不能直接比较，国际单位制中pV单位为J。",
+      "fix": "先把L换成m³、kPa换成Pa，再代入。",
+      "id": "mistake_physics-s106_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断研究对象是否满足“一定质量、温度不变”，再考虑压强和体积的关系。",
+    "把初、末状态的p和V分别列出，利用同一温度下pV乘积相等建立方程。",
+    "统一为国际单位后代入，注意体积压缩后对应的是末态体积，不要与初态混用。"
+  ],
+  "example_problems": [
+    {
+      "question": "一定质量的气体温度保持不变，初态压强p1=1.0×10^5 Pa、体积V1=2.0 L；被缓慢压缩至V2=1.0 L，求末态压强p2。",
+      "answer": "2.0×10^5 Pa",
+      "steps": [
+        "确认气体质量不变、温度不变，选封闭气体为研究对象。",
+        "换算为国际单位：V1=2.0×10^-3 m³，V2=1.0×10^-3 m³。",
+        "由p1V1=p2V2得p2=p1V1/V2=1.0×10^5×2.0×10^-3/(1.0×10^-3)=2.0×10^5 Pa。"
+      ],
+      "check": "p2V2=2.0×10^5×1.0×10^-3=200 J，p1V1=1.0×10^5×2.0×10^-3=200 J，乘积相等且量纲为Pa·m³=J。",
+      "variants": [
+        "若缓慢压缩到0.5 L，温度不变，末态压强多大？（4.0×10^5 Pa）",
+        "若末态压强为1.25×10^5 Pa，末态体积为多少升？（1.6 L）"
+      ],
+      "id": "example_physics-s106_01"
+    },
+    {
+      "question": "某一定质量气体等温变化，其p-1/V图像为过原点直线，斜率k=200 Pa·m³。当气体体积V=0.50 L时，压强p为多少？",
+      "answer": "4.0×10^5 Pa",
+      "steps": [
+        "确认质量不变、温度不变；p-1/V图线斜率等于pV。",
+        "换算体积：V=0.50 L=5.0×10^-4 m³。",
+        "由k=pV得p=k/V=200/(5.0×10^-4)=4.0×10^5 Pa。"
+      ],
+      "check": "pV=4.0×10^5×5.0×10^-4=200 J，与斜率k的单位Pa·m³=J一致。",
+      "variants": [
+        "若p-1/V图线斜率为150 Pa·m³，体积为0.75 L时压强多大？（2.0×10^5 Pa）",
+        "若体积为2.0 L时，图线对应压强为多少？（1.0×10^5 Pa）"
+      ],
+      "id": "example_physics-s106_02"
+    }
+  ],
+  "visual_needs": [
+    "particle",
+    "plot",
+    "formula",
+    "chart"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准（2017年版2020年修订）选择性必修课程“气体、固体和液体”条目、人教版普通高中物理选择性必修第三册目录“气体、固体和液体”",
+  "id": "physics-s106",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "气体、固体和液体",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：适用条件：气体质量不变、温度不变，且过程可视为缓慢、充分换热。",
+    "能在题目情境中运用：核心规律：同一气体同一温度下，p1V1=p2V2；p与V成反比，pV乘积不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一定质量的气体温度保持不变，初态压强p1=1.0×10^5 Pa、体积V1=2.0 L；被缓慢压缩至V2=1.0 L，求末态压强p2。",
+    "response_levels": {
+      "gap": "出现典型错误：把p-V图像上的等温线画成直线，并认为p随V均匀变化。（原因：等温变化中p与V成反比，p-V图是双曲线，不是线性关系。）",
+      "partial": "能复述部分结论（如：适用条件：气体质量不变、温度不变，且过程可视为缓慢、充分换热。），但步骤不完整或缺少依据与检查。",
+      "full": "2.0×10^5 Pa；并能说明依据：确认气体质量不变、温度不变，选封闭气体为研究对象。；检查：p2V2=2.0×10^5×1.0×10^-3=200 J，p1V1=1.0×10^5×2.0×10^-3=200 J，乘积相等且量纲为Pa·m³=J。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s106_01",
+        "pattern": "把p-V图像上的等温线画成直线，并认为p随V均匀变化。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把p-V图像上的等温线画成直线，并认为p随V均匀变化。",
+        "next_move": "先看pV乘积是否恒定，再画p-V双曲线或p-1/V直线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s106_02",
+        "pattern": "压缩气体时只要有压强变化就直接用p1V1=p2V2，不检查温度和气体质量是否不变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：压缩气体时只要有压强变化就直接用p1V1=p2V2，不检查温度和气体质量是否不变。",
+        "next_move": "先圈定封闭气体并标明质量、温度不变，再列方程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s106_03",
+        "pattern": "计算时把体积的升和压强帕直接相乘，不换算单位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算时把体积的升和压强帕直接相乘，不换算单位。",
+        "next_move": "先把L换成m³、kPa换成Pa，再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:2.1",
+      "page": 28,
+      "quote": "发现，一定质量的某种气体，在温度不变的情况下，压强p与体积V 成反比，即p∝1 （1） V写成公式就是pV ＝ C （2）式中C是常量。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.396
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:2.1",
+      "page": 23,
+      "quote": "或者“C 是常量”，意思是当 p1V1 ＝ p2V2p、V变化时 C 的值不变。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.367
+    }
+  ]
+}

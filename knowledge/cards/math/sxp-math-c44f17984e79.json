@@ -1,0 +1,190 @@
+{
+  "title": "将二阶递推转化为一阶等比递推：构造相邻线性差",
+  "definition": "找 r、s 使 a_{n+2}-r a_{n+1}=s(a_{n+1}-r a_n)，令 b_n=a_{n+1}-r a_n，就把二阶递推压成一阶等比 b_{n+1}=s b_n。",
+  "key_points": [
+    "目标式：a_{n+2}-r a_{n+1}=s(a_{n+1}-r a_n)。",
+    "原式 a_{n+2}=pa_{n+1}+qa_n 时，需 r+s=p，rs=-q。",
+    "令 b_n=a_{n+1}-r a_n，则 b_{n+1}=s b_n。",
+    "先用初值求 b_1=a_2-r a_1，再写 b_n=b_1s^{n-1}。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看清递推结构",
+      "detail": "遇到 a_{n+2}=pa_{n+1}+qa_n 时，先别直接猜通项，观察能否把相邻两项配成一个新量，让新量只靠前一项决定。",
+      "visual": "formula",
+      "id": "step_sxp-math-c44f17984e79_01"
+    },
+    {
+      "step": "设出目标形式",
+      "detail": "设 a_{n+2}-r a_{n+1}=s(a_{n+1}-r a_n)。展开右边得 s a_{n+1}-rs a_n，于是等价于 a_{n+2}=(r+s)a_{n+1}-rs a_n。",
+      "visual": "formula",
+      "id": "step_sxp-math-c44f17984e79_02"
+    },
+    {
+      "step": "比较系数求参数",
+      "detail": "与原式比较，得到 r+s=p 和 -rs=q；把 s=p-r 代入 r(p-r)=-q，移项合并得 r^2-pr-q=0。",
+      "visual": "formula",
+      "id": "step_sxp-math-c44f17984e79_03"
+    },
+    {
+      "step": "确定一条转化式",
+      "detail": "求出方程的实数根后，把一个根作为 r，另一个根就是 s；写出 a_{n+2}-r a_{n+1}=s(a_{n+1}-r a_n)。",
+      "visual": "flow",
+      "id": "step_sxp-math-c44f17984e79_04"
+    },
+    {
+      "step": "引入新数列",
+      "detail": "令 b_n=a_{n+1}-r a_n，则 b_{n+1}=a_{n+2}-r a_{n+1}=s(a_{n+1}-r a_n)=s b_n，二阶关系被化成一阶等比递推。",
+      "visual": "formula",
+      "id": "step_sxp-math-c44f17984e79_05"
+    },
+    {
+      "step": "补齐首项",
+      "detail": "用初值计算 b_1=a_2-r a_1，再写出 b_n=b_1s^{n-1}；首项来自原数列前两项，不能凭空设定。",
+      "visual": "flow",
+      "id": "step_sxp-math-c44f17984e79_06"
+    },
+    {
+      "step": "回代与验算",
+      "detail": "若题目继续求 a_n，可用 a_{n+1}=r a_n+b_n 逐层回代；最后把算出的项代回原递推，检查等式是否成立。",
+      "visual": "flow",
+      "id": "step_sxp-math-c44f17984e79_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 r+s=p，rs=q 直接写成方程 t^2-pt+q=0。",
+      "why": "原式常数项是 +q a_n，而展开目标式对应的是 -rs a_n，所以乘积关系应为 rs=-q。",
+      "fix": "先展开目标式，再逐项匹配系数，得到 r+s=p，rs=-q。",
+      "id": "mistake_sxp-math-c44f17984e79_01"
+    },
+    {
+      "wrong": "令 b_n=a_{n+1}+r a_n 后仍照搬 b_{n+1}=s b_n。",
+      "why": "加减号改变会改变系数匹配关系，机械套用会导致转化式不成立。",
+      "fix": "固定一种构造形式，展开 b_{n+1}=s b_n 后再确定 r、s。",
+      "id": "mistake_sxp-math-c44f17984e79_02"
+    },
+    {
+      "wrong": "只写出 b_{n+1}=s b_n，不计算 b_1。",
+      "why": "等比数列通项需要首项和公比，缺少 b_1 就得不到具体的新数列。",
+      "fix": "用 b_1=a_2-r a_1 补齐首项，再写 b_n=b_1s^{n-1}。",
+      "id": "mistake_sxp-math-c44f17984e79_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：不要一直追着 a_n 找规律，先找相邻两项的线性组合，让它自己形成等比。",
+    "方法：设 a_{n+2}-r a_{n+1}=s(a_{n+1}-r a_n)，展开后与已知递推逐项比较。",
+    "关键步：由系数得到 r+s=p、rs=-q，再选一根作 r；别忘用 a_1、a_2 求新数列首项。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 a_1=2，a_2=7，a_{n+2}=5a_{n+1}-6a_n。令 c_n=a_{n+1}-2a_n，证明 c_n 为等比数列，并求 c_n。",
+      "answer": "c_{n+1}=3c_n，c_n=3^n。",
+      "steps": [
+        "原递推中 p=5，q=-6。目标式展开为 a_{n+2}=(r+s)a_{n+1}-rs a_n。",
+        "比较系数：r+s=5，-rs=-6，即 rs=6。由 s=5-r，代入得 r(5-r)=6。",
+        "移项合并：5r-r^2=6，即 r^2-5r+6=0，因式分解为 (r-2)(r-3)=0，所以 r=2 或 r=3。取 r=2，则 s=3。",
+        "于是 a_{n+2}-2a_{n+1}=3(a_{n+1}-2a_n)，即 c_{n+1}=3c_n。",
+        "c_1=a_2-2a_1=7-4=3，所以 c_n=c_1·3^{n-1}=3·3^{n-1}=3^n。"
+      ],
+      "check": "验算：由递推得 a_3=5×7-6×2=23，故 c_2=a_3-2a_2=23-14=9；通项给 c_2=3^2=9，一致。",
+      "variants": [
+        "变式：已知 a_1=1，a_2=4，a_{n+2}=5a_{n+1}-6a_n，仍令 c_n=a_{n+1}-2a_n，求 c_n。（答案：c_n=2·3^{n-1}）"
+      ],
+      "id": "example_sxp-math-c44f17984e79_01"
+    },
+    {
+      "question": "已知 u_1=1，u_2=5，u_{n+2}=3u_{n+1}+4u_n。找常数 r、s，使 d_n=u_{n+1}-r u_n 满足 d_{n+1}=s d_n，并求 d_n。",
+      "answer": "取 r=4，s=-1，d_n=(-1)^{n-1}。",
+      "steps": [
+        "这里 p=3，q=4。目标式展开为 u_{n+2}=(r+s)u_{n+1}-rs u_n。",
+        "比较系数：r+s=3，-rs=4，即 rs=-4。由 s=3-r，代入得 r(3-r)=-4。",
+        "移项合并：3r-r^2=-4，即 r^2-3r-4=0，因式分解为 (r-4)(r+1)=0，所以 r=4 或 r=-1。取 r=4，则 s=-1。",
+        "于是 u_{n+2}-4u_{n+1}=-(u_{n+1}-4u_n)，即 d_{n+1}=-d_n。",
+        "d_1=u_2-4u_1=5-4=1，所以 d_n=1·(-1)^{n-1}=(-1)^{n-1}。"
+      ],
+      "check": "验算：由递推得 u_3=3×5+4×1=19，故 d_2=u_3-4u_2=19-20=-1；通项给 d_2=(-1)^1=-1，且 d_2=-d_1，一致。",
+      "variants": [
+        "变式：已知 u_1=2，u_2=10，递推不变，仍取 r=4，求 d_n。（答案：d_n=2(-1)^{n-1}）"
+      ],
+      "id": "example_sxp-math-c44f17984e79_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据数列递推关系与等比数列、选择性必修第一册第4章数列目录",
+  "id": "sxp-math-c44f17984e79",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 问题与探究：数列的转化",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:43:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：目标式：a_{n+2}-r a_{n+1}=s(a_{n+1}-r a_n)。",
+    "能在题目情境中运用：原式 a_{n+2}=pa_{n+1}+qa_n 时，需 r+s=p，rs=-q。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 a_1=2，a_2=7，a_{n+2}=5a_{n+1}-6a_n。令 c_n=a_{n+1}-2a_n，证明 c_n 为等比数列，并求 c_n。",
+    "response_levels": {
+      "gap": "出现典型错误：把 r+s=p，rs=q 直接写成方程 t^2-pt+q=0。（原因：原式常数项是 +q a_n，而展开目标式对应的是 -rs a_n，所以乘积关系应为 rs=-q。）",
+      "partial": "能复述部分结论（如：目标式：a_{n+2}-r a_{n+1}=s(a_{n+1}-r a_n)。），但步骤不完整或缺少依据与检查。",
+      "full": "c_{n+1}=3c_n，c_n=3^n。；并能说明依据：原递推中 p=5，q=-6。目标式展开为 a_{n+2}=(r+s)a_{n+1}-rs a_n。；检查：验算：由递推得 a_3=5×7-6×2=23，故 c_2=a_3-2a_2=23-14=9；通项给 c_2=3^2=9，一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c44f17984e79_01",
+        "pattern": "把 r+s=p，rs=q 直接写成方程 t^2-pt+q=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 r+s=p，rs=q 直接写成方程 t^2-pt+q=0。",
+        "next_move": "先展开目标式，再逐项匹配系数，得到 r+s=p，rs=-q。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c44f17984e79_02",
+        "pattern": "令 b_n=a_{n+1}+r a_n 后仍照搬 b_{n+1}=s b_n。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：令 b_n=a_{n+1}+r a_n 后仍照搬 b_{n+1}=s b_n。",
+        "next_move": "固定一种构造形式，展开 b_{n+1}=s b_n 后再确定 r、s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c44f17984e79_03",
+        "pattern": "只写出 b_{n+1}=s b_n，不计算 b_1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只写出 b_{n+1}=s b_n，不计算 b_1。",
+        "next_move": "用 b_1=a_2-r a_1 补齐首项，再写 b_n=b_1s^{n-1}。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

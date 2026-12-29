@@ -1,0 +1,196 @@
+{
+  "title": "圆的基本概念：抓住圆心、半径与直径的关系",
+  "definition": "圆是平面内到一个定点距离等于定长的所有点组成的图形，这个定点叫圆心，这个定长叫半径。",
+  "key_points": [
+    "圆心决定圆的位置，半径决定圆的大小。",
+    "半径连接圆心与圆上点，同一圆中半径都相等。",
+    "直径经过圆心且两端在圆上，长度 d=2r。",
+    "两端都在圆上的线段叫弦，直径是最长的弦。",
+    "圆上两点间的一段叫弧，两条半径和一段弧围成扇形。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入：固定点与固定距离",
+      "detail": "用图钉固定一点，绳子拉直绕一周，能看到圆的位置由固定点决定，大小由绳长决定。把固定点记为O，绳长对应半径。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-71f6ddaf8671_01"
+    },
+    {
+      "step": "认识圆心和半径",
+      "detail": "画圆O，取圆上点A、B，连接OA、OB。说明它们都是半径；同一圆中所有半径相等，所以OA=OB。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-71f6ddaf8671_02"
+    },
+    {
+      "step": "推导出直径与半径关系",
+      "detail": "画直径AB并标出O在AB之间。AO与OB在同一直线上且方向相反，AB=AO+OB=r+r=2r，所以半径是直径的一半。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-71f6ddaf8671_03"
+    },
+    {
+      "step": "辨别弦、弧和扇形",
+      "detail": "观察线段AB、直径CD、弧EF和扇形OAB：两端在圆上的线段是弦；经过圆心的弦是直径；圆上两点间的一段是弧。",
+      "visual": "labeled",
+      "id": "step_sxp-math-71f6ddaf8671_04"
+    },
+    {
+      "step": "形成判断流程",
+      "detail": "先找圆心，再看端点，接着判断是否过圆心，最后选择名称或长度关系计算。把流程用于识图和简单求长。",
+      "visual": "flow",
+      "id": "step_sxp-math-71f6ddaf8671_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把圆上任意两点连成的线段都叫直径。",
+      "why": "直径必须经过圆心；不经过圆心时，这条线段只能叫弦。",
+      "fix": "先找圆心，再看线段是否经过圆心：经过才是直径，否则只是弦。",
+      "id": "mistake_sxp-math-71f6ddaf8671_01"
+    },
+    {
+      "wrong": "认为半径变长时，圆会向右移动。",
+      "why": "半径只管圆的大小，圆心的位置才决定圆在哪里。",
+      "fix": "判断位置先看圆心是否改变；判断大小再比较半径长短。",
+      "id": "mistake_sxp-math-71f6ddaf8671_02"
+    },
+    {
+      "wrong": "认为直径由两条同向半径拼成，所以 d=2r。",
+      "why": "同向半径从圆心指向同一方向会重合，不能拼成直径；直径由同一直线上方向相反的两条半径组成。",
+      "fix": "画A、O、B共线且O在中间：AO、OB都是半径，AB=AO+OB=r+r=2r。",
+      "id": "mistake_sxp-math-71f6ddaf8671_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目考查名称辨认，还是半径与直径的长度换算。",
+    "方法：名称题抓两个条件——端点是否在圆上、线段是否经过圆心；长度题先标出圆心和半径。",
+    "关键步：把经过圆心的线段按圆心分成两段，确认两段是否都表示半径后再列式。"
+  ],
+  "example_problems": [
+    {
+      "question": "圆O中，OA是半径，OA=4 cm。点B在圆上，A、O、B在同一直线上，且O在A、B之间，求直径AB的长。",
+      "answer": "8 cm",
+      "steps": [
+        "OA=4 cm，且OA是半径。",
+        "OB连接圆心O与圆上点B，所以OB也是半径，OB=OA=4 cm。",
+        "A、O、B共线且O在中间，所以AB=AO+OB=4+4=8 cm。"
+      ],
+      "check": "AB是直径，8÷2=4 cm，与半径OA=4 cm一致；单位为cm。",
+      "variants": [
+        "若半径为6 cm，则直径为多少？（12 cm）",
+        "若直径AB为14 cm，则半径为多少？（7 cm）"
+      ],
+      "id": "example_sxp-math-71f6ddaf8671_01"
+    },
+    {
+      "question": "圆O中，点A、B、C都在圆上，OA=3 cm，A、O、C在同一直线上，点B不在直线AC上。判断OA、OB、AC、AB的名称，并求AC的长。",
+      "answer": "OA、OB是半径；AC是直径，也是弦，长6 cm；AB是弦，但不是直径。",
+      "steps": [
+        "OA连接圆心O和圆上点A，OB连接圆心O和圆上点B，所以OA、OB都是半径。",
+        "OC连接圆心O和圆上点C，也是半径，因此OC=OA=3 cm。",
+        "AC两端在圆上且经过圆心O，所以AC是直径；直径也是弦。",
+        "A、O、C共线且O在中间，AC=AO+OC=3+3=6 cm。",
+        "AB两端都在圆上，所以是弦；B不在直线AC上，AB不经过圆心，不是直径。"
+      ],
+      "check": "AC÷2=6÷2=3 cm，与OA=OC=3 cm一致；AB不过圆心，不能算直径。",
+      "variants": [
+        "若OA=5 cm，则直径AC为多少？（10 cm）",
+        "若点D在圆上且D、O、A共线，则OD是什么线段？（半径）"
+      ],
+      "id": "example_sxp-math-71f6ddaf8671_02"
+    },
+    {
+      "question": "圆O中，MN是直径，MN=10 cm，点P在圆上，求OP的长。",
+      "answer": "5 cm",
+      "steps": [
+        "MN是直径，长度为10 cm。",
+        "半径等于直径的一半，所以半径为10÷2=5 cm。",
+        "OP连接圆心O与圆上点P，所以OP是半径，OP=5 cm。"
+      ],
+      "check": "OP×2=5×2=10 cm，与直径MN=10 cm一致；单位为cm。",
+      "variants": [
+        "若直径MN=18 cm，则半径为多少？（9 cm）",
+        "若圆上另一点Q到圆心O的距离为4 cm，则该圆直径为多少？（8 cm）"
+      ],
+      "id": "example_sxp-math-71f6ddaf8671_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何——图形的初步认识、七年级上册第四章 基本平面图形·多边形和圆的初步认识",
+  "id": "sxp-math-71f6ddaf8671",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第四章 基本平面图形 · 3 多边形和圆的初步认识",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:01:18",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 01:01",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：圆心决定圆的位置，半径决定圆的大小。",
+    "能在题目情境中运用：半径连接圆心与圆上点，同一圆中半径都相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "圆O中，OA是半径，OA=4 cm。点B在圆上，A、O、B在同一直线上，且O在A、B之间，求直径AB的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把圆上任意两点连成的线段都叫直径。（原因：直径必须经过圆心；不经过圆心时，这条线段只能叫弦。）",
+      "partial": "能复述部分结论（如：圆心决定圆的位置，半径决定圆的大小。），但步骤不完整或缺少依据与检查。",
+      "full": "8 cm；并能说明依据：OA=4 cm，且OA是半径。；检查：AB是直径，8÷2=4 cm，与半径OA=4 cm一致；单位为cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-71f6ddaf8671_01",
+        "pattern": "把圆上任意两点连成的线段都叫直径。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆上任意两点连成的线段都叫直径。",
+        "next_move": "先找圆心，再看线段是否经过圆心：经过才是直径，否则只是弦。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-71f6ddaf8671_02",
+        "pattern": "认为半径变长时，圆会向右移动。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为半径变长时，圆会向右移动。",
+        "next_move": "判断位置先看圆心是否改变；判断大小再比较半径长短。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-71f6ddaf8671_03",
+        "pattern": "认为直径由两条同向半径拼成，所以 d=2r。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为直径由两条同向半径拼成，所以 d=2r。",
+        "next_move": "画A、O、B共线且O在中间：AO、OB都是半径，AB=AO+OB=r+r=2r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

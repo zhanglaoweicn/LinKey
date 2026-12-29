@@ -1,0 +1,223 @@
+{
+  "title": "正态分布：由密度函数到对称区间概率",
+  "definition": "若连续型随机变量X的密度函数为f(x)=1/(√(2π)σ)e^{-(x-μ)²/(2σ²)}（x∈R，μ∈R，σ>0），则X服从正态分布N(μ,σ²)，μ为均值、σ为标准差。",
+  "key_points": [
+    "正态密度曲线关于直线x=μ对称，μ是均值，决定曲线位置。",
+    "σ是标准差，σ越大曲线越矮胖，σ越小曲线越高瘦。",
+    "连续型变量区间概率等于密度曲线下方面积，单点概率为0。",
+    "3σ原则：一σ区间约0.6826，二σ约0.9544，三σ约0.9974。",
+    "非标准区间可借对称性拆分、补集转化，计算时先找μ±kσ。"
+  ],
+  "prerequisites": [
+    "math-074",
+    "math-076"
+  ],
+  "teaching_steps": [
+    {
+      "step": "观察直方图",
+      "detail": "展示一批零件长度的频率直方图，观察数据在均值附近集中、两侧对称减少，引出用光滑曲线近似分布。",
+      "visual": "chart",
+      "id": "step_math-s069_01"
+    },
+    {
+      "step": "给出密度定义",
+      "detail": "给出正态分布密度函数及记号X~N(μ,σ²)，明确μ是均值、σ是标准差，且σ>0。",
+      "visual": "formula",
+      "id": "step_math-s069_02"
+    },
+    {
+      "step": "读曲线参数",
+      "detail": "读密度曲线：对称轴为x=μ；σ变大曲线变矮变宽，σ变小曲线变高变窄。",
+      "visual": "plot",
+      "id": "step_math-s069_03"
+    },
+    {
+      "step": "面积即概率",
+      "detail": "说明连续型随机变量的区间概率等于曲线下方面积，单点概率为0，曲线下总面积为1。",
+      "visual": "chart",
+      "id": "step_math-s069_04"
+    },
+    {
+      "step": "列3σ原则",
+      "detail": "列出3σ原则常用近似概率，并制成表格便于查用：一σ、二σ、三σ对应概率。",
+      "visual": "table",
+      "id": "step_math-s069_05"
+    },
+    {
+      "step": "示范对称区间",
+      "detail": "已知X~N(60,10²)，求P(50<X≤70)：先识别50=μ-σ、70=μ+σ，再由一σ区间概率得0.6826。",
+      "visual": "number-line",
+      "id": "step_math-s069_06"
+    },
+    {
+      "step": "归纳方法路线",
+      "detail": "归纳求非标准区间概率的路线：先对称拆分，再用已知σ区间概率加减或补集。",
+      "visual": "tree",
+      "id": "step_math-s069_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把σ越大说成曲线越高越集中。",
+      "why": "把标准差和曲线高度正相关，忽略σ表示离散程度。",
+      "fix": "σ大则数据分散，曲线矮而宽；σ小则高而窄。",
+      "id": "mistake_math-s069_01"
+    },
+    {
+      "wrong": "认为P(X=a)可用曲线在该点的高度计算。",
+      "why": "连续型随机变量单点概率为0，概率对应区间面积而非点高。",
+      "fix": "只算区间概率；单点概率记0。",
+      "id": "mistake_math-s069_02"
+    },
+    {
+      "wrong": "把区间半径写成kσ²，或把σ²当标准差代入。",
+      "why": "均值、标准差、方差混淆。",
+      "fix": "先写μ和σ，区间半径用kσ；分母用σ不是σ²。",
+      "id": "mistake_math-s069_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断区间是否关于μ对称，或能否拆成μ±kσ的形式。",
+    "用区间概率等于曲线下面积和对称性，把所求面积转化为已知σ区间面积的加减。",
+    "若区间在一侧，利用总概率1和对称部分作补集；注意σ不是方差。"
+  ],
+  "example_problems": [
+    {
+      "question": "某零件长度X（单位：mm）服从N(60,10²)。求P(50<X≤70)，并写出P(X=60)的值。",
+      "answer": "P(50<X≤70)≈0.6826；P(X=60)=0。",
+      "steps": [
+        "读出μ=60，σ=10。",
+        "把端点写成μ±σ：50=60-10，70=60+10。",
+        "由3σ原则，P(μ-σ<X≤μ+σ)≈0.6826。",
+        "连续型随机变量单点概率为0，所以P(X=60)=0。"
+      ],
+      "check": "0.6826在[0,1]内；对称区间概率应接近0.68，与经验一致；单点概率为0符合连续型。",
+      "variants": "若X~N(60,10²)，求P(50<X≤80)。（约0.8185）",
+      "id": "example_math-s069_01"
+    },
+    {
+      "question": "设X~N(μ,σ²)，已知P(μ-σ<X≤μ+σ)=0.6826，P(μ-2σ<X≤μ+2σ)=0.9544。求P(μ+σ<X≤μ+2σ)。",
+      "answer": "0.1359。",
+      "steps": [
+        "二σ区间含中间一σ区间，差为两侧尾部总概率：0.9544-0.6826=0.2718。",
+        "由关于x=μ对称，左右两侧尾部概率相等。",
+        "所求为右侧尾部概率：0.2718÷2=0.1359。"
+      ],
+      "check": "两侧尾部各0.1359，加中间0.6826：0.1359×2+0.6826=0.9544，与二σ区间概率一致。",
+      "variants": "设X~N(μ,σ²)，求P(|X-μ|<2σ)。（约0.9544）",
+      "id": "example_math-s069_02"
+    }
+  ],
+  "visual_needs": [
+    "tree",
+    "table",
+    "chart",
+    "formula",
+    "number-line",
+    "plot"
+  ],
+  "source": "自写讲义；依据随机变量及其分布课标条目、人教A版选择性必修第三册随机变量及其分布目录",
+  "id": "math-s069",
+  "subject": "math",
+  "grade": "选择性必修第三册",
+  "chapter": "随机变量及其分布",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:22",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：正态密度曲线关于直线x=μ对称，μ是均值，决定曲线位置。",
+    "能在题目情境中运用：σ是标准差，σ越大曲线越矮胖，σ越小曲线越高瘦。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某零件长度X（单位：mm）服从N(60,10²)。求P(50<X≤70)，并写出P(X=60)的值。",
+    "response_levels": {
+      "gap": "出现典型错误：把σ越大说成曲线越高越集中。（原因：把标准差和曲线高度正相关，忽略σ表示离散程度。）",
+      "partial": "能复述部分结论（如：正态密度曲线关于直线x=μ对称，μ是均值，决定曲线位置。），但步骤不完整或缺少依据与检查。",
+      "full": "P(50<X≤70)≈0.6826；P(X=60)=0。；并能说明依据：读出μ=60，σ=10。；检查：0.6826在[0,1]内；对称区间概率应接近0.68，与经验一致；单点概率为0符合连续型。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s069_01",
+        "pattern": "把σ越大说成曲线越高越集中。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把σ越大说成曲线越高越集中。",
+        "next_move": "σ大则数据分散，曲线矮而宽；σ小则高而窄。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s069_02",
+        "pattern": "认为P(X=a)可用曲线在该点的高度计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为P(X=a)可用曲线在该点的高度计算。",
+        "next_move": "只算区间概率；单点概率记0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s069_03",
+        "pattern": "把区间半径写成kσ²，或把σ²当标准差代入。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把区间半径写成kσ²，或把σ²当标准差代入。",
+        "next_move": "先写μ和σ，区间半径用kσ；分母用σ不是σ²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-074",
+      "strength": "soft",
+      "reason": "教研通过：概率概念背景",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：概率概念背景",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "math-076",
+      "strength": "soft",
+      "reason": "教研通过：正态分布频率解释相关",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：正态分布频率解释相关",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

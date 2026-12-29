@@ -1,0 +1,179 @@
+{
+  "title": "二次函数的图象和性质：配方定顶点，草图看性质",
+  "definition": "二次函数y=ax²+bx+c(a≠0)的图象是抛物线，开口方向、对称轴、顶点和最值由系数决定，配方后可统一读出这些性质。",
+  "key_points": [
+    "a决定开口方向与宽窄：a＞0开口向上，a＜0开口向下，|a|越大开口越窄。",
+    "对称轴为x=-b/(2a)，顶点坐标为(-b/(2a)，(4ac-b²)/(4a))。",
+    "配成y=a(x-h)²+k后，顶点为(h，k)，对称轴为x=h。",
+    "a＞0时顶点是最低点，函数有最小值k；a＜0时顶点是最高点，函数有最大值k。",
+    "草图先标顶点与对称轴，再按开口方向判断增减性和最值。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认形式",
+      "detail": "给出y=ax²+bx+c(a≠0)，先读出a、b、c，并强调a不能为0；由a的符号直接判断抛物线开口方向。",
+      "visual": "formula",
+      "id": "step_math-064_01"
+    },
+    {
+      "step": "画草图",
+      "detail": "在坐标系中先画对称轴，再画顶点，最后按开口方向画抛物线；让学生观察图象关于对称轴对称。",
+      "visual": "plot",
+      "id": "step_math-064_02"
+    },
+    {
+      "step": "巧配方",
+      "detail": "把一般式配成顶点式y=a(x-h)²+k：先提取a，再配一次项系数一半的平方，注意加减平衡。",
+      "visual": "formula",
+      "id": "step_math-064_03"
+    },
+    {
+      "step": "读性质",
+      "detail": "由顶点式直接读出顶点(h，k)和对称轴x=h；结合a的正负判断最值，并说明对称轴两侧的增减性。",
+      "visual": "plot",
+      "id": "step_math-064_04"
+    },
+    {
+      "step": "列表验证",
+      "detail": "在对称轴两侧取关于h对称的两个x值，计算对应y值；若y值相等，可验证图象的对称性。",
+      "visual": "table",
+      "id": "step_math-064_05"
+    },
+    {
+      "step": "看平移",
+      "detail": "比较y=x²与y=(x-h)²+k：h决定左右平移，k决定上下平移；强调(x-h)中h的符号与平移方向的关系。",
+      "visual": "plot",
+      "id": "step_math-064_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把对称轴写成x=b/(2a)或x=-b/a。",
+      "why": "对对称轴公式中的符号和分母记忆混乱，只记外形不核对配方结果。",
+      "fix": "用配方法独立算一次顶点横坐标，再与公式x=-b/(2a)对照。",
+      "id": "mistake_math-064_01"
+    },
+    {
+      "wrong": "a＜0时仍说顶点处取得最小值。",
+      "why": "忽略开口方向，只记住“顶点最特殊”，没有结合图象判断最高点或最低点。",
+      "fix": "先画开口向下的草图，确认顶点是最高点，因此对应最大值。",
+      "id": "mistake_math-064_02"
+    },
+    {
+      "wrong": "把y=(x-2)²的图象说成向左平移2个单位。",
+      "why": "把括号内减2误当成向左，未按“x-h”中h＞0时向右平移理解。",
+      "fix": "写成标准形式y=(x-h)²+k，先读出h=2，再判断向右平移2个单位。",
+      "id": "mistake_math-064_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看a的符号定开口，再找对称轴和顶点，最后结合草图判断最值与增减性。",
+    "方法：把一般式配方成顶点式，或直接用对称轴公式求横坐标。",
+    "关键步：先算对称轴横坐标，再代回原式求顶点纵坐标，最后画草图核对最值。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知二次函数y=x²-4x+3。求它的开口方向、对称轴、顶点坐标和最小值，并说明x取何值时y随x增大而增大。",
+      "answer": "开口向上；对称轴为x=2；顶点为(2，-1)；最小值为-1；当x＞2时，y随x增大而增大。",
+      "steps": [
+        "由y=x²-4x+3得a=1，b=-4，c=3，因为a=1＞0，所以抛物线开口向上。",
+        "对称轴为x=-b/(2a)=-(-4)/(2×1)=2。",
+        "配方：x²-4x+3=(x-2)²-4+3=(x-2)²-1，所以顶点为(2，-1)。",
+        "因为a＞0，顶点是最低点，所以最小值为-1；对称轴右侧x＞2时，y随x增大而增大。"
+      ],
+      "check": "展开(x-2)²-1得x²-4x+4-1=x²-4x+3，与原式一致；把x=2代入原式得4-8+3=-1，顶点纵坐标核对正确。",
+      "variants": [
+        "变式1：求y=x²-6x+5的开口方向、对称轴、顶点和最小值。（开口向上；对称轴x=3；顶点(3，-4)；最小值-4；x＞3时y随x增大而增大）",
+        "变式2：求y=-2x²+4x+1的开口方向、对称轴、顶点和最大值。（开口向下；对称轴x=1；顶点(1，3)；最大值3；x＜1时y随x增大而增大）"
+      ],
+      "id": "example_math-064_01"
+    }
+  ],
+  "visual_needs": [
+    "plot"
+  ],
+  "source": "自写讲义；依据“二次函数的图象和性质”课标条目、人教版数学九年级上册第二十二章“二次函数”",
+  "id": "math-064",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "二次函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：a决定开口方向与宽窄：a＞0开口向上，a＜0开口向下，|a|越大开口越窄。",
+    "能在题目情境中运用：对称轴为x=-b/(2a)，顶点坐标为(-b/(2a)，(4ac-b²)/(4a))。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知二次函数y=x²-4x+3。求它的开口方向、对称轴、顶点坐标和最小值，并说明x取何值时y随x增大而增大。",
+    "response_levels": {
+      "gap": "出现典型错误：把对称轴写成x=b/(2a)或x=-b/a。（原因：对对称轴公式中的符号和分母记忆混乱，只记外形不核对配方结果。）",
+      "partial": "能复述部分结论（如：a决定开口方向与宽窄：a＞0开口向上，a＜0开口向下，|a|越大开口越窄。），但步骤不完整或缺少依据与检查。",
+      "full": "开口向上；对称轴为x=2；顶点为(2，-1)；最小值为-1；当x＞2时，y随x增大而增大。；并能说明依据：由y=x²-4x+3得a=1，b=-4，c=3，因为a=1＞0，所以抛物线开口向上。；检查：展开(x-2)²-1得x²-4x+4-1=x²-4x+3，与原式一致；把x=2代入原式得4-8+3=-1，顶点纵坐标核对正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-064_01",
+        "pattern": "把对称轴写成x=b/(2a)或x=-b/a。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把对称轴写成x=b/(2a)或x=-b/a。",
+        "next_move": "用配方法独立算一次顶点横坐标，再与公式x=-b/(2a)对照。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-064_02",
+        "pattern": "a＜0时仍说顶点处取得最小值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：a＜0时仍说顶点处取得最小值。",
+        "next_move": "先画开口向下的草图，确认顶点是最高点，因此对应最大值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-064_03",
+        "pattern": "把y=(x-2)²的图象说成向左平移2个单位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把y=(x-2)²的图象说成向左平移2个单位。",
+        "next_move": "写成标准形式y=(x-h)²+k，先读出h=2，再判断向右平移2个单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:2.1",
+      "page": 34,
+      "quote": "0)O xO x y=ax2+bx+c(a 0)x=- b（１） （２） 2a图２２．１１１写出下列抛物线的开口方向、对称轴和顶点：（１）狔＝３狓２＋２狓；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.358
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "title": "由图象求正弦型解析式：读形定参四步法",
+  "definition": "由图象求正弦型解析式，就是从曲线的最高点、最低点、相邻重复点和特征点中读出振幅、中线、周期与相位，确定 y=A sin(ωx+φ)+b 并验算。",
+  "key_points": [
+    "先读最值：b=(最大值+最小值)/2，A=(最大值-最小值)/2。",
+    "相邻同类点间距给周期 T；最高到相邻最低的横向距离是 T/2。",
+    "由 T 求 ω=2π/T，横坐标单位要与弧度制一致。",
+    "代入最高点或中线点求 φ，再用升降趋势排除不合点。",
+    "同一图象的 φ 可相差 2π，按题意取一个合适代表。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确目标形式与约定",
+      "detail": "统一写成 y=A sin(ωx+φ)+b，约定 A>0、ω>0；若题中允许余弦形式，可用诱导关系转为正弦形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-1513f5fdd0b1_01"
+    },
+    {
+      "step": "读中线和振幅",
+      "detail": "从图象找最大值 M、最小值 m，先画中线 y=b，再算 b=(M+m)/2，A=(M-m)/2；不要把极差 M-m 当振幅。",
+      "visual": "plot",
+      "id": "step_sxp-math-1513f5fdd0b1_02"
+    },
+    {
+      "step": "读周期",
+      "detail": "找两个相邻最高点或相邻最低点，横坐标差就是 T；若给相邻最高与最低，横坐标差是 T/2。",
+      "visual": "plot",
+      "id": "step_sxp-math-1513f5fdd0b1_03"
+    },
+    {
+      "step": "求角频率",
+      "detail": "用 ω=2π/T 计算；若横轴是时间 t，则 ω 的数值随 t 的单位变化，但公式结构不变。",
+      "visual": "formula",
+      "id": "step_sxp-math-1513f5fdd0b1_04"
+    },
+    {
+      "step": "求相位",
+      "detail": "选图象上一个最高点、最低点或中线点代入。方程先移项、合并、化系数，再由正弦值确定对应角，最后移项求 φ。",
+      "visual": "formula",
+      "id": "step_sxp-math-1513f5fdd0b1_05"
+    },
+    {
+      "step": "验算定型",
+      "detail": "把另一个特征点代回，检查函数值；再核对升降方向。若 φ 有多个相差 2π 的写法，取题目要求或最简洁的一种。",
+      "visual": "flow",
+      "id": "step_sxp-math-1513f5fdd0b1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把最大值与最小值的差直接当振幅。",
+      "why": "振幅是离中线的最大距离，只有中线为 0 时才碰巧等于最大值绝对值。",
+      "fix": "先求 b=(M+m)/2，再算 A=(M-m)/2。",
+      "id": "mistake_sxp-math-1513f5fdd0b1_01"
+    },
+    {
+      "wrong": "把相邻最高点和最低点的横坐标差当作周期 T。",
+      "why": "最高到相邻最低只走了半个波形。",
+      "fix": "用相邻同类点求 T；最高到相邻最低时先把横坐标差乘 2。",
+      "id": "mistake_sxp-math-1513f5fdd0b1_02"
+    },
+    {
+      "wrong": "代入一个点求出 φ 后不再看图象升降。",
+      "why": "正弦值相同的角可能对应上升或下降，符号容易选反。",
+      "fix": "用另一个特征点验算，或比较该点左右函数值增减。",
+      "id": "mistake_sxp-math-1513f5fdd0b1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看图象给出的量是极值、周期信息，还是中线穿越信息。",
+    "方法：先定 b、A、T、ω，再选一个特征点代入求 φ。",
+    "关键步：代入后先移项化到 sin(...) 等于某数，再用该点所在波形的升降趋势筛选 φ。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：某正弦型曲线可写成 y=A sin(ωx+φ)+b（A>0，ω>0）。从图象读到：最高点为 (π/3,5)，与它相邻的最低点为 (5π/6,1)。求解析式。",
+      "answer": "y=2 sin(2x-π/6)+3",
+      "steps": [
+        "由最高值 M=5、最低值 m=1，得 b=(5+1)/2=3，A=(5-1)/2=2。",
+        "最高点到相邻最低点的横向距离为 5π/6-π/3=5π/6-2π/6=π/2，这是 T/2，所以 T=π。",
+        "由 T=2π/ω，得 ω=2π/T=2π/π=2。",
+        "把最高点 (π/3,5) 代入：5=2 sin(2·π/3+φ)+3。移项得 2 sin(2π/3+φ)=2；化系数得 sin(2π/3+φ)=1。",
+        "因此 2π/3+φ=π/2+2kπ。移项得 φ=π/2-2π/3+2kπ=-π/6+2kπ；取 φ=-π/6。",
+        "所以解析式为 y=2 sin(2x-π/6)+3。"
+      ],
+      "check": "验算：x=π/3 时，2x-π/6=π/2，y=5；x=5π/6 时，角为 3π/2，y=1；周期 2π/2=π，与图象信息一致。横坐标按弧度处理，数值自洽。",
+      "variants": [
+        "变式1：最高点为 (π/4,4)，相邻最低点为 (3π/4,0)，求解析式。（答案：y=2sin(2x)+2）",
+        "变式2：最高点为 (π/6,3)，相邻最低点为 (2π/3,-1)，求解析式。（答案：y=2sin(2x+π/6)+1）"
+      ],
+      "id": "example_sxp-math-1513f5fdd0b1_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot",
+    "table"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书·数学必修第一册·第五章 三角函数",
+  "id": "sxp-math-1513f5fdd0b1",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:29:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 2.142,
+        "quote": "同学们可以从函数图象上观察出这一结论。今后本书中所涉及的周期，如果不加特别说明，一般都是指函数的最小正周期。（p.208）由正弦函数的周期性可得，（p.211）18. 已知函数  $ y = f(x) $  ( $ x \\in R $ ) 是周期函数，周期为 2，其部分图象如图所示，(1) 写出函数  $ y=f(x) $  的解析式；(2) 画出函数  $ y=f(x+1) $  的图象.19. 容易知道，正弦函数  $ y=\\sin x $  是奇函数，（p.221）"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 1.784,
+        "quote": "(2) 已知  $ g=9.8\\ m/s^{2} $ ，要使沙漏摆动的周期是 1 s，线的长度应当是多少（精确到 0.1 cm）?3. 一台发电机产生的电流是正弦式电流，电压和时间之间的关系如图所示。由图象说出它的周期、频率和电压的最大值，并求出电压 $U$ （单位：V）关于时间 $t$ （单位：s）的函数解析式。（p.252）(2) 如何根据第 (1) 小题并运用正弦函数的性质, 得到函数 $ y = \\sin x, x \\in [0, 2\\pi] $ 的图象?（3）如何根据第（2）小题并通过平行移动坐标轴，得到…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先读最值：b=(最大值+最小值)/2，A=(最大值-最小值)/2。",
+    "能在题目情境中运用：相邻同类点间距给周期 T；最高到相邻最低的横向距离是 T/2。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：某正弦型曲线可写成 y=A sin(ωx+φ)+b（A>0，ω>0）。从图象读到：最高点为 (π/3,5)，与它相邻的最低点为 (5π/6,1)。求解析式。",
+    "response_levels": {
+      "gap": "出现典型错误：把最大值与最小值的差直接当振幅。（原因：振幅是离中线的最大距离，只有中线为 0 时才碰巧等于最大值绝对值。）",
+      "partial": "能复述部分结论（如：先读最值：b=(最大值+最小值)/2，A=(最大值-最小值)/2。），但步骤不完整或缺少依据与检查。",
+      "full": "y=2 sin(2x-π/6)+3；并能说明依据：由最高值 M=5、最低值 m=1，得 b=(5+1)/2=3，A=(5-1)/2=2。；检查：验算：x=π/3 时，2x-π/6=π/2，y=5；x=5π/6 时，角为 3π/2，y=1；周期 2π/2=π，与图象信息一致。横坐标按弧度处理，数值自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1513f5fdd0b1_01",
+        "pattern": "把最大值与最小值的差直接当振幅。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把最大值与最小值的差直接当振幅。",
+        "next_move": "先求 b=(M+m)/2，再算 A=(M-m)/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1513f5fdd0b1_02",
+        "pattern": "把相邻最高点和最低点的横坐标差当作周期 T。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把相邻最高点和最低点的横坐标差当作周期 T。",
+        "next_move": "用相邻同类点求 T；最高到相邻最低时先把横坐标差乘 2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1513f5fdd0b1_03",
+        "pattern": "代入一个点求出 φ 后不再看图象升降。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：代入一个点求出 φ 后不再看图象升降。",
+        "next_move": "用另一个特征点验算，或比较该点左右函数值增减。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.4",
+      "page": 203,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.4 三角函数的图象与性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.142,
+      "review": "mapped"
+    }
+  ]
+}

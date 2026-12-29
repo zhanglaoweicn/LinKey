@@ -1,0 +1,231 @@
+{
+  "title": "比较实际合力与圆周运动所需向心力判断离心现象：看径向合力够不够",
+  "definition": "比较实际受力中指向圆心的合力分量与物体按当前半径和速率做圆周运动所需的 mv²/r：相等可维持圆周，偏小出现离心，偏大向圆心内侧偏。",
+  "key_points": [
+    "先画受力图，只取指向圆心的合力分量。",
+    "所需向心力 F需=mv²/r=mω²r，按当前状态计算。",
+    "F实向<F需：向心不足，轨迹远离原圆心，出现离心。",
+    "F实向=F需：保持圆周；F实向>F需：向圆心内侧偏。",
+    "离心不是受到向外力，断绳瞬间速度沿切线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定对象与时状态",
+      "detail": "圈出研究对象，标圆心、半径、瞬时速度方向；把 cm、km/h 等先化为 m、m/s 再代入。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-2e3b36ff7966_01"
+    },
+    {
+      "step": "画实际受力",
+      "detail": "画重力、支持力、拉力、摩擦力等真实力，求合力指向圆心的分量；匀速圆周运动时它等于合力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-2e3b36ff7966_02"
+    },
+    {
+      "step": "算所需向心力",
+      "detail": "按当前 v、ω、r 算 F需=mv²/r 或 mω²r。它只是维持该圆轨道需要的径向力，不是额外受力。",
+      "visual": "formula",
+      "id": "step_sxp-physics-2e3b36ff7966_03"
+    },
+    {
+      "step": "比较下结论",
+      "detail": "把 F实向 与 F需 比较：相等保持原圆周；偏小向心不足，轨迹远离圆心；偏大向圆心内侧偏。",
+      "visual": "flow",
+      "id": "step_sxp-physics-2e3b36ff7966_04"
+    },
+    {
+      "step": "解释离心",
+      "detail": "离心时没有额外向外力；约束减弱或消失后，物体凭惯性沿切线或较平缓轨迹离开原圆轨道。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-2e3b36ff7966_05"
+    },
+    {
+      "step": "回检答题",
+      "detail": "核对方向是否看径向分量、单位是否用 SI、结论是否回答“相对原圆轨道向哪偏”。",
+      "visual": "table",
+      "id": "step_sxp-physics-2e3b36ff7966_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "离心就是物体受到一个向外的离心力。",
+      "why": "找不到这个向外的施力物体，离开原轨道源于向心作用不足。",
+      "fix": "改成比较 F实向 与 F需，说明轨迹为何远离圆心。",
+      "id": "mistake_sxp-physics-2e3b36ff7966_01"
+    },
+    {
+      "wrong": "把向心力当作重力、摩擦力、拉力之外的另一种力再加一次。",
+      "why": "向心力按作用效果命名，实际由某个力或几个力的合力分量承担。",
+      "fix": "先画真实力，再找指向圆心的合力分量。",
+      "id": "mistake_sxp-physics-2e3b36ff7966_02"
+    },
+    {
+      "wrong": "变速圆周运动中直接用合力大小与 mv²/r 比较。",
+      "why": "合力的切向分量只改变速率，改变方向靠径向分量。",
+      "fix": "只比较指向圆心的合力分量。",
+      "id": "mistake_sxp-physics-2e3b36ff7966_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先在图上找圆心和半径，速度沿切线，判断哪个方向的力能改变速度方向。",
+    "方法提示：画出真实受力，把各力分解到径向和切向，再写出当前状态所需的向心力表达式。",
+    "关键步提示：把“实际能提供的径向合力”和“维持该圆轨道所需的径向力”按同一时刻、同一半径比较，别漏单位换算。"
+  ],
+  "example_problems": [
+    {
+      "question": "一辆质量为1000 kg的汽车在水平弯道上转弯，弯道半径50 m，地面对轮胎的最大静摩擦力为车重的0.80倍。取 g=10N/kg。若汽车以72 km/h行驶，能否按该半径转弯？若加速到90 km/h呢？",
+      "answer": "72 km/h时所需向心力为8000 N，等于最大静摩擦力，处于临界转弯；90 km/h时所需向心力为12500 N，大于实际可提供值，向心不足，汽车会向弯道外侧滑，出现离心现象。",
+      "steps": [
+        "换算：72 km/h=72÷3.6=20 m/s；90 km/h=90÷3.6=25 m/s。",
+        "最大静摩擦力：f最大=0.80mg=0.80×1000×10=8000 N。",
+        "72 km/h时：F需=mv²/r=1000×20²÷50=8000 N。",
+        "90 km/h时：F需=1000×25²÷50=12500 N。",
+        "比较：前者恰好达到可提供值；后者超过可提供值，故向弯道外侧滑。"
+      ],
+      "check": "量纲核对：mv²/r 的单位为 kg·m²/s²÷m=N；数值核对：12500 N>8000 N，结论由大小比较得到。",
+      "variants": [
+        "若最大静摩擦力只有车重的0.60倍，m、r不变，20 m/s时会出现离心吗？（会，f最大=6000 N<8000 N）"
+      ],
+      "id": "example_sxp-physics-2e3b36ff7966_01"
+    },
+    {
+      "question": "水平转盘上放一块质量0.20 kg的小木块，木块到转轴距离0.25 m，随盘转动角速度为4.0 rad/s。木块与盘面间最大静摩擦力为压力的0.25倍。取 g=10N/kg。木块能否继续随盘做圆周运动？若不能，相对转盘向哪边滑？",
+      "answer": "不能。所需向心力为0.80 N，大于最大静摩擦力0.50 N，实际向心作用不足，木块相对转盘向外滑。",
+      "steps": [
+        "竖直方向重力与支持力平衡，水平方向静摩擦力指向转轴并能按需要提供向心力。",
+        "最大静摩擦力：f最大=0.25mg=0.25×0.20×10=0.50 N。",
+        "所需向心力：F需=mω²r=0.20×4.0²×0.25=0.80 N。",
+        "比较得实际最多0.50 N小于所需0.80 N，木块保持不住原半径，相对转盘向外滑。"
+      ],
+      "check": "单位核对：kg×(s⁻¹)²×m=kg·m/s²=N；0.80 N与0.50 N都是力，可直接比较。",
+      "variants": [
+        "若角速度改为3.0 rad/s，其他条件不变，木块会滑吗？（不会，F需=0.45 N<0.50 N）"
+      ],
+      "id": "example_sxp-physics-2e3b36ff7966_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "illustration"
+  ],
+  "source": "自写讲义；依据曲线运动与圆周运动、普通高中教科书·物理必修第二册·第五章 抛体运动与第六章 圆周运动",
+  "id": "sxp-physics-2e3b36ff7966",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "第五章 曲线运动 · 第五节 圆周运动的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:55:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第六章 圆周运动",
+        "section_id": "pep_physics_bx2:2.1",
+        "section_title": "第六章 圆周运动",
+        "pages": [
+          27,
+          47
+        ],
+        "score": 2.424,
+        "quote": "改变，因此，所受合力只改变速度的方向。应该强调的是，向心力并不是像重力、弹力、摩擦力那样作为具有某种性质的力来命名的。它是由某个力或者几个力的合力提供的，是根据力的作用效果命名的。例如，（p.32）生的效果，可以把F分解为两个相互垂直的分力：跟圆周 所受的力相切的分力Ft和指向圆心的分力Fn。Ft与沙袋运动的速度同向，使沙袋的速度越来越大；Fn指向圆心，提供沙袋做圆周运动所需的向心力，改变沙袋速度的方向。思考与讨论当物体做圆周运动的线速度逐渐减小时，物体所受合力的方向与速度方向的夹角是（p.34）3 向心加速度问题…"
+      },
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第五章 抛体运动",
+        "section_id": "pep_physics_bx2:1.1",
+        "section_title": "第五章 抛体运动",
+        "pages": [
+          2,
+          26
+        ],
+        "score": 1.487,
+        "quote": "根据上面的分析，可以得到结论：质点在某一点的速度方向，沿曲线在这一点的切线方向。速度是矢量，既有大小，又有方向。由于曲线运动中速度的方向是变化的，所以曲线运动是变速运动。物体做曲线运动的条件思考与讨论物体如果不受力，将静止或做匀速直线运动。（p.8）那么，你认为物体在什么条件下做曲线运动呢？物体做曲线运动时，由于速度方向时刻改变，物体的加速度一定不为0，因此，物体所受的合力一定不为0。物体受什么样的力才会做曲线运动？下面我们通过实验来研究这个问题。（p.8）生活中也有大量类似的例子。例如，向斜上方抛出的石子，它所受…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先画受力图，只取指向圆心的合力分量。",
+    "能在题目情境中运用：所需向心力 F需=mv²/r=mω²r，按当前状态计算。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一辆质量为1000 kg的汽车在水平弯道上转弯，弯道半径50 m，地面对轮胎的最大静摩擦力为车重的0.80倍。取 g=10N/kg。若汽车以72 km/h行驶，能否按该半径转弯？若加速到90 km/h呢？",
+    "response_levels": {
+      "gap": "出现典型错误：离心就是物体受到一个向外的离心力。（原因：找不到这个向外的施力物体，离开原轨道源于向心作用不足。）",
+      "partial": "能复述部分结论（如：先画受力图，只取指向圆心的合力分量。），但步骤不完整或缺少依据与检查。",
+      "full": "72 km/h时所需向心力为8000 N，等于最大静摩擦力，处于临界转弯；90 km/h时所需向心力为12500 N，大于实际可提供值，向心不足，汽车会向弯道外侧滑，出现离心现象。；并能说明依据：换算：72 km/h=72÷3.6=20 m/s；90 km/h=90÷3.6=25 m/s。；检查：量纲核对：mv²/r 的单位为 kg·m²/s²÷m=N；数值核对：12500 N>8000 N，结论由大小比较得到。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-2e3b36ff7966_01",
+        "pattern": "离心就是物体受到一个向外的离心力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：离心就是物体受到一个向外的离心力。",
+        "next_move": "改成比较 F实向 与 F需，说明轨迹为何远离圆心。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-2e3b36ff7966_02",
+        "pattern": "把向心力当作重力、摩擦力、拉力之外的另一种力再加一次。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把向心力当作重力、摩擦力、拉力之外的另一种力再加一次。",
+        "next_move": "先画真实力，再找指向圆心的合力分量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-2e3b36ff7966_03",
+        "pattern": "变速圆周运动中直接用合力大小与 mv²/r 比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：变速圆周运动中直接用合力大小与 mv²/r 比较。",
+        "next_move": "只比较指向圆心的合力分量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:2.1",
+      "page": 27,
+      "book_title": "普通高中教科书·物理必修第二册",
+      "chapter_title": "第六章 圆周运动",
+      "section_title": "第六章 圆周运动",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.424,
+      "review": "mapped"
+    }
+  ]
+}

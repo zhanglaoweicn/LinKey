@@ -1,0 +1,247 @@
+{
+  "title": "给定对数表达式的定义域和值域：先列限制，再映射区间",
+  "definition": "求对数式定义域要逐个保证真数为正、底数大于0且不等于1；求值域要先确定真数范围，再按对数函数增减性转成函数值范围。",
+  "key_points": [
+    "定义域先列限制：真数>0，底数>0且底数≠1。",
+    "多个对数取交集；分母、根式中的限制也要并列。",
+    "底数>1时递增；0<底数<1时递减，端点大小会反转。",
+    "值域先求真数范围，再用单调性映射，最后查端点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨结构",
+      "detail": "先圈出所有 log_a u(x)：a 是常数还是含参，u(x) 是真数。把结构分清，避免把系数、括号外的数误当真数。",
+      "visual": "formula",
+      "id": "step_sxp-math-805b13fe5615_01"
+    },
+    {
+      "step": "列条件",
+      "detail": "逐个写出 u(x)>0；若底数含参，再补 a>0 且 a≠1；若还有分母、根式等，把它们的限制一起列出。",
+      "visual": "flow",
+      "id": "step_sxp-math-805b13fe5615_02"
+    },
+    {
+      "step": "求交集",
+      "detail": "把限制化为不等式并求交集；解方程类先移项、合并、化系数，再判断端点能否取，最后写成区间。",
+      "visual": "number-line",
+      "id": "step_sxp-math-805b13fe5615_03"
+    },
+    {
+      "step": "定真数范围",
+      "detail": "在定义域上求真数 u(x) 的范围：一次式看端点，二次式可配方看顶点与端点，并保留开闭性。",
+      "visual": "formula",
+      "id": "step_sxp-math-805b13fe5615_04"
+    },
+    {
+      "step": "映射值域",
+      "detail": "若 a>1，u 增大时 log_a u 增大；若 0<a<1，u 增大时函数值减小。把 u 的范围转成 y 的范围。",
+      "visual": "plot",
+      "id": "step_sxp-math-805b13fe5615_05"
+    },
+    {
+      "step": "回查结论",
+      "detail": "回查真数是否能等于0、分母是否为0、底数是否合法；再用端点可达性和简单取值复核结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-805b13fe5615_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 log₂(x-1) 就写定义域 x≥1。",
+      "why": "把真数非负误当作条件，忽略0没有对数。",
+      "fix": "真数必须严格大于0，写 x-1>0，得 x>1。",
+      "id": "mistake_sxp-math-805b13fe5615_01"
+    },
+    {
+      "wrong": "底数含 a 时只写 a>0，漏掉 a≠1。",
+      "why": "a=1 时 log_1 N 没有意义，也不能刻画指数反函数。",
+      "fix": "底数条件写成 a>0 且 a≠1，再与真数条件取交集。",
+      "id": "mistake_sxp-math-805b13fe5615_02"
+    },
+    {
+      "wrong": "底数在0到1之间时仍按递增比较端点。",
+      "why": "对数函数的增减性由底数决定，小于1时递减。",
+      "fix": "先判底数范围，0<a<1 时端点对应的函数值大小要反向。",
+      "id": "mistake_sxp-math-805b13fe5615_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找式子有意义的条件，不要一上来就求值域。",
+    "方法：逐个列出真数>0、底数>0且≠1，以及其他限制，再求交集。",
+    "关键步：在定义域内求真数范围，按底数大于1或在0与1之间处理端点。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编例1：求 f(x)=log₂(x-1)+log₂(5-x) 的定义域和值域。",
+      "answer": "定义域为 (1,5)，值域为 (-∞,2]。",
+      "steps": [
+        "真数条件：x-1>0 且 5-x>0，解得 x>1 且 x<5，所以定义域为 (1,5)。",
+        "在定义域内两真数为正，合并：f(x)=log₂[(x-1)(5-x)]。令 u=(x-1)(5-x)。",
+        "配方：u=-(x-3)^2+4。当 x∈(1,5) 时，u 可取 (0,4]；x=3 时 u=4，靠近端点时 u>0 但接近0。",
+        "底数2>1，log₂u 递增，所以 u∈(0,4] 对应 f(x)∈(-∞,log₂4]=(-∞,2]。"
+      ],
+      "check": "代回 x=3 得 f(3)=log₂2+log₂2=2；x 靠近1或5时，乘积为正且可接近0，函数值可不断变小，故上界2可取、下无界合理。",
+      "variants": [
+        "求 f(x)=log₃(x+2)+log₃(6-x) 的定义域和值域（定义域为 (-2,6)，值域为 (-∞,log₃16]）",
+        "求 f(x)=log_{1/2}(x-1)+log_{1/2}(5-x) 的定义域和值域（定义域为 (1,5)，值域为 [-2,+∞)）"
+      ],
+      "id": "example_sxp-math-805b13fe5615_01"
+    },
+    {
+      "question": "自编例2：求 g(x)=log_{1/2}(x²-2x-3) 的定义域和值域。",
+      "answer": "定义域为 (-∞,-1)∪(3,+∞)，值域为 R。",
+      "steps": [
+        "真数条件：x²-2x-3>0，对应方程已是标准形式，因式分解得 (x-3)(x+1)>0。",
+        "临界点为 -1、3；用符号判断，乘积大于0 在两侧，所以定义域为 (-∞,-1)∪(3,+∞)。",
+        "令 u=x²-2x-3=(x-1)^2-4。在定义域内 u>0；x 接近 -1 或3时 u 可接近0，|x| 增大时 u 可任意大，所以 u 的范围是 (0,+∞)。",
+        "底数 1/2 在0与1之间，log_{1/2}u 递减；u∈(0,+∞) 时函数值覆盖全体实数，故值域为 R。"
+      ],
+      "check": "取 x=1+√5，则真数为1，g(x)=0；真数大于1时函数值为负，真数在0与1之间时为正，且两端无界，故值域为全体实数合理。",
+      "variants": [
+        "求 g(x)=log_{1/3}(x²-4x+3) 的定义域和值域（定义域为 (-∞,1)∪(3,+∞)，值域为 R）",
+        "求 g(x)=log₂(-x²+2x+3) 的定义域和值域（定义域为 (-1,3)，值域为 (-∞,2]）"
+      ],
+      "id": "example_sxp-math-805b13fe5615_02"
+    },
+    {
+      "question": "自编例3：求 h(x)=1/log₂(x-1) 的定义域和值域。",
+      "answer": "定义域为 (1,2)∪(2,+∞)，值域为 (-∞,0)∪(0,+∞)。",
+      "steps": [
+        "对数真数要求 x-1>0，得 x>1；整个式子还有分母，要求 log₂(x-1)≠0。",
+        "解 log₂(x-1)=0：由 2^0=x-1 得 x=2，所以排除 x=2，定义域为 (1,2)∪(2,+∞)。",
+        "令 t=log₂(x-1)。当 x>1 时，x-1 可取所有正数，因此 t 可取全体实数；排除 x=2 等价于排除 t=0。",
+        "原式为 y=1/t，t∈R∖{0}。非零实数的倒数仍为非零实数，且每个非零 y 都有 t=1/y 对应，故值域为非零实数。"
+      ],
+      "check": "取 x=3，t=1，y=1；取 x=1.5，t=-1，y=-1；y=0 需 1/t=0，不可能，故值域不含0且正、负值都能取到。",
+      "variants": [
+        "求 h(x)=1/log₃(x-4) 的定义域和值域（定义域为 (4,5)∪(5,+∞)，值域为 (-∞,0)∪(0,+∞)）",
+        "求 h(x)=log₂(x-1)-1 的定义域和值域（定义域为 (1,+∞)，值域为 R）"
+      ],
+      "id": "example_sxp-math-805b13fe5615_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "plot"
+  ],
+  "source": "自写讲义；依据对数函数的概念与性质、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数（4.3 对数；4.4 对数函数）",
+  "id": "sxp-math-805b13fe5615",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:28:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 2.457,
+        "quote": "$$\\log_ {0. 3} 1. 8 > \\log_ {0. 3} 2. 7.$$(3) $\\log_a 5.1$ 和 $\\log_a 5.9$ 可看作函数 $y = \\log_a x$ 的两个函数值。对数函数的单调性取决于底数 $a$ 是大于 1 还是小于 1，因此需要对底数 $a$ 进行讨论。（p.140）前面根据指数与对数间的关系，由 $ y = \\left(\\frac{1}{2}\\right)^{\\frac{x}{5730}} (x \\geqslant 0) $ 得 $ x = \\log_{5730\\fr…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.2",
+        "section_title": "4.3 对数",
+        "pages": [
+          129,
+          136
+        ],
+        "score": 2.362,
+        "quote": "根据对数的定义，可以得到对数与指数间的关系：当 $a > 0, a \\neq 1$ 时，$a^x = N \\Leftrightarrow x = \\log_a N$.由指数与对数的这个关系，可以得到关于对数的如下结论：负数和 0 没有对数；（p.129）（3）根据对数的定义，你能用 $\\log_c a$，$\\log_c b$ 表示 $\\log_a b (a > 0$，且 $a \\neq 1$；$b > 0$；$c > 0$，且 $c \\neq 1$）吗？设 $\\log_a b = x$ ，则 $a^x = b$ ，…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：定义域先列限制：真数>0，底数>0且底数≠1。",
+    "能在题目情境中运用：多个对数取交集；分母、根式中的限制也要并列。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编例1：求 f(x)=log₂(x-1)+log₂(5-x) 的定义域和值域。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 log₂(x-1) 就写定义域 x≥1。（原因：把真数非负误当作条件，忽略0没有对数。）",
+      "partial": "能复述部分结论（如：定义域先列限制：真数>0，底数>0且底数≠1。），但步骤不完整或缺少依据与检查。",
+      "full": "定义域为 (1,5)，值域为 (-∞,2]。；并能说明依据：真数条件：x-1>0 且 5-x>0，解得 x>1 且 x<5，所以定义域为 (1,5)。；检查：代回 x=3 得 f(3)=log₂2+log₂2=2；x 靠近1或5时，乘积为正且可接近0，函数值可不断变小，故上界2可取、下无界合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-805b13fe5615_01",
+        "pattern": "看到 log₂(x-1) 就写定义域 x≥1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 log₂(x-1) 就写定义域 x≥1。",
+        "next_move": "真数必须严格大于0，写 x-1>0，得 x>1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-805b13fe5615_02",
+        "pattern": "底数含 a 时只写 a>0，漏掉 a≠1。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：底数含 a 时只写 a>0，漏掉 a≠1。",
+        "next_move": "底数条件写成 a>0 且 a≠1，再与真数条件取交集。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-805b13fe5615_03",
+        "pattern": "底数在0到1之间时仍按递增比较端点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：底数在0到1之间时仍按递增比较端点。",
+        "next_move": "先判底数范围，0<a<1 时端点对应的函数值大小要反向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.3",
+      "page": 137,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.4 对数函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.457,
+      "review": "mapped"
+    }
+  ]
+}

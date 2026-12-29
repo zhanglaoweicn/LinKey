@@ -1,0 +1,213 @@
+{
+  "title": "乘法口算：拆数相乘再合并",
+  "definition": "乘法口算是在脑中先找每份数和份数，把两位数拆成整十数与一位数分别乘，再合并乘积，整十数乘一位数则先算表内乘法再补一个0。",
+  "key_points": [
+    "先找每份数和份数，确定用乘法。",
+    "两位数拆成整十数和一位数，分别相乘。",
+    "整十数乘一位数：先算表内乘法，再补1个0。",
+    "最后把两个积相加，写答句并检查单位。"
+  ],
+  "prerequisites": [
+    "sxp-math-3c244cfd78a6"
+  ],
+  "teaching_steps": [
+    {
+      "step": "读题定位",
+      "detail": "先圈出每份数和份数，例如每盒24支、3盒，就是3个24，列式为24×3。",
+      "visual": "flow",
+      "id": "step_sxp-math-ff009bafc1d6_01"
+    },
+    {
+      "step": "拆开两位数",
+      "detail": "把24看成20和4，先把两位数拆成整十数与一位数，保持份数3不变。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-ff009bafc1d6_02"
+    },
+    {
+      "step": "分别口算",
+      "detail": "算20×3=60，4×3=12；整十数乘一位数可先算2×3=6，再补1个0。",
+      "visual": "table",
+      "id": "step_sxp-math-ff009bafc1d6_03"
+    },
+    {
+      "step": "合并结果",
+      "detail": "把两个积相加：60+12=72，答句写清72支，单位与问题一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-ff009bafc1d6_04"
+    },
+    {
+      "step": "整十数专项检查",
+      "detail": "如30×6，先算3×6=18，因为30是3个十，所以得18个十，即180，再用连加检查。",
+      "visual": "number-line",
+      "id": "step_sxp-math-ff009bafc1d6_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "24×3写成20×3+3=63。",
+      "why": "只乘了整十部分，漏掉个位4也要乘3。",
+      "fix": "先拆成20和4，算20×3和4×3，再相加。",
+      "id": "mistake_sxp-math-ff009bafc1d6_01"
+    },
+    {
+      "wrong": "13×4算成10+3×4=22。",
+      "why": "没有给拆出的两个部分都乘4，运算顺序也乱了。",
+      "fix": "写成10×4+3×4，分别乘完再相加。",
+      "id": "mistake_sxp-math-ff009bafc1d6_02"
+    },
+    {
+      "wrong": "30×6算成1800。",
+      "why": "把30误看成300，或多补了一个0；乘数6是一位数，30末尾只有1个0。",
+      "fix": "先算3×6=18，再把18个十写成180，只补1个0。",
+      "id": "mistake_sxp-math-ff009bafc1d6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目是不是求几个相同数量的总和，找出每份数和份数。",
+    "方法：把两位数分成整十数和一位数，用这两个部分分别去乘份数。",
+    "关键步：整十数先看有几个十，乘完后再把两个积相加，别忘写单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "每盒彩笔有24支，学校买了3盒，一共有多少支？",
+      "answer": "72支",
+      "steps": [
+        "每盒24支，3盒就是3个24，列式为24×3。",
+        "把24分成20和4。",
+        "20×3=60，4×3=12。",
+        "60+12=72，所以一共有72支。"
+      ],
+      "check": "连加核对：24+24+24=72；单位是“支”，与问题一致。",
+      "variants": [
+        "每盒32支，3盒一共有多少支？（96支）",
+        "每盒21支，4盒一共有多少支？（84支）"
+      ],
+      "id": "example_sxp-math-ff009bafc1d6_01"
+    },
+    {
+      "question": "一本笔记本13元，买4本需要多少钱？",
+      "answer": "52元",
+      "steps": [
+        "每本13元，4本就是4个13，列式13×4。",
+        "把13分成10和3。",
+        "10×4=40，3×4=12。",
+        "40+12=52，所以需要52元。"
+      ],
+      "check": "连加核对：13+13+13+13=52；单位是“元”，与“多少钱”一致。",
+      "variants": [
+        "一本14元，买3本需要多少钱？（42元）",
+        "一本12元，买5本需要多少钱？（60元）"
+      ],
+      "id": "example_sxp-math-ff009bafc1d6_02"
+    },
+    {
+      "question": "每袋装30颗糖，6袋一共装多少颗？",
+      "answer": "180颗",
+      "steps": [
+        "每袋30颗，6袋就是6个30，列式为30×6。",
+        "30表示3个十，先算3×6=18。",
+        "18个十就是180，所以一共180颗。"
+      ],
+      "check": "连加核对：30+30+30+30+30+30=180；30×6在30×5=150和30×7=210之间，180合理；单位是“颗”。",
+      "variants": [
+        "每袋40颗，5袋一共装多少颗？（200颗）"
+      ],
+      "id": "example_sxp-math-ff009bafc1d6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "cell-diagram",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据<数与运算>、<三年级上册第六单元乘除法的应用（二）·需要多少钱>",
+  "id": "sxp-math-ff009bafc1d6",
+  "subject": "math",
+  "grade": "三年级上",
+  "chapter": "第六单元 乘除法的应用（二） · 需要多少钱",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 07:33:37",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 07:33",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找每份数和份数，确定用乘法。",
+    "能在题目情境中运用：两位数拆成整十数和一位数，分别相乘。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "每盒彩笔有24支，学校买了3盒，一共有多少支？",
+    "response_levels": {
+      "gap": "出现典型错误：24×3写成20×3+3=63。（原因：只乘了整十部分，漏掉个位4也要乘3。）",
+      "partial": "能复述部分结论（如：先找每份数和份数，确定用乘法。），但步骤不完整或缺少依据与检查。",
+      "full": "72支；并能说明依据：每盒24支，3盒就是3个24，列式为24×3。；检查：连加核对：24+24+24=72；单位是“支”，与问题一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ff009bafc1d6_01",
+        "pattern": "24×3写成20×3+3=63。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：24×3写成20×3+3=63。",
+        "next_move": "先拆成20和4，算20×3和4×3，再相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ff009bafc1d6_02",
+        "pattern": "13×4算成10+3×4=22。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：13×4算成10+3×4=22。",
+        "next_move": "写成10×4+3×4，分别乘完再相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ff009bafc1d6_03",
+        "pattern": "30×6算成1800。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：30×6算成1800。",
+        "next_move": "先算3×6=18，再把18个十写成180，只补1个0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "sxp-math-3c244cfd78a6",
+      "strength": "soft",
+      "reason": "AI复核：认识10及整十概念有助于整十数乘一位数补0",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "认识10及整十概念有助于整十数乘一位数补0"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

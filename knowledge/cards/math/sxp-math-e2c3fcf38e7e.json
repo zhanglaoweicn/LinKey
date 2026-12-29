@@ -1,0 +1,232 @@
+{
+  "title": "商函数求导与定义域：先定域再套商法则",
+  "definition": "商函数求导是在分母不为零的定义域内，用分子导数乘分母减分子乘分母导数，再除以分母平方得到导数。",
+  "key_points": [
+    "先求定义域：分母为零的点必须剔除，导数定义域不越过这些点。",
+    "商法则：若u、v可导且v≠0，则(u/v)'=(u'v-uv')/v²。",
+    "分子分母含参数时，先解v(x)≠0再化简，不能约掉限制条件。",
+    "化简后仍要回看原式定义域，约分不会恢复被排除的点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认结构",
+      "detail": "看到分式函数先写成u(x)/v(x)，把题目目标拆成两件事：原式何时有意义、导数怎样计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-e2c3fcf38e7e_01"
+    },
+    {
+      "step": "先定定义域",
+      "detail": "令v(x)≠0；若遇到方程，先移项、合并或化系数，再写出被排除的x。定义域结果保留到最后一刻。",
+      "visual": "flow",
+      "id": "step_sxp-math-e2c3fcf38e7e_02"
+    },
+    {
+      "step": "写出两部分导数",
+      "detail": "分别求u'与v'，把它们放在草稿固定位置，尤其注意v'前面的减号和括号。",
+      "visual": "formula",
+      "id": "step_sxp-math-e2c3fcf38e7e_03"
+    },
+    {
+      "step": "套商法则",
+      "detail": "按模板f'=(u'v-uv')/v²代入，先不急着展开；分母保持v²，能直接看出分母不为零的限制。",
+      "visual": "formula",
+      "id": "step_sxp-math-e2c3fcf38e7e_04"
+    },
+    {
+      "step": "整理分子",
+      "detail": "展开u'v与uv'，合并同类项；若出现公因式，可约分，但只能在原定义域内约分。",
+      "visual": "formula",
+      "id": "step_sxp-math-e2c3fcf38e7e_05"
+    },
+    {
+      "step": "回查与表达",
+      "detail": "最后写“x满足原定义域”，检查被排除点有没有漏掉；答案同时给出导数和定义域。",
+      "visual": "flow",
+      "id": "step_sxp-math-e2c3fcf38e7e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 (u/v)' 写成 u'/v'。",
+      "why": "混淆商的导数与导数的商，分母导数的位置缺失。",
+      "fix": "固定口诀：上导下不导减上不导下导，再除以下方平方。",
+      "id": "mistake_sxp-math-e2c3fcf38e7e_01"
+    },
+    {
+      "wrong": "先约分，然后把被约去的点放回定义域。",
+      "why": "约分只改变表达形式，不改变原函数是否合法。",
+      "fix": "先写原式分母不为零的限制，化简后再与该限制取交集。",
+      "id": "mistake_sxp-math-e2c3fcf38e7e_02"
+    },
+    {
+      "wrong": "代入商法则时漏掉uv'前的负号。",
+      "why": "减法项来自分子乘分母导数，容易漏括号和符号。",
+      "fix": "先分别标出u、v、u'、v'，再按模板代入，最后展开。",
+      "id": "mistake_sxp-math-e2c3fcf38e7e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着求导，先找分母不能为0的x。",
+    "方法：设u为分子、v为分母，分别求u'、v'，再使用商法则模板。",
+    "关键步：代入后按u'v、uv'、v²三个位置逐项核对，展开时只合并同类项；最后把原式分母不为零的限制补回答案。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 f(x)=(2x+1)/(x-3) 的定义域和导数。",
+      "answer": "定义域为x≠3；f'(x)=-7/(x-3)²，导数定义域为x≠3。",
+      "steps": [
+        "找排除点：x-3=0，移项得x=3，所以原函数定义域为x≠3。",
+        "取u=2x+1，v=x-3，则u'=2，v'=1。",
+        "代入商法则：f'=[2(x-3)-(2x+1)×1]/(x-3)²。",
+        "展开分子：2x-6-2x-1=-7，因此f'=-7/(x-3)²。",
+        "分母仍要求x≠3，化简没有增加定义域，导数定义域仍为x≠3。"
+      ],
+      "check": "验算：2x+1=2(x-3)+7，所以f=2+7/(x-3)，其导数为-7/(x-3)²，与商法则结果一致。",
+      "variants": [
+        "求 g(x)=(x-4)/(x+2) 的定义域和导数。（定义域x≠-2；g'(x)=6/(x+2)²，x≠-2）"
+      ],
+      "id": "example_sxp-math-e2c3fcf38e7e_01"
+    },
+    {
+      "question": "求函数 h(x)=x²/(x²-4) 的定义域和导数。",
+      "answer": "定义域为x≠±2；h'(x)=-8x/(x²-4)²，导数定义域为x≠±2。",
+      "steps": [
+        "找排除点：x²-4=0，移项得x²=4，开方得x=±2，所以定义域为x≠±2。",
+        "取u=x²，v=x²-4，则u'=2x，v'=2x。",
+        "代入商法则：h'=[2x(x²-4)-x²·2x]/(x²-4)²。",
+        "展开分子：2x³-8x-2x³=-8x，因此h'=-8x/(x²-4)²。",
+        "化简后分母为(x²-4)²，仍排除x=±2；导数定义域为x≠±2。"
+      ],
+      "check": "验算：在定义域内分母平方为正，x=±2无意义；把u'v与uv'重新相减，2x(x²-4)-2x³=-8x，与答案分子一致。",
+      "variants": [
+        "求 k(x)=(x²+1)/(x²-1) 的定义域和导数。（定义域x≠±1；k'(x)=-4x/(x²-1)²，x≠±1）"
+      ],
+      "id": "example_sxp-math-e2c3fcf38e7e_02"
+    },
+    {
+      "question": "求函数 p(x)=(x²-1)/(x-1) 的定义域和导数。",
+      "answer": "定义域为x≠1；p'(x)=1，导数定义域为x≠1。",
+      "steps": [
+        "找排除点：x-1=0，移项得x=1，所以原函数定义域为x≠1。",
+        "取u=x²-1，v=x-1，则u'=2x，v'=1。",
+        "代入商法则：p'=[2x(x-1)-(x²-1)×1]/(x-1)²。",
+        "展开分子：2x²-2x-x²+1=x²-2x+1=(x-1)²。",
+        "在x≠1上，p'=(x-1)²/(x-1)²=1；x=1虽可约去，但原式无意义，仍须排除。"
+      ],
+      "check": "验算：原式约分为p(x)=x+1，但只在x≠1上成立，所以导数为1且x=1不存在导数。",
+      "variants": [
+        "求 q(x)=(x²-9)/(x+3) 的定义域和导数。（定义域x≠-3；q'(x)=1，x≠-3）"
+      ],
+      "id": "example_sxp-math-e2c3fcf38e7e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据导数的运算、普通高中教科书·数学选择性必修第一册·第五章 导数及其应用",
+  "id": "sxp-math-e2c3fcf38e7e",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.2 导数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:39:44",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 1.264,
+        "quote": "下面给出这些函数的定义。设 $\\alpha$ 是一个任意角，$\\alpha \\in \\mathbf{R}$，它的终边 $OP$ 与单位圆相交于点 $P(x, y)$.（p.184）学习了三角函数的定义，接下来研究它们的一些性质.探究根据任意角的三角函数定义，先将正弦、余弦、正切函数在弧度制下的定义域填入表5.2-1，再将这三种函数的值在各象限的符号填入图5.2-6中的括号.表5.2-1<table><tr><td>三角函数</td><td>定义域</td></tr><tr><td>sin α</td><td></t…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先求定义域：分母为零的点必须剔除，导数定义域不越过这些点。",
+    "能在题目情境中运用：商法则：若u、v可导且v≠0，则(u/v)'=(u'v-uv')/v²。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 f(x)=(2x+1)/(x-3) 的定义域和导数。",
+    "response_levels": {
+      "gap": "出现典型错误：把 (u/v)' 写成 u'/v'。（原因：混淆商的导数与导数的商，分母导数的位置缺失。）",
+      "partial": "能复述部分结论（如：先求定义域：分母为零的点必须剔除，导数定义域不越过这些点。），但步骤不完整或缺少依据与检查。",
+      "full": "定义域为x≠3；f'(x)=-7/(x-3)²，导数定义域为x≠3。；并能说明依据：找排除点：x-3=0，移项得x=3，所以原函数定义域为x≠3。；检查：验算：2x+1=2(x-3)+7，所以f=2+7/(x-3)，其导数为-7/(x-3)²，与商法则结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e2c3fcf38e7e_01",
+        "pattern": "把 (u/v)' 写成 u'/v'。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把 (u/v)' 写成 u'/v'。",
+        "next_move": "固定口诀：上导下不导减上不导下导，再除以下方平方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e2c3fcf38e7e_02",
+        "pattern": "先约分，然后把被约去的点放回定义域。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：先约分，然后把被约去的点放回定义域。",
+        "next_move": "先写原式分母不为零的限制，化简后再与该限制取交集。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e2c3fcf38e7e_03",
+        "pattern": "代入商法则时漏掉uv'前的负号。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：代入商法则时漏掉uv'前的负号。",
+        "next_move": "先分别标出u、v、u'、v'，再按模板代入，最后展开。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.2",
+      "page": 184,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.2 三角函数的概念",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.264,
+      "review": "mapped"
+    }
+  ]
+}

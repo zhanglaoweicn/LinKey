@@ -1,0 +1,184 @@
+{
+  "title": "用已知密度换求难直接测量的质量或体积：密度桥梁法",
+  "definition": "把难直接称或量的对象，借助同种均匀物质密度不变，先用能测出的量由 ρ=m/V 算出另一量，再按题意求总质量或总体积。",
+  "key_points": [
+    "同种均匀物质密度固定，m=ρV、V=m/ρ 可互求。",
+    "先统一单位：kg、m³、kg/m³；或 g、cm³、g/cm³。",
+    "难测总体积时，先求对应质量，再用 V=m/ρ 换出体积。",
+    "难测总质量时，先求对应体积，再用 m=ρV 换出质量。",
+    "先算一份再乘份数，避免把单份量当总量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨目标",
+      "detail": "先读题圈目标：要求的是难称的质量，还是难量的体积？把已知密度、可测质量或可测体积分别标出来，形成换量方向。",
+      "visual": "flow",
+      "id": "step_sxp-physics-940dab4a973c_01"
+    },
+    {
+      "step": "认对象",
+      "detail": "确认对象是否为同种均匀物质。若密度对应的是液体或固体，要和目标对象一致，不能只看到 ρ 就随手选数。",
+      "visual": "formula",
+      "id": "step_sxp-physics-940dab4a973c_02"
+    },
+    {
+      "step": "统单位",
+      "detail": "把长度、体积、质量统一成同一套单位。用 kg、m³、kg/m³ 最稳妥；若用 g、cm³，也三处保持一致。",
+      "visual": "table",
+      "id": "step_sxp-physics-940dab4a973c_03"
+    },
+    {
+      "step": "选公式",
+      "detail": "目标为质量就走 m=ρV；目标为体积就走 V=m/ρ。先把可求量算出，再代入目标公式，别颠倒乘除。",
+      "visual": "flow",
+      "id": "step_sxp-physics-940dab4a973c_04"
+    },
+    {
+      "step": "算总量",
+      "detail": "遇到一箱、一叠、一批相同物体，先算一份的质量或体积，再乘份数；份数只乘同类量，不乘密度。",
+      "visual": "bars",
+      "id": "step_sxp-physics-940dab4a973c_05"
+    },
+    {
+      "step": "做核对",
+      "detail": "最后核对单位是否与目标一致，数量级是否合理，并回看密度是否取自目标物质；必要时把 m³ 换成 L。",
+      "visual": "formula",
+      "id": "step_sxp-physics-940dab4a973c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 40 cm 直接写成 40 m 再代入 kg/m³ 公式。",
+      "why": "长度、体积单位没有统一，算出的体积会严重偏离真实值。",
+      "fix": "先把 cm 换成 m，再算 m³；或全程使用 g、cm³、g/cm³。",
+      "id": "mistake_sxp-physics-940dab4a973c_01"
+    },
+    {
+      "wrong": "已知质量求体积却写 V=ρm。",
+      "why": "公式变形记错，把乘除关系颠倒。",
+      "fix": "从 ρ=m/V 出发，目标量是体积时写 V=m/ρ。",
+      "id": "mistake_sxp-physics-940dab4a973c_02"
+    },
+    {
+      "wrong": "先算出一块质量后，忘了乘 50 块。",
+      "why": "没有分清“一份量”和“总量”，答非所问。",
+      "fix": "计算前标清对象：一块、一箱、一批分别对应哪个量。",
+      "id": "mistake_sxp-physics-940dab4a973c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目缺的是质量还是体积，并圈出同种物质的已知密度。",
+    "方法：把尺寸或差值先换成 SI 单位，再在 m=ρV 与 V=m/ρ 中选一个。",
+    "关键步：若测的是若干相同小份，先算一份，再乘份数；最后核对单位和目标量。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：同一种均匀木板密度为 0.6×10^3 kg/m³。每块木板长 40 cm、宽 25 cm、厚 2 cm。现在不逐块称重，求 50 块这样的木板总质量是多少 kg？",
+      "answer": "60 kg",
+      "steps": [
+        "换算：ρ=0.6×10^3 kg/m³=600 kg/m³，40 cm=0.40 m，25 cm=0.25 m，2 cm=0.020 m。",
+        "一块体积：V=0.40×0.25×0.020=0.0020 m³。",
+        "一块质量：m=ρV=600×0.0020=1.2 kg。",
+        "50 块总质量：m总=50×1.2=60 kg。"
+      ],
+      "check": "体积单位 m³ 与密度 kg/m³ 相乘得 kg；也可验算总体积 0.0020×50=0.10 m³，600×0.10=60 kg，与分步结果一致。",
+      "variants": [
+        "同样木板密度仍为 600 kg/m³，一块体积为 0.0015 m³，40 块总质量是多少？（36 kg）"
+      ],
+      "id": "example_sxp-physics-940dab4a973c_01"
+    },
+    {
+      "question": "自编题：一个形状不规则的小瓶装满食用油，瓶和油总质量为 2.72 kg，空瓶质量为 0.32 kg。食用油密度为 0.8×10^3 kg/m³。瓶内不易直接量取的空间体积是多少 m³，合多少 L？",
+      "answer": "0.0030 m³，合 3.0 L",
+      "steps": [
+        "油的质量：m油=2.72 kg-0.32 kg=2.40 kg。",
+        "换算密度：ρ=0.8×10^3 kg/m³=800 kg/m³，质量已是 kg，无需再换。",
+        "瓶内体积等于油体积：V=m/ρ=2.40/800=0.0030 m³。",
+        "换算常用体积单位：0.0030 m³=3.0 L。"
+      ],
+      "check": "kg÷(kg/m³)=m³；再用 800×0.0030=2.40 kg，与称得的油质量一致。",
+      "variants": [
+        "某瓶装满密度 0.75×10^3 kg/m³ 的液体，液体质量 1.8 kg，求瓶内体积。（2.4×10^-3 m³，即 2.4 L）"
+      ],
+      "id": "example_sxp-physics-940dab4a973c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据密度及其应用、八年级下册第六章质量和密度第三节密度的测量与应用",
+  "id": "sxp-physics-940dab4a973c",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第六章 质量和密度 · 第三节 密度的测量与应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:12:38",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同种均匀物质密度固定，m=ρV、V=m/ρ 可互求。",
+    "能在题目情境中运用：先统一单位：kg、m³、kg/m³；或 g、cm³、g/cm³。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：同一种均匀木板密度为 0.6×10^3 kg/m³。每块木板长 40 cm、宽 25 cm、厚 2 cm。现在不逐块称重，求 50 块这样的木板总质量是多少 kg？",
+    "response_levels": {
+      "gap": "出现典型错误：把 40 cm 直接写成 40 m 再代入 kg/m³ 公式。（原因：长度、体积单位没有统一，算出的体积会严重偏离真实值。）",
+      "partial": "能复述部分结论（如：同种均匀物质密度固定，m=ρV、V=m/ρ 可互求。），但步骤不完整或缺少依据与检查。",
+      "full": "60 kg；并能说明依据：换算：ρ=0.6×10^3 kg/m³=600 kg/m³，40 cm=0.40 m，25 cm=0.25 m，2 cm=0.020 m。；检查：体积单位 m³ 与密度 kg/m³ 相乘得 kg；也可验算总体积 0.0020×50=0.10 m³，600×0.10=60 kg，与分步结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-940dab4a973c_01",
+        "pattern": "把 40 cm 直接写成 40 m 再代入 kg/m³ 公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 40 cm 直接写成 40 m 再代入 kg/m³ 公式。",
+        "next_move": "先把 cm 换成 m，再算 m³；或全程使用 g、cm³、g/cm³。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-940dab4a973c_02",
+        "pattern": "已知质量求体积却写 V=ρm。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知质量求体积却写 V=ρm。",
+        "next_move": "从 ρ=m/V 出发，目标量是体积时写 V=m/ρ。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-940dab4a973c_03",
+        "pattern": "先算出一块质量后，忘了乘 50 块。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：先算出一块质量后，忘了乘 50 块。",
+        "next_move": "计算前标清对象：一块、一箱、一批分别对应哪个量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

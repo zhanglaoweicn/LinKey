@@ -1,0 +1,219 @@
+{
+  "title": "圆柱侧面积：展开成长方形：长对周长宽对高",
+  "definition": "沿高剪开摊平后，圆柱侧面成为一个长方形，长对应底面周长，宽对应圆柱高，因此侧面积等于底面周长乘高。",
+  "key_points": [
+    "沿高剪开再摊平，曲面变成平面长方形。",
+    "长对应底面周长，可用2πr或πd求出。",
+    "宽对应圆柱高，不是底面半径或直径。",
+    "侧面积S侧=底面周长×高=2πrh=πdh。",
+    "题目问表面积时再补两个底面积；本卡只算侧面。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察圆柱侧面",
+      "detail": "观察圆柱模型，指出上下两个底面和中间一圈曲面；本卡只研究这圈曲面，不先算两个底面。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-21aedfe83b44_01"
+    },
+    {
+      "step": "沿高剪开",
+      "detail": "从侧面的一条高线剪开，保持纸套不拉伸、不重叠；这条剪痕展开后会成为长方形的一条边。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-21aedfe83b44_02"
+    },
+    {
+      "step": "平铺成图",
+      "detail": "把剪开的侧面摊平，曲面转成平面图形；沿圆柱绕一圈的方向变成长方形横边，上下底之间变成竖边。",
+      "visual": "flow",
+      "id": "step_sxp-math-21aedfe83b44_03"
+    },
+    {
+      "step": "核对对应关系",
+      "detail": "把展开图围回圆柱核对：横边刚好绕底面一周，等于底面周长；竖边连接上下底，等于圆柱高。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-21aedfe83b44_04"
+    },
+    {
+      "step": "推出公式",
+      "detail": "长方形面积等于长乘宽，把长换成底面周长、宽换成高，得S侧=C×h；半径是r时也可写成S侧=2πrh。",
+      "visual": "formula",
+      "id": "step_sxp-math-21aedfe83b44_05"
+    },
+    {
+      "step": "形成解题习惯",
+      "detail": "计算时先看已知半径还是直径，选对周长写法；结果用平方单位，并确认题目要侧面还是整个表面。",
+      "visual": "flow",
+      "id": "step_sxp-math-21aedfe83b44_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "用πr²×h算侧面积。",
+      "why": "πr²是一个底面的面积，不是绕底面一周的长度。",
+      "fix": "先写底面周长2πr或πd，再乘圆柱高。",
+      "id": "mistake_sxp-math-21aedfe83b44_01"
+    },
+    {
+      "wrong": "看到直径6 cm、高10 cm，就用6×10=60 cm²。",
+      "why": "6 cm只是直径，展开图横边应是绕底面一圈的周长。",
+      "fix": "先算周长3.14×6=18.84 cm，再乘10得188.4 cm²。",
+      "id": "mistake_sxp-math-21aedfe83b44_02"
+    },
+    {
+      "wrong": "算出侧面积后把单位写成cm。",
+      "why": "侧面积表示面的大小，长度乘长度应得到面积单位。",
+      "fix": "结果写成cm²、dm²、m²等平方单位。",
+      "id": "mistake_sxp-math-21aedfe83b44_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先只看圆柱那一圈曲面，别把上下两个圆面算进来。",
+    "方法：想象沿一条高剪开并摊平，把曲面问题转成平面面积问题。",
+    "关键步：把展开图两条边分别与绕圆一周的长度和上下底距离对齐。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个圆柱形茶叶罐，底面半径是4 cm，高是12 cm。只求它的侧面积，π取3.14。",
+      "answer": "301.44 cm²",
+      "steps": [
+        "半径r=4 cm，高h=12 cm。",
+        "底面周长C=2πr=2×3.14×4=25.12 cm。",
+        "侧面积S侧=C×h=25.12×12=301.44 cm²。"
+      ],
+      "check": "换用直径d=8 cm复算：3.14×8×12=301.44 cm²，与上面一致；cm×cm得到cm²，量纲正确。",
+      "variants": [
+        "仍取π=3.14，半径改为5 cm、高10 cm，求侧面积（314 cm²）",
+        "仍取π=3.14，直径改为6 cm、高7 cm，求侧面积（131.88 cm²）"
+      ],
+      "id": "example_sxp-math-21aedfe83b44_01"
+    },
+    {
+      "question": "一个圆柱的侧面展开后是长方形，长18.84 dm，宽5 dm。若长是底面周长，宽是高，求圆柱的侧面积和底面半径，π取3.14。",
+      "answer": "侧面积94.2 dm²；底面半径3 dm",
+      "steps": [
+        "展开图的长就是底面周长C=18.84 dm，宽就是高h=5 dm。",
+        "侧面积S侧=C×h=18.84×5=94.2 dm²。",
+        "由C=2πr，得18.84=2×3.14×r，先合并系数为18.84=6.28r。",
+        "两边同时除以6.28，r=18.84÷6.28=3 dm。"
+      ],
+      "check": "面积单位是dm²；反代半径：2×3.14×3=18.84 dm，正好还原长；18.84×5=94.2 dm²。",
+      "variants": [
+        "长改为12.56 dm、宽4 dm，求侧面积和半径（50.24 dm²，2 dm）",
+        "长改为25.12 dm、宽3 dm，求侧面积和半径（75.36 dm²，4 dm）"
+      ],
+      "id": "example_sxp-math-21aedfe83b44_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形的认识与测量、义务教育教科书·数学六年级下册·3 圆柱与圆锥",
+  "id": "sxp-math-21aedfe83b44",
+  "subject": "math",
+  "grade": "六年级下",
+  "chapter": "第一单元 圆柱与圆锥 · 圆柱的表面积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:53:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_6b",
+        "book_title": "义务教育教科书·数学六年级下册",
+        "chapter_title": "3 圆柱与圆锥",
+        "section_id": "pep_math_6b:3.1",
+        "section_title": "3 圆柱与圆锥",
+        "pages": [
+          21,
+          40
+        ],
+        "score": 1.859,
+        "quote": "2 （1）圆柱的侧面展开后是什么形状？把罐头盒的商标纸如下图所示沿高剪开，再展开。把圆柱侧面展开后，得到一个长方形。（2）这个长方形的长、宽与圆柱有什么关系？把这个长方形重新包在圆柱上，你能发现什么？底面 底面底面的周长底面的周长 圆柱的高（p.23）4 如下图，上排图中切完后的截面或剪完后展开的侧面分别是什么形状？请与下排图连一连。5 把一张长方形的纸横着或竖着卷起来，可以卷成什么形状？19（p.24）如图 cm 12段，这些木料的表面积之和比原木 所示，将它截成4料的表面积增加了多少平方米？12 一个圆柱的侧面…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：沿高剪开再摊平，曲面变成平面长方形。",
+    "能在题目情境中运用：长对应底面周长，可用2πr或πd求出。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个圆柱形茶叶罐，底面半径是4 cm，高是12 cm。只求它的侧面积，π取3.14。",
+    "response_levels": {
+      "gap": "出现典型错误：用πr²×h算侧面积。（原因：πr²是一个底面的面积，不是绕底面一周的长度。）",
+      "partial": "能复述部分结论（如：沿高剪开再摊平，曲面变成平面长方形。），但步骤不完整或缺少依据与检查。",
+      "full": "301.44 cm²；并能说明依据：半径r=4 cm，高h=12 cm。；检查：换用直径d=8 cm复算：3.14×8×12=301.44 cm²，与上面一致；cm×cm得到cm²，量纲正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-21aedfe83b44_01",
+        "pattern": "用πr²×h算侧面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用πr²×h算侧面积。",
+        "next_move": "先写底面周长2πr或πd，再乘圆柱高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-21aedfe83b44_02",
+        "pattern": "看到直径6 cm、高10 cm，就用6×10=60 cm²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到直径6 cm、高10 cm，就用6×10=60 cm²。",
+        "next_move": "先算周长3.14×6=18.84 cm，再乘10得188.4 cm²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-21aedfe83b44_03",
+        "pattern": "算出侧面积后把单位写成cm。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出侧面积后把单位写成cm。",
+        "next_move": "结果写成cm²、dm²、m²等平方单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_6b",
+      "section_id": "pep_math_6b:3.1",
+      "page": 21,
+      "book_title": "义务教育教科书·数学六年级下册",
+      "chapter_title": "3 圆柱与圆锥",
+      "section_title": "3 圆柱与圆锥",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.859,
+      "review": "mapped"
+    }
+  ]
+}

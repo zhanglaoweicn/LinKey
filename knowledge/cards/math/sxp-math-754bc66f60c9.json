@@ -1,0 +1,218 @@
+{
+  "title": "平面两点间距离：坐标差、勾股定理与等距点",
+  "definition": "平面两点间距离是连接两点的线段长度，若两点为P₁(x₁,y₁)、P₂(x₂,y₂)，则d=√[(x₂-x₁)²+(y₂-y₁)²]。",
+  "key_points": [
+    "公式：d=√[(x₂-x₁)²+(y₂-y₁)²]，坐标差换序结果不变。",
+    "几何本质：连成线段后补直角三角形，用勾股定理求斜边。",
+    "同横坐标或同纵坐标时，距离化为另一坐标差的绝对值。",
+    "求等距点可设未知坐标，先比较距离平方，避免根号运算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "回顾数轴距离",
+      "detail": "先回顾数轴上两点距离等于坐标差的绝对值。平面上点有横、纵两个坐标，要同时记录两种方向的变化。",
+      "visual": "flow",
+      "id": "step_sxp-math-754bc66f60c9_01"
+    },
+    {
+      "step": "补成直角三角形",
+      "detail": "给定P₁(x₁,y₁)、P₂(x₂,y₂)，连接两点；过其中一点作水平线和竖直线，与另一点坐标线围成直角三角形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-754bc66f60c9_02"
+    },
+    {
+      "step": "表示两条直角边",
+      "detail": "两条直角边分别对应横坐标变化|x₂-x₁|和纵坐标变化|y₂-y₁|，斜边正是所求线段。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-754bc66f60c9_03"
+    },
+    {
+      "step": "推出距离公式",
+      "detail": "由勾股定理，d²=(x₂-x₁)²+(y₂-y₁)²；长度非负，所以d=√[(x₂-x₁)²+(y₂-y₁)²]。",
+      "visual": "formula",
+      "id": "step_sxp-math-754bc66f60c9_04"
+    },
+    {
+      "step": "形成操作流程",
+      "detail": "使用时按“找两点—算坐标差—平方求和—开方取长度”操作；差值可为负，但平方后不影响距离。",
+      "visual": "flow",
+      "id": "step_sxp-math-754bc66f60c9_05"
+    },
+    {
+      "step": "迁移到等距点",
+      "detail": "遇到等距点，先设未知点坐标，写出两个距离平方；距离相等等价于平方相等，再解所得方程。",
+      "visual": "formula",
+      "id": "step_sxp-math-754bc66f60c9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把横、纵坐标差直接相加，如把距离算成|x₂-x₁|+|y₂-y₁|。",
+      "why": "两点连线是直角三角形的斜边，不是两条直角边的长度和。",
+      "fix": "先分别平方，再求和开方；作图可看出斜边短于两直角边之和。",
+      "id": "mistake_sxp-math-754bc66f60c9_01"
+    },
+    {
+      "wrong": "只算x方向差，忘记加上y方向差。",
+      "why": "点不在同一水平线上时，竖直变化也贡献长度。",
+      "fix": "代入公式前圈出两个坐标差，确认平方和中有两项。",
+      "id": "mistake_sxp-math-754bc66f60c9_02"
+    },
+    {
+      "wrong": "列等距方程时只对一边平方，另一边仍保留根号。",
+      "why": "等式两边必须同时平方，才能把距离式转成多项式方程。",
+      "fix": "写成PA²=PB²，即两个平方和相等，再展开、移项、合并。",
+      "id": "mistake_sxp-math-754bc66f60c9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把两点放到坐标系中，观察横向和纵向各变化多少。",
+    "方法：过一点作水平线或竖直线，把线段补成直角三角形，再想勾股定理。",
+    "关键步：先算对应的坐标差，再平方求和；比较距离时可先比较平方值。"
+  ],
+  "example_problems": [
+    {
+      "question": "求A(-3,-1)、B(1,4)两点间的距离。",
+      "answer": "√41",
+      "steps": [
+        "横向坐标差：1-(-3)=4；纵向坐标差：4-(-1)=5。",
+        "由距离公式，|AB|=√[4²+5²]。",
+        "计算平方和：4²+5²=16+25=41，所以|AB|=√41。"
+      ],
+      "check": "横、纵直角边为4和5，√41大于5且小于4+5=9，符合斜边范围；坐标单位平方后开方回到长度单位。",
+      "variants": [
+        "M(2,-5)、N(6,-2)的距离（答案：5）",
+        "E(0,7)、F(0,-2)的距离（答案：9）"
+      ],
+      "id": "example_sxp-math-754bc66f60c9_01"
+    },
+    {
+      "question": "在x轴上求点P，使P到A(1,2)、B(5,4)的距离相等，并求这个距离。",
+      "answer": "P(9/2,0)，|PA|=|PB|=√65/2",
+      "steps": [
+        "设P(t,0)。则PA²=(t-1)²+(0-2)²=(t-1)²+4，PB²=(t-5)²+(0-4)²=(t-5)²+16。",
+        "因|PA|=|PB|，可令PA²=PB²，得(t-1)²+4=(t-5)²+16。",
+        "展开：t²-2t+1+4=t²-10t+25+16，即t²-2t+5=t²-10t+41。",
+        "两边减t²：-2t+5=-10t+41；移项得-2t+10t=41-5。",
+        "合并得8t=36；化系数得t=9/2，所以P(9/2,0)。",
+        "代回PA²=(9/2-1)²+4=(7/2)²+4=49/4+16/4=65/4，因此|PA|=√65/2。"
+      ],
+      "check": "再算PB²=(9/2-5)²+16=1/4+16=65/4，与PA²相同；距离为非负值，坐标单位平方开方后为长度单位。",
+      "variants": [
+        "A(0,3)、B(4,1)，在x轴上求Q使QA=QB（答案：Q(1,0)）",
+        "A(-2,1)、B(3,4)，在y轴上求Q使QA=QB（答案：Q(0,10/3)）"
+      ],
+      "id": "example_sxp-math-754bc66f60c9_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据平面两点间距离公式、普通高中教科书·数学选择性必修第一册·第二章 直线和圆的方程·2.3 直线的交点坐标与距离公式",
+  "id": "sxp-math-754bc66f60c9",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第1章 直线与方程 · 1.5 平面上的距离",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:08:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.3",
+        "section_title": "2.3 直线的交点坐标与距离公式",
+        "pages": [
+          75,
+          86
+        ],
+        "score": 1.288,
+        "quote": "思考你能利用  $ P_{1}(x_{1}, y_{1}) $ ， $ P_{2}(x_{2}, y_{2}) $  构造直角三角形，再用勾股定理推导两点间距离公式吗？与向量法比较，你有什么体会？例 3 已知点 A(-1, 2), B(2,  $ \\sqrt{7} $ ), 在 x 轴上求一点 P, 使  $ |PA| = |PB| $ , 并求  $ |PA| $  的值.（p.78）$$思考比较上述两种方法，第一种方法从定义出发，把问题转化为求两点间的距离，通过代数运算得到结果，思路自然；第二种方法利用向量投影…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：公式：d=√[(x₂-x₁)²+(y₂-y₁)²]，坐标差换序结果不变。",
+    "能在题目情境中运用：几何本质：连成线段后补直角三角形，用勾股定理求斜边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求A(-3,-1)、B(1,4)两点间的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把横、纵坐标差直接相加，如把距离算成|x₂-x₁|+|y₂-y₁|。（原因：两点连线是直角三角形的斜边，不是两条直角边的长度和。）",
+      "partial": "能复述部分结论（如：公式：d=√[(x₂-x₁)²+(y₂-y₁)²]，坐标差换序结果不变。），但步骤不完整或缺少依据与检查。",
+      "full": "√41；并能说明依据：横向坐标差：1-(-3)=4；纵向坐标差：4-(-1)=5。；检查：横、纵直角边为4和5，√41大于5且小于4+5=9，符合斜边范围；坐标单位平方后开方回到长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-754bc66f60c9_01",
+        "pattern": "把横、纵坐标差直接相加，如把距离算成|x₂-x₁|+|y₂-y₁|。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把横、纵坐标差直接相加，如把距离算成|x₂-x₁|+|y₂-y₁|。",
+        "next_move": "先分别平方，再求和开方；作图可看出斜边短于两直角边之和。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-754bc66f60c9_02",
+        "pattern": "只算x方向差，忘记加上y方向差。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只算x方向差，忘记加上y方向差。",
+        "next_move": "代入公式前圈出两个坐标差，确认平方和中有两项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-754bc66f60c9_03",
+        "pattern": "列等距方程时只对一边平方，另一边仍保留根号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列等距方程时只对一边平方，另一边仍保留根号。",
+        "next_move": "写成PA²=PB²，即两个平方和相等，再展开、移项、合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.3",
+      "page": 75,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.3 直线的交点坐标与距离公式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.288,
+      "review": "mapped"
+    }
+  ]
+}

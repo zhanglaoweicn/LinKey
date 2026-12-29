@@ -1,0 +1,185 @@
+{
+  "title": "双缝干涉的明暗与条纹间距：用光程差判明暗，用比例式求间距",
+  "definition": "双缝干涉中，两相干光源的光在屏上叠加，光程差为波长整数倍成亮纹、半整数倍成暗纹，相邻同类条纹间距为Lλ/d（L缝屏距，d缝距）。",
+  "key_points": [
+    "稳定干涉要求两缝同频、相位差恒定，通常用同一单色光照明。",
+    "近轴时屏上点P的光程差δ≈d x/L，d是双缝距、L是缝屏距。",
+    "δ=kλ（k=0，±1…）为亮纹，δ=(k+1/2)λ为暗纹。",
+    "第k级亮纹x_k=kLλ/d，暗纹x=(k+1/2)Lλ/d。",
+    "Δx=Lλ/d；λ或L增大条纹变宽，d增大条纹变密。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立实验流程",
+      "detail": "先看实验流程：单色光照射双缝，两缝成为相干光源，光在空间叠加，屏上出现稳定明暗相间的直条纹。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6af8721b97e3_01"
+    },
+    {
+      "step": "画光路找光程差",
+      "detail": "在屏上取一点P，设它离中央O横向距离为x，缝屏距为L，双缝距为d。近轴条件下δ≈d sinθ≈d x/L。",
+      "visual": "ray",
+      "id": "step_sxp-physics-6af8721b97e3_02"
+    },
+    {
+      "step": "用光程差判明暗",
+      "detail": "比较δ与λ：δ等于整数倍λ时两列波同相增强，形成亮纹；δ等于半整数倍λ时反相减弱，形成暗纹。",
+      "visual": "bars",
+      "id": "step_sxp-physics-6af8721b97e3_03"
+    },
+    {
+      "step": "写出条纹位置",
+      "detail": "由δ≈dx/L写位置：亮纹x_k=kLλ/d，中央亮纹取k=0；暗纹x=(k+1/2)Lλ/d，位于相邻亮纹中部。",
+      "visual": "formula",
+      "id": "step_sxp-physics-6af8721b97e3_04"
+    },
+    {
+      "step": "推出并看懂间距",
+      "detail": "相邻同类条纹作差得Δx=Lλ/d。画Δx随λ、L、d变化的图像，直观看出λ大或L大条纹变疏，d大条纹变密。",
+      "visual": "plot",
+      "id": "step_sxp-physics-6af8721b97e3_05"
+    },
+    {
+      "step": "归纳解题流程",
+      "detail": "解题按流程：先统一换成米，再判断求明暗还是求间距；明暗题核对δ/λ，间距题核对单位与倍数。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6af8721b97e3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把暗纹条件写成δ=kλ，亮纹写成δ=(k+1/2)λ。",
+      "why": "把增强和减弱条件记反，未从波峰与波谷叠加判断。",
+      "fix": "记住δ为整数倍λ时同相增强，半整数倍λ时反相减弱。",
+      "id": "mistake_sxp-physics-6af8721b97e3_01"
+    },
+    {
+      "wrong": "把双缝间距d和缝到屏距离L代反，导致Δx随d增大而增大。",
+      "why": "没有区分屏幕距离与两缝间距在公式中的位置。",
+      "fix": "画图标出d是两缝之间、L是缝屏之间，再用Δx=Lλ/d。",
+      "id": "mistake_sxp-physics-6af8721b97e3_02"
+    },
+    {
+      "wrong": "把500 nm直接代入公式，不换成米。",
+      "why": "公式中的长度单位需统一，nm、mm混用会使结果差10的幂。",
+      "fix": "先写500 nm=5.0×10^-7 m，再代入，最后按要求换回毫米。",
+      "id": "mistake_sxp-physics-6af8721b97e3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把屏幕上的点P和两缝S1、S2连起来，明确题目是判断明暗还是求条纹间距。",
+    "方法：用近轴关系把几何量转成光程差，注意λ、d、L、x都要用同一单位。",
+    "关键步：列出δ与λ的关系式；若求间距，就取相邻同类条纹的位置作差，先化简再代数。"
+  ],
+  "example_problems": [
+    {
+      "question": "用波长λ=6.0×10^-7 m的单色光照射间距d=0.40 mm的双缝，屏距L=1.5 m。求相邻亮纹间距，以及中央亮纹到第3级亮纹的距离。",
+      "answer": "相邻亮纹间距为2.25 mm；中央亮纹到第3级亮纹距离为6.75 mm。",
+      "steps": [
+        "统一单位：d=0.40 mm=4.0×10^-4 m，λ=6.0×10^-7 m，L=1.5 m。",
+        "相邻同类条纹间距Δx=Lλ/d=1.5×6.0×10^-7÷(4.0×10^-4)=2.25×10^-3 m=2.25 mm。",
+        "第3级亮纹到中央亮纹的距离x3=3Δx=6.75×10^-3 m=6.75 mm。"
+      ],
+      "check": "量纲为m×m÷m=m；d在分母，缝距变大时Δx应变小，本题结果数量级为毫米，符合双缝条纹。",
+      "variants": [
+        "屏距改为2.0 m，其他不变，相邻亮纹间距为多少？（3.0 mm）",
+        "波长改为4.0×10^-7 m，其他不变，相邻亮纹间距为多少？（1.5 mm）"
+      ],
+      "id": "example_sxp-physics-6af8721b97e3_01"
+    },
+    {
+      "question": "双缝间距d=0.50 mm，屏距L=2.0 m，入射单色光波长λ=5.0×10^-7 m。屏上P点距中央亮纹x=3.0 mm，判断P点是亮纹还是暗纹。",
+      "answer": "P点是暗纹。",
+      "steps": [
+        "统一单位：d=0.50 mm=5.0×10^-4 m，x=3.0 mm=3.0×10^-3 m，L=2.0 m，λ=5.0×10^-7 m。",
+        "近轴光程差δ=d x/L=(5.0×10^-4×3.0×10^-3)÷2.0=7.5×10^-7 m。",
+        "计算δ/λ=(7.5×10^-7)÷(5.0×10^-7)=1.5=3/2，是半整数倍波长，所以P点为暗纹。"
+      ],
+      "check": "δ的量纲为m×m÷m=m；δ/λ=3/2为半整数，与暗纹判据一致，且x远小于L，近轴近似可用。",
+      "variants": [
+        "P点距中央亮纹x=2.0 mm，其他不变，该点是什么条纹？（亮纹，δ=λ）",
+        "P点距中央亮纹x=6.0 mm，其他不变，该点是什么条纹？（亮纹，δ=3λ）"
+      ],
+      "id": "example_sxp-physics-6af8721b97e3_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "ray",
+    "plot",
+    "formula"
+  ],
+  "source": "自写讲义；依据<光的干涉>、<选择性必修第一册第四章光第三节光的干涉>",
+  "id": "sxp-physics-6af8721b97e3",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "第四章 光 · 第三节 光的干涉",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:45:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：稳定干涉要求两缝同频、相位差恒定，通常用同一单色光照明。",
+    "能在题目情境中运用：近轴时屏上点P的光程差δ≈d x/L，d是双缝距、L是缝屏距。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用波长λ=6.0×10^-7 m的单色光照射间距d=0.40 mm的双缝，屏距L=1.5 m。求相邻亮纹间距，以及中央亮纹到第3级亮纹的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把暗纹条件写成δ=kλ，亮纹写成δ=(k+1/2)λ。（原因：把增强和减弱条件记反，未从波峰与波谷叠加判断。）",
+      "partial": "能复述部分结论（如：稳定干涉要求两缝同频、相位差恒定，通常用同一单色光照明。），但步骤不完整或缺少依据与检查。",
+      "full": "相邻亮纹间距为2.25 mm；中央亮纹到第3级亮纹距离为6.75 mm。；并能说明依据：统一单位：d=0.40 mm=4.0×10^-4 m，λ=6.0×10^-7 m，L=1.5 m。；检查：量纲为m×m÷m=m；d在分母，缝距变大时Δx应变小，本题结果数量级为毫米，符合双缝条纹。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-6af8721b97e3_01",
+        "pattern": "把暗纹条件写成δ=kλ，亮纹写成δ=(k+1/2)λ。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把暗纹条件写成δ=kλ，亮纹写成δ=(k+1/2)λ。",
+        "next_move": "记住δ为整数倍λ时同相增强，半整数倍λ时反相减弱。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6af8721b97e3_02",
+        "pattern": "把双缝间距d和缝到屏距离L代反，导致Δx随d增大而增大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把双缝间距d和缝到屏距离L代反，导致Δx随d增大而增大。",
+        "next_move": "画图标出d是两缝之间、L是缝屏之间，再用Δx=Lλ/d。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6af8721b97e3_03",
+        "pattern": "把500 nm直接代入公式，不换成米。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把500 nm直接代入公式，不换成米。",
+        "next_move": "先写500 nm=5.0×10^-7 m，再代入，最后按要求换回毫米。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

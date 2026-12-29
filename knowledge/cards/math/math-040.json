@@ -1,0 +1,197 @@
+{
+  "title": "画轴对称图形：找点作垂线，等距连线",
+  "definition": "画轴对称图形时，先定对称轴，再对原图每个关键点作轴的垂线并在另一侧截取等距点，最后按原图顺序连接各对应点。",
+  "key_points": [
+    "对称轴是折痕，对应点连线被轴垂直平分。",
+    "关键点取顶点、端点、交点，逐点找对应点。",
+    "轴上的点位置不变，可作检查基准。",
+    "连接对应点须按原图顺序，保持形状大小不变。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定轴标点",
+      "detail": "先明确对称轴的位置，并在原图上标出所有关键点：顶点、端点、交点。关键点越完整，后续图形越准确。",
+      "visual": "labeled",
+      "id": "step_math-040_01"
+    },
+    {
+      "step": "作垂线",
+      "detail": "过每个关键点作对称轴的垂线，垂足落在对称轴上；垂线要画成虚线，便于区分辅助线与图形。",
+      "visual": "geometry-2d",
+      "id": "step_math-040_02"
+    },
+    {
+      "step": "截等距",
+      "detail": "在每条垂线上，从垂足向对称轴另一侧截取与关键点到轴距离相等的点，得到该关键点的对应点。",
+      "visual": "geometry-2d",
+      "id": "step_math-040_03"
+    },
+    {
+      "step": "轴上点不动",
+      "detail": "若关键点本身在对称轴上，它的对应点就是它自己，不要另画；这可用于检验作图是否合理。",
+      "visual": "geometry-2d",
+      "id": "step_math-040_04"
+    },
+    {
+      "step": "顺序连线",
+      "detail": "按原图关键点的连接顺序，依次连接各对应点，形成轴对称图形；不要随意改变连接顺序。",
+      "visual": "geometry-2d",
+      "id": "step_math-040_05"
+    },
+    {
+      "step": "检查校验",
+      "detail": "检查每对对应点到轴的距离是否相等、连线是否垂直于轴，并核对对应线段长度和角度是否一致。",
+      "visual": "labeled",
+      "id": "step_math-040_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把整个图形直接平移或旋转，认为位置变了就是轴对称图形。",
+      "why": "混淆轴对称与平移、旋转，没抓住对应点关于轴垂直平分。",
+      "fix": "先找每个关键点的对应点，再按原顺序连线。",
+      "id": "mistake_math-040_01"
+    },
+    {
+      "wrong": "对应点画在垂线上，但没有量取相等距离，左右距离不等。",
+      "why": "只记住“在另一侧”，忽略了“到轴距离相等”。",
+      "fix": "用刻度或圆规以垂足为圆心量取原距离后截点。",
+      "id": "mistake_math-040_02"
+    },
+    {
+      "wrong": "连接对应点时顺序打乱，导致图形交叉或形状改变。",
+      "why": "没有按原图顶点顺序连线。",
+      "fix": "先在原图上编号，再按同一编号顺序连接对应点。",
+      "id": "mistake_math-040_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把轴对称想成沿对称轴翻折，原图与像的每个关键点都会重合。",
+    "方法：对每个关键点作对称轴的垂线，并在另一侧取到轴距离相等的点。",
+    "关键步：所有对应点找齐后，按原图顶点顺序连线，并用轴上的不动点检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "在平面直角坐标系中，△ABC的顶点为A(1,2)，B(3,1)，C(2,4)，以x轴为对称轴画出它的轴对称图形，并写出对应点坐标。",
+      "answer": "A′(1,-2)，B′(3,-1)，C′(2,-4)。",
+      "steps": [
+        "识别对称轴：关于x轴对称时，横坐标不变，纵坐标互为相反数。",
+        "逐点计算：A(1,2)→A′(1,-2)；B(3,1)→B′(3,-1)；C(2,4)→C′(2,-4)。",
+        "按A′—B′—C′—A′的顺序连接，得到△A′B′C′。"
+      ],
+      "check": "A与A′的纵坐标和为0且到x轴距离均为2；B与B′到x轴距离均为1；C与C′到x轴距离均为4，且AA′、BB′、CC′都垂直于x轴。",
+      "variants": [
+        "若改为关于y轴对称，求△ABC三个顶点的对应点坐标。（答案：A′(-1,2)，B′(-3,1)，C′(-2,4)）"
+      ],
+      "id": "example_math-040_01"
+    },
+    {
+      "question": "在方格纸中，点P(2,3)，以直线x=1为对称轴，求P的对应点P′的坐标，并说明作图步骤。",
+      "answer": "P′(0,3)。",
+      "steps": [
+        "设P′(x,y)。因为PP′垂直于对称轴x=1，所以P′与P的纵坐标相同，y=3。",
+        "PP′的中点在对称轴x=1上，所以(x+2)/2=1。",
+        "解方程：两边乘2得x+2=2，移项得x=0。",
+        "因此P′(0,3)；在方格纸上过P作x=1的垂线，在另一侧截取与P到x=1相等的距离。"
+      ],
+      "check": "P到x=1的距离为1，P′到x=1的距离也为1；中点((2+0)/2,3)=(1,3)在直线x=1上。",
+      "variants": [
+        "若点Q(-1,4)关于直线x=-2对称，求Q′坐标。（答案：Q′(-3,4)）"
+      ],
+      "id": "example_math-040_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "labeled",
+    "grid"
+  ],
+  "source": "自写讲义；依据课标“图形与几何”中轴对称与图形变化条目、人教版八年级上册第十三章轴对称目录",
+  "id": "math-040",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "轴对称",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：对称轴是折痕，对应点连线被轴垂直平分。",
+    "能在题目情境中运用：关键点取顶点、端点、交点，逐点找对应点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在平面直角坐标系中，△ABC的顶点为A(1,2)，B(3,1)，C(2,4)，以x轴为对称轴画出它的轴对称图形，并写出对应点坐标。",
+    "response_levels": {
+      "gap": "出现典型错误：把整个图形直接平移或旋转，认为位置变了就是轴对称图形。（原因：混淆轴对称与平移、旋转，没抓住对应点关于轴垂直平分。）",
+      "partial": "能复述部分结论（如：对称轴是折痕，对应点连线被轴垂直平分。），但步骤不完整或缺少依据与检查。",
+      "full": "A′(1,-2)，B′(3,-1)，C′(2,-4)。；并能说明依据：识别对称轴：关于x轴对称时，横坐标不变，纵坐标互为相反数。；检查：A与A′的纵坐标和为0且到x轴距离均为2；B与B′到x轴距离均为1；C与C′到x轴距离均为4，且AA′、BB′、CC′都垂直于x轴。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-040_01",
+        "pattern": "把整个图形直接平移或旋转，认为位置变了就是轴对称图形。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把整个图形直接平移或旋转，认为位置变了就是轴对称图形。",
+        "next_move": "先找每个关键点的对应点，再按原顺序连线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-040_02",
+        "pattern": "对应点画在垂线上，但没有量取相等距离，左右距离不等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：对应点画在垂线上，但没有量取相等距离，左右距离不等。",
+        "next_move": "用刻度或圆规以垂足为圆心量取原距离后截点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-040_03",
+        "pattern": "连接对应点时顺序打乱，导致图形交叉或形状改变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：连接对应点时顺序打乱，导致图形交叉或形状改变。",
+        "next_move": "先在原图上编号，再按同一编号顺序连接对应点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:3.1",
+      "page": 64,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十三章 轴对称",
+      "section_title": "第十三章 轴对称",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.42,
+      "review": "mapped"
+    }
+  ]
+}

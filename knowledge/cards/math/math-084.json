@@ -1,0 +1,189 @@
+{
+  "title": "投影：平行投影与中心投影的辨析",
+  "definition": "投影是光线照射物体后在平面或曲面上形成影子的几何现象，按光线是否平行分为平行投影与中心投影，可用相似关系分析影长。",
+  "key_points": [
+    "平行投影的光线互相平行，同一时刻、同一地点物高与影长成比例。",
+    "中心投影的光线交于一点，影长随光源高低和远近改变。",
+    "正投影是光线垂直投影面的平行投影，是画三视图的基础。",
+    "求影长或物高时，先辨投影类型，再找相似三角形列比例。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境观察",
+      "detail": "观察阳光下同一时刻不同物体的影子，发现长物体影子通常更长，短物体影子通常更短。",
+      "visual": "illustration",
+      "id": "step_math-084_01"
+    },
+    {
+      "step": "辨平行投影",
+      "detail": "太阳光可近似看成平行光线，光线方向一致，物体到影子的连线互相平行，这类投影叫平行投影。",
+      "visual": "ray",
+      "id": "step_math-084_02"
+    },
+    {
+      "step": "识正投影",
+      "detail": "当平行光线垂直照射投影面时，得到正投影；它仍是平行投影，只是光线与投影面成直角。",
+      "visual": "geometry-2d",
+      "id": "step_math-084_03"
+    },
+    {
+      "step": "识中心投影",
+      "detail": "灯泡等点光源发出的光线向四周发散，经过物体边缘后在投影面上形成影子，这类投影叫中心投影。",
+      "visual": "solid-3d",
+      "id": "step_math-084_04"
+    },
+    {
+      "step": "建相似模型",
+      "detail": "同一时刻平行投影下，物体、影子与光线可构成相似三角形，对应边成比例，从而把物高和影长联系起来。",
+      "visual": "geometry-2d",
+      "id": "step_math-084_05"
+    },
+    {
+      "step": "列式求解",
+      "detail": "设未知物高或影长，按对应边位置列比例式，先化简比例再解出未知量，最后写单位。",
+      "visual": "formula",
+      "id": "step_math-084_06"
+    },
+    {
+      "step": "辨析应用",
+      "detail": "先看图判断光线平行还是相交；平行投影可用固定比例，中心投影要结合光源位置另建关系。",
+      "visual": "table",
+      "id": "step_math-084_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "中心投影也能直接套“物高∶影长=定值”。",
+      "why": "中心投影光线不平行，两个物体的影子比例一般不相同。",
+      "fix": "先判断投影类型，再决定能否用平行投影比例。",
+      "id": "mistake_math-084_01"
+    },
+    {
+      "wrong": "影长只由物高决定，和太阳高度角无关。",
+      "why": "太阳高度角变化会改变光线倾斜程度，影长随之变化。",
+      "fix": "比较影长比例必须强调同一时刻、同一地点。",
+      "id": "mistake_math-084_02"
+    },
+    {
+      "wrong": "正投影不属于平行投影。",
+      "why": "正投影只是平行光线垂直投影面的特殊平行投影。",
+      "fix": "用光线是否垂直投影面判断正投影，不要与平行投影并列对立。",
+      "id": "mistake_math-084_03"
+    }
+  ],
+  "hints_ladder": [
+    "先观察图中光线：是互相平行，还是交于一点？",
+    "若是平行投影，找同一时刻两个物体及其影子构成的相似三角形。",
+    "列比例时把物高对物高、影长对影长，化简后再求未知量。"
+  ],
+  "example_problems": [
+    {
+      "question": "同一时刻，身高1.6 m的小明影长2.4 m，旗杆影长9 m，求旗杆高。",
+      "answer": "6 m",
+      "steps": [
+        "设旗杆高为 h m。",
+        "太阳光为平行投影，小明与旗杆、影子构成相似三角形。",
+        "对应边成比例：h/9=1.6/2.4。",
+        "化简 1.6/2.4=2/3，所以 h=9×2/3。",
+        "计算得 h=6，旗杆高6 m。"
+      ],
+      "check": "验算：6/9=2/3，1.6/2.4=2/3，比例一致；单位均为 m。",
+      "variants": [
+        "同一时刻，身高1.5 m的同学影长2 m，旗杆影长10 m，求旗杆高。（7.5 m）",
+        "旗杆高6 m、影长9 m，同一时刻某同学影长2.4 m，求其身高。（1.6 m）"
+      ],
+      "id": "example_math-084_01"
+    }
+  ],
+  "visual_needs": [
+    "solid-3d",
+    "ray",
+    "geometry-2d",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据“图形的投影”课标条目、人教版九年级下册第二十九章“投影与视图”目录",
+  "id": "math-084",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "投影与视图",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平行投影的光线互相平行，同一时刻、同一地点物高与影长成比例。",
+    "能在题目情境中运用：中心投影的光线交于一点，影长随光源高低和远近改变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "同一时刻，身高1.6 m的小明影长2.4 m，旗杆影长9 m，求旗杆高。",
+    "response_levels": {
+      "gap": "出现典型错误：中心投影也能直接套“物高∶影长=定值”。（原因：中心投影光线不平行，两个物体的影子比例一般不相同。）",
+      "partial": "能复述部分结论（如：平行投影的光线互相平行，同一时刻、同一地点物高与影长成比例。），但步骤不完整或缺少依据与检查。",
+      "full": "6 m；并能说明依据：设旗杆高为 h m。；检查：验算：6/9=2/3，1.6/2.4=2/3，比例一致；单位均为 m。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-084_01",
+        "pattern": "中心投影也能直接套“物高∶影长=定值”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：中心投影也能直接套“物高∶影长=定值”。",
+        "next_move": "先判断投影类型，再决定能否用平行投影比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-084_02",
+        "pattern": "影长只由物高决定，和太阳高度角无关。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：影长只由物高决定，和太阳高度角无关。",
+        "next_move": "比较影长比例必须强调同一时刻、同一地点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-084_03",
+        "pattern": "正投影不属于平行投影。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：正投影不属于平行投影。",
+        "next_move": "用光线是否垂直投影面判断正投影，不要与平行投影并列对立。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:4.1",
+      "page": 93,
+      "quote": "图（2）（3）中，投影线互相平行，形成平行投影。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.316
+    }
+  ]
+}

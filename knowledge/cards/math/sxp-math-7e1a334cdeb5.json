@@ -1,0 +1,178 @@
+{
+  "title": "线面垂直的性质：把空间垂直转成线线关系",
+  "definition": "一条直线垂直于一个平面时，它与该平面内任意直线所成角都是直角；垂直于同一平面的两条直线互相平行。",
+  "key_points": [
+    "核心转化：a⊥α，b⊂α，则a⊥b，空间问题落到平面内。",
+    "判定平行：a⊥α，c⊥α，可推出a∥c。",
+    "先查位置：目标线必须在平面内，不能凭图形直观判断。",
+    "证明链：线面垂直→取面内线→得线线垂直→求角或证平行。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨目标",
+      "detail": "先看题目问什么：若求角或证线线垂直，找“垂直平面＋面内直线”；若证两线平行，找“两线同垂直一个平面”。",
+      "visual": "flow",
+      "id": "step_sxp-math-7e1a334cdeb5_01"
+    },
+    {
+      "step": "画关系",
+      "detail": "用二维图把平面α画成平行四边形，垂线a穿过平面于O，面内线b可画过O；说明b不经过O时，可平移到过O看所成角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-7e1a334cdeb5_02"
+    },
+    {
+      "step": "写符号链",
+      "detail": "写符号链：已知a⊥α、b⊂α，所以a⊥b；若另有c⊥α，则由a⊥α、c⊥α得到a∥c。每一步都标出依据。",
+      "visual": "formula",
+      "id": "step_sxp-math-7e1a334cdeb5_03"
+    },
+    {
+      "step": "套证明模板",
+      "detail": "证明垂直时按“找平面—验面内线—用性质—写结论”走；证明平行时按“找同一平面—验两条垂线—写平行”走。",
+      "visual": "flow",
+      "id": "step_sxp-math-7e1a334cdeb5_04"
+    },
+    {
+      "step": "回查条件",
+      "detail": "回查图形：把结论先遮住，只凭条件判断能否补齐；若面内条件缺失，就不能直接套性质，要另找平行线过渡。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-7e1a334cdeb5_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到图里两条线像直角，就直接写两线垂直。",
+      "why": "立体图是投影，视觉直角不能代表空间真实所成角为90°。",
+      "fix": "先证明一条线垂直平面，另一条线在该平面内，再得垂直。",
+      "id": "mistake_sxp-math-7e1a334cdeb5_01"
+    },
+    {
+      "wrong": "只要一条线垂直于平面，它就垂直于空间中所有直线。",
+      "why": "性质只保证垂直于该平面内的直线，不保证垂直平面外的直线。",
+      "fix": "检查目标线是否属于该平面；若不属于，改找平面内的平行线。",
+      "id": "mistake_sxp-math-7e1a334cdeb5_02"
+    },
+    {
+      "wrong": "两条直线都垂直于同一平面，就写它们互相垂直。",
+      "why": "同垂直一面说明方向一致，结论应是平行。",
+      "fix": "把结论改成平行，并写明两线都垂直于同一平面。",
+      "id": "mistake_sxp-math-7e1a334cdeb5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断目标是要证垂直、求角，还是要证平行。",
+    "方法：把已知写成符号链，圈出垂线、平面和“在平面内”的直线。",
+    "关键步：补齐套性质所需的条件；目标线不在平面内时，先找与它平行的面内线。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知PA⊥平面ABC，A为垂足，AB⊂平面ABC，PA=12，AB=5，求PB。",
+      "answer": "PB=13",
+      "steps": [
+        "由PA⊥平面ABC且AB⊂平面ABC，依据线面垂直性质，PA⊥AB。",
+        "所以△PAB是直角三角形，直角在A。",
+        "由勾股定理，PB²=PA²+AB²=12²+5²=144+25=169。",
+        "PB为长度，取正值，所以PB=13。"
+      ],
+      "check": "验算：13²=169，12²+5²=169，等式成立；PA、AB、PB都是线段长度，单位一致。",
+      "variants": [
+        "变式1：若PA=9，AB=12，求PB（答案：15）。",
+        "变式2：若PA=8，AB=6，求PB（答案：10）。"
+      ],
+      "id": "example_sxp-math-7e1a334cdeb5_01"
+    },
+    {
+      "question": "已知直线l⊥平面α，直线m⊥平面α，判断l与m的位置关系。",
+      "answer": "l∥m",
+      "steps": [
+        "条件给出l⊥α、m⊥α。",
+        "两条直线都垂直于同一平面时，它们的方向相同。",
+        "因此l与m平行，记作l∥m。"
+      ],
+      "check": "核对：l、m与α所成角都为90°，按性质只能判平行；本题无长度量纲。",
+      "variants": [
+        "变式1：若n⊥α且s⊥α，判断n与s的位置关系（答案：n∥s）。",
+        "变式2：若l⊥α，b⊂α，求l与b所成角（答案：90°）。"
+      ],
+      "id": "example_sxp-math-7e1a334cdeb5_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线与平面垂直的性质条目、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-7e1a334cdeb5",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:19:06",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心转化：a⊥α，b⊂α，则a⊥b，空间问题落到平面内。",
+    "能在题目情境中运用：判定平行：a⊥α，c⊥α，可推出a∥c。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知PA⊥平面ABC，A为垂足，AB⊂平面ABC，PA=12，AB=5，求PB。",
+    "response_levels": {
+      "gap": "出现典型错误：看到图里两条线像直角，就直接写两线垂直。（原因：立体图是投影，视觉直角不能代表空间真实所成角为90°。）",
+      "partial": "能复述部分结论（如：核心转化：a⊥α，b⊂α，则a⊥b，空间问题落到平面内。），但步骤不完整或缺少依据与检查。",
+      "full": "PB=13；并能说明依据：由PA⊥平面ABC且AB⊂平面ABC，依据线面垂直性质，PA⊥AB。；检查：验算：13²=169，12²+5²=169，等式成立；PA、AB、PB都是线段长度，单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7e1a334cdeb5_01",
+        "pattern": "看到图里两条线像直角，就直接写两线垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到图里两条线像直角，就直接写两线垂直。",
+        "next_move": "先证明一条线垂直平面，另一条线在该平面内，再得垂直。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7e1a334cdeb5_02",
+        "pattern": "只要一条线垂直于平面，它就垂直于空间中所有直线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要一条线垂直于平面，它就垂直于空间中所有直线。",
+        "next_move": "检查目标线是否属于该平面；若不属于，改找平面内的平行线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7e1a334cdeb5_03",
+        "pattern": "两条直线都垂直于同一平面，就写它们互相垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两条直线都垂直于同一平面，就写它们互相垂直。",
+        "next_move": "把结论改成平行，并写明两线都垂直于同一平面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

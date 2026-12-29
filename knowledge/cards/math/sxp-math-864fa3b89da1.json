@@ -1,0 +1,193 @@
+{
+  "title": "字母编码与可逆运算的简单加密：用移位规则双向传信",
+  "definition": "把字母按顺序配成数字，按可逆规则逐位变换得到密文；解密时反着运算把数字还原成原字母。",
+  "key_points": [
+    "先确定A=1到Z=26的对应，顺序不能随意变动。",
+    "加密逐位处理：位次加固定数，超过26就减26。",
+    "解密按相反方向：位次减固定数，小于1就加26。",
+    "编码和解码都查同一张表，避免起点混乱。",
+    "用“解密再加密”检查能否回到原信息。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立字母数字表",
+      "detail": "约定A→1、B→2，一直到Z→26；本卡只处理大写英文字母，空格和标点可先保留不编码。",
+      "visual": "table",
+      "id": "step_sxp-math-864fa3b89da1_01"
+    },
+    {
+      "step": "看清加密流程",
+      "detail": "明文→逐字查数→按规则变数→查回字母→密文。每一步只处理一个字母，顺序不能打乱。",
+      "visual": "flow",
+      "id": "step_sxp-math-864fa3b89da1_02"
+    },
+    {
+      "step": "写出加密规则",
+      "detail": "以加3为例，设原位次为x，新位次先算x+3；若x+3>26，就用x+3-26，保证结果仍在1到26之间。",
+      "visual": "formula",
+      "id": "step_sxp-math-864fa3b89da1_03"
+    },
+    {
+      "step": "反推解密规则",
+      "detail": "收到位次y时，解密先算y-3；若y-3<1，就用y-3+26。加密加几，解密先减几，方向不能反。",
+      "visual": "formula",
+      "id": "step_sxp-math-864fa3b89da1_04"
+    },
+    {
+      "step": "验算是否可逆",
+      "detail": "把一个词加密后再解密，若能回到原词，说明规则可逆；重点检查超过26和小于1的边界情况。",
+      "visual": "flow",
+      "id": "step_sxp-math-864fa3b89da1_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把A记成0、B记成1，却仍按1到26处理边界。",
+      "why": "起点改变后，26不再对应Z，结果会整体偏移。",
+      "fix": "固定A=1到Z=26，做题前先写出对应表。",
+      "id": "mistake_sxp-math-864fa3b89da1_01"
+    },
+    {
+      "wrong": "加密时算出29，就把29直接当成字母编号。",
+      "why": "位次只能在1到26之间，超出部分要回到表头继续数。",
+      "fix": "超过26就减26，例如27变1，28变2，29变3。",
+      "id": "mistake_sxp-math-864fa3b89da1_02"
+    },
+    {
+      "wrong": "解密时仍按加密规则继续加3。",
+      "why": "解密与加密方向相反，继续加会使字母越变越远。",
+      "fix": "加密加3，解密先减3；若小于1，再加26。",
+      "id": "mistake_sxp-math-864fa3b89da1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清题目要从明文变密文，还是从密文回明文，确定运算方向。",
+    "方法：把每个字母换成1到26的位次，按规则逐位算；超过26减26，小于1加26。",
+    "关键步：解密时把加密运算反过来，算完每位再查字母表，尤其检查小于1的情况。"
+  ],
+  "example_problems": [
+    {
+      "question": "按A=1到Z=26编号，加密规则为“加3，超过26就减26”。把CAT加密。",
+      "answer": "FDW",
+      "steps": [
+        "查表：C=3，A=1，T=20。",
+        "逐位加3：3+3=6，1+3=4，20+3=23。",
+        "查回字母：6=F，4=D，23=W。",
+        "按原顺序写出密文FDW。"
+      ],
+      "check": "验算：FDW对应6、4、23，分别减3得3、1、20，查表为C、A、T，还原成功。",
+      "variants": [
+        "按同样规则加密DOG（答案：GRJ）"
+      ],
+      "id": "example_sxp-math-864fa3b89da1_01"
+    },
+    {
+      "question": "按A=1到Z=26编号，加密规则是“加2，超过26就减26”。收到密文KHO，解密。",
+      "answer": "IFM",
+      "steps": [
+        "查表：K=11，H=8，O=15。",
+        "解密减2：11-2=9，8-2=6，15-2=13。",
+        "查回字母：9=I，6=F，13=M。",
+        "按原顺序写出明文IFM。"
+      ],
+      "check": "验算：IFM对应9、6、13，分别加2得11、8、15，查表为K、H、O，与密文一致。",
+      "variants": [
+        "按同样规则解密LQD（答案：JOB）"
+      ],
+      "id": "example_sxp-math-864fa3b89da1_02"
+    },
+    {
+      "question": "按A=1到Z=26编号，加密规则为“加5，超过26就减26”。把ZAP加密。",
+      "answer": "EFU",
+      "steps": [
+        "查表：Z=26，A=1，P=16。",
+        "逐位加5：26+5=31，1+5=6，16+5=21。",
+        "处理边界：31>26，31-26=5；另两个结果为6、21。",
+        "查回字母：5=E，6=F，21=U，所以密文是EFU。"
+      ],
+      "check": "验算：EFU对应5、6、21，分别减5得0、1、16；0<1，0+26=26，对应Z，其余为A、P，还原为ZAP。",
+      "variants": [
+        "按同样规则加密YAZ（答案：DFE）"
+      ],
+      "id": "example_sxp-math-864fa3b89da1_03"
+    }
+  ],
+  "visual_needs": [
+    "table",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据综合与实践活动、六年级下册数学目录",
+  "id": "sxp-math-864fa3b89da1",
+  "subject": "math",
+  "grade": "六年级下",
+  "chapter": "综合与实践 · 神奇的加密术",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:17:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确定A=1到Z=26的对应，顺序不能随意变动。",
+    "能在题目情境中运用：加密逐位处理：位次加固定数，超过26就减26。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "按A=1到Z=26编号，加密规则为“加3，超过26就减26”。把CAT加密。",
+    "response_levels": {
+      "gap": "出现典型错误：把A记成0、B记成1，却仍按1到26处理边界。（原因：起点改变后，26不再对应Z，结果会整体偏移。）",
+      "partial": "能复述部分结论（如：先确定A=1到Z=26的对应，顺序不能随意变动。），但步骤不完整或缺少依据与检查。",
+      "full": "FDW；并能说明依据：查表：C=3，A=1，T=20。；检查：验算：FDW对应6、4、23，分别减3得3、1、20，查表为C、A、T，还原成功。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-864fa3b89da1_01",
+        "pattern": "把A记成0、B记成1，却仍按1到26处理边界。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把A记成0、B记成1，却仍按1到26处理边界。",
+        "next_move": "固定A=1到Z=26，做题前先写出对应表。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-864fa3b89da1_02",
+        "pattern": "加密时算出29，就把29直接当成字母编号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：加密时算出29，就把29直接当成字母编号。",
+        "next_move": "超过26就减26，例如27变1，28变2，29变3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-864fa3b89da1_03",
+        "pattern": "解密时仍按加密规则继续加3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解密时仍按加密规则继续加3。",
+        "next_move": "加密加3，解密先减3；若小于1，再加26。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

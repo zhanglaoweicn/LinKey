@@ -1,0 +1,235 @@
+{
+  "title": "正弦余弦单调性与比较：化角定位与区间判序",
+  "definition": "正弦、余弦的单调性是指角在指定区间增大时函数值稳定增或减，比较大小时先把角化到同一单调区间，再按增减方向判断。",
+  "key_points": [
+    "sin x在[-π/2+2kπ,π/2+2kπ]增，在[π/2+2kπ,3π/2+2kπ]减，k∈Z。",
+    "cos x在[-π+2kπ,2kπ]增，在[2kπ,π+2kπ]减，k∈Z。",
+    "比较同名值：先移周期或诱导化角，再找共同单调区间。",
+    "减区间上角越大函数值越小，别直接按角大小下结论。",
+    "异名函数先用诱导公式化同名，再回到单调区间。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨明函数名",
+      "detail": "先判断两边函数是否同名。若异名，用诱导公式统一成sin或cos；若同名，直接进入化角环节。这个判断决定后面能否使用同一条单调性。",
+      "visual": "flow",
+      "id": "step_sxp-math-566c49ad783c_01"
+    },
+    {
+      "step": "建立直观",
+      "detail": "在单位圆上看终边变化：正弦对应纵坐标，余弦对应横坐标。图象的升降来自这种圆周运动，可帮助记住不同区间上的增减规律。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-566c49ad783c_02"
+    },
+    {
+      "step": "记牢区间",
+      "detail": "sin x在[-π/2+2kπ,π/2+2kπ]增、在[π/2+2kπ,3π/2+2kπ]减；cos x在[-π+2kπ,2kπ]增、在[2kπ,π+2kπ]减。",
+      "visual": "formula",
+      "id": "step_sxp-math-566c49ad783c_03"
+    },
+    {
+      "step": "化角定位",
+      "detail": "用周期加减2π把角移到熟悉范围；若仍不在同一段，就用诱导公式改写成同名同区间。注意函数名、符号与角度变化要一起核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-566c49ad783c_04"
+    },
+    {
+      "step": "同向或反向判序",
+      "detail": "比较化简后的角：在增区间按角大小同向判断，在减区间反向判断。最后把结论换回原来的函数值，写明大于、小于或等于。",
+      "visual": "formula",
+      "id": "step_sxp-math-566c49ad783c_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "两个角谁大，谁的正弦值或余弦值就一定大。",
+      "why": "三角函数不是在整个定义域上单调，离开同一单调区间不能直接按角大小比较。",
+      "fix": "先把角化到同一单调区间，再根据该区间递增或递减判断。",
+      "id": "mistake_sxp-math-566c49ad783c_01"
+    },
+    {
+      "wrong": "cos x在[0,π]上也随x增大而增大。",
+      "why": "余弦函数在[0,π]上从1降到-1，是递减的。",
+      "fix": "记清cos x在[0,π]递减，在[π,2π]递增。",
+      "id": "mistake_sxp-math-566c49ad783c_02"
+    },
+    {
+      "wrong": "遇到负角时直接按数轴大小比较，忘记先化到同一周期段。",
+      "why": "三角函数有2π周期，负角与正角可能对应同一个函数值或落在同一单调段。",
+      "fix": "先给角加减2π，再定位到熟悉的单调区间。",
+      "id": "mistake_sxp-math-566c49ad783c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看两个函数是否同名；若不同名，先把它们统一成同一种函数。",
+    "方法：用周期或诱导公式化角，把两个角放进同一个熟悉的单调区间。",
+    "关键步：比较化简后的角大小，并按所在区间同向或反向写出函数值关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "不查表，比较 sin(3π/5) 与 sin(4π/5) 的大小。",
+      "answer": "sin(3π/5)>sin(4π/5)",
+      "steps": [
+        "两个角都是正弦值，且 3π/5=0.6π，4π/5=0.8π。",
+        "因为 π/2=0.5π，3π/2=1.5π，所以两角都在 [π/2,3π/2] 内。",
+        "sin x 在 [π/2,3π/2] 上递减；3π/5<4π/5，所以 sin(3π/5)>sin(4π/5)。"
+      ],
+      "check": "用诱导公式核对：sin(3π/5)=sin(2π/5)，sin(4π/5)=sin(π/5)；在 [0,π/2] 上前者角更大，值更大。",
+      "variants": [
+        "比较 sin(2π/3) 与 sin(5π/6)（sin(2π/3)>sin(5π/6)）",
+        "比较 sin(7π/12) 与 sin(11π/12)（sin(7π/12)>sin(11π/12)）"
+      ],
+      "id": "example_sxp-math-566c49ad783c_01"
+    },
+    {
+      "question": "比较 cos(-7π/6) 与 cos(-4π/3) 的大小。",
+      "answer": "cos(-7π/6)<cos(-4π/3)",
+      "steps": [
+        "利用2π周期：-7π/6+2π=5π/6，-4π/3+2π=2π/3。",
+        "所以 cos(-7π/6)=cos(5π/6)，cos(-4π/3)=cos(2π/3)。",
+        "5π/6 与 2π/3 都在 [0,π] 内，cos x 在该区间递减。",
+        "2π/3<5π/6，所以 cos(2π/3)>cos(5π/6)，即 cos(-7π/6)<cos(-4π/3)。"
+      ],
+      "check": "特殊角核对：cos(5π/6)=-√3/2，cos(2π/3)=-1/2，且 -√3/2<-1/2。",
+      "variants": [
+        "比较 cos(-5π/6) 与 cos(-2π/3)（cos(-5π/6)<cos(-2π/3)）",
+        "比较 cos(8π/5) 与 cos(9π/5)（cos(8π/5)<cos(9π/5)）"
+      ],
+      "id": "example_sxp-math-566c49ad783c_02"
+    },
+    {
+      "question": "比较 sin(π/5) 与 cos(π/3) 的大小。",
+      "answer": "sin(π/5)>cos(π/3)",
+      "steps": [
+        "先把异名函数化同名：cos(π/3)=sin(π/2-π/3)=sin(π/6)。",
+        "π/5 与 π/6 都在 [-π/2,π/2] 内。",
+        "sin x 在 [-π/2,π/2] 上递增；π/5>π/6，所以 sin(π/5)>sin(π/6)=cos(π/3)。"
+      ],
+      "check": "数值核对：cos(π/3)=1/2，而 sin(π/5)=sin36°≈0.588，确实大于1/2。",
+      "variants": [
+        "比较 sin(π/4) 与 cos(π/6)（sin(π/4)<cos(π/6)）",
+        "比较 sin(2π/5) 与 cos(π/6)（sin(2π/5)>cos(π/6)）"
+      ],
+      "id": "example_sxp-math-566c49ad783c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书数学必修第一册第五章三角函数5.4三角函数的图象与性质",
+  "id": "sxp-math-566c49ad783c",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:13:07",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 2.036,
+        "quote": "探究类比以往对函数性质的研究，你认为应研究正弦函数、余弦函数的哪些性质？观察它们的图象，你能发现它们具有哪些性质？根据研究函数的经验，我们要研究正弦函数、余弦函数的单调性、奇偶性、最大（小）值等。另外，三角函数是刻画“周而复始”现象的数学模型，与此对应的性质是特别而重要的。（p.208）(2) $\\cos \\left(-\\frac{23\\pi}{5}\\right)$ 与 $\\cos \\left(-\\frac{17\\pi}{4}\\right)$.分析：可利用三角函数的单调性比较两个同名三角函数值的大小。为此，先用诱导…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 1.904,
+        "quote": "小结一、本章知识结构二、回顾与思考现实世界中存在着大量周期现象，任意角的三角函数就是刻画这种现象的基本而有效的数学模型。为了建立三角函数概念，本章我们先把角的范围推广到任意角，并引进弧度制；然后借助单位圆建立了一般三角函数的概念。接着，利用单位圆的性质（主要是对称性），用几何直观和代数运算的方法研究了三角函数的周期性、对称性、单调性和最大（小）值等性质。（p.258）单位圆周长为 $2\\pi$ 与正弦函数、余弦函数的周期为 $2\\pi$ 是一致的；圆的各种对称性与三角函数的奇偶性、诱导公式等也是一致的；等等。因此，…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：sin x在[-π/2+2kπ,π/2+2kπ]增，在[π/2+2kπ,3π/2+2kπ]减，k∈Z。",
+    "能在题目情境中运用：cos x在[-π+2kπ,2kπ]增，在[2kπ,π+2kπ]减，k∈Z。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "不查表，比较 sin(3π/5) 与 sin(4π/5) 的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：两个角谁大，谁的正弦值或余弦值就一定大。（原因：三角函数不是在整个定义域上单调，离开同一单调区间不能直接按角大小比较。）",
+      "partial": "能复述部分结论（如：sin x在[-π/2+2kπ,π/2+2kπ]增，在[π/2+2kπ,3π/2+2kπ]减，k∈Z。），但步骤不完整或缺少依据与检查。",
+      "full": "sin(3π/5)>sin(4π/5)；并能说明依据：两个角都是正弦值，且 3π/5=0.6π，4π/5=0.8π。；检查：用诱导公式核对：sin(3π/5)=sin(2π/5)，sin(4π/5)=sin(π/5)；在 [0,π/2] 上前者角更大，值更大。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-566c49ad783c_01",
+        "pattern": "两个角谁大，谁的正弦值或余弦值就一定大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两个角谁大，谁的正弦值或余弦值就一定大。",
+        "next_move": "先把角化到同一单调区间，再根据该区间递增或递减判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-566c49ad783c_02",
+        "pattern": "cos x在[0,π]上也随x增大而增大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：cos x在[0,π]上也随x增大而增大。",
+        "next_move": "记清cos x在[0,π]递减，在[π,2π]递增。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-566c49ad783c_03",
+        "pattern": "遇到负角时直接按数轴大小比较，忘记先化到同一周期段。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：遇到负角时直接按数轴大小比较，忘记先化到同一周期段。",
+        "next_move": "先给角加减2π，再定位到熟悉的单调区间。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[4]",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.4",
+      "page": 203,
+      "quote": "为此，先用诱导公式将已知角化为同一单调区间内的角，然后再比较大小。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.333
+    }
+  ]
+}

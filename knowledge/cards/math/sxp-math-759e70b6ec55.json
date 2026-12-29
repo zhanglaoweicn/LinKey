@@ -1,0 +1,206 @@
+{
+  "title": "平行四边形和平行四边形的性质：用平行线转化边角",
+  "definition": "只要一个四边形的两组对边都互相平行，就可称为平行四边形，并具备对边相等、对角相等、邻角互补、对角线互相平分等性质。",
+  "key_points": [
+    "两组对边分别平行是定义，也是选用性质的起点。",
+    "对边相等、对角相等；相邻两角和为180°。",
+    "两条对角线互相平分，交点分别是两条对角线的中点。",
+    "常连一条对角线，把边角关系放进三角形中处理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：识别对象",
+      "detail": "先按顶点顺次标出四边形ABCD，若AB∥CD且AD∥BC，就记作平行四边形ABCD；顶点顺序不能跳写，否则边角对应关系会乱。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-759e70b6ec55_01"
+    },
+    {
+      "step": "步骤2：由平行推角",
+      "detail": "由两组对边平行，可把一条边看作截线：内错角帮助得到对角相等，同旁内角帮助得到邻角互补，计算角度时先判断是“对角”还是“邻角”。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-759e70b6ec55_02"
+    },
+    {
+      "step": "步骤3：连线推边和对角线",
+      "detail": "连接AC、BD交于O。借助平行线形成的角相等，再配合公共边，可说明相关三角形全等，从而得到对边相等，以及AO=OC、BO=OD。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-759e70b6ec55_03"
+    },
+    {
+      "step": "步骤4：整理性质网络",
+      "detail": "把性质整理成三类：边——对边相等；角——对角相等、邻角互补；对角线——互相平分。解题时按题目给的量选对应一类。",
+      "visual": "flow",
+      "id": "step_sxp-math-759e70b6ec55_04"
+    },
+    {
+      "step": "步骤5：形成解题流程",
+      "detail": "解题流程：标平行关系和顶点顺序→判断求边、求角还是求对角线→套用相应性质列式→回代检查。复杂图先画出目标线段或角。",
+      "visual": "flow",
+      "id": "step_sxp-math-759e70b6ec55_05"
+    },
+    {
+      "step": "步骤6：辨析易混点",
+      "detail": "收尾时区分三组易混说法：邻角互补不等于邻角相等；对角线互相平分不等于两条对角线相等；图形看着像不等于已经具备条件。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-759e70b6ec55_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "它看起来就是平行四边形，所以AB=CD。",
+      "why": "图形不按比例，单靠外观不能推出对边相等。",
+      "fix": "先找两组对边平行或题目给出的平行四边形条件，再用对边相等。",
+      "id": "mistake_sxp-math-759e70b6ec55_01"
+    },
+    {
+      "wrong": "平行四边形的对角线相等，所以AC=BD。",
+      "why": "互相平分只说明每条对角线被交点分成两段相等，不比较两条对角线全长。",
+      "fix": "写成AO=OC、BO=OD；没有特殊条件时不要写AC=BD。",
+      "id": "mistake_sxp-math-759e70b6ec55_02"
+    },
+    {
+      "wrong": "∠A=60°，所以∠B也等于60°。",
+      "why": "∠A与∠B是邻角，应互补；对角才相等。",
+      "fix": "先写∠A+∠B=180°，再算∠B=120°，∠C=60°。",
+      "id": "mistake_sxp-math-759e70b6ec55_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题目给的是角、边，还是对角线被分成的线段。",
+    "方法：求角用对角相等、邻角互补；求线段用对边相等或对角线互相平分。",
+    "关键步：把目标量写成等式的一边，移项、合并、化系数后再下结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：在平行四边形ABCD中，∠A=68°，求∠B、∠C、∠D。",
+      "answer": "∠B=112°，∠C=68°，∠D=112°。",
+      "steps": [
+        "平行四边形相邻两角互补，所以∠A+∠B=180°。",
+        "代入∠A=68°，得68°+∠B=180°。",
+        "移项得∠B=180°-68°=112°。",
+        "对角相等，所以∠C=∠A=68°，∠D=∠B=112°。"
+      ],
+      "check": "回代：68°+112°=180°，且∠A=∠C、∠B=∠D；角的单位为度，符合四边形内角范围。",
+      "variants": [
+        "若∠A=73°，求∠B、∠C（∠B=107°，∠C=73°）",
+        "若∠B=95°，求∠A、∠D（∠A=85°，∠D=95°）"
+      ],
+      "id": "example_sxp-math-759e70b6ec55_01"
+    },
+    {
+      "question": "自编题：平行四边形ABCD的对角线AC、BD交于点O，已知AO=3x-2，OC=x+6，求x与AC。",
+      "answer": "x=4，AC=20。",
+      "steps": [
+        "对角线互相平分，所以AO=OC。",
+        "代入得3x-2=x+6。",
+        "移项得3x-x=6+2。",
+        "合并同类项得2x=8。",
+        "化系数为1得x=4。",
+        "此时AO=3×4-2=10，OC=4+6=10，所以AC=AO+OC=20。"
+      ],
+      "check": "回代：AO=10、OC=10，满足AO=OC；长度均为正数，AC为两段之和。",
+      "variants": [
+        "若AO=2x+1，OC=9，求x与AC（x=4，AC=18）",
+        "若BO=5x-3，OD=2x+6，求x与BD（x=3，BD=24）"
+      ],
+      "id": "example_sxp-math-759e70b6ec55_02"
+    },
+    {
+      "question": "自编题：在平行四边形ABCD中，AB=2y+1，CD=13，BC=3y-4，求y与AD。",
+      "answer": "y=6，AD=14。",
+      "steps": [
+        "对边相等，所以AB=CD。",
+        "代入得2y+1=13。",
+        "移项得2y=13-1。",
+        "合并同类项得2y=12。",
+        "化系数为1得y=6。",
+        "于是BC=3×6-4=14，又AD=BC，所以AD=14。"
+      ],
+      "check": "回代：AB=2×6+1=13，与CD相等；AD=14=BC；各边长均为正。",
+      "variants": [
+        "若AB=4y-5，CD=19，BC=y+8，求AD（y=6，AD=14）",
+        "若AD=2y+3，BC=15，AB=3y-2，求CD（y=6，CD=16）"
+      ],
+      "id": "example_sxp-math-759e70b6ec55_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据平行四边形性质条目、八年级上册数学第五章四边形目录",
+  "id": "sxp-math-759e70b6ec55",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第五章 四边形 · 1 平行四边形的性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:40:34",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：两组对边分别平行是定义，也是选用性质的起点。",
+    "能在题目情境中运用：对边相等、对角相等；相邻两角和为180°。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：在平行四边形ABCD中，∠A=68°，求∠B、∠C、∠D。",
+    "response_levels": {
+      "gap": "出现典型错误：它看起来就是平行四边形，所以AB=CD。（原因：图形不按比例，单靠外观不能推出对边相等。）",
+      "partial": "能复述部分结论（如：两组对边分别平行是定义，也是选用性质的起点。），但步骤不完整或缺少依据与检查。",
+      "full": "∠B=112°，∠C=68°，∠D=112°。；并能说明依据：平行四边形相邻两角互补，所以∠A+∠B=180°。；检查：回代：68°+112°=180°，且∠A=∠C、∠B=∠D；角的单位为度，符合四边形内角范围。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-759e70b6ec55_01",
+        "pattern": "它看起来就是平行四边形，所以AB=CD。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：它看起来就是平行四边形，所以AB=CD。",
+        "next_move": "先找两组对边平行或题目给出的平行四边形条件，再用对边相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-759e70b6ec55_02",
+        "pattern": "平行四边形的对角线相等，所以AC=BD。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：平行四边形的对角线相等，所以AC=BD。",
+        "next_move": "写成AO=OC、BO=OD；没有特殊条件时不要写AC=BD。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-759e70b6ec55_03",
+        "pattern": "∠A=60°，所以∠B也等于60°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：∠A=60°，所以∠B也等于60°。",
+        "next_move": "先写∠A+∠B=180°，再算∠B=120°，∠C=60°。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

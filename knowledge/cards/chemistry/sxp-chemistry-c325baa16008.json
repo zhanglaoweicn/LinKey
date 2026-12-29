@@ -1,0 +1,189 @@
+{
+  "title": "酸性氢氧燃料电池：酸性介质中半反应配平与粒子迁移",
+  "definition": "酸性氢氧燃料电池是用酸性介质传导H+，使H2在负极氧化、O2在正极还原，并把化学能转化为电能的原电池。",
+  "key_points": [
+    "负极通入H2：2H2 = 4H+ + 4e^-，氢元素升价失电子。",
+    "正极通入O2：O2 + 4H+ + 4e^- = 2H2O，氧元素降价得电子。",
+    "电子经外电路由负极流向正极，H+在酸性电解质中移向正极。",
+    "总反应为2H2 + O2 = 2H2O；配平要同时看原子、电荷和电子数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立装置模型",
+      "detail": "先画出两极、酸性电解质和外电路：一极通H2，另一极通O2；外电路只让电子通过，内电路靠离子传导。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-chemistry-c325baa16008_01"
+    },
+    {
+      "step": "判断正负极",
+      "detail": "标化合价：H从0升到+1，H2所在极失电子是负极；O从0降到-2，O2所在极得电子是正极。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-c325baa16008_02"
+    },
+    {
+      "step": "写负极半反应",
+      "detail": "写负极时按酸性环境让H2生成H+，先得H2 = 2H+ + 2e^-，再乘2使电子数与正极一致。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-c325baa16008_03"
+    },
+    {
+      "step": "写正极半反应",
+      "detail": "写正极时让O2得电子并消耗H+，用水配平氢氧，得O2 + 4H+ + 4e^- = 2H2O。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-c325baa16008_04"
+    },
+    {
+      "step": "相加并追踪迁移",
+      "detail": "把两个半反应相加，消去电子和两边相同的H+，得到总反应；再判断e^-走外电路、H+移向正极。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-c325baa16008_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把氢气写成正极反应物，认为正极发生氧化反应。",
+      "why": "化合价升降与电极判断颠倒；原电池中负极失电子，发生氧化反应。",
+      "fix": "先标H由0到+1，升价失电子，直接把H2所在极确定为负极。",
+      "id": "mistake_sxp-chemistry-c325baa16008_01"
+    },
+    {
+      "wrong": "在酸性条件下把正极写成O2 + 2H2O + 4e^- = 4OH^-。",
+      "why": "把碱性或中性条件下的配平思路套到酸性介质中，产物不符环境。",
+      "fix": "酸性正极用H+补氢、用H2O补氧，写为O2 + 4H+ + 4e^- = 2H2O。",
+      "id": "mistake_sxp-chemistry-c325baa16008_02"
+    },
+    {
+      "wrong": "说电子经电解质从负极移动到正极。",
+      "why": "电子走外电路，电解质中不靠自由电子传导，而靠离子定向移动。",
+      "fix": "画箭头时分清：外电路标e^-，内电路标H+从负极区移向正极区。",
+      "id": "mistake_sxp-chemistry-c325baa16008_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着背电极式，盯住两极通入的气体和电解质的酸碱性。",
+    "方法：标H、O化合价：升价的一极失电子，降价的一极得电子；再用电子守恒配半反应。",
+    "关键步：负极按酸性环境把H2配成H+并放出电子；正极让O2消耗H+生成H2O；最后电子数相同再相加。"
+  ],
+  "example_problems": [
+    {
+      "question": "某酸性氢氧燃料电池以H2为燃料、O2为氧化剂，酸性电解质传导H+。写出负极、正极和总反应。",
+      "answer": "负极：2H2 = 4H+ + 4e^-；正极：O2 + 4H+ + 4e^- = 2H2O；总反应：2H2 + O2 = 2H2O。",
+      "steps": [
+        "H由0升到+1，H2失电子；O由0降到-2，O2得电子。",
+        "负极先写H2 = 2H+ + 2e^-，为与正极电子数一致，整体乘2。",
+        "正极在酸性中用H+和H2O配平，得O2 + 4H+ + 4e^- = 2H2O。",
+        "两式电子数相同，相加后消去4e^-和4H+，得到总反应。"
+      ],
+      "check": "负极右侧4H+与4e^-合电荷为0，正极左侧4H+与4e^-合电荷也为0；相加后H原子左右均为4、O原子左右均为2。总反应物质的量比H2:O2:H2O=2:1:2。",
+      "variants": "若把正极扩大为2O2 + 8H+ + 8e^- = 4H2O，负极应怎样扩大？（答案：4H2 = 8H+ + 8e^-）",
+      "id": "example_sxp-chemistry-c325baa16008_01"
+    },
+    {
+      "question": "该酸性氢氧燃料电池工作时，外电路转移0.40 mol e^-。求消耗H2、O2和生成H2O的物质的量。",
+      "answer": "消耗H2为0.20 mol，消耗O2为0.10 mol，生成H2O为0.20 mol。",
+      "steps": [
+        "由负极H2 = 2H+ + 2e^-可知，每1 mol H2放出2 mol e^-，所以n(H2)=0.40÷2=0.20 mol。",
+        "由正极O2 + 4H+ + 4e^- = 2H2O可知，每1 mol O2得到4 mol e^-，所以n(O2)=0.40÷4=0.10 mol。",
+        "由总反应或正极式可知，每4 mol e^-对应2 mol H2O，所以n(H2O)=0.40×2÷4=0.20 mol。"
+      ],
+      "check": "质量核对：m消耗=0.20×2 + 0.10×32=3.60 g，m生成=0.20×18=3.60 g，质量守恒；物质的量比0.20:0.10:0.20=2:1:2，与总反应一致。",
+      "variants": "若外电路转移0.80 mol e^-，消耗O2和生成H2O各是多少？（答案：0.20 mol、0.40 mol）",
+      "id": "example_sxp-chemistry-c325baa16008_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "cell-diagram",
+    "circuit"
+  ],
+  "source": "自写讲义；依据原电池和化学电源、选择性必修1《化学反应原理》第四章氧化还原反应和电化学",
+  "id": "sxp-chemistry-c325baa16008",
+  "subject": "chemistry",
+  "grade": "选择性必修1化学反应原理",
+  "chapter": "第四章 氧化还原反应和电化学 · 4.2 原电池和化学电源",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 21:49:05",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：负极通入H2：2H2 = 4H+ + 4e^-，氢元素升价失电子。",
+    "能在题目情境中运用：正极通入O2：O2 + 4H+ + 4e^- = 2H2O，氧元素降价得电子。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某酸性氢氧燃料电池以H2为燃料、O2为氧化剂，酸性电解质传导H+。写出负极、正极和总反应。",
+    "response_levels": {
+      "gap": "出现典型错误：把氢气写成正极反应物，认为正极发生氧化反应。（原因：化合价升降与电极判断颠倒；原电池中负极失电子，发生氧化反应。）",
+      "partial": "能复述部分结论（如：负极通入H2：2H2 = 4H+ + 4e^-，氢元素升价失电子。），但步骤不完整或缺少依据与检查。",
+      "full": "负极：2H2 = 4H+ + 4e^-；正极：O2 + 4H+ + 4e^- = 2H2O；总反应：2H2 + O2 = 2H2O。；并能说明依据：H由0升到+1，H2失电子；O由0降到-2，O2得电子。；检查：负极右侧4H+与4e^-合电荷为0，正极左侧4H+与4e^-合电荷也为0；相加后H原子左右均为4、O原子左右均为2。总反应物质的量比H2:O2:H2O=2:1:2。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-c325baa16008_01",
+        "pattern": "把氢气写成正极反应物，认为正极发生氧化反应。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把氢气写成正极反应物，认为正极发生氧化反应。",
+        "next_move": "先标H由0到+1，升价失电子，直接把H2所在极确定为负极。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-c325baa16008_02",
+        "pattern": "在酸性条件下把正极写成O2 + 2H2O + 4e^- = 4OH^-。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在酸性条件下把正极写成O2 + 2H2O + 4e^- = 4OH^-。",
+        "next_move": "酸性正极用H+补氢、用H2O补氧，写为O2 + 4H+ + 4e^- = 2H2O。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-c325baa16008_03",
+        "pattern": "说电子经电解质从负极移动到正极。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：说电子经电解质从负极移动到正极。",
+        "next_move": "画箭头时分清：外电路标e^-，内电路标H+从负极区移向正极区。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:1.5",
+      "page": 5,
+      "book_title": "普通高中教科书·化学选择性必修第一册",
+      "chapter_title": "第四章 化学反应与电能",
+      "section_title": "实验活动5 制作简单的燃料电池",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.912,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "title": "圆与圆的位置关系：用圆心距和半径和差定位置",
+  "definition": "设R≥r、圆心距为d，两圆位置由d与R+r、R-r的大小决定：外离、外切、相交、内切、内含，重合另判。",
+  "key_points": [
+    "设大圆半径R、小圆半径r，圆心距d；先比较R+r与R-r。",
+    "d>R+r外离，d=R+r外切；分别没有公共点、只有一个公共点。",
+    "R-r<d<R+r相交；两圆有两个公共点，公共弦被连心线垂直平分。",
+    "R>r且d=R-r为内切，d<R-r为内含；R=r、d=0为重合。",
+    "判断时先算半径和与半径差，再把d放对应区间，最后核公共点数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先画两圆从远到近移动的场景，记录公共点数从0到1、2、1、0的变化；把图形印象转化为可比较的数量。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0f0e1003406d_01"
+    },
+    {
+      "step": 2,
+      "detail": "设大圆半径为R，小圆半径为r，圆心距为d。判断只抓三条线：半径和R+r、半径差R-r、圆心距d。",
+      "visual": "labeled",
+      "id": "step_sxp-math-0f0e1003406d_02"
+    },
+    {
+      "step": 3,
+      "detail": "当d大于R+r时，两圆彼此在外；当d等于R+r时，两圆在外侧碰一下。边界相等要单列。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0f0e1003406d_03"
+    },
+    {
+      "step": 4,
+      "detail": "当d夹在R-r和R+r之间时，两圆相交，有两个公共点；公共弦被连心线垂直平分。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0f0e1003406d_04"
+    },
+    {
+      "step": 5,
+      "detail": "当d等于R-r时，小圆在大圆内贴合；当d小于R-r时，小圆完全在里面。若R=r且d=0，则重合。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0f0e1003406d_05"
+    },
+    {
+      "step": 6,
+      "detail": "解题按流程：定R、r→求d→算和差→比较区间→说位置并用公共点数复核，避免只凭图猜。",
+      "visual": "flow",
+      "id": "step_sxp-math-0f0e1003406d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我看图上没有交点，所以一定是外离。",
+      "why": "图形未必按比例，凭图容易把内含看成外离，也可能漏掉相切边界。",
+      "fix": "先算d、R+r、R-r，再按区间判断，最后用公共点数复核。",
+      "id": "mistake_sxp-math-0f0e1003406d_01"
+    },
+    {
+      "wrong": "我把外切写成d=R-r，把内切写成d=R+r。",
+      "why": "半径和对应外切，半径差对应内切，两类边界混淆。",
+      "fix": "记法：和为外侧相碰，差为内侧贴合；相交夹在差与和之间。",
+      "id": "mistake_sxp-math-0f0e1003406d_02"
+    },
+    {
+      "wrong": "内含时我直接套d<R-r，没想过两个圆半径相等。",
+      "why": "当R=r且d=0时，R-r=0，不满足d<R-r，此时是重合。",
+      "fix": "先判R=r且d=0是否重合，再判d与半径差、半径和的关系。",
+      "id": "mistake_sxp-math-0f0e1003406d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别凭图猜，把两圆半径和圆心距找出来。",
+    "方法：设R≥r，计算R+r与R-r，再看d落在哪个区间。",
+    "关键步：先查边界相等，再判断d是在和之外、差之内，还是两数之间。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：⊙A半径5 cm，⊙B半径3 cm，圆心距AB=7 cm。判断两圆的位置关系。",
+      "answer": "相交。",
+      "steps": [
+        "取大半径R=5 cm，小半径r=3 cm，圆心距d=7 cm。",
+        "算临界量：R+r=5+3=8 cm，R-r=5-3=2 cm。",
+        "比较得2<7<8，即R-r<d<R+r。",
+        "落在相交区间，所以两圆有两个公共点，位置关系为相交。"
+      ],
+      "check": "相交要求R-r<d<R+r；代入2<7<8成立。各长度单位均为cm。",
+      "variants": [
+        "若AB=8 cm，则两圆的位置关系为（外切）；若AB=2 cm，则为（内切）；若AB=1 cm，则为（内含）。"
+      ],
+      "id": "example_sxp-math-0f0e1003406d_01"
+    },
+    {
+      "question": "自编：两圆圆心A、B的水平距离3 cm、竖直距离4 cm；⊙A半径4 cm，⊙B半径2 cm。判断位置关系。",
+      "answer": "相交。",
+      "steps": [
+        "由水平距离3 cm、竖直距离4 cm构成直角三角形，连心线AB为斜边。",
+        "由勾股定理，AB=√(3²+4²)=√25=5 cm，即d=5 cm。",
+        "R=4 cm，r=2 cm，所以R+r=6 cm，R-r=2 cm。",
+        "2<5<6，满足R-r<d<R+r，故两圆相交。"
+      ],
+      "check": "勾股验算：3²+4²=5²；且d=5 cm在2 cm与6 cm之间，和相交判断一致。",
+      "variants": [
+        "若小圆半径改为1 cm，其他不变，则两圆的位置关系为（外切）。"
+      ],
+      "id": "example_sxp-math-0f0e1003406d_02"
+    },
+    {
+      "question": "自编：⊙O半径6，⊙P半径2，圆心距OP=x+1。若两圆外切，求x。",
+      "answer": "x=7。",
+      "steps": [
+        "外切时圆心距等于两半径之和，所以d=R+r=6+2=8。",
+        "由OP=x+1，得x+1=8。",
+        "移项，得x=8-1。",
+        "合并计算，得x=7。"
+      ],
+      "check": "代回OP=7+1=8，且6+2=8；长度单位一致，外切条件成立。",
+      "variants": [
+        "若OP=2x-1且两圆仍外切，则x=（9/2）。"
+      ],
+      "id": "example_sxp-math-0f0e1003406d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "number-line"
+  ],
+  "source": "自写讲义；依据圆与圆的位置关系、九年级下册第二十七章 圆与正多边形",
+  "id": "sxp-math-0f0e1003406d",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第二十七章 圆与正多边形 · 27.5 圆与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:47:58",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：设大圆半径R、小圆半径r，圆心距d；先比较R+r与R-r。",
+    "能在题目情境中运用：d>R+r外离，d=R+r外切；分别没有公共点、只有一个公共点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：⊙A半径5 cm，⊙B半径3 cm，圆心距AB=7 cm。判断两圆的位置关系。",
+    "response_levels": {
+      "gap": "出现典型错误：我看图上没有交点，所以一定是外离。（原因：图形未必按比例，凭图容易把内含看成外离，也可能漏掉相切边界。）",
+      "partial": "能复述部分结论（如：设大圆半径R、小圆半径r，圆心距d；先比较R+r与R-r。），但步骤不完整或缺少依据与检查。",
+      "full": "相交。；并能说明依据：取大半径R=5 cm，小半径r=3 cm，圆心距d=7 cm。；检查：相交要求R-r<d<R+r；代入2<7<8成立。各长度单位均为cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0f0e1003406d_01",
+        "pattern": "我看图上没有交点，所以一定是外离。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：我看图上没有交点，所以一定是外离。",
+        "next_move": "先算d、R+r、R-r，再按区间判断，最后用公共点数复核。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0f0e1003406d_02",
+        "pattern": "我把外切写成d=R-r，把内切写成d=R+r。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：我把外切写成d=R-r，把内切写成d=R+r。",
+        "next_move": "记法：和为外侧相碰，差为内侧贴合；相交夹在差与和之间。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0f0e1003406d_03",
+        "pattern": "内含时我直接套d<R-r，没想过两个圆半径相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：内含时我直接套d<R-r，没想过两个圆半径相等。",
+        "next_move": "先判R=r且d=0是否重合，再判d与半径差、半径和的关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

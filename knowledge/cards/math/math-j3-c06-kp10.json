@@ -1,0 +1,199 @@
+{
+  "title": "线段的和差：先定位置，再列加减",
+  "definition": "线段的和差是把共线相接或重叠的线段用长度相加、相减表示新线段长度的运算；解题先确定点的先后位置，再列加、减关系式。",
+  "key_points": [
+    "先画线段图，标清各点的顺序，再判断线段之间是相加还是相减。",
+    "点B在A、C之间时，AC=AB+BC；求部分线段可用总量减去另一部分。",
+    "线段中点把原线段分成相等的两段，即AM=MB=AB÷2。",
+    "同一题中长度单位先统一，计算过程和结果都要带单位。",
+    "写完关系式后代数据验算，检查各段长度之和是否等于总长。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "画图定点",
+      "detail": "按题意画一条线段，把已知点和待求点依次标在图上；点在线段上还是在线段延长线上，要先由图确认。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp10_01"
+    },
+    {
+      "step": "识别加法",
+      "detail": "若点B在A、C之间，则AC=AB+BC；若多条线段首尾相接，总长等于各段长度之和。",
+      "visual": "labeled",
+      "id": "step_math-j3-c06-kp10_02"
+    },
+    {
+      "step": "识别减法",
+      "detail": "已知总长和其中一段，另一段=总长-已知段；求部分线段时不要漏掉重叠部分。",
+      "visual": "formula",
+      "id": "step_math-j3-c06-kp10_03"
+    },
+    {
+      "step": "处理中点",
+      "detail": "中点M把线段AB分成相等的两段：AM=MB=AB÷2；先求半段，再参与和差计算。",
+      "visual": "number-line",
+      "id": "step_math-j3-c06-kp10_04"
+    },
+    {
+      "step": "代数据验算",
+      "detail": "把已知长度代入关系式，按先乘除后加减计算；用各段之和等于总长或差关系回代检查。",
+      "visual": "formula",
+      "id": "step_math-j3-c06-kp10_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到AC就写成AB+BC，不管B在不在A、C之间。",
+      "why": "加法只适用于B在线段AC内部、三线段共线且A-B-C依次排列的情况。",
+      "fix": "先画图判断点序，再写AC=AB+BC或AC=AB-BC。",
+      "id": "mistake_math-j3-c06-kp10_01"
+    },
+    {
+      "wrong": "认为中点就是把线段随便分成两段。",
+      "why": "中点必须使分出的两段长度相等，不是位置上的随意点。",
+      "fix": "遇到中点先写AM=MB=AB÷2，再用相等关系列式。",
+      "id": "mistake_math-j3-c06-kp10_02"
+    },
+    {
+      "wrong": "AB=10 cm，BC=3 mm，直接算AC=13。",
+      "why": "不同单位不能直接相加减，数值不能脱离单位使用。",
+      "fix": "先把3 mm化成0.3 cm，再按线段和差计算并标注cm。",
+      "id": "mistake_math-j3-c06-kp10_03"
+    }
+  ],
+  "hints_ladder": [
+    "先按题意画线段图，标出所有点的先后位置和已知长度。",
+    "看所求线段是由哪几段拼成或由哪条总线段去掉哪一段，选择加法或减法。",
+    "先算能直接求出的中间线段，再代入和差关系；最后检查单位是否统一。"
+  ],
+  "example_problems": [
+    {
+      "question": "点C在线段AB上，AB=12 cm，AC=5 cm，D是BC的中点。求AD的长。",
+      "answer": "8.5 cm",
+      "steps": [
+        "因为C在线段AB上，所以BC=AB-AC=12-5=7（cm）。",
+        "D是BC的中点，所以CD=BC÷2=7÷2=3.5（cm）。",
+        "AD=AC+CD=5+3.5=8.5（cm）。"
+      ],
+      "check": "AD+DB=8.5+3.5=12 cm，等于AB；且DB=CD=3.5 cm，结果自洽。",
+      "variants": [
+        "若AB=15 cm，AC=6 cm，D仍是BC的中点，求AD的长。（10.5 cm）",
+        "若AB=10 cm，AD=7 cm，且D是BC的中点，求AC的长。（4 cm）"
+      ],
+      "id": "example_math-j3-c06-kp10_01"
+    },
+    {
+      "question": "点B在线段AC上，AB=4 cm，BC比AB长2 cm，M是AC的中点。求BM的长。",
+      "answer": "1 cm",
+      "steps": [
+        "BC=AB+2=4+2=6（cm）。",
+        "AC=AB+BC=4+6=10（cm）。",
+        "M是AC的中点，所以AM=AC÷2=10÷2=5（cm）。",
+        "BM=AM-AB=5-4=1（cm）。"
+      ],
+      "check": "BM+MC=1+5=6=BC；AC=10 cm，AM=MC=5 cm，结果自洽。",
+      "variants": [
+        "若AB=6 cm，BC比AB长3 cm，M是AC的中点，求BM。（1.5 cm）",
+        "若AB=5 cm，BC=9 cm，M是AC的中点，求BM。（2 cm）"
+      ],
+      "id": "example_math-j3-c06-kp10_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据《义务教育数学课程标准》图形与几何·线段与直线、人教版七年级上册第四章“几何图形初步”目录",
+  "id": "math-j3-c06-kp10",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "几何图形初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:52",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先画线段图，标清各点的顺序，再判断线段之间是相加还是相减。",
+    "能在题目情境中运用：点B在A、C之间时，AC=AB+BC；求部分线段可用总量减去另一部分。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "点C在线段AB上，AB=12 cm，AC=5 cm，D是BC的中点。求AD的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到AC就写成AB+BC，不管B在不在A、C之间。（原因：加法只适用于B在线段AC内部、三线段共线且A-B-C依次排列的情况。）",
+      "partial": "能复述部分结论（如：先画线段图，标清各点的顺序，再判断线段之间是相加还是相减。），但步骤不完整或缺少依据与检查。",
+      "full": "8.5 cm；并能说明依据：因为C在线段AB上，所以BC=AB-AC=12-5=7（cm）。；检查：AD+DB=8.5+3.5=12 cm，等于AB；且DB=CD=3.5 cm，结果自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c06-kp10_01",
+        "pattern": "看到AC就写成AB+BC，不管B在不在A、C之间。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到AC就写成AB+BC，不管B在不在A、C之间。",
+        "next_move": "先画图判断点序，再写AC=AB+BC或AC=AB-BC。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp10_02",
+        "pattern": "认为中点就是把线段随便分成两段。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为中点就是把线段随便分成两段。",
+        "next_move": "遇到中点先写AM=MB=AB÷2，再用相等关系列式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp10_03",
+        "pattern": "AB=10 cm，BC=3 mm，直接算AC=13。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：AB=10 cm，BC=3 mm，直接算AC=13。",
+        "next_move": "先把3 mm化成0.3 cm，再按线段和差计算并标注cm。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.2",
+      "page": 132,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第四章 几何图形初步",
+      "section_title": "４．２直线、射线、线段",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.302,
+      "review": "mapped"
+    }
+  ]
+}

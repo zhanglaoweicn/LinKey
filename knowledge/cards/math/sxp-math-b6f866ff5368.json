@@ -1,0 +1,174 @@
+{
+  "title": "勾股数的参数构造与检验：用整数参数生成并验算",
+  "definition": "勾股数的参数构造与检验，就是选定满足条件的整数参数，按公式生成三条正整数边，再用两边平方和等于第三边平方确认它们能组成直角三角形。",
+  "key_points": [
+    "勾股数是能放进a²+b²=c²的三个正整数。",
+    "常用式：a=k(m²−n²)，b=2kmn，c=k(m²+n²)。",
+    "取m>n≥1、k≥1，三边为正整数且c最大。",
+    "检验时先定最大边，再核对平方和是否相等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确目标",
+      "detail": "本卡只处理正整数三边。若两条较短边平方和等于最大边平方，这组数就是勾股数；构造后必须回到这个关系检验。",
+      "visual": "formula",
+      "id": "step_sxp-math-b6f866ff5368_01"
+    },
+    {
+      "step": "选定参数",
+      "detail": "取整数m、n、k，要求m>n≥1、k≥1。m>n保证第一条边为正，k作为整体倍数，用来得到同比例放大后的整数三边。",
+      "visual": "formula",
+      "id": "step_sxp-math-b6f866ff5368_02"
+    },
+    {
+      "step": "套用构造",
+      "detail": "依次算a=k(m²−n²)、b=2kmn、c=k(m²+n²)。算出后把三边按从小到大排列，斜边始终是c。",
+      "visual": "flow",
+      "id": "step_sxp-math-b6f866ff5368_03"
+    },
+    {
+      "step": "代数检验",
+      "detail": "展开：a²+b²=k²[(m²−n²)²+(2mn)²]=k²(m⁴+2m²n²+n⁴)=k²(m²+n²)²=c²。又因为m>n≥1，c大于a、b。",
+      "visual": "formula",
+      "id": "step_sxp-math-b6f866ff5368_04"
+    },
+    {
+      "step": "实践记录",
+      "detail": "练习时按“参数→三边→排序→平方和→结论”写清五行，少写一行都容易漏掉正整数或最大边检查。",
+      "visual": "flow",
+      "id": "step_sxp-math-b6f866ff5368_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "令m=n=3，也算出一组成员，就把它当勾股数。",
+      "why": "m=n时第一条边为0，勾股数要求三边都是正整数，且不能出现边长0。",
+      "fix": "先检查m>n≥1，不满足就重新选参数。",
+      "id": "mistake_sxp-math-b6f866ff5368_01"
+    },
+    {
+      "wrong": "把m²−n²与2mn中较大的那个直接叫斜边。",
+      "why": "两条直角边谁大都可以，斜边应是三边中最长且与平方和配对的那一边。",
+      "fix": "按公式算出c，再比较三边，确认c最大后验算。",
+      "id": "mistake_sxp-math-b6f866ff5368_02"
+    },
+    {
+      "wrong": "使用k时只给c乘k，前两边不乘。",
+      "why": "只有三边同乘一个正整数，平方和等式才保持成立；漏乘会破坏检验。",
+      "fix": "把k分别乘到三条边上，再展开或代入数值检验。",
+      "id": "mistake_sxp-math-b6f866ff5368_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：不要从大量整数里盲猜，先把三边写成含参数的式子。",
+    "方法提示：设m>n≥1和k≥1，用平方差、二倍积、平方和三类式子分别生成边。",
+    "关键步提示：把生成的三边代入平方和关系，展开括号后比较两边是否化成同一个式子。"
+  ],
+  "example_problems": [
+    {
+      "question": "取m=4，n=1，k=2构造一组勾股数，并把三边从小到大写出。",
+      "answer": "三边为16、30、34。",
+      "steps": [
+        "先查参数：4>1≥1，k=2≥1，符合构造要求。",
+        "算第一条：a=2×(4²−1²)=2×(16−1)=30。",
+        "算第二条：b=2×2×4×1=16。",
+        "算第三条：c=2×(4²+1²)=2×17=34。",
+        "把30、16、34从小到大排列，得到16、30、34。"
+      ],
+      "check": "验算：16²+30²=256+900=1156，34²=1156；三边均为正整数，且16、30都小于34，量纲同为长度。",
+      "variants": "变式：取m=5，n=2，k=1，三边从小到大是多少？（答案：20、21、29）",
+      "id": "example_sxp-math-b6f866ff5368_01"
+    },
+    {
+      "question": "甲同学取m=3，n=2，k=3，写成5、12、39。请按参数式重算，并判断他写出的三数是否为勾股数。",
+      "answer": "正确构造为15、36、39；5、12、39不是勾股数。",
+      "steps": [
+        "参数符合：3>2≥1，k=3≥1。",
+        "重算a=3×(3²−2²)=3×(9−4)=15。",
+        "重算b=2×3×3×2=36。",
+        "重算c=3×(3²+2²)=3×13=39。",
+        "检验甲的数：5²+12²=25+144=169，而39²=1521，169≠1521，所以甲的数不合格。"
+      ],
+      "check": "正确三边验算：15²+36²=225+1296=1521，39²=1521；三数为正整数，最大边是39，量纲同为长度。",
+      "variants": "变式：取m=3，n=2，k=2，写出三边。（答案：10、24、26）",
+      "id": "example_sxp-math-b6f866ff5368_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据勾股定理及其逆定理、八年级上册第3章勾股定理目录",
+  "id": "sxp-math-b6f866ff5368",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第3章 勾股定理 · 数学探究 “勾股数”探寻",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:27:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：勾股数是能放进a²+b²=c²的三个正整数。",
+    "能在题目情境中运用：常用式：a=k(m²−n²)，b=2kmn，c=k(m²+n²)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "取m=4，n=1，k=2构造一组勾股数，并把三边从小到大写出。",
+    "response_levels": {
+      "gap": "出现典型错误：令m=n=3，也算出一组成员，就把它当勾股数。（原因：m=n时第一条边为0，勾股数要求三边都是正整数，且不能出现边长0。）",
+      "partial": "能复述部分结论（如：勾股数是能放进a²+b²=c²的三个正整数。），但步骤不完整或缺少依据与检查。",
+      "full": "三边为16、30、34。；并能说明依据：先查参数：4>1≥1，k=2≥1，符合构造要求。；检查：验算：16²+30²=256+900=1156，34²=1156；三边均为正整数，且16、30都小于34，量纲同为长度。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b6f866ff5368_01",
+        "pattern": "令m=n=3，也算出一组成员，就把它当勾股数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：令m=n=3，也算出一组成员，就把它当勾股数。",
+        "next_move": "先检查m>n≥1，不满足就重新选参数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b6f866ff5368_02",
+        "pattern": "把m²−n²与2mn中较大的那个直接叫斜边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把m²−n²与2mn中较大的那个直接叫斜边。",
+        "next_move": "按公式算出c，再比较三边，确认c最大后验算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b6f866ff5368_03",
+        "pattern": "使用k时只给c乘k，前两边不乘。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：使用k时只给c乘k，前两边不乘。",
+        "next_move": "把k分别乘到三条边上，再展开或代入数值检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

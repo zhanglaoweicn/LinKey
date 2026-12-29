@@ -1,0 +1,244 @@
+{
+  "title": "欧姆定律、电阻定律与电阻率：控变量判电阻，用比例解电路",
+  "definition": "在温度等条件不变时，欧姆定律说明电流由导体两端电压与电阻共同决定，电阻定律说明电阻由材料、长度和横截面积决定，电阻率衡量材料阻碍电流的本领。",
+  "key_points": [
+    "欧姆定律：I=U/R；同一导体R不随U、I改变（温度不变）。",
+    "电阻定律：R=ρL/S；L越长电阻越大，S越大电阻越小。",
+    "电阻率ρ由材料和温度决定，单位Ω·m，反映材料阻碍电流的本领。",
+    "探究时用控制变量；串联同流时可用电压比代替电阻比。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "展示两根同材料金属丝：一根更长，一根更粗，让学生预测电阻大小，画出接入电压表、电流表的简单电路，明确要比较的是导体本身阻碍电流的能力。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-f8ffa52a0937_01"
+    },
+    {
+      "step": "回顾欧姆定律",
+      "detail": "保持导体和温度不变，改变两端电压，记录电流，得到I与U的正比关系；再强调R=U/I只能求当时电阻，不能说R随U增大。",
+      "visual": "chart",
+      "id": "step_sxp-physics-f8ffa52a0937_02"
+    },
+    {
+      "step": "设计探究路线",
+      "detail": "按控变量思路分两路：定材料、横截面积改长度；定材料、长度改横截面积；最后换材料比较，画出探究流程图。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f8ffa52a0937_03"
+    },
+    {
+      "step": "串联比较法",
+      "detail": "把待测导体串联接入电路，利用串联电流相同和U=IR，把难以直接比较的电阻转化为各段电压的比较，电压表分别测各段电压。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-f8ffa52a0937_04"
+    },
+    {
+      "step": "归纳电阻定律",
+      "detail": "由实验比例归纳R与L成正比、与S成反比，并引入ρ作为材料参数，形成R=ρL/S；说明ρ与材料、温度有关。",
+      "visual": "formula",
+      "id": "step_sxp-physics-f8ffa52a0937_05"
+    },
+    {
+      "step": "应用与核对",
+      "detail": "解题按四步走：先换算单位，再判断不变量，选I=U/R或R=ρL/S，最后用量纲和电压关系核对结果。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f8ffa52a0937_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "由R=U/I可知，电压越大电阻越大。",
+      "why": "把计算式当成决定式，忽略了同一导体在温度不变时电阻不随电压、电流任意改变。",
+      "fix": "用R=U/I求值时，U和I必须对应同一状态；判断电阻大小优先看R=ρL/S。",
+      "id": "mistake_sxp-physics-f8ffa52a0937_01"
+    },
+    {
+      "wrong": "导线拉长后长度变大，所以电阻只按长度倍数增大。",
+      "why": "均匀拉长且体积不变时，横截面积会同时变小，不能只看长度。",
+      "fix": "先写L′和S′的变化，再代入R=ρL/S；长度变为2倍、面积变为一半时，电阻变为4倍。",
+      "id": "mistake_sxp-physics-f8ffa52a0937_02"
+    },
+    {
+      "wrong": "电阻率大的导体电阻一定大。",
+      "why": "电阻还受长度和横截面积影响，ρ只是材料本身的参数。",
+      "fix": "只有L、S相同时才可直接用ρ比较；一般情况要代入R=ρL/S。",
+      "id": "mistake_sxp-physics-f8ffa52a0937_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出题目中的材料、长度、横截面积、电压、电流，判断哪些量不变。",
+    "方法：同一导体用I=U/R联系U、I、R；不同导体比较时用R=ρL/S。",
+    "关键步：非国际单位先换算；串联同流时，电压比可直接转化为电阻比。"
+  ],
+  "example_problems": [
+    {
+      "question": "某镍铬合金丝长0.50 m，横截面积为0.20 mm²，电阻率取1.0×10^-6 Ω·m。把它接在3.0 V电源两端，温度不变，求它的电阻和电流。",
+      "answer": "R=2.5 Ω，I=1.2 A。",
+      "steps": [
+        "换算：L=0.50 m，S=0.20 mm²=2.0×10^-7 m²。",
+        "由R=ρL/S，代入R=(1.0×10^-6 Ω·m×0.50 m)/(2.0×10^-7 m²)=2.5 Ω。",
+        "由I=U/R，代入I=3.0 V/2.5 Ω=1.2 A。"
+      ],
+      "check": "Ω·m×m÷m²=Ω；I R=1.2 A×2.5 Ω=3.0 V，与电源电压一致。",
+      "variants": [
+        "若横截面积改为0.40 mm²，其他不变，电阻和电流分别是多少（答案：1.25 Ω，2.4 A）。",
+        "若电源电压改为6.0 V，其他不变，电阻和电流分别是多少（答案：2.5 Ω，2.4 A）。"
+      ],
+      "id": "example_sxp-physics-f8ffa52a0937_01"
+    },
+    {
+      "question": "同种材料制成两段均匀导体A、B并串联：A长L、横截面积S；B长2L、横截面积4S。通电后哪段两端电压大？求U_A:U_B。",
+      "answer": "A段两端电压大，U_A:U_B=2:1。",
+      "steps": [
+        "同种材料且温度相同，ρ相同；R_A=ρL/S。",
+        "R_B=ρ·2L/(4S)=ρL/(2S)=R_A/2。",
+        "串联电流相同，由U=IR得U_A:U_B=R_A:R_B=2:1。"
+      ],
+      "check": "串联同流时电压比等于电阻比；B的长度面积比为(2L)/(4S)=L/(2S)，确为A的一半，结论一致。",
+      "variants": [
+        "若B改为长3L、横截面积3S，其他不变，U_A:U_B是多少（答案：1:1）。",
+        "若B改为长2L、横截面积S，其他不变，U_A:U_B是多少（答案：1:2）。"
+      ],
+      "id": "example_sxp-physics-f8ffa52a0937_02"
+    },
+    {
+      "question": "一根均匀电阻丝接在6.0 V电源两端时电流为0.50 A。把它均匀拉长到原长的2倍，材料和温度不变，体积不变，再接6.0 V电源，求新电流。",
+      "answer": "新电流为0.125 A。",
+      "steps": [
+        "原电阻R=U/I=6.0 V/0.50 A=12 Ω。",
+        "拉长后L′=2L，体积不变使S′=S/2，所以R′=ρL′/S′=ρ(2L)/(S/2)=4ρL/S=4R=48 Ω。",
+        "新电流I′=U/R′=6.0 V/48 Ω=0.125 A。"
+      ],
+      "check": "R′单位仍为Ω，I′单位为A；I′R′=0.125 A×48 Ω=6.0 V，与电源电压一致。",
+      "variants": [
+        "若只换成相同材料、长度2倍、横截面积相同的新电阻丝，接6.0 V时电流是多少（答案：0.25 A）。",
+        "若均匀拉长到原长3倍，体积不变，接6.0 V时电流是多少（答案：约0.0556 A）。"
+      ],
+      "id": "example_sxp-physics-f8ffa52a0937_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "chart"
+  ],
+  "source": "自写讲义；依据探究影响导体电阻大小的因素、普通高中教科书物理必修第三册第十一章电路及其应用",
+  "id": "sxp-physics-f8ffa52a0937",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十章 电路及其应用 · 第二节 电阻定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 17:36:50",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 1.738,
+        "quote": "验中就不必测出电阻大小的数值，只需测出电阻之比。图中四段导体是串联的，每段导体两端的电压与它们的电阻成正比，因此测量电阻之比就转化为相应的电压之比。用电压表分别测量 a、b、c、d 两端的电压，就能知道它们的电阻之比。这样就可以得出长度、横截面积和材料这三个因素与导体电阻的关系。（p.63）导体电阻与长度的关系 b 与 a，长度不同，横截面积、材料相同。比较 a、b的电阻之比与它们的长度之比。导体电阻与横截面积的关系 c 与 a，横截面积不同，长度、材料相同。比较 a、c 的电阻之比与它们的横截面积之比。导体电阻与…"
+      },
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十二章 电能 能量守恒定律",
+        "section_id": "pep_physics_bx3:4.1",
+        "section_title": "第十二章 电能 能量守恒定律",
+        "pages": [
+          83,
+          107
+        ],
+        "score": 1.46,
+        "quote": "电路中有哪种类型的用电器。电流通过电热水器中的电热元件做功时，电能全部转化为导体的内能（图12.1-2）。电流在这段电路中做的功 W等于这段电路产生的热量Q，即Q＝W＝UIt由欧姆定律U＝IR，可以得到热量Q 的表达式Q ＝I 2Rt即，电流通过导体产生的热量跟电流的二次方成正比，跟（p.85）电动势由电源中非静电力的特性决定，跟外电路无关。对于常用的干电池来说，电动势跟电池的体积无关。闭合电路欧姆定律及其能量分析导体中的电流I跟导体两端的电压U成正比，跟导体的电阻R成反比。这是我们在初中学过的部分电路欧姆定律（O…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：欧姆定律：I=U/R；同一导体R不随U、I改变（温度不变）。",
+    "能在题目情境中运用：电阻定律：R=ρL/S；L越长电阻越大，S越大电阻越小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某镍铬合金丝长0.50 m，横截面积为0.20 mm²，电阻率取1.0×10^-6 Ω·m。把它接在3.0 V电源两端，温度不变，求它的电阻和电流。",
+    "response_levels": {
+      "gap": "出现典型错误：由R=U/I可知，电压越大电阻越大。（原因：把计算式当成决定式，忽略了同一导体在温度不变时电阻不随电压、电流任意改变。）",
+      "partial": "能复述部分结论（如：欧姆定律：I=U/R；同一导体R不随U、I改变（温度不变）。），但步骤不完整或缺少依据与检查。",
+      "full": "R=2.5 Ω，I=1.2 A。；并能说明依据：换算：L=0.50 m，S=0.20 mm²=2.0×10^-7 m²。；检查：Ω·m×m÷m²=Ω；I R=1.2 A×2.5 Ω=3.0 V，与电源电压一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-f8ffa52a0937_01",
+        "pattern": "由R=U/I可知，电压越大电阻越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由R=U/I可知，电压越大电阻越大。",
+        "next_move": "用R=U/I求值时，U和I必须对应同一状态；判断电阻大小优先看R=ρL/S。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f8ffa52a0937_02",
+        "pattern": "导线拉长后长度变大，所以电阻只按长度倍数增大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：导线拉长后长度变大，所以电阻只按长度倍数增大。",
+        "next_move": "先写L′和S′的变化，再代入R=ρL/S；长度变为2倍、面积变为一半时，电阻变为4倍。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f8ffa52a0937_03",
+        "pattern": "电阻率大的导体电阻一定大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电阻率大的导体电阻一定大。",
+        "next_move": "只有L、S相同时才可直接用ρ比较；一般情况要代入R=ρL/S。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十一章 电路及其应用",
+      "section_title": "第十一章 电路及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.738,
+      "review": "mapped"
+    }
+  ]
+}

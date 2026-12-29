@@ -1,0 +1,171 @@
+{
+  "id": "physics-gap-012",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "气体、固体和液体",
+  "title": "实验：探究等温情况下一定质量气体压强与体积的关系",
+  "definition": "用注射器封闭一定质量空气，连接压强传感器，缓慢改变体积并记录压强，通过 p-1/V 图像检验玻意耳定律。",
+  "key_points": [
+    "必须保持气体质量和温度不变：封闭良好、推拉缓慢、手不握注射器筒。",
+    "压强由传感器读出，体积由注射器刻度读出（注意初始体积和连接管体积修正）。",
+    "作 p-1/V 图像，若为过原点的直线，说明 p 与 V 成反比。",
+    "误差来源：漏气、温度变化、摩擦、体积读数与传感器零点误差。"
+  ],
+  "prerequisites": [
+    "physics-s106"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_physics-gap-012_01",
+      "step": "组装与密封",
+      "detail": "把注射器与压强传感器连接，检查接口不漏气，记录初始体积和压强。",
+      "visual": "illustration"
+    },
+    {
+      "id": "step_physics-gap-012_02",
+      "step": "缓慢改变体积",
+      "detail": "缓慢推或拉活塞，每次改变一定体积，待压强稳定后记录多组 p、V 数据。",
+      "visual": "table"
+    },
+    {
+      "id": "step_physics-gap-012_03",
+      "step": "作图检验",
+      "detail": "计算 1/V，作 p-1/V 图像，观察是否为过原点直线，并求斜率。",
+      "visual": "plot"
+    },
+    {
+      "id": "step_physics-gap-012_04",
+      "step": "误差分析",
+      "detail": "讨论漏气、温度变化、连接管体积和摩擦对图像的影响。",
+      "visual": "flow"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_physics-gap-012_01",
+      "wrong": "快速推拉活塞，未等温度恢复就读数。",
+      "why": "压缩做功使气体温度升高，不满足等温条件。",
+      "fix": "缓慢推拉，待压强和温度稳定后再读数。"
+    },
+    {
+      "id": "mistake_physics-gap-012_02",
+      "wrong": "忘记注射器与传感器之间连接管的体积。",
+      "why": "把注射器刻度体积直接当成全部气体体积。",
+      "fix": "记录连接管体积并对体积作修正，或保持连接方式一致分析系统误差。"
+    }
+  ],
+  "hints_ladder": [
+    "实验要保证哪两个量不变？",
+    "推拉活塞为什么要慢？",
+    "p 与 V 成反比，怎样改坐标轴变成直线？"
+  ],
+  "example_problems": [
+    {
+      "id": "example_physics-gap-012_01",
+      "question": "某次实验测得体积 V=20 mL 时压强 p=100 kPa；缓慢压缩到 V=10 mL 时，若温度和质量不变，压强理论上为多少？",
+      "answer": "200 kPa。",
+      "steps": [
+        "等温、质量一定，玻意耳定律 p1V1=p2V2。",
+        "代入：100×20=p2×10，解得 p2=200 kPa。",
+        "体积减半，压强加倍，与 p∝1/V 一致。"
+      ],
+      "check": "pV=100×20=2000 kPa·mL；p2V2=200×10=2000 kPa·mL，乘积守恒。",
+      "variants": [
+        "若实际测得 p2=190 kPa，可能的原因是什么？（漏气或温度降低等）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "illustration",
+    "table",
+    "plot"
+  ],
+  "source": "自写讲义；依据普通高中物理选择性必修第三册“气体、固体和液体”探究实验；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能说明实验必须保持质量和温度不变",
+    "能记录多组 p、V 并作 p-1/V 图像检验反比关系",
+    "能分析漏气、温度变化和体积修正等误差"
+  ],
+  "diagnostic": {
+    "prompt": "某次实验测得体积 V=20 mL 时压强 p=100 kPa；缓慢压缩到 V=10 mL 时，若温度和质量不变，压强理论上为多少？",
+    "response_levels": {
+      "gap": "出现典型错误：快速推拉活塞，未等温度恢复就读数。（原因：压缩做功使气体温度升高，不满足等温条件。）",
+      "partial": "能复述部分结论（如：必须保持气体质量和温度不变：封闭良好、推拉缓慢、手不握注射器筒。），但步骤不完整或缺少依据与检查。",
+      "full": "200 kPa。；并能说明依据：等温、质量一定，玻意耳定律 p1V1=p2V2。；检查：pV=100×20=2000 kPa·mL；p2V2=200×10=2000 kPa·mL，乘积守恒。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-gap-012_01",
+        "pattern": "快速推拉活塞，未等温度恢复就读数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：快速推拉活塞，未等温度恢复就读数。",
+        "next_move": "缓慢推拉，待压强和温度稳定后再读数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-gap-012_02",
+        "pattern": "忘记注射器与传感器之间连接管的体积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：忘记注射器与传感器之间连接管的体积。",
+        "next_move": "记录连接管体积并对体积作修正，或保持连接方式一致分析系统误差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-s106",
+      "strength": "hard",
+      "reason": "实验验证的是玻意耳定律 pV=C（温度不变、质量一定）。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "实验验证的是玻意耳定律 pV=C（温度不变、质量一定）。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "等温",
+    "气体压强",
+    "气体体积",
+    "玻意耳定律",
+    "p-1/V",
+    "注射器",
+    "气体实验",
+    "质量温度不变"
+  ]
+}

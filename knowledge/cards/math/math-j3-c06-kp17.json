@@ -1,0 +1,217 @@
+{
+  "title": "角的和差：抓公共边，判内外，列和差式",
+  "definition": "角的和差是指当几个角共顶点、共边且按射线顺序拼接或叠合时，用整体角的度数等于各部分角度数的和，或剩余角的度数等于整体角与已知部分角的差来描述角的大小关系。",
+  "key_points": [
+    "共顶点、共边且不重叠拼接时，整体角等于各部分角之和。",
+    "大角包含小角时，剩余角等于大角减已知小角，方向不能反。",
+    "判断和差前先找公共边，再按射线顺序确定谁在谁内部。",
+    "同一个角的和差式可画图核对：各部分相加应回到整体。",
+    "结果应是非负角度，并与图中位置关系一致。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "找公共边",
+      "detail": "观察图中各角的顶点和边，圈出两个角共用的那条射线；公共边是把角拆开或拼合的关键。",
+      "visual": "labeled",
+      "id": "step_math-j3-c06-kp17_01"
+    },
+    {
+      "step": "判位置顺序",
+      "detail": "看三条射线谁在中间：中间射线把大角分成两个相邻小角；若小角在大角内部，则可用差。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp17_02"
+    },
+    {
+      "step": "写和式",
+      "detail": "当整体角由相邻两部分拼成时，整体=部分1+部分2；如OB在∠AOC内部，则∠AOC=∠AOB+∠BOC。",
+      "visual": "formula",
+      "id": "step_math-j3-c06-kp17_03"
+    },
+    {
+      "step": "写差式",
+      "detail": "当已知整体和其中一部分时，剩余部分=整体-已知部分；注意大角放在被减数位置。",
+      "visual": "formula",
+      "id": "step_math-j3-c06-kp17_04"
+    },
+    {
+      "step": "代入计算",
+      "detail": "把已知角的度数代入和差式，按先括号后加减的顺序计算，结果保留角度单位。",
+      "visual": "angle",
+      "id": "step_math-j3-c06-kp17_05"
+    },
+    {
+      "step": "回验位置",
+      "detail": "用各部分之和是否等于整体、剩余角是否非负来检查，并看结果是否符合射线顺序。",
+      "visual": "table",
+      "id": "step_math-j3-c06-kp17_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两个角就相加，没注意它们不共边或方向相反。",
+      "why": "忽略公共边与射线顺序，把非相邻角当成拼接部分。",
+      "fix": "先圈公共边，再判断两个小角是否正好拼成整体。",
+      "id": "mistake_math-j3-c06-kp17_01"
+    },
+    {
+      "wrong": "列差式时写成∠AOC=∠BOC-∠AOB，算出负数。",
+      "why": "被减数与减数颠倒，没有让大角减去内部小角。",
+      "fix": "先定位大角作为整体，再减去已知的内部小角。",
+      "id": "mistake_math-j3-c06-kp17_02"
+    },
+    {
+      "wrong": "计算结果不写“°”，把角度和线段长度混在一起。",
+      "why": "角的度数是角度单位，不是长度单位。",
+      "fix": "答案与过程都带单位“°”，并只对角作和差。",
+      "id": "mistake_math-j3-c06-kp17_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找两个角的公共边，并观察三条射线中哪一条在中间。",
+    "整体由两部分拼成用加法；已知整体求剩余用减法，别把被减数写反。",
+    "把已知度数代入和差式后，用“各部分相加等于整体”或“整体减部分等于剩余”回验。"
+  ],
+  "example_problems": [
+    {
+      "question": "如图，射线OB在∠AOC内部，∠AOB=70°，∠BOC=25°，求∠AOC。",
+      "answer": "95°",
+      "steps": [
+        "OB在∠AOC内部，∠AOC由∠AOB和∠BOC拼接而成。",
+        "∠AOC=∠AOB+∠BOC。",
+        "代入：∠AOC=70°+25°=95°。"
+      ],
+      "check": "验算：∠AOC-∠AOB=95°-70°=25°=∠BOC。",
+      "variants": [
+        "射线OB在∠AOC内部，∠AOB=48°，∠BOC=32°，求∠AOC。（答案：80°）"
+      ],
+      "id": "example_math-j3-c06-kp17_01"
+    },
+    {
+      "question": "射线OC在∠AOB内部，∠AOB=110°，∠AOC=42°，求∠BOC。",
+      "answer": "68°",
+      "steps": [
+        "OC在∠AOB内部，∠BOC是整体∠AOB去掉∠AOC后剩下的角。",
+        "∠BOC=∠AOB-∠AOC。",
+        "代入：∠BOC=110°-42°=68°。"
+      ],
+      "check": "验算：∠AOC+∠BOC=42°+68°=110°=∠AOB。",
+      "variants": [
+        "射线OC在∠AOB内部，∠AOB=125°，∠AOC=57°，求∠BOC。（答案：68°）"
+      ],
+      "id": "example_math-j3-c06-kp17_02"
+    },
+    {
+      "question": "射线OC在∠AOB内部，∠AOB=90°，且∠BOC=2∠AOC，求∠AOC和∠BOC。",
+      "answer": "∠AOC=30°，∠BOC=60°",
+      "steps": [
+        "设∠AOC=x，则∠BOC=2x。",
+        "OC在∠AOB内部，所以x+2x=90°。",
+        "合并同类项：3x=90°，化系数得x=30°。",
+        "∠BOC=2×30°=60°。"
+      ],
+      "check": "验算：30°+60°=90°，且60°=2×30°，符合∠BOC=2∠AOC。",
+      "variants": [
+        "射线OC在∠AOB内部，∠AOB=120°，且∠BOC=3∠AOC，求∠AOC。（答案：30°）"
+      ],
+      "id": "example_math-j3-c06-kp17_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）图形与几何领域“角”的相关要求、人教版七年级上册第四章几何图形初步",
+  "id": "math-j3-c06-kp17",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "几何图形初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 21:33",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：共顶点、共边且不重叠拼接时，整体角等于各部分角之和。",
+    "能在题目情境中运用：大角包含小角时，剩余角等于大角减已知小角，方向不能反。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "如图，射线OB在∠AOC内部，∠AOB=70°，∠BOC=25°，求∠AOC。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两个角就相加，没注意它们不共边或方向相反。（原因：忽略公共边与射线顺序，把非相邻角当成拼接部分。）",
+      "partial": "能复述部分结论（如：共顶点、共边且不重叠拼接时，整体角等于各部分角之和。），但步骤不完整或缺少依据与检查。",
+      "full": "95°；并能说明依据：OB在∠AOC内部，∠AOC由∠AOB和∠BOC拼接而成。；检查：验算：∠AOC-∠AOB=95°-70°=25°=∠BOC。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c06-kp17_01",
+        "pattern": "看到两个角就相加，没注意它们不共边或方向相反。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个角就相加，没注意它们不共边或方向相反。",
+        "next_move": "先圈公共边，再判断两个小角是否正好拼成整体。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp17_02",
+        "pattern": "列差式时写成∠AOC=∠BOC-∠AOB，算出负数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列差式时写成∠AOC=∠BOC-∠AOB，算出负数。",
+        "next_move": "先定位大角作为整体，再减去已知的内部小角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp17_03",
+        "pattern": "计算结果不写“°”，把角度和线段长度混在一起。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算结果不写“°”，把角度和线段长度混在一起。",
+        "next_move": "答案与过程都带单位“°”，并只对角作和差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.3",
+      "page": 139,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第四章 几何图形初步",
+      "section_title": "４．３角",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.93,
+      "review": "mapped"
+    }
+  ]
+}

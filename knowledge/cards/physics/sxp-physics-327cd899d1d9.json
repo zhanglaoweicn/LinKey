@@ -1,0 +1,213 @@
+{
+  "title": "能量子、光子与原子能级初步：用能级差追踪光子",
+  "definition": "能量子强调电磁辐射的能量按频率分成一份份；光子是光的一份能量，原子只能在分立能级间跃迁，吸收或放出能量等于能级差的光子。",
+  "key_points": [
+    "光子能量 E=hν，h=6.63×10^-34 J·s，ν用Hz。",
+    "原子能量只能取分立值，这些允许值叫能级。",
+    "高到低跃迁放光，光子能量等于两能级之差。",
+    "低到高跃迁需吸能，单光子能量要匹配能级差。",
+    "解题先统一单位：频率用Hz，能量用J。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从颜色差异追问能量差异",
+      "detail": "先展示红光、紫光两束平行光的示意：颜色不同反映频率不同。追问：一束光的能量会不会只能一份一份出现？本步只建立问题意识，不下结论。",
+      "visual": "ray",
+      "id": "step_sxp-physics-327cd899d1d9_01"
+    },
+    {
+      "step": "建立能量子与光子模型",
+      "detail": "用台阶图替代连续斜坡：频率为ν的光，每份能量随ν增大而增大，写成E=hν。这里的E指一个光子的能量，不是整束光总能量。",
+      "visual": "bars",
+      "id": "step_sxp-physics-327cd899d1d9_02"
+    },
+    {
+      "step": "区分光束与单个光子",
+      "detail": "光束可看成许多光子沿传播方向前进；频率决定单个光子的能量，光子数多少影响总能量。提醒：光很强通常表示光子数多，不等于每个光子能量更大。",
+      "visual": "ray",
+      "id": "step_sxp-physics-327cd899d1d9_03"
+    },
+    {
+      "step": "认识原子能级",
+      "detail": "把原子能量画成楼梯：原子只能处在某些能量值上，不能停在任意高度。最低能级最稳定；受激后到较高能级，状态通常不稳定。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-327cd899d1d9_04"
+    },
+    {
+      "step": "用能级差连接光子",
+      "detail": "画两条能级线并标ΔE。高到低时放出光子，低到高时吸收光子；若只涉及一个光子，满足hν=|E高-E低|。能差越大，光子频率越高。",
+      "visual": "flow",
+      "id": "step_sxp-physics-327cd899d1d9_05"
+    },
+    {
+      "step": "形成计算流程",
+      "detail": "解题按四步走：判跃迁方向，定高低能级；算ΔE；把频率换成Hz、能量换成J；最后用E=hν或ν=ΔE/h求量并核对单位。",
+      "visual": "flow",
+      "id": "step_sxp-physics-327cd899d1d9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把光子能量写成 E=h/ν。",
+      "why": "把频率和周期混淆了；本模型强调频率越高，单个光子能量越大。",
+      "fix": "记住 E=hν；若已知周期T，先由ν=1/T换成频率。",
+      "id": "mistake_sxp-physics-327cd899d1d9_01"
+    },
+    {
+      "wrong": "跃迁时把两个能级能量相加当作光子能量。",
+      "why": "交换能量来自能级改变，只看前后相差多少。",
+      "fix": "画能级图，标出高低，取ΔE=E高-E低。",
+      "id": "mistake_sxp-physics-327cd899d1d9_02"
+    },
+    {
+      "wrong": "看到MHz或nm就直接代入E=hν。",
+      "why": "公式中的ν用Hz；若给波长还要先用c=λν换算，且λ用m。",
+      "fix": "先统一到SI单位，再代入h=6.63×10^-34 J·s。",
+      "id": "mistake_sxp-physics-327cd899d1d9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先辨认题目给的是频率、波长，还是两个能级。",
+    "方法：光子题抓E=hν；能级题抓ΔE=E高-E低和吸放方向。",
+    "关键步：先统一单位，再画能级差；只用一个光子完成跃迁时，把hν和能级差相等列式。"
+  ],
+  "example_problems": [
+    {
+      "question": "某单色光频率为6.0×10^14 Hz，取h=6.63×10^-34 J·s，求这一个光子的能量。",
+      "answer": "E≈4.0×10^-19 J。",
+      "steps": [
+        "已知ν=6.0×10^14 Hz，已是国际单位。",
+        "代入E=hν=6.63×10^-34×6.0×10^14 J。",
+        "系数6.63×6.0=39.78，指数为10^-20，得3.978×10^-19 J，约为4.0×10^-19 J。"
+      ],
+      "check": "单位核对：J·s×Hz=J·s×s^-1=J；数量级核对：可见光单个光子能量约10^-19 J，结果合理。",
+      "variants": [
+        "频率为3.0×10^14 Hz的光子能量是多少？（约2.0×10^-19 J）",
+        "若某光子能量为6.63×10^-19 J，它的频率是多少？（1.0×10^15 Hz）"
+      ],
+      "id": "example_sxp-physics-327cd899d1d9_01"
+    },
+    {
+      "question": "某原子有两个能级，高能级E高=5.0×10^-19 J，低能级E低=2.0×10^-19 J。原子从高能级跃迁到低能级，求放出光子的能量和频率；h=6.63×10^-34 J·s。",
+      "answer": "光子能量为3.0×10^-19 J，频率约为4.5×10^14 Hz。",
+      "steps": [
+        "跃迁方向为高到低，所以是放出光子。",
+        "能级差ΔE=E高-E低=(5.0-2.0)×10^-19 J=3.0×10^-19 J。",
+        "由hν=ΔE得ν=(3.0×10^-19)/(6.63×10^-34) Hz≈4.52×10^14 Hz。"
+      ],
+      "check": "能量核对：6.63×10^-34×4.52×10^14≈3.0×10^-19 J；符号核对：高到低取正的能量差，频率为正。",
+      "variants": [
+        "若原子从该低能级跃迁到该高能级，需要吸收多少能量？（3.0×10^-19 J）",
+        "若高能级改为4.0×10^-19 J、低能级仍为2.0×10^-19 J，高到低放出的光子频率约是多少？（3.0×10^14 Hz）"
+      ],
+      "id": "example_sxp-physics-327cd899d1d9_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "ray",
+    "bars",
+    "labeled"
+  ],
+  "source": "自写讲义；依据能量量子化与原子能级初步相关条目、普通高中教科书·物理必修第三册·第十三章 电磁感应与电磁波初步",
+  "id": "sxp-physics-327cd899d1d9",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十三章 电磁感应与电磁波初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:00:58",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十三章 电磁感应与电磁波初步",
+        "section_id": "pep_physics_bx3:5.1",
+        "section_title": "第十三章 电磁感应与电磁波初步",
+        "pages": [
+          108,
+          143
+        ],
+        "score": 2.873,
+        "quote": "也就是说，光本身就是由一个个不可分割的能量子组成的，频率为ν的光的能量子为hν，h为普朗克常量。这些能量子后来被叫作光子（photon）。能级微观世界中能量取分立值的观念也适用于原子系统，原子的能量是量子化的。这些量子化的能量值叫作能级（energy level）。（p.131）通常情况下，原子处于能量最低的状态，这是最稳定的。气体放电管中的原子受到高速运动的电子的撞击，有可能跃迁到较高的能量状态。这些状态的原子是不稳定的，会自发地向能量较低的能级跃迁，放出光子。原子从高能态向低能态跃迁时放出的光子的能量，等于前后…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：光子能量 E=hν，h=6.63×10^-34 J·s，ν用Hz。",
+    "能在题目情境中运用：原子能量只能取分立值，这些允许值叫能级。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某单色光频率为6.0×10^14 Hz，取h=6.63×10^-34 J·s，求这一个光子的能量。",
+    "response_levels": {
+      "gap": "出现典型错误：把光子能量写成 E=h/ν。（原因：把频率和周期混淆了；本模型强调频率越高，单个光子能量越大。）",
+      "partial": "能复述部分结论（如：光子能量 E=hν，h=6.63×10^-34 J·s，ν用Hz。），但步骤不完整或缺少依据与检查。",
+      "full": "E≈4.0×10^-19 J。；并能说明依据：已知ν=6.0×10^14 Hz，已是国际单位。；检查：单位核对：J·s×Hz=J·s×s^-1=J；数量级核对：可见光单个光子能量约10^-19 J，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-327cd899d1d9_01",
+        "pattern": "把光子能量写成 E=h/ν。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把光子能量写成 E=h/ν。",
+        "next_move": "记住 E=hν；若已知周期T，先由ν=1/T换成频率。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-327cd899d1d9_02",
+        "pattern": "跃迁时把两个能级能量相加当作光子能量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：跃迁时把两个能级能量相加当作光子能量。",
+        "next_move": "画能级图，标出高低，取ΔE=E高-E低。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-327cd899d1d9_03",
+        "pattern": "看到MHz或nm就直接代入E=hν。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到MHz或nm就直接代入E=hν。",
+        "next_move": "先统一到SI单位，再代入h=6.63×10^-34 J·s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:5.1",
+      "page": 108,
+      "quote": "原子从高能态向低能态跃迁时放出的光子的能量，等于前后两个能级之差。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.348
+    }
+  ]
+}

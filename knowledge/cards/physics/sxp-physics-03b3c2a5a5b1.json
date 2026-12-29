@@ -1,0 +1,212 @@
+{
+  "title": "理想气体状态方程：锁定质量后联立两状态",
+  "definition": "一定质量理想气体在任一平衡态的 p、V、T 满足 pV/T 不变，因此两状态可用 p₁V₁/T₁=p₂V₂/T₂ 互求，T 必须取热力学温度。",
+  "key_points": [
+    "对象限定：一定质量、同种理想气体，状态变化前后都处于平衡态。",
+    "三个状态量：p 用 Pa，V 用 m³，T 用 K，不能把 ℃ 直接代入。",
+    "核心关系：pV/T=常量；等温、等压、等容只是其中一个量不变的特例。",
+    "解题顺序：定对象、列两态、换单位、建方程、代值检查。",
+    "压强确定：活塞题先受力平衡，气体压强不是总等于大气压。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别研究对象与状态",
+      "detail": "只研究同一份被封闭气体；在草稿上标出状态1、状态2的 p、V、T，确认质量不变、没有漏气，且每一状态可作为平衡态处理。",
+      "visual": "flow",
+      "id": "step_sxp-physics-03b3c2a5a5b1_01"
+    },
+    {
+      "step": "用受力图确定压强",
+      "detail": "遇到活塞、气缸类问题，先画活塞受力：内外气体压力、重力、支持或拉力等。静止或缓慢运动时合力为零，再求封闭气体压强。",
+      "visual": "forces",
+      "id": "step_sxp-physics-03b3c2a5a5b1_02"
+    },
+    {
+      "step": "统一单位再列式",
+      "detail": "把压强换成 Pa，体积换成 m³，温度换成 K；若题中给摄氏温度，用 T=t+273 K。单位统一后再代入状态方程。",
+      "visual": "table",
+      "id": "step_sxp-physics-03b3c2a5a5b1_03"
+    },
+    {
+      "step": "从三个特例过渡到通式",
+      "detail": "先回忆等温、等压、等容中保持不动的量，再把三个量同时放入一个比值：pV/T；两个平衡状态之间该比值相同。",
+      "visual": "formula",
+      "id": "step_sxp-physics-03b3c2a5a5b1_04"
+    },
+    {
+      "step": "按流程计算未知量",
+      "detail": "写出 p₁V₁/T₁=p₂V₂/T₂，先做符号变形求出未知量表达式，再代数；能约去的相同单位先约去，减少计算错误。",
+      "visual": "flow",
+      "id": "step_sxp-physics-03b3c2a5a5b1_05"
+    },
+    {
+      "step": "回代检查物理合理性",
+      "detail": "检查量纲和趋势：升温若容积不变则压强增大；容积增大很多时压强可能下降。结果数量级要与题设相符。",
+      "visual": "chart",
+      "id": "step_sxp-physics-03b3c2a5a5b1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 27 ℃ 直接写成 T=27 K 代入 pV/T=常量。",
+      "why": "摄氏温标有平移零点，气体定律要求用热力学温度。",
+      "fix": "先写 T=t+273 K，再代入；题中若给 K 就不加。",
+      "id": "mistake_sxp-physics-03b3c2a5a5b1_01"
+    },
+    {
+      "wrong": "只看到活塞上方是大气，就把封闭气体压强写成 p₀。",
+      "why": "活塞重力或外加力会改变平衡压强，不能只看外界大气。",
+      "fix": "画受力图，用合力为零求 p；无摩擦缓慢移动时前后压强可相同。",
+      "id": "mistake_sxp-physics-03b3c2a5a5b1_02"
+    },
+    {
+      "wrong": "体积用 L、压强用 kPa 直接混算。",
+      "why": "公式中的常量与单位体系相关，混用会差 10 的幂次。",
+      "fix": "先换为 Pa、m³、K 后再代入；计算中保留科学记数法。",
+      "id": "mistake_sxp-physics-03b3c2a5a5b1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定同一份气体，判断两个状态是否平衡、质量是否不变。",
+    "方法：画状态表列出 p、V、T，涉及活塞时补画受力图，再统一换成国际单位。",
+    "关键步：用 pV/T 在两状态相等，先化简未知量，再检查温度是否用 K。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：一定质量理想气体从状态1变到状态2，p₁=1.2×10⁵ Pa，V₁=2.0 L，t₁=27 ℃；末态 V₂=3.0 L，t₂=127 ℃。求末态压强 p₂。",
+      "answer": "p₂≈1.07×10⁵ Pa。",
+      "steps": [
+        "换单位：V₁=2.0×10⁻³ m³，V₂=3.0×10⁻³ m³，T₁=27+273=300 K，T₂=127+273=400 K。",
+        "同一份气体两状态：p₁V₁/T₁=p₂V₂/T₂，得 p₂=p₁V₁T₂/(T₁V₂)。",
+        "代入：p₂=1.2×10⁵×2.0×10⁻³×400÷(300×3.0×10⁻³)=1.07×10⁵ Pa。"
+      ],
+      "check": "量纲为 Pa×m³×K÷(K×m³)=Pa；体积变为1.5倍、温度变为4/3倍，压强变为原来的8/9，符合趋势。",
+      "variants": [
+        "变式：若末态压强改为1.6×10⁵ Pa，V₂仍为3.0 L，其余不变，求末态温度。（600 K，约327 ℃）"
+      ],
+      "id": "example_sxp-physics-03b3c2a5a5b1_01"
+    },
+    {
+      "question": "自编：气缸内封闭一定质量理想气体，活塞可无摩擦移动，横截面积 S=20 cm²，质量 m=4.0 kg，外界大气压 p₀=1.0×10⁵ Pa，g=10 N/kg。初态气柱长 l₁=10 cm，t₁=27 ℃；缓慢加热到 t₂=87 ℃，求气柱长 l₂。",
+      "answer": "l₂=12 cm。",
+      "steps": [
+        "换单位：S=20 cm²=2.0×10⁻³ m²，l₁=0.10 m，T₁=300 K，T₂=360 K。",
+        "活塞受力平衡：pS=p₀S+mg，所以 p=p₀+mg/S=1.0×10⁵+(4.0×10)/(2.0×10⁻³)=1.2×10⁵ Pa。",
+        "初末外压和活塞重力不变，故封闭气体压强保持 p=1.2×10⁵ Pa；V=Sl，代入 p₁V₁/T₁=p₂V₂/T₂，S 与 p 约去，l₂=l₁T₂/T₁。",
+        "代入：l₂=0.10×360/300=0.12 m=12 cm。"
+      ],
+      "check": "V₁=2.0×10⁻⁴ m³，V₂=2.4×10⁻⁴ m³；pV/T 初末均为0.08 J/K，量纲一致，升温后气柱变长。",
+      "variants": [
+        "变式：保持27 ℃，在活塞上再加2.0 kg砝码，g=10 N/kg，求气柱长。（约9.2 cm）"
+      ],
+      "id": "example_sxp-physics-03b3c2a5a5b1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据气体实验定律与理想气体状态方程、普通高中教科书·物理选择性必修第三册第二章 气体、固体和液体",
+  "id": "sxp-physics-03b3c2a5a5b1",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "第十一章 气体、液体和固体 · 第三节 气体的等容变化和等压变化",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:23:03",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb3",
+        "book_title": "普通高中教科书·物理选择性必修第三册",
+        "chapter_title": "第二章 气体、固体和液体",
+        "section_id": "pep_physics_xb3:2.1",
+        "section_title": "第二章 气体、固体和液体",
+        "pages": [
+          23,
+          49
+        ],
+        "score": 1.94,
+        "quote": "图2.3-1 压强不变时体积与温度的关系 不变的情况下，其体积V 与热力学温度T 成正比，即V ＝CT （1）其中C 是常量。或者V1 V2 ＝T1 T2其中V1、T1 和V2、T2分别表示气体在不同状态下的体积和热力学温度。（1）式反映了一定质量的某种气体的等压变（p.31）很小。拓展学习理想气体的状态方程描述一定质量的某种理想气体状态的参量有三个，即压强p、体积V和温度T。等温、等压和等容三个气体实验定律都是研究当一个参量不变时另外两个参量的关系问题。进一步的研究结果表明，一定质量的某种理想气体，在从某一状态变…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：对象限定：一定质量、同种理想气体，状态变化前后都处于平衡态。",
+    "能在题目情境中运用：三个状态量：p 用 Pa，V 用 m³，T 用 K，不能把 ℃ 直接代入。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：一定质量理想气体从状态1变到状态2，p₁=1.2×10⁵ Pa，V₁=2.0 L，t₁=27 ℃；末态 V₂=3.0 L，t₂=127 ℃。求末态压强 p₂。",
+    "response_levels": {
+      "gap": "出现典型错误：把 27 ℃ 直接写成 T=27 K 代入 pV/T=常量。（原因：摄氏温标有平移零点，气体定律要求用热力学温度。）",
+      "partial": "能复述部分结论（如：对象限定：一定质量、同种理想气体，状态变化前后都处于平衡态。），但步骤不完整或缺少依据与检查。",
+      "full": "p₂≈1.07×10⁵ Pa。；并能说明依据：换单位：V₁=2.0×10⁻³ m³，V₂=3.0×10⁻³ m³，T₁=27+273=300 K，T₂=127+273=400 K。；检查：量纲为 Pa×m³×K÷(K×m³)=Pa；体积变为1.5倍、温度变为4/3倍，压强变为原来的8/9，符合趋势。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-03b3c2a5a5b1_01",
+        "pattern": "把 27 ℃ 直接写成 T=27 K 代入 pV/T=常量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 27 ℃ 直接写成 T=27 K 代入 pV/T=常量。",
+        "next_move": "先写 T=t+273 K，再代入；题中若给 K 就不加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-03b3c2a5a5b1_02",
+        "pattern": "只看到活塞上方是大气，就把封闭气体压强写成 p₀。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看到活塞上方是大气，就把封闭气体压强写成 p₀。",
+        "next_move": "画受力图，用合力为零求 p；无摩擦缓慢移动时前后压强可相同。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-03b3c2a5a5b1_03",
+        "pattern": "体积用 L、压强用 kPa 直接混算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：体积用 L、压强用 kPa 直接混算。",
+        "next_move": "先换为 Pa、m³、K 后再代入；计算中保留科学记数法。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:2.1",
+      "page": 23,
+      "quote": "或者V1 V2 ＝T1 T2其中V1、T1 和V2、T2分别表示气体在不同状态下的体积和热力学温度。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.311
+    }
+  ]
+}

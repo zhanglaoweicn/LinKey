@@ -1,0 +1,225 @@
+{
+  "title": "集合包含与相等的判定：双向验证元素归属",
+  "definition": "判断集合关系时，先看A的元素是否都在B中，再看B的元素是否都在A中；只有A到B成立说明A包含于B，两向都成立说明A与B相等。",
+  "key_points": [
+    "包含看方向：A⊆B要求A中每个元素都能在B中找到。",
+    "相等靠两向：A⊆B且B⊆A同时成立，才可写A=B。",
+    "否定包含只需反例：找一个属于前者却不属于后者的元素。",
+    "化简先行：描述法给集合时，先解条件、列元素，再逐项核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读清集合对象",
+      "detail": "先读清集合记号：元素属于哪个范围、描述条件是什么。若集合由方程或不等式给出，先化简条件，把元素列清楚，再进入关系判断。",
+      "visual": "formula",
+      "id": "step_sxp-math-9fc16a4c6504_01"
+    },
+    {
+      "step": "验证前一方向",
+      "detail": "证明A⊆B时，按“任取x∈A”的思路检查x是否满足B的条件；只要找到一个x∈A但x∉B，这个包含方向就被否定。",
+      "visual": "flow",
+      "id": "step_sxp-math-9fc16a4c6504_02"
+    },
+    {
+      "step": "验证后一方向",
+      "detail": "证明B⊆A时反向重复，不能沿用上一步结论。两个方向都成功，才能把关系推进到相等；任意一方向失败，只能得到其他关系或不能比较包含。",
+      "visual": "flow",
+      "id": "step_sxp-math-9fc16a4c6504_03"
+    },
+    {
+      "step": "规范书写结论",
+      "detail": "写结论时先写方向再写符号：A⊆B、B⊆A、A=B。若A⊆B且B中有元素不在A，可写A是B的真子集。",
+      "visual": "formula",
+      "id": "step_sxp-math-9fc16a4c6504_04"
+    },
+    {
+      "step": "图形复核",
+      "detail": "用集合图复核：两集合区域完全重合才相等；一个区域在另一个区域内且有空余，才是真包含。最后检查有没有漏元素或多列元素。",
+      "visual": "venn",
+      "id": "step_sxp-math-9fc16a4c6504_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到A里有两个元素在B中，就写A⊆B。",
+      "why": "包含要求A中每个元素都在B中，部分重合不够。",
+      "fix": "逐个检查A的元素；只要一个元素不在B中，就改判不包含。",
+      "id": "mistake_sxp-math-9fc16a4c6504_01"
+    },
+    {
+      "wrong": "证出A⊆B后直接写A=B。",
+      "why": "相等还要求B⊆A，单向包含可能只是真子集。",
+      "fix": "补做反向验证；若找到B中不在A的元素，就写不相等。",
+      "id": "mistake_sxp-math-9fc16a4c6504_02"
+    },
+    {
+      "wrong": "把{x|x²=x}只写成{1}。",
+      "why": "漏掉满足条件的0，集合元素不完整。",
+      "fix": "先移项并合并得x²-x=0，再因式分解得x(x-1)=0，最后列{0,1}。",
+      "id": "mistake_sxp-math-9fc16a4c6504_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看方向：题目要求判断谁包含谁，就分别列出从左集合到右集合、从右集合到左集合两条检查线。",
+    "再化简集合：描述法里的方程先移项、合并、化系数，必要时分解；不等式条件要盯住整数范围和端点。",
+    "最后逐项核对：对每条检查线做任取元素归属判断；若某条线失败，马上找具体元素作反例。"
+  ],
+  "example_problems": [
+    {
+      "question": "设A={x∈R|x²=x}，B={0,1}。判断A与B的包含关系和相等关系，并说明理由。",
+      "answer": "A⊆B且B⊆A，因此A=B。",
+      "steps": [
+        "对方程x²=x移项并合并，得x²-x=0。",
+        "把左边因式分解，得x(x-1)=0。",
+        "由乘积为0得x=0或x=1，所以A={0,1}。",
+        "B={0,1}，逐项核对：A中的0、1都在B中，B中的0、1也都在A中，所以A⊆B且B⊆A。",
+        "两向包含同时成立，因此A=B。"
+      ],
+      "check": "把x=0、1代回x²=x均成立；列举结果A={0,1}与B完全一致，没有漏元素或多元素。",
+      "variants": [
+        "若B={1}，则B是A的真子集。（B⊊A）",
+        "若B={0,1,2}，则A是B的真子集。（A⊊B）"
+      ],
+      "id": "example_sxp-math-9fc16a4c6504_01"
+    },
+    {
+      "question": "设A={x∈Z|-2≤x<2}，B={-2,-1,0,1}，C={-1,0,1}。判断A与B、C与A的关系。",
+      "answer": "A=B；C是A的真子集。",
+      "steps": [
+        "A要求x为整数且-2≤x<2，所以可列出x=-2,-1,0,1，即A={-2,-1,0,1}。",
+        "A与B逐项对照：四个元素完全相同，故A⊆B且B⊆A，所以A=B。",
+        "C与A对照：C中的-1、0、1都在A中，故C⊆A；但-2∈A且-2∉C，故C≠A。",
+        "因为C⊆A且A中还有C没有的元素，所以C是A的真子集。"
+      ],
+      "check": "端点核对：-2满足且在A中，2不满足且不在A中；B与A一致，C少了-2。",
+      "variants": [
+        "把A改为{x∈Z|-1≤x<2}，则A={-1,0,1}=C。（A=C）",
+        "把C改为{-2,-1,0,1,2}，则A是C的真子集。（A⊊C）"
+      ],
+      "id": "example_sxp-math-9fc16a4c6504_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "venn"
+  ],
+  "source": "自写讲义；依据集合的概念与表示、普通高中数学必修第一册第一章集合与常用逻辑用语",
+  "id": "sxp-math-9fc16a4c6504",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:00:34",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.1",
+        "section_title": "1.1 集合的概念",
+        "pages": [
+          9,
+          13
+        ],
+        "score": 2.517,
+        "quote": "一个给定集合中的元素是互不相同的。也就是说，集合中的元素是不重复出现的。只要构成两个集合的元素是一样的，我们就称这两个集合是相等的.我们通常用大写拉丁字母 A, B, C, …表示集合，用小写拉丁字母 a, b, c, …表示集合中的元素.（p.9）像这样把集合的所有元素一一列举出来，并用花括号“{ }”括起来表示集合的方法叫做列举法.例 1 用列举法表示下列集合:(1) 小于 10 的所有自然数组成的集合;(2) 方程  $ x^{2}=x $  的所有实数根组成的集合.解：（1）设小于10的所有自然数组成的集合…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.2",
+        "section_title": "1.2 集合间的基本关系",
+        "pages": [
+          14,
+          16
+        ],
+        "score": 2.448,
+        "quote": "在（3）中，由于“两条边相等的三角形”是等腰三角形，因此，集合 $E$ ， $F$ 都是由所有等腰三角形组成的集合.即集合 $E$ 中任何一个元素都是集合 $F$ 中的元素，同时，集合 $F$ 中任何一个元素也都是集合 $E$ 中的元素.这样，集合$E$ 的元素与集合 $F$ 的元素是一样的.（p.14）一般地，如果集合 A 的任何一个元素都是集合 B 的元素，同时集合 B 的任何一个元素都是集合 A 的元素，那么集合 A 与集合 B 相等，记作 A = B。图1.2-1请你举出几个具有包含关系、相等关系的集合实例…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：包含看方向：A⊆B要求A中每个元素都能在B中找到。",
+    "能在题目情境中运用：相等靠两向：A⊆B且B⊆A同时成立，才可写A=B。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设A={x∈R|x²=x}，B={0,1}。判断A与B的包含关系和相等关系，并说明理由。",
+    "response_levels": {
+      "gap": "出现典型错误：看到A里有两个元素在B中，就写A⊆B。（原因：包含要求A中每个元素都在B中，部分重合不够。）",
+      "partial": "能复述部分结论（如：包含看方向：A⊆B要求A中每个元素都能在B中找到。），但步骤不完整或缺少依据与检查。",
+      "full": "A⊆B且B⊆A，因此A=B。；并能说明依据：对方程x²=x移项并合并，得x²-x=0。；检查：把x=0、1代回x²=x均成立；列举结果A={0,1}与B完全一致，没有漏元素或多元素。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9fc16a4c6504_01",
+        "pattern": "看到A里有两个元素在B中，就写A⊆B。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到A里有两个元素在B中，就写A⊆B。",
+        "next_move": "逐个检查A的元素；只要一个元素不在B中，就改判不包含。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9fc16a4c6504_02",
+        "pattern": "证出A⊆B后直接写A=B。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证出A⊆B后直接写A=B。",
+        "next_move": "补做反向验证；若找到B中不在A的元素，就写不相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9fc16a4c6504_03",
+        "pattern": "把{x|x²=x}只写成{1}。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把{x|x²=x}只写成{1}。",
+        "next_move": "先移项并合并得x²-x=0，再因式分解得x(x-1)=0，最后列{0,1}。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.1",
+      "page": 9,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.1 集合的概念",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.517,
+      "review": "mapped"
+    }
+  ]
+}

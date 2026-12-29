@@ -1,0 +1,189 @@
+{
+  "title": "比例中项与黄金分割：设元列比例求线段",
+  "definition": "比例中项指正数b满足a:b=b:c（即b²=ac）；黄金分割指较长段与全长之比等于较短段与较长段之比，其比约为0.618。",
+  "key_points": [
+    "比例中项：a:b=b:c，所以b²=ac，线段取正值。",
+    "黄金分割：长段/全长=短段/长段，长段/全长≈0.618。",
+    "一条线段有两个对称黄金分割点，先指定长段再算。",
+    "设元时先判断长段、短段，再用比例式列方程。",
+    "结果要检验长度为正、长短关系及比例是否成立。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察线段分段",
+      "detail": "出示一条线段和内部一点，让学生标出全长、较长段、较短段，感知“分成怎样两段”是本节问题的起点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ae718df52a59_01"
+    },
+    {
+      "step": "建立比例中项模型",
+      "detail": "若a、b、c为正数且a:b=b:c，交叉相乘得b²=ac，b叫a、c的比例中项；线段长只取正值。",
+      "visual": "formula",
+      "id": "step_sxp-math-ae718df52a59_02"
+    },
+    {
+      "step": "建立黄金分割模型",
+      "detail": "设AB=a，AP为较长段x，则PB=a-x。黄金分割满足AP/AB=PB/AP，即x/a=(a-x)/x。",
+      "visual": "formula",
+      "id": "step_sxp-math-ae718df52a59_03"
+    },
+    {
+      "step": "归纳解题流程",
+      "detail": "解题按“定段—设元—列比例—去分母—解方程—检验”推进，流程化能减少长短段颠倒和漏根。",
+      "visual": "flow",
+      "id": "step_sxp-math-ae718df52a59_04"
+    },
+    {
+      "step": "规范解方程",
+      "detail": "解方程时先移项、合并、化系数，再求根；最后用线段为正、长段大于短段筛掉不合题意的根。",
+      "visual": "formula",
+      "id": "step_sxp-math-ae718df52a59_05"
+    },
+    {
+      "step": "变式巩固",
+      "detail": "用两组口算变式巩固：一组求比例中项，一组求黄金长段；要求口头说出所依据的比例式。",
+      "visual": "table",
+      "id": "step_sxp-math-ae718df52a59_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到a:b=b:c，就把b写成(a+c)/2。",
+      "why": "把比例中项误当成算术平均数。",
+      "fix": "交叉相乘得b²=ac，线段长取正平方根。",
+      "id": "mistake_sxp-math-ae718df52a59_01"
+    },
+    {
+      "wrong": "黄金分割时把短段与全长之比写成0.618。",
+      "why": "没有先分清长段和短段。",
+      "fix": "先标记长段，较长段/全长≈0.618，较短段/全长≈0.382。",
+      "id": "mistake_sxp-math-ae718df52a59_02"
+    },
+    {
+      "wrong": "解得x²=36后写x=±6作为两条线段长。",
+      "why": "忽略线段长度不能为负。",
+      "fix": "先由实际意义舍去负值，只取x=6。",
+      "id": "mistake_sxp-math-ae718df52a59_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找出全长、较长段、较短段，判断题目求的是比例中项还是黄金分割。",
+    "方法：比例中项用a:b=b:c；黄金分割先把长段设为x，再按长段/全长=短段/长段列式。",
+    "关键步：列式后先交叉相乘，再移项、合并、化系数；最后按线段为正和长短关系筛根。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知线段a=9 cm，c=16 cm，求它们的比例中项b。",
+      "answer": "b=12 cm。",
+      "steps": [
+        "设b为比例中项，则a:b=b:c。",
+        "代入9:b=b:16，交叉相乘得b²=9×16=144。",
+        "移项得b²-144=0，化为(b-12)(b+12)=0。",
+        "解得b=12或b=-12；线段长度为正，舍去-12，所以b=12 cm。"
+      ],
+      "check": "9:12=3:4，12:16=3:4；12²=144=9×16，结果单位为cm。",
+      "variants": [
+        "若a=4 cm，c=25 cm，求比例中项。（10 cm）",
+        "若比例中项为6 cm，一端段为9 cm，求另一端段。（4 cm）"
+      ],
+      "id": "example_sxp-math-ae718df52a59_01"
+    },
+    {
+      "question": "线段AB=20 cm，点P为黄金分割点，AP是较长段。求AP、PB的长，结果精确到0.01 cm。",
+      "answer": "AP≈12.36 cm，PB≈7.64 cm。",
+      "steps": [
+        "设AP=x cm，则PB=(20-x) cm，且x>20-x。",
+        "按长段/全长=短段/长段，列x/20=(20-x)/x。",
+        "交叉相乘得x²=20(20-x)，去括号得x²=400-20x。",
+        "移项、合并得x²+20x-400=0；二次项系数为1，一次项系数为20，常数项为-400。",
+        "由求根公式，x=[-20±√(20²-4×1×(-400))]/2=[-20±20√5]/2=-10±10√5。",
+        "线段长为正，取x=-10+10√5≈12.36；PB=20-x≈7.64。"
+      ],
+      "check": "AP+PB≈20.00 cm；AP/20≈0.618，PB/AP≈7.64/12.36≈0.618，符合黄金分割。",
+      "variants": [
+        "若AB=10 cm，AP为较长段，求AP。（约6.18 cm）",
+        "若较长段为8 cm，求全长。（约12.94 cm）"
+      ],
+      "id": "example_sxp-math-ae718df52a59_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据图形的相似条目、九年级上册数学教材目录",
+  "id": "sxp-math-ae718df52a59",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第4章 相似三角形 · 4.1 比例线段",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:02:38",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：比例中项：a:b=b:c，所以b²=ac，线段取正值。",
+    "能在题目情境中运用：黄金分割：长段/全长=短段/长段，长段/全长≈0.618。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知线段a=9 cm，c=16 cm，求它们的比例中项b。",
+    "response_levels": {
+      "gap": "出现典型错误：看到a:b=b:c，就把b写成(a+c)/2。（原因：把比例中项误当成算术平均数。）",
+      "partial": "能复述部分结论（如：比例中项：a:b=b:c，所以b²=ac，线段取正值。），但步骤不完整或缺少依据与检查。",
+      "full": "b=12 cm。；并能说明依据：设b为比例中项，则a:b=b:c。；检查：9:12=3:4，12:16=3:4；12²=144=9×16，结果单位为cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ae718df52a59_01",
+        "pattern": "看到a:b=b:c，就把b写成(a+c)/2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到a:b=b:c，就把b写成(a+c)/2。",
+        "next_move": "交叉相乘得b²=ac，线段长取正平方根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ae718df52a59_02",
+        "pattern": "黄金分割时把短段与全长之比写成0.618。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：黄金分割时把短段与全长之比写成0.618。",
+        "next_move": "先标记长段，较长段/全长≈0.618，较短段/全长≈0.382。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ae718df52a59_03",
+        "pattern": "解得x²=36后写x=±6作为两条线段长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解得x²=36后写x=±6作为两条线段长。",
+        "next_move": "先由实际意义舍去负值，只取x=6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

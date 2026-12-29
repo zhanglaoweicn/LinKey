@@ -1,0 +1,264 @@
+{
+  "title": "角的平分线的性质：距离相等与判定",
+  "definition": "角的平分线上的点到角两边的距离相等；反过来，在角内部到角两边距离相等的点，在这个角的平分线上。",
+  "key_points": [
+    "性质：角平分线上的点到角两边的距离相等。",
+    "判定：在角内部，到角两边距离相等的点在角平分线上。",
+    "距离是垂线段长度，图中必须出现垂直符号。",
+    "证明常用全等三角形，注意公共边和直角条件。",
+    "性质与判定方向相反，先看已知是“平分线”还是“距离相等”。"
+  ],
+  "prerequisites": [
+    "math-033",
+    "math-034",
+    "math-036"
+  ],
+  "teaching_steps": [
+    {
+      "step": "复习角平分线与点到直线的距离",
+      "detail": "角平分线把角分成两个相等的小角；点到直线的距离是过点作垂线所得的垂线段长度，必须垂直。",
+      "visual": "angle",
+      "id": "step_math-038_01"
+    },
+    {
+      "step": "观察性质图形",
+      "detail": "在∠AOB的平分线上取点P，过P分别作OA、OB的垂线，垂足为F、E，观察PF与PE的长度关系。",
+      "visual": "geometry-2d",
+      "id": "step_math-038_02"
+    },
+    {
+      "step": "证明性质",
+      "detail": "连接OP，由OP平分∠AOB得∠FOP=∠EOP，又PF⊥OA、PE⊥OB，所以∠OFP=∠OEP=90°，OP公共，可证两直角三角形全等，从而PF=PE。",
+      "visual": "labeled",
+      "id": "step_math-038_03"
+    },
+    {
+      "step": "提炼判定",
+      "detail": "反过来，若点P在∠AOB内部，PF⊥OA，PE⊥OB，且PF=PE，则连接OP，用HL证Rt△POF≌Rt△POE，得∠FOP=∠EOP，所以OP平分∠AOB。",
+      "visual": "flow",
+      "id": "step_math-038_04"
+    },
+    {
+      "step": "距离与垂线段",
+      "detail": "遇到“点到角两边距离相等”先作两条垂线，标出垂足；不要把斜线段当作距离。",
+      "visual": "formula",
+      "id": "step_math-038_05"
+    },
+    {
+      "step": "解题模板",
+      "detail": "先判断用性质还是判定：有角平分线找垂线段相等；有垂线段相等证角平分线。缺垂线先补作。",
+      "visual": "geometry-2d",
+      "id": "step_math-038_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把角平分线上一点到角两边任取的线段都看作相等。",
+      "why": "距离必须是垂线段，斜线段长度一般不相等。",
+      "fix": "先过点向两边作垂线，标出垂足再比较。",
+      "id": "mistake_math-038_01"
+    },
+    {
+      "wrong": "由PE=PF直接推出OP平分∠AOB，却不写PE⊥OB、PF⊥OA。",
+      "why": "缺少垂直条件就不是点到直线的距离，判定不能用。",
+      "fix": "补写两个垂直条件，并说明点在角内部。",
+      "id": "mistake_math-038_02"
+    },
+    {
+      "wrong": "用HL证全等时没有先指出两个三角形是直角三角形。",
+      "why": "HL只适用于直角三角形，条件缺失。",
+      "fix": "先由垂直得∠OFP=∠OEP=90°，再写HL。",
+      "id": "mistake_math-038_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看图中点P到角两边有没有现成的垂线段，以及OP是否已知平分角。",
+    "若已知平分线，用性质得两条垂线段相等；若已知垂线段相等，用全等证两个小角相等。",
+    "把“距离”改写成“垂线段”，补出垂直符号和公共边，再找全等条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "点P在∠AOB的平分线上，PF⊥OA于F，PE⊥OB于E，PF=4 cm，OF=3 cm。求PE和OE。",
+      "answer": "PE=4 cm，OE=3 cm。",
+      "steps": [
+        "由OP平分∠AOB，PF⊥OA，PE⊥OB，根据角平分线性质得PE=PF=4 cm。",
+        "连接OP，在Rt△POF和Rt△POE中，OP=OP，PF=PE，所以Rt△POF≌Rt△POE（HL）。",
+        "全等三角形对应边相等，得OE=OF=3 cm。"
+      ],
+      "check": "PE与PF相等，OE与OF相等；长度单位均为cm，结果合理。",
+      "variants": [
+        "若PF=5 cm，OF=12 cm，求PE与OE。（PE=5 cm，OE=12 cm）",
+        "若OE=6 cm，PE=8 cm，求OF与PF。（OF=6 cm，PF=8 cm）"
+      ],
+      "id": "example_math-038_01"
+    },
+    {
+      "question": "OP平分∠AOB，∠AOB=50°，点P到OA的距离为3 cm。求∠AOP的度数和点P到OB的距离。",
+      "answer": "∠AOP=25°，点P到OB的距离为3 cm。",
+      "steps": [
+        "OP平分∠AOB，所以∠AOP=∠BOP=∠AOB/2=50°/2=25°。",
+        "点P在角平分线上，到OA、OB的距离相等。",
+        "已知到OA的距离为3 cm，所以到OB的距离也为3 cm。"
+      ],
+      "check": "25°+25°=50°；两个距离同为3 cm，符合性质。",
+      "variants": [
+        "若∠AOB=70°，点P到OB的距离为4 cm，求∠AOP和点P到OA的距离。（∠AOP=35°，到OA距离4 cm）",
+        "若∠AOP=30°，点P到OA的距离为2.5 cm，求∠AOB和点P到OB的距离。（∠AOB=60°，到OB距离2.5 cm）"
+      ],
+      "id": "example_math-038_02"
+    },
+    {
+      "question": "点P在∠AOB内部，PF⊥OA于F，PE⊥OB于E，且PF=PE。连接OP，求证：OP平分∠AOB。",
+      "answer": "由HL证Rt△POF≌Rt△POE，得∠FOP=∠EOP，所以OP平分∠AOB。",
+      "steps": [
+        "因为PF⊥OA，PE⊥OB，所以∠OFP=∠OEP=90°，△POF与△POE都是直角三角形。",
+        "在Rt△POF和Rt△POE中，OP=OP，PF=PE。",
+        "所以Rt△POF≌Rt△POE（HL），得∠FOP=∠EOP。",
+        "因此OP平分∠AOB。"
+      ],
+      "check": "全等后对应角相等；两个直角由垂直条件保证，HL使用条件完整。",
+      "variants": [
+        "若PE=3 cm，PF=3 cm，∠AOB=80°，求∠AOP。（40°）",
+        "若OF=OE，PF⊥OA，PE⊥OB，能否用HL证OP平分∠AOB？请说明。（可以，OP公共、OF=OE，HL证全等）"
+      ],
+      "id": "example_math-038_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "flow"
+  ],
+  "source": "自写讲义；依据“全等三角形”课标条目、人教版八年级上册第十二章《全等三角形》目录",
+  "id": "math-038",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "全等三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:56",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：性质：角平分线上的点到角两边的距离相等。",
+    "能在题目情境中运用：判定：在角内部，到角两边距离相等的点在角平分线上。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "点P在∠AOB的平分线上，PF⊥OA于F，PE⊥OB于E，PF=4 cm，OF=3 cm。求PE和OE。",
+    "response_levels": {
+      "gap": "出现典型错误：把角平分线上一点到角两边任取的线段都看作相等。（原因：距离必须是垂线段，斜线段长度一般不相等。）",
+      "partial": "能复述部分结论（如：性质：角平分线上的点到角两边的距离相等。），但步骤不完整或缺少依据与检查。",
+      "full": "PE=4 cm，OE=3 cm。；并能说明依据：由OP平分∠AOB，PF⊥OA，PE⊥OB，根据角平分线性质得PE=PF=4 cm。；检查：PE与PF相等，OE与OF相等；长度单位均为cm，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-038_01",
+        "pattern": "把角平分线上一点到角两边任取的线段都看作相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把角平分线上一点到角两边任取的线段都看作相等。",
+        "next_move": "先过点向两边作垂线，标出垂足再比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-038_02",
+        "pattern": "由PE=PF直接推出OP平分∠AOB，却不写PE⊥OB、PF⊥OA。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由PE=PF直接推出OP平分∠AOB，却不写PE⊥OB、PF⊥OA。",
+        "next_move": "补写两个垂直条件，并说明点在角内部。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-038_03",
+        "pattern": "用HL证全等时没有先指出两个三角形是直角三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用HL证全等时没有先指出两个三角形是直角三角形。",
+        "next_move": "先由垂直得∠OFP=∠OEP=90°，再写HL。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-033",
+      "strength": "soft",
+      "reason": "教研通过：同章三角形背景，非直接门槛",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：同章三角形背景，非直接门槛",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "math-034",
+      "strength": "soft",
+      "reason": "教研通过：证明中用到外角，非性质本身门槛",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：证明中用到外角，非性质本身门槛",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "math-036",
+      "strength": "hard",
+      "reason": "教研通过：角平分线性质的判定与证明直接用全等",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：角平分线性质的判定与证明直接用全等",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:2.1",
+      "page": 57,
+      "quote": "利用三角形全等，可以得到 按照上述证明命题的步骤，自己证一 角的内部到角的两边的距离相等的点在角的 证这个结论．平分线上．根据上述结论，就知道这个集贸市场应建于何你能用全等三角形证明角的平分线的性质吗？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.349
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "title": "伏安法测电阻的电表影响：内接外接的误差判断",
+  "definition": "伏安法测电阻的电表影响，是因电流表有内阻、电压表会分流，使两表读数不再同时对应待测电阻的真实电压与真实电流，内接、外接会产生不同系统偏差。",
+  "key_points": [
+    "内接法：电流表与待测电阻串联，电压表测两者总电压。",
+    "外接法：电压表并联待测电阻，电流表测两支路总电流。",
+    "内接测得偏大，外接测得偏小；用相对误差比较选接法。",
+    "临界估算为R_x≈√(R_A R_V)；小电阻偏外接，大电阻偏内接。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确测量目标",
+      "detail": "伏安法想用R=U/I求待测电阻，但真实值应取R_x两端电压与通过R_x的电流。先明确：非理想电表会改变或误读这两个量。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f12b410fb9e8_01"
+    },
+    {
+      "step": "分析外接法",
+      "detail": "画外接图：电压表并在R_x两端，电流表在干路。列式I_A=I_x+I_V、U_V=U_x，所以R测=U_V/I_A小于R_x。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-f12b410fb9e8_02"
+    },
+    {
+      "step": "分析内接法",
+      "detail": "画内接图：电流表与R_x串联，电压表跨在两者外侧。列式U_V=U_x+U_A、I_A=I_x，所以R测=U_V/I_A大于R_x。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-f12b410fb9e8_03"
+    },
+    {
+      "step": "比较相对误差",
+      "detail": "把系统误差写成比例：外接约R_x/R_V，内接约R_A/R_x。待测电阻较小选外接，较大选内接，最终看相对误差。",
+      "visual": "formula",
+      "id": "step_sxp-physics-f12b410fb9e8_04"
+    },
+    {
+      "step": "建立临界判断",
+      "detail": "临界判断：比较R_x/R_V与R_A/R_x，近似相等时R_x≈√(R_A R_V)。题中没有临界值时，先把表内阻代入相对误差式。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-f12b410fb9e8_05"
+    },
+    {
+      "step": "形成实验流程",
+      "detail": "实验流程：先估R_x→选接法→检查量程和零点→连线→读数→多次测量取平均或画U-I图求斜率→写清采用的接法。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f12b410fb9e8_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把外接法的电流表示数当成通过待测电阻的电流。",
+      "why": "电压表支路也在分流，干路电流大于待测电阻电流。",
+      "fix": "外接时先写I_A=I_x+I_V，再算R测。",
+      "id": "mistake_sxp-physics-f12b410fb9e8_01"
+    },
+    {
+      "wrong": "认为内接法电压表读数就是待测电阻两端电压。",
+      "why": "电压表跨在待测电阻和电流表外侧，还包含电流表分压。",
+      "fix": "内接时写U_V=U_x+I_A R_A，判断测量值偏大。",
+      "id": "mistake_sxp-physics-f12b410fb9e8_02"
+    },
+    {
+      "wrong": "只看量程能否测量，不比较两种接法的相对误差。",
+      "why": "量程保证安全，却不能消除电表内阻引起的系统偏差。",
+      "fix": "用R_x与R_A、R_V比较，或用临界值√(R_A R_V)判断。",
+      "id": "mistake_sxp-physics-f12b410fb9e8_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先追问电压表测的是谁的电压、电流表测的是谁的电流。",
+    "方法：分别画出外接与内接的等效关系，列出U、I的加减式。",
+    "关键步：把R测=U表/I表与R_x比较，再比较两类相对误差大小。"
+  ],
+  "example_problems": [
+    {
+      "question": "某同学用外接法测一段金属丝，电压表内阻为2.0×10^3 Ω。电压表示数3.00 V，电流表示数0.151 A。求按表读数得到的电阻，并说明偏差方向；若只考虑电表影响，估算金属丝真实电阻。",
+      "answer": "R测≈19.9 Ω，外接法使测量值偏小；金属丝真实电阻约为20.1 Ω。",
+      "steps": [
+        "外接法中U_V=U_x，电流表在干路，I_A=I_x+I_V。",
+        "按表读数R测=U_V/I_A=3.00/0.151≈19.87 Ω。",
+        "因为I_A>I_x，所以R测=U_x/I_A<U_x/I_x=R_x，结果偏小。",
+        "外接等效为R测=R_x R_V/(R_x+R_V)，故R_x=R测 R_V/(R_V-R测)≈19.87×2.0×10^3/(2.0×10^3-19.87)≈20.1 Ω。"
+      ],
+      "check": "量纲核对：V/A=Ω。并联等效19.9 Ω小于支路电阻20.1 Ω，方向与外接偏小一致。",
+      "variants": "若电压表内阻增大而R_x不变，分流怎样变化？（分流减小，测量值更接近真实值）",
+      "id": "example_sxp-physics-f12b410fb9e8_01"
+    },
+    {
+      "question": "用内接法测一个电阻，电流表内阻2.0 Ω，电压表内阻2.0×10^4 Ω。电流表读数0.020 A，电压表读数10.4 V。求按表读数得到的电阻，估算待测电阻，并判断本组数据内接是否更合适。",
+      "answer": "内接测得520 Ω；修正后R_x≈518 Ω，测量值偏大；本组数据内接更合适。",
+      "steps": [
+        "已知U_V=10.4 V，I_A=0.020 A，R_A=2.0 Ω，R_V=2.0×10^4 Ω。",
+        "直接按表读数算R测=U_V/I_A=10.4/0.020=520 Ω。",
+        "内接时U_V=U_x+I_A R_A，故R_x=R测-R_A=520-2.0=518 Ω。",
+        "相对误差：内接约R_A/R_x=2.0/518≈0.39%；若外接约R_x/R_V=518/(2.0×10^4)≈2.59%，内接更小。"
+      ],
+      "check": "量纲核对：V/A=Ω。电流表分压U_A=0.020×2.0=0.040 V，U_x=10.4-0.040=10.36 V，10.36/0.020=518 Ω；520 Ω>518 Ω符合偏大。",
+      "variants": "若R_x约30 Ω、R_A=2.0 Ω、R_V=2.0×10^4 Ω，应选哪类接法？（外接法，误差更小）",
+      "id": "example_sxp-physics-f12b410fb9e8_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据高中物理必修课程“电路及其应用”相关条目、普通高中教科书·物理必修第三册·第十一章 电路及其应用",
+  "id": "sxp-physics-f12b410fb9e8",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十章 电路及其应用 · 第三节 测量金属丝的电阻率",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:12:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 1.467,
+        "quote": "3. 图11.4-10 画出了用电压表、电流表测量导体电阻的两种电路图。图中电压表的内阻 R g为1 kΩ，电流表的内阻为0.1 Ω，被测导体R 的 R 1 R 2真实电阻为87.4 Ω。测量时，把电压表示数和 A B C1 A 0.1 A（p.76）外两根导线和电源、电阻R1、R2 都是完好的 8. 已知某定值电阻的额定电流为0.3 A，其（图11-5）。电阻R1 为50 Ω，R2 为30 Ω，电源 标称的电阻值是25 Ω。为测量该定值电阻在额电压为6 V。为了查出断导线，某同学把多用电 定电流下电阻的实际值，某…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：内接法：电流表与待测电阻串联，电压表测两者总电压。",
+    "能在题目情境中运用：外接法：电压表并联待测电阻，电流表测两支路总电流。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某同学用外接法测一段金属丝，电压表内阻为2.0×10^3 Ω。电压表示数3.00 V，电流表示数0.151 A。求按表读数得到的电阻，并说明偏差方向；若只考虑电表影响，估算金属丝真实电阻。",
+    "response_levels": {
+      "gap": "出现典型错误：把外接法的电流表示数当成通过待测电阻的电流。（原因：电压表支路也在分流，干路电流大于待测电阻电流。）",
+      "partial": "能复述部分结论（如：内接法：电流表与待测电阻串联，电压表测两者总电压。），但步骤不完整或缺少依据与检查。",
+      "full": "R测≈19.9 Ω，外接法使测量值偏小；金属丝真实电阻约为20.1 Ω。；并能说明依据：外接法中U_V=U_x，电流表在干路，I_A=I_x+I_V。；检查：量纲核对：V/A=Ω。并联等效19.9 Ω小于支路电阻20.1 Ω，方向与外接偏小一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-f12b410fb9e8_01",
+        "pattern": "把外接法的电流表示数当成通过待测电阻的电流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把外接法的电流表示数当成通过待测电阻的电流。",
+        "next_move": "外接时先写I_A=I_x+I_V，再算R测。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f12b410fb9e8_02",
+        "pattern": "认为内接法电压表读数就是待测电阻两端电压。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为内接法电压表读数就是待测电阻两端电压。",
+        "next_move": "内接时写U_V=U_x+I_A R_A，判断测量值偏大。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f12b410fb9e8_03",
+        "pattern": "只看量程能否测量，不比较两种接法的相对误差。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看量程能否测量，不比较两种接法的相对误差。",
+        "next_move": "用R_x与R_A、R_V比较，或用临界值√(R_A R_V)判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十一章 电路及其应用",
+      "section_title": "第十一章 电路及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.467,
+      "review": "mapped"
+    }
+  ]
+}

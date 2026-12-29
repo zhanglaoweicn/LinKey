@@ -1,0 +1,199 @@
+{
+  "title": "整式的乘法：分配律展开与同类项合并",
+  "definition": "整式的乘法是依据乘法分配律，把单项式或多项式的每一项逐项相乘，再将所得同类项合并的整式运算。",
+  "key_points": [
+    "单项式乘单项式：系数相乘，同底数幂的指数相加。",
+    "单项式乘多项式：单项式要乘遍多项式的每一项，不能漏项。",
+    "多项式乘多项式：前式每一项分别乘后式每一项，先写全乘积再合并。",
+    "展开后只合并同类项；不同次数或不同字母部分的项不能合并。",
+    "结果可按某一字母降幂排列，便于查漏和验算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "回顾幂的运算与单项式乘法",
+      "detail": "先复习同底数幂相乘时指数相加、系数单独相乘，为逐项相乘做准备；强调x·x=x^2而不是2x。",
+      "visual": "formula",
+      "id": "step_math-043_01"
+    },
+    {
+      "step": "用分配律理解多项式乘法",
+      "detail": "把(a+b)(c+d)看成a与b分别乘(c+d)，展开为ac+ad+bc+bd；可用长方形面积分割帮助学生理解四项来源。",
+      "visual": "grid",
+      "id": "step_math-043_02"
+    },
+    {
+      "step": "示范二项式乘二项式",
+      "detail": "以(2x+3)(x-4)为例，列出四格表：2x·x、2x·(-4)、3·x、3·(-4)，先不合并，确保每一项都写到。",
+      "visual": "table",
+      "id": "step_math-043_03"
+    },
+    {
+      "step": "合并同类项并整理结果",
+      "detail": "把四格乘积中的同类项找出来，一次项系数相加，常数项单独保留；按降幂排列写成最终展开式。",
+      "visual": "formula",
+      "id": "step_math-043_04"
+    },
+    {
+      "step": "推广到单项式乘多项式与验算",
+      "detail": "说明单项式乘多项式同样逐项分配；完成后可用取特殊值代入原式与结果式，检查两边数值是否相等。",
+      "visual": "flow",
+      "id": "step_math-043_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "计算(2x+3)(x-4)时直接写成2x^2-12。",
+      "why": "只把首项与首项、末项与末项相乘，漏掉了两个交叉项。",
+      "fix": "画四格表把四项全写出：2x·x、2x·(-4)、3·x、3·(-4)，再合并同类项。",
+      "id": "mistake_math-043_01"
+    },
+    {
+      "wrong": "把x·x写成2x，并在合并3x与-8x时写成5x。",
+      "why": "混淆同底数幂相乘与合并同类项，且对负号处理不牢。",
+      "fix": "同底数幂相乘指数相加得x^2；合并同类项只看系数：3+(-8)=-5。",
+      "id": "mistake_math-043_02"
+    },
+    {
+      "wrong": "单项式乘多项式时只乘第一项，后面的项没有乘。",
+      "why": "分配律没有对多项式的每一项都执行。",
+      "fix": "用箭头或圈画把单项式与多项式每一项逐一相连，逐项写积后再整理。",
+      "id": "mistake_math-043_03"
+    }
+  ],
+  "hints_ladder": [
+    "先把它看成两个整体相乘，想一想一个整体中的每一项是否都要与另一个整体中的每一项相乘。",
+    "可以用分配律展开，也可以画“行×列”四格表，把两个多项式的项分别放在行和列中。",
+    "逐格写乘积时先定符号和指数，再把同类项合并；注意一次项通常由两条乘积共同产生。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：(2x+3)(x-4)。",
+      "answer": "2x^2-5x-12",
+      "steps": [
+        "2x·x=2x^2；",
+        "2x·(-4)=-8x；",
+        "3·x=3x；",
+        "3·(-4)=-12；",
+        "先写全四项：2x^2-8x+3x-12；",
+        "合并一次项：-8x+3x=-5x，得2x^2-5x-12。"
+      ],
+      "check": "取x=1，左边(2+3)(1-4)=5×(-3)=-15；右边2-5-12=-15，两边相等。",
+      "variants": [
+        "计算(3a-2)(a+5)（答案：3a^2+13a-10）",
+        "计算(x+2)(x-3)（答案：x^2-x-6）"
+      ],
+      "id": "example_math-043_01"
+    },
+    {
+      "question": "计算：-2a^2b(3ab^2-4a+b)。",
+      "answer": "-6a^3b^3+8a^3b-2a^2b^2",
+      "steps": [
+        "-2a^2b·3ab^2=-6a^3b^3；",
+        "-2a^2b·(-4a)=8a^3b；",
+        "-2a^2b·b=-2a^2b^2；",
+        "把三项按顺序写出：-6a^3b^3+8a^3b-2a^2b^2；",
+        "检查各项没有同类项可合并，保留该式。"
+      ],
+      "check": "取a=1，b=2：原式=-2×1×2×(3×1×4-4×1+2)=-4×(12-4+2)=-40；结果式=-6×1×8+8×1×2-2×1×4=-48+16-8=-40。",
+      "variants": [
+        "计算(-3x^2y)(2xy-x+4y)（答案：-6x^3y^2+3x^3y-12x^2y^2）",
+        "计算2m(3m^2-5m+1)（答案：6m^3-10m^2+2m）"
+      ],
+      "id": "example_math-043_02"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "grid",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据《义务教育数学课程标准（2022年版）》“数与代数”领域整式运算条目、人教版八年级上册第十四章目录",
+  "id": "math-043",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "整式的乘法与因式分解",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：单项式乘单项式：系数相乘，同底数幂的指数相加。",
+    "能在题目情境中运用：单项式乘多项式：单项式要乘遍多项式的每一项，不能漏项。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：(2x+3)(x-4)。",
+    "response_levels": {
+      "gap": "出现典型错误：计算(2x+3)(x-4)时直接写成2x^2-12。（原因：只把首项与首项、末项与末项相乘，漏掉了两个交叉项。）",
+      "partial": "能复述部分结论（如：单项式乘单项式：系数相乘，同底数幂的指数相加。），但步骤不完整或缺少依据与检查。",
+      "full": "2x^2-5x-12；并能说明依据：2x·x=2x^2；；检查：取x=1，左边(2+3)(1-4)=5×(-3)=-15；右边2-5-12=-15，两边相等。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-043_01",
+        "pattern": "计算(2x+3)(x-4)时直接写成2x^2-12。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：计算(2x+3)(x-4)时直接写成2x^2-12。",
+        "next_move": "画四格表把四项全写出：2x·x、2x·(-4)、3·x、3·(-4)，再合并同类项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-043_02",
+        "pattern": "把x·x写成2x，并在合并3x与-8x时写成5x。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把x·x写成2x，并在合并3x与-8x时写成5x。",
+        "next_move": "同底数幂相乘指数相加得x^2；合并同类项只看系数：3+(-8)=-5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-043_03",
+        "pattern": "单项式乘多项式时只乘第一项，后面的项没有乘。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：单项式乘多项式时只乘第一项，后面的项没有乘。",
+        "next_move": "用箭头或圈画把单项式与多项式每一项逐一相连，逐项写积后再整理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:4.1",
+      "page": 101,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十四章 整式的乘法与因式分解",
+      "section_title": "第十四章 整式的乘法与因式分解",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.576,
+      "review": "mapped"
+    }
+  ]
+}

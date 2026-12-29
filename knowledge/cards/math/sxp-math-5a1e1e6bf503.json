@@ -1,0 +1,186 @@
+{
+  "title": "矩形周长与面积同时变化的约束分析：分清等比例与分别改变",
+  "definition": "把矩形新长、宽设为未知数，将周长加倍与面积加倍转成两个约束方程，再用化系数、消元或判别式判断方案。",
+  "key_points": [
+    "原矩形周长看两边之和，面积看两边之积。",
+    "等比例放大 k 倍：周长变 k 倍，面积变 k² 倍。",
+    "周长加倍需 k=2，面积加倍需 k=√2，二者冲突。",
+    "分别改变边长时列“和为两倍、积为两倍”，再用判别式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "设原长为 a、宽为 b，且 a>0、b>0。原周长 P=2(a+b)，原面积 S=ab；新长设为 x、新宽设为 y，则 P′=2(x+y)，S′=xy。",
+      "visual": "formula",
+      "id": "step_sxp-math-5a1e1e6bf503_01"
+    },
+    {
+      "step": "2",
+      "detail": "把“同时加倍”逐条翻译：P′=2P 化为 2(x+y)=4(a+b)，再化系数得 x+y=2(a+b)；S′=2S 化为 xy=2ab。",
+      "visual": "flow",
+      "id": "step_sxp-math-5a1e1e6bf503_02"
+    },
+    {
+      "step": "3",
+      "detail": "若只做等比例放大，令 x=ka、y=kb。于是 P′=kP、S′=k²S；周长加倍要求 k=2，面积加倍要求 k=√2，同一 k 无法同时满足。",
+      "visual": "formula",
+      "id": "step_sxp-math-5a1e1e6bf503_03"
+    },
+    {
+      "step": "4",
+      "detail": "若允许长宽分别改变，就把 x、y 看成两个数：它们的和是 2(a+b)，积是 2ab。因此 x、y 可作为方程 t²-2(a+b)t+2ab=0 的两根。",
+      "visual": "flow",
+      "id": "step_sxp-math-5a1e1e6bf503_04"
+    },
+    {
+      "step": "5",
+      "detail": "计算判别式：Δ=[2(a+b)]²-4×2ab=4(a²+b²)。因为 a、b 都为正，所以 Δ>0，方程有两个不同实根。",
+      "visual": "formula",
+      "id": "step_sxp-math-5a1e1e6bf503_05"
+    },
+    {
+      "step": "6",
+      "detail": "由求根公式 t=(a+b)±√(a²+b²)。又因 (a+b)²>a²+b²，较小根也为正，所以新矩形存在：等比例不行，分别改变可以。",
+      "visual": "formula",
+      "id": "step_sxp-math-5a1e1e6bf503_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把长和宽都乘 2，就说面积也加倍。",
+      "why": "面积是两个方向长度的乘积，长宽同时乘 2，面积会乘 4。",
+      "fix": "写出 S′=(2a)(2b)=4ab，再与 2S 比较。",
+      "id": "mistake_sxp-math-5a1e1e6bf503_01"
+    },
+    {
+      "wrong": "只用等比放大不能同时加倍，所以任何改变都不能。",
+      "why": "等比放大只是特殊方式，长宽分别改变时约束方程不同。",
+      "fix": "分两类讨论：等比例设 k；分别改变设新长、宽并列和积条件。",
+      "id": "mistake_sxp-math-5a1e1e6bf503_02"
+    },
+    {
+      "wrong": "看到周长加倍，就把新边长和、新边长积都写成原来的 2 倍关系。",
+      "why": "周长由和决定，面积由积决定，两者条件不能混写。",
+      "fix": "周长加倍写 x+y=2(a+b)，面积加倍写 xy=2ab。",
+      "id": "mistake_sxp-math-5a1e1e6bf503_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清是同一倍数放大，还是长、宽各按自己的数值改变。",
+    "方法：等比例用 k 表示周长倍率与面积倍率；分别改变用和、积列约束。",
+    "关键步：把新边长看成一元二次方程的两根，检查判别式与根的正负。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个矩形长 6 cm、宽 4 cm。（1）若按同一倍数放大使周长加倍，面积变为多少？（2）若允许长、宽分别改变，求一组能使周长和面积都加倍的新边长。",
+      "answer": "（1）96 cm²；（2）新边长可取 10+2√13 cm 和 10-2√13 cm。",
+      "steps": [
+        "原矩形 P=2(6+4)=20，S=6×4=24。",
+        "按倍数 k=2 放大时，新面积=(2×6)(2×4)=96，即为原来的 4 倍。",
+        "设分别改变后的边长为 x、y。周长条件 2(x+y)=40，化系数得 x+y=20；面积条件 xy=48。",
+        "把 x、y 看作方程 t²-20t+48=0 的两个根。判别式 Δ=20²-4×1×48=208=16×13。",
+        "由求根公式，t=(20±√208)/2=(20±4√13)/2=10±2√13。"
+      ],
+      "check": "验算：新边长和=20，新周长=40=2×20；新边长积=100-(2√13)²=48=2×24；10-2√13>0。",
+      "variants": [
+        "原长 8 cm、宽 3 cm，允许分别改变边长，求同时加倍的新边长。（11+√73 cm，11-√73 cm）",
+        "原长 5 cm、宽 5 cm，允许分别改变边长，求同时加倍的新边长。（10+5√2 cm，10-5√2 cm）"
+      ],
+      "id": "example_sxp-math-5a1e1e6bf503_01"
+    },
+    {
+      "question": "一个矩形只按同一倍数 k 放大。能否使它的周长和面积同时变为原来的 2 倍？说明理由。",
+      "answer": "不能；周长加倍要求 k=2，面积加倍要求 k=√2（k>0），同一个 k 无法同时满足。",
+      "steps": [
+        "设同一放大倍数为 k>0。等比放大时 P′=kP、S′=k²S。",
+        "由 P′=2P 得 kP=2P；移项得 kP-2P=0，即 P(k-2)=0。P>0，化系数得 k=2。",
+        "由 S′=2S 得 k²S=2S；移项得 k²S-2S=0，即 S(k²-2)=0。S>0，化系数得 k²=2；因 k>0，得 k=√2。",
+        "比较得到 2≠√2，所以不存在同一个 k 使二者同时加倍。"
+      ],
+      "check": "核对：k=2 时面积变为原来的 4 倍；k=√2 时周长变为原来的 √2 倍，均只满足一个条件。",
+      "variants": [
+        "若等比放大使面积变为原来的 5 倍，周长变为原来的几倍？（√5 倍）",
+        "若等比放大使周长变为原来的 3 倍，面积变为原来的几倍？（9 倍）"
+      ],
+      "id": "example_sxp-math-5a1e1e6bf503_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据一元二次方程根的判别式、九年级上册数学目录",
+  "id": "sxp-math-5a1e1e6bf503",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "综合与实践 · 能将矩形的周长和面积同时加倍吗",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:24:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：原矩形周长看两边之和，面积看两边之积。",
+    "能在题目情境中运用：等比例放大 k 倍：周长变 k 倍，面积变 k² 倍。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个矩形长 6 cm、宽 4 cm。（1）若按同一倍数放大使周长加倍，面积变为多少？（2）若允许长、宽分别改变，求一组能使周长和面积都加倍的新边长。",
+    "response_levels": {
+      "gap": "出现典型错误：把长和宽都乘 2，就说面积也加倍。（原因：面积是两个方向长度的乘积，长宽同时乘 2，面积会乘 4。）",
+      "partial": "能复述部分结论（如：原矩形周长看两边之和，面积看两边之积。），但步骤不完整或缺少依据与检查。",
+      "full": "（1）96 cm²；（2）新边长可取 10+2√13 cm 和 10-2√13 cm。；并能说明依据：原矩形 P=2(6+4)=20，S=6×4=24。；检查：验算：新边长和=20，新周长=40=2×20；新边长积=100-(2√13)²=48=2×24；10-2√13>0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5a1e1e6bf503_01",
+        "pattern": "把长和宽都乘 2，就说面积也加倍。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把长和宽都乘 2，就说面积也加倍。",
+        "next_move": "写出 S′=(2a)(2b)=4ab，再与 2S 比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5a1e1e6bf503_02",
+        "pattern": "只用等比放大不能同时加倍，所以任何改变都不能。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只用等比放大不能同时加倍，所以任何改变都不能。",
+        "next_move": "分两类讨论：等比例设 k；分别改变设新长、宽并列和积条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5a1e1e6bf503_03",
+        "pattern": "看到周长加倍，就把新边长和、新边长积都写成原来的 2 倍关系。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到周长加倍，就把新边长和、新边长积都写成原来的 2 倍关系。",
+        "next_move": "周长加倍写 x+y=2(a+b)，面积加倍写 xy=2ab。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

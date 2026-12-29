@@ -1,0 +1,205 @@
+{
+  "title": "分式方程：去分母化整式，解后必检验",
+  "definition": "分式方程是分母中含有未知数的方程；解它先去分母化为整式方程，求出整式方程的解后必须代回检验，分母为零的解要舍去。",
+  "key_points": [
+    "分母含未知数是识别分式方程的关键。",
+    "去分母时两边同乘最简公分母，每一项都不能漏乘。",
+    "分子是多项式时，去分母后要整体加括号。",
+    "解完整式方程先移项、合并同类项，再把系数化为1。",
+    "解必须代回最简公分母检验，为零则是增根应舍去。"
+  ],
+  "prerequisites": [
+    "math-003"
+  ],
+  "teaching_steps": [
+    {
+      "step": "识别方程与限制条件",
+      "detail": "先看分母是否含未知数；找出各分母，确定最简公分母，并标出使每个分母不为零的取值限制。",
+      "visual": "formula",
+      "id": "step_math-048_01"
+    },
+    {
+      "step": "去分母化整式",
+      "detail": "方程两边同乘最简公分母，注意每一项都要乘；原分子是多项式时，去分母后要给整个分子加括号。",
+      "visual": "formula",
+      "id": "step_math-048_02"
+    },
+    {
+      "step": "解整式方程",
+      "detail": "对得到的整式方程去括号、移项、合并同类项，最后把未知数的系数化为1。",
+      "visual": "formula",
+      "id": "step_math-048_03"
+    },
+    {
+      "step": "检验并取舍",
+      "detail": "把整式方程的解代入最简公分母或原方程分母；若某个分母为0，则该解是增根，必须舍去。",
+      "visual": "formula",
+      "id": "step_math-048_04"
+    },
+    {
+      "step": "写出结论",
+      "detail": "保留通过检验的解，写成原分式方程的解；若所有解都被舍去，则原方程无解。",
+      "visual": "formula",
+      "id": "step_math-048_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "两边乘最简公分母时，只乘含分母的项，常数项漏乘。",
+      "why": "等式两边每一项都要乘同一个非零式子，漏乘会破坏等式变形。",
+      "fix": "用括号标出每一项，逐项乘最简公分母，再检查是否每一项都乘到。",
+      "id": "mistake_math-048_01"
+    },
+    {
+      "wrong": "解完整式方程后直接写答案，不代回检验。",
+      "why": "去分母可能产生使原分母为零的增根，增根不是原方程的解。",
+      "fix": "先令最简公分母等于0筛除，再把剩余解代回原方程确认。",
+      "id": "mistake_math-048_02"
+    },
+    {
+      "wrong": "分子是多项式时，去分母后不加括号，把分子拆开写错。",
+      "why": "分数线本身有括号作用，去掉分母后原分子应作为整体参与运算。",
+      "fix": "去分母后先给原分子整体加括号，再展开或化简。",
+      "id": "mistake_math-048_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找分母里的未知数，想一想怎样把分母整体去掉。",
+    "两边同乘最简公分母，每一项都要乘，分子是多项式时加括号。",
+    "解出整式方程后，把解代入最简公分母检查是否为零，再决定保留还是舍去。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：3/(x-1)=2/(x+2)。",
+      "answer": "x=-8",
+      "steps": [
+        "分母为 x-1 和 x+2，最简公分母是 (x-1)(x+2)，且 x≠1，x≠-2。",
+        "去分母：两边同乘 (x-1)(x+2)，得 3(x+2)=2(x-1)。",
+        "展开：3x+6=2x-2。",
+        "移项：3x-2x=-2-6。",
+        "合并同类项：x=-8。",
+        "检验：x=-8 时 x-1=-9，x+2=-6，均不为0；代入原方程左右相等。"
+      ],
+      "check": "左边=3/(-9)=-1/3，右边=2/(-6)=-1/3，左右相等，且分母均不为0，所以 x=-8 是原方程的解。",
+      "variants": [
+        "解方程 2/(x-3)=5/(x+1)（x=17/3）",
+        "解方程 (x+1)/(x-1)=3/(x-1)+2（x=0）"
+      ],
+      "id": "example_math-048_01"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）“数与代数”中分式方程相关要求、人教版八年级上册第十五章分式目录",
+  "id": "math-048",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "分式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：分母含未知数是识别分式方程的关键。",
+    "能在题目情境中运用：去分母时两边同乘最简公分母，每一项都不能漏乘。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：3/(x-1)=2/(x+2)。",
+    "response_levels": {
+      "gap": "出现典型错误：两边乘最简公分母时，只乘含分母的项，常数项漏乘。（原因：等式两边每一项都要乘同一个非零式子，漏乘会破坏等式变形。）",
+      "partial": "能复述部分结论（如：分母含未知数是识别分式方程的关键。），但步骤不完整或缺少依据与检查。",
+      "full": "x=-8；并能说明依据：分母为 x-1 和 x+2，最简公分母是 (x-1)(x+2)，且 x≠1，x≠-2。；检查：左边=3/(-9)=-1/3，右边=2/(-6)=-1/3，左右相等，且分母均不为0，所以 x=-8 是原方程的解。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-048_01",
+        "pattern": "两边乘最简公分母时，只乘含分母的项，常数项漏乘。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：两边乘最简公分母时，只乘含分母的项，常数项漏乘。",
+        "next_move": "用括号标出每一项，逐项乘最简公分母，再检查是否每一项都乘到。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-048_02",
+        "pattern": "解完整式方程后直接写答案，不代回检验。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解完整式方程后直接写答案，不代回检验。",
+        "next_move": "先令最简公分母等于0筛除，再把剩余解代回原方程确认。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-048_03",
+        "pattern": "分子是多项式时，去分母后不加括号，把分子拆开写错。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：分子是多项式时，去分母后不加括号，把分子拆开写错。",
+        "next_move": "去分母后先给原分子整体加括号，再展开或化简。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-003",
+      "strength": "soft",
+      "reason": "教研通过：远因：解整式方程的符号运算回溯线索",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：远因：解整式方程的符号运算回溯线索",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:5.1",
+      "page": 133,
+      "quote": "我们已经熟悉一元一次方程等整式方程的解法，但是分式方程的分母中含未知数，因此解分式方程是一个新的问题．能否将分式方程化为整式方程呢？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.333
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:5.1",
+      "page": 133,
+      "quote": "分母中．Ꮵ如何解分式方程①？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.308
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "title": "碳骨架增长和缩短的分析：先数碳再找断接位",
+  "definition": "碳骨架分析就是先数清原料与目标碳数差，再找出能接入或断开含碳片段的官能团位置，安排增长、缩短和官能团转化的合成路线。",
+  "key_points": [
+    "先画碳架并标碳数，把原料与目标的碳数差写成“+n”或“-n”。",
+    "增长碳架可用卤代烃与NaCN取代，腈水解后羧酸多1个碳。",
+    "羧酸与醇酯化可连接含碳片段；水解能把连接处拆回小片段。",
+    "烯烃强氧化会切开碳碳双键，可从目标片段反推可能的烯键位置。",
+    "逆合成从目标回推断接位，正合成再核反应条件、原子守恒和顺序。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题建账",
+      "detail": "在目标结构简式上给主链碳编号，圈出—X、—OH、—COOH、C=C等反应位，写出“原料碳数—目标碳数—差值”，先判断任务属于增长、缩短还是片段重组。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-c1bc6e008026_01"
+    },
+    {
+      "step": "找增长位",
+      "detail": "目标比原料多1个碳且多出羧基时，可把卤代烃作为跳板：先用NaCN取代，使—CN中的碳进入骨架，再酸性水解成—COOH。例：CH3CH2Br + NaCN → CH3CH2CN + NaBr。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-c1bc6e008026_02"
+    },
+    {
+      "step": "找连接位",
+      "detail": "若目标由两个较小片段经—COO—连接，考虑羧酸与醇酯化；若经—CONH—连接，考虑形成酰胺的反应，先从连接原子两侧拆开。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-c1bc6e008026_03"
+    },
+    {
+      "step": "找缩短位",
+      "detail": "遇到目标碳数更少，检查原料是否有碳碳双键：热酸性KMnO4可使双键断裂；若是酯或酰胺，水解可把分子拆成较小片段。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-c1bc6e008026_04"
+    },
+    {
+      "step": "画逆合成图",
+      "detail": "从目标向左倒推：先选最明显的断接位，再判断该断接是否能由已学反应完成；每条路线标注试剂、条件和碳数变化，保留可行路线。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-c1bc6e008026_05"
+    },
+    {
+      "step": "验算成稿",
+      "detail": "把逆路线倒过来写成合成路线，逐层数碳，检查方程式配平、官能团是否被误氧化或误取代，条件是否会导致副反应。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-c1bc6e008026_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到目标多1个碳，就把两种有机物直接混合，认为碳架会自动接上。",
+      "why": "碳架增长要靠具体反应形成新键，不能只看碳数差。",
+      "fix": "先找卤代烃等反应位，再用NaCN取代并水解等路线。",
+      "id": "mistake_sxp-chemistry-c1bc6e008026_01"
+    },
+    {
+      "wrong": "数碳时漏掉—CN中的碳，把丙腈仍当成二碳化合物。",
+      "why": "—C≡N中的碳会在水解后成为羧基碳，必须计入总碳数。",
+      "fix": "圈出所有含碳基团，按CH3CH2CN共有3个碳逐层数。",
+      "id": "mistake_sxp-chemistry-c1bc6e008026_02"
+    },
+    {
+      "wrong": "把酯水解说成碳碳键断裂，认为烷基链被截短。",
+      "why": "酯水解断的是酰氧键，只是把分子拆成羧酸和醇片段。",
+      "fix": "区分碳碳键断裂与连接键水解，缩短碳链时优先判断C=C氧化断裂等。",
+      "id": "mistake_sxp-chemistry-c1bc6e008026_03"
+    }
+  ],
+  "hints_ladder": [
+    "先只读结构：标出原料和目标各有多少碳，碳数差是多少。",
+    "若差1个碳且目标出现羧基，回忆卤代烃如何把—CN接入骨架。",
+    "从目标羧基往回倒推一个碳，找可被CN取代的卤代烃位点，再配平方程式。"
+  ],
+  "example_problems": [
+    {
+      "question": "以溴乙烷为主要有机原料，选用合适试剂合成丙酸。写出碳骨架分析和主要方程式。",
+      "answer": "CH3CH2Br → CH3CH2CN → CH3CH2COOH；溴乙烷先与NaCN取代，所得丙腈再酸性水解。",
+      "steps": [
+        "数碳：CH3CH2Br为2碳，CH3CH2COOH为3碳，需增长1个碳。",
+        "断接：目标羧基碳可由—CN水解提供，先把Br换成—CN。",
+        "写式：CH3CH2Br + NaCN → CH3CH2CN + NaBr。",
+        "写式：CH3CH2CN + 2H2O + HCl → CH3CH2COOH + NH4Cl。"
+      ],
+      "check": "碳数由2→3来自NaCN中的碳；两式原子守恒。按摩尔质量：第一步109+49=55+103，第二步55+36+36.5=74+53.5。",
+      "variants": "由1-溴丙烷合成丁酸（CH3CH2CH2Br → CH3CH2CH2CN → CH3CH2CH2COOH）。",
+      "id": "example_sxp-chemistry-c1bc6e008026_01"
+    },
+    {
+      "question": "从乙烯出发合成丙酸，要求写出碳架变化路线。",
+      "answer": "CH2=CH2 → CH3CH2Br → CH3CH2CN → CH3CH2COOH；先加HBr，再CN取代、酸性水解。",
+      "steps": [
+        "数碳：乙烯2碳，丙酸3碳，净增1个碳。",
+        "造位点：CH2=CH2 + HBr → CH3CH2Br，把双键转成卤代烃位点。",
+        "增长：CH3CH2Br + NaCN → CH3CH2CN + NaBr。",
+        "转化：CH3CH2CN + 2H2O + HCl → CH3CH2COOH + NH4Cl。"
+      ],
+      "check": "碳数依次为2、2、3、3；新增碳来自NaCN。第一步质量核对：28+81=109，后续两步原子守恒。",
+      "variants": "由乙烯合成丙腈（CH2=CH2 + HBr → CH3CH2Br；CH3CH2Br + NaCN → CH3CH2CN）。",
+      "id": "example_sxp-chemistry-c1bc6e008026_02"
+    },
+    {
+      "question": "2-丁烯在热酸性KMnO4作用下氧化，判断碳骨架怎样变化并写简化方程式。",
+      "answer": "碳碳双键被切开，生成两分子乙酸：CH3CH=CHCH3 + 4[O] → 2CH3COOH。",
+      "steps": [
+        "定位：2-丁烯是4碳，双键在C2—C3之间。",
+        "判断：双键两端各连一个CH3和一个H，强氧化后各成为—COOH。",
+        "写式：CH3CH=CHCH3 + 4[O] → 2CH3COOH。"
+      ],
+      "check": "碳数4=2×2；CH3CH=CHCH3相对分子质量为56，4[O]为64，总质量数120；2×CH3COOH为2×60=120。",
+      "variants": "3-己烯强氧化（CH3CH2CH=CHCH2CH3 + 4[O] → 2CH3CH2COOH）。",
+      "id": "example_sxp-chemistry-c1bc6e008026_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "table"
+  ],
+  "source": "自写讲义；依据<有机化学模块中烃的衍生物与有机合成设计>、<选择性必修3有机化学基础·专题5 药物合成的重要原料——卤代烃、胺、酰胺·第三单元 有机合成设计>",
+  "id": "sxp-chemistry-c1bc6e008026",
+  "subject": "chemistry",
+  "grade": "选择性必修3有机化学基础",
+  "chapter": "专题5 药物合成的重要原料——卤代烃、胺、酰胺 · 第三单元 有机合成设计",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 20:23:49",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先画碳架并标碳数，把原料与目标的碳数差写成“+n”或“-n”。",
+    "能在题目情境中运用：增长碳架可用卤代烃与NaCN取代，腈水解后羧酸多1个碳。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "以溴乙烷为主要有机原料，选用合适试剂合成丙酸。写出碳骨架分析和主要方程式。",
+    "response_levels": {
+      "gap": "出现典型错误：看到目标多1个碳，就把两种有机物直接混合，认为碳架会自动接上。（原因：碳架增长要靠具体反应形成新键，不能只看碳数差。）",
+      "partial": "能复述部分结论（如：先画碳架并标碳数，把原料与目标的碳数差写成“+n”或“-n”。），但步骤不完整或缺少依据与检查。",
+      "full": "CH3CH2Br → CH3CH2CN → CH3CH2COOH；溴乙烷先与NaCN取代，所得丙腈再酸性水解。；并能说明依据：数碳：CH3CH2Br为2碳，CH3CH2COOH为3碳，需增长1个碳。；检查：碳数由2→3来自NaCN中的碳；两式原子守恒。按摩尔质量：第一步109+49=55+103，第二步55+36+36.5=74+53.5。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-c1bc6e008026_01",
+        "pattern": "看到目标多1个碳，就把两种有机物直接混合，认为碳架会自动接上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到目标多1个碳，就把两种有机物直接混合，认为碳架会自动接上。",
+        "next_move": "先找卤代烃等反应位，再用NaCN取代并水解等路线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-c1bc6e008026_02",
+        "pattern": "数碳时漏掉—CN中的碳，把丙腈仍当成二碳化合物。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：数碳时漏掉—CN中的碳，把丙腈仍当成二碳化合物。",
+        "next_move": "圈出所有含碳基团，按CH3CH2CN共有3个碳逐层数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-c1bc6e008026_03",
+        "pattern": "把酯水解说成碳碳键断裂，认为烷基链被截短。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把酯水解说成碳碳键断裂，认为烷基链被截短。",
+        "next_move": "区分碳碳键断裂与连接键水解，缩短碳链时优先判断C=C氧化断裂等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

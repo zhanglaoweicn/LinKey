@@ -1,0 +1,222 @@
+{
+  "title": "平行四边形面积与平移割补：沿高剪拼推导面积公式",
+  "definition": "平行四边形沿高剪开后，把剪下的部分平移到另一侧可拼成长方形，面积不变，所以面积等于底乘对应的高。",
+  "key_points": [
+    "剪拼只改变形状，不改变图形所占平面的大小。",
+    "沿高剪开能出现直角，便于拼成长方形。",
+    "拼成的长方形长对应原底，宽对应原高。",
+    "计算时用底乘与它垂直的对应高，不能用邻边。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 引出问题",
+      "detail": "出示一块斜边花坛图，问它占地多大。学生已会算长方形面积，这里要想办法把斜图形转成熟悉图形。",
+      "visual": "illustration",
+      "id": "step_sxp-math-fc707fa40c6a_01"
+    },
+    {
+      "step": "2. 明确底和高",
+      "detail": "任选一条边作底，从对边向这条底作垂线，垂线段就是对应高；底变了，对应高也会变。",
+      "visual": "labeled",
+      "id": "step_sxp-math-fc707fa40c6a_02"
+    },
+    {
+      "step": "3. 沿高剪开",
+      "detail": "沿画出的高剪开，把图形分成两块。强调剪口与底垂直，这样才能在拼合后出现长方形的直角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-fc707fa40c6a_03"
+    },
+    {
+      "step": "4. 平移拼合",
+      "detail": "把剪下的一块沿水平方向平移到另一侧，让两条斜边贴合，得到长方形；平移只换位置，不改变面积。",
+      "visual": "flow",
+      "id": "step_sxp-math-fc707fa40c6a_04"
+    },
+    {
+      "step": "5. 找出对应关系",
+      "detail": "比较两幅图：新长方形的长与原平行四边形的底相同，宽与原对应高相同，空缺和重叠都要避免。",
+      "visual": "labeled",
+      "id": "step_sxp-math-fc707fa40c6a_05"
+    },
+    {
+      "step": "6. 归纳计算方法",
+      "detail": "长方形面积等于长乘宽，所以平行四边形面积=底×对应高；计算前先圈出底和垂直的高。",
+      "visual": "formula",
+      "id": "step_sxp-math-fc707fa40c6a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "直接用两条邻边相乘当面积。",
+      "why": "邻边不一定垂直，不能表示剪拼后长方形的长和宽。",
+      "fix": "先确定底，再找与这条底垂直的对应高。",
+      "id": "mistake_sxp-math-fc707fa40c6a_01"
+    },
+    {
+      "wrong": "把画斜的线段当高来计算。",
+      "why": "高必须与底垂直，斜线段不是对应高。",
+      "fix": "用三角板的直角边检查底和高是否垂直。",
+      "id": "mistake_sxp-math-fc707fa40c6a_02"
+    },
+    {
+      "wrong": "剪开后平移时有重叠或留缝。",
+      "why": "重叠会少算面积，留缝会多算面积，都会破坏面积不变。",
+      "fix": "平移时让对应斜边完全贴合，拼成平整长方形。",
+      "id": "mistake_sxp-math-fc707fa40c6a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：别急着找两条边相乘，先把斜图形想办法变成学过的长方形。",
+    "方法：先定一条底，沿它的垂直高剪开，再平移其中一块去拼合。",
+    "关键步：对照拼前拼后，确认长方形的长、宽分别来自原图的哪段，并避免重叠或留缝。"
+  ],
+  "example_problems": [
+    {
+      "question": "一块平行四边形展板的底是16分米，对应的高是7分米，它的面积是多少平方分米？",
+      "answer": "112平方分米",
+      "steps": [
+        "把展板看作平行四边形，选定底16分米，对应高7分米。",
+        "沿高剪开并平移后，可拼成长16分米、宽7分米的长方形。",
+        "面积保持不多不少，所以16×7=112（平方分米）。"
+      ],
+      "check": "用112÷7=16分米，正好回到底；分米×分米得到平方分米，单位正确。",
+      "variants": "底20分米、对应高6分米的展板，面积是多少平方分米？（120平方分米）",
+      "id": "example_sxp-math-fc707fa40c6a_01"
+    },
+    {
+      "question": "一个平行四边形相邻两边分别是12厘米和9厘米，其中12厘米这条底对应的高是5厘米。它的面积是多少平方厘米？",
+      "answer": "60平方厘米",
+      "steps": [
+        "面积要用底和对应的高，12厘米作底时只能用5厘米的高。",
+        "9厘米是邻边，不是这条底的高，不能拿来相乘。",
+        "剪拼后的长方形长12厘米、宽5厘米，面积为12×5=60（平方厘米）。"
+      ],
+      "check": "60÷12=5厘米，与给定对应高一致；若用12×9=108不符合剪拼后的长宽关系。",
+      "variants": "相邻两边是15厘米和10厘米，15厘米底对应高4厘米，面积是多少平方厘米？（60平方厘米）",
+      "id": "example_sxp-math-fc707fa40c6a_02"
+    },
+    {
+      "question": "一块平行四边形草地的面积是90平方米，底是15米，对应的高是多少米？",
+      "answer": "6米",
+      "steps": [
+        "已知面积90平方米、底15米，要求的是与这条底垂直的高。",
+        "由面积=底×对应高，想到一个因数=积÷另一个因数。",
+        "对应高=90÷15=6（米）。"
+      ],
+      "check": "把6米代回：15×6=90平方米，和题给面积相同；平方米÷米得到米，单位正确。",
+      "variants": "面积72平方米、底12米的平行四边形草地，对应高是多少米？（6米）",
+      "id": "example_sxp-math-fc707fa40c6a_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled",
+    "formula"
+  ],
+  "source": "自写讲义；依据图形与几何—图形的面积、义务教育教科书·数学五年级上册·6 多边形的面积",
+  "id": "sxp-math-fc707fa40c6a",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "三 多边形的面积 · 割补并推导平行四边形面积公式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 11:14:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_5a",
+        "book_title": "义务教育教科书·数学五年级上册",
+        "chapter_title": "6 多边形的面积",
+        "section_id": "pep_math_5a:6.1",
+        "section_title": "6 多边形的面积",
+        "pages": [
+          89,
+          108
+        ],
+        "score": 2.341,
+        "quote": "平行四边形的面积呢？85（p.90）可以把平行四边形变成先沿高剪开，把三角形 一个长方形。向右平移，再拼成……转化成长方形就能计算面积了。高 高 高底 底 底观察原来的平行四边形和转化后的长方形，你发现了什么？长方形的长相当于平行四边形的（ ），长方形的宽相当于平行四边形的（ ）。（p.91）书中说：“方田术曰，广从步数相乘得积步。”其中“方田”是指长方形田地，“广”和“从”是指长和宽。也就是说：长方形面积=长×宽。书中还说：“圭田术曰，半广以乘正从。”也就是说：三角形面积=底×高÷2。“从”读zHng，古“纵”字…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：剪拼只改变形状，不改变图形所占平面的大小。",
+    "能在题目情境中运用：沿高剪开能出现直角，便于拼成长方形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一块平行四边形展板的底是16分米，对应的高是7分米，它的面积是多少平方分米？",
+    "response_levels": {
+      "gap": "出现典型错误：直接用两条邻边相乘当面积。（原因：邻边不一定垂直，不能表示剪拼后长方形的长和宽。）",
+      "partial": "能复述部分结论（如：剪拼只改变形状，不改变图形所占平面的大小。），但步骤不完整或缺少依据与检查。",
+      "full": "112平方分米；并能说明依据：把展板看作平行四边形，选定底16分米，对应高7分米。；检查：用112÷7=16分米，正好回到底；分米×分米得到平方分米，单位正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-fc707fa40c6a_01",
+        "pattern": "直接用两条邻边相乘当面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：直接用两条邻边相乘当面积。",
+        "next_move": "先确定底，再找与这条底垂直的对应高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-fc707fa40c6a_02",
+        "pattern": "把画斜的线段当高来计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把画斜的线段当高来计算。",
+        "next_move": "用三角板的直角边检查底和高是否垂直。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-fc707fa40c6a_03",
+        "pattern": "剪开后平移时有重叠或留缝。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：剪开后平移时有重叠或留缝。",
+        "next_move": "平移时让对应斜边完全贴合，拼成平整长方形。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_5a",
+      "section_id": "pep_math_5a:6.1",
+      "page": 89,
+      "book_title": "义务教育教科书·数学五年级上册",
+      "chapter_title": "6 多边形的面积",
+      "section_title": "6 多边形的面积",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.341,
+      "review": "mapped"
+    }
+  ]
+}

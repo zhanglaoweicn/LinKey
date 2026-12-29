@@ -1,0 +1,250 @@
+{
+  "title": "抛物线标准式与开口范围：看平方项、判符号、定范围",
+  "definition": "抛物线标准式把顶点置于原点、对称轴落在坐标轴上，用平方项变量和一次项系数符号确定开口方向及对应坐标范围。",
+  "key_points": [
+    "顶点在原点、对称轴为坐标轴时，可设四种标准式。",
+    "平方项是 y² 则开口左右；平方项是 x² 则开口上下。",
+    "一次项系数为正，沿对应正轴开口；为负，沿负轴开口。",
+    "范围由平方项非负推出：向左看 x≤0，向上看 y≥0。",
+    "非标准式先移项、合并、化系数，再判断方向与范围。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立标准位置",
+      "detail": "先让顶点落在原点，对称轴与 x 轴或 y 轴重合；再用图形位置判断是左右型还是上下型，把几何信息转成设式信息。",
+      "visual": "flow",
+      "id": "step_sxp-math-32c0ac4eb806_01"
+    },
+    {
+      "step": "认识四种写法",
+      "detail": "四种常用写法为 y²=2px、y²=-2px、x²=2py、x²=-2py，其中 p>0；它们只改变开口方向和所在半轴。",
+      "visual": "formula",
+      "id": "step_sxp-math-32c0ac4eb806_02"
+    },
+    {
+      "step": "判断开口方向",
+      "detail": "看平方项：y² 时曲线关于 x 轴对称，开口向左或右；x² 时关于 y 轴对称，开口向上或下。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-32c0ac4eb806_03"
+    },
+    {
+      "step": "读一次项符号",
+      "detail": "看一次项符号：y²=正数·x 向右，y²=负数·x 向左；x²=正数·y 向上，x²=负数·y 向下。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-32c0ac4eb806_04"
+    },
+    {
+      "step": "推出坐标范围",
+      "detail": "范围来自平方项非负：y²=2px 给 x≥0，y²=-2px 给 x≤0；x²=2py 给 y≥0，x²=-2py 给 y≤0。",
+      "visual": "formula",
+      "id": "step_sxp-math-32c0ac4eb806_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题流程：先化为标准式，再按符号定方向，按平方项定范围；若给点坐标，代入求 p 后回写方程并核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-32c0ac4eb806_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y²=8x 判断为开口向上。",
+      "why": "误把一次项 x 当成竖直方向，忽略平方项是 y²。",
+      "fix": "先看平方项：y² 对应左右，x² 对应上下；再看系数正负。",
+      "id": "mistake_sxp-math-32c0ac4eb806_01"
+    },
+    {
+      "wrong": "把 y²=-4x 的 x 范围写成 x≥0。",
+      "why": "只记住右边开口的范围，没有利用 y²≥0 重新判断。",
+      "fix": "由 y²=-4x 得 x=-y²/4≤0，所以范围写在负半轴。",
+      "id": "mistake_sxp-math-32c0ac4eb806_02"
+    },
+    {
+      "wrong": "把 2y²+8x=0 直接看成 y²=8x。",
+      "why": "移项时忘变号，且未把系数化成 1。",
+      "fix": "先移项得 2y²=-8x，再同除以 2 得 y²=-4x。",
+      "id": "mistake_sxp-math-32c0ac4eb806_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把顶点、对称轴信息和方程形式对齐，明确要用左右型还是上下型。",
+    "方法：统一整理为 y²=±2px 或 x²=±2py，其中 p>0，系数符号控制开口。",
+    "关键步：用平方项非负确定范围，再把已知点代入化简后的式子求参数，最后回写并核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：顶点在原点，对称轴为 x 轴，抛物线经过 A(3,6)。求标准方程，并写出开口方向和 x 的取值范围。",
+      "answer": "y²=12x；开口向右；x≥0。",
+      "steps": [
+        "因对称轴为 x 轴，设为 y²=2px 或 y²=-2px（p>0）。",
+        "点 A 的横坐标 3>0，取 y²=2px。",
+        "代入 A(3,6)：6²=2p·3，得 36=6p。",
+        "两边同除以 6，得 p=6，所以 2p=12。",
+        "故标准式为 y²=12x；由 y²≥0 得 x≥0，开口向右。"
+      ],
+      "check": "把 A 代入：6²=36，12×3=36，左右相等；且 x=3≥0，与范围一致。",
+      "variants": [
+        "变式：顶点在原点、对称轴为 x 轴且经过 A(3,-6)。（答案：y²=12x；开口向右；x≥0）",
+        "变式：顶点在原点、对称轴为 x 轴且经过 B(-3,6)。（答案：y²=-12x；开口向左；x≤0）"
+      ],
+      "id": "example_sxp-math-32c0ac4eb806_01"
+    },
+    {
+      "question": "自编题：顶点在原点，对称轴为 y 轴，抛物线经过 B(-2,4)。求标准方程，并写出开口方向和 y 的取值范围。",
+      "answer": "x²=y；开口向上；y≥0。",
+      "steps": [
+        "因对称轴为 y 轴，设为 x²=2py 或 x²=-2py（p>0）。",
+        "点 B 的纵坐标 4>0，取 x²=2py。",
+        "代入 B(-2,4)：(-2)²=2p·4，得 4=8p。",
+        "两边同除以 8，得 p=1/2，所以 2p=1。",
+        "故标准式为 x²=y；由 x²≥0 得 y≥0，开口向上。"
+      ],
+      "check": "把 B 代入：(-2)²=4，右边 y=4，左右相等；且 y=4≥0，与范围一致。",
+      "variants": [
+        "变式：顶点在原点、对称轴为 y 轴且经过 C(2,4)。（答案：x²=y；开口向上；y≥0）",
+        "变式：顶点在原点、对称轴为 y 轴且经过 C(2,-4)。（答案：x²=-y；开口向下；y≤0）"
+      ],
+      "id": "example_sxp-math-32c0ac4eb806_02"
+    },
+    {
+      "question": "自编题：把方程 2y²+8x=0 化为标准式，并判断开口方向与 x 的取值范围。",
+      "answer": "y²=-4x；开口向左；x≤0。",
+      "steps": [
+        "原式为 2y²+8x=0，先把 8x 移到右边：2y²=-8x。",
+        "两边同除以 2：y²=-4x。",
+        "与 y²=-2px 比较，得 2p=4，p=2。",
+        "负号表明开口向左；由 y²=-4x 且 y²≥0，得 -4x≥0。",
+        "两边同除以 -4，不等号反向，得 x≤0。"
+      ],
+      "check": "令 x=-1，得 y²=4，可取点 (-1,2)；代回 2×4+8×(-1)=0；x=-1≤0，符合范围。",
+      "variants": [
+        "变式：把 3x²+6y=0 化为标准式并判断范围。（答案：x²=-2y；开口向下；y≤0）",
+        "变式：把 2x²-10y=0 化为标准式并判断范围。（答案：x²=5y；开口向上；y≥0）"
+      ],
+      "id": "example_sxp-math-32c0ac4eb806_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据抛物线的标准方程与几何性质、普通高中教科书数学选择性必修第一册第三章圆锥曲线的方程3.3抛物线",
+  "id": "sxp-math-32c0ac4eb806",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.3 抛物线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:26:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.3",
+        "section_title": "3.3 抛物线",
+        "pages": [
+          135,
+          154
+        ],
+        "score": 3.677,
+        "quote": "(1)(2)图3.3-3解: 如图 3.3-3 (2), 在接收天线的轴截面所在平面内建立直角坐标系, 使接收天线的顶点 (即抛物线的顶点) 与原点重合, 焦点在 $x$ 轴上.设抛物线的标准方程是  $ y^{2}=2px $  (p>0). 由已知条件得，点 A 的坐标是 (1, 2.4)，代入方程，得（p.137）例 3 已知抛物线关于 x 轴对称，它的顶点在原点，并且经过点  $ M(2, -2\\sqrt{2}) $ ，求它的标准方程.解：因为抛物线关于 x 轴对称，它的顶点在原点，并且经过点  $ M(2…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 1.194,
+        "quote": "与利用直线的方程、圆的方程研究它们的几何性质一样，我们利用椭圆的标准方程研究椭圆的几何性质，包括椭圆的范围、形状、大小、对称性和特殊点等.下面，我们用椭圆方程 $\\frac{x^2}{a^2} +\\frac{y^2}{b^2} = 1$ （ $a > b > 0$ ）来研究椭圆的几何性质.（p.114）通过对曲线的范围、对称性及特殊点的讨论，可以从整体上把握曲线的形状、大小和位置。所以，本章对几种圆锥曲线都是从范围、对称性、顶点及其他特性等方面研究它们的几何性质。（p.114）为什么？写出它的方程.2. 写出适合下…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：顶点在原点、对称轴为坐标轴时，可设四种标准式。",
+    "能在题目情境中运用：平方项是 y² 则开口左右；平方项是 x² 则开口上下。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：顶点在原点，对称轴为 x 轴，抛物线经过 A(3,6)。求标准方程，并写出开口方向和 x 的取值范围。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y²=8x 判断为开口向上。（原因：误把一次项 x 当成竖直方向，忽略平方项是 y²。）",
+      "partial": "能复述部分结论（如：顶点在原点、对称轴为坐标轴时，可设四种标准式。），但步骤不完整或缺少依据与检查。",
+      "full": "y²=12x；开口向右；x≥0。；并能说明依据：因对称轴为 x 轴，设为 y²=2px 或 y²=-2px（p>0）。；检查：把 A 代入：6²=36，12×3=36，左右相等；且 x=3≥0，与范围一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-32c0ac4eb806_01",
+        "pattern": "把 y²=8x 判断为开口向上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y²=8x 判断为开口向上。",
+        "next_move": "先看平方项：y² 对应左右，x² 对应上下；再看系数正负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-32c0ac4eb806_02",
+        "pattern": "把 y²=-4x 的 x 范围写成 x≥0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y²=-4x 的 x 范围写成 x≥0。",
+        "next_move": "由 y²=-4x 得 x=-y²/4≤0，所以范围写在负半轴。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-32c0ac4eb806_03",
+        "pattern": "把 2y²+8x=0 直接看成 y²=8x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 2y²+8x=0 直接看成 y²=8x。",
+        "next_move": "先移项得 2y²=-8x，再同除以 2 得 y²=-4x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.3",
+      "page": 135,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.3 抛物线",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.677,
+      "review": "mapped"
+    }
+  ]
+}

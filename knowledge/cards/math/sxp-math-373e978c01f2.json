@@ -1,0 +1,244 @@
+{
+  "title": "简单指数方程与不等式：同底化与单调性",
+  "definition": "简单指数方程与不等式指未知数在指数位置的方程、不等式，常用同底化、单调性或正数换元来求解。",
+  "key_points": [
+    "先化同底：利用幂的运算法则把 8^x、4^{x+1} 等统一底数。",
+    "同底比较：a>1 时指数同向；0<a<1 时指数反向。",
+    "换元要设正：令 t=a^x，则 t>0，别漏掉正数范围。",
+    "解完要回代：由 t 的结果还原 x，并用原式或单调性验算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认题型",
+      "detail": "先观察未知数是否在指数位置；能直接化为同底幂就走比较指数路线，不能直接同底时再考虑换元。",
+      "visual": "flow",
+      "id": "step_sxp-math-373e978c01f2_01"
+    },
+    {
+      "step": "统一底数",
+      "detail": "用幂的运算法则整理：a^{m+n}=a^m·a^n，(a^m)^n=a^{mn}；把 8、27、4^x 等改写成同一底数的幂。",
+      "visual": "formula",
+      "id": "step_sxp-math-373e978c01f2_02"
+    },
+    {
+      "step": "处理方程",
+      "detail": "解方程时先把常数项移到另一边并合并；化成 a^u=a^v 后，由 a>0 且 a≠1 得 u=v，再移项、化系数为 1。",
+      "visual": "formula",
+      "id": "step_sxp-math-373e978c01f2_03"
+    },
+    {
+      "step": "处理不等式",
+      "detail": "解不等式先确定底数范围：a>1 时指数函数递增，同底后指数同向；0<a<1 时递减，同底后指数反向。",
+      "visual": "flow",
+      "id": "step_sxp-math-373e978c01f2_04"
+    },
+    {
+      "step": "引入换元",
+      "detail": "遇到 4^x-6·2^x+8 这类式子，可令 t=2^x，先写 t>0，把原式变成关于 t 的二次不等式或方程。",
+      "visual": "flow",
+      "id": "step_sxp-math-373e978c01f2_05"
+    },
+    {
+      "step": "回代验算",
+      "detail": "最后核对两点：底数小于 1 时不等号是否变向，换元得到的 t 是否为正；再把合格的 t 还原成 x。",
+      "visual": "formula",
+      "id": "step_sxp-math-373e978c01f2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 2^{x+1}=8，直接写 x+1=8。",
+      "why": "右边不是同底幂，指数相等的前提是两边底数相同且合法。",
+      "fix": "先把 8 化为 2^3，再得 x+1=3。",
+      "id": "mistake_sxp-math-373e978c01f2_01"
+    },
+    {
+      "wrong": "解 (1/2)^x>(1/2)^3 时写成 x>3。",
+      "why": "底数在 0 与 1 之间时指数函数递减，不等号应反向。",
+      "fix": "先判定 0<1/2<1，再改写为 x<3。",
+      "id": "mistake_sxp-math-373e978c01f2_02"
+    },
+    {
+      "wrong": "令 t=2^x 后得到 t=-1 或 t=3，都回代写答案。",
+      "why": "指数函数值恒为正，t=-1 不可能。",
+      "fix": "在换元处标明 t>0，最后筛去非正根并回代。",
+      "id": "mistake_sxp-math-373e978c01f2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先观察两边底数是否能统一；底数相同才适合直接比较指数。",
+    "方法：用幂的运算法则化同底；不能直接同底时，考虑设 t=a^x 且 t>0。",
+    "关键步：比较前先判断 a>1 还是 0<a<1；解出辅助量后记得按正数条件筛选并回代。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：2^{x+1}-8=0。",
+      "answer": "x=2",
+      "steps": [
+        "移项得 2^{x+1}=8。",
+        "化同底：8=2^3，所以 2^{x+1}=2^3。",
+        "同底幂相等，指数相等：x+1=3。",
+        "移项得 x=2。"
+      ],
+      "check": "把 x=2 代入：2^{3}-8=0，等式成立。",
+      "variants": [
+        "3^{x-1}=9（x=3）",
+        "5^{2x+1}=125（x=1）"
+      ],
+      "id": "example_sxp-math-373e978c01f2_01"
+    },
+    {
+      "question": "解不等式：3^{2x-1}>27。",
+      "answer": "x>2",
+      "steps": [
+        "化同底：27=3^3，原式变为 3^{2x-1}>3^3。",
+        "底数 3>1，指数函数递增，所以 2x-1>3。",
+        "移项得 2x>4，再化系数为 1，得 x>2。"
+      ],
+      "check": "取 x=3，3^5>27；取边界 x=2，3^3=27，不满足严格大于，边界处理正确。",
+      "variants": [
+        "2^{x+2}<16（x<2）",
+        "(1/3)^{x-1}>1/9（x<3）"
+      ],
+      "id": "example_sxp-math-373e978c01f2_02"
+    },
+    {
+      "question": "解不等式：4^x-6·2^x+8≤0。",
+      "answer": "1≤x≤2",
+      "steps": [
+        "令 t=2^x，且 t>0；由 4^x=(2^x)^2=t^2，原式化为 t^2-6t+8≤0。",
+        "因式分解得 (t-2)(t-4)≤0，所以 2≤t≤4。",
+        "还原：2≤2^x≤4，即 2^1≤2^x≤2^2。",
+        "底数 2>1，指数函数递增，得到 1≤x≤2。"
+      ],
+      "check": "x=1 时原式为 0，x=2 时原式为 0；取中间 x=1.5，4^{1.5}-6·2^{1.5}+8≈-0.97≤0，符合区间。",
+      "variants": [
+        "4^x-3·2^x+2=0（x=0 或 x=1）",
+        "4^x-6·2^x+8>0（x<1 或 x>2）"
+      ],
+      "id": "example_sxp-math-373e978c01f2_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据指数函数的概念与性质、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数",
+  "id": "sxp-math-373e978c01f2",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:12:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.1",
+        "section_title": "4.1 指数",
+        "pages": [
+          111,
+          128
+        ],
+        "score": 2.68,
+        "quote": "$$y = a ^ {x}$$的形式，其中指数 $x$ 是自变量，底数 $a$ 是一个大于0且不等于1的常量.一般地，函数  $ y=a^{x}(a>0 $ ，且  $ a\\neq1) $  叫做指数函数（exponential function），其中指数 x 是自变量，定义域是 R.（p.120）例 3 比较下列各题中两个值的大小:(1) $ 1.7^{2.5} $, $ 1.7^{3} $;(2) $0.8^{-\\sqrt{2}}, 0.8^{-\\sqrt{3}};$(3) $1.7^{0.3}, 0.9^{…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 2.106,
+        "quote": "图4.4-2思考我们知道，底数互为倒数的两个指数函数的图象关于 $y$ 轴对称。对于底数互为倒数的两个对数函数，比如 $y = \\log_2 x$ 和 $y = \\log_{\\frac{1}{2}} x$ ，它们的图象是否也有某种对称关系呢？（p.139）$$\\log_ {0. 3} 1. 8 > \\log_ {0. 3} 2. 7.$$(3) $\\log_a 5.1$ 和 $\\log_a 5.9$ 可看作函数 $y = \\log_a x$ 的两个函数值。对数函数的单调性取决于底数 $a$ 是大于 1 还是小于 1…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化同底：利用幂的运算法则把 8^x、4^{x+1} 等统一底数。",
+    "能在题目情境中运用：同底比较：a>1 时指数同向；0<a<1 时指数反向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：2^{x+1}-8=0。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 2^{x+1}=8，直接写 x+1=8。（原因：右边不是同底幂，指数相等的前提是两边底数相同且合法。）",
+      "partial": "能复述部分结论（如：先化同底：利用幂的运算法则把 8^x、4^{x+1} 等统一底数。），但步骤不完整或缺少依据与检查。",
+      "full": "x=2；并能说明依据：移项得 2^{x+1}=8。；检查：把 x=2 代入：2^{3}-8=0，等式成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-373e978c01f2_01",
+        "pattern": "看到 2^{x+1}=8，直接写 x+1=8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 2^{x+1}=8，直接写 x+1=8。",
+        "next_move": "先把 8 化为 2^3，再得 x+1=3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-373e978c01f2_02",
+        "pattern": "解 (1/2)^x>(1/2)^3 时写成 x>3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 (1/2)^x>(1/2)^3 时写成 x>3。",
+        "next_move": "先判定 0<1/2<1，再改写为 x<3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-373e978c01f2_03",
+        "pattern": "令 t=2^x 后得到 t=-1 或 t=3，都回代写答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：令 t=2^x 后得到 t=-1 或 t=3，都回代写答案。",
+        "next_move": "在换元处标明 t>0，最后筛去非正根并回代。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.1",
+      "page": 111,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.1 指数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.68,
+      "review": "mapped"
+    }
+  ]
+}

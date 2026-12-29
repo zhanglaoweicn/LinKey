@@ -1,0 +1,195 @@
+{
+  "title": "空间平行线的传递性：三线识别与链式推理",
+  "definition": "空间中两条直线若都平行于同一条直线，则它们方向相同且可置于同一平面内，因此互相平行。",
+  "key_points": [
+    "找公共参照线：两条待判直线都平行于它。",
+    "写成链式关系：a∥b，b∥c，则首尾可连。",
+    "空间图不能只看“像不像平行”，要看已知标记。",
+    "传递只适用于平行关系，不能混用垂直或相交。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察模型",
+      "detail": "先用长方体模型观察三条同向棱，把实物棱抽象成直线，标出待判的两条和参照的一条。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-ff9f923d2d86_01"
+    },
+    {
+      "step": "明确条件",
+      "detail": "明确判定条件：若 l∥m、n∥m，则 l、n有共同参照方向；把“同平行一线”作为推理入口。",
+      "visual": "formula",
+      "id": "step_sxp-math-ff9f923d2d86_02"
+    },
+    {
+      "step": "梳理流程",
+      "detail": "按流程操作：①找公共参照线；②列两条已知平行；③检查链条首尾；④写结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-ff9f923d2d86_03"
+    },
+    {
+      "step": "规范表达",
+      "detail": "规范书写示例：由 a∥b，b∥c，得 a∥c。每一步只写已知和定理，不把图形印象当理由。",
+      "visual": "formula",
+      "id": "step_sxp-math-ff9f923d2d86_04"
+    },
+    {
+      "step": "辨析图形",
+      "detail": "在立体图中，若两条线没有公共点，仍要区分平行与异面；传递性要依靠已知平行关系。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-ff9f923d2d86_05"
+    },
+    {
+      "step": "迁移应用",
+      "detail": "连续传递时，可把已得结论作为新的已知继续使用；但每次都要确认中间关系是平行。",
+      "visual": "flow",
+      "id": "step_sxp-math-ff9f923d2d86_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两条空间直线不相交，就判定它们平行。",
+      "why": "空间里还有异面直线，它们无公共点却不一定平行。",
+      "fix": "先找共同参照线或平行标记，再用传递性确认。",
+      "id": "mistake_sxp-math-ff9f923d2d86_01"
+    },
+    {
+      "wrong": "由 a∥b、b与c相交，仍想推出 a∥c。",
+      "why": "传递性要求两条直线都平行于同一条直线。",
+      "fix": "把条件改为 a∥b、c∥b，才能套用。",
+      "id": "mistake_sxp-math-ff9f923d2d86_02"
+    },
+    {
+      "wrong": "把 a∥b、b∥c 看成只在平面内成立，空间中不敢用。",
+      "why": "该传递性在空间中也成立，立体图不会破坏方向一致。",
+      "fix": "先在图上圈出 a、b、c，再写链式符号。",
+      "id": "mistake_sxp-math-ff9f923d2d86_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找有没有一条直线同时被另外两条直线平行。",
+    "方法：把已知关系写成链式符号，检查能否首尾连接。",
+    "关键步：让中间直线只作参照，确认两端才是要判定的直线后，再按传递规则推理。"
+  ],
+  "example_problems": [
+    {
+      "question": "在长方体 ABCD-A₁B₁C₁D₁ 中，已知棱 AB∥DC，DC∥D₁C₁。判断 AB 与 D₁C₁ 的位置关系。",
+      "answer": "AB∥D₁C₁，即两条棱互相平行。",
+      "steps": [
+        "公共参照线是 DC。",
+        "由已知得 AB∥DC，DC∥D₁C₁。",
+        "两条直线都平行于 DC，依据空间平行线传递性，得 AB∥D₁C₁。"
+      ],
+      "check": "核对方向：三条棱同向；核对条件：两次都是平行，没有使用只相交或异面的关系。",
+      "variants": [
+        "变式：若 AB∥DC，DC∥A₁B₁，判断 AB 与 A₁B₁（平行）。"
+      ],
+      "id": "example_sxp-math-ff9f923d2d86_01"
+    },
+    {
+      "question": "空间中有直线 l、m、n，已知 l∥m，n∥m。判断 l 与 n 是否平行，并说明理由。",
+      "answer": "l∥n。",
+      "steps": [
+        "共同参照线是 m。",
+        "由 n∥m 可改写为 m∥n。",
+        "于是 l∥m，m∥n，依据传递性得 l∥n。"
+      ],
+      "check": "核对：虽然图中 l、n 可能画得错开，但条件给出的平行关系足以判定。",
+      "variants": [
+        "变式：若 l∥m，n与m相交，能判定 l∥n 吗（不能）。"
+      ],
+      "id": "example_sxp-math-ff9f923d2d86_02"
+    },
+    {
+      "question": "已知 a∥b，b∥c，c∥d，判断 a 与 d。",
+      "answer": "a∥d。",
+      "steps": [
+        "先由 a∥b、b∥c 得 a∥c。",
+        "再把 a∥c 与 c∥d 作为新的已知。",
+        "由传递性得 a∥d。"
+      ],
+      "check": "核对：连续使用了两次传递，每次公共参照线分别是 b、c，条件都满足。",
+      "variants": [
+        "变式：若 b∥c 改为 b 与 c 相交，还能推出 a∥d 吗（不能）。"
+      ],
+      "id": "example_sxp-math-ff9f923d2d86_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据立体几何初步、高中数学必修第二册教材目录",
+  "id": "sxp-math-ff9f923d2d86",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:55:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：找公共参照线：两条待判直线都平行于它。",
+    "能在题目情境中运用：写成链式关系：a∥b，b∥c，则首尾可连。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在长方体 ABCD-A₁B₁C₁D₁ 中，已知棱 AB∥DC，DC∥D₁C₁。判断 AB 与 D₁C₁ 的位置关系。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两条空间直线不相交，就判定它们平行。（原因：空间里还有异面直线，它们无公共点却不一定平行。）",
+      "partial": "能复述部分结论（如：找公共参照线：两条待判直线都平行于它。），但步骤不完整或缺少依据与检查。",
+      "full": "AB∥D₁C₁，即两条棱互相平行。；并能说明依据：公共参照线是 DC。；检查：核对方向：三条棱同向；核对条件：两次都是平行，没有使用只相交或异面的关系。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ff9f923d2d86_01",
+        "pattern": "看到两条空间直线不相交，就判定它们平行。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两条空间直线不相交，就判定它们平行。",
+        "next_move": "先找共同参照线或平行标记，再用传递性确认。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ff9f923d2d86_02",
+        "pattern": "由 a∥b、b与c相交，仍想推出 a∥c。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 a∥b、b与c相交，仍想推出 a∥c。",
+        "next_move": "把条件改为 a∥b、c∥b，才能套用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ff9f923d2d86_03",
+        "pattern": "把 a∥b、b∥c 看成只在平面内成立，空间中不敢用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 a∥b、b∥c 看成只在平面内成立，空间中不敢用。",
+        "next_move": "先在图上圈出 a、b、c，再写链式符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

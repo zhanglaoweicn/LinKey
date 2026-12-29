@@ -1,0 +1,219 @@
+{
+  "title": "指数函数：底数分类与单调性判断",
+  "definition": "形如 y=a^x（a>0 且 a≠1）的函数叫指数函数，定义域为 R、值域为 (0,+∞)，图像恒过 (0,1)，单调性由底数 a 与 1 的大小关系决定。",
+  "key_points": [
+    "形式判定：y=a^x，a>0 且 a≠1，指数位置是 x，前面的系数为 1。",
+    "图像恒在 x 轴上方，过定点 (0,1)，值域为 (0,+∞)。",
+    "a>1 时在 R 上递增；0<a<1 时在 R 上递减。",
+    "同底数幂比较大小，先看底数范围，再用单调性比较指数。",
+    "y=a^{x+h}+k 由 y=a^x 平移得到，定点随之移动。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确形式",
+      "detail": "指数函数必须写成 y=a^x，底数 a 满足 a>0 且 a≠1，指数位置只有 x，前面的系数为 1；不符合这些条件的一律不是指数函数。",
+      "visual": "formula",
+      "id": "step_math-s014_01"
+    },
+    {
+      "step": "取点作表",
+      "detail": "分别取 x=-2,-1,0,1,2，算出 y=2^x 与 y=(1/2)^x 的对应值，填入表格，为画图准备坐标点。",
+      "visual": "table",
+      "id": "step_math-s014_02"
+    },
+    {
+      "step": "观察图像",
+      "detail": "描点连线：两条曲线都在 x 轴上方，都过 (0,1)；y=2^x 向右上升，y=(1/2)^x 向右下降，并以 x 轴为渐近线。",
+      "visual": "plot",
+      "id": "step_math-s014_03"
+    },
+    {
+      "step": "归纳性质",
+      "detail": "由图像归纳：定义域为 R，值域为 (0,+∞)，恒过定点 (0,1)；底数 a>1 时递增，0<a<1 时递减。",
+      "visual": "plot",
+      "id": "step_math-s014_04"
+    },
+    {
+      "step": "比较大小",
+      "detail": "同底数幂比较先看底数：a>1 用递增，0<a<1 用递减；不同底时可找中间量 1，或化成同底后再比较指数。",
+      "visual": "number-line",
+      "id": "step_math-s014_05"
+    },
+    {
+      "step": "平移与定点",
+      "detail": "y=a^{x+h}+k 由 y=a^x 左右平移 h 的相反数、上下平移 k 得到；原定点 (0,1) 移到 (-h,1+k)。",
+      "visual": "plot",
+      "id": "step_math-s014_06"
+    },
+    {
+      "step": "解指数不等式",
+      "detail": "先把两边化成同底数幂，再移项、合并；然后根据底数范围判断单调性，a>1 不等号方向不变，0<a<1 要反向，最后写解集。",
+      "visual": "formula",
+      "id": "step_math-s014_07"
+    },
+    {
+      "step": "易错回扣",
+      "detail": "检查底数条件、系数是否为 1、是否混淆 2^x 与 x^2；解不等式时特别检查底数小于 1 是否变号。",
+      "visual": "chart",
+      "id": "step_math-s014_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y=2·3^x 当成指数函数",
+      "why": "只看外形有指数，忽略指数函数要求系数为 1 且底数满足 a>0、a≠1",
+      "fix": "先化成 y=a^x 的标准形式再判断，系数不是 1 就不是指数函数",
+      "id": "mistake_math-s014_01"
+    },
+    {
+      "wrong": "解 (1/2)^x>(1/2)^2 时，直接得 x>2",
+      "why": "忘记底数 0<a<1 时函数递减，不等号方向应改变",
+      "fix": "先判断底数范围：0<a<1 时不等号反向，得 x<2",
+      "id": "mistake_math-s014_02"
+    },
+    {
+      "wrong": "认为 2^x 的值域是 R，图像会跑到 x 轴下方",
+      "why": "把指数函数与二次函数、一次函数图像混淆，没有用取点表观察正负",
+      "fix": "列表取 x=0,1,-1 等发现函数值恒正，值域为 (0,+∞)",
+      "id": "mistake_math-s014_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看式子是否满足 y=a^x（a>0 且 a≠1），再判断底数 a 与 1 的大小关系。",
+    "方法：同底数幂比较用单调性；解指数不等式先化同底，再决定不等号是否反向。",
+    "关键步：化同底后先移项、合并，再由底数范围下结论；最后用特殊值代入检查边界。"
+  ],
+  "example_problems": [
+    {
+      "question": "比较 3^{0.4} 与 3^{0.6} 的大小。",
+      "answer": "3^{0.4}<3^{0.6}",
+      "steps": [
+        "底数 3>1，所以 y=3^x 在 R 上单调递增；",
+        "指数 0.4<0.6；",
+        "由单调递增，指数小的函数值也小，故 3^{0.4}<3^{0.6}。"
+      ],
+      "check": "取 x=0.4 与 x=0.6 代入同一增函数，指数大者函数值大；边界取 x=0 时均为 1，符合图像上升趋势。",
+      "variants": "变式：比较 (0.7)^{1.2} 与 (0.7)^{1.5} 的大小。（答案：(0.7)^{1.2}>(0.7)^{1.5}）",
+      "id": "example_math-s014_01"
+    },
+    {
+      "question": "解不等式 2^{x+1}>8。",
+      "answer": "x>2",
+      "steps": [
+        "把 8 写成 2^3，原不等式化为 2^{x+1}>2^3；",
+        "底数 2>1，函数 y=2^x 单调递增，所以 x+1>3；",
+        "移项得 x>3-1，即 x>2。"
+      ],
+      "check": "x=3 时 2^{4}=16>8；x=1 时 2^{2}=4<8；x=2 时 2^{3}=8，不满足严格大于，说明边界正确。",
+      "variants": "变式：解不等式 (1/3)^{x-1}>1/9。（答案：x<3）",
+      "id": "example_math-s014_02"
+    },
+    {
+      "question": "函数 y=2^{x-1}+3 的图像可由 y=2^x 的图像怎样平移得到？并写出定点坐标。",
+      "answer": "向右平移 1 个单位，再向上平移 3 个单位；定点为 (1,4)",
+      "steps": [
+        "把解析式写成 y=2^{x-1}+3，其中 x 减 1 表示向右平移 1 个单位；",
+        "常数 +3 表示向上平移 3 个单位；",
+        "y=2^x 的定点为 (0,1)，平移后横坐标 0+1=1，纵坐标 1+3=4，故定点为 (1,4)。"
+      ],
+      "check": "令 x=1，则 y=2^{0}+3=4，与定点 (1,4) 一致；x=0 时 y=1/2+3=3.5，体现向右上移动。",
+      "variants": "变式：写出 y=3^{x+2}-1 的定点坐标。（答案：(-2,0)）",
+      "id": "example_math-s014_03"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "table",
+    "formula",
+    "number-line",
+    "chart"
+  ],
+  "source": "自写讲义；依据指数函数的概念与性质、普通高中教科书·数学必修第一册第四章“指数函数与对数函数”",
+  "id": "math-s014",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：形式判定：y=a^x，a>0 且 a≠1，指数位置是 x，前面的系数为 1。",
+    "能在题目情境中运用：图像恒在 x 轴上方，过定点 (0,1)，值域为 (0,+∞)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "比较 3^{0.4} 与 3^{0.6} 的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y=2·3^x 当成指数函数（原因：只看外形有指数，忽略指数函数要求系数为 1 且底数满足 a>0、a≠1）",
+      "partial": "能复述部分结论（如：形式判定：y=a^x，a>0 且 a≠1，指数位置是 x，前面的系数为 1。），但步骤不完整或缺少依据与检查。",
+      "full": "3^{0.4}<3^{0.6}；并能说明依据：底数 3>1，所以 y=3^x 在 R 上单调递增；；检查：取 x=0.4 与 x=0.6 代入同一增函数，指数大者函数值大；边界取 x=0 时均为 1，符合图像上升趋势。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s014_01",
+        "pattern": "把 y=2·3^x 当成指数函数",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y=2·3^x 当成指数函数",
+        "next_move": "先化成 y=a^x 的标准形式再判断，系数不是 1 就不是指数函数",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s014_02",
+        "pattern": "解 (1/2)^x>(1/2)^2 时，直接得 x>2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 (1/2)^x>(1/2)^2 时，直接得 x>2",
+        "next_move": "先判断底数范围：0<a<1 时不等号反向，得 x<2",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s014_03",
+        "pattern": "认为 2^x 的值域是 R，图像会跑到 x 轴下方",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：认为 2^x 的值域是 R，图像会跑到 x 轴下方",
+        "next_move": "列表取 x=0,1,-1 等发现函数值恒正，值域为 (0,+∞)",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.3",
+      "page": 137,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.4 对数函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.214,
+      "review": "mapped"
+    }
+  ]
+}

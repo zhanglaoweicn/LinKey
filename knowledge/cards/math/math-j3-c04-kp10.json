@@ -1,0 +1,217 @@
+{
+  "title": "整式加减运算：合并同类项与去括号",
+  "definition": "整式加减运算的实质是先按去括号法则去掉括号，再合并同类项，把多项式化成更简单的整式。",
+  "key_points": [
+    "同类项必须字母相同，且相同字母的指数相同；常数项也是同类项。",
+    "合并同类项时，把系数相加，字母和字母的指数保持不变。",
+    "去括号：括号前是“+”，各项符号不变；是“-”，各项都变号。",
+    "整式加减的一般顺序是先按层次去括号，再合并同类项，最后检查符号与漏项。",
+    "化简求值要先化简再代入；代入负数时注意加括号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "复习同类项",
+      "detail": "同类项要求字母相同、相同字母的指数也相同；常数项彼此是同类项。判断同类项不看系数大小，也不看字母排列顺序。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp10_01"
+    },
+    {
+      "step": "掌握合并同类项",
+      "detail": "合并同类项时，把同类项的系数相加，字母和字母的指数保持不变。不同类的项不能合并，只能保留原式。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp10_02"
+    },
+    {
+      "step": "掌握去括号法则",
+      "detail": "括号前是“+”，去掉括号后括号内各项符号不变；括号前是“-”，去掉括号后括号内每一项都要变号。可把负号看成 -1 乘整个括号。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp10_03"
+    },
+    {
+      "step": "确定运算顺序",
+      "detail": "整式加减的一般顺序：先观察括号层次，按由内到外或由左到右去括号，再合并同类项；最后按某一字母的降幂排列检查。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp10_04"
+    },
+    {
+      "step": "化简求值",
+      "detail": "含字母取值时，先完成去括号和合并同类项，得到最简整式后再代入数值；代入负数要加括号，避免符号混淆。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp10_05"
+    },
+    {
+      "step": "检验与反思",
+      "detail": "检查三项：括号是否全去对、同类项是否漏并、符号是否变对。可用特殊值代入原式和化简结果对比验证。",
+      "visual": "chart",
+      "id": "step_math-j3-c04-kp10_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "3x+3x²=6x³",
+      "why": "把系数相加后还把指数也相加，误以为不同次数的项也能合并。",
+      "fix": "先判断同类项：3x 与 3x² 字母指数不同，不能合并；同类项只加系数，指数不变。",
+      "id": "mistake_math-j3-c04-kp10_01"
+    },
+    {
+      "wrong": "−(2x−3)=−2x−3",
+      "why": "去括号时只给第一项变号，漏掉后面各项也要变号。",
+      "fix": "把负号看成 −1 乘括号，逐项变号，正确为 −2x+3。",
+      "id": "mistake_math-j3-c04-kp10_02"
+    },
+    {
+      "wrong": "2(a+2b)=2a+2b",
+      "why": "用分配律时只乘了括号内第一项，漏乘第二项。",
+      "fix": "括号内每一项都要乘外面的因数，正确为 2a+4b。",
+      "id": "mistake_math-j3-c04-kp10_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看式子中有几层括号，明确目标是把整式化成最简形式。",
+    "按“去括号—合并同类项”的顺序处理；括号前有负号时逐项变号。",
+    "合并前先圈出同类项，只算系数、照抄字母与指数，最后检查符号和漏项。"
+  ],
+  "example_problems": [
+    {
+      "question": "化简：3(2x²−xy)−2(x²−3xy)+xy。",
+      "answer": "4x²+4xy",
+      "steps": [
+        "去括号：原式=6x²−3xy−2x²+6xy+xy。",
+        "合并 x² 项：6x²−2x²=4x²。",
+        "合并 xy 项：−3xy+6xy+xy=4xy。",
+        "所以原式=4x²+4xy。"
+      ],
+      "check": "取 x=1,y=2 代入原式得 12，代入结果得 12，一致。",
+      "variants": [
+        "化简：2(3a²−ab)−3(a²−2ab)+ab（答案：3a²+5ab）"
+      ],
+      "id": "example_math-j3-c04-kp10_01"
+    },
+    {
+      "question": "先化简，再求值：2(a²b−ab²)−[3a²b−(2ab²−a²b)]，其中 a=−1,b=2。",
+      "answer": "−4",
+      "steps": [
+        "先去小括号：2ab²−a²b；再算中括号：3a²b−(2ab²−a²b)=3a²b−2ab²+a²b=4a²b−2ab²。",
+        "去中括号：原式=2a²b−2ab²−(4a²b−2ab²)=2a²b−2ab²−4a²b+2ab²。",
+        "合并同类项：a²b 项为 2−4=−2，ab² 项为 −2+2=0，化简得 −2a²b。",
+        "代入 a=−1,b=2：−2×(−1)²×2=−2×1×2=−4。"
+      ],
+      "check": "将 a=−1,b=2 直接代入化简前：2(2−(−4))−[6−(−8−2)]=12−16=−4，一致。",
+      "variants": [
+        "先化简，再求值：3(x²y−xy²)−[2x²y−(xy²−x²y)]，其中 x=2,y=−1（答案：−4）"
+      ],
+      "id": "example_math-j3-c04-kp10_02"
+    },
+    {
+      "question": "已知 A=2x²−3x+1，B=x²−5x+4，求 A−B。",
+      "answer": "x²+2x−3",
+      "steps": [
+        "列式：A−B=(2x²−3x+1)−(x²−5x+4)。",
+        "去括号：2x²−3x+1−x²+5x−4。",
+        "合并同类项：x² 项 2−1=1，x 项 −3+5=2，常数项 1−4=−3。",
+        "所以 A−B=x²+2x−3。"
+      ],
+      "check": "取 x=2：A=3，B=−2，A−B=5；结果 x²+2x−3=4+4−3=5，一致。",
+      "variants": [
+        "已知 A=3m²−2m+5，B=2m²+m−1，求 A−B（答案：m²−3m+6）"
+      ],
+      "id": "example_math-j3-c04-kp10_03"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）数与代数领域“整式及其加减”相关要求、人教版七年级上册第二章“整式的加减”目录",
+  "id": "math-j3-c04-kp10",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "整式的加减",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:36",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同类项必须字母相同，且相同字母的指数相同；常数项也是同类项。",
+    "能在题目情境中运用：合并同类项时，把系数相加，字母和字母的指数保持不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "化简：3(2x²−xy)−2(x²−3xy)+xy。",
+    "response_levels": {
+      "gap": "出现典型错误：3x+3x²=6x³（原因：把系数相加后还把指数也相加，误以为不同次数的项也能合并。）",
+      "partial": "能复述部分结论（如：同类项必须字母相同，且相同字母的指数相同；常数项也是同类项。），但步骤不完整或缺少依据与检查。",
+      "full": "4x²+4xy；并能说明依据：去括号：原式=6x²−3xy−2x²+6xy+xy。；检查：取 x=1,y=2 代入原式得 12，代入结果得 12，一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c04-kp10_01",
+        "pattern": "3x+3x²=6x³",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：3x+3x²=6x³",
+        "next_move": "先判断同类项：3x 与 3x² 字母指数不同，不能合并；同类项只加系数，指数不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp10_02",
+        "pattern": "−(2x−3)=−2x−3",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：−(2x−3)=−2x−3",
+        "next_move": "把负号看成 −1 乘括号，逐项变号，正确为 −2x+3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp10_03",
+        "pattern": "2(a+2b)=2a+2b",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：2(a+2b)=2a+2b",
+        "next_move": "括号内每一项都要乘外面的因数，正确为 2a+4b。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:2.2",
+      "page": 69,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第二章 整式的加减",
+      "section_title": "２．２整式的加减",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.023,
+      "review": "mapped"
+    }
+  ]
+}

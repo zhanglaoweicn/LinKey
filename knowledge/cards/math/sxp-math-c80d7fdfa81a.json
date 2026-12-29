@@ -1,0 +1,189 @@
+{
+  "title": "回归系数与样本中心：用离差求斜率、过中心定截距",
+  "definition": "回归系数 b̂ 是经验回归直线 ŷ=b̂x+â 的斜率，按离差乘积和除以离差平方和求得；样本中心是 (x̄,ȳ)，该直线必过它，故 â=ȳ−b̂x̄。",
+  "key_points": [
+    "先算 x̄、ȳ，再算离差，别直接用原坐标求 b̂。",
+    "b̂ 的符号反映同向或反向变化趋势，大小看单位变化率。",
+    "经验回归直线一定经过样本中心 (x̄,ȳ)。",
+    "求 â 用 â=ȳ−b̂x̄，最后代回中心验算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看形定模",
+      "detail": "先画散点图：若点群近似沿一条直线分布，再用一元线性回归模型拟合；若明显弯曲，不强行套直线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c80d7fdfa81a_01"
+    },
+    {
+      "step": "算样本中心",
+      "detail": "列表求 x̄ 和 ȳ：x̄=所有 x 的和÷n，ȳ=所有 y 的和÷n，把 (x̄,ȳ) 标在散点图中。",
+      "visual": "table",
+      "id": "step_sxp-math-c80d7fdfa81a_02"
+    },
+    {
+      "step": "求回归系数",
+      "detail": "对每个点算 x−x̄、y−ȳ、乘积和离差平方；b̂=Σ(x−x̄)(y−ȳ)÷Σ(x−x̄)²。",
+      "visual": "formula",
+      "id": "step_sxp-math-c80d7fdfa81a_03"
+    },
+    {
+      "step": "定截距",
+      "detail": "利用直线过样本中心：â=ȳ−b̂x̄。这样不必把所有点代回求 â，也能减少计算量。",
+      "visual": "flow",
+      "id": "step_sxp-math-c80d7fdfa81a_04"
+    },
+    {
+      "step": "写方程并解释",
+      "detail": "写 ŷ=b̂x+â。b̂ 表示 x 每增加 1 个单位，ŷ 平均改变 b̂ 个单位；正负号对应趋势方向。",
+      "visual": "formula",
+      "id": "step_sxp-math-c80d7fdfa81a_05"
+    },
+    {
+      "step": "验算与诊断",
+      "detail": "把 x̄ 代入方程检查是否得到 ȳ；再看各点到直线的偏离是否比较均衡，异常点会影响系数。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c80d7fdfa81a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 b̂ 写成 Σxy÷Σx²。",
+      "why": "这是把原点当中心的误用，忽略平移后的离差。",
+      "fix": "先减 x̄、ȳ 再求离差乘积和离差平方和。",
+      "id": "mistake_sxp-math-c80d7fdfa81a_01"
+    },
+    {
+      "wrong": "算出 b̂ 后直接把 â 写成 ȳ 或 x̄。",
+      "why": "截距不是样本均值，过中心时要同时用到 b̂ 和 x̄。",
+      "fix": "用 â=ȳ−b̂x̄，并代 x̄ 验算是否回到 ȳ。",
+      "id": "mistake_sxp-math-c80d7fdfa81a_02"
+    },
+    {
+      "wrong": "看到 b̂ 较大就说相关性强。",
+      "why": "斜率大小受 x、y 单位影响，相关性还看点围绕直线的集中程度。",
+      "fix": "先解释单位变化率；判断强弱再看散点集中程度。",
+      "id": "mistake_sxp-math-c80d7fdfa81a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看散点图是否有线性趋势，再把注意力从原坐标转向离差。",
+    "方法：先求两个均值，再列出每个点的横向离差、纵向离差和乘积。",
+    "关键步：分子汇总离差乘积，分母汇总横向离差平方；得到斜率后回到样本中心求截距。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编数据：某 4 组观测值为 (1,3)、(2,3)、(3,5)、(4,9)。求经验回归方程，并指出样本中心。",
+      "answer": "样本中心为 (2.5,5)，b̂=2，â=0，经验回归方程为 ŷ=2x。",
+      "steps": [
+        "求均值：x̄=(1+2+3+4)÷4=2.5，ȳ=(3+3+5+9)÷4=5，样本中心为 (2.5,5)。",
+        "列离差：x−x̄ 为 −1.5、−0.5、0.5、1.5；y−ȳ 为 −2、−2、0、4。",
+        "分子：Σ(x−x̄)(y−ȳ)=(−1.5)(−2)+(−0.5)(−2)+(0.5)(0)+(1.5)(4)=3+1+0+6=10。",
+        "分母：Σ(x−x̄)²=(−1.5)²+(−0.5)²+0.5²+1.5²=2.25+0.25+0.25+2.25=5。",
+        "所以 b̂=10÷5=2。",
+        "由直线过样本中心，â=ȳ−b̂x̄=5−2×2.5=0。",
+        "写出经验回归方程：ŷ=2x。"
+      ],
+      "check": "把 x=2.5 代入，ŷ=2×2.5=5=ȳ，说明直线过样本中心；x 每增 1，预测值增 2，与原数据单位相符。",
+      "variants": [
+        "变式：若样本中心为 (4,7)，b̂=−1.5，求经验回归方程。（ŷ=−1.5x+13）"
+      ],
+      "id": "example_sxp-math-c80d7fdfa81a_01"
+    },
+    {
+      "question": "自编数据：某组样本中心为 (3,6)，经验回归方程为 ŷ=1.2x+a。求 a，并预测 x=5 时的 ŷ。",
+      "answer": "a=2.4，方程为 ŷ=1.2x+2.4；x=5 时预测值为 8.4。",
+      "steps": [
+        "直线过样本中心，把 (3,6) 代入 ŷ=1.2x+a，得 6=1.2×3+a。",
+        "先合并常数：6=3.6+a。",
+        "移项：a=6−3.6=2.4。",
+        "所以方程为 ŷ=1.2x+2.4。",
+        "当 x=5，ŷ=1.2×5+2.4=6+2.4=8.4。"
+      ],
+      "check": "代回中心：1.2×3+2.4=3.6+2.4=6；x 从 3 到 5 增加 2，预测值增加 1.2×2=2.4，6+2.4=8.4。",
+      "variants": [
+        "变式：若样本中心为 (2,5)，经验回归方程为 ŷ=−0.8x+a，求 a。（a=6.6）"
+      ],
+      "id": "example_sxp-math-c80d7fdfa81a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "table",
+    "formula",
+    "plot"
+  ],
+  "source": "自写讲义；依据线性回归分析、选择性必修第二册第9章统计目录",
+  "id": "sxp-math-c80d7fdfa81a",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第9章 统计 · 9.1 线性回归分析",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:24:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先算 x̄、ȳ，再算离差，别直接用原坐标求 b̂。",
+    "能在题目情境中运用：b̂ 的符号反映同向或反向变化趋势，大小看单位变化率。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编数据：某 4 组观测值为 (1,3)、(2,3)、(3,5)、(4,9)。求经验回归方程，并指出样本中心。",
+    "response_levels": {
+      "gap": "出现典型错误：把 b̂ 写成 Σxy÷Σx²。（原因：这是把原点当中心的误用，忽略平移后的离差。）",
+      "partial": "能复述部分结论（如：先算 x̄、ȳ，再算离差，别直接用原坐标求 b̂。），但步骤不完整或缺少依据与检查。",
+      "full": "样本中心为 (2.5,5)，b̂=2，â=0，经验回归方程为 ŷ=2x。；并能说明依据：求均值：x̄=(1+2+3+4)÷4=2.5，ȳ=(3+3+5+9)÷4=5，样本中心为 (2.5,5)。；检查：把 x=2.5 代入，ŷ=2×2.5=5=ȳ，说明直线过样本中心；x 每增 1，预测值增 2，与原数据单位相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c80d7fdfa81a_01",
+        "pattern": "把 b̂ 写成 Σxy÷Σx²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 b̂ 写成 Σxy÷Σx²。",
+        "next_move": "先减 x̄、ȳ 再求离差乘积和离差平方和。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c80d7fdfa81a_02",
+        "pattern": "算出 b̂ 后直接把 â 写成 ȳ 或 x̄。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出 b̂ 后直接把 â 写成 ȳ 或 x̄。",
+        "next_move": "用 â=ȳ−b̂x̄，并代 x̄ 验算是否回到 ȳ。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c80d7fdfa81a_03",
+        "pattern": "看到 b̂ 较大就说相关性强。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 b̂ 较大就说相关性强。",
+        "next_move": "先解释单位变化率；判断强弱再看散点集中程度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "title": "幂函数的奇偶性：先看定义域，再比 f(-x)",
+  "definition": "幂函数的奇偶性是在定义域关于原点对称的前提下，比较 f(-x) 与 f(x) 或 -f(x)：相等为偶、相反为奇，否则非奇非偶。",
+  "key_points": [
+    "先求定义域；不关于原点对称时，直接判非奇非偶。",
+    "偶函数满足 f(-x)=f(x)，图象关于 y 轴对称。",
+    "奇函数满足 f(-x)=-f(x)，图象关于原点对称。",
+    "整数幂看指数奇偶；负整数幂先改写成分式再判。",
+    "分数幂先看根式定义域，常见 √x 非奇非偶。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确判断对象",
+      "detail": "本课把幂函数写成 y=x^a，只研究必修中常见的整数幂和 x^(1/2)、x^(-1) 等。判断奇偶性时，始终按定义走。",
+      "visual": "formula",
+      "id": "step_sxp-math-635d8b1c2266_01"
+    },
+    {
+      "step": "先查定义域",
+      "detail": "先求定义域。若存在 x 在定义域内但 -x 不在定义域内，图象不可能关于原点或 y 轴对称，直接判为非奇非偶。",
+      "visual": "flow",
+      "id": "step_sxp-math-635d8b1c2266_02"
+    },
+    {
+      "step": "代入并化简",
+      "detail": "定义域关于原点对称后，把 x 换成 -x 得 f(-x)，再用幂的运算法则化简，比较它与 f(x) 和 -f(x)。",
+      "visual": "formula",
+      "id": "step_sxp-math-635d8b1c2266_03"
+    },
+    {
+      "step": "整数幂分类",
+      "detail": "整数幂按指数奇偶分类：x^n 中 n 为偶数时两侧同号；n 为奇数时两侧异号。负整数幂先写成 1/x^n，且 x≠0。",
+      "visual": "table",
+      "id": "step_sxp-math-635d8b1c2266_04"
+    },
+    {
+      "step": "分数幂看根式",
+      "detail": "分数幂不能只看分子分母，要先看根式意义。y=x^(1/2) 要求 x≥0，定义域不关于原点对称，所以不能判为奇或偶。",
+      "visual": "number-line",
+      "id": "step_sxp-math-635d8b1c2266_05"
+    },
+    {
+      "step": "图象复核",
+      "detail": "图象复核：偶函数关于 y 轴对称，奇函数关于原点对称。图象用于检查结论，正式判断仍以定义域和 f(-x) 为准。",
+      "visual": "plot",
+      "id": "step_sxp-math-635d8b1c2266_06"
+    },
+    {
+      "step": "形成流程",
+      "detail": "课堂流程可归纳为：求定义域→检查对称性→算 f(-x)→比较关系→写结论。每一步都要留下理由。",
+      "visual": "flow",
+      "id": "step_sxp-math-635d8b1c2266_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 x^2 就说是偶函数，忘记先写定义域。",
+      "why": "奇偶性是定义域上的性质，若定义域不关于原点对称，后续比较 f(-x) 没有意义。",
+      "fix": "先求定义域，再算 f(-x)。对 y=x^2 应先写定义域为全体实数，再判断。",
+      "id": "mistake_sxp-math-635d8b1c2266_01"
+    },
+    {
+      "wrong": "判断 √x 时，把 √(-x) 当实数继续比较。",
+      "why": "y=√x 的定义域是 x≥0，除 0 外的负数不在定义域内，不能随意写出 f(-x)。",
+      "fix": "先查定义域；发现 x=1 在定义域而 x=-1 不在定义域，即可判非奇非偶。",
+      "id": "mistake_sxp-math-635d8b1c2266_02"
+    },
+    {
+      "wrong": "认为 x^(-3) 的定义域是全体实数，所以直接按奇次幂判断。",
+      "why": "负整数指数表示倒数，底数不能为 0，因此 x^(-3) 的定义域不是全体实数。",
+      "fix": "先改写为 1/x^3，注明 x≠0，再算 f(-x)=1/(-x)^3=-1/x^3=-f(x)。",
+      "id": "mistake_sxp-math-635d8b1c2266_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先求函数定义域，检查它是否关于原点对称，别急着比较式子。",
+    "方法：定义域对称后，把 x 换成 -x，使用幂的运算法则化简 f(-x)。",
+    "关键步：把化简结果与 f(x)、-f(x) 逐项比较；遇到负指数先写成分式。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断幂函数 f(x)=x^(-2) 的奇偶性。",
+      "answer": "偶函数",
+      "steps": [
+        "因为 f(x)=1/x^2，所以定义域为 x≠0 的实数集，关于原点对称。",
+        "计算 f(-x)=(-x)^(-2)=1/(-x)^2=1/x^2。",
+        "又 f(x)=1/x^2，所以 f(-x)=f(x)，因此该函数为偶函数。"
+      ],
+      "check": "验算：取 x=2 与 x=-2，f(2)=1/4，f(-2)=1/4，两值相等；定义域核对：x=0 不在定义域内。",
+      "variants": [
+        "判断 y=x^(-6) 的奇偶性。（偶函数）",
+        "判断 y=x^(-5) 的奇偶性。（奇函数）"
+      ],
+      "id": "example_sxp-math-635d8b1c2266_01"
+    },
+    {
+      "question": "判断幂函数 f(x)=x^(-3) 的奇偶性。",
+      "answer": "奇函数",
+      "steps": [
+        "因为 f(x)=1/x^3，所以定义域为 x≠0 的实数集，关于原点对称。",
+        "计算 f(-x)=(-x)^(-3)=1/(-x)^3=-1/x^3。",
+        "又 -f(x)=-1/x^3，所以 f(-x)=-f(x)，因此该函数为奇函数。"
+      ],
+      "check": "验算：取 x=2 与 x=-2，f(2)=1/8，f(-2)=-1/8，二者互为相反数；定义域核对：x=0 不在定义域内。",
+      "variants": [
+        "判断 y=x^(-7) 的奇偶性。（奇函数）",
+        "判断 y=x^(-4) 的奇偶性。（偶函数）"
+      ],
+      "id": "example_sxp-math-635d8b1c2266_02"
+    },
+    {
+      "question": "判断幂函数 f(x)=x^(1/2) 的奇偶性。",
+      "answer": "非奇非偶",
+      "steps": [
+        "f(x)=x^(1/2)=√x，根号内要求 x≥0，所以定义域为 [0,+∞)。",
+        "取 x=1，1 在定义域内；但 -1 不在定义域内，因此定义域不关于原点对称。",
+        "奇偶性判断不能继续比较 f(-x)，所以该函数非奇非偶。"
+      ],
+      "check": "验算：f(1)=√1=1 有意义，f(-1)=√(-1) 在实数范围内无意义；根式核对：被开方数必须非负。",
+      "variants": [
+        "判断 y=x^(-1) 的奇偶性。（奇函数）",
+        "判断 y=√(x^2) 的奇偶性。（偶函数）"
+      ],
+      "id": "example_sxp-math-635d8b1c2266_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "number-line",
+    "plot"
+  ],
+  "source": "自写讲义；依据函数的基本性质、普通高中教科书·数学必修第一册·第三章 函数的概念与性质·3.3 幂函数",
+  "id": "sxp-math-635d8b1c2266",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:06:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.3",
+        "section_title": "3.3 幂函数",
+        "pages": [
+          96,
+          99
+        ],
+        "score": 3.711,
+        "quote": "2. 利用幂函数的性质，比较下列各题中两个值的大小：(1)$(-1.5)^{3},(-1.4)^{3};$(2)$\\frac{1}{-1.5},\\frac{1}{-1.4}.$3. 根据单调性和奇偶性的定义，讨论函数 $f(x)=x^{3}$ 的单调性，并判断其奇偶性.（p.98）习题 3.3复习巩固1. 画出函数 $y=\\sqrt{|x|}$ 的图象，并判断函数的奇偶性，讨论函数的单调性.综合运用2. 在固定压力差（压力差为常数）下，当气体通过圆形管道时，其流量 $v(\\text{单位：cm}^{3}/\\text…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.2",
+        "section_title": "3.2 函数的基本性质",
+        "pages": [
+          83,
+          95
+        ],
+        "score": 3.171,
+        "quote": "请你仿照这个过程，说明函数 $g(x) = \\frac{1}{x}$ 也是奇函数.例 6 判断下列函数的奇偶性:(1) $f(x) = x^{4}$;(2) $f(x) = x^{5}$;(3) $f(x) = x + \\frac{1}{x}$;（p.91）奇偶性是函数在它的定义域上的整体性质，所以判断函数的奇偶性应先明确它的定义域.$$f (- x) = (- x) ^ {4} = x ^ {4} = f (x),$$所以，函数 $ f(x) = x^4 $ 为偶函数.(2) 函数  $ f(x)=x^{5} $…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先求定义域；不关于原点对称时，直接判非奇非偶。",
+    "能在题目情境中运用：偶函数满足 f(-x)=f(x)，图象关于 y 轴对称。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断幂函数 f(x)=x^(-2) 的奇偶性。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 x^2 就说是偶函数，忘记先写定义域。（原因：奇偶性是定义域上的性质，若定义域不关于原点对称，后续比较 f(-x) 没有意义。）",
+      "partial": "能复述部分结论（如：先求定义域；不关于原点对称时，直接判非奇非偶。），但步骤不完整或缺少依据与检查。",
+      "full": "偶函数；并能说明依据：因为 f(x)=1/x^2，所以定义域为 x≠0 的实数集，关于原点对称。；检查：验算：取 x=2 与 x=-2，f(2)=1/4，f(-2)=1/4，两值相等；定义域核对：x=0 不在定义域内。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-635d8b1c2266_01",
+        "pattern": "看到 x^2 就说是偶函数，忘记先写定义域。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 x^2 就说是偶函数，忘记先写定义域。",
+        "next_move": "先求定义域，再算 f(-x)。对 y=x^2 应先写定义域为全体实数，再判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-635d8b1c2266_02",
+        "pattern": "判断 √x 时，把 √(-x) 当实数继续比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断 √x 时，把 √(-x) 当实数继续比较。",
+        "next_move": "先查定义域；发现 x=1 在定义域而 x=-1 不在定义域，即可判非奇非偶。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-635d8b1c2266_03",
+        "pattern": "认为 x^(-3) 的定义域是全体实数，所以直接按奇次幂判断。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 x^(-3) 的定义域是全体实数，所以直接按奇次幂判断。",
+        "next_move": "先改写为 1/x^3，注明 x≠0，再算 f(-x)=1/(-x)^3=-1/x^3=-f(x)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.2",
+      "page": 92,
+      "quote": "(2) 从奇函数的定义出发, 证明函数 $ y = f(x) $ 是奇函数的充要条件是它的图象关于原点对称.习题3.2复习巩固",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.373
+    }
+  ]
+}

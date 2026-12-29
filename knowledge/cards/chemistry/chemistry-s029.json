@@ -1,0 +1,190 @@
+{
+  "title": "化学反应的方向：用ΔG判据判断自发性",
+  "definition": "在指定温度与压强下，反应的吉布斯自由能变ΔG=ΔH−TΔS小于0时反应可自发进行，等于0时处于平衡，大于0时不能自发进行。",
+  "key_points": [
+    "自发反应有方向性，必须在指定温度、压强下判断，不能脱离条件。",
+    "焓变ΔH和熵变ΔS共同决定方向，只看放热或只看混乱度都不全面。",
+    "ΔG=ΔH−TΔS；ΔG<0自发，ΔG=0平衡，ΔG>0非自发。",
+    "当ΔH与ΔS同号时，温度改变可使ΔG变号，存在转向温度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确方向性",
+      "detail": "列举可自发与需持续供能的反应，明确热力学“自发”只表示在一定条件下有发生趋势，不等同于反应速率快慢。",
+      "visual": "table",
+      "id": "step_chemistry-s029_01"
+    },
+    {
+      "step": "检验焓判据",
+      "detail": "对比放热反应与Ba(OH)2·8H2O和NH4Cl的吸热自发反应，说明仅用ΔH<0判断方向会出错，需要引入熵变。",
+      "visual": "table",
+      "id": "step_chemistry-s029_02"
+    },
+    {
+      "step": "认识熵变",
+      "detail": "熵与系统混乱度相关，气体分子数增加、固体溶解等常使ΔS>0；熵增有利于自发，但仍需与焓变共同判断。",
+      "visual": "particle",
+      "id": "step_chemistry-s029_03"
+    },
+    {
+      "step": "建立自由能判据",
+      "detail": "写出ΔG=ΔH−TΔS，说明T为热力学温度；统一ΔH与ΔS单位后代入，按ΔG符号判断方向。",
+      "visual": "formula",
+      "id": "step_chemistry-s029_04"
+    },
+    {
+      "step": "分析温度影响",
+      "detail": "用ΔG随温度变化的直线图观察：ΔH、ΔS同号时，升高温度会改变ΔG符号；异号时符号通常不变。",
+      "visual": "plot",
+      "id": "step_chemistry-s029_05"
+    },
+    {
+      "step": "表格归纳与练习",
+      "detail": "用表格归纳ΔH、ΔS四种符号组合及温度影响，完成一道计算题并核对单位与符号。",
+      "visual": "table",
+      "id": "step_chemistry-s029_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要ΔH<0，反应就一定自发。",
+      "why": "忽略ΔS和温度对ΔG的影响，熵减的放热反应在高温下可能非自发。",
+      "fix": "用ΔG=ΔH−TΔS综合判断，不能只看焓变。",
+      "id": "mistake_chemistry-s029_01"
+    },
+    {
+      "wrong": "自发反应会立刻剧烈进行。",
+      "why": "混淆热力学趋势与动力学速率，活化能等因素决定反应快慢。",
+      "fix": "把“自发”理解为方向判断，速率另看反应速率与活化能。",
+      "id": "mistake_chemistry-s029_02"
+    },
+    {
+      "wrong": "计算ΔG时温度直接代入摄氏度。",
+      "why": "公式中T是热力学温度，单位应为K。",
+      "fix": "先把摄氏温度加273换算为K，并统一kJ与J。",
+      "id": "mistake_chemistry-s029_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目给的是ΔH、ΔS还是ΔG，明确要判断温度对方向的影响。",
+    "若给ΔH和ΔS，用ΔG=ΔH−TΔS；先统一单位，再代入热力学温度。",
+    "关键步是看ΔG的符号：负、零、正分别对应什么趋势；转向温度可由ΔH/ΔS估算。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知298 K时反应CaCO3(s)=CaO(s)+CO2(g)的ΔH=+178 kJ·mol−1，ΔS=+160 J·mol−1·K−1。判断298 K时反应能否自发，并估算自发开始的最低温度（忽略ΔH、ΔS随温度变化）。",
+      "answer": "298 K时ΔG=+130.3 kJ·mol−1>0，不能自发；最低温度约为1112.5 K（约1113 K）。",
+      "steps": [
+        "统一单位：ΔS=160 J·mol−1·K−1=0.160 kJ·mol−1·K−1。",
+        "ΔG(298 K)=ΔH−TΔS=178−298×0.160=178−47.68=130.32 kJ·mol−1。",
+        "ΔG>0，故298 K下不能自发。",
+        "令ΔG=0，T=ΔH/ΔS=178/0.160=1112.5 K；高于此温度ΔG<0，反应可自发。"
+      ],
+      "check": "量纲：kJ·mol−1与kJ·mol−1·K−1×K一致；代入298 K得130.32，代入1112.5 K得178−178=0。",
+      "variants": "变式：若温度升至1200 K，判断反应能否自发（ΔG=178−1200×0.160=−14 kJ·mol−1，能自发）。",
+      "id": "example_chemistry-s029_01"
+    },
+    {
+      "question": "某反应ΔH>0、ΔS>0。请判断低温、高温下ΔG可能的符号，并说明判断依据。",
+      "answer": "低温下ΔG可能大于0，高温下可能小于0；存在转向温度T=ΔH/ΔS，超过它反应可自发。",
+      "steps": [
+        "ΔH>0、ΔS>0，故−TΔS为负值。",
+        "温度低时正项ΔH占优，ΔG可能>0。",
+        "温度高时−TΔS绝对值增大，ΔG可能<0。",
+        "临界温度满足ΔG=0，即T=ΔH/ΔS。"
+      ],
+      "check": "用ΔG=ΔH−TΔS检验：T<ΔH/ΔS时ΔG>0，T>ΔH/ΔS时ΔG<0；符号随T变化。",
+      "variants": "变式：若该反应ΔH<0、ΔS<0，低温、高温下自发性如何变化？（低温可能自发，高温可能非自发；转向温度T=ΔH/ΔS。）",
+      "id": "example_chemistry-s029_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中化学课程标准“化学反应的方向与限度”条目、人教版选择性必修1《化学反应原理》第二章第三节目录",
+  "id": "chemistry-s029",
+  "subject": "chemistry",
+  "grade": "选择性必修1",
+  "chapter": "化学反应速率与化学平衡",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：自发反应有方向性，必须在指定温度、压强下判断，不能脱离条件。",
+    "能在题目情境中运用：焓变ΔH和熵变ΔS共同决定方向，只看放热或只看混乱度都不全面。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知298 K时反应CaCO3(s)=CaO(s)+CO2(g)的ΔH=+178 kJ·mol−1，ΔS=+160 J·mol−1·K−1。判断298 K时反应能否自发，并估算自发开始的最低温度（忽略ΔH、ΔS随温度变化）。",
+    "response_levels": {
+      "gap": "出现典型错误：只要ΔH<0，反应就一定自发。（原因：忽略ΔS和温度对ΔG的影响，熵减的放热反应在高温下可能非自发。）",
+      "partial": "能复述部分结论（如：自发反应有方向性，必须在指定温度、压强下判断，不能脱离条件。），但步骤不完整或缺少依据与检查。",
+      "full": "298 K时ΔG=+130.3 kJ·mol−1>0，不能自发；最低温度约为1112.5 K（约1113 K）。；并能说明依据：统一单位：ΔS=160 J·mol−1·K−1=0.160 kJ·mol−1·K−1。；检查：量纲：kJ·mol−1与kJ·mol−1·K−1×K一致；代入298 K得130.32，代入1112.5 K得178−178=0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_chemistry-s029_01",
+        "pattern": "只要ΔH<0，反应就一定自发。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要ΔH<0，反应就一定自发。",
+        "next_move": "用ΔG=ΔH−TΔS综合判断，不能只看焓变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s029_02",
+        "pattern": "自发反应会立刻剧烈进行。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：自发反应会立刻剧烈进行。",
+        "next_move": "把“自发”理解为方向判断，速率另看反应速率与活化能。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s029_03",
+        "pattern": "计算ΔG时温度直接代入摄氏度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算ΔG时温度直接代入摄氏度。",
+        "next_move": "先把摄氏温度加273换算为K，并统一kJ与J。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:3.3",
+      "page": 48,
+      "quote": "ΔG=ΔH - TΔS。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.414
+    }
+  ]
+}

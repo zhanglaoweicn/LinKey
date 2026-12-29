@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-zh="杠杆平衡：力乘力臂">杠杆平衡：为什么力小也能撬动大物体？</title>
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#fff;--stage:#eeece6;--ink:#141618;--text:#2a2e31;--muted:#61676c;--faint:#8b9196;
+  --line:#e4e1d9;--line-strong:#cbc7bd;--accent:#d9480f;--accent-soft:#fcebe2;--blue:#1f4fd8;--teal:#1b8a4a;--amber:#b87f1c;
+  --sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",ui-sans-serif,system-ui,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#111315;--surface:#181b1e;--stage:#0b0d0f;--ink:#f3f4f2;--text:#dadedc;--muted:#a1a7ab;--faint:#7a8085;--line:#272b2f;--line-strong:#3b4045;--accent:#ff7a45;--accent-soft:#2b1a11;--blue:#7aa5ff;--teal:#4cc38a;--amber:#e0aa4d}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+button{font:600 13px/1.2 var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;min-height:34px;padding:0 14px;cursor:pointer;transition:border-color .15s,background .15s}
+button:hover{border-color:var(--ink)}
+button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 46px}
+.eyebrow{margin:0;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.14em}
+h1{margin:6px 0 8px;font-size:clamp(24px,2.4vw,32px);line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+.lead{margin:0;max-width:78ch;color:var(--muted);font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:16px;align-items:start;margin-top:18px}
+.stage-card,.panel section{border:1px solid var(--line);background:var(--surface);border-radius:18px;box-shadow:0 14px 34px -30px rgba(40,26,14,.42)}
+.stage-card{padding:16px;min-width:0}
+.stage-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.stage-title{font-size:13px;font-weight:700;color:var(--ink)}
+.status-pill{font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.status-pill.balanced{background:rgba(27,138,74,.12);border-color:rgba(27,138,74,.35);color:var(--teal)}
+.status-pill.unbalanced{background:var(--accent-soft);border-color:rgba(217,72,15,.35);color:var(--accent)}
+#lever{display:block;width:100%;height:auto;border-radius:14px;background:
+  radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--line) 80%,transparent) 1px,transparent 1.2px) 0 0/18px 18px,
+  var(--stage);border:1px solid var(--line)}
+.readout-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(116px,1fr));gap:1px;margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--line)}
+.readout{background:var(--surface);padding:9px 11px;min-width:0}
+.readout .k{display:block;font-size:11px;color:var(--muted)}
+.readout strong{display:block;margin-top:1px;font:700 18px/1.25 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);overflow-wrap:anywhere}
+.readout.state strong{font-size:14px;line-height:1.35}
+.readout .u{display:block;font-size:11px;color:var(--faint)}
+.panel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.panel section{padding:14px 15px}
+.panel h2{margin:0 0 8px;font-size:13px;font-weight:700;color:var(--ink)}
+.panel p{margin:0 0 8px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:0;padding-left:18px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.control{display:block;margin-bottom:11px}
+.control:last-of-type{margin-bottom:6px}
+.control span.label{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.control output{font:600 12px/1 var(--mono);color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.btn-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.btn-row button{min-height:30px;padding:0 12px;font-size:12px;background:var(--bg)}
+.formula{padding:9px 11px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font:500 12.5px/1.65 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.warn{padding:9px 11px;border-radius:10px;background:var(--accent-soft);color:var(--ink)}
+.hint{font-size:11.5px;color:var(--muted)}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.wrap{padding:18px 14px 40px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow" data-zh="物理 · 初中">物理 · 初中</p>
+    <h1 data-zh="杠杆平衡：为什么力小也能撬动大物体？">杠杆平衡：为什么力小也能撬动大物体？</h1>
+    <p class="lead">改变两边钩码重力和到支点的距离，看力矩 M = F·L 怎样决定杠杆是否平衡；找到“力×力臂”相等的关系。</p>
+  </header>
+
+  <div class="layout">
+    <section class="stage-card" aria-label="杠杆平衡实验">
+      <div class="stage-head">
+        <span class="stage-title">杠杆平衡实验</span>
+        <span class="status-pill" id="status">平衡</span>
+      </div>
+      <svg id="lever" data-part="lever" viewBox="0 0 760 430" role="img" aria-label="杠杆平衡示意图"></svg>
+      <div class="readout-row" id="readouts" aria-live="polite"></div>
+    </section>
+
+    <aside class="panel">
+      <section>
+        <h2>这个实验看什么</h2>
+        <ul>
+          <li>杠杆平衡条件：<b>F1·L1 = F2·L2</b>（动力×动力臂 = 阻力×阻力臂）</li>
+          <li>力臂是支点到力的作用线的距离，不是支点到作用点的距离</li>
+          <li>力大的不一定赢，还要看力臂：小力配长臂可以平衡大力配短臂</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>调一调</h2>
+        <label class="control">
+          <span class="label"><span>左侧钩码 G1</span><output id="g1-out">4.0 N</output></span>
+          <input id="g1" type="range" min="1" max="10" step="0.5" value="4" aria-label="左侧钩码重力">
+        </label>
+        <label class="control">
+          <span class="label"><span>左侧力臂 L1</span><output id="l1-out">3 格</output></span>
+          <input id="l1" type="range" min="1" max="6" step="1" value="3" aria-label="左侧力臂">
+        </label>
+        <label class="control">
+          <span class="label"><span>右侧钩码 G2</span><output id="g2-out">6.0 N</output></span>
+          <input id="g2" type="range" min="1" max="10" step="0.5" value="6" aria-label="右侧钩码重力">
+        </label>
+        <label class="control">
+          <span class="label"><span>右侧力臂 L2</span><output id="l2-out">2 格</output></span>
+          <input id="l2" type="range" min="1" max="6" step="1" value="2" aria-label="右侧力臂">
+        </label>
+        <div class="btn-row">
+          <button type="button" id="reset">重置</button>
+          <button type="button" id="preset-balanced">调平示例</button>
+          <button type="button" id="preset-left">左边下沉</button>
+          <button type="button" id="preset-right">右边下沉</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>为什么</h2>
+        <p id="explain"></p>
+        <p class="formula" id="formula"></p>
+      </section>
+
+      <section>
+        <h2>别想错</h2>
+        <p class="warn" id="warn">图中倾斜只用来示意哪边力矩更大，实验时要调到水平平衡。力臂是支点到力的作用线的距离；当力与杠杆垂直时，才等于支点到作用点的距离。</p>
+      </section>
+
+      <section>
+        <h2>对应课本</h2>
+        <p class="hint">初中物理 · 简单机械 · 杠杆及其平衡条件</p>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  var state = { g1: 4, l1: 3, g2: 6, l2: 2 };
+  var $ = function(id){ return document.getElementById(id); };
+  var svg = $("lever");
+  var CX = 380, CY = 220, SCALE = 38, MAX_L = 6;
+
+  function fmt(x, digits){
+    if (!isFinite(x)) return "—";
+    var d = digits === undefined ? 1 : digits;
+    return Number(x).toFixed(d);
+  }
+  function trim(x, digits){
+    if (!isFinite(x)) return "—";
+    var d = digits === undefined ? 2 : digits;
+    return Number(x).toFixed(d).replace(/\.?0+$/, "").replace("-", "−");
+  }
+  function el(tag, attrs, text){
+    var node = document.createElementNS(NS, tag);
+    if (attrs) Object.keys(attrs).forEach(function(k){ node.setAttribute(k, attrs[k]); });
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+  function text(x, y, content, opts){
+    var o = opts || {};
+    return el("text", { x: x, y: y, "text-anchor": o.anchor || "middle", fill: o.fill || "var(--ink)", "font-size": o.size || 12, "font-weight": o.weight || 600, "font-family": "var(--sans)" }, content);
+  }
+  function compute(){
+    var m1 = state.g1 * state.l1;
+    var m2 = state.g2 * state.l2;
+    var diff = m1 - m2;
+    var balanced = Math.abs(diff) < 0.001;
+    var side = balanced ? "balanced" : (diff > 0 ? "left" : "right");
+    return { g1: state.g1, l1: state.l1, g2: state.g2, l2: state.l2, m1: m1, m2: m2, balanced: balanced, side: side };
+  }
+
+  function renderSVG(res){
+    svg.textContent = "";
+    var maxM = Math.max(res.m1, res.m2, 1);
+    var deg = res.balanced ? 0 : (res.m1 - res.m2) / maxM * 9;
+    deg = Math.max(-9, Math.min(9, deg));
+    var rad = deg * Math.PI / 180;
+    var sin = Math.sin(rad), cos = Math.cos(rad);
+
+    // 底座与支点
+    var base = el("g", { "data-part": "fulcrum" });
+    base.appendChild(el("path", { d: "M 380 230 L 338 332 L 422 332 Z", fill: "var(--surface)", stroke: "var(--line-strong)", "stroke-width": 2.5 }));
+    base.appendChild(el("line", { x1: 326, y1: 332, x2: 434, y2: 332, stroke: "var(--line-strong)", "stroke-width": 4, "stroke-linecap": "round" }));
+    base.appendChild(el("circle", { cx: 380, cy: 230, r: 6, fill: "var(--ink)" }));
+    base.appendChild(text(380, 362, "支点 O（平衡时水平）", { fill: "var(--muted)", size: 11, weight: 500 }));
+    svg.appendChild(base);
+
+    // 杠杆（全长为 6 格）
+    var leftEnd = { x: CX - MAX_L * SCALE * cos, y: CY + MAX_L * SCALE * sin };
+    var rightEnd = { x: CX + MAX_L * SCALE * cos, y: CY - MAX_L * SCALE * sin };
+    var beam = el("g", { "data-part": "lever-beam" });
+    beam.appendChild(el("line", { x1: leftEnd.x, y1: leftEnd.y, x2: rightEnd.x, y2: rightEnd.y, stroke: "var(--ink)", "stroke-width": 10, "stroke-linecap": "round" }));
+    // 刻度
+    for (var k = -MAX_L; k <= MAX_L; k++) {
+      var tx = CX + k * SCALE * cos;
+      var ty = CY - k * SCALE * sin;
+      var nx = -sin, ny = -cos;
+      beam.appendChild(el("line", { x1: tx - nx * 6, y1: ty - ny * 6, x2: tx + nx * 6, y2: ty + ny * 6, stroke: "rgba(255,255,255,0.55)", "stroke-width": 1.4 }));
+    }
+    // 刻度数字（外侧）
+    for (var d = 1; d <= MAX_L; d++) {
+      beam.appendChild(text(CX - d * SCALE * cos - 3, CY + d * SCALE * sin + 22, String(d), { fill: "var(--muted)", size: 10, weight: 500 }));
+      beam.appendChild(text(CX + d * SCALE * cos + 3, CY - d * SCALE * sin - 12, String(d), { fill: "var(--muted)", size: 10, weight: 500 }));
+    }
+    svg.appendChild(beam);
+
+    // 左右钩码
+    function weight(side, G, L, color){
+      var sign = side === "left" ? -1 : 1;
+      var ax = CX + sign * L * SCALE * cos;
+      var ay = CY - sign * L * SCALE * sin;
+      var g = el("g", { "data-part": "weight-" + side });
+      g.appendChild(el("circle", { cx: ax, cy: ay, r: 4.5, fill: color }));
+      var stringBottom = ay + 52;
+      g.appendChild(el("line", { x1: ax, y1: ay + 5, x2: ax, y2: stringBottom, stroke: "var(--line-strong)", "stroke-width": 2 }));
+      var wh = 18 + G * 4;
+      var ww = 38;
+      g.appendChild(el("rect", { x: ax - ww / 2, y: stringBottom, width: ww, height: wh, rx: 6, fill: color, opacity: 0.88, stroke: "var(--line-strong)", "stroke-width": 2 }));
+      for (var h = 0; h < 3; h++) {
+        var ly = stringBottom + wh * (h + 1) / 4;
+        if (ly < stringBottom + wh - 4) g.appendChild(el("line", { x1: ax - ww / 2 + 5, y1: ly, x2: ax + ww / 2 - 5, y2: ly, stroke: "rgba(255,255,255,0.35)", "stroke-width": 1 }));
+      }
+      g.appendChild(text(ax, stringBottom + wh + 18, "G" + (side === "left" ? "1" : "2") + " = " + fmt(G, 1) + " N", { fill: color, size: 12 }));
+      g.appendChild(text(ax, ay - 10, "L" + (side === "left" ? "1" : "2") + " = " + L + " 格", { fill: "var(--ink)", size: 11 }));
+      return g;
+    }
+    svg.appendChild(weight("left", res.g1, res.l1, "var(--blue)"));
+    svg.appendChild(weight("right", res.g2, res.l2, "var(--accent)"));
+
+    // 力矩读数
+    svg.appendChild(text(110, 44, "左力矩 M1 = G1 × L1 = " + trim(res.m1, 2) + " N·格", { anchor: "start", fill: "var(--blue)", size: 12.5 }));
+    svg.appendChild(text(650, 44, "右力矩 M2 = G2 × L2 = " + trim(res.m2, 2) + " N·格", { anchor: "end", fill: "var(--accent)", size: 12.5 }));
+    if (res.balanced) {
+      svg.appendChild(text(380, 78, "M1 = M2 → 杠杆平衡", { fill: "var(--teal)", size: 13.5, weight: 700 }));
+    } else if (res.side === "left") {
+      svg.appendChild(text(380, 78, "M1 > M2 → 左端下沉（左侧力矩更大）", { fill: "var(--accent)", size: 13.5, weight: 700 }));
+    } else {
+      svg.appendChild(text(380, 78, "M1 < M2 → 右端下沉（右侧力矩更大）", { fill: "var(--accent)", size: 13.5, weight: 700 }));
+    }
+  }
+
+  function renderReadouts(res){
+    var stateText = res.balanced ? "平衡" : (res.side === "left" ? "左端下沉" : "右端下沉");
+    var relation = res.balanced ? "M1 = M2" : (res.m1 > res.m2 ? "M1 > M2" : "M1 < M2");
+    var items = [
+      { k: "左力矩 M1", v: trim(res.m1, 2), u: "N·格（G1·L1）" },
+      { k: "右力矩 M2", v: trim(res.m2, 2), u: "N·格（G2·L2）" },
+      { k: "力矩比较", v: relation, u: "平衡条件 M1 = M2" },
+      { k: "杠杆状态", v: stateText, u: res.balanced ? "水平平衡" : "哪边力矩大哪边沉", cls: "state" }
+    ];
+    var row = $("readouts");
+    row.textContent = "";
+    items.forEach(function(item){
+      var box = document.createElement("div");
+      box.className = "readout" + (item.cls ? " " + item.cls : "");
+      var k = document.createElement("span"); k.className = "k"; k.textContent = item.k;
+      var v = document.createElement("strong"); v.textContent = item.v;
+      var u = document.createElement("span"); u.className = "u"; u.textContent = item.u;
+      box.appendChild(k); box.appendChild(v); box.appendChild(u);
+      row.appendChild(box);
+    });
+  }
+
+  function renderText(res){
+    var explain = $("explain");
+    var pill = $("status");
+    if (res.balanced) {
+      pill.textContent = "平衡";
+      pill.className = "status-pill balanced";
+      explain.textContent = "左边力矩 M1 = G1 × L1 = " + fmt(res.g1,1) + " × " + res.l1 + " = " + trim(res.m1,2) + " N·格；右边力矩 M2 = G2 × L2 = " + fmt(res.g2,1) + " × " + res.l2 + " = " + trim(res.m2,2) + " N·格。M1 = M2，所以杠杆平衡。";
+    } else {
+      pill.textContent = res.side === "left" ? "左端下沉" : "右端下沉";
+      pill.className = "status-pill unbalanced";
+      var needG2 = res.m1 / res.l2;
+      var needL2 = res.m1 / res.g2;
+      var hint = "";
+      if (res.side === "left") {
+        hint = "要让杠杆平衡，可把 G2 调到 " + trim(needG2, 2) + " N，或把 L2 调到 " + trim(needL2, 2) + " 格（按整数格取整也可）。";
+      } else {
+        hint = "要让杠杆平衡，可把 G2 调到 " + trim(needG2, 2) + " N，或把 L2 调到 " + trim(needL2, 2) + " 格（按整数格取整也可）。";
+      }
+      explain.textContent = "左边力矩 M1 = " + trim(res.m1,2) + " N·格，右边力矩 M2 = " + trim(res.m2,2) + " N·格，" + (res.m1 > res.m2 ? "M1 > M2，左端下沉" : "M1 < M2，右端下沉") + "。" + hint;
+    }
+    $("formula").textContent = "杠杆平衡条件：F1·L1 = F2·L2（动力×动力臂 = 阻力×阻力臂）；力臂是支点到力的作用线的距离";
+  }
+
+  function render(){
+    var res = compute();
+    $("g1-out").textContent = fmt(state.g1, 1) + " N";
+    $("l1-out").textContent = state.l1 + " 格";
+    $("g2-out").textContent = fmt(state.g2, 1) + " N";
+    $("l2-out").textContent = state.l2 + " 格";
+    renderSVG(res);
+    renderReadouts(res);
+    renderText(res);
+  }
+
+  $("g1").addEventListener("input", function(e){ state.g1 = Number(e.target.value); render(); });
+  $("l1").addEventListener("input", function(e){ state.l1 = Number(e.target.value); render(); });
+  $("g2").addEventListener("input", function(e){ state.g2 = Number(e.target.value); render(); });
+  $("l2").addEventListener("input", function(e){ state.l2 = Number(e.target.value); render(); });
+  $("reset").addEventListener("click", function(){
+    state = { g1: 4, l1: 3, g2: 6, l2: 2 };
+    $("g1").value = 4; $("l1").value = 3; $("g2").value = 6; $("l2").value = 2;
+    render();
+  });
+  $("preset-balanced").addEventListener("click", function(){
+    state = { g1: 4, l1: 3, g2: 6, l2: 2 };
+    $("g1").value = 4; $("l1").value = 3; $("g2").value = 6; $("l2").value = 2;
+    render();
+  });
+  $("preset-left").addEventListener("click", function(){
+    state = { g1: 6, l1: 3, g2: 3, l2: 3 };
+    $("g1").value = 6; $("l1").value = 3; $("g2").value = 3; $("l2").value = 3;
+    render();
+  });
+  $("preset-right").addEventListener("click", function(){
+    state = { g1: 3, l1: 2, g2: 8, l2: 3 };
+    $("g1").value = 3; $("l1").value = 2; $("g2").value = 8; $("l2").value = 3;
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

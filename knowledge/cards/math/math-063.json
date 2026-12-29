@@ -1,0 +1,209 @@
+{
+  "title": "实际问题与一元二次方程：设元列式，解后验根取舍",
+  "definition": "把实际情境中的数量关系转化为一元二次方程，求出数学解后依据实际意义取舍并作答。",
+  "key_points": [
+    "审题找等量关系，设未知数并注明单位与取值范围。",
+    "把等量关系整理成 ax²+bx+c=0（a≠0）的标准形式。",
+    "优先观察因式分解，不行再用配方或求根公式。",
+    "解出根后按长度、价格、人数等实际范围筛根。",
+    "常见模型：面积、增长率、降价率、握手与传播。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "审题设元",
+      "detail": "圈出已知量与未知量，选与等量关系最直接的量为x；如宽为x米，则长为(x+3)米，并写明x>0。",
+      "visual": "formula",
+      "id": "step_math-063_01"
+    },
+    {
+      "step": "找等量关系",
+      "detail": "抓住“面积=长×宽”，把长和宽的表达式代入，得到 x(x+3)=54。",
+      "visual": "formula",
+      "id": "step_math-063_02"
+    },
+    {
+      "step": "化标准式",
+      "detail": "展开左边得x²+3x，再把54移到左边并合并同类项：x²+3x-54=0。",
+      "visual": "formula",
+      "id": "step_math-063_03"
+    },
+    {
+      "step": "选择解法",
+      "detail": "观察常数项-54可拆成9×(-6)，且9+(-6)=3，所以因式分解为(x+9)(x-6)=0。",
+      "visual": "formula",
+      "id": "step_math-063_04"
+    },
+    {
+      "step": "求出根",
+      "detail": "令每个因式为0，即x+9=0或x-6=0，得x=-9或x=6。",
+      "visual": "formula",
+      "id": "step_math-063_05"
+    },
+    {
+      "step": "实际取舍",
+      "detail": "宽不能为负，结合x>0，舍去-9，只保留6。",
+      "visual": "table",
+      "id": "step_math-063_06"
+    },
+    {
+      "step": "作答检验",
+      "detail": "宽6米，长6+3=9米；代回6×9=54，符合题意，写出答句。",
+      "visual": "formula",
+      "id": "step_math-063_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "设宽为x，长写x+3，列方程x+x+3=54。",
+      "why": "把面积关系误当成周长或和的关系。",
+      "fix": "面积是长与宽的乘积，应列x(x+3)=54。",
+      "id": "mistake_math-063_01"
+    },
+    {
+      "wrong": "解出x=-9后仍保留，答“宽为-9或6”。",
+      "why": "忽略长度必须为正的实际范围。",
+      "fix": "结合x>0筛根，舍去负根后再作答。",
+      "id": "mistake_math-063_02"
+    },
+    {
+      "wrong": "方程未化成标准式就套求根公式，a、b、c取错。",
+      "why": "展开、移项、合并同类项未完成，系数识别错误。",
+      "fix": "先整理成ax²+bx+c=0，再确定a、b、c。",
+      "id": "mistake_math-063_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先问“面积由哪两个量相乘得到”，再用同一个未知数表示长和宽。",
+    "方法：根据面积关系列方程，展开并移项，把一边化成0的标准形式。",
+    "关键步：尝试找两个数，使它们的积等于常数项、和等于一次项系数，分解后分别令因式为0；最后用实际范围筛根。"
+  ],
+  "example_problems": [
+    {
+      "question": "一块矩形花园的长比宽多3米，面积为54平方米，求花园的宽和长。",
+      "answer": "宽6米，长9米。",
+      "steps": [
+        "设宽为x米，则长为(x+3)米，且x>0。",
+        "由面积关系列方程：x(x+3)=54。",
+        "展开左边并把54移到左边：x²+3x-54=0。",
+        "因式分解：-54=9×(-6)，且9+(-6)=3，得(x+9)(x-6)=0。",
+        "令因式为0，得x=-9或x=6。",
+        "结合x>0，舍去-9，取x=6。",
+        "宽为6米，长为6+3=9米。"
+      ],
+      "check": "6×9=54，且9-6=3，符合“长比宽多3米、面积54平方米”。",
+      "variants": [
+        "矩形花园的长比宽多3米，面积为40平方米，求宽和长。（宽5米，长8米）"
+      ],
+      "id": "example_math-063_01"
+    },
+    {
+      "question": "某药品原价每盒100元，经过两次相同百分率的降价后为81元，求每次降价的百分率。",
+      "answer": "每次降价10%。",
+      "steps": [
+        "设每次降价百分率为x，且0<x<1；第一次后价格为100(1-x)，第二次后为100(1-x)²。",
+        "根据两次后价格为81元，列方程：100(1-x)²=81。",
+        "两边同除以100，化系数得：(1-x)²=0.81。",
+        "开平方得1-x=±0.9；结合0<x<1，1-x>0，取1-x=0.9。",
+        "移项得x=1-0.9=0.1。",
+        "把0.1化为百分数，得每次降价10%。"
+      ],
+      "check": "100×(1-0.1)²=100×0.81=81，且0<0.1<1，符合降价百分率范围。",
+      "variants": [
+        "某商品原价200元，两次相同百分率降价后为128元，求每次降价百分率。（20%）"
+      ],
+      "id": "example_math-063_02"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据《义务教育数学课程标准（2022年版）》“方程与不等式”主题、人教版九年级上册“一元二次方程”目录",
+  "id": "math-063",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "一元二次方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：审题找等量关系，设未知数并注明单位与取值范围。",
+    "能在题目情境中运用：把等量关系整理成 ax²+bx+c=0（a≠0）的标准形式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一块矩形花园的长比宽多3米，面积为54平方米，求花园的宽和长。",
+    "response_levels": {
+      "gap": "出现典型错误：设宽为x，长写x+3，列方程x+x+3=54。（原因：把面积关系误当成周长或和的关系。）",
+      "partial": "能复述部分结论（如：审题找等量关系，设未知数并注明单位与取值范围。），但步骤不完整或缺少依据与检查。",
+      "full": "宽6米，长9米。；并能说明依据：设宽为x米，则长为(x+3)米，且x>0。；检查：6×9=54，且9-6=3，符合“长比宽多3米、面积54平方米”。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-063_01",
+        "pattern": "设宽为x，长写x+3，列方程x+x+3=54。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设宽为x，长写x+3，列方程x+x+3=54。",
+        "next_move": "面积是长与宽的乘积，应列x(x+3)=54。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-063_02",
+        "pattern": "解出x=-9后仍保留，答“宽为-9或6”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出x=-9后仍保留，答“宽为-9或6”。",
+        "next_move": "结合x>0筛根，舍去负根后再作答。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-063_03",
+        "pattern": "方程未化成标准式就套求根公式，a、b、c取错。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：方程未化成标准式就套求根公式，a、b、c取错。",
+        "next_move": "先整理成ax²+bx+c=0，再确定a、b、c。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十一章 一元二次方程",
+      "section_title": "第二十一章 一元二次方程",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.136,
+      "review": "mapped"
+    }
+  ]
+}

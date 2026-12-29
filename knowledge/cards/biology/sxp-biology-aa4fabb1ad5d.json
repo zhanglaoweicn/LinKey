@@ -1,0 +1,208 @@
+{
+  "title": "随机交配模型中的频率不变：四要素建模与对照判断",
+  "definition": "在足够大的种群中，若个体随机交配且没有突变、迁入迁出和自然选择，等位基因传给下一代的机会只由当前频率决定，因此等位基因频率代代不变，基因型频率按p²、2pq、q²稳定。",
+  "key_points": [
+    "四要素：种群足够大、随机交配、无突变迁移、无选择。",
+    "设A频率为p、a频率为q，则p+q=1。",
+    "配子随机结合后，基因型频率为AA=p²、Aa=2pq、aa=q²。",
+    "回算等位基因频率，子代仍为p和q。",
+    "对照中任一条件被破坏，就不能直接套用不变结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确追踪对象",
+      "detail": "本卡只研究一个种群的一对等位基因A、a。先画亲代—配子—子代关系，明确追踪对象是配子中的A、a比例，不是某个个体的性状。",
+      "visual": "pedigree",
+      "id": "step_sxp-biology-aa4fabb1ad5d_01"
+    },
+    {
+      "step": "建立理想对照条件",
+      "detail": "把前提条件列成理想对照：种群足够大、个体随机交配、没有突变、没有迁入迁出、没有自然选择。缺项时先停下来改判条件。",
+      "visual": "table",
+      "id": "step_sxp-biology-aa4fabb1ad5d_02"
+    },
+    {
+      "step": "由基因型推配子比例",
+      "detail": "按亲代基因型统计配子：AA只给A，aa只给a，Aa给A和a各一半。所有配子合在一起，A占p、a占q，且p+q=1。",
+      "visual": "flow",
+      "id": "step_sxp-biology-aa4fabb1ad5d_03"
+    },
+    {
+      "step": "展开随机结合分支",
+      "detail": "让雌雄配子随机相遇，就得到四条分支：A与A成AA，A与a或a与A成Aa，a与a成aa；对应比例依次为p²、pq、qp、q²。",
+      "visual": "tree",
+      "id": "step_sxp-biology-aa4fabb1ad5d_04"
+    },
+    {
+      "step": "合并并回算频率",
+      "detail": "合并两条杂合分支，子代基因型频率为p²、2pq、q²。回算A频率：p²+1/2×2pq=p；回算a频率：q²+1/2×2pq=q。",
+      "visual": "formula",
+      "id": "step_sxp-biology-aa4fabb1ad5d_05"
+    },
+    {
+      "step": "设置反面对照",
+      "detail": "增设对照组：若出现小种群、偏好交配、突变、迁入迁出或自然选择，配子来源或结合机会会改变，不能直接套用频率不变。",
+      "visual": "flow",
+      "id": "step_sxp-biology-aa4fabb1ad5d_06"
+    },
+    {
+      "step": "形成解题路径",
+      "detail": "用一道数值题收束：先核对四要素，再写p、q，再算子代基因型，最后回算等位基因频率，形成可迁移的解题路径。",
+      "visual": "flow",
+      "id": "step_sxp-biology-aa4fabb1ad5d_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把一个家庭中显隐性个体比例当作种群基因频率。",
+      "why": "家系样本小，亲子关系不等于随机交配种群中的配子比例。",
+      "fix": "先确定种群和一对等位基因，再按配子来源统计A、a比例。",
+      "id": "mistake_sxp-biology-aa4fabb1ad5d_01"
+    },
+    {
+      "wrong": "看到Aa=2pq，就把显性性状频率写成p²。",
+      "why": "显性性状包括AA和Aa，只写p²会漏掉杂合子。",
+      "fix": "先分清基因型频率和表现型频率，显性表现型为p²+2pq。",
+      "id": "mistake_sxp-biology-aa4fabb1ad5d_02"
+    },
+    {
+      "wrong": "只要随机交配，任何种群的基因频率都一定不变。",
+      "why": "忽略了大种群、无突变、无迁入迁出、无自然选择等前提。",
+      "fix": "先逐项核对四要素，缺一项就改按条件变化分析。",
+      "id": "mistake_sxp-biology-aa4fabb1ad5d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把问题从“个体配对”转成“配子按比例相遇”。",
+    "方法：先设两种等位基因比例，再列雌雄配子随机结合的分支。",
+    "关键步：从子代基因型比例回算等位基因比例，看看是否回到出发数值。"
+  ],
+  "example_problems": [
+    {
+      "question": "某昆虫种群足够大，个体随机交配，没有突变、迁入迁出和自然选择。等位基因B的频率为0.70，b的频率为0.30。求下一代BB、Bb、bb的频率，并判断B频率是否改变。",
+      "answer": "BB=0.49，Bb=0.42，bb=0.09；B频率仍为0.70。",
+      "steps": [
+        "设p=0.70，q=0.30，先确认p+q=1。",
+        "随机结合：BB=p×p=0.49；Bb=p×q+q×p=0.42；bb=q×q=0.09。",
+        "回算B频率：0.49+1/2×0.42=0.70。"
+      ],
+      "check": "频率核对：0.49+0.42+0.09=1.00；回算b频率为0.09+0.21=0.30，与题设一致。",
+      "variants": [
+        "若p=0.40、q=0.60，求三种基因型频率。（答案：0.16、0.48、0.36）",
+        "若条件不变且bb频率为0.25，求b频率。（答案：0.50）"
+      ],
+      "id": "example_sxp-biology-aa4fabb1ad5d_01"
+    },
+    {
+      "question": "某植物种群中，花粉主要在相邻植株间传递，且传粉昆虫明显偏好一种花色。有人仍直接用p=0.55、q=0.45推算下一代频率不变。这样处理是否正确？说明理由。",
+      "answer": "不正确。相邻传粉和昆虫偏好破坏了随机交配与等机会留后代的条件，不能直接套用频率不变模型。",
+      "steps": [
+        "先核对模型条件，题中出现相邻植株间传粉和昆虫偏好花色。",
+        "相邻传粉使交配对象受限，昆虫偏好使部分个体留下后代机会增大。",
+        "条件不满足时，p、q不能直接推出下一代频率不变。"
+      ],
+      "check": "条件核对：若去掉偏好并满足四要素，才有等机会结合；本题不具备该前提，不能给出精确不变结论。",
+      "variants": [
+        "若改为足够大、随机传粉、无突变迁移和选择，能否套用？（答案：可以）",
+        "若只出现少量迁入个体，能否直接套用？（答案：不能）"
+      ],
+      "id": "example_sxp-biology-aa4fabb1ad5d_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "pedigree",
+    "tree",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据生物的进化、高中生物学必修2《遗传与进化》第4章生物的进化·第2节生物进化理论在不断发展",
+  "id": "sxp-biology-aa4fabb1ad5d",
+  "subject": "biology",
+  "grade": "必修2遗传与进化",
+  "chapter": "第4章 生物的进化 · 第2节 生物进化理论在不断发展",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 01:47:18",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：四要素：种群足够大、随机交配、无突变迁移、无选择。",
+    "能在题目情境中运用：设A频率为p、a频率为q，则p+q=1。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某昆虫种群足够大，个体随机交配，没有突变、迁入迁出和自然选择。等位基因B的频率为0.70，b的频率为0.30。求下一代BB、Bb、bb的频率，并判断B频率是否改变。",
+    "response_levels": {
+      "gap": "出现典型错误：把一个家庭中显隐性个体比例当作种群基因频率。（原因：家系样本小，亲子关系不等于随机交配种群中的配子比例。）",
+      "partial": "能复述部分结论（如：四要素：种群足够大、随机交配、无突变迁移、无选择。），但步骤不完整或缺少依据与检查。",
+      "full": "BB=0.49，Bb=0.42，bb=0.09；B频率仍为0.70。；并能说明依据：设p=0.70，q=0.30，先确认p+q=1。；检查：频率核对：0.49+0.42+0.09=1.00；回算b频率为0.09+0.21=0.30，与题设一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-biology-aa4fabb1ad5d_01",
+        "pattern": "把一个家庭中显隐性个体比例当作种群基因频率。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把一个家庭中显隐性个体比例当作种群基因频率。",
+        "next_move": "先确定种群和一对等位基因，再按配子来源统计A、a比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-aa4fabb1ad5d_02",
+        "pattern": "看到Aa=2pq，就把显性性状频率写成p²。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到Aa=2pq，就把显性性状频率写成p²。",
+        "next_move": "先分清基因型频率和表现型频率，显性表现型为p²+2pq。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-aa4fabb1ad5d_03",
+        "pattern": "只要随机交配，任何种群的基因频率都一定不变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要随机交配，任何种群的基因频率都一定不变。",
+        "next_move": "先逐项核对四要素，缺一项就改按条件变化分析。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_bio_bx2",
+      "section_id": "pep_bio_bx2:6.2",
+      "page": 116,
+      "book_title": "普通高中教科书·生物学必修2 遗传与进化",
+      "chapter_title": "第6章 生物的进化",
+      "section_title": "第2节 自然选择与适应的形成107",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.235,
+      "review": "mapped"
+    }
+  ]
+}

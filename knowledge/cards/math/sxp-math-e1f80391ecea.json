@@ -1,0 +1,229 @@
+{
+  "title": "菱形的性质与判定：边、角、对角线三线并用",
+  "definition": "菱形是有一组邻边相等的平行四边形，因此既继承平行四边形的对边、对角、对角线互相平分等性质，又具有四边相等、两条对角线互相垂直且分别平分所在顶角的特征。",
+  "key_points": [
+    "性质：四边相等，对角相等，对角线互相垂直且互相平分。",
+    "两条对角线分别平分所在顶角，四个小三角形都是全等直角三角形。",
+    "判定：平行四边形加邻边相等，或加对角线垂直，即可判菱形。",
+    "一般四边形四边相等，也可判菱形；面积可用对角线乘积的一半。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 从平行四边形到菱形",
+      "detail": "先抓住定义：平行四边形只要出现一组邻边相等，就升级为菱形。用流程图记录“对边平行且相等”到“四边相等”的加条件过程。",
+      "visual": "flow",
+      "id": "step_sxp-math-e1f80391ecea_01"
+    },
+    {
+      "step": "2. 推边的性质",
+      "detail": "画出菱形ABCD，已知AB=BC。平行四边形给出AB=CD、BC=AD，再合并AB=BC，得到AB=BC=CD=DA。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e1f80391ecea_02"
+    },
+    {
+      "step": "3. 推角与对角线",
+      "detail": "连接AC、BD交于O。由AO公共、BO=DO、AB=AD，可证△AOB≌△ADO；于是∠AOB=∠AOD，且二者互补，所以AC⊥BD，并可推出对角线平分顶角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e1f80391ecea_03"
+    },
+    {
+      "step": "4. 梳理判定路线",
+      "detail": "判定分两路：对象已是平行四边形时，补“邻边相等”或“对角线垂直”；对象只是一般四边形时，优先证明四条边相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-e1f80391ecea_04"
+    },
+    {
+      "step": "5. 推出面积算法",
+      "detail": "两条对角线垂直平分，把菱形分成四个直角三角形。把四块面积相加，可得S=AC×BD÷2；计算前先确认两条对角线垂直。",
+      "visual": "formula",
+      "id": "step_sxp-math-e1f80391ecea_05"
+    },
+    {
+      "step": "6. 解题取舍",
+      "detail": "求边或角，常连对角线构造直角三角形；判形状，先看有没有平行四边形，再补菱形条件。不要把矩形的对角线相等性质混用到菱形。",
+      "visual": "table",
+      "id": "step_sxp-math-e1f80391ecea_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到对角线互相垂直，就直接判定这个四边形是菱形。",
+      "why": "只说明两条线相交成直角，未保证对边平行或四边相等，某些非平行四边形也满足。",
+      "fix": "先证平行四边形再用垂直判定，或直接证四边相等。",
+      "id": "mistake_sxp-math-e1f80391ecea_01"
+    },
+    {
+      "wrong": "把菱形的对角线当成相等，并用它求角。",
+      "why": "对角线相等是矩形的典型性质，菱形的典型性质是垂直、平分顶角。",
+      "fix": "按图形归类记忆：菱形看垂直与平分角，正方形才同时兼有相等。",
+      "id": "mistake_sxp-math-e1f80391ecea_02"
+    },
+    {
+      "wrong": "对角线求面积时直接算AC×BD。",
+      "why": "四个直角三角形面积相加后只得到两条对角线乘积的一半。",
+      "fix": "先写S=AC×BD÷2，再代入数值，最后写平方单位。",
+      "id": "mistake_sxp-math-e1f80391ecea_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目让证“性质”还是“判定”，再定位条件落在边、角还是对角线上。",
+    "方法：证性质可连两条对角线，用全等和平行四边形性质；证判定先找平行四边形或四边相等。",
+    "关键步：平行四边形中补“邻边相等”或“对角线垂直”；一般四边形中优先凑齐四边相等。"
+  ],
+  "example_problems": [
+    {
+      "question": "菱形ABCD的对角线AC=12，BD=16，交于点O。求菱形的边长和面积。",
+      "answer": "边长为10，面积为96。",
+      "steps": [
+        "由菱形对角线互相平分，AO=AC÷2=12÷2=6，BO=BD÷2=16÷2=8。",
+        "由菱形对角线互相垂直，∠AOB=90°，所以△AOB是直角三角形。",
+        "由勾股定理，AB²=AO²+BO²=6²+8²=36+64=100，因此AB=√100=10。",
+        "面积S=AC×BD÷2=12×16÷2=96。"
+      ],
+      "check": "AO=6、BO=8分别为半对角线，6²+8²=10²；面积也可由四个全等直角三角形相加得到96，单位为平方单位。",
+      "variants": [
+        "菱形两条对角线长分别为10和24，求边长和面积（边长13，面积120）",
+        "菱形边长为13，一条对角线长为10，求另一条对角线长（另一条对角线长24）"
+      ],
+      "id": "example_sxp-math-e1f80391ecea_01"
+    },
+    {
+      "question": "四边形EFGH中，EF=FG=GH=HE，且∠EFG=120°。判断EFGH的形状，并求∠FEH。",
+      "answer": "EFGH是菱形，∠FEH=60°。",
+      "steps": [
+        "由EF=GH、FG=HE可知两组对边分别相等，所以EFGH是平行四边形。",
+        "又EF=FG，平行四边形有一组邻边相等，因此EFGH是菱形；也可由四边相等直接判定。",
+        "菱形具备平行四边形邻角互补，所以∠FEH=180°-∠EFG=180°-120°=60°。"
+      ],
+      "check": "60°与120°相加为180°，符合邻角互补；四边相等与邻边相等条件均满足，判定成立。",
+      "variants": [
+        "四边形ABCD四边都等于7，若∠A=80°，求与它相邻的内角度数（100°，且四边形是菱形）",
+        "平行四边形MNOP中MN=NO，若∠MNO=70°，求∠NOP（110°，且平行四边形是菱形）"
+      ],
+      "id": "example_sxp-math-e1f80391ecea_02"
+    },
+    {
+      "question": "菱形一边长可表示为2x+1，周长为36，求x及菱形边长。",
+      "answer": "x=4，边长为9。",
+      "steps": [
+        "菱形四边相等，所以周长等于4倍边长，列式4(2x+1)=36。",
+        "去括号得8x+4=36。",
+        "移项得8x=36-4，即8x=32。",
+        "化系数得x=32÷8=4。",
+        "边长为2×4+1=9。"
+      ],
+      "check": "把边长9代入周长：4×9=36，与题设一致；x=4代回2x+1也得9。",
+      "variants": [
+        "菱形边长为3x-1，周长为44，求x及边长（x=4，边长11）",
+        "菱形边长为5x+2，周长为48，求x及边长（x=2，边长12）"
+      ],
+      "id": "example_sxp-math-e1f80391ecea_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据四边形、义务教育教科书·数学八年级下册·第十八章 平行四边形·18.2 特殊的平行四边形",
+  "id": "sxp-math-e1f80391ecea",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第六章 特殊平行四边形 · 1 菱形的性质与判定",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:59:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十八章 平行四边形",
+        "section_id": "pep_math_8b:3.2",
+        "section_title": "18.2 特殊的平行四边形",
+        "pages": [
+          58,
+          76
+        ],
+        "score": 1.294,
+        "quote": "对于菱形，我们仍然从它的边、角和对角线等方面进行研究。可以发现并证明（请你自己完成证明），菱形还有以下性质：菱形的四条边都相等；菱形的两条对角线互相垂直，并且每一条对角线平分一组对角.如图 18.2-8，比较菱形的对角线和平行四边形的对角线，我们发现，菱形的对角线把菱形分成四个全等的直角三角形，而平行四边形通常只被分成两对全等的三角形.（p.62）可以发现并证明菱形的另一个判定定理：四条边相等的四边形是菱形.练习1. 求证：(1) 对角线互相垂直的平行四边形是菱形；(2) 四条边相等的四边形是菱形.2. 一个平行四…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：性质：四边相等，对角相等，对角线互相垂直且互相平分。",
+    "能在题目情境中运用：两条对角线分别平分所在顶角，四个小三角形都是全等直角三角形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "菱形ABCD的对角线AC=12，BD=16，交于点O。求菱形的边长和面积。",
+    "response_levels": {
+      "gap": "出现典型错误：看到对角线互相垂直，就直接判定这个四边形是菱形。（原因：只说明两条线相交成直角，未保证对边平行或四边相等，某些非平行四边形也满足。）",
+      "partial": "能复述部分结论（如：性质：四边相等，对角相等，对角线互相垂直且互相平分。），但步骤不完整或缺少依据与检查。",
+      "full": "边长为10，面积为96。；并能说明依据：由菱形对角线互相平分，AO=AC÷2=12÷2=6，BO=BD÷2=16÷2=8。；检查：AO=6、BO=8分别为半对角线，6²+8²=10²；面积也可由四个全等直角三角形相加得到96，单位为平方单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e1f80391ecea_01",
+        "pattern": "看到对角线互相垂直，就直接判定这个四边形是菱形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到对角线互相垂直，就直接判定这个四边形是菱形。",
+        "next_move": "先证平行四边形再用垂直判定，或直接证四边相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e1f80391ecea_02",
+        "pattern": "把菱形的对角线当成相等，并用它求角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把菱形的对角线当成相等，并用它求角。",
+        "next_move": "按图形归类记忆：菱形看垂直与平分角，正方形才同时兼有相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e1f80391ecea_03",
+        "pattern": "对角线求面积时直接算AC×BD。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：对角线求面积时直接算AC×BD。",
+        "next_move": "先写S=AC×BD÷2，再代入数值，最后写平方单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.2",
+      "page": 64,
+      "quote": "例 5 求证：正方形的两条对角线把这个正方形分成四个全等的等腰直角三角形.",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.364
+    }
+  ]
+}

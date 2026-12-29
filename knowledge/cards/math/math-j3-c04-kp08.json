@@ -1,0 +1,236 @@
+{
+  "title": "合并同类项：系数相加减，字母部分不变",
+  "definition": "把所含字母相同、并且相同字母的指数也相同的项看作同类项，只把它们的系数相加减，字母和指数保持不变，从而把多项式化简，这个过程叫合并同类项。",
+  "key_points": [
+    "同类项要两看：字母相同，相同字母的指数也相同；常数项可单独成组。",
+    "合并时只算系数，字母部分照抄，指数不能相加。",
+    "系数互为相反数的同类项，合并后结果为0。",
+    "先找全、标清组，再逐组合并，最后检查有无漏项。",
+    "结果中系数为1或-1时，通常省略1，只写字母部分。"
+  ],
+  "prerequisites": [
+    "math-j3-c04-kp02",
+    "math-j3-c04-kp03"
+  ],
+  "teaching_steps": [
+    {
+      "step": "认项与系数",
+      "detail": "先看多项式中的每一项：数字因数（含符号）是系数，字母连同指数是字母部分；常数项也看作一项。",
+      "visual": "labeled",
+      "id": "step_math-j3-c04-kp08_01"
+    },
+    {
+      "step": "判定同类项",
+      "detail": "对每一项做“两看”：字母是否相同、相同字母的指数是否相同。两项都满足才是同类项；常数项之间也是同类项。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp08_02"
+    },
+    {
+      "step": "标组防漏",
+      "detail": "用不同记号把同类项连起来或圈在一起，逐项检查每一项只进一个组，避免漏项或重复。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp08_03"
+    },
+    {
+      "step": "合并系数",
+      "detail": "每组内把系数连同前面的符号相加，字母和指数原样保留；不要改变字母，也不要把指数相加。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp08_04"
+    },
+    {
+      "step": "写化简结果",
+      "detail": "按组写出合并后的项；系数为1或-1时省略1，系数为0的项直接去掉，常数项照常写出。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp08_05"
+    },
+    {
+      "step": "回代检查",
+      "detail": "把字母取一个简单数值代入原式和结果，若数值相等，说明合并过程基本无误；同时复查同类项是否找全。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp08_06"
+    },
+    {
+      "step": "流程回顾",
+      "detail": "按“找同类项—标组—合并系数—写结果—回代检查”的流程完成，先慢后快，确保每一步有依据。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp08_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 3x² 与 3x 当作同类项，合并成 6x²。",
+      "why": "只看字母相同，忽略相同字母的指数必须相同。",
+      "fix": "判定同类项要两看：字母相同且对应指数相同，3x²与3x不是同类项。",
+      "id": "mistake_math-j3-c04-kp08_01"
+    },
+    {
+      "wrong": "2a+3b=5ab。",
+      "why": "把不同类项强行合并，误以为系数和字母都能相加。",
+      "fix": "只有同类项才能合并；2a与3b字母不同，应保留为2a+3b。",
+      "id": "mistake_math-j3-c04-kp08_02"
+    },
+    {
+      "wrong": "3x²y-5x²y=-2x⁴y。",
+      "why": "合并时把字母指数也相加，误以为系数和指数都参与运算。",
+      "fix": "只加减系数，字母部分不变，结果应为-2x²y。",
+      "id": "mistake_math-j3-c04-kp08_03"
+    }
+  ],
+  "hints_ladder": [
+    "先不要急着算，逐项写出字母部分和各字母的指数，判断哪些项可能归为一类。",
+    "用“字母相同、对应指数相同”作标准分组，常数项单独成组；不同类项不能合并。",
+    "给每组做记号后，只把系数连同符号相加，字母和指数照抄，最后逐项核对是否漏项。"
+  ],
+  "example_problems": [
+    {
+      "question": "合并同类项：3x²y-5x²y+2xy²-xy²+4。",
+      "answer": "-2x²y+xy²+4",
+      "steps": [
+        "找同类项：3x²y与-5x²y是一组；2xy²与-xy²是一组；4是常数项。",
+        "合并第一组：3-5=-2，字母部分x²y不变，得-2x²y。",
+        "合并第二组：2-1=1，字母部分xy²不变，系数1省略，得xy²。",
+        "写出结果：-2x²y+xy²+4。"
+      ],
+      "check": "取x=1，y=2代入：原式=3×1²×2-5×1²×2+2×1×2²-1×2²+4=6-10+8-4+4=4；结果=-2×1²×2+1×2²+4=-4+4+4=4，两边相等。",
+      "variants": "合并同类项：5a²b-2a²b+ab-3ab+2（答案：3a²b-2ab+2）",
+      "id": "example_math-j3-c04-kp08_01"
+    },
+    {
+      "question": "合并同类项：4m²n-mn²-4m²n+3mn²-2mn²。",
+      "answer": "0",
+      "steps": [
+        "找同类项：4m²n与-4m²n是一组；-mn²、3mn²与-2mn²是一组。",
+        "合并第一组：4-4=0，该项消失。",
+        "合并第二组：-1+3-2=0，该项也消失。",
+        "所有项合并后没有剩余项，结果记作0。"
+      ],
+      "check": "取m=2，n=3代入：原式=4×2²×3-2×3²-4×2²×3+3×2×3²-2×2×3²=48-18-48+54-36=0，与结果0相等。",
+      "variants": "合并同类项：7p²q-3pq²-7p²q+3pq²（答案：0）",
+      "id": "example_math-j3-c04-kp08_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "labeled"
+  ],
+  "source": "自写讲义；依据“数与式”主题中整式的运算、人教版七年级上册第二章“整式的加减”",
+  "id": "math-j3-c04-kp08",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "整式的加减",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:34",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同类项要两看：字母相同，相同字母的指数也相同；常数项可单独成组。",
+    "能在题目情境中运用：合并时只算系数，字母部分照抄，指数不能相加。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "合并同类项：3x²y-5x²y+2xy²-xy²+4。",
+    "response_levels": {
+      "gap": "出现典型错误：把 3x² 与 3x 当作同类项，合并成 6x²。（原因：只看字母相同，忽略相同字母的指数必须相同。）",
+      "partial": "能复述部分结论（如：同类项要两看：字母相同，相同字母的指数也相同；常数项可单独成组。），但步骤不完整或缺少依据与检查。",
+      "full": "-2x²y+xy²+4；并能说明依据：找同类项：3x²y与-5x²y是一组；2xy²与-xy²是一组；4是常数项。；检查：取x=1，y=2代入：原式=3×1²×2-5×1²×2+2×1×2²-1×2²+4=6-10+8-4+4=4；结果=-2×1²×2+1×2²+4=-4+4+4=4，两边相等。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c04-kp08_01",
+        "pattern": "把 3x² 与 3x 当作同类项，合并成 6x²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 3x² 与 3x 当作同类项，合并成 6x²。",
+        "next_move": "判定同类项要两看：字母相同且对应指数相同，3x²与3x不是同类项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp08_02",
+        "pattern": "2a+3b=5ab。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：2a+3b=5ab。",
+        "next_move": "只有同类项才能合并；2a与3b字母不同，应保留为2a+3b。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp08_03",
+        "pattern": "3x²y-5x²y=-2x⁴y。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：3x²y-5x²y=-2x⁴y。",
+        "next_move": "只加减系数，字母部分不变，结果应为-2x²y。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-j3-c04-kp02",
+      "strength": "hard",
+      "reason": "教研通过：合并=系数相加，直接用系数概念",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：合并=系数相加，直接用系数概念",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "math-j3-c04-kp03",
+      "strength": "hard",
+      "reason": "教研通过：合并对象是多项式中的同类项",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：合并对象是多项式中的同类项",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:2.2",
+      "page": 70,
+      "quote": "（３）中的多项式的项３犪犫２与－４犪犫２，都含有字母犪，犫，并且犪的指数都是１，犫的指数都是２．像１００狋与－２５２狋，３狓２与２狓２，３犪犫２与－４犪犫２这样，所含字母相同，并且相同字母的指数也相同的项叫做同类项．几个常数项也是同类项．类项．合并同类项后，所得项的系数是合并前各同类项的系数的和，且字母连同它的指数不变．!",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.323
+    }
+  ]
+}

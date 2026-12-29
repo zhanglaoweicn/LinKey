@@ -1,0 +1,191 @@
+{
+  "title": "微型密度计的刻度设计：用漂浮平衡标定密度",
+  "definition": "微型密度计是利用漂浮时浮力等于重力、由液面所对刻度读出液体密度的简易工具，其刻度按排液体积随液体密度变化来标定。",
+  "key_points": [
+    "漂浮静止时：F浮=G，即ρ液gV排=mg。",
+    "管身截面积近似为S时，V排=Sh，h=m/(ρ液S)。",
+    "液体密度越大，浸入越浅，大密度刻度在下方。",
+    "刻度不均匀：低密度处疏，高密度处密，读数看液面。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先做一支能竖直漂浮的微型密度计：细管内放少量配重并封底。本卡统一取g=10N/kg，长度、体积、密度计算前都换成国际单位。",
+      "visual": "flow",
+      "id": "step_sxp-physics-0d2196c0ac9f_01"
+    },
+    {
+      "step": 2,
+      "detail": "把密度计单独作为研究对象画受力图：向下的重力G和向上的浮力F浮。静止漂浮时二力平衡，F浮=G；公式中的ρ液指液体密度，不是管身密度。",
+      "visual": "forces",
+      "id": "step_sxp-physics-0d2196c0ac9f_02"
+    },
+    {
+      "step": 3,
+      "detail": "用阿基米德原理展开：F浮=ρ液gV排，所以ρ液gV排=mg。若细管浸没部分截面积近似为S，则V排=Sh，得到h=m/(ρ液S)。",
+      "visual": "formula",
+      "id": "step_sxp-physics-0d2196c0ac9f_03"
+    },
+    {
+      "step": 4,
+      "detail": "选几种已知密度的液体做标准液，放入密度计，待静止后标记液面位置。把液面位置与ρ液配对记录，就得到初始刻度。",
+      "visual": "table",
+      "id": "step_sxp-physics-0d2196c0ac9f_04"
+    },
+    {
+      "step": 5,
+      "detail": "比较不同ρ液时的h：ρ液增大，h变小；但h不是按相同差值变化。可用标准液逐点标定，也可用h与ρ液的乘积恒定来检验刻度位置。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-0d2196c0ac9f_05"
+    },
+    {
+      "step": 6,
+      "detail": "测未知液时，让密度计自由漂浮，不碰杯底和杯壁，视线与液面相平读数。若沉底、倾斜或渗漏，先调整配重、封口和竖直性。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-0d2196c0ac9f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把密度大的刻度画在吸管上方。",
+      "why": "只记住“液体越密浮力越大”，却把浮力大小与液面在杆上的位置混淆。",
+      "fix": "漂浮时ρ液越大，所需V排越小，液面越靠近底端；大密度值应在下方。",
+      "id": "mistake_sxp-physics-0d2196c0ac9f_01"
+    },
+    {
+      "wrong": "把密度刻度画成等间距。",
+      "why": "把密度计当成弹簧测力计，忽略了h=m/(ρ液S)不是按ρ液均匀变化。",
+      "fix": "用标准液逐点标定，或按hρ液近似恒定确定位置；密度大处刻度更密。",
+      "id": "mistake_sxp-physics-0d2196c0ac9f_02"
+    },
+    {
+      "wrong": "代入阿基米德原理时用物体密度，并把mL直接当m³。",
+      "why": "没分清ρ液和ρ物，也没先统一单位。",
+      "fix": "先换ρ液为kg/m³、V排为m³、m为kg，再取g=10N/kg代入。",
+      "id": "mistake_sxp-physics-0d2196c0ac9f_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看对象：把密度计作为研究对象，画重力和浮力，判断静止漂浮时两个力有什么关系。",
+    "再用关系：F浮=ρ液gV排，G=mg，注意ρ液是液体密度；把两个式子联立。",
+    "最后处理形状：若浸没部分截面积近似为S，把V排写成Sh，比较不同ρ液下h的位置和间距。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：一根足够长的微型密度计质量为6.0g，管身浸入部分截面积近似为0.50cm²，能竖直漂浮。取g=10N/kg，求它分别在密度0.80×10³kg/m³和1.20×10³kg/m³液体中的浸入深度，并判断哪个密度刻度更靠下。",
+      "answer": "在0.80×10³kg/m³液体中h=0.15m=15cm；在1.20×10³kg/m³液体中h=0.10m=10cm；1.20×10³kg/m³对应的刻度更靠下。",
+      "steps": [
+        "换算：m=6.0g=0.006kg，S=0.50cm²=5.0×10^-5m²，g=10N/kg。",
+        "漂浮：F浮=G=mg=0.006×10=0.060N。",
+        "由ρ液gSh=mg，得h=m/(ρ液S)。",
+        "ρ液=0.80×10³kg/m³时，h=0.006/(800×5.0×10^-5)=0.15m=15cm。",
+        "ρ液=1.20×10³kg/m³时，h=0.006/(1200×5.0×10^-5)=0.10m=10cm。",
+        "浸入深度小，液面位置更靠近底端，所以密度大的刻度在下方。"
+      ],
+      "check": "验算：800×10×5.0×10^-5×0.15=0.060N，1200×10×5.0×10^-5×0.10=0.060N，均等于mg。量纲：kg/m³×N/kg×m²×m=N。",
+      "variants": [
+        "变式1：若液体密度为1.00×10³kg/m³，取g=10N/kg，浸入深度是多少？（0.12m=12cm）",
+        "变式2：若密度计质量改为9.0g，取g=10N/kg，仍在1.20×10³kg/m³液体中，浸入深度是多少？（0.15m=15cm）"
+      ],
+      "id": "example_sxp-physics-0d2196c0ac9f_01"
+    },
+    {
+      "question": "自编题：同一微型密度计在三支标准液中静止漂浮，记录为：ρ液=0.80g/cm³时液面距底端15.0cm，ρ液=1.00g/cm³时12.0cm，ρ液=1.20g/cm³时10.0cm。取g=10N/kg，判断相邻密度刻度是否等间距；若未知液液面距底端11.0cm，按关系求其密度。",
+      "answer": "相邻密度刻度不等间距：0.80到1.00对应高度差3.0cm，1.00到1.20对应2.0cm。未知液密度约为1.09×10³kg/m³（约1.09g/cm³），不能按等间距读成1.10×10³kg/m³。",
+      "steps": [
+        "换算：0.80g/cm³=800kg/m³，1.00g/cm³=1000kg/m³，1.20g/cm³=1200kg/m³；15.0cm=0.150m，12.0cm=0.120m，10.0cm=0.100m。",
+        "同一支密度计漂浮时m/S不变，由h=m/(ρ液S)得ρ液h=m/S，为常量。",
+        "核对常量：800×0.150=120kg/m²，1000×0.120=120kg/m²，1200×0.100=120kg/m²。",
+        "高度差：0.150-0.120=0.030m=3.0cm，0.120-0.100=0.020m=2.0cm，所以不等间距。",
+        "未知液h=11.0cm=0.110m，ρ液=120/0.110≈1.09×10³kg/m³。"
+      ],
+      "check": "验算：1.09×10³×0.110≈1.20×10²kg/m²，与标准液常量一致；密度单位kg/m³、长度单位m相乘得kg/m²，量纲一致。",
+      "variants": [
+        "变式1：若液面距底端13.0cm，取g=10N/kg，密度约多少？（约0.92×10³kg/m³）",
+        "变式2：若液面距底端9.0cm，取g=10N/kg，密度约多少？（约1.33×10³kg/m³）"
+      ],
+      "id": "example_sxp-physics-0d2196c0ac9f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table",
+    "number-line",
+    "illustration"
+  ],
+  "source": "自写讲义；依据浮力及阿基米德原理与物体浮沉条件、八年级下物理第九章压强和浮力目录",
+  "id": "sxp-physics-0d2196c0ac9f",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第九章 压强和浮力 · 物体的浮与沉",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 04:25:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：漂浮静止时：F浮=G，即ρ液gV排=mg。",
+    "能在题目情境中运用：管身截面积近似为S时，V排=Sh，h=m/(ρ液S)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：一根足够长的微型密度计质量为6.0g，管身浸入部分截面积近似为0.50cm²，能竖直漂浮。取g=10N/kg，求它分别在密度0.80×10³kg/m³和1.20×10³kg/m³液体中的浸入深度，并判断哪个密度刻度更靠下。",
+    "response_levels": {
+      "gap": "出现典型错误：把密度大的刻度画在吸管上方。（原因：只记住“液体越密浮力越大”，却把浮力大小与液面在杆上的位置混淆。）",
+      "partial": "能复述部分结论（如：漂浮静止时：F浮=G，即ρ液gV排=mg。），但步骤不完整或缺少依据与检查。",
+      "full": "在0.80×10³kg/m³液体中h=0.15m=15cm；在1.20×10³kg/m³液体中h=0.10m=10cm；1.20×10³kg/m³对应的刻度更靠下。；并能说明依据：换算：m=6.0g=0.006kg，S=0.50cm²=5.0×10^-5m²，g=10N/kg。；检查：验算：800×10×5.0×10^-5×0.15=0.060N，1200×10×5.0×10^-5×0.10=0.060N，均等于mg。量纲：kg/m³×N/kg×m²×m=N。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-0d2196c0ac9f_01",
+        "pattern": "把密度大的刻度画在吸管上方。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把密度大的刻度画在吸管上方。",
+        "next_move": "漂浮时ρ液越大，所需V排越小，液面越靠近底端；大密度值应在下方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-0d2196c0ac9f_02",
+        "pattern": "把密度刻度画成等间距。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把密度刻度画成等间距。",
+        "next_move": "用标准液逐点标定，或按hρ液近似恒定确定位置；密度大处刻度更密。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-0d2196c0ac9f_03",
+        "pattern": "代入阿基米德原理时用物体密度，并把mL直接当m³。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：代入阿基米德原理时用物体密度，并把mL直接当m³。",
+        "next_move": "先换ρ液为kg/m³、V排为m³、m为kg，再取g=10N/kg代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

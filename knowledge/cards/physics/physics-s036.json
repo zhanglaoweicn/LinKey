@@ -1,0 +1,227 @@
+{
+  "title": "机械能守恒定律：抓始末状态，判守恒条件",
+  "definition": "在只有重力或系统内弹力做功的条件下，动能与势能相互转化，但机械能总量保持不变。",
+  "key_points": [
+    "守恒条件：只有重力或系统内弹力做功，其他力不做功或做功代数和为零。",
+    "核心表达式：E_k1+E_p1=E_k2+E_p2，等价于 ΔE_k=-ΔE_p。",
+    "零势能面可任选，但同一问题中必须统一，势能差与参考面选择无关。",
+    "解题先判条件，再选始末状态，利用高度差直接列式，避开中间过程。",
+    "有摩擦等阻力做功时，机械能不守恒，不能直接套用守恒式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "用光滑斜面小球下滑与粗糙斜面小球下滑对比，观察速度与高度变化，提出“机械能是否总量不变”的问题。",
+      "visual": "motion-graph",
+      "id": "step_physics-s036_01"
+    },
+    {
+      "step": "条件判断",
+      "detail": "对物体受力分析，逐力判断做功：重力做功、支持力与位移垂直不做功、摩擦做负功，由此确定是否满足守恒条件。",
+      "visual": "forces",
+      "id": "step_physics-s036_02"
+    },
+    {
+      "step": "建立表达式",
+      "detail": "选取两个状态和统一零势能面，写出初态、末态机械能，列 E1=E2；也可用动能变化等于势能变化的反向关系。",
+      "visual": "formula",
+      "id": "step_physics-s036_03"
+    },
+    {
+      "step": "图像辅助",
+      "detail": "在速度—时间图像中标注始末速率，强调守恒只比较始末状态，不要求知道中间轨迹。",
+      "visual": "motion-graph",
+      "id": "step_physics-s036_04"
+    },
+    {
+      "step": "规范求解",
+      "detail": "先换算国际单位，消去质量或保留，解出未知量；对结果做量纲与数量级检查。",
+      "visual": "table",
+      "id": "step_physics-s036_05"
+    },
+    {
+      "step": "变式辨析",
+      "detail": "改变质量、高度、初速度或粗糙程度，判断守恒是否仍成立，训练条件意识。",
+      "visual": "chart",
+      "id": "step_physics-s036_06"
+    },
+    {
+      "step": "总结方法",
+      "detail": "形成“判条件—选状态—定零面—列等式—验结果”的流程，避免死记结论。",
+      "visual": "flow",
+      "id": "step_physics-s036_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "物体只要运动，机械能就守恒。",
+      "why": "把运动现象当成守恒条件，忽略摩擦力等做功。",
+      "fix": "先受力分析，确认是否只有重力或系统内弹力做功。",
+      "id": "mistake_physics-s036_01"
+    },
+    {
+      "wrong": "列式时初态取地面为零势能面，末态取斜面顶端为零势能面。",
+      "why": "同一问题中零势能面不统一，势能差计算错误。",
+      "fix": "全程固定同一零势能面，或直接用高度差写势能变化。",
+      "id": "mistake_physics-s036_02"
+    },
+    {
+      "wrong": "光滑斜面上把支持力做功计入能量变化。",
+      "why": "支持力与位移垂直，不做功。",
+      "fix": "判断力与位移方向，垂直则做功为零。",
+      "id": "mistake_physics-s036_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别代公式，先问有哪些力做功、机械能总量是否可能保持不变。",
+    "方法：选始末两个状态，统一零势能面，分别写初、末机械能。",
+    "关键步：把高度变化写成重力势能变化，再与动能变化建立等量关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "质量2kg的小球从高5m的光滑斜面顶端由静止滑下，取g=10N/kg，求小球到达斜面底端的速度。",
+      "answer": "10m/s",
+      "steps": [
+        "判断：光滑斜面，支持力与运动方向垂直不做功，只有重力做功，机械能守恒。",
+        "选底端为零势能面，初态机械能 E1=mgh=2×10×5=100J，初动能为0；末态机械能 E2=1/2mv^2。",
+        "由100=1/2×2×v^2，得v^2=100，v=10m/s。"
+      ],
+      "check": "量纲：mgh单位为J，1/2mv^2单位为J；数值100=1×100，结果合理。",
+      "variants": [
+        "若斜面高变为1.25m，其他条件不变，底端速度多大？（5m/s）",
+        "若小球质量改为4kg，高仍为5m，底端速度多大？（10m/s）"
+      ],
+      "id": "example_physics-s036_01"
+    },
+    {
+      "question": "以10m/s的初速度竖直上抛一小球，忽略空气阻力，取g=10N/kg，求小球上升的最大高度。",
+      "answer": "5m",
+      "steps": [
+        "判断：忽略空气阻力，上升过程中只有重力做功，机械能守恒。",
+        "选抛出点为零势能面，初态机械能 E1=1/2mv0^2，末态最高点动能为0，机械能 E2=mgh。",
+        "列式1/2mv0^2=mgh，消去m得h=v0^2/(2g)。",
+        "代入v0=10m/s、g=10N/kg，h=100/(2×10)=5m。"
+      ],
+      "check": "量纲：v0^2/(2g)的单位为(m/s)^2/(m/s^2)=m；数值100/20=5，与高度量级相符。",
+      "variants": [
+        "若初速度改为20m/s，最大高度多大？（20m）",
+        "若最大高度为1.25m，初速度应多大？（5m/s）"
+      ],
+      "id": "example_physics-s036_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "forces",
+    "formula",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据“机械能守恒定律”课标条目、人教版高中物理必修第二册“机械能守恒定律”章目录",
+  "id": "physics-s036",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "机械能守恒定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:4.1",
+      "page": 96,
+      "quote": "在只有重力或弹力做功的物体系统内，动能与势能可以互相转化，而总的机械能保持不变。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.592
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:4.1",
+      "page": 100,
+      "quote": "实验思路机械能守恒的前提是“只有重力或弹力做功”，因此研",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.314
+    }
+  ],
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：守恒条件：只有重力或系统内弹力做功，其他力不做功或做功代数和为零。",
+    "能在题目情境中运用：核心表达式：E_k1+E_p1=E_k2+E_p2，等价于 ΔE_k=-ΔE_p。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "质量2kg的小球从高5m的光滑斜面顶端由静止滑下，取g=10N/kg，求小球到达斜面底端的速度。",
+    "response_levels": {
+      "gap": "出现典型错误：物体只要运动，机械能就守恒。（原因：把运动现象当成守恒条件，忽略摩擦力等做功。）",
+      "partial": "能复述部分结论（如：守恒条件：只有重力或系统内弹力做功，其他力不做功或做功代数和为零。），但步骤不完整或缺少依据与检查。",
+      "full": "10m/s；并能说明依据：判断：光滑斜面，支持力与运动方向垂直不做功，只有重力做功，机械能守恒。；检查：量纲：mgh单位为J，1/2mv^2单位为J；数值100=1×100，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s036_01",
+        "pattern": "物体只要运动，机械能就守恒。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：物体只要运动，机械能就守恒。",
+        "next_move": "先受力分析，确认是否只有重力或系统内弹力做功。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s036_02",
+        "pattern": "列式时初态取地面为零势能面，末态取斜面顶端为零势能面。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：列式时初态取地面为零势能面，末态取斜面顶端为零势能面。",
+        "next_move": "全程固定同一零势能面，或直接用高度差写势能变化。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s036_03",
+        "pattern": "光滑斜面上把支持力做功计入能量变化。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：光滑斜面上把支持力做功计入能量变化。",
+        "next_move": "判断力与位移方向，垂直则做功为零。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_physics-s036_01",
+      "claim": "支撑 definition",
+      "source": "pep_physics_bx2 pep_physics_bx2:4.1",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:4.1",
+      "page": 96,
+      "quote": "在只有重力或弹力做功的物体系统内，动能与势能可以互相转化，而总的机械能保持不变。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

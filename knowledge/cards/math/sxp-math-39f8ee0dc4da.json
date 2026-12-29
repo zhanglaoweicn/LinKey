@@ -1,0 +1,186 @@
+{
+  "title": "残缺圆复原与圆心定位：借中点垂线找回圆心",
+  "definition": "残缺圆复原是先在残存圆弧上确定圆心和半径，再用同一半径补画缺失部分的方法。",
+  "key_points": [
+    "圆上任一点到圆心距离相等，半径决定圆的大小。",
+    "在残弧上取相邻三点，连接圆上两点得到线段。",
+    "过每段连线中点画垂直线，两线交点可定位圆心。",
+    "从圆心量到残弧点的距离作半径，再用圆规补全。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认任务",
+      "detail": "出示只剩部分边缘的铜镜图片：缺口不是原来的圆边，先找圆心和半径，再补画才可靠。梳理流程：认弧—定位—定半径—补圆。",
+      "visual": "flow",
+      "id": "step_sxp-math-39f8ee0dc4da_01"
+    },
+    {
+      "step": "忆性质",
+      "detail": "回顾完整圆：圆心到圆上各点一样远；直径经过圆心，直径长度是半径的2倍。复原时只要找到圆心和一条半径，就能确定大小。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-39f8ee0dc4da_02"
+    },
+    {
+      "step": "取点连线",
+      "detail": "在清楚残弧上标A、B、C三点，连接A、B和B、C，得到两段圆上两点间的线段。三点不要挤得太近，避免作图误差。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-39f8ee0dc4da_03"
+    },
+    {
+      "step": "画中线",
+      "detail": "分别量出AB、BC的中点M、N；过M、N画与对应线段垂直的直线。若用透明纸描图，也可把线段两端对齐折出折痕。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-39f8ee0dc4da_04"
+    },
+    {
+      "step": "定圆心",
+      "detail": "延长两条垂直中线，交点记为O。因为O到对应线段两端距离一样，两条线共同锁定的位置就是圆心；量OA、OB、OC应为同一长度。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-39f8ee0dc4da_05"
+    },
+    {
+      "step": "补圆检查",
+      "detail": "以O为针尖、OA为开口用圆规画弧，让补出的弧与原残弧顺接。最后核对接缝处是否平滑，圆上各点到O的距离是否相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-39f8ee0dc4da_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把一段线段的中点直接当作圆心。",
+      "why": "只有直径的中点才是圆心，普通线段中点只在线段中间。",
+      "fix": "画两段线段的垂直中线，用交点定位。",
+      "id": "mistake_sxp-math-39f8ee0dc4da_01"
+    },
+    {
+      "wrong": "只画一条垂直中线就开始补圆。",
+      "why": "这条线上许多点都到线段两端一样远，位置还没锁定。",
+      "fix": "再取相邻的一段线，画第二条垂直中线求交点。",
+      "id": "mistake_sxp-math-39f8ee0dc4da_02"
+    },
+    {
+      "wrong": "把圆规开口量到铜镜缺口处。",
+      "why": "缺口处不是原来的圆边，量出的长度会偏离半径。",
+      "fix": "开口量到残弧上清楚的点，并保持不变化弧。",
+      "id": "mistake_sxp-math-39f8ee0dc4da_03"
+    }
+  ],
+  "hints_ladder": [
+    "先在残存边缘上找清楚的一段弧，别把缺口边当成圆边。",
+    "在弧上标三个点，连出两段线，再找出每段线的中点并画垂直折痕。",
+    "把两条折痕延长到相交，从这个交点量到弧上几个点，比较量得的长度。"
+  ],
+  "example_problems": [
+    {
+      "question": "一面铜镜只剩一段清楚的圆弧。小明在弧上取A、B、C，量出AB、BC的中点后画垂直中线，两线交于O；量得OA=5 cm，OB=5 cm，OC=5 cm。求复原圆的半径和直径。",
+      "answer": "半径是5 cm，直径是10 cm，圆心为O。",
+      "steps": [
+        "取相邻三点A、B、C，连出AB、BC两段线。",
+        "过AB、BC的中点分别画垂直中线，交点记为O。",
+        "由作图记录，OA=5 cm，OB=5 cm，OC=5 cm，说明O到弧上这些点距离相同。",
+        "半径r=OA=5 cm。",
+        "直径d=2r=2×5=10 cm。"
+      ],
+      "check": "OA、OB、OC都是5 cm，符合同圆半径相等；10 cm是5 cm的2倍，符合直径与半径关系。",
+      "variants": [
+        "若定位后从圆心O量到残弧点P得OP=4.5 cm，直径是多少？（9 cm）",
+        "若只量到AB的中点，能否直接确定半径？（不能）"
+      ],
+      "id": "example_sxp-math-39f8ee0dc4da_01"
+    },
+    {
+      "question": "修复时已用两条垂直中线找到圆心O。圆规开口从O调到残弧点P，量得OP=7 cm。现在要配一个圆形保护垫，保护垫直径至少多少厘米？",
+      "answer": "保护垫直径至少14 cm。",
+      "steps": [
+        "OP是圆心到圆上点P的距离，所以OP就是半径。",
+        "由题意OP=7 cm，因此r=7 cm。",
+        "圆形保护垫的直径至少等于铜镜直径，d=2r。",
+        "代入得d=2×7=14 cm。"
+      ],
+      "check": "半径单位仍是厘米，14 cm是7 cm的2倍；开口不变画出的圆半径仍为7 cm。",
+      "variants": [
+        "若OP=6.2 cm，直径至少是多少？（12.4 cm）",
+        "若保护垫直径为18 cm，半径应是多少？（9 cm）"
+      ],
+      "id": "example_sxp-math-39f8ee0dc4da_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何·圆的认识、六年级上册第二单元圆目录",
+  "id": "sxp-math-39f8ee0dc4da",
+  "subject": "math",
+  "grade": "六年级上",
+  "chapter": "第二单元 圆 · 修复铜镜",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 13:22:27",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：圆上任一点到圆心距离相等，半径决定圆的大小。",
+    "能在题目情境中运用：在残弧上取相邻三点，连接圆上两点得到线段。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一面铜镜只剩一段清楚的圆弧。小明在弧上取A、B、C，量出AB、BC的中点后画垂直中线，两线交于O；量得OA=5 cm，OB=5 cm，OC=5 cm。求复原圆的半径和直径。",
+    "response_levels": {
+      "gap": "出现典型错误：把一段线段的中点直接当作圆心。（原因：只有直径的中点才是圆心，普通线段中点只在线段中间。）",
+      "partial": "能复述部分结论（如：圆上任一点到圆心距离相等，半径决定圆的大小。），但步骤不完整或缺少依据与检查。",
+      "full": "半径是5 cm，直径是10 cm，圆心为O。；并能说明依据：取相邻三点A、B、C，连出AB、BC两段线。；检查：OA、OB、OC都是5 cm，符合同圆半径相等；10 cm是5 cm的2倍，符合直径与半径关系。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-39f8ee0dc4da_01",
+        "pattern": "把一段线段的中点直接当作圆心。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把一段线段的中点直接当作圆心。",
+        "next_move": "画两段线段的垂直中线，用交点定位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-39f8ee0dc4da_02",
+        "pattern": "只画一条垂直中线就开始补圆。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只画一条垂直中线就开始补圆。",
+        "next_move": "再取相邻的一段线，画第二条垂直中线求交点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-39f8ee0dc4da_03",
+        "pattern": "把圆规开口量到铜镜缺口处。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆规开口量到铜镜缺口处。",
+        "next_move": "开口量到残弧上清楚的点，并保持不变化弧。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

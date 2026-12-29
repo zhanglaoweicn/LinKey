@@ -1,0 +1,241 @@
+{
+  "title": "导数证明不等式：构造差函数与单调性比较",
+  "definition": "把待证不等式移项构造差函数，借助导数符号判断单调性或最值，再用端点值和极值完成比较。",
+  "key_points": [
+    "先移项作差，把证明 A≥B 转为证明 F(x)=A-B≥0。",
+    "先定定义域，再找端点、导数零点等可能影响结论的点。",
+    "求导后通分或因式分解，按分界点判断 F' 的正负。",
+    "目标是下界看最小值，目标是上界看最大值，并核对端点。",
+    "等号通常在导数为零处或端点处取得，回写时注明条件。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确目标并构造差函数",
+      "detail": "把待证式写成“左边-右边”或“右边-左边”，记为 F(x)。同时写出 x 的取值范围，把不等式证明转成证明 F(x)≥0 或 F(x)≤0。",
+      "visual": "flow",
+      "id": "step_sxp-math-a7c56821bf35_01"
+    },
+    {
+      "step": "找分界点并画位置关系",
+      "detail": "列出导数零点、函数无定义点和区间端点；在图形中标出这些位置，观察最低点或最高点可能在哪里出现。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a7c56821bf35_02"
+    },
+    {
+      "step": "求导并判定符号",
+      "detail": "计算 F'(x)，优先通分、因式分解。根据定义域判断每个因子的正负，得到 F'(x)>0、=0、<0 的区间。",
+      "visual": "formula",
+      "id": "step_sxp-math-a7c56821bf35_03"
+    },
+    {
+      "step": "由导数推出单调性",
+      "detail": "按分界点列表：导数为正函数增，导数为负函数减。注意零点本身通常并入相邻区间描述。",
+      "visual": "table",
+      "id": "step_sxp-math-a7c56821bf35_04"
+    },
+    {
+      "step": "比较端点与极值",
+      "detail": "若证 F≥0，就找最小候选值；若证 F≤0，就找最大候选值。把关键点的函数值代入，确认与目标常数相等或更小、更大。",
+      "visual": "plot",
+      "id": "step_sxp-math-a7c56821bf35_05"
+    },
+    {
+      "step": "回写原不等式",
+      "detail": "用“F(x)≥0”或“F(x)≤0”还原为原不等式，并说明等号成立的自变量取值；最后检查取值是否属于定义域。",
+      "visual": "formula",
+      "id": "step_sxp-math-a7c56821bf35_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把待证不等式两边直接分别求导，认为 A≥B 等价于 A'≥B'。",
+      "why": "导数只反映函数局部变化快慢，不能保持原来函数值的大小关系。",
+      "fix": "先移项构造 F=A-B，证明 F≥0 或 F≤0，再对 F 求导。",
+      "id": "mistake_sxp-math-a7c56821bf35_01"
+    },
+    {
+      "wrong": "求导后只看 F'(x)>0 的点，忽略 F'(x)=0 的分界点。",
+      "why": "导数为零的点可能改变单调性，也可能给出最小值或最大值。",
+      "fix": "先把 F'=0 和无定义点列入分界点，再按区间逐一判号。",
+      "id": "mistake_sxp-math-a7c56821bf35_02"
+    },
+    {
+      "wrong": "要证 F≥0，却只算出 F 的最大值就下结论。",
+      "why": "证明下界应关注最小值，证明上界才关注最大值，目标混淆会漏证。",
+      "fix": "先看清要证≥还是≤，再找对应最值，并核对端点或临界点。",
+      "id": "mistake_sxp-math-a7c56821bf35_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把不等式两边移到同一侧，明确要证明差函数非负还是非正。",
+    "方法：对差函数求导，用通分或因式分解把导数符号判断变简单。",
+    "关键步：找出端点、导数为零的点和无定义点，比较关键函数值后按定义域写结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "证明：当 x≥1 时，x^3-3x+2≥0。",
+      "answer": "当 x≥1 时，x^3-3x+2≥0，等号在 x=1 时成立。",
+      "steps": [
+        "设 F(x)=x^3-3x+2，定义域取 x≥1，目标变为证明 F(x)≥0。",
+        "求导得 F'(x)=3x^2-3=3(x-1)(x+1)。",
+        "当 x>1 时，x-1>0，x+1>0，所以 F'(x)>0；端点处 F(1)=1-3+2=0。",
+        "因此 F(x) 在 [1,+∞) 上递增，最小值为 F(1)=0。",
+        "所以 F(x)≥0，即 x^3-3x+2≥0；等号当且仅当 x=1。"
+      ],
+      "check": "代回 x=1 得 0；另可验算 F(x)=(x-1)^2(x+2)，在 x≥1 时两因子均非负，与结论一致。",
+      "variants": "变式：证明当 x≥2 时，x^3-6x+4≥0（答案：F(2)=0 且 x≥2 时导数非负，等号在 x=2）。",
+      "id": "example_sxp-math-a7c56821bf35_01"
+    },
+    {
+      "question": "证明：当 0≤x≤1 时，x^2(1-x)≤4/27。",
+      "answer": "当 0≤x≤1 时，x^2(1-x)≤4/27，最大值在 x=2/3 时取得。",
+      "steps": [
+        "设 F(x)=x^2(1-x)=x^2-x^3，目标变为证明 F(x)≤4/27。",
+        "求导得 F'(x)=2x-3x^2=x(2-3x)。",
+        "令 F'(x)=0，即 x(2-3x)=0，得 x=0 或 x=2/3。",
+        "在 0<x<2/3 时，F'(x)>0；在 2/3<x<1 时，F'(x)<0，所以 F 先增后减。",
+        "计算 F(0)=0，F(1)=0，F(2/3)=4/9×1/3=4/27，故最大值为 4/27。"
+      ],
+      "check": "数值核对：在区间内 F(x)≥0，端点值均为 0，临界点值为 4/27≈0.148，符合先增后减趋势。",
+      "variants": "变式：证明当 0≤x≤1 时，x(1-x)^2≤4/27（答案：最大值在 x=1/3，为 4/27）。",
+      "id": "example_sxp-math-a7c56821bf35_02"
+    },
+    {
+      "question": "证明：当 x>0 时，x+4/x≥4。",
+      "answer": "当 x>0 时，x+4/x≥4，等号在 x=2 时成立。",
+      "steps": [
+        "设 F(x)=x+4/x-4，定义域为 x>0，目标变为证明 F(x)≥0。",
+        "求导得 F'(x)=1-4/x^2=(x^2-4)/x^2=(x-2)(x+2)/x^2。",
+        "因为 x>0，所以 x^2>0 且 x+2>0，F'(x) 的符号由 x-2 决定。",
+        "当 0<x<2 时，F'(x)<0；当 x>2 时，F'(x)>0，所以 F 在 x=2 处取最小值。",
+        "计算 F(2)=2+2-4=0，因此 F(x)≥0，即 x+4/x≥4；等号当且仅当 x=2。"
+      ],
+      "check": "代回 x=2 得等号；取 x=1、x=4 时，左边减右边均为 1，均为正，与两侧单调趋势一致。",
+      "variants": "变式：证明当 x>0 时，x+9/x≥6（答案：最小值在 x=3，为 6）。",
+      "id": "example_sxp-math-a7c56821bf35_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据利用导数研究函数单调性与极值、普通高中教科书·数学选择性必修第一册·第5章 导数及其应用·5.3 导数在研究函数中的应用以及普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式·2.1、2.2",
+  "id": "sxp-math-a7c56821bf35",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.3 导数在研究函数中的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:57:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 1.497,
+        "quote": "$$显然，当且仅当点 C 与圆心重合，即当 a=b 时，上述不等式的等号成立.例 1 已知 x > 0，求  $ x + \\frac{1}{x} $  的最小值.分析：求 $x + \\frac{1}{x}$ 的最小值，就是要求一个 $y_0\\left(= x_0 + \\frac{1}{x_0}\\right)$，使 $\\forall x > 0$，都有 $x + \\frac{1}{x} \\geqslant y_0$。（p.52）想一想，当 $y_0 < 2$ 时，$x + \\frac{1}{x} \\geqslant…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 1.34,
+        "quote": "在现实世界和日常生活中，大量存在着相等关系和不等关系，例如多与少、大与小、长与短、高与矮、远与近、快与慢、涨与跌、轻与重、不超过或不少于等。类似于这样的问题，反映在数量关系上，就是相等与不等。相等用等式表示，不等用不等式表示。问题 1 你能用不等式或不等式组表示下列问题中的不等关系吗？（p.44）可以发现，性质 1，2 反映了相等关系自身的特性，性质 3，4，5 是从运算的角度提出的，反映了等式在运算中保持的不变性.运算中的不变性就是性质.探究类比等式的基本性质，你能猜想不等式的基本性质，并加以证明吗？（p.47）…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先移项作差，把证明 A≥B 转为证明 F(x)=A-B≥0。",
+    "能在题目情境中运用：先定定义域，再找端点、导数零点等可能影响结论的点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "证明：当 x≥1 时，x^3-3x+2≥0。",
+    "response_levels": {
+      "gap": "出现典型错误：把待证不等式两边直接分别求导，认为 A≥B 等价于 A'≥B'。（原因：导数只反映函数局部变化快慢，不能保持原来函数值的大小关系。）",
+      "partial": "能复述部分结论（如：先移项作差，把证明 A≥B 转为证明 F(x)=A-B≥0。），但步骤不完整或缺少依据与检查。",
+      "full": "当 x≥1 时，x^3-3x+2≥0，等号在 x=1 时成立。；并能说明依据：设 F(x)=x^3-3x+2，定义域取 x≥1，目标变为证明 F(x)≥0。；检查：代回 x=1 得 0；另可验算 F(x)=(x-1)^2(x+2)，在 x≥1 时两因子均非负，与结论一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a7c56821bf35_01",
+        "pattern": "把待证不等式两边直接分别求导，认为 A≥B 等价于 A'≥B'。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把待证不等式两边直接分别求导，认为 A≥B 等价于 A'≥B'。",
+        "next_move": "先移项构造 F=A-B，证明 F≥0 或 F≤0，再对 F 求导。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a7c56821bf35_02",
+        "pattern": "求导后只看 F'(x)>0 的点，忽略 F'(x)=0 的分界点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求导后只看 F'(x)>0 的点，忽略 F'(x)=0 的分界点。",
+        "next_move": "先把 F'=0 和无定义点列入分界点，再按区间逐一判号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a7c56821bf35_03",
+        "pattern": "要证 F≥0，却只算出 F 的最大值就下结论。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：要证 F≥0，却只算出 F 的最大值就下结论。",
+        "next_move": "先看清要证≥还是≤，再找对应最值，并核对端点或临界点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.2",
+      "page": 51,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.2 基本不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.497,
+      "review": "mapped"
+    }
+  ]
+}

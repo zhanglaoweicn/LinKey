@@ -1,0 +1,190 @@
+{
+  "title": "除法的简便计算：连除合并与拆数",
+  "definition": "除法的简便计算，是观察被除数、除数的特点，通过拆数或把连续除法合并成除以乘积，让口算更快的计算方法。",
+  "key_points": [
+    "连除可合并：a÷b÷c=a÷(b×c)，除数都不为0。",
+    "除以乘积可拆开：a÷(b×c)=a÷b÷c，按顺序算更稳。",
+    "遇到整十、整百或能凑整的除数，优先拆成容易口算的因数。",
+    "拆数后要检查每一步是否整除，不能为了凑整硬拆。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察算式找特点",
+      "detail": "先看成什么结构：是连续除法，还是一个除数能拆成两个较小因数。目标是让每一步都能口算，并保持结果不变。",
+      "visual": "flow",
+      "id": "step_sxp-math-d27c52b5ccea_01"
+    },
+    {
+      "step": "记住两条等价变形",
+      "detail": "一个数连续除以两个数，等于除以这两个数的积；反过来，除以两个数的积，也可以依次除以这两个因数。",
+      "visual": "formula",
+      "id": "step_sxp-math-d27c52b5ccea_02"
+    },
+    {
+      "step": "用合并除数计算",
+      "detail": "如360÷5÷8，先把两个除数相乘：5×8=40，再算360÷40=9。若从左往右算，360÷5=72，72÷8=9，结果相同。",
+      "visual": "formula",
+      "id": "step_sxp-math-d27c52b5ccea_03"
+    },
+    {
+      "step": "用拆数计算",
+      "detail": "如756÷42，把42拆成6×7。先算756÷6=126，再算126÷7=18；这样比直接试商更容易。",
+      "visual": "flow",
+      "id": "step_sxp-math-d27c52b5ccea_04"
+    },
+    {
+      "step": "选择策略并验算",
+      "detail": "除数能凑成整十、整百，优先合并；除数较大但有明显因数，优先拆开。算完用商乘各除数，看是否回到被除数。",
+      "visual": "flow",
+      "id": "step_sxp-math-d27c52b5ccea_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "450÷9÷5=450÷(9÷5)",
+      "why": "把连续除法中的后一个除号误改成除以前后两数的商。",
+      "fix": "应写成450÷(9×5)，也可以按450÷9÷5从左到右计算。",
+      "id": "mistake_sxp-math-d27c52b5ccea_01"
+    },
+    {
+      "wrong": "840÷(7×8)=840÷7×8",
+      "why": "去掉括号时只除以第一个因数，把第二个因数当成了乘数。",
+      "fix": "除以乘积要连续除以两个因数：840÷7÷8。",
+      "id": "mistake_sxp-math-d27c52b5ccea_02"
+    },
+    {
+      "wrong": "720÷36=720÷4×9=180×9=1620",
+      "why": "把36拆成4×9后，没有把“除以4×9”转成连续除以4和9。",
+      "fix": "应为720÷4÷9，先算180÷9=20。",
+      "id": "mistake_sxp-math-d27c52b5ccea_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看算式结构：有没有连续除法，除数能不能拆成两个容易计算的因数。",
+    "连续除法可合并为除以两个除数的积；除以乘积也可拆成连续除以两个因数。",
+    "先处理最容易算的那一步，再核对是否整除，最后用乘法反查总数。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：480÷5÷8。",
+      "answer": 12,
+      "steps": [
+        "先把连续除法合并：5×8=40。",
+        "再算480÷40=12。"
+      ],
+      "check": "验算：12×40=480；逐步还原为12×8×5=480，结果一致。",
+      "variants": [
+        "320÷4÷8=（10）",
+        "600÷5÷4=（30）"
+      ],
+      "id": "example_sxp-math-d27c52b5ccea_01"
+    },
+    {
+      "question": "用拆数的方法计算：756÷42。",
+      "answer": 18,
+      "steps": [
+        "把42拆成6×7。",
+        "先算756÷6=126。",
+        "再算126÷7=18。"
+      ],
+      "check": "验算：18×42=756；也可算18×7×6=756。拆出的两个因数都能整除中间结果。",
+      "variants": [
+        "504÷56=（9）",
+        "630÷45=（14）"
+      ],
+      "id": "example_sxp-math-d27c52b5ccea_02"
+    },
+    {
+      "question": "苗木基地有960盆花，平均放在8个花架上，每个花架有5层。平均每层放多少盆？",
+      "answer": 24,
+      "steps": [
+        "先求每个花架放多少盆：960÷8=120（盆）。",
+        "再求每层放多少盆：120÷5=24（盆）。",
+        "也可合并为960÷(8×5)=960÷40=24（盆）。"
+      ],
+      "check": "验算：24×5×8=960（盆），与总盆数一致；结果是每层24盆，单位是盆，符合问题。",
+      "variants": [
+        "720本书平均分给6个班，每班4组，平均每组多少本？（30）",
+        "480个球平均装进6箱，每箱8盒，平均每盒多少个？（10）"
+      ],
+      "id": "example_sxp-math-d27c52b5ccea_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据数与运算、四年级上册数学教材目录",
+  "id": "sxp-math-d27c52b5ccea",
+  "subject": "math",
+  "grade": "四年级上",
+  "chapter": "第四单元 苗木基地——运算律 · 信息窗2 乘法交换律、结合律及连除简便计算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:41:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：连除可合并：a÷b÷c=a÷(b×c)，除数都不为0。",
+    "能在题目情境中运用：除以乘积可拆开：a÷(b×c)=a÷b÷c，按顺序算更稳。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：480÷5÷8。",
+    "response_levels": {
+      "gap": "出现典型错误：450÷9÷5=450÷(9÷5)（原因：把连续除法中的后一个除号误改成除以前后两数的商。）",
+      "partial": "能复述部分结论（如：连除可合并：a÷b÷c=a÷(b×c)，除数都不为0。），但步骤不完整或缺少依据与检查。",
+      "full": "12；并能说明依据：先把连续除法合并：5×8=40。；检查：验算：12×40=480；逐步还原为12×8×5=480，结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d27c52b5ccea_01",
+        "pattern": "450÷9÷5=450÷(9÷5)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：450÷9÷5=450÷(9÷5)",
+        "next_move": "应写成450÷(9×5)，也可以按450÷9÷5从左到右计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d27c52b5ccea_02",
+        "pattern": "840÷(7×8)=840÷7×8",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：840÷(7×8)=840÷7×8",
+        "next_move": "除以乘积要连续除以两个因数：840÷7÷8。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d27c52b5ccea_03",
+        "pattern": "720÷36=720÷4×9=180×9=1620",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：720÷36=720÷4×9=180×9=1620",
+        "next_move": "应为720÷4÷9，先算180÷9=20。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

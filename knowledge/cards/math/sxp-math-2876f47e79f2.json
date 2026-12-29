@@ -1,0 +1,199 @@
+{
+  "title": "基于序号替换与循环移位的信息加密和解密：流程化加密与逆推解密",
+  "definition": "本卡把26个英文字母固定对应1到26，按规定位数把序号前后循环移动，再把新序号换回字母，完成加密或解密。",
+  "key_points": [
+    "先建立固定序号表：A对应1，B对应2，直到Z对应26。",
+    "加密走明文到密文，序号按位移量向后移动。",
+    "解密走密文到明文，序号按位移量向前移动。",
+    "位移量取1到26；越过26就减26，低于1就加26。",
+    "最后一步必须把序号换回字母，别把数字当密文。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立序号约定",
+      "detail": "先写出A到Z与1到26的一一对应表，并说明每个字母只占一个固定序号。后续所有移动都只处理这些序号，不随意改规则。",
+      "visual": "table",
+      "id": "step_sxp-math-2876f47e79f2_01"
+    },
+    {
+      "step": "识别方向与变量",
+      "detail": "用三要素读题：明文字母串、位移量k（本卡取1到26）、任务是加密还是解密。加密向后移k位，解密向前移k位。",
+      "visual": "flow",
+      "id": "step_sxp-math-2876f47e79f2_02"
+    },
+    {
+      "step": "执行加密流程",
+      "detail": "按“字母→序号→加k→越界回绕→新序号→字母”的顺序处理。示例：M为13，k为3，13+3=16，对应P。",
+      "visual": "flow",
+      "id": "step_sxp-math-2876f47e79f2_03"
+    },
+    {
+      "step": "执行解密流程",
+      "detail": "按“字母→序号→减k→越界回绕→新序号→字母”逆推。示例：P为16，k为3，16-3=13，对应M。",
+      "visual": "flow",
+      "id": "step_sxp-math-2876f47e79f2_04"
+    },
+    {
+      "step": "组织验算",
+      "detail": "把得到的密文再按相同k反移，若能还原明文，说明移动方向、回绕和转字母都正确。",
+      "visual": "flow",
+      "id": "step_sxp-math-2876f47e79f2_05"
+    },
+    {
+      "step": "归纳易错关口",
+      "detail": "重点盯两处：越界回绕是否做了，末步是否换回字母；可用表格逐位记录，减少漏项。",
+      "visual": "table",
+      "id": "step_sxp-math-2876f47e79f2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "加密时把每个字母的序号加3，解密时也继续加3。",
+      "why": "把两个过程方向混同，密文再也回不到原明文。",
+      "fix": "加密加k，解密减k；把“明文→密文”和“密文→明文”画成相反箭头。",
+      "id": "mistake_sxp-math-2876f47e79f2_01"
+    },
+    {
+      "wrong": "遇到Z往后移4位时，直接写成序号30。",
+      "why": "序号表只到26，30无法直接换成字母。",
+      "fix": "超过26就减26；如30-26=4，对应D。",
+      "id": "mistake_sxp-math-2876f47e79f2_02"
+    },
+    {
+      "wrong": "算出新序号16后就停在16，忘了换成P。",
+      "why": "密文和明文要求是字母串，数字只是中间结果。",
+      "fix": "逐位计算后统一把1到26换回A到Z，再写最终答案。",
+      "id": "mistake_sxp-math-2876f47e79f2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先判断题干要明文变密文，还是密文变明文。",
+    "方法提示：先换成1到26的序号，再按规定位数向前或向后移动。",
+    "关键步提示：每一位都单独检查越界，越过26减26，低于1加26，最后记得换字母。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：约定A=1，B=2，……，Z=26，位移量k=3。把明文MATH加密成字母串。",
+      "answer": "PDWK",
+      "steps": [
+        "查序号：M=13，A=1，T=20，H=8。",
+        "加密每位加3：13+3=16，1+3=4，20+3=23，8+3=11。",
+        "把新序号换回字母：16=P，4=D，23=W，11=K，所以密文为PDWK。"
+      ],
+      "check": "反向核对：PDWK对应16，4，23，11；各减3得13，1，20，8，正是MATH。",
+      "variants": [
+        "位移量k=2，明文CUP加密后是什么字母串？（EWR）",
+        "位移量k=3，密文PDWK解密后是什么字母串？（MATH）"
+      ],
+      "id": "example_sxp-math-2876f47e79f2_01"
+    },
+    {
+      "question": "约定A=1，B=2，……，Z=26，位移量k=5。密文字母串XUFWP是由某明文加密得到的，求明文。",
+      "answer": "SPARK",
+      "steps": [
+        "查密文序号：X=24，U=21，F=6，W=23，P=16。",
+        "解密每位减5：24-5=19，21-5=16，6-5=1，23-5=18，16-5=11。",
+        "换回字母：19=S，16=P，1=A，18=R，11=K，所以明文为SPARK。"
+      ],
+      "check": "把SPARK的序号19，16，1，18，11各加5，得24，21，6，23，16，正好对应XUFWP。",
+      "variants": [
+        "位移量k=5，明文SPARK加密后是什么字母串？（XUFWP）",
+        "位移量k=6，密文HRAK解密后是什么字母串？（BLUE）"
+      ],
+      "id": "example_sxp-math-2876f47e79f2_02"
+    },
+    {
+      "question": "约定A=1，B=2，……，Z=26，位移量k=4。把明文ZOO加密成字母串。",
+      "answer": "DSS",
+      "steps": [
+        "查序号：Z=26，O=15，O=15。",
+        "每位加4：26+4=30，15+4=19，15+4=19。",
+        "处理越界：30超过26，30-26=4；19和19不用回绕。",
+        "换回字母：4=D，19=S，19=S，所以密文为DSS。"
+      ],
+      "check": "反向核对：D=4，4-4=0，低于1加26得26，对应Z；S=19，19-4=15，对应O，两个S都还原为O。",
+      "variants": [
+        "位移量k=4，明文YZ加密后是什么字母串？（CD）",
+        "位移量k=4，密文BCD解密后是什么字母串？（XYZ）"
+      ],
+      "id": "example_sxp-math-2876f47e79f2_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据综合与实践、八年级上册数学目录",
+  "id": "sxp-math-2876f47e79f2",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "综合与实践 · 神奇的加密术",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:13:03",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先建立固定序号表：A对应1，B对应2，直到Z对应26。",
+    "能在题目情境中运用：加密走明文到密文，序号按位移量向后移动。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：约定A=1，B=2，……，Z=26，位移量k=3。把明文MATH加密成字母串。",
+    "response_levels": {
+      "gap": "出现典型错误：加密时把每个字母的序号加3，解密时也继续加3。（原因：把两个过程方向混同，密文再也回不到原明文。）",
+      "partial": "能复述部分结论（如：先建立固定序号表：A对应1，B对应2，直到Z对应26。），但步骤不完整或缺少依据与检查。",
+      "full": "PDWK；并能说明依据：查序号：M=13，A=1，T=20，H=8。；检查：反向核对：PDWK对应16，4，23，11；各减3得13，1，20，8，正是MATH。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2876f47e79f2_01",
+        "pattern": "加密时把每个字母的序号加3，解密时也继续加3。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：加密时把每个字母的序号加3，解密时也继续加3。",
+        "next_move": "加密加k，解密减k；把“明文→密文”和“密文→明文”画成相反箭头。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2876f47e79f2_02",
+        "pattern": "遇到Z往后移4位时，直接写成序号30。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：遇到Z往后移4位时，直接写成序号30。",
+        "next_move": "超过26就减26；如30-26=4，对应D。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2876f47e79f2_03",
+        "pattern": "算出新序号16后就停在16，忘了换成P。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出新序号16后就停在16，忘了换成P。",
+        "next_move": "逐位计算后统一把1到26换回A到Z，再写最终答案。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

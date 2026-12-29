@@ -1,0 +1,231 @@
+{
+  "title": "等边三角形（定义、判定）：边角双路径判定法",
+  "definition": "三条边两两相等的三角形称为等边三角形，三个内角相等且各为60°，也可看成腰和底相等的特殊等腰三角形。",
+  "key_points": [
+    "三边两两相等可直接判为等边；等边三角形的三个内角相等，均为60°。",
+    "若一个三角形有两个角都是60°，第三角也为60°，由等角对等边可判等边。",
+    "等腰三角形中，只要顶角或某个底角等于60°，就能推出三角全为60°。",
+    "证明时先找边相等或角相等，再凑出“等腰+60°”这条常用路径。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1",
+      "detail": "先让学生把三角形按边的相等情况分三类：都不等、恰有两边相等、三边两两相等。用同色线段标出相等边，突出等边是等腰中的特殊情形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4973ca472387_01"
+    },
+    {
+      "step": "步骤2",
+      "detail": "设△ABC中AB=BC=CA。以任意一边为底看，它都是等腰三角形，由两底角相等可推出三角相等；再用内角和180°，每个角为60°。",
+      "visual": "angle",
+      "id": "step_sxp-math-4973ca472387_02"
+    },
+    {
+      "step": "步骤3",
+      "detail": "若测得或用条件证出AB=BC、BC=CA，则三边两两相等，直接判为等边。强调两条等式必须把三条边串成一组，不能只证AB=BC。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4973ca472387_03"
+    },
+    {
+      "step": "步骤4",
+      "detail": "已知是等腰三角形时，只要再有一个60°角即可：若顶角60°，两底角平分剩余120°；若底角60°，另一底角也为60°，再得顶角60°。",
+      "visual": "flow",
+      "id": "step_sxp-math-4973ca472387_04"
+    },
+    {
+      "step": "步骤5",
+      "detail": "若已知两个内角各为60°，第三个角=180°-60°-60°=60°。三角度数相同，由等角对等边可得三边相等，判为等边。",
+      "visual": "angle",
+      "id": "step_sxp-math-4973ca472387_05"
+    },
+    {
+      "step": "步骤6",
+      "detail": "把判定整理成流程图：先查三边是否全相等；再查是否两角60°；最后看是否等腰且含60°。选定路径后再写出推理依据。",
+      "visual": "flow",
+      "id": "step_sxp-math-4973ca472387_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只看到AB=AC，就写△ABC是等边三角形。",
+      "why": "这只说明它是等腰，第三边未必与两腰相等。",
+      "fix": "再证BC也等于腰，或补充一个60°角的条件。",
+      "id": "mistake_sxp-math-4973ca472387_01"
+    },
+    {
+      "wrong": "等腰三角形只给一个60°，没说明它是顶角还是底角，所以条件不够。",
+      "why": "等腰三角形的顶角和底角位置不同，但60°在两类位置都会把三个角都推成60°。",
+      "fix": "分两种情形算角：顶角为60°或底角为60°，都先利用两个底角相等。",
+      "id": "mistake_sxp-math-4973ca472387_02"
+    },
+    {
+      "wrong": "看到∠A=∠B，就直接写△ABC是等边三角形。",
+      "why": "两角相等只能推出对边相等，属于等腰信息，还不能说明第三边也相等。",
+      "fix": "再找另一个60°或另一组相等角，把三条边都串起来。",
+      "id": "mistake_sxp-math-4973ca472387_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先辨认已知条件属于边相等、角相等，还是等腰加一个角的度数。",
+    "方法：边的信息写成等式串起三条边；角的信息用内角和与两底角相等。",
+    "关键步：若遇到等腰且含60°，分别按这个角是顶角、底角列式算角。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，AB=2x+3，BC=3x-1，CA=x+7。若三边相等，求x及三边长。",
+      "answer": "x=4，AB=BC=CA=11。",
+      "steps": [
+        "三边相等先取AB=BC，得2x+3=3x-1。",
+        "移项：2x-3x=-1-3；合并：-x=-4；化系数为1：x=4。",
+        "代入：AB=2×4+3=11，BC=3×4-1=11，CA=4+7=11。",
+        "三条边数值相同，满足题设。"
+      ],
+      "check": "代回三式均为11；且11+11>11，满足三角形三边关系。",
+      "variants": [
+        "变式1：AB=3x+2，BC=5x-6，CA=x+10，若三边相等，求x及边长。（x=4，三边均为14）",
+        "变式2：AB=2x+1，BC=x+7，CA=13，若三边相等，求x及边长。（x=6，三边均为13）"
+      ],
+      "id": "example_sxp-math-4973ca472387_01"
+    },
+    {
+      "question": "在△ABC中，AB=AC，∠B=60°。求∠C、∠A，并判断△ABC的形状。",
+      "answer": "∠C=60°，∠A=60°，△ABC是等边三角形。",
+      "steps": [
+        "由等腰三角形性质，AB与AC所对的角相等，即∠B=∠C。",
+        "∠B=60°，所以∠C=60°。",
+        "∠A=180°-60°-60°=60°。",
+        "三角形三个角相等，由等角对等边得三边相等，所以它是等边三角形。"
+      ],
+      "check": "60°+60°+60°=180°；且AB=AC与三角相等不矛盾，结论满足题设。",
+      "variants": [
+        "变式1：AB=AC，∠A=60°，求∠B、∠C。（∠B=∠C=60°，是等边三角形）",
+        "变式2：△DEF中，∠D=∠E=60°，求∠F并判断形状。（∠F=60°，是等边三角形）"
+      ],
+      "id": "example_sxp-math-4973ca472387_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle",
+    "formula"
+  ],
+  "source": "自写讲义；依据三角形的边角关系与全等判定、义务教育教科书数学八年级上册第十一章三角形·第十二章全等三角形",
+  "id": "sxp-math-4973ca472387",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 4.5 等腰三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:44:38",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十一章 三角形",
+        "section_id": "pep_math_8a:1.1",
+        "section_title": "第十一章 三角形",
+        "pages": [
+          5,
+          36
+        ],
+        "score": 2.415,
+        "quote": "我们知道：三边都相等的三角形叫做等边三角形（图１１．１２（１））；有两条边相等的三角形叫做等腰三角形（图１１．１２（２））．图１１．１２（３）中的三角形是三边都不相等的三角形．AA AB C B C B Cč1Ď č2Ď č3Ď图１１．１２（p.9）我们还知道：在等腰三角形中，相等的两边都叫做腰，另一边叫做底边，两腰的夹角叫做顶角，腰和底边的夹角叫做底角．等边三角形是特殊的等腰三角形，即底边和腰相等的等腰三角形．综上，三角形按边的相等关系分类如下：ʳᢧ 烄 ʳᩮᬌ ᎳᗆʷሶᎳ 三角形三边都不相等的三角形烅…"
+      },
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十二章 全等三角形",
+        "section_id": "pep_math_8a:2.1",
+        "section_title": "第十二章 全等三角形",
+        "pages": [
+          37,
+          63
+        ],
+        "score": 2.132,
+        "quote": "两个直角三角形就全等了？!\"#$%&'()* １４（p.48）的全等三角形，并证明它们全等．!\"#$%&'()* ５４（p.52）判定三角形全等的条件是“边边边”“边角边”“角边角”或“角角边”，而对于直角三角形的全等，还可以用“斜边、直角边”来判定．用全等三角形的定义判定三角形全等，需要六个条件．通过画图找规律、推理论证等方法，我们减少条件，找到了更简便的判定方法．由此看出，实验（p.61）"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：三边两两相等可直接判为等边；等边三角形的三个内角相等，均为60°。",
+    "能在题目情境中运用：若一个三角形有两个角都是60°，第三角也为60°，由等角对等边可判等边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，AB=2x+3，BC=3x-1，CA=x+7。若三边相等，求x及三边长。",
+    "response_levels": {
+      "gap": "出现典型错误：只看到AB=AC，就写△ABC是等边三角形。（原因：这只说明它是等腰，第三边未必与两腰相等。）",
+      "partial": "能复述部分结论（如：三边两两相等可直接判为等边；等边三角形的三个内角相等，均为60°。），但步骤不完整或缺少依据与检查。",
+      "full": "x=4，AB=BC=CA=11。；并能说明依据：三边相等先取AB=BC，得2x+3=3x-1。；检查：代回三式均为11；且11+11>11，满足三角形三边关系。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4973ca472387_01",
+        "pattern": "只看到AB=AC，就写△ABC是等边三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看到AB=AC，就写△ABC是等边三角形。",
+        "next_move": "再证BC也等于腰，或补充一个60°角的条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4973ca472387_02",
+        "pattern": "等腰三角形只给一个60°，没说明它是顶角还是底角，所以条件不够。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：等腰三角形只给一个60°，没说明它是顶角还是底角，所以条件不够。",
+        "next_move": "分两种情形算角：顶角为60°或底角为60°，都先利用两个底角相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4973ca472387_03",
+        "pattern": "看到∠A=∠B，就直接写△ABC是等边三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到∠A=∠B，就直接写△ABC是等边三角形。",
+        "next_move": "再找另一个60°或另一组相等角，把三条边都串起来。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十一章 三角形",
+      "section_title": "第十一章 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.415,
+      "review": "mapped"
+    }
+  ]
+}

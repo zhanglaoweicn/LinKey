@@ -1,0 +1,232 @@
+{
+  "title": "线性与非线性伏安特性：用图像斜率辨电阻是否恒定",
+  "definition": "伏安特性描述元件两端电压U与通过电流I的对应关系；若I-U图像为过原点直线且阻值恒定，称线性，否则称非线性。",
+  "key_points": [
+    "线性元件I-U图像为过原点直线，I与U成正比。",
+    "I-U图斜率k=I/U=1/R，斜率越大电阻越小。",
+    "非线性元件图像弯曲，某状态电阻按R=U/I求。",
+    "灯丝升温后电阻增大，数据会偏离正比关系。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 情境设问",
+      "detail": "出示定值电阻和小灯泡两组数据，让学生猜：电压加倍时电流是否也加倍？用疑问引出判定标准。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f0a465a75203_01"
+    },
+    {
+      "step": "2. 回顾测量",
+      "detail": "连接电源、开关、滑动变阻器、待测元件；电流表串联，电压表并联，逐档记录U和I。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-f0a465a75203_02"
+    },
+    {
+      "step": "3. 描点画图",
+      "detail": "以U为横轴、I为纵轴描点，观察点是否排成过原点直线；不要只凭一两组数据下结论。",
+      "visual": "plot",
+      "id": "step_sxp-physics-f0a465a75203_03"
+    },
+    {
+      "step": "4. 建立判据",
+      "detail": "线性元件用R=U/I求阻值，也可由I-U斜率k=I/U=1/R判断；非线性只求指定工作点。",
+      "visual": "formula",
+      "id": "step_sxp-physics-f0a465a75203_04"
+    },
+    {
+      "step": "5. 分类辨析",
+      "detail": "比较金属定值电阻、灯丝、气体或半导体元件的图像，归纳：阻值稳定更易呈线性，温度变化易弯曲。",
+      "visual": "chart",
+      "id": "step_sxp-physics-f0a465a75203_05"
+    },
+    {
+      "step": "6. 方法小结",
+      "detail": "解题时按“看图像—读坐标—算比值—说依据”四步表达，结论中要说明是否成正比。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f0a465a75203_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把弯曲图线上任意两点的ΔU与ΔI相除，当作该点电阻。",
+      "why": "非线性图线不同位置U/I不相同，变化量之比不能代表指定状态。",
+      "fix": "先读出该工作点的U、I，再用R=U/I；别把曲线局部变化量当阻值。",
+      "id": "mistake_sxp-physics-f0a465a75203_01"
+    },
+    {
+      "wrong": "看见I-U图像是直线，就判定它一定线性。",
+      "why": "若直线有明显截距，I与U不成正比；还可能是电表零点或读数误差造成的假直线。",
+      "fix": "同时检查是否过原点，并用多组数据核对U/I是否相同。",
+      "id": "mistake_sxp-physics-f0a465a75203_02"
+    },
+    {
+      "wrong": "在I-U图中说斜率越大，电阻越大。",
+      "why": "该图纵轴是I、横轴是U，斜率表示I/U，是电阻的倒数。",
+      "fix": "先认清坐标轴；计算R=U/I，线性时若换用U-I图，斜率才等于R。",
+      "id": "mistake_sxp-physics-f0a465a75203_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先关注图像是不是过原点直线，而不是只盯着单个读数。",
+    "方法：把mA换成A，逐组算U/I；比值一致说明阻值稳定，不一致就找工作点。",
+    "关键步：读图时先确认纵轴和横轴，用该点坐标算U/I，再解释图像为何弯曲。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明测一未知电阻，记录三组数据：U=1.0 V时I=20 mA，U=2.0 V时I=40 mA，U=3.0 V时I=60 mA。判断它是否为线性元件，并求阻值。",
+      "answer": "是线性元件；R=50 Ω。",
+      "steps": [
+        "先统一单位：20 mA=0.020 A，40 mA=0.040 A，60 mA=0.060 A。",
+        "分别算U/I：1.0/0.020=50 Ω，2.0/0.040=50 Ω，3.0/0.060=50 Ω。",
+        "各组比值相同，且I-U图中三点与原点共线，所以它是线性元件。"
+      ],
+      "check": "量纲V/A=Ω；代回U=2.0 V得I=U/R=2.0/50=0.040 A=40 mA，与原数据相符。",
+      "variants": [
+        "若U=4.5 V，电流是多少？（90 mA）",
+        "若另一元件I-U斜率为0.010 A/V，它的电阻是多少？（100 Ω）"
+      ],
+      "id": "example_sxp-physics-f0a465a75203_01"
+    },
+    {
+      "question": "某小灯泡通电后记录：U=1.0 V时I=0.10 A，U=2.0 V时I=0.16 A，U=3.0 V时I=0.20 A。判断其伏安特性是否线性，并求U=2.0 V时的电阻。",
+      "answer": "非线性；U=2.0 V时R=12.5 Ω。",
+      "steps": [
+        "数据已是安培，不需换算；逐点算U/I。",
+        "R1=1.0/0.10=10 Ω，R2=2.0/0.16=12.5 Ω，R3=3.0/0.20=15 Ω。",
+        "电压从1.0 V增至2.0 V时并未使电流按相同比例增大，比值也改变，所以非线性；2.0 V工作点取R2。"
+      ],
+      "check": "若按10 Ω线性外推，2.0 V应为0.20 A，而实测0.16 A，说明不能当成定值电阻；2.0/0.16=12.5 Ω，单位为Ω。",
+      "variants": [
+        "若U=3.0 V，该灯泡的电阻是多少？（15 Ω）",
+        "若U=0.5 V时I=0.070 A，电阻约为多少？（约7.1 Ω）"
+      ],
+      "id": "example_sxp-physics-f0a465a75203_02"
+    },
+    {
+      "question": "取一段电阻丝，电阻率ρ=1.0×10^-6 Ω·m，长度50 cm，横截面积0.20 mm²。忽略温度影响，把它接在3.0 V电源两端，求电阻和电流，并说明I-U图像类型。",
+      "answer": "R=2.5 Ω，I=1.2 A；I-U图像为过原点直线，属线性。",
+      "steps": [
+        "换成国际单位：L=50 cm=0.50 m，S=0.20 mm²=2.0×10^-7 m²。",
+        "由电阻定律R=ρL/S=(1.0×10^-6×0.50)/(2.0×10^-7)=2.5 Ω。",
+        "由欧姆定律I=U/R=3.0/2.5=1.2 A；忽略温度影响时R不变，故I与U成正比。"
+      ],
+      "check": "ρL/S的单位为Ω·m·m/m²=Ω；I=U/R的单位为V/Ω=A；斜率I/U=1.2/3.0=0.40 A/V=1/2.5 Ω。",
+      "variants": [
+        "若长度变为100 cm，其他不变，电阻是多少？（5.0 Ω）",
+        "若横截面积加倍且电压仍为3.0 V，电流是多少？（2.4 A）"
+      ],
+      "id": "example_sxp-physics-f0a465a75203_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "plot",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据欧姆定律与伏安特性探究、普通高中教科书·物理必修第三册·第十一章 电路及其应用",
+  "id": "sxp-physics-f0a465a75203",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十章 电路及其应用 · 第二节 电阻定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:56:52",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 1.757,
+        "quote": "它的伏安特性曲线是一条过原点的直线，也就是电流I与电压U成正比（图11.2-4）。具有这种伏安特性的电学元件叫作线性元件。实验表明，除金属外，欧姆定律对电解质溶液也适用，但对气态导体（如日光灯管、霓虹灯管中的气体）和半导体元件（图11.2-5）并不适用。（p.65）也就是说，在这些情况下电流与电压不成正比，这类电学元件叫作非线性元件。I ₏ऽ⩡≭/mAB 20A10ऽ⩡ࢷ/V40 200 0.5 ₏ऽ⩡ࢷ/V 100200ऽ⩡≭/μA 300O U图11.2-4 导体A、B 的伏安特性曲线 图11.2-5 某晶体二…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：线性元件I-U图像为过原点直线，I与U成正比。",
+    "能在题目情境中运用：I-U图斜率k=I/U=1/R，斜率越大电阻越小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明测一未知电阻，记录三组数据：U=1.0 V时I=20 mA，U=2.0 V时I=40 mA，U=3.0 V时I=60 mA。判断它是否为线性元件，并求阻值。",
+    "response_levels": {
+      "gap": "出现典型错误：把弯曲图线上任意两点的ΔU与ΔI相除，当作该点电阻。（原因：非线性图线不同位置U/I不相同，变化量之比不能代表指定状态。）",
+      "partial": "能复述部分结论（如：线性元件I-U图像为过原点直线，I与U成正比。），但步骤不完整或缺少依据与检查。",
+      "full": "是线性元件；R=50 Ω。；并能说明依据：先统一单位：20 mA=0.020 A，40 mA=0.040 A，60 mA=0.060 A。；检查：量纲V/A=Ω；代回U=2.0 V得I=U/R=2.0/50=0.040 A=40 mA，与原数据相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-f0a465a75203_01",
+        "pattern": "把弯曲图线上任意两点的ΔU与ΔI相除，当作该点电阻。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把弯曲图线上任意两点的ΔU与ΔI相除，当作该点电阻。",
+        "next_move": "先读出该工作点的U、I，再用R=U/I；别把曲线局部变化量当阻值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f0a465a75203_02",
+        "pattern": "看见I-U图像是直线，就判定它一定线性。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看见I-U图像是直线，就判定它一定线性。",
+        "next_move": "同时检查是否过原点，并用多组数据核对U/I是否相同。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f0a465a75203_03",
+        "pattern": "在I-U图中说斜率越大，电阻越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在I-U图中说斜率越大，电阻越大。",
+        "next_move": "先认清坐标轴；计算R=U/I，线性时若换用U-I图，斜率才等于R。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十一章 电路及其应用",
+      "section_title": "第十一章 电路及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.757,
+      "review": "mapped"
+    }
+  ]
+}

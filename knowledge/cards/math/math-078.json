@@ -1,0 +1,201 @@
+{
+  "title": "实际问题与反比例函数：定积建模与函数求解",
+  "definition": "当两个实际量满足“一个量×另一个量=定值”时，可用反比例函数 y=k/x（k≠0）刻画它们的关系，并借助解析式、表格或图象求值。",
+  "key_points": [
+    "先找题中始终不变的总量，判断两个变量的乘积是否为定值。",
+    "乘积一定时设 y=k/x（k≠0），用一组对应值先确定 k。",
+    "实际问题中的自变量和函数值常受实际意义限制，需写取值范围。",
+    "求出结果后回到情境检验单位、范围与合理性。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "审题找不变量",
+      "detail": "从路程、面积、工作量、总价等情境中找出始终不变的总量，判断它是否等于两个变量的乘积；若乘积一定，才可能是反比例关系。",
+      "visual": "flow",
+      "id": "step_math-078_01"
+    },
+    {
+      "step": "设变量写乘积式",
+      "detail": "设两个相关变量为 x，y，把不变量记为 k，写出 xy=k；再由实际意义确定 x，y 为正数或指定范围。",
+      "visual": "formula",
+      "id": "step_math-078_02"
+    },
+    {
+      "step": "化解析式定 k",
+      "detail": "由 xy=k 化得 y=k/x（k≠0）；把题目给出的一组对应值代入，先算 k，再回写函数解析式。",
+      "visual": "formula",
+      "id": "step_math-078_03"
+    },
+    {
+      "step": "用函数求未知量",
+      "detail": "把已知的一个变量值代入 y=k/x 求另一个变量；若是已知函数值反求自变量，先列方程，再两边乘 x 化为一元一次方程求解。",
+      "visual": "table",
+      "id": "step_math-078_04"
+    },
+    {
+      "step": "画图辅助比较",
+      "detail": "在坐标系中画双曲线的一支（实际问题常取第一象限），用图象读取变化趋势或比较不同取值。",
+      "visual": "plot",
+      "id": "step_math-078_05"
+    },
+    {
+      "step": "回情境检验",
+      "detail": "检查结果是否在自变量范围内，单位是否统一，是否符合“总量=乘积”的量纲关系；不合理则舍去。",
+      "visual": "labeled",
+      "id": "step_math-078_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把“每天生产量×天数=总量”写成 y=kx，认为效率越高天数越多。",
+      "why": "没有先判断乘积是否定值，把反比例误当正比例。",
+      "fix": "先列总量=效率×天数，确认乘积为定值后再设 y=k/x。",
+      "id": "mistake_math-078_01"
+    },
+    {
+      "wrong": "求出 k 后不写自变量取值范围，把 x=0 或负数也代入。",
+      "why": "忽略实际情境中效率、天数、长度等通常为正且不超过总量。",
+      "fix": "根据实际意义补充 x>0 等范围，并检查结果是否合理。",
+      "id": "mistake_math-078_02"
+    },
+    {
+      "wrong": "时间用分钟、效率用小时/件直接相乘，单位不统一。",
+      "why": "量纲不一致导致 k 和结果错误。",
+      "fix": "先统一单位再代入，最后用乘积总量核对。",
+      "id": "mistake_math-078_03"
+    }
+  ],
+  "hints_ladder": [
+    "先盯住题里那个不变的总量，问自己：它等于两个变量的和、差，还是乘积？",
+    "若乘积一定，设两个变量为 x，y，写 xy=k，再化成 y=k/x。",
+    "用题中一组对应值先定 k；反求变量时列方程后两边乘 x，化成一次方程再解，并回到实际范围检验。"
+  ],
+  "example_problems": [
+    {
+      "question": "一块长方形菜地的面积为24平方米，长y（米）随宽x（米）变化。写出y关于x的函数解析式；当宽为3米时，长是多少米？",
+      "answer": "y=24/x（x>0）；当x=3时，y=8米。",
+      "steps": [
+        "设长为 y 米、宽为 x 米。长方形面积=长×宽，所以 xy=24。",
+        "由 xy=24 得 y=24/x；因宽为正数，取 x>0。",
+        "把 x=3 代入 y=24/x，得 y=24/3=8。",
+        "所以长是8米。"
+      ],
+      "check": "8×3=24（平方米），且 x>0，单位与面积、长度关系一致。",
+      "variants": [
+        "若宽为4米，长是多少米？（6米）",
+        "若长为6米，宽是多少米？（4米）"
+      ],
+      "id": "example_math-078_01"
+    },
+    {
+      "question": "某车间要加工120个零件，每天加工x个，完成需要y天。写出y关于x的函数解析式；每天加工15个时需几天？若要求6天完成，每天应加工多少个？",
+      "answer": "y=120/x（x>0）；每天加工15个需8天；6天完成每天应加工20个。",
+      "steps": [
+        "加工总量=每天加工量×天数，所以 xy=120。",
+        "由 xy=120 得 y=120/x，且 x>0。",
+        "当 x=15 时，y=120/15=8，需8天。",
+        "若 y=6，则 6=120/x；两边乘 x 得 6x=120；化系数得 x=20。",
+        "所以6天完成每天应加工20个。"
+      ],
+      "check": "15×8=120，20×6=120，均等于零件总量；天数与每天加工量均为正。",
+      "variants": [
+        "每天加工12个需几天？（10天）",
+        "若5天完成，每天应加工多少个？（24个）"
+      ],
+      "id": "example_math-078_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）函数主题、人教版九年级下册反比例函数章节目录",
+  "id": "math-078",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "反比例函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找题中始终不变的总量，判断两个变量的乘积是否为定值。",
+    "能在题目情境中运用：乘积一定时设 y=k/x（k≠0），用一组对应值先确定 k。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一块长方形菜地的面积为24平方米，长y（米）随宽x（米）变化。写出y关于x的函数解析式；当宽为3米时，长是多少米？",
+    "response_levels": {
+      "gap": "出现典型错误：把“每天生产量×天数=总量”写成 y=kx，认为效率越高天数越多。（原因：没有先判断乘积是否定值，把反比例误当正比例。）",
+      "partial": "能复述部分结论（如：先找题中始终不变的总量，判断两个变量的乘积是否为定值。），但步骤不完整或缺少依据与检查。",
+      "full": "y=24/x（x>0）；当x=3时，y=8米。；并能说明依据：设长为 y 米、宽为 x 米。长方形面积=长×宽，所以 xy=24。；检查：8×3=24（平方米），且 x>0，单位与面积、长度关系一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-078_01",
+        "pattern": "把“每天生产量×天数=总量”写成 y=kx，认为效率越高天数越多。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把“每天生产量×天数=总量”写成 y=kx，认为效率越高天数越多。",
+        "next_move": "先列总量=效率×天数，确认乘积为定值后再设 y=k/x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-078_02",
+        "pattern": "求出 k 后不写自变量取值范围，把 x=0 或负数也代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求出 k 后不写自变量取值范围，把 x=0 或负数也代入。",
+        "next_move": "根据实际意义补充 x>0 等范围，并检查结果是否合理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-078_03",
+        "pattern": "时间用分钟、效率用小时/件直接相乘，单位不统一。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：时间用分钟、效率用小时/件直接相乘，单位不统一。",
+        "next_move": "先统一单位再代入，最后用乘积总量核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:1.2",
+      "page": 18,
+      "book_title": "义务教育教科书·数学九年级下册",
+      "chapter_title": "第二十六章 反比例函数",
+      "section_title": "26.2 实际问题与反比例函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.464,
+      "review": "mapped"
+    }
+  ]
+}

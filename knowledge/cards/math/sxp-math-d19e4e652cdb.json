@@ -1,0 +1,179 @@
+{
+  "title": "轴对称：折纸找点，方格补全",
+  "definition": "把图形沿某条直线翻折，若折痕两侧的部分能严丝合缝叠在一起，就称它为轴对称图形，这条折痕所在直线叫对称轴。",
+  "key_points": [
+    "先找准折痕所在的直线，它就是补全时的对称轴。",
+    "每个关键点都有对应点，二者到对称轴的格数一样。",
+    "对应点连线与对称轴垂直，方格中通常横数或竖数。",
+    "按原图顺序连接对应线段，别漏边，也别多连。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "感知折痕",
+      "detail": "先让学生把纸对折再展开，观察折痕两边能否叠合；把折痕看成一条直线，明确哪一侧已有图形、哪一侧要补。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d19e4e652cdb_01"
+    },
+    {
+      "step": "标出关键点",
+      "detail": "在已有图形上标出顶点、端点和折痕上的点。折痕上的点翻折后位置不变，其余点都要寻找另一侧的伙伴。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d19e4e652cdb_02"
+    },
+    {
+      "step": "寻找对应点",
+      "detail": "从每个关键点出发，沿垂直于折痕的方向数格子；在折痕另一侧取同样格数的位置，点出对应点。",
+      "visual": "grid",
+      "id": "step_sxp-math-d19e4e652cdb_03"
+    },
+    {
+      "step": "连接成图",
+      "detail": "仿照原图的连接次序连接对应点；原来连折痕上某点的线段，也要从对应点连到同一个折痕点。",
+      "visual": "flow",
+      "id": "step_sxp-math-d19e4e652cdb_04"
+    },
+    {
+      "step": "折叠检查",
+      "detail": "用折叠想象检查：沿折痕翻过去后，两边是否完全重合；再数对应点到折痕的格数是否相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-d19e4e652cdb_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我把对应点点在了折痕同一边，只保证格数一样。",
+      "why": "以为格数相同就够了，忽略了翻折后应落到折痕另一侧。",
+      "fix": "先判断折痕方向，再在另一侧同距离处标点。",
+      "id": "mistake_sxp-math-d19e4e652cdb_01"
+    },
+    {
+      "wrong": "我只连外轮廓，图形内部的小线段没有补。",
+      "why": "只盯着大形状，忘记每条已有线段都要有对应线段。",
+      "fix": "按原图线段一条一条找对应，连完后再逐条核对。",
+      "id": "mistake_sxp-math-d19e4e652cdb_02"
+    },
+    {
+      "wrong": "我斜着数格子找对应点。",
+      "why": "斜着数容易只看到格数相近，却偏离了翻折后的位置。",
+      "fix": "沿垂直于折痕的横线或竖线数格，再在同格数处落点。",
+      "id": "mistake_sxp-math-d19e4e652cdb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住折痕，判断已有图形在哪一侧、要补的是哪一侧。",
+    "方法：把已有图形的每个顶点和端点都看作关键点，逐个寻找另一半。",
+    "关键步：从关键点沿垂直于折痕的方向数格，在另一侧相同距离处落点，再按原顺序连线。"
+  ],
+  "example_problems": [
+    {
+      "question": "方格纸中有一条竖直折痕 L。L 左侧已有半艘小船：A 在 L 左 3 格、上 2 格，B 在 L 左 1 格、上 2 格，C 在 L 左 1 格、下 1 格；已有线段 A—B—C，且 A 连到折痕上的点 D，D 与 A 同高。请在右侧补全。",
+      "answer": "A′ 在 L 右 3 格、上 2 格；B′ 在 L 右 1 格、上 2 格；C′ 在 L 右 1 格、下 1 格；D 不变。连接 A′—B′—C′，并连接 A′—D。",
+      "steps": [
+        "折痕 L 竖直，所以对应点在 L 的另一侧，并且与原点同高。",
+        "A 距 L 3 格，取同高的右侧 3 格处为 A′；B 距 L 1 格，取右侧 1 格处为 B′；C 距 L 1 格，取右侧 1 格处为 C′。",
+        "D 在折痕上，翻折后仍是 D。",
+        "按原来的连接关系，连 A′—B′—C′，再连 A′—D。"
+      ],
+      "check": "格数核对：A 与 A′、B 与 B′、C 与 C′分别距 L 3、1、1 格；折叠核对：三点翻折后分别重合，线段关系一致。",
+      "variants": [
+        "若 B 改在 L 左 2 格、上 2 格，B′在哪里？（答案：L 右 2 格、上 2 格。）",
+        "若 C 在 L 左 1 格、下 3 格，C′距 L 几格、在哪侧？（答案：距 L 1 格，在右侧，与原 C 同高。）"
+      ],
+      "id": "example_sxp-math-d19e4e652cdb_01"
+    },
+    {
+      "question": "方格纸中有一条水平折痕 H。以折痕上的点 S 所在竖线为参照：P 在该竖线左 3 格、H 上 2 格，Q 在 S 正上 1 格，R 在 S 正上 2 格；已有线段 P—Q—R—P，且 Q 连到 S。请在下方补全。",
+      "answer": "P′ 在 S 所在竖线左 3 格、H 下 2 格；Q′ 在 S 正下 1 格；R′ 在 S 正下 2 格；S 不变。连接 P′—Q′—R′—P′，并连接 Q′—S。",
+      "steps": [
+        "折痕 H 水平，所以上下对应，左右位置不变。",
+        "P 在 H 上 2 格，在 P 所在竖线的 H 下 2 格取 P′；Q 在 H 上 1 格，在 S 正下 1 格取 Q′；R 在 H 上 2 格，在 S 正下 2 格取 R′。",
+        "S 在折痕上，翻折后仍是 S。",
+        "按 P—Q—R—P 与 Q—S 的连接关系，补出 P′—Q′—R′—P′和 Q′—S。"
+      ],
+      "check": "格数核对：P 与 P′、R 与 R′各距 H 2 格，Q 与 Q′距 H 1 格；折叠核对：上下两部分能重合，S 保持不动。",
+      "variants": [
+        "若 P 在 S 左 4 格、H 上 2 格，P′在哪里？（答案：S 左 4 格、H 下 2 格。）",
+        "若 Q 在 S 正上 3 格，Q′距 H 几格？（答案：距 H 3 格，在 H 下方。）"
+      ],
+      "id": "example_sxp-math-d19e4e652cdb_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据图形的运动、五年级上册第一单元图形的运动",
+  "id": "sxp-math-d19e4e652cdb",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "一 图形的运动 · 折纸并在方格中补全轴对称图形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:04:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找准折痕所在的直线，它就是补全时的对称轴。",
+    "能在题目情境中运用：每个关键点都有对应点，二者到对称轴的格数一样。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "方格纸中有一条竖直折痕 L。L 左侧已有半艘小船：A 在 L 左 3 格、上 2 格，B 在 L 左 1 格、上 2 格，C 在 L 左 1 格、下 1 格；已有线段 A—B—C，且 A 连到折痕上的点 D，D 与 A 同高。请在右侧补全。",
+    "response_levels": {
+      "gap": "出现典型错误：我把对应点点在了折痕同一边，只保证格数一样。（原因：以为格数相同就够了，忽略了翻折后应落到折痕另一侧。）",
+      "partial": "能复述部分结论（如：先找准折痕所在的直线，它就是补全时的对称轴。），但步骤不完整或缺少依据与检查。",
+      "full": "A′ 在 L 右 3 格、上 2 格；B′ 在 L 右 1 格、上 2 格；C′ 在 L 右 1 格、下 1 格；D 不变。连接 A′—B′—C′，并连接 A′—D。；并能说明依据：折痕 L 竖直，所以对应点在 L 的另一侧，并且与原点同高。；检查：格数核对：A 与 A′、B 与 B′、C 与 C′分别距 L 3、1、1 格；折叠核对：三点翻折后分别重合，线段关系一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d19e4e652cdb_01",
+        "pattern": "我把对应点点在了折痕同一边，只保证格数一样。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我把对应点点在了折痕同一边，只保证格数一样。",
+        "next_move": "先判断折痕方向，再在另一侧同距离处标点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d19e4e652cdb_02",
+        "pattern": "我只连外轮廓，图形内部的小线段没有补。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我只连外轮廓，图形内部的小线段没有补。",
+        "next_move": "按原图线段一条一条找对应，连完后再逐条核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d19e4e652cdb_03",
+        "pattern": "我斜着数格子找对应点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我斜着数格子找对应点。",
+        "next_move": "沿垂直于折痕的横线或竖线数格，再在同格数处落点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "title": "复数乘法与i的幂：先展开，再用周期化简",
+  "definition": "虚数单位满足i²=-1；两个复数相乘按多项式展开，把i²换成-1后合并实虚部，i的整数幂按4为周期循环。",
+  "key_points": [
+    "乘法公式：(a+bi)(c+di)=(ac-bd)+(ad+bc)i。",
+    "核心动作：展开后立刻用i²=-1，再合并实部与虚部。",
+    "整数幂看指数除以4的余数，四种结果按4步循环。",
+    "乘i对应复平面逆时针转90°，乘-i对应顺时针转90°。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确运算路线",
+      "detail": "把复数乘法看成多项式乘法，依次执行展开、替换i²、合并、整理成a+bi。遇到i的高次幂，另走“除以4看余数”的路线。",
+      "visual": "flow",
+      "id": "step_sxp-math-9cf801368d6d_01"
+    },
+    {
+      "step": "推导乘法公式",
+      "detail": "设两数为a+bi与c+di。展开得ac+adi+bci+bdi²，其中bdi²=-bd，所以实部是ac-bd，虚部系数是ad+bc。",
+      "visual": "formula",
+      "id": "step_sxp-math-9cf801368d6d_02"
+    },
+    {
+      "step": "示范一次运算",
+      "detail": "算(2+3i)(1-2i)：展开为2-4i+3i-6i²；把i²换成-1，得2-i+6；合并后写成8-i。",
+      "visual": "formula",
+      "id": "step_sxp-math-9cf801368d6d_03"
+    },
+    {
+      "step": "建立幂的周期",
+      "detail": "从i²=-1出发，i^3=-i，i^4=1，此后每4次重复。计算i^n时，先求n除以4的余数，再回到这四步中的对应位置。",
+      "visual": "flow",
+      "id": "step_sxp-math-9cf801368d6d_04"
+    },
+    {
+      "step": "连接几何图像",
+      "detail": "在复平面中，(a,b)表示a+bi。乘i后得到-b+ai，对应点(a,b)变为(-b,a)，即从原点看逆时针转90°。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9cf801368d6d_05"
+    },
+    {
+      "step": "收尾检查",
+      "detail": "最后检查三点：i²是否已替换；实部和虚部是否分别合并；答案是否写成实部+虚部i的标准形式。",
+      "visual": "table",
+      "id": "step_sxp-math-9cf801368d6d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "(2+3i)(1-2i)=2-4i+3i-6=-4-i",
+      "why": "末项(-2i)·3i=-6i²，不能直接写成-6；i²不等于1。",
+      "fix": "先写-6i²，再用i²=-1，末项变为+6。",
+      "id": "mistake_sxp-math-9cf801368d6d_01"
+    },
+    {
+      "wrong": "i^23=i^(20+3)=i^3=1",
+      "why": "把i^3的值记错了；四种结果按i、-1、-i、1循环，余数3不为1。",
+      "fix": "固定写成余数0、1、2、3对应1、i、-1、-i，再代入。",
+      "id": "mistake_sxp-math-9cf801368d6d_02"
+    },
+    {
+      "wrong": "(1+i)(2-i)=2+1=3，虚部抵消了",
+      "why": "展开后虚部是2i-i=i，并没有抵消成0。",
+      "fix": "只合并同类虚部：2i-i=i，完整结果为3+i。",
+      "id": "mistake_sxp-math-9cf801368d6d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把复数乘法当成多项式乘法，别急着套结论。",
+    "方法：展开后圈出所有i²，用i²=-1替换，再分别合并实部和虚部。",
+    "关键步：算高次幂时把指数除以4看余数，再回到四步循环中的对应位置。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算(3-2i)(1+4i)。",
+      "answer": "11+10i",
+      "steps": [
+        "按分配律展开：3·1+3·4i+(-2i)·1+(-2i)·4i。",
+        "得到3+12i-2i-8i²。",
+        "用i²=-1，得3+10i+8。",
+        "合并实部：3+8=11，虚部保持10i，所以结果为11+10i。"
+      ],
+      "check": "重新核对同类项：实部来自3与-8i²，替换后为3+8=11；虚部来自12i与-2i，合并为10i，与答案一致。",
+      "variants": [
+        "计算(4+3i)(2-i)（答案：11+2i）",
+        "计算(5-i)(1+2i)（答案：7+9i）"
+      ],
+      "id": "example_sxp-math-9cf801368d6d_01"
+    },
+    {
+      "question": "计算i^2026+(2+i)(3-4i)。",
+      "answer": "9-5i",
+      "steps": [
+        "先看幂：2026=4×506+2，所以i^2026按周期化为i²。",
+        "i²=-1，故第一项为-1。",
+        "再算乘法：2·3+2·(-4i)+i·3+i·(-4i)=6-8i+3i-4i²。",
+        "把i²=-1代入，得6-5i+4=10-5i。",
+        "相加：-1+(10-5i)=9-5i。"
+      ],
+      "check": "幂部分指数余数为2，对应-1；乘法部分实部6+4=10，虚部-8i+3i=-5i，两部分相加得到9-5i。",
+      "variants": [
+        "计算i^2027+(1+2i)(2-i)（答案：4+2i）",
+        "计算i^2024-(1-i)(2+3i)（答案：-4-i）"
+      ],
+      "id": "example_sxp-math-9cf801368d6d_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据复数的四则运算、必修第二册第12章复数·12.2复数的运算",
+  "id": "sxp-math-9cf801368d6d",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第12章 复数 · 12.2 复数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:42:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：乘法公式：(a+bi)(c+di)=(ac-bd)+(ad+bc)i。",
+    "能在题目情境中运用：核心动作：展开后立刻用i²=-1，再合并实部与虚部。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算(3-2i)(1+4i)。",
+    "response_levels": {
+      "gap": "出现典型错误：(2+3i)(1-2i)=2-4i+3i-6=-4-i（原因：末项(-2i)·3i=-6i²，不能直接写成-6；i²不等于1。）",
+      "partial": "能复述部分结论（如：乘法公式：(a+bi)(c+di)=(ac-bd)+(ad+bc)i。），但步骤不完整或缺少依据与检查。",
+      "full": "11+10i；并能说明依据：按分配律展开：3·1+3·4i+(-2i)·1+(-2i)·4i。；检查：重新核对同类项：实部来自3与-8i²，替换后为3+8=11；虚部来自12i与-2i，合并为10i，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9cf801368d6d_01",
+        "pattern": "(2+3i)(1-2i)=2-4i+3i-6=-4-i",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(2+3i)(1-2i)=2-4i+3i-6=-4-i",
+        "next_move": "先写-6i²，再用i²=-1，末项变为+6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9cf801368d6d_02",
+        "pattern": "i^23=i^(20+3)=i^3=1",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：i^23=i^(20+3)=i^3=1",
+        "next_move": "固定写成余数0、1、2、3对应1、i、-1、-i，再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9cf801368d6d_03",
+        "pattern": "(1+i)(2-i)=2+1=3，虚部抵消了",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(1+i)(2-i)=2+1=3，虚部抵消了",
+        "next_move": "只合并同类虚部：2i-i=i，完整结果为3+i。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

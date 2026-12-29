@@ -1,0 +1,226 @@
+{
+  "title": "同类项与合并同类项：辨同类、分组、合系数",
+  "definition": "同类项是字母组成与各字母次数完全一致的项，常数项也彼此同类；合并同类项就是把系数相加减，字母部分保持原样。",
+  "key_points": [
+    "看字母种类和各字母次数，系数大小不影响同类判断。",
+    "字母顺序不同不影响判断，如ab与ba属于同一类。",
+    "所有常数项都可直接合并，结果仍是常数。",
+    "合并只做系数加减，字母连同指数照写。",
+    "不同类项不能相加成一个项，要原样保留。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别项与符号",
+      "detail": "先按加减号把式子拆成一项一项，符号留在系数前；例如-3x^2的系数是-3，不能漏掉负号。",
+      "visual": "table",
+      "id": "step_sxp-math-c2b0731df7ce_01"
+    },
+    {
+      "step": "比较字母部分",
+      "detail": "逐项记录字母部分：有哪些字母、每个字母的指数是多少。字母部分完全相同才同类，常数项统一看成一组。",
+      "visual": "table",
+      "id": "step_sxp-math-c2b0731df7ce_02"
+    },
+    {
+      "step": "分组标记",
+      "detail": "按相同字母部分给同类项做标记或连线，形成“识别→分组→合并→整理”的流程，避免漏项。",
+      "visual": "flow",
+      "id": "step_sxp-math-c2b0731df7ce_03"
+    },
+    {
+      "step": "合并系数",
+      "detail": "每组把系数相加减，字母部分照写；只有一组一项时也要保留，例如2x+5不写成7x^2。",
+      "visual": "formula",
+      "id": "step_sxp-math-c2b0731df7ce_04"
+    },
+    {
+      "step": "整理与检查",
+      "detail": "按原顺序或常见书写顺序整理结果，再数一遍项数和系数；代一个简单数值验算可发现明显算错。",
+      "visual": "flow",
+      "id": "step_sxp-math-c2b0731df7ce_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "3x^2y+2xy^2=5x^2y^2",
+      "why": "只看都有x、y，忽略了对应次数；两项的字母部分不一样。",
+      "fix": "写成表格，逐个核对x和y的指数，不同组不合并。",
+      "id": "mistake_sxp-math-c2b0731df7ce_01"
+    },
+    {
+      "wrong": "4a+5a=9a^2",
+      "why": "把系数相加后误改了字母次数。",
+      "fix": "先写成(4+5)a，结果只写9a。",
+      "id": "mistake_sxp-math-c2b0731df7ce_02"
+    },
+    {
+      "wrong": "6m-2(m-n)=6m-2m-n",
+      "why": "括号前是-2时，括号内两项都要乘到并变号。",
+      "fix": "展开为6m-2m+2n，再合并为4m+2n。",
+      "id": "mistake_sxp-math-c2b0731df7ce_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先不要急着合并，先把每一项连同前面的符号看清。",
+    "方法：比较字母种类和对应次数，给完全相同的字母部分做同一记号。",
+    "关键步：对同一记号内的系数做加减，不同的项照写，最后再检查是否漏项。"
+  ],
+  "example_problems": [
+    {
+      "question": "化简：5x-2y+3x+4y-1。",
+      "answer": "8x+2y-1",
+      "steps": [
+        "把各项带符号看作：5x，-2y，3x，4y，-1。",
+        "5x与3x同类，-2y与4y同类，-1单独保留。",
+        "(5+3)x=8x，(-2+4)y=2y，所以结果为8x+2y-1。"
+      ],
+      "check": "取x=2，y=1：原式=10-2+6+4-1=17；结果=16+2-1=17，吻合。",
+      "variants": [
+        "化简：7a+3b-2a+b（答案：5a+4b）",
+        "化简：6m-4n-3m+n（答案：3m-3n）"
+      ],
+      "id": "example_sxp-math-c2b0731df7ce_01"
+    },
+    {
+      "question": "化简：2(3a-b)-[4a-(b-2a)]。",
+      "answer": "-b",
+      "steps": [
+        "先去小括号与中括号：2(3a-b)=6a-2b；4a-(b-2a)=4a-b+2a=6a-b。",
+        "原式变为6a-2b-(6a-b)。",
+        "括号前是负号，去掉后里面各项变号，得6a-2b-6a+b。",
+        "合并同类项：(6-6)a+(-2+1)b=-b。"
+      ],
+      "check": "取a=1，b=2：原式=2(3-2)-[4-(2-2)]=2-4=-2；结果=-2，吻合。",
+      "variants": [
+        "化简：3(x-2y)-(2x-y)（答案：x-5y）",
+        "化简：4m-(m+2n)（答案：3m-2n）"
+      ],
+      "id": "example_sxp-math-c2b0731df7ce_02"
+    },
+    {
+      "question": "先判断同类项，再化简：4p^2q-3pq^2+6p^2q+2pq^2-5。",
+      "answer": "10p^2q-pq^2-5",
+      "steps": [
+        "比较字母部分：p^2q与p^2q同类，pq^2与pq^2同类，-5单独保留。",
+        "p^2q的系数相加：4+6=10；pq^2的系数相加：-3+2=-1。",
+        "字母部分不变，写为10p^2q-pq^2-5。"
+      ],
+      "check": "取p=2，q=1：原式=16-6+24+4-5=33；结果=40-2-5=33，吻合。",
+      "variants": [
+        "化简：2a^2b+5ab^2-a^2b+ab^2（答案：a^2b+6ab^2）",
+        "判断并合并：7xy^2-4x^2y+3xy^2（答案：10xy^2-4x^2y）"
+      ],
+      "id": "example_sxp-math-c2b0731df7ce_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据整式的加减、义务教育教科书·数学七年级上册·第二章 整式的加减·2.2 整式的加减",
+  "id": "sxp-math-c2b0731df7ce",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第2章 代数式 · 2.4 整式的加法与减法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:39:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第二章 整式的加减",
+        "section_id": "pep_math_7a_2024:2.2",
+        "section_title": "２．２整式的加减",
+        "pages": [
+          69,
+          84
+        ],
+        "score": 1.662,
+        "quote": "狓的指数都是２；（３）中的多项式的项３犪犫２与－４犪犫２，都含有字母犪，犫，并且犪的指数都是１，犫的指数都是２．像１００狋与－２５２狋，３狓２与２狓２，３犪犫２与－４犪犫２这样，所含字母相同，并且相同字母的指数也相同的项叫做同类项．几个常数项也是同类项．（p.70）类项．合并同类项后，所得项的系数是合并前各同类项的系数的和，且字母连同它的指数不变．!(#$)*+,- ３６（p.70）如，利用分配律可以合并同类项，去括号，从而可以进行整式的加减运算．请你带着下面的问题，复习一下全章的内容吧．１．举出一些用单项式、多项…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：看字母种类和各字母次数，系数大小不影响同类判断。",
+    "能在题目情境中运用：字母顺序不同不影响判断，如ab与ba属于同一类。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "化简：5x-2y+3x+4y-1。",
+    "response_levels": {
+      "gap": "出现典型错误：3x^2y+2xy^2=5x^2y^2（原因：只看都有x、y，忽略了对应次数；两项的字母部分不一样。）",
+      "partial": "能复述部分结论（如：看字母种类和各字母次数，系数大小不影响同类判断。），但步骤不完整或缺少依据与检查。",
+      "full": "8x+2y-1；并能说明依据：把各项带符号看作：5x，-2y，3x，4y，-1。；检查：取x=2，y=1：原式=10-2+6+4-1=17；结果=16+2-1=17，吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c2b0731df7ce_01",
+        "pattern": "3x^2y+2xy^2=5x^2y^2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：3x^2y+2xy^2=5x^2y^2",
+        "next_move": "写成表格，逐个核对x和y的指数，不同组不合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c2b0731df7ce_02",
+        "pattern": "4a+5a=9a^2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：4a+5a=9a^2",
+        "next_move": "先写成(4+5)a，结果只写9a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c2b0731df7ce_03",
+        "pattern": "6m-2(m-n)=6m-2m-n",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：6m-2(m-n)=6m-2m-n",
+        "next_move": "展开为6m-2m+2n，再合并为4m+2n。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:2.2",
+      "page": 69,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第二章 整式的加减",
+      "section_title": "２．２整式的加减",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.662,
+      "review": "mapped"
+    }
+  ]
+}

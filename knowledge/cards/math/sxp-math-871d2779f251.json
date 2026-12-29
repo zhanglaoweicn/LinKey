@@ -1,0 +1,199 @@
+{
+  "title": "等比通项及下标关系：用首项公比与下标差定位",
+  "definition": "等比数列由首项和公比确定，第n项为从首项连续乘n-1次公比所得，任意两项可用下标差相连。",
+  "key_points": [
+    "通项：a_n=a_1q^{n-1}，其中q为相邻两项之比。",
+    "下标差：a_n=a_mq^{n-m}，m可大于n，指数为负时表示取倒数相乘。",
+    "对称积：若m+n=p+q，则a_ma_n=a_pa_q。",
+    "由两项求q时，先看下标差奇偶，避免漏掉负公比。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先判相邻两项的比值是否恒为同一常数q，再锁定首项a_1和公比q，后续所有下标关系都围绕这两个基本量展开。",
+      "visual": "flow",
+      "id": "step_sxp-math-871d2779f251_01"
+    },
+    {
+      "step": 2,
+      "detail": "从第1项到第n项跨过n-1个间隔，每个间隔乘q，所以把a_1连续乘n-1次q，得到通项公式。",
+      "visual": "formula",
+      "id": "step_sxp-math-871d2779f251_02"
+    },
+    {
+      "step": 3,
+      "detail": "比较第m项与第n项：从m到n跨过n-m个间隔，故a_n=a_mq^{n-m}；当n<m时，负指数表示除以相应的q幂。",
+      "visual": "formula",
+      "id": "step_sxp-math-871d2779f251_03"
+    },
+    {
+      "step": 4,
+      "detail": "若两组下标和相等，如m+n=p+q，则a_ma_n与a_pa_q都化为a_1^2q^{m+n-2}，因此两项积相等。",
+      "visual": "formula",
+      "id": "step_sxp-math-871d2779f251_04"
+    },
+    {
+      "step": 5,
+      "detail": "解题按流程走：判断题型，求a_1与q或选用两项式，再决定用通项、下标差还是对称积，最后代回核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-871d2779f251_05"
+    },
+    {
+      "step": 6,
+      "detail": "书写时盯住三点：指数是下标差；负指数要化为倒数；偶次方程求q时保留正负两种可能。",
+      "visual": "table",
+      "id": "step_sxp-math-871d2779f251_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把第5项写成a_1q^5。",
+      "why": "从第1项到第5项只跨4个间隔，指数应是5-1。",
+      "fix": "先数下标差，再写a_n=a_1q^{n-1}。",
+      "id": "mistake_sxp-math-871d2779f251_01"
+    },
+    {
+      "wrong": "由a_3=2、a_5=8直接写q=2。",
+      "why": "a_5/a_3=q^2=4，实数q可为2或-2，不能只取正值。",
+      "fix": "先算q^{5-3}=4，再结合奇偶与附加条件判断q。",
+      "id": "mistake_sxp-math-871d2779f251_02"
+    },
+    {
+      "wrong": "认为a_2a_8=a_3a_7一定不成立，因为下标不同。",
+      "why": "2+8=3+7，等比数列中对称位置项积相等。",
+      "fix": "比较下标和，若相等再用a_ma_n=a_pa_q。",
+      "id": "mistake_sxp-math-871d2779f251_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题中给的是首项、公比，还是任意两项。",
+    "方法：若给首项和公比用a_n=a_1q^{n-1}；若给两项用a_n=a_mq^{n-m}。",
+    "关键步：先算下标差，再处理q的奇次根或偶次根，最后把结果代回原条件核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知等比数列{a_n}中a_1=3，q=-2，求a_6。",
+      "answer": "a_6=-96",
+      "steps": [
+        "确定下标差：6-1=5。",
+        "代入通项：a_6=a_1q^5=3(-2)^5。",
+        "计算幂：(-2)^5=-32，所以a_6=3×(-32)=-96。"
+      ],
+      "check": "逐项写出3，-6，12，-24，48，-96，第6项与通项结果一致，且相邻比值恒为-2。",
+      "variants": [
+        "a_1=4，q=1/2，求a_5（答案：1/4）",
+        "a_1=-2，q=3，求a_4（答案：-54）"
+      ],
+      "id": "example_sxp-math-871d2779f251_01"
+    },
+    {
+      "question": "已知等比数列{a_n}中a_3=2，a_7=32，求q和a_9。",
+      "answer": "q=2或q=-2，a_9=128",
+      "steps": [
+        "由a_7=a_3q^{7-3}，代入得32=2q^4。",
+        "先化系数：q^4=16。因4为偶数，q=2或q=-2。",
+        "再由a_9=a_7q^{9-7}=32q^2，且q^2=4，得a_9=32×4=128。"
+      ],
+      "check": "代回：2×2^4=32，2×(-2)^4=32；且a_9=32×(±2)^2=128，两个公比均满足原条件。",
+      "variants": [
+        "a_2=3，a_5=24，求q（答案：2）",
+        "a_2=-3，a_5=24，求q（答案：-2）"
+      ],
+      "id": "example_sxp-math-871d2779f251_02"
+    },
+    {
+      "question": "已知等比数列{a_n}中a_2a_8=50，求a_4a_6。",
+      "answer": "a_4a_6=50",
+      "steps": [
+        "计算两组下标和：2+8=10，4+6=10。",
+        "展开a_2a_8=a_1q·a_1q^7=a_1^2q^8。",
+        "展开a_4a_6=a_1q^3·a_1q^5=a_1^2q^8。",
+        "两式相同，所以a_4a_6=a_2a_8=50。"
+      ],
+      "check": "核对指数：两组乘积中q的指数均为下标和减2，即10-2=8，符合对称积关系。",
+      "variants": [
+        "a_3a_9=18，求a_5a_7（答案：18）",
+        "a_1a_11=27，求a_4a_8（答案：27）"
+      ],
+      "id": "example_sxp-math-871d2779f251_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据<等比数列>、<选择性必修第一册第4章数列目录>",
+  "id": "sxp-math-871d2779f251",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.3 等比数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:09:15",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：通项：a_n=a_1q^{n-1}，其中q为相邻两项之比。",
+    "能在题目情境中运用：下标差：a_n=a_mq^{n-m}，m可大于n，指数为负时表示取倒数相乘。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知等比数列{a_n}中a_1=3，q=-2，求a_6。",
+    "response_levels": {
+      "gap": "出现典型错误：把第5项写成a_1q^5。（原因：从第1项到第5项只跨4个间隔，指数应是5-1。）",
+      "partial": "能复述部分结论（如：通项：a_n=a_1q^{n-1}，其中q为相邻两项之比。），但步骤不完整或缺少依据与检查。",
+      "full": "a_6=-96；并能说明依据：确定下标差：6-1=5。；检查：逐项写出3，-6，12，-24，48，-96，第6项与通项结果一致，且相邻比值恒为-2。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-871d2779f251_01",
+        "pattern": "把第5项写成a_1q^5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把第5项写成a_1q^5。",
+        "next_move": "先数下标差，再写a_n=a_1q^{n-1}。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-871d2779f251_02",
+        "pattern": "由a_3=2、a_5=8直接写q=2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由a_3=2、a_5=8直接写q=2。",
+        "next_move": "先算q^{5-3}=4，再结合奇偶与附加条件判断q。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-871d2779f251_03",
+        "pattern": "认为a_2a_8=a_3a_7一定不成立，因为下标不同。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为a_2a_8=a_3a_7一定不成立，因为下标不同。",
+        "next_move": "比较下标和，若相等再用a_ma_n=a_pa_q。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

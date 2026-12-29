@@ -1,0 +1,241 @@
+{
+  "title": "实数：用数轴定位与比较",
+  "definition": "实数是有理数与无理数的总称，数轴上每个点对应一个实数，每个实数也对应数轴上唯一一点。",
+  "key_points": [
+    "实数包括有理数和无理数，有理数可写成分数，无理数是无限不循环小数。",
+    "数轴上的点与实数一一对应，原点、正方向、单位长度是定位基准。",
+    "数轴上右边的数总比左边的大，可用于比较实数大小。",
+    "一个实数的绝对值是它在数轴上到原点的距离，结果非负。",
+    "相反数在数轴上关于原点对称，0的相反数仍是0。"
+  ],
+  "prerequisites": [
+    "math-001",
+    "math-002"
+  ],
+  "teaching_steps": [
+    {
+      "step": "回顾定位基准",
+      "detail": "数轴要有原点、正方向和单位长度；有理数可按分数化小数后定位，例如1/2在0与1的中点。",
+      "visual": "number-line",
+      "id": "step_math-022_01"
+    },
+    {
+      "step": "认识无理数",
+      "detail": "无限不循环小数叫无理数，如√2、π；它们不能写成两个整数之比，但仍有确定大小。",
+      "visual": "labeled",
+      "id": "step_math-022_02"
+    },
+    {
+      "step": "建立一一对应",
+      "detail": "每个实数对应数轴上唯一一点，每个点也对应唯一实数；有理数点之间还夹着无理数点。",
+      "visual": "number-line",
+      "id": "step_math-022_03"
+    },
+    {
+      "step": "用数轴比较大小",
+      "detail": "数轴上右边的数较大，左边的数较小；比较负数时先看位置，不能只看绝对值。",
+      "visual": "number-line",
+      "id": "step_math-022_04"
+    },
+    {
+      "step": "理解绝对值与相反数",
+      "detail": "绝对值是点到原点的距离，恒非负；相反数在数轴上关于原点对称，如−√2与√2。",
+      "visual": "number-line",
+      "id": "step_math-022_05"
+    },
+    {
+      "step": "按步骤完成排序",
+      "detail": "先分正负，再用平方估算无理数所在区间，最后按数轴位置从左到右写出顺序。",
+      "visual": "flow",
+      "id": "step_math-022_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "无限小数都是无理数。",
+      "why": "无限循环小数可化成分数，如0.333…=1/3，是有理数。",
+      "fix": "判断小数是否循环：只有无限不循环小数才是无理数。",
+      "id": "mistake_math-022_01"
+    },
+    {
+      "wrong": "数轴上只能标出有理数，√2没有位置。",
+      "why": "数轴与实数一一对应，√2可用边长1的正方形对角线长度定位。",
+      "fix": "用平方估算区间或几何作图，把无理数标到数轴上。",
+      "id": "mistake_math-022_02"
+    },
+    {
+      "wrong": "两个负数比较时，绝对值大的数较大，如−5>−3。",
+      "why": "在数轴上−5在−3左边，越向左数越小；绝对值大表示离原点更远。",
+      "fix": "先画数轴，按右大左小判断；负数绝对值越大反而越小。",
+      "id": "mistake_math-022_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分正负，再估计每个数的大致范围，不要急着写顺序。",
+    "用平方把无理数夹在两个相邻整数之间，例如√2在1与2之间。",
+    "把各数标到数轴上，按从左到右读顺序；负数同号时注意离原点越远越小。"
+  ],
+  "example_problems": [
+    {
+      "question": "把 −√2、1/2、√5、−2 从小到大排列，并说明理由。",
+      "answer": "−2＜−√2＜1/2＜√5。",
+      "steps": [
+        "1. 分正负：−2与−√2为负数，1/2与√5为正数。",
+        "2. 估算√2：因为1²＜2＜2²，所以1＜√2＜2，取负得−2＜−√2＜−1。",
+        "3. 估算√5：因为2²＜5＜3²，所以2＜√5＜3。",
+        "4. 数轴右大左小：负数中−2在−√2左边，故−2＜−√2；正数中1/2＜2＜√5，故1/2＜√5。",
+        "5. 合并两类得−2＜−√2＜1/2＜√5。"
+      ],
+      "check": "验算：√2≈1.414，√5≈2.236，数轴位置为−2、−1.414、0.5、2.236，从左到右顺序一致；平方比较也支持区间判断。",
+      "variants": [
+        "把 −√3、−1/2、0、√7 从小到大排列。（答案：−√3＜−1/2＜0＜√7）"
+      ],
+      "id": "example_math-022_01"
+    },
+    {
+      "question": "求 −√16 的相反数和绝对值，并用数轴说明。",
+      "answer": "相反数是4，绝对值是4。",
+      "steps": [
+        "1. 先化简根号：√16=4。",
+        "2. 所以原数−√16=−4。",
+        "3. 相反数是在原数前加负号：−(−4)=4。",
+        "4. 绝对值是−4到原点的距离，距离为4，所以|−4|=4。"
+      ],
+      "check": "验算：4与−4关于原点对称；|−4|=4，结果非负，符合绝对值定义。",
+      "variants": [
+        "求 −√25 的相反数和绝对值。（答案：相反数5，绝对值5）"
+      ],
+      "id": "example_math-022_02"
+    }
+  ],
+  "visual_needs": [
+    "number-line",
+    "labeled",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）“数与代数—实数”条目、人教版七年级下册第六章“实数”目录",
+  "id": "math-022",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "实数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：实数包括有理数和无理数，有理数可写成分数，无理数是无限不循环小数。",
+    "能在题目情境中运用：数轴上的点与实数一一对应，原点、正方向、单位长度是定位基准。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把 −√2、1/2、√5、−2 从小到大排列，并说明理由。",
+    "response_levels": {
+      "gap": "出现典型错误：无限小数都是无理数。（原因：无限循环小数可化成分数，如0.333…=1/3，是有理数。）",
+      "partial": "能复述部分结论（如：实数包括有理数和无理数，有理数可写成分数，无理数是无限不循环小数。），但步骤不完整或缺少依据与检查。",
+      "full": "−2＜−√2＜1/2＜√5。；并能说明依据：1. 分正负：−2与−√2为负数，1/2与√5为正数。；检查：验算：√2≈1.414，√5≈2.236，数轴位置为−2、−1.414、0.5、2.236，从左到右顺序一致；平方比较也支持区间判断。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-022_01",
+        "pattern": "无限小数都是无理数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：无限小数都是无理数。",
+        "next_move": "判断小数是否循环：只有无限不循环小数才是无理数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-022_02",
+        "pattern": "数轴上只能标出有理数，√2没有位置。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：数轴上只能标出有理数，√2没有位置。",
+        "next_move": "用平方估算区间或几何作图，把无理数标到数轴上。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-022_03",
+        "pattern": "两个负数比较时，绝对值大的数较大，如−5>−3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两个负数比较时，绝对值大的数较大，如−5>−3。",
+        "next_move": "先画数轴，按右大左小判断；负数绝对值越大反而越小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-001",
+      "strength": "soft",
+      "reason": "教研通过：正负意义是实数的间接铺垫",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：正负意义是实数的间接铺垫",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "math-002",
+      "strength": "hard",
+      "reason": "教研通过：实数的分类与数轴定位直接依赖有理数",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：实数的分类与数轴定位直接依赖有理数",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:2.3",
+      "page": 59,
+      "quote": "）图6.3-2事实上，每一个无理数都可以用数轴上的一个点表示出来.当数的范围从有理数扩充到实数后，实数与数轴上的点是一一对应的，即每一个实数都可以用数轴上的一个点来表示；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.329
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:2.3",
+      "page": 59,
+      "quote": "与规定有理数的大小一样，对于数轴上的任意两个点，右边的点表示的实数总比左边的点表示的实数大。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.436
+    }
+  ]
+}

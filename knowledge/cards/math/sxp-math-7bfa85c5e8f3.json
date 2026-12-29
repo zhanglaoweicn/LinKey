@@ -1,0 +1,186 @@
+{
+  "title": "方差标准差与线性尺度：抓住偏差与放缩",
+  "definition": "方差用概率加权平均刻画随机变量偏离期望的平方距离，标准差取其算术平方根，把波动大小还原到原变量同一尺度。",
+  "key_points": [
+    "方差从分布列出发，公式为D(X)=Σ(xᵢ-E(X))²pᵢ。",
+    "常用简算式为D(X)=E(X²)-[E(X)]²。",
+    "标准差σ(X)=√D(X)，非负且与原变量同单位。",
+    "平移Y=X+b只改中心，不改方差和标准差。",
+    "放缩Y=aX使方差乘a²，标准差乘|a|。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读分布列，确定权重",
+      "detail": "先读分布列：每个取值xᵢ配一个概率pᵢ，概率和为1。波动不是看单个概率大小，而是看取值离中心的远近及相应权重。",
+      "visual": "table",
+      "id": "step_sxp-math-7bfa85c5e8f3_01"
+    },
+    {
+      "step": "先求期望作为中心",
+      "detail": "先求中心E(X)=Σxᵢpᵢ。它像加权重心，决定偏差从哪里量起；若分布列有参数，先利用概率和求出参数。",
+      "visual": "formula",
+      "id": "step_sxp-math-7bfa85c5e8f3_02"
+    },
+    {
+      "step": "构造平方偏差",
+      "detail": "把每个偏差平方得到(xᵢ-E(X))²，再乘对应概率求和。平方让正负偏离都变正，偏远取值权重会被放大。",
+      "visual": "formula",
+      "id": "step_sxp-math-7bfa85c5e8f3_03"
+    },
+    {
+      "step": "开方得到标准差",
+      "detail": "得到D(X)后开平方得到标准差σ(X)。方差单位是原变量单位的平方，标准差回到原单位，便于比较实际波动。",
+      "visual": "formula",
+      "id": "step_sxp-math-7bfa85c5e8f3_04"
+    },
+    {
+      "step": "分析线性尺度变化",
+      "detail": "看线性变换Y=aX+b：先平移b，偏差不变；再放缩a，偏差变成原来的a倍。比较Y-E(Y)与X-E(X)即可判断尺度变化。",
+      "visual": "flow",
+      "id": "step_sxp-math-7bfa85c5e8f3_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按流程走：读分布列→求期望→求方差或简算→开方求标准差→套线性尺度→检查概率和、非负性和单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-7bfa85c5e8f3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把方差写成Σ(xᵢ-E(X))pᵢ，忘记平方。",
+      "why": "正负偏差会相互抵消，算出的数可能很小甚至为0，不能反映波动。",
+      "fix": "先对偏差平方，再乘概率求和。",
+      "id": "mistake_sxp-math-7bfa85c5e8f3_01"
+    },
+    {
+      "wrong": "认为Y=X+5时方差也增加5。",
+      "why": "+5只把所有取值整体右移，离各自均值的距离没有改变。",
+      "fix": "先算E(Y)=E(X)+5，再比较Y-E(Y)与X-E(X)。",
+      "id": "mistake_sxp-math-7bfa85c5e8f3_02"
+    },
+    {
+      "wrong": "看到Y=-2X，就写标准差为-2σ(X)。",
+      "why": "标准差是方差的算术平方根，不能为负；负号只改变方向。",
+      "fix": "先得D(Y)=4D(X)，再开方为2σ(X)。",
+      "id": "mistake_sxp-math-7bfa85c5e8f3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断对象是X还是线性变换后的Y，并锁定分布列、期望和波动三个量。",
+    "方法：波动可用偏差平方加权，也可用E(X²)-[E(X)]²；后者适合取值较多的分布列。",
+    "关键步：遇到Y=aX+b，先改写Y-E(Y)，再观察它和X-E(X)相差的倍数。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：随机变量X的分布列为X取1、2、4的概率依次是0.2、0.5、0.3。求E(X)、D(X)和σ(X)。",
+      "answer": "E(X)=12/5=2.4，D(X)=31/25=1.24，σ(X)=√31/5≈1.11。",
+      "steps": [
+        "概率和：0.2+0.5+0.3=1，分布列有效。",
+        "E(X)=1×0.2+2×0.5+4×0.3=0.2+1+1.2=2.4=12/5。",
+        "E(X²)=1²×0.2+2²×0.5+4²×0.3=0.2+2+4.8=7。",
+        "D(X)=E(X²)-[E(X)]²=7-2.4²=7-5.76=1.24=31/25。",
+        "σ(X)=√D(X)=√31/5≈1.11。"
+      ],
+      "check": "偏差法核对：1.96×0.2+0.16×0.5+2.56×0.3=1.24；概率和为1，方差非负，标准差单位与X一致。",
+      "variants": [
+        "若X取1、2、4的概率改为0.3、0.4、0.3，求方差（E(X)=2.3，D(X)=1.41）。"
+      ],
+      "id": "example_sxp-math-7bfa85c5e8f3_01"
+    },
+    {
+      "question": "自编题：沿用上题X，设Y=3X-2。已知E(X)=12/5，D(X)=31/25。求E(Y)、D(Y)和σ(Y)。",
+      "answer": "E(Y)=26/5=5.2，D(Y)=279/25=11.16，σ(Y)=3√31/5≈3.34。",
+      "steps": [
+        "均值：E(Y)=E(3X-2)=3E(X)-2=3×12/5-2=36/5-10/5=26/5。",
+        "中心偏差：Y-E(Y)=3X-2-26/5=3X-(26/5+2)=3X-36/5=3(X-12/5)=3[X-E(X)]。",
+        "方差：D(Y)=E{[Y-E(Y)]²}=E{9[X-E(X)]²}=9×31/25=279/25。",
+        "标准差：σ(Y)=√D(Y)=√(279/25)=3√31/5≈3.34。"
+      ],
+      "check": "尺度核对：减2只平移，不改变方差；乘3使标准差由√31/5变为3倍，11.16=9×1.24，数值一致。",
+      "variants": [
+        "若Z=-3X+10，求方差与标准差（D(Z)=279/25，σ(Z)=3√31/5）。",
+        "若W=X+7，求方差与标准差（D(W)=31/25，σ(W)=√31/5）。"
+      ],
+      "id": "example_sxp-math-7bfa85c5e8f3_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据高中数学选择性必修课程内容要求、选择性必修第二册概率章节目录",
+  "id": "sxp-math-7bfa85c5e8f3",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第8章 概率 · 8.2 离散型随机变量及其分布列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:49:15",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：方差从分布列出发，公式为D(X)=Σ(xᵢ-E(X))²pᵢ。",
+    "能在题目情境中运用：常用简算式为D(X)=E(X²)-[E(X)]²。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：随机变量X的分布列为X取1、2、4的概率依次是0.2、0.5、0.3。求E(X)、D(X)和σ(X)。",
+    "response_levels": {
+      "gap": "出现典型错误：把方差写成Σ(xᵢ-E(X))pᵢ，忘记平方。（原因：正负偏差会相互抵消，算出的数可能很小甚至为0，不能反映波动。）",
+      "partial": "能复述部分结论（如：方差从分布列出发，公式为D(X)=Σ(xᵢ-E(X))²pᵢ。），但步骤不完整或缺少依据与检查。",
+      "full": "E(X)=12/5=2.4，D(X)=31/25=1.24，σ(X)=√31/5≈1.11。；并能说明依据：概率和：0.2+0.5+0.3=1，分布列有效。；检查：偏差法核对：1.96×0.2+0.16×0.5+2.56×0.3=1.24；概率和为1，方差非负，标准差单位与X一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7bfa85c5e8f3_01",
+        "pattern": "把方差写成Σ(xᵢ-E(X))pᵢ，忘记平方。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把方差写成Σ(xᵢ-E(X))pᵢ，忘记平方。",
+        "next_move": "先对偏差平方，再乘概率求和。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7bfa85c5e8f3_02",
+        "pattern": "认为Y=X+5时方差也增加5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为Y=X+5时方差也增加5。",
+        "next_move": "先算E(Y)=E(X)+5，再比较Y-E(Y)与X-E(X)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7bfa85c5e8f3_03",
+        "pattern": "看到Y=-2X，就写标准差为-2σ(X)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到Y=-2X，就写标准差为-2σ(X)。",
+        "next_move": "先得D(Y)=4D(X)，再开方为2σ(X)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

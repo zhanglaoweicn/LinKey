@@ -1,0 +1,199 @@
+{
+  "title": "电路中的能量转化：电功、焦耳热与能量守恒的定量辨析",
+  "definition": "电流通过电路时做功，把电能转化为内能及其他形式能；纯电阻电路中电功等于焦耳热，非纯电阻电路中电功大于焦耳热，总能量守恒。",
+  "key_points": [
+    "电功 W=UIt 是电能转化为其他形式能的量，国际单位制中单位为 J。",
+    "电功率 P=UI 表示消耗电能或转化能量的快慢，纯电阻电路还可用 I²R、U²/R。",
+    "焦耳定律 Q=I²Rt 计算电流通过电阻产生的热量，适用于纯电阻和非纯电阻电路。",
+    "纯电阻电路：W=Q，P=UI=I²R=U²/R，电能全部转化为内能。",
+    "非纯电阻电路：W>Q，P总=UI，P热=I²R，其余功率转化为机械能、化学能等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境导入",
+      "detail": "展示手电筒发光、电动机转动和电热水壶加热，让学生说出电能分别转化为什么能，引出“电功”描述能量转化量。",
+      "visual": "illustration",
+      "id": "step_physics-s052_01"
+    },
+    {
+      "step": "建立电功和电功率",
+      "detail": "由电流、电压和时间定义电功 W=UIt，再由单位时间做功给出电功率 P=UI；提醒先统一单位再代入。",
+      "visual": "formula",
+      "id": "step_physics-s052_02"
+    },
+    {
+      "step": "探究焦耳定律",
+      "detail": "用控制变量思路说明电阻、电流、时间对热量的影响，给出 Q=I²Rt，强调电流需平方。",
+      "visual": "bars",
+      "id": "step_physics-s052_03"
+    },
+    {
+      "step": "纯电阻电路分析",
+      "detail": "以电热丝为例，电能全部转化为内能，推导 W=Q，得到 P=UI=I²R=U²/R，并做单位核对。",
+      "visual": "circuit",
+      "id": "step_physics-s052_04"
+    },
+    {
+      "step": "非纯电阻电路分析",
+      "detail": "以电动机为例，总电功 W=UIt，发热 Q=I²Rt，其余能量转化为机械能；用能量守恒列式 W=Q+E其他。",
+      "visual": "flow",
+      "id": "step_physics-s052_05"
+    },
+    {
+      "step": "例题与总结",
+      "detail": "学生先判断电路类型，再选公式计算，最后用“总能量=各部分能量之和”检查结果是否合理。",
+      "visual": "table",
+      "id": "step_physics-s052_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "电动机问题中直接用 Q=UIt 或 Q=U²t/R 求发热量。",
+      "why": "误把非纯电阻电路当成纯电阻电路，忽略电能还转化为机械能。",
+      "fix": "先判电路类型；非纯电阻只能用 Q=I²Rt 求热，W=UIt 求总电功。",
+      "id": "mistake_physics-s052_01"
+    },
+    {
+      "wrong": "把电功率 P=UI 与热功率 P=I²R 混为一谈，认为任何电路两者都相等。",
+      "why": "纯电阻电路才相等，非纯电阻电路中 UI>I²R。",
+      "fix": "区分总功率与热功率，非纯电阻中 P其他=UI-I²R。",
+      "id": "mistake_physics-s052_02"
+    },
+    {
+      "wrong": "时间用分钟、电流用毫安直接代入公式，导致结果数量级错误。",
+      "why": "没有先换算成国际单位制。",
+      "fix": "先把 min 换 s、mA 换 A，统一单位后再代入并写单位。",
+      "id": "mistake_physics-s052_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看用电器是不是纯电阻，判断电能是否全部转为内能。",
+    "方法：总电功统一用 W=UIt，发热量统一用 Q=I²Rt，再比较或相加。",
+    "关键步：若 W>Q，用能量守恒写 W=Q+E其他，并检查单位与数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "一台电动机接在 220V 电源上，通过线圈的电流为 0.5A，线圈电阻为 4Ω，工作 10s。求电动机消耗的电能、线圈产生的热量以及转化为机械能的能量。",
+      "answer": "消耗电能 1100J，产生热量 10J，转化为机械能 1090J。",
+      "steps": [
+        "统一单位：t=10s，U=220V，I=0.5A，R=4Ω。",
+        "判断电动机为非纯电阻用电器，总电功 W=UIt=220×0.5×10=1100J。",
+        "由焦耳定律求热 Q=I²Rt=0.5²×4×10=10J。",
+        "由能量守恒，机械能 E=W-Q=1100-10=1090J。"
+      ],
+      "check": "量纲核对：UIt 的单位为 V·A·s=J，I²Rt 的单位为 A²·Ω·s=J；1090J<1100J，符合非纯电阻电路 W>Q。",
+      "variants": [
+        "其他条件不变，线圈电阻改为 2Ω，求转化为机械能的能量。（1095J）",
+        "若换用 20V 电源且电动机卡住不转，线圈电阻仍为 4Ω，通电 10s，求产生的热量。（1000J）"
+      ],
+      "id": "example_physics-s052_01"
+    },
+    {
+      "question": "一个电阻为 10Ω 的纯电阻用电器接在 6V 电源上，通电 2min。求电功、电功率和产生的热量。",
+      "answer": "电功 432J，电功率 3.6W，热量 432J。",
+      "steps": [
+        "统一单位：t=2min=120s，U=6V，R=10Ω。",
+        "由欧姆定律 I=U/R=6/10=0.6A。",
+        "电功率 P=UI=6×0.6=3.6W。",
+        "纯电阻电路中 Q=W=Pt=3.6×120=432J。"
+      ],
+      "check": "用 W=UIt=6×0.6×120=432J，Q=I²Rt=0.6²×10×120=432J，二者相等且单位为 J，说明纯电阻电路电能全部转化为内能。",
+      "variants": [
+        "电压改为 3V，其他条件不变，求产生的热量。（108J）",
+        "通电时间改为 1min，其他条件不变，求电功。（216J）"
+      ],
+      "id": "example_physics-s052_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "formula",
+    "bars",
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据课标条目“能量守恒定律”、人教版普通高中教科书物理必修第三册“电能 能量守恒定律”章目录",
+  "id": "physics-s052",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "电能 能量守恒定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电功 W=UIt 是电能转化为其他形式能的量，国际单位制中单位为 J。",
+    "能在题目情境中运用：电功率 P=UI 表示消耗电能或转化能量的快慢，纯电阻电路还可用 I²R、U²/R。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一台电动机接在 220V 电源上，通过线圈的电流为 0.5A，线圈电阻为 4Ω，工作 10s。求电动机消耗的电能、线圈产生的热量以及转化为机械能的能量。",
+    "response_levels": {
+      "gap": "出现典型错误：电动机问题中直接用 Q=UIt 或 Q=U²t/R 求发热量。（原因：误把非纯电阻电路当成纯电阻电路，忽略电能还转化为机械能。）",
+      "partial": "能复述部分结论（如：电功 W=UIt 是电能转化为其他形式能的量，国际单位制中单位为 J。），但步骤不完整或缺少依据与检查。",
+      "full": "消耗电能 1100J，产生热量 10J，转化为机械能 1090J。；并能说明依据：统一单位：t=10s，U=220V，I=0.5A，R=4Ω。；检查：量纲核对：UIt 的单位为 V·A·s=J，I²Rt 的单位为 A²·Ω·s=J；1090J<1100J，符合非纯电阻电路 W>Q。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s052_01",
+        "pattern": "电动机问题中直接用 Q=UIt 或 Q=U²t/R 求发热量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电动机问题中直接用 Q=UIt 或 Q=U²t/R 求发热量。",
+        "next_move": "先判电路类型；非纯电阻只能用 Q=I²Rt 求热，W=UIt 求总电功。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s052_02",
+        "pattern": "把电功率 P=UI 与热功率 P=I²R 混为一谈，认为任何电路两者都相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电功率 P=UI 与热功率 P=I²R 混为一谈，认为任何电路两者都相等。",
+        "next_move": "区分总功率与热功率，非纯电阻中 P其他=UI-I²R。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s052_03",
+        "pattern": "时间用分钟、电流用毫安直接代入公式，导致结果数量级错误。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：时间用分钟、电流用毫安直接代入公式，导致结果数量级错误。",
+        "next_move": "先把 min 换 s、mA 换 A，统一单位后再代入并写单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 30,
+      "quote": "放电的过程中，电容器把储存的能量通过电流做功转化为电路中其他形式的能量。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.351
+    }
+  ]
+}

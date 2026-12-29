@@ -1,0 +1,231 @@
+{
+  "title": "力学单位制与计算检查：先统一单位再验算结果",
+  "definition": "力学单位制是用长度、质量、时间的基本单位米、千克、秒搭出速度、力等单位，计算时先统一为国际单位制，再用公式代入并核对单位与数量级。",
+  "key_points": [
+    "力学中常用基本单位：长度 m、质量 kg、时间 s。",
+    "力的单位 N 可写成 kg·m/s²，便于单位核对。",
+    "题给 cm、g、km/h 等先换成国际单位制，再代入公式。",
+    "算完看单位、方向、数量级和是否回答所问。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立计算流程",
+      "detail": "先把题目当成一条计算流水线：圈单位、换成国际单位制、选公式、代入、查单位和结果，任何一步跳过都可能让数值漂亮却错误。",
+      "visual": "flow",
+      "id": "step_sxp-physics-191d5340237c_01"
+    },
+    {
+      "step": "认识力学单位网络",
+      "detail": "力学计算常用长度米、质量千克、时间秒；由它们可写出速度米每秒、加速度米每二次方秒、力牛顿，形成可互相核对的单位网络。",
+      "visual": "table",
+      "id": "step_sxp-physics-191d5340237c_02"
+    },
+    {
+      "step": "展开力的单位",
+      "detail": "把牛顿第二定律写成 F=ma 后，顺手展开单位：N=kg·m/s²。若算出的“力”单位不是 kg·m/s²，先查公式和代入。",
+      "visual": "formula",
+      "id": "step_sxp-physics-191d5340237c_03"
+    },
+    {
+      "step": "用受力图定方向",
+      "detail": "遇到受力题先定研究对象，再画重力、支持力、摩擦力或拉力。重力竖直向下，支持力垂直接触面，符号方向要与加速度方向一致。",
+      "visual": "forces",
+      "id": "step_sxp-physics-191d5340237c_04"
+    },
+    {
+      "step": "集中完成单位换算",
+      "detail": "换算集中在代入前完成：50 cm=0.50 m，200 g=0.200 kg，36 km/h=10 m/s。不要在同一个式子中混用厘米、克和小时。",
+      "visual": "table",
+      "id": "step_sxp-physics-191d5340237c_05"
+    },
+    {
+      "step": "四问检查答案",
+      "detail": "收尾做四问：单位是否等于所求量，方向是否与合力一致，数值数量级是否离谱，最终是否回答题目所问而非中间量。",
+      "visual": "flow",
+      "id": "step_sxp-physics-191d5340237c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 50 cm 直接当作 50 m 代进公式。",
+      "why": "公式中的长度单位按国际单位制使用，厘米和米混用会让结果放大或缩小很多倍。",
+      "fix": "先在题旁写换算：50 cm=0.50 m，再把 0.50 m 代入公式。",
+      "id": "mistake_sxp-physics-191d5340237c_01"
+    },
+    {
+      "wrong": "算加速度时把 200 g 直接当作 200 kg 使用。",
+      "why": "质量单位没有换成千克，代入 F=ma 后得到的加速度会明显偏小。",
+      "fix": "把质量统一写成 kg：200 g=0.200 kg，再进行除法计算。",
+      "id": "mistake_sxp-physics-191d5340237c_02"
+    },
+    {
+      "wrong": "把加速度单位写成 m/s，漏掉二次方。",
+      "why": "加速度表示速度变化快慢，单位应含时间平方，漏写说明公式关系没有核对。",
+      "fix": "由 a=Δv/Δt 推出单位为 m/s²，并在答案中完整写出。",
+      "id": "mistake_sxp-physics-191d5340237c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着算数，圈出题目所有单位和非国际单位，明确要求的物理量。",
+    "方法：把长度换成 m、质量换成 kg、时间换成 s，速度换成 m/s，再选公式代入。",
+    "关键步：代入后把单位跟着代数一起算一遍，再检查方向、数量级和题目问法。"
+  ],
+  "example_problems": [
+    {
+      "question": "在水平桌面上，质量 200 g 的物块受水平拉力 1.2 N，滑动摩擦力 0.2 N，取 g=10 N/kg。求物块的加速度，并说明检查重点。",
+      "answer": "加速度为 5 m/s²，方向与拉力方向相同；重力、支持力均为 2 N。",
+      "steps": [
+        "先换单位：200 g=0.200 kg，力已是 N，不需换算。",
+        "受力：竖直方向 G=mg=0.200×10=2 N，支持力 F支=2 N，相互平衡；水平方向合力 F合=1.2-0.2=1.0 N。",
+        "用 F合=ma：a=1.0÷0.200=5 m/s²，方向与合力同向。"
+      ],
+      "check": "单位核对：N/kg=(kg·m/s²)/kg=m/s²；数值核对：合力为正，方向应与拉力方向相同。",
+      "variants": [
+        "若摩擦力为 0.4 N，其他不变（a=4 m/s²）。",
+        "若质量为 400 g，拉力和摩擦仍为 1.2 N、0.2 N（a=2.5 m/s²）。"
+      ],
+      "id": "example_sxp-physics-191d5340237c_01"
+    },
+    {
+      "question": "一辆质量 500 g 的小车以 36 km/h 向右运动，2.0 s 内匀减速到静止。求小车所受合力大小和方向。",
+      "answer": "合力大小为 2.5 N，方向向左，与运动方向相反。",
+      "steps": [
+        "先换单位：36 km/h=10 m/s，500 g=0.500 kg，时间 2.0 s 已是秒。",
+        "取向右为正，加速度 a=(0-10)/2.0=-5 m/s²，负号表示方向向左。",
+        "合力 F=ma=0.500×(-5)=-2.5 N，所以大小为 2.5 N，方向向左。"
+      ],
+      "check": "单位核对：kg·m/s²=N；若忘把 km/h 换成 m/s，加速度和合力都会放大 3.6 倍。",
+      "variants": [
+        "若 54 km/h 在 3.0 s 内停下，质量仍为 500 g（合力 2.5 N，方向与运动方向相反）。",
+        "若 36 km/h 在 1.0 s 内停下，质量为 1.0 kg（合力 10 N，方向与运动方向相反）。"
+      ],
+      "id": "example_sxp-physics-191d5340237c_02"
+    },
+    {
+      "question": "质量 2 kg 的物块沿 30° 斜面下滑，受到沿斜面向上的摩擦力 4 N，取 g=10 N/kg。求沿斜面方向的加速度。",
+      "answer": "沿斜面向下的加速度为 3 m/s²。",
+      "steps": [
+        "质量已是 kg，力已是 N；取沿斜面向下为正方向。",
+        "重力 G=mg=2×10=20 N，沿斜面分量 G∥=20×sin30°=10 N。",
+        "沿斜面合力 F合=10-4=6 N，a=6÷2=3 m/s²，方向沿斜面向下。"
+      ],
+      "check": "单位核对：重力分量仍为 N，N/kg=m/s²；方向核对：重力分量向下、摩擦力向上，合力向下。",
+      "variants": [
+        "若摩擦力为 6 N，其他不变（a=2 m/s²，沿斜面向下）。",
+        "若质量为 4 kg、摩擦力为 8 N，倾角仍为 30°（a=3 m/s²，沿斜面向下）。"
+      ],
+      "id": "example_sxp-physics-191d5340237c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据运动和力的关系条目、普通高中教科书·物理必修第一册·第四章 运动和力的关系目录",
+  "id": "sxp-physics-191d5340237c",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第四章 运动和力的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:31:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第四章 运动和力的关系",
+        "section_id": "pep_physics_bx1:4.1",
+        "section_title": "第四章 运动和力的关系",
+        "pages": [
+          87,
+          134
+        ],
+        "score": 2.563,
+        "quote": "的单位（米、秒）就是基本单位。由基本量根据物理关系推导出来的其他物理量叫作导出量，推导出来的相应单位叫作导出单位，例如速度、加速度的单位。基本单位和导出单位一起就组成了一个单位制（systemof units）。国际单位制如果采用不同的物理量作为基本量，或者虽然采用相（p.105）在力学范围内，规定长度、质量、时间为三个基本量，对热学、电磁学、光学等学科，除了上述三个基本量和相应的基本单位外，还要加上另外四个基本量和它们的基本单位，才能导出其他物理量的单位。表 国际单位制的基本单位物理量名称 物理量符号 单位名称…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：力学中常用基本单位：长度 m、质量 kg、时间 s。",
+    "能在题目情境中运用：力的单位 N 可写成 kg·m/s²，便于单位核对。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在水平桌面上，质量 200 g 的物块受水平拉力 1.2 N，滑动摩擦力 0.2 N，取 g=10 N/kg。求物块的加速度，并说明检查重点。",
+    "response_levels": {
+      "gap": "出现典型错误：把 50 cm 直接当作 50 m 代进公式。（原因：公式中的长度单位按国际单位制使用，厘米和米混用会让结果放大或缩小很多倍。）",
+      "partial": "能复述部分结论（如：力学中常用基本单位：长度 m、质量 kg、时间 s。），但步骤不完整或缺少依据与检查。",
+      "full": "加速度为 5 m/s²，方向与拉力方向相同；重力、支持力均为 2 N。；并能说明依据：先换单位：200 g=0.200 kg，力已是 N，不需换算。；检查：单位核对：N/kg=(kg·m/s²)/kg=m/s²；数值核对：合力为正，方向应与拉力方向相同。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-191d5340237c_01",
+        "pattern": "把 50 cm 直接当作 50 m 代进公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 50 cm 直接当作 50 m 代进公式。",
+        "next_move": "先在题旁写换算：50 cm=0.50 m，再把 0.50 m 代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-191d5340237c_02",
+        "pattern": "算加速度时把 200 g 直接当作 200 kg 使用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算加速度时把 200 g 直接当作 200 kg 使用。",
+        "next_move": "把质量统一写成 kg：200 g=0.200 kg，再进行除法计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-191d5340237c_03",
+        "pattern": "把加速度单位写成 m/s，漏掉二次方。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把加速度单位写成 m/s，漏掉二次方。",
+        "next_move": "由 a=Δv/Δt 推出单位为 m/s²，并在答案中完整写出。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:4.1",
+      "page": 87,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第四章 运动和力的关系",
+      "section_title": "第四章 运动和力的关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.563,
+      "review": "mapped"
+    }
+  ]
+}

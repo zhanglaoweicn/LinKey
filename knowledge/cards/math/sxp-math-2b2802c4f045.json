@@ -1,0 +1,188 @@
+{
+  "title": "圆环的面积：外圆减内圆，先定半径再相减",
+  "definition": "圆环是两个同心圆之间夹出的部分，它的面积等于外圆面积减去内圆面积，即 S=πR²-πr²（R为外半径，r为内半径）。",
+  "key_points": [
+    "先找准外半径R和内半径r，别把环宽当半径。",
+    "圆环面积=外圆面积-内圆面积，本质是大减小。",
+    "题中给直径时，先除以2化成半径再计算。",
+    "结果必须带平方单位，π取值按题目要求保留或近似。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认图定位",
+      "detail": "出示同心圆涂色图，让学生指出涂色部分由外圆和内圆围成，边界是两条圆周；在图上标出共同圆心。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2b2802c4f045_01"
+    },
+    {
+      "step": "建立思路",
+      "detail": "把圆环看成从大圆中挖去小圆后剩下的部分。要求涂色面积，只需用外面大圆面积扣掉里面小圆面积。",
+      "visual": "flow",
+      "id": "step_sxp-math-2b2802c4f045_02"
+    },
+    {
+      "step": "形成公式",
+      "detail": "回顾圆面积计算：外圆面积为πR²，内圆面积为πr²，所以圆环面积写成S=πR²-πr²，也可写成S=π(R²-r²)。",
+      "visual": "formula",
+      "id": "step_sxp-math-2b2802c4f045_03"
+    },
+    {
+      "step": "规范步骤",
+      "detail": "列式四步：读半径、统一单位、分别求两圆面积、相减并写单位；若给直径，要先除以2化成半径。",
+      "visual": "flow",
+      "id": "step_sxp-math-2b2802c4f045_04"
+    },
+    {
+      "step": "代入示范",
+      "detail": "用花坛题示范代入，先算5²=25、3²=9，再算25π-9π=16π，最后按需要取π≈3.14。",
+      "visual": "formula",
+      "id": "step_sxp-math-2b2802c4f045_05"
+    },
+    {
+      "step": "变式巩固",
+      "detail": "出示直径题和环宽题，让学生口头说出R、r分别是多少，再独立列式，教师巡视并及时纠正半径混淆。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2b2802c4f045_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把外直径10cm、内半径3cm的圆环列成10²π-3²π。",
+      "why": "10cm是直径，圆面积公式中的数必须是半径。",
+      "fix": "先把10除以2得外半径5cm，再列5²π-3²π。",
+      "id": "mistake_sxp-math-2b2802c4f045_01"
+    },
+    {
+      "wrong": "已知内半径4cm、环宽2cm，直接用4²π-2²π。",
+      "why": "环宽不是内半径，也不是被减的半径；2cm表示内圆到外圆的距离。",
+      "fix": "先求外半径4+2=6cm，再用6²π-4²π。",
+      "id": "mistake_sxp-math-2b2802c4f045_02"
+    },
+    {
+      "wrong": "把S=πR²-πr²算成S=π(R-r)²。",
+      "why": "两个平方相减不能把半径先相减再平方，面积差表示两个完整圆面积的差。",
+      "fix": "坚持先算R²和r²，再相减，最后乘π。",
+      "id": "mistake_sxp-math-2b2802c4f045_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先判断图形是不是同心圆围成的环，并在图上标出外半径和内半径。",
+    "方法提示：把圆环想成从大圆里挖去小圆，面积按外圆面积减内圆面积来列式。",
+    "关键步提示：若给直径先除以2，若给环宽先求外半径；算面积时先算两个平方，再相减并写平方单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个圆形草坪中央有一个半径3m的小圆喷泉，外圈边界半径5m，求环形草坪面积。",
+      "answer": "16π m²，取π=3.14时为50.24m²。",
+      "steps": [
+        "外半径R=5m，内半径r=3m。",
+        "外圆面积=π×5²=25π（m²）。",
+        "内圆面积=π×3²=9π（m²）。",
+        "圆环面积=25π-9π=16π（m²）。",
+        "若取π=3.14，16×3.14=50.24（m²）。"
+      ],
+      "check": "单位为m²；16π小于外圆面积25π且大于0，符合挖去内圆后的剩余面积；取π=3.14时，16π对应50.24m²。",
+      "variants": [
+        "外半径6dm、内半径2dm的圆环，面积是多少？（32π dm²）",
+        "内半径4cm、环宽3cm的圆环，面积是多少？（33π cm²）"
+      ],
+      "id": "example_sxp-math-2b2802c4f045_01"
+    },
+    {
+      "question": "一枚圆形垫片外直径12cm，内孔直径8cm，求垫片圆环部分面积。",
+      "answer": "20π cm²，取π=3.14时为62.8cm²。",
+      "steps": [
+        "外半径=12÷2=6cm，内半径=8÷2=4cm。",
+        "外圆面积=π×6²=36π（cm²）。",
+        "内圆面积=π×4²=16π（cm²）。",
+        "圆环面积=36π-16π=20π（cm²）。",
+        "若取π=3.14，20×3.14=62.8（cm²）。"
+      ],
+      "check": "单位为cm²；外圆面积36π约113.04cm²，内圆面积16π约50.24cm²，差约62.8cm²，与答案一致。",
+      "variants": [
+        "外直径10cm、内直径6cm的圆环，面积是多少？（16π cm²）",
+        "外半径9cm、环宽4cm的圆环，面积是多少？（56π cm²）"
+      ],
+      "id": "example_sxp-math-2b2802c4f045_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何中圆的面积、六年级上册第四单元目录",
+  "id": "sxp-math-2b2802c4f045",
+  "subject": "math",
+  "grade": "六年级上",
+  "chapter": "第四单元 完美的图形——圆 · 信息窗3 圆面积的推导与圆环等组合图形面积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 10:09:31",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找准外半径R和内半径r，别把环宽当半径。",
+    "能在题目情境中运用：圆环面积=外圆面积-内圆面积，本质是大减小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个圆形草坪中央有一个半径3m的小圆喷泉，外圈边界半径5m，求环形草坪面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把外直径10cm、内半径3cm的圆环列成10²π-3²π。（原因：10cm是直径，圆面积公式中的数必须是半径。）",
+      "partial": "能复述部分结论（如：先找准外半径R和内半径r，别把环宽当半径。），但步骤不完整或缺少依据与检查。",
+      "full": "16π m²，取π=3.14时为50.24m²。；并能说明依据：外半径R=5m，内半径r=3m。；检查：单位为m²；16π小于外圆面积25π且大于0，符合挖去内圆后的剩余面积；取π=3.14时，16π对应50.24m²。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2b2802c4f045_01",
+        "pattern": "把外直径10cm、内半径3cm的圆环列成10²π-3²π。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把外直径10cm、内半径3cm的圆环列成10²π-3²π。",
+        "next_move": "先把10除以2得外半径5cm，再列5²π-3²π。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2b2802c4f045_02",
+        "pattern": "已知内半径4cm、环宽2cm，直接用4²π-2²π。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知内半径4cm、环宽2cm，直接用4²π-2²π。",
+        "next_move": "先求外半径4+2=6cm，再用6²π-4²π。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2b2802c4f045_03",
+        "pattern": "把S=πR²-πr²算成S=π(R-r)²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把S=πR²-πr²算成S=π(R-r)²。",
+        "next_move": "坚持先算R²和r²，再相减，最后乘π。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

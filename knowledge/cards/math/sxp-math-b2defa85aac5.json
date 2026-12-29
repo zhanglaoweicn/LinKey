@@ -1,0 +1,235 @@
+{
+  "title": "二次函数图象的关键位置：开口、对称轴、顶点与交点定位法",
+  "definition": "二次函数 y=ax²+bx+c(a≠0) 的图象是抛物线，其关键位置由开口方向、对称轴、顶点和与坐标轴交点共同确定，并可用来判断函数值符号。",
+  "key_points": [
+    "a 定开口：a>0 向上，a<0 向下，|a|越大开口越窄。",
+    "对称轴为 x=-b/(2a)，顶点横坐标就在对称轴上。",
+    "顶点纵坐标可用 f(-b/(2a)) 或 (4ac-b²)/(4a) 求得。",
+    "与 y 轴交于 (0,c)；与 x 轴交点由对应方程的根确定。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读准系数",
+      "detail": "先把函数写成 y=ax²+bx+c(a≠0)。读准 a、b、c：a 决定开口，b 与 a 共同决定对称轴，c 直接给出纵截距。",
+      "visual": "formula",
+      "id": "step_sxp-math-b2defa85aac5_01"
+    },
+    {
+      "step": "判断开口",
+      "detail": "若 a>0，抛物线两端向上，中间有最低点；若 a<0，两端向下，中间有最高点。|a|越大，开口越收窄。",
+      "visual": "plot",
+      "id": "step_sxp-math-b2defa85aac5_02"
+    },
+    {
+      "step": "定位对称轴与顶点",
+      "detail": "按 x=-b/(2a) 求对称轴，再代入函数式算 f(x)。这样得到顶点坐标，也知道函数最大或最小值出现的位置。",
+      "visual": "formula",
+      "id": "step_sxp-math-b2defa85aac5_03"
+    },
+    {
+      "step": "寻找坐标轴交点",
+      "detail": "找与坐标轴交点：令 x=0 得 y 轴交点；令 y=0 得对应一元二次方程，求出的实根就是横截距。",
+      "visual": "formula",
+      "id": "step_sxp-math-b2defa85aac5_04"
+    },
+    {
+      "step": "形成画图流程",
+      "detail": "画草图可走流程：定开口→标对称轴→标顶点→标两轴交点→补对称点。点不够时，选轴两侧等距的 x 值再算 y。",
+      "visual": "flow",
+      "id": "step_sxp-math-b2defa85aac5_05"
+    },
+    {
+      "step": "连接图象与不等式",
+      "detail": "判断 y>0、y<0 时，先用横截距分段，再看图象在哪段位于 x 轴上方或下方；端点是否取到由不等号决定。",
+      "visual": "number-line",
+      "id": "step_sxp-math-b2defa85aac5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把对称轴写成 x=b/(2a)。",
+      "why": "忽略公式中的负号，尤其在 b 为负数时更容易出错。",
+      "fix": "先圈出 a、b，再按 x=-b/(2a) 代入，并用顶点横坐标核对。",
+      "id": "mistake_sxp-math-b2defa85aac5_01"
+    },
+    {
+      "wrong": "看到 a<0 就说图象与 x 轴没有交点。",
+      "why": "开口方向只决定图象朝上还是朝下，不决定是否有横截距。",
+      "fix": "令 y=0 解对应方程，先看有没有实根，再确定交点。",
+      "id": "mistake_sxp-math-b2defa85aac5_02"
+    },
+    {
+      "wrong": "求与 y 轴交点时令 y=0。",
+      "why": "混淆了 y 轴交点和 x 轴交点的条件。",
+      "fix": "记住 y 轴上 x=0，所以求纵截距应把 x=0 代入函数式。",
+      "id": "mistake_sxp-math-b2defa85aac5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把函数看成 y=ax²+bx+c，明确要找的是开口、轴、顶点、交点中的哪一类。",
+    "方法：按固定流程先读 a、b、c，再求对称轴和顶点，最后用对应方程求横截距。",
+    "关键步：代入坐标时盯住坐标轴条件：y 轴取 x=0，x 轴取 y=0，算完检查符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知二次函数 y=x²-4x+3，求开口方向、对称轴、顶点、与坐标轴交点，并写出 y<0 时 x 的取值范围。",
+      "answer": "开口向上；对称轴 x=2；顶点 (2,-1)；与 y 轴交点 (0,3)；与 x 轴交点 (1,0)、(3,0)；y<0 时 1<x<3。",
+      "steps": [
+        "读得 a=1，b=-4，c=3。因为 a>0，所以开口向上。",
+        "对称轴 x=-b/(2a)=-(-4)/(2×1)=2。",
+        "顶点纵坐标 f(2)=2²-4×2+3=4-8+3=-1，所以顶点为 (2,-1)。",
+        "与 y 轴交点：令 x=0，得 y=3，所以交点为 (0,3)。",
+        "与 x 轴交点：令 y=0，得 0=x²-4x+3，整理为 x²-4x+3=0，因式分解为 (x-1)(x-3)=0，所以 x=1 或 x=3。",
+        "开口向上，图象在两交点之间位于 x 轴下方，所以 y<0 时 1<x<3。"
+      ],
+      "check": "验算：把 x=1、3 代入函数式都得 y=0；把 x=2 代入得 y=-1<0，符合 1<x<3；顶点横坐标与对称轴一致。",
+      "variants": [
+        "若常数项改为 -5，即 y=x²-4x-5，求与 x 轴交点和 y<0 的范围（交点为 (-1,0)、(5,0)，-1<x<5）。",
+        "若只问 y=x²-4x+3 的最低点，答案是什么（最低点为 (2,-1)）。"
+      ],
+      "id": "example_sxp-math-b2defa85aac5_01"
+    },
+    {
+      "question": "已知二次函数 y=-2x²+8x-6，求它的关键位置，并写出 y≥0 时 x 的取值范围。",
+      "answer": "开口向下；对称轴 x=2；顶点 (2,2)；与 y 轴交点 (0,-6)；与 x 轴交点 (1,0)、(3,0)；y≥0 时 1≤x≤3。",
+      "steps": [
+        "读得 a=-2，b=8，c=-6。因为 a<0，所以开口向下。",
+        "对称轴 x=-b/(2a)=-8/[2×(-2)]=2。",
+        "顶点纵坐标 f(2)=-2×2²+8×2-6=-8+16-6=2，所以顶点为 (2,2)。",
+        "与 y 轴交点：令 x=0，得 y=-6，所以交点为 (0,-6)。",
+        "与 x 轴交点：令 y=0，得 0=-2x²+8x-6，整理为 -2x²+8x-6=0；两边同除以 -2，得 x²-4x+3=0，因式分解为 (x-1)(x-3)=0，所以 x=1 或 x=3。",
+        "开口向下，图象在两交点之间位于 x 轴上方或轴上，所以 y≥0 时 1≤x≤3。"
+      ],
+      "check": "验算：把 x=1、3 代入函数式都得 y=0；把 x=2 代入得 y=2≥0；把 x=0 代入得 y=-6<0，与区间外符号一致。",
+      "variants": [
+        "若把函数改为 y=-2x²+8x-8，求与 x 轴交点（只有一个交点 (2,0)，且顶点为 (2,0)）。",
+        "若仍用 y=-2x²+8x-6，求 y<0 的范围（x<1 或 x>3）。"
+      ],
+      "id": "example_sxp-math-b2defa85aac5_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot",
+    "number-line"
+  ],
+  "source": "自写讲义；依据一元二次函数、方程和不等式、普通高中教科书·数学必修第一册·第二章",
+  "id": "sxp-math-b2defa85aac5",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:18:06",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 3.124,
+        "quote": "从图 2.3-1 可以看出，二次函数  $ y=x^{2}-12x+20 $  的两个零点  $ x_{1}=2,\\quad x_{2}=10 $  将 x 轴分成三段。相应地，当 x<2 或 x>10 时，函数图象位于 x 轴上方，此时 y>0，即  $ x^{2}-12x+20>0 $ ；（p.58）因为一元二次方程的根是相应一元二次函数的零点，所以先求出一元二次方程的根，再根据二次函数图象与 $x$ 轴的相关位置确定一元二次不等式的解集。我们知道，对于一元二次方程 $ax^2 + bx + c = 0 (a…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 2.255,
+        "quote": "为此，我们需要先研究不等式的性质。实际上，在初中我们已经通过具体实例归纳出了一些不等式的性质。那么，这些性质为什么是正确的？还有其他不等式的性质吗？回答这些问题要用到关于两个实数大小关系的基本事实。由于数轴上的点与实数一一对应，所以可以利用数轴上点的位置关系来规定实数的大小关系：如图2.1-2，设 $a, b$ 是两个实数，它们在数轴上所对应的点分别是 $A, B$。（p.45）练习1. 用不等式或不等式组表示下面的不等关系：(1) 某高速公路规定通过车辆的车货总高度 h (单位: m) 从地面算起不能超过 4 m…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：a 定开口：a>0 向上，a<0 向下，|a|越大开口越窄。",
+    "能在题目情境中运用：对称轴为 x=-b/(2a)，顶点横坐标就在对称轴上。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知二次函数 y=x²-4x+3，求开口方向、对称轴、顶点、与坐标轴交点，并写出 y<0 时 x 的取值范围。",
+    "response_levels": {
+      "gap": "出现典型错误：把对称轴写成 x=b/(2a)。（原因：忽略公式中的负号，尤其在 b 为负数时更容易出错。）",
+      "partial": "能复述部分结论（如：a 定开口：a>0 向上，a<0 向下，|a|越大开口越窄。），但步骤不完整或缺少依据与检查。",
+      "full": "开口向上；对称轴 x=2；顶点 (2,-1)；与 y 轴交点 (0,3)；与 x 轴交点 (1,0)、(3,0)；y<0 时 1<x<3。；并能说明依据：读得 a=1，b=-4，c=3。因为 a>0，所以开口向上。；检查：验算：把 x=1、3 代入函数式都得 y=0；把 x=2 代入得 y=-1<0，符合 1<x<3；顶点横坐标与对称轴一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b2defa85aac5_01",
+        "pattern": "把对称轴写成 x=b/(2a)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把对称轴写成 x=b/(2a)。",
+        "next_move": "先圈出 a、b，再按 x=-b/(2a) 代入，并用顶点横坐标核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b2defa85aac5_02",
+        "pattern": "看到 a<0 就说图象与 x 轴没有交点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 a<0 就说图象与 x 轴没有交点。",
+        "next_move": "令 y=0 解对应方程，先看有没有实根，再确定交点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b2defa85aac5_03",
+        "pattern": "求与 y 轴交点时令 y=0。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：求与 y 轴交点时令 y=0。",
+        "next_move": "记住 y 轴上 x=0，所以求纵截距应把 x=0 代入函数式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.3",
+      "page": 57,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.3 二次函数与一元二次方程、不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.124,
+      "review": "mapped"
+    }
+  ]
+}

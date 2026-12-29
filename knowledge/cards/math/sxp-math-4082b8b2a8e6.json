@@ -1,0 +1,193 @@
+{
+  "title": "相等向量与相反向量：先量长度，再看方向",
+  "definition": "相等向量是长度相同且方向相同的向量，相反向量是长度相同但方向相反的向量，向量a的相反向量记作-向量a。",
+  "key_points": [
+    "相等向量只看长度和方向，起点和所在位置都不参与判断。",
+    "相反向量长度相同、方向相反；负号表示反向，不表示长度为负。",
+    "同一向量可平移到任意起点，几何图形中常用同向等长来找相等。",
+    "判断时按“长度→方向”走流程，少一项都不能下相等结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先观察几条有向线段：同向等长的线段即使起点不同，也表示同一个向量；向量比较时保留长度与方向，去掉起点位置的影响。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4082b8b2a8e6_01"
+    },
+    {
+      "step": 2,
+      "detail": "把判定写成流程：先问长度是否相等，再问方向是否相同；两个都“是”才判相等，长度相等而方向相反时转判相反向量。",
+      "visual": "flow",
+      "id": "step_sxp-math-4082b8b2a8e6_02"
+    },
+    {
+      "step": 3,
+      "detail": "用平行四边形的对边作示意，标出向量AB与向量DC同向等长，向量AB与向量CD反向等长，让学生指出箭头方向。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4082b8b2a8e6_03"
+    },
+    {
+      "step": 4,
+      "detail": "归纳记法：若向量b与向量a等长反向，就写向量b=-向量a；这里负号只改变方向，长度仍与向量a相同，不能理解成负数长度。",
+      "visual": "formula",
+      "id": "step_sxp-math-4082b8b2a8e6_04"
+    },
+    {
+      "step": 5,
+      "detail": "最后做对比辨析：起点不同不等于向量不同，方向相同也不等于相等；每题都回到长度和方向两项证据，再写关系符号。",
+      "visual": "table",
+      "id": "step_sxp-math-4082b8b2a8e6_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "因为起点不同，所以这两个向量不相等。",
+      "why": "把有向线段的位置和向量本身混在一起了，向量比较不要求起点相同。",
+      "fix": "遮住起点，只比较长度与方向；两项都相同才判相等。",
+      "id": "mistake_sxp-math-4082b8b2a8e6_01"
+    },
+    {
+      "wrong": "相反向量就是长度为负数的向量。",
+      "why": "向量长度不能为负，负号表达的是方向与参照向量相反。",
+      "fix": "先写“等长反向”，再记为向量b=-向量a。",
+      "id": "mistake_sxp-math-4082b8b2a8e6_02"
+    },
+    {
+      "wrong": "只要方向相同，两个向量就相等。",
+      "why": "只看了方向，漏掉了长度必须相同这一条件。",
+      "fix": "按“长度→方向”两步检查，两个条件缺一不可。",
+      "id": "mistake_sxp-math-4082b8b2a8e6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目比较的是相等关系还是相反关系，不要急着写符号。",
+    "方法：相等看长度和方向是否都相同；相反看长度是否相同、方向是否相反。",
+    "关键步：在图中给每条向量标出箭头方向，再把同向等长分组、反向等长配对并复核。"
+  ],
+  "example_problems": [
+    {
+      "question": "从左到右依次取点A、B、C、D，且AB=3，BC=2，CD=3。判断向量AB与向量CD是否相等，并写出一个与向量AB相反的向量。",
+      "answer": "向量AB与向量CD相等；向量BA和向量DC都与向量AB相反。",
+      "steps": [
+        "由点的排列可知，向量AB向右、长度3；向量CD向右、长度3。",
+        "两者长度相同且方向相同，所以向量AB与向量CD相等。",
+        "向量BA向左、长度3；向量DC向左、长度3，均与向量AB等长反向。"
+      ],
+      "check": "长度核对：相关线段长度都是3；方向核对：AB、CD向右，BA、DC向左，结论与判定条件一致。",
+      "variants": [
+        "若CD改为4且仍向右，向量AB与向量CD相等吗？（不相等，长度不同）",
+        "若把向量CD换成向量DC，它与向量AB是什么关系？（相反向量）"
+      ],
+      "id": "example_sxp-math-4082b8b2a8e6_01"
+    },
+    {
+      "question": "在平行四边形ABCD中，顶点按A-B-C-D顺次排列。判断向量AB与向量DC、向量AD与向量BC、向量AB与向量CD的关系。",
+      "answer": "向量AB=向量DC，向量AD=向量BC，向量AB与向量CD互为相反向量。",
+      "steps": [
+        "平行四边形对边平行且等长，所以AB与DC所在线段等长，AD与BC所在线段等长。",
+        "按顶点顺序看，向量AB与向量DC同向，向量AD与向量BC同向，因此两组分别相等。",
+        "向量CD与向量AB等长但走向相反，因此二者互为相反向量。"
+      ],
+      "check": "边长核对：比较的都是同一组对边；方向核对：AB与DC同向，AB与CD反向，没有混淆箭头。",
+      "variants": [
+        "若把向量DC改成向量CD，它与向量AB是什么关系？（相反向量）",
+        "若只知道两边平行但长度不等，能判为相等向量吗？（不能，长度条件缺失）"
+      ],
+      "id": "example_sxp-math-4082b8b2a8e6_02"
+    },
+    {
+      "question": "向量u长4、方向水平向右；向量v长4、方向水平向左；向量w长4、方向水平向右。分别判断v、w与u的关系。",
+      "answer": "向量v与向量u互为相反向量；向量w与向量u相等。",
+      "steps": [
+        "三个向量长度均为4，长度条件都满足。",
+        "向量v与向量u方向相反，因此向量v=-向量u，即二者互为相反向量。",
+        "向量w与向量u方向相同，因此向量w=向量u，即二者相等。"
+      ],
+      "check": "数值核对：4=4=4；方向核对：v向左、u向右、w向右，答案只用了长度和方向条件。",
+      "variants": [
+        "若向量v长度改为5、方向仍向左，它与向量u互为相反向量吗？（不是，长度不同）",
+        "若向量w长度改为3、方向仍向右，它与向量u相等吗？（不相等，长度不同）"
+      ],
+      "id": "example_sxp-math-4082b8b2a8e6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据<平面向量基本概念>、<必修第二册第9章平面向量·9.1向量概念目录>",
+  "id": "sxp-math-4082b8b2a8e6",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.1 向量概念",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:42:18",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：相等向量只看长度和方向，起点和所在位置都不参与判断。",
+    "能在题目情境中运用：相反向量长度相同、方向相反；负号表示反向，不表示长度为负。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "从左到右依次取点A、B、C、D，且AB=3，BC=2，CD=3。判断向量AB与向量CD是否相等，并写出一个与向量AB相反的向量。",
+    "response_levels": {
+      "gap": "出现典型错误：因为起点不同，所以这两个向量不相等。（原因：把有向线段的位置和向量本身混在一起了，向量比较不要求起点相同。）",
+      "partial": "能复述部分结论（如：相等向量只看长度和方向，起点和所在位置都不参与判断。），但步骤不完整或缺少依据与检查。",
+      "full": "向量AB与向量CD相等；向量BA和向量DC都与向量AB相反。；并能说明依据：由点的排列可知，向量AB向右、长度3；向量CD向右、长度3。；检查：长度核对：相关线段长度都是3；方向核对：AB、CD向右，BA、DC向左，结论与判定条件一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4082b8b2a8e6_01",
+        "pattern": "因为起点不同，所以这两个向量不相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：因为起点不同，所以这两个向量不相等。",
+        "next_move": "遮住起点，只比较长度与方向；两项都相同才判相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4082b8b2a8e6_02",
+        "pattern": "相反向量就是长度为负数的向量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：相反向量就是长度为负数的向量。",
+        "next_move": "先写“等长反向”，再记为向量b=-向量a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4082b8b2a8e6_03",
+        "pattern": "只要方向相同，两个向量就相等。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：只要方向相同，两个向量就相等。",
+        "next_move": "按“长度→方向”两步检查，两个条件缺一不可。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

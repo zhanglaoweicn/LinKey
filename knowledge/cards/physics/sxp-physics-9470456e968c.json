@@ -1,0 +1,210 @@
+{
+  "title": "用自制升降机测量实际提升的机械效率：测 G、F、h、s 求效率",
+  "definition": "用自制升降机测效率，就是先测物重 G 和拉力 F，再量物体上升 h 与绳端移动 s，用 η=Gh/Fs×100% 比较有用功占总功的比例。",
+  "key_points": [
+    "有用功只算提升载荷：W有=Gh。",
+    "总功按拉力做功：W总=Fs，s 是绳端路程。",
+    "平稳匀速拉动时读 F，避免加速使示数失真。",
+    "摩擦和升降机自重会增加额外功，使效率低于100%。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确测量任务",
+      "detail": "先让学生说清任务：载荷被抬高得到的功是有用功，人拉绳端付出的功是总功；用流程图串起“测—拉—量—算—评”。",
+      "visual": "flow",
+      "id": "step_sxp-physics-9470456e968c_01"
+    },
+    {
+      "step": "观察装置受力",
+      "detail": "在装置图上标出载荷、动滑轮、绳端和拉力方向；分析载荷受到重力与绳的拉力，绳端拉力由测力计提供。",
+      "visual": "forces",
+      "id": "step_sxp-physics-9470456e968c_02"
+    },
+    {
+      "step": "测量载荷重力",
+      "detail": "用弹簧测力计测出被提升物的重力 G；若只给质量 m，先换成 kg，再按 G=mg 计算，本卡统一 g=10 N/kg。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-9470456e968c_03"
+    },
+    {
+      "step": "安装并定起点",
+      "detail": "安装自制升降机并绕好绳，在载荷旁和绳端旁各放刻度尺，记下初始位置，检查提升路径是否被支架挡住。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-9470456e968c_04"
+    },
+    {
+      "step": "平稳提升读数",
+      "detail": "沿绳端方向缓慢平稳拉动，待测力计示数稳定时读 F；同时量出载荷上升高度 h 和绳端移动距离 s，重复一次。",
+      "visual": "table",
+      "id": "step_sxp-physics-9470456e968c_05"
+    },
+    {
+      "step": "计算机械效率",
+      "detail": "把 cm、g 等先换成 m、kg，再算 W有=Gh、W总=Fs，最后求两者百分比；用结果评价装置性能并分析原因。",
+      "visual": "formula",
+      "id": "step_sxp-physics-9470456e968c_06"
+    },
+    {
+      "step": "整理误差来源",
+      "detail": "读数时视线要正对刻度，测力计要沿绳方向，拉动要匀速；这些因素都会改变 F、h、s 的可靠性。",
+      "visual": "flow",
+      "id": "step_sxp-physics-9470456e968c_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把绳端移动距离 s 当作载荷上升高度 h，混用 Gh 和 Fs。",
+      "why": "s 是拉力作用点走过的路程，h 才是载荷被提升的高度，两者对应的功不同。",
+      "fix": "测量前分别标记初始位置，列式时把 h 放进有用功、把 s 放进总功。",
+      "id": "mistake_sxp-physics-9470456e968c_01"
+    },
+    {
+      "wrong": "弹簧测力计斜着拉，看到指针一动就读数。",
+      "why": "斜拉、急拉会使示数不稳定，摩擦和加速度都会让 F 偏离正常值。",
+      "fix": "沿绳端方向缓慢平稳拉动，指针稳定后读数，并重复取平均。",
+      "id": "mistake_sxp-physics-9470456e968c_02"
+    },
+    {
+      "wrong": "把机械效率写成 η=F/G，认为拉力越小效率越高。",
+      "why": "效率比较的是功，不是力；F 变小还可能意味着提升更慢或结构改变。",
+      "fix": "先算 Gh 和 Fs 两个功，再用有用功除以总功并乘 100%。",
+      "id": "mistake_sxp-physics-9470456e968c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住“载荷得到什么”和“人手付出什么”，不要把两个位移混在一起。",
+    "方法：画受力图找 G、F，再画流程图安排测 G、读 F、量 h 和 s 的顺序。",
+    "关键步：统一单位后分别求两个功，检查有用功是否小于总功，再求百分比。"
+  ],
+  "example_problems": [
+    {
+      "question": "小沿用自制升降机提升钩码，钩码质量 200 g，匀速时弹簧测力计示数 1.2 N，钩码升高 10 cm，绳端移动 30 cm。g=10 N/kg。求这次提升的机械效率。",
+      "answer": "约55.6%",
+      "steps": [
+        "统一国际单位：m=200 g=0.200 kg，h=10 cm=0.10 m，s=30 cm=0.30 m。",
+        "求重物重力：G=mg=0.200 kg×10 N/kg=2.0 N。",
+        "有用功：W有=Gh=2.0 N×0.10 m=0.20 J。",
+        "总功：W总=Fs=1.2 N×0.30 m=0.36 J。",
+        "机械效率：η=W有/W总×100%=0.20/0.36×100%≈55.6%。"
+      ],
+      "check": "N·m=J，两个功的单位一致；0.20 J<0.36 J，所以 η 小于100%，结果合理。",
+      "variants": [
+        "同一装置提升质量 400 g 的钩码，F=2.0 N、h=10 cm、s=30 cm，g=10 N/kg，效率是多少？（66.7%）",
+        "若 G=3.0 N、h=8 cm、F=1.5 N、s=24 cm，则效率是多少？（66.7%）"
+      ],
+      "id": "example_sxp-physics-9470456e968c_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "labeled",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据测量滑轮组的机械效率、义务教育教科书·物理八年级下册·第十二章 简单机械·第3节 机械效率",
+  "id": "sxp-physics-9470456e968c",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第九章 机械和功 · 第六节 制作简易升降机",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:27:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第十二章 简单机械",
+        "section_id": "pep_physics_8b:6.3",
+        "section_title": "第3节 机械效率",
+        "pages": [
+          89,
+          96
+        ],
+        "score": 1.852,
+        "quote": "这台起重机的机械效率为44%。起重机的机械效率一般为40%~50%，抽水机的机械效率一般为60%~80%。下面我们通过实验测量滑轮组的机械效率。实验之前应该考虑：需要测量哪几个量？怎样计算有用功？怎样计算总功？（p.90）实验测量滑轮组的机械效率1. 用弹簧测力计测量钩码所受的重力 G 并填入表格。2. 按照图 12.3-2 安装滑轮组，分别记下钩码和绳端的位置。3. 缓慢拉动弹簧测力计，使钩码升高，读出拉力 F 的值，用刻度尺测出钩码上升的高度 h 和绳端移动的距离 s，将这三个量填入表格。（p.91）4. 算出…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：有用功只算提升载荷：W有=Gh。",
+    "能在题目情境中运用：总功按拉力做功：W总=Fs，s 是绳端路程。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小沿用自制升降机提升钩码，钩码质量 200 g，匀速时弹簧测力计示数 1.2 N，钩码升高 10 cm，绳端移动 30 cm。g=10 N/kg。求这次提升的机械效率。",
+    "response_levels": {
+      "gap": "出现典型错误：把绳端移动距离 s 当作载荷上升高度 h，混用 Gh 和 Fs。（原因：s 是拉力作用点走过的路程，h 才是载荷被提升的高度，两者对应的功不同。）",
+      "partial": "能复述部分结论（如：有用功只算提升载荷：W有=Gh。），但步骤不完整或缺少依据与检查。",
+      "full": "约55.6%；并能说明依据：统一国际单位：m=200 g=0.200 kg，h=10 cm=0.10 m，s=30 cm=0.30 m。；检查：N·m=J，两个功的单位一致；0.20 J<0.36 J，所以 η 小于100%，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-9470456e968c_01",
+        "pattern": "把绳端移动距离 s 当作载荷上升高度 h，混用 Gh 和 Fs。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把绳端移动距离 s 当作载荷上升高度 h，混用 Gh 和 Fs。",
+        "next_move": "测量前分别标记初始位置，列式时把 h 放进有用功、把 s 放进总功。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-9470456e968c_02",
+        "pattern": "弹簧测力计斜着拉，看到指针一动就读数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：弹簧测力计斜着拉，看到指针一动就读数。",
+        "next_move": "沿绳端方向缓慢平稳拉动，指针稳定后读数，并重复取平均。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-9470456e968c_03",
+        "pattern": "把机械效率写成 η=F/G，认为拉力越小效率越高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把机械效率写成 η=F/G，认为拉力越小效率越高。",
+        "next_move": "先算 Gh 和 Fs 两个功，再用有用功除以总功并乘 100%。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:6.3",
+      "page": 89,
+      "book_title": "义务教育教科书·物理八年级下册",
+      "chapter_title": "第十二章 简单机械",
+      "section_title": "第3节 机械效率",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.852,
+      "review": "mapped"
+    }
+  ]
+}

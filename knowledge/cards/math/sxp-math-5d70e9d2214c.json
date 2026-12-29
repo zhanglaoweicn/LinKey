@@ -1,0 +1,228 @@
+{
+  "title": "直线和圆的位置关系：用距离比较判定位置",
+  "definition": "直线和圆的位置关系由圆心到直线的距离 d 和半径 r 的大小决定：d<r 时相交，d=r 时相切，d>r 时相离。",
+  "key_points": [
+    "若一条线与圆交出两点，称相交，并可称它为割线。",
+    "只有一个公共点时称相切，该公共点叫切点。",
+    "没有公共点时称相离，直线与圆分开。",
+    "判定核心：先求圆心到直线的距离 d，再与半径 r 比较。",
+    "图形只作辅助，结论以 d 与 r 的大小为准。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察公共点",
+      "detail": "画出一条直线穿过圆、轻触圆、离开圆三种图，先数公共点：2个、1个、0个，用公共点数给位置关系命名。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-5d70e9d2214c_01"
+    },
+    {
+      "step": "认识名称",
+      "detail": "交出两点时称相交，这条线可叫割线；只碰一点时称相切，该点是切点；碰不到圆时称相离。",
+      "visual": "labeled",
+      "id": "step_sxp-math-5d70e9d2214c_02"
+    },
+    {
+      "step": "建立距离模型",
+      "detail": "从圆心 O 向直线 l 作垂线，垂足到 O 的长度记为 d。垂线段最短，d 表示直线到圆心的最近距离。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-5d70e9d2214c_03"
+    },
+    {
+      "step": "比较 d 与 r",
+      "detail": "把最近距离 d 与圆半径 r 比较：d<r 时直线进入圆内，相交；d=r 时刚好贴合，相切；d>r 时够不到圆，相离。",
+      "visual": "formula",
+      "id": "step_sxp-math-5d70e9d2214c_04"
+    },
+    {
+      "step": "形成判定流程",
+      "detail": "判定顺序可写成：先找圆心和半径→作垂线求 d→比较 d 与 r→按小于、等于、大于分别给出相交、相切、相离。",
+      "visual": "flow",
+      "id": "step_sxp-math-5d70e9d2214c_05"
+    },
+    {
+      "step": "规范表达",
+      "detail": "答题时先说明 d 的含义，再写比较关系，最后给结论；若图形不标准，不能凭眼睛判断，要以 d 与 r 的大小为准。",
+      "visual": "formula",
+      "id": "step_sxp-math-5d70e9d2214c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到直线画得离圆很近，就直接说相切。",
+      "why": "图形不一定按比例，视觉远近不能代替圆心到直线的距离。",
+      "fix": "作垂线求 d，再与 r 比较，只有 d=r 时才相切。",
+      "id": "mistake_sxp-math-5d70e9d2214c_01"
+    },
+    {
+      "wrong": "把 d>r 判成相交，因为觉得直线穿过圆的附近。",
+      "why": "混淆了最近距离与半径，d>r 表示整条直线都够不到圆。",
+      "fix": "记牢小交、等切、大离，并画出垂线段验证。",
+      "id": "mistake_sxp-math-5d70e9d2214c_02"
+    },
+    {
+      "wrong": "相切时把切线上的任意点都叫切点。",
+      "why": "切点只有一个，是直线与圆唯一的公共点。",
+      "fix": "先找公共点，再标切点；圆心到切线的垂足就是切点。",
+      "id": "mistake_sxp-math-5d70e9d2214c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看直线与圆共有几个点，不要只凭图形看起来远近。",
+    "方法：过圆心向直线作垂线，把垂线段长度记为 d，半径记为 r。",
+    "关键步：把 d 与 r 的大小分成小于、等于、大于三类，再查判定表。"
+  ],
+  "example_problems": [
+    {
+      "question": "圆 O 的半径为 5 cm，圆心 O 到直线 l 的垂线段长为 5 cm。判断 l 与圆 O 的位置关系，并说出 l 的名称。",
+      "answer": "l 与圆 O 相切；l 是圆 O 的切线，垂足为切点。",
+      "steps": [
+        "已知半径 r=5 cm，圆心到直线 l 的距离 d=5 cm。",
+        "比较 d 与 r：5=5，所以 d=r。",
+        "当 d=r 时，直线与圆只有一个公共点，因此 l 与圆 O 相切。",
+        "相切时这条直线叫切线，唯一公共点叫切点。"
+      ],
+      "check": "两个长度单位都是 cm，可以直接比较；5=5 符合 d=r，因此结论相切。",
+      "variants": [
+        "变式：若 d=3 cm，r=5 cm，位置关系是（相交）。",
+        "变式：若 d=7 cm，r=5 cm，位置关系是（相离）。"
+      ],
+      "id": "example_sxp-math-5d70e9d2214c_01"
+    },
+    {
+      "question": "圆心 O 到水平直线 m 的垂直距离是 4 格，圆的半径是 6 格。若把 m 沿远离 O 的方向平移 3 格，判断平移后 m 与圆的位置关系。",
+      "answer": "平移后直线 m 与圆相离。",
+      "steps": [
+        "原来的圆心到直线距离 d=4 格，半径 r=6 格。",
+        "直线沿远离 O 的方向平移 3 格，垂距增加 3 格。",
+        "所以新的距离 d=4+3=7 格。",
+        "比较 7 与 6，得 d>r，因此平移后相离。"
+      ],
+      "check": "原距离和平移距离单位都是格，4+3=7 正确；远离圆心时垂距增加，7>6，符合相离。",
+      "variants": [
+        "变式：若把 m 沿靠近 O 的方向平移 3 格，则新距离为 1 格，位置关系是（相交）。"
+      ],
+      "id": "example_sxp-math-5d70e9d2214c_02"
+    },
+    {
+      "question": "已知圆心 O 到直线 n 的距离 d=8 cm。若直线 n 与圆 O 相交，求半径 r 的取值范围。",
+      "answer": "r>8 cm。",
+      "steps": [
+        "相交对应的距离关系是 d<r。",
+        "把 d=8 cm 代入，得到 8<r。",
+        "因此半径 r 的取值范围是 r>8 cm。"
+      ],
+      "check": "取 r=9 cm 时，8<9，符合相交；取 r=8 cm 时是相切，不符合相交，所以边界不能取。",
+      "variants": [
+        "变式：若要求相离，则半径范围是（r<8 cm）。",
+        "变式：若要求相切，则半径是（r=8 cm）。"
+      ],
+      "id": "example_sxp-math-5d70e9d2214c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线和圆的位置关系、义务教育教科书·数学九年级上册·第二十四章 圆",
+  "id": "sxp-math-5d70e9d2214c",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.5 点与圆、直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:15:27",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十四章 圆",
+        "section_id": "pep_math_9a:4.1",
+        "section_title": "第二十四章 圆",
+        "pages": [
+          85,
+          132
+        ],
+        "score": 1.284,
+        "quote": "可以发现，直线和圆有三种位置关系（图２４．２８）：r rrld O O l O l d dčᅈĎ čᅉĎ čᅊĎ图２４．２８如图２４．２８（１），直线和圆有两个公共点，这时我们说这条直线和圆相交，这条直线叫做圆的割线． 利用信息技术工 如图２４．２８（２），直线和圆只有一个公共点， 具，可以画出动态的图这时我们说这条直线和圆相切，这条直线叫做圆 形，方便研究直线和圆（p.103）的切线（ｔａｎｇｅｎｔｌｉｎｅ），这个点叫做切点． 的位置关系．有条件的如图２４．２８（３），直线和圆没有公共点，这时 同学可以…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：若一条线与圆交出两点，称相交，并可称它为割线。",
+    "能在题目情境中运用：只有一个公共点时称相切，该公共点叫切点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "圆 O 的半径为 5 cm，圆心 O 到直线 l 的垂线段长为 5 cm。判断 l 与圆 O 的位置关系，并说出 l 的名称。",
+    "response_levels": {
+      "gap": "出现典型错误：看到直线画得离圆很近，就直接说相切。（原因：图形不一定按比例，视觉远近不能代替圆心到直线的距离。）",
+      "partial": "能复述部分结论（如：若一条线与圆交出两点，称相交，并可称它为割线。），但步骤不完整或缺少依据与检查。",
+      "full": "l 与圆 O 相切；l 是圆 O 的切线，垂足为切点。；并能说明依据：已知半径 r=5 cm，圆心到直线 l 的距离 d=5 cm。；检查：两个长度单位都是 cm，可以直接比较；5=5 符合 d=r，因此结论相切。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5d70e9d2214c_01",
+        "pattern": "看到直线画得离圆很近，就直接说相切。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到直线画得离圆很近，就直接说相切。",
+        "next_move": "作垂线求 d，再与 r 比较，只有 d=r 时才相切。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5d70e9d2214c_02",
+        "pattern": "把 d>r 判成相交，因为觉得直线穿过圆的附近。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把 d>r 判成相交，因为觉得直线穿过圆的附近。",
+        "next_move": "记牢小交、等切、大离，并画出垂线段验证。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5d70e9d2214c_03",
+        "pattern": "相切时把切线上的任意点都叫切点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：相切时把切线上的任意点都叫切点。",
+        "next_move": "先找公共点，再标切点；圆心到切线的垂足就是切点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:4.1",
+      "page": 103,
+      "quote": "反过来，你能根据犱与狉的大小关系确定直线和圆的位置关系吗？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.308
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "title": "数列作为离散函数：从序号到项值的对应看图像",
+  "definition": "数列是把正整数序号映到实数项值的函数，记作a_n=f(n)，其图像只在n=1,2,3,…处出现孤立点。",
+  "key_points": [
+    "数列的自变量是项数n，通常取正整数，不能随意取任意实数。",
+    "a_n表示第n项，也就是函数在序号n处的函数值。",
+    "通项公式给出n与a_n的对应；递推公式给出相邻项关系。",
+    "数列图像是离散点列(n,a_n)，连线只作辅助，不代表定义连续。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从编号情境入手",
+      "detail": "从教室座位编号或堆球层数出发：先给每个位置编上序号，再记录对应数量，形成“序号—数量”的有序对应。",
+      "visual": "flow",
+      "id": "step_sxp-math-077e54efe887_01"
+    },
+    {
+      "step": "抽象为函数对应",
+      "detail": "把这个对应记作a_n=f(n)：n是自变量，a_n是函数值；通常n=1,2,3,…，所以数列的定义域是离散的。",
+      "visual": "formula",
+      "id": "step_sxp-math-077e54efe887_02"
+    },
+    {
+      "step": "比较表示方式",
+      "detail": "比较三种表示：列表能直接读到前几项；通项公式便于代入求任意项；递推公式必须配合初值才能逐项推出。",
+      "visual": "table",
+      "id": "step_sxp-math-077e54efe887_03"
+    },
+    {
+      "step": "描出离散图像",
+      "detail": "在平面直角坐标系中描出(n,a_n)。例如横坐标只能取1,2,3,…，所以图像是一串孤立点，不把相邻点强行连成连续曲线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-077e54efe887_04"
+    },
+    {
+      "step": "用函数视角看变化",
+      "detail": "用函数思想看变化：若a_{n+1}>a_n，则第n项后变大；若a_{n+1}<a_n，则变小；比较差a_{n+1}-a_n更省事。",
+      "visual": "formula",
+      "id": "step_sxp-math-077e54efe887_05"
+    },
+    {
+      "step": "归纳解题路线",
+      "detail": "解题时先判定n的取值，再选择表示法：求指定项用代入，递推题先找初值，图像题只核对整数序号处的点。",
+      "visual": "flow",
+      "id": "step_sxp-math-077e54efe887_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把a_n看成a乘n，于是把a_3写成3a。",
+      "why": "a_n是第n项的记号，下标n只说明位置，不是乘法因数。",
+      "fix": "读成“第n项”，求项时把n代入通项公式里所有下标位置。",
+      "id": "mistake_sxp-math-077e54efe887_01"
+    },
+    {
+      "wrong": "把数列图像连成连续曲线，还去求n=1.5时的项。",
+      "why": "项数通常取正整数，1.5不是允许的序号。",
+      "fix": "只描整数序号对应的点；连线若使用，只表示趋势。",
+      "id": "mistake_sxp-math-077e54efe887_02"
+    },
+    {
+      "wrong": "看到递推式就用n直接套公式，忽略初值。",
+      "why": "递推式只说明后项怎样由前项得到，缺初值就不能定位起点。",
+      "fix": "先圈出首项，再按n=1,2,…逐次代入推进。",
+      "id": "mistake_sxp-math-077e54efe887_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把数列看成“序号→项值”的对应，确认n能取哪些值。",
+    "方法：求指定项就代入通项；递推问题先找初值，再逐项推进。",
+    "关键步：画图时只描整数序号对应的点；比较增减时看a_{n+1}-a_n的符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：数列{a_n}的通项公式为a_n=n^2-3n+2（n为正整数）。求a_1,a_2,a_3，并写出图像上对应的三个点；判断点(3,2)是否在该数列图像上。",
+      "answer": "a_1=0，a_2=0，a_3=2；图像上的点为(1,0),(2,0),(3,2)；点(3,2)在图像上。",
+      "steps": [
+        "代入n=1：a_1=1^2-3×1+2=1-3+2=0。",
+        "代入n=2：a_2=2^2-3×2+2=4-6+2=0。",
+        "代入n=3：a_3=3^2-3×3+2=9-9+2=2。",
+        "由点的坐标形式(n,a_n)，得到三个点为(1,0),(2,0),(3,2)。",
+        "点(3,2)的横坐标为3，纵坐标等于a_3=2，所以在图像上。"
+      ],
+      "check": "验算：把1,2,3代回公式分别得0,0,2，与三个点的纵坐标一致；横坐标都是正整数，符合数列定义域。",
+      "variants": [
+        "变式：若a_n=n^2-4n+4，求a_1,a_2,a_4。（答案：1，0，4）"
+      ],
+      "id": "example_sxp-math-077e54efe887_01"
+    },
+    {
+      "question": "自编题：数列{b_n}满足b_1=2，b_{n+1}=b_n+3n（n为正整数）。求b_2,b_3,b_4。",
+      "answer": "b_2=5，b_3=11，b_4=20。",
+      "steps": [
+        "由b_1=2，取n=1：b_2=b_1+3×1=2+3=5。",
+        "取n=2：b_3=b_2+3×2=5+6=11。",
+        "取n=3：b_4=b_3+3×3=11+9=20。"
+      ],
+      "check": "验算：相邻差为5-2=3、11-5=6、20-11=9，依次等于3×1、3×2、3×3，且首项为2。",
+      "variants": [
+        "变式：若c_1=4，c_{n+1}=c_n+2n，求c_2,c_3。（答案：6，10）"
+      ],
+      "id": "example_sxp-math-077e54efe887_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table",
+    "plot"
+  ],
+  "source": "自写讲义；依据函数概念与数列表示条目、选择性必修第一册第4章数列目录",
+  "id": "sxp-math-077e54efe887",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.1 数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:42:36",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：数列的自变量是项数n，通常取正整数，不能随意取任意实数。",
+    "能在题目情境中运用：a_n表示第n项，也就是函数在序号n处的函数值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：数列{a_n}的通项公式为a_n=n^2-3n+2（n为正整数）。求a_1,a_2,a_3，并写出图像上对应的三个点；判断点(3,2)是否在该数列图像上。",
+    "response_levels": {
+      "gap": "出现典型错误：把a_n看成a乘n，于是把a_3写成3a。（原因：a_n是第n项的记号，下标n只说明位置，不是乘法因数。）",
+      "partial": "能复述部分结论（如：数列的自变量是项数n，通常取正整数，不能随意取任意实数。），但步骤不完整或缺少依据与检查。",
+      "full": "a_1=0，a_2=0，a_3=2；图像上的点为(1,0),(2,0),(3,2)；点(3,2)在图像上。；并能说明依据：代入n=1：a_1=1^2-3×1+2=1-3+2=0。；检查：验算：把1,2,3代回公式分别得0,0,2，与三个点的纵坐标一致；横坐标都是正整数，符合数列定义域。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-077e54efe887_01",
+        "pattern": "把a_n看成a乘n，于是把a_3写成3a。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a_n看成a乘n，于是把a_3写成3a。",
+        "next_move": "读成“第n项”，求项时把n代入通项公式里所有下标位置。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-077e54efe887_02",
+        "pattern": "把数列图像连成连续曲线，还去求n=1.5时的项。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把数列图像连成连续曲线，还去求n=1.5时的项。",
+        "next_move": "只描整数序号对应的点；连线若使用，只表示趋势。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-077e54efe887_03",
+        "pattern": "看到递推式就用n直接套公式，忽略初值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到递推式就用n直接套公式，忽略初值。",
+        "next_move": "先圈出首项，再按n=1,2,…逐次代入推进。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

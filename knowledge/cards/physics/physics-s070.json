@@ -1,0 +1,196 @@
+{
+  "title": "单摆：以摆长和周期为线索，用控制变量法测重力加速度",
+  "definition": "单摆由不可伸长的细线上端固定、下端系一个可视为质点的小球构成，在竖直平面内做小角度摆动时，回复力与位移反向，可视为简谐运动；其周期只与摆长和重力加速度有关。",
+  "key_points": [
+    "摆长是悬点到摆球球心的距离，等于线长加球半径，不是悬线长度。",
+    "小角度（约小于5°）摆动可视为简谐运动，回复力是重力沿圆弧切线方向的分力。",
+    "周期公式 T=2π√(L/g)，与摆球质量和小振幅无关，这叫单摆的等时性。",
+    "测周期应从平衡位置开始计时，测30～50次全振动总时间再除以次数，减小偶然误差。",
+    "用 T²-L 图像处理数据，斜率 k=4π²/g，可求重力加速度 g=4π²/k。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立单摆模型",
+      "detail": "细线不可伸长、上端固定，下端小球可视为质点；摆长 L 是悬点到摆球球心的距离，即线长加球半径。摆球在竖直平面内、偏角很小时的运动可作单摆模型处理。",
+      "visual": "labeled",
+      "id": "step_physics-s070_01"
+    },
+    {
+      "step": "分析回复力",
+      "detail": "设摆长为 L、偏角为 θ，回复力 F=-mg sinθ；小角度时 sinθ≈θ≈x/L，故 F≈-(mg/L)x，方向指向平衡位置，与位移反向，满足简谐运动条件。",
+      "visual": "forces",
+      "id": "step_physics-s070_02"
+    },
+    {
+      "step": "得出周期公式",
+      "detail": "由简谐运动周期规律可得单摆周期 T=2π√(L/g)。公式表明周期只由摆长 L 和重力加速度 g 决定，与摆球质量 m、小振幅无关，这就是单摆的等时性。",
+      "visual": "formula",
+      "id": "step_physics-s070_03"
+    },
+    {
+      "step": "测量周期",
+      "detail": "摆长用米尺测线长、再测球半径相加；让单摆小角度摆动，从平衡位置开始计时，测30～50次全振动的总时间 t，则 T=t/n。多次测量取平均以减小偶然误差。",
+      "visual": "table",
+      "id": "step_physics-s070_04"
+    },
+    {
+      "step": "图像处理测 g",
+      "detail": "改变摆长 L，测对应周期 T，计算 T²；以 L 为横轴、T² 为纵轴描点作图。若图线过原点，斜率 k=4π²/g，由此可求 g；也可逐组用 g=4π²L/T² 计算后取平均。",
+      "visual": "plot",
+      "id": "step_physics-s070_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把悬线长度直接当成摆长。",
+      "why": "摆长应量到摆球球心，漏掉球半径会使摆长偏小。",
+      "fix": "用米尺测线长，再用游标卡尺测球直径，L=线长+d/2。",
+      "id": "mistake_physics-s070_01"
+    },
+    {
+      "wrong": "认为摆球质量越大，周期越大。",
+      "why": "周期公式 T=2π√(L/g) 中不含质量，质量不改变周期。",
+      "fix": "保持摆长和振幅相同，换用不同质量摆球测周期，验证周期不变。",
+      "id": "mistake_physics-s070_02"
+    },
+    {
+      "wrong": "从最高点开始计时，只测一次全振动。",
+      "why": "最高点速度小、位置判断误差大，单次测量偶然误差大。",
+      "fix": "从平衡位置开始计时，测30～50次全振动总时间后求平均。",
+      "id": "mistake_physics-s070_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清哪些量可能影响周期：摆长、摆球质量、振幅、重力加速度，再用控制变量法逐一检验。",
+    "改变摆长 L 时，保持摆球质量和振幅不变；摆长要从悬点量到球心，周期用多次全振动求平均。",
+    "把 T=2π√(L/g) 两边平方，看 T² 与 L 是否成正比；用图像斜率 k 表示这种比例关系，再结合 k 求 g。"
+  ],
+  "example_problems": [
+    {
+      "question": "取 g=10 N/kg。一个摆长 L=1.0 m 的单摆，在竖直平面内做小角度摆动。求它的周期 T（π取3.14，结果保留两位有效数字）。若只把摆球质量增大为原来的2倍，周期如何变化？",
+      "answer": "T≈2.0 s；周期不变。",
+      "steps": [
+        "摆长 L=1.0 m，g=10 N/kg，先确认单位均为国际单位制。",
+        "由 T=2π√(L/g) 得 T=2×3.14×√(1.0/10)=6.28×√0.10。",
+        "√0.10≈0.316，故 T≈6.28×0.316≈1.98 s，保留两位有效数字为2.0 s。",
+        "周期与摆球质量无关，质量变为2倍时周期仍约为2.0 s。"
+      ],
+      "check": "量纲：√(m/(m/s²))=s，结果单位为s；代入L=1.0 m、g=10 N/kg估算约2 s，合理。",
+      "variants": [
+        "若摆长变为原来的4倍，其他条件不变，周期变为原来的多少倍？（2倍，约4.0 s）",
+        "若摆长改为0.40 m，其他条件不变，周期约为多少？（约1.3 s）"
+      ],
+      "id": "example_physics-s070_01"
+    },
+    {
+      "question": "取 g=10 N/kg。某单摆做小角度摆动，测得周期 T=2.0 s。求摆长 L（π取3.14，结果保留两位有效数字）。",
+      "answer": "L≈1.0 m。",
+      "steps": [
+        "由 T=2π√(L/g) 两边平方得 T²=4π²L/g。",
+        "变形得 L=gT²/(4π²)。",
+        "代入 g=10 N/kg、T=2.0 s：L=10×2.0²/(4×3.14²)=40/39.44≈1.01 m。",
+        "保留两位有效数字，L≈1.0 m。"
+      ],
+      "check": "量纲：gT² 的单位为 (m/s²)·s²=m；用 L≈1.0 m 反算 T=2π√(1.0/10)≈2.0 s，吻合。",
+      "variants": [
+        "若周期变为3.0 s，其他条件不变，摆长约为多少？（约2.3 m）",
+        "若摆长变为0.25 m，其他条件不变，周期约为多少？（约1.0 s）"
+      ],
+      "id": "example_physics-s070_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "labeled",
+    "forces",
+    "formula"
+  ],
+  "source": "自写讲义；依据机械振动、选择性必修第一册第一章《机械振动》",
+  "id": "physics-s070",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "机械振动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：摆长是悬点到摆球球心的距离，等于线长加球半径，不是悬线长度。",
+    "能在题目情境中运用：小角度（约小于5°）摆动可视为简谐运动，回复力是重力沿圆弧切线方向的分力。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "取 g=10 N/kg。一个摆长 L=1.0 m 的单摆，在竖直平面内做小角度摆动。求它的周期 T（π取3.14，结果保留两位有效数字）。若只把摆球质量增大为原来的2倍，周期如何变化？",
+    "response_levels": {
+      "gap": "出现典型错误：把悬线长度直接当成摆长。（原因：摆长应量到摆球球心，漏掉球半径会使摆长偏小。）",
+      "partial": "能复述部分结论（如：摆长是悬点到摆球球心的距离，等于线长加球半径，不是悬线长度。），但步骤不完整或缺少依据与检查。",
+      "full": "T≈2.0 s；周期不变。；并能说明依据：摆长 L=1.0 m，g=10 N/kg，先确认单位均为国际单位制。；检查：量纲：√(m/(m/s²))=s，结果单位为s；代入L=1.0 m、g=10 N/kg估算约2 s，合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s070_01",
+        "pattern": "把悬线长度直接当成摆长。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把悬线长度直接当成摆长。",
+        "next_move": "用米尺测线长，再用游标卡尺测球直径，L=线长+d/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s070_02",
+        "pattern": "认为摆球质量越大，周期越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为摆球质量越大，周期越大。",
+        "next_move": "保持摆长和振幅相同，换用不同质量摆球测周期，验证周期不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s070_03",
+        "pattern": "从最高点开始计时，只测一次全振动。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：从最高点开始计时，只测一次全振动。",
+        "next_move": "从平衡位置开始计时，测30～50次全振动总时间后求平均。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:1.1",
+      "page": 2,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第二章 机械振动",
+      "section_title": "第二章 机械振动",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.618,
+      "review": "mapped"
+    }
+  ]
+}

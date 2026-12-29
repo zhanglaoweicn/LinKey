@@ -1,0 +1,216 @@
+{
+  "title": "认识因式分解与提公因式：找公因式并写成乘积",
+  "definition": "因式分解是把多项式改写成几个整式相乘的形式，提公因式法先找出各项共有因式，再用分配律把它放到括号外。",
+  "key_points": [
+    "展开与还原互为逆过程，可用整式乘法检验分解结果。",
+    "公因式取各项系数的最大公约数与共同字母的较低次幂。",
+    "括号内各项等于原项除以公因式，不能漏写1。",
+    "首项系数为负时，可先提出负因式，括号内各项都要变号。",
+    "分解后检查括号内是否还有公因式，避免分解不彻底。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清变形方向",
+      "detail": "用两条相反箭头连接“整式乘法”和“因式分解”：展开是由乘积到和差，分解是由和差回到乘积，二者可互相检验。",
+      "visual": "flow",
+      "id": "step_sxp-math-a4e0ba02278f_01"
+    },
+    {
+      "step": "观察多项式各项",
+      "detail": "让学生圈出多项式每一项的系数和字母部分，只保留各项都拥有的数字与字母，作为公因式的候选。",
+      "visual": "table",
+      "id": "step_sxp-math-a4e0ba02278f_02"
+    },
+    {
+      "step": "归纳找公因式规则",
+      "detail": "归纳找法：系数取最大公约数；同一字母取出现次数较少的那个幂；没有共同字母就不放入公因式。",
+      "visual": "formula",
+      "id": "step_sxp-math-a4e0ba02278f_03"
+    },
+    {
+      "step": "示范逐项提取",
+      "detail": "以12a^3b-18a^2b^2+6a^2b为例，公因式是6a^2b；逐项相除得到2a、-3b、1，再写成乘积。",
+      "visual": "flow",
+      "id": "step_sxp-math-a4e0ba02278f_04"
+    },
+    {
+      "step": "关注符号与彻底性",
+      "detail": "提醒符号：若首项为负，常提出负公因式；括号里每一项都要变号，随后展开核对是否回到原式。",
+      "visual": "flow",
+      "id": "step_sxp-math-a4e0ba02278f_05"
+    },
+    {
+      "step": "形成操作方法",
+      "detail": "形成流程：观察各项→找公因式→逐项相除→写成乘积→展开检验，遇到括号内仍有公因式就继续分解。",
+      "visual": "flow",
+      "id": "step_sxp-math-a4e0ba02278f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "6x^2+9x=3x(2x+3x)",
+      "why": "9x除以3x应为3，写成3x会使第二项变成9x^2。",
+      "fix": "逐项相除，写成3x(2x+3)。",
+      "id": "mistake_sxp-math-a4e0ba02278f_01"
+    },
+    {
+      "wrong": "12x^2-8x=x(12x-8)",
+      "why": "只提了字母x，系数的最大公约数4还没提出，分解不彻底。",
+      "fix": "先取公因式4x，写成4x(3x-2)。",
+      "id": "mistake_sxp-math-a4e0ba02278f_02"
+    },
+    {
+      "wrong": "4a^2b-8ab^2=4ab(a-8b)",
+      "why": "-8ab^2除以4ab等于-2b，系数和字母都要同时相除。",
+      "fix": "写成4ab(a-2b)，再展开核验。",
+      "id": "mistake_sxp-math-a4e0ba02278f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把每一项拆成数字因数和字母因数，看看哪些因数每项都有。",
+    "方法：系数取最大公约数，相同字母取较低次幂，把得到的共同部分作为公因式。",
+    "关键步：用原项逐项除以公因式，所得商放进括号，最后展开检查是否与原式相同。"
+  ],
+  "example_problems": [
+    {
+      "question": "分解因式：18x^3y-12x^2y^2+6x^2y。",
+      "answer": "6x^2y(3x-2y+1)。",
+      "steps": [
+        "系数18、12、6的最大公约数是6。",
+        "共同字母为x、y；x的较低次幂是x^2，y的较低次幂是y，所以公因式为6x^2y。",
+        "逐项相除：18x^3y÷6x^2y=3x，-12x^2y^2÷6x^2y=-2y，6x^2y÷6x^2y=1。",
+        "因此原式=6x^2y(3x-2y+1)。"
+      ],
+      "check": "展开6x^2y(3x-2y+1)，得到18x^3y-12x^2y^2+6x^2y，与原式一致。",
+      "variants": [
+        "分解因式：24a^3b-16a^2b^2+8a^2b。（8a^2b(3a-2b+1)）"
+      ],
+      "id": "example_sxp-math-a4e0ba02278f_01"
+    },
+    {
+      "question": "分解因式：-10m^2n+15mn^2-5mn。",
+      "answer": "-5mn(2m-3n+1)。",
+      "steps": [
+        "三项系数绝对值为10、15、5，最大公约数是5；共同字母为m、n。",
+        "首项系数为负，取公因式为-5mn，便于括号首项为正。",
+        "逐项相除：-10m^2n÷(-5mn)=2m，15mn^2÷(-5mn)=-3n，-5mn÷(-5mn)=1。",
+        "因此原式=-5mn(2m-3n+1)。"
+      ],
+      "check": "展开-5mn(2m-3n+1)，得到-10m^2n+15mn^2-5mn，与原式一致。",
+      "variants": [
+        "分解因式：-12p^2q+18pq^2-6pq。（-6pq(2p-3q+1)）"
+      ],
+      "id": "example_sxp-math-a4e0ba02278f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据因式分解、人教版义务教育教科书《数学》八年级上册第十四章 整式的乘法与因式分解",
+  "id": "sxp-math-a4e0ba02278f",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第1章 因式分解 · 1.1 多项式的因式分解",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:21:41",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十四章 整式的乘法与因式分解",
+        "section_id": "pep_math_8a:4.1",
+        "section_title": "第十四章 整式的乘法与因式分解",
+        "pages": [
+          101,
+          132
+        ],
+        "score": 2.333,
+        "quote": "狓２－１因式分解幑整式乘法（狓＋１）（狓－１）．帯帯帯 幐下面我们学习因式分解的两种基本方法．１４．３．１ 提公因式法我们看多项式狆犪＋狆犫＋狆犮，它的各项都有一个公共的因式狆，我们把因式狆叫做这个多项式各项的公因式（ｃｏｍｍｏｎｆａｃｔｏｒ）．（p.121）１４．３．２ 公式法Ꮵ多项式犪２－犫２有什么特点？你能将它分解因式吗？这个多项式是两个数的平方差的形式．由于整式的乘法与因式分解是方向相反的变形，把整式乘法的平方差公式（犪＋犫）（犪－犫）＝犪２－犫２的等号两边互换位置，就得到犪２－犫２＝（犪＋犫）（犪－犫），…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：展开与还原互为逆过程，可用整式乘法检验分解结果。",
+    "能在题目情境中运用：公因式取各项系数的最大公约数与共同字母的较低次幂。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "分解因式：18x^3y-12x^2y^2+6x^2y。",
+    "response_levels": {
+      "gap": "出现典型错误：6x^2+9x=3x(2x+3x)（原因：9x除以3x应为3，写成3x会使第二项变成9x^2。）",
+      "partial": "能复述部分结论（如：展开与还原互为逆过程，可用整式乘法检验分解结果。），但步骤不完整或缺少依据与检查。",
+      "full": "6x^2y(3x-2y+1)。；并能说明依据：系数18、12、6的最大公约数是6。；检查：展开6x^2y(3x-2y+1)，得到18x^3y-12x^2y^2+6x^2y，与原式一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a4e0ba02278f_01",
+        "pattern": "6x^2+9x=3x(2x+3x)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：6x^2+9x=3x(2x+3x)",
+        "next_move": "逐项相除，写成3x(2x+3)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a4e0ba02278f_02",
+        "pattern": "12x^2-8x=x(12x-8)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：12x^2-8x=x(12x-8)",
+        "next_move": "先取公因式4x，写成4x(3x-2)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a4e0ba02278f_03",
+        "pattern": "4a^2b-8ab^2=4ab(a-8b)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：4a^2b-8ab^2=4ab(a-8b)",
+        "next_move": "写成4ab(a-2b)，再展开核验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:4.1",
+      "page": 101,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十四章 整式的乘法与因式分解",
+      "section_title": "第十四章 整式的乘法与因式分解",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.333,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "title": "按照围面或开口情况计算用料：先数面再列式",
+  "definition": "按围面或开口情况计算用料，就是先判断实际需要哪些面，再把留下的面面积相加，得到材料总面积。",
+  "key_points": [
+    "完整六面用表面积：2×（长×宽＋长×高＋宽×高）。",
+    "无盖、无底、只围四周等要先删去不需要的面。",
+    "相对的两个面面积相等，可成对计算。",
+    "单位先统一，结果用平方分米、平方米等面积单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题判断",
+      "detail": "读题圈出“完整、无盖、无底、只围四周、上下开口”等词，先确定哪些面需要材料，哪些面不要算。",
+      "visual": "flow",
+      "id": "step_sxp-math-7bd7f44014e3_01"
+    },
+    {
+      "step": "标面删面",
+      "detail": "画长方体草图，标出上、下、前、后、左、右六个面，再用斜线划去不需要的面。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-7bd7f44014e3_02"
+    },
+    {
+      "step": "写出单面面积",
+      "detail": "按留下的面列式：上、下面用长×宽；前、后面用长×高；左、右面用宽×高。",
+      "visual": "formula",
+      "id": "step_sxp-math-7bd7f44014e3_03"
+    },
+    {
+      "step": "合并列式",
+      "detail": "六面时用2×（长×宽＋长×高＋宽×高）；少一个面，就从六面里减去对应那一面。",
+      "visual": "formula",
+      "id": "step_sxp-math-7bd7f44014e3_04"
+    },
+    {
+      "step": "检查作答",
+      "detail": "算完看单位：长度相同再相乘，材料面积用平方单位；若求费用，再用面积乘单价。",
+      "visual": "flow",
+      "id": "step_sxp-math-7bd7f44014e3_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到“无盖纸盒”仍按完整六面算。",
+      "why": "把上面也算进材料，结果偏大。",
+      "fix": "划去上面，只算底面和四个侧面。",
+      "id": "mistake_sxp-math-7bd7f44014e3_01"
+    },
+    {
+      "wrong": "“只围四周”时把上、下两个面也加上。",
+      "why": "没有把“四周”理解成只有四个侧面。",
+      "fix": "只算前、后、左、右四面，列式为2×长×高＋2×宽×高。",
+      "id": "mistake_sxp-math-7bd7f44014e3_02"
+    },
+    {
+      "wrong": "长用厘米、宽用分米，直接相乘求面积。",
+      "why": "长度单位不统一，面积单位会错。",
+      "fix": "先统一长度单位，再按平方单位写答案。",
+      "id": "mistake_sxp-math-7bd7f44014e3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题中是要完整六面，还是少了某个面、只围某些面。",
+    "方法：在草图上写出六个面的名称，把不需要的面划掉，再照留下的面列式。",
+    "关键步：把留下的面按相对面成对相加，确认每个面的两条边分别对应长、宽或高。"
+  ],
+  "example_problems": [
+    {
+      "question": "做一个无盖长方体收纳盒，底面长8分米、宽5分米，高4分米。忽略接缝和损耗，至少需要多少平方分米板材？",
+      "answer": "144平方分米",
+      "steps": [
+        "无盖表示只不算上面，需要底面、前后面、左右面。",
+        "底面：8×5=40（平方分米）。",
+        "前后面：2×（8×4）=64（平方分米）。",
+        "左右面：2×（5×4）=40（平方分米）。",
+        "合计：40＋64＋40=144（平方分米）。"
+      ],
+      "check": "重建各面：底面40，前后各32共64，左右各20共40，总计144；长度单位是分米，面积单位为平方分米。",
+      "variants": [
+        "若做成完整封闭长方体盒，至少需要多少平方分米板材？（184平方分米）"
+      ],
+      "id": "example_sxp-math-7bd7f44014e3_01"
+    },
+    {
+      "question": "做一个长方体展示罩，底面长12厘米、宽9厘米、高20厘米，上下都开口，只围四周。忽略接缝，至少需要多少平方厘米卡纸？",
+      "answer": "840平方厘米",
+      "steps": [
+        "只围四周表示不算上面和下面，只算前、后、左、右四个侧面。",
+        "前后面：2×（12×20）=480（平方厘米）。",
+        "左右面：2×（9×20）=360（平方厘米）。",
+        "合计：480＋360=840（平方厘米）。"
+      ],
+      "check": "用底面周长×高核对：2×（12＋9）×20=840；长度单位是厘米，面积单位为平方厘米。",
+      "variants": [
+        "若高改为25厘米，其他条件不变，只围四周需要多少平方厘米卡纸？（1050平方厘米）"
+      ],
+      "id": "example_sxp-math-7bd7f44014e3_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据长方体和正方体的表面积、义务教育教科书·数学五年级下册·3 长方体和正方体",
+  "id": "sxp-math-7bd7f44014e3",
+  "subject": "math",
+  "grade": "五年级下",
+  "chapter": "一 长方体和正方体 · 长方体和正方体",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 12:04:12",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_5b",
+        "book_title": "义务教育教科书·数学五年级下册",
+        "chapter_title": "3 长方体和正方体",
+        "section_id": "pep_math_5b:3.1",
+        "section_title": "3 长方体和正方体",
+        "pages": [
+          23,
+          49
+        ],
+        "score": 2.126,
+        "quote": "上粘上一圈胶带，至少需要多长的胶带？3 （1） 和 a平行的棱有几条？（2） 和 a 相交且垂直的棱是哪几条？a（3） 和 b 平行的棱有几条？c （4） 你还能发现什么？b4 （1） 这个魔方是什么形状的？（2） 它的棱长是多少？cm（3） 它有几个面的形状完全相同？（p.26）2. 长方体和正方体的表面积一个长方体或正方体的纸盒展开后是什么形状的？我展开了一个长方体的纸盒。要沿着棱剪开！正方体的纸盒可以这样展开。把长方体和正方体的6个面分别展开，如下图所示。请在上面的展开图中，分别用“上、下、前、后、左、右”标…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：完整六面用表面积：2×（长×宽＋长×高＋宽×高）。",
+    "能在题目情境中运用：无盖、无底、只围四周等要先删去不需要的面。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "做一个无盖长方体收纳盒，底面长8分米、宽5分米，高4分米。忽略接缝和损耗，至少需要多少平方分米板材？",
+    "response_levels": {
+      "gap": "出现典型错误：看到“无盖纸盒”仍按完整六面算。（原因：把上面也算进材料，结果偏大。）",
+      "partial": "能复述部分结论（如：完整六面用表面积：2×（长×宽＋长×高＋宽×高）。），但步骤不完整或缺少依据与检查。",
+      "full": "144平方分米；并能说明依据：无盖表示只不算上面，需要底面、前后面、左右面。；检查：重建各面：底面40，前后各32共64，左右各20共40，总计144；长度单位是分米，面积单位为平方分米。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7bd7f44014e3_01",
+        "pattern": "看到“无盖纸盒”仍按完整六面算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“无盖纸盒”仍按完整六面算。",
+        "next_move": "划去上面，只算底面和四个侧面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7bd7f44014e3_02",
+        "pattern": "“只围四周”时把上、下两个面也加上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：“只围四周”时把上、下两个面也加上。",
+        "next_move": "只算前、后、左、右四面，列式为2×长×高＋2×宽×高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7bd7f44014e3_03",
+        "pattern": "长用厘米、宽用分米，直接相乘求面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：长用厘米、宽用分米，直接相乘求面积。",
+        "next_move": "先统一长度单位，再按平方单位写答案。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_5b",
+      "section_id": "pep_math_5b:3.1",
+      "page": 23,
+      "book_title": "义务教育教科书·数学五年级下册",
+      "chapter_title": "3 长方体和正方体",
+      "section_title": "3 长方体和正方体",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.126,
+      "review": "mapped"
+    }
+  ]
+}

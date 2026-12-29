@@ -1,0 +1,239 @@
+{
+  "title": "指数幂的运算与化简：先统一形式，再合并指数",
+  "definition": "指数幂的运算与化简，是把根式、负指数和分数指数统一成幂的形式，再依据底数条件和幂的法则整理为底数统一、指数最简的式子。",
+  "key_points": [
+    "先看底数条件：有理指数幂法则通常要求底数为正。",
+    "根式改写为分数指数：n次根号下的a^m写成a^(m/n)。",
+    "同底相乘指数相加，同底相除指数相减，幂的乘方指数相乘。",
+    "积的乘方逐因式进行；负指数先化倒数，最后合并同类幂。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨形式",
+      "detail": "把根式、负指数、整数幂都先看懂：明确底数、指数和目标形式。只要使用有理指数幂法则，先确认底数为正。",
+      "visual": "formula",
+      "id": "step_sxp-math-c24e50eb4870_01"
+    },
+    {
+      "step": "统一表达",
+      "detail": "把n次根号下的a^m改写为a^(m/n)，把a^(-p)改写为1/a^p；系数保留，不与字母指数混在一起。",
+      "visual": "formula",
+      "id": "step_sxp-math-c24e50eb4870_02"
+    },
+    {
+      "step": "选运算法则",
+      "detail": "同底相乘加指数，同底相除减指数，幂的乘方乘指数，积的乘方对每个因式分别乘方；一次只处理一种结构。",
+      "visual": "flow",
+      "id": "step_sxp-math-c24e50eb4870_03"
+    },
+    {
+      "step": "合并与整理",
+      "detail": "按底数分组，把指数化成分数后通分相加减；结果尽量写成正指数、单根式或少因子形式。",
+      "visual": "flow",
+      "id": "step_sxp-math-c24e50eb4870_04"
+    },
+    {
+      "step": "回代检查",
+      "detail": "用一条逆运算核对：如a^m·a^n是否回到a^(m+n)；同时检查底数正、分母不为零、根式有意义。",
+      "visual": "formula",
+      "id": "step_sxp-math-c24e50eb4870_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "a^3·a^4=a^12",
+      "why": "把同底相乘当成幂的乘方，指数规则用错。",
+      "fix": "同底相乘底数不变、指数相加，得a^7；幂的乘方才乘指数。",
+      "id": "mistake_sxp-math-c24e50eb4870_01"
+    },
+    {
+      "wrong": "(2x^3)^2=2x^6",
+      "why": "只给字母部分乘方，漏掉系数2也要乘方。",
+      "fix": "积的乘方对每个因式乘方，得4x^6。",
+      "id": "mistake_sxp-math-c24e50eb4870_02"
+    },
+    {
+      "wrong": "sqrt(x^6)=x^3",
+      "why": "偶次根结果不能为负，未考虑x小于0的情况。",
+      "fix": "写成|x^3|；若题目给出x>0，才可写成x^3。",
+      "id": "mistake_sxp-math-c24e50eb4870_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把式子中能统一成同一底数的因子找出来。",
+    "方法：根式改写成分数指数幂，负指数改写成倒数，再选乘法或乘方法则。",
+    "关键步：先算指数，再合并同类底数；系数与字母幂分开处理，最后检查条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "设a>0，b>0，化简：((27a^6)^(2/3))/(3a^(-1)b^2)^(-2)。",
+      "answer": "81a^2b^4",
+      "steps": [
+        "分子：27=3^3，所以(27a^6)^(2/3)=(3^3)^(2/3)·(a^6)^(2/3)=9a^4。",
+        "分母因子有负指数：除以(3a^(-1)b^2)^(-2)，等于乘以(3a^(-1)b^2)^2。",
+        "展开乘方：(3a^(-1)b^2)^2=3^2·a^(-2)·b^4=9a^(-2)b^4。",
+        "合并：9a^4·9a^(-2)b^4=81a^(4-2)b^4=81a^2b^4。"
+      ],
+      "check": "取a=1，b=1，原式=9÷(1/9)=81，结果也为81；指数合并4+(-2)=2，符合底数正条件。",
+      "variants": [
+        "设x>0，化简：(8x^9)^(2/3)/(2x^(-2))^(-3)（答案：32）",
+        "设a>0，b>0，化简：(a^4b^(-2))^(1/2)·a^(-3)b（答案：1/a）"
+      ],
+      "id": "example_sxp-math-c24e50eb4870_01"
+    },
+    {
+      "question": "求值：16^(3/4)-(1/27)^(-2/3)+(0.25)^(-1/2)。",
+      "answer": "1",
+      "steps": [
+        "16=2^4，所以16^(3/4)=(2^4)^(3/4)=2^3=8。",
+        "1/27=3^(-3)，所以(1/27)^(-2/3)=(3^(-3))^(-2/3)=3^2=9。",
+        "0.25=1/4=2^(-2)，所以(0.25)^(-1/2)=(2^(-2))^(-1/2)=2^1=2。",
+        "合并数值：8-9+2=1。"
+      ],
+      "check": "逐项验算：三项分别为8、9、2，先得8-9=-1，再加2得1；负指数只使底数取倒数，没有改变正负。",
+      "variants": [
+        "求值：81^(3/4)+(1/8)^(-2/3)-4^(-1/2)（答案：61/2）",
+        "求值：32^(2/5)-(1/9)^(-1/2)+10^0（答案：2）"
+      ],
+      "id": "example_sxp-math-c24e50eb4870_02"
+    },
+    {
+      "question": "设x>0，化简：sqrt[3](x^2)·sqrt(x)÷sqrt[6](x^5)。",
+      "answer": "x^(1/3)",
+      "steps": [
+        "改写根式：sqrt[3](x^2)=x^(2/3)，sqrt(x)=x^(1/2)，sqrt[6](x^5)=x^(5/6)。",
+        "同底相除：原式=x^(2/3+1/2-5/6)。",
+        "通分：2/3=4/6，1/2=3/6，所以指数=4/6+3/6-5/6=2/6=1/3。",
+        "结果：x^(1/3)，也可写成sqrt[3](x)。"
+      ],
+      "check": "取x=64，原式=16·8÷32=4；结果x^(1/3)=64^(1/3)=4，两者一致。",
+      "variants": [
+        "设x>0，化简：sqrt[3](x)·sqrt[6](x^5)÷sqrt(x)（答案：x^(2/3)）",
+        "设y>0，化简：sqrt[5](y^3)·sqrt(y)÷sqrt[10](y^7)（答案：y^(2/5)）"
+      ],
+      "id": "example_sxp-math-c24e50eb4870_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据指数幂的运算、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数·4.1 指数",
+  "id": "sxp-math-c24e50eb4870",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:35:37",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.1",
+        "section_title": "4.1 指数",
+        "pages": [
+          111,
+          128
+        ],
+        "score": 2.704,
+        "quote": "我们希望整数指数幂的运算性质，如 $(a^k)^n = a^{kn}$，对分数指数幂仍然适用。由此，我们规定，正数的正分数指数幂的意义是$$a^{\\frac{m}{n}}=\\sqrt[n]{a^{m}}\\ (a>0,\\ m,\\ n\\in\\mathbf{N}^{*},\\ n>1).$$（p.113）整数指数幂的运算性质对于有理数指数幂也同样适用，即对于任意有理数 r，s，均有下面的运算性质.(1) $a^r a^s = a^{r+s}$ ($a > 0$, $r$, $s \\in \\mathbb{Q}$);(2) $…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.4",
+        "section_title": "4.5 函数的应用（二）",
+        "pages": [
+          149,
+          174
+        ],
+        "score": 2.251,
+        "quote": "小结一、本章知识结构二、回顾与思考本章我们先将指数概念由整数指数逐步拓展到了实数指数，并给出了实数指数幂的运算法则；通过对指数增长方式的实例分析，引入指数函数的概念，并研究了它的图象和性质。从对数与指数的相互联系出发，引入对数的概念，研究了对数的运算法则；（p.165）二分法是求方程近似解的一般性方法。不同类型的函数具有不同的增长方式，通过比较，我们认识了对数函数、线性函数、指数函数增长速度的差异，并通过具体实例，学习了如何根据增长速度的差异，选择合适的函数类型构建数学模型、刻画现实问题变化规律的方法。本章中，先从…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看底数条件：有理指数幂法则通常要求底数为正。",
+    "能在题目情境中运用：根式改写为分数指数：n次根号下的a^m写成a^(m/n)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设a>0，b>0，化简：((27a^6)^(2/3))/(3a^(-1)b^2)^(-2)。",
+    "response_levels": {
+      "gap": "出现典型错误：a^3·a^4=a^12（原因：把同底相乘当成幂的乘方，指数规则用错。）",
+      "partial": "能复述部分结论（如：先看底数条件：有理指数幂法则通常要求底数为正。），但步骤不完整或缺少依据与检查。",
+      "full": "81a^2b^4；并能说明依据：分子：27=3^3，所以(27a^6)^(2/3)=(3^3)^(2/3)·(a^6)^(2/3)=9a^4。；检查：取a=1，b=1，原式=9÷(1/9)=81，结果也为81；指数合并4+(-2)=2，符合底数正条件。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c24e50eb4870_01",
+        "pattern": "a^3·a^4=a^12",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：a^3·a^4=a^12",
+        "next_move": "同底相乘底数不变、指数相加，得a^7；幂的乘方才乘指数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c24e50eb4870_02",
+        "pattern": "(2x^3)^2=2x^6",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：(2x^3)^2=2x^6",
+        "next_move": "积的乘方对每个因式乘方，得4x^6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c24e50eb4870_03",
+        "pattern": "sqrt(x^6)=x^3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：sqrt(x^6)=x^3",
+        "next_move": "写成|x^3|；若题目给出x>0，才可写成x^3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.1",
+      "page": 111,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.1 指数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.704,
+      "review": "mapped"
+    }
+  ]
+}

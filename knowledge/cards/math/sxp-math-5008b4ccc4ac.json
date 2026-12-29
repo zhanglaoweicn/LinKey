@@ -1,0 +1,193 @@
+{
+  "title": "比例的基本性质、合比性质与等比性质：按比例流程变形",
+  "definition": "比例的基本性质是两外项积等于两内项积；合比使两边分子加减本边分母后仍成比例；等比在分母和非0时把多个同值比合成分子和比分母和。",
+  "key_points": [
+    "先把 a:b=c:d 写成 a/b=c/d，并标出分母不为0。",
+    "基本性质：a/b=c/d 等价于 ad=bc，可用于求未知量。",
+    "合比性质：两边同加或同减1，得到 (a±b)/b=(c±d)/d。",
+    "等比性质：多个同值比且分母和非0时，分子和比分母和等于原比。",
+    "使用前先查分母、分母和，避免把无意义式继续变形。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨结构与限制",
+      "detail": "先把 a:b=c:d 写成 a/b=c/d，标出各分母；分母为0的比例不能参与这些性质。",
+      "visual": "flow",
+      "id": "step_sxp-math-5008b4ccc4ac_01"
+    },
+    {
+      "step": "用基本性质",
+      "detail": "求未知量时优先交叉相乘：a/b=c/d 变为 ad=bc，再移项、合并、化系数求结果。",
+      "visual": "formula",
+      "id": "step_sxp-math-5008b4ccc4ac_02"
+    },
+    {
+      "step": "识别合比",
+      "detail": "出现 a+b、a-b 与同一分母组合时，两边同加1或同减1，得到 (a±b)/b=(c±d)/d。",
+      "visual": "flow",
+      "id": "step_sxp-math-5008b4ccc4ac_03"
+    },
+    {
+      "step": "识别等比",
+      "detail": "遇到多个比相等，先确认分母和不是0，再用分子和比分母和仍等于共同比值。",
+      "visual": "flow",
+      "id": "step_sxp-math-5008b4ccc4ac_04"
+    },
+    {
+      "step": "回流验算",
+      "detail": "解完把结果代回原比例，检查交叉积、分母以及分母和，确认没有产生无意义式。",
+      "visual": "flow",
+      "id": "step_sxp-math-5008b4ccc4ac_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 a/b=c/d 错写成 ac=bd。",
+      "why": "交叉相乘时把分子、分母配错。",
+      "fix": "记住左分子乘右分母，右分子乘左分母，即 ad=bc。",
+      "id": "mistake_sxp-math-5008b4ccc4ac_01"
+    },
+    {
+      "wrong": "看到 a/b=c/d 就直接写 (a+b)/d=(c+d)/b。",
+      "why": "合比时分母没有各保持原分母。",
+      "fix": "两边分别加1：a/b+1=c/d+1，所以 (a+b)/b=(c+d)/d。",
+      "id": "mistake_sxp-math-5008b4ccc4ac_02"
+    },
+    {
+      "wrong": "分母和为0时仍用等比性质。",
+      "why": "合并后的分母为0，分式无意义。",
+      "fix": "先算 b+d+…是否非0；若为0，停止使用等比性质。",
+      "id": "mistake_sxp-math-5008b4ccc4ac_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题型是求未知量、求比值，还是证明比值相等。",
+    "方法：交叉相乘用于求量；看到和差用合比；多个同值比用等比。",
+    "关键步：动笔前圈出分母与分母和，确认非0后再按对应位置变形。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 3/5=x/20，求 x。",
+      "answer": "x=12",
+      "steps": [
+        "由基本性质得 3×20=5x。",
+        "整理得 60=5x，即 5x=60。",
+        "两边同除以5，得 x=12。"
+      ],
+      "check": "代回交叉积：3×20=60，5×12=60，两边相等；分母5和20均不为0。",
+      "variants": [
+        "变式1：已知 4/7=y/21，求 y。（y=12）",
+        "变式2：已知 2/9=z/36，求 z。（z=8）"
+      ],
+      "id": "example_sxp-math-5008b4ccc4ac_01"
+    },
+    {
+      "question": "已知 a/b=5/3，求 (a+b)/b 和 (a-b)/b。",
+      "answer": "(a+b)/b=8/3，(a-b)/b=2/3",
+      "steps": [
+        "由 a/b=5/3 且 b不为0，可在两边同加1：a/b+1=5/3+1。",
+        "通分得 (a+b)/b=8/3。",
+        "在两边同减1：a/b-1=5/3-1，通分得 (a-b)/b=2/3。"
+      ],
+      "check": "取代表值 a=5、b=3 核对：(5+3)/3=8/3，(5-3)/3=2/3；符合合比性质。",
+      "variants": [
+        "变式1：已知 a/b=7/4，求 (a+b)/b。（11/4）",
+        "变式2：已知 a/b=7/4，求 (a-b)/b。（3/4）"
+      ],
+      "id": "example_sxp-math-5008b4ccc4ac_02"
+    },
+    {
+      "question": "已知 a/2=b/3=c/5，且 a+b+c=30，求 a、b、c。",
+      "answer": "a=6，b=9，c=15",
+      "steps": [
+        "设 a/2=b/3=c/5=k。",
+        "分母和 2+3+5=10，不为0，由等比性质得 k=(a+b+c)/(2+3+5)=30/10。",
+        "整理得 10k=30，两边同除以10，得 k=3。",
+        "代回得 a=2×3=6，b=3×3=9，c=5×3=15。"
+      ],
+      "check": "核对：6/2=9/3=15/5=3；6+9+15=30；分母和10不为0。",
+      "variants": [
+        "变式1：已知 x/3=y/4=z/5，且 x+y+z=36，求 x、y、z。（x=9，y=12，z=15）",
+        "变式2：已知 m/1=n/2=p/7，且 m+n+p=40，求 m、n、p。（m=4，n=8，p=28）"
+      ],
+      "id": "example_sxp-math-5008b4ccc4ac_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<图形的相似>、<九年级上册数学目录>",
+  "id": "sxp-math-5008b4ccc4ac",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第4章 相似三角形 · 4.1 比例线段",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 22:25:18",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先把 a:b=c:d 写成 a/b=c/d，并标出分母不为0。",
+    "能在题目情境中运用：基本性质：a/b=c/d 等价于 ad=bc，可用于求未知量。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 3/5=x/20，求 x。",
+    "response_levels": {
+      "gap": "出现典型错误：把 a/b=c/d 错写成 ac=bd。（原因：交叉相乘时把分子、分母配错。）",
+      "partial": "能复述部分结论（如：先把 a:b=c:d 写成 a/b=c/d，并标出分母不为0。），但步骤不完整或缺少依据与检查。",
+      "full": "x=12；并能说明依据：由基本性质得 3×20=5x。；检查：代回交叉积：3×20=60，5×12=60，两边相等；分母5和20均不为0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5008b4ccc4ac_01",
+        "pattern": "把 a/b=c/d 错写成 ac=bd。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 a/b=c/d 错写成 ac=bd。",
+        "next_move": "记住左分子乘右分母，右分子乘左分母，即 ad=bc。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5008b4ccc4ac_02",
+        "pattern": "看到 a/b=c/d 就直接写 (a+b)/d=(c+d)/b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 a/b=c/d 就直接写 (a+b)/d=(c+d)/b。",
+        "next_move": "两边分别加1：a/b+1=c/d+1，所以 (a+b)/b=(c+d)/d。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5008b4ccc4ac_03",
+        "pattern": "分母和为0时仍用等比性质。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：分母和为0时仍用等比性质。",
+        "next_move": "先算 b+d+…是否非0；若为0，停止使用等比性质。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

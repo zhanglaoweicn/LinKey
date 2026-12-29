@@ -1,0 +1,203 @@
+{
+  "title": "由三点确定二次函数的一般式：设式、代入、解方程组",
+  "definition": "已知三个不共线且横坐标互异的点时，设二次函数为 y=ax²+bx+c(a≠0)，代入三点解出 a、b、c，就确定了表达式。",
+  "key_points": [
+    "先设一般式 y=ax²+bx+c，并注明 a≠0。",
+    "把三个点的横、纵坐标成对代入，得到三个一次方程。",
+    "消元时先合并同类项、移项，再把未知数系数化为1。",
+    "解出后检查 a≠0，并回代三点验证纵坐标。",
+    "三点共线时只会得到一次式，不能称为二次函数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "判断条件",
+      "detail": "先确认三点不同、横坐标互异且不共线；若三点共线，最后算出的二次项系数会变成0，只能得到一次式。",
+      "visual": "flow",
+      "id": "step_sxp-math-5019673aafb5_01"
+    },
+    {
+      "step": "设一般式",
+      "detail": "设所求函数为 y=ax²+bx+c(a≠0)。把 a、b、c 看作待定系数，解题目标就是求出这三个数。",
+      "visual": "formula",
+      "id": "step_sxp-math-5019673aafb5_02"
+    },
+    {
+      "step": "逐点代入",
+      "detail": "把每个点的横坐标代入 x、纵坐标代入 y，得到 ax₁²+bx₁+c=y₁ 这样的三个一次方程。",
+      "visual": "table",
+      "id": "step_sxp-math-5019673aafb5_03"
+    },
+    {
+      "step": "整理方程",
+      "detail": "把三个方程按 a、b、c 的顺序排列，先去括号、移项、合并同类项，再准备消元。",
+      "visual": "flow",
+      "id": "step_sxp-math-5019673aafb5_04"
+    },
+    {
+      "step": "解系数",
+      "detail": "用加减消元或代入消元求 a、b、c；每次先合并、再移项，最后把未知数系数化为1。",
+      "visual": "formula",
+      "id": "step_sxp-math-5019673aafb5_05"
+    },
+    {
+      "step": "写式验算",
+      "detail": "把求得的 a、b、c 写回一般式，检查 a≠0，再把三点横坐标代入，核对纵坐标是否一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-5019673aafb5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "设成 y=ax²+c，漏掉一次项 bx。",
+      "why": "一般式有三个待定系数，漏掉一次项会少一个未知数。",
+      "fix": "先统一设 y=ax²+bx+c(a≠0)，再逐点代入。",
+      "id": "mistake_sxp-math-5019673aafb5_01"
+    },
+    {
+      "wrong": "代入点(2,7)时写成 2a²+2b+c=7。",
+      "why": "横坐标是 x，应计算 ax²，不是把系数 a 平方。",
+      "fix": "按 y=a·x²+b·x+c，先算 x²，再乘 a。",
+      "id": "mistake_sxp-math-5019673aafb5_02"
+    },
+    {
+      "wrong": "三点共线时仍硬求二次函数表达式。",
+      "why": "共线三点对应的是一次关系，解出的 a 会等于0。",
+      "fix": "先看三点位置，若解得 a=0，说明不能确定二次函数。",
+      "id": "mistake_sxp-math-5019673aafb5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确认三点是否可能落在同一条抛物线上，再选择一般式设定。",
+    "方法：设 y=ax²+bx+c，把三个点逐一代入，建立关于 a、b、c 的方程组。",
+    "关键步：先用相邻两式相减消去 c，再代入求剩余系数；最后回代验算。"
+  ],
+  "example_problems": [
+    {
+      "question": "求经过(-1,4)、(1,2)、(3,8)三点的二次函数表达式。",
+      "answer": "y=x²-x+2",
+      "steps": [
+        "设 y=ax²+bx+c(a≠0)。代入三点，得 a-b+c=4，a+b+c=2，9a+3b+c=8。",
+        "第二式减第一式，得 2b=-2；化系数得 b=-1。",
+        "第三式减第二式，得 8a+2b=6；代入 b=-1 后为 8a-2=6，移项得 8a=8，化系数得 a=1。",
+        "把 a=1、b=-1 代入第二式，得 1-1+c=2，合并同类项得 c=2。",
+        "写回一般式：y=x²-x+2。"
+      ],
+      "check": "验算：x=-1 时 y=4；x=1 时 y=2；x=3 时 y=8，且 a=1≠0，符合二次函数。",
+      "variants": [
+        "求过(0,-3)、(1,-4)、(3,0)的二次函数表达式。（y=x²-2x-3）",
+        "求过(-2,0)、(0,4)、(2,0)的二次函数表达式。（y=-x²+4）"
+      ],
+      "id": "example_sxp-math-5019673aafb5_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据二次函数、义务教育教科书·数学九年级上册·第二十二章 二次函数",
+  "id": "sxp-math-5019673aafb5",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第27章 二次函数 · 27.3 确定二次函数的表达式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:03:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十二章 二次函数",
+        "section_id": "pep_math_9a:2.1",
+        "section_title": "第二十二章 二次函数",
+        "pages": [
+          34,
+          64
+        ],
+        "score": 2.336,
+        "quote": "（４）狔＝１２狓２－４狓＋３．ቂ我们知道，由两点（两点的连线不与坐标轴平行）的坐标可以确定一次函数，即可以求出这个一次函数的解析式．对于二次函数，探究下面的问题：（１）由几个点的坐标可以确定二次函数？这几个点应满足什么条件？（２）如果一个二次函数的图象经过（－１，１０），（１，４），（２，７）三（p.46）分析：（１）确定一次函数，即写出这个一次函数的解析式狔＝犽狓＋犫，需求出犽，犫的值．用待定系数法，由两点（两点的连线不与坐标轴平行）的坐标，列出关于犽，犫的二元一次方程组就可以求出犽，犫的值．类似地，确定二次函…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先设一般式 y=ax²+bx+c，并注明 a≠0。",
+    "能在题目情境中运用：把三个点的横、纵坐标成对代入，得到三个一次方程。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求经过(-1,4)、(1,2)、(3,8)三点的二次函数表达式。",
+    "response_levels": {
+      "gap": "出现典型错误：设成 y=ax²+c，漏掉一次项 bx。（原因：一般式有三个待定系数，漏掉一次项会少一个未知数。）",
+      "partial": "能复述部分结论（如：先设一般式 y=ax²+bx+c，并注明 a≠0。），但步骤不完整或缺少依据与检查。",
+      "full": "y=x²-x+2；并能说明依据：设 y=ax²+bx+c(a≠0)。代入三点，得 a-b+c=4，a+b+c=2，9a+3b+c=8。；检查：验算：x=-1 时 y=4；x=1 时 y=2；x=3 时 y=8，且 a=1≠0，符合二次函数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5019673aafb5_01",
+        "pattern": "设成 y=ax²+c，漏掉一次项 bx。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：设成 y=ax²+c，漏掉一次项 bx。",
+        "next_move": "先统一设 y=ax²+bx+c(a≠0)，再逐点代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5019673aafb5_02",
+        "pattern": "代入点(2,7)时写成 2a²+2b+c=7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：代入点(2,7)时写成 2a²+2b+c=7。",
+        "next_move": "按 y=a·x²+b·x+c，先算 x²，再乘 a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5019673aafb5_03",
+        "pattern": "三点共线时仍硬求二次函数表达式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：三点共线时仍硬求二次函数表达式。",
+        "next_move": "先看三点位置，若解得 a=0，说明不能确定二次函数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:2.1",
+      "page": 34,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十二章 二次函数",
+      "section_title": "第二十二章 二次函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.336,
+      "review": "mapped"
+    }
+  ]
+}

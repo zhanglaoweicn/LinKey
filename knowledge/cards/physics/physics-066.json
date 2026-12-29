@@ -1,0 +1,209 @@
+{
+  "title": "电能 电功：用W=UIt与单位换算量度电能消耗",
+  "definition": "电能是电荷在电场中移动时具有的能量，电流做功的过程就是电能转化为其他形式能的过程；电功W=UIt是消耗电能的量度，单位换算1 kW·h=3.6×10^6 J。",
+  "key_points": [
+    "电流做功伴随能量转化，用电器消耗电能即电流做功，W=UIt适用于所有用电器。",
+    "计算前先统一国际单位：电压用V、电流用A、时间用s，所得电功单位才是J。",
+    "1 kW·h=1000 W×3600 s=3.6×10^6 J，电能表读数常用kW·h，计算时换算成J。",
+    "纯电阻用电器可结合欧姆定律代换W=I^2Rt或W=U^2t/R，非纯电阻只能用W=UIt。",
+    "电能表转数法：消耗电能=转数/每kW·h转数（kW·h），再换算成J。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境与概念",
+      "detail": "展示手电筒发光、电热水壶加热等情境，引导学生说出“电流通过用电器时，电能转化成了光能、内能等”，从而建立电流做功与能量转化的联系。",
+      "visual": "illustration",
+      "id": "step_physics-066_01"
+    },
+    {
+      "step": "建立公式",
+      "detail": "在电路中明确电压U、电流I和通电时间t，定义电功W=UIt：电压是每单位电荷做功，电流是单位时间电荷量，乘积即总功。",
+      "visual": "formula",
+      "id": "step_physics-066_02"
+    },
+    {
+      "step": "单位换算",
+      "detail": "用数轴或表格呈现单位换算：1 kW·h=1000 W×3600 s=3.6×10^6 J；强调计算时先换成V、A、s，结果才是J。",
+      "visual": "number-line",
+      "id": "step_physics-066_03"
+    },
+    {
+      "step": "电路求电功",
+      "detail": "给出简单串、并联电路图，标出各用电器两端电压和电流，练习分别用W=UIt求各用电器消耗电能，注意同一电路中U、I、t的对应关系。",
+      "visual": "circuit",
+      "id": "step_physics-066_04"
+    },
+    {
+      "step": "电能表转数法",
+      "detail": "展示电能表表盘参数（如3000 r/(kW·h)），用“转数/每千瓦时转数”求消耗电能，再换算为J；提醒读数单位常为kW·h。",
+      "visual": "table",
+      "id": "step_physics-066_05"
+    },
+    {
+      "step": "图像读电能",
+      "detail": "给出消耗电能W随通电时间t变化的图像，图像为过原点直线；读图比较相同时间内消耗电能多少，知道倾斜程度反映消耗电能快慢（本课不展开功率计算）。",
+      "visual": "motion-graph",
+      "id": "step_physics-066_06"
+    },
+    {
+      "step": "方法梳理",
+      "detail": "用“单位—公式—图像”三栏梳理：先辨已知量，再统一单位，最后选W=UIt或转数比例；留一道错例让学生说明错因。",
+      "visual": "tree",
+      "id": "step_physics-066_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把kW·h当作电功率单位，写成“电功率=0.5 kW·h”。",
+      "why": "混淆电能（能量）与电功率（快慢）的单位，未区分W与P。",
+      "fix": "记住kW·h是电能单位，kW才是电功率单位；先问物理量再写单位。",
+      "id": "mistake_physics-066_01"
+    },
+    {
+      "wrong": "算W=UIt时把4 min直接代入，得W=220×2.5×4=2200 J。",
+      "why": "时间未换算成秒，单位不统一导致结果错误。",
+      "fix": "先写t=4 min=240 s，再代入W=UIt。",
+      "id": "mistake_physics-066_02"
+    },
+    {
+      "wrong": "看到电热器就写W=U^2t/R，遇到电动机也直接套用。",
+      "why": "误认为W=U^2t/R对一切用电器成立，忽略纯电阻条件。",
+      "fix": "只有纯电阻用电器才能结合欧姆定律代换，非纯电阻只能用W=UIt。",
+      "id": "mistake_physics-066_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目给的是电压、电流、时间，还是电能表转数或W-t图像信息。",
+    "方法：电压、电流、时间齐全时用W=UIt；给转数时用“转数/每千瓦时转数”求电能。",
+    "关键步：把所有量换成V、A、s或J再代入，最后按1 kW·h=3.6×10^6 J换算。"
+  ],
+  "example_problems": [
+    {
+      "question": "某电热饮水机接在220 V电路中，通过的电流为2.5 A，工作4 min。取g=10 N/kg（本题不涉及重力），求它消耗的电能是多少焦，合多少千瓦时。",
+      "answer": "1.32×10^5 J，约0.0367 kW·h",
+      "steps": [
+        "t=4 min=240 s；",
+        "W=UIt=220 V×2.5 A×240 s=1.32×10^5 J；",
+        "1.32×10^5 J÷3.6×10^6 J/(kW·h)≈0.0367 kW·h。"
+      ],
+      "check": "量纲：V·A·s=J；1.32×10^5 J约为0.037 kW·h，数量级合理。",
+      "variants": "若同一饮水机电压220 V、电流1.25 A、工作8 min，消耗电能多少焦？合多少千瓦时？（1.32×10^5 J，约0.0367 kW·h）",
+      "id": "example_physics-066_01"
+    },
+    {
+      "question": "某电能表标有“3000 r/(kW·h)”，只让一个用电器单独工作，转盘转了150 r。取g=10 N/kg（本题不涉及重力），求该用电器消耗的电能是多少焦。",
+      "answer": "1.8×10^5 J（0.05 kW·h）",
+      "steps": [
+        "每转消耗电能=1/3000 kW·h；",
+        "150转消耗=150/3000 kW·h=0.05 kW·h；",
+        "0.05 kW·h=0.05×3.6×10^6 J=1.8×10^5 J。"
+      ],
+      "check": "0.05 kW·h即1/20 kW·h，乘以3.6×10^6 J/(kW·h)得1.8×10^5 J；转数比例与单位一致。",
+      "variants": "若电能表标有“2400 r/(kW·h)”，转盘转120 r，消耗电能多少焦？（0.05 kW·h=1.8×10^5 J）",
+      "id": "example_physics-066_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "circuit",
+    "formula",
+    "table",
+    "number-line",
+    "illustration",
+    "tree"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准“能量”主题、人教版九年级全一册第十八章《电功率》目录",
+  "id": "physics-066",
+  "subject": "physics",
+  "grade": "九年级上",
+  "chapter": "电功率",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电流做功伴随能量转化，用电器消耗电能即电流做功，W=UIt适用于所有用电器。",
+    "能在题目情境中运用：计算前先统一国际单位：电压用V、电流用A、时间用s，所得电功单位才是J。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某电热饮水机接在220 V电路中，通过的电流为2.5 A，工作4 min。取g=10 N/kg（本题不涉及重力），求它消耗的电能是多少焦，合多少千瓦时。",
+    "response_levels": {
+      "gap": "出现典型错误：把kW·h当作电功率单位，写成“电功率=0.5 kW·h”。（原因：混淆电能（能量）与电功率（快慢）的单位，未区分W与P。）",
+      "partial": "能复述部分结论（如：电流做功伴随能量转化，用电器消耗电能即电流做功，W=UIt适用于所有用电器。），但步骤不完整或缺少依据与检查。",
+      "full": "1.32×10^5 J，约0.0367 kW·h；并能说明依据：t=4 min=240 s；；检查：量纲：V·A·s=J；1.32×10^5 J约为0.037 kW·h，数量级合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-066_01",
+        "pattern": "把kW·h当作电功率单位，写成“电功率=0.5 kW·h”。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把kW·h当作电功率单位，写成“电功率=0.5 kW·h”。",
+        "next_move": "记住kW·h是电能单位，kW才是电功率单位；先问物理量再写单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-066_02",
+        "pattern": "算W=UIt时把4 min直接代入，得W=220×2.5×4=2200 J。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算W=UIt时把4 min直接代入，得W=220×2.5×4=2200 J。",
+        "next_move": "先写t=4 min=240 s，再代入W=UIt。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-066_03",
+        "pattern": "看到电热器就写W=U^2t/R，遇到电动机也直接套用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到电热器就写W=U^2t/R，遇到电动机也直接套用。",
+        "next_move": "只有纯电阻用电器才能结合欧姆定律代换，非纯电阻只能用W=UIt。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.1",
+      "page": 94,
+      "quote": "电能转化为其他形式的能的过程也可以说是电流做功的过程，有多少电能发生了转化就说电流做了多少功，即电功（electric work）是多少。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.305
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.4",
+      "page": 106,
+      "quote": "1 kW · h = 3.6×106 J。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.435
+    }
+  ]
+}

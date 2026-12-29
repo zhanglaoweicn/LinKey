@@ -1,0 +1,197 @@
+{
+  "title": "圆周角定理及其推论：定弧、定角、定向推理",
+  "definition": "圆周角是顶点在圆上、两边都与圆相交的角；同弧或等弧所对的圆周角等于该弧度数的一半，因此同弧圆周角相等，直径所对圆周角为90°。",
+  "key_points": [
+    "先定所对弧：找角两边除顶点外的交点。",
+    "圆周角=½×所对弧度数；优弧用360°−劣弧度数。",
+    "同弧或等弧所对圆周角相等。",
+    "直径对90°，90°圆周角对直径。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认圆周角",
+      "detail": "看三个条件：顶点在圆上，两边都是弦；标出顶点C和另两个交点A、B，写作∠ACB。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e7c9232cc60c_01"
+    },
+    {
+      "step": "锁定所对弧",
+      "detail": "∠ACB对着不含C的弧AB。若该弧是劣弧，度数等于对应劣圆心角；若是优弧，用360°减劣弧度数。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e7c9232cc60c_02"
+    },
+    {
+      "step": "建立角度公式",
+      "detail": "用m∠ACB=½m(所对弧AB)表示关系。同弧或等弧度数相同，所以对应的圆周角相等。",
+      "visual": "formula",
+      "id": "step_sxp-math-e7c9232cc60c_03"
+    },
+    {
+      "step": "推出常用结论",
+      "detail": "若AB是直径，所对弧为180°，圆周角是90°；反过来，90°圆周角所对弦是直径。",
+      "visual": "formula",
+      "id": "step_sxp-math-e7c9232cc60c_04"
+    },
+    {
+      "step": "处理弦两侧",
+      "detail": "C、D在弦AB两侧时，它们所对弧合起来是整圆；对应圆周角之和为180°，也可分别按弧度数求。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e7c9232cc60c_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "读图定弧→判劣弧或优弧→套½弧度数→结合直径、三角形内角和或互补关系求值，最后验算。",
+      "visual": "flow",
+      "id": "step_sxp-math-e7c9232cc60c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到∠AOB=124°就直接写圆周角等于124°。",
+      "why": "把圆心角与圆周角混为一谈，忽略圆周角只取所对弧度数的一半。",
+      "fix": "先判断圆周角所对的是哪条弧，再写圆周角=½×所对弧度数。",
+      "id": "mistake_sxp-math-e7c9232cc60c_01"
+    },
+    {
+      "wrong": "C在小弧AB上时仍用½∠AOB表示∠ACB。",
+      "why": "此时不含C的弧AB是优弧，不能直接等同于常规劣圆心角。",
+      "fix": "若所对为优弧，写成½(360°−m∠AOB)后再计算。",
+      "id": "mistake_sxp-math-e7c9232cc60c_02"
+    },
+    {
+      "wrong": "遇到90°圆周角，只判断它是直角，不继续看所对弦。",
+      "why": "遗漏了圆周角定理的推论，不能推出所对弦为直径。",
+      "fix": "90°圆周角所对弧为180°，据此判断所对弦是直径。",
+      "id": "mistake_sxp-math-e7c9232cc60c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看角的顶点是否在圆上，再找角两边与圆的另两个交点。",
+    "方法：把圆周角转化为所对弧问题，判断这条弧是劣弧还是优弧。",
+    "关键步：用弧度数的一半表示圆周角；优弧要先由整圆度数减去对应劣弧，再结合三角形内角和或互补关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "在⊙O中，劣弧AB所对的圆心角∠AOB=124°，点C在优弧AB上。求∠ACB。",
+      "answer": "62°",
+      "steps": [
+        "∠ACB的顶点C在优弧AB上，所以它所对的是不含C的劣弧AB。",
+        "劣弧AB的度数等于其圆心角∠AOB的度数，即124°。",
+        "由圆周角定理，∠ACB=½×124°=62°。"
+      ],
+      "check": "2×62°=124°，与劣弧AB的度数一致；角度单位为度，结果小于90°合理。",
+      "variants": [
+        "若劣弧AB所对圆心角为96°，C仍在优弧AB上，则∠ACB=（48°）。"
+      ],
+      "id": "example_sxp-math-e7c9232cc60c_01"
+    },
+    {
+      "question": "AB是⊙O的直径，点C在⊙O上，∠ABC=28°。求∠BAC。",
+      "answer": "62°",
+      "steps": [
+        "AB为直径，它所对的圆周角∠ACB是直角，所以∠ACB=90°。",
+        "在△ABC中，三角形内角和为180°。",
+        "∠BAC=180°−∠ACB−∠ABC=180°−90°−28°=62°。"
+      ],
+      "check": "90°+28°+62°=180°，符合三角形内角和；∠ACB为直径所对圆周角，条件吻合。",
+      "variants": [
+        "若AB为直径，∠BAC=37°，则∠ABC=（53°）。"
+      ],
+      "id": "example_sxp-math-e7c9232cc60c_02"
+    },
+    {
+      "question": "A、B、C、D都在⊙O上，C、D分别位于弦AB的两侧，∠ACB=48°。求∠ADB。",
+      "answer": "132°",
+      "steps": [
+        "∠ACB所对的弧AB度数为2×48°=96°，这条弧不含C。",
+        "点D在弦AB另一侧，所以∠ADB所对的是另一条弧AB。",
+        "另一条弧AB度数为360°−96°=264°。",
+        "∠ADB=½×264°=132°。"
+      ],
+      "check": "2×132°=264°，且96°+264°=360°；两侧圆周角48°+132°=180°，验算通过。",
+      "variants": [
+        "若C、D在弦AB两侧，∠ACB=65°，则∠ADB=（115°）。"
+      ],
+      "id": "example_sxp-math-e7c9232cc60c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准圆的有关性质条目、九年级上册第3章圆目录",
+  "id": "sxp-math-e7c9232cc60c",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.4 圆周角",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:51:12",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 00:51",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定所对弧：找角两边除顶点外的交点。",
+    "能在题目情境中运用：圆周角=½×所对弧度数；优弧用360°−劣弧度数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在⊙O中，劣弧AB所对的圆心角∠AOB=124°，点C在优弧AB上。求∠ACB。",
+    "response_levels": {
+      "gap": "出现典型错误：看到∠AOB=124°就直接写圆周角等于124°。（原因：把圆心角与圆周角混为一谈，忽略圆周角只取所对弧度数的一半。）",
+      "partial": "能复述部分结论（如：先定所对弧：找角两边除顶点外的交点。），但步骤不完整或缺少依据与检查。",
+      "full": "62°；并能说明依据：∠ACB的顶点C在优弧AB上，所以它所对的是不含C的劣弧AB。；检查：2×62°=124°，与劣弧AB的度数一致；角度单位为度，结果小于90°合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e7c9232cc60c_01",
+        "pattern": "看到∠AOB=124°就直接写圆周角等于124°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到∠AOB=124°就直接写圆周角等于124°。",
+        "next_move": "先判断圆周角所对的是哪条弧，再写圆周角=½×所对弧度数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e7c9232cc60c_02",
+        "pattern": "C在小弧AB上时仍用½∠AOB表示∠ACB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：C在小弧AB上时仍用½∠AOB表示∠ACB。",
+        "next_move": "若所对为优弧，写成½(360°−m∠AOB)后再计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e7c9232cc60c_03",
+        "pattern": "遇到90°圆周角，只判断它是直角，不继续看所对弦。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：遇到90°圆周角，只判断它是直角，不继续看所对弦。",
+        "next_move": "90°圆周角所对弧为180°，据此判断所对弦是直径。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

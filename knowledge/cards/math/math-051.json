@@ -1,0 +1,231 @@
+{
+  "title": "二次根式的加减：先化简，再合并同类二次根式",
+  "definition": "二次根式加减时，先把每项化成最简二次根式，再把被开方数相同的项按系数相加减，不同类项不能合并。",
+  "key_points": [
+    "化简是前提：每项先化为最简二次根式，再观察被开方数。",
+    "只有被开方数相同的二次根式才是同类项，可以合并系数。",
+    "合并时系数相加减，根号部分保持不变，如3√2+2√2=5√2。",
+    "括号前是负号时，去括号后括号内各项都要变号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别结构",
+      "detail": "把式子看成若干二次根式的代数和，先分清各项的位置与符号。",
+      "visual": "formula",
+      "id": "step_math-051_01"
+    },
+    {
+      "step": "化为最简",
+      "detail": "把√18、√8等含平方因数的根式化为3√2、2√2，使根号内不再含平方因数。",
+      "visual": "formula",
+      "id": "step_math-051_02"
+    },
+    {
+      "step": "寻找同类项",
+      "detail": "只看根号内的被开方数是否相同；√3与√2不是同类项，不能直接合并。",
+      "visual": "formula",
+      "id": "step_math-051_03"
+    },
+    {
+      "step": "合并系数",
+      "detail": "同类项把根号外的系数相加减，根号部分照写；不同类项保留原样。",
+      "visual": "formula",
+      "id": "step_math-051_04"
+    },
+    {
+      "step": "处理括号",
+      "detail": "括号前为负号时，括号内每一项都变号，再按化简、找同类项、合并的顺序进行。",
+      "visual": "formula",
+      "id": "step_math-051_05"
+    },
+    {
+      "step": "检查结果",
+      "detail": "确认每项已最简、同类项已合并，且没有把不同类根式强行合并。",
+      "visual": "formula",
+      "id": "step_math-051_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "√8+√18=√26",
+      "why": "误以为根号内的数可以直接相加。",
+      "fix": "先化简为2√2+3√2，再合并同类项得5√2。",
+      "id": "mistake_math-051_01"
+    },
+    {
+      "wrong": "3√2−√2=2",
+      "why": "合并系数后把根号部分丢掉了。",
+      "fix": "系数3−1=2，根号部分保留，结果为2√2。",
+      "id": "mistake_math-051_02"
+    },
+    {
+      "wrong": "√12−√3=√9=3",
+      "why": "把不同类二次根式当成同类项，还错误地对根号内作减法。",
+      "fix": "先化简√12=2√3，再算2√3−√3=√3。",
+      "id": "mistake_math-051_03"
+    }
+  ],
+  "hints_ladder": [
+    "先观察每个根号内的被开方数，有没有平方因数可以开出来？",
+    "把每一项化成最简二次根式后，再比较根号内的数是否相同。",
+    "对根号内相同的项，只把根号外的系数相加减，根号部分保持不变。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：√18+√8−√2",
+      "answer": "4√2",
+      "steps": [
+        "√18=√(9×2)=3√2",
+        "√8=√(4×2)=2√2",
+        "原式=3√2+2√2−√2",
+        "合并同类项：(3+2−1)√2=4√2"
+      ],
+      "check": "√2≈1.414，4√2≈5.657；原式≈4.243+2.828−1.414=5.657，吻合。",
+      "variants": [
+        "计算：√12+√27−√3（4√3）",
+        "计算：√50−√32+√18（4√2）"
+      ],
+      "id": "example_math-051_01"
+    },
+    {
+      "question": "计算：(√48−√27)+(√12−√3)",
+      "answer": "2√3",
+      "steps": [
+        "√48=√(16×3)=4√3，√27=√(9×3)=3√3",
+        "√12=√(4×3)=2√3，√3已最简",
+        "原式=(4√3−3√3)+(2√3−√3)",
+        "合并得(1√3)+(1√3)=2√3"
+      ],
+      "check": "原式≈(6.928−5.196)+(3.464−1.732)=1.732+1.732=3.464≈2√3。",
+      "variants": [
+        "计算：(√75−√12)−(√48−√3)（0）",
+        "计算：√32+(√8−√50)（√2）"
+      ],
+      "id": "example_math-051_02"
+    },
+    {
+      "question": "计算：2√12−3√(1/3)",
+      "answer": "3√3",
+      "steps": [
+        "2√12=2×2√3=4√3",
+        "3√(1/3)=3×(√3/3)=√3",
+        "原式=4√3−√3",
+        "合并同类项：(4−1)√3=3√3"
+      ],
+      "check": "2√12≈6.928，3√(1/3)≈1.732，差≈5.196≈3√3。",
+      "variants": [
+        "计算：3√8−2√(1/2)（5√2）",
+        "计算：√(1/2)+√18−√32（−√2/2）"
+      ],
+      "id": "example_math-051_03"
+    }
+  ],
+  "visual_needs": [
+    "formula"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）数与代数领域二次根式相关内容、人教版八年级下册第十六章二次根式目录",
+  "id": "math-051",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "二次根式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:19",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：化简是前提：每项先化为最简二次根式，再观察被开方数。",
+    "能在题目情境中运用：只有被开方数相同的二次根式才是同类项，可以合并系数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：√18+√8−√2",
+    "response_levels": {
+      "gap": "出现典型错误：√8+√18=√26（原因：误以为根号内的数可以直接相加。）",
+      "partial": "能复述部分结论（如：化简是前提：每项先化为最简二次根式，再观察被开方数。），但步骤不完整或缺少依据与检查。",
+      "full": "4√2；并能说明依据：√18=√(9×2)=3√2；检查：√2≈1.414，4√2≈5.657；原式≈4.243+2.828−1.414=5.657，吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-051_01",
+        "pattern": "√8+√18=√26",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√8+√18=√26",
+        "next_move": "先化简为2√2+3√2，再合并同类项得5√2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-051_02",
+        "pattern": "3√2−√2=2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：3√2−√2=2",
+        "next_move": "系数3−1=2，根号部分保留，结果为2√2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-051_03",
+        "pattern": "√12−√3=√9=3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√12−√3=√9=3",
+        "next_move": "先化简√12=2√3，再算2√3−√3=√3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:1.3",
+      "page": 18,
+      "quote": "二次根式的加减法与整式的加减法类似，只要将根式化为最简二次根式后，去括号与合并被开方数相同的二次根式就可以了。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.338
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:1.3",
+      "page": 18,
+      "quote": "二次根式的加减法与整式的加减法类似，只要将根式化为最简二次根式后，去括号与合并被开方数相同的二次根式就可以了。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.323
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:1.3",
+      "page": 18,
+      "quote": "二次根式的加减法与整式的加减法类似，只要将根式化为最简二次根式后，去括号与合并被开方数相同的二次根式就可以了。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.381
+    }
+  ]
+}

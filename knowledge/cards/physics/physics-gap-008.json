@@ -1,0 +1,190 @@
+{
+  "id": "physics-gap-008",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "热力学定律",
+  "title": "热力学第一定律与气体状态变化综合",
+  "definition": "用 ΔU=W+Q 追踪气体内能变化，并结合理想气体内能只由温度决定、p-V 图像面积表示功来分析等温、等容、等压、绝热过程。",
+  "key_points": [
+    "外界对气体做功 W>0，气体对外做功 W<0；吸热 Q>0，放热 Q<0。",
+    "理想气体内能只与温度有关：温度升高 ΔU>0，温度不变 ΔU=0。",
+    "等温过程 ΔU=0，Q=−W；等容过程 W=0，ΔU=Q；绝热过程 Q=0，ΔU=W。",
+    "p-V 图线下面积表示气体对外做功的大小，注意膨胀/压缩的符号。"
+  ],
+  "prerequisites": [
+    "physics-s111",
+    "sxp-physics-03b3c2a5a5b1"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_physics-gap-008_01",
+      "step": "定过程与不变量",
+      "detail": "判断是等温、等容、等压还是绝热，标出 T、V、p 中哪个不变或怎么变。",
+      "visual": "flow"
+    },
+    {
+      "id": "step_physics-gap-008_02",
+      "step": "判温度与内能",
+      "detail": "由理想气体状态方程或题意判断温度升降，从而确定 ΔU 的正负。",
+      "visual": "formula"
+    },
+    {
+      "id": "step_physics-gap-008_03",
+      "step": "判做功与吸放热",
+      "detail": "看体积变化确定 W 正负；再由 ΔU=W+Q 反推 Q 的正负。",
+      "visual": "plot"
+    },
+    {
+      "id": "step_physics-gap-008_04",
+      "step": "用图像检验",
+      "detail": "在 p-V 图上比较过程方向与线下面积，检查 W、Q、ΔU 的符号是否自洽。",
+      "visual": "plot"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_physics-gap-008_01",
+      "wrong": "等温过程误认为内能也变化。",
+      "why": "把温度不变与内能不变割裂，忽略理想气体内能只由温度决定。",
+      "fix": "等温过程 ΔU=0，由 Q=−W 判断吸放热。"
+    },
+    {
+      "id": "mistake_physics-gap-008_02",
+      "wrong": "气体膨胀时把 W 取正值。",
+      "why": "热力学第一定律的符号约定用反。",
+      "fix": "外界对气体做功为正：膨胀 W<0，压缩 W>0。"
+    }
+  ],
+  "hints_ladder": [
+    "先看温度变不变，确定 ΔU。",
+    "再看体积变大还是变小，确定 W 的正负。",
+    "最后用 ΔU=W+Q 反推吸热还是放热。"
+  ],
+  "example_problems": [
+    {
+      "id": "example_physics-gap-008_01",
+      "question": "一定质量理想气体在等温过程中体积由 2 L 膨胀到 4 L，气体对外做功 300 J。求气体内能变化和吸放热情况。",
+      "answer": "ΔU=0；气体吸热 Q=300 J。",
+      "steps": [
+        "理想气体等温过程 T 不变，所以内能变化 ΔU=0。",
+        "气体膨胀对外做功 W=−300 J（外界对气体做功为负）。",
+        "由 ΔU=W+Q 得 0=−300+Q，Q=+300 J，即气体从外界吸热 300 J。"
+      ],
+      "check": "等温膨胀：吸热全部用于对外做功，内能不变；符号与 Q=−W 一致。",
+      "variants": [
+        "若气体在绝热容器中膨胀对外做功 200 J，内能如何变化？（ΔU=−200 J，温度降低）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中物理选择性必修第三册“热力学定律”；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能正确使用 ΔU=W+Q 的符号约定",
+    "能判断等温、等容、等压、绝热过程的 W、Q、ΔU 正负",
+    "能结合 p-V 图像分析气体做功与内能变化"
+  ],
+  "diagnostic": {
+    "prompt": "一定质量理想气体在等温过程中体积由 2 L 膨胀到 4 L，气体对外做功 300 J。求气体内能变化和吸放热情况。",
+    "response_levels": {
+      "gap": "出现典型错误：等温过程误认为内能也变化。（原因：把温度不变与内能不变割裂，忽略理想气体内能只由温度决定。）",
+      "partial": "能复述部分结论（如：外界对气体做功 W>0，气体对外做功 W<0；吸热 Q>0，放热 Q<0。），但步骤不完整或缺少依据与检查。",
+      "full": "ΔU=0；气体吸热 Q=300 J。；并能说明依据：理想气体等温过程 T 不变，所以内能变化 ΔU=0。；检查：等温膨胀：吸热全部用于对外做功，内能不变；符号与 Q=−W 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-gap-008_01",
+        "pattern": "等温过程误认为内能也变化。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：等温过程误认为内能也变化。",
+        "next_move": "等温过程 ΔU=0，由 Q=−W 判断吸放热。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-gap-008_02",
+        "pattern": "气体膨胀时把 W 取正值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：气体膨胀时把 W 取正值。",
+        "next_move": "外界对气体做功为正：膨胀 W<0，压缩 W>0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-s111",
+      "strength": "hard",
+      "reason": "必须先掌握热力学第一定律 ΔU=W+Q 及符号约定。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "必须先掌握热力学第一定律 ΔU=W+Q 及符号约定。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "sxp-physics-03b3c2a5a5b1",
+      "strength": "soft",
+      "reason": "分析气体状态变化时需要理想气体状态方程判断温度、压强、体积关系。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "分析气体状态变化时需要理想气体状态方程判断温度、压强、体积关系。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "热力学第一定律",
+    "气体状态变化",
+    "理想气体",
+    "p-V图像",
+    "等温",
+    "等容",
+    "绝热",
+    "内能",
+    "做功吸热"
+  ]
+}

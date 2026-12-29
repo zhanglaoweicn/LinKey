@@ -1,0 +1,253 @@
+{
+  "title": "根据晶体结构模型辨识粒子分布：先看连接，再定统计单元",
+  "definition": "根据模型中的边界、连接和重复方式，辨认晶体中作为结构单元的粒子是原子还是分子，并用均摊或连接数核对分布。",
+  "key_points": [
+    "连续共价网络中没有独立小分子，基本粒子按原子统计。",
+    "有限、边界清楚、组成固定且单元间主要为分子间作用的，按分子统计。",
+    "分子晶体格点常对应整个分子；共价晶体格点多为原子。",
+    "分摊先看位置：顶点、棱、面、体内的占有份额不同。",
+    "形状不闭合不否定分子，关键看独立性和相互作用类型。"
+  ],
+  "prerequisites": [
+    "sxp-chemistry-fcbb17172bd0",
+    "sxp-chemistry-ff95210a85bb",
+    "sxp-chemistry-1776792be5a2"
+  ],
+  "teaching_steps": [
+    {
+      "step": "明确统计对象",
+      "detail": "先区分模型对象：是完整分子、共价网络片段，还是带分摊位置的晶胞。把要统计的“一个单元”圈清，再决定用分子计数还是原子计数。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-628c9635a2a4_01"
+    },
+    {
+      "step": "观察共价连接",
+      "detail": "看共价键是否连续延伸。若原子以共价键向空间连成网，找不到边界清楚的独立小单元，基本粒子按原子看，如SiO₂网状结构。",
+      "visual": "crystal-3d",
+      "id": "step_sxp-chemistry-628c9635a2a4_02"
+    },
+    {
+      "step": "辨识独立分子",
+      "detail": "若某单元有限、边界清楚、组成固定，且与其他单元间主要为分子间作用，就按分子统计；分子不要求闭合，线形O=C=O也可。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-628c9635a2a4_03"
+    },
+    {
+      "step": "对应模型位置",
+      "detail": "把判断落到模型位置：分子晶体中格点可放整个CO₂、I₂；共价晶体中连续网上的Si、O等原子才是统计对象，不能切出“SiO₂分子”。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-chemistry-628c9635a2a4_04"
+    },
+    {
+      "step": "进行均摊计数",
+      "detail": "按位置分摊：顶点记1/8、棱上记1/4、面上记1/2、体内记1。先说明统计的是分子还是原子，再代入公式，避免把份额加到错误对象上。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-chemistry-628c9635a2a4_05"
+    },
+    {
+      "step": "用关系核对",
+      "detail": "用化学关系核对：共价网可列连接数等式，如n(Si—O键)=4x、n(O)=2x；分子晶体用每分子原子数核对C、O总数。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-628c9635a2a4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到O=C=O是直线形，就认为它不是独立分子，要把C、O分别当作晶格粒子。",
+      "why": "分子可由原子用共价键连接成有限单元，直线形不影响独立性；闭合环不是判据。",
+      "fix": "按“有限、边界清楚、组成固定、单元间主要为分子间作用”判定。",
+      "id": "mistake_sxp-chemistry-628c9635a2a4_01"
+    },
+    {
+      "wrong": "在SiO₂网状模型中圈出一小块，直接叫它一个SiO₂分子。",
+      "why": "共价晶体中Si—O键连续延伸，小圈只是结构片段，不表示独立分子。",
+      "fix": "改用连接数：每个Si连4个O，每个O连2个Si，得到原子数比。",
+      "id": "mistake_sxp-chemistry-628c9635a2a4_02"
+    },
+    {
+      "wrong": "均摊时把顶点分子和面心分子的份额都按1算。",
+      "why": "顶点、面心粒子被多个晶胞共用，若全算会放大晶胞内粒子数。",
+      "fix": "先判位置，再用顶点1/8、面心1/2等份额计算。",
+      "id": "mistake_sxp-chemistry-628c9635a2a4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出模型中最小的、可独立辨认的结构单元，不要先被外形像不像分子带偏。",
+    "方法：看有限单元的边界和组成是否清楚、单元之间是否主要为分子间作用；是否闭合不是必要条件。",
+    "关键步：先固定统计对象，再选择计数路径；分子用均摊数分子，共价网用连接数反推原子个数比。"
+  ],
+  "example_problems": [
+    {
+      "question": "某共价晶体模型可看作Si原子通过O原子桥连形成空间网状结构。每个Si连接4个O，每个O同时连接2个Si。若取x个Si，求Si与O的数目比，并判断基本粒子类型。",
+      "answer": "n(Si):n(O)=1:2；该晶体由Si、O原子构成，基本粒子按原子看。",
+      "steps": [
+        "设Si原子数为x。",
+        "从Si端数Si—O连接：n(Si—O键)=4x。",
+        "每个O桥连2个Si，所以O原子数为4x÷2=2x。",
+        "因此n(Si):n(O)=x:2x=1:2；结构连续延伸，不把SiO₂看作独立小分子。"
+      ],
+      "check": "连接数核对：4x=2×2x；比值无单位，所得计量关系为SiO₂，与按Si端、O端双向计数一致。",
+      "variants": [
+        "若某网状结构中每个X连3个Y、每个Y连2个X，则X:Y为多少？（答案：2:3）"
+      ],
+      "id": "example_sxp-chemistry-628c9635a2a4_01"
+    },
+    {
+      "question": "一个分子晶体晶胞的模型中，分子位于8个顶点和6个面心；每个结构单元是线形O=C=O。求一个晶胞中CO₂分子数、C和O的原子总数，并判断基本粒子。",
+      "answer": "一个晶胞含4个CO₂分子；含4个C原子和8个O原子；基本粒子为CO₂分子。",
+      "steps": [
+        "顶点分子贡献：8×1/8=1个。",
+        "面心分子贡献：6×1/2=3个。",
+        "合计：1+3=4个CO₂分子。",
+        "每个CO₂含1个C和2个O，所以C原子数为4×1=4，O原子数为4×2=8。",
+        "O=C=O虽为线形，但边界清楚、组成固定，分子之间主要为分子间作用，因此按分子统计。"
+      ],
+      "check": "个数核对：4个CO₂中C:O=4:8=1:2，与CO₂组成一致；分子数为整数，顶点和面心的均摊份额使用正确。",
+      "variants": [
+        "若同类分子位于8个顶点和体心，一个晶胞含几个分子？（答案：2个）",
+        "若同类分子位于6个面心和体心，一个晶胞含几个分子？（答案：4个）"
+      ],
+      "id": "example_sxp-chemistry-628c9635a2a4_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "crystal-3d",
+    "cell-diagram"
+  ],
+  "source": "自写讲义；依据<物质结构与性质>、<高中化学选择性必修2《物质结构与性质》第三章 晶体结构与性质目录>",
+  "id": "sxp-chemistry-628c9635a2a4",
+  "subject": "chemistry",
+  "grade": "选择性必修2物质结构与性质",
+  "chapter": "第三章 晶体结构与性质 · 3.3 共价晶体和分子晶体",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 18:28:13",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-17 18:28",
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：连续共价网络中没有独立小分子，基本粒子按原子统计。",
+    "能在题目情境中运用：有限、边界清楚、组成固定且单元间主要为分子间作用的，按分子统计。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某共价晶体模型可看作Si原子通过O原子桥连形成空间网状结构。每个Si连接4个O，每个O同时连接2个Si。若取x个Si，求Si与O的数目比，并判断基本粒子类型。",
+    "response_levels": {
+      "gap": "出现典型错误：看到O=C=O是直线形，就认为它不是独立分子，要把C、O分别当作晶格粒子。（原因：分子可由原子用共价键连接成有限单元，直线形不影响独立性；闭合环不是判据。）",
+      "partial": "能复述部分结论（如：连续共价网络中没有独立小分子，基本粒子按原子统计。），但步骤不完整或缺少依据与检查。",
+      "full": "n(Si):n(O)=1:2；该晶体由Si、O原子构成，基本粒子按原子看。；并能说明依据：设Si原子数为x。；检查：连接数核对：4x=2×2x；比值无单位，所得计量关系为SiO₂，与按Si端、O端双向计数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-628c9635a2a4_01",
+        "pattern": "看到O=C=O是直线形，就认为它不是独立分子，要把C、O分别当作晶格粒子。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到O=C=O是直线形，就认为它不是独立分子，要把C、O分别当作晶格粒子。",
+        "next_move": "按“有限、边界清楚、组成固定、单元间主要为分子间作用”判定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-628c9635a2a4_02",
+        "pattern": "在SiO₂网状模型中圈出一小块，直接叫它一个SiO₂分子。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在SiO₂网状模型中圈出一小块，直接叫它一个SiO₂分子。",
+        "next_move": "改用连接数：每个Si连4个O，每个O连2个Si，得到原子数比。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-628c9635a2a4_03",
+        "pattern": "均摊时把顶点分子和面心分子的份额都按1算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：均摊时把顶点分子和面心分子的份额都按1算。",
+        "next_move": "先判位置，再用顶点1/8、面心1/2等份额计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "sxp-chemistry-fcbb17172bd0",
+      "strength": "hard",
+      "reason": "AI复核：分子晶体基础是辨识结构单元前提。",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "分子晶体基础是辨识结构单元前提。"
+        }
+      ]
+    },
+    {
+      "id": "sxp-chemistry-ff95210a85bb",
+      "strength": "hard",
+      "reason": "AI复核：分子间作用与氢键是分子晶体基础。",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "分子间作用与氢键是分子晶体基础。"
+        }
+      ]
+    },
+    {
+      "id": "sxp-chemistry-1776792be5a2",
+      "strength": "hard",
+      "reason": "AI复核：分子间作用力是分子晶体辨识基础。",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "分子间作用力是分子晶体辨识基础。"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb2",
+      "section_id": "pep_chem_xb2:3.2",
+      "page": 82,
+      "book_title": "普通高中教科书·化学选择性必修第二册",
+      "chapter_title": "第三章 晶体结构与性质",
+      "section_title": "第二节 分子晶体与共价晶体",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.249,
+      "review": "mapped"
+    }
+  ]
+}

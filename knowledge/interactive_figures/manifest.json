@@ -1,0 +1,643 @@
+{
+  "version": 1,
+  "source": "Teachable Figures v0.3.0",
+  "source_url": "https://github.com/ywEdAi/teachable-figures",
+  "attribution": "Teachable Figures by ywEdAi",
+  "licenses": {
+    "code": "MIT",
+    "content": "CC BY 4.0",
+    "third_party": "Anatomy (MIT, Ryan), iso-figure (MIT, Tolga Cohce), HRA meshes (CC BY 4.0)"
+  },
+  "figures": [
+    {
+      "id": "gear-ratio",
+      "title": "齿轮传动比：多加一个齿轮，输出会变慢吗？",
+      "subject": "physics",
+      "grade": "初中-高中",
+      "description": "通过预测、转动曲柄和加入惰轮，区分输出转数大小与旋转方向，纠正“多一个齿轮就一定更慢”的误解。",
+      "file": "gear-ratio.html",
+      "card_ids": [],
+      "keywords": [
+        "齿轮",
+        "传动比",
+        "惰轮",
+        "机械传动",
+        "轮轴"
+      ],
+      "model": "ideal_external_gear",
+      "controls": [
+        "预测",
+        "转动曲柄",
+        "加入惰轮",
+        "重置"
+      ],
+      "checks": [
+        {
+          "kind": "ratio",
+          "driver_teeth": 12,
+          "driven_teeth": 24,
+          "expected": 0.5
+        },
+        {
+          "kind": "direction",
+          "driver_teeth": 12,
+          "driven_teeth": 24,
+          "idler": false,
+          "expected": -1
+        },
+        {
+          "kind": "direction",
+          "driver_teeth": 12,
+          "driven_teeth": 24,
+          "idler": true,
+          "expected": 1
+        }
+      ],
+      "license": "MIT (code) / CC BY 4.0 (content) — Teachable Figures by ywEdAi",
+      "objectives": [
+        "分清输出转多少（传动比）与朝哪转（方向）",
+        "说出惰轮为什么只改方向、不改传动比"
+      ],
+      "misconceptions": [
+        "多一个齿轮输出一定变慢",
+        "惰轮会改变传动比"
+      ],
+      "textbook_refs": [
+        "物理·简单机械与机械传动（跨学段探究）"
+      ],
+      "readouts": [
+        "输出转数",
+        "转动方向",
+        "主动轮与输出轮齿数"
+      ],
+      "source_url": "https://github.com/ywEdAi/teachable-figures",
+      "attribution": "Teachable Figures by ywEdAi"
+    },
+    {
+      "id": "geometry-slices",
+      "title": "圆锥截面：切高一半，截面积也减半吗？",
+      "subject": "math",
+      "grade": "初中-高中",
+      "description": "旋转立体圆锥并调整平行截面高度，比较半径线性变化与面积平方变化，理解相似比和截面面积。",
+      "file": "geometry-slices.html",
+      "card_ids": [
+        "math-s031",
+        "math-j3-c06-kp01"
+      ],
+      "keywords": [
+        "圆锥",
+        "截面",
+        "立体图形",
+        "旋转体",
+        "展开与折叠",
+        "相似"
+      ],
+      "model": "cone_parallel_section",
+      "controls": [
+        "旋转视角",
+        "调整截面高度",
+        "预测",
+        "重置"
+      ],
+      "checks": [
+        {
+          "kind": "section_radius_ratio",
+          "height_ratio": 0.5,
+          "expected": 0.5
+        },
+        {
+          "kind": "section_area_ratio",
+          "height_ratio": 0.5,
+          "expected": 0.25
+        }
+      ],
+      "license": "MIT (code) / CC BY 4.0 (content) — Teachable Figures by ywEdAi",
+      "objectives": [
+        "观察截面高度变化时半径与面积的不同变化",
+        "用相似比解释半径线性、面积平方"
+      ],
+      "misconceptions": [
+        "切高一半，面积也减半",
+        "截面半径与面积按同一比例变化"
+      ],
+      "textbook_refs": [
+        "数学·立体图形、相似与截面"
+      ],
+      "readouts": [
+        "截面高度比",
+        "截面半径比",
+        "截面面积比"
+      ],
+      "source_url": "https://github.com/ywEdAi/teachable-figures",
+      "attribution": "Teachable Figures by ywEdAi"
+    },
+    {
+      "id": "seasons",
+      "title": "四季成因：离太阳更近，才是夏天吗？",
+      "subject": "geography",
+      "grade": "初中-高中",
+      "description": "拖动日期和纬度，观察正午太阳高度、日照时长与日照量；旋转三维轨道，理解地轴倾斜而非日地距离造成四季。",
+      "file": "seasons.html",
+      "card_ids": [
+        "sxp-geography-90b9e404764a",
+        "sxp-geography-1dd4955c03c4",
+        "sxp-geography-725392a99bf8",
+        "sxp-geography-f429de49ae55"
+      ],
+      "keywords": [
+        "地球公转",
+        "四季",
+        "黄赤交角",
+        "太阳直射点",
+        "昼夜长短",
+        "正午太阳高度"
+      ],
+      "model": "earth_season_insolation",
+      "controls": [
+        "日期",
+        "纬度",
+        "地轴倾角",
+        "三维轨道视角"
+      ],
+      "checks": [
+        {
+          "kind": "obliquity_zero_removes_season",
+          "expected": true
+        },
+        {
+          "kind": "subsolar_latitude_range",
+          "expected": 23.44
+        }
+      ],
+      "license": "MIT (code) / CC BY 4.0 (content) — Teachable Figures by ywEdAi",
+      "objectives": [
+        "改变日期和纬度，观察太阳高度与日照量变化",
+        "用黄赤交角解释四季成因，而不是日地距离"
+      ],
+      "misconceptions": [
+        "离太阳近就是夏天",
+        "四季由地球公转轨道椭圆造成"
+      ],
+      "textbook_refs": [
+        "地理·地球运动与四季"
+      ],
+      "readouts": [
+        "正午太阳高度",
+        "日照时长",
+        "太阳直射点纬度"
+      ],
+      "source_url": "https://github.com/ywEdAi/teachable-figures",
+      "attribution": "Teachable Figures by ywEdAi"
+    },
+    {
+      "id": "dynamic-equilibrium",
+      "title": "动态平衡：颜色不再变化时，反应停了吗？",
+      "subject": "chemistry",
+      "grade": "高中",
+      "description": "观察密封烧瓶中 N₂O₄ 与 NO₂ 的转化，理解正逆反应速率相等但反应并未停止，并用同位素标记与浓度变化解释勒夏特列原理。",
+      "file": "dynamic-equilibrium.html",
+      "card_ids": [
+        "chemistry-s028",
+        "chemistry-s017",
+        "chemistry-s030"
+      ],
+      "keywords": [
+        "化学平衡",
+        "动态平衡",
+        "平衡移动",
+        "正逆反应速率",
+        "勒夏特列"
+      ],
+      "model": "reversible_reaction_equilibrium",
+      "controls": [
+        "温度",
+        "体积/压强",
+        "同位素标记",
+        "时间推进"
+      ],
+      "checks": [
+        {
+          "kind": "equilibrium_rates_equal",
+          "expected": true
+        },
+        {
+          "kind": "equilibrium_forward_reverse_nonzero",
+          "expected": true
+        }
+      ],
+      "license": "MIT (code) / CC BY 4.0 (content) — Teachable Figures by ywEdAi",
+      "objectives": [
+        "观察温度/压强改变后正逆速率与浓度如何变化",
+        "理解平衡时正逆反应仍在进行且速率相等"
+      ],
+      "misconceptions": [
+        "颜色不变说明反应停止",
+        "平衡移动是反应完全停止或不可逆"
+      ],
+      "textbook_refs": [
+        "化学·化学平衡与勒夏特列原理"
+      ],
+      "readouts": [
+        "正/逆反应速率",
+        "NO₂ 与 N₂O₄ 浓度",
+        "体系颜色"
+      ],
+      "source_url": "https://github.com/ywEdAi/teachable-figures",
+      "attribution": "Teachable Figures by ywEdAi"
+    },
+    {
+      "id": "natural-selection",
+      "title": "自然选择：树皮变黑后，一只浅色蛾会怎样？",
+      "subject": "biology",
+      "grade": "初中-高中",
+      "description": "扮演捕食的鸟，改变树皮颜色与种群规模，观察桦尺蛾黑色型比例跨代变化，理解变异、选择与适应。",
+      "file": "natural-selection.html",
+      "card_ids": [
+        "biology-s034"
+      ],
+      "keywords": [
+        "自然选择",
+        "适应",
+        "进化",
+        "桦尺蛾",
+        "种群",
+        "变异"
+      ],
+      "model": "natural_selection_frequency",
+      "controls": [
+        "树皮颜色",
+        "种群数量",
+        "捕食",
+        "跨代推进"
+      ],
+      "checks": [
+        {
+          "kind": "selection_requires_variation",
+          "expected": true
+        },
+        {
+          "kind": "dark_bark_favors_dark_moth",
+          "expected": true
+        }
+      ],
+      "license": "MIT (code) / CC BY 4.0 (content) — Teachable Figures by ywEdAi",
+      "objectives": [
+        "改变树皮颜色与种群规模，观察黑色型比例跨代变化",
+        "区分个体适应与种群频率变化"
+      ],
+      "misconceptions": [
+        "生物为了适应环境而主动改变",
+        "个体在环境中会朝有利方向变异"
+      ],
+      "textbook_refs": [
+        "生物·遗传变异与自然选择"
+      ],
+      "readouts": [
+        "黑色型比例",
+        "种群中浅色/黑色个体数",
+        "世代数"
+      ],
+      "source_url": "https://github.com/ywEdAi/teachable-figures",
+      "attribution": "Teachable Figures by ywEdAi"
+    },
+    {
+      "id": "ohm-circuit",
+      "kind": "experiment",
+      "title": "欧姆定律与串并联电路：电阻怎样分电流、分电压？",
+      "subject": "physics",
+      "grade": "初中",
+      "description": "拖动电源电压、电阻 R1/R2，切换串联和并联，观察总电阻、干路电流、各电阻电压电流与电荷流速同步变化，理解 I = U/R。",
+      "file": "ohm-circuit.html",
+      "card_ids": [],
+      "keywords": [
+        "欧姆定律",
+        "串联",
+        "并联",
+        "电流",
+        "电压",
+        "电阻",
+        "电路"
+      ],
+      "model": "ideal_ohmic_series_parallel",
+      "controls": [
+        "串联/并联切换",
+        "电源电压 U",
+        "电阻 R1",
+        "电阻 R2"
+      ],
+      "objectives": [
+        "用 I = U/R 解释串联、并联电路中电流和电压的分配",
+        "区分串联电流处处相等与并联各支路电压相等"
+      ],
+      "misconceptions": [
+        "电阻越大电流越大",
+        "并联总电阻等于两电阻之和",
+        "串联各电阻电压相等"
+      ],
+      "textbook_refs": [
+        "初中物理·欧姆定律与串并联电路"
+      ],
+      "readouts": [
+        "总电阻",
+        "干路电流",
+        "各电阻电压",
+        "各电阻电流"
+      ],
+      "license": "MIT — LinkTutor 原创",
+      "source_url": "",
+      "attribution": "LinkTutor 原创"
+    },
+    {
+      "id": "lens-imaging",
+      "kind": "experiment",
+      "title": "凸透镜成像：物距变化，像怎么变？",
+      "subject": "physics",
+      "grade": "初中",
+      "description": "拖动物距、改变焦距，观察三条特殊光线、像距和像的大小/正倒/虚实怎样变化，验证 1/f = 1/u + 1/v。",
+      "file": "lens-imaging.html",
+      "card_ids": [],
+      "keywords": [
+        "凸透镜",
+        "凸透镜成像",
+        "物距",
+        "像距",
+        "焦距",
+        "实像",
+        "虚像",
+        "光学"
+      ],
+      "model": "thin_lens_imaging",
+      "controls": [
+        "焦距 f",
+        "物距 u",
+        "物体高度 h",
+        "物距预设"
+      ],
+      "objectives": [
+        "根据物距与焦距的关系判断像的正倒、大小和虚实",
+        "理解实像与虚像的区别及 1/f = 1/u + 1/v"
+      ],
+      "misconceptions": [
+        "物距越大像一定越大",
+        "虚像能用光屏承接",
+        "u = f 时成极大的实像"
+      ],
+      "textbook_refs": [
+        "初中物理·透镜及其应用·凸透镜成像规律"
+      ],
+      "readouts": [
+        "像距 v",
+        "放大率",
+        "像高",
+        "像的性质"
+      ],
+      "license": "MIT — LinkTutor 原创",
+      "source_url": "",
+      "attribution": "LinkTutor 原创"
+    },
+    {
+      "id": "buoyancy",
+      "kind": "experiment",
+      "title": "浮力与阿基米德原理：为什么木块浮、铁块沉？",
+      "subject": "physics",
+      "grade": "初中",
+      "description": "改变物体密度、液体密度和体积，观察物体漂浮、悬浮或下沉；比较重力 G 与浮力 F浮，理解 F浮 = ρ液 g V排。",
+      "file": "buoyancy.html",
+      "card_ids": [],
+      "keywords": [
+        "浮力",
+        "阿基米德原理",
+        "漂浮",
+        "悬浮",
+        "下沉",
+        "排开液体体积",
+        "密度"
+      ],
+      "model": "archimedes_buoyancy",
+      "controls": [
+        "物体密度 ρ物",
+        "液体密度 ρ液",
+        "物体体积 V",
+        "材质/液体预设"
+      ],
+      "objectives": [
+        "用密度关系判断物体漂浮、悬浮或下沉",
+        "用阿基米德原理计算浮力和排开液体体积"
+      ],
+      "misconceptions": [
+        "物体越重浮力越大",
+        "漂浮是因为浮力大于重力",
+        "浸没后浮力随深度增大"
+      ],
+      "textbook_refs": [
+        "初中物理·浮力·阿基米德原理·物体的浮沉条件"
+      ],
+      "readouts": [
+        "重力 G",
+        "浮力 F浮",
+        "排开液体体积",
+        "浸入比例",
+        "杯底支持力",
+        "浮沉状态"
+      ],
+      "license": "MIT — LinkTutor 原创",
+      "source_url": "",
+      "attribution": "LinkTutor 原创"
+    },
+    {
+      "id": "quadratic-graph",
+      "kind": "experiment",
+      "title": "二次函数 y = ax² + bx + c：参数怎样改变图像？",
+      "subject": "math",
+      "grade": "初中-高中",
+      "description": "拖动 a、b、c，观察抛物线开口、对称轴、顶点、判别式与交点怎样变化，并能记录曲线作前后对比。",
+      "file": "quadratic-graph.html",
+      "card_ids": [],
+      "keywords": [
+        "二次函数",
+        "抛物线",
+        "开口",
+        "对称轴",
+        "顶点",
+        "判别式",
+        "函数图像"
+      ],
+      "model": "quadratic_parameters",
+      "controls": [
+        "二次项系数 a",
+        "一次项系数 b",
+        "常数项 c",
+        "记录对比曲线"
+      ],
+      "objectives": [
+        "说出 a、b、c 对抛物线开口、对称轴、顶点和交点的影响",
+        "用顶点坐标公式和判别式解释图像特征"
+      ],
+      "misconceptions": [
+        "b 单独决定对称轴",
+        "c 决定对称轴位置",
+        "a = 0 时仍是二次函数"
+      ],
+      "textbook_refs": [
+        "初中数学·二次函数图像与性质",
+        "高中数学·一元二次函数"
+      ],
+      "readouts": [
+        "开口方向",
+        "对称轴",
+        "顶点",
+        "与 y 轴交点",
+        "判别式",
+        "与 x 轴交点"
+      ],
+      "license": "MIT — LinkTutor 原创",
+      "source_url": "",
+      "attribution": "LinkTutor 原创"
+    },
+    {
+      "id": "lever-balance",
+      "kind": "experiment",
+      "title": "杠杆平衡：为什么力小也能撬动大物体？",
+      "subject": "physics",
+      "grade": "初中",
+      "description": "改变两边钩码重力和到支点的距离，观察力矩 M = F·L 怎样决定杠杆是否平衡，找到 F1·L1 = F2·L2 的规律。",
+      "file": "lever-balance.html",
+      "card_ids": [],
+      "keywords": [
+        "杠杆",
+        "杠杆平衡",
+        "力臂",
+        "力矩",
+        "支点",
+        "钩码",
+        "简单机械"
+      ],
+      "model": "lever_equilibrium",
+      "controls": [
+        "左侧钩码 G1",
+        "左侧力臂 L1",
+        "右侧钩码 G2",
+        "右侧力臂 L2"
+      ],
+      "objectives": [
+        "用 F1·L1 = F2·L2 判断杠杆是否平衡",
+        "区分力臂与支点到作用点的距离，理解力臂对力矩的影响"
+      ],
+      "misconceptions": [
+        "力越大越容易平衡",
+        "力臂就是支点到力的作用点的距离",
+        "杠杆平衡时两边重力一定相等"
+      ],
+      "textbook_refs": [
+        "初中物理·简单机械·杠杆及其平衡条件"
+      ],
+      "readouts": [
+        "左力矩 M1",
+        "右力矩 M2",
+        "力矩比较",
+        "杠杆状态"
+      ],
+      "license": "MIT — LinkTutor 原创",
+      "source_url": "",
+      "attribution": "LinkTutor 原创"
+    },
+    {
+      "id": "acid-base-ph",
+      "kind": "experiment",
+      "title": "酸碱中和与 pH：滴加 NaOH 时发生了什么？",
+      "subject": "chemistry",
+      "grade": "初中-高中",
+      "description": "向 25 mL 盐酸中逐滴加入 NaOH，观察溶液颜色、pH 读数和 pH 曲线一起变化，理解恰好中和与 pH 突跃。",
+      "file": "acid-base-ph.html",
+      "card_ids": [],
+      "keywords": [
+        "酸碱中和",
+        "中和反应",
+        "pH",
+        "滴定",
+        "盐酸",
+        "氢氧化钠",
+        "指示剂",
+        "溶液酸碱性"
+      ],
+      "model": "strong_acid_strong_base_titration",
+      "controls": [
+        "盐酸浓度 c酸",
+        "NaOH 浓度 c碱",
+        "滴加 NaOH 体积 V碱",
+        "滴加预设"
+      ],
+      "objectives": [
+        "用 n(H⁺)=n(OH⁻) 判断恰好中和",
+        "读懂 pH 曲线在恰好中和附近的突跃，区分酸过量与碱过量"
+      ],
+      "misconceptions": [
+        "恰好中和时溶液一定呈酸性",
+        "滴加 NaOH 越多 pH 均匀上升",
+        "酚酞变红就表示恰好中和"
+      ],
+      "textbook_refs": [
+        "初中化学·酸和碱·中和反应",
+        "高中化学·水的电离·酸碱中和滴定"
+      ],
+      "readouts": [
+        "滴加 NaOH 体积",
+        "溶液 pH",
+        "剩余 H⁺",
+        "过量 OH⁻",
+        "溶液酸碱性",
+        "中和状态"
+      ],
+      "license": "MIT — LinkTutor 原创",
+      "source_url": "",
+      "attribution": "LinkTutor 原创"
+    },
+    {
+      "id": "photosynthesis",
+      "kind": "experiment",
+      "title": "光合作用影响因素：光照和 CO₂ 怎样影响气泡速率？",
+      "subject": "biology",
+      "grade": "初中",
+      "description": "改变光照强度和 CO₂ 浓度，观察水草气泡速率与相对光合速率变化，理解限制因素和控制单一变量。",
+      "file": "photosynthesis.html",
+      "card_ids": [],
+      "keywords": [
+        "光合作用",
+        "光照强度",
+        "二氧化碳",
+        "气泡速率",
+        "限制因素",
+        "控制变量"
+      ],
+      "model": "photosynthesis_limiting_factors",
+      "controls": [
+        "光照强度",
+        "CO₂ 浓度",
+        "条件预设"
+      ],
+      "objectives": [
+        "说出光照和 CO₂ 对光合作用速率的影响",
+        "判断主要限制因素并理解控制单一变量的实验方法"
+      ],
+      "misconceptions": [
+        "光照越强光合速率无限增大",
+        "CO₂ 越多光合速率无限增大",
+        "探究光照影响时可以同时改变 CO₂"
+      ],
+      "textbook_refs": [
+        "初中生物·绿色植物的光合作用·探究影响光合作用的因素"
+      ],
+      "readouts": [
+        "相对光合速率",
+        "气泡速率",
+        "主要限制因素",
+        "光照强度",
+        "CO₂ 浓度"
+      ],
+      "license": "MIT — LinkTutor 原创",
+      "source_url": "",
+      "attribution": "LinkTutor 原创"
+    }
+  ],
+  "kind": "experiment"
+}

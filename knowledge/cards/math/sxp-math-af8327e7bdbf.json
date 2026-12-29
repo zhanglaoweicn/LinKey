@@ -1,0 +1,187 @@
+{
+  "title": "圆柱的侧面积与表面积：展开成长方形再加减底面",
+  "definition": "圆柱侧面积是底面周长与高相乘得到的曲面面积，表面积是侧面积再加上下两个圆形底面的面积。",
+  "key_points": [
+    "侧面沿高剪开可展开成长方形，长是底面周长，宽是圆柱高。",
+    "侧面积公式：S侧=Ch=2πrh，计算时先统一单位。",
+    "表面积公式：S表=S侧+2πr²，有盖无盖要按实际面数取舍。",
+    "已知周长或直径时，先求半径，再代入公式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先看圆柱两个圆形底面和一圈曲面，指出要算哪几个面：侧面积只算曲面，表面积按题意算曲面加底面。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-af8327e7bdbf_01"
+    },
+    {
+      "step": 2,
+      "detail": "把圆柱侧面沿一条高剪开并铺平，得到一个长方形；长方形的长对应底面周长，宽对应圆柱高。",
+      "visual": "flow",
+      "id": "step_sxp-math-af8327e7bdbf_02"
+    },
+    {
+      "step": 3,
+      "detail": "因为长方形面积是长×宽，所以侧面积=底面周长×高。若给半径，用C=2πr；若给直径，用C=πd。",
+      "visual": "formula",
+      "id": "step_sxp-math-af8327e7bdbf_03"
+    },
+    {
+      "step": 4,
+      "detail": "表面积要把需要的外表面相加：有盖圆柱加两个底面积，无盖圆柱只加一个底面积，管道类只算侧面积。",
+      "visual": "labeled",
+      "id": "step_sxp-math-af8327e7bdbf_04"
+    },
+    {
+      "step": 5,
+      "detail": "计算时先写已知量，统一单位，再求半径、周长或底面积，最后代入公式；π取3.14时按题目要求保留。",
+      "visual": "flow",
+      "id": "step_sxp-math-af8327e7bdbf_05"
+    },
+    {
+      "step": 6,
+      "detail": "做完用单位核对：长度乘长度才是面积；再回头看题中的“有盖”“无盖”“贴一圈”等词，确认没有多数或少数。",
+      "visual": "illustration",
+      "id": "step_sxp-math-af8327e7bdbf_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把侧面积算成πr²h。",
+      "why": "把圆面积公式和侧面积公式混在一起，少用了底面周长。",
+      "fix": "先写S侧=Ch，再把C换成2πr或πd。",
+      "id": "mistake_sxp-math-af8327e7bdbf_01"
+    },
+    {
+      "wrong": "求表面积时只算侧面积和一个底面积。",
+      "why": "忽略圆柱有上下两个底面，或无盖条件没读清。",
+      "fix": "画草图标出要算的面，有盖算2个底，无盖算1个底。",
+      "id": "mistake_sxp-math-af8327e7bdbf_02"
+    },
+    {
+      "wrong": "底面半径是3cm、高是10cm，却用3×10×2求周长再乘高。",
+      "why": "把半径当直径，周长公式用错。",
+      "fix": "先判断给的是r还是d：C=2πr或C=πd。",
+      "id": "mistake_sxp-math-af8327e7bdbf_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断要求的是曲面、两个底面，还是实际盒子的外表面。",
+    "方法：把侧面沿高展开，想成长方形；长为底面周长，宽为高。",
+    "关键步：先求半径和底面周长，再按需要加上一个或两个底面积。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个圆柱形冰淇淋盒有盖，底面半径是5厘米，高是12厘米。做这个盒子需要多少平方厘米的包装材料？π取3.14。",
+      "answer": "533.8平方厘米",
+      "steps": [
+        "已知r=5厘米，h=12厘米，π=3.14。",
+        "底面周长C=2×3.14×5=31.4厘米。",
+        "侧面积S侧=31.4×12=376.8平方厘米。",
+        "一个底面积S底=3.14×5²=78.5平方厘米。",
+        "有盖圆柱有两个底面，所以S表=376.8+2×78.5=533.8平方厘米。"
+      ],
+      "check": "单位是平方厘米；两个底面积为157平方厘米，侧面积376.8平方厘米相加得533.8平方厘米，与答案一致。",
+      "variants": [
+        "半径5厘米、高12厘米的无盖圆柱盒需多少平方厘米材料？（455.3平方厘米）",
+        "直径10厘米、高12厘米的有盖圆柱盒需多少平方厘米材料？（533.8平方厘米）"
+      ],
+      "id": "example_sxp-math-af8327e7bdbf_01"
+    },
+    {
+      "question": "一个圆柱形饮料罐底面直径是8厘米，高是15厘米，只在侧面贴一圈商标纸。商标纸面积是多少平方厘米？π取3.14，接缝忽略。",
+      "answer": "376.8平方厘米",
+      "steps": [
+        "已知d=8厘米，h=15厘米，π=3.14。",
+        "底面周长C=3.14×8=25.12厘米。",
+        "只贴侧面，所以商标纸面积就是侧面积。",
+        "S侧=C×h=25.12×15=376.8平方厘米。"
+      ],
+      "check": "用直径求周长为25.12厘米，长度乘长度得到面积单位；25.12×15=376.8，计算正确。",
+      "variants": [
+        "半径4厘米、高15厘米的圆柱侧面贴一圈商标纸，面积是多少？（376.8平方厘米）",
+        "底面周长25.12厘米、高15厘米的圆柱侧面积是多少？（376.8平方厘米）"
+      ],
+      "id": "example_sxp-math-af8327e7bdbf_02"
+    }
+  ],
+  "visual_needs": [
+    "solid-3d",
+    "flow",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何、五年级下册数学目录",
+  "id": "sxp-math-af8327e7bdbf",
+  "subject": "math",
+  "grade": "五年级下",
+  "chapter": "四 冰淇淋盒有多大——圆柱和圆锥 · 圆柱的侧面积与表面积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 10:08:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：侧面沿高剪开可展开成长方形，长是底面周长，宽是圆柱高。",
+    "能在题目情境中运用：侧面积公式：S侧=Ch=2πrh，计算时先统一单位。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个圆柱形冰淇淋盒有盖，底面半径是5厘米，高是12厘米。做这个盒子需要多少平方厘米的包装材料？π取3.14。",
+    "response_levels": {
+      "gap": "出现典型错误：把侧面积算成πr²h。（原因：把圆面积公式和侧面积公式混在一起，少用了底面周长。）",
+      "partial": "能复述部分结论（如：侧面沿高剪开可展开成长方形，长是底面周长，宽是圆柱高。），但步骤不完整或缺少依据与检查。",
+      "full": "533.8平方厘米；并能说明依据：已知r=5厘米，h=12厘米，π=3.14。；检查：单位是平方厘米；两个底面积为157平方厘米，侧面积376.8平方厘米相加得533.8平方厘米，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-af8327e7bdbf_01",
+        "pattern": "把侧面积算成πr²h。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把侧面积算成πr²h。",
+        "next_move": "先写S侧=Ch，再把C换成2πr或πd。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-af8327e7bdbf_02",
+        "pattern": "求表面积时只算侧面积和一个底面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求表面积时只算侧面积和一个底面积。",
+        "next_move": "画草图标出要算的面，有盖算2个底，无盖算1个底。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-af8327e7bdbf_03",
+        "pattern": "底面半径是3cm、高是10cm，却用3×10×2求周长再乘高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：底面半径是3cm、高是10cm，却用3×10×2求周长再乘高。",
+        "next_move": "先判断给的是r还是d：C=2πr或C=πd。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "title": "圆心角、弧、弦、弦心距之间的关系：抓住同组对应量",
+  "definition": "在同圆或等圆中，圆心角、它所对的弧和弦、圆心到这条弦的垂线段即弦心距互相对应，一组对应量相等可推出其余对应量相等。",
+  "key_points": [
+    "先查前提：同圆或等圆；不同半径的圆不能直接使用对应相等结论。",
+    "核心四量是圆心角、弧、弦、弦心距，同组中相等可互相推出。",
+    "正向证明常连半径，构造等腰三角形，再用全等得弦与同类弧相等。",
+    "弦心距是垂线段；作垂直后可用半弦、弦心距、半径组成直角三角形。",
+    "同圆内不超过180°的圆心角越大，所对弦越长；弦越长，弦心距越小。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察同圆中的两条弦",
+      "detail": "在同一圆内画∠AOB和∠COD，令两角相等。让学生盯住端点：角决定弧，弧的两端连成弦，弦再由圆心向它作垂线得到弦心距。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-795c9a1dca07_01"
+    },
+    {
+      "step": "锁定四量对应",
+      "detail": "把圆心角、所对同类弧、所对弦、这条弦的弦心距写成一组。强调所有比较都在同圆或等圆内，跨圆时先补半径条件。",
+      "visual": "labeled",
+      "id": "step_sxp-math-795c9a1dca07_02"
+    },
+    {
+      "step": "证明正向结论",
+      "detail": "连接OA、OB、OC、OD。半径相等且顶角相等，两个等腰三角形全等，得弦相等；再确定同类弧相等。作垂线后，由全等直角三角形得弦心距相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-795c9a1dca07_03"
+    },
+    {
+      "step": "体会逆向推理",
+      "detail": "若两弦相等，半径相同可证圆心角相等；若弦心距相等，结合半径相等，在直角三角形中推出半弦相等，从而得到弦相等，再回到角与弧。",
+      "visual": "flow",
+      "id": "step_sxp-math-795c9a1dca07_04"
+    },
+    {
+      "step": "建立计算模型",
+      "detail": "设半径为R，弦长为l，弦心距为d。向弦作垂线后，半弦l/2、d和R组成直角三角形，所以(l/2)²+d²=R²。",
+      "visual": "formula",
+      "id": "step_sxp-math-795c9a1dca07_05"
+    },
+    {
+      "step": "归纳解题路线",
+      "detail": "解题时按四步走：判同圆或等圆，圈定同组对应量，选择全等或勾股关系，最后写清同类弧和长度单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-795c9a1dca07_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "不同半径的圆中圆心角相等，就直接说弦相等。",
+      "why": "弦长还受半径影响，结论必须限定在同圆或等圆内。",
+      "fix": "先写同圆或等圆；半径不同就分别用半弦、弦心距和半径计算。",
+      "id": "mistake_sxp-math-795c9a1dca07_01"
+    },
+    {
+      "wrong": "把圆心到弦端点的线段当成弦心距。",
+      "why": "弦心距是圆心到弦所在直线的垂线段，端点到圆心的线段只是半径。",
+      "fix": "过圆心作弦的垂线，标垂足，再在直角三角形中找关系。",
+      "id": "mistake_sxp-math-795c9a1dca07_02"
+    },
+    {
+      "wrong": "两条弦相等后，把所有对应的弧都说成相等。",
+      "why": "一条弦对应一条劣弧和一条优弧，不写同类容易混淆。",
+      "fix": "答案中写明所对劣弧或所对优弧，再使用相等关系。",
+      "id": "mistake_sxp-math-795c9a1dca07_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断比较对象是否在同圆或等圆中，再找同一组圆心角、弧、弦和弦心距。",
+    "方法：连接圆心与弦端点；涉及弦心距时，从圆心向弦作垂线构造直角三角形。",
+    "关键步：设半径为R、弦长为l、弦心距为d，先写(l/2)²+d²=R²，再代入已知量。"
+  ],
+  "example_problems": [
+    {
+      "question": "在⊙O中，半径OA=10，弦AB=16，OC⊥AB于C，求弦心距OC。",
+      "answer": "OC=6。",
+      "steps": [
+        "OC垂直弦AB，垂足C把弦平分，所以AC=AB/2=16/2=8。",
+        "在直角三角形OAC中，OA=10，AC=8。",
+        "由勾股关系，OC²=OA²-AC²=10²-8²=100-64=36。",
+        "长度为正，所以OC=6。"
+      ],
+      "check": "把AC=8、OC=6代回：8²+6²=100=10²，长度单位一致，结果合理。",
+      "variants": [
+        "半径13，弦长10，求弦心距。（12）",
+        "半径13，弦心距12，求弦长。（10）"
+      ],
+      "id": "example_sxp-math-795c9a1dca07_01"
+    },
+    {
+      "question": "在⊙O中，半径OA=5，∠AOB=∠COD，弦AB=6，OE⊥AB于E，OF⊥CD于F，且OF=4，求CD和OE。",
+      "answer": "CD=6，OE=4。",
+      "steps": [
+        "∠AOB与∠COD在同圆中且相等，它们所对的弦相等，所以CD=AB=6。",
+        "相等圆心角所对弦的弦心距相等，OE和OF分别为对应弦的弦心距，所以OE=OF=4。"
+      ],
+      "check": "半径核对：弦CD的一半为3，3²+4²=25=5²；AB也满足。长度均为同一单位。",
+      "variants": [
+        "同圆中∠AOB=∠COD，若AB=7，则CD为多少。（7）",
+        "同圆中相等圆心角所对的一条弦的弦心距为3，则另一条对应弦的弦心距为多少。（3）"
+      ],
+      "id": "example_sxp-math-795c9a1dca07_02"
+    },
+    {
+      "question": "在⊙O中，OE⊥AB于E，OF⊥CD于F，OE=OF，且AB=8。求CD，并说明∠AOB与∠COD、所对劣弧AB与劣弧CD的关系。",
+      "answer": "CD=8；∠AOB=∠COD；劣弧AB与劣弧CD相等。",
+      "steps": [
+        "OE和OF都是同圆的弦心距，且OE=OF，所以两条对应弦相等，CD=AB=8。",
+        "同圆中等弦所对的圆心角相等，所以∠AOB=∠COD。",
+        "同圆中等弦所对的同类弧相等，因此劣弧AB与劣弧CD相等。"
+      ],
+      "check": "验算：若半径为R，由(8/2)²+OE²=R²；CD=8时也有(8/2)²+OF²=R²，又OE=OF，关系一致；弧的比较只取劣弧，长度单位一致。",
+      "variants": [
+        "同圆中两条弦的弦心距相等，其中一条弦长12，另一条弦长多少。（12）",
+        "同圆中两弦相等，比较它们所对的劣弧，结论是什么。（相等）"
+      ],
+      "id": "example_sxp-math-795c9a1dca07_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<圆的基本性质>、<九年级下册第二十七章 圆与正多边形>",
+  "id": "sxp-math-795c9a1dca07",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第二十七章 圆与正多边形 · 27.2 圆心角、弧、弦、弦心距之间的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:51:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先查前提：同圆或等圆；不同半径的圆不能直接使用对应相等结论。",
+    "能在题目情境中运用：核心四量是圆心角、弧、弦、弦心距，同组中相等可互相推出。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在⊙O中，半径OA=10，弦AB=16，OC⊥AB于C，求弦心距OC。",
+    "response_levels": {
+      "gap": "出现典型错误：不同半径的圆中圆心角相等，就直接说弦相等。（原因：弦长还受半径影响，结论必须限定在同圆或等圆内。）",
+      "partial": "能复述部分结论（如：先查前提：同圆或等圆；不同半径的圆不能直接使用对应相等结论。），但步骤不完整或缺少依据与检查。",
+      "full": "OC=6。；并能说明依据：OC垂直弦AB，垂足C把弦平分，所以AC=AB/2=16/2=8。；检查：把AC=8、OC=6代回：8²+6²=100=10²，长度单位一致，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-795c9a1dca07_01",
+        "pattern": "不同半径的圆中圆心角相等，就直接说弦相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不同半径的圆中圆心角相等，就直接说弦相等。",
+        "next_move": "先写同圆或等圆；半径不同就分别用半弦、弦心距和半径计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-795c9a1dca07_02",
+        "pattern": "把圆心到弦端点的线段当成弦心距。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆心到弦端点的线段当成弦心距。",
+        "next_move": "过圆心作弦的垂线，标垂足，再在直角三角形中找关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-795c9a1dca07_03",
+        "pattern": "两条弦相等后，把所有对应的弧都说成相等。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：两条弦相等后，把所有对应的弧都说成相等。",
+        "next_move": "答案中写明所对劣弧或所对优弧，再使用相等关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

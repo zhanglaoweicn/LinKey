@@ -1,0 +1,222 @@
+{
+  "title": "强酸强碱混合后的酸碱性：先算过量再定pH",
+  "definition": "强酸与强碱混合时先按物质的量比较H⁺与OH⁻，过量者决定酸碱性，等量中和时25℃呈中性。",
+  "key_points": [
+    "强酸、强碱按完全电离处理，反应实质：H⁺ + OH⁻ = H₂O。",
+    "n(H⁺)=酸浓度×可电离氢数×酸溶液体积。",
+    "n(OH⁻)=碱浓度×氢氧根数×碱溶液体积。",
+    "比较两者大小：酸过量显酸性，碱过量显碱性。",
+    "过量物质的量除以混合后总体积，再求pH。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "抓住反应实质",
+      "detail": "强酸、强碱在水溶液中视为完全电离，先写中和实质：H⁺ + OH⁻ = H₂O。该式说明1 mol H⁺只消耗1 mol OH⁻。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-40a8d7261f3d_01"
+    },
+    {
+      "step": "把浓度换成物质的量",
+      "detail": "把“浓度大小”转成“物质的量多少”：n=cV；一元酸直接乘cV，多元强酸再乘可电离氢数，碱同理乘OH⁻数。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-40a8d7261f3d_02"
+    },
+    {
+      "step": "建立判断流程",
+      "detail": "按“算H⁺的量→算OH⁻的量→相减→看剩余离子→定酸碱性”的流程判断，不能凭感觉跳过计算。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-40a8d7261f3d_03"
+    },
+    {
+      "step": "比较并判断酸碱性",
+      "detail": "若H⁺剩余，混合液显酸性；若OH⁻剩余，显碱性；若两者恰好相等，25℃时pH=7，盐离子不额外改变酸碱性。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-40a8d7261f3d_04"
+    },
+    {
+      "step": "由剩余量求pH",
+      "detail": "酸过量时c(H⁺)=剩余n(H⁺)/V总；碱过量时先求c(OH⁻)，再用K_w=c(H⁺)·c(OH⁻)换算后求pH。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-40a8d7261f3d_05"
+    },
+    {
+      "step": "回查单位与体积",
+      "detail": "回头检查：V总要相加，体积要换成L；原溶液pH不能直接代表总H⁺或OH⁻的量。",
+      "visual": "bars",
+      "id": "step_sxp-chemistry-40a8d7261f3d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "等体积、同浓度的盐酸和Ba(OH)₂溶液混合后一定中性。",
+      "why": "HCl每mol给1 mol H⁺，Ba(OH)₂每mol给2 mol OH⁻，同浓度等体积时OH⁻更多。",
+      "fix": "先按离子个数修正：n(OH⁻)=2cV，再与n(H⁺)=cV比较。",
+      "id": "mistake_sxp-chemistry-40a8d7261f3d_01"
+    },
+    {
+      "wrong": "只要碱的pH比酸的pH大，混合后就显碱性。",
+      "why": "pH反映原溶液离子浓度，不反映总物质的量，体积不同会改变比较结果。",
+      "fix": "统一求n(H⁺)、n(OH⁻)，谁大谁决定混合后酸碱性。",
+      "id": "mistake_sxp-chemistry-40a8d7261f3d_02"
+    },
+    {
+      "wrong": "酸过量后，把剩余的H⁺物质的量直接取负对数当pH。",
+      "why": "pH取决于混合后c(H⁺)，不是取决于H⁺的总物质的量。",
+      "fix": "剩余量除以混合后总体积得c(H⁺)，再算pH。",
+      "id": "mistake_sxp-chemistry-40a8d7261f3d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断中和后哪一方过量，不要从盐名直接猜酸碱性。",
+    "方法：分别求酸提供的H⁺和碱提供的OH⁻的物质的量。",
+    "关键步：多元酸碱要乘离子个数，剩余量还要除以混合后总体积。"
+  ],
+  "example_problems": [
+    {
+      "question": "25℃时，将0.10 mol·L⁻¹盐酸40 mL与0.10 mol·L⁻¹ NaOH溶液30 mL混合，判断酸碱性并求pH。",
+      "answer": "酸过量，混合液显酸性，pH≈1.85。",
+      "steps": [
+        "n(H⁺)=0.10 mol·L⁻¹×0.040 L=4.0×10⁻³ mol。",
+        "n(OH⁻)=0.10 mol·L⁻¹×0.030 L=3.0×10⁻³ mol。",
+        "H⁺ + OH⁻ = H₂O，按1∶1消耗，剩余n(H⁺)=1.0×10⁻³ mol。",
+        "V总=0.040 L+0.030 L=0.070 L，c(H⁺)=1.0×10⁻³/0.070≈1.43×10⁻² mol·L⁻¹。",
+        "pH=-lg(1.43×10⁻²)≈1.85。"
+      ],
+      "check": "核对：消耗OH⁻为3.0×10⁻³ mol，小于初始H⁺；c(H⁺)单位为mol·L⁻¹且数值在0～0.10之间，pH≈1.85符合酸性。",
+      "variants": [
+        "把NaOH体积改为50 mL，其他不变（碱性，pH≈12.05）",
+        "把盐酸体积改为30 mL，其他不变（中性，pH=7.00）"
+      ],
+      "id": "example_sxp-chemistry-40a8d7261f3d_01"
+    },
+    {
+      "question": "25℃时，将0.10 mol·L⁻¹盐酸50 mL与0.10 mol·L⁻¹ Ba(OH)₂溶液30 mL混合，判断酸碱性并求pH。",
+      "answer": "碱过量，混合液显碱性，pH≈12.10。",
+      "steps": [
+        "n(H⁺)=0.10×0.050=5.0×10⁻³ mol。",
+        "n(OH⁻)=2×0.10×0.030=6.0×10⁻³ mol。",
+        "按H⁺ + OH⁻ = H₂O消耗，剩余n(OH⁻)=1.0×10⁻³ mol。",
+        "V总=0.050 L+0.030 L=0.080 L，c(OH⁻)=1.0×10⁻³/0.080=1.25×10⁻² mol·L⁻¹。",
+        "25℃时c(H⁺)=K_w/c(OH⁻)=1.0×10⁻¹⁴/(1.25×10⁻²)=8.0×10⁻¹³ mol·L⁻¹，pH≈12.10。"
+      ],
+      "check": "核对：Ba(OH)₂提供2倍OH⁻，相减后过量量为正；c(H⁺)×c(OH⁻)=1.0×10⁻¹⁴，pH>7与碱性一致。",
+      "variants": [
+        "把Ba(OH)₂溶液体积改为25 mL，其他不变（中性，pH=7.00）",
+        "把Ba(OH)₂换成0.10 mol·L⁻¹ NaOH溶液30 mL，其他不变（酸性，pH≈1.60）"
+      ],
+      "id": "example_sxp-chemistry-40a8d7261f3d_02"
+    },
+    {
+      "question": "25℃时，将0.20 mol·L⁻¹硝酸25 mL与0.10 mol·L⁻¹ NaOH溶液50 mL混合，判断酸碱性并求pH。",
+      "answer": "恰好中和，生成NaNO₃，混合液呈中性，pH=7.00。",
+      "steps": [
+        "n(H⁺)=0.20×0.025=5.0×10⁻³ mol。",
+        "n(OH⁻)=0.10×0.050=5.0×10⁻³ mol。",
+        "两者按H⁺ + OH⁻ = H₂O恰好完全消耗，无过量强酸或强碱。",
+        "NaNO₃来自强酸强碱，盐离子不使溶液额外显酸碱性；25℃时c(H⁺)=c(OH⁻)=1.0×10⁻⁷ mol·L⁻¹，pH=7.00。"
+      ],
+      "check": "核对：0.0050 mol=0.0050 mol；总体积0.075 L只用于盐浓度，不改变中性判断；pH=7.00与25℃中性一致。",
+      "variants": [
+        "把硝酸体积改为20 mL，其他不变（碱性，pH≈12.15）",
+        "把NaOH体积改为40 mL，其他不变（酸性，pH≈1.81）"
+      ],
+      "id": "example_sxp-chemistry-40a8d7261f3d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "formula",
+    "table",
+    "bars"
+  ],
+  "source": "自写讲义；依据水溶液中的离子反应与平衡、选择性必修1化学反应原理第三章目录",
+  "id": "sxp-chemistry-40a8d7261f3d",
+  "subject": "chemistry",
+  "grade": "选择性必修1化学反应原理",
+  "chapter": "第三章 水溶液中的离子反应与平衡 · 3.3 酸碱中和与盐类水解",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 17:57:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：强酸、强碱按完全电离处理，反应实质：H⁺ + OH⁻ = H₂O。",
+    "能在题目情境中运用：n(H⁺)=酸浓度×可电离氢数×酸溶液体积。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "25℃时，将0.10 mol·L⁻¹盐酸40 mL与0.10 mol·L⁻¹ NaOH溶液30 mL混合，判断酸碱性并求pH。",
+    "response_levels": {
+      "gap": "出现典型错误：等体积、同浓度的盐酸和Ba(OH)₂溶液混合后一定中性。（原因：HCl每mol给1 mol H⁺，Ba(OH)₂每mol给2 mol OH⁻，同浓度等体积时OH⁻更多。）",
+      "partial": "能复述部分结论（如：强酸、强碱按完全电离处理，反应实质：H⁺ + OH⁻ = H₂O。），但步骤不完整或缺少依据与检查。",
+      "full": "酸过量，混合液显酸性，pH≈1.85。；并能说明依据：n(H⁺)=0.10 mol·L⁻¹×0.040 L=4.0×10⁻³ mol。；检查：核对：消耗OH⁻为3.0×10⁻³ mol，小于初始H⁺；c(H⁺)单位为mol·L⁻¹且数值在0～0.10之间，pH≈1.85符合酸性。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-40a8d7261f3d_01",
+        "pattern": "等体积、同浓度的盐酸和Ba(OH)₂溶液混合后一定中性。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：等体积、同浓度的盐酸和Ba(OH)₂溶液混合后一定中性。",
+        "next_move": "先按离子个数修正：n(OH⁻)=2cV，再与n(H⁺)=cV比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-40a8d7261f3d_02",
+        "pattern": "只要碱的pH比酸的pH大，混合后就显碱性。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要碱的pH比酸的pH大，混合后就显碱性。",
+        "next_move": "统一求n(H⁺)、n(OH⁻)，谁大谁决定混合后酸碱性。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-40a8d7261f3d_03",
+        "pattern": "酸过量后，把剩余的H⁺物质的量直接取负对数当pH。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：酸过量后，把剩余的H⁺物质的量直接取负对数当pH。",
+        "next_move": "剩余量除以混合后总体积得c(H⁺)，再算pH。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:4.5",
+      "page": 96,
+      "book_title": "普通高中教科书·化学选择性必修第一册",
+      "chapter_title": "第三章 水溶液中的离子反应与平衡",
+      "section_title": "实验活动2实验活动2 强酸与强碱的中和滴定强酸与强碱的中和滴定 9191",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.512,
+      "review": "mapped"
+    }
+  ]
+}

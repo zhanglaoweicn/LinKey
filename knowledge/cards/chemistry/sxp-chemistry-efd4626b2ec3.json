@@ -1,0 +1,212 @@
+{
+  "title": "从燃烧分析和质谱确定分子式：燃烧定量与分子离子峰联用",
+  "definition": "先用完全燃烧产物质量算出碳、氢、氧的物质的量之比得实验式，再由质谱分子离子峰确定相对分子质量并放大实验式，从而写出分子式。",
+  "key_points": [
+    "燃烧分析给出元素信息：n(C)=n(CO₂)，n(H)=2n(H₂O)。",
+    "若样品只含C、H、O，氧的质量用样品质量减去碳、氢质量。",
+    "把各元素物质的量化成最简整数比，得到实验式，它未必是分子式。",
+    "质谱的分子离子峰给出相对分子质量，碎片峰不能当作分子离子峰。",
+    "若M为相对分子质量、M₀为实验式量，则倍数k=M/M₀应为整数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确证据链",
+      "detail": "先给学生任务路径：称取纯样品→完全燃烧→测CO₂和H₂O→算元素比→读质谱分子离子峰→定分子式。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-efd4626b2ec3_01"
+    },
+    {
+      "step": "建立燃烧关系",
+      "detail": "完全燃烧时，碳进入CO₂，氢进入H₂O。含氧有机物可用通式 C_xH_yO_z + (x+y/4-z/2)O₂ → xCO₂ + (y/2)H₂O 表示。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-efd4626b2ec3_02"
+    },
+    {
+      "step": "由吸收数据求物质的量",
+      "detail": "先把CO₂、H₂O的质量分别除以44 g·mol⁻¹、18 g·mol⁻¹，再用n(C)=n(CO₂)、n(H)=2n(H₂O)求碳、氢原子的物质的量。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-efd4626b2ec3_03"
+    },
+    {
+      "step": "处理氧元素",
+      "detail": "若样品限定含C、H、O，先算m(C)=12n(C)、m(H)=n(H)×1 g·mol⁻¹，再用m(O)=m(样品)-m(C)-m(H)求氧。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-efd4626b2ec3_04"
+    },
+    {
+      "step": "化成实验式",
+      "detail": "将n(C)、n(H)、n(O)同除以最小值，再按需要乘成整数，得到原子个数最简比，即实验式。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-efd4626b2ec3_05"
+    },
+    {
+      "step": "读取质谱信息",
+      "detail": "在质谱图上区分分子离子峰和碎片峰；一价分子离子对应的质荷比可视为相对分子质量，不能只挑最高的峰。",
+      "visual": "bars",
+      "id": "step_sxp-chemistry-efd4626b2ec3_06"
+    },
+    {
+      "step": "放大并核对",
+      "detail": "用k=M/M₀把实验式扩成分子式，再用球棍模型看C四价、O二价、H一价是否合理，并把分子式代回燃烧方程核对原子守恒。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-efd4626b2ec3_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把CO₂的质量直接当作样品中碳元素的质量。",
+      "why": "CO₂中还含有助燃氧气提供的氧，质量不等于其中碳的质量。",
+      "fix": "用m(C)=m(CO₂)×12/44，或先求n(CO₂)再求n(C)。",
+      "id": "mistake_sxp-chemistry-efd4626b2ec3_01"
+    },
+    {
+      "wrong": "算出实验式CH₂O后，不读质谱就直接写分子式CH₂O。",
+      "why": "实验式只表示最简整数比，真实分子式可能是它的整数倍。",
+      "fix": "用分子离子峰求M，再用k=M/M₀确定倍数后写分子式。",
+      "id": "mistake_sxp-chemistry-efd4626b2ec3_02"
+    },
+    {
+      "wrong": "看到质谱图中最高的峰，就把该质荷比当相对分子质量。",
+      "why": "最高的峰可能是稳定碎片峰，分子离子峰不一定最高。",
+      "fix": "先找分子离子峰，结合纯净样品、合理倍数和价键判断。",
+      "id": "mistake_sxp-chemistry-efd4626b2ec3_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看证据分工：燃烧产物负责推元素比，质谱负责给相对分子质量。",
+    "从CO₂求碳、从H₂O求氢；若只含C、H、O，氧用样品质量差补出。",
+    "把元素物质的量化成最简整数比后，比较实验式量和质谱给出的相对分子质量。"
+  ],
+  "example_problems": [
+    {
+      "question": "某纯有机物只含C、H、O。取3.00 g完全燃烧，得到4.40 g CO₂和1.80 g H₂O；质谱分子离子峰的质荷比为60。求分子式。",
+      "answer": "C₂H₄O₂",
+      "steps": [
+        "n(CO₂)=4.40/44=0.100 mol，所以n(C)=0.100 mol，m(C)=1.20 g。",
+        "n(H₂O)=1.80/18=0.100 mol，所以n(H)=0.200 mol，m(H)=0.200 g。",
+        "m(O)=3.00-1.20-0.200=1.60 g，n(O)=1.60/16=0.100 mol。",
+        "n(C):n(H):n(O)=0.100:0.200:0.100=1:2:1，实验式为CH₂O，式量30。",
+        "M=60，k=60/30=2，分子式为(CH₂O)₂，即C₂H₄O₂。"
+      ],
+      "check": "完全燃烧方程式：C₂H₄O₂ + 2O₂ → 2CO₂ + 2H₂O。3.00 g样品为0.050 mol，理论得0.100 mol CO₂和0.100 mol H₂O，即4.40 g、1.80 g；产物总质量6.20 g=3.00 g+3.20 g O₂，质量守恒。",
+      "variants": [
+        "若分子离子峰的质荷比为30，其他数据不变，分子式为？（CH₂O）",
+        "若样品为6.00 g、CO₂为8.80 g、H₂O为3.60 g，且M=60，分子式为？（C₂H₄O₂）"
+      ],
+      "id": "example_sxp-chemistry-efd4626b2ec3_01"
+    },
+    {
+      "question": "另一纯有机物也只含C、H、O。取2.90 g完全燃烧，得到6.60 g CO₂和2.70 g H₂O；质谱分子离子峰的质荷比为58。求分子式。",
+      "answer": "C₃H₆O",
+      "steps": [
+        "n(CO₂)=6.60/44=0.150 mol，所以n(C)=0.150 mol，m(C)=1.80 g。",
+        "n(H₂O)=2.70/18=0.150 mol，所以n(H)=0.300 mol，m(H)=0.300 g。",
+        "m(O)=2.90-1.80-0.300=0.800 g，n(O)=0.800/16=0.0500 mol。",
+        "n(C):n(H):n(O)=0.150:0.300:0.0500=3:6:1，实验式为C₃H₆O，式量58。",
+        "M=58，k=58/58=1，分子式就是C₃H₆O。"
+      ],
+      "check": "完全燃烧方程式：C₃H₆O + 4O₂ → 3CO₂ + 3H₂O。2.90 g样品为0.050 mol，理论得0.150 mol CO₂和0.150 mol H₂O，即6.60 g、2.70 g；耗氧0.200 mol即6.40 g，9.30 g产物=2.90 g+6.40 g，质量守恒。",
+      "variants": [
+        "若上述燃烧数据不变但分子离子峰的质荷比为116，分子式为？（C₆H₁₂O₂）",
+        "若样品为1.45 g、CO₂为3.30 g、H₂O为1.35 g，且M=58，分子式为？（C₃H₆O）"
+      ],
+      "id": "example_sxp-chemistry-efd4626b2ec3_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "bars",
+    "table"
+  ],
+  "source": "自写讲义；依据选择性必修3“有机化合物的组成与结构”、选择性必修3《有机化学基础》教材目录",
+  "id": "sxp-chemistry-efd4626b2ec3",
+  "subject": "chemistry",
+  "grade": "选择性必修3有机化学基础",
+  "chapter": "专题1 有机化学的发展及研究思路 · 第二单元 科学家怎样研究有机物",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 15:10:18",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：燃烧分析给出元素信息：n(C)=n(CO₂)，n(H)=2n(H₂O)。",
+    "能在题目情境中运用：若样品只含C、H、O，氧的质量用样品质量减去碳、氢质量。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某纯有机物只含C、H、O。取3.00 g完全燃烧，得到4.40 g CO₂和1.80 g H₂O；质谱分子离子峰的质荷比为60。求分子式。",
+    "response_levels": {
+      "gap": "出现典型错误：把CO₂的质量直接当作样品中碳元素的质量。（原因：CO₂中还含有助燃氧气提供的氧，质量不等于其中碳的质量。）",
+      "partial": "能复述部分结论（如：燃烧分析给出元素信息：n(C)=n(CO₂)，n(H)=2n(H₂O)。），但步骤不完整或缺少依据与检查。",
+      "full": "C₂H₄O₂；并能说明依据：n(CO₂)=4.40/44=0.100 mol，所以n(C)=0.100 mol，m(C)=1.20 g。；检查：完全燃烧方程式：C₂H₄O₂ + 2O₂ → 2CO₂ + 2H₂O。3.00 g样品为0.050 mol，理论得0.100 mol CO₂和0.100 mol H₂O，即4.40 g、1.80 g；产物总质量6.20 g=3.00 g+3.20 g O₂，质量守恒。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-efd4626b2ec3_01",
+        "pattern": "把CO₂的质量直接当作样品中碳元素的质量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把CO₂的质量直接当作样品中碳元素的质量。",
+        "next_move": "用m(C)=m(CO₂)×12/44，或先求n(CO₂)再求n(C)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-efd4626b2ec3_02",
+        "pattern": "算出实验式CH₂O后，不读质谱就直接写分子式CH₂O。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出实验式CH₂O后，不读质谱就直接写分子式CH₂O。",
+        "next_move": "用分子离子峰求M，再用k=M/M₀确定倍数后写分子式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-efd4626b2ec3_03",
+        "pattern": "看到质谱图中最高的峰，就把该质荷比当相对分子质量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到质谱图中最高的峰，就把该质荷比当相对分子质量。",
+        "next_move": "先找分子离子峰，结合纯净样品、合理倍数和价键判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb3",
+      "section_id": "pep_chem_xb3:3.2",
+      "page": 18,
+      "book_title": "普通高中教科书·化学选择性必修第三册",
+      "chapter_title": "第一章 有机化合物的结构特点与研究方法",
+      "section_title": "第二节 研究有机化合物的一般方法",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.165,
+      "review": "mapped"
+    }
+  ]
+}

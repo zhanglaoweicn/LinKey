@@ -1,0 +1,186 @@
+{
+  "title": "外方内圆、外圆内方：看外框、找半径、作差求面积",
+  "definition": "外方内圆是圆与正方形四边相切，外圆内方是正方形四个顶点在圆上，求面积时先找半径或直径，再用外图形面积减内图形面积。",
+  "key_points": [
+    "外方内圆：边长就是圆的直径，半径是边长的一半。",
+    "外方内圆空隙：S=(4-π)r²，π常取3.14。",
+    "外圆内方：正方形对角线就是圆的直径2r。",
+    "外圆内方空隙：S=(π-2)r²，内方面积为2r²。",
+    "先判谁在外：外减内；只求圆或方时别作差。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清图形关系",
+      "detail": "先看最外层是正方形还是圆，再找相切或顶点在圆上的关系；把半径r或直径d标在图上。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b13709b8f0f7_01"
+    },
+    {
+      "step": "建立外方内圆模型",
+      "detail": "外方内圆中，圆碰到方的四边，所以方边长=d=2r。方面积=(2r)×(2r)=4r²，圆面积=πr²。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b13709b8f0f7_02"
+    },
+    {
+      "step": "求外方内圆空隙",
+      "detail": "若求方与圆之间的空白，用方面积减圆面积，得到(4-π)r²；若给边长a，先算r=a÷2。",
+      "visual": "formula",
+      "id": "step_sxp-math-b13709b8f0f7_03"
+    },
+    {
+      "step": "建立外圆内方模型",
+      "detail": "外圆内方中，方的四个顶点在圆上；相邻半径成直角，把方分成4个三角形，每个面积r×r÷2。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b13709b8f0f7_04"
+    },
+    {
+      "step": "求外圆内方空隙",
+      "detail": "四个三角形合成内方面积2r²；若求圆内方外空白，用圆面积减内方面积，得到(π-2)r²。",
+      "visual": "formula",
+      "id": "step_sxp-math-b13709b8f0f7_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按“判外框→找直径半径→写方、圆面积→确定相加或作差→代入π并检查单位”走。",
+      "visual": "flow",
+      "id": "step_sxp-math-b13709b8f0f7_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "外方内圆时，把正方形边长直接当半径算圆面积。",
+      "why": "圆只与四边相切，边长跨过整个圆，是直径。",
+      "fix": "先写d=边长，再算r=d÷2。",
+      "id": "mistake_sxp-math-b13709b8f0f7_01"
+    },
+    {
+      "wrong": "外圆内方时，用(2r)×(2r)算内接正方形面积。",
+      "why": "2r是正方形对角线，不是边长，这样把外接方当成内接方。",
+      "fix": "用4个直角三角形求，S方=4×(r×r÷2)=2r²。",
+      "id": "mistake_sxp-math-b13709b8f0f7_02"
+    },
+    {
+      "wrong": "看到阴影就用圆面积减正方形面积。",
+      "why": "外方内圆时正方形更大，减反了会得负数。",
+      "fix": "先判外框，始终用外面图形面积减里面图形面积。",
+      "id": "mistake_sxp-math-b13709b8f0f7_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先圈出外框，确定要求的是整个圆、整个方，还是两者之间的空隙。",
+    "方法提示：把相切或顶点在圆上的图形关系转成直径、半径关系，并标到图上。",
+    "关键步提示：外方内圆抓“边长=直径”；外圆内方抓“四个直角三角形合起来就是内方面积”。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：一块边长20 cm的正方形卡纸，在里面剪下一个最大的圆，求剪下圆后剩下卡纸的面积。π取3.14。",
+      "answer": "86 cm²",
+      "steps": [
+        "最大圆的直径等于正方形边长，所以d=20 cm，r=20÷2=10 cm。",
+        "正方形面积：20×20=400 cm²。",
+        "圆面积：3.14×10²=314 cm²。",
+        "剩余面积：400-314=86 cm²。"
+      ],
+      "check": "圆的314 cm²小于正方形400 cm²，作差为正；结果单位是cm²，符合面积量纲。",
+      "variants": [
+        "变式：外方内圆中圆半径为6 cm，求正方形与圆之间的面积。（30.96 cm²）"
+      ],
+      "id": "example_sxp-math-b13709b8f0f7_01"
+    },
+    {
+      "question": "自编题：一个半径10 cm的圆形铜片，裁成一个四顶点都在圆上的最大正方形，求裁掉部分面积。π取3.14。",
+      "answer": "114 cm²",
+      "steps": [
+        "连接圆心与正方形四个顶点，相邻两条半径成直角，得到4个相同的直角三角形。",
+        "每个直角三角形两条直角边都是半径10 cm，面积=10×10÷2=50 cm²。",
+        "内接正方形面积=50×4=200 cm²。",
+        "圆面积=3.14×10²=314 cm²。",
+        "裁掉部分面积=314-200=114 cm²。"
+      ],
+      "check": "内接正方形200 cm²小于圆314 cm²，作差为正；半径用cm，面积结果为cm²。",
+      "variants": [
+        "变式：外圆内方中圆半径为5 cm，求圆与内接正方形之间的面积。（28.5 cm²）"
+      ],
+      "id": "example_sxp-math-b13709b8f0f7_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据圆面积与组合图形面积、六年级上册数学目录",
+  "id": "sxp-math-b13709b8f0f7",
+  "subject": "math",
+  "grade": "六年级上",
+  "chapter": "五 圆 · 分割拼接圆，求圆面、圆环和组合图形的面积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 10:26:16",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：外方内圆：边长就是圆的直径，半径是边长的一半。",
+    "能在题目情境中运用：外方内圆空隙：S=(4-π)r²，π常取3.14。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：一块边长20 cm的正方形卡纸，在里面剪下一个最大的圆，求剪下圆后剩下卡纸的面积。π取3.14。",
+    "response_levels": {
+      "gap": "出现典型错误：外方内圆时，把正方形边长直接当半径算圆面积。（原因：圆只与四边相切，边长跨过整个圆，是直径。）",
+      "partial": "能复述部分结论（如：外方内圆：边长就是圆的直径，半径是边长的一半。），但步骤不完整或缺少依据与检查。",
+      "full": "86 cm²；并能说明依据：最大圆的直径等于正方形边长，所以d=20 cm，r=20÷2=10 cm。；检查：圆的314 cm²小于正方形400 cm²，作差为正；结果单位是cm²，符合面积量纲。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b13709b8f0f7_01",
+        "pattern": "外方内圆时，把正方形边长直接当半径算圆面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：外方内圆时，把正方形边长直接当半径算圆面积。",
+        "next_move": "先写d=边长，再算r=d÷2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b13709b8f0f7_02",
+        "pattern": "外圆内方时，用(2r)×(2r)算内接正方形面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：外圆内方时，用(2r)×(2r)算内接正方形面积。",
+        "next_move": "用4个直角三角形求，S方=4×(r×r÷2)=2r²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b13709b8f0f7_03",
+        "pattern": "看到阴影就用圆面积减正方形面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到阴影就用圆面积减正方形面积。",
+        "next_move": "先判外框，始终用外面图形面积减里面图形面积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

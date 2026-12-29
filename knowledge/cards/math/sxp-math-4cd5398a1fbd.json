@@ -1,0 +1,190 @@
+{
+  "title": "等比增长与分期累积模型：通项定某期，求和算累计",
+  "definition": "等比增长与分期累积模型把每期按同一倍率变化的量看作等比数列，用通项求某期状态，用前 n 项和求多期总量。",
+  "key_points": [
+    "首项是初始量，公比是每期变化倍率，公比不能为0。",
+    "通项 a_n=a₁q^(n-1)，第 n 期对应指数 n-1。",
+    "求累计用 S_n=a₁(1-q^n)/(1-q)；q=1 时 S_n=na₁。",
+    "分期累积先画时间轴，区分末期存量与多期累计。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别模型",
+      "detail": "读题圈出初始量、固定倍率、期数和所求对象，先判断求某一期还是求多期累计。",
+      "visual": "flow",
+      "id": "step_sxp-math-4cd5398a1fbd_01"
+    },
+    {
+      "step": "画出时间轴",
+      "detail": "画时间轴：第1期记为a₁，第2期为a₁q，第3期为a₁q²，逐期看出倍率重复。",
+      "visual": "flow",
+      "id": "step_sxp-math-4cd5398a1fbd_02"
+    },
+    {
+      "step": "选用通项",
+      "detail": "求某一期时用通项a_n=a₁q^(n-1)，指数比期数少1，代值前先确认n。",
+      "visual": "formula",
+      "id": "step_sxp-math-4cd5398a1fbd_03"
+    },
+    {
+      "step": "选用求和",
+      "detail": "求若干期累计时用前n项和；q≠1套S_n=a₁(1-q^n)/(1-q)，q=1改为na₁。",
+      "visual": "formula",
+      "id": "step_sxp-math-4cd5398a1fbd_04"
+    },
+    {
+      "step": "验核结果",
+      "detail": "最后核对期数边界、单位和数量级：增长模型中q>1时，后期量应逐期变大。",
+      "visual": "table",
+      "id": "step_sxp-math-4cd5398a1fbd_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把第5期写成a₁q⁵。",
+      "why": "期号从1开始，指数从0开始，两者相差1。",
+      "fix": "先写a_n=a₁q^(n-1)，再代入n=5。",
+      "id": "mistake_sxp-math-4cd5398a1fbd_01"
+    },
+    {
+      "wrong": "求累计时只算最后一期。",
+      "why": "累计是多期相加，末期状态不能代表总量。",
+      "fix": "列出各期量或用S_n求和。",
+      "id": "mistake_sxp-math-4cd5398a1fbd_02"
+    },
+    {
+      "wrong": "q=1时仍套分母含1-q的求和式。",
+      "why": "分母为0，公式不适用。",
+      "fix": "先比较q与1，相等时用S_n=na₁。",
+      "id": "mistake_sxp-math-4cd5398a1fbd_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题中要求的是某一期数量，还是若干期累计数量。",
+    "方法：画时间轴标出每期量，找到初始量和固定倍率，再决定用通项还是求和。",
+    "关键步：把“第 n 期”换成指数 n-1；累计时把各期量相加，并先检查 q 是否为1。"
+  ],
+  "example_problems": [
+    {
+      "question": "某农场第1周采摘300千克蔬菜，之后每周采摘量都是上一周的2倍。求第6周采摘量和前6周总采摘量。",
+      "answer": "第6周采摘9600千克；前6周共采摘18900千克。",
+      "steps": [
+        "第1周量a₁=300，公比q=2，期数n=6。",
+        "第6周量：a₆=300×2^(6-1)=300×32=9600（千克）。",
+        "前6周总量：S₆=300×(1-2^6)/(1-2)=300×63=18900（千克）。"
+      ],
+      "check": "逐周为300、600、1200、2400、4800、9600，相加得18900；单位为千克，末期量为初始的32倍，数量级合理。",
+      "variants": [
+        "若第1周为250千克、每周仍为2倍，求第5周量（4000千克）。",
+        "若第1周为250千克、每周仍为2倍，求前5周总量（7750千克）。"
+      ],
+      "id": "example_sxp-math-4cd5398a1fbd_01"
+    },
+    {
+      "question": "数学社团的积分币每轮开始投入30枚，每轮结算时当前积分币数变为原来的2倍。连续投入并结算4轮，求第4轮结算后的积分币数。",
+      "answer": "第4轮结算后有900枚积分币。",
+      "steps": [
+        "按贡献拆分：第1轮投入经历4次翻倍，第2轮经历3次，第3轮经历2次，第4轮经历1次。",
+        "第4轮末总量=30×2+30×2²+30×2³+30×2⁴。",
+        "这是首项60、公比2、项数4的等比数列，S₄=60×(2⁴-1)/(2-1)=900（枚）。"
+      ],
+      "check": "逐轮递推：第1轮60，第2轮(60+30)×2=180，第3轮(180+30)×2=420，第4轮(420+30)×2=900；单位为枚。",
+      "variants": [
+        "若每轮投入20枚、仍每轮翻倍，连续3轮后有多少枚（280枚）。"
+      ],
+      "id": "example_sxp-math-4cd5398a1fbd_02"
+    },
+    {
+      "question": "某训练营第1天有x人，之后每天人数都是前一天的3倍。已知前3天共有117人，求第1天人数。",
+      "answer": "第1天有9人。",
+      "steps": [
+        "前3天人数依次为x、3x、9x。",
+        "常数项已在右边，无需移项；合并同类项：x+3x+9x=117，得13x=117。",
+        "化系数为1：x=117÷13=9。"
+      ],
+      "check": "代入得9、27、81，相加117；相邻两天倍率27÷9=3、81÷27=3，单位为人数。",
+      "variants": [
+        "若前3天共有156人，其余条件不变，求第1天人数（12人）。"
+      ],
+      "id": "example_sxp-math-4cd5398a1fbd_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据等比数列及其通项与求和、选择性必修第一册第4章数列目录",
+  "id": "sxp-math-4cd5398a1fbd",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.3 等比数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:05:02",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：首项是初始量，公比是每期变化倍率，公比不能为0。",
+    "能在题目情境中运用：通项 a_n=a₁q^(n-1)，第 n 期对应指数 n-1。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某农场第1周采摘300千克蔬菜，之后每周采摘量都是上一周的2倍。求第6周采摘量和前6周总采摘量。",
+    "response_levels": {
+      "gap": "出现典型错误：把第5期写成a₁q⁵。（原因：期号从1开始，指数从0开始，两者相差1。）",
+      "partial": "能复述部分结论（如：首项是初始量，公比是每期变化倍率，公比不能为0。），但步骤不完整或缺少依据与检查。",
+      "full": "第6周采摘9600千克；前6周共采摘18900千克。；并能说明依据：第1周量a₁=300，公比q=2，期数n=6。；检查：逐周为300、600、1200、2400、4800、9600，相加得18900；单位为千克，末期量为初始的32倍，数量级合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4cd5398a1fbd_01",
+        "pattern": "把第5期写成a₁q⁵。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把第5期写成a₁q⁵。",
+        "next_move": "先写a_n=a₁q^(n-1)，再代入n=5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4cd5398a1fbd_02",
+        "pattern": "求累计时只算最后一期。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求累计时只算最后一期。",
+        "next_move": "列出各期量或用S_n求和。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4cd5398a1fbd_03",
+        "pattern": "q=1时仍套分母含1-q的求和式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：q=1时仍套分母含1-q的求和式。",
+        "next_move": "先比较q与1，相等时用S_n=na₁。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

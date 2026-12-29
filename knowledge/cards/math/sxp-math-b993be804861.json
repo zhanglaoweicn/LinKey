@@ -1,0 +1,244 @@
+{
+  "title": "由内外层单调方向判断复合函数的增减性：同向增、反向减",
+  "definition": "若内层u=g(x)在所给区间单调，且其取值全落在外层f(u)的同一单调区间，则复合函数y=f(g(x))同向变增、反向变减。",
+  "key_points": [
+    "先拆内外层：u=g(x)在内，f(u)在外。",
+    "先求内层值域，确认它落在外层同一单调区间。",
+    "内层增、外层增，或内层减、外层减，复合增。",
+    "方向一增一减，复合减；跨单调区间不能套口诀。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "拆开复合结构",
+      "detail": "拿到y=f(g(x))，先写成u=g(x)和y=f(u)两段。先研究x怎样变成u，再研究u怎样变成y，避免把两个函数混在一起。",
+      "visual": "flow",
+      "id": "step_sxp-math-b993be804861_01"
+    },
+    {
+      "step": "锁定有效区间",
+      "detail": "固定题目给出的x区间，求u=g(x)的取值范围。只有当这个范围完全在外层f的某个单调区间内，才能使用方向判定。",
+      "visual": "formula",
+      "id": "step_sxp-math-b993be804861_02"
+    },
+    {
+      "step": "判断内层方向",
+      "detail": "任取x1<x2，比较u1=g(x1)、u2=g(x2)。若u1<u2，内层为增；若u1>u2，内层为减，并结合区间端点检查。",
+      "visual": "plot",
+      "id": "step_sxp-math-b993be804861_03"
+    },
+    {
+      "step": "判断外层方向",
+      "detail": "在u的取值区间内判断f的增减：u增大时f(u)增大则外层增；u增大时f(u)减小则外层减。",
+      "visual": "formula",
+      "id": "step_sxp-math-b993be804861_04"
+    },
+    {
+      "step": "串联两次方向",
+      "detail": "把两次方向串成流程：x到u的方向、u到y的方向；同向时最终增，反向时最终减。若中途跨单调分界点，先分段。",
+      "visual": "flow",
+      "id": "step_sxp-math-b993be804861_05"
+    },
+    {
+      "step": "用不等式复核",
+      "detail": "用取点或不等式复核：x1<x2时若最终总有y1<y2则增；若总有y1>y2则减。结论必须写清所在区间。",
+      "visual": "formula",
+      "id": "step_sxp-math-b993be804861_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只看外层f的增减，就说f(g(x))与f一样增减。",
+      "why": "复合函数还受内层g把x变成u的方向影响。",
+      "fix": "先判g在x区间的方向，再判f在u取值区间的方向。",
+      "id": "mistake_sxp-math-b993be804861_01"
+    },
+    {
+      "wrong": "内层值域跨过顶点仍直接用同增异减。",
+      "why": "外层跨过单调区间后方向会改变，口诀失效。",
+      "fix": "先把x区间切到内层值域不跨外层分界点的部分。",
+      "id": "mistake_sxp-math-b993be804861_02"
+    },
+    {
+      "wrong": "把g(x1)<g(x2)和f(u)递减时仍判复合递增。",
+      "why": "不等号经过递减外层会反向。",
+      "fix": "列x1<x2推出u1<u2，再由外层递减推出f(u1)>f(u2)。",
+      "id": "mistake_sxp-math-b993be804861_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：把复合函数拆成内层u=g(x)和外层f(u)，分别问它们在哪个区间增或减。",
+    "方法提示：用x1<x2推出u1与u2的大小，再用外层单调性把u的大小转成函数值大小。",
+    "关键步提示：先查内层取值是否都在外层同一单调区间内；若跨过分界点，先分区间。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：设f(u)=u+3，g(x)=2x-1。判断y=f(g(x))在R上的单调性。",
+      "answer": "在R上单调递增。",
+      "steps": [
+        "拆层：u=2x-1，y=u+3，所以y=2x+2。",
+        "任取x1<x2，则2x1<2x2，故u1=2x1-1<u2=2x2-1，内层递增。",
+        "外层f(u)=u+3递增，故f(u1)<f(u2)。",
+        "也就是f(g(x1))<f(g(x2))，所以复合函数递增。"
+      ],
+      "check": "验算：x=0时y=2，x=1时y=4；同时一次式y=2x+2的系数2>0，与递增一致。",
+      "variants": [
+        "若g(x)=-2x-1，f(u)=u+3不变，则y=f(g(x))=-2x+2在R上（单调递减）。"
+      ],
+      "id": "example_sxp-math-b993be804861_01"
+    },
+    {
+      "question": "自编题：设y=(x+3)^2。判断它在[-5,-2]上是否单调；若不是，写出单调区间。",
+      "answer": "在[-5,-2]上不单调；在[-5,-3]上单调递减，在[-3,-2]上单调递增。",
+      "steps": [
+        "拆层：u=x+3，y=u^2。内层在[-5,-2]上递增，u∈[-2,1]。",
+        "外层u^2在(-∞,0]上递减、在[0,+∞)上递增；u=0对应x=-3，必须分段。",
+        "当x∈[-5,-3]时，u∈[-2,0]。若x1<x2，则u1<u2≤0，平方后u1^2>u2^2，所以这一段递减。",
+        "当x∈[-3,-2]时，u∈[0,1]。若x1<x2，则0≤u1<u2，平方后u1^2<u2^2，所以这一段递增。",
+        "两段方向相反，因此整个[-5,-2]上不是单调函数。"
+      ],
+      "check": "验算：y(-5)=4，y(-3)=0，y(-2)=1；函数值先由4降到0再升到1，符合分段结论。",
+      "variants": [
+        "若把区间改为[-2,1]，则u∈[1,4]，外层递增，复合函数（单调递增）。"
+      ],
+      "id": "example_sxp-math-b993be804861_02"
+    },
+    {
+      "question": "自编题：已知f(u)在[1,5]上递减，g(x)=4-x，x∈[-1,2]。判断y=f(g(x))的单调性。",
+      "answer": "在[-1,2]上单调递增。",
+      "steps": [
+        "拆层：u=g(x)=4-x，外层为f(u)。",
+        "当x∈[-1,2]时，u∈[2,5]，全部落在外层递减区间[1,5]内。",
+        "任取x1<x2，则4-x1>4-x2，即u1>u2，内层递减。",
+        "因为f在[1,5]上递减，u1>u2可推出f(u1)<f(u2)。",
+        "所以x1<x2时f(g(x1))<f(g(x2))，复合函数递增。"
+      ],
+      "check": "核对：x=-1时u=5，x=2时u=2；外层递减使f(5)<f(2)，与x增大时函数值增大一致。",
+      "variants": [
+        "若g(x)=x+3且x∈[-1,2]，则u∈[2,5]，复合函数（单调递减）。"
+      ],
+      "id": "example_sxp-math-b993be804861_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据函数的概念与性质、普通高中教科书·数学必修第一册·第三章 函数的概念与性质·3.2 函数的基本性质",
+  "id": "sxp-math-b993be804861",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 函数概念与性质 · 问题与探究：函数运算后的单调性",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:24:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.2",
+        "section_title": "3.2 函数的基本性质",
+        "pages": [
+          83,
+          95
+        ],
+        "score": 1.778,
+        "quote": "你能举例说明吗？(2) 函数的单调性是对定义域内某个区间而言的, 你能举出在整个定义域内是单调递增的函数例子吗?你能举出在定义域内的某些区间上单调递增但在另一些区间上单调递减的函数例子吗?（p.84）1. 根据下图说出函数的单调区间及在每一单调区间上的单调性.(第1题)（p.92）2. 画出下列函数的图象，并根据图象说出函数 $ y = f(x) $ 的单调区间及在每一单调区间上的单调性.(1) $ y = x^{2} - 5x - 6 $;(2) $ y = 9 - x^{2} $.3. 证明：(1) 函数  $…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.4",
+        "section_title": "3.4 函数的应用（一）",
+        "pages": [
+          100,
+          110
+        ],
+        "score": 1.626,
+        "quote": "在研究这些基本性质时，一般是先从几何直观（观察图象）入手，然后运用自然语言描述函数的图象特征，最后抽象到用数学符号刻画相应的数量特征。研究某个函数的性质，则要利用单调性、奇偶性等定义，通过推理、运算来实现。这是一个渐进的过程，也是数学学习和研究中经常使用的方法。（p.106）请你带着下面的问题，复习一下全章内容吧！1. 通过本章学习，你对函数概念有什么新的认识？2. 你能结合具体实例，分析、比较函数的各种表示方法的特点吗？3. 函数的性质一般包括哪些方面？为什么要研究这些性质？你能总结一下研究函数性质的一般过程和方…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先拆内外层：u=g(x)在内，f(u)在外。",
+    "能在题目情境中运用：先求内层值域，确认它落在外层同一单调区间。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：设f(u)=u+3，g(x)=2x-1。判断y=f(g(x))在R上的单调性。",
+    "response_levels": {
+      "gap": "出现典型错误：只看外层f的增减，就说f(g(x))与f一样增减。（原因：复合函数还受内层g把x变成u的方向影响。）",
+      "partial": "能复述部分结论（如：先拆内外层：u=g(x)在内，f(u)在外。），但步骤不完整或缺少依据与检查。",
+      "full": "在R上单调递增。；并能说明依据：拆层：u=2x-1，y=u+3，所以y=2x+2。；检查：验算：x=0时y=2，x=1时y=4；同时一次式y=2x+2的系数2>0，与递增一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b993be804861_01",
+        "pattern": "只看外层f的增减，就说f(g(x))与f一样增减。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看外层f的增减，就说f(g(x))与f一样增减。",
+        "next_move": "先判g在x区间的方向，再判f在u取值区间的方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b993be804861_02",
+        "pattern": "内层值域跨过顶点仍直接用同增异减。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：内层值域跨过顶点仍直接用同增异减。",
+        "next_move": "先把x区间切到内层值域不跨外层分界点的部分。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b993be804861_03",
+        "pattern": "把g(x1)<g(x2)和f(u)递减时仍判复合递增。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把g(x1)<g(x2)和f(u)递减时仍判复合递增。",
+        "next_move": "列x1<x2推出u1<u2，再由外层递减推出f(u1)>f(u2)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.2",
+      "page": 83,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.2 函数的基本性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.778,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "title": "依据轿厢提升任务辨别有用功和总功：先定任务对象，再找动力做功路径",
+  "definition": "在升降机任务中，先把题目要求提升的对象确定为有用功对象，再用动力作用点实际移动距离计算总功，二者不能混用同一段距离。",
+  "key_points": [
+    "有用功看任务：只算被提升轿厢及题目指定载荷的重力功。",
+    "总功看输入：力与位移同向时用 W总=Fs，s 为动力作用点路程。",
+    "额外功来自摩擦、动滑轮重、绳重等，满足 W总=W有+W额。",
+    "辨别口诀：目标对象定有用，施力位置定总功，绳端距离别当提升高度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读任务，圈对象",
+      "detail": "先读题目要提升的是轿厢、载荷，还是两者一起。把任务对象写成“谁升高了”，后续有用功只围绕它计算。",
+      "visual": "flow",
+      "id": "step_sxp-physics-2aac9a547c81_01"
+    },
+    {
+      "step": "画力的路径",
+      "detail": "在轿厢图上标出重力方向向下、绳的拉力方向向上，并标出提升高度 h。受力图只帮助认清对象，不直接决定有用功。",
+      "visual": "forces",
+      "id": "step_sxp-physics-2aac9a547c81_02"
+    },
+    {
+      "step": "算有用功",
+      "detail": "把质量换成重力后用 W有=Gh。题中若注明 g=10N/kg，先算 G=mg；kg、m、N、J 都是国际单位。",
+      "visual": "formula",
+      "id": "step_sxp-physics-2aac9a547c81_03"
+    },
+    {
+      "step": "找总功",
+      "detail": "找动力作用点：人拉绳就盯绳端，电机牵引就盯牵引端。方向与位移同向时用 W总=Fs；绕绳题再判断 s 与 h 的关系。",
+      "visual": "formula",
+      "id": "step_sxp-physics-2aac9a547c81_04"
+    },
+    {
+      "step": "拆额外功",
+      "detail": "实际升降还要克服摩擦、动滑轮重、绳重等，这些不是任务本身，归入额外功，并用 W总=W有+W额 检查。",
+      "visual": "bars",
+      "id": "step_sxp-physics-2aac9a547c81_05"
+    },
+    {
+      "step": "按问法作答",
+      "detail": "问“提升轿厢做了多少有用功”用任务对象；问“人拉绳或电机做了多少功”用输入量。列式前再圈关键词。",
+      "visual": "table",
+      "id": "step_sxp-physics-2aac9a547c81_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把绳端移动的距离直接当作轿厢上升高度来算有用功。",
+      "why": "有用功对应任务对象升高，绳端只是动力作用点移动的位置。",
+      "fix": "先圈任务对象，用 h 算 W有；只有算总功时才用绳端路程 s。",
+      "id": "mistake_sxp-physics-2aac9a547c81_01"
+    },
+    {
+      "wrong": "看到升降机就把轿厢、人、动滑轮的重量全加成有用功。",
+      "why": "题目若只要求提升轿厢，其他被提升部件不属于任务目标。",
+      "fix": "按“要提升谁”取舍；非目标部分的功归入额外功。",
+      "id": "mistake_sxp-physics-2aac9a547c81_02"
+    },
+    {
+      "wrong": "题中已注明 g=10N/kg，仍用质量乘高度得到功。",
+      "why": "功的公式中力用 N，质量 kg 必须先换成重力 N。",
+      "fix": "先算 G=mg，确认单位为 N，再用 W=Gh 计算。",
+      "id": "mistake_sxp-physics-2aac9a547c81_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先读“要把谁提升”，不要先急着套公式；把任务对象和动力作用点分开。",
+    "方法提示：任务对象用 Gh，动力端用 Fs；图中若有绕绳段数 n，先判断绳端路程与轿厢高度的关系。",
+    "关键步提示：统一单位为 kg、m、N、J，列式前在图上标 h、F、s，并检查问的是有用功还是总功。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明调试一个简易升降机，任务是把质量为 60 kg 的轿厢竖直提升 4 m，忽略绳重和阻力，取 g=10N/kg。求这个任务中的有用功。",
+      "answer": "有用功为 2400 J。",
+      "steps": [
+        "m=60 kg，h=4 m，单位已是国际单位。",
+        "轿厢重力 G=mg=60 kg×10 N/kg=600 N。",
+        "任务对象只有轿厢，W有=Gh=600 N×4 m=2400 J。"
+      ],
+      "check": "N·m=J；600 N×4 m=2400 J，且质量已先换成重力，量纲正确。",
+      "variants": [
+        "若任务改为把轿厢和 20 kg 货物一起提升 4 m（g=10N/kg），有用功是多少？（3200 J）",
+        "若只把同一轿厢提升 2 m（g=10N/kg），有用功是多少？（1200 J）"
+      ],
+      "id": "example_sxp-physics-2aac9a547c81_01"
+    },
+    {
+      "question": "某简易升降机的轿厢质量为 80 kg，提升高度为 2 m。实际调试时，绳端沿拉力方向移动 8 m，拉力恒为 250 N，取 g=10N/kg。求有用功、总功和额外功。",
+      "answer": "有用功为 1600 J，总功为 2000 J，额外功为 400 J。",
+      "steps": [
+        "m=80 kg，h=2 m，s=8 m，F=250 N，单位已是国际单位。",
+        "任务对象是轿厢，G=mg=80 kg×10 N/kg=800 N；W有=Gh=800 N×2 m=1600 J。",
+        "动力作用在绳端，W总=Fs=250 N×8 m=2000 J。",
+        "W额=W总−W有=2000 J−1600 J=400 J。"
+      ],
+      "check": "三项均为 N·m=J；总功 2000 J 大于有用功 1600 J，额外功非负，关系 1600 J+400 J=2000 J 成立。",
+      "variants": [
+        "若同一轿厢提升 2 m，绳端移动 6 m、拉力 300 N（g=10N/kg），总功是多少？（1800 J）",
+        "若同一轿厢提升 2 m，绳端移动 8 m、拉力 225 N（g=10N/kg），额外功是多少？（200 J）"
+      ],
+      "id": "example_sxp-physics-2aac9a547c81_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "bars",
+    "table"
+  ],
+  "source": "自写讲义；依据机械和功主题学习条目、八年级下册第九章 机械和功目录",
+  "id": "sxp-physics-2aac9a547c81",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第九章 机械和功 · 第六节 制作简易升降机",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:42:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：有用功看任务：只算被提升轿厢及题目指定载荷的重力功。",
+    "能在题目情境中运用：总功看输入：力与位移同向时用 W总=Fs，s 为动力作用点路程。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明调试一个简易升降机，任务是把质量为 60 kg 的轿厢竖直提升 4 m，忽略绳重和阻力，取 g=10N/kg。求这个任务中的有用功。",
+    "response_levels": {
+      "gap": "出现典型错误：把绳端移动的距离直接当作轿厢上升高度来算有用功。（原因：有用功对应任务对象升高，绳端只是动力作用点移动的位置。）",
+      "partial": "能复述部分结论（如：有用功看任务：只算被提升轿厢及题目指定载荷的重力功。），但步骤不完整或缺少依据与检查。",
+      "full": "有用功为 2400 J。；并能说明依据：m=60 kg，h=4 m，单位已是国际单位。；检查：N·m=J；600 N×4 m=2400 J，且质量已先换成重力，量纲正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-2aac9a547c81_01",
+        "pattern": "把绳端移动的距离直接当作轿厢上升高度来算有用功。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把绳端移动的距离直接当作轿厢上升高度来算有用功。",
+        "next_move": "先圈任务对象，用 h 算 W有；只有算总功时才用绳端路程 s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-2aac9a547c81_02",
+        "pattern": "看到升降机就把轿厢、人、动滑轮的重量全加成有用功。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到升降机就把轿厢、人、动滑轮的重量全加成有用功。",
+        "next_move": "按“要提升谁”取舍；非目标部分的功归入额外功。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-2aac9a547c81_03",
+        "pattern": "题中已注明 g=10N/kg，仍用质量乘高度得到功。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题中已注明 g=10N/kg，仍用质量乘高度得到功。",
+        "next_move": "先算 G=mg，确认单位为 N，再用 W=Gh 计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

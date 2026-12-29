@@ -1,0 +1,214 @@
+{
+  "title": "速度变化快慢的描述——加速度：用Δv/Δt定量刻画速度变化",
+  "definition": "加速度是速度变化量Δv与所用时间Δt的比值，a=Δv/Δt，用来描述速度变化的快慢和方向。",
+  "key_points": [
+    "加速度是矢量，大小由|Δv|/Δt决定，方向与Δv的方向相同。",
+    "Δv=v末-v初，须先规定正方向，再把方向信息化为正负号代入。",
+    "速度大不代表加速度大，速度变化快才表示加速度大。",
+    "v-t图像的斜率表示加速度，斜率绝对值看快慢，正负看方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "创设比较情境",
+      "detail": "让两辆玩具车在相同时间内由不同初速度增至不同末速度，追问“谁的速度变化更快”，把“变化量”和“耗时”分开比较，引出用比值描述快慢。",
+      "visual": "table",
+      "id": "step_physics-s004_01"
+    },
+    {
+      "step": "给出定义式",
+      "detail": "明确Δv=v2-v1，a=Δv/Δt；强调Δt是速度变化所经历的时间，单位由(m/s)/s化为m/s²，读作米每二次方秒。",
+      "visual": "formula",
+      "id": "step_physics-s004_02"
+    },
+    {
+      "step": "处理方向",
+      "detail": "先规定正方向，把初、末速度写成带符号量；a的正负只表示方向，是否加速要看a与v是否同向。",
+      "visual": "number-line",
+      "id": "step_physics-s004_03"
+    },
+    {
+      "step": "读v-t图像",
+      "detail": "在v-t图像上任取两点，斜率k=Δv/Δt即加速度；图线越陡，速度变化越快；斜率为正负表示加速度方向。",
+      "visual": "motion-graph",
+      "id": "step_physics-s004_04"
+    },
+    {
+      "step": "辨析三量",
+      "detail": "用表格对比速度、速度变化量、加速度：速度是状态量，Δv是过程量，加速度是变化率；不能由速度大小直接判断加速度大小。",
+      "visual": "table",
+      "id": "step_physics-s004_05"
+    },
+    {
+      "step": "例题示范",
+      "detail": "按“定正方向—写初末速度—求Δv—除以Δt—说明方向”五步完成一道直线运动题，并用量纲核对结果。",
+      "visual": "formula",
+      "id": "step_physics-s004_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "速度为零时，加速度一定为零。",
+      "why": "速度是某时刻的运动快慢，加速度看一段时间的速度变化率，二者不是同一量。",
+      "fix": "回到a=Δv/Δt，看该时刻附近速度是否在变化。",
+      "id": "mistake_physics-s004_01"
+    },
+    {
+      "wrong": "计算Δv时总用较大的速度减较小的速度。",
+      "why": "Δv是末速度减初速度的矢量差，漏掉方向会把减速或反向运动算错。",
+      "fix": "先规定正方向，初末速度带符号，再按v末-v初计算。",
+      "id": "mistake_physics-s004_02"
+    },
+    {
+      "wrong": "加速度为负就说明物体一定在减速。",
+      "why": "加速度正负只表示方向，减速取决于加速度与速度方向是否相反。",
+      "fix": "比较a与v的方向：同向加速，反向减速。",
+      "id": "mistake_physics-s004_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先规定正方向，标出初速度v1和末速度v2的方向。",
+    "方法：写出a=Δv/Δt，其中Δv=v2-v1，注意时间单位用s。",
+    "关键步：把带符号的v1、v2代入，算出a后结合正方向说明其方向，并检查单位m/s²。"
+  ],
+  "example_problems": [
+    {
+      "question": "一辆汽车沿直线向东行驶，初速度10 m/s，2 s后速度变为16 m/s，方向仍向东。求这段时间内汽车的加速度。",
+      "answer": "3 m/s²，方向向东。",
+      "steps": [
+        "取向东为正方向，则v1=+10 m/s，v2=+16 m/s。",
+        "Δv=v2-v1=16-10=6 m/s。",
+        "a=Δv/Δt=6/2=3 m/s²。",
+        "a为正，说明加速度方向与正方向相同，即向东。"
+      ],
+      "check": "单位：(m/s)/s=m/s²；结果为正且与速度同向，符合加速运动。",
+      "variants": [
+        "若2 s后速度变为4 m/s、方向仍向东，加速度为（-3 m/s²，方向向西）。"
+      ],
+      "id": "example_physics-s004_01"
+    },
+    {
+      "question": "小球竖直向下以8 m/s的速度接触地面，经0.1 s后以6 m/s的速度竖直向上反弹。取竖直向上为正方向，求小球在这0.1 s内的平均加速度。",
+      "answer": "140 m/s²，方向竖直向上。",
+      "steps": [
+        "取竖直向上为正方向，则v1=-8 m/s，v2=+6 m/s。",
+        "Δv=v2-v1=6-(-8)=14 m/s。",
+        "a=Δv/Δt=14/0.1=140 m/s²。",
+        "a为正，方向与正方向相同，即竖直向上。"
+      ],
+      "check": "0.1 s已换算为国际单位s；单位(m/s)/s=m/s²；Δv=14 m/s为正，结果方向向上。",
+      "variants": [
+        "若反弹速度为4 m/s，其他条件不变，则加速度为（120 m/s²，方向竖直向上）。"
+      ],
+      "id": "example_physics-s004_02"
+    },
+    {
+      "question": "某物体沿直线运动，其v-t图像是一条过原点的倾斜直线；t=0时v=0，t=2 s时v=6 m/s。求0~2 s内物体的加速度，并说明运动性质。",
+      "answer": "3 m/s²，方向与速度方向相同；0~2 s内为匀加速直线运动。",
+      "steps": [
+        "v-t图像的斜率表示加速度，a=k=Δv/Δt。",
+        "Δv=6-0=6 m/s，Δt=2-0=2 s。",
+        "a=6/2=3 m/s²。",
+        "图线为倾斜直线且速度为正、a为正，a与v同向，故为匀加速直线运动。"
+      ],
+      "check": "斜率单位(m/s)/s=m/s²；a为正且与v同向，符合匀加速。",
+      "variants": [
+        "若t=2 s时v=-6 m/s，则0~2 s内加速度为（-3 m/s²，方向与正方向相反）。"
+      ],
+      "id": "example_physics-s004_03"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "formula",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“运动的描述”、人教版物理必修第一册“运动的描述”",
+  "id": "physics-s004",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "运动的描述",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：加速度是矢量，大小由|Δv|/Δt决定，方向与Δv的方向相同。",
+    "能在题目情境中运用：Δv=v末-v初，须先规定正方向，再把方向信息化为正负号代入。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一辆汽车沿直线向东行驶，初速度10 m/s，2 s后速度变为16 m/s，方向仍向东。求这段时间内汽车的加速度。",
+    "response_levels": {
+      "gap": "出现典型错误：速度为零时，加速度一定为零。（原因：速度是某时刻的运动快慢，加速度看一段时间的速度变化率，二者不是同一量。）",
+      "partial": "能复述部分结论（如：加速度是矢量，大小由|Δv|/Δt决定，方向与Δv的方向相同。），但步骤不完整或缺少依据与检查。",
+      "full": "3 m/s²，方向向东。；并能说明依据：取向东为正方向，则v1=+10 m/s，v2=+16 m/s。；检查：单位：(m/s)/s=m/s²；结果为正且与速度同向，符合加速运动。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s004_01",
+        "pattern": "速度为零时，加速度一定为零。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：速度为零时，加速度一定为零。",
+        "next_move": "回到a=Δv/Δt，看该时刻附近速度是否在变化。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s004_02",
+        "pattern": "计算Δv时总用较大的速度减较小的速度。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：计算Δv时总用较大的速度减较小的速度。",
+        "next_move": "先规定正方向，初末速度带符号，再按v末-v初计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s004_03",
+        "pattern": "加速度为负就说明物体一定在减速。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：加速度为负就说明物体一定在减速。",
+        "next_move": "比较a与v的方向：同向加速，反向减速。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:1.1",
+      "page": 15,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第一章 运动的描述",
+      "section_title": "第一章 运动的描述",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.41,
+      "review": "mapped"
+    }
+  ]
+}

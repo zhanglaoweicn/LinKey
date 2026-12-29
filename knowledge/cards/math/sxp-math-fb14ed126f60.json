@@ -1,0 +1,174 @@
+{
+  "title": "商不足1与添零继续除：个位商0，点小数点后再添0",
+  "definition": "小数除法中，被除数小于除数时，整数部分不够除就先在个位商0并点小数点，再在余数后添0继续除，直到余数为0。",
+  "key_points": [
+    "先用总价÷数量列式，判断被除数与除数的大小。",
+    "整数部分不够除时，个位写0，不能空位。",
+    "商0后马上点小数点，商的小数点与被除数对齐。",
+    "添0是在余数后添，相当于换成更小计数单位。",
+    "算完用商×除数核对，单位应是元/件。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题列式",
+      "detail": "以“5支铅笔共2元”为例，求平均每支价格，用总价÷数量，列式为2÷5；这里被除数是整数2，除数是整数5。",
+      "visual": "flow",
+      "id": "step_sxp-math-fb14ed126f60_01"
+    },
+    {
+      "step": "判断个位商",
+      "detail": "先看整数部分：2比5小，不够商1。个位必须写0占位，并在0的右边点上小数点，表示后面要按小数位继续计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-fb14ed126f60_02"
+    },
+    {
+      "step": "添0继续除",
+      "detail": "把2写成2.0，也就是20个十分之一；用20÷5=4，商4写在十分位，表示每支分到4角。",
+      "visual": "flow",
+      "id": "step_sxp-math-fb14ed126f60_03"
+    },
+    {
+      "step": "收尾读数",
+      "detail": "余数是0，计算结束，2÷5=0.4。这里的0表示不足1元，4表示4角，合起来是每支0.4元。",
+      "visual": "number-line",
+      "id": "step_sxp-math-fb14ed126f60_04"
+    },
+    {
+      "step": "验算核对",
+      "detail": "用0.4×5=2.0核对总价；结果单位是元/支，与“每支多少元”一致，说明商的位置和数值都合理。",
+      "visual": "table",
+      "id": "step_sxp-math-fb14ed126f60_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "2÷5时个位不写0，直接把4写在个位。",
+      "why": "这样会把0.4误看成4，数值扩大很多，和总价不符。",
+      "fix": "先比较2和5，不够除先在个位写0，再点小数点。",
+      "id": "mistake_sxp-math-fb14ed126f60_01"
+    },
+    {
+      "wrong": "算出十分位4后，忘记在商里点小数点。",
+      "why": "漏点小数点会让结果变成4，单位虽写元，但意义错了。",
+      "fix": "个位商0后立即点小数点，并让商的小数点与被除数对齐。",
+      "id": "mistake_sxp-math-fb14ed126f60_02"
+    },
+    {
+      "wrong": "添0后认为2元变成了20元。",
+      "why": "添出的0表示换成20个十分之一，也就是20角，不是扩大原数。",
+      "fix": "用单位解释：2元=20角，20÷5=4角，所以商写在十分位。",
+      "id": "mistake_sxp-math-fb14ed126f60_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找总价和数量，求平均价格用总价除以数量。",
+    "方法：比较被除数整数部分与除数；不够除时，个位写0并点小数点。",
+    "关键步：在余数后添0，把它看成若干个十分之一再继续除，最后用乘法核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "5支同款铅笔共2元，平均每支多少元？",
+      "answer": "0.4元",
+      "steps": [
+        "列式：2÷5。",
+        "2<5，整数部分不够除，个位商0并点小数点。",
+        "把2写成2.0，看作20个十分之一；20÷5=4，十分位商4。",
+        "余数为0，所以2÷5=0.4。"
+      ],
+      "check": "验算：0.4×5=2.0（元），与总价一致；单位是元/支。",
+      "variants": "4本便签共1元，平均每本多少元？（0.25元）",
+      "id": "example_sxp-math-fb14ed126f60_01"
+    },
+    {
+      "question": "4块橡皮共3元，平均每块多少元？",
+      "answer": "0.75元",
+      "steps": [
+        "列式：3÷4。",
+        "3<4，个位商0并点小数点。",
+        "把3写成3.0，看作30个十分之一；30÷4=7余2，十分位商7。",
+        "把余下的2个十分之一添0，看作20个百分之一；20÷4=5，百分位商5。",
+        "余数为0，所以3÷4=0.75。"
+      ],
+      "check": "验算：0.75×4=3.00（元），与总价一致；单位是元/块。",
+      "variants": "8支铅笔共6元，平均每支多少元？（0.75元）",
+      "id": "example_sxp-math-fb14ed126f60_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "number-line"
+  ],
+  "source": "自写讲义；依据数与运算、五年级上册第四单元小数乘除内容",
+  "id": "sxp-math-fb14ed126f60",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "四 小数乘法和除法（一） · 文具均价的竖式计算：不够除时添零",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 09:45:02",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先用总价÷数量列式，判断被除数与除数的大小。",
+    "能在题目情境中运用：整数部分不够除时，个位写0，不能空位。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "5支同款铅笔共2元，平均每支多少元？",
+    "response_levels": {
+      "gap": "出现典型错误：2÷5时个位不写0，直接把4写在个位。（原因：这样会把0.4误看成4，数值扩大很多，和总价不符。）",
+      "partial": "能复述部分结论（如：先用总价÷数量列式，判断被除数与除数的大小。），但步骤不完整或缺少依据与检查。",
+      "full": "0.4元；并能说明依据：列式：2÷5。；检查：验算：0.4×5=2.0（元），与总价一致；单位是元/支。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-fb14ed126f60_01",
+        "pattern": "2÷5时个位不写0，直接把4写在个位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：2÷5时个位不写0，直接把4写在个位。",
+        "next_move": "先比较2和5，不够除先在个位写0，再点小数点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-fb14ed126f60_02",
+        "pattern": "算出十分位4后，忘记在商里点小数点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出十分位4后，忘记在商里点小数点。",
+        "next_move": "个位商0后立即点小数点，并让商的小数点与被除数对齐。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-fb14ed126f60_03",
+        "pattern": "添0后认为2元变成了20元。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：添0后认为2元变成了20元。",
+        "next_move": "用单位解释：2元=20角，20÷5=4角，所以商写在十分位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

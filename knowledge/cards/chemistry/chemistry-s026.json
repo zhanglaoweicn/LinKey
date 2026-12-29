@@ -1,0 +1,196 @@
+{
+  "title": "反应热的计算：盖斯定律与键能法",
+  "definition": "反应热的计算是依据盖斯定律或键能等已知热化学数据，通过方程式叠加与符号、系数同步变换，求目标反应ΔH的方法。",
+  "key_points": [
+    "盖斯定律：反应热只与始末状态有关，与反应路径无关。",
+    "叠加规则：方程式反向时ΔH变号，乘以系数时ΔH同倍变化。",
+    "键能法：ΔH=反应物总键能-生成物总键能。",
+    "热化学方程式须标注物质状态和ΔH，单位常用kJ·mol⁻¹。",
+    "算完后核对目标式配平、状态标注和ΔH符号是否合理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 明确目标",
+      "detail": "先写出待求热化学方程式，标出各物质状态和化学计量数，明确要求的是ΔH数值与符号。",
+      "visual": "chem-eq",
+      "id": "step_chemistry-s026_01"
+    },
+    {
+      "step": "2. 设计叠加路径",
+      "detail": "将已知热化学方程式编号，比较已知式与目标式中物质的出现位置，确定哪些物质需要保留、消去或反向。",
+      "visual": "flow",
+      "id": "step_chemistry-s026_02"
+    },
+    {
+      "step": "3. 执行盖斯定律运算",
+      "detail": "按目标式需要给已知式乘系数或反写；反写时ΔH变号，乘系数时ΔH同倍变化，再把各步ΔH相加。",
+      "visual": "formula",
+      "id": "step_chemistry-s026_03"
+    },
+    {
+      "step": "4. 键能法估算",
+      "detail": "若给出键能，先数清反应物和生成物中各类化学键的数目，再用反应物总键能减生成物总键能求ΔH。",
+      "visual": "bars",
+      "id": "step_chemistry-s026_04"
+    },
+    {
+      "step": "5. 结果检验",
+      "detail": "检查目标方程式左右各元素原子数是否相等，核对ΔH单位与符号；放热为负、吸热为正，数值应与叠加过程一致。",
+      "visual": "table",
+      "id": "step_chemistry-s026_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "热化学方程式系数加倍时，ΔH仍取原值。",
+      "why": "ΔH表示整条反应按所写计量数进行时的能量变化，与物质的量成比例。",
+      "fix": "系数加倍，ΔH也加倍，并保留原来的正负号。",
+      "id": "mistake_chemistry-s026_01"
+    },
+    {
+      "wrong": "盖斯定律叠加时把反向方程式的ΔH直接相加，没有变号。",
+      "why": "逆向反应的吸放热方向相反，ΔH应变为相反数。",
+      "fix": "先对反向方程式变号，再按系数同倍调整ΔH。",
+      "id": "mistake_chemistry-s026_02"
+    },
+    {
+      "wrong": "用键能算ΔH时写成生成物键能减反应物键能。",
+      "why": "断键吸热、成键放热，顺序写反会使符号出错。",
+      "fix": "按ΔH=反应物总键能-生成物总键能计算，并用负值表示放热。",
+      "id": "mistake_chemistry-s026_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断已知方程式与目标方程式中哪些物质需要保留、消去或反向。",
+    "给已知热化学方程式编号，按目标式配平系数后用盖斯定律相加。",
+    "方程式相加减时ΔH同步同倍变化，最后检查目标式原子数和ΔH符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知：①C(s)+O2(g)=CO2(g) ΔH1=-393.5 kJ·mol⁻¹；②CO(g)+1/2O2(g)=CO2(g) ΔH2=-283.0 kJ·mol⁻¹。求C(s)+1/2O2(g)=CO(g)的ΔH。",
+      "answer": "-110.5 kJ·mol⁻¹",
+      "steps": [
+        "将目标式C(s)+1/2O2(g)=CO(g)与已知式比较，可用①-②得到。",
+        "①-②：C(s)+O2(g)-CO(g)-1/2O2(g)=CO2(g)-CO2(g)，消去CO2并整理得C(s)+1/2O2(g)=CO(g)。",
+        "ΔH=ΔH1-ΔH2=(-393.5)-(-283.0)=-110.5 kJ·mol⁻¹。"
+      ],
+      "check": "目标式左边C、O原子数均为1，右边CO中C、O原子数也为1；ΔH单位为kJ·mol⁻¹，负值表示放热，合理。",
+      "variants": [
+        "若②的ΔH2改为-285.8 kJ·mol⁻¹，重算目标式ΔH（-107.7 kJ·mol⁻¹）",
+        "若求CO(g)+1/2O2(g)=CO2(g)的逆反应ΔH（+283.0 kJ·mol⁻¹）"
+      ],
+      "id": "example_chemistry-s026_01"
+    },
+    {
+      "question": "已知N≡N键能为946 kJ·mol⁻¹，H—H键能为436 kJ·mol⁻¹，N—H键能为391 kJ·mol⁻¹，求N2(g)+3H2(g)=2NH3(g)的ΔH。",
+      "answer": "-92 kJ·mol⁻¹",
+      "steps": [
+        "方程式N2+3H2=2NH3已配平，反应物断键、生成物成键。",
+        "反应物总键能=946+3×436=2254 kJ·mol⁻¹。",
+        "生成物总键能=2×3×391=2346 kJ·mol⁻¹。",
+        "ΔH=反应物总键能-生成物总键能=2254-2346=-92 kJ·mol⁻¹。"
+      ],
+      "check": "N原子：左边2个、右边2个；H原子：左边6个、右边6个。键能总量差为92，负号表示放热。",
+      "variants": [
+        "若N—H键能改为393 kJ·mol⁻¹，重算ΔH（-104 kJ·mol⁻¹）",
+        "若目标式改为1/2N2(g)+3/2H2(g)=NH3(g)，求ΔH（-46 kJ·mol⁻¹）"
+      ],
+      "id": "example_chemistry-s026_02"
+    }
+  ],
+  "visual_needs": [
+    "chem-eq",
+    "flow",
+    "formula",
+    "bars",
+    "table"
+  ],
+  "source": "自写讲义；依据“化学反应的热效应”课标条目、人教版选择性必修1《化学反应原理》目录",
+  "id": "chemistry-s026",
+  "subject": "chemistry",
+  "grade": "选择性必修1",
+  "chapter": "化学反应的热效应",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：盖斯定律：反应热只与始末状态有关，与反应路径无关。",
+    "能在题目情境中运用：叠加规则：方程式反向时ΔH变号，乘以系数时ΔH同倍变化。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知：①C(s)+O2(g)=CO2(g) ΔH1=-393.5 kJ·mol⁻¹；②CO(g)+1/2O2(g)=CO2(g) ΔH2=-283.0 kJ·mol⁻¹。求C(s)+1/2O2(g)=CO(g)的ΔH。",
+    "response_levels": {
+      "gap": "出现典型错误：热化学方程式系数加倍时，ΔH仍取原值。（原因：ΔH表示整条反应按所写计量数进行时的能量变化，与物质的量成比例。）",
+      "partial": "能复述部分结论（如：盖斯定律：反应热只与始末状态有关，与反应路径无关。），但步骤不完整或缺少依据与检查。",
+      "full": "-110.5 kJ·mol⁻¹；并能说明依据：将目标式C(s)+1/2O2(g)=CO(g)与已知式比较，可用①-②得到。；检查：目标式左边C、O原子数均为1，右边CO中C、O原子数也为1；ΔH单位为kJ·mol⁻¹，负值表示放热，合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_chemistry-s026_01",
+        "pattern": "热化学方程式系数加倍时，ΔH仍取原值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：热化学方程式系数加倍时，ΔH仍取原值。",
+        "next_move": "系数加倍，ΔH也加倍，并保留原来的正负号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s026_02",
+        "pattern": "盖斯定律叠加时把反向方程式的ΔH直接相加，没有变号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：盖斯定律叠加时把反向方程式的ΔH直接相加，没有变号。",
+        "next_move": "先对反向方程式变号，再按系数同倍调整ΔH。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s026_03",
+        "pattern": "用键能算ΔH时写成生成物键能减反应物键能。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用键能算ΔH时写成生成物键能减反应物键能。",
+        "next_move": "按ΔH=反应物总键能-生成物总键能计算，并用负值表示放热。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:2.2",
+      "page": 20,
+      "book_title": "普通高中教科书·化学选择性必修第一册",
+      "chapter_title": "第一章 化学反应的热效应",
+      "section_title": "第二节 反应热的计算",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.273,
+      "review": "mapped"
+    }
+  ]
+}

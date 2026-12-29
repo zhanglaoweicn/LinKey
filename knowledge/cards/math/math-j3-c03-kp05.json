@@ -1,0 +1,198 @@
+{
+  "title": "代数式的值：先代入，再按运算顺序求结果",
+  "definition": "代数式的值是把代数式中的字母按指定数值代入后，按运算顺序计算所得的结果；字母取值变了，值也可能变。",
+  "key_points": [
+    "求值前先看清代数式结构：有哪些字母、哪些运算、有无括号与乘方。",
+    "代入时把字母换成指定数，负数、分数要加括号，省略的乘号要补回。",
+    "计算顺序：先乘方，再乘除，后加减；有括号先算括号内。",
+    "结果要核对符号和运算顺序，实际问题还要带合适单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识求值对象",
+      "detail": "代数式里的字母代表数；给定字母的值后，把字母替换成相应数，再按规则计算，得到的就是这个代数式在该组取值下的值。",
+      "visual": "formula",
+      "id": "step_math-j3-c03-kp05_01"
+    },
+    {
+      "step": "规范代入",
+      "detail": "把每个字母分别换成指定数。负数、分数作为整体加括号；数与字母、字母与字母之间省略的乘号要补写为“×”，避免符号误读。",
+      "visual": "formula",
+      "id": "step_math-j3-c03-kp05_02"
+    },
+    {
+      "step": "确定运算顺序",
+      "detail": "先算乘方，再算乘除，后算加减；有括号先算括号里的。代入后可用横线或圈点标出先算部分，减少跳步。",
+      "visual": "flow",
+      "id": "step_math-j3-c03-kp05_03"
+    },
+    {
+      "step": "示例求值",
+      "detail": "当a=2，b=-3时，3a-2b+1=3×2-2×(-3)+1=6+6+1=13。先处理两个乘法，再处理加减，负号随括号整体参与运算。",
+      "visual": "formula",
+      "id": "step_math-j3-c03-kp05_04"
+    },
+    {
+      "step": "检验与表达",
+      "detail": "把结果代回原式逐项核对，检查符号、括号和顺序；若来自实际问题，按题意写单位，不把单位混入代数式本身。",
+      "visual": "table",
+      "id": "step_math-j3-c03-kp05_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "当b=-3时，把-2b写成-2×-3",
+      "why": "负数代入未加括号，两个负号连写容易把符号算错。",
+      "fix": "把负数整体加括号，写成-2×(-3)。",
+      "id": "mistake_math-j3-c03-kp05_01"
+    },
+    {
+      "wrong": "把3a当成3+a，代入a=2算成5",
+      "why": "省略乘号被误读成加法。",
+      "fix": "先还原乘号：3a=3×a，再代入计算。",
+      "id": "mistake_math-j3-c03-kp05_02"
+    },
+    {
+      "wrong": "算3×2-2×(-3)+1时先算2-2",
+      "why": "没有按先乘除后加减的顺序。",
+      "fix": "先算两个乘法，再从左到右算加减。",
+      "id": "mistake_math-j3-c03-kp05_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找出代数式中的字母、数字和运算符号，明确题目给了哪组字母值。",
+    "把字母逐个换成数，遇到负数或分数加括号，省略的乘号补成×。",
+    "按先乘方、再乘除、后加减的顺序分层计算，最后检查符号和括号是否对应。"
+  ],
+  "example_problems": [
+    {
+      "question": "当a=2，b=-3时，求代数式3a-2b+1的值。",
+      "answer": "13",
+      "steps": [
+        "代入：3×2-2×(-3)+1",
+        "先算乘法：6-(-6)+1",
+        "化简：6+6+1",
+        "求和：13"
+      ],
+      "check": "把a=2，b=-3代回原式逐项核对：3a=6，-2b=6，加1得13；符号与运算顺序一致。",
+      "variants": [
+        "当a=-1，b=2时，求3a-2b+1的值（-6）",
+        "当a=0，b=-3时，求3a-2b+1的值（7）"
+      ],
+      "id": "example_math-j3-c03-kp05_01"
+    },
+    {
+      "question": "当x=-1，y=2时，求代数式2(x+y)-x²的值。",
+      "answer": "1",
+      "steps": [
+        "先算括号：x+y=-1+2=1",
+        "算乘法：2(x+y)=2×1=2",
+        "算乘方：x²=(-1)²=1",
+        "算减法：2-1=1"
+      ],
+      "check": "代回：2[(-1)+2]-(-1)²=2×1-1=1；乘方先于减法计算。",
+      "variants": [
+        "当x=2，y=-1时，求2(x+y)-x²的值（-2）",
+        "当x=-2，y=3时，求2(x+y)-x²的值（-2）"
+      ],
+      "id": "example_math-j3-c03-kp05_02"
+    },
+    {
+      "question": "长方形长a=5cm，宽b=3cm，用代数式2(a+b)表示周长，求它的值并写单位。",
+      "answer": "16 cm",
+      "steps": [
+        "代入：2×(5+3)",
+        "先算括号：5+3=8",
+        "算乘法：2×8=16",
+        "写单位：16 cm"
+      ],
+      "check": "长宽代回：2×(5+3)=16；长度单位cm保留，代数式本身不带单位。",
+      "variants": [
+        "长7cm、宽2cm时，周长2(a+b)的值（18 cm）",
+        "长6cm、宽4cm时，周长2(a+b)的值（20 cm）"
+      ],
+      "id": "example_math-j3-c03-kp05_03"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "flow",
+    "table",
+    "labeled"
+  ],
+  "source": "自写讲义；依据《义务教育数学课程标准（2022年版）》“数与代数”中“代数式”条目、人教版七年级上册第三章“代数式”目录",
+  "id": "math-j3-c03-kp05",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "代数式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:27",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：求值前先看清代数式结构：有哪些字母、哪些运算、有无括号与乘方。",
+    "能在题目情境中运用：代入时把字母换成指定数，负数、分数要加括号，省略的乘号要补回。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "当a=2，b=-3时，求代数式3a-2b+1的值。",
+    "response_levels": {
+      "gap": "出现典型错误：当b=-3时，把-2b写成-2×-3（原因：负数代入未加括号，两个负号连写容易把符号算错。）",
+      "partial": "能复述部分结论（如：求值前先看清代数式结构：有哪些字母、哪些运算、有无括号与乘方。），但步骤不完整或缺少依据与检查。",
+      "full": "13；并能说明依据：代入：3×2-2×(-3)+1；检查：把a=2，b=-3代回原式逐项核对：3a=6，-2b=6，加1得13；符号与运算顺序一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c03-kp05_01",
+        "pattern": "当b=-3时，把-2b写成-2×-3",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：当b=-3时，把-2b写成-2×-3",
+        "next_move": "把负数整体加括号，写成-2×(-3)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c03-kp05_02",
+        "pattern": "把3a当成3+a，代入a=2算成5",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把3a当成3+a，代入a=2算成5",
+        "next_move": "先还原乘号：3a=3×a，再代入计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c03-kp05_03",
+        "pattern": "算3×2-2×(-3)+1时先算2-2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算3×2-2×(-3)+1时先算2-2",
+        "next_move": "先算两个乘法，再从左到右算加减。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

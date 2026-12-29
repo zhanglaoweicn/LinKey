@@ -1,0 +1,246 @@
+{
+  "title": "不等式乘方与开方的条件：先看符号，再用单调性",
+  "definition": "在不等式两边作乘方或开方时，先检查两边符号、根式有意义与幂次奇偶，再依据相应区间的增减性决定不等号保持不变、反向或不能推出。",
+  "key_points": [
+    "平方前看绝对值：a²<b²⇔|a|<|b|，别只看原数大小。",
+    "两边非负时，0≤a<b 可推出 aⁿ<bⁿ；正整数 n 保方向。",
+    "偶次幂看绝对值；奇次幂在全体实数上递增，方向不变。",
+    "开平方要求被开方数非负；立方根对任意实数都有意义且保向。",
+    "含未知数时先移项合并，确认范围和等号点，再作乘方或开方。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先画出判断流程：看两边正负→看幂次奇偶或根号类型→看是否在同一区间单调→再定不等号方向。",
+      "visual": "flow",
+      "id": "step_sxp-math-f5a1d486c057_01"
+    },
+    {
+      "step": 2,
+      "detail": "同乘正数方向不变，同乘负数方向改变；乘方是重复乘法，所以两边符号会决定方向能否照搬。",
+      "visual": "formula",
+      "id": "step_sxp-math-f5a1d486c057_02"
+    },
+    {
+      "step": 3,
+      "detail": "平方比较可用绝对值：a²<b² 等价于 |a|<|b|；只有两边非负时，才可直接由 a<b 推到 a²<b²。",
+      "visual": "formula",
+      "id": "step_sxp-math-f5a1d486c057_03"
+    },
+    {
+      "step": 4,
+      "detail": "数轴上标出 -3、0、3：x<3 不足以保证 x²<9；只有当 x 落在 (-3,3) 内，才有 |x|<3。",
+      "visual": "number-line",
+      "id": "step_sxp-math-f5a1d486c057_04"
+    },
+    {
+      "step": 5,
+      "detail": "开平方先查被开方数非负；若 A≥B≥0，则 √A≥√B。开立方不受非负限制，因为立方根在全体实数递增。",
+      "visual": "formula",
+      "id": "step_sxp-math-f5a1d486c057_05"
+    },
+    {
+      "step": 6,
+      "detail": "解题固定动作：先移项合并化简，再判断运算条件；最后取边界值、同号值、异号值各验一次。",
+      "visual": "flow",
+      "id": "step_sxp-math-f5a1d486c057_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 x<3 就直接写 x²<9。",
+      "why": "x 可能为负，平方会把负数变成正数，原大小关系丢失。",
+      "fix": "改成 |x|<3，或补充 0≤x<3 后再平方。",
+      "id": "mistake_sxp-math-f5a1d486c057_01"
+    },
+    {
+      "wrong": "由 A>B 直接写 √A>√B，忽略 B 可能为负。",
+      "why": "平方根要求被开方数非负；若 B<0，式子本身无意义。",
+      "fix": "先证 A≥B≥0，再比较算术平方根。",
+      "id": "mistake_sxp-math-f5a1d486c057_02"
+    },
+    {
+      "wrong": "给 ∛p>∛q 去立方根后又把两边平方求范围。",
+      "why": "立方根已可等价去根，平方会因两边符号不明引入错误判断。",
+      "fix": "去立方根后只做移项合并；需要平方时先证两边非负。",
+      "id": "mistake_sxp-math-f5a1d486c057_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着运算，盯住两边是正、负还是跨过0。",
+    "方法：把乘方看成重复乘法，把开方看成在允许区间上比较大小。",
+    "关键步：逐项核对根式有意义、幂次奇偶、两边是否同号，再决定变形是否合法。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断推断是否正确：若 x<3，则 x²<9。若不正确，举一个反例；再加上什么条件后推断成立？",
+      "answer": "不正确；反例可取 x=-4。补上 -3<x<3 后可推出 x²<9；若补 0≤x<3 也成立。",
+      "steps": [
+        "取 x=-4，满足 x<3，但 x²=16>9，说明原推断不成立。",
+        "平方比较看绝对值：x²<9 等价于 |x|<3。",
+        "若加上 -3<x<3，就有 |x|<3，结论成立；若加 0≤x<3，则 |x|=x<3，也成立。"
+      ],
+      "check": "x=-4 使前提真、结论假；-3<x<3 时 |x|<3，平方后小于9，核对无误。",
+      "variants": [
+        "若 x<5，要推出 x²<25，可补什么条件？（答案：-5<x<5）",
+        "若 x>-2，判断 x²<4 是否一定成立。（答案：不一定，如 x=3）"
+      ],
+      "id": "example_sxp-math-f5a1d486c057_01"
+    },
+    {
+      "question": "已知 2a-1≥a+2，求 √(2a-1) 与 √(a+2) 的大小关系，并写出 a 的取值范围。",
+      "answer": "a≥3；√(2a-1)≥√(a+2)，a=3 时等号成立。",
+      "steps": [
+        "由 2a-1≥a+2，移项得 2a-a≥2+1，合并得 a≥3。",
+        "当 a≥3 时，2a-1≥5，a+2≥5，两个被开方数都为非负。",
+        "因为 2a-1≥a+2，且二者非负，所以 √(2a-1)≥√(a+2)。",
+        "a=3 时两边同为 √5，等号成立。"
+      ],
+      "check": "取 a=4，√7≥√6；取 a=3，√5=√5。根号内均为正，比较合法。",
+      "variants": [
+        "若 3a+1≥a+7，比较 √(3a+1) 与 √(a+7)。（答案：a≥3，√(3a+1)≥√(a+7)）",
+        "若 a+5≥2a-1 且 2a-1≥0，比较 √(a+5) 与 √(2a-1)。（答案：√(a+5)≥√(2a-1)）"
+      ],
+      "id": "example_sxp-math-f5a1d486c057_02"
+    },
+    {
+      "question": "已知 ∛(x-1)>∛(2x-7)，求 x 的范围；再判断能否对两边直接平方得到 x-1>2x-7。",
+      "answer": "x<6；不能直接把两边平方。",
+      "steps": [
+        "立方根在全体实数上递增，∛(x-1)>∛(2x-7) 等价于 x-1>2x-7。",
+        "移项得 x-2x>-7+1，合并得 -x>-6。",
+        "两边同除以 -1，方向改变，得 x<6。",
+        "取 x=0，原不等式为 ∛(-1)>∛(-7)，成立；但平方后 1>7 不成立，说明不能直接平方。"
+      ],
+      "check": "x=5 满足 x<6，且 ∛4>∛3；x=0 也满足去根后的范围并揭示平方会失真。",
+      "variants": [
+        "若 ∛(x+2)≤∛(3x-4)，求 x 的范围。（答案：x≥3）",
+        "若 ∛(2x+1)>∛(x-4)，求 x 的范围。（答案：x>-5）"
+      ],
+      "id": "example_sxp-math-f5a1d486c057_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据《不等式性质与基本不等式》、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式",
+  "id": "sxp-math-f5a1d486c057",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:59:46",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 3.024,
+        "quote": "$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {1}$$当且仅当 $a = b$ 时，等号成立.通常称不等式（1）为基本不等式（basic inequality）。其中，$\\frac{a + b}{2}$ 叫做正数 $a, b$ 的算术平均数，$\\sqrt{ab}$ 叫做正数 $a, b$ 的几何平均数。（p.51）基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式.…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 2.97,
+        "quote": "为此，我们需要先研究不等式的性质。实际上，在初中我们已经通过具体实例归纳出了一些不等式的性质。那么，这些性质为什么是正确的？还有其他不等式的性质吗？回答这些问题要用到关于两个实数大小关系的基本事实。由于数轴上的点与实数一一对应，所以可以利用数轴上点的位置关系来规定实数的大小关系：如图2.1-2，设 $a, b$ 是两个实数，它们在数轴上所对应的点分别是 $A, B$。（p.45）$$0 是正数与负数的分界点，它为实数比较大小提供了“标杆”.（p.45）$$这表明，不等式中任何一项可以改变符号后移到不等号的另一边.性…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平方前看绝对值：a²<b²⇔|a|<|b|，别只看原数大小。",
+    "能在题目情境中运用：两边非负时，0≤a<b 可推出 aⁿ<bⁿ；正整数 n 保方向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断推断是否正确：若 x<3，则 x²<9。若不正确，举一个反例；再加上什么条件后推断成立？",
+    "response_levels": {
+      "gap": "出现典型错误：看到 x<3 就直接写 x²<9。（原因：x 可能为负，平方会把负数变成正数，原大小关系丢失。）",
+      "partial": "能复述部分结论（如：平方前看绝对值：a²<b²⇔|a|<|b|，别只看原数大小。），但步骤不完整或缺少依据与检查。",
+      "full": "不正确；反例可取 x=-4。补上 -3<x<3 后可推出 x²<9；若补 0≤x<3 也成立。；并能说明依据：取 x=-4，满足 x<3，但 x²=16>9，说明原推断不成立。；检查：x=-4 使前提真、结论假；-3<x<3 时 |x|<3，平方后小于9，核对无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f5a1d486c057_01",
+        "pattern": "看到 x<3 就直接写 x²<9。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 x<3 就直接写 x²<9。",
+        "next_move": "改成 |x|<3，或补充 0≤x<3 后再平方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f5a1d486c057_02",
+        "pattern": "由 A>B 直接写 √A>√B，忽略 B 可能为负。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 A>B 直接写 √A>√B，忽略 B 可能为负。",
+        "next_move": "先证 A≥B≥0，再比较算术平方根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f5a1d486c057_03",
+        "pattern": "给 ∛p>∛q 去立方根后又把两边平方求范围。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：给 ∛p>∛q 去立方根后又把两边平方求范围。",
+        "next_move": "去立方根后只做移项合并；需要平方时先证两边非负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.2",
+      "page": 51,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.2 基本不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.024,
+      "review": "mapped"
+    }
+  ]
+}

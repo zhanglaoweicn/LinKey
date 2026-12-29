@@ -1,0 +1,170 @@
+{
+  "title": "由给定边长用直尺和圆规作等边三角形：固定开口找交点",
+  "definition": "把给定线段当作一条边，保持圆规开口不变分别画弧，取一个两弧交点并连到线段两端，就作出三边相等的等边三角形。",
+  "key_points": [
+    "给定线段 AB 是一条边，圆规开口要量成 AB 的长度。",
+    "针尖先后放在 A、B，开口不变，在 AB 同侧画弧。",
+    "两弧交点 C 到 A、B 的线段都等于 AB。",
+    "连接 AC、BC 后，AB=AC=BC，三角形 ABC 即为所求。",
+    "检查时用圆规比三边，或看三边是否都等于原线段。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认清目标",
+      "detail": "给定线段 AB 作为等边三角形的一条边，目标是找到点 C，使 CA、CB 和 AB 一样长。",
+      "visual": "flow",
+      "id": "step_sxp-math-3bb04600e02b_01"
+    },
+    {
+      "step": "画出基边",
+      "detail": "把给定线段画在纸上，标清两个端点 A、B；圆规开口调到刚好跨住 A、B。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3bb04600e02b_02"
+    },
+    {
+      "step": "画第一道弧",
+      "detail": "把圆规针尖放在 A，保持开口不变，在 AB 的一侧画一段弧。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3bb04600e02b_03"
+    },
+    {
+      "step": "画第二道弧",
+      "detail": "把针尖移到 B，开口仍不变，在 AB 同一侧画弧，使两弧相交，交点记为 C。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3bb04600e02b_04"
+    },
+    {
+      "step": "连接成图",
+      "detail": "用直尺从 C 分别连到 A、B，得到三角形 ABC；连线要直，端点要对齐。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3bb04600e02b_05"
+    },
+    {
+      "step": "说明相等",
+      "detail": "圆规开口始终等于 AB，所以 C 到 A、B 的长度都等于 AB，三边相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-3bb04600e02b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "画第二条弧时把圆规开口调大了。",
+      "why": "这样点 C 到一端的长度变长，不能保证三边一样长。",
+      "fix": "从量好 AB 后到两弧画完，手不碰旋钮，保持开口不变。",
+      "id": "mistake_sxp-math-3bb04600e02b_01"
+    },
+    {
+      "wrong": "只画一条弧，就在弧上随便取一点连接。",
+      "why": "这条弧只保证到画线那端的长度等于 AB，不能保证到另一端也相等。",
+      "fix": "必须画两条弧，取两弧的公共交点再连线。",
+      "id": "mistake_sxp-math-3bb04600e02b_02"
+    },
+    {
+      "wrong": "两条弧画得太短，没相交就急着连线。",
+      "why": "没有交点就找不到第三个顶点，连接后也不满足三边相等。",
+      "fix": "把弧画长一些，并让两条弧都朝 AB 同一侧展开。",
+      "id": "mistake_sxp-math-3bb04600e02b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把给定线段看成要作三角形的一条边。",
+    "方法：圆规量出这条边的长度，画弧时开口不要改变。",
+    "关键步：两次画弧要取同一个交点，再把这个交点分别连到线段两端。"
+  ],
+  "example_problems": [
+    {
+      "question": "给定一条长 6厘米的线段 AB。只用直尺和圆规作出等边三角形 ABC，并求它的周长。",
+      "answer": "作出的三角形 ABC 中，AB=AC=BC=6厘米，周长是18厘米。",
+      "steps": [
+        "把给定线段 AB 画在纸上，标出端点 A、B，已知 AB=6厘米。",
+        "把圆规针尖放在 A，铅笔脚调到 B，开口就是 AB 的长度，即6厘米，画一段弧。",
+        "针尖移到 B，开口不变，在同侧画弧，与前一条弧交于 C。",
+        "C 在以 A 为针尖画出的弧上，所以 AC=6厘米；C 也在以 B 为针尖画出的弧上，所以 BC=6厘米。",
+        "三边为 6厘米、6厘米、6厘米，周长=6+6+6=18厘米。"
+      ],
+      "check": "用圆规比 AB、AC、BC，三边都能重合；长度单位是厘米，6+6+6=18，所以周长单位仍是厘米。",
+      "variants": [
+        "给定一条长 5厘米的线段 AB，作出等边三角形后三边各是多少厘米，周长是多少厘米？（三边各5厘米，周长15厘米）",
+        "给定一条长 8厘米的线段 AB，作出等边三角形后三边各是多少厘米，周长是多少厘米？（三边各8厘米，周长24厘米）"
+      ],
+      "id": "example_sxp-math-3bb04600e02b_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<图形的认识与测量>、<小学四年级上册数学第五单元 多边形的认识>",
+  "id": "sxp-math-3bb04600e02b",
+  "subject": "math",
+  "grade": "四年级上",
+  "chapter": "第五单元 无处不在的图形——多边形的认识 · 信息窗1 三角形构成、稳定性、作高与分类",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 15:25:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：给定线段 AB 是一条边，圆规开口要量成 AB 的长度。",
+    "能在题目情境中运用：针尖先后放在 A、B，开口不变，在 AB 同侧画弧。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "给定一条长 6厘米的线段 AB。只用直尺和圆规作出等边三角形 ABC，并求它的周长。",
+    "response_levels": {
+      "gap": "出现典型错误：画第二条弧时把圆规开口调大了。（原因：这样点 C 到一端的长度变长，不能保证三边一样长。）",
+      "partial": "能复述部分结论（如：给定线段 AB 是一条边，圆规开口要量成 AB 的长度。），但步骤不完整或缺少依据与检查。",
+      "full": "作出的三角形 ABC 中，AB=AC=BC=6厘米，周长是18厘米。；并能说明依据：把给定线段 AB 画在纸上，标出端点 A、B，已知 AB=6厘米。；检查：用圆规比 AB、AC、BC，三边都能重合；长度单位是厘米，6+6+6=18，所以周长单位仍是厘米。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3bb04600e02b_01",
+        "pattern": "画第二条弧时把圆规开口调大了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：画第二条弧时把圆规开口调大了。",
+        "next_move": "从量好 AB 后到两弧画完，手不碰旋钮，保持开口不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3bb04600e02b_02",
+        "pattern": "只画一条弧，就在弧上随便取一点连接。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只画一条弧，就在弧上随便取一点连接。",
+        "next_move": "必须画两条弧，取两弧的公共交点再连线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3bb04600e02b_03",
+        "pattern": "两条弧画得太短，没相交就急着连线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两条弧画得太短，没相交就急着连线。",
+        "next_move": "把弧画长一些，并让两条弧都朝 AB 同一侧展开。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

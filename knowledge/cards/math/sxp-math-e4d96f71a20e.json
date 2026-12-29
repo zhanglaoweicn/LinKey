@@ -1,0 +1,223 @@
+{
+  "title": "从顶点到底面找圆锥的高：抓住顶点、底面中心和垂直方向",
+  "definition": "圆锥的高是顶点到圆形底面中心的垂直线段长，表示尖顶离底面所在平面的竖直远近。",
+  "key_points": [
+    "先找顶点：高处只有一个，就是圆锥尖尖的那个点。",
+    "再找底面中心：圆形底面多条直径相交处就是中心。",
+    "高必须垂到底面，终点落在中心，不落在圆周。",
+    "侧面上的斜线、轮廓斜边都不能直接当高。",
+    "测量时底面放平，上方平板水平轻触顶点，取读数差。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认出三个位置",
+      "detail": "在立体图上圈出尖尖的顶点V、圆形底面和底面中心O；先不急着量，把“从哪儿到哪儿”说清楚。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-e4d96f71a20e_01"
+    },
+    {
+      "step": "确定高的端点",
+      "detail": "从顶点V出发，终点必须是底面中心O。若线段落到圆周上的A、B，只表示连到边上，不能作为高。",
+      "visual": "labeled",
+      "id": "step_sxp-math-e4d96f71a20e_02"
+    },
+    {
+      "step": "检查垂不垂直",
+      "detail": "把底面想成平放的圆面，高要直直穿到中心；可用直角标志或平板辅助判断，歪斜的线先排除。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-e4d96f71a20e_03"
+    },
+    {
+      "step": "用流程判断",
+      "detail": "按“找顶点→找底面中心→连两点→看是否垂直→读数或标长度”的顺序判断，能避免被侧边误导。",
+      "visual": "flow",
+      "id": "step_sxp-math-e4d96f71a20e_04"
+    },
+    {
+      "step": "学会测量",
+      "detail": "底面贴平桌面，另一块平板水平轻触顶点；在竖直尺上读底面高度和顶点高度，两数相减得到高。",
+      "visual": "illustration",
+      "id": "step_sxp-math-e4d96f71a20e_05"
+    },
+    {
+      "step": "对比辨析",
+      "detail": "同一图中，V到圆周的线更像沿侧面下去的斜线；V到O的垂直线才是本课要找的高。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-e4d96f71a20e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把顶点连到底面边上一点的线当高。",
+      "why": "这条线的终点不在底面中心，只是从尖顶连到了圆周边上。",
+      "fix": "先标出底面中心O，再检查线段是否从顶点到O并且垂直底面。",
+      "id": "mistake_sxp-math-e4d96f71a20e_01"
+    },
+    {
+      "wrong": "把圆锥轮廓上斜着的一条边量出来当高。",
+      "why": "轮廓斜边沿侧面向下，方向不直，落点也不是底面中心。",
+      "fix": "遇到斜边先排除，回到“顶点—底面中心—垂直”三个条件。",
+      "id": "mistake_sxp-math-e4d96f71a20e_02"
+    },
+    {
+      "wrong": "顶板歪着碰到顶点后，直接读两处刻度差。",
+      "why": "顶板没有放平，读数差不能表示尖顶到底面的竖直距离。",
+      "fix": "让底面平稳放好，顶板保持水平轻触顶点，再读同一竖直尺上的刻度差。",
+      "id": "mistake_sxp-math-e4d96f71a20e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先盯住圆锥的尖端和圆形底面，不要先量侧边。",
+    "方法提示：在底面找到中心点，再看从尖端出发的线落在中心还是圆周。",
+    "关键步提示：重点检查“端点对不对、方向直不直”；若端点落在圆周，就先排除。"
+  ],
+  "example_problems": [
+    {
+      "question": "想象一个圆锥，顶点标V，底面圆心标O；V在竖直尺12.4 cm刻度处，O所在底面在4.8 cm刻度处，VO与底面垂直。这个圆锥的高是多少厘米？",
+      "answer": "7.6 cm",
+      "steps": [
+        "先定端点：高的起点是顶点V，终点是底面圆心O，所以应看VO。",
+        "再定方向：VO与底面垂直，符合找高的要求。",
+        "用同一把尺上的两个读数相减：12.4−4.8=7.6（cm）。"
+      ],
+      "check": "两个读数单位都是cm，相减后仍是cm；7.6 cm>0，且12.4 cm高于4.8 cm，与顶点在底面上方一致。",
+      "variants": "变式：顶点读数为13.2 cm，底面读数为7.2 cm，高是多少？（6 cm）",
+      "id": "example_sxp-math-e4d96f71a20e_01"
+    },
+    {
+      "question": "一个圆锥的底面圆心是O，A、B都在底面圆周上，顶点是V。图中VO垂直底面，VO=6 cm，VA=9 cm，VB=9 cm。这个圆锥的高是哪条线段？长度是多少？",
+      "answer": "高是VO，长6 cm。",
+      "steps": [
+        "高的两个端点应为顶点V和底面圆心O。",
+        "VO满足这两个端点，并且垂直底面；VA、VB终点在圆周上，不是圆心。",
+        "题目给出VO=6 cm，所以高为6 cm。"
+      ],
+      "check": "判定高看端点和垂直关系；9 cm是连到圆周的斜线长度，不能替代VO。三条长度单位都是cm，答案6 cm直接来自已知的VO。",
+      "variants": "变式：V为顶点、O为底面圆心，VO垂直底面且VO=7 cm，VA连到圆周且VA=10 cm，高是多少？（7 cm）",
+      "id": "example_sxp-math-e4d96f71a20e_02"
+    },
+    {
+      "question": "把圆锥底面平稳放在桌面上，竖直尺显示底面位置为3.2 cm；把一块平板水平下移，刚好轻触顶点，平板下沿读数为11.5 cm。圆锥高是多少厘米？",
+      "answer": "8.3 cm",
+      "steps": [
+        "测量圆锥高时，要让底面放平，上方平板也保持水平。",
+        "高就是顶点所在高度与底面所在高度的差。",
+        "计算：11.5−3.2=8.3（cm）。"
+      ],
+      "check": "读数单位是cm，差仍是cm；上板读数大于底面读数，所得高度为正，且与顶点在底面上方相符。",
+      "variants": "变式：底面读数2.6 cm，触顶点平板下沿读数9 cm，高是多少？（6.4 cm）",
+      "id": "example_sxp-math-e4d96f71a20e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形的认识、义务教育教科书·数学六年级下册·3 圆柱与圆锥·3 圆柱与圆锥",
+  "id": "sxp-math-e4d96f71a20e",
+  "subject": "math",
+  "grade": "六年级下",
+  "chapter": "二 圆柱和圆锥 · 圆柱和圆锥",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 08:06:47",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 08:06",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_6b",
+        "book_title": "义务教育教科书·数学六年级下册",
+        "chapter_title": "3 圆柱与圆锥",
+        "section_id": "pep_math_6b:3.1",
+        "section_title": "3 圆柱与圆锥",
+        "pages": [
+          21,
+          40
+        ],
+        "score": 1.979,
+        "quote": "底面 1 观察一个圆柱形的物体，看一看它是由哪几部分组成的，有什么特征。高圆柱是由3个面围成的。圆柱的上、下两个面叫作底面。侧面圆柱周围的面（上、下底面除外）叫作侧面。圆柱的两个 底面底面圆心之间的距离叫作高。圆柱的底面都是圆， 圆柱的侧面（p.22）1 拿一个圆锥形的物体，观察它有哪些特征。顶点圆锥的底面是一个 h圆，侧面是曲面。高r底面从圆锥的顶点到底面圆心的距离是圆锥的高。怎样测量圆锥的高？拿一个圆锥形物体，试着测量它的高。如下图所示，可以测量出圆锥的高。109876543 102 9 测量时，圆锥的底面 1…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找顶点：高处只有一个，就是圆锥尖尖的那个点。",
+    "能在题目情境中运用：再找底面中心：圆形底面多条直径相交处就是中心。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "想象一个圆锥，顶点标V，底面圆心标O；V在竖直尺12.4 cm刻度处，O所在底面在4.8 cm刻度处，VO与底面垂直。这个圆锥的高是多少厘米？",
+    "response_levels": {
+      "gap": "出现典型错误：把顶点连到底面边上一点的线当高。（原因：这条线的终点不在底面中心，只是从尖顶连到了圆周边上。）",
+      "partial": "能复述部分结论（如：先找顶点：高处只有一个，就是圆锥尖尖的那个点。），但步骤不完整或缺少依据与检查。",
+      "full": "7.6 cm；并能说明依据：先定端点：高的起点是顶点V，终点是底面圆心O，所以应看VO。；检查：两个读数单位都是cm，相减后仍是cm；7.6 cm>0，且12.4 cm高于4.8 cm，与顶点在底面上方一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e4d96f71a20e_01",
+        "pattern": "把顶点连到底面边上一点的线当高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把顶点连到底面边上一点的线当高。",
+        "next_move": "先标出底面中心O，再检查线段是否从顶点到O并且垂直底面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e4d96f71a20e_02",
+        "pattern": "把圆锥轮廓上斜着的一条边量出来当高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆锥轮廓上斜着的一条边量出来当高。",
+        "next_move": "遇到斜边先排除，回到“顶点—底面中心—垂直”三个条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e4d96f71a20e_03",
+        "pattern": "顶板歪着碰到顶点后，直接读两处刻度差。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：顶板歪着碰到顶点后，直接读两处刻度差。",
+        "next_move": "让底面平稳放好，顶板保持水平轻触顶点，再读同一竖直尺上的刻度差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_6b",
+      "section_id": "pep_math_6b:3.1",
+      "page": 21,
+      "book_title": "义务教育教科书·数学六年级下册",
+      "chapter_title": "3 圆柱与圆锥",
+      "section_title": "3 圆柱与圆锥",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.979,
+      "review": "mapped"
+    }
+  ]
+}

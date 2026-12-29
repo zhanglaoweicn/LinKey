@@ -1,0 +1,197 @@
+{
+  "title": "利用规则物体的几何中心标定竖直向下的重力：找准作用点，画准方向",
+  "definition": "质量分布均匀、形状规则的物体，重力作用点可标在几何中心，方向沿当地竖直向下，通常用带箭头线段表示。",
+  "key_points": [
+    "规则且均匀时，重心与几何中心重合。",
+    "正方形取对角线交点，圆取圆心，球取球心。",
+    "重力方向始终竖直向下，不随物体摆放改变。",
+    "作图从作用点起画箭头，旁标 G 或 mg。",
+    "斜面、墙边的物体也按竖直参考判断方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨条件",
+      "detail": "先看物体是否形状规则、质量分布是否均匀；只有满足这两个条件，才可直接用几何中心作为重力作用点。",
+      "visual": "flow",
+      "id": "step_sxp-physics-7f6ff6203ae0_01"
+    },
+    {
+      "step": "找中心",
+      "detail": "矩形和正方形画两条对角线交点，圆找圆心，球找球心；先用对称关系定位，不按最低点或接触点猜。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-7f6ff6203ae0_02"
+    },
+    {
+      "step": "定方向",
+      "detail": "以水平面或铅垂线作参照，判断竖直向下。物体斜放、贴在墙边或放在斜面上，都不改变重力方向。",
+      "visual": "forces",
+      "id": "step_sxp-physics-7f6ff6203ae0_03"
+    },
+    {
+      "step": "画箭头",
+      "detail": "从中心起沿竖直向下画线段，末端加箭头，旁标 G；若题目给质量，统一按 g=10N/kg 先算大小再标数值。",
+      "visual": "forces",
+      "id": "step_sxp-physics-7f6ff6203ae0_04"
+    },
+    {
+      "step": "作核对",
+      "detail": "核对三件事：点是否在几何中心，线是否竖直，箭头是否从作用点指向下方；涉及单位时先换成 kg 再代入。",
+      "visual": "table",
+      "id": "step_sxp-physics-7f6ff6203ae0_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把正方体重力画在桌面接触点上。",
+      "why": "接触点表示支持力位置，不能代替重力作用点；均匀正方体重心在几何中心。",
+      "fix": "先画对角线找交点，再从交点画重力。",
+      "id": "mistake_sxp-physics-7f6ff6203ae0_01"
+    },
+    {
+      "wrong": "物体放在斜面上时，把重力画成垂直斜面向下。",
+      "why": "重力方向由竖直方向决定，不由接触面决定；垂直斜面的是另一个方向。",
+      "fix": "用铅垂线作参照，箭头保持竖直向下。",
+      "id": "mistake_sxp-physics-7f6ff6203ae0_02"
+    },
+    {
+      "wrong": "把 G=mg 算成以克直接乘 10N/kg。",
+      "why": "g 的单位用 kg 作质量单位，克要先换千克，否则数值和单位都不自洽。",
+      "fix": "如 200g 先写成 0.2kg，再用 G=0.2kg×10N/kg=2N。",
+      "id": "mistake_sxp-physics-7f6ff6203ae0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先找铅垂线，重力方向看竖直，不看物体边线或接触面。",
+    "方法提示：规则且均匀时，用对称关系定位中心；画力时先定点再定箭头。",
+    "关键步提示：把作用点、竖直参照、箭头起止和标注逐项核一遍，漏项就重画。"
+  ],
+  "example_problems": [
+    {
+      "question": "质量分布均匀的正方形木块截面静止在水平桌面上，边长6 cm，质量0.4 kg，取g=10N/kg。请说明重力作用点、方向，并求重力大小。",
+      "answer": "作用点在正方形两条对角线交点；方向竖直向下；重力为4 N。",
+      "steps": [
+        "边长6 cm=0.06 m，作图只利用正方形对称性；质量0.4 kg已是国际单位。",
+        "画两条对角线找交点，作为重力作用点。",
+        "从该点沿竖直向下画带箭头线段并标G。",
+        "G=mg=0.4 kg×10 N/kg=4 N。"
+      ],
+      "check": "边长换算是0.06 m；质量单位kg与g的单位N/kg相乘得到N，0.4×10=4，数值自洽。图中箭头过对角线交点且竖直向下。",
+      "variants": [
+        "质量改为700 g，边长改为0.10 m，取g=10N/kg，重力大小是多少？（0.7 kg，7 N）",
+        "把木块斜放，取g=10N/kg，方向怎样画？（仍过对角线交点，竖直向下）"
+      ],
+      "id": "example_sxp-physics-7f6ff6203ae0_01"
+    },
+    {
+      "question": "均匀圆形吊牌的半径为4 cm，质量为200 g，取g=10N/kg。请写出重力三要素的文字说明并求重力大小。",
+      "answer": "作用点在圆心，方向竖直向下，大小为2 N。",
+      "steps": [
+        "半径4 cm=0.04 m，圆心由半径端点对称确定。",
+        "质量200 g=0.2 kg，先换成国际单位制。",
+        "G=mg=0.2 kg×10 N/kg=2 N。",
+        "从圆心竖直向下画箭头，旁标G=2 N。"
+      ],
+      "check": "g的单位是N/kg，质量已换成kg，0.2×10=2，结果单位为N；作用点与圆心重合，方向为竖直向下。",
+      "variants": [
+        "吊牌质量改为150 g，半径不变，取g=10N/kg，作用点和大小怎样变？（作用点仍在圆心，0.15 kg，1.5 N）",
+        "吊牌直径改为8 cm，取g=10N/kg，圆心在哪里？（在直径中点）"
+      ],
+      "id": "example_sxp-physics-7f6ff6203ae0_02"
+    },
+    {
+      "question": "均匀长方形板斜放，质量1.2 kg，取g=10N/kg。小明把重力画在最低角且垂直板面向下，请指出错误，给出正确标法并求重力大小。",
+      "answer": "错误是作用点不在最低角、方向不是垂直板面；应在两条对角线交点处画竖直向下的重力，大小为12 N。",
+      "steps": [
+        "长方形板质量分布均匀，先用两条对角线找几何中心。",
+        "重力方向以铅垂线为参照，保持竖直向下，不随板面倾斜改变。",
+        "从几何中心画竖直向下箭头，旁标G=12 N。",
+        "质量1.2 kg已是国际单位，G=mg=1.2 kg×10 N/kg=12 N。"
+      ],
+      "check": "1.2 kg×10 N/kg=12 N，单位由kg与N/kg相乘得到N；纠错后箭头起点为对角线交点，箭头方向与竖直方向一致。",
+      "variants": [
+        "把长方形板放到斜面上，取g=10N/kg，重力方向是否随斜面改变；质量0.9 kg时大小多少？（不改变，仍竖直向下；9 N）",
+        "若质量改为800 g，取g=10N/kg，重力是多少？（0.8 kg，8 N）"
+      ],
+      "id": "example_sxp-physics-7f6ff6203ae0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据力的示意图与重力方向条目、八年级上册物理第五章运动和力目录",
+  "id": "sxp-physics-7f6ff6203ae0",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第5章 运动和力 · 第2节 弹力 重力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:10:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：规则且均匀时，重心与几何中心重合。",
+    "能在题目情境中运用：正方形取对角线交点，圆取圆心，球取球心。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "质量分布均匀的正方形木块截面静止在水平桌面上，边长6 cm，质量0.4 kg，取g=10N/kg。请说明重力作用点、方向，并求重力大小。",
+    "response_levels": {
+      "gap": "出现典型错误：把正方体重力画在桌面接触点上。（原因：接触点表示支持力位置，不能代替重力作用点；均匀正方体重心在几何中心。）",
+      "partial": "能复述部分结论（如：规则且均匀时，重心与几何中心重合。），但步骤不完整或缺少依据与检查。",
+      "full": "作用点在正方形两条对角线交点；方向竖直向下；重力为4 N。；并能说明依据：边长6 cm=0.06 m，作图只利用正方形对称性；质量0.4 kg已是国际单位。；检查：边长换算是0.06 m；质量单位kg与g的单位N/kg相乘得到N，0.4×10=4，数值自洽。图中箭头过对角线交点且竖直向下。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-7f6ff6203ae0_01",
+        "pattern": "把正方体重力画在桌面接触点上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把正方体重力画在桌面接触点上。",
+        "next_move": "先画对角线找交点，再从交点画重力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-7f6ff6203ae0_02",
+        "pattern": "物体放在斜面上时，把重力画成垂直斜面向下。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：物体放在斜面上时，把重力画成垂直斜面向下。",
+        "next_move": "用铅垂线作参照，箭头保持竖直向下。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-7f6ff6203ae0_03",
+        "pattern": "把 G=mg 算成以克直接乘 10N/kg。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 G=mg 算成以克直接乘 10N/kg。",
+        "next_move": "如 200g 先写成 0.2kg，再用 G=0.2kg×10N/kg=2N。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

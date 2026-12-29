@@ -1,0 +1,230 @@
+{
+  "title": "二元一次方程组中的整体代换：把重复式子当作一个量",
+  "definition": "在含两个未知数的一组条件中，把反复出现的同一式子临时看成一个量，先代换这个整体，再求所需结果。",
+  "key_points": [
+    "先找出条件中重复出现的相同式子，如 x+y 或 x-y。",
+    "用临时字母表示整体，只替换这一整块，不拆开各项。",
+    "先把整体当未知数计算，得到整体的值后再回代。",
+    "若化为一元一次方程，按移项、合并、化系数处理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "找整体",
+      "detail": "观察两个条件，圈出完全相同的式子，例如 x+y、x-y；若式子只是长得像但符号不同，不能当成同一个整体。",
+      "visual": "formula",
+      "id": "step_sxp-math-376610f4821a_01"
+    },
+    {
+      "step": "起临时名字",
+      "detail": "把相同式子记为 A 或 B，例如设 A=x+y，B=x-y，让复杂表达式先变成简单字母式。",
+      "visual": "formula",
+      "id": "step_sxp-math-376610f4821a_02"
+    },
+    {
+      "step": "整体代换",
+      "detail": "把待求式中的对应部分换成 A、B，只替换整个式子，不把 x 与 y 拆开单独处理。",
+      "visual": "flow",
+      "id": "step_sxp-math-376610f4821a_03"
+    },
+    {
+      "step": "先算整体值",
+      "detail": "利用已知条件直接写出 A、B 的值，再代入化简后的式子计算，通常不必急着分别求未知数。",
+      "visual": "flow",
+      "id": "step_sxp-math-376610f4821a_04"
+    },
+    {
+      "step": "需要时回代",
+      "detail": "若题目要求具体未知数，且能化为一元一次方程，就先移项、合并同类项，再把未知数系数化为1。",
+      "visual": "formula",
+      "id": "step_sxp-math-376610f4821a_05"
+    },
+    {
+      "step": "验算收尾",
+      "detail": "把求得的整体值或未知数值代回原条件，检查等号两边是否一致，避免整体代换时漏乘或错拆。",
+      "visual": "flow",
+      "id": "step_sxp-math-376610f4821a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 x+y=8，就把 x 当成 8、y 也当成 8。",
+      "why": "整体是 x+y 这个式子，不是一个未知数，拆开后会改变原来的数量关系。",
+      "fix": "用 A 表示 x+y，先在 A 上代换，需要单独求 x、y 时再另作处理。",
+      "id": "mistake_sxp-math-376610f4821a_01"
+    },
+    {
+      "wrong": "已知 x+y=8，却算成 2x+2y=10。",
+      "why": "漏看了整体外面的倍数，2(x+y) 应是 2×8，而不是只把其中一个字母加倍。",
+      "fix": "先写成 2(x+y)，再整体代入，得到 2×8=16。",
+      "id": "mistake_sxp-math-376610f4821a_02"
+    },
+    {
+      "wrong": "解 3x-4=-6 时，得到 3x=-2 后直接写 x=-2。",
+      "why": "移项后还没有把未知数系数化为1，直接写答案会少除一次3。",
+      "fix": "由 3x=-2，再两边同除以3，得到 x=-2/3。",
+      "id": "mistake_sxp-math-376610f4821a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先别急着分别求两个未知数，看看条件里有没有相同的一整串式子。",
+    "方法提示：把相同式子用 A、B 临时表示，待求式中只替换这一整块。",
+    "关键步提示：先算 A、B 的值；若回到方程，移项、合并后再把系数化为1。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 x+y=8，x-y=2，求 3(x+y)-2(x-y) 的值。",
+      "answer": "20",
+      "steps": [
+        "设 A=x+y，B=x-y。由条件得 A=8，B=2。",
+        "把原式中的相同整体替换：3(x+y)-2(x-y)=3A-2B。",
+        "代入 A=8，B=2：3×8-2×2=24-4=20。"
+      ],
+      "check": "把整体值代回代换式：3×8-2×2=20，与计算结果一致。",
+      "variants": [
+        "若 a+b=7，a-b=1，求 2(a+b)-3(a-b)（答案：11）",
+        "若 m+n=5，求 6(m+n)-13（答案：17）"
+      ],
+      "id": "example_sxp-math-376610f4821a_01"
+    },
+    {
+      "question": "解方程：2(3x-4)-5(3x-4)=18。",
+      "answer": "x=-2/3",
+      "steps": [
+        "把 3x-4 看成整体，设 A=3x-4。",
+        "原方程化为 2A-5A=18，合并同类项得 -3A=18。",
+        "系数化为1，得 A=-6。",
+        "回代：3x-4=-6。移项得 3x=-6+4，即 3x=-2。",
+        "系数化为1，得 x=-2/3。"
+      ],
+      "check": "代回原方程：3x-4=-6，左边=2×(-6)-5×(-6)=-12+30=18，等于右边。",
+      "variants": [
+        "解方程：4(2x+1)-6(2x+1)=-10（答案：x=2）",
+        "解方程：7(x-2)-3(x-2)=12（答案：x=5）"
+      ],
+      "id": "example_sxp-math-376610f4821a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据一元一次方程及其解法、义务教育教科书·数学七年级上册·第三章 一元一次方程（3.2 解一元一次方程（一），3.3 解一元一次方程（二））",
+  "id": "sxp-math-376610f4821a",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第3章 一次方程（组） · 多知道一点：整体思想的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:56:40",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第三章 一元一次方程",
+        "section_id": "pep_math_7a_2024:3.3",
+        "section_title": "３．３解一元一次方程（二）",
+        "pages": [
+          100,
+          106
+        ],
+        "score": 2.434,
+        "quote": "———去括号与去分母当方程的形式较复杂时，解方程的步骤也相应更多些．本节重点讨论如何利用“去括号”和“去分母”解一元一次方程．问题１ 某工厂加强节能措施，去年下半年与上半年相比，月平均用电量减少２０００ｋＷ·ｈ（千瓦·时），全年用电１５万ｋＷ·ｈ．这个工厂去年上半年（p.100）方程中有带括号的式子时，去括号是常用的化简步骤．例１ 解下列方程：（１）２狓－（狓＋１０）＝５狓＋２（狓－１）；（２）３狓－７（狓－１）＝３－２（狓＋３）．解：（１）去括号，得２狓－狓－１０＝５狓＋２狓－２．移项，得２狓－狓－５狓－２狓＝－…"
+      },
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第三章 一元一次方程",
+        "section_id": "pep_math_7a_2024:3.2",
+        "section_title": "３．２解一元一次方程（一）",
+        "pages": [
+          93,
+          99
+        ],
+        "score": 2.382,
+        "quote": "———合并同类项与移项我们已经知道，直接利用等式的基本性质可以解简单的方程，本节重点讨论如何利用“合并同类项”和“移项”解一元一次方程．约公元８２０年，中亚细亚数学家阿尔花拉子米写了一本代数书，重点论述怎样解方程．这本书的拉丁文译本取名为《对消与还原》．“对消”与“还（p.93）本，这批书共（３狓＋２０）本．每人分４本，需要４狓本，减去缺的２５本，这批书共（４狓－２５）本．这批书的总数是一个定值，表示它的两个式子应相等，根据这一相等关系列得方程３狓＋２０＝４狓－２５．Ꮵ方程３狓＋２０＝４狓－２５的两边都有含狓的项（…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找出条件中重复出现的相同式子，如 x+y 或 x-y。",
+    "能在题目情境中运用：用临时字母表示整体，只替换这一整块，不拆开各项。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 x+y=8，x-y=2，求 3(x+y)-2(x-y) 的值。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 x+y=8，就把 x 当成 8、y 也当成 8。（原因：整体是 x+y 这个式子，不是一个未知数，拆开后会改变原来的数量关系。）",
+      "partial": "能复述部分结论（如：先找出条件中重复出现的相同式子，如 x+y 或 x-y。），但步骤不完整或缺少依据与检查。",
+      "full": "20；并能说明依据：设 A=x+y，B=x-y。由条件得 A=8，B=2。；检查：把整体值代回代换式：3×8-2×2=20，与计算结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-376610f4821a_01",
+        "pattern": "看到 x+y=8，就把 x 当成 8、y 也当成 8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 x+y=8，就把 x 当成 8、y 也当成 8。",
+        "next_move": "用 A 表示 x+y，先在 A 上代换，需要单独求 x、y 时再另作处理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-376610f4821a_02",
+        "pattern": "已知 x+y=8，却算成 2x+2y=10。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知 x+y=8，却算成 2x+2y=10。",
+        "next_move": "先写成 2(x+y)，再整体代入，得到 2×8=16。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-376610f4821a_03",
+        "pattern": "解 3x-4=-6 时，得到 3x=-2 后直接写 x=-2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 3x-4=-6 时，得到 3x=-2 后直接写 x=-2。",
+        "next_move": "由 3x=-2，再两边同除以3，得到 x=-2/3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:3.3",
+      "page": 100,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第三章 一元一次方程",
+      "section_title": "３．３解一元一次方程（二）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.434,
+      "review": "mapped"
+    }
+  ]
+}

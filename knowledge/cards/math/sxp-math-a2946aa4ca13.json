@@ -1,0 +1,170 @@
+{
+  "title": "过给定点折出已知直线的垂线：让直线折回自身",
+  "definition": "把纸对折，使已知直线两侧完全重合、折痕不与它重合且经过给定点，这条折痕就是过该点的垂线。",
+  "key_points": [
+    "折叠相当于轴对称，折痕是对称轴。",
+    "直线折后与自身重合且折痕不与它重合时，折痕与该直线垂直。",
+    "让直线上一对点重合，折痕就是这对点的垂直平分线。",
+    "给定点必须落在折痕上，否则不是所求垂线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察目标",
+      "detail": "先辨认已知直线 l 和给定点 P：点可在直线上，也可在直线外；目标是让折痕同时满足过 P 和与 l 成直角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a2946aa4ca13_01"
+    },
+    {
+      "step": "尝试对折",
+      "detail": "把 l 两侧纸面慢慢合拢，使折后 l 的痕迹换到另一侧并重合；让折痕经过 P 后再压平，避免沿 l 本身折。",
+      "visual": "flow",
+      "id": "step_sxp-math-a2946aa4ca13_02"
+    },
+    {
+      "step": "选取对应点",
+      "detail": "若不易操作，可在 l 上取一对位于折痕两侧、将被重合的点 A、B，调整纸面让 A 落到 B，同时保持 P 在折痕上。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a2946aa4ca13_03"
+    },
+    {
+      "step": "解释依据",
+      "detail": "展开后标出折痕 m。折叠是轴对称，A 与 B 关于 m 对称，所以 m 是 AB 的垂直平分线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a2946aa4ca13_04"
+    },
+    {
+      "step": "形成结论",
+      "detail": "因为 A、B 都在 l 上，AB 与 l 同方向；m 垂直 AB，就垂直 l。又 m 经过 P，所以 m 满足要求。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a2946aa4ca13_05"
+    },
+    {
+      "step": "展开核查",
+      "detail": "检查时看三点：折痕是否压过 P；l 两侧是否贴合；所取 A、B 是否分别落在对方位置，避免斜折。",
+      "visual": "flow",
+      "id": "step_sxp-math-a2946aa4ca13_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只把直线上的两个点折到重合，没有让折痕经过给定点。",
+      "why": "这样做得到的是某条垂直平分线，未必经过 P。",
+      "fix": "调整折痕位置，保证 P 在折痕上后再压平。",
+      "id": "mistake_sxp-math-a2946aa4ca13_01"
+    },
+    {
+      "wrong": "把给定点折到直线上任意一点，认为折痕就是垂线。",
+      "why": "点折到点的折痕是两点连线的垂直平分线，不一定垂直已知直线。",
+      "fix": "应让已知直线自身重合，或让直线上两点关于折痕重合。",
+      "id": "mistake_sxp-math-a2946aa4ca13_02"
+    },
+    {
+      "wrong": "沿已知直线本身折，认为也算让直线重合。",
+      "why": "这时折痕与直线重合，不能形成直角。",
+      "fix": "要使直线两侧互换，并保证折痕穿过 P 且与已知直线相交。",
+      "id": "mistake_sxp-math-a2946aa4ca13_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：抓住“折痕是对称轴”，把问题转成找一条合适的对称线。",
+    "方法：让已知直线折后落回自己，同时让给定点落在这条折痕上。",
+    "关键步：在直线上选将被重合的一对点，检查折痕是否兼顾给定点和这对点的中点。"
+  ],
+  "example_problems": [
+    {
+      "question": "如图，直线 l 上取 A、H、B 三点，AH=HB=2cm。点 P 在 l 外，现沿一条过 P 的折痕折叠，使 A 与 B 恰好重合，H 是折痕与 l 的交点，且 PH=3cm。求这条折痕与 l 的夹角，并求 PA。",
+      "answer": "折痕与 l 的夹角是 90°；PA=√13cm。",
+      "steps": [
+        "点 A 折到点 B，说明折痕是线段 AB 的垂直平分线。",
+        "AH=HB=2cm，所以 H 是 AB 的中点，折痕经过 H。",
+        "A、H、B 在直线 l 上，折痕垂直 AB，因此折痕与 l 的夹角是 90°。",
+        "P、H 都在折痕上，且 PH=3cm，AH=2cm，三角形 PAH 为直角三角形。",
+        "由勾股定理，PA²=PH²+AH²=3²+2²=13，所以 PA=√13cm。"
+      ],
+      "check": "折后 A、B 重合要求 PA=PB；由 PH²+HB²=3²+2²=13 得 PB=√13cm，与 PA 一致。角度单位为 °，长度单位为 cm。",
+      "variants": [
+        "若 AH=HB=3cm，PH=4cm，其他条件不变，求 PA。（5cm）",
+        "若给定点 P 已在直线 l 上，折痕应满足什么位置关系？（过 P 且垂直于 l）"
+      ],
+      "id": "example_sxp-math-a2946aa4ca13_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<轴对称与垂线作法的实践理解>、<九年级下册综合与实践折纸与数学目录>",
+  "id": "sxp-math-a2946aa4ca13",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "综合与实践 · 折纸与数学",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:46:34",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 05:46",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：折叠相当于轴对称，折痕是对称轴。",
+    "能在题目情境中运用：直线折后与自身重合且折痕不与它重合时，折痕与该直线垂直。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "如图，直线 l 上取 A、H、B 三点，AH=HB=2cm。点 P 在 l 外，现沿一条过 P 的折痕折叠，使 A 与 B 恰好重合，H 是折痕与 l 的交点，且 PH=3cm。求这条折痕与 l 的夹角，并求 PA。",
+    "response_levels": {
+      "gap": "出现典型错误：只把直线上的两个点折到重合，没有让折痕经过给定点。（原因：这样做得到的是某条垂直平分线，未必经过 P。）",
+      "partial": "能复述部分结论（如：折叠相当于轴对称，折痕是对称轴。），但步骤不完整或缺少依据与检查。",
+      "full": "折痕与 l 的夹角是 90°；PA=√13cm。；并能说明依据：点 A 折到点 B，说明折痕是线段 AB 的垂直平分线。；检查：折后 A、B 重合要求 PA=PB；由 PH²+HB²=3²+2²=13 得 PB=√13cm，与 PA 一致。角度单位为 °，长度单位为 cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a2946aa4ca13_01",
+        "pattern": "只把直线上的两个点折到重合，没有让折痕经过给定点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只把直线上的两个点折到重合，没有让折痕经过给定点。",
+        "next_move": "调整折痕位置，保证 P 在折痕上后再压平。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a2946aa4ca13_02",
+        "pattern": "把给定点折到直线上任意一点，认为折痕就是垂线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把给定点折到直线上任意一点，认为折痕就是垂线。",
+        "next_move": "应让已知直线自身重合，或让直线上两点关于折痕重合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a2946aa4ca13_03",
+        "pattern": "沿已知直线本身折，认为也算让直线重合。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：沿已知直线本身折，认为也算让直线重合。",
+        "next_move": "要使直线两侧互换，并保证折痕穿过 P 且与已知直线相交。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

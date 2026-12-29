@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-zh="光合作用影响因素">光合作用影响因素：光照和 CO₂ 怎样影响气泡速率？</title>
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#fff;--stage:#eeece6;--ink:#141618;--text:#2a2e31;--muted:#61676c;--faint:#8b9196;
+  --line:#e4e1d9;--line-strong:#cbc7bd;--accent:#d9480f;--accent-soft:#fcebe2;--blue:#1f4fd8;--teal:#1b8a4a;--amber:#b87f1c;
+  --sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",ui-sans-serif,system-ui,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#111315;--surface:#181b1e;--stage:#0b0d0f;--ink:#f3f4f2;--text:#dadedc;--muted:#a1a7ab;--faint:#7a8085;--line:#272b2f;--line-strong:#3b4045;--accent:#ff7a45;--accent-soft:#2b1a11;--blue:#7aa5ff;--teal:#4cc38a;--amber:#e0aa4d}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+button{font:600 13px/1.2 var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;min-height:34px;padding:0 14px;cursor:pointer;transition:border-color .15s,background .15s}
+button:hover{border-color:var(--ink)}
+button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 46px}
+.eyebrow{margin:0;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.14em}
+h1{margin:6px 0 8px;font-size:clamp(24px,2.4vw,32px);line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+.lead{margin:0;max-width:80ch;color:var(--muted);font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:16px;align-items:start;margin-top:18px}
+.stage-card,.panel section{border:1px solid var(--line);background:var(--surface);border-radius:18px;box-shadow:0 14px 34px -30px rgba(40,26,14,.42)}
+.stage-card{padding:16px;min-width:0}
+.stage-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.stage-title{font-size:13px;font-weight:700;color:var(--ink)}
+.status-pill{font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.status-pill.active{background:rgba(27,138,74,.12);border-color:rgba(27,138,74,.35);color:var(--teal)}
+.status-pill.limited{background:var(--accent-soft);border-color:rgba(217,72,15,.35);color:var(--accent)}
+#pond{display:block;width:100%;height:auto;border-radius:14px;background:
+  radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--line) 80%,transparent) 1px,transparent 1.2px) 0 0/18px 18px,
+  var(--stage);border:1px solid var(--line)}
+.readout-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(116px,1fr));gap:1px;margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--line)}
+.readout{background:var(--surface);padding:9px 11px;min-width:0}
+.readout .k{display:block;font-size:11px;color:var(--muted)}
+.readout strong{display:block;margin-top:1px;font:700 18px/1.25 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);overflow-wrap:anywhere}
+.readout.state strong{font-size:14px;line-height:1.35}
+.readout .u{display:block;font-size:11px;color:var(--faint)}
+.panel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.panel section{padding:14px 15px}
+.panel h2{margin:0 0 8px;font-size:13px;font-weight:700;color:var(--ink)}
+.panel p{margin:0 0 8px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:0;padding-left:18px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.control{display:block;margin-bottom:11px}
+.control:last-of-type{margin-bottom:6px}
+.control span.label{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.control output{font:600 12px/1 var(--mono);color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 8px}
+.preset-row button{min-height:30px;padding:0 10px;font-size:11.5px;background:var(--bg)}
+.preset-row button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.btn-row button{min-height:30px;padding:0 12px;font-size:12px;background:var(--bg)}
+.formula{padding:9px 11px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font:500 12.5px/1.65 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.warn{padding:9px 11px;border-radius:10px;background:var(--accent-soft);color:var(--ink)}
+.hint{font-size:11.5px;color:var(--muted)}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.wrap{padding:18px 14px 40px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow" data-zh="生物 · 初中">生物 · 初中</p>
+    <h1 data-zh="光合作用影响因素：光照和 CO₂ 怎样影响气泡速率？">光合作用影响因素：光照和 CO₂ 怎样影响气泡速率？</h1>
+    <p class="lead">把水草放在水中，改变光照强度和 CO₂ 浓度，观察气泡产生的快慢；理解光合作用受多种因素共同限制，以及“控制单一变量”的探究方法。</p>
+  </header>
+
+  <div class="layout">
+    <section class="stage-card" aria-label="光合作用实验">
+      <div class="stage-head">
+        <span class="stage-title">光照、CO₂ 与气泡速率</span>
+        <span class="status-pill active" id="status">光合作用进行中</span>
+      </div>
+      <svg id="pond" data-part="photosynthesis-rig" viewBox="0 0 760 430" role="img" aria-label="水草光合作用实验装置"></svg>
+      <div class="readout-row" id="readouts" aria-live="polite"></div>
+    </section>
+
+    <aside class="panel">
+      <section>
+        <h2>这个实验看什么</h2>
+        <ul>
+          <li>光照和 CO₂ 都是光合作用的原料/条件，二者都会影响速率</li>
+          <li>当其中一个因素不足时，它成为<b>主要限制因素</b>；只增加另一个因素，速率提升有限</li>
+          <li>探究光照影响时保持 CO₂ 不变，探究 CO₂ 时保持光照不变（<b>控制单一变量</b>）</li>
+          <li>气泡速率可直观反映光合作用释放气体的快慢（示意）</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>调一调</h2>
+        <label class="control">
+          <span class="label"><span>光照强度</span><output id="light-out">60%</output></span>
+          <input id="light" type="range" min="0" max="100" step="5" value="60" aria-label="光照强度">
+        </label>
+        <label class="control">
+          <span class="label"><span>CO₂ 浓度</span><output id="co2-out">50%</output></span>
+          <input id="co2" type="range" min="0" max="100" step="5" value="50" aria-label="二氧化碳浓度">
+        </label>
+        <div class="preset-row" role="group" aria-label="条件预设">
+          <button type="button" data-preset="low-light">弱光</button>
+          <button type="button" data-preset="high-light">强光</button>
+          <button type="button" data-preset="low-co2">低 CO₂</button>
+          <button type="button" data-preset="high-both">双高</button>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="reset">重置</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>为什么</h2>
+        <p id="explain"></p>
+        <p class="formula" id="formula"></p>
+      </section>
+
+      <section>
+        <h2>别想错</h2>
+        <p class="warn" id="warn">光照越强、CO₂ 越多，光合速率不会无限增大：达到一定程度后会受到其他因素限制而趋于饱和。气泡速率是便于观察的示意指标，真正光合速率还受温度、水分、无机盐和植物状态等影响。</p>
+      </section>
+
+      <section>
+        <h2>对应课本</h2>
+        <p class="hint">初中生物 · 绿色植物的光合作用 · 探究影响光合作用的因素</p>
+        <p class="hint" style="margin-top:6px">示意模型：温度 25℃、水分和无机盐充足且恒定；气泡速率用于定性比较。</p>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  var state = { light: 60, co2: 50 };
+  var $ = function(id){ return document.getElementById(id); };
+  var svg = $("pond");
+  var bubbles = [];
+  var bubbleLayer = null;
+  var lastTs = 0;
+  var spawnAcc = 0;
+  var reduceMotion = false;
+  try { reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch(e) {}
+
+  var BEAKER = { left: 350, right: 620, top: 120, bottom: 392, waterTop: 192 };
+  var PLANT = { x: 490, baseY: 350 };
+
+  function fmt(x, digits){
+    if (!isFinite(x)) return "—";
+    var d = digits === undefined ? 1 : digits;
+    return Number(x).toFixed(d);
+  }
+  function el(tag, attrs, text){
+    var node = document.createElementNS(NS, tag);
+    if (attrs) Object.keys(attrs).forEach(function(k){ node.setAttribute(k, attrs[k]); });
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+  function text(x, y, content, opts){
+    var o = opts || {};
+    return el("text", { x: x, y: y, "text-anchor": o.anchor || "middle", fill: o.fill || "var(--ink)", "font-size": o.size || 12, "font-weight": o.weight || 600, "font-family": "var(--sans)" }, content);
+  }
+  function compute(){
+    var L = state.light, C = state.co2;
+    var fL = L / (L + 30);
+    var fC = C / (C + 30);
+    var norm = Math.pow(100 / 130, 2);
+    var rate = fL * fC / norm * 100;
+    rate = Math.max(0, Math.min(100, rate));
+    var bubblesPerMin = rate / 100 * 120;
+    var limiting = "";
+    if (L <= 0) limiting = "光照（缺少光照）";
+    else if (C <= 0) limiting = "CO₂（缺少 CO₂）";
+    else if (Math.abs(fL - fC) < 0.025) limiting = "光照和 CO₂ 共同限制";
+    else if (fL < fC) limiting = "光照（相对不足）";
+    else limiting = "CO₂（相对不足）";
+    return { light: L, co2: C, fL: fL, fC: fC, rate: rate, bubblesPerMin: bubblesPerMin, limiting: limiting, active: rate > 0.01 };
+  }
+
+  function drawLamp(g, L){
+    var lamp = el("g", { "data-part": "lamp" });
+    var intensity = L / 100;
+    // 光锥
+    if (L > 0) {
+      lamp.appendChild(el("path", { d: "M 205 105 L 360 190 L 360 360 L 205 145 Z", fill: "#f5c542", opacity: 0.06 + intensity * 0.20 }));
+    }
+    // 灯体
+    lamp.appendChild(el("rect", { x: 128, y: 82, width: 78, height: 46, rx: 12, fill: L > 0 ? "#f5c542" : "var(--line)", opacity: L > 0 ? 0.9 : 0.7, stroke: "var(--line-strong)", "stroke-width": 2 }));
+    lamp.appendChild(el("rect", { x: 154, y: 72, width: 26, height: 12, rx: 4, fill: "var(--line-strong)" }));
+    lamp.appendChild(text(167, 110, "光源", { fill: L > 0 ? "#5a4300" : "var(--muted)", size: 12 }));
+    var rays = 6;
+    for (var i = 0; i < rays; i++) {
+      var a = -0.55 + i * 0.22;
+      var sx = 206, sy = 106;
+      var len = 120 + intensity * 70;
+      var ex = sx + Math.cos(a) * len;
+      var ey = sy + Math.sin(a) * len;
+      lamp.appendChild(el("line", { x1: sx, y1: sy, x2: ex, y2: ey, stroke: "#e0aa4d", "stroke-width": 2, opacity: L > 0 ? 0.25 + intensity * 0.55 : 0.08 }));
+    }
+    lamp.appendChild(text(167, 154, "光照 " + L + "%", { fill: "var(--muted)", size: 11, weight: 500 }));
+    g.appendChild(lamp);
+  }
+
+  function drawPlant(g){
+    var plant = el("g", { "data-part": "plant" });
+    // 根部小石子
+    plant.appendChild(el("ellipse", { cx: PLANT.x, cy: 372, rx: 62, ry: 12, fill: "rgba(120,100,70,0.22)" }));
+    // 茎
+    var stems = [
+      { x: 468, topY: 270, bend: -14 },
+      { x: 490, topY: 244, bend: 6 },
+      { x: 512, topY: 266, bend: 16 },
+      { x: 482, topY: 300, bend: -8 },
+      { x: 504, topY: 304, bend: 10 }
+    ];
+    stems.forEach(function(s){
+      plant.appendChild(el("path", { d: "M " + s.x + " 356 C " + (s.x + s.bend) + " 330 " + (s.x + s.bend) + " " + (s.topY + 26) + " " + (s.x + s.bend * 0.4) + " " + s.topY, fill: "none", stroke: "#2f7d4f", "stroke-width": 3.2, "stroke-linecap": "round" }));
+      // 叶片
+      for (var k = 0; k < 4; k++) {
+        var ly = s.topY + 14 + k * 18;
+        var lx = s.x + s.bend * 0.4 + (k % 2 === 0 ? -12 : 12);
+        plant.appendChild(el("ellipse", { cx: lx, cy: ly, rx: 13, ry: 6, fill: "#43a36a", opacity: 0.9, transform: "rotate(" + (k % 2 === 0 ? -28 : 28) + " " + lx + " " + ly + ")" }));
+      }
+    });
+    plant.appendChild(text(PLANT.x, 406, "水草（金鱼藻）", { fill: "var(--muted)", size: 11, weight: 500 }));
+    g.appendChild(plant);
+  }
+
+  function renderSVG(res){
+    svg.textContent = "";
+    // 背景
+    svg.appendChild(el("rect", { x: 0, y: 0, width: 760, height: 430, fill: "transparent" }));
+    drawLamp(svg, res.light);
+
+    // 烧杯与水
+    var b = BEAKER;
+    var beaker = el("g", { "data-part": "beaker" });
+    beaker.appendChild(el("rect", { x: b.left, y: b.top, width: b.right - b.left, height: b.bottom - b.top, rx: 18, fill: "rgba(255,255,255,0.42)", stroke: "var(--line-strong)", "stroke-width": 3 }));
+    beaker.appendChild(el("rect", { x: b.left + 5, y: b.waterTop, width: b.right - b.left - 10, height: b.bottom - b.waterTop - 5, rx: 12, fill: "rgba(31,79,216,0.13)" }));
+    beaker.appendChild(el("line", { x1: b.left + 7, y1: b.waterTop, x2: b.right - 7, y2: b.waterTop, stroke: "var(--blue)", "stroke-width": 2, opacity: 0.65 }));
+    beaker.appendChild(text(b.left + 12, b.waterTop - 7, "水", { anchor: "start", fill: "var(--blue)", size: 11, weight: 500 }));
+    beaker.appendChild(text(b.right - 10, 92, "CO₂ 浓度 " + res.co2 + "%", { anchor: "end", fill: "var(--muted)", size: 11.5, weight: 500 }));
+    // CO₂ 小点（示意）
+    var dots = Math.round(res.co2 / 10);
+    for (var i = 0; i < dots; i++) {
+      var dx = b.left + 28 + (i * 47) % (b.right - b.left - 56);
+      var dy = b.waterTop + 28 + (i * 53) % 150;
+      beaker.appendChild(el("circle", { cx: dx, cy: dy, r: 2.4, fill: "var(--blue)", opacity: 0.28 }));
+    }
+    // 气泡层
+    bubbleLayer = el("g", { "data-part": "bubbles" });
+    beaker.appendChild(bubbleLayer);
+    svg.appendChild(beaker);
+    drawPlant(svg);
+
+    // 状态
+    svg.appendChild(text(380, 30, res.active ? "光合作用释放气泡" : "光合作用停止", { fill: res.active ? "var(--teal)" : "var(--accent)", size: 13, weight: 700 }));
+    if (!res.active) {
+      svg.appendChild(text(380, 48, res.light <= 0 ? "没有光照，光反应无法进行" : "没有 CO₂，暗反应无法进行", { fill: "var(--muted)", size: 11, weight: 500 }));
+    }
+  }
+
+  function renderBubbles(ts){
+    if (!bubbleLayer) return;
+    var res = compute();
+    var dt = lastTs ? Math.min(0.05, (ts - lastTs) / 1000) : 0;
+    lastTs = ts;
+    if (!reduceMotion) {
+      if (res.active) {
+        spawnAcc += dt * (res.bubblesPerMin / 60) * 1.8;
+        while (spawnAcc >= 1 && bubbles.length < 34) {
+          spawnAcc -= 1;
+          bubbles.push({
+            x: PLANT.x + (Math.random() - 0.5) * 62,
+            y: 300 + (Math.random() - 0.5) * 34,
+            r: 2 + Math.random() * 2.2,
+            v: 36 + Math.random() * 34 + res.rate * 0.35,
+            wob: Math.random() * Math.PI * 2
+          });
+        }
+      }
+      for (var i = bubbles.length - 1; i >= 0; i--) {
+        var bb = bubbles[i];
+        bb.y -= bb.v * dt;
+        bb.wob += dt * 3;
+        bb.x += Math.sin(bb.wob) * 8 * dt;
+        if (bb.y < BEAKER.waterTop + 5) bubbles.splice(i, 1);
+      }
+    }
+    bubbleLayer.textContent = "";
+    if (reduceMotion) {
+      var statics = Math.round(res.rate / 100 * 8);
+      for (var s = 0; s < statics; s++) {
+        bubbleLayer.appendChild(el("circle", { cx: PLANT.x + ((s * 17) % 50) - 25, cy: 330 - s * 14, r: 2.6, fill: "rgba(255,255,255,0.82)", stroke: "var(--blue)", "stroke-width": 1.1, opacity: 0.9 }));
+      }
+    } else {
+      for (var j = 0; j < bubbles.length; j++) {
+        var b0 = bubbles[j];
+        bubbleLayer.appendChild(el("circle", { cx: b0.x, cy: b0.y, r: b0.r, fill: "rgba(255,255,255,0.82)", stroke: "var(--blue)", "stroke-width": 1.1, opacity: 0.9 }));
+      }
+    }
+    requestAnimationFrame(renderBubbles);
+  }
+
+  function renderReadouts(res){
+    var items = [
+      { k: "相对光合速率", v: fmt(res.rate, 0), u: "%" },
+      { k: "气泡速率（示意）", v: fmt(res.bubblesPerMin, 1), u: "个/分" },
+      { k: "主要限制因素", v: res.limiting, u: res.active ? "先补它提升更明显" : "无法进行", cls: "state" },
+      { k: "光照强度", v: String(res.light), u: "%" },
+      { k: "CO₂ 浓度", v: String(res.co2), u: "%" }
+    ];
+    var row = $("readouts");
+    row.textContent = "";
+    items.forEach(function(item){
+      var box = document.createElement("div");
+      box.className = "readout" + (item.cls ? " " + item.cls : "");
+      var k = document.createElement("span"); k.className = "k"; k.textContent = item.k;
+      var v = document.createElement("strong"); v.textContent = item.v;
+      var u = document.createElement("span"); u.className = "u"; u.textContent = item.u;
+      box.appendChild(k); box.appendChild(v); box.appendChild(u);
+      row.appendChild(box);
+    });
+  }
+
+  function renderText(res){
+    var explain = $("explain");
+    var pill = $("status");
+    if (!res.active) {
+      pill.textContent = "光合作用停止";
+      pill.className = "status-pill limited";
+      explain.textContent = res.light <= 0
+        ? "光照为 0：没有光能，光反应无法进行，光合作用停止。提高光照强度后，水草会开始产生气泡。"
+        : "CO₂ 浓度为 0：缺少暗反应的原料，光合作用停止。补充 CO₂ 后，水草会重新产生气泡。";
+    } else {
+      pill.textContent = "光合作用进行中";
+      pill.className = "status-pill active";
+      var more = res.fL < res.fC ? "光照" : (res.fC < res.fL ? "CO₂" : "光照和 CO₂");
+      explain.textContent = "当前光照 " + res.light + "%、CO₂ " + res.co2 + "%，相对光合速率 " + fmt(res.rate, 0) + "%，气泡速率约 " + fmt(res.bubblesPerMin, 1) + " 个/分。主要限制因素是" + res.limiting + "；此时单独增加" + (res.fL < res.fC ? "CO₂" : (res.fC < res.fL ? "光照" : "其中一个因素")) + "，速率提升有限，先提高" + more + "更有效。";
+    }
+    $("formula").textContent = "光合作用：CO₂ + H₂O —光能/叶绿体→ 有机物 + O₂；速率受光照、CO₂ 等因素共同限制，探究时控制单一变量";
+  }
+
+  function syncPreset(){
+    var map = {
+      "low-light": [20, 60],
+      "high-light": [90, 50],
+      "low-co2": [70, 20],
+      "high-both": [90, 90]
+    };
+    var btns = document.querySelectorAll("[data-preset]");
+    for (var i = 0; i < btns.length; i++) {
+      var val = map[btns[i].dataset.preset];
+      var active = val && state.light === val[0] && state.co2 === val[1];
+      btns[i].setAttribute("aria-pressed", String(Boolean(active)));
+    }
+  }
+
+  function render(){
+    var res = compute();
+    $("light-out").textContent = state.light + "%";
+    $("co2-out").textContent = state.co2 + "%";
+    renderSVG(res);
+    renderReadouts(res);
+    renderText(res);
+    syncPreset();
+  }
+
+  $("light").addEventListener("input", function(e){ state.light = Number(e.target.value); render(); });
+  $("co2").addEventListener("input", function(e){ state.co2 = Number(e.target.value); render(); });
+  $("reset").addEventListener("click", function(){
+    state = { light: 60, co2: 50 };
+    $("light").value = 60; $("co2").value = 50;
+    render();
+  });
+  var presets = {
+    "low-light": [20, 60],
+    "high-light": [90, 50],
+    "low-co2": [70, 20],
+    "high-both": [90, 90]
+  };
+  var presetBtns = document.querySelectorAll("[data-preset]");
+  for (var i = 0; i < presetBtns.length; i++) {
+    presetBtns[i].addEventListener("click", function(e){
+      var val = presets[e.currentTarget.dataset.preset];
+      if (!val) return;
+      state.light = val[0]; state.co2 = val[1];
+      $("light").value = String(val[0]); $("co2").value = String(val[1]);
+      render();
+    });
+  }
+
+  render();
+  requestAnimationFrame(renderBubbles);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+{
+  "title": "磁场对通电导线的作用力：左手定则与F=BILsinθ",
+  "definition": "通电导线在磁场中受到的安培力大小由电流、磁感应强度和电流与磁场夹角决定，方向由左手定则判定，垂直时F=BIL、平行时为零。",
+  "key_points": [
+    "安培力方向用左手定则：磁感线穿入手心，四指指电流方向，拇指指受力方向。",
+    "大小公式F=BILsinθ，θ为电流方向与磁场方向的夹角；垂直时最大，平行时为零。",
+    "L取导线在磁场中的有效长度；弯曲导线可用连接两端点的等效直导线处理。",
+    "安培力同时垂直于电流方向和磁场方向，但不一定与导线运动方向相同。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "先演示通电导线在蹄形磁铁间受力：改变电流方向或磁场方向，导线受力方向随之改变，说明安培力方向由电流和磁场共同决定。",
+      "visual": "illustration",
+      "id": "step_physics-s082_01"
+    },
+    {
+      "step": "左手定则",
+      "detail": "用左手定则判断方向：让磁感线穿入手心，四指指向电流方向，拇指所指即安培力方向；强调受力用左手，不能与右手定则混用。",
+      "visual": "forces",
+      "id": "step_physics-s082_02"
+    },
+    {
+      "step": "大小规律",
+      "detail": "建立大小关系：电流与磁场垂直时F=BIL；成θ角时F=BILsinθ；平行时sin0=0，安培力为零。",
+      "visual": "formula",
+      "id": "step_physics-s082_03"
+    },
+    {
+      "step": "有效长度",
+      "detail": "处理弯曲导线：在匀强磁场中，各段安培力的矢量和等于连接两端点的等效直导线所受安培力，L取有效长度。",
+      "visual": "geometry-2d",
+      "id": "step_physics-s082_04"
+    },
+    {
+      "step": "电路结合",
+      "detail": "结合闭合电路：电源、电阻决定电流I，I变化会改变安培力；读电路图先求I，再判断方向和大小。",
+      "visual": "circuit",
+      "id": "step_physics-s082_05"
+    },
+    {
+      "step": "图像规律",
+      "detail": "用F-θ图像看规律：B、I、L不变时，F随θ从0到90°按正弦增大，90°最大，180°又为零。",
+      "visual": "plot",
+      "id": "step_physics-s082_06"
+    },
+    {
+      "step": "例题训练",
+      "detail": "例题训练：先换算单位，再定夹角θ和有效长度，最后用左手定则定方向、F=BILsinθ算大小。",
+      "visual": "table",
+      "id": "step_physics-s082_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "判断安培力方向时用右手，四指指向磁场方向。",
+      "why": "把左手定则与右手定则混淆，误以为四指应指磁场。",
+      "fix": "受力方向一律用左手定则：磁感线穿掌心，四指指电流，拇指指安培力。",
+      "id": "mistake_physics-s082_01"
+    },
+    {
+      "wrong": "把θ取成导线与磁场夹角的余角，或直接用cosθ。",
+      "why": "未明确θ是电流方向与磁场方向的夹角，公式中是sinθ。",
+      "fix": "先标出电流方向与磁场方向夹角θ，垂直取90°得最大F=BIL，平行取0°得零。",
+      "id": "mistake_physics-s082_02"
+    },
+    {
+      "wrong": "弯曲导线按总长度代入F=BIL，或认为各段受力抵消为零。",
+      "why": "忽略有效长度，未理解匀强磁场中矢量合力等效于两端点直导线。",
+      "fix": "先找导线两端点连线，取有效长度d，再用等效电流方向判断合力方向。",
+      "id": "mistake_physics-s082_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断电流方向与磁场方向的夹角，是垂直、平行还是成一般角θ。",
+    "方向判断用左手定则：磁感线穿入手心，四指指电流，拇指指安培力。",
+    "大小计算先统一长度到米，弯曲导线取两端点连线的有效长度，再代入含sinθ的表达式。"
+  ],
+  "example_problems": [
+    {
+      "question": "一根长20 cm的直导线垂直放入匀强磁场中，磁感应强度B=0.50 T，电流I=2.0 A。求导线所受安培力大小；若导线与磁场方向成30°角，安培力大小又为多少？（g=10 N/kg，本题不涉及重力）",
+      "answer": "0.20 N；0.10 N",
+      "steps": [
+        "把长度换算为国际单位：L=20 cm=0.20 m。",
+        "垂直时θ=90°，F=BIL=0.50 T×2.0 A×0.20 m=0.20 N。",
+        "成30°时，F=BILsin30°=0.50×2.0×0.20×0.5=0.10 N。"
+      ],
+      "check": "量纲核对：T·A·m=N；垂直时sin90°=1，结果应大于30°时的结果，0.20 N>0.10 N，合理。",
+      "variants": "若B=0.20 T、I=3.0 A、L=50 cm且导线与磁场垂直，求安培力大小。（0.30 N）",
+      "id": "example_physics-s082_01"
+    },
+    {
+      "question": "匀强磁场B=0.20 T垂直纸面向里，一段折线导线两端点A、B相距d=0.40 m，导线中电流I=5.0 A，等效电流方向从A指向B、水平向右。求导线所受安培力大小和方向。（g=10 N/kg，本题不涉及重力）",
+      "answer": "0.40 N，方向竖直向上",
+      "steps": [
+        "有效长度取两端点距离：d=0.40 m，等效电流方向由A指向B，水平向右。",
+        "F=BId=0.20 T×5.0 A×0.40 m=0.40 N。",
+        "B垂直纸面向里，等效电流向右，用左手定则：磁感线穿手心，四指右，拇指向上，故安培力竖直向上。"
+      ],
+      "check": "量纲核对：T·A·m=N；方向由左手定则复核：四指右、磁场向里，拇指向上，与合力等效判断一致。",
+      "variants": "若两端点相距0.20 m、I=4.0 A、B=0.50 T，等效电流仍水平向右，求安培力大小和方向。（0.40 N，竖直向上）",
+      "id": "example_physics-s082_02"
+    },
+    {
+      "question": "如图所示电路，导体棒长L=0.10 m，垂直放入B=0.40 T的匀强磁场中，棒中电流I=0.50 A。求安培力大小；若只将电源反接，电流大小不变，安培力方向怎样变化？（g=10 N/kg，本题不涉及重力）",
+      "answer": "0.020 N；方向反向",
+      "steps": [
+        "长度已为国际单位L=0.10 m，电流I=0.50 A，B=0.40 T，导线与磁场垂直。",
+        "F=BIL=0.40×0.50×0.10=0.020 N。",
+        "电源反接只改变电流方向，磁场不变，由左手定则安培力方向反向，大小不变。"
+      ],
+      "check": "量纲核对：T·A·m=N；0.40×0.50×0.10=0.020，数量级正确；反接后方向相反可由左手定则复核。",
+      "variants": "若I变为1.0 A、L=0.20 m、B=0.30 T且导线与磁场垂直，求安培力大小。（0.060 N）",
+      "id": "example_physics-s082_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "illustration",
+    "circuit",
+    "plot",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据“磁场对通电导线的作用力”课标条目、人教版普通高中物理选择性必修第二册目录（安培力与洛伦兹力）",
+  "id": "physics-s082",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "安培力与洛伦兹力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：安培力方向用左手定则：磁感线穿入手心，四指指电流方向，拇指指受力方向。",
+    "能在题目情境中运用：大小公式F=BILsinθ，θ为电流方向与磁场方向的夹角；垂直时最大，平行时为零。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一根长20 cm的直导线垂直放入匀强磁场中，磁感应强度B=0.50 T，电流I=2.0 A。求导线所受安培力大小；若导线与磁场方向成30°角，安培力大小又为多少？（g=10 N/kg，本题不涉及重力）",
+    "response_levels": {
+      "gap": "出现典型错误：判断安培力方向时用右手，四指指向磁场方向。（原因：把左手定则与右手定则混淆，误以为四指应指磁场。）",
+      "partial": "能复述部分结论（如：安培力方向用左手定则：磁感线穿入手心，四指指电流方向，拇指指受力方向。），但步骤不完整或缺少依据与检查。",
+      "full": "0.20 N；0.10 N；并能说明依据：把长度换算为国际单位：L=20 cm=0.20 m。；检查：量纲核对：T·A·m=N；垂直时sin90°=1，结果应大于30°时的结果，0.20 N>0.10 N，合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s082_01",
+        "pattern": "判断安培力方向时用右手，四指指向磁场方向。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：判断安培力方向时用右手，四指指向磁场方向。",
+        "next_move": "受力方向一律用左手定则：磁感线穿掌心，四指指电流，拇指指安培力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s082_02",
+        "pattern": "把θ取成导线与磁场夹角的余角，或直接用cosθ。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把θ取成导线与磁场夹角的余角，或直接用cosθ。",
+        "next_move": "先标出电流方向与磁场方向夹角θ，垂直取90°得最大F=BIL，平行取0°得零。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s082_03",
+        "pattern": "弯曲导线按总长度代入F=BIL，或认为各段受力抵消为零。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：弯曲导线按总长度代入F=BIL，或认为各段受力抵消为零。",
+        "next_move": "先找导线两端点连线，取有效长度d，再用等效电流方向判断合力方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:1.1",
+      "page": 2,
+      "quote": "通电导线在磁场中受到的安培力，实际是洛伦兹力的宏观表现。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.333
+    }
+  ]
+}

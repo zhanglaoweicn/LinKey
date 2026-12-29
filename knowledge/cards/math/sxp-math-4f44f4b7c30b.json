@@ -1,0 +1,188 @@
+{
+  "title": "决定系数衡量拟合：用残差占比判断回归效果",
+  "definition": "决定系数R²用1减去残差平方和占总偏差平方和的比例，衡量回归模型解释样本波动的程度。",
+  "key_points": [
+    "核心式：R²=1-残差平方和÷总偏差平方和。",
+    "总偏差看数据围绕均值的波动，残差看点到回归线的偏离。",
+    "R²越接近1，解释的波动比例越大；接近0则解释力弱。",
+    "比较拟合要在同一组数据、同一因变量下进行。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：提出拟合好坏问题",
+      "detail": "先看散点图和候选回归直线：每个样本点的纵向偏离，就是实际y与预测ŷ的差距；拟合好坏要综合所有点，而不是只看个别点。",
+      "visual": "plot",
+      "id": "step_sxp-math-4f44f4b7c30b_01"
+    },
+    {
+      "step": "第2步：建立波动基准",
+      "detail": "用样本均值ȳ作基准，计算总偏差平方和SST=Σ(yᵢ-ȳ)²，它表示若只用均值预测时样本y的总波动。",
+      "visual": "formula",
+      "id": "step_sxp-math-4f44f4b7c30b_02"
+    },
+    {
+      "step": "第3步：度量未解释偏离",
+      "detail": "对回归直线ŷ，计算残差eᵢ=yᵢ-ŷᵢ，再求残差平方和SSE=Σeᵢ²；平方能避免正负残差互相抵消。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4f44f4b7c30b_03"
+    },
+    {
+      "step": "第4步：形成决定系数",
+      "detail": "把SSE与SST相比，得到R²=1-SSE/SST。含义是：回归线解释掉的波动占总波动的比例。",
+      "visual": "flow",
+      "id": "step_sxp-math-4f44f4b7c30b_04"
+    },
+    {
+      "step": "第5步：规范计算顺序",
+      "detail": "计算时按“均值、预测值、残差、两个平方和、代入公式”的顺序写，保留分数可减少四舍五入误差。",
+      "visual": "flow",
+      "id": "step_sxp-math-4f44f4b7c30b_05"
+    },
+    {
+      "step": "第6步：正确解释结果",
+      "detail": "解释时只说样本内线性拟合程度，不把R²当因果证据，也不直接用它保证区间外预测可靠。",
+      "visual": "illustration",
+      "id": "step_sxp-math-4f44f4b7c30b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我把R²当成相关系数r，R²越大就说明点越按正方向排列。",
+      "why": "混淆了方向和解释比例；R²不能反映斜率正负。",
+      "fix": "先看散点图和斜率符号，再用R²判断拟合比例。",
+      "id": "mistake_sxp-math-4f44f4b7c30b_01"
+    },
+    {
+      "wrong": "我只把各点残差相加，和越小就认为拟合越好。",
+      "why": "残差有正有负，直接相加会互相抵消。",
+      "fix": "先平方再求和，比较残差平方和SSE。",
+      "id": "mistake_sxp-math-4f44f4b7c30b_02"
+    },
+    {
+      "wrong": "两批不同数据的R²相比，谁大谁的回归模型就一定更好。",
+      "why": "不同数据集的因变量波动不同，比较口径不一致。",
+      "fix": "尽量在同一组数据、同一因变量下比较，并结合散点图判断。",
+      "id": "mistake_sxp-math-4f44f4b7c30b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清两类偏离：数据相对均值的偏离，数据相对回归线的偏离。",
+    "方法：分别求总偏差平方和与残差平方和，再看残差部分占多少。",
+    "关键步：用1减去残差占比；算完检查平方和是否非负、比例是否合理。"
+  ],
+  "example_problems": [
+    {
+      "question": "某小组记录4个样本的x、y为(1,2)、(2,4)、(3,5)、(4,5)，已求得回归直线为ŷ=x+3/2。求这条回归线的决定系数R²。",
+      "answer": "5/6",
+      "steps": [
+        "先求样本均值：ȳ=(2+4+5+5)/4=4。",
+        "按回归直线ŷ=x+3/2求预测值：5/2，7/2，9/2，11/2。",
+        "残差为-1/2，1/2，1/2，-1/2，残差平方和SSE=1/4+1/4+1/4+1/4=1。",
+        "总偏差平方和SST=(2-4)²+(4-4)²+(5-4)²+(5-4)²=6。",
+        "代入R²=1-SSE/SST=1-1/6=5/6。"
+      ],
+      "check": "SSE=1≤SST=6，所以0≤R²≤1；R²是两个平方和之比，无量纲；残差和为0，与含截距最小二乘线相符。",
+      "variants": [
+        "若上题中SSE改为2，SST仍为6，则R²是多少？（2/3）",
+        "若SSE=0且SST>0，则R²是多少？（1）"
+      ],
+      "id": "example_sxp-math-4f44f4b7c30b_01"
+    },
+    {
+      "question": "同一组数据的总偏差平方和SST=20。甲回归线的残差平方和为5，乙回归线的残差平方和为8。分别求两条回归线的决定系数，并判断哪条拟合更好。",
+      "answer": "甲：3/4；乙：3/5；甲的拟合更好。",
+      "steps": [
+        "甲的决定系数：R²甲=1-5/20=15/20=3/4。",
+        "乙的决定系数：R²乙=1-8/20=12/20=3/5。",
+        "比较大小：3/4=15/20，3/5=12/20，所以3/4>3/5。",
+        "因此甲解释掉的波动比例更大，拟合更好。"
+      ],
+      "check": "甲、乙的R²分别约为0.75和0.60，均在0到1之间；同一组SST下，SSE越小，R²越大，结果一致。",
+      "variants": [
+        "若丙回归线的SSE=2，SST=20，则R²是多少？（9/10）",
+        "若某回归线的SSE=SST，则R²是多少？（0）"
+      ],
+      "id": "example_sxp-math-4f44f4b7c30b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "plot",
+    "bars"
+  ],
+  "source": "自写讲义；依据统计与概率主题、选择性必修第二册第9章统计目录。",
+  "id": "sxp-math-4f44f4b7c30b",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第9章 统计 · 9.1 线性回归分析",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:42:28",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心式：R²=1-残差平方和÷总偏差平方和。",
+    "能在题目情境中运用：总偏差看数据围绕均值的波动，残差看点到回归线的偏离。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某小组记录4个样本的x、y为(1,2)、(2,4)、(3,5)、(4,5)，已求得回归直线为ŷ=x+3/2。求这条回归线的决定系数R²。",
+    "response_levels": {
+      "gap": "出现典型错误：我把R²当成相关系数r，R²越大就说明点越按正方向排列。（原因：混淆了方向和解释比例；R²不能反映斜率正负。）",
+      "partial": "能复述部分结论（如：核心式：R²=1-残差平方和÷总偏差平方和。），但步骤不完整或缺少依据与检查。",
+      "full": "5/6；并能说明依据：先求样本均值：ȳ=(2+4+5+5)/4=4。；检查：SSE=1≤SST=6，所以0≤R²≤1；R²是两个平方和之比，无量纲；残差和为0，与含截距最小二乘线相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4f44f4b7c30b_01",
+        "pattern": "我把R²当成相关系数r，R²越大就说明点越按正方向排列。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：我把R²当成相关系数r，R²越大就说明点越按正方向排列。",
+        "next_move": "先看散点图和斜率符号，再用R²判断拟合比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4f44f4b7c30b_02",
+        "pattern": "我只把各点残差相加，和越小就认为拟合越好。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我只把各点残差相加，和越小就认为拟合越好。",
+        "next_move": "先平方再求和，比较残差平方和SSE。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4f44f4b7c30b_03",
+        "pattern": "两批不同数据的R²相比，谁大谁的回归模型就一定更好。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两批不同数据的R²相比，谁大谁的回归模型就一定更好。",
+        "next_move": "尽量在同一组数据、同一因变量下比较，并结合散点图判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

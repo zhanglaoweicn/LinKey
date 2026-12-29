@@ -1,0 +1,202 @@
+{
+  "title": "复数加减及几何意义：按实部虚部分组与向量平移",
+  "definition": "复数加减就是把实部与实部、虚部与虚部分别相加减，并在复平面中转化为对应点的向量和或向量差。",
+  "key_points": [
+    "代数法则：(a+bi)±(c+di)=(a±c)+(b±d)i。",
+    "几何对应：复数a+bi对应点(a,b)和向量OA。",
+    "加法作向量和：可用平行四边形或首尾相接。",
+    "减法作向量差：z1-z2对应从z2点到z1点的向量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先读题：若要求化简，盯住每个复数的实部和虚部；若要求作图，先确定复数对应的点。统一写成a+bi再动手。",
+      "visual": "flow",
+      "id": "step_sxp-math-5bcad8b49dc3_01"
+    },
+    {
+      "step": 2,
+      "detail": "去括号后按“实部一组、虚部一组”合并：虚部合并的是系数，最后别忘了写i。",
+      "visual": "formula",
+      "id": "step_sxp-math-5bcad8b49dc3_02"
+    },
+    {
+      "step": 3,
+      "detail": "在复平面标出A(a,b)、B(c,d)，把a+bi、c+di看成从原点出发的向量OA、OB。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-5bcad8b49dc3_03"
+    },
+    {
+      "step": 4,
+      "detail": "加法就是OA加OB。按平行四边形或首尾相接得到终点(a+c,b+d)，正好对应和复数。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-5bcad8b49dc3_04"
+    },
+    {
+      "step": 5,
+      "detail": "减法就是OA减OB。把OB反向再相加，等价于画从B指向A的向量，坐标为(a-c,b-d)。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-5bcad8b49dc3_05"
+    },
+    {
+      "step": 6,
+      "detail": "收尾检查：代数结果与坐标结果是否一致；减法要重点查负号是否分配到了虚部。",
+      "visual": "flow",
+      "id": "step_sxp-math-5bcad8b49dc3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把(3+2i)+(1-4i)算成4-2。",
+      "why": "把虚部系数2和-4合成-2后，漏写了单位i。",
+      "fix": "虚部合并后写成系数乘i，即4+(-2)i=4-2i。",
+      "id": "mistake_sxp-math-5bcad8b49dc3_01"
+    },
+    {
+      "wrong": "算(3+2i)-(1-4i)时写成2-2i。",
+      "why": "只看见减号就减前面的数字，没注意第二个虚部本身是-4。",
+      "fix": "先去括号成3+2i-1+4i，再合并得2+6i。",
+      "id": "mistake_sxp-math-5bcad8b49dc3_02"
+    },
+    {
+      "wrong": "把z1-z2的几何向量画成从A指向B。",
+      "why": "若A对应z1、B对应z2，A到B表示z2-z1，方向反了。",
+      "fix": "用终点减起点；z1-z2应从B指向A。",
+      "id": "mistake_sxp-math-5bcad8b49dc3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目要代数化简还是几何作图，统一把复数写成a+bi。",
+    "方法：代数题把实部、虚部分成两组；几何题先标出两个复数对应的点。",
+    "关键步：处理减法时先去括号并分配负号，作图时用终点坐标减起点坐标。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知z1=3+2i，z2=1-4i，求z1+z2与z1-z2。",
+      "answer": "z1+z2=4-2i；z1-z2=2+6i。",
+      "steps": [
+        "代入：z1+z2=(3+2i)+(1-4i)。",
+        "实部合并：3+1=4；虚部合并：2+(-4)=-2，所以z1+z2=4-2i。",
+        "代入：z1-z2=(3+2i)-(1-4i)。",
+        "去括号：(3+2i)-1+4i。",
+        "实部合并：3-1=2；虚部合并：2+4=6，所以z1-z2=2+6i。"
+      ],
+      "check": "用和减z2：(4-2i)-(1-4i)=3+2i=z1；用差加z2：(2+6i)+(1-4i)=3+2i=z1，结果一致。",
+      "variants": [
+        "计算(5-3i)+(-2+7i)（答案：3+4i）",
+        "计算(5-3i)-(-2+7i)（答案：7-10i）"
+      ],
+      "id": "example_sxp-math-5bcad8b49dc3_01"
+    },
+    {
+      "question": "在复平面中，A对应z1=2+i，B对应z2=-1+3i，求向量AB对应的复数及z1+z2对应点坐标。",
+      "answer": "向量AB对应复数-3+2i；z1+z2对应点(1,4)。",
+      "steps": [
+        "由复数对应点可得A(2,1)，B(-1,3)。",
+        "向量AB的坐标=B-A=(-1-2,3-1)=(-3,2)。",
+        "所以向量AB对应复数-3+2i，也就是z2-z1。",
+        "计算z1+z2=(2+i)+(-1+3i)=1+4i，对应点(1,4)。"
+      ],
+      "check": "向量AB起点是A(2,1)，终点是B(-1,3)，终点减起点得(-3,2)；和点由(2,1)+(-1,3)=(1,4)得到。",
+      "variants": [
+        "A对应3-2i，B对应-4+i，求向量AB对应复数（答案：-7+3i）",
+        "A对应3-2i，B对应-4+i，求z1+z2对应点（答案：(-1,-1)）"
+      ],
+      "id": "example_sxp-math-5bcad8b49dc3_02"
+    },
+    {
+      "question": "求复数w：w+(2-3i)-(4+i)=-1+5i。",
+      "answer": "w=1+9i。",
+      "steps": [
+        "先合并已知项：(2-3i)-(4+i)=2-3i-4-i=-2-4i。",
+        "原方程化为w+(-2-4i)=-1+5i。",
+        "移项：w=(-1+5i)-(-2-4i)。",
+        "化系数：w=(-1+5i)+(2+4i)=1+9i。"
+      ],
+      "check": "代回左边：(1+9i)+(2-3i)-(4+i)=-1+5i，与右边相同；实部、虚部分别核对无误。",
+      "variants": [
+        "解w-(3+2i)+(1-5i)=2-i（答案：4+6i）",
+        "解w+(5-i)-(2+3i)=-3+4i（答案：-6+8i）"
+      ],
+      "id": "example_sxp-math-5bcad8b49dc3_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据复数的四则运算、必修第二册第12章复数目录",
+  "id": "sxp-math-5bcad8b49dc3",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第12章 复数 · 12.2 复数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:43:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：代数法则：(a+bi)±(c+di)=(a±c)+(b±d)i。",
+    "能在题目情境中运用：几何对应：复数a+bi对应点(a,b)和向量OA。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知z1=3+2i，z2=1-4i，求z1+z2与z1-z2。",
+    "response_levels": {
+      "gap": "出现典型错误：把(3+2i)+(1-4i)算成4-2。（原因：把虚部系数2和-4合成-2后，漏写了单位i。）",
+      "partial": "能复述部分结论（如：代数法则：(a+bi)±(c+di)=(a±c)+(b±d)i。），但步骤不完整或缺少依据与检查。",
+      "full": "z1+z2=4-2i；z1-z2=2+6i。；并能说明依据：代入：z1+z2=(3+2i)+(1-4i)。；检查：用和减z2：(4-2i)-(1-4i)=3+2i=z1；用差加z2：(2+6i)+(1-4i)=3+2i=z1，结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5bcad8b49dc3_01",
+        "pattern": "把(3+2i)+(1-4i)算成4-2。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把(3+2i)+(1-4i)算成4-2。",
+        "next_move": "虚部合并后写成系数乘i，即4+(-2)i=4-2i。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5bcad8b49dc3_02",
+        "pattern": "算(3+2i)-(1-4i)时写成2-2i。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算(3+2i)-(1-4i)时写成2-2i。",
+        "next_move": "先去括号成3+2i-1+4i，再合并得2+6i。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5bcad8b49dc3_03",
+        "pattern": "把z1-z2的几何向量画成从A指向B。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把z1-z2的几何向量画成从A指向B。",
+        "next_move": "用终点减起点；z1-z2应从B指向A。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

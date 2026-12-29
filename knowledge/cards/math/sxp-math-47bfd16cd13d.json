@@ -1,0 +1,185 @@
+{
+  "title": "多边形等积剪拼与面积保持：割补守恒定尺寸",
+  "definition": "多边形等积剪拼，是把多边形沿选定线剪成若干块，再通过平移、旋转或翻转重新排列，使各块无缝无叠地组成另一种图形；过程中总面积保持不变。",
+  "key_points": [
+    "面积守恒：只移动或转动小块，不增不减，总面积不变。",
+    "分块求和：把复杂多边形拆成会算面积的三角形、长方形。",
+    "目标反求：方形面积等于原总面积，再由面积公式求边长。",
+    "拼接合法：各块无缝、无重叠，对应边和角能吻合。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：读图定目标",
+      "detail": "先辨认原多边形和目标方形，明确只求面积保持还是要求方形边长。流程：整体面积→分块面积→剪拼重排→目标尺寸。",
+      "visual": "flow",
+      "id": "step_sxp-math-47bfd16cd13d_01"
+    },
+    {
+      "step": "步骤2：分割原图",
+      "detail": "在原图上画辅助线，把它切成三角形、长方形等熟悉图形；每块标号，记录底、高或边长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-47bfd16cd13d_02"
+    },
+    {
+      "step": "步骤3：逐块算面积",
+      "detail": "用已学面积公式逐块计算，再相加得原多边形总面积。注意单位统一，斜边长度不能随意当作高。",
+      "visual": "table",
+      "id": "step_sxp-math-47bfd16cd13d_03"
+    },
+    {
+      "step": "步骤4：安排剪拼",
+      "detail": "把编号块平移、旋转或翻转，先让等长边靠拢，再检查是否无重叠、无空缺，必要时调整方向。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-47bfd16cd13d_04"
+    },
+    {
+      "step": "步骤5：列等积关系",
+      "detail": "目标方形面积等于原多边形总面积。若拼成长方形，长=总面积÷宽；若拼成正方形，由面积确定边长。",
+      "visual": "formula",
+      "id": "step_sxp-math-47bfd16cd13d_05"
+    },
+    {
+      "step": "步骤6：验算与表达",
+      "detail": "用目标图形面积公式反算，与原总面积比较；再检查长度、面积单位和题目所问是否一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-47bfd16cd13d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "剪拼后外边框变长了，所以面积也变大了。",
+      "why": "把周长变化和面积变化混在一起；剪开后内部边可能变成外边。",
+      "fix": "面积只看各块覆盖大小，先算总面积，再单独分析周长。",
+      "id": "mistake_sxp-math-47bfd16cd13d_01"
+    },
+    {
+      "wrong": "看到两条边差不多长，就认为两块一定能拼上。",
+      "why": "仅凭图形外观判断，忽略了角度、方向和对应边是否相等。",
+      "fix": "标出边长和角，用平移、旋转或翻转验证能否完全重合。",
+      "id": "mistake_sxp-math-47bfd16cd13d_02"
+    },
+    {
+      "wrong": "剪拼时有小缝，仍按原多边形总面积计算目标尺寸。",
+      "why": "有缝隙会增加目标图形的覆盖区域，目标面积已不等于原面积。",
+      "fix": "拼图时先查无缝无叠；若有缺口，不能套用面积守恒，应重算实际覆盖面积。",
+      "id": "mistake_sxp-math-47bfd16cd13d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定不变的量，不要被外轮廓变化带偏。",
+    "方法：给每块编号，用熟悉图形面积求和，再与目标图形面积相等。",
+    "关键步：检查拼后无缝无叠，按所问把总面积除以已知边长或反求正方形边长。"
+  ],
+  "example_problems": [
+    {
+      "question": "一块直角梯形纸板，上底4cm，下底8cm，高6cm。若把它剪成若干块后无缝无叠地拼成一个正方形，求正方形边长。",
+      "answer": "6cm",
+      "steps": [
+        "先求原梯形面积：(4+8)×6÷2=36cm²。",
+        "剪拼过程中各块不重叠、不空缺，所以正方形面积也是36cm²。",
+        "设正方形边长为a cm，则a×a=36；边长为正数，所以a=6。"
+      ],
+      "check": "验算：6×6=36cm²，与原梯形面积36cm²相同；边长单位是cm，面积单位是cm²。",
+      "variants": [
+        "上底2cm、下底10cm、高6cm，剪拼成正方形，求边长。（答案：6cm）",
+        "若拼成正方形边长为7cm，原多边形面积是多少？（答案：49cm²）"
+      ],
+      "id": "example_sxp-math-47bfd16cd13d_01"
+    },
+    {
+      "question": "一块多边形分成互不重叠的三部分：一个8cm×3cm长方形、一个底4cm高3cm的直角三角形、一个底8cm高3cm的直角三角形。把它们剪拼成一个长方形，若新长方形宽为6cm，求长。",
+      "answer": "7cm",
+      "steps": [
+        "长方形部分面积：8×3=24cm²。",
+        "两个直角三角形面积分别为4×3÷2=6cm²、8×3÷2=12cm²。",
+        "原多边形总面积：24+6+12=42cm²。",
+        "剪拼保持面积，新长方形面积为42cm²；长=42÷6=7cm。"
+      ],
+      "check": "验算：7×6=42cm²，与三块面积之和42cm²相同；已知宽用cm，求得长也用cm。",
+      "variants": [
+        "第一个三角形底改为6cm、高3cm，其他不变，新长方形宽6cm，求长。（答案：7.5cm）",
+        "若拼成长方形宽7cm，求长。（答案：6cm）"
+      ],
+      "id": "example_sxp-math-47bfd16cd13d_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据图形与几何中面积守恒与割补思想、八年级下册第1章四边形目录",
+  "id": "sxp-math-47bfd16cd13d",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第1章 四边形 · 综合与实践：将多边形剪拼成“方”形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:15:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：面积守恒：只移动或转动小块，不增不减，总面积不变。",
+    "能在题目情境中运用：分块求和：把复杂多边形拆成会算面积的三角形、长方形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一块直角梯形纸板，上底4cm，下底8cm，高6cm。若把它剪成若干块后无缝无叠地拼成一个正方形，求正方形边长。",
+    "response_levels": {
+      "gap": "出现典型错误：剪拼后外边框变长了，所以面积也变大了。（原因：把周长变化和面积变化混在一起；剪开后内部边可能变成外边。）",
+      "partial": "能复述部分结论（如：面积守恒：只移动或转动小块，不增不减，总面积不变。），但步骤不完整或缺少依据与检查。",
+      "full": "6cm；并能说明依据：先求原梯形面积：(4+8)×6÷2=36cm²。；检查：验算：6×6=36cm²，与原梯形面积36cm²相同；边长单位是cm，面积单位是cm²。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-47bfd16cd13d_01",
+        "pattern": "剪拼后外边框变长了，所以面积也变大了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：剪拼后外边框变长了，所以面积也变大了。",
+        "next_move": "面积只看各块覆盖大小，先算总面积，再单独分析周长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-47bfd16cd13d_02",
+        "pattern": "看到两条边差不多长，就认为两块一定能拼上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两条边差不多长，就认为两块一定能拼上。",
+        "next_move": "标出边长和角，用平移、旋转或翻转验证能否完全重合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-47bfd16cd13d_03",
+        "pattern": "剪拼时有小缝，仍按原多边形总面积计算目标尺寸。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：剪拼时有小缝，仍按原多边形总面积计算目标尺寸。",
+        "next_move": "拼图时先查无缝无叠；若有缺口，不能套用面积守恒，应重算实际覆盖面积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

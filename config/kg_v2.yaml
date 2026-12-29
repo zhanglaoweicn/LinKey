@@ -1,0 +1,79 @@
+# K12-KGraph 内容/图谱/评测 v2 配置（2026-12-17）
+# 研究项目：教材来源不做版权限制；仍避免把大体积 PDF/Markdown/图片提交进 git。
+schema_version: 2
+
+paths:
+  textbooks_yaml: knowledge/textbook/books.yaml
+  structure_json: knowledge/textbook/structure.json
+  mappings_json: knowledge/textbook/mappings.json
+  raw_dir: data/textbooks/raw
+  parsed_dir: data/textbooks
+  kgraph_dir: knowledge/kgraph
+  candidates_dir: knowledge/kgraph/candidates
+  bench_dir: knowledge/bench
+  snapshot_dir: out/snapshots/v2
+
+textbook:
+  mineru_command: mineru
+  mineru_extra_args: []
+  prefer_markdown: true
+  section_page_marker: true
+  min_markdown_bytes: 200
+
+kgraph:
+  schema_version: 2
+  types:
+    nodes: [concept, skill, experiment, exercise, figure, visual_element]
+    edges:
+      - prerequisites_for
+      - is_a
+      - relates_to
+      - appears_in
+      - leads_to
+      - is_part_of
+      - verifies
+      - tests_concept
+      - tests_skill
+      - contains_visual_element
+      - refers_to
+      - illustrates
+      - requires_figure
+      - supports_edge
+  relation_endpoint_types:
+    prerequisites_for: [[concept, skill, exercise], [concept, skill]]
+    is_a: [[concept, skill, experiment], [concept, skill]]
+    verifies: [[experiment], [concept]]
+    tests_concept: [[exercise], [concept]]
+    tests_skill: [[exercise, concept], [skill]]
+    contains_visual_element: [[figure], [visual_element]]
+    illustrates: [[figure], [concept, experiment]]
+    refers_to: [[figure], [concept, skill, experiment, exercise]]
+    requires_figure: [[exercise], [figure]]
+    supports_edge: [[figure], [concept, skill, experiment]]
+  require_evidence_for_reviewed: true
+  allow_unreviewed_for_teaching: false
+
+extract:
+  model: ${KG_EXTRACT_MODEL}
+  base_url: ${OPENAI_BASE_URL}
+  temperature: 0.0
+  concurrency: 4
+  cache_dir: data/textbooks/.cache/kg_extract
+
+bench:
+  min_review: ai_reviewed
+  tasks: [ground, prereq, neighbor, evidence, locate]
+  options: 4
+  max_correct: 3
+  seed: 20261217
+
+sync:
+  snapshot_schema: 2
+  check_interval_hours: 24
+  keep_versions: 2
+  gzip: true
+
+capabilities:
+  kgraph_v2: true
+  textbook_evidence: true
+  curriculum_bench: false

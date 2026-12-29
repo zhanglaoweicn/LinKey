@@ -1,0 +1,214 @@
+{
+  "title": "比较同一漂浮柱体在不同液体的浸入深度：用浮力平衡判断深浅",
+  "definition": "同一柱体漂浮时浮力始终等于自身重力，因柱体横截面积不变，液体密度越大，所需排开体积越小，浸入深度越浅。",
+  "key_points": [
+    "漂浮静止时F浮=G物；同一柱体的G物不随液体改变。",
+    "阿基米德原理F浮=ρ液gV排，ρ液指液体密度，不是柱体密度。",
+    "柱体V排=Sh，联立得h=G物/(ρ液gS)。",
+    "比较不同液体时，G物、S、g相同，h只随ρ液反比变化。",
+    "计算取g=10N/kg；ρ液用kg/m³，S用m²，h用m。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察同一柱体漂浮",
+      "detail": "出示同一根带刻线的柱体，分别放在两种液体中静止漂浮。先让学生画受力图：重力向下、浮力向上，标出浸入液面以下的深度h。",
+      "visual": "forces",
+      "id": "step_sxp-physics-01fa1a95b1db_01"
+    },
+    {
+      "step": "抓住不变条件",
+      "detail": "由静止状态判断竖直方向受力平衡，得到F浮=G物。强调换液体时柱体没变，所以G物不变，比较的是排开液体多少。",
+      "visual": "flow",
+      "id": "step_sxp-physics-01fa1a95b1db_02"
+    },
+    {
+      "step": "展开浮力公式",
+      "detail": "把浮力写成ρ液gV排。这里的ρ液是被排开液体的密度，计算统一取g=10N/kg，ρ液换成kg/m³后再代入。",
+      "visual": "formula",
+      "id": "step_sxp-physics-01fa1a95b1db_03"
+    },
+    {
+      "step": "联系柱体体积",
+      "detail": "对直柱体，排开液体体积等于底面积乘浸入深度，即V排=Sh。联立可得h=G物/(ρ液gS)，先保留不变量。",
+      "visual": "formula",
+      "id": "step_sxp-physics-01fa1a95b1db_04"
+    },
+    {
+      "step": "形成比较方法",
+      "detail": "用流程卡比较：液体密度变大→所需V排变小→浸入深度变小。再用柱状示意图显示两杯液体的h大小，作为简易密度计的判断依据。",
+      "visual": "bars",
+      "id": "step_sxp-physics-01fa1a95b1db_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到液体密度大，就判断柱体受到的浮力也大。",
+      "why": "漂浮时浮力由柱体重力决定，同一柱体浮力相同。",
+      "fix": "先写F浮=G物，再用F浮=ρ液gV排比较V排和h。",
+      "id": "mistake_sxp-physics-01fa1a95b1db_01"
+    },
+    {
+      "wrong": "把公式里的ρ当成柱体的密度。",
+      "why": "ρ液表示液体密度；柱体密度只帮助判断是否漂浮。",
+      "fix": "公式下标写ρ液，审题时圈出水和待测液体的密度。",
+      "id": "mistake_sxp-physics-01fa1a95b1db_02"
+    },
+    {
+      "wrong": "把20cm²直接当作20m²代入。",
+      "why": "面积单位未换成国际单位会使h相差很多。",
+      "fix": "先算20cm²=2.0×10^-3m²，再代入h=F浮/(ρ液gS)。",
+      "id": "mistake_sxp-physics-01fa1a95b1db_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住“同一柱体漂浮”这几个字，找不变量，不要凭直觉说谁受到的浮力大。",
+    "方法：画受力图确定F浮与G物的关系，再把F浮展开成ρ液gV排。",
+    "关键步：用V排=Sh替换体积，列出h的表达式，保留G物、S、g不变后比较密度和深度。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：一根均匀直柱体漂浮在液体中，重力为0.6N，底面积为20cm²。取g=10N/kg，水的密度ρ水=1.0×10³kg/m³，另一种液体密度ρ液=0.8×10³kg/m³。求柱体在水和该液体中的浸入深度。",
+      "answer": "水中浸入深度为3.0cm；该液体中浸入深度为3.75cm。",
+      "steps": [
+        "先换算：S=20cm²=2.0×10^-3m²；ρ水=1.0×10³kg/m³；ρ液=0.8×10³kg/m³。",
+        "两种情况下柱体都漂浮，故F浮=G物=0.6N。",
+        "由F浮=ρ液gSh得h=F浮/(ρ液gS)。",
+        "水中：h水=0.6/[1.0×10³×10×2.0×10^-3]m=0.030m=3.0cm。",
+        "该液体中：h液=0.6/[0.8×10³×10×2.0×10^-3]m=0.0375m=3.75cm。"
+      ],
+      "check": "量纲核对：ρ液gS的单位为(kg/m³)(N/kg)(m²)=N/m，F浮除以N/m得m；且0.8×10³<1.0×10³，h液应大于h水，结果符合。",
+      "variants": [
+        "变式1：若底面积改为10cm²、重力仍为0.6N，取g=10N/kg，水中浸入多深？（答案：0.060m=6.0cm）",
+        "变式2：若液体密度改为1.2×10³kg/m³，重力和底面积同原题，取g=10N/kg，浸入多深？（答案：0.025m=2.5cm）"
+      ],
+      "id": "example_sxp-physics-01fa1a95b1db_01"
+    },
+    {
+      "question": "自编题：同一根足够长的直柱体在水中漂浮时浸入4.0cm，放入甲液体漂浮时浸入5.0cm。已知ρ水=1.0×10³kg/m³，取g=10N/kg，求甲液体密度。",
+      "answer": "甲液体密度为800kg/m³，即0.8×10³kg/m³。",
+      "steps": [
+        "先换算：h水=4.0cm=0.040m；h甲=5.0cm=0.050m。",
+        "漂浮时ρ水gSh水=G物，ρ甲gSh甲=G物，同一柱体的G物和S相同。",
+        "两式相等比较：ρ水h水=ρ甲h甲，所以ρ甲=ρ水h水/h甲。",
+        "代入：ρ甲=1.0×10³×0.040/0.050=800kg/m³=0.8×10³kg/m³。"
+      ],
+      "check": "单位核对：m在比值中抵消，留下kg/m³；h甲>h水，说明ρ甲<ρ水，800kg/m³合理。",
+      "variants": [
+        "变式1：同一柱体在水中浸入6.0cm，取g=10N/kg，在密度0.6×10³kg/m³的液体中浸入多深？（答案：10cm）",
+        "变式2：同一柱体在水中浸入6.0cm，取g=10N/kg，在密度1.2×10³kg/m³的液体中浸入多深？（答案：5.0cm）"
+      ],
+      "id": "example_sxp-physics-01fa1a95b1db_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据液体压强与浮力应用、人教版《义务教育教科书·物理八年级下册》第九章“压强”第2节“液体的压强”目录",
+  "id": "sxp-physics-01fa1a95b1db",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第九章 压强和浮力 · 跨学科实践：设计制作简易密度计",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 05:20:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.2",
+        "section_title": "第2节 液体的压强",
+        "pages": [
+          37,
+          42
+        ],
+        "score": 1.611,
+        "quote": "演示研究液体内部的压强1. 如图9.2-2，把探头放进盛水的容器中，看看液体内部是否存在压强。保持探头在水中的深度不变，改变探头的方向，看看液体内部同一深度各方向的压强是否相等。图9.2-2 同一深度液体向各个方向的压强是否相等？2. 增大探头在水中的深度，看看液体内部的压强与深度有什么关系。（p.38）3. 换用不同的液体（例如酒精、硫酸铜溶液），看看在深度相同时，液体内部的压强是否与液体的密度有关。液体内部压强的大小具有这样的特点：在液体内部的同一深度，向各个方向的压强都相等。深度越深，压强越大。液体内部压强的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：漂浮静止时F浮=G物；同一柱体的G物不随液体改变。",
+    "能在题目情境中运用：阿基米德原理F浮=ρ液gV排，ρ液指液体密度，不是柱体密度。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：一根均匀直柱体漂浮在液体中，重力为0.6N，底面积为20cm²。取g=10N/kg，水的密度ρ水=1.0×10³kg/m³，另一种液体密度ρ液=0.8×10³kg/m³。求柱体在水和该液体中的浸入深度。",
+    "response_levels": {
+      "gap": "出现典型错误：看到液体密度大，就判断柱体受到的浮力也大。（原因：漂浮时浮力由柱体重力决定，同一柱体浮力相同。）",
+      "partial": "能复述部分结论（如：漂浮静止时F浮=G物；同一柱体的G物不随液体改变。），但步骤不完整或缺少依据与检查。",
+      "full": "水中浸入深度为3.0cm；该液体中浸入深度为3.75cm。；并能说明依据：先换算：S=20cm²=2.0×10^-3m²；ρ水=1.0×10³kg/m³；ρ液=0.8×10³kg/m³。；检查：量纲核对：ρ液gS的单位为(kg/m³)(N/kg)(m²)=N/m，F浮除以N/m得m；且0.8×10³<1.0×10³，h液应大于h水，结果符合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-01fa1a95b1db_01",
+        "pattern": "看到液体密度大，就判断柱体受到的浮力也大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到液体密度大，就判断柱体受到的浮力也大。",
+        "next_move": "先写F浮=G物，再用F浮=ρ液gV排比较V排和h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-01fa1a95b1db_02",
+        "pattern": "把公式里的ρ当成柱体的密度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把公式里的ρ当成柱体的密度。",
+        "next_move": "公式下标写ρ液，审题时圈出水和待测液体的密度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-01fa1a95b1db_03",
+        "pattern": "把20cm²直接当作20m²代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把20cm²直接当作20m²代入。",
+        "next_move": "先算20cm²=2.0×10^-3m²，再代入h=F浮/(ρ液gS)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.2",
+      "page": 37,
+      "book_title": "义务教育教科书·物理八年级下册",
+      "chapter_title": "第九章 压强",
+      "section_title": "第2节 液体的压强",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.611,
+      "review": "mapped"
+    }
+  ]
+}

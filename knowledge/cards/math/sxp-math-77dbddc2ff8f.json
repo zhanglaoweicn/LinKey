@@ -1,0 +1,241 @@
+{
+  "title": "由几何尺寸确定椭圆方程：先定轴再求参数",
+  "definition": "在标准位置下，由几何尺寸确定椭圆方程，就是先依据焦点所在轴选定标准形式，再由长轴、短轴、焦距或离心率求出a、b、c，并代入方程。",
+  "key_points": [
+    "焦点在x轴用x²/a²+y²/b²=1；在y轴交换分母。",
+    "核心关系a²=b²+c²，且a>b>0、c>0。",
+    "长轴长2a、短轴长2b、焦距2c，先取半再平方。",
+    "离心率e=c/a，常与a²=b²+c²联用求参数。",
+    "先定轴和形式，再求a、b，最后回代检验。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "读题圈出长轴长、短轴长、焦距、焦点坐标和离心率，把文字信息统一转成2a、2b、2c或e。",
+      "visual": "flow",
+      "id": "step_sxp-math-77dbddc2ff8f_01"
+    },
+    {
+      "step": "2",
+      "detail": "默认中心在原点：焦点在x轴，长轴横向，式为x²/a²+y²/b²=1；焦点在y轴，式为x²/b²+y²/a²=1。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-77dbddc2ff8f_02"
+    },
+    {
+      "step": "3",
+      "detail": "记a为半长轴、b为半短轴、c为半焦距，满足a²=b²+c²；因此a最大，分母大的位置对着焦点所在轴。",
+      "visual": "formula",
+      "id": "step_sxp-math-77dbddc2ff8f_03"
+    },
+    {
+      "step": "4",
+      "detail": "已知轴长或焦距，先除以2；已知离心率，用e=c/a化为比例，再用a²=b²+c²补出缺少的a或b。",
+      "visual": "formula",
+      "id": "step_sxp-math-77dbddc2ff8f_04"
+    },
+    {
+      "step": "5",
+      "detail": "把求出的a²、b²放进对应位置：x轴焦点写a²在x²下，y轴焦点写a²在y²下，方程右端为1。",
+      "visual": "formula",
+      "id": "step_sxp-math-77dbddc2ff8f_05"
+    },
+    {
+      "step": "6",
+      "detail": "回代检查：长轴为2a，短轴为2b，焦距为2c，e=c/a；同时确认a>b>0且焦点方向与分母大小一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-77dbddc2ff8f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到长轴长10就直接把分母写成10。",
+      "why": "标准方程的分母是a²；10是整条长轴，不是半长轴的平方。",
+      "fix": "先算a=10÷2=5，再写a²=25。",
+      "id": "mistake_sxp-math-77dbddc2ff8f_01"
+    },
+    {
+      "wrong": "焦点在y轴仍写x²/a²+y²/b²=1。",
+      "why": "较大分母必须对应长轴，焦点所在轴与长轴同向。",
+      "fix": "焦点在y轴时改写为x²/b²+y²/a²=1。",
+      "id": "mistake_sxp-math-77dbddc2ff8f_02"
+    },
+    {
+      "wrong": "已知e=3/5、c=6，误算a=ec。",
+      "why": "离心率关系是e=c/a，不是a=ec。",
+      "fix": "由e=c/a得a=c÷e=6÷(3/5)=10。",
+      "id": "mistake_sxp-math-77dbddc2ff8f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把文字中的轴长、焦距、焦点坐标转化成长半轴、短半轴、半焦距。",
+    "方法：先判焦点所在轴，再选标准形式；利用a²=b²+c²或e=c/a把缺的参数补齐。",
+    "关键步：若给的是长度2a或2c，先除以2；若给离心率，先写成比例再代入关系式，最后核对分母大小。"
+  ],
+  "example_problems": [
+    {
+      "question": "椭圆中心在原点，焦点在x轴，长轴长为14，短轴长为10，求它的标准方程。",
+      "answer": "x²/49+y²/25=1。",
+      "steps": [
+        "焦点在x轴，先设方程为x²/a²+y²/b²=1，其中a>b>0。",
+        "由2a=14，得a=7；由2b=10，得b=5。",
+        "所以a²=49，b²=25，代入所设方程。"
+      ],
+      "check": "回看分母：49>25，长轴为2√49=14，短轴为2√25=10，焦点方向与较长轴一致。",
+      "variants": [
+        "变式：中心在原点，焦点在x轴，长轴长为18，短轴长为8，求标准方程。（答案：x²/81+y²/16=1）"
+      ],
+      "id": "example_sxp-math-77dbddc2ff8f_01"
+    },
+    {
+      "question": "椭圆中心在原点，焦点在y轴，焦距为8，短轴长为6，求它的标准方程。",
+      "answer": "x²/9+y²/25=1。",
+      "steps": [
+        "焦点在y轴，设为x²/b²+y²/a²=1，其中a>b>0。",
+        "由焦距2c=8，得c=4；由短轴长2b=6，得b=3，所以b²=9。",
+        "由a²=b²+c²，得a²=9+16=25，代入所设方程。"
+      ],
+      "check": "分母25>9，长轴为10，短轴为6；c²=25-9=16，故焦距为8，焦点在y轴。",
+      "variants": [
+        "变式：中心在原点，焦点在y轴，长轴长为12，焦距为8，求标准方程。（答案：x²/20+y²/36=1）"
+      ],
+      "id": "example_sxp-math-77dbddc2ff8f_02"
+    },
+    {
+      "question": "椭圆中心在原点，一个焦点为F(0,3)，离心率为3/5，求它的标准方程。",
+      "answer": "x²/16+y²/25=1。",
+      "steps": [
+        "焦点F(0,3)在y轴，且c=3，设方程为x²/b²+y²/a²=1。",
+        "由e=c/a，得3/a=3/5；交叉相乘得15=3a，两边同除以3得a=5。",
+        "于是b²=a²-c²=25-9=16，代入所设方程。"
+      ],
+      "check": "焦点为(0,±3)，焦距为6；e=3/5=0.6，分母25>16，焦点方向与长轴方向一致。",
+      "variants": [
+        "变式：中心在原点，一个焦点为F(4,0)，离心率为2/3，求标准方程。（答案：x²/36+y²/20=1）"
+      ],
+      "id": "example_sxp-math-77dbddc2ff8f_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据椭圆的标准方程与几何性质、普通高中教科书·数学选择性必修第一册·第三章 圆锥曲线的方程·3.1 椭圆",
+  "id": "sxp-math-77dbddc2ff8f",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.1 椭圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:25:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 3.172,
+        "quote": "与利用直线的方程、圆的方程研究它们的几何性质一样，我们利用椭圆的标准方程研究椭圆的几何性质，包括椭圆的范围、形状、大小、对称性和特殊点等.下面，我们用椭圆方程 $\\frac{x^2}{a^2} +\\frac{y^2}{b^2} = 1$ （ $a > b > 0$ ）来研究椭圆的几何性质.（p.114）$ e=\\frac{c}{a} $ 越小，椭圆越接近于圆吗？例 4 求椭圆  $ 16x^{2}+25y^{2}=400 $  的长轴和短轴的长、离心率、焦点和顶点的坐标.解：把原方程化成标准方程，得$$\\frac…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.2",
+        "section_title": "3.2 双曲线",
+        "pages": [
+          123,
+          134
+        ],
+        "score": 1.368,
+        "quote": "探究类比求椭圆标准方程的过程，我们如何建立适当的坐标系，得出双曲线的方程？观察我们画出的双曲线，发现它也具有对称性，而且直线 $ F_{1}F_{2} $ 是它的一条对称轴，所以我们取经过两焦点 $ F_{1} $ 和 $ F_{2} $ 的直线为x轴，线段 $ F_{1}F_{2} $ 的垂直平分线为y轴，建立如图3.2-3所示的平面直角坐标系Oxy．设 $ M(x,y) $ 是双曲线上任意一点，双曲线的焦距为 $ 2c(c>0) $ ，那么，焦点 $ F_{1} $ ， $ F_{2} $ 的坐标分别是 $ (…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：焦点在x轴用x²/a²+y²/b²=1；在y轴交换分母。",
+    "能在题目情境中运用：核心关系a²=b²+c²，且a>b>0、c>0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "椭圆中心在原点，焦点在x轴，长轴长为14，短轴长为10，求它的标准方程。",
+    "response_levels": {
+      "gap": "出现典型错误：看到长轴长10就直接把分母写成10。（原因：标准方程的分母是a²；10是整条长轴，不是半长轴的平方。）",
+      "partial": "能复述部分结论（如：焦点在x轴用x²/a²+y²/b²=1；在y轴交换分母。），但步骤不完整或缺少依据与检查。",
+      "full": "x²/49+y²/25=1。；并能说明依据：焦点在x轴，先设方程为x²/a²+y²/b²=1，其中a>b>0。；检查：回看分母：49>25，长轴为2√49=14，短轴为2√25=10，焦点方向与较长轴一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-77dbddc2ff8f_01",
+        "pattern": "看到长轴长10就直接把分母写成10。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到长轴长10就直接把分母写成10。",
+        "next_move": "先算a=10÷2=5，再写a²=25。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-77dbddc2ff8f_02",
+        "pattern": "焦点在y轴仍写x²/a²+y²/b²=1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：焦点在y轴仍写x²/a²+y²/b²=1。",
+        "next_move": "焦点在y轴时改写为x²/b²+y²/a²=1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-77dbddc2ff8f_03",
+        "pattern": "已知e=3/5、c=6，误算a=ec。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知e=3/5、c=6，误算a=ec。",
+        "next_move": "由e=c/a得a=c÷e=6÷(3/5)=10。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.1",
+      "page": 110,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.1 椭圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.172,
+      "review": "mapped"
+    }
+  ]
+}

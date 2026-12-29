@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-zh="酸碱中和与 pH">酸碱中和与 pH：滴加 NaOH 时发生了什么？</title>
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#fff;--stage:#eeece6;--ink:#141618;--text:#2a2e31;--muted:#61676c;--faint:#8b9196;
+  --line:#e4e1d9;--line-strong:#cbc7bd;--accent:#d9480f;--accent-soft:#fcebe2;--blue:#1f4fd8;--teal:#1b8a4a;--amber:#b87f1c;
+  --sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",ui-sans-serif,system-ui,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#111315;--surface:#181b1e;--stage:#0b0d0f;--ink:#f3f4f2;--text:#dadedc;--muted:#a1a7ab;--faint:#7a8085;--line:#272b2f;--line-strong:#3b4045;--accent:#ff7a45;--accent-soft:#2b1a11;--blue:#7aa5ff;--teal:#4cc38a;--amber:#e0aa4d}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+button{font:600 13px/1.2 var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;min-height:34px;padding:0 14px;cursor:pointer;transition:border-color .15s,background .15s}
+button:hover{border-color:var(--ink)}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 46px}
+.eyebrow{margin:0;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.14em}
+h1{margin:6px 0 8px;font-size:clamp(24px,2.4vw,32px);line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+.lead{margin:0;max-width:80ch;color:var(--muted);font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:16px;align-items:start;margin-top:18px}
+.stage-card,.panel section{border:1px solid var(--line);background:var(--surface);border-radius:18px;box-shadow:0 14px 34px -30px rgba(40,26,14,.42)}
+.stage-card{padding:16px;min-width:0}
+.stage-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.stage-title{font-size:13px;font-weight:700;color:var(--ink)}
+.status-pill{font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.status-pill.acid{background:rgba(214,69,69,.12);border-color:rgba(214,69,69,.35);color:#c0392b}
+.status-pill.neutral{background:rgba(27,138,74,.12);border-color:rgba(27,138,74,.35);color:var(--teal)}
+.status-pill.base{background:rgba(63,95,192,.12);border-color:rgba(63,95,192,.35);color:var(--blue)}
+#lab{display:block;width:100%;height:auto;border-radius:14px;background:
+  radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--line) 80%,transparent) 1px,transparent 1.2px) 0 0/18px 18px,
+  var(--stage);border:1px solid var(--line)}
+.readout-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(116px,1fr));gap:1px;margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--line)}
+.readout{background:var(--surface);padding:9px 11px;min-width:0}
+.readout .k{display:block;font-size:11px;color:var(--muted)}
+.readout strong{display:block;margin-top:1px;font:700 18px/1.25 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);overflow-wrap:anywhere}
+.readout.state strong{font-size:14px;line-height:1.35}
+.readout .u{display:block;font-size:11px;color:var(--faint)}
+.panel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.panel section{padding:14px 15px}
+.panel h2{margin:0 0 8px;font-size:13px;font-weight:700;color:var(--ink)}
+.panel p{margin:0 0 8px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:0;padding-left:18px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.control{display:block;margin-bottom:11px}
+.control:last-of-type{margin-bottom:6px}
+.control span.label{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.control output{font:600 12px/1 var(--mono);color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 8px}
+.preset-row button{min-height:30px;padding:0 10px;font-size:11.5px;background:var(--bg)}
+.preset-row button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.btn-row button{min-height:30px;padding:0 12px;font-size:12px;background:var(--bg)}
+.formula{padding:9px 11px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font:500 12.5px/1.65 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.warn{padding:9px 11px;border-radius:10px;background:var(--accent-soft);color:var(--ink)}
+.hint{font-size:11.5px;color:var(--muted)}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.wrap{padding:18px 14px 40px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow" data-zh="化学 · 初中-高中">化学 · 初中-高中</p>
+    <h1 data-zh="酸碱中和与 pH：滴加 NaOH 时发生了什么？">酸碱中和与 pH：滴加 NaOH 时发生了什么？</h1>
+    <p class="lead">向 25 mL 盐酸中逐滴加入 NaOH，观察溶液颜色、pH 读数和 pH 曲线一起变化；看懂“恰好中和”附近为什么会出现 pH 突跃。</p>
+  </header>
+
+  <div class="layout">
+    <section class="stage-card" aria-label="酸碱中和实验">
+      <div class="stage-head">
+        <span class="stage-title">滴定实验与 pH 曲线</span>
+        <span class="status-pill acid" id="status">酸性</span>
+      </div>
+      <svg id="lab" data-part="acid-base-lab" viewBox="0 0 760 430" role="img" aria-label="酸碱中和实验装置和 pH 曲线"></svg>
+      <div class="readout-row" id="readouts" aria-live="polite"></div>
+    </section>
+
+    <aside class="panel">
+      <section>
+        <h2>这个实验看什么</h2>
+        <ul>
+          <li>中和反应：<b>HCl + NaOH → NaCl + H₂O</b></li>
+          <li>恰好中和条件：<b>n(H⁺) = n(OH⁻)</b>，即 c酸·V酸 = c碱·V碱</li>
+          <li>强酸强碱恰好中和时溶液呈中性，25℃ 时 pH = 7</li>
+          <li>恰好中和附近，pH 曲线会突然上升（pH 突跃）</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>调一调</h2>
+        <label class="control">
+          <span class="label"><span>盐酸浓度 c酸</span><output id="ca-out">0.10 mol/L</output></span>
+          <input id="ca" type="range" min="0.05" max="0.20" step="0.01" value="0.10" aria-label="盐酸浓度">
+        </label>
+        <label class="control">
+          <span class="label"><span>NaOH 浓度 c碱</span><output id="cb-out">0.10 mol/L</output></span>
+          <input id="cb" type="range" min="0.05" max="0.20" step="0.01" value="0.10" aria-label="氢氧化钠浓度">
+        </label>
+        <label class="control">
+          <span class="label"><span>已滴加 NaOH 体积 V碱</span><output id="vb-out">0.0 mL</output></span>
+          <input id="vb" type="range" min="0" max="50" step="0.1" value="0" aria-label="滴加氢氧化钠体积">
+        </label>
+        <div class="preset-row" role="group" aria-label="滴加预设">
+          <button type="button" data-preset="zero">开始</button>
+          <button type="button" data-preset="half">半程</button>
+          <button type="button" data-preset="eq">恰好中和</button>
+          <button type="button" data-preset="over">过量 5 mL</button>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="reset">重置</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>为什么</h2>
+        <p id="explain"></p>
+        <p class="formula" id="formula"></p>
+      </section>
+
+      <section>
+        <h2>别想错</h2>
+        <p class="warn" id="warn">强酸和强碱恰好中和时 pH = 7，但“恰好中和”不等于“溶液一定无色”：酚酞在 pH 约 8.2–10 才变红。滴加 NaOH 时 pH 也不是均匀上升，而是在恰好中和附近发生突变；中和后继续滴加，pH 变化会变缓。</p>
+      </section>
+
+      <section>
+        <h2>对应课本</h2>
+        <p class="hint">初中化学 · 酸和碱·中和反应；高中化学 · 水的电离·酸碱中和滴定</p>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  var state = { ca: 0.10, cb: 0.10, vb: 0 };
+  var $ = function(id){ return document.getElementById(id); };
+  var svg = $("lab");
+  var ACID_VOL = 25; // mL
+  var KW = 1e-14;
+
+  function fmt(x, digits){
+    if (!isFinite(x)) return "—";
+    var d = digits === undefined ? 2 : digits;
+    return Number(x).toFixed(d);
+  }
+  function trim(x, digits){
+    if (!isFinite(x)) return "—";
+    var d = digits === undefined ? 2 : digits;
+    return Number(x).toFixed(d).replace(/\.?0+$/, "").replace("-", "−");
+  }
+  function el(tag, attrs, text){
+    var node = document.createElementNS(NS, tag);
+    if (attrs) Object.keys(attrs).forEach(function(k){ node.setAttribute(k, attrs[k]); });
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+  function text(x, y, content, opts){
+    var o = opts || {};
+    return el("text", { x: x, y: y, "text-anchor": o.anchor || "middle", fill: o.fill || "var(--ink)", "font-size": o.size || 12, "font-weight": o.weight || 600, "font-family": "var(--sans)" }, content);
+  }
+  function phAt(ca, cb, vb){
+    var nH0 = ca * ACID_VOL; // mmol
+    var nOH = cb * vb;       // mmol
+    var total = ACID_VOL + vb; // mL
+    var d = (nH0 - nOH) / total; // mol/L
+    var h = (d + Math.sqrt(d * d + 4 * KW)) / 2;
+    var pH = -Math.log10(h);
+    return Math.max(0, Math.min(14, pH));
+  }
+  function phColor(pH){
+    var stops = [
+      [0, [214, 69, 69]],
+      [2, [224, 105, 58]],
+      [4, [228, 150, 60]],
+      [6, [170, 190, 75]],
+      [7, [76, 154, 106]],
+      [8, [59, 143, 181]],
+      [10, [63, 95, 192]],
+      [12, [106, 63, 160]],
+      [14, [90, 50, 140]]
+    ];
+    var p = Math.max(0, Math.min(14, pH));
+    for (var i = 0; i < stops.length - 1; i++) {
+      var a = stops[i], b = stops[i + 1];
+      if (p >= a[0] && p <= b[0]) {
+        var t = (p - a[0]) / (b[0] - a[0]);
+        var r = Math.round(a[1][0] + (b[1][0] - a[1][0]) * t);
+        var g = Math.round(a[1][1] + (b[1][1] - a[1][1]) * t);
+        var bl = Math.round(a[1][2] + (b[1][2] - a[1][2]) * t);
+        return "rgb(" + r + "," + g + "," + bl + ")";
+      }
+    }
+    return "rgb(90,50,140)";
+  }
+  function compute(){
+    var ca = state.ca, cb = state.cb, vb = state.vb;
+    var nH0 = ca * ACID_VOL;
+    var nOH = cb * vb;
+    var diff = nH0 - nOH;
+    var total = ACID_VOL + vb;
+    var pH = phAt(ca, cb, vb);
+    var eq = Math.abs(diff) < 1e-9;
+    var key = eq ? "neutral" : (diff > 0 ? "acid" : "base");
+    return { ca: ca, cb: cb, vb: vb, nH0: nH0, nOH: nOH, diff: diff, total: total, pH: pH, eq: eq, key: key, hLeft: Math.max(0, diff), ohLeft: Math.max(0, -diff) };
+  }
+
+  function renderSVG(res){
+    svg.textContent = "";
+    var color = phColor(res.pH);
+
+    // 滴定管
+    var burette = el("g", { "data-part": "burette" });
+    burette.appendChild(el("rect", { x: 214, y: 28, width: 18, height: 100, rx: 4, fill: "rgba(255,255,255,0.45)", stroke: "var(--line-strong)", "stroke-width": 2 }));
+    var fillTop = 38;
+    var fillH = Math.max(0, 112 - res.vb * 1.6);
+    if (fillH > 2) burette.appendChild(el("rect", { x: 217, y: 38, width: 12, height: fillH, rx: 2, fill: "rgba(63,95,192,0.36)" }));
+    burette.appendChild(el("path", { d: "M 216 128 L 230 128 L 226 140 L 220 140 Z", fill: "var(--line-strong)" }));
+    burette.appendChild(text(190, 52, "NaOH", { anchor: "end", fill: "var(--blue)", size: 11.5 }));
+    burette.appendChild(text(242, 58, res.cb.toFixed(2) + " mol/L", { anchor: "start", fill: "var(--muted)", size: 11, weight: 500 }));
+    if (res.vb > 0) burette.appendChild(el("circle", { cx: 223, cy: 148, r: 3.5, fill: "rgba(63,95,192,0.55)" }));
+    svg.appendChild(burette);
+
+    // 烧杯与溶液
+    var beaker = el("g", { "data-part": "beaker" });
+    var left = 100, right = 342, top = 160, bottom = 380;
+    beaker.appendChild(el("rect", { x: left, y: top, width: right - left, height: bottom - top, rx: 16, fill: "rgba(255,255,255,0.45)", stroke: "var(--line-strong)", "stroke-width": 3 }));
+    var liquidTop = 238;
+    beaker.appendChild(el("rect", { x: left + 5, y: liquidTop, width: right - left - 10, height: bottom - liquidTop - 5, rx: 11, fill: color, opacity: 0.58 }));
+    beaker.appendChild(el("line", { x1: left + 7, y1: liquidTop, x2: right - 7, y2: liquidTop, stroke: color, "stroke-width": 2.5, opacity: 0.9 }));
+    beaker.appendChild(text(left + 12, liquidTop - 7, "溶液颜色随 pH 变化（示意）", { anchor: "start", fill: "var(--muted)", size: 10.5, weight: 500 }));
+    beaker.appendChild(text((left + right) / 2, 300, "25 mL 盐酸", { fill: "var(--ink)", size: 12.5 }));
+    beaker.appendChild(text((left + right) / 2, 322, "+ " + trim(res.vb, 1) + " mL NaOH", { fill: "var(--ink)", size: 12.5 }));
+    beaker.appendChild(text((left + right) / 2, 404, "pH = " + fmt(res.pH, 2), { fill: "var(--ink)", size: 13.5, weight: 700 }));
+    svg.appendChild(beaker);
+
+    // 右侧 pH 曲线
+    var gx0 = 446, gx1 = 728, gy0 = 44, gy1 = 356;
+    var graph = el("g", { "data-part": "ph-curve" });
+    function mapX(v){ return gx0 + (v / 50) * (gx1 - gx0); }
+    function mapY(p){ return gy1 - (Math.max(0, Math.min(14, p)) / 14) * (gy1 - gy0); }
+    graph.appendChild(el("rect", { x: gx0, y: gy0, width: gx1 - gx0, height: gy1 - gy0, fill: "rgba(255,255,255,0.5)", stroke: "var(--line)", "stroke-width": 1 }));
+    // 网格
+    for (var p = 0; p <= 14; p += 2) {
+      graph.appendChild(el("line", { x1: gx0, y1: mapY(p), x2: gx1, y2: mapY(p), stroke: "var(--line)", "stroke-width": p === 7 ? 1.3 : 0.8, "stroke-dasharray": p === 7 ? "5 5" : "" }));
+      graph.appendChild(text(gx0 - 8, mapY(p) + 4, String(p), { anchor: "end", fill: "var(--muted)", size: 10, weight: 500 }));
+    }
+    for (var v = 0; v <= 50; v += 10) {
+      graph.appendChild(el("line", { x1: mapX(v), y1: gy0, x2: mapX(v), y2: gy1, stroke: "var(--line)", "stroke-width": 0.8 }));
+      graph.appendChild(text(mapX(v), gy1 + 16, String(v), { fill: "var(--muted)", size: 10, weight: 500 }));
+    }
+    graph.appendChild(text(gx1 - 6, gy0 - 8, "pH", { anchor: "end", fill: "var(--muted)", size: 11 }));
+    graph.appendChild(text((gx0 + gx1) / 2, gy1 + 34, "V(NaOH) / mL", { fill: "var(--muted)", size: 11 }));
+
+    // 滴定曲线
+    var d = "";
+    for (var i = 0; i <= 320; i++) {
+      var vv = (i / 320) * 50;
+      var pp = phAt(res.ca, res.cb, vv);
+      d += (i === 0 ? "M " : " L ") + mapX(vv).toFixed(2) + " " + mapY(pp).toFixed(2);
+    }
+    graph.appendChild(el("path", { d: d, fill: "none", stroke: "var(--accent)", "stroke-width": 2.3, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+
+    // 恰好中和体积
+    var veq = res.cb > 0 ? (res.nH0 / res.cb) : NaN;
+    if (isFinite(veq) && veq >= 0 && veq <= 50) {
+      graph.appendChild(el("line", { x1: mapX(veq), y1: gy0, x2: mapX(veq), y2: gy1, stroke: "var(--teal)", "stroke-width": 1.3, "stroke-dasharray": "4 4" }));
+      graph.appendChild(text(mapX(veq), gy0 + 12, "恰好中和", { fill: "var(--teal)", size: 10.5 }));
+    }
+
+    // 当前点
+    var cx = mapX(res.vb), cy = mapY(res.pH);
+    graph.appendChild(el("line", { x1: gx0, y1: cy, x2: cx, y2: cy, stroke: "var(--line-strong)", "stroke-width": 0.9, "stroke-dasharray": "3 4" }));
+    graph.appendChild(el("line", { x1: cx, y1: gy1, x2: cx, y2: cy, stroke: "var(--line-strong)", "stroke-width": 0.9, "stroke-dasharray": "3 4" }));
+    graph.appendChild(el("circle", { cx: cx, cy: cy, r: 5.5, fill: color, stroke: "var(--ink)", "stroke-width": 1.5 }));
+    graph.appendChild(text(cx + (res.vb > 38 ? -10 : 10), cy + (res.pH > 11 ? -10 : -10), "(" + trim(res.vb, 1) + ", " + fmt(res.pH, 2) + ")", { anchor: res.vb > 38 ? "end" : "start", fill: "var(--ink)", size: 10.5 }));
+    svg.appendChild(graph);
+  }
+
+  function stateLabel(res){
+    if (res.eq) return "恰好中和";
+    return res.key === "acid" ? "酸性（盐酸过量）" : "碱性（NaOH 过量）";
+  }
+
+  function renderReadouts(res){
+    var items = [
+      { k: "已滴加 NaOH", v: trim(res.vb, 1), u: "mL" },
+      { k: "溶液 pH", v: fmt(res.pH, 2), u: "25℃" },
+      { k: "剩余 H⁺", v: fmt(res.hLeft, 2), u: "mmol" },
+      { k: "过量 OH⁻", v: fmt(res.ohLeft, 2), u: "mmol" },
+      { k: "溶液酸碱性", v: res.eq ? "中性" : (res.key === "acid" ? "酸性" : "碱性"), u: "按 H⁺/OH⁻ 判断", cls: "state" },
+      { k: "中和状态", v: res.eq ? "是" : "否", u: res.eq ? "n(H⁺)=n(OH⁻)" : "尚未恰好中和", cls: "state" }
+    ];
+    var row = $("readouts");
+    row.textContent = "";
+    items.forEach(function(item){
+      var box = document.createElement("div");
+      box.className = "readout" + (item.cls ? " " + item.cls : "");
+      var k = document.createElement("span"); k.className = "k"; k.textContent = item.k;
+      var v = document.createElement("strong"); v.textContent = item.v;
+      var u = document.createElement("span"); u.className = "u"; u.textContent = item.u;
+      box.appendChild(k); box.appendChild(v); box.appendChild(u);
+      row.appendChild(box);
+    });
+  }
+
+  function renderText(res){
+    var explain = $("explain");
+    var pill = $("status");
+    if (res.key === "acid") {
+      pill.textContent = "酸性";
+      pill.className = "status-pill acid";
+      explain.textContent = "盐酸初始 n(H⁺) = c酸·V酸 = " + fmt(res.nH0, 2) + " mmol；已加入 n(OH⁻) = c碱·V碱 = " + fmt(res.nOH, 2) + " mmol；H⁺ 剩余 " + fmt(res.hLeft, 2) + " mmol，溶液呈酸性，pH = " + fmt(res.pH, 2) + "。继续滴加 NaOH，pH 会逐渐升高，并在恰好中和附近出现突跃。";
+    } else if (res.eq) {
+      pill.textContent = "中性";
+      pill.className = "status-pill neutral";
+      explain.textContent = "n(H⁺) = n(OH⁻) = " + fmt(res.nH0, 2) + " mmol，恰好完全中和：HCl + NaOH → NaCl + H₂O。25℃ 时溶液呈中性，pH = 7.00；继续滴加 NaOH，溶液会变为碱性。";
+    } else {
+      pill.textContent = "碱性";
+      pill.className = "status-pill base";
+      explain.textContent = "已加入 n(OH⁻) = " + fmt(res.nOH, 2) + " mmol，超过盐酸中的 n(H⁺) = " + fmt(res.nH0, 2) + " mmol；OH⁻ 过量 " + fmt(res.ohLeft, 2) + " mmol，溶液呈碱性，pH = " + fmt(res.pH, 2) + "。再继续滴加，pH 变化会变缓。";
+    }
+    $("formula").textContent = "HCl + NaOH → NaCl + H₂O；n = c·V；恰好中和：c酸·V酸 = c碱·V碱；强酸强碱恰好中和时 25℃ pH = 7";
+  }
+
+  function syncPreset(){
+    var btns = document.querySelectorAll("[data-preset]");
+    for (var i = 0; i < btns.length; i++) {
+      var key = btns[i].dataset.preset;
+      var active = false;
+      var veq = state.ca * ACID_VOL / state.cb;
+      if (key === "zero") active = Math.abs(state.vb) < 1e-6;
+      else if (key === "half") active = Math.abs(state.vb - veq / 2) < 1e-6;
+      else if (key === "eq") active = Math.abs(state.vb - veq) < 1e-6;
+      else if (key === "over") active = Math.abs(state.vb - (veq + 5)) < 1e-6;
+      btns[i].setAttribute("aria-pressed", String(active));
+    }
+  }
+
+  function render(){
+    var res = compute();
+    $("ca-out").textContent = fmt(state.ca, 2) + " mol/L";
+    $("cb-out").textContent = fmt(state.cb, 2) + " mol/L";
+    $("vb-out").textContent = trim(state.vb, 1) + " mL";
+    renderSVG(res);
+    renderReadouts(res);
+    renderText(res);
+    syncPreset();
+  }
+
+  function setPreset(key){
+    var veq = state.ca * ACID_VOL / state.cb;
+    var val = state.vb;
+    if (key === "zero") val = 0;
+    else if (key === "half") val = veq / 2;
+    else if (key === "eq") val = veq;
+    else if (key === "over") val = veq + 5;
+    val = Math.max(0, Math.min(50, val));
+    state.vb = Math.round(val * 1e6) / 1e6;
+    $("vb").value = String(state.vb);
+    render();
+  }
+
+  $("ca").addEventListener("input", function(e){ state.ca = Number(e.target.value); render(); });
+  $("cb").addEventListener("input", function(e){ state.cb = Number(e.target.value); render(); });
+  $("vb").addEventListener("input", function(e){ state.vb = Number(e.target.value); render(); });
+  $("reset").addEventListener("click", function(){
+    state = { ca: 0.10, cb: 0.10, vb: 0 };
+    $("ca").value = 0.10; $("cb").value = 0.10; $("vb").value = 0;
+    render();
+  });
+  var presetBtns = document.querySelectorAll("[data-preset]");
+  for (var i = 0; i < presetBtns.length; i++) {
+    presetBtns[i].addEventListener("click", function(e){ setPreset(e.currentTarget.dataset.preset); });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

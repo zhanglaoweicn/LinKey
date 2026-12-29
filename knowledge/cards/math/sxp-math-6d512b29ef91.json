@@ -1,0 +1,217 @@
+{
+  "title": "贾宪三角与二项式乘方系数的规律：用加法规律读展开系数",
+  "definition": "贾宪三角是两端为1、内部数等于上一行相邻两数之和的数表，它按乘方次数依次给出二项式乘方展开式的各项系数。",
+  "key_points": [
+    "最上行写1；下一行写1，1；以后两端都写1。",
+    "内部数由上一行相邻两数相加得到，像“肩上两数”汇合。",
+    "(a+b)^2系数为1，2，1；(a+b)^3系数为1，3，3，1。",
+    "字母部分按a的次数由高到低、b的次数由低到高排列。",
+    "看到缺项、错项，先用上一行加一行的办法核对系数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "从两个相同因式相乘入手：先用分配律把(a+b)(a+b)逐项乘开，合并同类项，看到中间项为什么会出现两个ab。",
+      "visual": "formula",
+      "id": "step_sxp-math-6d512b29ef91_01"
+    },
+    {
+      "step": 2,
+      "detail": "把a^2+2ab+b^2的系数抄成1，2，1，并与数表对应；说明这些数只管各项前面的数，不替代字母部分。",
+      "visual": "table",
+      "id": "step_sxp-math-6d512b29ef91_02"
+    },
+    {
+      "step": 3,
+      "detail": "画三角形：最上层1，下一层两端1；以后每层两端写1，内部数由上一层相邻两个数相加得到。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6d512b29ef91_03"
+    },
+    {
+      "step": 4,
+      "detail": "由1，2，1推出下一层：左端1，内部1+2=3和2+1=3，右端1，所以三次乘方的系数排成1，3，3，1。",
+      "visual": "flow",
+      "id": "step_sxp-math-6d512b29ef91_04"
+    },
+    {
+      "step": 5,
+      "detail": "按a^3、a^2b、ab^2、b^3的顺序摆放字母部分，再把1，3，3，1写在对应项前，得到完整展开式。",
+      "visual": "formula",
+      "id": "step_sxp-math-6d512b29ef91_05"
+    },
+    {
+      "step": 6,
+      "detail": "形成解题流程：确定乘方次数→写出对应系数→按次数排列字母项→逐项配对→用分配律或上一层核验。",
+      "visual": "flow",
+      "id": "step_sxp-math-6d512b29ef91_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把(a+b)^2直接写成a^2+b^2。",
+      "why": "只把两个括号的首尾相乘，漏掉ab和ba这两个交叉项。",
+      "fix": "用分配律展开：(a+b)(a+b)=a^2+ab+ba+b^2，再合并为a^2+2ab+b^2。",
+      "id": "mistake_sxp-math-6d512b29ef91_01"
+    },
+    {
+      "wrong": "求三次乘方系数时，把1，3，3，1记成1，3，1。",
+      "why": "只记住对称，却忘了中间位置有两个，应由上一行的两个和得到。",
+      "fix": "从1，2，1出发，算1+2=3、2+1=3，再补两端1，写成1，3，3，1。",
+      "id": "mistake_sxp-math-6d512b29ef91_02"
+    },
+    {
+      "wrong": "展开(a+b)^3时，系数对上了，却把字母项写成a^3、a^3b、ab^3、b^3。",
+      "why": "没有保持a的次数逐步降低、b的次数逐步升高，项次发生错乱。",
+      "fix": "先排a^3、a^2b、ab^2、b^3，再依次配1，3，3，1。",
+      "id": "mistake_sxp-math-6d512b29ef91_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把乘方看成几个相同因式相乘，不要只盯结果形式。",
+    "方法：用分配律展开到不能合并为止，再把同类项的系数单独抄成一排。",
+    "关键步：从上一行相邻两数推出下一行内部数，并按字母次数递降配到各项上。"
+  ],
+  "example_problems": [
+    {
+      "question": "根据贾宪三角，写出(a+b)^3的展开式。",
+      "answer": "a^3+3a^2b+3ab^2+b^3",
+      "steps": [
+        "先排字母部分：a^3、a^2b、ab^2、b^3。",
+        "从三角表看(a+b)^2对应系数1，2，1；下一行两端为1，内部为1+2=3、2+1=3，得1，3，3，1。",
+        "把系数依次配给字母项，得到a^3+3a^2b+3ab^2+b^3。"
+      ],
+      "check": "用(a+b)^2=a^2+2ab+b^2再乘(a+b)：a^3+a^2b+2a^2b+2ab^2+ab^2+b^3，合并同类项得a^3+3a^2b+3ab^2+b^3，与答案一致。",
+      "variants": [
+        "写出(m+n)^3的展开式。（m^3+3m^2n+3mn^2+n^3）",
+        "若某行系数为1，4，6，4，1，它对应(a+b)的几次乘方？（4次）"
+      ],
+      "id": "example_sxp-math-6d512b29ef91_01"
+    },
+    {
+      "question": "补缺：(x+y)^4=x^4+__x^3y+__x^2y^2+__xy^3+y^4。",
+      "answer": "4，6，4",
+      "steps": [
+        "已知(a+b)^3对应的系数是1，3，3，1。",
+        "下一行两端写1；三个内部位置分别为1+3=4、3+3=6、3+1=4，所以整行是1，4，6，4，1。",
+        "题中首尾系数已给出为1，因此三个空依次填4，6，4。"
+      ],
+      "check": "用(x+y)^3乘(x+y)核对：x^3y项系数为1+3=4，x^2y^2项系数为3+3=6，xy^3项系数为3+1=4，与所填一致。",
+      "variants": [
+        "补全：(p+q)^4=p^4+__p^3q+__p^2q^2+__pq^3+q^4。（4，6，4）",
+        "若一行系数是1，5，10，10，5，1，中间第三个数是多少？（10）"
+      ],
+      "id": "example_sxp-math-6d512b29ef91_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据有理数的乘方、义务教育教科书·数学七年级上册·第11章 整式的乘除·阅读：贾宪三角；第一章 有理数·1.5有理数的乘方",
+  "id": "sxp-math-6d512b29ef91",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第11章 整式的乘除 · 阅读：贾宪三角",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:36:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第一章 有理数",
+        "section_id": "pep_math_7a_2024:1.5",
+        "section_title": "１．５有理数的乘方",
+        "pages": [
+          48,
+          60
+        ],
+        "score": 1.284,
+        "quote": "数的乘法运算来进行有理数的乘方运算．!\"#$%&' １４（p.48）②－１，２，－４，８，－１６，３２，…． ③（１）第①行数按什么规律排列？（２）第②③行数与第①行数分别有什么关系？（３）取每行数的第１０个数，计算这三个数的和．分析：观察①，发现各数均为２的倍数．联系数的乘方，从符号和绝对值两方面考虑，可发现排列的规律．（p.50）一位时，四次方数小数点有什么移动规律？１２．计算（－２）２，２２，（－２）３，２３．联系这类具体的数的乘方，你认为当犪＜０时下列各式是否成立？（１）犪２＞０；（２）犪２＝（－犪）２；（…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：最上行写1；下一行写1，1；以后两端都写1。",
+    "能在题目情境中运用：内部数由上一行相邻两数相加得到，像“肩上两数”汇合。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "根据贾宪三角，写出(a+b)^3的展开式。",
+    "response_levels": {
+      "gap": "出现典型错误：把(a+b)^2直接写成a^2+b^2。（原因：只把两个括号的首尾相乘，漏掉ab和ba这两个交叉项。）",
+      "partial": "能复述部分结论（如：最上行写1；下一行写1，1；以后两端都写1。），但步骤不完整或缺少依据与检查。",
+      "full": "a^3+3a^2b+3ab^2+b^3；并能说明依据：先排字母部分：a^3、a^2b、ab^2、b^3。；检查：用(a+b)^2=a^2+2ab+b^2再乘(a+b)：a^3+a^2b+2a^2b+2ab^2+ab^2+b^3，合并同类项得a^3+3a^2b+3ab^2+b^3，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6d512b29ef91_01",
+        "pattern": "把(a+b)^2直接写成a^2+b^2。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把(a+b)^2直接写成a^2+b^2。",
+        "next_move": "用分配律展开：(a+b)(a+b)=a^2+ab+ba+b^2，再合并为a^2+2ab+b^2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6d512b29ef91_02",
+        "pattern": "求三次乘方系数时，把1，3，3，1记成1，3，1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求三次乘方系数时，把1，3，3，1记成1，3，1。",
+        "next_move": "从1，2，1出发，算1+2=3、2+1=3，再补两端1，写成1，3，3，1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6d512b29ef91_03",
+        "pattern": "展开(a+b)^3时，系数对上了，却把字母项写成a^3、a^3b、ab^3、b^3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：展开(a+b)^3时，系数对上了，却把字母项写成a^3、a^3b、ab^3、b^3。",
+        "next_move": "先排a^3、a^2b、ab^2、b^3，再依次配1，3，3，1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 48,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第一章 有理数",
+      "section_title": "１．５有理数的乘方",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.284,
+      "review": "mapped"
+    }
+  ]
+}

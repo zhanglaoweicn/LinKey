@@ -1,0 +1,234 @@
+{
+  "title": "取倒数后的大小关系：先判符号再定方向",
+  "definition": "取倒数比较大小要先排除零并判符号：同号数取倒数后次序反转，异号数取倒数后正数倒数必大于负数倒数。",
+  "key_points": [
+    "先查零：0没有倒数，含0的比较不能直接用倒数法。",
+    "同号时看差：若ab>0，则a>b等价于1/a<1/b。",
+    "异号时看正负：正数倒数仍为正，负数倒数仍为负。",
+    "可用差值验：1/a-1/b=(b-a)/(ab)，符号由分子分母共同定。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确倒数对象",
+      "detail": "先确认a、b都不是0。若出现0，立刻停止倒数比较，改用其他办法；若都非零，再进入下一步。",
+      "visual": "flow",
+      "id": "step_sxp-math-be89e787118c_01"
+    },
+    {
+      "step": "先做符号分类",
+      "detail": "把两数分成同号和异号两类：同号看次序反转，异号看正负位置。分类前不要写结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-be89e787118c_02"
+    },
+    {
+      "step": "处理同号情形",
+      "detail": "若ab>0，用差值式1/a-1/b=(b-a)/(ab)。当a>b时，b-a<0而ab>0，所以1/a-1/b<0。",
+      "visual": "formula",
+      "id": "step_sxp-math-be89e787118c_03"
+    },
+    {
+      "step": "处理异号情形",
+      "detail": "若ab<0，一正一负。正数倒数为正，负数倒数为负，正数一定较大；这里不要套用同号反转。",
+      "visual": "number-line",
+      "id": "step_sxp-math-be89e787118c_04"
+    },
+    {
+      "step": "固化解题流程",
+      "detail": "按“查零→判号→分类→比较→验算”走一遍，并把每一步的理由写清楚，形成稳定解题流程。",
+      "visual": "flow",
+      "id": "step_sxp-math-be89e787118c_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到a>b就直接写1/a<1/b。",
+      "why": "没有检查两数是否同号；一正一负时这个写法可能错。",
+      "fix": "先查零，再判ab符号；只有确认同号后再使用反转关系。",
+      "id": "mistake_sxp-math-be89e787118c_01"
+    },
+    {
+      "wrong": "认为-3<-1/2，所以取倒数后仍为-1/3<-2。",
+      "why": "负数越靠近0，倒数绝对值越大且更靠左，机械保序会错。",
+      "fix": "用差值式或在数轴上标出倒数位置后再判断。",
+      "id": "mistake_sxp-math-be89e787118c_02"
+    },
+    {
+      "wrong": "遇到a≥b就两边取倒数比较。",
+      "why": "0没有倒数，且两边取倒数时符号不明会导致方向判断出错。",
+      "fix": "先确认两边非零且符号明确；含0或符号不明时分情况。",
+      "id": "mistake_sxp-math-be89e787118c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着把数倒过来，先盯住每个数的正负和是否能为0。",
+    "方法：把同号与异号分开；同号可用差值式，异号可用正负号判断。",
+    "关键步：观察1/a-1/b=(b-a)/(ab)的符号，特别注意ab是正还是负。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知a=3/4，b=5/6，比较1/a与1/b的大小。",
+      "answer": "1/a>1/b。",
+      "steps": [
+        "两数都为正数，且3/4=9/12，5/6=10/12，所以a<b。",
+        "同号正数取倒数后次序反转，因此由a<b可得1/a>1/b。",
+        "也可直接算：1/a=4/3，1/b=6/5。"
+      ],
+      "check": "验算：4/3=20/15，6/5=18/15，20/15>18/15，与结论一致。",
+      "variants": [
+        "已知x=2/5，y=3/7，比较1/x与1/y。（1/x>1/y）"
+      ],
+      "id": "example_sxp-math-be89e787118c_01"
+    },
+    {
+      "question": "已知a=-2，b=-1/3，比较1/a与1/b的大小。",
+      "answer": "1/a>1/b。",
+      "steps": [
+        "两数都为负数，属于同号情形，且-2<-1/3。",
+        "同号数取倒数后次序反转，因此由a<b可得1/a>1/b。",
+        "直接计算：1/a=-1/2，1/b=-3。"
+      ],
+      "check": "验算：在数轴上-1/2位于-3右边，所以-1/2>-3，与结论一致。",
+      "variants": [
+        "已知m=-1/4，n=-3，比较1/m与1/n。（1/m<1/n）"
+      ],
+      "id": "example_sxp-math-be89e787118c_02"
+    },
+    {
+      "question": "已知a<0<b，比较1/a与1/b的大小。",
+      "answer": "1/a<1/b。",
+      "steps": [
+        "由a<0可知a的倒数是负数，即1/a<0。",
+        "由b>0可知b的倒数是正数，即1/b>0。",
+        "负数小于正数，所以1/a<1/b。"
+      ],
+      "check": "验算：取a=-1，b=2，则1/a=-1，1/b=1/2，确有-1<1/2；符号判断与具体绝对值无关。",
+      "variants": [
+        "已知p<0<q，比较1/p与1/q。（1/p<1/q）"
+      ],
+      "id": "example_sxp-math-be89e787118c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "number-line",
+    "formula"
+  ],
+  "source": "自写讲义；依据等式性质与不等式性质、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式",
+  "id": "sxp-math-be89e787118c",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:04:58",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 2.185,
+        "quote": "为此，我们需要先研究不等式的性质。实际上，在初中我们已经通过具体实例归纳出了一些不等式的性质。那么，这些性质为什么是正确的？还有其他不等式的性质吗？回答这些问题要用到关于两个实数大小关系的基本事实。由于数轴上的点与实数一一对应，所以可以利用数轴上点的位置关系来规定实数的大小关系：如图2.1-2，设 $a, b$ 是两个实数，它们在数轴上所对应的点分别是 $A, B$。（p.45）$$从上述基本事实可知，要比较两个实数的大小，可以转化为比较它们的差与0的大小.例 1 比较 $ (x+2)(x+3) $ 和 $ (x+…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 2.168,
+        "quote": "接着，利用不等式的性质研究了基本不等式，并用基本不等式解决了一些最值问题；最后，学习了一元二次不等式，并利用它与二次函数、一元二次方程的联系获得了求解它的一种方法。关于实数大小关系的基本事实是解决等式、不等式问题的逻辑基础。不等式与等式之间既有共性又有差异，所以可以通过类比等式的内容和研究方法，获得关于不等式的内容和研究方法的启发。（p.63）其中，“运算中的不变性就是性质”指引我们发现了一些不等式的性质；等号没有方向性而不等号具有方向性，这使我们注意到，在不等式两边同乘一个数（式）时，所乘数（式）的符号对不等号方…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先查零：0没有倒数，含0的比较不能直接用倒数法。",
+    "能在题目情境中运用：同号时看差：若ab>0，则a>b等价于1/a<1/b。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知a=3/4，b=5/6，比较1/a与1/b的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：看到a>b就直接写1/a<1/b。（原因：没有检查两数是否同号；一正一负时这个写法可能错。）",
+      "partial": "能复述部分结论（如：先查零：0没有倒数，含0的比较不能直接用倒数法。），但步骤不完整或缺少依据与检查。",
+      "full": "1/a>1/b。；并能说明依据：两数都为正数，且3/4=9/12，5/6=10/12，所以a<b。；检查：验算：4/3=20/15，6/5=18/15，20/15>18/15，与结论一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-be89e787118c_01",
+        "pattern": "看到a>b就直接写1/a<1/b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到a>b就直接写1/a<1/b。",
+        "next_move": "先查零，再判ab符号；只有确认同号后再使用反转关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-be89e787118c_02",
+        "pattern": "认为-3<-1/2，所以取倒数后仍为-1/3<-2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为-3<-1/2，所以取倒数后仍为-1/3<-2。",
+        "next_move": "用差值式或在数轴上标出倒数位置后再判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-be89e787118c_03",
+        "pattern": "遇到a≥b就两边取倒数比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：遇到a≥b就两边取倒数比较。",
+        "next_move": "先确认两边非零且符号明确；含0或符号不明时分情况。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.1",
+      "page": 44,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.1 等式性质与不等式性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.185,
+      "review": "mapped"
+    }
+  ]
+}

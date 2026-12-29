@@ -1,0 +1,225 @@
+{
+  "title": "圆上动点到定点的距离范围：圆心距—半径法",
+  "definition": "圆上动点X到定点P的距离只由圆心O到P的距离d与半径r决定，范围是|d-r|≤PX≤d+r，端点在OP直线与圆的交点处取得。",
+  "key_points": [
+    "先把圆写成标准形式，读出圆心O和半径r。",
+    "算圆心距d=OP，它决定定点相对圆的位置。",
+    "最近距离为|d-r|，最远距离为d+r。",
+    "端点总在过P、O的直线与圆的两个交点处。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读图建模",
+      "detail": "把圆看作圆心为O、半径为r的轨迹，动点记为X；定点记为P。先由圆的标准方程读出O、r，再算d=OP。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-42758c10461a_01"
+    },
+    {
+      "step": "寻找端点",
+      "detail": "作直线OP，与圆交于A、B。A取在射线OP上，B取在反向射线上；若P=O，任一半径方向都给出同样端点距离。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-42758c10461a_02"
+    },
+    {
+      "step": "计算端值",
+      "detail": "由共线线段加减得PA=|d-r|，PB=d+r；这里PA表示最近候选，PB表示最远候选。",
+      "visual": "formula",
+      "id": "step_sxp-math-42758c10461a_03"
+    },
+    {
+      "step": "说明范围",
+      "detail": "任取圆上点X，三角形POX中，PX不小于两边OP、OX之差，不大于两边之和；即|d-r|≤PX≤d+r。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-42758c10461a_04"
+    },
+    {
+      "step": "形成流程",
+      "detail": "按流程做题：读圆心半径→算圆心距d→写出区间[|d-r|,d+r]→结合图形核对端点。",
+      "visual": "flow",
+      "id": "step_sxp-math-42758c10461a_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到圆上有动点，就把最短距离直接写成0。",
+      "why": "只有当定点P恰好在圆上时，圆上才存在与P重合的点；一般P不在圆上。",
+      "fix": "先算d与r，最小值写|d-r|。",
+      "id": "mistake_sxp-math-42758c10461a_01"
+    },
+    {
+      "wrong": "定点在圆内时，把最远距离写成r-d。",
+      "why": "r-d是圆内定点到近端点的距离，不是最远端点。",
+      "fix": "远端点在OP反向交点，长度是d+r。",
+      "id": "mistake_sxp-math-42758c10461a_02"
+    },
+    {
+      "wrong": "把d误算成定点到圆上某个点的距离。",
+      "why": "d的比较对象必须是圆心和定点。",
+      "fix": "从标准方程读圆心，再用两点距离公式算OP。",
+      "id": "mistake_sxp-math-42758c10461a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着设动点坐标，先把圆心、半径和定点位置画出来。",
+    "方法：过定点与圆心作直线，与圆交出的两个点控制最近和最远。",
+    "关键步：用共线线段加减写出两个端点，再用三角形两边关系说明其他点不会越过端点。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知圆C：(x-2)^2+(y+1)^2=9，点P(8,-1)，X是圆C上的动点，求PX的取值范围。",
+      "answer": "3≤PX≤9，即PX∈[3,9]。",
+      "steps": [
+        "由圆的标准方程读出圆心O(2,-1)，半径r=3。",
+        "算圆心距d=OP=√[(8-2)^2+(-1+1)^2]=6。",
+        "最近距离为|d-r|=|6-3|=3，最远距离为d+r=6+3=9。",
+        "所以PX∈[3,9]。"
+      ],
+      "check": "过O、P的直线是y=-1，与圆交于(5,-1)和(-1,-1)，到P距离分别为3和9，端点可取得；距离单位为长度单位。",
+      "variants": [
+        "若P(5,-1)，其他条件不变，求PX范围（[0,6]）。",
+        "若P(2,3)，其他条件不变，求PX范围（[1,7]）。"
+      ],
+      "id": "example_sxp-math-42758c10461a_01"
+    },
+    {
+      "question": "已知圆C：x^2+y^2=25，点P(0,3)，Q是圆C上的动点，求PQ的最小值和最大值。",
+      "answer": "最小值为2，最大值为8。",
+      "steps": [
+        "由方程得圆心O(0,0)，半径r=5。",
+        "算圆心距d=OP=√(0^2+3^2)=3。",
+        "因d<r，最小值r-d=5-3=2，最大值r+d=5+3=8。",
+        "所以PQ∈[2,8]。"
+      ],
+      "check": "y轴与圆交于(0,5)、(0,-5)，到P距离分别为2、8；数值均为非负长度，且符合d<r时P在圆内。",
+      "variants": [
+        "若P(0,0)，其他条件不变，求PQ范围（[5,5]）。",
+        "若P(4,0)，其他条件不变，求PQ范围（[1,9]）。"
+      ],
+      "id": "example_sxp-math-42758c10461a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据圆的标准方程与两点间距离公式、普通高中教科书数学选择性必修第一册第二章直线和圆的方程",
+  "id": "sxp-math-42758c10461a",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第2章 圆与方程 · 2.1 圆的方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:26:34",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.4",
+        "section_title": "2.4 圆的方程",
+        "pages": [
+          87,
+          95
+        ],
+        "score": 1.539,
+        "quote": "类似于直线方程的建立过程，为建立圆的方程，我们首先考虑确定一个圆的几何要素.思考在平面直角坐标系中，如何确定一个圆呢？我们知道，圆是平面上到定点的距离等于定长的点的集合。在平面直角坐标系中，如果一个圆的圆心坐标和半径确定了，圆就唯一确定了。（p.87）例 1 求圆心为 A(2, -3)，半径为 5 的圆的标准方程，并判断点  $ M_{1}(5, -7) $ ， $ M_{2}(-2, -1) $  是否在这个圆上.分析：根据点的坐标与圆的方程的关系，只要判断一个点的坐标是否满足圆的方程，就可以得到这个点是否在圆上…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.3",
+        "section_title": "2.3 直线的交点坐标与距离公式",
+        "pages": [
+          75,
+          86
+        ],
+        "score": 1.164,
+        "quote": "在平面几何中，我们对直线作了定性研究。引入平面直角坐标系后，我们用二元一次方程表示直线，直线的方程就是相应直线上每一点的坐标所满足的一个关系式。这样，我们可以通过方程把握直线上的点，进而用代数方法对直线进行定量研究，例如求两条直线的交点坐标，平面内与点、直线相关的距离问题等。（p.75）例 7 已知两条平行直线  $ l_{1} $ : 2x-7y-8=0,  $ l_{2} $ : 6x-21y-1=0，求  $ l_{1} $  与  $ l_{2} $  间的距离.分析：在 $l_{1}$ 上选取一点，如 $…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先把圆写成标准形式，读出圆心O和半径r。",
+    "能在题目情境中运用：算圆心距d=OP，它决定定点相对圆的位置。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知圆C：(x-2)^2+(y+1)^2=9，点P(8,-1)，X是圆C上的动点，求PX的取值范围。",
+    "response_levels": {
+      "gap": "出现典型错误：看到圆上有动点，就把最短距离直接写成0。（原因：只有当定点P恰好在圆上时，圆上才存在与P重合的点；一般P不在圆上。）",
+      "partial": "能复述部分结论（如：先把圆写成标准形式，读出圆心O和半径r。），但步骤不完整或缺少依据与检查。",
+      "full": "3≤PX≤9，即PX∈[3,9]。；并能说明依据：由圆的标准方程读出圆心O(2,-1)，半径r=3。；检查：过O、P的直线是y=-1，与圆交于(5,-1)和(-1,-1)，到P距离分别为3和9，端点可取得；距离单位为长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-42758c10461a_01",
+        "pattern": "看到圆上有动点，就把最短距离直接写成0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到圆上有动点，就把最短距离直接写成0。",
+        "next_move": "先算d与r，最小值写|d-r|。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-42758c10461a_02",
+        "pattern": "定点在圆内时，把最远距离写成r-d。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：定点在圆内时，把最远距离写成r-d。",
+        "next_move": "远端点在OP反向交点，长度是d+r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-42758c10461a_03",
+        "pattern": "把d误算成定点到圆上某个点的距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把d误算成定点到圆上某个点的距离。",
+        "next_move": "从标准方程读圆心，再用两点距离公式算OP。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.4",
+      "page": 87,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.4 圆的方程",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.539,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "title": "量词命题的表达：先定量词，再定范围，最后写性质",
+  "definition": "量词命题是用“任意”或“存在”说明变量范围，并给出该范围内对象满足的性质的命题。",
+  "key_points": [
+    "全称表达看“所有、任意、每一个”，常写为∀x∈A，P(x)。",
+    "存在表达看“有一个、至少存在一个”，常写为∃x∈A，P(x)。",
+    "写命题先明确对象集合A，再写性质P(x)，不要漏掉范围。",
+    "否定一个量词命题：换量词，保留范围，否定性质。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先读句子：若强调全体对象都满足，就走全称分支；若强调至少有一个对象满足，就走存在分支。",
+      "visual": "flow",
+      "id": "step_sxp-math-4c378479e25c_01"
+    },
+    {
+      "step": 2,
+      "detail": "把对象所在集合写成x∈A，如x∈R、x∈Z或x∈E。范围决定后面在哪个集合中找对象。",
+      "visual": "flow",
+      "id": "step_sxp-math-4c378479e25c_02"
+    },
+    {
+      "step": 3,
+      "detail": "把性质写成P(x)。例如“能被2整除”可记作2|x，“小于5”可记作x<5。",
+      "visual": "flow",
+      "id": "step_sxp-math-4c378479e25c_03"
+    },
+    {
+      "step": 4,
+      "detail": "套用模板：全称写∀x∈A，P(x)；存在写∃x∈A，P(x)。符号中范围紧跟变量。",
+      "visual": "flow",
+      "id": "step_sxp-math-4c378479e25c_04"
+    },
+    {
+      "step": 5,
+      "detail": "否定时按三步走：把∀与∃互换，集合A不变，性质P(x)改为它的相反条件。",
+      "visual": "flow",
+      "id": "step_sxp-math-4c378479e25c_05"
+    },
+    {
+      "step": 6,
+      "detail": "判真假时，全称命题找一个反例即可判假；存在命题找到一个满足对象即可判真。",
+      "visual": "flow",
+      "id": "step_sxp-math-4c378479e25c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把“所有实数x都有x²≥0”写成∃x∈R，x²≥0。",
+      "why": "量词由全称变成了存在，命题含义被改变。",
+      "fix": "看到“所有”先写∀，再写x∈R和x²≥0。",
+      "id": "mistake_sxp-math-4c378479e25c_01"
+    },
+    {
+      "wrong": "否定“∀x∈R，x>1”时写成∀x∈R，x≤1。",
+      "why": "只改了性质，没有把全称量词换成存在量词。",
+      "fix": "按“换量词—留范围—改性质”，应写成∃x∈R，x≤1。",
+      "id": "mistake_sxp-math-4c378479e25c_02"
+    },
+    {
+      "wrong": "写“存在一个整数x使x²=2”时漏掉x∈Z。",
+      "why": "没有范围，不能判断对象属于哪个集合，也影响真假。",
+      "fix": "先写x∈Z，再写x²=2。",
+      "id": "mistake_sxp-math-4c378479e25c_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着写符号，判断句子说的是“全体都满足”还是“至少一个满足”。",
+    "把对象范围写成x∈A，再把剩下的性质记作P(x)，最后配上合适量词。",
+    "否定时按“换量词—留范围—改性质”逐项检查，别只改后半句。"
+  ],
+  "example_problems": [
+    {
+      "question": "设E为偶数集。把“每个偶数都能被2整除”写成量词符号形式，并写出它的否定。",
+      "answer": "原命题：∀x∈E，2|x。否定：∃x∈E，2∤x。",
+      "steps": [
+        "“每个”表示全体对象，量词选∀。",
+        "对象范围是偶数集，写x∈E。",
+        "性质“能被2整除”记作2|x，所以原命题为∀x∈E，2|x。",
+        "否定全称命题时，∀改为∃，范围E不变，性质2|x改为2∤x。"
+      ],
+      "check": "语义核对：E中元素本来就是偶数，所以原命题为真；否定说E中存在不能被2整除的数，与偶数意义矛盾，故为假。答案由第3、4步直接得到。",
+      "variants": [
+        "把“至少有一个偶数不能被2整除”写成符号形式（∃x∈E，2∤x）。"
+      ],
+      "id": "example_sxp-math-4c378479e25c_01"
+    },
+    {
+      "question": "把“存在一个实数x，使3x-1<5”写成量词命题，判断它的真假，并写出否定。",
+      "answer": "命题为∃x∈R，3x-1<5；它为真命题；否定为∀x∈R，3x-1≥5。",
+      "steps": [
+        "“存在一个”对应存在量词∃，对象范围是实数集R。",
+        "性质为3x-1<5，所以命题写成∃x∈R，3x-1<5。",
+        "解3x-1<5：移项得3x<6，化系数得x<2。",
+        "取x=0，满足0<2，代入得3×0-1=-1<5，因此存在对象使命题成立。",
+        "否定存在命题时，∃改为∀，范围R不变，性质改为3x-1≥5。"
+      ],
+      "check": "代入核对：x=0使3x-1=-1<5，原命题真；否定要求所有实数都满足3x-1≥5，但x=0不满足，所以否定假。数值与步骤一致。",
+      "variants": [
+        "把“任意实数x都满足3x-1<5”写成符号形式（∀x∈R，3x-1<5）。"
+      ],
+      "id": "example_sxp-math-4c378479e25c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow"
+  ],
+  "source": "自写讲义；依据全称量词与存在量词、普通高中教科书·数学必修第一册·第一章 集合与常用逻辑用语·1.5 全称量词与存在量词",
+  "id": "sxp-math-4c378479e25c",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:55:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.5",
+        "section_title": "1.5 全称量词与存在量词",
+        "pages": [
+          33,
+          43
+        ],
+        "score": 2.637,
+        "quote": "本节将学习全称量词和存在量词，以及如何正确地对含有一个量词的命题进行否定。（p.33）下面，我们学习利用存在量词对全称量词命题进行否定，以及利用全称量词对存在量词命题进行否定。一个命题和它的否定不能同时为真命题，也不能同时为假命题，只能一真一假.（p.35）$$\\exists x \\in \\mathbf {R}, x + | x | <   0.$$从命题形式看，这三个全称量词命题的否定都变成了存在量词命题.一般来说，对含有一个量词的全称量词命题进行否定，我们只需把“所有的”“任意一个”等全称量词，变成“并非所有的…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.4",
+        "section_title": "1.4 充分条件与必要条件",
+        "pages": [
+          24,
+          32
+        ],
+        "score": 1.952,
+        "quote": "举反例是判断一个命题是假命题的重要方法.思考例 1 中命题（1）给出了“四边形是平行四边形”的一个充分条件，即“四边形的两组对角分别相等”。这样的充分条件唯一吗？如果不唯一，那么你能再给出几个不同的充分条件吗？我们说 $p$ 是 $q$ 的充分条件，是指由条件 $p$ 可以推出结论 $q$ ，但这并不意味着只能由这个条件 $p$ 才能推出结论 $q$ 。（p.25）一般地，数学中的每一条性质定理都给出了相应数学结论成立的一个必要条件.练习1. 下列 “若 $p$，则 $q$” 形式的命题中，哪些命题中的 $p$ 是…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：全称表达看“所有、任意、每一个”，常写为∀x∈A，P(x)。",
+    "能在题目情境中运用：存在表达看“有一个、至少存在一个”，常写为∃x∈A，P(x)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设E为偶数集。把“每个偶数都能被2整除”写成量词符号形式，并写出它的否定。",
+    "response_levels": {
+      "gap": "出现典型错误：把“所有实数x都有x²≥0”写成∃x∈R，x²≥0。（原因：量词由全称变成了存在，命题含义被改变。）",
+      "partial": "能复述部分结论（如：全称表达看“所有、任意、每一个”，常写为∀x∈A，P(x)。），但步骤不完整或缺少依据与检查。",
+      "full": "原命题：∀x∈E，2|x。否定：∃x∈E，2∤x。；并能说明依据：“每个”表示全体对象，量词选∀。；检查：语义核对：E中元素本来就是偶数，所以原命题为真；否定说E中存在不能被2整除的数，与偶数意义矛盾，故为假。答案由第3、4步直接得到。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4c378479e25c_01",
+        "pattern": "把“所有实数x都有x²≥0”写成∃x∈R，x²≥0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把“所有实数x都有x²≥0”写成∃x∈R，x²≥0。",
+        "next_move": "看到“所有”先写∀，再写x∈R和x²≥0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4c378479e25c_02",
+        "pattern": "否定“∀x∈R，x>1”时写成∀x∈R，x≤1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：否定“∀x∈R，x>1”时写成∀x∈R，x≤1。",
+        "next_move": "按“换量词—留范围—改性质”，应写成∃x∈R，x≤1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4c378479e25c_03",
+        "pattern": "写“存在一个整数x使x²=2”时漏掉x∈Z。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：写“存在一个整数x使x²=2”时漏掉x∈Z。",
+        "next_move": "先写x∈Z，再写x²=2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.5",
+      "page": 33,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.5 全称量词与存在量词",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.637,
+      "review": "mapped"
+    }
+  ]
+}

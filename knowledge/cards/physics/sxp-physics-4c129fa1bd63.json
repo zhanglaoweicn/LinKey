@@ -1,0 +1,213 @@
+{
+  "title": "用变速物体通过全程的路程与总时间求平均速度：抓住“总路程÷总时间”",
+  "definition": "变速运动全程的平均速度，是用物体通过的总路程除以通过这段路程所用的总时间，反映整段运动的平均快慢。",
+  "key_points": [
+    "全程平均速度只看起点到终点的总路程与总时间。",
+    "公式写作 v=s总/t总，分母必须覆盖整段运动。",
+    "各段用时不同，不能把各段速度直接相加再除以段数。",
+    "先统一单位：路程用米，时间用秒，再代入计算。",
+    "中途等待若发生在全程内，也要计入总时间。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定位",
+      "detail": "先圈出起点、终点和问题范围，明确“全程”是哪一段。把途中的停留、绕行也放进同一过程，不急着套公式。",
+      "visual": "flow",
+      "id": "step_sxp-physics-4c129fa1bd63_01"
+    },
+    {
+      "step": "整理数据",
+      "detail": "把每段路程与对应时间列成表；若题目给的是分段速度，先用已学关系补齐所需数据，再汇总。",
+      "visual": "table",
+      "id": "step_sxp-physics-4c129fa1bd63_02"
+    },
+    {
+      "step": "统一单位",
+      "detail": "把千米化成米、分钟化成秒，单位统一后再代入。平均速度单位写清 m/s；若题目要 km/h，最后再换算。",
+      "visual": "formula",
+      "id": "step_sxp-physics-4c129fa1bd63_03"
+    },
+    {
+      "step": "求总量",
+      "detail": "总路程等于各段实际走过路程之和；总时间等于从出发到到达经历的全部时间，包含中途停留。",
+      "visual": "flow",
+      "id": "step_sxp-physics-4c129fa1bd63_04"
+    },
+    {
+      "step": "代入检查",
+      "detail": "用 v=s总/t总 计算，检查分子是全程路程、分母是总时间，并用“米÷秒=米/秒”核对量纲。",
+      "visual": "formula",
+      "id": "step_sxp-physics-4c129fa1bd63_05"
+    },
+    {
+      "step": "辨析干扰",
+      "detail": "把题干中的推、拉、坡度等情境信息单独标出；求平均速度只取路程和时间，排除无关量。",
+      "visual": "forces",
+      "id": "step_sxp-physics-4c129fa1bd63_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两段平均速度相加后除以2。",
+      "why": "两段所用时间可能不同，直接相加除以段数会忽略时间差异。",
+      "fix": "用全程总路程除以总时间；分段数据只用于汇总。",
+      "id": "mistake_sxp-physics-4c129fa1bd63_01"
+    },
+    {
+      "wrong": "小车中途停10 s，计算时把10 s删掉。",
+      "why": "从出发到到达的等待时间也属于全程经历时间。",
+      "fix": "把停留时间加入总时间，再代入公式。",
+      "id": "mistake_sxp-physics-4c129fa1bd63_02"
+    },
+    {
+      "wrong": "把50 min直接当成50 s，或混用km和m。",
+      "why": "单位不统一会导致数值和单位都不匹配。",
+      "fix": "先换成米和秒，计算后再换算成题目要求的单位。",
+      "id": "mistake_sxp-physics-4c129fa1bd63_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目问的是哪一段全程，不要把某一段当成全程。",
+    "方法：列出总路程和总时间，分段数据只用来汇总，不急着算分段速度。",
+    "关键步：统一成米和秒后代入 v=s总/t总，核对分母是否包含停留等全部经历时间。"
+  ],
+  "example_problems": [
+    {
+      "question": "一辆小车沿直线从A到B，前600 m用40 s，中途停10 s，后900 m用50 s。求小车从A到B全程的平均速度。",
+      "answer": "15 m/s（即54 km/h）",
+      "steps": [
+        "全程路程：s总=600 m+900 m=1500 m。",
+        "总时间从出发到到达：t总=40 s+10 s+50 s=100 s。",
+        "代入公式：v=s总/t总=1500 m÷100 s=15 m/s。"
+      ],
+      "check": "量纲：m÷s=m/s；反向验算：15 m/s×100 s=1500 m，等于全程路程；换算为54 km/h也一致。",
+      "variants": [
+        "若小车前600 m用40 s，停10 s，后900 m用70 s，平均速度是多少？（12.5 m/s）",
+        "若停车时间改为0 s，其余不变，平均速度是多少？（约16.7 m/s）"
+      ],
+      "id": "example_sxp-physics-4c129fa1bd63_01"
+    },
+    {
+      "question": "小华乘电动车从甲地到乙地，前15 km用18 min，后21 km用32 min。求全程平均速度，结果用m/s和km/h表示。",
+      "answer": "12 m/s，即43.2 km/h",
+      "steps": [
+        "统一单位：s总=15 km+21 km=36 km=36000 m；t总=18 min+32 min=50 min=3000 s。",
+        "代入公式：v=s总/t总=36000 m÷3000 s=12 m/s。",
+        "换算：12 m/s×3.6=43.2 km/h。"
+      ],
+      "check": "量纲为m/s；用43.2 km/h×50/60 h=36 km，回到总路程，结果自洽。",
+      "variants": [
+        "若后21 km用42 min，前15 km仍用18 min，平均速度是多少？（10 m/s，即36 km/h）",
+        "若全程36 km用45 min，平均速度是多少？（约13.3 m/s，即48 km/h）"
+      ],
+      "id": "example_sxp-physics-4c129fa1bd63_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据测量平均速度、义务教育教科书物理八年级上册第一章机械运动第4节测量平均速度",
+  "id": "sxp-physics-4c129fa1bd63",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第五章 物体的运动 · 直线运动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:09:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.4",
+        "section_title": "第4节 测量平均速度",
+        "pages": [
+          28,
+          31
+        ],
+        "score": 1.481,
+        "quote": "4. 将金属片移至斜面的中部，测出小车到金属片的距离s2。5. 测出小车从斜面顶端滑过斜面上半段路程s2所用的时间t2，算出小车通过上半段路程的平均速度v2。路程 运动时间 平均速度s1= t1= v1=s2= t2= v2=（p.28）动手动脑学物理1. 在测量平均速度的实验中，应该用 测量小车通过的路程s，用 测量小车运动的时间t，通过公式 求出平均速度v。2. 在用图1.4-1的方法测量平均速度的实验中，小车两次运动的平均速度v1、v2不一样，你认为可能的原因是什么？（p.30）叫做参照物。参照物可以根据需要…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：全程平均速度只看起点到终点的总路程与总时间。",
+    "能在题目情境中运用：公式写作 v=s总/t总，分母必须覆盖整段运动。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一辆小车沿直线从A到B，前600 m用40 s，中途停10 s，后900 m用50 s。求小车从A到B全程的平均速度。",
+    "response_levels": {
+      "gap": "出现典型错误：把两段平均速度相加后除以2。（原因：两段所用时间可能不同，直接相加除以段数会忽略时间差异。）",
+      "partial": "能复述部分结论（如：全程平均速度只看起点到终点的总路程与总时间。），但步骤不完整或缺少依据与检查。",
+      "full": "15 m/s（即54 km/h）；并能说明依据：全程路程：s总=600 m+900 m=1500 m。；检查：量纲：m÷s=m/s；反向验算：15 m/s×100 s=1500 m，等于全程路程；换算为54 km/h也一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-4c129fa1bd63_01",
+        "pattern": "把两段平均速度相加后除以2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两段平均速度相加后除以2。",
+        "next_move": "用全程总路程除以总时间；分段数据只用于汇总。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-4c129fa1bd63_02",
+        "pattern": "小车中途停10 s，计算时把10 s删掉。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：小车中途停10 s，计算时把10 s删掉。",
+        "next_move": "把停留时间加入总时间，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-4c129fa1bd63_03",
+        "pattern": "把50 min直接当成50 s，或混用km和m。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把50 min直接当成50 s，或混用km和m。",
+        "next_move": "先换成米和秒，计算后再换算成题目要求的单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:1.4",
+      "page": 28,
+      "quote": "在匀速直线运动中，速度等s于物体通过的路程除以所用的时间，用公式表示就是v = 。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.324
+    }
+  ]
+}

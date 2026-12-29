@@ -1,0 +1,182 @@
+{
+  "title": "实验：探究加速度与力、质量的关系：控制变量与化曲为直",
+  "definition": "用控制变量法测量小车在不同拉力或不同质量下的加速度，再借助a-F与a-1/M图像寻找加速度与力、质量的定量关系。",
+  "key_points": [
+    "控制变量：先保持小车质量不变，只改变拉力；再保持拉力不变，只改变小车质量。",
+    "平衡摩擦：不挂砂桶，垫高木板一端，轻推小车使纸带点距均匀。",
+    "近似条件：砂桶和砂总质量远小于小车质量，绳拉力才近似等于砂桶重力。",
+    "测加速度：用打点计时器纸带，取点迹清晰段，用逐差法或v-t图求a。",
+    "图像结论：a-F图、a-1/M图若都为过原点直线，则a与F成正比、与M成反比。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确变量与方案",
+      "detail": "用控制变量法：第一组固定小车质量，改变砂桶总质量以改变拉力；第二组固定砂桶总质量，改变小车质量。先明确待测M、F、a，并统一用kg、N、m/s²。",
+      "visual": "table",
+      "id": "step_physics-s015_01"
+    },
+    {
+      "step": "组装与平衡摩擦",
+      "detail": "长木板一端垫高，不挂砂桶，轻推小车，使纸带上点距基本均匀，表明重力沿板分力抵消摩擦；再挂砂桶。",
+      "visual": "forces",
+      "id": "step_physics-s015_02"
+    },
+    {
+      "step": "测量与记录",
+      "detail": "天平测小车质量M和砂桶总质量m；由F=mg（g=10N/kg）近似得拉力。打点计时器纸带取清晰段求a。将M、F、a填入表格。",
+      "visual": "table",
+      "id": "step_physics-s015_03"
+    },
+    {
+      "step": "处理a-F关系",
+      "detail": "固定M时，以F为横轴、a为纵轴描点作图；若各点落在过原点直线上，说明a随F成正比变化，求斜率k。",
+      "visual": "plot",
+      "id": "step_physics-s015_04"
+    },
+    {
+      "step": "处理a-M关系",
+      "detail": "固定F时，作a-M图通常为曲线；改作a与1/M图，若为过原点直线，说明a随1/M成正比，即a与M成反比。",
+      "visual": "plot",
+      "id": "step_physics-s015_05"
+    },
+    {
+      "step": "误差与图像分析",
+      "detail": "检查纸带点距是否均匀、m是否远小于M、坐标轴单位是否统一；若a-F图不过原点，先查摩擦平衡和拉力近似是否满足。",
+      "visual": "motion-graph",
+      "id": "step_physics-s015_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "挂上砂桶后再垫高木板平衡摩擦力",
+      "why": "绳拉力参与平衡，松手后小车并非仅受重力分力和摩擦，平衡条件被破坏",
+      "fix": "不挂砂桶，轻推小车，使纸带点距均匀",
+      "id": "mistake_physics-s015_01"
+    },
+    {
+      "wrong": "砂桶总质量接近小车质量仍把砂桶重力当作小车所受拉力",
+      "why": "系统加速时砂桶重力一部分使砂桶加速，绳拉力小于砂桶重力",
+      "fix": "选砂桶和砂总质量远小于小车质量，或直接用测力计测绳拉力",
+      "id": "mistake_physics-s015_02"
+    },
+    {
+      "wrong": "看到a-M图像是曲线就断言a与M成反比",
+      "why": "曲线不能直接判定反比，反比关系应检验a与1/M是否为直线",
+      "fix": "改画a-1/M图像，若过原点直线再判断",
+      "id": "mistake_physics-s015_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先问自己，研究a与F的关系时哪些量必须保持不变？研究a与M时又该固定什么？",
+    "方法：采用控制变量法；处理反比关系时不要死看曲线，可换横坐标为1/M，把曲线化成直线。",
+    "关键步：先不挂砂桶平衡摩擦，再保证砂桶总质量远小于小车质量；从纸带求a后统一单位作图。"
+  ],
+  "example_problems": [
+    {
+      "question": "某小组保持小车质量M=0.50 kg不变，用砂桶和砂的总重力近似作为小车所受拉力F（g=10 N/kg，已平衡摩擦，且砂桶总质量远小于M）。记录如下：F/N分别取0.10、0.20、0.30；对应a/(m·s⁻²)分别为0.20、0.40、0.60。（1）求a与F的比值并判断关系；（2）由数据估算小车质量M。",
+      "answer": "（1）a/F均为2.0 kg⁻¹，a与F成正比；（2）M≈1/(a/F)=0.50 kg。",
+      "steps": [
+        "单位已为国际单位：F用N，a用m/s²，M用kg。",
+        "计算三组a/F：0.20/0.10=2.0 kg⁻¹，0.40/0.20=2.0 kg⁻¹，0.60/0.30=2.0 kg⁻¹。",
+        "比值恒定，说明a随F成正比变化，比例系数k=2.0 kg⁻¹。",
+        "由a=kF且k=1/M，得M=1/k=1/(2.0 kg⁻¹)=0.50 kg。"
+      ],
+      "check": "量纲：a/F=(m/s²)/N=(m/s²)/(kg·m/s²)=1/kg；M=1/(1/kg)=kg，结果0.50 kg与题干M一致。",
+      "variants": [
+        "变式1：F=0.40 N时，按上述比例预测a为多少？（0.80 m/s²）",
+        "变式2：若换用M=1.0 kg的小车且平衡摩擦、F=0.20 N，预测a为多少？（0.20 m/s²）"
+      ],
+      "id": "example_physics-s015_01"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "motion-graph",
+    "table",
+    "plot"
+  ],
+  "source": "自写讲义；依据<探究加速度与力、质量的关系>、<必修第一册 运动和力的关系>",
+  "id": "physics-s015",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "运动和力的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：控制变量：先保持小车质量不变，只改变拉力；再保持拉力不变，只改变小车质量。",
+    "能在题目情境中运用：平衡摩擦：不挂砂桶，垫高木板一端，轻推小车使纸带点距均匀。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某小组保持小车质量M=0.50 kg不变，用砂桶和砂的总重力近似作为小车所受拉力F（g=10 N/kg，已平衡摩擦，且砂桶总质量远小于M）。记录如下：F/N分别取0.10、0.20、0.30；对应a/(m·s⁻²)分别为0.20、0.40、0.60。（1）求a与F的比值并判断关系；（2）由数据估算小车质量M。",
+    "response_levels": {
+      "gap": "出现典型错误：挂上砂桶后再垫高木板平衡摩擦力（原因：绳拉力参与平衡，松手后小车并非仅受重力分力和摩擦，平衡条件被破坏）",
+      "partial": "能复述部分结论（如：控制变量：先保持小车质量不变，只改变拉力；再保持拉力不变，只改变小车质量。），但步骤不完整或缺少依据与检查。",
+      "full": "（1）a/F均为2.0 kg⁻¹，a与F成正比；（2）M≈1/(a/F)=0.50 kg。；并能说明依据：单位已为国际单位：F用N，a用m/s²，M用kg。；检查：量纲：a/F=(m/s²)/N=(m/s²)/(kg·m/s²)=1/kg；M=1/(1/kg)=kg，结果0.50 kg与题干M一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s015_01",
+        "pattern": "挂上砂桶后再垫高木板平衡摩擦力",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：挂上砂桶后再垫高木板平衡摩擦力",
+        "next_move": "不挂砂桶，轻推小车，使纸带点距均匀",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s015_02",
+        "pattern": "砂桶总质量接近小车质量仍把砂桶重力当作小车所受拉力",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：砂桶总质量接近小车质量仍把砂桶重力当作小车所受拉力",
+        "next_move": "选砂桶和砂总质量远小于小车质量，或直接用测力计测绳拉力",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s015_03",
+        "pattern": "看到a-M图像是曲线就断言a与M成反比",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到a-M图像是曲线就断言a与M成反比",
+        "next_move": "改画a-1/M图像，若过原点直线再判断",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:4.1",
+      "page": 87,
+      "quote": "加速度与力的关系 设计表格，把测得的同一个小车在不同拉力F作用下的加速度a 填在表1中。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.317
+    }
+  ]
+}

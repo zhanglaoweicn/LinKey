@@ -1,0 +1,210 @@
+{
+  "title": "激光的特点与应用：抓特点、配应用、建测距模型",
+  "definition": "激光是一种方向高度集中、单色性和相干性好、亮度高的光束，能把能量或信息较准确地传向目标并用于测距、通信和加工。",
+  "key_points": [
+    "平行度好：光束发散小，传播很远后仍集中，利于瞄准、测距。",
+    "单色性和相干性好：频率、相位关系稳定，适合干涉测量。",
+    "亮度高：能量能在小区域集中，可用于切割、焊接和医疗。",
+    "应用判断抓主线：特点决定能力，能力再匹配具体使用场景。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "现象导入",
+      "detail": "用激光笔和白光手电照射远处墙面，比较光斑大小；让学生发现激光更集中，引出平行度这一核心特征。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-1c4feec1ca2c_01"
+    },
+    {
+      "step": "特征归纳",
+      "detail": "从方向、颜色、相位、能量四点给激光画像：平行度好、单色性好、相干性好、亮度高；强调这些特征彼此相关但不可混用。",
+      "visual": "table",
+      "id": "step_sxp-physics-1c4feec1ca2c_02"
+    },
+    {
+      "step": "建立应用链",
+      "detail": "用流程链特点到能力到应用：平行度对准和测距，相干性对干涉测量，高亮度对切割焊接；学生据此判断新情境。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1c4feec1ca2c_03"
+    },
+    {
+      "step": "测距建模",
+      "detail": "画测距射线图：脉冲从仪器到目标再反射回仪器，标注单程距离d和往返路程2d，建立2d=ct。",
+      "visual": "ray",
+      "id": "step_sxp-physics-1c4feec1ca2c_04"
+    },
+    {
+      "step": "单位与计算",
+      "detail": "做两分钟微练：给ns或μs时间先换成s，再代入c=3.0×10^8m/s；最后按题目问单程还是偏差取半。",
+      "visual": "formula",
+      "id": "step_sxp-physics-1c4feec1ca2c_05"
+    },
+    {
+      "step": "应用归类",
+      "detail": "归纳应用三类：测量通信传信息、加工医疗送能量、干涉全息用相干；提醒不可直视激光或照人眼。",
+      "visual": "chart",
+      "id": "step_sxp-physics-1c4feec1ca2c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把回波时间直接当单程时间，算距离时用d=ct。",
+      "why": "光从测距仪到目标后又返回，总路程是两倍距离。",
+      "fix": "先画往返光路，写2d=ct，再求d，并在结果后写m。",
+      "id": "mistake_sxp-physics-1c4feec1ca2c_01"
+    },
+    {
+      "wrong": "看到激光就说它亮，所以所有应用都靠亮度高。",
+      "why": "测距靠方向集中和计时，干涉测量靠相干性，切割靠能量集中。",
+      "fix": "用特点到应用的配对表逐项判断，不把应用场景混成一条原因。",
+      "id": "mistake_sxp-physics-1c4feec1ca2c_02"
+    },
+    {
+      "wrong": "把2.0 ns写成2.0×10^-6 s再代入。",
+      "why": "ns是纳秒，1 ns=10^-9 s，换成微秒会放大1000倍。",
+      "fix": "先列换算1 ns=10^-9 s、1 μs=10^-6 s，再统一用m/s和s计算。",
+      "id": "mistake_sxp-physics-1c4feec1ca2c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目要的是单程距离、往返路程，还是距离偏差。",
+    "方法：画出从测距仪到目标再返回的射线，用两倍关系联系路程。",
+    "关键步：先把时间换成秒，再乘光速得到往返量，最后按题意取一半。"
+  ],
+  "example_problems": [
+    {
+      "question": "激光测距仪向远处墙面发出一个极短脉冲，经过4.0×10^-7 s收到反射回波。取光速c=3.0×10^8 m/s，求墙面到测距仪的距离。",
+      "answer": "60 m",
+      "steps": [
+        "时间4.0×10^-7 s已经是国际单位秒，光速c=3.0×10^8 m/s。",
+        "脉冲走的是往返路程，s=ct=3.0×10^8×4.0×10^-7=1.2×10^2 m。",
+        "墙面到测距仪是单程距离，d=s/2=1.2×10^2/2=60 m。"
+      ],
+      "check": "量纲核对：(m/s)×s=m；代回2d/c=2×60/(3.0×10^8)=4.0×10^-7 s，与题给时间一致。",
+      "variants": "变式：若收到回波的时间为8.0×10^-7 s，则墙面距离为（120 m）。",
+      "id": "example_sxp-physics-1c4feec1ca2c_01"
+    },
+    {
+      "question": "同一测距仪比较两次测量，回波时间相差2.0 ns。取c=3.0×10^8 m/s，求对应的单程距离偏差。",
+      "answer": "0.30 m",
+      "steps": [
+        "先换算单位：2.0 ns=2.0×10^-9 s。",
+        "往返路程偏差为Δs=cΔt=3.0×10^8×2.0×10^-9=0.60 m。",
+        "单程距离偏差为Δd=Δs/2=0.60/2=0.30 m。"
+      ],
+      "check": "量纲核对：(m/s)×s=m；代回Δt=2Δd/c=2×0.30/(3.0×10^8)=2.0×10^-9 s，与2.0 ns一致。",
+      "variants": "变式：若回波时间偏差为5.0 ns，则单程距离偏差为（0.75 m）。",
+      "id": "example_sxp-physics-1c4feec1ca2c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "ray",
+    "table"
+  ],
+  "source": "自写讲义；依据<光及其应用>、<普通高中教科书·物理选择性必修第一册·第四章 光>",
+  "id": "sxp-physics-1c4feec1ca2c",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "第四章 光 · 第五节 激光",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:10:54",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 10:10",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb1",
+        "book_title": "普通高中教科书·物理选择性必修第一册",
+        "chapter_title": "第四章",
+        "section_id": "pep_physics_xb1:4.1",
+        "section_title": "第四章",
+        "pages": [
+          89,
+          130
+        ],
+        "score": 1.181,
+        "quote": "透过偏振片观察手机等液晶屏幕上的字，你有什么发现？激光的特点及其应用光是从物质的原子中发射出来的。原子获得能量以后处于不稳定状态，它会以光的形式把能量发射出去。但是，普通的光源，例如白炽灯，灯丝中某个原子在什么时刻发光、在哪个方向偏振，完全是随机的，发出的光传播方向（p.116）激光的另一个特点是它的平行度非常好，在传播很远的距离后仍能保持一定的强度。激光的这个特点使它可以用来进行精确的测距。对准目标发出一个极短的激光脉冲，测量发射脉冲与收到反射回波的时间间隔，就可以求出目标的距离。利用激光测量地球到月亮的距离（大…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平行度好：光束发散小，传播很远后仍集中，利于瞄准、测距。",
+    "能在题目情境中运用：单色性和相干性好：频率、相位关系稳定，适合干涉测量。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "激光测距仪向远处墙面发出一个极短脉冲，经过4.0×10^-7 s收到反射回波。取光速c=3.0×10^8 m/s，求墙面到测距仪的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把回波时间直接当单程时间，算距离时用d=ct。（原因：光从测距仪到目标后又返回，总路程是两倍距离。）",
+      "partial": "能复述部分结论（如：平行度好：光束发散小，传播很远后仍集中，利于瞄准、测距。），但步骤不完整或缺少依据与检查。",
+      "full": "60 m；并能说明依据：时间4.0×10^-7 s已经是国际单位秒，光速c=3.0×10^8 m/s。；检查：量纲核对：(m/s)×s=m；代回2d/c=2×60/(3.0×10^8)=4.0×10^-7 s，与题给时间一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-1c4feec1ca2c_01",
+        "pattern": "把回波时间直接当单程时间，算距离时用d=ct。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把回波时间直接当单程时间，算距离时用d=ct。",
+        "next_move": "先画往返光路，写2d=ct，再求d，并在结果后写m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1c4feec1ca2c_02",
+        "pattern": "看到激光就说它亮，所以所有应用都靠亮度高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到激光就说它亮，所以所有应用都靠亮度高。",
+        "next_move": "用特点到应用的配对表逐项判断，不把应用场景混成一条原因。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1c4feec1ca2c_03",
+        "pattern": "把2.0 ns写成2.0×10^-6 s再代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把2.0 ns写成2.0×10^-6 s再代入。",
+        "next_move": "先列换算1 ns=10^-9 s、1 μs=10^-6 s，再统一用m/s和s计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:4.1",
+      "page": 89,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第四章",
+      "section_title": "第四章",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.181,
+      "review": "mapped"
+    }
+  ]
+}

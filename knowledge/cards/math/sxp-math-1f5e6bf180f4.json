@@ -1,0 +1,246 @@
+{
+  "title": "绝对值的意义与由绝对值求原数：看距离、分正负、找原数",
+  "definition": "绝对值就是数轴上某个数对应的点到原点的距离，它只看离开原点多远，不看方向，因此结果不可能是负数。",
+  "key_points": [
+    "几何意义：|a|是数a对应的点到原点的距离。",
+    "代数规则：正数绝对值等于本身，负数等于相反数，0等于0。",
+    "若|x|=m且m>0，则x有两个：m和-m。",
+    "若|x|=0，则x=0；右边为负数时没有符合条件的数。",
+    "比较两个负数时，离原点越远，数值反而越小。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "数轴观察",
+      "detail": "从数轴入手：在同一数轴上标出4和-4，观察它们到原点的路程相同、方向相反，建立“距离”视角。",
+      "visual": "number-line",
+      "id": "step_sxp-math-1f5e6bf180f4_01"
+    },
+    {
+      "step": "归纳规则",
+      "detail": "把观察转成规则：距离只看远近，所以绝对值不为负；正数的绝对值是本身，负数的绝对值是它的相反数，0的绝对值仍是0。",
+      "visual": "table",
+      "id": "step_sxp-math-1f5e6bf180f4_02"
+    },
+    {
+      "step": "建立流程",
+      "detail": "出示求原数流程：先看等号右边；右边为正，沿数轴找原点两侧同距两点；右边为0，只回原点；右边为负，停止判断。",
+      "visual": "flow",
+      "id": "step_sxp-math-1f5e6bf180f4_03"
+    },
+    {
+      "step": "示范基础题",
+      "detail": "示范|x|=6：右边6为正，在原点右侧6个单位找到6，在左侧6个单位找到-6，两个点都满足离原点6个单位。",
+      "visual": "number-line",
+      "id": "step_sxp-math-1f5e6bf180f4_04"
+    },
+    {
+      "step": "示范含式题",
+      "detail": "示范|x-3|=5：先把x-3当作整体，分成x-3=5或x-3=-5；再分别移项求出x，最后代回检验。",
+      "visual": "flow",
+      "id": "step_sxp-math-1f5e6bf180f4_05"
+    },
+    {
+      "step": "connect",
+      "detail": "回到大小比较：两个负数都在原点左侧，绝对值大的离原点更远，在数轴上更靠左，所以数值更小。",
+      "visual": "number-line",
+      "id": "step_sxp-math-1f5e6bf180f4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "|-6|=-6",
+      "why": "把绝对值理解成随便处理负号，忽略距离不能为负。",
+      "fix": "先问离原点多远：-6离原点6个单位，所以|-6|=6。",
+      "id": "mistake_sxp-math-1f5e6bf180f4_01"
+    },
+    {
+      "wrong": "由|x|=5只写x=5",
+      "why": "只看到原点右侧同距点，漏掉原点左侧的点。",
+      "fix": "画数轴找两处离原点5个单位的点，写出x=5或x=-5。",
+      "id": "mistake_sxp-math-1f5e6bf180f4_02"
+    },
+    {
+      "wrong": "由|x|=-2得x=2或x=-2",
+      "why": "没有先判断右边正负，把绝对值当成普通符号处理。",
+      "fix": "先判断右边；右边为负时不存在符合条件的数。",
+      "id": "mistake_sxp-math-1f5e6bf180f4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把|x|想成x在数轴上离原点多远，不要先急着去掉竖线。",
+    "方法：先看等号右边的数属于正数、0还是负数，再决定是否分两种情形。",
+    "关键步：右边为正时找原点两侧同距的两个数；右边为0时只看原点；右边为负时停止。"
+  ],
+  "example_problems": [
+    {
+      "question": "求满足|x|=6的数x。",
+      "answer": "x=6或x=-6。",
+      "steps": [
+        "等号右边6为正数，说明所求数到原点的距离为6。",
+        "数轴上原点右侧6个单位对应的数是6。",
+        "原点左侧6个单位对应的数是-6。",
+        "所以x=6或x=-6。"
+      ],
+      "check": "代回核对：|6|=6，|-6|=6；两个结果都离原点6个单位，符合。",
+      "variants": [
+        "求满足|x|=3.5的数x（x=3.5或x=-3.5）",
+        "求满足|x|=0的数x（x=0）"
+      ],
+      "id": "example_sxp-math-1f5e6bf180f4_01"
+    },
+    {
+      "question": "求满足|x|=-4的数x。",
+      "answer": "没有符合条件的数。",
+      "steps": [
+        "观察等号右边是-4。",
+        "绝对值表示距离，距离不可能为负。",
+        "因此不存在数x满足|x|=-4。"
+      ],
+      "check": "任取有理数x，|x|不可能为负，故不会等于-4；核对通过。",
+      "variants": [
+        "求满足|x|=-1.2的数x（没有符合条件的数）"
+      ],
+      "id": "example_sxp-math-1f5e6bf180f4_02"
+    },
+    {
+      "question": "求满足|x-3|=5的数x。",
+      "answer": "x=8或x=-2。",
+      "steps": [
+        "把x-3看成一个整体A，则题设变为|A|=5。",
+        "由绝对值意义，A=5或A=-5，即x-3=5或x-3=-5。",
+        "当x-3=5时，先移项：x=5+3=8。",
+        "当x-3=-5时，先移项：x=-5+3=-2。",
+        "所以x=8或x=-2。"
+      ],
+      "check": "代回核对：|8-3|=|5|=5，|-2-3|=|-5|=5，符合。",
+      "variants": [
+        "求满足|x+2|=4的数x（x=2或x=-6）",
+        "求满足|x-1|=7的数x（x=8或x=-6）"
+      ],
+      "id": "example_sxp-math-1f5e6bf180f4_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据绝对值意义与有理数大小比较、义务教育教科书数学七年级上册第一章有理数1.2有理数与1.3有理数大小的比较",
+  "id": "sxp-math-1f5e6bf180f4",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第1章 有理数 · 1.3 有理数大小的比较",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 22:27:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第一章 有理数",
+        "section_id": "pep_math_7a_2024:1.3",
+        "section_title": "１．３有理数的加减法",
+        "pages": [
+          23,
+          34
+        ],
+        "score": 1.24,
+        "quote": "法有哪几种情况？引入负数后，除已有的正数与正数相加、正数与０相加外，还有负数与负数相加、负数与正数相加、负数与０相加等．下面借助具体情境和数轴来讨论有理数的加法．看下面的问题．一个物体作左右方向的运动，我们规定向左为负，向右为正．向右运动５ｍ记作５ｍ，向左运动５ｍ记作－５ｍ．（p.23）加５减７”．例５的运算过程也可以简单地写为（－２０）＋（＋３）－（－５）－（＋７）＝－２０＋３＋５－７＝－２０－７＋３＋５＝－２７＋８＝－１９．ቂ在数轴上，点犃，犅分别表示数犪，犫．利用有理数减法，分别计算下列情况下点犃，犅之间的距…"
+      },
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第一章 有理数",
+        "section_id": "pep_math_7a_2024:1.2",
+        "section_title": "１．２有理数",
+        "pages": [
+          13,
+          22
+        ],
+        "score": 1.187,
+        "quote": "ጩ一般地，设犪是一个正数，则数轴上表示数犪的点在原点的 边，与原点的距离是 个单位长度；表示数－犪的点在原点的 边，与原点的距离是 个单位长度．用数轴上的点表示数对数学的发展起了重要作用，以它作基础，可以借助图直观地表示很多与数相关的问题．（p.16）两辆汽车从同一处犗出发，分别向东、西方向行驶１０ｋｍ，到达犃，犅两处（图１．２６）．它们的行驶路线相同吗？它们的行驶路程相等吗？B O A10 1010 0 10图１．２６一般地，数轴上表示数犪的点与原点的距离叫做数犪的绝对值（ａｂｓｏｌｕｔｅｖａｌｕｅ），记作∣…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：几何意义：|a|是数a对应的点到原点的距离。",
+    "能在题目情境中运用：代数规则：正数绝对值等于本身，负数等于相反数，0等于0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求满足|x|=6的数x。",
+    "response_levels": {
+      "gap": "出现典型错误：|-6|=-6（原因：把绝对值理解成随便处理负号，忽略距离不能为负。）",
+      "partial": "能复述部分结论（如：几何意义：|a|是数a对应的点到原点的距离。），但步骤不完整或缺少依据与检查。",
+      "full": "x=6或x=-6。；并能说明依据：等号右边6为正数，说明所求数到原点的距离为6。；检查：代回核对：|6|=6，|-6|=6；两个结果都离原点6个单位，符合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1f5e6bf180f4_01",
+        "pattern": "|-6|=-6",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：|-6|=-6",
+        "next_move": "先问离原点多远：-6离原点6个单位，所以|-6|=6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1f5e6bf180f4_02",
+        "pattern": "由|x|=5只写x=5",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：由|x|=5只写x=5",
+        "next_move": "画数轴找两处离原点5个单位的点，写出x=5或x=-5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1f5e6bf180f4_03",
+        "pattern": "由|x|=-2得x=2或x=-2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由|x|=-2得x=2或x=-2",
+        "next_move": "先判断右边；右边为负时不存在符合条件的数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.3",
+      "page": 23,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第一章 有理数",
+      "section_title": "１．３有理数的加减法",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.24,
+      "review": "mapped"
+    }
+  ]
+}

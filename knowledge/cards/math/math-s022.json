@@ -1,0 +1,221 @@
+{
+  "title": "三角恒等变换：两角和差与二倍角的化归策略",
+  "definition": "三角恒等变换是借助两角和差、二倍角等公式，把不同角或不同函数名的三角式等价改写为便于求值、化简或证明的形式。",
+  "key_points": [
+    "两角和差公式：cos(α±β)=cosαcosβ∓sinαsinβ，sin(α±β)=sinαcosβ±cosαsinβ，符号由和差决定。",
+    "二倍角公式：sin2α=2sinαcosα；cos2α=cos²α−sin²α=2cos²α−1=1−2sin²α。",
+    "化归顺序：先统一角，再统一函数名，最后看次数与分母；不要跳步硬算。",
+    "常用变形：1+cos2α=2cos²α，1−cos2α=2sin²α；辅助角公式可把asinx+bcosx化为一个正弦。"
+  ],
+  "prerequisites": [
+    "math-045"
+  ],
+  "teaching_steps": [
+    {
+      "step": "从单位圆看角的关系",
+      "detail": "在单位圆上分别画出角α、β与α+β的终边，用坐标表示cos、sin，观察α+β的坐标能否由α、β的坐标组合得到。",
+      "visual": "angle",
+      "id": "step_math-s022_01"
+    },
+    {
+      "step": "推导两角和差公式",
+      "detail": "由单位圆上两点距离或向量数量积推导cos(α−β)=cosαcosβ+sinαsinβ，再用β换−β得到cos(α+β)，注意正弦符号随β变号。",
+      "visual": "formula",
+      "id": "step_math-s022_02"
+    },
+    {
+      "step": "由和角生成二倍角",
+      "detail": "由和角公式令β=α，得到二倍角公式；由cos2α的三种形式推出降幂式1+cos2α=2cos²α、1−cos2α=2sin²α，并强调左右等价。",
+      "visual": "formula",
+      "id": "step_math-s022_03"
+    },
+    {
+      "step": "建立公式选择流程",
+      "detail": "先看角是否相同、和差或倍角，再看函数名与次数，最后检查分母与象限符号；用流程图把“看角—选公式—定符号—化简”串起来。",
+      "visual": "flow",
+      "id": "step_math-s022_04"
+    },
+    {
+      "step": "用数值例走完整流程",
+      "detail": "取cosα=3/5、sinβ=5/13，α、β为锐角，先补sinα、cosβ，再代入cos(α+β)公式，最后核对结果范围。",
+      "visual": "table",
+      "id": "step_math-s022_05"
+    },
+    {
+      "step": "用图象或特殊角验算",
+      "detail": "用plot画出y=sin2x与y=2sinxcosx的图象重合，或取特殊角代入核对恒等式，形成“公式—代值—验算”闭环。",
+      "visual": "plot",
+      "id": "step_math-s022_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到cos(α+β)直接写成cosα+cosβ",
+      "why": "把函数记号当成乘法分配，忽略了余弦的和角公式不是简单相加。",
+      "fix": "先写cos(α+β)=cosαcosβ−sinαsinβ，再逐项代值计算。",
+      "id": "mistake_math-s022_01"
+    },
+    {
+      "wrong": "由sinα=4/5得cosα=±3/5后，不判象限就随意取负",
+      "why": "开方后正负号由角所在象限决定，不能只看数值大小。",
+      "fix": "先根据题目给出的锐角或区间确定cosα的符号，再代入公式。",
+      "id": "mistake_math-s022_02"
+    },
+    {
+      "wrong": "化简sin2x/(1+cos2x)时直接约去sinx，且不写cosx≠0",
+      "why": "没有先化成同名角，也忽略了分母与约分因式的定义域。",
+      "fix": "先用二倍角化成2sinxcosx/(2cos²x)，注明cosx≠0后再约分得tanx。",
+      "id": "mistake_math-s022_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找题目中的角：是α与β的和差，还是同一个角的二倍？",
+    "选择和差或二倍角公式，并用象限确定开方后的正负号。",
+    "把已知值代入后先保留分母，再约分或合并，最后用特殊角或图象核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知α、β为锐角，cosα=3/5，sinβ=5/13，求cos(α+β)。",
+      "answer": "16/65",
+      "steps": [
+        "因α为锐角，sinα=√(1−cos²α)=√(1−9/25)=4/5。",
+        "因β为锐角，cosβ=√(1−sin²β)=√(1−25/169)=12/13。",
+        "代入cos(α+β)=cosαcosβ−sinαsinβ。",
+        "计算：3/5×12/13−4/5×5/13=36/65−20/65=16/65。"
+      ],
+      "check": "α≈53.13°，β≈22.62°，α+β≈75.75°，cos(α+β)≈0.246；16/65≈0.246，且结果在(0,1)内。",
+      "variants": [
+        "求sin(α+β)（答案：63/65）",
+        "求cos(α−β)（答案：56/65）"
+      ],
+      "id": "example_math-s022_01"
+    },
+    {
+      "question": "化简sin2x/(1+cos2x)，其中cosx≠0。",
+      "answer": "tanx",
+      "steps": [
+        "由二倍角公式，sin2x=2sinxcosx。",
+        "由cos2x=2cos²x−1，得1+cos2x=2cos²x。",
+        "原式=2sinxcosx/(2cos²x)。",
+        "因cosx≠0，约去2cosx，得sinx/cosx=tanx。"
+      ],
+      "check": "取x=π/4：左边=sin(π/2)/(1+cos(π/2))=1/(1+0)=1，右边=tan(π/4)=1；且cosx≠0保证约分合法。",
+      "variants": [
+        "化简(1−cos2x)/sin2x（答案：tanx）",
+        "化简sin2x/(1−cos2x)（答案：cotx）"
+      ],
+      "id": "example_math-s022_02"
+    }
+  ],
+  "visual_needs": [
+    "angle",
+    "plot",
+    "formula",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据普通高中数学课程标准“三角恒等变换”主题、人教A版数学必修第一册第五章《三角函数》目录",
+  "id": "math-s022",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：两角和差公式：cos(α±β)=cosαcosβ∓sinαsinβ，sin(α±β)=sinαcosβ±cosαsinβ，符号由和差决定。",
+    "能在题目情境中运用：二倍角公式：sin2α=2sinαcosα；cos2α=cos²α−sin²α=2cos²α−1=1−2sin²α。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知α、β为锐角，cosα=3/5，sinβ=5/13，求cos(α+β)。",
+    "response_levels": {
+      "gap": "出现典型错误：看到cos(α+β)直接写成cosα+cosβ（原因：把函数记号当成乘法分配，忽略了余弦的和角公式不是简单相加。）",
+      "partial": "能复述部分结论（如：两角和差公式：cos(α±β)=cosαcosβ∓sinαsinβ，sin(α±β)=sinαcosβ±cosαsinβ，符号由和差决定。），但步骤不完整或缺少依据与检查。",
+      "full": "16/65；并能说明依据：因α为锐角，sinα=√(1−cos²α)=√(1−9/25)=4/5。；检查：α≈53.13°，β≈22.62°，α+β≈75.75°，cos(α+β)≈0.246；16/65≈0.246，且结果在(0,1)内。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s022_01",
+        "pattern": "看到cos(α+β)直接写成cosα+cosβ",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到cos(α+β)直接写成cosα+cosβ",
+        "next_move": "先写cos(α+β)=cosαcosβ−sinαsinβ，再逐项代值计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s022_02",
+        "pattern": "由sinα=4/5得cosα=±3/5后，不判象限就随意取负",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由sinα=4/5得cosα=±3/5后，不判象限就随意取负",
+        "next_move": "先根据题目给出的锐角或区间确定cosα的符号，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s022_03",
+        "pattern": "化简sin2x/(1+cos2x)时直接约去sinx，且不写cosx≠0",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：化简sin2x/(1+cos2x)时直接约去sinx，且不写cosx≠0",
+        "next_move": "先用二倍角化成2sinxcosx/(2cos²x)，注明cosx≠0后再约分得tanx。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-045",
+      "strength": "soft",
+      "reason": "教研通过：恒等变换化简常提公因式",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：恒等变换化简常提公因式",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.5",
+      "page": 222,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.5 三角恒等变换",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.602,
+      "review": "mapped"
+    }
+  ]
+}

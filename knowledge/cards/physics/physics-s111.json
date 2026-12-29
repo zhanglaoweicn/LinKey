@@ -1,0 +1,206 @@
+{
+  "title": "热力学第一定律：用带符号的 Q、W 追踪内能变化",
+  "definition": "一定质量系统内能的改变，等于系统吸收的热量与外界对系统做功的代数和，即 ΔU=Q+W，体现能量守恒。",
+  "key_points": [
+    "先定研究对象：系统吸热 Q 为正、放热为负；外界对系统做功 W 为正、系统对外做功为负。",
+    "ΔU=Q+W 中三项均带符号，先统一正负再代数求和，不能把“做功多少”直接当正值。",
+    "绝热过程 Q=0，只靠做功改变内能；等容过程 W=0，只靠热传递改变内能。",
+    "p-V 图上过程曲线下的面积对应功，等压时可用 W=pΔV 计算。",
+    "第一类永动机违反能量守恒，因而不可能制成。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确系统与状态",
+      "detail": "取一定质量气体为研究对象；内能由分子平均动能与分子势能决定，是状态量。先标出初、末状态，明确要算的是 ΔU=U末-U初，而不是某时刻的内能值。",
+      "visual": "particle",
+      "id": "step_physics-s111_01"
+    },
+    {
+      "step": "判断热传递的符号",
+      "detail": "系统吸热，Q 取正；系统放热，Q 取负。热传递只改变内能而不做功，可与做功并列进入第一定律。不要把“温度升高”直接等同于“吸热为正”而不看过程。",
+      "visual": "illustration",
+      "id": "step_physics-s111_02"
+    },
+    {
+      "step": "判断做功的符号",
+      "detail": "外界对系统做功，W 取正（如活塞压缩气体）；系统对外做功，W 取负（如气体膨胀推动活塞）。先写清“谁对谁做功”，再代数求和，避免把做功大小直接当正数。",
+      "visual": "forces",
+      "id": "step_physics-s111_03"
+    },
+    {
+      "step": "写出并代入第一定律",
+      "detail": "对同一过程列 ΔU=Q+W：Q、W、ΔU 均带符号，单位先统一为 J。若 Q 与 W 同号，内能变化为两者大小之和；若异号，则取代数差，方向由较大项决定。",
+      "visual": "formula",
+      "id": "step_physics-s111_04"
+    },
+    {
+      "step": "用 p-V 图求功",
+      "detail": "在 p-V 图上，过程曲线下的面积对应功；等压过程可用 W_out=pΔV 求气体对外做功，再取 W=-W_out。注意体积增大时气体对外做正功，体积减小时外界对气体做正功。",
+      "visual": "plot",
+      "id": "step_physics-s111_05"
+    },
+    {
+      "step": "综合检验与表述",
+      "detail": "把结果代回 ΔU=Q+W 核对符号与量纲；回答“内能增加/减少多少 J”，不要只写数字。用表格并列 Q、W、ΔU 的正负，可快速排查符号错误。",
+      "visual": "table",
+      "id": "step_physics-s111_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "气体对外做功 200 J，所以 W=+200 J。",
+      "why": "把“外界对气体做功”与“气体对外做功”混同，符号取反。",
+      "fix": "先写“外界对气体做功 W”，气体对外做功则 W 取负值。",
+      "id": "mistake_physics-s111_01"
+    },
+    {
+      "wrong": "吸收热量 300 J，内能一定增加 300 J。",
+      "why": "忽略同时可能做功，ΔU 由 Q 与 W 共同决定。",
+      "fix": "用 ΔU=Q+W 逐项代入，不能只看 Q。",
+      "id": "mistake_physics-s111_02"
+    },
+    {
+      "wrong": "p-V 图像中曲线下的面积就是内能变化。",
+      "why": "面积对应功，不是内能变化；内能变化还要加 Q。",
+      "fix": "面积先算功，再与热量代数和求 ΔU。",
+      "id": "mistake_physics-s111_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈定研究对象：是气体（系统）还是外界？再判断哪一个是“吸热/放热”、哪一个是“谁对谁做功”。",
+    "把所有量写成带符号形式：Q 吸热为正、放热为负；W 外界对系统做功为正、系统对外做功为负，然后套 ΔU=Q+W。",
+    "遇到 p-V 图先看过程线：等压过程用 pΔV 算功，非等压过程用图线下面积算功，再把功与 Q 统一成 J 后代入。"
+  ],
+  "example_problems": [
+    {
+      "question": "一定质量的理想气体从外界吸收 500 J 的热量，同时外界对气体做功 200 J。求气体内能的变化。",
+      "answer": "内能增加 700 J（ΔU=+700 J）。",
+      "steps": [
+        "确定系统为气体，吸热 Q=+500 J。",
+        "外界对气体做功，W=+200 J。",
+        "由 ΔU=Q+W=500 J+200 J=700 J。",
+        "ΔU 为正，说明内能增加 700 J。"
+      ],
+      "check": "单位均为 J，可直接相加；符号核对：吸热为正、外界对气体做功为正，结果为正表示内能增加。",
+      "variants": "变式：气体吸热 500 J，同时对外做功 200 J，内能变化多少？（增加 300 J）",
+      "id": "example_physics-s111_01"
+    },
+    {
+      "question": "一定质量气体体积膨胀，对外做功 300 J，同时向外界放出 200 J 热量。求内能变化。",
+      "answer": "内能减少 500 J（ΔU=-500 J）。",
+      "steps": [
+        "放热 Q=-200 J。",
+        "气体对外做功，外界对气体做功 W=-300 J。",
+        "ΔU=Q+W=-200 J+(-300 J)=-500 J。",
+        "负号表示内能减少 500 J。"
+      ],
+      "check": "两项均为负，代数和为 -500 J；量纲一致，均为 J。",
+      "variants": "变式：气体被压缩，外界做功 300 J，同时放热 200 J，内能变化多少？（增加 100 J）",
+      "id": "example_physics-s111_02"
+    },
+    {
+      "question": "一定质量理想气体在等压 p=2.0×10^5 Pa 下体积从 1.0×10^-3 m³ 增大到 3.0×10^-3 m³，此过程吸收热量 500 J。求内能变化。",
+      "answer": "内能增加 100 J（ΔU=+100 J）。",
+      "steps": [
+        "体积变化 ΔV=3.0×10^-3 m³-1.0×10^-3 m³=2.0×10^-3 m³。",
+        "等压膨胀，气体对外做功 W_out=pΔV=2.0×10^5 Pa×2.0×10^-3 m³=400 J。",
+        "外界对气体做功 W=-W_out=-400 J；吸热 Q=+500 J。",
+        "ΔU=Q+W=500 J-400 J=100 J，内能增加 100 J。"
+      ],
+      "check": "Pa·m³=J，功为 400 J；ΔU 为 +100 J，与“吸热大于对外做功”的定性判断一致。",
+      "variants": "变式：同压 p=2.0×10^5 Pa，体积从 2.0×10^-3 m³ 压缩到 1.0×10^-3 m³，放出 100 J 热量，求内能变化？（增加 100 J：外界做功 200 J，Q=-100 J，ΔU=+100 J）",
+      "id": "example_physics-s111_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "particle",
+    "plot",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据《普通高中物理课程标准（2017年版2020年修订）》“热力学定律”主题、人教版选择性必修第三册“热力学定律”章目录",
+  "id": "physics-s111",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "热力学定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定研究对象：系统吸热 Q 为正、放热为负；外界对系统做功 W 为正、系统对外做功为负。",
+    "能在题目情境中运用：ΔU=Q+W 中三项均带符号，先统一正负再代数求和，不能把“做功多少”直接当正值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一定质量的理想气体从外界吸收 500 J 的热量，同时外界对气体做功 200 J。求气体内能的变化。",
+    "response_levels": {
+      "gap": "出现典型错误：气体对外做功 200 J，所以 W=+200 J。（原因：把“外界对气体做功”与“气体对外做功”混同，符号取反。）",
+      "partial": "能复述部分结论（如：先定研究对象：系统吸热 Q 为正、放热为负；外界对系统做功 W 为正、系统对外做功为负。），但步骤不完整或缺少依据与检查。",
+      "full": "内能增加 700 J（ΔU=+700 J）。；并能说明依据：确定系统为气体，吸热 Q=+500 J。；检查：单位均为 J，可直接相加；符号核对：吸热为正、外界对气体做功为正，结果为正表示内能增加。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s111_01",
+        "pattern": "气体对外做功 200 J，所以 W=+200 J。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：气体对外做功 200 J，所以 W=+200 J。",
+        "next_move": "先写“外界对气体做功 W”，气体对外做功则 W 取负值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s111_02",
+        "pattern": "吸收热量 300 J，内能一定增加 300 J。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：吸收热量 300 J，内能一定增加 300 J。",
+        "next_move": "用 ΔU=Q+W 逐项代入，不能只看 Q。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s111_03",
+        "pattern": "p-V 图像中曲线下的面积就是内能变化。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：p-V 图像中曲线下的面积就是内能变化。",
+        "next_move": "面积先算功，再与热量代数和求 ΔU。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:3.1",
+      "page": 50,
+      "quote": "对于公式ΔU＝Q＋W，我们可以这样理解：外界对系统做功有助于系统内能的增加，因此，外界对系统做功时，W 取正值；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.361
+    }
+  ]
+}

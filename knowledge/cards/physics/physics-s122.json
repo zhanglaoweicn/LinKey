@@ -1,0 +1,201 @@
+{
+  "title": "核裂变与核聚变：抓住质量亏损与比结合能判据",
+  "definition": "核裂变是重核分裂成中等质量核，核聚变是轻核结合成较重核，二者都因生成核比结合能增大而出现质量亏损，并按E=Δmc²释放能量。",
+  "key_points": [
+    "重核（如铀-235）吸收中子后分裂，可引发链式反应，需达到临界体积。",
+    "轻核（氘、氚）需在高温高压下接近到强核力范围才能聚变，放能巨大。",
+    "质量亏损Δm对应放能E=Δmc²；1 MeV=1.6×10^-13 J，计算前先换单位。",
+    "裂变和聚变都使生成核比结合能增大，因此生成物更稳定并放能。",
+    "核反应方程必须同时满足质量数守恒和电荷数守恒，配平后再算能量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "区分两类核反应",
+      "detail": "用粒子图对照：重核分裂成两块中等质量核是裂变；轻核结合成较重核是聚变。先看反应物质量数大小，再判断类型。",
+      "visual": "particle",
+      "id": "step_physics-s122_01"
+    },
+    {
+      "step": "配平核反应方程",
+      "detail": "以铀-235裂变为例：^235_92U+^1_0n→^144_56Ba+^89_36Kr+3^1_0n。逐项核对质量数236=236、电荷数92=92，再写其他方程。",
+      "visual": "formula",
+      "id": "step_physics-s122_02"
+    },
+    {
+      "step": "用比结合能曲线定位放能方向",
+      "detail": "比结合能越大，核越稳定。中等质量核比结合能较大，所以重核裂变和轻核聚变都向更稳定方向进行并放能。",
+      "visual": "plot",
+      "id": "step_physics-s122_03"
+    },
+    {
+      "step": "计算质量亏损释放的能量",
+      "detail": "由E=Δmc²，c=3.0×10^8 m/s。先由E求Δm或由Δm求E；能量用MeV给出时先换成J，再代入公式。",
+      "visual": "formula",
+      "id": "step_physics-s122_04"
+    },
+    {
+      "step": "理解链式反应与可控条件",
+      "detail": "裂变产生的中子可继续引发裂变，形成链式反应；要控制反应需慢化中子、用控制棒吸收中子，并保证临界体积。聚变需高温高压和磁约束等条件。",
+      "visual": "flow",
+      "id": "step_physics-s122_05"
+    },
+    {
+      "step": "易错点当堂辨析",
+      "detail": "用表格对比裂变与聚变的反应物、生成物、条件和能量来源；强调质量亏损不是质量消失，而是静质量减少对应能量释放。",
+      "visual": "table",
+      "id": "step_physics-s122_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把裂变和聚变混为一谈，认为都是原子核越分越小。",
+      "why": "只记“核反应”名称，没有抓住反应物是重核还是轻核。",
+      "fix": "裂变是重核分裂成中等质量核；聚变是轻核结合成较重核。",
+      "id": "mistake_physics-s122_01"
+    },
+    {
+      "wrong": "认为质量亏损就是质量消失了。",
+      "why": "把静质量减少误当成物质凭空消失，忽略能量转化。",
+      "fix": "质量亏损对应其他形式能量的释放，总能量仍然守恒。",
+      "id": "mistake_physics-s122_02"
+    },
+    {
+      "wrong": "计算放能时直接把MeV数值当作焦耳代入。",
+      "why": "没有先进行单位换算，导致结果数量级错误。",
+      "fix": "先把MeV换成J：1 MeV=1.6×10^-13 J，再代入E=Δmc²。",
+      "id": "mistake_physics-s122_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看反应物是重核还是轻核，判断属于裂变还是聚变。",
+    "配平核反应方程后，找质量亏损Δm；放能用E=Δmc²计算。",
+    "若能量给的是MeV，先用1 MeV=1.6×10^-13 J换成J，再与质量亏损互算。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个铀-235核裂变时质量亏损约3.2×10^-28 kg。已知c=3.0×10^8 m/s，求该核裂变释放的能量（用J和MeV表示，1 MeV=1.6×10^-13 J）。",
+      "answer": "约2.9×10^-11 J，约1.8×10^2 MeV。",
+      "steps": [
+        "由质能方程E=Δmc²。",
+        "代入Δm=3.2×10^-28 kg，c=3.0×10^8 m/s：E=3.2×10^-28×(3.0×10^8)^2。",
+        "计算得E=3.2×10^-28×9.0×10^16=2.88×10^-11 J。",
+        "换算MeV：2.88×10^-11 J÷1.6×10^-13 J/MeV=1.8×10^2 MeV。"
+      ],
+      "check": "量纲：kg·(m/s)^2=J；数量级10^-28×10^16=10^-12，结果10^-11 J合理；MeV换算用1 MeV=1.6×10^-13 J。",
+      "variants": [
+        "若某裂变质量亏损为3.6×10^-28 kg，释放能量约为多少J？（3.24×10^-11 J）"
+      ],
+      "id": "example_physics-s122_01"
+    },
+    {
+      "question": "氘核和氚核聚变生成氦核并放出一个中子，释放能量约17.6 MeV。已知1 MeV=1.6×10^-13 J，c=3.0×10^8 m/s，求该聚变反应的质量亏损（保留两位有效数字）。",
+      "answer": "约3.1×10^-29 kg。",
+      "steps": [
+        "先把释放能量换成J：E=17.6×1.6×10^-13 J=2.816×10^-12 J。",
+        "由E=Δmc²得Δm=E/c²。",
+        "代入c=3.0×10^8 m/s：Δm=2.816×10^-12/(9.0×10^16) kg。",
+        "计算得Δm≈3.13×10^-29 kg，保留两位有效数字为3.1×10^-29 kg。"
+      ],
+      "check": "量纲：J/(m/s)^2=kg；反算Δmc²≈3.13×10^-29×9.0×10^16=2.82×10^-12 J≈17.6 MeV。",
+      "variants": [
+        "若聚变释放能量为14.0 MeV，质量亏损约为多少kg？（约2.5×10^-29 kg）"
+      ],
+      "id": "example_physics-s122_02"
+    }
+  ],
+  "visual_needs": [
+    "particle",
+    "plot",
+    "formula",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据“原子核”课标条目、选择性必修第三册“原子核”目录",
+  "id": "physics-s122",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "原子核",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：重核（如铀-235）吸收中子后分裂，可引发链式反应，需达到临界体积。",
+    "能在题目情境中运用：轻核（氘、氚）需在高温高压下接近到强核力范围才能聚变，放能巨大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个铀-235核裂变时质量亏损约3.2×10^-28 kg。已知c=3.0×10^8 m/s，求该核裂变释放的能量（用J和MeV表示，1 MeV=1.6×10^-13 J）。",
+    "response_levels": {
+      "gap": "出现典型错误：把裂变和聚变混为一谈，认为都是原子核越分越小。（原因：只记“核反应”名称，没有抓住反应物是重核还是轻核。）",
+      "partial": "能复述部分结论（如：重核（如铀-235）吸收中子后分裂，可引发链式反应，需达到临界体积。），但步骤不完整或缺少依据与检查。",
+      "full": "约2.9×10^-11 J，约1.8×10^2 MeV。；并能说明依据：由质能方程E=Δmc²。；检查：量纲：kg·(m/s)^2=J；数量级10^-28×10^16=10^-12，结果10^-11 J合理；MeV换算用1 MeV=1.6×10^-13 J。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s122_01",
+        "pattern": "把裂变和聚变混为一谈，认为都是原子核越分越小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把裂变和聚变混为一谈，认为都是原子核越分越小。",
+        "next_move": "裂变是重核分裂成中等质量核；聚变是轻核结合成较重核。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s122_02",
+        "pattern": "认为质量亏损就是质量消失了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为质量亏损就是质量消失了。",
+        "next_move": "质量亏损对应其他形式能量的释放，总能量仍然守恒。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s122_03",
+        "pattern": "计算放能时直接把MeV数值当作焦耳代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算放能时直接把MeV数值当作焦耳代入。",
+        "next_move": "先把MeV换成J：1 MeV=1.6×10^-13 J，再代入E=Δmc²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:5.1",
+      "page": 105,
+      "book_title": "普通高中教科书·物理选择性必修第三册",
+      "chapter_title": "第五章 原子核",
+      "section_title": "第五章 原子核",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.314,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "title": "三角函数符号与特殊值：单位圆定位与象限判号",
+  "definition": "三角函数符号与特殊值，就是在单位圆上先定终边所在象限判正负，再用特殊角对应的坐标直接读出 sin、cos、tan 的值。",
+  "key_points": [
+    "终边上取 P(x,y)，r=√(x²+y²)，则 sin=y/r，cos=x/r，tan=y/x（x≠0）。",
+    "判号看象限：一全正，二 sin 正，三 tan 正，四 cos 正。",
+    "特殊角先记 30°、45°、60° 的坐标，再换成弧度 π/6、π/4、π/3。",
+    "轴上角单独处理：终边落坐标轴时 tan 可能不存在，符号不能硬套象限。",
+    "跨象限角先化到 0 到 2π 内的同终边角，再判象限定值。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立单位圆图像",
+      "detail": "画出单位圆与角 α 的终边，交点为 P(x,y)。单位圆半径为 1，所以 sinα=y、cosα=x；若取任意点，还要除以 r。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-75ba22cc2946_01"
+    },
+    {
+      "step": "明确通用定义",
+      "detail": "终边上取 P(x,y)，r=√(x²+y²)，得到 sin=y/r、cos=x/r、tan=y/x；x=0 时 tan 无定义。",
+      "visual": "formula",
+      "id": "step_sxp-math-75ba22cc2946_02"
+    },
+    {
+      "step": "建立判号流程",
+      "detail": "先把角化到 0 到 2π，再找终边象限，然后看横纵坐标正负，最后确定三个函数的符号。",
+      "visual": "flow",
+      "id": "step_sxp-math-75ba22cc2946_03"
+    },
+    {
+      "step": "整理特殊角坐标",
+      "detail": "第一象限的三个特殊角要成组记：π/6 对应(√3/2,1/2)，π/4 对应(√2/2,√2/2)，π/3 对应(1/2,√3/2)。",
+      "visual": "table",
+      "id": "step_sxp-math-75ba22cc2946_04"
+    },
+    {
+      "step": "从坐标读取函数值",
+      "detail": "读值时，sin 取纵坐标，cos 取横坐标，tan 取纵横比；换到其他象限，保留对应绝对值，再按坐标正负改符号。",
+      "visual": "formula",
+      "id": "step_sxp-math-75ba22cc2946_05"
+    },
+    {
+      "step": "处理坐标轴上的角",
+      "detail": "终边在 y 轴时 x=0，tan 无定义；终边在 x 轴时 y=0，tan=0，sin 或 cos 由坐标直接读出。",
+      "visual": "flow",
+      "id": "step_sxp-math-75ba22cc2946_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到第二象限角就写成 sinα>0、cosα>0。",
+      "why": "第二象限交点满足 x<0、y>0，cos 等于横坐标除以半径，不可能为正。",
+      "fix": "先画终边并写出 P(x,y)，再按 sin=y/r、cos=x/r、tan=y/x 判号。",
+      "id": "mistake_sxp-math-75ba22cc2946_01"
+    },
+    {
+      "wrong": "把 tan(π/2) 当作 0 继续代入计算。",
+      "why": "π/2 的终边在 y 轴上，交点横坐标 x=0，tan=y/x 的分母为 0。",
+      "fix": "遇到轴上角先查坐标，只要 x=0 就判定 tan 无定义。",
+      "id": "mistake_sxp-math-75ba22cc2946_02"
+    },
+    {
+      "wrong": "把 30° 与 60° 的正弦、余弦值互换后还说来自单位圆。",
+      "why": "两个角终边位置不同，交点的横纵坐标会互换，不能只靠模糊口诀。",
+      "fix": "用等边三角形和等腰直角三角形推出坐标，再由 sin=y、cos=x 读取。",
+      "id": "mistake_sxp-math-75ba22cc2946_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把角放进单位圆，确定终边落在哪一象限或哪条坐标轴。",
+    "方法：特殊角用第一象限坐标表；一般角先化到 0 到 2π，再按坐标判号。",
+    "关键步：写出交点 P(x,y) 或 r，再逐个用 sin=y/r、cos=x/r、tan=y/x 检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "角 α 的终边经过点 P(-3,4)，求 sinα、cosα、tanα。",
+      "answer": "sinα=4/5，cosα=-3/5，tanα=-4/3。",
+      "steps": [
+        "由 P(-3,4) 得 x=-3，y=4，r=√((-3)²+4²)=√25=5。",
+        "代入定义：sinα=y/r=4/5，cosα=x/r=-3/5。",
+        "tanα=y/x=4/(-3)=-4/3。"
+      ],
+      "check": "验算：sin²α+cos²α=16/25+9/25=1；又 sinα/cosα=(4/5)/(-3/5)=-4/3，与 tanα 一致。",
+      "variants": [
+        "变式1：终边经过 P(3,-4)，求三值（答案：sinα=-4/5，cosα=3/5，tanα=-4/3）",
+        "变式2：终边经过 P(-3,-4)，求三值（答案：sinα=-4/5，cosα=-3/5，tanα=4/3）"
+      ],
+      "id": "example_sxp-math-75ba22cc2946_01"
+    },
+    {
+      "question": "求 sin(7π/6)、cos(7π/6)、tan(7π/6)。",
+      "answer": "sin(7π/6)=-1/2，cos(7π/6)=-√3/2，tan(7π/6)=√3/3。",
+      "steps": [
+        "7π/6=π+π/6，终边在第三象限。",
+        "π/6 的单位圆坐标为(√3/2,1/2)；第三象限横纵坐标都为负，所以 7π/6 的终边与单位圆交于 P(-√3/2,-1/2)。",
+        "读坐标：sin(7π/6)=-1/2，cos(7π/6)=-√3/2，tan(7π/6)=(-1/2)/(-√3/2)=1/√3=√3/3。"
+      ],
+      "check": "验算：(-√3/2)²+(-1/2)²=3/4+1/4=1；第三象限 sin、cos 为负而 tan 为正，结果符号相符。",
+      "variants": [
+        "变式1：求 sin(5π/6)、cos(5π/6)、tan(5π/6)（答案：sin=1/2，cos=-√3/2，tan=-√3/3）",
+        "变式2：求 sin(4π/3)、cos(4π/3)、tan(4π/3)（答案：sin=-√3/2，cos=-1/2，tan=√3）"
+      ],
+      "id": "example_sxp-math-75ba22cc2946_02"
+    },
+    {
+      "question": "分别求 tan(π/2)、tanπ、sin(3π/2)、cos(2π/3)，无定义时请说明。",
+      "answer": "tan(π/2)无定义；tanπ=0；sin(3π/2)=-1；cos(2π/3)=-1/2。",
+      "steps": [
+        "π/2 的终边在 y 轴正向，交点 P(0,1)；因 x=0，tan(π/2)=y/x 无定义。",
+        "π 的终边在 x 轴负向，交点 P(-1,0)；tanπ=0/(-1)=0。",
+        "3π/2 的终边在 y 轴负向，交点 P(0,-1)；sin(3π/2)=y=-1。",
+        "2π/3 在第二象限，与 π/3 对应，交点为 P(-1/2,√3/2)；cos(2π/3)=x=-1/2。"
+      ],
+      "check": "验算：以上交点均满足 x²+y²=1；π/2 的横坐标为 0，所以 tan 无定义，π 的纵坐标为 0，所以 tanπ=0。",
+      "variants": [
+        "变式1：求 tan(3π/2)（答案：无定义）",
+        "变式2：求 cosπ、sinπ（答案：cosπ=-1，sinπ=0）"
+      ],
+      "id": "example_sxp-math-75ba22cc2946_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据三角函数、普通高中教科书·数学必修第一册·第五章三角函数",
+  "id": "sxp-math-75ba22cc2946",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:54:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 3.332,
+        "quote": "和（差）角公式、倍角公式等反映了三角函数之间的内在联系，也是圆的几何性质的代数表示，我们借助单位圆，通过代数运算对这些关系进行了研究。最后，利用三角函数的概念和性质，建立了具有广泛应用价值的函数 $ y = A \\sin (\\omega x + \\varphi) $，并用它解决了许多实际问题。（p.258）够借助直角坐标系中的单位圆，建立角的变化与单位圆上点的变化之间的对应关系，从而建立正弦函数、余弦函数。因此，正弦函数、余弦函数的性质与圆的几何性质（主要是对称性）之间存在着非常紧密的联系。例如，和单位圆相关的“勾…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 3.315,
+        "quote": "探究在初中我们学了锐角三角函数，知道它们都是以锐角为自变量，以比值为函数值的函数。设 $x \\in \\left(0, \\frac{\\pi}{2}\\right)$，把按锐角三角函数定义求得的锐角 $x$ 的正弦记为 $z_1$，并把按本节三角函数定义求得的 $x$ 的正弦记为 $y_1$。（p.185）学习了三角函数的定义，接下来研究它们的一些性质.探究根据任意角的三角函数定义，先将正弦、余弦、正切函数在弧度制下的定义域填入表5.2-1，再将这三种函数的值在各象限的符号填入图5.2-6中的括号.表5.2-1<tabl…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：终边上取 P(x,y)，r=√(x²+y²)，则 sin=y/r，cos=x/r，tan=y/x（x≠0）。",
+    "能在题目情境中运用：判号看象限：一全正，二 sin 正，三 tan 正，四 cos 正。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "角 α 的终边经过点 P(-3,4)，求 sinα、cosα、tanα。",
+    "response_levels": {
+      "gap": "出现典型错误：看到第二象限角就写成 sinα>0、cosα>0。（原因：第二象限交点满足 x<0、y>0，cos 等于横坐标除以半径，不可能为正。）",
+      "partial": "能复述部分结论（如：终边上取 P(x,y)，r=√(x²+y²)，则 sin=y/r，cos=x/r，tan=y/x（x≠0）。），但步骤不完整或缺少依据与检查。",
+      "full": "sinα=4/5，cosα=-3/5，tanα=-4/3。；并能说明依据：由 P(-3,4) 得 x=-3，y=4，r=√((-3)²+4²)=√25=5。；检查：验算：sin²α+cos²α=16/25+9/25=1；又 sinα/cosα=(4/5)/(-3/5)=-4/3，与 tanα 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-75ba22cc2946_01",
+        "pattern": "看到第二象限角就写成 sinα>0、cosα>0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到第二象限角就写成 sinα>0、cosα>0。",
+        "next_move": "先画终边并写出 P(x,y)，再按 sin=y/r、cos=x/r、tan=y/x 判号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-75ba22cc2946_02",
+        "pattern": "把 tan(π/2) 当作 0 继续代入计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 tan(π/2) 当作 0 继续代入计算。",
+        "next_move": "遇到轴上角先查坐标，只要 x=0 就判定 tan 无定义。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-75ba22cc2946_03",
+        "pattern": "把 30° 与 60° 的正弦、余弦值互换后还说来自单位圆。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 30° 与 60° 的正弦、余弦值互换后还说来自单位圆。",
+        "next_move": "用等边三角形和等腰直角三角形推出坐标，再由 sin=y、cos=x 读取。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.7",
+      "page": 249,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.7 三角函数的应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.332,
+      "review": "mapped"
+    }
+  ]
+}

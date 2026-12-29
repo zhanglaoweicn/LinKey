@@ -1,0 +1,230 @@
+{
+  "title": "波形图、波长波速与传播判断：读图—求量—判方向三步法",
+  "definition": "波形图是某一时刻介质各质点位移的空间分布，借它可读振幅、波长与质点位置，再用波形平移和质点振动趋势判断传播方向。",
+  "key_points": [
+    "波形图看同一时刻，横轴是位置 x，纵轴是位移 y。",
+    "相邻同相位点间距是波长，常取相邻波峰或波谷。",
+    "波速 v=λ/T=λf，先用米、秒、赫兹换算再代入。",
+    "传播方向看波形平移；沿传播方向上坡下振、下坡上振。",
+    "波速由介质决定，质点只在平衡位置附近振动。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨图",
+      "detail": "先提醒：波形图给的是同一时刻不同位置的位移，横轴是位置；振动图给的是同一质点随时间的位移。读图先读横轴单位。",
+      "visual": "plot",
+      "id": "step_sxp-physics-df6011fb39fe_01"
+    },
+    {
+      "step": "读量",
+      "detail": "在波形图上找相邻波峰、相邻波谷或相邻同相位点，读出波长；峰到平衡位置的距离是振幅。长度先换成米。",
+      "visual": "plot",
+      "id": "step_sxp-physics-df6011fb39fe_02"
+    },
+    {
+      "step": "算速",
+      "detail": "把已知量统一成米、秒、赫兹，再用 v=λ/T=λf。若给周期 T，可先求 f=1/T；若给频率，直接代入。",
+      "visual": "formula",
+      "id": "step_sxp-physics-df6011fb39fe_03"
+    },
+    {
+      "step": "判传播",
+      "detail": "比较两时刻波形，看整体最小平移方向；向右移就是右传，向左移就是左传。若时间差跨多个周期，要保留可能距离。",
+      "visual": "flow",
+      "id": "step_sxp-physics-df6011fb39fe_04"
+    },
+    {
+      "step": "判质点",
+      "detail": "判某质点运动：先定传播方向，再沿传播方向看该点所在坡段。上坡质点向下，下坡质点向上；质点不随波水平移动。",
+      "visual": "plot",
+      "id": "step_sxp-physics-df6011fb39fe_05"
+    },
+    {
+      "step": "成题",
+      "detail": "答题顺序固定为：读横轴、取特征点、求 λ 和 A、换算单位、算 v、判方向、验算。图像重合时借质点方向排除多解。",
+      "visual": "flow",
+      "id": "step_sxp-physics-df6011fb39fe_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把波形图的峰间距当作周期。",
+      "why": "波形图横坐标表示位置，峰间距表示波长；周期要从振动图或频率信息获得。",
+      "fix": "先看横轴单位：米对应波长，秒对应周期。",
+      "id": "mistake_sxp-physics-df6011fb39fe_01"
+    },
+    {
+      "wrong": "看到波向右传，就说波峰质点也向右运动。",
+      "why": "介质质点只在平衡位置附近振动，传播的是振动形式和能量，质点不随波水平迁移。",
+      "fix": "判断质点只看竖直位移变化趋势，水平位置不随波迁移。",
+      "id": "mistake_sxp-physics-df6011fb39fe_02"
+    },
+    {
+      "wrong": "两时刻波形相同就断定波没有传播。",
+      "why": "波形相差整数个波长时会重合，单凭重合图形不能确定传播情况。",
+      "fix": "比较最小平移量，并结合质点运动方向或时间差信息。",
+      "id": "mistake_sxp-physics-df6011fb39fe_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清图像是某一时刻的波形图，还是某一质点的振动图像；横轴单位决定可读波长还是周期。",
+    "方法：求波速时先统一成米、秒、赫兹，再找相邻同相位点间距作为波长。",
+    "关键步：判传播方向时比较两幅波形的最小平移；若图形重合，要借质点瞬时运动方向排除多解。"
+  ],
+  "example_problems": [
+    {
+      "question": "一列简谐横波在某时刻的波形图中，相邻两个波峰的横坐标分别为 0.20 m 和 0.60 m，平衡位置到波峰的高度为 4.0 cm。已知频率为 5.0 Hz，求振幅 A、波长 λ 和波速 v。",
+      "answer": "A=0.040 m，λ=0.40 m，v=2.0 m/s。",
+      "steps": [
+        "单位换算：A=4.0 cm=0.040 m；两峰横坐标已是米，无需换算。",
+        "读波长：相邻波峰间距 λ=0.60 m−0.20 m=0.40 m。",
+        "代入波速公式：v=λf=0.40 m×5.0 s⁻¹=2.0 m/s。"
+      ],
+      "check": "λ f 的单位是 m·s⁻¹，即 m/s；反算 v/f=2.0/5.0=0.40 m，与读出的波长一致。",
+      "variants": [
+        "若相邻波谷相距 0.25 m、频率为 4.0 Hz，求波速。（1.0 m/s）"
+      ],
+      "id": "example_sxp-physics-df6011fb39fe_01"
+    },
+    {
+      "question": "一列横波沿 x 轴传播。t=0 时，波形在 x=0.10 m 处过平衡位置且随 x 增大向上倾斜；0.20 s 后，后一波形相对前一波形向右错开，且这段时间内传播距离为 0.40 m。求传播方向、波速，并判断 t=0 时 x=0.10 m 处质点此刻向上还是向下。",
+      "answer": "波向右传播，v=2.0 m/s；该质点此刻向下运动。",
+      "steps": [
+        "时间 0.20 s、距离 0.40 m 已是国际单位制，直接代入。",
+        "后一波形相对前一波形向右错开，故波向右传播。",
+        "波速 v=Δx/Δt=0.40 m÷0.20 s=2.0 m/s。",
+        "右行波中，沿传播方向看上坡处质点向下；该点位于上坡段，故质点向下。"
+      ],
+      "check": "v=0.40/0.20 的单位为 m/s；右行且上坡时质点向下，与‘沿传播方向上坡下振’一致。",
+      "variants": [
+        "若后一波形相对前一波形向左错开，传播距离仍为 0.40 m，波速是多少？（2.0 m/s，向左）"
+      ],
+      "id": "example_sxp-physics-df6011fb39fe_02"
+    },
+    {
+      "question": "一列简谐横波向 x 轴正方向传播，波长为 0.80 m。t=0 与 t=0.30 s 的波形相比，虚线相对实线向右最小平移 0.20 m。已知 0.30 s 内传播距离小于一个波长，求波速和周期。",
+      "answer": "v≈0.67 m/s，T=1.20 s。",
+      "steps": [
+        "波长 0.80 m、平移量 0.20 m、时间 0.30 s 已是国际单位制。",
+        "传播方向向右且传播距离小于一个波长，所以取 Δx=0.20 m。",
+        "波速 v=Δx/Δt=0.20 m÷0.30 s=2/3 m/s≈0.67 m/s。",
+        "周期 T=λ/v=0.80÷(2/3)=1.20 s。"
+      ],
+      "check": "0.20/0.80=1/4，0.30/1.20=1/4，说明波形移动了四分之一波长；vT≈0.67×1.20≈0.80 m。",
+      "variants": [
+        "若传播距离小于两个波长，还可取 Δx=1.00 m，此时 v=1.00÷0.30≈3.3 m/s。（对应 v≈3.3 m/s）"
+      ],
+      "id": "example_sxp-physics-df6011fb39fe_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "plot",
+    "formula"
+  ],
+  "source": "自写讲义；依据机械波的描述、普通高中教科书物理选择性必修第一册第三章机械波",
+  "id": "sxp-physics-df6011fb39fe",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "第三章 机械波 · 第二节 机械波的描述",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:00:44",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb1",
+        "book_title": "普通高中教科书·物理选择性必修第一册",
+        "chapter_title": "第三章 机械波",
+        "section_id": "pep_physics_xb1:3.1",
+        "section_title": "第三章 机械波",
+        "pages": [
+          66,
+          88
+        ],
+        "score": 1.654,
+        "quote": "弦波传播时，介质的质点在做简谐运动。我们可以形象地说： 简谐波的波形图与质点的振动图像都是正弦曲线，但波的图像是“ 照相式” 它们的意义是不同的。波形图表示介质中的“各个质点”的，而振动图像是“录像 在“某一时刻”的位移，振动图像则表示介质中“某一质（p.73）y思考与讨论图3.2- 4中实线为t＝0时刻的波形图，虚线为t＝ O x0.1 s时刻的波形图。据此能否判定波的传播方向？图3.2-4 不同时刻的波形图【例题】 y ∏ ∏ ∏ም ም ም2 1 3 图3.2-5 中的实线是一列正弦波在某一时刻的波形图。（p.…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：波形图看同一时刻，横轴是位置 x，纵轴是位移 y。",
+    "能在题目情境中运用：相邻同相位点间距是波长，常取相邻波峰或波谷。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一列简谐横波在某时刻的波形图中，相邻两个波峰的横坐标分别为 0.20 m 和 0.60 m，平衡位置到波峰的高度为 4.0 cm。已知频率为 5.0 Hz，求振幅 A、波长 λ 和波速 v。",
+    "response_levels": {
+      "gap": "出现典型错误：把波形图的峰间距当作周期。（原因：波形图横坐标表示位置，峰间距表示波长；周期要从振动图或频率信息获得。）",
+      "partial": "能复述部分结论（如：波形图看同一时刻，横轴是位置 x，纵轴是位移 y。），但步骤不完整或缺少依据与检查。",
+      "full": "A=0.040 m，λ=0.40 m，v=2.0 m/s。；并能说明依据：单位换算：A=4.0 cm=0.040 m；两峰横坐标已是米，无需换算。；检查：λ f 的单位是 m·s⁻¹，即 m/s；反算 v/f=2.0/5.0=0.40 m，与读出的波长一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-df6011fb39fe_01",
+        "pattern": "把波形图的峰间距当作周期。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把波形图的峰间距当作周期。",
+        "next_move": "先看横轴单位：米对应波长，秒对应周期。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-df6011fb39fe_02",
+        "pattern": "看到波向右传，就说波峰质点也向右运动。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到波向右传，就说波峰质点也向右运动。",
+        "next_move": "判断质点只看竖直位移变化趋势，水平位置不随波迁移。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-df6011fb39fe_03",
+        "pattern": "两时刻波形相同就断定波没有传播。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两时刻波形相同就断定波没有传播。",
+        "next_move": "比较最小平移量，并结合质点运动方向或时间差信息。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:3.1",
+      "page": 66,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第三章 机械波",
+      "section_title": "第三章 机械波",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.654,
+      "review": "mapped"
+    }
+  ]
+}

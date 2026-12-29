@@ -1,0 +1,257 @@
+{
+  "title": "二次函数最值与恒成立：配方找顶点，最值定参数",
+  "definition": "二次函数最值与恒成立，就是把含参数不等式在某个范围上的真假，转化为二次函数在该范围上的最小值或最大值是否满足条件。",
+  "key_points": [
+    "先化为标准式 f(x)=ax²+bx+c，明确开口方向与给定区间。",
+    "配方得 f(x)=a(x-h)²+k，顶点横坐标 h=-b/(2a)。",
+    "闭区间最值只比较顶点和端点，顶点不在区间就只比端点。",
+    "f(x)≥0 恒成立看最小值，f(x)≤0 恒成立看最大值。",
+    "严格不等号要排除取等，非严格不等号允许等号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别恒成立形式",
+      "detail": "把题目中的恒成立关系移项成 f(x)>0、f(x)≥0、f(x)<0 或 f(x)≤0，并圈出自变量所在区间。",
+      "visual": "flow",
+      "id": "step_sxp-math-e00bfbd2b72a_01"
+    },
+    {
+      "step": "配方定位顶点",
+      "detail": "写成 f(x)=ax²+bx+c，判定 a 的正负；再配方成 a(x-h)²+k，求出顶点横坐标 h=-b/(2a)。",
+      "visual": "formula",
+      "id": "step_sxp-math-e00bfbd2b72a_02"
+    },
+    {
+      "step": "判断顶点与区间",
+      "detail": "把 h 与区间端点比较：h 在区间内就列入顶点值；h 在区间外，最值就在端点处取得。",
+      "visual": "flow",
+      "id": "step_sxp-math-e00bfbd2b72a_03"
+    },
+    {
+      "step": "列出最值候选",
+      "detail": "列出候选值 f(h)（若可用）、f(左端)、f(右端)。a>0 时最小取候选最小、最大取两端较大；a<0 时最大取候选最大、最小取两端较小。",
+      "visual": "table",
+      "id": "step_sxp-math-e00bfbd2b72a_04"
+    },
+    {
+      "step": "转化为最值条件",
+      "detail": "把恒成立改写为最值条件：f≥0 要最小值≥0，f>0 要最小值>0；f≤0 要最大值≤0，f<0 要最大值<0。",
+      "visual": "formula",
+      "id": "step_sxp-math-e00bfbd2b72a_05"
+    },
+    {
+      "step": "解参数不等式",
+      "detail": "解得到的最值不等式：先移项、合并同类项、化系数为 1；乘除负数时改变不等号方向，再写参数范围。",
+      "visual": "flow",
+      "id": "step_sxp-math-e00bfbd2b72a_06"
+    },
+    {
+      "step": "回代检查等号",
+      "detail": "回代边界值验证，尤其检查严格不等号：若最值等于 0，严格形式下该参数不能取。",
+      "visual": "flow",
+      "id": "step_sxp-math-e00bfbd2b72a_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "恒成立时只算顶点值，不检查区间端点。",
+      "why": "顶点可能不在区间内，即使在内，最大或最小也可能由端点取得。",
+      "fix": "先画区间草图，列出顶点和两端点的候选值再比较。",
+      "id": "mistake_sxp-math-e00bfbd2b72a_01"
+    },
+    {
+      "wrong": "看到 f(x)>0 恒成立，就写成最小值≥0。",
+      "why": "最小值等于 0 时，取到最小值的点会让 f(x)=0，不满足严格大于 0。",
+      "fix": "严格不等号对应严格最值条件，写成最小值>0。",
+      "id": "mistake_sxp-math-e00bfbd2b72a_02"
+    },
+    {
+      "wrong": "要让 f(x)≤0 恒成立，却去求最小值。",
+      "why": "最小值再小也不能保证最高点不超 0，控制所有函数值要看最大值。",
+      "fix": "先看清不等号方向，要求全不大于 0 就查最大值。",
+      "id": "mistake_sxp-math-e00bfbd2b72a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把不等式整理成一个二次函数与 0 比较，并确定 x 的取值范围。",
+    "方法：配方求顶点，结合开口方向判断区间内的最高点或最低点出现在哪里。",
+    "关键步：把顶点在区间内与端点值列入候选，选对最值后移项、合并、化系数，再核对等号。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：已知 f(x)=x²-2x+a，求 f(x)≥0 在 [0,3] 上恒成立时 a 的取值范围。",
+      "answer": "a≥1",
+      "steps": [
+        "把不等式写成 x²-2x+a≥0，区间为 [0,3]。",
+        "配方：x²-2x+a=(x-1)²+a-1，顶点横坐标为 1。",
+        "1∈[0,3]，且开口向上，所以最小值为 f(1)=a-1。",
+        "要使区间内所有函数值都不小于 0，需 a-1≥0。",
+        "移项得 a≥1。"
+      ],
+      "check": "当 a=1 时，f(x)=(x-1)²≥0，且 f(0)=1、f(3)=4；当 a<1 时，取 x=1 得 f(1)=a-1<0，所以不成立。",
+      "variants": [
+        "若改为 f(x)>0 在 [0,3] 上恒成立，求 a 的范围（括号内答案：a>1）。",
+        "若把区间改为 [2,3]，求 f(x)≥0 恒成立时 a 的范围（括号内答案：a≥0）。"
+      ],
+      "id": "example_sxp-math-e00bfbd2b72a_01"
+    },
+    {
+      "question": "自编题：已知 g(x)=-x²+4x+m，求 g(x)≤0 在 [0,1] 上恒成立时 m 的取值范围。",
+      "answer": "m≤-3",
+      "steps": [
+        "把不等式写成 -x²+4x+m≤0，区间为 [0,1]。",
+        "配方：-x²+4x+m=-(x-2)²+m+4，顶点横坐标为 2。",
+        "顶点 2 不在 [0,1]；比较端点：g(0)=m，g(1)=m+3。",
+        "开口向下，且 [0,1] 中 x=1 离顶点更近，所以最大值为 m+3。",
+        "要使所有函数值都不大于 0，需 m+3≤0，移项得 m≤-3。"
+      ],
+      "check": "当 m=-3 时，g(0)=-3、g(1)=0，区间内最大值不超过 0；当 m>-3 时，取 x=1 得 g(1)=m+3>0，所以不成立。",
+      "variants": [
+        "若区间改为 [3,4]，求 g(x)≤0 恒成立时 m 的范围（括号内答案：m≤-3）。",
+        "若改为 g(x)≥0 在 [0,1] 上恒成立，求 m 的范围（括号内答案：m≥0）。"
+      ],
+      "id": "example_sxp-math-e00bfbd2b72a_02"
+    },
+    {
+      "question": "自编题：已知 h(x)=x²-(k+1)x+k，求 h(x)≤0 在 [1,3] 上恒成立时 k 的取值范围。",
+      "answer": "k≥3",
+      "steps": [
+        "把不等式写成 x²-(k+1)x+k≤0，区间为 [1,3]。",
+        "因式分解：x²-(k+1)x+k=(x-1)(x-k)。",
+        "在区间 [1,3] 上，x-1≥0；要使乘积对所有 x 都不大于 0，需 x-k≤0 对所有 x 成立。",
+        "区间内 x 最大为 3，因此只需 3-k≤0。",
+        "移项得 k≥3。"
+      ],
+      "check": "当 k=3 时，h=(x-1)(x-3)，在 [1,3] 上 x-1≥0、x-3≤0，乘积≤0；若 k<3，取 x=3 得 h(3)=9-3(k+1)+k=6-2k=2(3-k)>0，不成立。",
+      "variants": [
+        "若区间改为 [1,2]，求 h(x)≤0 恒成立时 k 的范围（括号内答案：k≥2）。",
+        "若改为 h(x)≥0 在 [1,3] 上恒成立，求 k 的范围（括号内答案：k≤1）。"
+      ],
+      "id": "example_sxp-math-e00bfbd2b72a_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "plot"
+  ],
+  "source": "自写讲义；依据二次函数与一元二次方程、不等式、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式",
+  "id": "sxp-math-e00bfbd2b72a",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:19:03",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 3.224,
+        "quote": "相应地，二次函数 $y = ax^2 + bx + c (a > 0)$ 的图象与 $x$ 轴的位置关系也分为三种情况。因此，我们分三种情况来讨论对应的一元二次不等式 $ax^2 + bx + c > 0 (a > 0)$ 和 $ax^2 + bx + c < 0(a > 0)$ 的解集（表2.3-1）。（p.58）接着，利用不等式的性质研究了基本不等式，并用基本不等式解决了一些最值问题；最后，学习了一元二次不等式，并利用它与二次函数、一元二次方程的联系获得了求解它的一种方法。关于实数大小关系的基本事实是解决等式、…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 2.4,
+        "quote": "为此，我们需要先研究不等式的性质。实际上，在初中我们已经通过具体实例归纳出了一些不等式的性质。那么，这些性质为什么是正确的？还有其他不等式的性质吗？回答这些问题要用到关于两个实数大小关系的基本事实。由于数轴上的点与实数一一对应，所以可以利用数轴上点的位置关系来规定实数的大小关系：如图2.1-2，设 $a, b$ 是两个实数，它们在数轴上所对应的点分别是 $A, B$。（p.45）$$从上述基本事实可知，要比较两个实数的大小，可以转化为比较它们的差与0的大小.例 1 比较 $ (x+2)(x+3) $ 和 $ (x+…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化为标准式 f(x)=ax²+bx+c，明确开口方向与给定区间。",
+    "能在题目情境中运用：配方得 f(x)=a(x-h)²+k，顶点横坐标 h=-b/(2a)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：已知 f(x)=x²-2x+a，求 f(x)≥0 在 [0,3] 上恒成立时 a 的取值范围。",
+    "response_levels": {
+      "gap": "出现典型错误：恒成立时只算顶点值，不检查区间端点。（原因：顶点可能不在区间内，即使在内，最大或最小也可能由端点取得。）",
+      "partial": "能复述部分结论（如：先化为标准式 f(x)=ax²+bx+c，明确开口方向与给定区间。），但步骤不完整或缺少依据与检查。",
+      "full": "a≥1；并能说明依据：把不等式写成 x²-2x+a≥0，区间为 [0,3]。；检查：当 a=1 时，f(x)=(x-1)²≥0，且 f(0)=1、f(3)=4；当 a<1 时，取 x=1 得 f(1)=a-1<0，所以不成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e00bfbd2b72a_01",
+        "pattern": "恒成立时只算顶点值，不检查区间端点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：恒成立时只算顶点值，不检查区间端点。",
+        "next_move": "先画区间草图，列出顶点和两端点的候选值再比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e00bfbd2b72a_02",
+        "pattern": "看到 f(x)>0 恒成立，就写成最小值≥0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 f(x)>0 恒成立，就写成最小值≥0。",
+        "next_move": "严格不等号对应严格最值条件，写成最小值>0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e00bfbd2b72a_03",
+        "pattern": "要让 f(x)≤0 恒成立，却去求最小值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：要让 f(x)≤0 恒成立，却去求最小值。",
+        "next_move": "先看清不等号方向，要求全不大于 0 就查最大值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.3",
+      "page": 57,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.3 二次函数与一元二次方程、不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.224,
+      "review": "mapped"
+    }
+  ]
+}

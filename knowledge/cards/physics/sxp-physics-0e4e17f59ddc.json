@@ -1,0 +1,233 @@
+{
+  "title": "长度单位与数量级换算：先统一到米的换算流程",
+  "definition": "长度单位换算是把不同长度单位按其与米的固定进率改写成同一单位的过程；比较或计算前先统一成米，大单位化小单位数值变大，小单位化大单位数值变小，结果要写清数值和单位。",
+  "key_points": [
+    "米是国际单位制中的长度基准；比较或计算前先统一成米。",
+    "1 km=10^3 m，1 dm=10^-1 m，1 cm=10^-2 m。",
+    "1 mm=10^-3 m，1 μm=10^-6 m，1 nm=10^-9 m。",
+    "大单位化小单位乘进率；小单位化大单位除以进率。",
+    "跳级换算看指数差，结果末尾必须写单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认单位",
+      "detail": "让学生给 km、m、dm、cm、mm、μm、nm 排大小，先确认原单位和目标单位，不急着算数。",
+      "visual": "flow",
+      "id": "step_sxp-physics-0e4e17f59ddc_01"
+    },
+    {
+      "step": "定进率",
+      "detail": "把每个单位改写成含米的10的幂：km 是10^3 m，cm 是10^-2 m，μm 是10^-6 m，形成“单位—进率”链。",
+      "visual": "flow",
+      "id": "step_sxp-physics-0e4e17f59ddc_02"
+    },
+    {
+      "step": "判方向",
+      "detail": "判断方向：换成更小单位，同一长度会被分成更多份，数值变大；换成更大单位，数值变小。",
+      "visual": "flow",
+      "id": "step_sxp-physics-0e4e17f59ddc_03"
+    },
+    {
+      "step": "做换算",
+      "detail": "操作时先写“数值×原单位”，再把原单位替换成对应的米数，整理小数或10的幂，最后换成目标单位。",
+      "visual": "formula",
+      "id": "step_sxp-physics-0e4e17f59ddc_04"
+    },
+    {
+      "step": "会检查",
+      "detail": "收尾检查：看单位是否从原单位变成目标单位，再看数量级方向是否合理，最后写清数值和单位。",
+      "visual": "flow",
+      "id": "step_sxp-physics-0e4e17f59ddc_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 2 cm 化成 m 时写成 2×10^-2 cm。",
+      "why": "只把数字写成10的幂形式，单位仍是cm，没有完成换单位。",
+      "fix": "写成 2 cm=2×10^-2 m，单位随换算一起改变。",
+      "id": "mistake_sxp-physics-0e4e17f59ddc_01"
+    },
+    {
+      "wrong": "把 3 km 化成 m 时除以1000。",
+      "why": "km比m大，换成较小单位后，同一段长度对应的个数应增多。",
+      "fix": "先判方向，再写 3 km=3×10^3 m=3000 m。",
+      "id": "mistake_sxp-physics-0e4e17f59ddc_02"
+    },
+    {
+      "wrong": "比较 4 cm 和 30 mm 时直接比较4和30。",
+      "why": "两个数的单位不同，数值大小不能直接代表长度大小。",
+      "fix": "先统一成m：4 cm=0.04 m，30 mm=0.03 m，再比较。",
+      "id": "mistake_sxp-physics-0e4e17f59ddc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出原单位和目标单位，判断目标单位比原单位大还是小。",
+    "方法：把每个长度都先写成米的形式，利用10的幂替换单位。",
+    "关键步：列出“数值×原单位对应米数”的等式，整理后核对单位与数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明量得教室黑板的长为 3.6 m，把它分别改写成 cm 和 mm。",
+      "answer": "360 cm；3600 mm。",
+      "steps": [
+        "1 m=10^2 cm，1 m=10^3 mm。",
+        "3.6 m=3.6×10^2 cm=360 cm。",
+        "3.6 m=3.6×10^3 mm=3600 mm。"
+      ],
+      "check": "m 换成更小的 cm、mm，数值应变大；反算 360 cm=3.6 m，3600 mm=3.6 m，量纲一致。",
+      "variants": [
+        "把 0.75 m 换成 cm（75 cm）",
+        "把 2.4 m 换成 mm（2400 mm）"
+      ],
+      "id": "example_sxp-physics-0e4e17f59ddc_01"
+    },
+    {
+      "question": "一种薄膜的厚度约为 0.06 mm，把它换算成 m 和 μm。",
+      "answer": "6×10^-5 m；60 μm。",
+      "steps": [
+        "1 mm=10^-3 m，所以 0.06 mm=0.06×10^-3 m=6×10^-5 m。",
+        "1 μm=10^-6 m，6×10^-5 m 里有 60 个 10^-6 m，所以是 60 μm。"
+      ],
+      "check": "mm 换成 m 数值变小，m 换成更小的 μm 数值变大；60 μm=60×10^-6 m=6×10^-5 m。",
+      "variants": [
+        "把 0.25 mm 换成 m（2.5×10^-4 m）",
+        "把 0.25 mm 换成 μm（250 μm）"
+      ],
+      "id": "example_sxp-physics-0e4e17f59ddc_02"
+    },
+    {
+      "question": "把 3.5 cm、40 mm、0.03 m 统一单位后，从大到小排列。",
+      "answer": "40 mm＞3.5 cm＞0.03 m。",
+      "steps": [
+        "统一换成 m：3.5 cm=3.5×10^-2 m=0.035 m。",
+        "40 mm=40×10^-3 m=0.040 m；0.03 m 保持不变。",
+        "比较 0.040 m、0.035 m、0.030 m，得到顺序。"
+      ],
+      "check": "三者单位都为 m；0.040＞0.035＞0.030，与原数值大小要求一致。",
+      "variants": [
+        "比较 2.1 cm 和 20 mm（2.1 cm＞20 mm）",
+        "比较 150 mm 和 0.14 m（150 mm＞0.14 m）"
+      ],
+      "id": "example_sxp-physics-0e4e17f59ddc_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据《义务教育物理课程标准（2022年版）》长度和时间的测量相关条目、《义务教育教科书·物理八年级上册·第一章机械运动·第1节长度和时间的测量》",
+  "id": "sxp-physics-0e4e17f59ddc",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第一章 机械运动 · 1 长度和时间的测量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 07:55:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.1",
+        "section_title": "第1节 长度和时间的测量",
+        "pages": [
+          15,
+          20
+        ],
+        "score": 2.36,
+        "quote": "比米大的单位有千米（km），比米小的单位有分米（dm）、厘米（cm）、毫米（mm）、微米（μm）、纳米（nm）等。它们同米的关系是1 km = 1 000 m = 10 3 m小资料 1 dm = 0.1 m = 10-1 m1 cm = 0.01 m = 10-2 m 1983 年国际计量大（p.16）（3）记录时，不但要记录数值，还必须注明测量单位。没有单位的记录是毫无意义的。2. 使用刻度尺测量长度0 1cm 2 3 4 5 6 7 8 9 10测量作业本和物理课本的长度和宽度，将测量结果填入下表。图1.1-…"
+      },
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.4",
+        "section_title": "第4节 测量平均速度",
+        "pages": [
+          28,
+          31
+        ],
+        "score": 1.365,
+        "quote": "动手动脑学物理1. 在测量平均速度的实验中，应该用 测量小车通过的路程s，用 测量小车运动的时间t，通过公式 求出平均速度v。2. 在用图1.4-1的方法测量平均速度的实验中，小车两次运动的平均速度v1、v2不一样，你认为可能的原因是什么？（p.30）使用刻度尺前要注意观察它的零刻度线、量程和分度值。用刻度尺测长度时，尺要紧贴所测的直线；读数时视线要正对刻度线。测量结果由数字和单位组成。2. 参照物物体位置随时间的变化叫做机械运动。当我们判断一个物体是在运动还是静止时，总是选取某一物体作为标准，这个物体（p.30）…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：米是国际单位制中的长度基准；比较或计算前先统一成米。",
+    "能在题目情境中运用：1 km=10^3 m，1 dm=10^-1 m，1 cm=10^-2 m。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明量得教室黑板的长为 3.6 m，把它分别改写成 cm 和 mm。",
+    "response_levels": {
+      "gap": "出现典型错误：把 2 cm 化成 m 时写成 2×10^-2 cm。（原因：只把数字写成10的幂形式，单位仍是cm，没有完成换单位。）",
+      "partial": "能复述部分结论（如：米是国际单位制中的长度基准；比较或计算前先统一成米。），但步骤不完整或缺少依据与检查。",
+      "full": "360 cm；3600 mm。；并能说明依据：1 m=10^2 cm，1 m=10^3 mm。；检查：m 换成更小的 cm、mm，数值应变大；反算 360 cm=3.6 m，3600 mm=3.6 m，量纲一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-0e4e17f59ddc_01",
+        "pattern": "把 2 cm 化成 m 时写成 2×10^-2 cm。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 2 cm 化成 m 时写成 2×10^-2 cm。",
+        "next_move": "写成 2 cm=2×10^-2 m，单位随换算一起改变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-0e4e17f59ddc_02",
+        "pattern": "把 3 km 化成 m 时除以1000。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 3 km 化成 m 时除以1000。",
+        "next_move": "先判方向，再写 3 km=3×10^3 m=3000 m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-0e4e17f59ddc_03",
+        "pattern": "比较 4 cm 和 30 mm 时直接比较4和30。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较 4 cm 和 30 mm 时直接比较4和30。",
+        "next_move": "先统一成m：4 cm=0.04 m，30 mm=0.03 m，再比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:1.1",
+      "page": 16,
+      "quote": "它们同米的关系是1 km = 1 000 m = 10 3 m小资料 1 dm = 0.1 m = 10-1 m1 cm = 0.01 m = 10-2 m 1983 年国际计量大（3）记录时，不但要记录数值，还必须注明测量单位。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.342
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "title": "有关0的运算：先定位置，再判规则",
+  "definition": "有关0的运算，就是先看0在加、减、乘、除中的位置和另一个数的关系，再套用对应规则，并记住除数不能是0。",
+  "key_points": [
+    "加法：a+0=0+a=a，0不改变原数。",
+    "减法：a-0=a，a-a=0；先分清0的位置。",
+    "乘法：a×0=0×a=0，积一定是0。",
+    "除法：0÷a=0（a不是0），除数不能是0。",
+    "混合式先算括号，再按乘除、加减顺序逐段判断。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨位置",
+      "detail": "把题目先看成加、减、乘、除四类，再找0在哪里：它是另一个数、减数、因数、被除数，还是除数。位置不同，规则不同。",
+      "visual": "flow",
+      "id": "step_sxp-math-42a0cc0d8cb7_01"
+    },
+    {
+      "step": "学加减",
+      "detail": "加法中0表示没有增加；减法中减去0保留原数，而相同两数相减表示正好拿完，结果是0。用a+0=a、a-0=a、a-a=0记忆。",
+      "visual": "formula",
+      "id": "step_sxp-math-42a0cc0d8cb7_02"
+    },
+    {
+      "step": "学乘法",
+      "detail": "乘法可以看成重复相加：6个0相加仍是0，所以6×0=0；交换因数位置也不变，得到0×6=0。推广为a×0=0。",
+      "visual": "formula",
+      "id": "step_sxp-math-42a0cc0d8cb7_03"
+    },
+    {
+      "step": "学除法",
+      "detail": "除法先圈除数。0÷6表示把0个物品平均分成6份，每份是0；但除数为0时不能分或商不确定，所以除数不能是0。",
+      "visual": "flow",
+      "id": "step_sxp-math-42a0cc0d8cb7_04"
+    },
+    {
+      "step": "会综合",
+      "detail": "混合题按运算顺序推进：括号内先算，接着乘除，最后加减；每算一步都重新看0的位置，避免看到0就一律写0。",
+      "visual": "table",
+      "id": "step_sxp-math-42a0cc0d8cb7_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把52-0算成0。",
+      "why": "只看见式子里有0，没注意0在减数位置；减去0应保留原数。",
+      "fix": "先圈0的位置，再用a-0=a检查。",
+      "id": "mistake_sxp-math-42a0cc0d8cb7_01"
+    },
+    {
+      "wrong": "把9÷0算成0。",
+      "why": "把0÷非0数与除数是0混为一谈。",
+      "fix": "先看除数；除数为0的式子不能算。",
+      "id": "mistake_sxp-math-42a0cc0d8cb7_02"
+    },
+    {
+      "wrong": "算(8-8)×5时写成8。",
+      "why": "没有先算括号，误把括号里的相同数相减漏掉。",
+      "fix": "先算8-8=0，再用0×5=0。",
+      "id": "mistake_sxp-math-42a0cc0d8cb7_03"
+    }
+  ],
+  "hints_ladder": [
+    "先停一步，判断题中有几个运算符号，0分别处在什么位置。",
+    "把加、减、乘、除分成四栏，写出每种情况下0会不会改变另一个数。",
+    "遇到除法先圈除数；遇到括号先算括号，再按乘除、加减推进。"
+  ],
+  "example_problems": [
+    {
+      "question": "口算并写出三个结果：64+0，64-0，64-64。",
+      "answer": "64，64，0。",
+      "steps": [
+        "64+0表示在64上没有增加，结果仍是64。",
+        "64-0表示从64里不拿走，结果仍是64。",
+        "64-64表示拿走和原来同样多的64，正好剩0。"
+      ],
+      "check": "用关系核对：64+0与64-0都保留64；64-64中被减数等于减数，差为0。",
+      "variants": [
+        "83+0=（83）",
+        "83-0=（83）",
+        "83-83=（0）"
+      ],
+      "id": "example_sxp-math-42a0cc0d8cb7_01"
+    },
+    {
+      "question": "计算：0×24+81÷9。",
+      "answer": "9。",
+      "steps": [
+        "先算乘除：0×24=0。",
+        "再算81÷9=9。",
+        "最后算加法：0+9=9。"
+      ],
+      "check": "0×24表示24个0相加，得0；9×9=81说明81÷9=9；最后0+9仍是9。",
+      "variants": [
+        "0×35+56÷8=（7）",
+        "63÷9+0×4=（7）"
+      ],
+      "id": "example_sxp-math-42a0cc0d8cb7_02"
+    },
+    {
+      "question": "判断下面各题能不能算，能算的写出结果：5÷0，0÷5，0÷0。",
+      "answer": "5÷0不能算；0÷5=0；0÷0不能算。",
+      "steps": [
+        "看5÷0，除数是0；没有数与0相乘能得到5，所以不能算。",
+        "看0÷5，除数是5，不是0；把0平均分成5份，每份是0，所以0÷5=0。",
+        "看0÷0，除数是0；许多数与0相乘都得0，商不能确定，所以不能算。"
+      ],
+      "check": "用除法关系核对：0乘任何数都得不了5；除数5乘商0等于被除数0；0÷0没有确定的商。",
+      "variants": [
+        "0÷18=（0）",
+        "24÷0=（不能算）",
+        "0÷0=（不能算）"
+      ],
+      "id": "example_sxp-math-42a0cc0d8cb7_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据数的运算、义务教育教科书·数学四年级下册·1 四则运算·1 四则运算",
+  "id": "sxp-math-42a0cc0d8cb7",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "四则运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 12:55:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "1 四则运算",
+        "section_id": "pep_math_4b:1.1",
+        "section_title": "1 四则运算",
+        "pages": [
+          5,
+          17
+        ],
+        "score": 3.999,
+        "quote": "乘、除法的意义和各部分间的关系2（1）每个花瓶里插3枝花，4个花瓶里一共插了多少枝花？用加法算：3+3+3+3=12用乘法算：3× 4=12求几个相同加数的和的简便运算，叫作乘法。相乘的两个数叫作因数。乘得的数叫作积。（2）有12枝花，每3枝插一瓶，可以插几瓶？（p.10）根据36× 14=504，直接写出下面两道题的得数。504÷ 14= 504÷ 36=3 你知道哪些有关0的运算？具体描述一下这些运算。一个数加上0，还得 一个数和0相乘，仍原数。当被减数等 除以一个非 得0。0于减数时，差是0。0的数，还得0。…"
+      },
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "3 运算律",
+        "section_id": "pep_math_4b:3.1",
+        "section_title": "3 运算律",
+        "pages": [
+          22,
+          36
+        ],
+        "score": 1.947,
+        "quote": "你发现了什么？____ ____× ____=____×____ ____× ____=____×两个数相乘，交换两个因数的位置，积不变。这叫作乘法交换律。用字母表示：a × b = ____× ____24（p.29）___） （___× ___）× ___=___×（___×___×（___× ___）=（___× ___）×___从上面的等式中，你发现了什么？三个数相乘，先乘前两个数，或者先乘后两个数，积不变。这叫作乘法结合律。用字母怎样表示？___） （a× b）× c=___×（___×（p.30）两个数…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：加法：a+0=0+a=a，0不改变原数。",
+    "能在题目情境中运用：减法：a-0=a，a-a=0；先分清0的位置。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "口算并写出三个结果：64+0，64-0，64-64。",
+    "response_levels": {
+      "gap": "出现典型错误：把52-0算成0。（原因：只看见式子里有0，没注意0在减数位置；减去0应保留原数。）",
+      "partial": "能复述部分结论（如：加法：a+0=0+a=a，0不改变原数。），但步骤不完整或缺少依据与检查。",
+      "full": "64，64，0。；并能说明依据：64+0表示在64上没有增加，结果仍是64。；检查：用关系核对：64+0与64-0都保留64；64-64中被减数等于减数，差为0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-42a0cc0d8cb7_01",
+        "pattern": "把52-0算成0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把52-0算成0。",
+        "next_move": "先圈0的位置，再用a-0=a检查。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-42a0cc0d8cb7_02",
+        "pattern": "把9÷0算成0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把9÷0算成0。",
+        "next_move": "先看除数；除数为0的式子不能算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-42a0cc0d8cb7_03",
+        "pattern": "算(8-8)×5时写成8。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：算(8-8)×5时写成8。",
+        "next_move": "先算8-8=0，再用0×5=0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学四年级下册",
+      "chapter_title": "1 四则运算",
+      "section_title": "1 四则运算",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.999,
+      "review": "mapped"
+    }
+  ]
+}

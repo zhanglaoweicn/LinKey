@@ -1,0 +1,214 @@
+{
+  "title": "平面向量的运算：法则与坐标两手抓",
+  "definition": "平面向量运算包括加减、数乘与坐标运算，核心是用三角形/平行四边形法则和分量计算，把几何关系转化为可算的向量式。",
+  "key_points": [
+    "加法首尾相接，共起点作平行四边形，对角线为和；交换律、结合律可用。",
+    "减法共起点，差向量由减向量终点指向被减向量终点，a-b=a+(-b)。",
+    "数乘λa各分量乘λ，模变为|λ||a|，λ<0时方向相反。",
+    "坐标运算按分量加减、数乘；模长用√(x²+y²)，先算分量再开方。",
+    "几何题先选不共线基底，把目标向量沿路径拆成线性组合再合并系数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "回顾向量表示",
+      "detail": "用有向线段画向量，记起点A、终点B；坐标形式(a_x,a_y)与模长√(x²+y²)对应，先统一符号与方向。",
+      "visual": "labeled",
+      "id": "step_math-s025_01"
+    },
+    {
+      "step": "建立加法法则",
+      "detail": "两向量首尾相接，和从第一个起点到第二个终点；共起点时作平行四边形，对角线为和。交换律、结合律可直接用于化简。",
+      "visual": "geometry-2d",
+      "id": "step_math-s025_02"
+    },
+    {
+      "step": "建立减法法则",
+      "detail": "把a-b看作a+(-b)；共起点时差向量从减向量终点指向被减向量终点。画图先标方向，再写向量式。",
+      "visual": "geometry-2d",
+      "id": "step_math-s025_03"
+    },
+    {
+      "step": "落实数乘运算",
+      "detail": "λa的每个分量乘λ，方向由λ正负决定；|λa|=|λ||a|。λ=0得零向量，λ=-1得相反向量。",
+      "visual": "formula",
+      "id": "step_math-s025_04"
+    },
+    {
+      "step": "落实坐标运算",
+      "detail": "设a=(x1,y1)，b=(x2,y2)，则a±b=(x1±x2,y1±y2)，λa=(λx1,λy1)；模长用平方和开方，先算分量再开方。",
+      "visual": "formula",
+      "id": "step_math-s025_05"
+    },
+    {
+      "step": "用基底表示图形关系",
+      "detail": "选不共线向量作基底，把目标向量沿三角形路径拆成基向量的线性组合，再合并同类系数，最后代数值或验算。",
+      "visual": "geometry-2d",
+      "id": "step_math-s025_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为|a+b|=|a|+|b|。",
+      "why": "把向量模当普通数相加，忽略方向对合成结果的影响。",
+      "fix": "先画三角形或平行四边形，模长用余弦定理或坐标平方和计算。",
+      "id": "mistake_math-s025_01"
+    },
+    {
+      "wrong": "把a-b画成从a终点指向b终点。",
+      "why": "减法方向颠倒，没有转化为a+(-b)。",
+      "fix": "共起点时差向量由b终点指向a终点；先标-b再作加法。",
+      "id": "mistake_math-s025_02"
+    },
+    {
+      "wrong": "认为数乘只改变方向，长度不变。",
+      "why": "混淆旋转与伸缩，忽视λ对模长的倍数作用。",
+      "fix": "λa各分量乘λ，长度变为|λ||a|，λ<0时方向相反。",
+      "id": "mistake_math-s025_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目给的是几何图形还是坐标：几何题先画图，坐标题先列分量。",
+    "几何题选三角形/平行四边形法则或基底；坐标题按分量加减、数乘。",
+    "把目标向量写成已知向量的线性组合，合并系数后再代数值，最后用模长或回代检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知a=(2,-1)，b=(-1,3)。求2a-b的坐标，以及|a+b|。",
+      "answer": "2a-b=(5,-5)；|a+b|=√5。",
+      "steps": [
+        "2a=(4,-2)。",
+        "-b=(1,-3)。",
+        "2a-b=(4,-2)+(1,-3)=(5,-5)。",
+        "a+b=(2-1,-1+3)=(1,2)，故|a+b|=√(1²+2²)=√5。"
+      ],
+      "check": "由结果反推：2a-b=(5,-5)，加b得(4,-2)=2a；a+b=(1,2)，模平方1+4=5，量纲一致。",
+      "variants": [
+        "若a=(3,1)，b=(1,-2)，求a-2b。（答案：(1,5)）"
+      ],
+      "id": "example_math-s025_01"
+    },
+    {
+      "question": "平行四边形ABCD中，AB=a，AD=b。用a,b表示AC与BD；若E为BC中点，用a,b表示AE。",
+      "answer": "AC=a+b；BD=b-a；AE=a+1/2 b。",
+      "steps": [
+        "按A→B→C路径，AC=AB+BC=a+b。",
+        "BD=AD-AB=b-a。",
+        "E为BC中点，BE=1/2 BC=1/2 b，所以AE=AB+BE=a+1/2 b。"
+      ],
+      "check": "路径回代：AC+BD=(a+b)+(b-a)=2b；AE对应E=B+1/2BC=a+1/2b，位置一致。",
+      "variants": [
+        "若F为CD中点，求AF。（答案：b+1/2 a）"
+      ],
+      "id": "example_math-s025_02"
+    },
+    {
+      "question": "已知a=(1,2)，b=(2,-1)。若ma+nb=(4,3)，求实数m,n。",
+      "answer": "m=2，n=1。",
+      "steps": [
+        "由坐标得m(1,2)+n(2,-1)=(m+2n,2m-n)=(4,3)。",
+        "列方程：m+2n=4，2m-n=3。",
+        "由第一式移项得m=4-2n。",
+        "代入第二式：2(4-2n)-n=3，合并得8-5n=3，化系数得n=1。",
+        "回代m=4-2×1=2。"
+      ],
+      "check": "代回：2a+b=(2,4)+(2,-1)=(4,3)，与右端一致；两个分量均核对。",
+      "variants": [
+        "若ma+nb=(0,5)，求m,n。（答案：m=2，n=-1）"
+      ],
+      "id": "example_math-s025_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据课标条目“平面向量及其应用”、教材必修第二册目录“第六章 平面向量及其应用”",
+  "id": "math-s025",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "平面向量及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：加法首尾相接，共起点作平行四边形，对角线为和；交换律、结合律可用。",
+    "能在题目情境中运用：减法共起点，差向量由减向量终点指向被减向量终点，a-b=a+(-b)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知a=(2,-1)，b=(-1,3)。求2a-b的坐标，以及|a+b|。",
+    "response_levels": {
+      "gap": "出现典型错误：认为|a+b|=|a|+|b|。（原因：把向量模当普通数相加，忽略方向对合成结果的影响。）",
+      "partial": "能复述部分结论（如：加法首尾相接，共起点作平行四边形，对角线为和；交换律、结合律可用。），但步骤不完整或缺少依据与检查。",
+      "full": "2a-b=(5,-5)；|a+b|=√5。；并能说明依据：2a=(4,-2)。；检查：由结果反推：2a-b=(5,-5)，加b得(4,-2)=2a；a+b=(1,2)，模平方1+4=5，量纲一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s025_01",
+        "pattern": "认为|a+b|=|a|+|b|。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为|a+b|=|a|+|b|。",
+        "next_move": "先画三角形或平行四边形，模长用余弦定理或坐标平方和计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s025_02",
+        "pattern": "把a-b画成从a终点指向b终点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a-b画成从a终点指向b终点。",
+        "next_move": "共起点时差向量由b终点指向a终点；先标-b再作加法。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s025_03",
+        "pattern": "认为数乘只改变方向，长度不变。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：认为数乘只改变方向，长度不变。",
+        "next_move": "λa各分量乘λ，长度变为|λ||a|，λ<0时方向相反。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb2",
+      "section_id": "pep_math_xb2:2.2",
+      "page": 77,
+      "book_title": "普通高中教科书·数学选择性必修第二册",
+      "chapter_title": "第五章 一元函数的导数及其应用",
+      "section_title": "5.2 导数的运算",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.644,
+      "review": "mapped"
+    }
+  ]
+}

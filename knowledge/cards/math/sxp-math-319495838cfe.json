@@ -1,0 +1,247 @@
+{
+  "title": "量词命题的真假判断：先定论域，再找证据或反例",
+  "definition": "量词命题的真假判断，是先明确变量所在集合，再根据全称需全体成立、存在需至少一例成立，给出证明或反例。",
+  "key_points": [
+    "先锁论域：同一个式子在不同集合中真假可能不同。",
+    "全称命题为真要证明任意对象都满足；为假找一个反例即可。",
+    "存在命题为真找一个具体对象即可；为假要证明全都不满足。",
+    "否定会换量词：全称变存在，存在变全称，并否定结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "看到“任意、所有、每一个、都”先按全称处理；看到“存在、至少有一个、某个”先按存在处理，并圈出变量范围。",
+      "visual": "flow",
+      "id": "step_sxp-math-319495838cfe_01"
+    },
+    {
+      "step": 2,
+      "detail": "全称命题证真时，任取论域中一个对象，由已知条件推到结论；证假时，只需找出一个满足条件范围但不满足结论的对象。",
+      "visual": "flow",
+      "id": "step_sxp-math-319495838cfe_02"
+    },
+    {
+      "step": 3,
+      "detail": "存在命题证真时，构造一个属于论域且满足条件的对象；证假时，要说明论域中没有任何对象能使结论成立。",
+      "visual": "flow",
+      "id": "step_sxp-math-319495838cfe_03"
+    },
+    {
+      "step": 4,
+      "detail": "常用证据有代入具体数、平方非负、绝对值非负、因式分解等；证据中的对象必须先在论域内。",
+      "visual": "formula",
+      "id": "step_sxp-math-319495838cfe_04"
+    },
+    {
+      "step": 5,
+      "detail": "否定全称命题，得到“存在一个不满足”；否定存在命题，得到“任意都不满足”；原命题与其否定真假相反。",
+      "visual": "flow",
+      "id": "step_sxp-math-319495838cfe_05"
+    },
+    {
+      "step": 6,
+      "detail": "答题时按“定范围—判量词—立目标—给证据—下结论”书写，少写空泛判断，多写可核对的代入或推理。",
+      "visual": "flow",
+      "id": "step_sxp-math-319495838cfe_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到全称命题里有一个数满足，就判定为真。",
+      "why": "全称要求论域内每个对象都满足，一个例子不能代表全体。",
+      "fix": "证真要任取元素推理；证假只找一个反例。",
+      "id": "mistake_sxp-math-319495838cfe_01"
+    },
+    {
+      "wrong": "存在命题找不到例子，就马上判定为假。",
+      "why": "没找到不等于不存在，需要证明所有对象都不满足。",
+      "fix": "先尝试构造；若构造失败，再用性质证明全不满足。",
+      "id": "mistake_sxp-math-319495838cfe_02"
+    },
+    {
+      "wrong": "忽略变量所属集合，直接在实数范围内判断整数命题。",
+      "why": "论域改变会改变真假，反例也必须属于原论域。",
+      "fix": "开头圈出集合，如 R、Z、Q 或给定集合。",
+      "id": "mistake_sxp-math-319495838cfe_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先读出量词，判断是“全体都满足”还是“至少一个满足”。",
+    "方法：把变量范围写清楚；全称真用任取推理，存在真用具体构造。",
+    "关键步：证假时只找反例，证全称假要反例在论域内；证存在假要说明全体不满足。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断命题“∀x∈R，(x-2)^2+3≥3”的真假。",
+      "answer": "真命题。",
+      "steps": [
+        "任取 x∈R。",
+        "由平方非负，得 (x-2)^2≥0。",
+        "两边同时加 3，得 (x-2)^2+3≥3。",
+        "任意实数 x 都满足该不等式，所以全称命题为真。"
+      ],
+      "check": "取 x=2 时左边为 3，等号成立；取 x=0 时左边为 7≥3，与结论一致。",
+      "variants": [
+        "∀x∈R，(x+4)^2+1≥1（真）",
+        "∀x∈R，x^2+5≤3（假）"
+      ],
+      "id": "example_sxp-math-319495838cfe_01"
+    },
+    {
+      "question": "判断命题“∃m∈Z，使 3m+7=1”的真假。",
+      "answer": "真命题。",
+      "steps": [
+        "目标是找一个整数 m，使 3m+7=1。",
+        "移项，得 3m=1-7。",
+        "合并，得 3m=-6。",
+        "化系数为 1，得 m=-2。",
+        "因为 -2∈Z，所以存在整数 m 满足条件，命题为真。"
+      ],
+      "check": "代入 m=-2，3×(-2)+7=1，且 -2 是整数，符合存在命题要求。",
+      "variants": [
+        "∃n∈Z，使 4n-5=7（真）",
+        "∃n∈Z，使 2n+5=8（假）"
+      ],
+      "id": "example_sxp-math-319495838cfe_02"
+    },
+    {
+      "question": "判断命题“∀x∈{1,2,3,4}，x^2-5x+6>0”的真假。",
+      "answer": "假命题。",
+      "steps": [
+        "全称命题要为真，集合 {1,2,3,4} 中每个数都要满足不等式。",
+        "取 x=2，代入得 2^2-5×2+6=4-10+6=0。",
+        "因为 0>0 不成立，所以 x=2 是反例。",
+        "找到一个属于论域的反例即可否定全称命题，故该命题为假。"
+      ],
+      "check": "x=2 确在 {1,2,3,4} 内，代入后左边为 0，不满足 >0，反例有效。",
+      "variants": [
+        "∀x∈{1,2,3}，x^2-4x+4>0（假）",
+        "∀x∈{0,1,2}，x^2+x+1>0（真）"
+      ],
+      "id": "example_sxp-math-319495838cfe_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据全称量词与存在量词、普通高中教科书·数学必修第一册·第一章 集合与常用逻辑用语·1.5 全称量词与存在量词",
+  "id": "sxp-math-319495838cfe",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:54:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.5",
+        "section_title": "1.5 全称量词与存在量词",
+        "pages": [
+          33,
+          43
+        ],
+        "score": 2.618,
+        "quote": "例 1 判断下列全称量词命题的真假:(1) 所有的素数 $ ^{①} $ 都是奇数;(2) $\\forall x \\in \\mathbf{R}, |x| + 1 \\geqslant 1$;(3) 对任意一个无理数 $x, x^{2}$ 也是无理数.（p.34）2. 判断下列存在量词命题的真假：(1) 存在一个四边形，它的两条对角线互相垂直；(2) 至少有一个整数 n，使得  $ n^{2}+n $  为奇数；(3)  $ \\exists x\\in\\{y\\mid y $  是无理数 $ \\} $ ， $ x^{2}…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.4",
+        "section_title": "1.4 充分条件与必要条件",
+        "pages": [
+          24,
+          32
+        ],
+        "score": 1.951,
+        "quote": "举反例是判断一个命题是假命题的重要方法.思考例 1 中命题（1）给出了“四边形是平行四边形”的一个充分条件，即“四边形的两组对角分别相等”。这样的充分条件唯一吗？如果不唯一，那么你能再给出几个不同的充分条件吗？我们说 $p$ 是 $q$ 的充分条件，是指由条件 $p$ 可以推出结论 $q$ ，但这并不意味着只能由这个条件 $p$ 才能推出结论 $q$ 。（p.25）将命题 “若 p，则 q” 中的条件 p 和结论 q 互换，就得到一个新的命题 “若 q，则 p”，称这个命题为原命题的逆命题.（p.27）(4) $p…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先锁论域：同一个式子在不同集合中真假可能不同。",
+    "能在题目情境中运用：全称命题为真要证明任意对象都满足；为假找一个反例即可。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断命题“∀x∈R，(x-2)^2+3≥3”的真假。",
+    "response_levels": {
+      "gap": "出现典型错误：看到全称命题里有一个数满足，就判定为真。（原因：全称要求论域内每个对象都满足，一个例子不能代表全体。）",
+      "partial": "能复述部分结论（如：先锁论域：同一个式子在不同集合中真假可能不同。），但步骤不完整或缺少依据与检查。",
+      "full": "真命题。；并能说明依据：任取 x∈R。；检查：取 x=2 时左边为 3，等号成立；取 x=0 时左边为 7≥3，与结论一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-319495838cfe_01",
+        "pattern": "看到全称命题里有一个数满足，就判定为真。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到全称命题里有一个数满足，就判定为真。",
+        "next_move": "证真要任取元素推理；证假只找一个反例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-319495838cfe_02",
+        "pattern": "存在命题找不到例子，就马上判定为假。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：存在命题找不到例子，就马上判定为假。",
+        "next_move": "先尝试构造；若构造失败，再用性质证明全不满足。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-319495838cfe_03",
+        "pattern": "忽略变量所属集合，直接在实数范围内判断整数命题。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：忽略变量所属集合，直接在实数范围内判断整数命题。",
+        "next_move": "开头圈出集合，如 R、Z、Q 或给定集合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.5",
+      "page": 33,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.5 全称量词与存在量词",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.618,
+      "review": "mapped"
+    }
+  ]
+}

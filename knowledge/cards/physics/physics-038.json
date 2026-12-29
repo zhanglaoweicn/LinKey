@@ -1,0 +1,230 @@
+{
+  "schema_version": 3,
+  "id": "physics-038",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "浮力",
+  "title": "阿基米德原理",
+  "definition": "浸在液体中的物体受到向上的浮力，浮力大小等于物体排开的液体所受的重力，即 F浮 = G排 = ρ液·g·V排（g 取 10 N/kg 时在题中注明）。",
+  "key_points": [
+    "浮力方向总是竖直向上，施力物体是液体",
+    "F浮 只由 ρ液 和 V排 决定，与物体自身的密度、形状、浸入深度（浸没后）无关",
+    "V排 是排开液体的体积：部分浸入时 V排 < V物，浸没时 V排 = V物",
+    "原理对气体同样适用"
+  ],
+  "prerequisites": [
+    "physics-037"
+  ],
+  "teaching_steps": [
+    {
+      "step": "从'排开'入手建立直觉",
+      "detail": "把装满水的盆再放一个球进去，溢出的水就是'被排开的水'。物体浸入越多，排开越多，托力越大。",
+      "visual": "forces",
+      "id": "step_physics-038_01"
+    },
+    {
+      "step": "给出原理与公式",
+      "detail": "F浮 = G排 = ρ液·g·V排。逐个符号认领：ρ液 是液体的密度（不是物体的），V排 是排开液体的体积（不总等于物体体积）。",
+      "visual": "formula",
+      "id": "step_physics-038_02"
+    },
+    {
+      "step": "区分 V排 与 V物",
+      "detail": "木块漂在水面上只排开浸入水下那部分体积；铁块完全浸没，V排 才等于 V物。画剖面图对比这两种情形。",
+      "visual": "geometry-2d",
+      "id": "step_physics-038_03"
+    },
+    {
+      "step": "套公式算一例",
+      "detail": "浸没在水中的物体 V物=200cm³，V排=200cm³=2×10⁻⁴m³，F浮=1.0×10³×10×2×10⁻⁴=2N。示范单位换算 cm³→m³。",
+      "visual": "formula",
+      "id": "step_physics-038_04"
+    },
+    {
+      "step": "与称重法互相印证",
+      "detail": "弹簧测力计先称物重 G，再浸入水中读数 F示，F浮=G-F示。算出的浮力与阿基米德公式结果一致，两条路互相验证。",
+      "visual": "flow",
+      "id": "step_physics-038_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 ρ液 代成物体的密度：算漂浮木块的浮力用 ρ木",
+      "why": "公式里 ρ 指排开的液体，不是浸在里面的物体",
+      "fix": "写公式时先在 ρ 旁边标'液'、在 V 旁标'排'，代入前检查脚标",
+      "id": "mistake_physics-038_01"
+    },
+    {
+      "wrong": "物体浸没一半就取 V排 = V物",
+      "why": "默认'浸入=浸没'，没有区分部分浸入与完全浸没",
+      "fix": "画图标出水面位置，V排 只数水面以下的那部分体积",
+      "id": "mistake_physics-038_02"
+    },
+    {
+      "wrong": "认为物体浸得越深浮力越大",
+      "why": "把'浸入过程 V排 变大'误解为'深度本身影响浮力'",
+      "fix": "浸没之后再往下移，V排 不变，浮力不变——可配合称重法读数不变来印证",
+      "id": "mistake_physics-038_03"
+    }
+  ],
+  "hints_ladder": [
+    "想想这个公式跟哪两个量有关：一个看液体，一个看'泡在水里'的体积",
+    "确定液体密度 ρ液 和排开体积 V排，注意单位统一成 m³",
+    "代入 F浮 = ρ液·g·V排，最后检查 cm³ 是否换成了 m³"
+  ],
+  "example_problems": [
+    {
+      "question": "一个体积为 200cm³ 的实心物体完全浸没在水中（ρ水=1.0×10³kg/m³，g=10N/kg），它受到的浮力是多少？",
+      "answer": "2 N",
+      "steps": [
+        "浸没 ⇒ V排 = V物 = 200cm³ = 2×10⁻⁴m³",
+        "代入阿基米德原理：F浮 = ρ液·g·V排 = 1.0×10³ × 10 × 2×10⁻⁴",
+        "计算：F浮 = 2 N"
+      ],
+      "check": "量纲核对：kg/m³ × N/kg × m³ = N",
+      "variants": [
+        "同一物体浸没在密度 0.8×10³kg/m³ 的酒精中，浮力多少？（1.6N）",
+        "体积 500cm³ 的物体一半浸入水中，浮力多少？（2.5N）"
+      ],
+      "id": "example_physics-038_01"
+    },
+    {
+      "question": "弹簧测力计挂一金属块，空气中读数 5.4N，金属块浸没水中时读数 3.4N。求浮力，并用阿基米德原理求金属块体积（ρ水=1.0×10³kg/m³，g=10N/kg）。",
+      "answer": "F浮 = 2 N，V排 = 2×10⁻⁴ m³",
+      "steps": [
+        "称重法：F浮 = G - F示 = 5.4 - 3.4 = 2 N",
+        "由阿基米德原理反推：V排 = F浮 ÷ (ρ液·g) = 2 ÷ (1.0×10³×10)",
+        "计算：V排 = 2×10⁻⁴ m³；浸没 ⇒ V物 = V排 = 200cm³"
+      ],
+      "check": "两条独立方法（称重法、公式法）结果一致",
+      "variants": [
+        "若浸没在盐水中读数为 3.2N，求盐水密度（1.1×10³kg/m³）"
+      ],
+      "id": "example_physics-038_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "formula",
+    "geometry-2d",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准'浮力'内容要求、人教版八年级下第十章目录",
+  "review": "seed",
+  "meta": {
+    "generated_by": "manual",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:4.3",
+      "page": 61,
+      "quote": "学到了什么1. 浮力的大小浸在液体中的物体受到向上的浮力，浮力的大小等于它排开的液体所受的重力。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.571
+    },
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:4.3",
+      "page": 61,
+      "quote": "这一原理也适用于气体。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.353
+    }
+  ],
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：浮力方向总是竖直向上，施力物体是液体",
+    "能在题目情境中运用：F浮 只由 ρ液 和 V排 决定，与物体自身的密度、形状、浸入深度（浸没后）无关",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个体积为 200cm³ 的实心物体完全浸没在水中（ρ水=1.0×10³kg/m³，g=10N/kg），它受到的浮力是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：把 ρ液 代成物体的密度：算漂浮木块的浮力用 ρ木（原因：公式里 ρ 指排开的液体，不是浸在里面的物体）",
+      "partial": "能复述部分结论（如：浮力方向总是竖直向上，施力物体是液体），但步骤不完整或缺少依据与检查。",
+      "full": "2 N；并能说明依据：浸没 ⇒ V排 = V物 = 200cm³ = 2×10⁻⁴m³；检查：量纲核对：kg/m³ × N/kg × m³ = N"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-038_01",
+        "pattern": "把 ρ液 代成物体的密度：算漂浮木块的浮力用 ρ木",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 ρ液 代成物体的密度：算漂浮木块的浮力用 ρ木",
+        "next_move": "写公式时先在 ρ 旁边标'液'、在 V 旁标'排'，代入前检查脚标",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-038_02",
+        "pattern": "物体浸没一半就取 V排 = V物",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：物体浸没一半就取 V排 = V物",
+        "next_move": "画图标出水面位置，V排 只数水面以下的那部分体积",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-038_03",
+        "pattern": "认为物体浸得越深浮力越大",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为物体浸得越深浮力越大",
+        "next_move": "浸没之后再往下移，V排 不变，浮力不变——可配合称重法读数不变来印证",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-037",
+      "strength": "hard",
+      "reason": "教研通过：称重法是原理的实验前置",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：称重法是原理的实验前置",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ev_physics-038_01",
+      "claim": "支撑 definition",
+      "source": "pep_physics_8b pep_physics_8b:4.3",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:4.3",
+      "page": 61,
+      "quote": "学到了什么1. 浮力的大小浸在液体中的物体受到向上的浮力，浮力的大小等于它排开的液体所受的重力。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

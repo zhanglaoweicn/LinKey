@@ -1,0 +1,253 @@
+{
+  "title": "三角形中位线及应用：抓中点、辨第三边、用一半",
+  "definition": "连接三角形两边中点的线段叫三角形的中位线；它平行于第三边，且长度等于第三边的一半。",
+  "key_points": [
+    "中位线两端必须是同一个三角形两边的中点。",
+    "定理含双结论：平行于第三边，长度等于第三边的一半。",
+    "看到中点先成对找，只有两边中点相连才是中位线。",
+    "证明时常用延长一倍的方法，再用全等转移长度和平行关系。",
+    "应用常分求长度、证平行、求周长和添辅助线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察猜想",
+      "detail": "在△ABC中取AB、AC的中点D、E，连接DE。让学生观察DE与BC的方向和长度，形成初步猜想。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-962e6b82b6bb_01"
+    },
+    {
+      "step": "识别条件",
+      "detail": "强调中位线只连接两边中点；端点若为顶点，或只有一个中点，都不能直接套用定理。",
+      "visual": "labeled",
+      "id": "step_sxp-math-962e6b82b6bb_02"
+    },
+    {
+      "step": "证明主线",
+      "detail": "延长DE到F使EF=DE，连CF。由AE=EC、DE=EF、对顶角相等，先证△ADE≌△CFE，得AD=CF且AD∥CF。",
+      "visual": "flow",
+      "id": "step_sxp-math-962e6b82b6bb_03"
+    },
+    {
+      "step": "完成推理",
+      "detail": "因AD=DB，再证△DBC≌△FCD，得BC=DF且BC∥DF；又DF=2DE，所以DE∥BC且DE=BC/2。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-962e6b82b6bb_04"
+    },
+    {
+      "step": "归纳公式",
+      "detail": "若D、E分别为AB、AC中点，则DE∥BC，DE=BC/2；三边中点两两相连所得小三角形周长是原周长的一半。",
+      "visual": "formula",
+      "id": "step_sxp-math-962e6b82b6bb_05"
+    },
+    {
+      "step": "应用流程",
+      "detail": "读题先圈中点，成对确认；再判第三边；最后写两条结论。求周长时先把中位线关系转化为边长。",
+      "visual": "flow",
+      "id": "step_sxp-math-962e6b82b6bb_06"
+    },
+    {
+      "step": "错例辨析",
+      "detail": "对中线、单个中点、端点不在边上的图形进行辨析，防止见中点就套公式。",
+      "visual": "table",
+      "id": "step_sxp-math-962e6b82b6bb_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把顶点到对边中点的线段叫中位线。",
+      "why": "这条线是中线，中位线的两个端点都必须是边中点。",
+      "fix": "先找两个中点，再确认它们在同一三角形的两条边上。",
+      "id": "mistake_sxp-math-962e6b82b6bb_01"
+    },
+    {
+      "wrong": "只看见一个中点，就直接写DE是BC的一半。",
+      "why": "缺少另一个中点或第三边对应不清，定理条件不成立。",
+      "fix": "补齐D、E分别为两边中点，并标出DE对应的第三边后再用。",
+      "id": "mistake_sxp-math-962e6b82b6bb_02"
+    },
+    {
+      "wrong": "把DE∥BC写成DE=BC，或把DE对应的第三边看错。",
+      "why": "平行与数量关系是两类结论，第三边由另外两边中点决定。",
+      "fix": "固定书写模板：端点在哪两边，剩下的边就是第三边。",
+      "id": "mistake_sxp-math-962e6b82b6bb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在图中圈出明确的中点，判断它们是否属于同一个三角形。",
+    "方法：把这两个中点连成线段，再看它没有连接的那条边是谁。",
+    "关键步：先定平行对象，再写长度的一半关系；证明时可用延长一倍构造全等。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，D、E分别是AB、AC的中点，BC=14 cm，求DE的长，并写出DE与BC的位置关系。",
+      "answer": "DE=7 cm，DE∥BC。",
+      "steps": [
+        "D、E分别是AB、AC的中点，所以DE是△ABC对应BC的中位线。",
+        "由三角形中位线定理，DE∥BC，且DE=BC÷2。",
+        "代入BC=14，得DE=14÷2=7（cm）。"
+      ],
+      "check": "把7 cm代回关系：7×2=14 cm，与BC相等；单位仍为cm，平行结论与第三边BC对应。",
+      "variants": [
+        "若BC=9 cm，求DE。（4.5 cm）",
+        "若DE=6 cm，求BC。（12 cm）"
+      ],
+      "id": "example_sxp-math-962e6b82b6bb_01"
+    },
+    {
+      "question": "在△ABC中，D、E分别是AB、AC的中点，AB=10，AC=12，DE=4，求四边形DBCE的周长。",
+      "answer": "四边形DBCE的周长为23。",
+      "steps": [
+        "D是AB中点，所以DB=AB÷2=10÷2=5；E是AC中点，所以CE=AC÷2=12÷2=6。",
+        "DE是△ABC的中位线，所以BC=2DE=2×4=8。",
+        "四边形DBCE的周长=DB+BC+CE+DE=5+8+6+4=23。"
+      ],
+      "check": "DB、CE分别是AB、AC的一半；由BC=2DE得DE=4与BC=8匹配；周长按四边相加为23，长度单位一致。",
+      "variants": [
+        "若AB=12、AC=14、DE=5，求四边形DBCE的周长。（28）",
+        "若AB=10、AC=12、BC=16，求四边形DBCE的周长。（35）"
+      ],
+      "id": "example_sxp-math-962e6b82b6bb_02"
+    },
+    {
+      "question": "在△ABC中，D、E、F分别是AB、AC、BC的中点。已知AB=14，AC=10，BC=8，求△DEF的周长，并写出DE与BC的位置关系。",
+      "answer": "△DEF的周长为16，DE∥BC。",
+      "steps": [
+        "DE连接AB、AC的中点，所以DE=BC÷2=8÷2=4，且DE∥BC。",
+        "DF连接AB、BC的中点，所以DF=AC÷2=10÷2=5。",
+        "EF连接AC、BC的中点，所以EF=AB÷2=14÷2=7。",
+        "△DEF的周长=DE+DF+EF=4+5+7=16。"
+      ],
+      "check": "原三角形周长为14+10+8=32，小三角形三边分别取三边的一半，周长16=32÷2；DE与BC对应平行。",
+      "variants": [
+        "若AB=12、AC=18、BC=10，求△DEF的周长。（20）",
+        "若DF=6，求AC。（12）"
+      ],
+      "id": "example_sxp-math-962e6b82b6bb_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled",
+    "table"
+  ],
+  "source": "自写讲义；依据<三角形中位线的性质与应用>、<义务教育教科书·数学八年级上册·第十一章 三角形、第十二章 全等三角形>",
+  "id": "sxp-math-962e6b82b6bb",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第五章 四边形 · 3 三角形的中位线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:45:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十一章 三角形",
+        "section_id": "pep_math_8a:1.1",
+        "section_title": "第十一章 三角形",
+        "pages": [
+          5,
+          36
+        ],
+        "score": 2.253,
+        "quote": "下列图形中有稳定性的是（ ）．（Ａ）正方形 （Ｂ）长方形（Ｃ）直角三角形 （Ｄ）平行四边形፫Ջᤁၸ６．一个等腰三角形的一边长为６ｃｍ，周长为２０ｃｍ，求其他两边的长．７．（１）已知等腰三角形的一边长等于５，一边长等于６，求它的周长；（２）已知等腰三角形的一边长等于４，一边长等于９，求它的周长．（p.15）边形内角和公式．三角形内角和定理是几何中一个很重要的结论，它可以由平行线的性质与平角的定义证明．由这一定理可以进一步得出直角三角形两个锐角的关系以及三角形外角的有关结论．三角形是最简单的多边形．在研究多边形时，我们…"
+      },
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十二章 全等三角形",
+        "section_id": "pep_math_8a:2.1",
+        "section_title": "第十二章 全等三角形",
+        "pages": [
+          37,
+          63
+        ],
+        "score": 1.886,
+        "quote": "的作用．我们将通过证明三角形全等来证明线段或角相等，利用全等三角形证明角的平分线的性质．通过本章学习，你对三角形的认识会更加深入，推理论证能力会进一步提高．（p.37）们把这种两组邻边分别相等的四边形叫做“筝形”．请你自己画一个筝形，用测量、折纸等方法猜想筝形的角、对 A C角线有什么性质，然后用全等三角形的知识证明你的猜想．B图２!\"#$%&'()* ３５（p.60）你能用全等三角形证明角的平分线的性质吗？５．你能举例说明证明一个几何命题的一般过程吗？!\"#$%&'()*４５（p.61）"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：中位线两端必须是同一个三角形两边的中点。",
+    "能在题目情境中运用：定理含双结论：平行于第三边，长度等于第三边的一半。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，D、E分别是AB、AC的中点，BC=14 cm，求DE的长，并写出DE与BC的位置关系。",
+    "response_levels": {
+      "gap": "出现典型错误：把顶点到对边中点的线段叫中位线。（原因：这条线是中线，中位线的两个端点都必须是边中点。）",
+      "partial": "能复述部分结论（如：中位线两端必须是同一个三角形两边的中点。），但步骤不完整或缺少依据与检查。",
+      "full": "DE=7 cm，DE∥BC。；并能说明依据：D、E分别是AB、AC的中点，所以DE是△ABC对应BC的中位线。；检查：把7 cm代回关系：7×2=14 cm，与BC相等；单位仍为cm，平行结论与第三边BC对应。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-962e6b82b6bb_01",
+        "pattern": "把顶点到对边中点的线段叫中位线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把顶点到对边中点的线段叫中位线。",
+        "next_move": "先找两个中点，再确认它们在同一三角形的两条边上。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-962e6b82b6bb_02",
+        "pattern": "只看见一个中点，就直接写DE是BC的一半。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看见一个中点，就直接写DE是BC的一半。",
+        "next_move": "补齐D、E分别为两边中点，并标出DE对应的第三边后再用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-962e6b82b6bb_03",
+        "pattern": "把DE∥BC写成DE=BC，或把DE对应的第三边看错。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把DE∥BC写成DE=BC，或把DE对应的第三边看错。",
+        "next_move": "固定书写模板：端点在哪两边，剩下的边就是第三边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十一章 三角形",
+      "section_title": "第十一章 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.253,
+      "review": "mapped"
+    }
+  ]
+}

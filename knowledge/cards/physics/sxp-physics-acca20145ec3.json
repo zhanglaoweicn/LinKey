@@ -1,0 +1,181 @@
+{
+  "title": "偶然误差、系统误差与相对误差：识别偏差、减小影响与规范比较",
+  "definition": "偶然误差是多次测量中随机起伏造成的偏差，系统误差是仪器或方法等固定原因造成的偏向，相对误差用绝对误差占参考值的百分比衡量测量好坏。",
+  "key_points": [
+    "偶然误差方向不定，多次测量取平均可减小。",
+    "系统误差常固定偏向，重复测量不能自动消除。",
+    "相对误差=绝对误差÷参考值×100%，便于比较。",
+    "先查零点、刻度、方法和环境，再分类处理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立误差意识",
+      "detail": "先说明测量值与参考值之间的差异叫误差，误差不等于做错；本卡只讨论实验读数中如何识别和处理偏差。",
+      "visual": "flow",
+      "id": "step_sxp-physics-acca20145ec3_01"
+    },
+    {
+      "step": "识别偶然误差",
+      "detail": "让学生按同一条件重复测量，观察数据在平均值附近忽大忽小时，归为偶然误差；用平均值减小影响。",
+      "visual": "table",
+      "id": "step_sxp-physics-acca20145ec3_02"
+    },
+    {
+      "step": "排查系统误差",
+      "detail": "若数据长期偏向一侧，回看仪器零点、刻度、实验方法和环境，归为系统误差；靠校正或修正处理。",
+      "visual": "flow",
+      "id": "step_sxp-physics-acca20145ec3_03"
+    },
+    {
+      "step": "形成判断流程",
+      "detail": "用流程图串起判断：看读数→查重复→找固定原因→选处理办法→写出结果，强调先分类再动手。",
+      "visual": "flow",
+      "id": "step_sxp-physics-acca20145ec3_04"
+    },
+    {
+      "step": "理解相对误差",
+      "detail": "比较两组测量好坏时，不只看差多少，还要看差占参考值多少；参考值优先取公认值或更可信平均值。",
+      "visual": "formula",
+      "id": "step_sxp-physics-acca20145ec3_05"
+    },
+    {
+      "step": "规范表达结果",
+      "detail": "报告格式写成：结果、误差类型、处理方式、相对误差；百分数保留位数与原始数据精度相称。",
+      "visual": "flow",
+      "id": "step_sxp-physics-acca20145ec3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把一次测得不准叫偶然误差，把算错也叫误差。",
+      "why": "误差是测量与参考值的差异，计算失误不属于误差。",
+      "fix": "先区分操作或计算错误，再看偏差是否随机。",
+      "id": "mistake_sxp-physics-acca20145ec3_01"
+    },
+    {
+      "wrong": "认为多次测量后系统误差会自己消失。",
+      "why": "固定偏差会随每次测量一起带入。",
+      "fix": "检查零点、方法和环境，校正仪器或作修正。",
+      "id": "mistake_sxp-physics-acca20145ec3_02"
+    },
+    {
+      "wrong": "比较两组测量只看绝对误差大小。",
+      "why": "参考量不同，绝对误差不能直接公平比较。",
+      "fix": "计算相对误差，用百分数比较测量好坏。",
+      "id": "mistake_sxp-physics-acca20145ec3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先判断偏差是随机上下起伏，还是由固定原因一直偏向一侧。",
+    "方法提示：重复测量的数据先统一单位再求平均；查系统误差时回到仪器、方法和环境。",
+    "关键步提示：比较测量优劣时先求差值，再确认分母取参考值，最后化成百分数。"
+  ],
+  "example_problems": [
+    {
+      "question": "用刻度尺测一本练习册宽度，参考值为18.50 cm，测量值为18.62 cm。求绝对误差和相对误差。",
+      "answer": "绝对误差为0.0012 m（0.12 cm），相对误差约为0.65%。",
+      "steps": [
+        "换算单位：18.50 cm=0.1850 m，18.62 cm=0.1862 m。",
+        "绝对误差=|0.1862 m-0.1850 m|=0.0012 m。",
+        "相对误差=0.0012 m÷0.1850 m×100%≈0.65%。"
+      ],
+      "check": "量纲核对：m÷m×100%得到百分数；0.0012 m=0.12 cm，与两读数差一致。",
+      "variants": [
+        "变式：参考值0.250 m，测量值0.248 m，求相对误差。（答案：0.8%）"
+      ],
+      "id": "example_sxp-physics-acca20145ec3_01"
+    },
+    {
+      "question": "同一金属块质量重复测量5次，读数为20.1 g、20.3 g、19.9 g、20.2 g、20.0 g。原始数据上下波动主要属于哪类误差？若发现天平未调零使每次读数都偏大0.4 g，修正后的平均质量是多少？",
+      "answer": "上下波动主要是偶然误差；未调零造成系统误差；修正后的平均质量为0.0197 kg。",
+      "steps": [
+        "换算并求平均：(0.0201+0.0203+0.0199+0.0202+0.0200)÷5=0.0201 kg。",
+        "五次读数围绕平均值上下起伏，主要是偶然误差。",
+        "零点未调导致每次同向偏大，是系统误差；0.4 g=0.0004 kg，修正值为0.0201 kg-0.0004 kg=0.0197 kg。"
+      ],
+      "check": "量纲核对：各读数已化为kg，平均值仍为kg；偏大则减去0.0004 kg，结果为19.7 g。",
+      "variants": [
+        "变式：若天平零点使每次读数偏小0.2 g，五次平均读数为0.0300 kg，修正后是多少？（答案：0.0302 kg）"
+      ],
+      "id": "example_sxp-physics-acca20145ec3_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据科学测量与实验结果处理、必修第一册 学生实验",
+  "id": "sxp-physics-acca20145ec3",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "学生实验",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:17:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：偶然误差方向不定，多次测量取平均可减小。",
+    "能在题目情境中运用：系统误差常固定偏向，重复测量不能自动消除。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用刻度尺测一本练习册宽度，参考值为18.50 cm，测量值为18.62 cm。求绝对误差和相对误差。",
+    "response_levels": {
+      "gap": "出现典型错误：把一次测得不准叫偶然误差，把算错也叫误差。（原因：误差是测量与参考值的差异，计算失误不属于误差。）",
+      "partial": "能复述部分结论（如：偶然误差方向不定，多次测量取平均可减小。），但步骤不完整或缺少依据与检查。",
+      "full": "绝对误差为0.0012 m（0.12 cm），相对误差约为0.65%。；并能说明依据：换算单位：18.50 cm=0.1850 m，18.62 cm=0.1862 m。；检查：量纲核对：m÷m×100%得到百分数；0.0012 m=0.12 cm，与两读数差一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-acca20145ec3_01",
+        "pattern": "把一次测得不准叫偶然误差，把算错也叫误差。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把一次测得不准叫偶然误差，把算错也叫误差。",
+        "next_move": "先区分操作或计算错误，再看偏差是否随机。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-acca20145ec3_02",
+        "pattern": "认为多次测量后系统误差会自己消失。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为多次测量后系统误差会自己消失。",
+        "next_move": "检查零点、方法和环境，校正仪器或作修正。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-acca20145ec3_03",
+        "pattern": "比较两组测量只看绝对误差大小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较两组测量只看绝对误差大小。",
+        "next_move": "计算相对误差，用百分数比较测量好坏。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

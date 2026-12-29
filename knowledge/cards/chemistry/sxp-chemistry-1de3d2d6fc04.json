@@ -1,0 +1,204 @@
+{
+  "title": "炔烃结构、分步加成与异构限制：三键定位—两步加成—价键排查",
+  "definition": "炔烃是含碳碳三键的链状不饱和烃，三键处呈局部直线形，并能按“三键变双键、双键变单键”分步加成，同时三键碳的价键数限制了支链写法。",
+  "key_points": [
+    "链状单炔烃通式为CₙH₂ₙ₋₂；判断炔烃必须看C≡C。",
+    "C≡C及两端相邻原子共线，键角为180°。",
+    "加成可分两步：先加1份试剂成烯，再加1份成饱和结构。",
+    "三键碳除三键外只能再连1个原子，不能挂两个支链。",
+    "数异构先定含三键主链，再调三键位置，最后放支链。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建模看三键",
+      "detail": "用球棍模型观察乙炔：H、C、C、H在同一直线上，C≡C可理解为1个σ键和2个π键；π键使加成反应更容易发生。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-1de3d2d6fc04_01"
+    },
+    {
+      "step": "由结构推通式",
+      "detail": "从碳四价出发推链状单炔通式CₙH₂ₙ₋₂；通式只提示不饱和程度，真正判据是结构中有C≡C。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-1de3d2d6fc04_02"
+    },
+    {
+      "step": "画两步加成流程",
+      "detail": "用流程图写溴加成：HC≡CH —Br₂→ CHBr=CHBr —Br₂→ CHBr₂-CHBr₂。每步消耗1 mol Br₂，完全加成共2 mol。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-1de3d2d6fc04_03"
+    },
+    {
+      "step": "配平并读系数",
+      "detail": "把两步方程式相加得总式HC≡CH + 2Br₂ → CHBr₂-CHBr₂；系数表示微粒数比，也表示同反应下的物质的量比。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-1de3d2d6fc04_04"
+    },
+    {
+      "step": "流程化数异构",
+      "detail": "以C₅H₈为例数异构：先排5碳主链得到1位、2位三键；再缩为4碳主链放一个甲基，得到3-甲基-1-丁炔。",
+      "visual": "tree",
+      "id": "step_sxp-chemistry-1de3d2d6fc04_05"
+    },
+    {
+      "step": "价键排查防错",
+      "detail": "圈出三键碳做价键排查：每个三键碳除三键外只余1条单键；若写成CH₃-C(CH₃)≡C-CH₃，左侧三键碳已超价，直接舍去。",
+      "visual": "labeled",
+      "id": "step_sxp-chemistry-1de3d2d6fc04_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把CH₃-C(CH₃)≡C-CH₃当作C₅H₈的炔烃异构体。",
+      "why": "中间的C≡C碳除三键外还连两个甲基，价键总数超过4。",
+      "fix": "先圈三键碳，每个三键碳最多再连1个原子；支链只能放到非三键碳。",
+      "id": "mistake_sxp-chemistry-1de3d2d6fc04_01"
+    },
+    {
+      "wrong": "认为1 mol乙炔完全加Br₂只需1 mol Br₂。",
+      "why": "三键变成饱和单键要经历两次加成，第一步成烯，第二步才成四溴烷。",
+      "fix": "按HC≡CH→CHBr=CHBr→CHBr₂-CHBr₂两步计数，完全加成的系数比为1∶2。",
+      "id": "mistake_sxp-chemistry-1de3d2d6fc04_02"
+    },
+    {
+      "wrong": "看到CₙH₂ₙ₋₂就断定一定是炔烃。",
+      "why": "通式只反映不饱和程度，不能替代官能团判断。",
+      "fix": "先找C≡C，再判断是否链状单炔；通式只作辅助筛选。",
+      "id": "mistake_sxp-chemistry-1de3d2d6fc04_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题眼是结构、加成计量还是异构体数，不要混在一起算。",
+    "方法：结构题先圈C≡C；加成题画两步箭头；异构题先定主链和三键位置。",
+    "关键步：把每个三键碳剩下的一条单键数清楚，再按系数比核对原子守恒。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：某链状烃只含一个C≡C，分子式为C₅H₈。请写出所有构造异构体，并说明CH₃-C(CH₃)≡C-CH₃为何不能计入。",
+      "answer": "共有3种：HC≡C-CH₂-CH₂-CH₃（1-戊炔）、CH₃-C≡C-CH₂-CH₃（2-戊炔）、HC≡C-CH(CH₃)-CH₃（3-甲基-1-丁炔）。CH₃-C(CH₃)≡C-CH₃不能计入：左侧三键碳同时连两个甲基和三键，超过碳四价。",
+      "steps": [
+        "由单炔通式CₙH₂ₙ₋₂核对n=5时氢原子数为8，确认题设范围。",
+        "先取5碳主链：含三键的最长链可为1-戊炔或2-戊炔。",
+        "再取4碳主链：甲基只能连在非三键碳上，得到3-甲基-1-丁炔。",
+        "排除CH₃-C(CH₃)≡C-CH₃：左侧三键碳连两个甲基又参与三键，价键超限。"
+      ],
+      "check": "逐个计数均为C₅H₈；三键碳除三键外各至多1条单键；1-戊炔与2-戊炔三键位置不同，第三种为支链异构，不与前两种重复。",
+      "variants": [
+        "若分子式改为C₄H₆，链状单炔烃有几种？（2种：1-丁炔、2-丁炔）",
+        "在C₅H₈炔烃计数中，CH₃-CH₂-C≡C-CH₃应归入哪一种？（2-戊炔，从靠近三键端编号）"
+      ],
+      "id": "example_sxp-chemistry-1de3d2d6fc04_01"
+    },
+    {
+      "question": "自编：0.5 mol HC≡CH与足量Br₂反应，写出分步产物、完全加成总方程式，并计算Br₂消耗量。",
+      "answer": "第一步：HC≡CH + Br₂ → CHBr=CHBr；第二步：CHBr=CHBr + Br₂ → CHBr₂-CHBr₂。完全加成时0.5 mol乙炔消耗1.0 mol Br₂；总方程式为HC≡CH + 2Br₂ → CHBr₂-CHBr₂。",
+      "steps": [
+        "三键加第1分子Br₂，三键变双键，得到CHBr=CHBr。",
+        "双键再加第2分子Br₂，双键变单键，得到CHBr₂-CHBr₂。",
+        "两步相加得n(Br₂):n(HC≡CH)=2:1。",
+        "n(Br₂)=0.5 mol×2=1.0 mol。"
+      ],
+      "check": "总式左右均有2个C、2个H、4个Br；化学计量数与物质的量单位mol对应，比例无倒置。",
+      "variants": [
+        "1 mol丙炔催化完全加氢需H₂多少？（2 mol）",
+        "0.2 mol乙炔只进行第一步加Br₂，消耗Br₂多少？（0.2 mol）"
+      ],
+      "id": "example_sxp-chemistry-1de3d2d6fc04_02"
+    },
+    {
+      "question": "自编：判断下列写法能否作为合法链状单炔烃：① CH₃-CH₂-C≡CH；② CH₃-C≡C-CH₂-CH₃；③ CH₃-C(CH₃)≡C-CH₃；④ HC≡C-CH(CH₃)-CH₃。能者给名称，不能者说明原因。",
+      "answer": "①为1-丁炔；②为2-戊炔；③不合法，左侧三键碳连两个甲基又参与三键，超过四价；④为3-甲基-1-丁炔。",
+      "steps": [
+        "先找C≡C，选含三键的最长碳链，并从靠近三键的一端编号。",
+        "检查每个三键碳剩余连接数：除三键外只能有1条单键。",
+        "③中左侧三键碳已有三键，还分别连CH₃和CH₃，价键超限。",
+        "对合法结构按主链碳数与三键位置命名。"
+      ],
+      "check": "①为C₄H₆，②和④为C₅H₈，均满足链状单炔通式；③违反碳四价，不能因写成类似化学式而计入。",
+      "variants": [
+        "CH₃-C≡C-CH₃的名称是什么？（2-丁炔）",
+        "CH₃-CH₂-C(CH₃)≡C-CH₃是否合法链状单炔烃？（不合法；该三键碳连乙基、甲基和三键，超四价）"
+      ],
+      "id": "example_sxp-chemistry-1de3d2d6fc04_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "molecule-3d",
+    "chem-eq",
+    "formula",
+    "tree"
+  ],
+  "source": "自写讲义；依据<脂肪烃中烃的结构与典型反应学习要求>、<选择性必修3《有机化学基础》专题3 石油化工的基础物质——烃·第一单元 脂肪烃的性质及应用>",
+  "id": "sxp-chemistry-1de3d2d6fc04",
+  "subject": "chemistry",
+  "grade": "选择性必修3有机化学基础",
+  "chapter": "专题3 石油化工的基础物质——烃 · 第一单元 脂肪烃的性质及应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 19:18:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：链状单炔烃通式为CₙH₂ₙ₋₂；判断炔烃必须看C≡C。",
+    "能在题目情境中运用：C≡C及两端相邻原子共线，键角为180°。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：某链状烃只含一个C≡C，分子式为C₅H₈。请写出所有构造异构体，并说明CH₃-C(CH₃)≡C-CH₃为何不能计入。",
+    "response_levels": {
+      "gap": "出现典型错误：把CH₃-C(CH₃)≡C-CH₃当作C₅H₈的炔烃异构体。（原因：中间的C≡C碳除三键外还连两个甲基，价键总数超过4。）",
+      "partial": "能复述部分结论（如：链状单炔烃通式为CₙH₂ₙ₋₂；判断炔烃必须看C≡C。），但步骤不完整或缺少依据与检查。",
+      "full": "共有3种：HC≡C-CH₂-CH₂-CH₃（1-戊炔）、CH₃-C≡C-CH₂-CH₃（2-戊炔）、HC≡C-CH(CH₃)-CH₃（3-甲基-1-丁炔）。CH₃-C(CH₃)≡C-CH₃不能计入：左侧三键碳同时连两个甲基和三键，超过碳四价。；并能说明依据：由单炔通式CₙH₂ₙ₋₂核对n=5时氢原子数为8，确认题设范围。；检查：逐个计数均为C₅H₈；三键碳除三键外各至多1条单键；1-戊炔与2-戊炔三键位置不同，第三种为支链异构，不与前两种重复。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-1de3d2d6fc04_01",
+        "pattern": "把CH₃-C(CH₃)≡C-CH₃当作C₅H₈的炔烃异构体。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把CH₃-C(CH₃)≡C-CH₃当作C₅H₈的炔烃异构体。",
+        "next_move": "先圈三键碳，每个三键碳最多再连1个原子；支链只能放到非三键碳。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-1de3d2d6fc04_02",
+        "pattern": "认为1 mol乙炔完全加Br₂只需1 mol Br₂。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为1 mol乙炔完全加Br₂只需1 mol Br₂。",
+        "next_move": "按HC≡CH→CHBr=CHBr→CHBr₂-CHBr₂两步计数，完全加成的系数比为1∶2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-1de3d2d6fc04_03",
+        "pattern": "看到CₙH₂ₙ₋₂就断定一定是炔烃。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到CₙH₂ₙ₋₂就断定一定是炔烃。",
+        "next_move": "先找C≡C，再判断是否链状单炔；通式只作辅助筛选。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

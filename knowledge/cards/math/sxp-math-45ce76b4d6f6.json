@@ -1,0 +1,179 @@
+{
+  "title": "公式法与判别式：先判根再求根",
+  "definition": "公式法是把一元二次方程先整理成 ax²+bx+c=0 后，用 Δ=b²-4ac 判断根的情况，再按 x=(-b±√Δ)/(2a) 求根的方法。",
+  "key_points": [
+    "先化为一般式 ax²+bx+c=0，并确认 a≠0。",
+    "判别式 Δ=b²-4ac 决定实根个数，不求根也能判断。",
+    "Δ>0 两根不等；Δ=0 两根相等；Δ<0 无实根。",
+    "求根公式为 x=(-b±√Δ)/(2a)，代入前先算 Δ。",
+    "最后化简根式、分母并代回原方程核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "整理方程",
+      "detail": "先让学生把题目整理成 ax²+bx+c=0：缺项补 0，括号先展开，含 x 的项移到左边；再标出 a、b、c，并确认 a≠0。",
+      "visual": "flow",
+      "id": "step_sxp-math-45ce76b4d6f6_01"
+    },
+    {
+      "step": "拆分公式",
+      "detail": "把公式分成两部分看：Δ=b²-4ac 只负责判根，x=(-b±√Δ)/(2a) 负责求根。代入时 a、b、c 都要带着符号。",
+      "visual": "formula",
+      "id": "step_sxp-math-45ce76b4d6f6_02"
+    },
+    {
+      "step": "判别根的情况",
+      "detail": "比较 Δ 与 0：Δ>0 对应两个不等实根，Δ=0 对应两个相等实根，Δ<0 对应没有实根。判别后再决定是否继续求根。",
+      "visual": "table",
+      "id": "step_sxp-math-45ce76b4d6f6_03"
+    },
+    {
+      "step": "代入求根公式",
+      "detail": "若 Δ≥0，先把 Δ 的数值化简；能提出平方因数就先提出，再代入公式，最后把 2a 作分母约分，避免根式和分数同时出错。",
+      "visual": "formula",
+      "id": "step_sxp-math-45ce76b4d6f6_04"
+    },
+    {
+      "step": "固化解题流程",
+      "detail": "固定解题顺序：整理方程→算 Δ→判根→代入公式→化简→代回原式核对。让学生按这个顺序口述一遍，形成稳定流程。",
+      "visual": "flow",
+      "id": "step_sxp-math-45ce76b4d6f6_05"
+    },
+    {
+      "step": "集中纠错",
+      "detail": "集中检查三个位置：一般式是否整理正确，-b 是否取了 b 的相反数，分母是否为 2a；尤其不要把 2a 写成 2 或 a。",
+      "visual": "table",
+      "id": "step_sxp-math-45ce76b4d6f6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 b=-5，就把公式里的 -b 算成 -5。",
+      "why": "公式分子是 b 的相反数；b 为负时，-b 应为正数。",
+      "fix": "先在草稿上写 a、b、c 的带符号值，再逐项代入公式。",
+      "id": "mistake_sxp-math-45ce76b4d6f6_01"
+    },
+    {
+      "wrong": "解 x(2x-3)=5 时，不展开移项，直接写 a=1，b=-3，c=-5。",
+      "why": "原方程不是一般式，左边未展开且右边不为 0，系数读错。",
+      "fix": "先展开得 2x²-3x=5，再移项得 2x²-3x-5=0，然后读系数。",
+      "id": "mistake_sxp-math-45ce76b4d6f6_02"
+    },
+    {
+      "wrong": "算出 Δ<0 后还继续写两个实数根。",
+      "why": "负数不能在实数范围内开平方，方程没有实数根。",
+      "fix": "判到 Δ<0 就停止求根，直接写没有实数根。",
+      "id": "mistake_sxp-math-45ce76b4d6f6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把方程整理到一边，写成 ax²+bx+c=0，别急着套公式。",
+    "方法：按一般式读出 a、b、c，先算 Δ=b²-4ac，用 Δ 判断根的情况。",
+    "关键步：代入 x=(-b±√Δ)/(2a) 时给 a、b、c 带符号，化根式后约分，并回到原方程核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知方程 2x²-5x+1=0，先判断根的情况，再用公式法求根。",
+      "answer": "Δ=17>0，有两个不等实根；x₁=(5+√17)/4，x₂=(5-√17)/4。",
+      "steps": [
+        "方程已是一般式，读出 a=2，b=-5，c=1。",
+        "计算 Δ=b²-4ac=(-5)²-4×2×1=25-8=17。",
+        "因为 Δ>0，所以有两个不等实根；代入公式得 x=(-b±√Δ)/(2a)=(5±√17)/4。",
+        "17 不含可提出的平方因数，分母 2a=4，根式与分数已化为最简。"
+      ],
+      "check": "代回验证：以 x=(5+√17)/4 为例，2x²-5x+1=(21+5√17-25-5√17+4)/4=0；另一根同理成立。分母 4≠0。",
+      "variants": "变式：判断方程 x²+4x+5=0 的根的情况。（没有实数根）",
+      "id": "example_sxp-math-45ce76b4d6f6_01"
+    },
+    {
+      "question": "解方程：x(2x-3)=5。",
+      "answer": "x=5/2 或 x=-1。",
+      "steps": [
+        "展开并移项：2x²-3x=5，所以 2x²-3x-5=0。",
+        "读出 a=2，b=-3，c=-5，计算 Δ=(-3)²-4×2×(-5)=9+40=49。",
+        "因为 Δ>0，有两个不等实根；代入公式得 x=(-b±√Δ)/(2a)=(3±7)/4。",
+        "分别计算：x=(3+7)/4=5/2，x=(3-7)/4=-1。"
+      ],
+      "check": "代回原方程：x=5/2 时，x(2x-3)=5/2×2=5；x=-1 时，(-1)×(-5)=5；均成立。",
+      "variants": "变式：解方程 x(3x+1)=2。（x=2/3 或 x=-1）",
+      "id": "example_sxp-math-45ce76b4d6f6_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据一元二次方程解法要求、八年级上册第21章目录",
+  "id": "sxp-math-45ce76b4d6f6",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第21章 一元二次方程 · 21.3 一元二次方程的判别式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:36:41",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化为一般式 ax²+bx+c=0，并确认 a≠0。",
+    "能在题目情境中运用：判别式 Δ=b²-4ac 决定实根个数，不求根也能判断。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知方程 2x²-5x+1=0，先判断根的情况，再用公式法求根。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 b=-5，就把公式里的 -b 算成 -5。（原因：公式分子是 b 的相反数；b 为负时，-b 应为正数。）",
+      "partial": "能复述部分结论（如：先化为一般式 ax²+bx+c=0，并确认 a≠0。），但步骤不完整或缺少依据与检查。",
+      "full": "Δ=17>0，有两个不等实根；x₁=(5+√17)/4，x₂=(5-√17)/4。；并能说明依据：方程已是一般式，读出 a=2，b=-5，c=1。；检查：代回验证：以 x=(5+√17)/4 为例，2x²-5x+1=(21+5√17-25-5√17+4)/4=0；另一根同理成立。分母 4≠0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-45ce76b4d6f6_01",
+        "pattern": "看到 b=-5，就把公式里的 -b 算成 -5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 b=-5，就把公式里的 -b 算成 -5。",
+        "next_move": "先在草稿上写 a、b、c 的带符号值，再逐项代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-45ce76b4d6f6_02",
+        "pattern": "解 x(2x-3)=5 时，不展开移项，直接写 a=1，b=-3，c=-5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 x(2x-3)=5 时，不展开移项，直接写 a=1，b=-3，c=-5。",
+        "next_move": "先展开得 2x²-3x=5，再移项得 2x²-3x-5=0，然后读系数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-45ce76b4d6f6_03",
+        "pattern": "算出 Δ<0 后还继续写两个实数根。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出 Δ<0 后还继续写两个实数根。",
+        "next_move": "判到 Δ<0 就停止求根，直接写没有实数根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

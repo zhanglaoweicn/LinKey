@@ -1,0 +1,238 @@
+{
+  "title": "电动机的能量转化与效率：用能量账本分清输入、发热与输出",
+  "definition": "电动机把输入的电能主要转化为机械能，同时线圈电阻不可忽略地产生内能，效率就是有用机械能与输入电能之比。",
+  "key_points": [
+    "输入电功W入=UIt，输入功率P入=UI。",
+    "线圈发热Q=I²Rt，热功率P热=I²R。",
+    "非纯电阻用能量守恒：W机=W入−Q，不能把UIt全写成I²Rt。",
+    "只计线圈发热时，η=W机/W入=1−Q/W入，实际电机中小于1。",
+    "先统一单位，再画能量账本，最后用有用量除以输入量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "从电风扇、玩具车等情境入手：通电后转轴转动，同时电机外壳会发热。追问电能去了哪里，引出输入、损耗、输出三类量。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-6b2c46eb36a1_01"
+    },
+    {
+      "step": 2,
+      "detail": "把电源、开关、电动机线圈连成回路，标出端电压U、电流I、线圈电阻R，强调R只描述发热部分。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-6b2c46eb36a1_02"
+    },
+    {
+      "step": 3,
+      "detail": "电流通过电动机时，电源对电动机做功。输入电功按W入=UIt计算，输入功率按P入=UI计算。",
+      "visual": "formula",
+      "id": "step_sxp-physics-6b2c46eb36a1_03"
+    },
+    {
+      "step": 4,
+      "detail": "线圈有电阻，电流通过时会发热。发热损耗按Q=I²Rt计算，对应热功率P热=I²R。",
+      "visual": "formula",
+      "id": "step_sxp-physics-6b2c46eb36a1_04"
+    },
+    {
+      "step": 5,
+      "detail": "画能量账本流程图：输入电能分成有用机械能和线圈发热内能，即W机=W入−Q，功率关系同理。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6b2c46eb36a1_05"
+    },
+    {
+      "step": 6,
+      "detail": "只考虑线圈发热时，η=P机/P入=(UI−I²R)/UI=1−IR/U；它说明减小发热占比能提高效率。",
+      "visual": "bars",
+      "id": "step_sxp-physics-6b2c46eb36a1_06"
+    },
+    {
+      "step": 7,
+      "detail": "易错辨析：电动机不是纯电阻，整体不能用I=U/R；但线圈电阻的发热仍可用I²Rt计算。",
+      "visual": "table",
+      "id": "step_sxp-physics-6b2c46eb36a1_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到电动机线圈电阻为R，就直接用电机的端电压算I=U/R。",
+      "why": "电动机转动时有机械能输出，端电压不只用于线圈电阻发热，整体不能当纯电阻处理。",
+      "fix": "先用能量账本：输入UIt，发热I²Rt，机械能为UIt−I²Rt。",
+      "id": "mistake_sxp-physics-6b2c46eb36a1_01"
+    },
+    {
+      "wrong": "把线圈发热Q当成有用输出，把效率写成η=I²Rt/UIt。",
+      "why": "发热是损耗，题目所求通常是有用机械能占总输入电能的比例。",
+      "fix": "明确有用量：机械功或机械功率作分子，输入电功或输入功率作分母。",
+      "id": "mistake_sxp-physics-6b2c46eb36a1_02"
+    },
+    {
+      "wrong": "把2.0min、500mA等数值不换算就直接代入公式。",
+      "why": "公式中的U、I、t、R使用国际单位时，结果才是J或W，混用会差出换算倍数。",
+      "fix": "先换成V、A、s、Ω，再代入W=UIt、Q=I²Rt和η=W有用/W输入。",
+      "id": "mistake_sxp-physics-6b2c46eb36a1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断这是非纯电阻用电器，找输入电能和发热损耗两条线。",
+    "方法：画能量账本：输入电功等于有用机械功加线圈内能，功率同理。",
+    "关键步：先统一单位，再分别算UIt和I²Rt；效率用有用量除以输入量。"
+  ],
+  "example_problems": [
+    {
+      "question": "一台小电动机两端电压为6.0V，电流为0.50A，线圈电阻为2.0Ω，连续工作2.0min。忽略其他损耗，求输入电能、线圈产生的热量、转化成的机械能和效率。",
+      "answer": "输入电能360J，线圈发热60J，机械能300J，效率约83%。",
+      "steps": [
+        "换算时间：t=2.0min=120s。",
+        "输入电能：W入=UIt=6.0×0.50×120=360J。",
+        "线圈发热：Q=I²Rt=(0.50)²×2.0×120=60J。",
+        "机械能：W机=W入−Q=360−60=300J。",
+        "效率：η=W机/W入=300/360≈83%。"
+      ],
+      "check": "单位核对：V·A·s=J，A²·Ω·s=J；能量核对：300J+60J=360J，效率小于1。",
+      "variants": [
+        "若电流改为0.40A，其他条件不变，2.0min内线圈发热多少？（Q=38.4J）"
+      ],
+      "id": "example_sxp-physics-6b2c46eb36a1_01"
+    },
+    {
+      "question": "一台电动机通过绳提升质量为2.0kg的物体，以0.30m/s匀速上升。电动机两端电压为12V，电流为1.0A，线圈电阻为6.0Ω，忽略其他损耗和绳质量，取g=10N/kg。求输出机械功率、输入功率、发热功率和效率。",
+      "answer": "输出机械功率6.0W，输入功率12W，发热功率6.0W，效率50%。",
+      "steps": [
+        "匀速提升时牵引力F=mg=2.0×10=20N。",
+        "输出机械功率P机=Fv=20×0.30=6.0W。",
+        "输入功率P入=UI=12×1.0=12W。",
+        "发热功率P热=I²R=(1.0)²×6.0=6.0W。",
+        "效率η=P机/P入=6.0/12=50%。"
+      ],
+      "check": "单位核对：N·m/s=W，V·A=W，A²·Ω=W；功率核对：6.0W+6.0W=12W。",
+      "variants": [
+        "若电压仍为12V、电流仍为1.0A、线圈电阻改为4.0Ω且忽略其他损耗，输出机械功率是多少？（P机=8.0W）"
+      ],
+      "id": "example_sxp-physics-6b2c46eb36a1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "bars",
+    "formula"
+  ],
+  "source": "自写讲义；依据电功率和焦耳定律、普通高中教科书物理必修第三册第十一章电路及其应用",
+  "id": "sxp-physics-6b2c46eb36a1",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十章 电路及其应用 · 第七节 电功、电功率及焦耳定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:31:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十章 静电场中的能量",
+        "section_id": "pep_physics_bx3:2.1",
+        "section_title": "第十章 静电场中的能量",
+        "pages": [
+          30,
+          56
+        ],
+        "score": 1.375,
+        "quote": "为能量的单位。1 eV等于一个电子经过1 V电 少？说明理由。正电荷从A 点移到C 点，跟从压加速后所增加的动能，那么，1 eV等于多少 B 点移到C 点，静电力所做的功是否相等？说焦耳？明理由。3. 如图10.2-4，回答以下问题。6 V（p.39）的电场强度增大，电源的能量不断储存在电容器中；放电的过程中，电容器把储存的能量通过电流做功转化为电路中其他形式的能量。拓展学习用传感器观察电容器的放电过程R 2 1电流传感器可以像电流表一样测量电流。不同 ᣒ䃎ツᱧ ⩢ ≮ Sэᙌக E的是，它的反应非常快，可以捕捉到…"
+      },
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 1.325,
+        "quote": "它的伏安特性曲线是一条过原点的直线，也就是电流I与电压U成正比（图11.2-4）。具有这种伏安特性的电学元件叫作线性元件。实验表明，除金属外，欧姆定律对电解质溶液也适用，但对气态导体（如日光灯管、霓虹灯管中的气体）和半导体元件（图11.2-5）并不适用。（p.65）4. 一只鸟站在一条通过500 A电流的铜质 不准确，这可能是什么原因？裸导线上。鸟两爪间的距离是4 cm，输电线的横截面积是120 mm 2。求鸟两爪之间的电压。5. 某同学想探究导电溶液的电阻随长度、横截面积的变化规律。他拿了一根细橡胶管，里（p.6…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：输入电功W入=UIt，输入功率P入=UI。",
+    "能在题目情境中运用：线圈发热Q=I²Rt，热功率P热=I²R。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一台小电动机两端电压为6.0V，电流为0.50A，线圈电阻为2.0Ω，连续工作2.0min。忽略其他损耗，求输入电能、线圈产生的热量、转化成的机械能和效率。",
+    "response_levels": {
+      "gap": "出现典型错误：看到电动机线圈电阻为R，就直接用电机的端电压算I=U/R。（原因：电动机转动时有机械能输出，端电压不只用于线圈电阻发热，整体不能当纯电阻处理。）",
+      "partial": "能复述部分结论（如：输入电功W入=UIt，输入功率P入=UI。），但步骤不完整或缺少依据与检查。",
+      "full": "输入电能360J，线圈发热60J，机械能300J，效率约83%。；并能说明依据：换算时间：t=2.0min=120s。；检查：单位核对：V·A·s=J，A²·Ω·s=J；能量核对：300J+60J=360J，效率小于1。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-6b2c46eb36a1_01",
+        "pattern": "看到电动机线圈电阻为R，就直接用电机的端电压算I=U/R。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到电动机线圈电阻为R，就直接用电机的端电压算I=U/R。",
+        "next_move": "先用能量账本：输入UIt，发热I²Rt，机械能为UIt−I²Rt。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6b2c46eb36a1_02",
+        "pattern": "把线圈发热Q当成有用输出，把效率写成η=I²Rt/UIt。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把线圈发热Q当成有用输出，把效率写成η=I²Rt/UIt。",
+        "next_move": "明确有用量：机械功或机械功率作分子，输入电功或输入功率作分母。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6b2c46eb36a1_03",
+        "pattern": "把2.0min、500mA等数值不换算就直接代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把2.0min、500mA等数值不换算就直接代入公式。",
+        "next_move": "先换成V、A、s、Ω，再代入W=UIt、Q=I²Rt和η=W有用/W输入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 30,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十章 静电场中的能量",
+      "section_title": "第十章 静电场中的能量",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.375,
+      "review": "mapped"
+    }
+  ]
+}

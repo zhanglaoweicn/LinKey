@@ -1,0 +1,220 @@
+{
+  "title": "光控开关的组装与阈值调节：分压取样—三极管开关—阈值校准",
+  "definition": "光控开关把光照强弱经光敏电阻变成基极电压变化，再由三极管控制LED亮灭，并用可调电阻设定动作光照。",
+  "key_points": [
+    "光敏电阻受光越强阻值越小，弱光时阻值增大。",
+    "暗亮型接法：可调电阻接电源正端，光敏电阻接公共端，中点送基极。",
+    "分压中点电压达到三极管导通条件时，集电极回路接通，LED点亮。",
+    "R2是LED限流电阻，接线前要核对电源、LED和三极管引脚。",
+    "阈值校准要在目标光照附近微调R1，并用遮挡与照射往返验证。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 认清电路角色",
+      "detail": "按电路图标出四件事：R1与RG组成分压取样，分压中点接三极管基极；R2与LED在集电极回路中限流和显示；三极管负责开关动作。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-1b982c9ad3f7_01"
+    },
+    {
+      "step": "2. 建立光照链",
+      "detail": "用光线示意照射光敏电阻：光越强，RG越小；遮挡后光变弱，RG变大。先把变化写成“光照→阻值”，再接到分压电压。",
+      "visual": "ray",
+      "id": "step_sxp-physics-1b982c9ad3f7_02"
+    },
+    {
+      "step": "3. 判断分压方向",
+      "detail": "暗亮型连接中，RG接公共端，中点在R1与RG之间；遮挡使RG增大，中点电压升高，三极管更容易进入导通区。",
+      "visual": "formula",
+      "id": "step_sxp-physics-1b982c9ad3f7_03"
+    },
+    {
+      "step": "4. 认识开关动作",
+      "detail": "基极电压未达到导通条件时，集电极电流很小，LED近似不亮；达到后集电极电流明显增大，LED发光。R2防止电流过大。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1b982c9ad3f7_04"
+    },
+    {
+      "step": "5. 标定阈值",
+      "detail": "把环境调到希望的临界光照，缓慢转动R1，使LED在“刚亮”附近；若提前亮就降低中点电压，若迟迟不亮就提高中点电压。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1b982c9ad3f7_05"
+    },
+    {
+      "step": "6. 验证与记录",
+      "detail": "移开遮挡和重新遮挡，记录LED由亮到暗、由暗到亮的两次临界光照；若两次差别明显，重新微调R1并检查接线。",
+      "visual": "table",
+      "id": "step_sxp-physics-1b982c9ad3f7_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把R1和RG互换后仍按原来方向判断路灯亮灭。",
+      "why": "互换会改变分压中点随光照升降的方向，亮灭逻辑可能反转。",
+      "fix": "做暗亮型时固定R1接正端、RG接公共端，再用遮挡验证。",
+      "id": "mistake_sxp-physics-1b982c9ad3f7_01"
+    },
+    {
+      "wrong": "以为LED直接接上电源就能亮，漏装R2或把LED极性接反。",
+      "why": "LED单向导电且电流过大易损坏，三极管开关只负责通断。",
+      "fix": "把LED与R2串联在集电极回路，核对极性和电源方向后通电。",
+      "id": "mistake_sxp-physics-1b982c9ad3f7_02"
+    },
+    {
+      "wrong": "调阈值时只在普通室内光下看灯亮不亮。",
+      "why": "阈值对应临界光照，环境光变化会让RG变化，判断不可靠。",
+      "fix": "在目标光照附近缓慢调R1，并从亮到暗、暗到亮各验一次。",
+      "id": "mistake_sxp-physics-1b982c9ad3f7_03"
+    }
+  ],
+  "hints_ladder": [
+    "先沿“光照变化—光敏电阻阻值—分压中点电压—三极管通断—LED亮灭”找因果链。",
+    "把R1和RG看成串联分压，先认清哪一只电阻接公共端，再判断中点电压怎样随遮挡变化。",
+    "在目标光照附近只做小幅调节，观察LED临界变化；不要急着给出R1增减，先确认中点电压的升降。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：暗亮型光控电路中，电源电压为6.0 V；可调电阻R1接电源正端，光敏电阻RG接公共端（电源负端），二者中点接三极管基极。按题设简化，忽略基极电流，且基极电压达到0.70 V即认为LED导通。目标光照下RG=20 kΩ，求R1调到多大时LED刚好点亮；若遮挡后RG变为60 kΩ且R1不变，判断LED状态并求基极电压。",
+      "answer": "临界时R1≈1.51×10^5 Ω；遮挡后UB≈1.70 V>0.70 V，LED点亮。",
+      "steps": [
+        "统一单位：6.0 V不变，0.70 V不变，RG=20 kΩ=2.0×10^4 Ω，60 kΩ=6.0×10^4 Ω。",
+        "暗亮型分压中UB=U·RG/(R1+RG)。临界时0.70=6.0×2.0×10^4/(R1+2.0×10^4)。",
+        "解得R1=2.0×10^4×(6.0/0.70−1)≈1.51×10^5 Ω。",
+        "保持R1≈1.51×10^5 Ω，遮挡后UB=6.0×6.0×10^4/(1.51×10^5+6.0×10^4)≈1.70 V。",
+        "1.70 V大于0.70 V，三极管进入导通区，LED点亮。"
+      ],
+      "check": "量纲核对：V×Ω/(Ω+Ω)=V；数值核对：两次UB都在0~6.0 V内，临界点代回为0.70 V，遮挡后UB更大。",
+      "variants": [
+        "变式：若RG=10 kΩ且R1仍取1.51×10^5 Ω，按同一阈值判断LED状态（灭）。",
+        "变式：若电源改为3.0 V、RG仍为20 kΩ，临界R1约为多少（6.57×10^4 Ω）。"
+      ],
+      "id": "example_sxp-physics-1b982c9ad3f7_01"
+    },
+    {
+      "question": "自编题：同一暗亮型电路改用5.0 V电源，阈值仍按0.70 V处理。目标光照下RG=30 kΩ，滑动变阻器可调范围为0~220 kΩ。当前R1=200 kΩ，LED是否点亮？若要在该光照下刚好点亮，R1应调到约多少？调大还是调小？",
+      "answer": "当前不亮；临界R1≈1.84×10^5 Ω，应把R1从200 kΩ调小。",
+      "steps": [
+        "统一单位：5.0 V、0.70 V不变，RG=30 kΩ=3.0×10^4 Ω，R1=200 kΩ=2.00×10^5 Ω。",
+        "当前中点电压UB=5.0×3.0×10^4/(2.00×10^5+3.0×10^4)≈0.652 V。",
+        "0.652 V小于0.70 V，未达到导通条件，LED不亮。",
+        "临界时0.70=5.0×3.0×10^4/(R1+3.0×10^4)，所以R1=3.0×10^4×(5.0/0.70−1)≈1.84×10^5 Ω。",
+        "1.84×10^5 Ω小于2.00×10^5 Ω，因此应把R1调小。"
+      ],
+      "check": "量纲核对：计算得到的UB为V，R1为Ω；范围核对：1.84×10^5 Ω小于220 kΩ，在可调范围内，且当前UB小于电源电压。",
+      "variants": [
+        "变式：若目标光照下R1=150 kΩ，按同一电路判断LED状态（亮）。",
+        "变式：若把R1与RG互换，强光使RG变小时，基极电压会怎样变（升高，亮灭逻辑与暗亮型相反）。"
+      ],
+      "id": "example_sxp-physics-1b982c9ad3f7_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "ray"
+  ],
+  "source": "自写讲义；依据<传感器及其应用>、<普通高中教科书物理选择性必修第二册第五章 传感器>",
+  "id": "sxp-physics-1b982c9ad3f7",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第五章  传感器",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:19:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第五章 传感器",
+        "section_id": "pep_physics_xb2:5.1",
+        "section_title": "第五章 传感器",
+        "pages": [
+          95,
+          122
+        ],
+        "score": 2.505,
+        "quote": "金属热电阻和热敏电阻都能够把温度这个热学量转换为电阻这个电学量。98 高中物理选择性必修第二册（p.103）三极管的一个重要特性是，从基极输入一个较小的电流，就会在集电极获得较大的电流。此外，三极管还具有完成断路和接通的开关作用。实验电路如图5.3-5所示。光控电路用发光二极管LED模仿路灯，RG为光敏电阻，R2为发光二极管的限流电阻。可调电阻R1与光敏电阻RG组成串联分压电路，把光敏电阻（p.110）因光照而发生的电阻变化，转换为电压的变化，加载到三 c cb b极管VT的基极b上（图5.3-5甲）。当基极电压达…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：光敏电阻受光越强阻值越小，弱光时阻值增大。",
+    "能在题目情境中运用：暗亮型接法：可调电阻接电源正端，光敏电阻接公共端，中点送基极。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：暗亮型光控电路中，电源电压为6.0 V；可调电阻R1接电源正端，光敏电阻RG接公共端（电源负端），二者中点接三极管基极。按题设简化，忽略基极电流，且基极电压达到0.70 V即认为LED导通。目标光照下RG=20 kΩ，求R1调到多大时LED刚好点亮；若遮挡后RG变为60 kΩ且R1不变，判断LED状态并求基极电压。",
+    "response_levels": {
+      "gap": "出现典型错误：把R1和RG互换后仍按原来方向判断路灯亮灭。（原因：互换会改变分压中点随光照升降的方向，亮灭逻辑可能反转。）",
+      "partial": "能复述部分结论（如：光敏电阻受光越强阻值越小，弱光时阻值增大。），但步骤不完整或缺少依据与检查。",
+      "full": "临界时R1≈1.51×10^5 Ω；遮挡后UB≈1.70 V>0.70 V，LED点亮。；并能说明依据：统一单位：6.0 V不变，0.70 V不变，RG=20 kΩ=2.0×10^4 Ω，60 kΩ=6.0×10^4 Ω。；检查：量纲核对：V×Ω/(Ω+Ω)=V；数值核对：两次UB都在0~6.0 V内，临界点代回为0.70 V，遮挡后UB更大。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-1b982c9ad3f7_01",
+        "pattern": "把R1和RG互换后仍按原来方向判断路灯亮灭。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把R1和RG互换后仍按原来方向判断路灯亮灭。",
+        "next_move": "做暗亮型时固定R1接正端、RG接公共端，再用遮挡验证。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1b982c9ad3f7_02",
+        "pattern": "以为LED直接接上电源就能亮，漏装R2或把LED极性接反。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：以为LED直接接上电源就能亮，漏装R2或把LED极性接反。",
+        "next_move": "把LED与R2串联在集电极回路，核对极性和电源方向后通电。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1b982c9ad3f7_03",
+        "pattern": "调阈值时只在普通室内光下看灯亮不亮。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：调阈值时只在普通室内光下看灯亮不亮。",
+        "next_move": "在目标光照附近缓慢调R1，并从亮到暗、暗到亮各验一次。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:5.1",
+      "page": 95,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第五章 传感器",
+      "section_title": "第五章 传感器",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.505,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "title": "电阻箱的使用与读数：按倍率求和、串联限流",
+  "definition": "电阻箱是把多个定值电阻按倍率组合，通过旋钮或插头改变接入阻值并能直接读出阻值的变阻器。",
+  "key_points": [
+    "旋钮式读数按各档示数×倍率逐档记录，再求和。",
+    "作限流元件时串联接入，闭合前先置较大阻值。",
+    "铭牌最大电阻和允许电流都要核对，不能超过允许电流。",
+    "阻值按档位跳变，读数方便，但调节不如滑动变阻器连续。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "滑动变阻器能连续改变电流，却常需由电表推知接入阻值；电阻箱适合要直接读出阻值的实验。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-eb903b0ed911_01"
+    },
+    {
+      "step": "认识结构",
+      "detail": "观察旋钮式或插孔式结构，认清×1000、×100、×10、×1等倍率档；每接入一档，就把相应电阻串入电路。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-eb903b0ed911_02"
+    },
+    {
+      "step": "读数流程",
+      "detail": "按“看档位—读示数—乘倍率—求总和”读数；记录时写成示数×倍率，避免把不同数量级混加。",
+      "visual": "flow",
+      "id": "step_sxp-physics-eb903b0ed911_03"
+    },
+    {
+      "step": "接入电路",
+      "detail": "画电路时把电阻箱串联在需要限流的支路上；闭合开关前先置较大阻值，再根据电流表逐渐调小。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-eb903b0ed911_04"
+    },
+    {
+      "step": "调节与保护",
+      "detail": "换档会瞬间改变电阻，最好先断开开关再调；同时看铭牌允许电流，电流超过额定值可能损坏电阻箱。",
+      "visual": "flow",
+      "id": "step_sxp-physics-eb903b0ed911_05"
+    },
+    {
+      "step": "对比辨析",
+      "detail": "比较二者：电阻箱读数清楚、适合定量设置；滑动变阻器调节连续、适合保护电路和连续改变电流。",
+      "visual": "table",
+      "id": "step_sxp-physics-eb903b0ed911_06"
+    },
+    {
+      "step": "方法小结",
+      "detail": "口算训练先写总式R箱=R1+R2+…，再代数计算；最后用电流表或欧姆定律反查是否合理。",
+      "visual": "formula",
+      "id": "step_sxp-physics-eb903b0ed911_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把各旋钮数字直接相加，不看倍率。",
+      "why": "档位代表不同数量级，直接相加会漏乘100、10等。",
+      "fix": "先写“示数×倍率”，再求各档之和。",
+      "id": "mistake_sxp-physics-eb903b0ed911_01"
+    },
+    {
+      "wrong": "把电阻箱并联到小灯泡两端来调节灯泡电流。",
+      "why": "电阻箱作变阻器限流时应串联，并联不能按预期改变支路电流。",
+      "fix": "按电路图把电阻箱串联在需要限流的支路中。",
+      "id": "mistake_sxp-physics-eb903b0ed911_02"
+    },
+    {
+      "wrong": "闭合开关前把电阻箱调到0 Ω。",
+      "why": "初始阻值过小可能使电流过大，超过允许电流。",
+      "fix": "闭合前先置较大阻值，再逐步减小并观察电表。",
+      "id": "mistake_sxp-physics-eb903b0ed911_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断电阻箱在电路中是提供已知阻值，还是串联限流。",
+    "方法：逐档记录示数与倍率，用示数×倍率得到各档电阻，再相加。",
+    "关键步：闭合前先调到较大阻值，调节时盯住电流表，并核对是否超过允许电流。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个旋钮式电阻箱的倍率档依次为×1000、×100、×10、×1，指针依次指向0、3、5、7。求它接入电路的阻值。",
+      "answer": "357 Ω",
+      "steps": [
+        "×1000档：0×1000 Ω=0 Ω。",
+        "×100档：3×100 Ω=300 Ω。",
+        "×10档：5×10 Ω=50 Ω。",
+        "×1档：7×1 Ω=7 Ω。",
+        "R箱=0 Ω+300 Ω+50 Ω+7 Ω=357 Ω。"
+      ],
+      "check": "各档单位均为Ω，相加后仍是Ω；357 Ω落在0～9999 Ω范围内，数量级合理。",
+      "variants": [
+        "若四档指针依次为2、0、8、6，求接入阻值。（2086 Ω）"
+      ],
+      "id": "example_sxp-physics-eb903b0ed911_01"
+    },
+    {
+      "question": "电源电压为9 V，定值电阻30 Ω与电阻箱串联。电流表量程为0～0.6 A，电阻箱允许通过的最大电流为0.5 A。若想把电流调为0.2 A，电阻箱应调为多少Ω？",
+      "answer": "15 Ω",
+      "steps": [
+        "目标电流I=0.2 A，串联总电阻R总=U/I=9 V÷0.2 A=45 Ω。",
+        "电阻箱阻值R箱=R总−R定=45 Ω−30 Ω=15 Ω。"
+      ],
+      "check": "30 Ω+15 Ω=45 Ω，9 V÷45 Ω=0.2 A；0.2 A小于0.5 A和0.6 A，未超安全限制。",
+      "variants": [
+        "若定值电阻改为20 Ω，仍用9 V电源，想把电流调为0.3 A，电阻箱应调为多少Ω？（10 Ω）"
+      ],
+      "id": "example_sxp-physics-eb903b0ed911_02"
+    },
+    {
+      "question": "某电阻箱铭牌标有“0～999 Ω，0.5 A”，旋钮×100、×10、×1分别指向4、7、0。把它与20 Ω定值电阻串联接到8 V电源上，能否安全工作？",
+      "answer": "能安全工作；接入阻值为470 Ω，电流约为0.016 A。",
+      "steps": [
+        "读数：4×100 Ω+7×10 Ω+0×1 Ω=470 Ω，在0～999 Ω范围内。",
+        "串联总电阻R总=470 Ω+20 Ω=490 Ω。",
+        "I=U/R总=8 V÷490 Ω≈0.016 A。"
+      ],
+      "check": "电流单位为A，0.016 A小于0.5 A；470 Ω也在最大阻值范围内，所以判断安全。",
+      "variants": [
+        "若三档均指向9，其他条件不变，能否安全工作？（能；999 Ω在范围内，电流约0.0079 A小于0.5 A）"
+      ],
+      "id": "example_sxp-physics-eb903b0ed911_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据电阻与变阻器及欧姆定律的应用、义务教育教科书·物理九年级全一册·第十六章 电压 电阻·第4节 变阻器与第十七章 欧姆定律·第3节 电阻的测量",
+  "id": "sxp-physics-eb903b0ed911",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十二章 欧姆定律 · 第三节 变阻器",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:50:03",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.3",
+        "section_title": "第3节 电阻的测量",
+        "pages": [
+          87,
+          93
+        ],
+        "score": 1.78,
+        "quote": "源两端电压为6 V。开关S闭合后，求：（1）当滑动变阻器R接入电路的电阻R2为50 Ω时，通过电 S图17.4-1阻R1的电流I ；（2）当滑动变阻器接入电路的电阻R3为20 Ω时，通过电阻R1的电流I′。解 （1）如图17.4-1所示，根据串联电路电流（p.90）R1 + R2 10 Ω + 50 Ω（2）同（1）的分析一样，可求得R3、R1串联时，电路中的电流U 6 V I ′= = = 0.2 AR1 + R3 10 Ω + 20 Ω由上面的例题可以看出，串联电路中通过某个电阻的电流或串联电路的电流，等于电源…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十六章 电压 电阻",
+        "section_id": "pep_physics_9:4.4",
+        "section_title": "第4节 变阻器",
+        "pages": [
+          75,
+          80
+        ],
+        "score": 1.653,
+        "quote": "变化，如5 Ω、10 Ω、15 Ω等。闭合开关，调节变阻器的滑片，保持每次接入的定值电阻两端的电压不变。变阻器的应用变阻器通常标有最大电阻和允许通过的最大电流，使用时要根据需要进行选择，不能使通过的电流超过最大值，否则会烧坏变阻器。通常在使用前（p.77）目的要求？为什么？按这个图进行操作时，实验现象是怎样的？3. 图16.4-9是滑动变阻器的结构和连入电路的示意图。当滑片P向右滑动时，连入电路的电阻变小的是哪个？图16.4-8P P P PA B C D图16.4-94. 图16.4-10是一种测定油箱内油量的装…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：旋钮式读数按各档示数×倍率逐档记录，再求和。",
+    "能在题目情境中运用：作限流元件时串联接入，闭合前先置较大阻值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个旋钮式电阻箱的倍率档依次为×1000、×100、×10、×1，指针依次指向0、3、5、7。求它接入电路的阻值。",
+    "response_levels": {
+      "gap": "出现典型错误：把各旋钮数字直接相加，不看倍率。（原因：档位代表不同数量级，直接相加会漏乘100、10等。）",
+      "partial": "能复述部分结论（如：旋钮式读数按各档示数×倍率逐档记录，再求和。），但步骤不完整或缺少依据与检查。",
+      "full": "357 Ω；并能说明依据：×1000档：0×1000 Ω=0 Ω。；检查：各档单位均为Ω，相加后仍是Ω；357 Ω落在0～9999 Ω范围内，数量级合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-eb903b0ed911_01",
+        "pattern": "把各旋钮数字直接相加，不看倍率。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把各旋钮数字直接相加，不看倍率。",
+        "next_move": "先写“示数×倍率”，再求各档之和。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-eb903b0ed911_02",
+        "pattern": "把电阻箱并联到小灯泡两端来调节灯泡电流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电阻箱并联到小灯泡两端来调节灯泡电流。",
+        "next_move": "按电路图把电阻箱串联在需要限流的支路中。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-eb903b0ed911_03",
+        "pattern": "闭合开关前把电阻箱调到0 Ω。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：闭合开关前把电阻箱调到0 Ω。",
+        "next_move": "闭合前先置较大阻值，再逐步减小并观察电表。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:5.3",
+      "page": 87,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第十七章 欧姆定律",
+      "section_title": "第3节 电阻的测量",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.78,
+      "review": "mapped"
+    }
+  ]
+}

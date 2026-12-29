@@ -1,0 +1,194 @@
+{
+  "title": "矩形和矩形的性质：从边角关系到对角线计算",
+  "definition": "矩形可看成一个内角为直角的平行四边形，所以它同时具备平行四边形的边和对角线关系，又具有四角都是直角、两条对角线相等的特点。",
+  "key_points": [
+    "定义：有一个角是直角的平行四边形叫矩形，识别时先抓平行四边形背景。",
+    "角：四个角都等于90°，邻边互相垂直，可利用直角拆分图形。",
+    "边：两组对边分别平行且相等，周长等于2×长与宽的和。",
+    "对角线：两条对角线互相平分且相等，交点到四个顶点距离相等。",
+    "对称：两条对称轴分别经过两组对边的中点，不把普通矩形的对角线当对称轴。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察抽象",
+      "detail": "从门框、课桌面等边框抽象出四边形，观察它们都是平行四边形且带直角；用箭头理清“平行四边形—加一个直角—矩形”的生出关系。",
+      "visual": "flow",
+      "id": "step_sxp-math-b6e5c886d80c_01"
+    },
+    {
+      "step": "明确边角性质",
+      "detail": "画矩形ABCD，标出∠A=90°。先由平行四边形的邻角互补、对角相等推出四角都是直角，再写出两组对边分别平行且相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b6e5c886d80c_02"
+    },
+    {
+      "step": "探究对角线",
+      "detail": "连接AC、BD交于O。由平行四边形的对角线互相平分得OA=OC、OB=OD；再比较△ABC与△BAD，可得AC=BD，进而OA=OB=OC=OD。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b6e5c886d80c_03"
+    },
+    {
+      "step": "建立计算模型",
+      "detail": "把长、宽记作a、b。周长用2(a+b)；任取一条对角线，它与两邻边围成直角三角形，因此d²=a²+b²，计算时先选对直角边。",
+      "visual": "formula",
+      "id": "step_sxp-math-b6e5c886d80c_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按“读已知—标直角—找对边或对角线—列式—检查”的流程走。若题目给角度，优先用四角直角；若给线段，优先考虑对边相等或对角线等长。",
+      "visual": "flow",
+      "id": "step_sxp-math-b6e5c886d80c_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到矩形就写对角线互相垂直。",
+      "why": "互相垂直是菱形的典型性质，矩形保证的是对角线相等且互相平分；一般矩形沿对角线折也不重合。",
+      "fix": "把性质分栏记：边平行且相等、角全为直角、对角线相等且平分。",
+      "id": "mistake_sxp-math-b6e5c886d80c_01"
+    },
+    {
+      "wrong": "把普通矩形的对角线画成对称轴。",
+      "why": "只有正方形这类特殊矩形的对角线才可能成为对称轴，一般矩形沿对角线折叠两侧不重合。",
+      "fix": "画两组对边中点连线作对称轴，再用折叠是否完全重合来判断。",
+      "id": "mistake_sxp-math-b6e5c886d80c_02"
+    },
+    {
+      "wrong": "长为a、宽为b时，把对角线写成a+b或认为d²=a²-b²。",
+      "why": "对角线不是沿边相加，而是直角三角形的斜边。",
+      "fix": "先画一条对角线，标出它和长、宽围成的直角三角形，再写d²=a²+b²。",
+      "id": "mistake_sxp-math-b6e5c886d80c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把矩形中的已知线段或角放到同一个直角三角形、同一组内角或同一条对角线上。",
+    "方法：利用对边相等、四角为直角；若出现对角线，先用互相平分和相等建立线段关系。",
+    "关键步：设未知数后列周长、勾股或等长关系，解出后再代回原图检查长度是否为正。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：矩形ABCD中，AB=8，BC=6，求它的周长和对角线AC的长。",
+      "answer": "周长为28，AC=10。",
+      "steps": [
+        "矩形对边相等，所以周长P=2(AB+BC)=2(8+6)=28。",
+        "∠ABC=90°，AC是Rt△ABC的斜边，故AC²=AB²+BC²=8²+6²=100。",
+        "AC=10，取正值，因为线段长度不能为负。"
+      ],
+      "check": "8²+6²=100=10²，且10大于8和6；周长结果仍是长度单位。",
+      "variants": [
+        "若矩形长为9、宽为12，则周长为（42），对角线为（15）。",
+        "若矩形长为7、宽为24，则对角线为（25）。"
+      ],
+      "id": "example_sxp-math-b6e5c886d80c_01"
+    },
+    {
+      "question": "自编题：矩形ABCD的对角线AC、BD交于点O，已知AC=13，AB=5，求AO和BC。",
+      "answer": "AO=6.5，BC=12。",
+      "steps": [
+        "矩形对角线互相平分，所以AO=AC÷2=13÷2=6.5。",
+        "在Rt△ABC中，AC²=AB²+BC²，代入得13²=5²+BC²。",
+        "移项得BC²=13²-5²=169-25=144。",
+        "开方得BC=12，取正值。"
+      ],
+      "check": "AO+OC=6.5+6.5=13，与AC一致；5²+12²=13²，长度均为正。",
+      "variants": [
+        "矩形对角线交于O，若AO=5、AB=6，求AC和BC（AC=10，BC=8）。",
+        "矩形对角线交于O，若AC=13、BC=12，求AO和AB（AO=6.5，AB=5）。"
+      ],
+      "id": "example_sxp-math-b6e5c886d80c_02"
+    },
+    {
+      "question": "自编题：矩形ABCD中，∠BAC=35°，求∠CAD的度数。",
+      "answer": "55°。",
+      "steps": [
+        "矩形四角都是直角，所以∠DAB=90°。",
+        "对角线AC在∠DAB内部，把它分成∠BAC与∠CAD两部分。",
+        "∠CAD=∠DAB-∠BAC=90°-35°=55°。"
+      ],
+      "check": "35°+55°=90°，正好组成矩形的一个内角，角度关系吻合。",
+      "variants": [
+        "若∠BAC=28°，则∠CAD为（62°）。",
+        "若∠CAD=40°，则∠BAC为（50°）。"
+      ],
+      "id": "example_sxp-math-b6e5c886d80c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据图形的性质、九年级上册第一章特殊平行四边形目录",
+  "id": "sxp-math-b6e5c886d80c",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第一章 特殊平行四边形 · 3 矩形的性质与判定",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:26:12",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：定义：有一个角是直角的平行四边形叫矩形，识别时先抓平行四边形背景。",
+    "能在题目情境中运用：角：四个角都等于90°，邻边互相垂直，可利用直角拆分图形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：矩形ABCD中，AB=8，BC=6，求它的周长和对角线AC的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到矩形就写对角线互相垂直。（原因：互相垂直是菱形的典型性质，矩形保证的是对角线相等且互相平分；一般矩形沿对角线折也不重合。）",
+      "partial": "能复述部分结论（如：定义：有一个角是直角的平行四边形叫矩形，识别时先抓平行四边形背景。），但步骤不完整或缺少依据与检查。",
+      "full": "周长为28，AC=10。；并能说明依据：矩形对边相等，所以周长P=2(AB+BC)=2(8+6)=28。；检查：8²+6²=100=10²，且10大于8和6；周长结果仍是长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b6e5c886d80c_01",
+        "pattern": "看到矩形就写对角线互相垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到矩形就写对角线互相垂直。",
+        "next_move": "把性质分栏记：边平行且相等、角全为直角、对角线相等且平分。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b6e5c886d80c_02",
+        "pattern": "把普通矩形的对角线画成对称轴。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把普通矩形的对角线画成对称轴。",
+        "next_move": "画两组对边中点连线作对称轴，再用折叠是否完全重合来判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b6e5c886d80c_03",
+        "pattern": "长为a、宽为b时，把对角线写成a+b或认为d²=a²-b²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：长为a、宽为b时，把对角线写成a+b或认为d²=a²-b²。",
+        "next_move": "先画一条对角线，标出它和长、宽围成的直角三角形，再写d²=a²+b²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

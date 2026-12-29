@@ -1,0 +1,200 @@
+{
+  "title": "等比数列的指数趋势：看公比、定方向、判快慢",
+  "definition": "等比数列的项由首项乘公比的指数幂得到，因此随项数增加呈现由公比决定的倍增、衰减或正负交替变化。",
+  "key_points": [
+    "通项 a_n=a_1q^{n-1}，指数是 n-1，公比决定整体走势。",
+    "a_1>0、q>1 时递增且越来越快；0<q<1 时递减并逼近0。",
+    "q<0 时符号交替，绝对值按 |q| 的幂放大或缩小。",
+    "q=1 为常数列；q=-1 时非零项在两值间交替。",
+    "判断趋势先看 q 与 1、0 的关系，再看 a_1 的正负。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 抓住通项结构",
+      "detail": "把等比数列写成 a_n=a_1q^{n-1}。首项对应指数0，公比每乘一次，项数就向后推一项。",
+      "visual": "formula",
+      "id": "step_sxp-math-f3918624947e_01"
+    },
+    {
+      "step": "2. 明确三要素作用",
+      "detail": "看结构：首项定起点，公比定每一步的倍率，指数 n-1 定乘了几次，可用流程图记下“起点→乘 q→得下一项”。",
+      "visual": "flow",
+      "id": "step_sxp-math-f3918624947e_02"
+    },
+    {
+      "step": "3. 先看正公比",
+      "detail": "a_1>0 时，q>1 表示越乘越大；0<q<1 表示越乘越小；q=1 表示各项相同。",
+      "visual": "plot",
+      "id": "step_sxp-math-f3918624947e_03"
+    },
+    {
+      "step": "4. 再看负公比",
+      "detail": "q<0 会让相邻项异号；把绝对值写成 |a_n|=|a_1||q|^{n-1}，趋势就更清楚。",
+      "visual": "number-line",
+      "id": "step_sxp-math-f3918624947e_04"
+    },
+    {
+      "step": "5. 补看首项正负",
+      "detail": "若 a_1<0，方向要反过来：乘 q>1 时项变得更小，乘 0<q<1 时项从负数一侧靠近0。",
+      "visual": "number-line",
+      "id": "step_sxp-math-f3918624947e_05"
+    },
+    {
+      "step": "6. 形成判断流程",
+      "detail": "用 a_{n+1}=q a_n 检查相邻比值固定；再用 a_n=a_1q^{n-1} 求具体项，避免只凭前两三项猜趋势。",
+      "visual": "formula",
+      "id": "step_sxp-math-f3918624947e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 q>1 就断定数列递增，不考虑 a_1<0。",
+      "why": "当 a_1<0 且 q>0 时，乘以大于1的正数，项反而越来越小。",
+      "fix": "先判 a_1 符号，再用 a_{n+1}-a_n=a_n(q-1) 或通项判断。",
+      "id": "mistake_sxp-math-f3918624947e_01"
+    },
+    {
+      "wrong": "q<0 时直接说数列递减。",
+      "why": "负公比使符号交替，大小关系会在正负之间来回变化，不能只用一个单调词概括。",
+      "fix": "分成符号与绝对值：符号交替，绝对值按 |q| 的幂变化。",
+      "id": "mistake_sxp-math-f3918624947e_02"
+    },
+    {
+      "wrong": "把通项写成 a_n=a_1q^n。",
+      "why": "首项 n=1 时指数应为0，写成 q^n 会把每一项多乘一次 q。",
+      "fix": "代入 n=1 验算，固定为 a_n=a_1q^{n-1}。",
+      "id": "mistake_sxp-math-f3918624947e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把“相邻项之比固定”转成通项，关注公比 q 对每一步的影响。",
+    "方法：按 q>1、0<q<1、q<0、q=1 分组，再结合首项正负判断方向。",
+    "关键步：比较 a_{n+1} 与 a_n 时，可用 a_{n+1}-a_n=a_n(q-1)，先确认 a_n 的符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知等比数列 {a_n} 中 a_1=3，q=2。求 a_5，并说明从第1项到第5项的增长特点。",
+      "answer": "a_5=48；各项为正且逐项倍增，增长越来越快。",
+      "steps": [
+        "由通项 a_n=a_1q^{n-1}，得 a_n=3·2^{n-1}。",
+        "代入 n=5：a_5=3·2^{5-1}=3·2^4=48。",
+        "因为 q=2>1 且 a_1>0，所以每项都是前一项的2倍，增量为前一项的1倍，增长越来越快。"
+      ],
+      "check": "列出前5项：3，6，12，24，48；相邻比值均为2，且 a_5=48。",
+      "variants": [
+        "若 a_1=5，q=2，则 a_4=40。（答案：40）",
+        "若 a_1=3，q=3，则 a_4=81。（答案：81）"
+      ],
+      "id": "example_sxp-math-f3918624947e_01"
+    },
+    {
+      "question": "已知等比数列 {b_n} 中 b_1=64，q=1/2。求 b_6，并说明项的变化趋势。",
+      "answer": "b_6=2；各项为正且逐项减半，越来越接近0。",
+      "steps": [
+        "由通项 b_n=b_1q^{n-1}，得 b_n=64·(1/2)^{n-1}。",
+        "代入 n=6：b_6=64·(1/2)^5=64/32=2。",
+        "因为 0<q<1 且 b_1>0，所以后一项是前一项的一半，项保持正数并不断变小。"
+      ],
+      "check": "前6项为64，32，16，8，4，2；相邻比值均为1/2，且 b_6=2。",
+      "variants": [
+        "若 b_1=81，q=1/3，则 b_5=1。（答案：1）",
+        "若 b_1=10，q=0.8，则 b_3=6.4。（答案：6.4）"
+      ],
+      "id": "example_sxp-math-f3918624947e_02"
+    },
+    {
+      "question": "等比数列 {c_n} 中 c_1=-2，q=-3。求 c_4，并说明符号和绝对值的变化。",
+      "answer": "c_4=54；符号正负交替，绝对值按3倍增长。",
+      "steps": [
+        "由通项 c_n=c_1q^{n-1}，得 c_n=-2·(-3)^{n-1}。",
+        "代入 n=4：c_4=-2·(-3)^3=-2·(-27)=54。",
+        "q<0，所以相邻项异号；|q|=3>1，所以 |c_n|=2·3^{n-1}，绝对值逐项扩大。"
+      ],
+      "check": "前4项为-2，6，-18，54；相邻比值均为-3，绝对值2，6，18，54。",
+      "variants": [
+        "若 c_1=4，q=-2，则 c_5=64。（答案：64）",
+        "若 c_1=5，q=-1/2，则 c_4=-5/8。（答案：-5/8）"
+      ],
+      "id": "example_sxp-math-f3918624947e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot",
+    "number-line"
+  ],
+  "source": "自写讲义；依据<等比数列及其简单应用>、<选择性必修第一册第4章 数列·4.3 等比数列>",
+  "id": "sxp-math-f3918624947e",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.3 等比数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:21:03",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：通项 a_n=a_1q^{n-1}，指数是 n-1，公比决定整体走势。",
+    "能在题目情境中运用：a_1>0、q>1 时递增且越来越快；0<q<1 时递减并逼近0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知等比数列 {a_n} 中 a_1=3，q=2。求 a_5，并说明从第1项到第5项的增长特点。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 q>1 就断定数列递增，不考虑 a_1<0。（原因：当 a_1<0 且 q>0 时，乘以大于1的正数，项反而越来越小。）",
+      "partial": "能复述部分结论（如：通项 a_n=a_1q^{n-1}，指数是 n-1，公比决定整体走势。），但步骤不完整或缺少依据与检查。",
+      "full": "a_5=48；各项为正且逐项倍增，增长越来越快。；并能说明依据：由通项 a_n=a_1q^{n-1}，得 a_n=3·2^{n-1}。；检查：列出前5项：3，6，12，24，48；相邻比值均为2，且 a_5=48。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f3918624947e_01",
+        "pattern": "看到 q>1 就断定数列递增，不考虑 a_1<0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 q>1 就断定数列递增，不考虑 a_1<0。",
+        "next_move": "先判 a_1 符号，再用 a_{n+1}-a_n=a_n(q-1) 或通项判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f3918624947e_02",
+        "pattern": "q<0 时直接说数列递减。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：q<0 时直接说数列递减。",
+        "next_move": "分成符号与绝对值：符号交替，绝对值按 |q| 的幂变化。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f3918624947e_03",
+        "pattern": "把通项写成 a_n=a_1q^n。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把通项写成 a_n=a_1q^n。",
+        "next_move": "代入 n=1 验算，固定为 a_n=a_1q^{n-1}。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

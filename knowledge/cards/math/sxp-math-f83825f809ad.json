@@ -1,0 +1,247 @@
+{
+  "title": "内切圆半径与三角形面积：分割面积法",
+  "definition": "三角形的内切圆半径 r 等于面积 S 除以半周长 p，即 r=S/p=2S/(a+b+c)，其中 a、b、c 为三边长。",
+  "key_points": [
+    "内心到三边距离相等，公共距离就是内切圆半径 r。",
+    "连接内心与三顶点，可把原三角形分成三个小三角形。",
+    "面积拆成 ar/2+br/2+cr/2，合并得 S=pr。",
+    "已知面积和周长时，用 r=2S/(a+b+c) 直接求半径。",
+    "已知半径和周长时，可反求面积，注意先统一单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "画出基本图形",
+      "detail": "在△ABC中画出内切圆，圆心记为 I，三边切点记为 D、E、F；再连 IA、IB、IC，观察原图被分成三块。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f83825f809ad_01"
+    },
+    {
+      "step": "找准小三角形的高",
+      "detail": "由切线性质，半径垂直切线，所以 ID、IE、IF 分别垂直三边；这三条垂线段长度都等于 r。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f83825f809ad_02"
+    },
+    {
+      "step": "分割面积",
+      "detail": "以 AB、BC、CA 为底看三个小三角形，它们的高都是 r，所以面积依次可写成 AB·r/2、BC·r/2、CA·r/2。",
+      "visual": "formula",
+      "id": "step_sxp-math-f83825f809ad_03"
+    },
+    {
+      "step": "合并得到核心关系",
+      "detail": "把三部分相加，提取公共因数 r；若设 a=BC、b=CA、c=AB，半周长 p=(a+b+c)/2，就得到 S=pr。",
+      "visual": "formula",
+      "id": "step_sxp-math-f83825f809ad_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题时先找面积 S 和三边长：面积可由直角三角形面积、底乘高或分割法得到；再求周长和半周长，最后代入 r=S/p。",
+      "visual": "flow",
+      "id": "step_sxp-math-f83825f809ad_05"
+    },
+    {
+      "step": "体会正反应用",
+      "detail": "反用同一关系也能求面积或周长：已知 r 与 p 求 S；已知 r 与 S 求 p。结果要带回原题检查长度与面积是否匹配。",
+      "visual": "formula",
+      "id": "step_sxp-math-f83825f809ad_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 a+b+c 当半周长，直接用 r=S/(a+b+c)。",
+      "why": "半周长要先除以 2，少这一步会使算出的半径缩小一半。",
+      "fix": "先算 p=(a+b+c)/2，再用 r=S/p，或直接用 r=2S/(a+b+c)。",
+      "id": "mistake_sxp-math-f83825f809ad_01"
+    },
+    {
+      "wrong": "把内心到顶点的连线当作小三角形的高。",
+      "why": "内切圆半径是圆心到切点的垂线段，它垂直的是边，不一定指向顶点。",
+      "fix": "从内心向三边作垂线，用垂线段作为小三角形的高。",
+      "id": "mistake_sxp-math-f83825f809ad_02"
+    },
+    {
+      "wrong": "面积拆分时只列两个小三角形。",
+      "why": "三个小三角形恰好拼成原三角形，漏掉一边就少算了一块面积。",
+      "fix": "按三边 AB、BC、CA 一一列面积，最后合并三项。",
+      "id": "mistake_sxp-math-f83825f809ad_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把内切圆半径和三角形到边的距离联系起来。",
+    "方法：从圆心向三边作垂线，把原图分成三个以三边为底的三角形。",
+    "关键步：把三个小三角形面积相加并提取公共因数 r，再观察周长或半周长怎样出现。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：直角三角形两直角边分别为 6 cm、8 cm，求它的内切圆半径。",
+      "answer": "2 cm",
+      "steps": [
+        "由勾股定理，斜边为 √(6²+8²)=√100=10 cm。",
+        "面积为 6×8÷2=24 cm²。",
+        "周长为 6+8+10=24 cm，半周长为 12 cm。",
+        "代入关系 r=S/p=24÷12=2 cm。"
+      ],
+      "check": "用周长核对：r×周长÷2=2×24÷2=24 cm²，与面积相同；半径单位为 cm。",
+      "variants": [
+        "若直角三角形两直角边为 9 cm、12 cm，则内切圆半径为多少？（3 cm）",
+        "若某三角形面积为 30 cm²，周长为 20 cm，则内切圆半径为多少？（3 cm）"
+      ],
+      "id": "example_sxp-math-f83825f809ad_01"
+    },
+    {
+      "question": "自编题：三角形三边为 13 cm、14 cm、15 cm，求内切圆半径。",
+      "answer": "4 cm",
+      "steps": [
+        "取 BC=14 cm，作 AH⊥BC，设 BH=x cm，则 CH=(14-x) cm。",
+        "由勾股定理：x²+AH²=13²，(14-x)²+AH²=15²。",
+        "两式相减并展开合并得 196-28x=56；移项得 -28x=-140；化系数得 x=5。",
+        "AH²=13²-5²=144，所以 AH=12 cm。",
+        "面积 S=14×12÷2=84 cm²；半周长 p=(13+14+15)/2=21 cm。",
+        "代入 r=S/p=84÷21=4 cm。"
+      ],
+      "check": "rp=4×21=84 cm²，与底高算出的面积一致；半径单位为 cm。",
+      "variants": [
+        "三边为 10 cm、10 cm、12 cm 的三角形，内切圆半径为多少？（3 cm）",
+        "三边为 5 cm、12 cm、13 cm 的三角形，内切圆半径为多少？（2 cm）"
+      ],
+      "id": "example_sxp-math-f83825f809ad_02"
+    },
+    {
+      "question": "自编题：一个三角形面积为 48 cm²，内切圆半径为 3 cm，求它的周长。",
+      "answer": "32 cm",
+      "steps": [
+        "由 S=rp 得半周长 p=S/r=48÷3=16 cm。",
+        "周长 a+b+c=2p=2×16=32 cm。"
+      ],
+      "check": "用 r×周长÷2=3×32÷2=48 cm²，与已知面积一致；周长单位为 cm。",
+      "variants": [
+        "面积为 60 cm²，内切圆半径为 4 cm，求周长。（30 cm）",
+        "周长为 40 cm，内切圆半径为 2.5 cm，求面积。（50 cm²）"
+      ],
+      "id": "example_sxp-math-f83825f809ad_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据三角形内切圆与面积关系、义务教育教科书·数学九年级下册第二十七章《相似》和第二十八章《锐角三角函数》",
+  "id": "sxp-math-f83825f809ad",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第2章 直线与圆的位置关系 · 2.3 三角形的内切圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:41:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9b",
+        "book_title": "义务教育教科书·数学九年级下册",
+        "chapter_title": "第二十七章 相似",
+        "section_id": "pep_math_9b:2.2",
+        "section_title": "27.2 相似三角形",
+        "pages": [
+          35,
+          52
+        ],
+        "score": 1.752,
+        "quote": "思考三角形中有各种各样的几何量，例如三条边的长度，三个内角的度数，高、中线、角平分线的长度，以及周长、面积等。如果两个三角形相似，那么它们的这些几何量之间有什么关系呢？根据三角形相似的定义可知，相似三角形的对应角相等，对应边成比例。下面，我们研究相似三角形的其他几何量之间的关系。（p.43）这样，我们得到：相似三角形对应高的比，对应中线的比与对应角平分线的比都等于相似比.一般地，我们有：相似三角形对应线段的比等于相似比.图27.2-13相似三角形的周长有什么关系？（p.43）$$这样，我们得到：相似三角形面积的比等…"
+      },
+      {
+        "book_id": "pep_math_9b",
+        "book_title": "义务教育教科书·数学九年级下册",
+        "chapter_title": "第二十八章 锐角三角函数",
+        "section_id": "pep_math_9b:3.2",
+        "section_title": "28.2 解直角三角形及其应用",
+        "pages": [
+          78,
+          92
+        ],
+        "score": 1.344,
+        "quote": "(1) 三边之间的关系$$a ^ {2} + b ^ {2} = c ^ {2} (\\text { 勾股定理 });$$图28.2-2（p.78）如果有危险，轮船自 $A$ 处开始沿南偏东多少度的方向航行，能安全通过这一海域？11. 根据图中标出的百慕大三角的位置，计算百慕大三角的面积（结果取整数）。（提示：它的面积等于一个梯形的面积减去两个直角三角形的面积。）(第11题)多年来，很多船只、飞机都在大西洋的一个区域内神秘失踪，这个区域称为百慕大三角。（p.85）如果能，用 AB，BC 及其夹角  $ \\angle…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：内心到三边距离相等，公共距离就是内切圆半径 r。",
+    "能在题目情境中运用：连接内心与三顶点，可把原三角形分成三个小三角形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：直角三角形两直角边分别为 6 cm、8 cm，求它的内切圆半径。",
+    "response_levels": {
+      "gap": "出现典型错误：把 a+b+c 当半周长，直接用 r=S/(a+b+c)。（原因：半周长要先除以 2，少这一步会使算出的半径缩小一半。）",
+      "partial": "能复述部分结论（如：内心到三边距离相等，公共距离就是内切圆半径 r。），但步骤不完整或缺少依据与检查。",
+      "full": "2 cm；并能说明依据：由勾股定理，斜边为 √(6²+8²)=√100=10 cm。；检查：用周长核对：r×周长÷2=2×24÷2=24 cm²，与面积相同；半径单位为 cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f83825f809ad_01",
+        "pattern": "把 a+b+c 当半周长，直接用 r=S/(a+b+c)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 a+b+c 当半周长，直接用 r=S/(a+b+c)。",
+        "next_move": "先算 p=(a+b+c)/2，再用 r=S/p，或直接用 r=2S/(a+b+c)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f83825f809ad_02",
+        "pattern": "把内心到顶点的连线当作小三角形的高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把内心到顶点的连线当作小三角形的高。",
+        "next_move": "从内心向三边作垂线，用垂线段作为小三角形的高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f83825f809ad_03",
+        "pattern": "面积拆分时只列两个小三角形。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：面积拆分时只列两个小三角形。",
+        "next_move": "按三边 AB、BC、CA 一一列面积，最后合并三项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:2.2",
+      "page": 35,
+      "book_title": "义务教育教科书·数学九年级下册",
+      "chapter_title": "第二十七章 相似",
+      "section_title": "27.2 相似三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.752,
+      "review": "mapped"
+    }
+  ]
+}

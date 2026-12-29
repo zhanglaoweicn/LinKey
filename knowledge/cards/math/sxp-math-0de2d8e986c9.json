@@ -1,0 +1,179 @@
+{
+  "title": "单项式乘多项式：逐项分配与符号同行",
+  "definition": "单项式乘多项式就是利用乘法分配律，把外面的单项式分别乘括号内每一项，再把所得积相加，需要时合并同类项。",
+  "key_points": [
+    "本质：用分配律展开，括号里每一项都要乘到。",
+    "系数与系数相乘，同底数幂相乘时指数相加。",
+    "减项按负号参与运算，先定符号再算绝对值。",
+    "展开后检查项数，必要时合并同类项并整理结果。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨结构",
+      "detail": "先让学生圈出括号外的单项式和括号内的每一项，确认这是“一个式乘一组和差”的结构，为逐项展开做准备。",
+      "visual": "flow",
+      "id": "step_sxp-math-0de2d8e986c9_01"
+    },
+    {
+      "step": "建模型",
+      "detail": "把分配律写成通式 a(b+c+d)=ab+ac+ad，强调括号里的每一项都保留原来的正负号，避免把减法当成普通正项。",
+      "visual": "formula",
+      "id": "step_sxp-math-0de2d8e986c9_02"
+    },
+    {
+      "step": "定流程",
+      "detail": "规范流程：看符号→乘系数→乘同底数幂→保留不同字母→汇总各项。每一步都在原式下方对齐书写，便于核对项数。",
+      "visual": "flow",
+      "id": "step_sxp-math-0de2d8e986c9_03"
+    },
+    {
+      "step": "做示范",
+      "detail": "以 3x²(2x-5y+4) 示范：三项分别得到 6x³、-15x²y、12x²；说明 x²不能再与 y 合并，最后按积相加写出结果。",
+      "visual": "formula",
+      "id": "step_sxp-math-0de2d8e986c9_04"
+    },
+    {
+      "step": "查漏项",
+      "detail": "收尾检查：原括号有几项，展开后通常就有几项；若出现同类项再合并。用箭头从外因式连到每一项，漏乘会立刻显现。",
+      "visual": "flow",
+      "id": "step_sxp-math-0de2d8e986c9_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "-2a(a-3b)=-2a²-6ab",
+      "why": "把 a-3b 中的负号丢掉，第二项符号应由 -2a 与 -3b 相乘得到正号。",
+      "fix": "把括号看成 a+(-3b)，逐项带符号相乘，再写出 -2a²+6ab。",
+      "id": "mistake_sxp-math-0de2d8e986c9_01"
+    },
+    {
+      "wrong": "3x²(2x-y)=6x³-y",
+      "why": "只对括号第一项使用了外因式，第二项漏乘 3x²。",
+      "fix": "画两条箭头，让 3x² 分别指向 2x 和 -y，展开后检查有两项。",
+      "id": "mistake_sxp-math-0de2d8e986c9_02"
+    },
+    {
+      "wrong": "4m(2m+3n)=8m+12mn",
+      "why": "同底数幂相乘时指数没有相加，4m·2m 应为 8m²。",
+      "fix": "先算系数 4×2，再算 m×m=m²，得到第一项 8m²。",
+      "id": "mistake_sxp-math-0de2d8e986c9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把括号外的单项式看成一个整体，先数清括号内共有几项。",
+    "方法：用分配律逐项相乘，减法项要带着负号一起进入计算。",
+    "关键步：逐项先定符号，再算系数与同底数幂，最后按项数核对是否需要合并。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：3x²(2x-5y+4)。",
+      "answer": "6x³-15x²y+12x²",
+      "steps": [
+        "用分配律展开：3x²(2x-5y+4)=3x²·2x+3x²·(-5y)+3x²·4。",
+        "分别算系数：3×2=6，3×(-5)=-15，3×4=12。",
+        "分别处理字母：x²·x=x³；x²·y写成x²y；x²与常数相乘仍为x²。",
+        "把三项相加，得到 6x³-15x²y+12x²。"
+      ],
+      "check": "取 x=1，y=1：左边=3×(2-5+4)=3，右边=6-15+12=3；且原括号3项对应展开3项。",
+      "variants": [
+        "计算：4y(3y²-2y+5)（答案：12y³-8y²+20y）",
+        "计算：-5t²(t-2)（答案：-5t³+10t²）"
+      ],
+      "id": "example_sxp-math-0de2d8e986c9_01"
+    },
+    {
+      "question": "化简：-2ab(3a²-4ab+b²)-a²b²。",
+      "answer": "-6a³b+7a²b²-2ab³",
+      "steps": [
+        "先展开单项式乘多项式：(-2ab)·3a²+(-2ab)·(-4ab)+(-2ab)·b²。",
+        "逐项计算：(-2ab)·3a²=-6a³b；(-2ab)·(-4ab)=8a²b²；(-2ab)·b²=-2ab³。",
+        "再加上原式后面的 -a²b²，得到 -6a³b+8a²b²-a²b²-2ab³。",
+        "合并同类项：8a²b²-a²b²=7a²b²，结果为 -6a³b+7a²b²-2ab³。"
+      ],
+      "check": "取 a=1，b=2：原式=-4×(3-8+4)-4=0，答案=-12+28-16=0；同类项只合并 a²b²。",
+      "variants": [
+        "化简：2pq(3p²-5pq+q²)+p²q²（答案：6p³q-9p²q²+2pq³）",
+        "化简：-3x²y(2xy-y²)-x³y²（答案：-7x³y²+3x²y³）"
+      ],
+      "id": "example_sxp-math-0de2d8e986c9_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据整式的乘法、七年级下册教材目录",
+  "id": "sxp-math-0de2d8e986c9",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第1章 整式的乘法 · 1.1 整式的乘法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:29:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：本质：用分配律展开，括号里每一项都要乘到。",
+    "能在题目情境中运用：系数与系数相乘，同底数幂相乘时指数相加。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：3x²(2x-5y+4)。",
+    "response_levels": {
+      "gap": "出现典型错误：-2a(a-3b)=-2a²-6ab（原因：把 a-3b 中的负号丢掉，第二项符号应由 -2a 与 -3b 相乘得到正号。）",
+      "partial": "能复述部分结论（如：本质：用分配律展开，括号里每一项都要乘到。），但步骤不完整或缺少依据与检查。",
+      "full": "6x³-15x²y+12x²；并能说明依据：用分配律展开：3x²(2x-5y+4)=3x²·2x+3x²·(-5y)+3x²·4。；检查：取 x=1，y=1：左边=3×(2-5+4)=3，右边=6-15+12=3；且原括号3项对应展开3项。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0de2d8e986c9_01",
+        "pattern": "-2a(a-3b)=-2a²-6ab",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：-2a(a-3b)=-2a²-6ab",
+        "next_move": "把括号看成 a+(-3b)，逐项带符号相乘，再写出 -2a²+6ab。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0de2d8e986c9_02",
+        "pattern": "3x²(2x-y)=6x³-y",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：3x²(2x-y)=6x³-y",
+        "next_move": "画两条箭头，让 3x² 分别指向 2x 和 -y，展开后检查有两项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0de2d8e986c9_03",
+        "pattern": "4m(2m+3n)=8m+12mn",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：4m(2m+3n)=8m+12mn",
+        "next_move": "先算系数 4×2，再算 m×m=m²，得到第一项 8m²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

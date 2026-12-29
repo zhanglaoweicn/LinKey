@@ -1,0 +1,184 @@
+{
+  "title": "圆周长公式及逆求半径直径：正用公式与逆推半径直径",
+  "definition": "圆的周长是绕圆一周的长度，它等于圆周率乘直径，也等于圆周率乘两倍半径；已知周长时可反求直径或半径。",
+  "key_points": [
+    "周长C指圆一周的长度，直径d经过圆心，半径r是直径的一半。",
+    "圆周率π表示周长与直径的比，计算常取近似值3.14。",
+    "正求：C=πd=2πr，先找已知的是d还是r。",
+    "逆求：d=C÷π，r=C÷π÷2，也可先求直径再折半。",
+    "单位要随长度保持一致，答案要回到题意写名称。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认清圆中各要素",
+      "detail": "在圆中标出圆心O、半径r、直径d，确认d=2r；周长指绕圆一周的线长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6589b847b49f_01"
+    },
+    {
+      "step": "理解圆周率",
+      "detail": "测量几个不同大小的圆，发现周长÷直径接近同一个固定数；这个数叫圆周率，计算常按要求取近似值。",
+      "visual": "table",
+      "id": "step_sxp-math-6589b847b49f_02"
+    },
+    {
+      "step": "建立正求公式",
+      "detail": "由周长÷直径=π，得到C=πd；又因d=2r，得到C=2πr。已知直径用前式，已知半径用后式。",
+      "visual": "formula",
+      "id": "step_sxp-math-6589b847b49f_03"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "审题先圈已知和所求：由d或r求C用乘法；由C求d或r用除法；结果写清长度单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-6589b847b49f_04"
+    },
+    {
+      "step": "练习逆推方法",
+      "detail": "把公式倒着推：C=πd，所以d=C÷π；d=2r，所以r=d÷2，也就是r=C÷π÷2。",
+      "visual": "formula",
+      "id": "step_sxp-math-6589b847b49f_05"
+    },
+    {
+      "step": "回代核对结果",
+      "detail": "把求出的d或r代回C=πd核对；应用题还要看问题问的是一圈长度、直径还是半径。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6589b847b49f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把半径当直径代入C=πd，少乘2。",
+      "why": "公式里的d必须是从圆一边穿过圆心到另一边的线段，半径只是一半。",
+      "fix": "先画直径，确认d=2r；只给半径时改用C=2πr或先算d。",
+      "id": "mistake_sxp-math-6589b847b49f_01"
+    },
+    {
+      "wrong": "已知周长求半径时只算C÷3.14就写答案。",
+      "why": "这一步求的是直径，半径还要再除以2。",
+      "fix": "按流程先求d=C÷π，再算r=d÷2，并写单位。",
+      "id": "mistake_sxp-math-6589b847b49f_02"
+    },
+    {
+      "wrong": "把3.14当作π的准确值，不考虑题目要求。",
+      "why": "π的小数位会继续下去，3.14只是计算时常用的近似值。",
+      "fix": "看题目是否要求取3.14；答案按题意写“约是多少”。",
+      "id": "mistake_sxp-math-6589b847b49f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题目给的是周长、直径还是半径，再决定用乘法还是除法。",
+    "方法：求周长想C=πd或C=2πr；反求时从公式倒着推。",
+    "关键步：已知周长求半径，要先除以π得到直径，再把直径折半；最后代回公式核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个圆形花坛的半径是2.5米，按π取3.14计算，绕花坛边缘走一圈约是多少米？",
+      "answer": "约15.7米。",
+      "steps": [
+        "已知r=2.5米，求一圈长度就是求周长C。",
+        "用半径求周长的公式：C=2πr。",
+        "代入π取3.14和r=2.5：C=2×3.14×2.5。",
+        "先算2×2.5=5，再算3.14×5=15.7，所以C≈15.7米。"
+      ],
+      "check": "把15.7÷3.14=5米，得到直径5米；5÷2=2.5米，与题设半径一致，单位是米。",
+      "variants": [
+        "圆形喷水池半径4米，按π取3.14计算，周长是多少米？（25.12米）"
+      ],
+      "id": "example_sxp-math-6589b847b49f_01"
+    },
+    {
+      "question": "一个圆形井盖的周长是31.4厘米，按π取3.14计算，它的直径和半径各是多少厘米？",
+      "answer": "直径10厘米，半径5厘米。",
+      "steps": [
+        "已知C=31.4厘米，要求直径d和半径r。",
+        "由C=πd，按π取3.14写成31.4=3.14×d。",
+        "求一个因数，用积除以另一个因数：d=31.4÷3.14=10厘米。",
+        "再由d=2r，得r=10÷2=5厘米。"
+      ],
+      "check": "把直径代回公式：3.14×10=31.4厘米；再把半径乘2得10厘米，与题干和直径关系一致。",
+      "variants": [
+        "圆形转盘周长62.8分米，按π取3.14计算，直径是多少分米？半径是多少分米？（20分米；10分米）"
+      ],
+      "id": "example_sxp-math-6589b847b49f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆的周长计算与应用、六年级上册数学第四单元目录",
+  "id": "sxp-math-6589b847b49f",
+  "subject": "math",
+  "grade": "六年级上",
+  "chapter": "第四单元 完美的图形——圆 · 信息窗2 圆周率、圆的周长与实际问题",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 10:05:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：周长C指圆一周的长度，直径d经过圆心，半径r是直径的一半。",
+    "能在题目情境中运用：圆周率π表示周长与直径的比，计算常取近似值3.14。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个圆形花坛的半径是2.5米，按π取3.14计算，绕花坛边缘走一圈约是多少米？",
+    "response_levels": {
+      "gap": "出现典型错误：把半径当直径代入C=πd，少乘2。（原因：公式里的d必须是从圆一边穿过圆心到另一边的线段，半径只是一半。）",
+      "partial": "能复述部分结论（如：周长C指圆一周的长度，直径d经过圆心，半径r是直径的一半。），但步骤不完整或缺少依据与检查。",
+      "full": "约15.7米。；并能说明依据：已知r=2.5米，求一圈长度就是求周长C。；检查：把15.7÷3.14=5米，得到直径5米；5÷2=2.5米，与题设半径一致，单位是米。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6589b847b49f_01",
+        "pattern": "把半径当直径代入C=πd，少乘2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把半径当直径代入C=πd，少乘2。",
+        "next_move": "先画直径，确认d=2r；只给半径时改用C=2πr或先算d。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6589b847b49f_02",
+        "pattern": "已知周长求半径时只算C÷3.14就写答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知周长求半径时只算C÷3.14就写答案。",
+        "next_move": "按流程先求d=C÷π，再算r=d÷2，并写单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6589b847b49f_03",
+        "pattern": "把3.14当作π的准确值，不考虑题目要求。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把3.14当作π的准确值，不考虑题目要求。",
+        "next_move": "看题目是否要求取3.14；答案按题意写“约是多少”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

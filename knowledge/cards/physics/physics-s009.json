@@ -1,0 +1,201 @@
+{
+  "title": "重力与弹力：先判性质再定方向的受力分析法",
+  "definition": "重力由质量与g决定、方向竖直向下；弹力在接触且有弹性形变时产生，方向总与施力物体形变恢复趋势一致；弹簧弹力满足F=kx，x为形变量。",
+  "key_points": [
+    "重力大小 G=mg，g=10 N/kg；方向竖直向下，作用点可等效在重心。",
+    "弹力产生条件：两物体接触且发生弹性形变；方向与施力物体形变恢复方向一致。",
+    "面面接触的弹力垂直接触面，绳拉力沿绳收缩方向，杆的弹力不一定沿杆。",
+    "弹簧弹力遵循 F=kx，x 是形变量而非总长；k 为劲度系数，单位 N/m。",
+    "计算先统一国际单位：质量用 kg、长度用 m、力用 N，再代入公式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境导入",
+      "detail": "用托书、拉弹簧两个动作引入：先找研究对象，再找施力物体，观察接触和形变，形成“力离不开物体”的判断。",
+      "visual": "forces",
+      "id": "step_physics-s009_01"
+    },
+    {
+      "step": "建立重力概念",
+      "detail": "重力：质量先换算为 kg，G=mg，g=10 N/kg；方向竖直向下；重心是等效作用点，不一定是物体上实际点。",
+      "visual": "labeled",
+      "id": "step_physics-s009_02"
+    },
+    {
+      "step": "弹力条件与方向",
+      "detail": "接触且弹性形变缺一不可；压力/支持力垂直接触面，绳拉力沿绳收缩方向，杆可沿其他方向。",
+      "visual": "forces",
+      "id": "step_physics-s009_03"
+    },
+    {
+      "step": "胡克定律",
+      "detail": "F=kx，x=|L-L0|；长度统一用 m，k 用 N/m；伸长与压缩均带正号代入。",
+      "visual": "formula",
+      "id": "step_physics-s009_04"
+    },
+    {
+      "step": "例题示范",
+      "detail": "500 g 物体重力，先化0.5 kg，再算5 N；弹簧 k=200 N/m、形变量0.05 m，算10 N；每一步写单位。",
+      "visual": "table",
+      "id": "step_physics-s009_05"
+    },
+    {
+      "step": "易错回扣",
+      "detail": "重力竖直向下不等于垂直接触面；弹簧总长不能直接当x；接触不一定有弹力。用受力示意图标方向。",
+      "visual": "labeled",
+      "id": "step_physics-s009_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "重力方向垂直于桌面，所以物体对桌面的压力就是重力。",
+      "why": "把重力方向与压力方向混淆，也忽略压力是弹力。",
+      "fix": "重力始终竖直向下；压力垂直接触面，二者性质不同。",
+      "id": "mistake_physics-s009_01"
+    },
+    {
+      "wrong": "弹簧长度为 0.25 m，原长 0.20 m，直接把 0.25 m 当作 x 代入 F=kx。",
+      "why": "未区分总长与形变量。",
+      "fix": "先算 x=|L-L0|=0.05 m 再代入。",
+      "id": "mistake_physics-s009_02"
+    },
+    {
+      "wrong": "两物体接触就一定有弹力。",
+      "why": "忽略弹性形变这一条件。",
+      "fix": "检查接触处是否有挤压或拉伸形变。",
+      "id": "mistake_physics-s009_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈定研究对象，列出与它接触的物体，再判断哪些接触处发生了形变。",
+    "重力用 G=mg；弹力先判施力物体形变恢复方向，弹簧再用 F=kx。",
+    "把质量和长度换成 kg、m，弹簧题先求形变量 x，最后核对单位与方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "质量 500 g 的物体放在水平桌面上，取 g=10 N/kg。求物体所受重力的大小和方向。",
+      "answer": "5 N，方向竖直向下。",
+      "steps": [
+        "500 g=0.5 kg；",
+        "G=mg=0.5 kg×10 N/kg=5 N；",
+        "重力方向总是竖直向下。"
+      ],
+      "check": "单位：kg×N/kg=N；数值0.5×10=5，方向由重力性质判定。",
+      "variants": [
+        "质量 2.0 kg 的物体重力大小和方向（20 N，竖直向下）",
+        "质量 800 g 的物体重力大小和方向（8 N，竖直向下）"
+      ],
+      "id": "example_physics-s009_01"
+    },
+    {
+      "question": "弹簧原长 0.20 m，劲度系数 k=200 N/m，在弹性限度内。挂上物体后弹簧长度为 0.25 m，求弹力；若弹簧长度为 0.30 m，再求弹力。",
+      "answer": "长度0.25 m时弹力10 N；长度0.30 m时弹力20 N。",
+      "steps": [
+        "形变量 x1=0.25 m-0.20 m=0.05 m；",
+        "F1=kx1=200 N/m×0.05 m=10 N；",
+        "x2=0.30 m-0.20 m=0.10 m；",
+        "F2=kx2=200 N/m×0.10 m=20 N。"
+      ],
+      "check": "量纲 N/m×m=N；x2=2x1，故F2=2F1，结果自洽。",
+      "variants": [
+        "原长0.10 m、k=300 N/m的弹簧拉到0.16 m，求弹力（18 N）",
+        "原长0.20 m、k=150 N/m的弹簧压缩到0.18 m，求弹力大小（3 N）"
+      ],
+      "id": "example_physics-s009_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "labeled",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据“相互作用与运动规律”课标条目、高中物理必修第一册“第三章 相互作用——力”目录",
+  "id": "physics-s009",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "相互作用——力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：重力大小 G=mg，g=10 N/kg；方向竖直向下，作用点可等效在重心。",
+    "能在题目情境中运用：弹力产生条件：两物体接触且发生弹性形变；方向与施力物体形变恢复方向一致。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "质量 500 g 的物体放在水平桌面上，取 g=10 N/kg。求物体所受重力的大小和方向。",
+    "response_levels": {
+      "gap": "出现典型错误：重力方向垂直于桌面，所以物体对桌面的压力就是重力。（原因：把重力方向与压力方向混淆，也忽略压力是弹力。）",
+      "partial": "能复述部分结论（如：重力大小 G=mg，g=10 N/kg；方向竖直向下，作用点可等效在重心。），但步骤不完整或缺少依据与检查。",
+      "full": "5 N，方向竖直向下。；并能说明依据：500 g=0.5 kg；；检查：单位：kg×N/kg=N；数值0.5×10=5，方向由重力性质判定。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s009_01",
+        "pattern": "重力方向垂直于桌面，所以物体对桌面的压力就是重力。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：重力方向垂直于桌面，所以物体对桌面的压力就是重力。",
+        "next_move": "重力始终竖直向下；压力垂直接触面，二者性质不同。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s009_02",
+        "pattern": "弹簧长度为 0.25 m，原长 0.20 m，直接把 0.25 m 当作 x 代入 F=kx。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：弹簧长度为 0.25 m，原长 0.20 m，直接把 0.25 m 当作 x 代入 F=kx。",
+        "next_move": "先算 x=|L-L0|=0.05 m 再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s009_03",
+        "pattern": "两物体接触就一定有弹力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两物体接触就一定有弹力。",
+        "next_move": "检查接触处是否有挤压或拉伸形变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:3.1",
+      "page": 61,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第三章 相互作用——力",
+      "section_title": "第三章 相互作用——力",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.977,
+      "review": "mapped"
+    }
+  ]
+}

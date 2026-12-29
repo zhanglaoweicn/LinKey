@@ -1,0 +1,226 @@
+{
+  "title": "点和圆的位置关系：用圆心距和半径比较判定",
+  "definition": "点和圆的位置关系由点P到圆心O的距离d与半径r的大小决定：d<r时在圆内，d=r时在圆上，d>r时在圆外。",
+  "key_points": [
+    "先找圆心O和半径r，再求待判点P到圆心O的距离d。",
+    "比较d与r：小于在内，等于在上，大于在外。",
+    "反向信息也成立：已知内、上、外可倒推d与r的大小。",
+    "距离不直接给出时，可作垂线构造直角三角形再求d。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立判据对象",
+      "detail": "把圆心O看成定位中心，把半径r看成边界尺度。判断点P在哪儿，只抓两个量：OP的长度与r。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-7de7e3407524_01"
+    },
+    {
+      "step": "画出三种位置",
+      "detail": "画⊙O和点P，连接OP并记为d。让P分别落在圆内、圆上、圆外，观察OP与r的大小变化。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-7de7e3407524_02"
+    },
+    {
+      "step": "形成判定流程",
+      "detail": "按“求d—比d与r—落结论”的顺序判断：先算点到圆心的距离，再比较大小，最后选用圆内、圆上或圆外的表述。",
+      "visual": "flow",
+      "id": "step_sxp-math-7de7e3407524_03"
+    },
+    {
+      "step": "练习逆向思考",
+      "detail": "题目若先告诉P在圆内、圆上或圆外，就把图形语言翻成d与r的大小关系，用于求半径或线段范围。",
+      "visual": "flow",
+      "id": "step_sxp-math-7de7e3407524_04"
+    },
+    {
+      "step": "处理隐藏距离",
+      "detail": "OP没有直接标出时，可利用垂线或坐标差构造直角三角形，用勾股定理先求OP，再回到d与r的比较。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-7de7e3407524_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把点到圆周的最近距离当作判断用的d。",
+      "why": "判定看的是点到圆心的距离，不是点到圆边的距离。",
+      "fix": "先连待判点和圆心，明确记d=OP。",
+      "id": "mistake_sxp-math-7de7e3407524_01"
+    },
+    {
+      "wrong": "图上看起来在圆里，就直接判为圆内。",
+      "why": "示意图常不按比例，眼睛估计容易受画法影响。",
+      "fix": "根据已知长度或勾股求出d，再与r比较。",
+      "id": "mistake_sxp-math-7de7e3407524_02"
+    },
+    {
+      "wrong": "算得d=5、r=3，却写成点在圆上。",
+      "why": "圆上要求两长度相等，当前d比r大。",
+      "fix": "先写5>3，再按大于半径对应圆外落结论。",
+      "id": "mistake_sxp-math-7de7e3407524_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出圆心O、半径r和待判点P，别凭视觉印象急着定位置。",
+    "方法：连接OP并记为d；若OP没给出，找直角三角形或坐标差来求长度。",
+    "关键步：把d与r作大小比较，确认偏小、相等还是偏大后再写结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "⊙O的半径为5 cm，点P到圆心O的距离为3 cm，判断P与⊙O的位置关系。",
+      "answer": "点P在⊙O内。",
+      "steps": [
+        "已知r=5 cm，d=OP=3 cm。",
+        "比较：3<5，即d<r。",
+        "所以P位于圆的内部。"
+      ],
+      "check": "单位同为cm；3比5少2，说明OP短于半径，结论与数值一致。",
+      "variants": [
+        "若OP=5 cm，判断P的位置（在圆上）。",
+        "若OP=7 cm，判断P的位置（在圆外）。"
+      ],
+      "id": "example_sxp-math-7de7e3407524_01"
+    },
+    {
+      "question": "⊙O半径为10 cm。点P相对圆心O横向相差6 cm、纵向相差8 cm，判断P与⊙O的位置关系。",
+      "answer": "点P在⊙O上。",
+      "steps": [
+        "横向差6 cm、纵向差8 cm与OP组成直角三角形的两条直角边。",
+        "由勾股定理，OP²=6²+8²=36+64=100。",
+        "OP=10 cm，所以d=10 cm。",
+        "半径r=10 cm，d=r，故P在圆上。"
+      ],
+      "check": "长度单位仍为cm；6、8、10满足直角三角形关系，且d与r相等。",
+      "variants": [
+        "若横向差6 cm、纵向差7 cm，判断P的位置（在圆内）。",
+        "若横向差8 cm、纵向差8 cm，判断P的位置（在圆外）。"
+      ],
+      "id": "example_sxp-math-7de7e3407524_02"
+    },
+    {
+      "question": "点P在⊙O外，OP=7 cm，求半径r的取值范围。",
+      "answer": "0<r<7 cm。",
+      "steps": [
+        "点P在圆外，对应OP>r。",
+        "代入OP=7，得7>r，即r<7。",
+        "半径必须为正，得r>0。",
+        "合并两个条件：0<r<7。"
+      ],
+      "check": "半径为长度，单位cm；取r=6时7>6符合圆外，取r=8时不符合，范围合理。",
+      "variants": [
+        "若点P在⊙O内且OP=7 cm，求半径范围（r>7 cm）。",
+        "若点P在⊙O上且OP=7 cm，求半径（r=7 cm）。"
+      ],
+      "id": "example_sxp-math-7de7e3407524_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据点与圆的位置关系、义务教育教科书·数学九年级上册·第二十四章 圆",
+  "id": "sxp-math-7de7e3407524",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.5 点与圆、直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:15:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十四章 圆",
+        "section_id": "pep_math_9a:4.1",
+        "section_title": "第二十四章 圆",
+        "pages": [
+          85,
+          132
+        ],
+        "score": 1.235,
+        "quote": "解决这个问题，需要研究点和圆的位置关系．A COB图２４．２１ 图２４．２２我们知道，圆上所有的点到圆心的距离都等于半径．如图２４．２２，设⊙犗的半径为狉，点犃在圆内，点犅在圆上，点犆在圆外．容易看出：犗犃＜狉，犗犅＝狉，犗犆＞狉．反过来，如果犗犃＜狉，犗犅＝狉，犗犆＞狉，则（p.99）反过来，你能根据犱与狉的大小关系确定直线和圆的位置关系吗？根据直线和圆相交、相切、相离的定义，容易得到：直线犾和⊙犗相交犱＜狉；直线犾和⊙犗相切犱＝狉；直线犾和⊙犗相离犱＞狉．圆的直径是１３ｃｍ，如果圆心与直线的距离分别…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找圆心O和半径r，再求待判点P到圆心O的距离d。",
+    "能在题目情境中运用：比较d与r：小于在内，等于在上，大于在外。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "⊙O的半径为5 cm，点P到圆心O的距离为3 cm，判断P与⊙O的位置关系。",
+    "response_levels": {
+      "gap": "出现典型错误：把点到圆周的最近距离当作判断用的d。（原因：判定看的是点到圆心的距离，不是点到圆边的距离。）",
+      "partial": "能复述部分结论（如：先找圆心O和半径r，再求待判点P到圆心O的距离d。），但步骤不完整或缺少依据与检查。",
+      "full": "点P在⊙O内。；并能说明依据：已知r=5 cm，d=OP=3 cm。；检查：单位同为cm；3比5少2，说明OP短于半径，结论与数值一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7de7e3407524_01",
+        "pattern": "把点到圆周的最近距离当作判断用的d。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把点到圆周的最近距离当作判断用的d。",
+        "next_move": "先连待判点和圆心，明确记d=OP。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7de7e3407524_02",
+        "pattern": "图上看起来在圆里，就直接判为圆内。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：图上看起来在圆里，就直接判为圆内。",
+        "next_move": "根据已知长度或勾股求出d，再与r比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7de7e3407524_03",
+        "pattern": "算得d=5、r=3，却写成点在圆上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算得d=5、r=3，却写成点在圆上。",
+        "next_move": "先写5>3，再按大于半径对应圆外落结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:4.1",
+      "page": 85,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十四章 圆",
+      "section_title": "第二十四章 圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.235,
+      "review": "mapped"
+    }
+  ]
+}

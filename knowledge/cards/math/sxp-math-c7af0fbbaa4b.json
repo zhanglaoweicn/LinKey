@@ -1,0 +1,245 @@
+{
+  "title": "双曲线渐近线与等轴特例：从标准式到等轴判定",
+  "definition": "渐近线是双曲线两支向外延伸时不断靠近却始终不相交的固定直线；当实半轴长与虚半轴长相等，即 a=b 时，称为等轴双曲线。",
+  "key_points": [
+    "横轴型 x²/a²-y²/b²=1 的渐近线为 y=±(b/a)x。",
+    "纵轴型 y²/a²-x²/b²=1 的渐近线为 y=±(a/b)x。",
+    "等轴条件看 a 与 b 是否相等，不取决于开口方向。",
+    "等轴时两条渐近线斜率乘积为 -1，彼此垂直。",
+    "求渐近线先定标准式、分母与 a、b，再匹配斜率。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察延伸趋势",
+      "detail": "在坐标系中画出双曲线两支，观察点到两端时越来越贴近某两条过原点直线，但曲线没有交点。把这种贴近但不交的固定直线作为研究对象。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c7af0fbbaa4b_01"
+    },
+    {
+      "step": "从横轴型找方向",
+      "detail": "对横轴型 x²/a²-y²/b²=1，移项得 x²/a²-y²/b²-1=0；两端延伸时可关注 x²/a²-y²/b²=0，分解为 (x/a-y/b)(x/a+y/b)=0。",
+      "visual": "formula",
+      "id": "step_sxp-math-c7af0fbbaa4b_02"
+    },
+    {
+      "step": "归纳两种标准式",
+      "detail": "由两个一次因式得到两条边界直线 x/a±y/b=0，化成 y=±(b/a)x；纵轴型同理，把 y²/a²-x²/b²=0 分解，得到 y=±(a/b)x。",
+      "visual": "formula",
+      "id": "step_sxp-math-c7af0fbbaa4b_03"
+    },
+    {
+      "step": "认识等轴特例",
+      "detail": "若 a=b，横轴型斜率变成 ±1，纵轴型也得到 ±1，两条渐近线斜率乘积为 -1，因此互相垂直，这就是等轴情形的几何特征。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c7af0fbbaa4b_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按流程走：先辨认标准式属于哪一类；再读出 a²、b² 并取正根；最后套对应斜率公式，检查 a 与 b 是否相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-c7af0fbbaa4b_05"
+    },
+    {
+      "step": "联立检验不相交",
+      "detail": "联立检验时用渐近线替换 y，标准式左边会变成 0，而方程右边是 1，所以渐近线不是曲线的一部分，只描述延伸趋势。",
+      "visual": "formula",
+      "id": "step_sxp-math-c7af0fbbaa4b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 x²/9-y²/4=1 的渐近线写成 y=±3/2x。",
+      "why": "横轴型中 a²=9、b²=4，斜率应是 b/a；该写法把比值颠倒了。",
+      "fix": "先标 a=3、b=2，再写 y=±(b/a)x=±2/3x。",
+      "id": "mistake_sxp-math-c7af0fbbaa4b_01"
+    },
+    {
+      "wrong": "把 y²/16-x²/9=1 的渐近线写成 y=±3/4x。",
+      "why": "纵轴型正项在 y² 上，a²=16、b²=9，不能照搬横轴型的 b/a。",
+      "fix": "纵轴型用 y=±(a/b)x，先取 a=4、b=3，再写 y=±4/3x。",
+      "id": "mistake_sxp-math-c7af0fbbaa4b_02"
+    },
+    {
+      "wrong": "认为两支会沿渐近线继续走，最终与渐近线相交。",
+      "why": "无限接近不等于相交；渐近线方程只给出延伸方向。",
+      "fix": "联立 y=(b/a)x 与横轴式可得 0=1，矛盾；另一条同理。",
+      "id": "mistake_sxp-math-c7af0fbbaa4b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看正项在 x² 还是 y² 上，确定横轴型或纵轴型。",
+    "方法：把标准式左端写成平方差，两条过原点的直线给出渐近方向。",
+    "关键步：取正根读出 a、b；横轴型配 b/a，纵轴型配 a/b，再比较 a 与 b。"
+  ],
+  "example_problems": [
+    {
+      "question": "求双曲线 x²/25-y²/9=1 的渐近线，并判断它是否为等轴双曲线。",
+      "answer": "渐近线为 y=±3/5x；不是等轴双曲线。",
+      "steps": [
+        "方程是横轴型 x²/a²-y²/b²=1。",
+        "由分母得 a²=25、b²=9，所以 a=5、b=3。",
+        "横轴型渐近线为 y=±(b/a)x，代入得 y=±3/5x。",
+        "因为 a≠b，所以不是等轴双曲线。"
+      ],
+      "check": "验算：把 y=3/5x 代入左端，x²/25-(9x²/25)/9=0，不等于 1；y=-3/5x 同理。斜率 3/5 小于 1，与 b<a 一致。",
+      "variants": [
+        "求 x²/36-y²/16=1 的渐近线，并判断是否等轴（答案：y=±2/3x；非等轴）。"
+      ],
+      "id": "example_sxp-math-c7af0fbbaa4b_01"
+    },
+    {
+      "question": "求双曲线 y²/49-x²/16=1 的渐近线，并判断它是否为等轴双曲线。",
+      "answer": "渐近线为 y=±7/4x；不是等轴双曲线。",
+      "steps": [
+        "方程是纵轴型 y²/a²-x²/b²=1。",
+        "由分母得 a²=49、b²=16，所以 a=7、b=4。",
+        "纵轴型渐近线为 y=±(a/b)x，代入得 y=±7/4x。",
+        "因为 a≠b，所以不是等轴双曲线。"
+      ],
+      "check": "验算：把 y=7/4x 代入左端，(49x²/16)/49-x²/16=0，不等于 1；另一条同理。斜率 7/4 大于 1，与 a>b 一致。",
+      "variants": [
+        "求 y²/25-x²/9=1 的渐近线（答案：y=±5/3x）。"
+      ],
+      "id": "example_sxp-math-c7af0fbbaa4b_02"
+    },
+    {
+      "question": "焦点在 x 轴的双曲线渐近线为 y=±x/2，且经过点 (2√5,1)，求它的标准方程。",
+      "answer": "x²/16-y²/4=1。",
+      "steps": [
+        "焦点在 x 轴，设方程为 x²/a²-y²/b²=1（a>0,b>0）。",
+        "渐近线为 y=±(b/a)x，由 y=±x/2 得 b/a=1/2，即 b=a/2，所以 b²=a²/4。",
+        "把点 (2√5,1) 代入：20/a²-1/(a²/4)=1。",
+        "合并同类项：20/a²-4/a²=1，即 16/a²=1，解得 a²=16。",
+        "于是 b²=16/4=4，方程为 x²/16-y²/4=1。"
+      ],
+      "check": "验算：b/a=2/4=1/2，斜率吻合；点代入得 20/16-1/4=5/4-1/4=1，点确在曲线上。",
+      "variants": [
+        "焦点在 x 轴，渐近线为 y=±x/3，且经过点 (6,1)，求标准方程（答案：x²/27-y²/3=1）。"
+      ],
+      "id": "example_sxp-math-c7af0fbbaa4b_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆锥曲线的方程、普通高中教科书·数学选择性必修第一册·第三章 圆锥曲线的方程·3.2 双曲线",
+  "id": "sxp-math-c7af0fbbaa4b",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.2 双曲线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:03:58",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.2",
+        "section_title": "3.2 双曲线",
+        "pages": [
+          123,
+          134
+        ],
+        "score": 3.71,
+        "quote": "可以发现，双曲线 $\\frac{x^{2}}{9} - \\frac{y^{2}}{4} = 1$ 的两支向外延伸时，与两条直线 $\\frac{x}{3} \\pm \\frac{y}{2} = 0$ 逐渐接近，但永远不相交。一般地，双曲线 $\\frac{x^2}{a^2} -\\frac{y^2}{b^2} = 1(a > 0,b > 0)$ 的两支向外延伸时，与两条直线 $\\frac{x}{a}\\pm \\frac{y}{b} = 0$ 逐渐接近，我们把这两条直线叫做双曲线的渐近线．实际上，双曲线与它的渐近线无限接近，但…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 1.315,
+        "quote": "练习1. 如果椭圆 $\\frac{x^2}{100} + \\frac{y^2}{36} = 1$ 上一点 $P$ 与焦点 $F_1$ 的距离等于6，那么点 $P$ 与另一个焦点 $F_2$ 的距离是2. 求适合下列条件的椭圆的标准方程：(1) a=4, b=1，焦点在 x 轴上；（p.114）(2) a=4,  $ c=\\sqrt{15} $ ，焦点在 y 轴上；(3)  $ a+b=10,\\quad c=2\\sqrt{5}. $3. 经过椭圆 $\\frac{x^2}{25} + \\frac{y^2}{16} =…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：横轴型 x²/a²-y²/b²=1 的渐近线为 y=±(b/a)x。",
+    "能在题目情境中运用：纵轴型 y²/a²-x²/b²=1 的渐近线为 y=±(a/b)x。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求双曲线 x²/25-y²/9=1 的渐近线，并判断它是否为等轴双曲线。",
+    "response_levels": {
+      "gap": "出现典型错误：把 x²/9-y²/4=1 的渐近线写成 y=±3/2x。（原因：横轴型中 a²=9、b²=4，斜率应是 b/a；该写法把比值颠倒了。）",
+      "partial": "能复述部分结论（如：横轴型 x²/a²-y²/b²=1 的渐近线为 y=±(b/a)x。），但步骤不完整或缺少依据与检查。",
+      "full": "渐近线为 y=±3/5x；不是等轴双曲线。；并能说明依据：方程是横轴型 x²/a²-y²/b²=1。；检查：验算：把 y=3/5x 代入左端，x²/25-(9x²/25)/9=0，不等于 1；y=-3/5x 同理。斜率 3/5 小于 1，与 b<a 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c7af0fbbaa4b_01",
+        "pattern": "把 x²/9-y²/4=1 的渐近线写成 y=±3/2x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 x²/9-y²/4=1 的渐近线写成 y=±3/2x。",
+        "next_move": "先标 a=3、b=2，再写 y=±(b/a)x=±2/3x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c7af0fbbaa4b_02",
+        "pattern": "把 y²/16-x²/9=1 的渐近线写成 y=±3/4x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y²/16-x²/9=1 的渐近线写成 y=±3/4x。",
+        "next_move": "纵轴型用 y=±(a/b)x，先取 a=4、b=3，再写 y=±4/3x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c7af0fbbaa4b_03",
+        "pattern": "认为两支会沿渐近线继续走，最终与渐近线相交。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为两支会沿渐近线继续走，最终与渐近线相交。",
+        "next_move": "联立 y=(b/a)x 与横轴式可得 0=1，矛盾；另一条同理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.2",
+      "page": 123,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.2 双曲线",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.71,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "title": "两角和差的正切公式：拆角代入与符号识别",
+  "definition": "两角和差的正切公式把tan(α±β)化为tanα、tanβ的有理式：tan(α±β)=(tanα±tanβ)/(1∓tanαtanβ)，使用前要确认相关角的正切有意义且分母不为0。",
+  "key_points": [
+    "加法公式：tan(α+β)=(tanα+tanβ)/(1-tanαtanβ)。",
+    "减法公式：tan(α-β)=(tanα-tanβ)/(1+tanαtanβ)。",
+    "记忆口诀：分子符号随运算，分母符号与运算相反。",
+    "推导关键：用正弦、余弦和差公式相除，再同除cosαcosβ。",
+    "分母为0时，对应的和角或差角正切不存在。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "从求值问题切入：把75°看成45°+30°，把15°看成45°-30°。先让学生说出拆角依据：拆出的角正切值要熟悉，且和或差等于原角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bfe0a2c99701_01"
+    },
+    {
+      "step": "2",
+      "detail": "在角示意图中标出α、β和α+β。强调正切是纵坐标与横坐标之比，拆角后要找两角三角函数之间的联系。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bfe0a2c99701_02"
+    },
+    {
+      "step": "3",
+      "detail": "在正切有意义前提下，tan(α+β)=sin(α+β)/cos(α+β)，展开正弦、余弦和角公式，再同除cosαcosβ，整理得加法公式。",
+      "visual": "formula",
+      "id": "step_sxp-math-bfe0a2c99701_03"
+    },
+    {
+      "step": "4",
+      "detail": "把β换成-β，或展开sin(α-β)、cos(α-β)，同样在正切有意义前提下同除cosαcosβ，得到减法公式。",
+      "visual": "formula",
+      "id": "step_sxp-math-bfe0a2c99701_04"
+    },
+    {
+      "step": "5",
+      "detail": "归纳结构：分子用原运算符号，分母用相反符号；先判断所求角是和还是差，再决定符号，避免整体套错。",
+      "visual": "flow",
+      "id": "step_sxp-math-bfe0a2c99701_05"
+    },
+    {
+      "step": "6",
+      "detail": "建立解题流程：检查相关角正切有意义→拆角→代入公式→化简→检查分母与结果是否合理。",
+      "visual": "flow",
+      "id": "step_sxp-math-bfe0a2c99701_06"
+    },
+    {
+      "step": "7",
+      "detail": "逆向识别：看到(tanα±tanβ)/(1∓tanαtanβ)，把它看成某个tan(α±β)，用于把复杂式合并成一个正切。",
+      "visual": "formula",
+      "id": "step_sxp-math-bfe0a2c99701_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "tan(α+β)=(tanα+tanβ)/(1+tanαtanβ)",
+      "why": "把加法公式的分母符号记反，和减法公式混用。",
+      "fix": "记“上同下异”：分子随加减，分母加变减、减变加。",
+      "id": "mistake_sxp-math-bfe0a2c99701_01"
+    },
+    {
+      "wrong": "tan75°=tan45°+tan30°",
+      "why": "把正切当成线性函数，认为函数值可直接相加。",
+      "fix": "先把75°拆成45°+30°，再整体代入和角公式。",
+      "id": "mistake_sxp-math-bfe0a2c99701_02"
+    },
+    {
+      "wrong": "tanα=2，tanβ=1/2 时仍计算tan(α+β)",
+      "why": "分母1-tanαtanβ=0，和不满足正切有意义条件。",
+      "fix": "先算分母；分母为0时直接判定tan(α+β)不存在。",
+      "id": "mistake_sxp-math-bfe0a2c99701_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先观察所求角能否拆成两个已知正切的特殊角之和或差。",
+    "方法：若角为α+β，用分子同号、分母异号；若为α-β，用分子异号、分母同号。",
+    "关键步：代入数值后先算分母，若分母为0要立即判断正切不存在；否则再化简。"
+  ],
+  "example_problems": [
+    {
+      "question": "求tan75°的值。",
+      "answer": "2+√3",
+      "steps": [
+        "把75°拆成45°+30°，两角正切值均熟悉。",
+        "tan75°=tan(45°+30°)=(tan45°+tan30°)/(1-tan45°tan30°)。",
+        "代入tan45°=1，tan30°=√3/3，得(1+√3/3)/(1-√3/3)。",
+        "分子分母同乘3，得(3+√3)/(3-√3)。",
+        "有理化：[(3+√3)^2]/(9-3)=(12+6√3)/6=2+√3。"
+      ],
+      "check": "角度均为度，分母1-√3/3≠0；且2+√3≈3.732，与tan75°的正值相符。",
+      "variants": [
+        "求tan15°的值（答案：2-√3）",
+        "求tan105°的值（答案：-2-√3）"
+      ],
+      "id": "example_sxp-math-bfe0a2c99701_01"
+    },
+    {
+      "question": "已知tanα=2，tanβ=3，求tan(α-β)。",
+      "answer": "-1/7",
+      "steps": [
+        "所求为差角正切，选用tan(α-β)=(tanα-tanβ)/(1+tanαtanβ)。",
+        "代入tanα=2，tanβ=3，得(2-3)/(1+2×3)。",
+        "先算分母1+6=7，再算分子2-3=-1。",
+        "所以tan(α-β)=-1/7。"
+      ],
+      "check": "分母7≠0；分子为负、分母为正，结果为负，符号一致。",
+      "variants": [
+        "已知tanα=4，tanβ=2，求tan(α-β)（答案：2/9）",
+        "已知tanα=1/2，tanβ=1/3，求tan(α+β)（答案：1）"
+      ],
+      "id": "example_sxp-math-bfe0a2c99701_02"
+    },
+    {
+      "question": "若tan(x+π/4)=2，且相关正切均有意义，求tan x。",
+      "answer": "tan x=1/3",
+      "steps": [
+        "设t=tan x，则tan(x+π/4)=(t+tanπ/4)/(1-t·tanπ/4)=(t+1)/(1-t)。",
+        "由题设得(t+1)/(1-t)=2，其中t≠1。",
+        "去分母：t+1=2(1-t)。",
+        "展开并移项：t+1=2-2t，t+2t=2-1。",
+        "合并同类项：3t=1，化系数为1得t=1/3。",
+        "所以tan x=1/3。"
+      ],
+      "check": "回代：(1/3+1)/(1-1/3)=(4/3)/(2/3)=2；分母2/3≠0，角单位为弧度。",
+      "variants": [
+        "若tan(x+π/4)=3，求tan x（答案：1/2）",
+        "若tan(x-π/4)=2，求tan x（答案：-3）"
+      ],
+      "id": "example_sxp-math-bfe0a2c99701_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据三角函数恒等变换、普通高中教科书·数学必修第一册·第五章 三角函数目录",
+  "id": "sxp-math-bfe0a2c99701",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:27:49",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.3",
+        "section_title": "5.3 诱导公式",
+        "pages": [
+          195,
+          202
+        ],
+        "score": 2.191,
+        "quote": "数学史上，求三角函数值曾经是一个重要而困难的问题。数学家制作了锐角三角函数表，并通过公式一～公式四，按上述步骤解决了问题。现在，我们可以利用计算工具方便地求任意角的三角函数值，所以这些公式的“求值”作用已经不重要了，但它们所体现的三角函数的对称性，在解决三角函数的各种问题中却依然有重要的作用。（p.197）$$角 $ \\frac{\\pi}{2}+\\alpha $ 的终边与角 $ \\alpha $ 的终边具有怎样的对称性？据此你将如何证明公式六？利用公式五或公式六，可以实现正弦函数与余弦函数的相互转化.公式一～公式六…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.1",
+        "section_title": "5.1 任意角和弧度制",
+        "pages": [
+          175,
+          183
+        ],
+        "score": 2.052,
+        "quote": "100 天后的那一天是星期几?3. 已知角的顶点与直角坐标系的原点重合，始边与 $x$ 轴的非负半轴重合，作出下列各角，并指出它们是第几象限角：(1) $420^{\\circ}$;(2) $-75^{\\circ}$;(3)  $ 855^{\\circ} $ ;（p.178）4. 利用计算工具比较下列各对值的大小：(1)  $ \\cos 0.75^{\\circ} $  和  $ \\cos 0.75 $ ;(2)  $ \\tan 1.2^{\\circ} $  和  $ \\tan 1.2 $ .5. 分别用角度制、弧度制…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：加法公式：tan(α+β)=(tanα+tanβ)/(1-tanαtanβ)。",
+    "能在题目情境中运用：减法公式：tan(α-β)=(tanα-tanβ)/(1+tanαtanβ)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求tan75°的值。",
+    "response_levels": {
+      "gap": "出现典型错误：tan(α+β)=(tanα+tanβ)/(1+tanαtanβ)（原因：把加法公式的分母符号记反，和减法公式混用。）",
+      "partial": "能复述部分结论（如：加法公式：tan(α+β)=(tanα+tanβ)/(1-tanαtanβ)。），但步骤不完整或缺少依据与检查。",
+      "full": "2+√3；并能说明依据：把75°拆成45°+30°，两角正切值均熟悉。；检查：角度均为度，分母1-√3/3≠0；且2+√3≈3.732，与tan75°的正值相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bfe0a2c99701_01",
+        "pattern": "tan(α+β)=(tanα+tanβ)/(1+tanαtanβ)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：tan(α+β)=(tanα+tanβ)/(1+tanαtanβ)",
+        "next_move": "记“上同下异”：分子随加减，分母加变减、减变加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bfe0a2c99701_02",
+        "pattern": "tan75°=tan45°+tan30°",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：tan75°=tan45°+tan30°",
+        "next_move": "先把75°拆成45°+30°，再整体代入和角公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bfe0a2c99701_03",
+        "pattern": "tanα=2，tanβ=1/2 时仍计算tan(α+β)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：tanα=2，tanβ=1/2 时仍计算tan(α+β)",
+        "next_move": "先算分母；分母为0时直接判定tan(α+β)不存在。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.3",
+      "page": 195,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.3 诱导公式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.191,
+      "review": "mapped"
+    }
+  ]
+}

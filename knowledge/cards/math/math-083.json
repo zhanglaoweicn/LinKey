@@ -1,0 +1,254 @@
+{
+  "title": "解直角三角形及其应用：选式建模与精确求解",
+  "definition": "解直角三角形就是在直角三角形中由除直角外的两个已知元素（至少含一边）出发，选用正弦、余弦或正切求出其余边和角，并把仰角、俯角等实际情境转化为直角三角形求解。",
+  "key_points": [
+    "可解条件：除直角外需已知两个元素，且至少有一边。",
+    "选式看边角：有斜边用正弦或余弦，无斜边用正切；所求边是对边还是邻边要分清。",
+    "熟记30°、45°、60°的三角函数值，并会用计算器由值反求锐角。",
+    "实际问题先作水平线，把仰角或俯角放进直角三角形，注意仪器高与水平距离。",
+    "中间量多保留位数，最后按题目要求一次舍入，并用勾股或三角函数验算。"
+  ],
+  "prerequisites": [
+    "math-050",
+    "math-079"
+  ],
+  "teaching_steps": [
+    {
+      "step": "复习边角关系",
+      "detail": "在Rt△ABC中，sinA=对边/斜边，cosA=邻边/斜边，tanA=对边/邻边；强调同一个字母在换角后可能改变对边、邻边的身份。",
+      "visual": "formula",
+      "id": "step_math-083_01"
+    },
+    {
+      "step": "判断能否解",
+      "detail": "除直角外还需两个元素且至少有一边；已知两边可用勾股或三角函数求角，已知一边一角要选含该边的比式。",
+      "visual": "geometry-2d",
+      "id": "step_math-083_02"
+    },
+    {
+      "step": "示范已知一边一角",
+      "detail": "例1中∠C=90°，∠A=30°，c=10，选sinA=a/c、cosA=b/c，得a=5，b=5√3≈8.66；再用勾股关系验算。",
+      "visual": "plot",
+      "id": "step_math-083_03"
+    },
+    {
+      "step": "示范由边求角",
+      "detail": "例3由c=10，a=6先勾股得b=8，tanA=a/b=0.75，用计算器反求∠A≈36.87°，按精确到1°取37°。",
+      "visual": "angle",
+      "id": "step_math-083_04"
+    },
+    {
+      "step": "仰角俯角建模",
+      "detail": "过观测点作水平线，交塔身于E，仰角落在Rt△PBE中；水平距离是邻边，高差是对边，最后还要加上仪器高。",
+      "visual": "labeled",
+      "id": "step_math-083_05"
+    },
+    {
+      "step": "规范近似与验算",
+      "detail": "中间量保留3位以上，最后按题目精度一次舍入；结果带单位，并用勾股定理或三角函数关系复核。",
+      "visual": "table",
+      "id": "step_math-083_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把仰角顶点放错或把塔高与水平距离对应错，直接用斜边×仰角正弦当作塔高。",
+      "why": "没有先确定仰角所在的直角三角形及对边、邻边，导致选错边。",
+      "fix": "先画水平线，标出观测点、塔顶和垂足，明确水平距离是邻边、高差是对边，再选tan。",
+      "id": "mistake_math-083_01"
+    },
+    {
+      "wrong": "忽略测角仪高度，把观测点与地面混同，求出高差后直接当塔高。",
+      "why": "实际观测点高于地面，塔高应等于高差加仪器高。",
+      "fix": "图旁单列仪器高，先求高差，最后再加仪器高。",
+      "id": "mistake_math-083_02"
+    },
+    {
+      "wrong": "中间结果过早舍入，如把11.547先写成11.55再相加，导致最终答案偏大。",
+      "why": "多次舍入会积累误差，最后一位不可靠。",
+      "fix": "中间保留足够位数，只在最后按题目精度一次舍入。",
+      "id": "mistake_math-083_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目给的是边还是角，能否构造出一个同时含已知量和所求量的直角三角形。",
+    "把所求边或角与已知边或角放进同一个正弦、余弦、正切关系式；实际问题先画水平线和高差。",
+    "写出比式并代入数值，若求角则用计算器反三角函数；最后再按题目精度一次舍入并验算。"
+  ],
+  "example_problems": [
+    {
+      "question": "在Rt△ABC中，∠C=90°，∠A=30°，c=10，求a、b（b精确到0.01）。",
+      "answer": "a=5，b=5√3≈8.66。",
+      "steps": [
+        "由∠C=90°知c为斜边，a是∠A的对边，b是∠A的邻边。",
+        "选式：sinA=a/c，cosA=b/c。",
+        "代入：a=10sin30°=10×1/2=5。",
+        "b=10cos30°=10×√3/2=5√3≈8.66。"
+      ],
+      "check": "验算：a²+b²=5²+(5√3)²=25+75=100=c²，且a/c=0.5=sin30°。",
+      "variants": [
+        "变式：若c=12，∠A=30°，求a、b（a=6，b=6√3≈10.39）。"
+      ],
+      "id": "example_math-083_01"
+    },
+    {
+      "question": "观测点P在地面点D正上方1.5 m处，D到塔底中心C的水平距离为20 m，测得塔顶B的仰角∠BPE=30°（PE为过P的水平线，E在塔身上）。求塔高BC（精确到0.1 m）。",
+      "answer": "13.0 m。",
+      "steps": [
+        "作PE水平交塔身于E，则PE=DC=20 m，EC=PD=1.5 m。",
+        "在Rt△PBE中，∠BPE=30°，BE是∠BPE的对边，PE是邻边，选tan：tan30°=BE/PE。",
+        "BE=20tan30°=20×√3/3=20√3/3≈11.547（m），此处先不舍入为11.55。",
+        "BC=BE+EC≈11.547+1.5=13.047（m），精确到0.1 m得13.0 m。"
+      ],
+      "check": "验算：11.547+1.5=13.047，百分位为4，故取13.0；单位均为米。",
+      "variants": [
+        "变式：若仰角为45°，水平距离仍为20 m，仪器高1.5 m，则塔高为20+1.5=21.5 m。",
+        "变式：若水平距离为18 m、仰角30°、仪器高1.5 m，则塔高≈18√3/3+1.5≈11.9 m。"
+      ],
+      "id": "example_math-083_02"
+    },
+    {
+      "question": "在Rt△ABC中，∠C=90°，c=10，a=6，求∠A（精确到1°）。",
+      "answer": "37°。",
+      "steps": [
+        "先由勾股定理求b：b=√(c²-a²)=√(10²-6²)=√64=8。",
+        "∠A的对边a=6，邻边b=8，选tan：tanA=a/b=6/8=0.75。",
+        "用计算器反求角：∠A=arctan0.75≈36.87°。",
+        "精确到1°：36.87°≈37°。"
+      ],
+      "check": "验算：a²+b²=36+64=100=c²；tan37°≈0.7536，与0.75接近，差异来自取整。",
+      "variants": [
+        "变式：若c=13，a=5，求∠A（精确到1°）。（23°）"
+      ],
+      "id": "example_math-083_03"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据解直角三角形及其应用课标条目、人教版九年级下册锐角三角函数目录",
+  "id": "math-083",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "锐角三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:20",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：可解条件：除直角外需已知两个元素，且至少有一边。",
+    "能在题目情境中运用：选式看边角：有斜边用正弦或余弦，无斜边用正切；所求边是对边还是邻边要分清。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在Rt△ABC中，∠C=90°，∠A=30°，c=10，求a、b（b精确到0.01）。",
+    "response_levels": {
+      "gap": "出现典型错误：把仰角顶点放错或把塔高与水平距离对应错，直接用斜边×仰角正弦当作塔高。（原因：没有先确定仰角所在的直角三角形及对边、邻边，导致选错边。）",
+      "partial": "能复述部分结论（如：可解条件：除直角外需已知两个元素，且至少有一边。），但步骤不完整或缺少依据与检查。",
+      "full": "a=5，b=5√3≈8.66。；并能说明依据：由∠C=90°知c为斜边，a是∠A的对边，b是∠A的邻边。；检查：验算：a²+b²=5²+(5√3)²=25+75=100=c²，且a/c=0.5=sin30°。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-083_01",
+        "pattern": "把仰角顶点放错或把塔高与水平距离对应错，直接用斜边×仰角正弦当作塔高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把仰角顶点放错或把塔高与水平距离对应错，直接用斜边×仰角正弦当作塔高。",
+        "next_move": "先画水平线，标出观测点、塔顶和垂足，明确水平距离是邻边、高差是对边，再选tan。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-083_02",
+        "pattern": "忽略测角仪高度，把观测点与地面混同，求出高差后直接当塔高。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：忽略测角仪高度，把观测点与地面混同，求出高差后直接当塔高。",
+        "next_move": "图旁单列仪器高，先求高差，最后再加仪器高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-083_03",
+        "pattern": "中间结果过早舍入，如把11.547先写成11.55再相加，导致最终答案偏大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：中间结果过早舍入，如把11.547先写成11.55再相加，导致最终答案偏大。",
+        "next_move": "中间保留足够位数，只在最后按题目精度一次舍入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-050",
+      "strength": "hard",
+      "reason": "教研通过：三角函数值计算需化简根式",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：三角函数值计算需化简根式",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "math-079",
+      "strength": "soft",
+      "reason": "教研通过：测量类应用题的相似辅助路径",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：测量类应用题的相似辅助路径",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:3.2",
+      "page": 78,
+      "book_title": "义务教育教科书·数学九年级下册",
+      "chapter_title": "第二十八章 锐角三角函数",
+      "section_title": "28.2 解直角三角形及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.529,
+      "review": "mapped"
+    }
+  ]
+}

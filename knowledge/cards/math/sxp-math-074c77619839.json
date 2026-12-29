@@ -1,0 +1,178 @@
+{
+  "title": "线面平行的性质：用截平面找交线",
+  "definition": "直线 l 与平面 α 没有公共点时，若过 l 的平面 β 与 α 交于 m，则 l 与 m 平行。",
+  "key_points": [
+    "先确认 l∥α：直线 l 与平面 α 没有公共点。",
+    "补出过 l 的截平面 β，并写出 α∩β=m。",
+    "结论 l∥m，把线面平行转成线线平行。",
+    "若 l 在 α 内，或 β 与 α 无交线，就不能用。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别图形",
+      "detail": "观察图形中哪条线避开某平面，再找一个经过这条线的平面；把原平面、截平面、交线分别标成 α、β、m。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-074c77619839_01"
+    },
+    {
+      "step": "翻译条件",
+      "detail": "按条件写成三行：l∥α，l⊂β，α∩β=m。注意 l⊂β 表示直线属于截平面，不代表 l∥β。",
+      "visual": "formula",
+      "id": "step_sxp-math-074c77619839_02"
+    },
+    {
+      "step": "排除公共点",
+      "detail": "反证串接：若 l 与 m 有公共点 P，则 P∈m⊂α，说明 l 与 α 有公共点，和 l∥α 冲突。",
+      "visual": "flow",
+      "id": "step_sxp-math-074c77619839_03"
+    },
+    {
+      "step": "得到结论",
+      "detail": "由于 l、m 同在 β 内，且已经排除公共点，可用平面几何结论得到两线平行。",
+      "visual": "formula",
+      "id": "step_sxp-math-074c77619839_04"
+    },
+    {
+      "step": "形成模板",
+      "detail": "解题模板：认线面平行→找过线平面→求两平面交线→得线线平行→再把结论代入题目。",
+      "visual": "flow",
+      "id": "step_sxp-math-074c77619839_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 l∥α 就直接写成 l∥α 内任意一条直线。",
+      "why": "线面平行只保证与平面无交点，不保证与该平面内每条线平行，也可能异面。",
+      "fix": "必须先构造过 l 的平面，取其交线 m，再证 l∥m。",
+      "id": "mistake_sxp-math-074c77619839_01"
+    },
+    {
+      "wrong": "未检查截平面 β 是否与 α 相交，就命名交线 m。",
+      "why": "若 β 与 α 没有交线，后续关于 m 的推理没有依据。",
+      "fix": "先说明 β∩α=m，或由题设、图形保证两平面相交。",
+      "id": "mistake_sxp-math-074c77619839_02"
+    },
+    {
+      "wrong": "把 l⊂β 写成 l∥β。",
+      "why": "直线在平面内不是直线与平面平行，两者位置关系不同。",
+      "fix": "用 l⊂β 表示直线属于截平面；线面平行写 l∥α。",
+      "id": "mistake_sxp-math-074c77619839_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在图中标出那条避开平面的直线，再找经过它的截平面。",
+    "方法：把已知线面平行翻译成没有公共点，再观察截平面产生的交线。",
+    "关键步：若目标线与交线有公共点，这个点会落在原平面内；抓住这个矛盾。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知直线 a∥平面 α，平面 β 经过 a，且 β 与 α 相交于直线 b。判断 a 与 b 的位置关系。",
+      "answer": "a∥b。",
+      "steps": [
+        "由 a∥α 知 a 与 α 无公共点。",
+        "因 a⊂β 且 b=α∩β，所以 a、b 都在 β 内。",
+        "若 a 与 b 有公共点 P，则 P∈b⊂α，说明 P 是 a 与 α 的公共点，与第1步矛盾。",
+        "在同一平面 β 内，a 与 b 无公共点，故 a∥b。"
+      ],
+      "check": "核对条件：a不在α内，β确与α相交成b。推理只用到同一平面内无交点的两直线平行，结论与步骤一致。",
+      "variants": [
+        "把“β经过a”改为“β与a平行但不含a”，还能直接得结论吗？（答案：不能，缺少a⊂β）",
+        "若已知a∥α，γ∩α=c且a⊂γ，则a与c的关系是____。（答案：a∥c）"
+      ],
+      "id": "example_sxp-math-074c77619839_01"
+    },
+    {
+      "question": "已知 a∥平面 α，平面 β 经过 a，且 β∩α=b。直线 c 在 β 内，与 a 相交成 60°，并交 b 于点 P。求 c 与 b 所成的锐角。",
+      "answer": "60°。",
+      "steps": [
+        "由 a∥α、a⊂β、β∩α=b，套用性质得 a∥b。",
+        "在平面 β 内，c 分别与 a、b 相交，因此 c 是截线。",
+        "平行线被同一截线所截，对应锐角相等；已知 c 与 a 成 60°，所以 c 与 b 的锐角也是 60°。"
+      ],
+      "check": "a∥b保证可在同一平面β内用平行线角关系；60°本身为锐角，所求锐角与已知锐角一致。",
+      "variants": [
+        "若 c 与 a 成 120°，则 c 与 b 所成锐角为____。（答案：60°）",
+        "若只说 c⊂β 且 c 交 α 于 P，能否判断 P∈b？（答案：能，因为 P∈β∩α=b）"
+      ],
+      "id": "example_sxp-math-074c77619839_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线与平面位置关系、必修第二册第13章立体几何初步",
+  "id": "sxp-math-074c77619839",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:21:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认 l∥α：直线 l 与平面 α 没有公共点。",
+    "能在题目情境中运用：补出过 l 的截平面 β，并写出 α∩β=m。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知直线 a∥平面 α，平面 β 经过 a，且 β 与 α 相交于直线 b。判断 a 与 b 的位置关系。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 l∥α 就直接写成 l∥α 内任意一条直线。（原因：线面平行只保证与平面无交点，不保证与该平面内每条线平行，也可能异面。）",
+      "partial": "能复述部分结论（如：先确认 l∥α：直线 l 与平面 α 没有公共点。），但步骤不完整或缺少依据与检查。",
+      "full": "a∥b。；并能说明依据：由 a∥α 知 a 与 α 无公共点。；检查：核对条件：a不在α内，β确与α相交成b。推理只用到同一平面内无交点的两直线平行，结论与步骤一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-074c77619839_01",
+        "pattern": "看到 l∥α 就直接写成 l∥α 内任意一条直线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 l∥α 就直接写成 l∥α 内任意一条直线。",
+        "next_move": "必须先构造过 l 的平面，取其交线 m，再证 l∥m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-074c77619839_02",
+        "pattern": "未检查截平面 β 是否与 α 相交，就命名交线 m。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：未检查截平面 β 是否与 α 相交，就命名交线 m。",
+        "next_move": "先说明 β∩α=m，或由题设、图形保证两平面相交。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-074c77619839_03",
+        "pattern": "把 l⊂β 写成 l∥β。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 l⊂β 写成 l∥β。",
+        "next_move": "用 l⊂β 表示直线属于截平面；线面平行写 l∥α。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

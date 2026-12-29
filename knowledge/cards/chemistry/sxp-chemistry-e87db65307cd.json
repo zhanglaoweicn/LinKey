@@ -1,0 +1,186 @@
+{
+  "title": "红外与核磁证据联合确定结构：先定官能团，再数等价氢",
+  "definition": "红外与核磁证据联合确定结构，是先用红外吸收判断分子中有哪些键或官能团，再用核磁共振氢谱判断氢的化学环境和数目比，从候选中逐步排除，锁定最符合全部证据的式子。",
+  "key_points": [
+    "红外看特征吸收：先判断 O-H、C=O、C-O 等键是否存在。",
+    "氢谱看峰组数：有几组峰，通常就有几类不等价氢。",
+    "氢谱看积分比：积分比等于各类氢数目的最简比。",
+    "两谱联合：先按分子式列候选，再用官能团和峰组数排除。",
+    "证据不足时只写可能结构，不能把一种候选说死。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立证据链",
+      "detail": "先画证据链：分子式给出原子组成，红外提供键和官能团线索，氢谱提供氢的类型与数量比，最后用排除法收敛结构。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-e87db65307cd_01"
+    },
+    {
+      "step": "列候选并看对称性",
+      "detail": "按碳四价、氧二价、氢一价搭候选骨架；用分子3D模型观察对称位置，判断哪些氢可能等价。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-e87db65307cd_02"
+    },
+    {
+      "step": "读红外证据",
+      "detail": "读红外时只抓特征线索：有无 O-H，是否有 C=O，是否有 C-O；不要凭一个吸收峰直接给完整结构。",
+      "visual": "labeled",
+      "id": "step_sxp-chemistry-e87db65307cd_03"
+    },
+    {
+      "step": "读氢谱证据",
+      "detail": "读氢谱时先数峰组数，再把积分化成最简整数比；峰组数对应氢环境数，积分比对应各类氢数比。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-e87db65307cd_04"
+    },
+    {
+      "step": "逐项排除候选",
+      "detail": "把候选逐项比对红外和氢谱：只要某候选缺少必需键、多出 O-H 或氢峰组数不符，就划掉。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-e87db65307cd_05"
+    },
+    {
+      "step": "规范表达结论",
+      "detail": "若所有证据只支持同一结构，再写名称和结构式；若剩余候选不止一个，写明不唯一并列出候选。",
+      "visual": "labeled",
+      "id": "step_sxp-chemistry-e87db65307cd_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 O-H 峰就认定是醇，直接写结构。",
+      "why": "羧酸也有 O-H，红外峰形和位置还需结合 C=O 判断。",
+      "fix": "把 O-H 与 C=O、分子式、氢谱峰组数一起分析。",
+      "id": "mistake_sxp-chemistry-e87db65307cd_01"
+    },
+    {
+      "wrong": "把积分比 1:2:3 倒过来配成 3:2:1。",
+      "why": "积分面积随氢数增大，不取倒数。",
+      "fix": "按最简整数比与候选各类氢数一一对应。",
+      "id": "mistake_sxp-chemistry-e87db65307cd_02"
+    },
+    {
+      "wrong": "峰组数和分子式相同就认为结构唯一。",
+      "why": "不同结构也可能给出相同峰数和积分比。",
+      "fix": "列全候选，逐项核对；证据不足时明确写不唯一。",
+      "id": "mistake_sxp-chemistry-e87db65307cd_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先列全符合分子式的结构候选，不要一开始就猜名称。",
+    "方法：红外逐项勾选或划掉 O-H、C=O、C-O，氢谱记录峰组数和积分最简比。",
+    "关键步：对每个候选中各类氢逐组计数；若两个候选都满足全部信息，只写不能唯一确定并说明候选。"
+  ],
+  "example_problems": [
+    {
+      "question": "某有机物分子式为 C2H6O。红外光谱显示有宽 O-H 吸收；核磁共振氢谱有3组峰，积分比为3:2:1。推断结构，并说明理由。",
+      "answer": "CH3CH2OH（乙醇）。",
+      "steps": [
+        "按 C2H6O 列常见候选：CH3OCH3 与 CH3CH2OH。",
+        "红外有宽 O-H 吸收，CH3OCH3 无 O-H，排除；CH3CH2OH 含 O-H。",
+        "CH3CH2OH 中有 CH3、CH2、OH 三类氢，氢谱应为3组峰，积分3:2:1。"
+      ],
+      "check": "原子数核对：CH3CH2OH 含2个碳、6个氢、1个氧，与 C2H6O 一致；3组峰与3类氢一致，积分和3+2+1=6。",
+      "variants": [
+        "变式1：分子式 C2H6O，红外无 O-H，氢谱只有1组峰，结构是什么？（答案：CH3OCH3；两个甲基对称等价。）",
+        "变式2：分子式 C2H6O，红外有 O-H，氢谱3组峰且积分3:2:1，结构是什么？（答案：CH3CH2OH。）"
+      ],
+      "id": "example_sxp-chemistry-e87db65307cd_01"
+    },
+    {
+      "question": "某有机物分子式为 C3H6O2。红外光谱显示有 C=O、C-O 吸收，无宽 O-H 吸收；核磁共振氢谱只有2组峰，积分比为3:3。推断结构，并说明排除理由。",
+      "answer": "CH3COOCH3（乙酸甲酯）。",
+      "steps": [
+        "分子式 C3H6O2 且无 O-H，可先排除 CH3CH2COOH、CH3COCH2OH 这类含羟基候选。",
+        "有 C=O 和 C-O 时，考虑酯或醚醛等骨架；再用氢谱2组、3:3筛选。",
+        "CH3COOCH3 中 CH3CO 与 OCH3 是两类甲基，各3氢，正好对应2组峰、3:3。",
+        "HCOOCH2CH3 有 HCOO、OCH2、CH3 三类氢，积分1:2:3；CH3OCH2CHO 有 OCH3、OCH2、CHO 三类氢，积分3:2:1，均不符。"
+      ],
+      "check": "原子数核对：CH3COOCH3 含3个碳、6个氢、2个氧，与 C3H6O2 一致；积分和3+3=6；2组峰与两类不等价甲基一致；无 O-H 与红外一致。",
+      "variants": [
+        "变式1：分子式 C3H6O2，红外有宽 O-H 和 C=O，氢谱3组峰且积分3:2:1，能否唯一确定为丙酸？（答案：不能；CH3CH2COOH 与 CH3COCH2OH 均符合已给信息，需要更具体的 O-H 峰形信息或其他证据。）",
+        "变式2：分子式 C3H6O2，红外有 C=O、C-O 且无 O-H，氢谱3组峰且积分1:2:3，甲酸乙酯是否可能？（答案：可能但不唯一；HCOOCH2CH3 与 CH3OCH2CHO 都符合已给信息。）"
+      ],
+      "id": "example_sxp-chemistry-e87db65307cd_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "molecule-3d",
+    "table"
+  ],
+  "source": "自写讲义；依据物质结构研究的范式与方法、选择性必修2《物质结构与性质》专题1揭示物质结构的奥秘·第二单元物质结构研究的范式与方法目录",
+  "id": "sxp-chemistry-e87db65307cd",
+  "subject": "chemistry",
+  "grade": "选择性必修2物质结构与性质",
+  "chapter": "专题1 揭示物质结构的奥秘 · 第二单元 物质结构研究的范式与方法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 20:49:58",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-17 20:49",
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：红外看特征吸收：先判断 O-H、C=O、C-O 等键是否存在。",
+    "能在题目情境中运用：氢谱看峰组数：有几组峰，通常就有几类不等价氢。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某有机物分子式为 C2H6O。红外光谱显示有宽 O-H 吸收；核磁共振氢谱有3组峰，积分比为3:2:1。推断结构，并说明理由。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 O-H 峰就认定是醇，直接写结构。（原因：羧酸也有 O-H，红外峰形和位置还需结合 C=O 判断。）",
+      "partial": "能复述部分结论（如：红外看特征吸收：先判断 O-H、C=O、C-O 等键是否存在。），但步骤不完整或缺少依据与检查。",
+      "full": "CH3CH2OH（乙醇）。；并能说明依据：按 C2H6O 列常见候选：CH3OCH3 与 CH3CH2OH。；检查：原子数核对：CH3CH2OH 含2个碳、6个氢、1个氧，与 C2H6O 一致；3组峰与3类氢一致，积分和3+2+1=6。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-e87db65307cd_01",
+        "pattern": "看到 O-H 峰就认定是醇，直接写结构。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 O-H 峰就认定是醇，直接写结构。",
+        "next_move": "把 O-H 与 C=O、分子式、氢谱峰组数一起分析。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-e87db65307cd_02",
+        "pattern": "把积分比 1:2:3 倒过来配成 3:2:1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把积分比 1:2:3 倒过来配成 3:2:1。",
+        "next_move": "按最简整数比与候选各类氢数一一对应。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-e87db65307cd_03",
+        "pattern": "峰组数和分子式相同就认为结构唯一。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：峰组数和分子式相同就认为结构唯一。",
+        "next_move": "列全候选，逐项核对；证据不足时明确写不唯一。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "title": "相邻体积单位之间的进率与换算：用棱长变化看懂千倍进率",
+  "definition": "相邻体积单位之间进率是1000；大单位化小单位乘1000，小单位化大单位除以1000，因为棱长扩大10倍时体积扩大10×10×10倍。",
+  "key_points": [
+    "相邻长度单位进率是10，相邻体积单位进率是1000。",
+    "大单位化小单位乘1000，计数单位变小，数值变大。",
+    "小单位化大单位除以1000，计数单位变大，数值变小。",
+    "换算前后要带单位，并用量纲核对结果是否合理。",
+    "跨两级换算可分步进行：m³→dm³→cm³。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先认识棱长1 cm、1 dm、1 m的正方体，它们分别占1 cm³、1 dm³、1 m³的空间。体积单位表示三维大小，不能只看一条棱。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-772223d53fc9_01"
+    },
+    {
+      "step": 2,
+      "detail": "1 dm=10 cm。把棱长1 dm的正方体按厘米分，每条棱有10份，共10×10×10个小正方体，所以1 dm³=1000 cm³。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-772223d53fc9_02"
+    },
+    {
+      "step": 3,
+      "detail": "同理，1 m=10 dm。把1 m³的正方体按分米分层、分行、分列，10×10×10=1000，因此1 m³=1000 dm³。",
+      "visual": "flow",
+      "id": "step_sxp-math-772223d53fc9_03"
+    },
+    {
+      "step": 4,
+      "detail": "换算时看单位方向：大单位变小单位，分割更细，个数变多，乘1000；小单位变大单位，合并成块，个数变少，除以1000。",
+      "visual": "flow",
+      "id": "step_sxp-math-772223d53fc9_04"
+    },
+    {
+      "step": 5,
+      "detail": "板书两栏：3.6 dm³→cm³，单位变小，3.6×1000=3600 cm³；2500 cm³→dm³，单位变大，2500÷1000=2.5 dm³。",
+      "visual": "table",
+      "id": "step_sxp-math-772223d53fc9_05"
+    },
+    {
+      "step": 6,
+      "detail": "收尾核对：先判断数值该变大还是变小，再算；结果必须带新单位。若方向反了，可用反向换算回到原数检查。",
+      "visual": "number-line",
+      "id": "step_sxp-math-772223d53fc9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把1 dm³换算成cm³时写成100 cm³。",
+      "why": "把体积当面积换算，只乘了两个10，漏掉第三个方向。",
+      "fix": "用棱长10 cm算体积：10×10×10=1000 cm³。",
+      "id": "mistake_sxp-math-772223d53fc9_01"
+    },
+    {
+      "wrong": "把2.4 m³化成dm³时除以1000。",
+      "why": "从大单位到小单位，单位变小，数值应变大。",
+      "fix": "大化小乘1000：2.4×1000=2400 dm³。",
+      "id": "mistake_sxp-math-772223d53fc9_02"
+    },
+    {
+      "wrong": "把650 cm³化成dm³写成650000 dm³。",
+      "why": "把小化大当成大化小，换算方向反了。",
+      "fix": "小化大除以1000：650÷1000=0.65 dm³。",
+      "id": "mistake_sxp-math-772223d53fc9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先看原单位和目标单位谁大谁小，判断结果数值该变大还是变小。",
+    "方法提示：相邻体积单位进率不是10，把长度进率10分别用在长、宽、高三个方向上。",
+    "关键步提示：画出棱长1 dm的正方体，把每条棱分成10份，数出小正方体总数，再决定乘除。"
+  ],
+  "example_problems": [
+    {
+      "question": "把3.6 dm³换算成cm³，是多少？",
+      "answer": "3600 cm³",
+      "steps": [
+        "1 dm³=1000 cm³。",
+        "从dm³到cm³是相邻大单位化小单位，乘1000。",
+        "3.6×1000=3600，所以3.6 dm³=3600 cm³。"
+      ],
+      "check": "cm³比dm³小，数值应从3.6变大到3600；把3600 cm³除以1000可回到3.6 dm³，量纲一致。",
+      "variants": [
+        "2.8 dm³=( ) cm³（2800 cm³）",
+        "7200 cm³=( ) dm³（7.2 dm³）"
+      ],
+      "id": "example_sxp-math-772223d53fc9_01"
+    },
+    {
+      "question": "一个正方体容器的棱长是1 m，它的体积是多少dm³？合多少cm³？",
+      "answer": "1000 dm³；1000000 cm³",
+      "steps": [
+        "正方体体积=棱长×棱长×棱长。",
+        "1 m=10 dm，所以棱长为10 dm。",
+        "10×10×10=1000，体积是1000 dm³。",
+        "1 dm³=1000 cm³，1000×1000=1000000，所以合1000000 cm³。"
+      ],
+      "check": "m³到dm³、dm³到cm³都是大化小，数值连续放大1000倍；1 m³=1000 dm³=1000000 cm³，量纲顺序合理。",
+      "variants": [
+        "2 m³=( ) dm³（2000 dm³）",
+        "500000 cm³=( ) dm³（500 dm³）"
+      ],
+      "id": "example_sxp-math-772223d53fc9_02"
+    },
+    {
+      "question": "水缸里有2450 cm³的水，又加入1.3 dm³的水，现在共有多少dm³？",
+      "answer": "3.75 dm³",
+      "steps": [
+        "先统一单位：2450 cm³换成dm³。",
+        "cm³到dm³是小单位化大单位，除以1000。",
+        "2450÷1000=2.45 dm³。",
+        "2.45+1.3=3.75 dm³。"
+      ],
+      "check": "同一单位后才能相加；3.75 dm³约等于4 dm³，换回cm³是3750 cm³，大于原来的2450 cm³，结果合理。",
+      "variants": [
+        "1800 cm³+2.5 dm³=( ) dm³（4.3 dm³）",
+        "0.75 dm³=( ) cm³（750 cm³）"
+      ],
+      "id": "example_sxp-math-772223d53fc9_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "cell-diagram",
+    "table"
+  ],
+  "source": "自写讲义；依据体积单位间的进率、义务教育教科书数学五年级下册《长方体和正方体》",
+  "id": "sxp-math-772223d53fc9",
+  "subject": "math",
+  "grade": "五年级下",
+  "chapter": "一 长方体和正方体 · 长方体和正方体",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 15:29:38",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_5b",
+        "book_title": "义务教育教科书·数学五年级下册",
+        "chapter_title": "3 长方体和正方体",
+        "section_id": "pep_math_5b:3.1",
+        "section_title": "3 长方体和正方体",
+        "pages": [
+          23,
+          49
+        ],
+        "score": 2.613,
+        "quote": "怎样比较下面两个长方体体积的大小呢？想一想：计量长度有统一的长度单位，计量面积有统一的面积单位，计量体积是不是也应该有统一的体积单位呢？计量体积要用体积单位，常用的体积单位有立方厘米、立方分米和立方米，可以分别写成cm3、dm3 和m3。棱长1 cm的正方体， 棱长1 dm的正方体， 棱长1 m的正方体，（p.33）体积单位间的进率我们知道了长度单位间、面积单位间的进率，体积单位间的进率是多少呢？2 下图是一个棱长为1 dm 的正方体，体积是1 dm3。它的体积是多少立方厘米呢？1 dm 10 cm如果把它的棱长看…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：相邻长度单位进率是10，相邻体积单位进率是1000。",
+    "能在题目情境中运用：大单位化小单位乘1000，计数单位变小，数值变大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把3.6 dm³换算成cm³，是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：把1 dm³换算成cm³时写成100 cm³。（原因：把体积当面积换算，只乘了两个10，漏掉第三个方向。）",
+      "partial": "能复述部分结论（如：相邻长度单位进率是10，相邻体积单位进率是1000。），但步骤不完整或缺少依据与检查。",
+      "full": "3600 cm³；并能说明依据：1 dm³=1000 cm³。；检查：cm³比dm³小，数值应从3.6变大到3600；把3600 cm³除以1000可回到3.6 dm³，量纲一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-772223d53fc9_01",
+        "pattern": "把1 dm³换算成cm³时写成100 cm³。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把1 dm³换算成cm³时写成100 cm³。",
+        "next_move": "用棱长10 cm算体积：10×10×10=1000 cm³。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-772223d53fc9_02",
+        "pattern": "把2.4 m³化成dm³时除以1000。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把2.4 m³化成dm³时除以1000。",
+        "next_move": "大化小乘1000：2.4×1000=2400 dm³。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-772223d53fc9_03",
+        "pattern": "把650 cm³化成dm³写成650000 dm³。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把650 cm³化成dm³写成650000 dm³。",
+        "next_move": "小化大除以1000：650÷1000=0.65 dm³。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_5b",
+      "section_id": "pep_math_5b:3.1",
+      "page": 23,
+      "book_title": "义务教育教科书·数学五年级下册",
+      "chapter_title": "3 长方体和正方体",
+      "section_title": "3 长方体和正方体",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.613,
+      "review": "mapped"
+    }
+  ]
+}

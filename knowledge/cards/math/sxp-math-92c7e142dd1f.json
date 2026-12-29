@@ -1,0 +1,182 @@
+{
+  "title": "反证法：先假设相反，再推出矛盾",
+  "definition": "反证法就是先假设要证结论不成立，再依据题设和已学定理推出矛盾，从而判定原结论成立的方法。",
+  "key_points": [
+    "先找准结论的否定说法，不能把相反面写宽或写窄。",
+    "从假设出发推理，每一步都要有题设、定义或定理支撑。",
+    "矛盾常见三类：与题设冲突、与定理冲突、与自身结果冲突。",
+    "结尾写清：假设不成立，因此原结论成立。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看清目标",
+      "detail": "先圈出要证明的结论，把它改成“不成立”的说法；若结论含“等于”，相反面通常是“不等于”。",
+      "visual": "flow",
+      "id": "step_sxp-math-92c7e142dd1f_01"
+    },
+    {
+      "step": "设出反例",
+      "detail": "临时承认相反说法，并标明这是为推理服务的假设；不要在后面偷偷把原结论拿来用。",
+      "visual": "flow",
+      "id": "step_sxp-math-92c7e142dd1f_02"
+    },
+    {
+      "step": "调用已知",
+      "detail": "从题设、等腰三角形两底角相等、三角形内角和为180度等事实中选依据，顺着假设推。",
+      "visual": "flow",
+      "id": "step_sxp-math-92c7e142dd1f_03"
+    },
+    {
+      "step": "抓住矛盾",
+      "detail": "把推得的结果与题设或定理对照，找出不能同时成立的两句话，写成一句简短冲突。",
+      "visual": "flow",
+      "id": "step_sxp-math-92c7e142dd1f_04"
+    },
+    {
+      "step": "回扣结论",
+      "detail": "由冲突判定临时假设站不住，再写回原结论；证明过程中不要跳过矛盾来源。",
+      "visual": "flow",
+      "id": "step_sxp-math-92c7e142dd1f_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "证明时只写“若结论不成立显然不对”，然后直接下结论。",
+      "why": "没有给出矛盾来源，推理链断裂，不能算证明。",
+      "fix": "必须写出假设、依据、推出结果、冲突对象和结论。",
+      "id": "mistake_sxp-math-92c7e142dd1f_01"
+    },
+    {
+      "wrong": "要证∠B=∠C时，只假设∠B>∠C。",
+      "why": "这不等于完整否定，漏掉∠B<∠C的情况。",
+      "fix": "写成∠B≠∠C；若分类讨论，再分别处理大小两种。",
+      "id": "mistake_sxp-math-92c7e142dd1f_02"
+    },
+    {
+      "wrong": "推出∠A<0°后，还继续把它当作正常角度使用。",
+      "why": "角度为负与三角形内角定义冲突，已经构成矛盾。",
+      "fix": "立刻指出假设导致不可能结果，并停止推理。",
+      "id": "mistake_sxp-math-92c7e142dd1f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确定命题要证的结论，并写出它的相反说法。",
+    "方法：从相反说法出发，只用题设和已学定理推角度或边的关系。",
+    "关键步：把推得的关系与三角形内角和、等腰条件对照，找出冲突处。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，AB=AC。请用反证法证明：∠B不可能是钝角。",
+      "answer": "∠B不是钝角，即∠B不能大于90°。",
+      "steps": [
+        "假设∠B是钝角，即∠B>90°。",
+        "因为AB=AC，所以∠C=∠B，于是∠C>90°。",
+        "因此∠B+∠C>180°。",
+        "但三角形三个内角和等于180°，且∠A>0，所以∠B+∠C必须小于180°。",
+        "这与∠B+∠C>180°矛盾，故假设不成立，∠B不是钝角。"
+      ],
+      "check": "验算：设∠B=∠C=t，则∠A=180°-2t；若t>90°，则∠A<0°，不可能。角度单位为度。",
+      "variants": [
+        "AB=AC，说明∠C是否可能是钝角（不可能）",
+        "AB=AC且∠B=88°，求∠C并判断是否为钝角（88°，不是钝角）"
+      ],
+      "id": "example_sxp-math-92c7e142dd1f_01"
+    },
+    {
+      "question": "在△ABC中，AB=AC，∠A=40°。用反证法说明“∠B≠70°”这句话不成立。",
+      "answer": "∠B=70°，所以“∠B≠70°”不成立。",
+      "steps": [
+        "假设“∠B≠70°”成立。",
+        "由AB=AC，得∠B=∠C。设∠B=∠C=x。",
+        "由三角形内角和，列出x+x+40=180。",
+        "合并同类项，得2x+40=180。",
+        "移项，得2x=180-40；再合并，得2x=140。",
+        "化系数为1，得x=70，即∠B=70°。",
+        "这与假设∠B≠70°矛盾，所以原假设不成立。"
+      ],
+      "check": "代回验算：70°+70°+40°=180°，两底角相等与AB=AC一致；单位为度。",
+      "variants": [
+        "AB=AC，∠A=60°，求∠B（60°）",
+        "AB=AC，∠A=80°，判断∠B能否为60°（不能，∠B=50°）"
+      ],
+      "id": "example_sxp-math-92c7e142dd1f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据三角形证明与等腰三角形性质主题、八年级下册数学目录",
+  "id": "sxp-math-92c7e142dd1f",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第一章 三角形的证明及其应用 · 2 等腰三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:36:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找准结论的否定说法，不能把相反面写宽或写窄。",
+    "能在题目情境中运用：从假设出发推理，每一步都要有题设、定义或定理支撑。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，AB=AC。请用反证法证明：∠B不可能是钝角。",
+    "response_levels": {
+      "gap": "出现典型错误：证明时只写“若结论不成立显然不对”，然后直接下结论。（原因：没有给出矛盾来源，推理链断裂，不能算证明。）",
+      "partial": "能复述部分结论（如：先找准结论的否定说法，不能把相反面写宽或写窄。），但步骤不完整或缺少依据与检查。",
+      "full": "∠B不是钝角，即∠B不能大于90°。；并能说明依据：假设∠B是钝角，即∠B>90°。；检查：验算：设∠B=∠C=t，则∠A=180°-2t；若t>90°，则∠A<0°，不可能。角度单位为度。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-92c7e142dd1f_01",
+        "pattern": "证明时只写“若结论不成立显然不对”，然后直接下结论。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明时只写“若结论不成立显然不对”，然后直接下结论。",
+        "next_move": "必须写出假设、依据、推出结果、冲突对象和结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-92c7e142dd1f_02",
+        "pattern": "要证∠B=∠C时，只假设∠B>∠C。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：要证∠B=∠C时，只假设∠B>∠C。",
+        "next_move": "写成∠B≠∠C；若分类讨论，再分别处理大小两种。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-92c7e142dd1f_03",
+        "pattern": "推出∠A<0°后，还继续把它当作正常角度使用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：推出∠A<0°后，还继续把它当作正常角度使用。",
+        "next_move": "立刻指出假设导致不可能结果，并停止推理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

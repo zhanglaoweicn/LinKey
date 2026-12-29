@@ -1,0 +1,232 @@
+{
+  "title": "正切函数的单调区间：看断点、找基本支、做周期平移",
+  "definition": "正切函数 y=tan x 的定义域被 x=π/2+kπ(k∈Z) 切断，在每个开区间 (-π/2+kπ, π/2+kπ) 上严格递增，且这些分支不能跨过分界点合并。",
+  "key_points": [
+    "先找无定义点：x=π/2+kπ，k∈Z，端点不能取。",
+    "基本分支：y=tan x 在 (-π/2, π/2) 上随 x 增大而增大。",
+    "周期是 π：把基本分支左右平移 kπ，得到全体递增分支。",
+    "跨过分界点不能判递增，每段都要写成开区间。",
+    "复合题先设 u=ax+b，解出 u 的范围后再解 x。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "由 tan x=sin x/cos x 可知，cos x=0 的点无定义，即 x=π/2+kπ；这些点把定义域分成一段一段。",
+      "visual": "formula",
+      "id": "step_sxp-math-badf7d7c30e0_01"
+    },
+    {
+      "step": 2,
+      "detail": "在坐标系草图中标出相邻两条分界直线 x=-π/2、x=π/2，再取 -π/4、0、π/4 三点，函数值依次为 -1、0、1。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-badf7d7c30e0_02"
+    },
+    {
+      "step": 3,
+      "detail": "观察基本分支从左下向右上连续升高，得到 y=tan x 在 (-π/2, π/2) 上递增；两端无定义，所以端点用圆括号。",
+      "visual": "plot",
+      "id": "step_sxp-math-badf7d7c30e0_03"
+    },
+    {
+      "step": 4,
+      "detail": "利用 tan(x+π)=tan x，每隔 π 图象重复一次；把基本分支整体平移 kπ，得到 (-π/2+kπ, π/2+kπ)。",
+      "visual": "flow",
+      "id": "step_sxp-math-badf7d7c30e0_04"
+    },
+    {
+      "step": 5,
+      "detail": "求 y=tan(ax+b) 的递增区间时，先设 u=ax+b，把 u 放进基本递增区间；当 a>0 时，解出的 x 区间仍递增。",
+      "visual": "flow",
+      "id": "step_sxp-math-badf7d7c30e0_05"
+    },
+    {
+      "step": 6,
+      "detail": "最后核对端点：ax+b=π/2+kπ 时函数无定义；区间端点一律不取，k 取遍整数。",
+      "visual": "formula",
+      "id": "step_sxp-math-badf7d7c30e0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y=tan x 的递增区间写成 [-π/2+kπ, π/2+kπ]。",
+      "why": "端点处 cos x=0，函数无定义，闭区间包含了不能取的点。",
+      "fix": "端点写成小括号：(-π/2+kπ, π/2+kπ)，k∈Z。",
+      "id": "mistake_sxp-math-badf7d7c30e0_01"
+    },
+    {
+      "wrong": "认为 y=tan x 在整个定义域上递增。",
+      "why": "图象被无定义点分成多支，跨两支取点不能按同一分支比较。",
+      "fix": "只说每个分支递增，并写出 k∈Z 的所有开区间。",
+      "id": "mistake_sxp-math-badf7d7c30e0_02"
+    },
+    {
+      "wrong": "求 y=tan(2x−π/3) 时，不除以 2，直接写 (-π/2+kπ, π/2+kπ)。",
+      "why": "tan 的自变量是 2x−π/3，得到 u 的范围后还要解 x。",
+      "fix": "先写 -π/2+kπ<2x−π/3<π/2+kπ，移项后再除以 2。",
+      "id": "mistake_sxp-math-badf7d7c30e0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找 y=tan x 哪里没有定义，把数轴分成若干段。",
+    "方法：记牢一个基本递增分支，再用周期 π 平移到所有分支。",
+    "关键步：设 u=ax+b，先写 -π/2+kπ<u<π/2+kπ，再移项、合并、化系数求 x。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 y=tan x 的单调递增区间。",
+      "answer": "(-π/2+kπ, π/2+kπ)，k∈Z。",
+      "steps": [
+        "tan x=sin x/cos x，cos x=0 时 x=π/2+kπ，这些点把定义域分开。",
+        "在基本段 (-π/2, π/2) 上取 x=-π/4、0、π/4，值为 -1、0、1，随 x 增大而增大。",
+        "tan(x+π)=tan x，周期为 π，所以把基本段整体左右平移 kπ。",
+        "因此每个递增分支是 (-π/2+kπ, π/2+kπ)，k∈Z。"
+      ],
+      "check": "取 k=0，-π/4<0<π/4 且 -1<0<1；x=±π/2 时 cos x=0，端点确实不能取。",
+      "variants": [
+        "求 y=tan(x−π/4) 的单调递增区间（答案：(-π/4+kπ, 3π/4+kπ)，k∈Z）"
+      ],
+      "id": "example_sxp-math-badf7d7c30e0_01"
+    },
+    {
+      "question": "求函数 y=tan(2x−π/3) 的单调递增区间。",
+      "answer": "(-π/12+kπ/2, 5π/12+kπ/2)，k∈Z。",
+      "steps": [
+        "设 u=2x−π/3；正切递增要求 -π/2+kπ<u<π/2+kπ。",
+        "代入得 -π/2+kπ<2x−π/3<π/2+kπ。",
+        "三边同时加 π/3：-π/6+kπ<2x<5π/6+kπ。",
+        "三边同时除以正数 2：-π/12+kπ/2<x<5π/12+kπ/2。",
+        "因此递增区间为 (-π/12+kπ/2, 5π/12+kπ/2)，k∈Z。"
+      ],
+      "check": "k=0 时取 x=0、π/6，函数值 tan(-π/3)=-√3 与 tan 0=0，确实增大；端点对应 u=-π/2、π/2，函数无定义。",
+      "variants": [
+        "求 y=tan(2x+π/3) 的单调递增区间（答案：(-5π/12+kπ/2, π/12+kπ/2)，k∈Z）",
+        "求 y=tan(3x−π/2) 的单调递增区间（答案：(kπ/3, π/3+kπ/3)，k∈Z）"
+      ],
+      "id": "example_sxp-math-badf7d7c30e0_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "plot"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书·数学必修第一册·第五章 三角函数 5.4 三角函数的图象与性质",
+  "id": "sxp-math-badf7d7c30e0",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:10:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 2.735,
+        "quote": "（3）设在 $x \\mathrm{~h}$ 时货船的安全水深为 $y \\mathrm{~m}$，那么 $y = 5.5 - 0.3(x - 2)(x \\geqslant 2)$。在同一直角坐标系内画出这两个函数的图象，可以看到在 $6 \\sim 8$ 时之间两个函数图象有一个交点（图5.7-6）。（p.255）(2) 如何根据第 (1) 小题并运用正弦函数的性质, 得到函数 $ y = \\sin x, x \\in [0, 2\\pi] $ 的图象?（3）如何根据第（2）小题并通过平行移动坐标轴，得到函数 $ y =…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 2.716,
+        "quote": "由此可得，函数 $y = \\cos x$，$x \\in [-\\pi, \\pi]$ 在区间 ___ 上单调递增，其值从 -1 增大到 1；在区间 ___ 上单调递减，其值从 1 减小到 -1。由余弦函数的周期性可得，余弦函数在每一个闭区间___上都单调递增，其值从-1增大到1；（p.212）3. 单调性观察正切曲线可知，正切函数在区间 $ \\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right) $ 上单调递增.由正切函数的周期性可得，（p.218）$$因此，函数的单调递增区间为 $\\lef…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找无定义点：x=π/2+kπ，k∈Z，端点不能取。",
+    "能在题目情境中运用：基本分支：y=tan x 在 (-π/2, π/2) 上随 x 增大而增大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 y=tan x 的单调递增区间。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y=tan x 的递增区间写成 [-π/2+kπ, π/2+kπ]。（原因：端点处 cos x=0，函数无定义，闭区间包含了不能取的点。）",
+      "partial": "能复述部分结论（如：先找无定义点：x=π/2+kπ，k∈Z，端点不能取。），但步骤不完整或缺少依据与检查。",
+      "full": "(-π/2+kπ, π/2+kπ)，k∈Z。；并能说明依据：tan x=sin x/cos x，cos x=0 时 x=π/2+kπ，这些点把定义域分开。；检查：取 k=0，-π/4<0<π/4 且 -1<0<1；x=±π/2 时 cos x=0，端点确实不能取。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-badf7d7c30e0_01",
+        "pattern": "把 y=tan x 的递增区间写成 [-π/2+kπ, π/2+kπ]。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y=tan x 的递增区间写成 [-π/2+kπ, π/2+kπ]。",
+        "next_move": "端点写成小括号：(-π/2+kπ, π/2+kπ)，k∈Z。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-badf7d7c30e0_02",
+        "pattern": "认为 y=tan x 在整个定义域上递增。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 y=tan x 在整个定义域上递增。",
+        "next_move": "只说每个分支递增，并写出 k∈Z 的所有开区间。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-badf7d7c30e0_03",
+        "pattern": "求 y=tan(2x−π/3) 时，不除以 2，直接写 (-π/2+kπ, π/2+kπ)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 y=tan(2x−π/3) 时，不除以 2，直接写 (-π/2+kπ, π/2+kπ)。",
+        "next_move": "先写 -π/2+kπ<2x−π/3<π/2+kπ，移项后再除以 2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.7",
+      "page": 249,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.7 三角函数的应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.735,
+      "review": "mapped"
+    }
+  ]
+}

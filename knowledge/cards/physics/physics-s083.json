@@ -1,0 +1,213 @@
+{
+  "title": "磁场对运动电荷的作用力：左手定则判方向，F=qvB算大小",
+  "definition": "运动电荷在磁场中受到的磁场力叫洛伦兹力，方向由左手定则判定，速度与磁场垂直时大小为F=qvB。",
+  "key_points": [
+    "方向：用左手定则；正电荷四指指速度方向，负电荷取反，磁感线穿入掌心，拇指指洛伦兹力。",
+    "大小：v⊥B时F=qvB；v∥B时F=0；v与B成θ时F=qvBsinθ，q取电荷量绝对值。",
+    "洛伦兹力始终垂直速度，不做功，只改变速度方向，不改变速率和动能。",
+    "垂直进入匀强磁场的带电粒子做匀速圆周运动，洛伦兹力提供向心力。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境导入",
+      "detail": "先演示阴极射线管：无磁场时电子束沿直线；加磁场后轨迹弯曲，说明运动电荷受磁场力；静止电荷不受此力。",
+      "visual": "illustration",
+      "id": "step_physics-s083_01"
+    },
+    {
+      "step": "判定方向",
+      "detail": "用左手定则判方向：伸开左手，让磁感线穿入掌心，四指指正电荷速度方向，拇指即洛伦兹力方向；负电荷反向。",
+      "visual": "forces",
+      "id": "step_physics-s083_02"
+    },
+    {
+      "step": "探究大小",
+      "detail": "控制变量探究大小：保持q、v不变改B，保持q、B不变改v，发现F随B、v增大而增大；v⊥B时F=qvB，v∥B时F=0。",
+      "visual": "plot",
+      "id": "step_physics-s083_03"
+    },
+    {
+      "step": "分析做功",
+      "detail": "分析做功：洛伦兹力与速度始终垂直，不做功，故速率不变；粒子只发生偏转，动能不改变。",
+      "visual": "motion-graph",
+      "id": "step_physics-s083_04"
+    },
+    {
+      "step": "圆周运动",
+      "detail": "垂直射入匀强磁场：洛伦兹力作向心力，qvB=mv²/r，得r=mv/(qB)，周期T=2πm/(qB)，轨迹为圆。",
+      "visual": "illustration",
+      "id": "step_physics-s083_05"
+    },
+    {
+      "step": "联系应用",
+      "detail": "联系示波管或磁偏转：偏转线圈电路电流改变B，从而改变电子束偏转量；用电路图说明控制原理。",
+      "visual": "circuit",
+      "id": "step_physics-s083_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "用右手定则判断洛伦兹力方向。",
+      "why": "把发电机右手定则与电动机、安培力的左手定则混淆。",
+      "fix": "洛伦兹力与安培力同用左手定则；负电荷四指指速度反方向。",
+      "id": "mistake_physics-s083_01"
+    },
+    {
+      "wrong": "洛伦兹力会使带电粒子的速度变大。",
+      "why": "误以为有力就做功；洛伦兹力方向垂直速度，功率为零。",
+      "fix": "洛伦兹力只改变方向，速率、动能不变。",
+      "id": "mistake_physics-s083_02"
+    },
+    {
+      "wrong": "v与B平行时仍有F=qvB。",
+      "why": "忽略夹角，sin0°=0。",
+      "fix": "先看v与B是否平行；平行时F=0，垂直时才用F=qvB。",
+      "id": "mistake_physics-s083_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看速度与磁场是否平行，再确定电荷正负；这决定有没有力以及方向是否要取反。",
+    "方向统一用左手定则判断；大小按v与B的夹角代入F=qvBsinθ，垂直时θ=90°。",
+    "若轨迹弯曲成圆，圆心在洛伦兹力所指一侧；把洛伦兹力与向心力相等列式求半径或周期。"
+  ],
+  "example_problems": [
+    {
+      "question": "电子以v=2.0×10^6 m/s垂直射入B=0.50 T的匀强磁场，磁场方向垂直纸面向里，电子初速度方向向右。已知电子电荷量大小e=1.6×10^-19 C，质量m=9.1×10^-31 kg，忽略重力。求电子所受洛伦兹力的大小和方向，以及电子做圆周运动的半径。",
+      "answer": "F=1.6×10^-13 N，方向向下；r≈2.3×10^-5 m（约2.275×10^-5 m）。",
+      "steps": [
+        "统一国际单位：v=2.0×10^6 m/s，B=0.50 T，e=1.6×10^-19 C，m=9.1×10^-31 kg。",
+        "速度与磁场垂直，洛伦兹力大小F=e v B=1.6×10^-19×2.0×10^6×0.50=1.6×10^-13 N。",
+        "电子带负电：按正电荷用左手定则得受力向上，故电子受力反向，方向向下。",
+        "洛伦兹力提供向心力：e v B=m v²/r，得r=m v/(e B)=9.1×10^-31×2.0×10^6/(1.6×10^-19×0.50)≈2.3×10^-5 m。"
+      ],
+      "check": "量纲：C·(m/s)·T=N，kg·m/s÷(C·T)=m；代入得r约2.275×10^-5 m，与F、v关系一致。",
+      "variants": "若电子速度变为4.0×10^6 m/s，其他条件不变，洛伦兹力和半径分别变为多少？（F=3.2×10^-13 N，r≈4.55×10^-5 m）",
+      "id": "example_physics-s083_01"
+    },
+    {
+      "question": "一个带正电粒子电荷量q=1.0×10^-18 C，质量m=2.0×10^-26 kg，以v=4.0×10^5 m/s射入B=0.20 T的匀强磁场。若速度方向与磁场方向成30°角，求洛伦兹力大小；若速度改为与磁场垂直，洛伦兹力多大？",
+      "answer": "成30°时F=4.0×10^-14 N；垂直时F=8.0×10^-14 N。",
+      "steps": [
+        "统一单位：q=1.0×10^-18 C，v=4.0×10^5 m/s，B=0.20 T。",
+        "速度与B成30°，F=qvBsin30°=1.0×10^-18×4.0×10^5×0.20×0.5=4.0×10^-14 N。",
+        "垂直时sin90°=1，F=qvB=1.0×10^-18×4.0×10^5×0.20=8.0×10^-14 N。"
+      ],
+      "check": "量纲C·m/s·T=N；垂直时力是30°时的2倍，符合sin90°=1与sin30°=0.5。",
+      "variants": "若速度与磁场平行，洛伦兹力为多少？若电荷改为负电荷且速度方向不变，力的方向如何？（0；方向与正电荷受力相反）",
+      "id": "example_physics-s083_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "motion-graph",
+    "illustration",
+    "circuit",
+    "plot",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据“磁场对运动电荷的作用力”课标条目、人教版普通高中物理选择性必修第二册第一章“安培力与洛伦兹力”目录",
+  "id": "physics-s083",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "安培力与洛伦兹力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：方向：用左手定则；正电荷四指指速度方向，负电荷取反，磁感线穿入掌心，拇指指洛伦兹力。",
+    "能在题目情境中运用：大小：v⊥B时F=qvB；v∥B时F=0；v与B成θ时F=qvBsinθ，q取电荷量绝对值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "电子以v=2.0×10^6 m/s垂直射入B=0.50 T的匀强磁场，磁场方向垂直纸面向里，电子初速度方向向右。已知电子电荷量大小e=1.6×10^-19 C，质量m=9.1×10^-31 kg，忽略重力。求电子所受洛伦兹力的大小和方向，以及电子做圆周运动的半径。",
+    "response_levels": {
+      "gap": "出现典型错误：用右手定则判断洛伦兹力方向。（原因：把发电机右手定则与电动机、安培力的左手定则混淆。）",
+      "partial": "能复述部分结论（如：方向：用左手定则；正电荷四指指速度方向，负电荷取反，磁感线穿入掌心，拇指指洛伦兹力。），但步骤不完整或缺少依据与检查。",
+      "full": "F=1.6×10^-13 N，方向向下；r≈2.3×10^-5 m（约2.275×10^-5 m）。；并能说明依据：统一国际单位：v=2.0×10^6 m/s，B=0.50 T，e=1.6×10^-19 C，m=9.1×10^-31 kg。；检查：量纲：C·(m/s)·T=N，kg·m/s÷(C·T)=m；代入得r约2.275×10^-5 m，与F、v关系一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s083_01",
+        "pattern": "用右手定则判断洛伦兹力方向。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：用右手定则判断洛伦兹力方向。",
+        "next_move": "洛伦兹力与安培力同用左手定则；负电荷四指指速度反方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s083_02",
+        "pattern": "洛伦兹力会使带电粒子的速度变大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：洛伦兹力会使带电粒子的速度变大。",
+        "next_move": "洛伦兹力只改变方向，速率、动能不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s083_03",
+        "pattern": "v与B平行时仍有F=qvB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：v与B平行时仍有F=qvB。",
+        "next_move": "先看v与B是否平行；平行时F=0，垂直时才用F=qvB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:1.1",
+      "page": 2,
+      "quote": "F vB q洛伦兹力的大小导线中电流的方向与磁场的方向垂直时，安培力的大小为F＝IlB。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.347
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:1.1",
+      "page": 2,
+      "quote": "F=q vB 洛伦兹力总是与粒子的运动方向垂直，只改变粒子速O度的方向，不改变粒子速度的大小。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.345
+    },
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:1.1",
+      "page": 2,
+      "quote": "我们知道，带电粒子在磁场中运动要受到洛伦兹力的作用。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.314
+    }
+  ]
+}

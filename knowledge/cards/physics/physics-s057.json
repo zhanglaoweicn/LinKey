@@ -1,0 +1,208 @@
+{
+  "title": "磁感应强度 磁通量：比值定义与通量建模",
+  "definition": "磁感应强度是描述磁场强弱和方向的矢量，大小由垂直电流元受力与IL之比定义；磁通量是穿过某面的净磁感线条数，垂直时Φ=BS。",
+  "key_points": [
+    "B=F/(IL)只适用于导线与磁场垂直的情况，L取处在磁场中的有效长度。",
+    "B的单位是特斯拉，1 T=1 N/(A·m)；Φ的单位是韦伯，1 Wb=1 T·m²。",
+    "Φ=BS中S是垂直于B的有效面积，B与面平行时穿过该面的磁通量为零。",
+    "磁感线越密处B越大；穿过某面的磁感线净条数可反映磁通量的大小。",
+    "B由磁场自身决定，不随所放电流、导线长度或受力大小的改变而改变。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立磁场强弱与方向的直观图景",
+      "detail": "用小磁针在不同位置偏转程度不同，引出磁场有强弱和方向；用磁感线疏密表示强弱，用切线方向表示磁场方向。",
+      "visual": "illustration",
+      "id": "step_physics-s057_01"
+    },
+    {
+      "step": "用控制变量法研究磁场力与电流、长度",
+      "detail": "保持导线与磁场垂直，改变电流I或有效长度L，观察磁场力F；发现F与IL的比值在同一磁场中保持不变，由此引入B=F/(IL)。",
+      "visual": "forces",
+      "id": "step_physics-s057_02"
+    },
+    {
+      "step": "明确B的矢量性、单位和比值定义特点",
+      "detail": "B的方向规定为小磁针N极受力方向；单位由N/(A·m)导出为特斯拉。强调B是磁场属性，不是由F、I、L决定。",
+      "visual": "formula",
+      "id": "step_physics-s057_03"
+    },
+    {
+      "step": "从磁感线穿过面建立磁通量概念",
+      "detail": "把穿过某个面的磁感线条数称为磁通量；当面与B垂直时，Φ=BS，S为面的面积，单位由T·m²导出为韦伯。",
+      "visual": "geometry-2d",
+      "id": "step_physics-s057_04"
+    },
+    {
+      "step": "处理有效面积与平行情形",
+      "detail": "若B与面不垂直，S取该面在垂直B方向上的投影面积；若B与面平行，没有磁感线穿过该面，Φ=0。",
+      "visual": "illustration",
+      "id": "step_physics-s057_05"
+    },
+    {
+      "step": "用线框面积变化连接电路情境",
+      "detail": "让线框在磁场中转动或改变面积，观察穿过线框的磁通量变化；只定性说明磁通量会变化，为后续电磁感应现象作铺垫。",
+      "visual": "circuit",
+      "id": "step_physics-s057_06"
+    },
+    {
+      "step": "用图像记录磁通量随时间的变化",
+      "detail": "把线框转动过程中Φ随时间的变化画成图像，识别Φ增大、减小和为零的时刻，训练从图像读取磁通量变化趋势。",
+      "visual": "plot",
+      "id": "step_physics-s057_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为B与F成正比、与IL成反比，所以F越大B越大。",
+      "why": "把比值定义式误当成决定式，B由磁场本身决定，F和IL只是测量量。",
+      "fix": "记住B=F/(IL)是量度式；同一磁场中改变I或L，F/IL不变。",
+      "id": "mistake_physics-s057_01"
+    },
+    {
+      "wrong": "计算Φ=BS时，不管线框怎样放都直接把线框总面积代入。",
+      "why": "磁通量只计垂直穿过面的磁感线，斜放时有效面积小于实际面积。",
+      "fix": "先判断B与面是否垂直；不垂直时取投影面积，平行时Φ为零。",
+      "id": "mistake_physics-s057_02"
+    },
+    {
+      "wrong": "面积20 cm²直接代入Φ=BS，写成0.50×20=10 Wb。",
+      "why": "未把面积换算成国际单位m²，导致数值和单位都不对。",
+      "fix": "先换算：20 cm²=20×10⁻⁴ m²=2.0×10⁻³ m²，再代入公式。",
+      "id": "mistake_physics-s057_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看导线或面与B是否垂直，只有垂直时才可直接用B=F/(IL)或Φ=BS。",
+    "方法：把所有数据先换成国际单位，面积由cm²换成m²，再写定义式。",
+    "关键步：代入后核对单位，B的单位应是N/(A·m)，Φ的单位应是T·m²。"
+  ],
+  "example_problems": [
+    {
+      "question": "一段长L=0.50 m的直导线，通有I=2.0 A的电流，垂直放入匀强磁场中，测得导线所受磁场力F=0.40 N。求该处磁感应强度B；若导线与B平行，导线受到的磁场力多大？",
+      "answer": "B=0.40 T；导线与B平行时磁场力为0 N。",
+      "steps": [
+        "确认导线与磁场垂直，可直接用B=F/(IL)。",
+        "代入国际单位：B=0.40 N/(2.0 A×0.50 m)=0.40 N/(1.0 A·m)=0.40 T。",
+        "导线与B平行时，电流方向与磁场方向共线，不受磁场力，所以F=0 N。"
+      ],
+      "check": "量纲核对：N/(A·m)=T；数值0.40÷1.0=0.40，结果与题给F、I、L自洽。",
+      "variants": [
+        "若I=1.0 A、L=0.25 m、F=0.10 N且导线垂直磁场，求B。（0.40 T）",
+        "若B=0.40 T、I=3.0 A、L=0.10 m且导线垂直磁场，求F。（0.12 N）"
+      ],
+      "id": "example_physics-s057_01"
+    },
+    {
+      "question": "一个边长a=0.10 m的正方形线框，放在B=0.50 T的匀强磁场中，线框平面与B垂直。求穿过线框的磁通量Φ；若线框平面转到与B平行，Φ为多少？",
+      "answer": "垂直时Φ=5.0×10⁻³ Wb；平行时Φ=0 Wb。",
+      "steps": [
+        "线框面积S=a²=(0.10 m)²=1.0×10⁻² m²。",
+        "线框平面与B垂直，磁通量Φ=BS=0.50 T×1.0×10⁻² m²=5.0×10⁻³ Wb。",
+        "线框平面与B平行时，没有磁感线穿过线框面，Φ=0 Wb。"
+      ],
+      "check": "量纲核对：T·m²=Wb；0.50×1.0×10⁻²=5.0×10⁻³，数量级正确。",
+      "variants": [
+        "若正方形边长改为0.20 m，B=0.25 T且面与B垂直，求Φ。（1.0×10⁻² Wb）",
+        "若面积仍为1.0×10⁻² m²，B改为0.20 T且面与B垂直，求Φ。（2.0×10⁻³ Wb）"
+      ],
+      "id": "example_physics-s057_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "illustration",
+    "forces",
+    "plot",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据“电磁感应与电磁波初步”课标条目、人教版普通高中物理必修第三册第十三章目录",
+  "id": "physics-s057",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "电磁感应与电磁波初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：B=F/(IL)只适用于导线与磁场垂直的情况，L取处在磁场中的有效长度。",
+    "能在题目情境中运用：B的单位是特斯拉，1 T=1 N/(A·m)；Φ的单位是韦伯，1 Wb=1 T·m²。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一段长L=0.50 m的直导线，通有I=2.0 A的电流，垂直放入匀强磁场中，测得导线所受磁场力F=0.40 N。求该处磁感应强度B；若导线与B平行，导线受到的磁场力多大？",
+    "response_levels": {
+      "gap": "出现典型错误：认为B与F成正比、与IL成反比，所以F越大B越大。（原因：把比值定义式误当成决定式，B由磁场本身决定，F和IL只是测量量。）",
+      "partial": "能复述部分结论（如：B=F/(IL)只适用于导线与磁场垂直的情况，L取处在磁场中的有效长度。），但步骤不完整或缺少依据与检查。",
+      "full": "B=0.40 T；导线与B平行时磁场力为0 N。；并能说明依据：确认导线与磁场垂直，可直接用B=F/(IL)。；检查：量纲核对：N/(A·m)=T；数值0.40÷1.0=0.40，结果与题给F、I、L自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s057_01",
+        "pattern": "认为B与F成正比、与IL成反比，所以F越大B越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为B与F成正比、与IL成反比，所以F越大B越大。",
+        "next_move": "记住B=F/(IL)是量度式；同一磁场中改变I或L，F/IL不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s057_02",
+        "pattern": "计算Φ=BS时，不管线框怎样放都直接把线框总面积代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算Φ=BS时，不管线框怎样放都直接把线框总面积代入。",
+        "next_move": "先判断B与面是否垂直；不垂直时取投影面积，平行时Φ为零。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s057_03",
+        "pattern": "面积20 cm²直接代入Φ=BS，写成0.50×20=10 Wb。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：面积20 cm²直接代入Φ=BS，写成0.50×20=10 Wb。",
+        "next_move": "先换算：20 cm²=20×10⁻⁴ m²=2.0×10⁻³ m²，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:5.1",
+      "page": 108,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十三章 电磁感应与电磁波初步",
+      "section_title": "第十三章 电磁感应与电磁波初步",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.522,
+      "review": "mapped"
+    }
+  ]
+}

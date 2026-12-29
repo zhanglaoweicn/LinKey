@@ -1,0 +1,195 @@
+{
+  "title": "平行四边形的判定：一组对边平行且相等：同一组边双条件法",
+  "definition": "若四边形中同一组对边既互相平行又长度相等，就可判定该四边形是平行四边形。",
+  "key_points": [
+    "对象必须是四边形，且平行与相等落在同一组对边上。",
+    "两个条件要同时成立：一组对边平行，并且这组对边相等。",
+    "证明可作一条对角线，借三角形全等转移角关系。",
+    "书写时先指明哪组对边，再给平行、相等，最后下判定。",
+    "不能把不同两组边混用，也不能只凭图形像来下结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 观察图形",
+      "detail": "画出四边形 ABCD，把 AB、CD 标成平行箭头，并在两边各画一个刻痕表示等长；让学生先说出这组对边的两个条件。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cd525537e206_01"
+    },
+    {
+      "step": "2. 提炼条件",
+      "detail": "把条件写成符号：AB∥CD，AB=CD。强调平行和相等必须落在同一组对边上，不能一条边给平行、另一条边给相等。",
+      "visual": "formula",
+      "id": "step_sxp-math-cd525537e206_02"
+    },
+    {
+      "step": "3. 建立思路",
+      "detail": "思考路线：已知一组对边平行且相等 → 连一条对角线 → 得到两个三角形 → 用全等转移角关系 → 推出另一组对边平行。",
+      "visual": "flow",
+      "id": "step_sxp-math-cd525537e206_03"
+    },
+    {
+      "step": "4. 证明全等",
+      "detail": "以 AB∥CD、AB=CD 为例，连 AC。由平行线得 ∠BAC=∠DCA，又有 AC=CA，所以 △BAC≌△DCA（SAS）。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cd525537e206_04"
+    },
+    {
+      "step": "5. 推出另一组平行",
+      "detail": "由全等得 ∠BCA=∠DAC，这两个角是直线 BC、AD 被 AC 截得的内错角，因此 BC∥AD。两组对边分别平行，结论成立。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cd525537e206_05"
+    },
+    {
+      "step": "6. 规范表达",
+      "detail": "规范书写按三步：先点名同一组对边，再列平行与等长条件，最后引用判定。考试中最忌只画图、不写条件。",
+      "visual": "flow",
+      "id": "step_sxp-math-cd525537e206_06"
+    },
+    {
+      "step": "7. 形成记忆",
+      "detail": "记忆式可写成：一组对边：平行＋相等 ⇒ 平行四边形。这里的加号表示两条件同时成立，不表示二选一。",
+      "visual": "formula",
+      "id": "step_sxp-math-cd525537e206_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "图形看起来像平行四边形，就把它当作平行四边形。",
+      "why": "直观印象不能代替已知条件和推理过程。",
+      "fix": "先写出明确的平行、等长条件，再按判定步骤推理。",
+      "id": "mistake_sxp-math-cd525537e206_01"
+    },
+    {
+      "wrong": "只量出 AB∥CD，就写结论。",
+      "why": "少用相等条件，单靠一组对边平行不足。",
+      "fix": "再找同组对边的等长条件，如 AB=CD。",
+      "id": "mistake_sxp-math-cd525537e206_02"
+    },
+    {
+      "wrong": "用 AB∥CD、BC=AD 来套判定。",
+      "why": "平行的是一组，相等的是另一组，条件没有落在同一组对边。",
+      "fix": "改成 AB∥CD、AB=CD，或 CD∥AB、CD=AB。",
+      "id": "mistake_sxp-math-cd525537e206_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在题设里圈出同一条边组，看有没有“平行”和“等长”两个信号。",
+    "方法：若条件齐全，试着连经过这组对边端点的一条对角线，把四边形拆成两个三角形。",
+    "关键步：用平行线找一对内错角，再用公共边凑 SAS；全等后回到图上找另一组边的角关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "在四边形 MNOP 中，已知 MN∥OP，MN=3x+2，OP=2x+7（长度单位相同）。当 x 取何值时，可用本课判定认定 MNOP 为平行四边形？",
+      "answer": "x=5；此时 MN=OP=17，且 MN∥OP，所以可用该判定。",
+      "steps": [
+        "由本课判定，需要同一组对边 MN、OP 相等，所以列 3x+2=2x+7。",
+        "移项：3x-2x=7-2。",
+        "合并同类项得 x=5（系数已为1）。",
+        "代入：MN=3×5+2=17，OP=2×5+7=17。",
+        "因为已知 MN∥OP，且算出 MN=OP，所以满足同一组对边平行且相等。"
+      ],
+      "check": "验算：把 x=5 代入两个长度式都为17；单位相同，等长比较成立；平行条件沿用题设，未另加假设。",
+      "variants": [
+        "变式1：若 MN∥OP，MN=4x-1，OP=2x+9，求 x。（答案：x=5）",
+        "变式2：若 MN∥OP，MN=20，OP=5x-5，求 x。（答案：x=5）"
+      ],
+      "id": "example_sxp-math-cd525537e206_01"
+    },
+    {
+      "question": "四边形 ABCD 中，AB∥CD，AB=CD。请按本课判定证明 ABCD 是平行四边形。",
+      "answer": "ABCD 是平行四边形。",
+      "steps": [
+        "连接 AC，把四边形分成 △BAC 与 △DCA。",
+        "由 AB∥CD，得内错角 ∠BAC=∠DCA。",
+        "已知 AB=CD，且 AC=CA，为公共边。",
+        "因此 △BAC≌△DCA（SAS）。",
+        "由全等得 ∠BCA=∠DAC，所以 BC∥AD。",
+        "这样 AB∥CD、BC∥AD，两组对边分别平行，故 ABCD 是平行四边形。"
+      ],
+      "check": "逻辑核对：全等的边、角、边对应清楚；所用的相等角都来自同一条截线 AC；最后两组对边平行都已有依据。",
+      "variants": [
+        "变式1：若 EF∥GH 且 EF=GH，能按同一方法判定四边形 EFGH 吗？（答案：能）",
+        "变式2：若只知 EF∥GH，但 EF 与 GH 长度未知，能否直接用本课判定？（答案：不能）"
+      ],
+      "id": "example_sxp-math-cd525537e206_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形与几何中平行四边形判定条目、八年级上册第五章四边形目录",
+  "id": "sxp-math-cd525537e206",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第五章 四边形 · 2 平行四边形的判定",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:41:33",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：对象必须是四边形，且平行与相等落在同一组对边上。",
+    "能在题目情境中运用：两个条件要同时成立：一组对边平行，并且这组对边相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在四边形 MNOP 中，已知 MN∥OP，MN=3x+2，OP=2x+7（长度单位相同）。当 x 取何值时，可用本课判定认定 MNOP 为平行四边形？",
+    "response_levels": {
+      "gap": "出现典型错误：图形看起来像平行四边形，就把它当作平行四边形。（原因：直观印象不能代替已知条件和推理过程。）",
+      "partial": "能复述部分结论（如：对象必须是四边形，且平行与相等落在同一组对边上。），但步骤不完整或缺少依据与检查。",
+      "full": "x=5；此时 MN=OP=17，且 MN∥OP，所以可用该判定。；并能说明依据：由本课判定，需要同一组对边 MN、OP 相等，所以列 3x+2=2x+7。；检查：验算：把 x=5 代入两个长度式都为17；单位相同，等长比较成立；平行条件沿用题设，未另加假设。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cd525537e206_01",
+        "pattern": "图形看起来像平行四边形，就把它当作平行四边形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：图形看起来像平行四边形，就把它当作平行四边形。",
+        "next_move": "先写出明确的平行、等长条件，再按判定步骤推理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cd525537e206_02",
+        "pattern": "只量出 AB∥CD，就写结论。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只量出 AB∥CD，就写结论。",
+        "next_move": "再找同组对边的等长条件，如 AB=CD。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cd525537e206_03",
+        "pattern": "用 AB∥CD、BC=AD 来套判定。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用 AB∥CD、BC=AD 来套判定。",
+        "next_move": "改成 AB∥CD、AB=CD，或 CD∥AB、CD=AB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "title": "核酸的组成、互补结构与遗传信息：三层拆解法与配对判读",
+  "definition": "核酸是由核苷酸连接形成的生物大分子，核苷酸含磷酸、五碳糖和含氮碱基，碱基排列顺序承载遗传信息，DNA双链按A—T、G—C互补配对保持对应关系。",
+  "key_points": [
+    "核酸分DNA和RNA，基本单位都是核苷酸。",
+    "核苷酸由磷酸、五碳糖、含氮碱基三部分连接而成。",
+    "DNA含A、T、G、C；RNA含A、U、G、C。",
+    "配对关系是A—T或A—U、G—C。",
+    "碱基排列顺序不同，储存的遗传信息就不同。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先按“元件—单体—链”观察：C、H、O、N、P等元素组成小分子，磷酸、戊糖、碱基组成核苷酸，许多核苷酸连接成核酸链。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-32dc20a098cc_01"
+    },
+    {
+      "step": 2,
+      "detail": "用球棍模型看一个核苷酸：戊糖居中连接磷酸和碱基。DNA的糖是脱氧核糖，RNA的糖是核糖；糖的差异先分清。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-32dc20a098cc_02"
+    },
+    {
+      "step": 3,
+      "detail": "并列比较两类核酸：DNA常见碱基为A、T、G、C，RNA常见碱基为A、U、G、C；先找特征碱基T或U。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-32dc20a098cc_03"
+    },
+    {
+      "step": 4,
+      "detail": "把两条DNA链看成两列座位：左链每位是A、T、G、C之一，右链只能按互补关系对应；逐位补，不跳格。",
+      "visual": "labeled",
+      "id": "step_sxp-chemistry-32dc20a098cc_04"
+    },
+    {
+      "step": 5,
+      "detail": "把碱基序列当成四字符信息串，序列长短和排列次序改变，信息就可能改变；磷酸和糖更像连接骨架。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-32dc20a098cc_05"
+    },
+    {
+      "step": 6,
+      "detail": "解题按四步走：判DNA或RNA，查戊糖和碱基，补互补链，核顺序；最后检查是否把T和U混用。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-32dc20a098cc_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把RNA片段中的U改写成T。",
+      "why": "把DNA和RNA的特征碱基混成一套。",
+      "fix": "先判核酸类型：DNA用T，RNA用U，A、G、C可共用。",
+      "id": "mistake_sxp-chemistry-32dc20a098cc_01"
+    },
+    {
+      "wrong": "认为遗传信息由磷酸和戊糖的排列决定。",
+      "why": "忽略了碱基序列的差异性。",
+      "fix": "记住骨架提供连接，信息看碱基排列顺序。",
+      "id": "mistake_sxp-chemistry-32dc20a098cc_02"
+    },
+    {
+      "wrong": "补互补链时把A和G配成一对。",
+      "why": "配对对象记混，且没有逐位核对。",
+      "fix": "先写出本题允许的配对对，再按位置一个个替换。",
+      "id": "mistake_sxp-chemistry-32dc20a098cc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈题干中的DNA、RNA、戊糖名称或特征碱基，确定讨论对象。",
+    "方法：把核酸拆成“磷酸—戊糖—碱基”三层，再判断哪些成分决定差异。",
+    "关键步：补链或比较信息时，先定模板类型，再逐位对应，最后检查是否混入另一种核酸特有碱基。"
+  ],
+  "example_problems": [
+    {
+      "question": "某DNA片段的一条链碱基序列为AGTCCA，求它的互补链序列，并求互补链含有的核苷酸数。",
+      "answer": "互补链为TCAGGT；互补链含6个核苷酸。",
+      "steps": [
+        "先判类型：题中为DNA，使用A、T、G、C四种碱基。",
+        "逐位配对：A—T、G—C、T—A、C—G、C—G、A—T。",
+        "得到序列TCAGGT；原链有6个碱基位点，互补链每位对应1个核苷酸，所以为6个。"
+      ],
+      "check": "6个位点逐一配对后仍有6个对应碱基；序列长度为6，单位“个核苷酸”与原链一致。",
+      "variants": [
+        "若DNA原链为TACG，互补链是什么？（答案：ATGC）"
+      ],
+      "id": "example_sxp-chemistry-32dc20a098cc_01"
+    },
+    {
+      "question": "某RNA片段含A 3个、U 2个、G 4个、C 1个。求该片段核苷酸总数，以及含A或G的碱基总数、含U或C的碱基总数。",
+      "answer": "总数10个；含A或G的碱基7个；含U或C的碱基3个。",
+      "steps": [
+        "RNA中每个核苷酸对应一个碱基，因此总数=3+2+4+1=10。",
+        "含A或G的碱基=3+4=7。",
+        "含U或C的碱基=2+1=3。"
+      ],
+      "check": "7+3=10，与总数相等；各计数单位均为“个”。",
+      "variants": [
+        "某RNA片段含A 2个、U 5个、G 1个、C 2个，含A或G的碱基有多少个？（答案：3个）"
+      ],
+      "id": "example_sxp-chemistry-32dc20a098cc_02"
+    },
+    {
+      "question": "检测某核酸样品，含磷酸、脱氧核糖和A、T、G、C四种碱基，未检出U。判断它更可能是DNA还是RNA，并写出两条依据。",
+      "answer": "更可能是DNA。依据：戊糖为脱氧核糖；含特征碱基T且未检出U。",
+      "steps": [
+        "先找戊糖：脱氧核糖对应DNA，核糖对应RNA。",
+        "再找特征碱基：T是DNA常用碱基，U是RNA常用碱基。",
+        "两条证据指向一致，因此判定为DNA。"
+      ],
+      "check": "样品成分中没有出现U，不与DNA碱基集合冲突；糖和碱基两条证据未互相矛盾。",
+      "variants": [
+        "若样品含核糖和U、无T，应判为何种核酸？（答案：RNA）"
+      ],
+      "id": "example_sxp-chemistry-32dc20a098cc_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "molecule-3d",
+    "table",
+    "labeled"
+  ],
+  "source": "自写讲义；依据生物大分子的组成与结构、选择性必修3《有机化学基础》目录",
+  "id": "sxp-chemistry-32dc20a098cc",
+  "subject": "chemistry",
+  "grade": "选择性必修3有机化学基础",
+  "chapter": "专题6 生命活动的物质基础——糖类、油脂、蛋白质 · 第二单元 蛋白质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 18:22:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核酸分DNA和RNA，基本单位都是核苷酸。",
+    "能在题目情境中运用：核苷酸由磷酸、五碳糖、含氮碱基三部分连接而成。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某DNA片段的一条链碱基序列为AGTCCA，求它的互补链序列，并求互补链含有的核苷酸数。",
+    "response_levels": {
+      "gap": "出现典型错误：把RNA片段中的U改写成T。（原因：把DNA和RNA的特征碱基混成一套。）",
+      "partial": "能复述部分结论（如：核酸分DNA和RNA，基本单位都是核苷酸。），但步骤不完整或缺少依据与检查。",
+      "full": "互补链为TCAGGT；互补链含6个核苷酸。；并能说明依据：先判类型：题中为DNA，使用A、T、G、C四种碱基。；检查：6个位点逐一配对后仍有6个对应碱基；序列长度为6，单位“个核苷酸”与原链一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-32dc20a098cc_01",
+        "pattern": "把RNA片段中的U改写成T。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把RNA片段中的U改写成T。",
+        "next_move": "先判核酸类型：DNA用T，RNA用U，A、G、C可共用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-32dc20a098cc_02",
+        "pattern": "认为遗传信息由磷酸和戊糖的排列决定。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为遗传信息由磷酸和戊糖的排列决定。",
+        "next_move": "记住骨架提供连接，信息看碱基排列顺序。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-32dc20a098cc_03",
+        "pattern": "补互补链时把A和G配成一对。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：补互补链时把A和G配成一对。",
+        "next_move": "先写出本题允许的配对对，再按位置一个个替换。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb3",
+      "section_id": "pep_chem_xb3:1.2",
+      "page": 5,
+      "book_title": "普通高中教科书·化学选择性必修第三册",
+      "chapter_title": "第四章 生物大分子",
+      "section_title": "第二节 蛋白质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.2,
+      "review": "mapped"
+    }
+  ]
+}

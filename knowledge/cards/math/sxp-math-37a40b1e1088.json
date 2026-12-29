@@ -1,0 +1,224 @@
+{
+  "title": "由二次不等式解集求参数：端点、开口与系数对照",
+  "definition": "把已知解集的边界看成对应二次方程的根，再用开口方向、不等号方向与根和根积关系列式求参数，最后回代检验。",
+  "key_points": [
+    "解集端点一定是对应方程的实根。",
+    "先由“内侧/外侧”和不等号方向确定开口方向。",
+    "设首项系数为k，多项式可写成k(x-x1)(x-x2)。",
+    "比较系数或列根和根积方程，最后回代验解集。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读图定形",
+      "detail": "先画数轴并标出端点：解集在两端时，>0对应开口向上、<0对应开口向下；解集在中间时相反。",
+      "visual": "flow",
+      "id": "step_sxp-math-37a40b1e1088_01"
+    },
+    {
+      "step": "端点化根",
+      "detail": "把两个端点写成x1、x2，它们是二次式等于0的根；若只有一个端点，要警惕重根情形。",
+      "visual": "number-line",
+      "id": "step_sxp-math-37a40b1e1088_02"
+    },
+    {
+      "step": "设式比较",
+      "detail": "设二次式为k(x-x1)(x-x2)，k不为0；展开后与题目中的系数逐项比较，首项系数就是k。",
+      "visual": "formula",
+      "id": "step_sxp-math-37a40b1e1088_03"
+    },
+    {
+      "step": "列式求参",
+      "detail": "用根和x1+x2=-B/A、根积x1x2=C/A或直接比较系数。解方程时先移项、合并、化系数，再写参数值。",
+      "visual": "formula",
+      "id": "step_sxp-math-37a40b1e1088_04"
+    },
+    {
+      "step": "回代验形",
+      "detail": "把参数代回原式，确认首项系数符号、不等式方向和端点是否都吻合，避免只满足根而不满足解集。",
+      "visual": "flow",
+      "id": "step_sxp-math-37a40b1e1088_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到解集端点就直接令某个参数等于端点。",
+      "why": "端点是方程的根，不一定等于参数；参数是系数中的未知数。",
+      "fix": "先把端点写成根，再用根和根积或展开式比较系数。",
+      "id": "mistake_sxp-math-37a40b1e1088_01"
+    },
+    {
+      "wrong": "看到解集在两根之外就默认二次项系数为正。",
+      "why": "还要看不等号；若二次式小于0且在两根之外，抛物线应开口向下。",
+      "fix": "先按“外侧/内侧+不等号”判断开口，再决定首项系数符号。",
+      "id": "mistake_sxp-math-37a40b1e1088_02"
+    },
+    {
+      "wrong": "比较两个系数求出参数后不再回代。",
+      "why": "可能只保证根对，却不满足开口方向或另一个系数关系。",
+      "fix": "代回原式因式分解，核对解集每个端点和区间方向。",
+      "id": "mistake_sxp-math-37a40b1e1088_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看解集在两根之间还是两根之外，并标出端点。",
+    "方法：把端点当作对应方程的根，设成k(x-x1)(x-x2)后展开。",
+    "关键步：比较系数时用根和根积列式，求参后把原式重新因式分解核验。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知不等式 x^2-(t+1)x+3>0 的解集为 (-∞,1)∪(3,∞)，求 t。",
+      "answer": "t=3",
+      "steps": [
+        "边界1和3是方程 x^2-(t+1)x+3=0 的两根。",
+        "由根和关系：1+3=t+1，因为一次项为-(t+1)x。",
+        "化简得4=t+1，移项得t=4-1=3。",
+        "根积核对：1×3=3，与常数项3一致。"
+      ],
+      "check": "代回t=3，原式为x^2-4x+3>0=(x-1)(x-3)>0，解集为x<1或x>3，与题设一致。",
+      "variants": [
+        "若不等式 x^2-(t+1)x+3<0 的解集为(1,3)，求t。（答案：t=3）"
+      ],
+      "id": "example_sxp-math-37a40b1e1088_01"
+    },
+    {
+      "question": "已知不等式 (a-2)x^2+x-6>0 的解集为 (-∞,-3)∪(2,∞)，求 a。",
+      "answer": "a=3",
+      "steps": [
+        "解集在两根之外且不等号为>0，所以二次项系数a-2>0。",
+        "边界-3和2是方程(a-2)x^2+x-6=0的两根，设k=a-2。",
+        "由根可写为k(x+3)(x-2)=k(x^2+x-6)。",
+        "比较一次项：k=1，即a-2=1；移项得a=3。",
+        "常数项核对：-6k=-6，与题中常数项一致。"
+      ],
+      "check": "代回a=3得x^2+x-6>0=(x+3)(x-2)>0，且a-2=1>0，解集确为x<-3或x>2。",
+      "variants": [
+        "若不等式(a-2)x^2+x-6<0的解集为(-3,2)，求a。（答案：a=3）"
+      ],
+      "id": "example_sxp-math-37a40b1e1088_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "plot"
+  ],
+  "source": "自写讲义；依据一元二次不等式解法、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式·2.3 二次函数与一元二次方程、不等式",
+  "id": "sxp-math-37a40b1e1088",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:22:37",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 3.224,
+        "quote": "因为一元二次方程的根是相应一元二次函数的零点，所以先求出一元二次方程的根，再根据二次函数图象与 $x$ 轴的相关位置确定一元二次不等式的解集。我们知道，对于一元二次方程 $ax^2 + bx + c = 0 (a > 0)$，设 $\\Delta = b^2 - 4ac$，它的根按照 $\\Delta > 0$，$\\Delta = 0$，$\\Delta < 0$ 可分为三种情况。（p.58）接着，利用不等式的性质研究了基本不等式，并用基本不等式解决了一些最值问题；最后，学习了一元二次不等式，并利用它与二次函数、一元二次…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 3.076,
+        "quote": "我们知道，乘法公式在代数式的运算中有重要作用。那么，是否也有一些不等式，它们在解决不等式问题时有着与乘法公式类似的重要作用呢？下面就来研究这个问题。前面我们利用完全平方公式得出了一类重要不等式：$\\forall a, b \\in \\mathbf{R}$, 有（p.51）基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式. 能否直接利用不等式的性质推导出基本不等式呢？下面我们来分析一下.要证$$\\sqrt {a b}…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：解集端点一定是对应方程的实根。",
+    "能在题目情境中运用：先由“内侧/外侧”和不等号方向确定开口方向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知不等式 x^2-(t+1)x+3>0 的解集为 (-∞,1)∪(3,∞)，求 t。",
+    "response_levels": {
+      "gap": "出现典型错误：看到解集端点就直接令某个参数等于端点。（原因：端点是方程的根，不一定等于参数；参数是系数中的未知数。）",
+      "partial": "能复述部分结论（如：解集端点一定是对应方程的实根。），但步骤不完整或缺少依据与检查。",
+      "full": "t=3；并能说明依据：边界1和3是方程 x^2-(t+1)x+3=0 的两根。；检查：代回t=3，原式为x^2-4x+3>0=(x-1)(x-3)>0，解集为x<1或x>3，与题设一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-37a40b1e1088_01",
+        "pattern": "看到解集端点就直接令某个参数等于端点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到解集端点就直接令某个参数等于端点。",
+        "next_move": "先把端点写成根，再用根和根积或展开式比较系数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-37a40b1e1088_02",
+        "pattern": "看到解集在两根之外就默认二次项系数为正。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到解集在两根之外就默认二次项系数为正。",
+        "next_move": "先按“外侧/内侧+不等号”判断开口，再决定首项系数符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-37a40b1e1088_03",
+        "pattern": "比较两个系数求出参数后不再回代。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较两个系数求出参数后不再回代。",
+        "next_move": "代回原式因式分解，核对解集每个端点和区间方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.3",
+      "page": 57,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.3 二次函数与一元二次方程、不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.224,
+      "review": "mapped"
+    }
+  ]
+}

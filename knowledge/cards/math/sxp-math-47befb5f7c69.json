@@ -1,0 +1,188 @@
+{
+  "title": "归纳法证明整除性质：从假设式到下一项",
+  "definition": "用数学归纳法证明整除，是先验证最小正整数，再假设某一步的式子等于除数的整数倍，借作差、拆项或提取公因式推出下一步仍为整数倍。",
+  "key_points": [
+    "起点要验：取使命题成立的最小正整数直接代入。",
+    "归纳假设写成“等于某个整数倍”，别停在“能被整除”。",
+    "递推常用作差：比较 f(k+1) 与 f(k)，优先找已知倍数。",
+    "结尾说明商为整数，才算完成整除证明。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：锁定命题与起点",
+      "detail": "先写出要证明的命题 P(n)，明确除数和起始值。整除题通常从 n=1 开始；若题目限定 n≥2，就从 2 起证，不能自行换起点。",
+      "visual": "flow",
+      "id": "step_sxp-math-47befb5f7c69_01"
+    },
+    {
+      "step": "第2步：完成基底验证",
+      "detail": "把起始值代入待证式，算出具体整数并写成“除数×整数”。基底只验一个指定起点，验完才能进入归纳假设。",
+      "visual": "formula",
+      "id": "step_sxp-math-47befb5f7c69_02"
+    },
+    {
+      "step": "第3步：规范写出归纳假设",
+      "detail": "假设 n=k 时结论成立，并把假设写成 f(k)=d·m，其中 m 为整数。这样下一步才能把 f(k) 当作一个完整的整数倍来替换。",
+      "visual": "formula",
+      "id": "step_sxp-math-47befb5f7c69_03"
+    },
+    {
+      "step": "第4步：构造 k 到 k+1 的联系",
+      "detail": "计算 f(k+1)，不要直接换 k。常用作差 f(k+1)-f(k)，或配出 c·f(k)，把归纳假设能解释的部分先剥离。",
+      "visual": "formula",
+      "id": "step_sxp-math-47befb5f7c69_04"
+    },
+    {
+      "step": "第5步：提取整数倍",
+      "detail": "剩余部分也要写清为什么是 d 的整数倍；能提取 d 就提取，并说明括号中各项为整数。最后合并成一个整数乘 d。",
+      "visual": "formula",
+      "id": "step_sxp-math-47befb5f7c69_05"
+    },
+    {
+      "step": "第6步：收束归纳结论",
+      "detail": "回看链条：起点已验，且“k 成立推出 k+1 成立”对任意 k≥起点有效，因此命题对所有限定正整数成立。",
+      "visual": "flow",
+      "id": "step_sxp-math-47befb5f7c69_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只验了 n=1，就写“由数学归纳法知结论成立”。",
+      "why": "没有给出 k 到 k+1 的传递，归纳链条断了。",
+      "fix": "补上归纳假设和 f(k+1) 的整除推导。",
+      "id": "mistake_sxp-math-47befb5f7c69_01"
+    },
+    {
+      "wrong": "把归纳假设中的 k 直接改成 k+1，当作下一步证明。",
+      "why": "换符号不能证明结论，下一步必须由已知式推出。",
+      "fix": "先算 f(k+1)，再拆出 f(k) 或其他明显的整数倍。",
+      "id": "mistake_sxp-math-47befb5f7c69_02"
+    },
+    {
+      "wrong": "得到“除数×含字母的式子”后，不说明这个式子是整数。",
+      "why": "整除要求商是整数，形式像倍数还不够。",
+      "fix": "设 m、r 为整数，并检查括号中每一项都是整数。",
+      "id": "mistake_sxp-math-47befb5f7c69_03"
+    }
+  ],
+  "hints_ladder": [
+    "先定起点：把题目写成 P(n)，看清 n 从哪个正整数开始。",
+    "写假设时不要只写“能被整除”，要写成 f(k)=d·m，m 为整数。",
+    "下一步比较 f(k+1) 与已知倍数，优先拆出 f(k)，再核查剩余部分能否提取 d。"
+  ],
+  "example_problems": [
+    {
+      "question": "设 A_n=8^n-2^n，证明对任意正整数 n，A_n 都能被 6 整除。",
+      "answer": "A_n 能被 6 整除，即 A_n=6M_n，其中 M_n 为整数。",
+      "steps": [
+        "起点：n=1 时，A_1=8-2=6=6×1，结论成立。",
+        "假设：n=k 时，A_k=8^k-2^k=6m，其中 m 为整数。",
+        "递推：A_{k+1}=8^{k+1}-2^{k+1}=8·8^k-2·2^k。",
+        "拆出已知倍数：8·8^k-2·2^k=2(8^k-2^k)+6·8^k。",
+        "代入假设：A_{k+1}=2·6m+6·8^k=6(2m+8^k)。",
+        "因 2m+8^k 为整数，所以 n=k+1 时结论成立，归纳完成。"
+      ],
+      "check": "取 n=2，A_2=64-4=60=6×10；递推中商 2m+8^k 为整数，与整除定义一致。",
+      "variants": [
+        "证明 10^n-4^n 能被 6 整除（能被 6 整除）。",
+        "证明 5^n-2^n 能被 3 整除（能被 3 整除）。"
+      ],
+      "id": "example_sxp-math-47befb5f7c69_01"
+    },
+    {
+      "question": "设 B_n=n^3+5n，证明对任意正整数 n，B_n 都能被 6 整除。",
+      "answer": "B_n 能被 6 整除，即 B_n=6T_n，其中 T_n 为整数。",
+      "steps": [
+        "起点：n=1 时，B_1=1^3+5×1=6=6×1，结论成立。",
+        "假设：n=k 时，B_k=k^3+5k=6m，其中 m 为整数。",
+        "递推：B_{k+1}=(k+1)^3+5(k+1)=k^3+3k^2+3k+1+5k+5。",
+        "整理：B_{k+1}=(k^3+5k)+3k(k+1)+6。",
+        "因 k 与 k+1 是连续整数，k(k+1) 为偶数，设 k(k+1)=2r，r 为整数。",
+        "代入：B_{k+1}=6m+3·2r+6=6(m+r+1)，商为整数，归纳完成。"
+      ],
+      "check": "取 n=2，B_2=8+10=18=6×3；推导中的 m+r+1 为整数，符合整除要求。",
+      "variants": [
+        "证明 n^3-n 能被 6 整除（能被 6 整除）。",
+        "证明 n^3+11n 能被 6 整除（能被 6 整除）。"
+      ],
+      "id": "example_sxp-math-47befb5f7c69_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据数学归纳法、选择性必修第一册第4章数列目录",
+  "id": "sxp-math-47befb5f7c69",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.4 数学归纳法（拓展）",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:19:19",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：起点要验：取使命题成立的最小正整数直接代入。",
+    "能在题目情境中运用：归纳假设写成“等于某个整数倍”，别停在“能被整除”。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设 A_n=8^n-2^n，证明对任意正整数 n，A_n 都能被 6 整除。",
+    "response_levels": {
+      "gap": "出现典型错误：只验了 n=1，就写“由数学归纳法知结论成立”。（原因：没有给出 k 到 k+1 的传递，归纳链条断了。）",
+      "partial": "能复述部分结论（如：起点要验：取使命题成立的最小正整数直接代入。），但步骤不完整或缺少依据与检查。",
+      "full": "A_n 能被 6 整除，即 A_n=6M_n，其中 M_n 为整数。；并能说明依据：起点：n=1 时，A_1=8-2=6=6×1，结论成立。；检查：取 n=2，A_2=64-4=60=6×10；递推中商 2m+8^k 为整数，与整除定义一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-47befb5f7c69_01",
+        "pattern": "只验了 n=1，就写“由数学归纳法知结论成立”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只验了 n=1，就写“由数学归纳法知结论成立”。",
+        "next_move": "补上归纳假设和 f(k+1) 的整除推导。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-47befb5f7c69_02",
+        "pattern": "把归纳假设中的 k 直接改成 k+1，当作下一步证明。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把归纳假设中的 k 直接改成 k+1，当作下一步证明。",
+        "next_move": "先算 f(k+1)，再拆出 f(k) 或其他明显的整数倍。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-47befb5f7c69_03",
+        "pattern": "得到“除数×含字母的式子”后，不说明这个式子是整数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：得到“除数×含字母的式子”后，不说明这个式子是整数。",
+        "next_move": "设 m、r 为整数，并检查括号中每一项都是整数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

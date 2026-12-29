@@ -1,0 +1,179 @@
+{
+  "title": "旋转中心、方向与角度：定中心、辨方向、转角度、再连线",
+  "definition": "旋转就是图形绕一个固定点按顺时针或逆时针转动一定角度，固定点叫旋转中心，转动朝向叫方向，转过多少叫角度。",
+  "key_points": [
+    "旋转中心位置不变，其余各点按同一方向、同一角度转动。",
+    "方向分顺时针和逆时针，角度可看成转过几个直角。",
+    "方格上作图按“定中心、找对应点、连线成图”进行。",
+    "对应点到中心的远近相同，每条对应边转过相同角度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认固定点",
+      "detail": "观察闸杆开关：底座那一点始终不动，杆身绕它摆动。让学生用圆点标出不动位置，明确它就是旋转中心。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3f9b0aebdec0_01"
+    },
+    {
+      "step": "辨转动方向",
+      "detail": "用钟面指针作比：指针从12走向3是顺时针，反过来是逆时针。让学生把闸杆转动箭头补上，先说方向再说角度。",
+      "visual": "flow",
+      "id": "step_sxp-math-3f9b0aebdec0_02"
+    },
+    {
+      "step": "量旋转角度",
+      "detail": "把四个直角方向看作一圈的四个站点：向右、向下、向左、向上。转过一个直角是90°，两个直角是180°。",
+      "visual": "angle",
+      "id": "step_sxp-math-3f9b0aebdec0_03"
+    },
+    {
+      "step": "找方格对应点",
+      "detail": "从旋转中心出发，看清顶点横向几格、竖向几格，再把这两个方向按指定角度转过去，格数一起搬到新位置。",
+      "visual": "grid",
+      "id": "step_sxp-math-3f9b0aebdec0_04"
+    },
+    {
+      "step": "连线并核对",
+      "detail": "按原来边的连接顺序连线。核对三件事：中心有没有动、每个顶点离中心的远近是否相同、方向角度是否一致。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3f9b0aebdec0_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到闸杆会动，就把杆尖当作旋转中心。",
+      "why": "把运动的点和固定的点混在了一起。",
+      "fix": "先找旋转前后位置不变的点，再用圆点标出来。",
+      "id": "mistake_sxp-math-3f9b0aebdec0_01"
+    },
+    {
+      "wrong": "题目写顺时针，学生却按逆时针画。",
+      "why": "只顾转角度，没有先定方向。",
+      "fix": "在草稿旁画钟面箭头，按右、下、左、上的顺序判断。",
+      "id": "mistake_sxp-math-3f9b0aebdec0_02"
+    },
+    {
+      "wrong": "转90°时只把点挪到相邻格，忘了到中心远近不变。",
+      "why": "把“转方向”误当成“随便换个位置”。",
+      "fix": "从中心出发数原来的横向、竖向格数，旋转后保持格数再落点。",
+      "id": "mistake_sxp-math-3f9b0aebdec0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先看题目中的顺时针或逆时针，再用钟面指针比一比。",
+    "方法提示：先圈出旋转中心，它不动；再沿方格数出关键顶点相对它的位置。",
+    "关键步提示：把每个顶点按指定角度转到新方向，保持相对格数不变后再连线。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：方格中三角形OAB，O是顶点，A在O右3格，B在A上2格。把三角形OAB绕O顺时针旋转90°，说出A′、B′的位置，并描述连线顺序。",
+      "answer": "O不动；A′在O下3格；B′在A′右2格，也就是O下3格再右2格；依次连接O、A′、B′。",
+      "steps": [
+        "先定中心：题目要求绕O转，O保持原位。",
+        "A在O右3格；顺时针转四分之一圈时，“向右”变为“向下”，所以A′在O下3格。",
+        "B原来在A上2格；同一旋转中，“向上”变为“向右”，所以B′在A′右2格。",
+        "按原图边的顺序连接O—A′、A′—B′、B′—O，得到旋转后的三角形。"
+      ],
+      "check": "O仍在原位；OA和OA′都是3格，AB和A′B′都是2格；三条边方向都按顺时针转过四分之一圈，与90°一致。",
+      "variants": [
+        "若改为逆时针旋转90°，A′、B′在哪里？（A′在O上3格，B′在A′左2格）",
+        "若改为旋转180°，A′、B′在哪里？（A′在O左3格，B′在A′下2格）"
+      ],
+      "id": "example_sxp-math-3f9b0aebdec0_01"
+    },
+    {
+      "question": "自编题：点P原来在O右2格，旋转后在O下2格；点Q原来在O上3格，旋转后在O右3格，O没有移动。判断旋转中心、方向和角度。",
+      "answer": "旋转中心是O，方向为顺时针，角度为90°。",
+      "steps": [
+        "O旋转前后位置不变，所以旋转中心是O。",
+        "P由O的右方转到O的下方，相当于钟面从3点方向转到6点方向，是顺时针。",
+        "右到下只转过一个直角，因此角度是90°；Q由上到右也同向转过一个直角。"
+      ],
+      "check": "P到O前后都是2格，Q到O前后都是3格；两点都按顺时针转过一个直角，结论与旋转中心、方向、角度一致。",
+      "variants": [
+        "若P由右2格转到上2格、Q由上3格转到左3格，怎样判断？（旋转中心是O，逆时针90°）",
+        "若P由右2格转到左2格、Q由上3格转到下3格，怎样判断？（旋转中心是O，旋转180°）"
+      ],
+      "id": "example_sxp-math-3f9b0aebdec0_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle",
+    "grid"
+  ],
+  "source": "自写讲义；依据图形的运动、五年级上册数学目录",
+  "id": "sxp-math-3f9b0aebdec0",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "一 图形的运动 · 观察闸杆转动，在方格上旋转指定图形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 12:47:01",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：旋转中心位置不变，其余各点按同一方向、同一角度转动。",
+    "能在题目情境中运用：方向分顺时针和逆时针，角度可看成转过几个直角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：方格中三角形OAB，O是顶点，A在O右3格，B在A上2格。把三角形OAB绕O顺时针旋转90°，说出A′、B′的位置，并描述连线顺序。",
+    "response_levels": {
+      "gap": "出现典型错误：看到闸杆会动，就把杆尖当作旋转中心。（原因：把运动的点和固定的点混在了一起。）",
+      "partial": "能复述部分结论（如：旋转中心位置不变，其余各点按同一方向、同一角度转动。），但步骤不完整或缺少依据与检查。",
+      "full": "O不动；A′在O下3格；B′在A′右2格，也就是O下3格再右2格；依次连接O、A′、B′。；并能说明依据：先定中心：题目要求绕O转，O保持原位。；检查：O仍在原位；OA和OA′都是3格，AB和A′B′都是2格；三条边方向都按顺时针转过四分之一圈，与90°一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3f9b0aebdec0_01",
+        "pattern": "看到闸杆会动，就把杆尖当作旋转中心。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到闸杆会动，就把杆尖当作旋转中心。",
+        "next_move": "先找旋转前后位置不变的点，再用圆点标出来。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3f9b0aebdec0_02",
+        "pattern": "题目写顺时针，学生却按逆时针画。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题目写顺时针，学生却按逆时针画。",
+        "next_move": "在草稿旁画钟面箭头，按右、下、左、上的顺序判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3f9b0aebdec0_03",
+        "pattern": "转90°时只把点挪到相邻格，忘了到中心远近不变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：转90°时只把点挪到相邻格，忘了到中心远近不变。",
+        "next_move": "从中心出发数原来的横向、竖向格数，旋转后保持格数再落点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

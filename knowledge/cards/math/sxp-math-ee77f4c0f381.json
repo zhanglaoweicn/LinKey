@@ -1,0 +1,248 @@
+{
+  "title": "整周与对称角诱导公式：用单位圆对称快速定值",
+  "definition": "整周与对称角诱导公式，是借助单位圆上点的重复与对称，把含 2kπ、-α、π±α、2π-α 的三角函数转化为 α 的三角函数，并据坐标变化定值的方法。",
+  "key_points": [
+    "整周不变：加 2kπ 终边相同，三组函数值不变。",
+    "单位圆坐标：P(cosα,sinα)，正弦看纵坐标，余弦看横坐标。",
+    "对称定值：x轴改 y，y轴改 x，原点同时改 x、y。",
+    "正切看比值：tanα=sinα/cosα，定义域内才使用。",
+    "先化角后套式，k 为整数；符号看象限更稳妥。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立单位圆坐标模型",
+      "detail": "令 P(cosα,sinα) 为 α 的终边与单位圆交点；正弦读纵坐标，余弦读横坐标，正切读 y/x（cosα≠0）。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ee77f4c0f381_01"
+    },
+    {
+      "step": "认识整周重复",
+      "detail": "把 α 加上 2kπ（k∈Z）终边回到同一射线，P 点不变，所以 sin、cos、tan 的值保持原样。",
+      "visual": "angle",
+      "id": "step_sxp-math-ee77f4c0f381_02"
+    },
+    {
+      "step": "观察三类对称",
+      "detail": "在单位圆上作 P 关于 x轴、y轴、原点的对称点，对应角可写成 -α 或 2π-α、π-α、π+α；读出坐标变化。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ee77f4c0f381_03"
+    },
+    {
+      "step": "归纳常用公式组",
+      "detail": "由坐标分别得到：sin(-α)=-sinα，cos(-α)=cosα；sin(π-α)=sinα，cos(π-α)=-cosα；sin(π+α)=-sinα，cos(π+α)=-cosα。",
+      "visual": "formula",
+      "id": "step_sxp-math-ee77f4c0f381_04"
+    },
+    {
+      "step": "处理正切与流程",
+      "detail": "tan 由 y/x 判断：整周与 π+α 比值不变，-α 与 2π-α 比值变号；先找整周，再判对称，最后定符号。",
+      "visual": "flow",
+      "id": "step_sxp-math-ee77f4c0f381_05"
+    },
+    {
+      "step": "代入求值",
+      "detail": "遇到具体角，先剥离 2kπ，再识别 π±α、-α 或 2π-α；把已知 sinα、cosα 代入，不靠死记符号表。",
+      "visual": "flow",
+      "id": "step_sxp-math-ee77f4c0f381_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 sin(π-α) 写成 -sinα，理由是第二象限正弦为负。",
+      "why": "第二象限正弦为正；π-α 与 α 关于 y轴对称，纵坐标不变。",
+      "fix": "先标出对称点坐标为 (-cosα, sinα)，所以 sin(π-α)=sinα，cos(π-α)=-cosα。",
+      "id": "mistake_sxp-math-ee77f4c0f381_01"
+    },
+    {
+      "wrong": "把 cos(α+2kπ) 写成 -cosα，以为加整周要变号。",
+      "why": "加整周终边不变，单位圆上仍是同一点，坐标不变。",
+      "fix": "先判断终边是否相同；相同则函数名和符号都不变。",
+      "id": "mistake_sxp-math-ee77f4c0f381_02"
+    },
+    {
+      "wrong": "把 tan(π+α) 写成 -tanα。",
+      "why": "关于原点对称时 x、y 同时变号，y/x 的比值不变。",
+      "fix": "用 tan=y/x 检查：tan(π+α)=(-sinα)÷(-cosα)=tanα。",
+      "id": "mistake_sxp-math-ee77f4c0f381_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把题目中的角拆成“整周部分+对称部分”，不要急着背表。",
+    "方法：在单位圆上画出 α 的终边点，再看新角对应的点是哪一个对称点。",
+    "关键步：比较新旧点的横纵坐标，按 sin=y、cos=x、tan=y/x 判断保留还是变号。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 sinα=3/5，cosα=-4/5，求 sin(π+α)、cos(π-α)、tan(-α)。",
+      "answer": "sin(π+α)=-3/5，cos(π-α)=4/5，tan(-α)=3/4。",
+      "steps": [
+        "把 α 的终边与单位圆交点记为 P(cosα,sinα)=(-4/5,3/5)。",
+        "π+α 与 α 关于原点对称，新点为 (4/5,-3/5)，故 sin(π+α)=-3/5。",
+        "π-α 与 α 关于 y轴对称，新点为 (4/5,3/5)，故 cos(π-α)=4/5。",
+        "-α 与 α 关于 x轴对称，新点为 (-4/5,-3/5)，故 tan(-α)=(-3/5)÷(-4/5)=3/4。"
+      ],
+      "check": "先核对 (3/5)²+(-4/5)²=1；再用象限检查：π+α 在第四象限正弦负，π-α 在第一象限余弦正，-α 在第三象限正切正，与结果一致。",
+      "variants": [
+        "已知 sinβ=5/13，cosβ=-12/13，求 sin(π+β) 与 cos(-β)。（答案：-5/13，-12/13）",
+        "已知 sinγ=-3/5，cosγ=4/5，求 tan(-γ) 与 cos(π-γ)。（答案：3/4，-4/5）"
+      ],
+      "id": "example_sxp-math-ee77f4c0f381_01"
+    },
+    {
+      "question": "化简 sin(2π+θ)cos(π-θ)+cos(-θ)sin(π+θ)。",
+      "answer": "-2sinθcosθ。",
+      "steps": [
+        "整周关系给出 sin(2π+θ)=sinθ。",
+        "对称关系给出 cos(π-θ)=-cosθ，cos(-θ)=cosθ，sin(π+θ)=-sinθ。",
+        "代入原式：sinθ·(-cosθ)+cosθ·(-sinθ)。",
+        "合并同类乘积：-sinθcosθ-sinθcosθ=-2sinθcosθ。"
+      ],
+      "check": "取 θ=π/6 验算：原式为 (1/2)(-√3/2)+(√3/2)(-1/2)=-√3/2；结果为 -2·(1/2)(√3/2)=-√3/2，相符。",
+      "variants": [
+        "化简 sin(2π+θ)cos(π-θ)-cos(-θ)sin(π+θ)。（答案：0）",
+        "化简 sin(-θ)cos(π-θ)+cosθsin(π+θ)。（答案：0）"
+      ],
+      "id": "example_sxp-math-ee77f4c0f381_02"
+    },
+    {
+      "question": "在区间 [0,2π) 内解方程：2sin(π+x)+1=0。",
+      "answer": "x=π/6 或 x=5π/6。",
+      "steps": [
+        "先用诱导公式：sin(π+x)=-sinx，原方程化为 -2sinx+1=0。",
+        "移项，得 -2sinx=-1。",
+        "两边同除以 -2，化系数为 1，得 sinx=1/2。",
+        "在 [0,2π) 内，正弦值为 1/2 的角是 π/6 和 5π/6。"
+      ],
+      "check": "代回原方程：x=π/6 时 2sin(7π/6)+1=2(-1/2)+1=0；x=5π/6 时 2sin(11π/6)+1=2(-1/2)+1=0。",
+      "variants": [
+        "在 [0,2π) 内解方程：2sin(π+x)-1=0。（答案：x=7π/6 或 x=11π/6）",
+        "在 [0,2π) 内解方程：2cos(π-x)-1=0。（答案：x=2π/3 或 x=4π/3）"
+      ],
+      "id": "example_sxp-math-ee77f4c0f381_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据三角函数诱导公式、普通高中教科书·数学必修第一册·第五章 三角函数",
+  "id": "sxp-math-ee77f4c0f381",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:49:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.3",
+        "section_title": "5.3 诱导公式",
+        "pages": [
+          195,
+          202
+        ],
+        "score": 3.474,
+        "quote": "（1）作  $ P_{1} $  关于原点的对称点  $ P_{2} $ ，以  $ OP_{2} $  为终边的角  $ \\beta $  与角  $ \\alpha $  有什么关系？角  $ \\beta, \\alpha $  的三角函数值之间有什么关系？（p.195）(2) 如果作  $ P_{1} $  关于 x 轴（或 y 轴）的对称点  $ P_{3} $ （或  $ P_{4} $ ），那么又可以得到什么结论？图5.3-1下面，借助单位圆的对称性进行探究.如图 5.3-2，以  $ OP_{2} $…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 1.863,
+        "quote": "由三角函数的定义可知，正弦函数、余弦函数是一对密切关联的函数。下面我们利用这种关系，借助正弦函数的图象画出余弦函数的图象。思考你认为应该利用正弦函数和余弦函数的哪些关系，通过怎样的图形变换，才能将正弦函数的图象变换为余弦函数的图象？对于函数 $ y = \\cos x $，由诱导公式 $ \\cos x = \\sin \\left( x + \\frac{\\pi}{2} \\right) $ 得，（p.205）利用单位圆的性质研究正弦函数、余弦函数的性质根据三角函数的定义可知，“单位圆上点的坐标就是三角函数”。因此，单位圆的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：整周不变：加 2kπ 终边相同，三组函数值不变。",
+    "能在题目情境中运用：单位圆坐标：P(cosα,sinα)，正弦看纵坐标，余弦看横坐标。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 sinα=3/5，cosα=-4/5，求 sin(π+α)、cos(π-α)、tan(-α)。",
+    "response_levels": {
+      "gap": "出现典型错误：把 sin(π-α) 写成 -sinα，理由是第二象限正弦为负。（原因：第二象限正弦为正；π-α 与 α 关于 y轴对称，纵坐标不变。）",
+      "partial": "能复述部分结论（如：整周不变：加 2kπ 终边相同，三组函数值不变。），但步骤不完整或缺少依据与检查。",
+      "full": "sin(π+α)=-3/5，cos(π-α)=4/5，tan(-α)=3/4。；并能说明依据：把 α 的终边与单位圆交点记为 P(cosα,sinα)=(-4/5,3/5)。；检查：先核对 (3/5)²+(-4/5)²=1；再用象限检查：π+α 在第四象限正弦负，π-α 在第一象限余弦正，-α 在第三象限正切正，与结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ee77f4c0f381_01",
+        "pattern": "把 sin(π-α) 写成 -sinα，理由是第二象限正弦为负。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 sin(π-α) 写成 -sinα，理由是第二象限正弦为负。",
+        "next_move": "先标出对称点坐标为 (-cosα, sinα)，所以 sin(π-α)=sinα，cos(π-α)=-cosα。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ee77f4c0f381_02",
+        "pattern": "把 cos(α+2kπ) 写成 -cosα，以为加整周要变号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 cos(α+2kπ) 写成 -cosα，以为加整周要变号。",
+        "next_move": "先判断终边是否相同；相同则函数名和符号都不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ee77f4c0f381_03",
+        "pattern": "把 tan(π+α) 写成 -tanα。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 tan(π+α) 写成 -tanα。",
+        "next_move": "用 tan=y/x 检查：tan(π+α)=(-sinα)÷(-cosα)=tanα。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.3",
+      "page": 195,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.3 诱导公式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.474,
+      "review": "mapped"
+    }
+  ]
+}

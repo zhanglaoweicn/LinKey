@@ -1,0 +1,204 @@
+{
+  "title": "一次式的概念及其与一般整式的区别：先化简，再按 kx+b 筛选",
+  "definition": "一次式就是化简后只含一个字母、且能写成kx+b（k、b为固定数，k≠0）的整式，特点是字母不相乘、不作除数。",
+  "key_points": [
+    "先化简：能合并的部分先合并，再观察式子的样子。",
+    "一次式标准样貌：kx+b，k、b为固定数，k≠0。",
+    "字母不能相乘、不能平方，也不能放在分母中。",
+    "一般整式范围更大：如x²+1是整式，但不是一次式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "生活式子热身",
+      "detail": "用“每本4元的书x本，再付1元包装费”写出4x+1；再举6、2a+3a，让学生先分出“变的部分”和“固定的部分”。",
+      "visual": "illustration",
+      "id": "step_sxp-math-5c4baa2417bc_01"
+    },
+    {
+      "step": "先划整式边界",
+      "detail": "本卡只看数和字母用加减乘相连的式子；若字母作除数，如5÷t+2，先排除，不纳入一次式判断。",
+      "visual": "flow",
+      "id": "step_sxp-math-5c4baa2417bc_02"
+    },
+    {
+      "step": "抽象标准形式",
+      "detail": "把能写成kx+b的式子称为一次式，k是固定且不为0，b是固定数；4x+1、-0.6m+3都符合。",
+      "visual": "formula",
+      "id": "step_sxp-math-5c4baa2417bc_03"
+    },
+    {
+      "step": "化简再判断",
+      "detail": "遇到2a+3a-4，先合成5a-4再看；因为化简后k=5、b=-4，所以它符合标准形式。",
+      "visual": "flow",
+      "id": "step_sxp-math-5c4baa2417bc_04"
+    },
+    {
+      "step": "和一般整式比较",
+      "detail": "一般整式像更大的袋子，x²+1、3xy也能放入；一次式只收化简后形如kx+b的那一类。",
+      "visual": "venn",
+      "id": "step_sxp-math-5c4baa2417bc_05"
+    },
+    {
+      "step": "流程固化",
+      "detail": "判断顺序固定为：化简→查整式边界→查是否一个字母→查一次项前面的数是否非0→下结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-5c4baa2417bc_06"
+    },
+    {
+      "step": "辨析常数与零系数",
+      "detail": "6是整式但没有一次项；0x+5化简为5，也不是一次式。让学生说出化简后的样子。",
+      "visual": "table",
+      "id": "step_sxp-math-5c4baa2417bc_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到x就判一次式：x²+3也有x，所以是一次式。",
+      "why": "只看有没有字母不够；x²表示字母相乘，已经不是一次项。",
+      "fix": "先化简并看字母是否只保持一次，出现x²就判不是一次式。",
+      "id": "mistake_sxp-math-5c4baa2417bc_01"
+    },
+    {
+      "wrong": "0x+4里有x，所以它是一次式。",
+      "why": "0x等于0，化简后只剩4，一次项前面的数是0，不符合k≠0。",
+      "fix": "先算0x=0，再按化简后的式子判断。",
+      "id": "mistake_sxp-math-5c4baa2417bc_02"
+    },
+    {
+      "wrong": "常数8不带字母，所以连整式都不是。",
+      "why": "整式可以只有一个数；但它没有一次项，不是一次式。",
+      "fix": "把“是不是整式”和“是不是一次式”分开判断。",
+      "id": "mistake_sxp-math-5c4baa2417bc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：别急着报答案，先把每个式子化成最简单的样子。",
+    "方法：按“整式边界→字母个数→一次项”三道关口逐个筛。",
+    "关键步：看到kx+b时，重点核对k是不是固定且不为0。"
+  ],
+  "example_problems": [
+    {
+      "question": "从4t-9、7÷y+2、3n²+n、-0.6p、12、2a+5a-1中找出一次式。",
+      "answer": "4t-9、-0.6p、2a+5a-1（化简为7a-1）是一次式；其余不是。",
+      "steps": [
+        "先化简：2a+5a-1=7a-1，其他式子的结构不变。",
+        "查整式边界：7÷y+2中y作除数，排除。",
+        "查一次形式：4t-9=4t+(-9)，-0.6p=-0.6p+0，7a-1=7a+(-1)，都符合kx+b且k≠0。",
+        "3n²+n含n×n；12没有字母；所以它们不是一次式。"
+      ],
+      "check": "回代核对：选出的式子都可写成k×字母+b，k分别为4、-0.6、7；未选式子分别落在字母作除数、字母相乘、常数三类。",
+      "variants": [
+        "从6q+1、4÷x、r²-2、9中找一次式（6q+1）"
+      ],
+      "id": "example_sxp-math-5c4baa2417bc_01"
+    },
+    {
+      "question": "把能写成kx+b的式子求出k和b；不能写成就注明“不是”：-2x+8、5、q²+0.5q、6r-3r+2。",
+      "answer": "-2x+8：k=-2，b=8；5：不是；q²+0.5q：不是；6r-3r+2化简为3r+2，k=3，b=2。",
+      "steps": [
+        "保持-2x+8原样，已是一次项加固定数，所以k=-2，b=8。",
+        "5只有固定数，没有一次项，不能写成kx+b且k≠0。",
+        "q²+0.5q含q×q，不是一次式。",
+        "6r-3r+2中6r与-3r合并为3r，得3r+2，所以k=3，b=2。"
+      ],
+      "check": "把结果代回：(-2)x+8=-2x+8，3r+2=6r-3r+2；另两项分别无一次项或含平方。",
+      "variants": [
+        "求s+7-4s的k和b（化简为-3s+7，k=-3，b=7）"
+      ],
+      "id": "example_sxp-math-5c4baa2417bc_02"
+    },
+    {
+      "question": "方框里只可填0、-1、3中的一个。若(□)x+4是一次式，哪些数可以填？",
+      "answer": "-1和3可以填，0不可以填。",
+      "steps": [
+        "填0：0x+4=4，化简后没有一次项。",
+        "填-1：(-1)x+4=-x+4，能写成kx+b，k=-1，不为0。",
+        "填3：3x+4，能写成kx+b，k=3，不为0。",
+        "按k≠0筛选，保留-1和3。"
+      ],
+      "check": "逐一代入后观察化简式：-x+4和3x+4都保留一次项，4不保留一次项。",
+      "variants": [
+        "若(□)m-2是一次式，方框可填0、2、5中的哪些数（2、5）"
+      ],
+      "id": "example_sxp-math-5c4baa2417bc_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "venn"
+  ],
+  "source": "自写讲义；依据数与代数—式与方程、六年级上册第2章简单的代数式·2.3一次式目录",
+  "id": "sxp-math-5c4baa2417bc",
+  "subject": "math",
+  "grade": "六年级上",
+  "chapter": "第2章 简单的代数式 · 2.3 一次式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:37:49",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化简：能合并的部分先合并，再观察式子的样子。",
+    "能在题目情境中运用：一次式标准样貌：kx+b，k、b为固定数，k≠0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "从4t-9、7÷y+2、3n²+n、-0.6p、12、2a+5a-1中找出一次式。",
+    "response_levels": {
+      "gap": "出现典型错误：看到x就判一次式：x²+3也有x，所以是一次式。（原因：只看有没有字母不够；x²表示字母相乘，已经不是一次项。）",
+      "partial": "能复述部分结论（如：先化简：能合并的部分先合并，再观察式子的样子。），但步骤不完整或缺少依据与检查。",
+      "full": "4t-9、-0.6p、2a+5a-1（化简为7a-1）是一次式；其余不是。；并能说明依据：先化简：2a+5a-1=7a-1，其他式子的结构不变。；检查：回代核对：选出的式子都可写成k×字母+b，k分别为4、-0.6、7；未选式子分别落在字母作除数、字母相乘、常数三类。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5c4baa2417bc_01",
+        "pattern": "看到x就判一次式：x²+3也有x，所以是一次式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到x就判一次式：x²+3也有x，所以是一次式。",
+        "next_move": "先化简并看字母是否只保持一次，出现x²就判不是一次式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5c4baa2417bc_02",
+        "pattern": "0x+4里有x，所以它是一次式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：0x+4里有x，所以它是一次式。",
+        "next_move": "先算0x=0，再按化简后的式子判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5c4baa2417bc_03",
+        "pattern": "常数8不带字母，所以连整式都不是。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：常数8不带字母，所以连整式都不是。",
+        "next_move": "把“是不是整式”和“是不是一次式”分开判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

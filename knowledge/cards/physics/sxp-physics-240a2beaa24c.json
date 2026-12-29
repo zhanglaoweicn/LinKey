@@ -1,0 +1,220 @@
+{
+  "title": "第一宇宙速度与宇宙速度的含义：引力充当向心力的近地建模",
+  "definition": "第一宇宙速度是近地圆轨道的环绕速度（约7.9km/s），宇宙速度是判断航天器能否绕地球运行或挣脱地球引力束缚的速度尺度。",
+  "key_points": [
+    "近地圆轨道中，地球引力提供向心力：GMm/R²=mv²/R。",
+    "约去飞行器质量，得 v=√(GM/R)，与飞行器质量无关。",
+    "近地可取 GM/R²≈g，故 v≈√(gR)，取 g=10N/kg时约8.0km/s。",
+    "第一宇宙速度约7.9km/s，是理想近地发射的最小速度。",
+    "第二宇宙速度约11.2km/s，达到后可脱离地球引力束缚。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境设疑",
+      "detail": "用“抛得越快落得越远”设疑，过渡到物体不断下落却总落不到地面的近地圆轨道图景。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-240a2beaa24c_01"
+    },
+    {
+      "step": "受力建模",
+      "detail": "画近地卫星受力：地球引力指向地心，它改变速度方向，充当圆周运动的向心力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-240a2beaa24c_02"
+    },
+    {
+      "step": "公式推导",
+      "detail": "列 GMm/R²=mv²/R，约去 m 得 v=√(GM/R)。强调结果与飞行器质量无关，只由中心天体和轨道半径决定。",
+      "visual": "formula",
+      "id": "step_sxp-physics-240a2beaa24c_03"
+    },
+    {
+      "step": "近地估算",
+      "detail": "近地可取 GM/R²≈g，推出 v≈√(gR)。按 g=10N/kg、R=6.4×10⁶m 估算，得到约8.0km/s。",
+      "visual": "formula",
+      "id": "step_sxp-physics-240a2beaa24c_04"
+    },
+    {
+      "step": "数值辨析",
+      "detail": "对照常用取值约7.9km/s，说明差异来自 g 和 R 的取值近似，不把估算值与常用值强行等同。",
+      "visual": "table",
+      "id": "step_sxp-physics-240a2beaa24c_05"
+    },
+    {
+      "step": "含义分层",
+      "detail": "用流程图区分：理想情况下达到第一宇宙速度可近地环绕；达到第二宇宙速度可脱离地球引力束缚。",
+      "visual": "flow",
+      "id": "step_sxp-physics-240a2beaa24c_06"
+    },
+    {
+      "step": "课堂小结",
+      "detail": "回扣易错点：第一宇宙速度既是近地环绕速度，也常作理想近地发射的最小速度；轨道越高圆轨道速度越小。",
+      "visual": "table",
+      "id": "step_sxp-physics-240a2beaa24c_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我按 g=GM/R²，所以第一宇宙速度 v=√(gR²)。",
+      "why": "把 GM/R²=g 与向心力公式混在一起，代数化简出错。",
+      "fix": "由 GM/R²=g 得 GM=gR²，再代入 v=√(GM/R)，化为 v=√(gR)。",
+      "id": "mistake_sxp-physics-240a2beaa24c_01"
+    },
+    {
+      "wrong": "卫星质量越大，第一宇宙速度也越大。",
+      "why": "推导时飞行器质量 m 可约去，速度与飞行器质量无关。",
+      "fix": "从 GMm/R²=mv²/R 先约去 m，再比较速度与中心天体、半径的关系。",
+      "id": "mistake_sxp-physics-240a2beaa24c_02"
+    },
+    {
+      "wrong": "11.2km/s就是卫星绕地球的最大环绕速度。",
+      "why": "把近地环绕速度和脱离地球引力束缚的临界速度混为一谈。",
+      "fix": "7.9km/s对应近地环绕，11.2km/s对应脱离地球引力束缚。",
+      "id": "mistake_sxp-physics-240a2beaa24c_03"
+    }
+  ],
+  "hints_ladder": [
+    "先辨目标：题目问的是贴近地球绕行，还是脱离地球引力束缚。",
+    "绕行用受力建模，把地球引力当作指向地心的向心力。",
+    "从 GMm/R²=mv²/R 出发约去 m，再用 GM≈gR² 化简。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知地球半径 R=6.4×10³km，取 g=10N/kg；忽略空气阻力和地球自转，估算近地卫星的环绕速度，用 km/s 表示。",
+      "answer": "8.0km/s。",
+      "steps": [
+        "R=6.4×10³km=6.4×10⁶m，g=10N/kg=10m/s²。",
+        "近地时 GM/R²≈g，故 GM≈gR²。",
+        "由 GMm/R²=mv²/R，得 v=√(GM/R)=√(gR)。",
+        "代入 v=√(10×6.4×10⁶)=√(6.4×10⁷)=8.0×10³m/s=8.0km/s。"
+      ],
+      "check": "量纲核对：gR 的单位为 (m/s²)·m=m²/s²，开方得 m/s；8.0×10³m/s=8.0km/s，与常用约7.9km/s接近。",
+      "variants": [
+        "变式：若 R 改为 8.0×10³km，仍取 g=10N/kg，近地环绕速度为多少？（约8.9km/s）",
+        "变式：若只给出 GM 和 R，不给出 g，近地环绕速度公式为多少？（v=√(GM/R)）"
+      ],
+      "id": "example_sxp-physics-240a2beaa24c_01"
+    },
+    {
+      "question": "判断说法：只要航天器速度达到第一宇宙速度，就会脱离地球引力束缚。请说明理由。",
+      "answer": "不正确。第一宇宙速度只对应理想近地圆轨道环绕；要脱离地球引力束缚，速度需达到第二宇宙速度，约11.2km/s（忽略空气阻力和地球自转）。",
+      "steps": [
+        "先分清目标：近地绕地球做圆周运动，或不再被地球引力束缚。",
+        "近地圆周运动满足 GMm/R²=mv²/R，对应第一宇宙速度。",
+        "脱离地球引力束缚需要更大的临界速度，即第二宇宙速度。"
+      ],
+      "check": "单位核对：两者单位均为 km/s，可直接比较，7.9km/s<11.2km/s，故原说法错误。",
+      "variants": [
+        "变式：若问“忽略空气阻力和地球自转，发射近地卫星的最小速度”，答第一宇宙速度（约7.9km/s）。",
+        "变式：若问“航天器不再返回地球、脱离地球引力束缚的临界速度”，答第二宇宙速度（约11.2km/s）。"
+      ],
+      "id": "example_sxp-physics-240a2beaa24c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据<万有引力定律及其应用>、<普通高中教科书·物理必修第二册·第七章 万有引力与宇宙航行>",
+  "id": "sxp-physics-240a2beaa24c",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "第六章 万有引力定律 · 第三节 万有引力定律的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:53:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第七章 万有引力与宇宙航行",
+        "section_id": "pep_physics_bx2:3.1",
+        "section_title": "第七章 万有引力与宇宙航行",
+        "pages": [
+          48,
+          77
+        ],
+        "score": 1.847,
+        "quote": "Gm地 6.67×10-11×5.98×1024 v＝ ＝ 6 m/s＝7.9 km/s R 6.40×10这就是物体在地球附近绕地球做匀速圆周运动的速度，叫作第一宇宙速度（first cosmic velocity）。思考与讨论有人说，第一宇宙速度也可用 v＝ gR（式中g为重力加速度，R为地球半径）算（p.65）当飞行器的速度等于或大于11.2 km/s时，ళ它就会克服地球的引力，永远离开地球。我们把 11.2 km/s叫作第二宇宙速度（second cosmic velocity）。v=11.2 km/s达到…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：近地圆轨道中，地球引力提供向心力：GMm/R²=mv²/R。",
+    "能在题目情境中运用：约去飞行器质量，得 v=√(GM/R)，与飞行器质量无关。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知地球半径 R=6.4×10³km，取 g=10N/kg；忽略空气阻力和地球自转，估算近地卫星的环绕速度，用 km/s 表示。",
+    "response_levels": {
+      "gap": "出现典型错误：我按 g=GM/R²，所以第一宇宙速度 v=√(gR²)。（原因：把 GM/R²=g 与向心力公式混在一起，代数化简出错。）",
+      "partial": "能复述部分结论（如：近地圆轨道中，地球引力提供向心力：GMm/R²=mv²/R。），但步骤不完整或缺少依据与检查。",
+      "full": "8.0km/s。；并能说明依据：R=6.4×10³km=6.4×10⁶m，g=10N/kg=10m/s²。；检查：量纲核对：gR 的单位为 (m/s²)·m=m²/s²，开方得 m/s；8.0×10³m/s=8.0km/s，与常用约7.9km/s接近。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-240a2beaa24c_01",
+        "pattern": "我按 g=GM/R²，所以第一宇宙速度 v=√(gR²)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我按 g=GM/R²，所以第一宇宙速度 v=√(gR²)。",
+        "next_move": "由 GM/R²=g 得 GM=gR²，再代入 v=√(GM/R)，化为 v=√(gR)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-240a2beaa24c_02",
+        "pattern": "卫星质量越大，第一宇宙速度也越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：卫星质量越大，第一宇宙速度也越大。",
+        "next_move": "从 GMm/R²=mv²/R 先约去 m，再比较速度与中心天体、半径的关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-240a2beaa24c_03",
+        "pattern": "11.2km/s就是卫星绕地球的最大环绕速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：11.2km/s就是卫星绕地球的最大环绕速度。",
+        "next_move": "7.9km/s对应近地环绕，11.2km/s对应脱离地球引力束缚。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[4]",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:3.1",
+      "page": 65,
+      "quote": "v=11.2 km/s达到第二宇宙速度的飞行器还无法脱离太阳对它的引km/s 力。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.464
+    }
+  ]
+}

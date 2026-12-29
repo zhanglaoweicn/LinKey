@@ -1,0 +1,204 @@
+{
+  "title": "多面体的外接球：定球心、列等距方程、求半径与表面积",
+  "definition": "多面体的外接球是经过多面体所有顶点的球。球心到各顶点距离相等，等于外接球半径 R；球表面积 S=4πR²。解题核心是先用对称性或过各面外心的垂线确定球心所在直线，再设球心坐标，用两个顶点到球心距离相等列方程求 R。",
+  "key_points": [
+    "外接球球心到多面体每个顶点的距离都等于 R；球表面积 S=4πR²。",
+    "底面多边形有外接圆时，球心在过其外心且垂直于底面的直线上。",
+    "常见模型：柱体、棱锥可先找底面外心，再设球心高度 z，用 OA=OE 或 OA=OB 等列等距方程。",
+    "几何体有对称轴（如刍甍、正棱锥、直棱柱）时，球心常在对称轴上，可先建系再利用两个顶点等距解出。",
+    "求半径后先算 R² 再代面积公式，避免把直径当半径或漏乘 4π。"
+  ],
+  "prerequisites": [
+    "math-s033"
+  ],
+  "teaching_steps": [
+    {
+      "step": "识体找对称",
+      "detail": "先看清几何体由哪些多边形面组成，标出所有顶点，找底面中心、对称轴或对称面，确定球心所在直线或平面。",
+      "visual": "solid-3d",
+      "id": "step_math-s073_01"
+    },
+    {
+      "step": "建系设球心",
+      "detail": "在底面中心或对称轴处建立空间直角坐标系，设外接球球心 O 的坐标（常只需一个未知量 t 或 z）。",
+      "visual": "solid-3d",
+      "id": "step_math-s073_02"
+    },
+    {
+      "step": "两点等距列方程",
+      "detail": "选取底面顶点与上方顶点，分别写出 OA² 与 OE² 的坐标表达式，利用 OA=OE 列方程。",
+      "visual": "geometry-2d",
+      "id": "step_math-s073_03"
+    },
+    {
+      "step": "解出球心位置",
+      "detail": "解方程求出球心坐标；注意球心可能在几何体内部、底面上，也可能在底面下方。",
+      "visual": "formula",
+      "id": "step_math-s073_04"
+    },
+    {
+      "step": "求半径平方",
+      "detail": "将球心坐标代回任一顶点距离平方，得到 R²；先用坐标或勾股核对到另一顶点的距离是否相等。",
+      "visual": "formula",
+      "id": "step_math-s073_05"
+    },
+    {
+      "step": "代公式得表面积",
+      "detail": "外接球表面积 S=4πR²；检查是否求的是表面积而不是体积，最后按选项或题意作答。",
+      "visual": "formula",
+      "id": "step_math-s073_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把几何体中心或底面中心直接当作外接球球心。",
+      "why": "外接球心必须到所有顶点等距，通常不在底面中心；对称轴上还要用等距方程确定高度。",
+      "fix": "设球心在对称轴上并引入未知高度，利用 OA=OE 或 OA=OB 列方程求解。",
+      "id": "mistake_math-s073_01"
+    },
+    {
+      "wrong": "把直径或某条棱长直接当成半径 R。",
+      "why": "只有特殊情形才可直接取一半；一般多面体需要求球心到顶点的距离。",
+      "fix": "先求球心坐标，再算 R²=OA²，最后代 S=4πR²。",
+      "id": "mistake_math-s073_02"
+    },
+    {
+      "wrong": "求出 R 后忘记平方或漏乘 4π。",
+      "why": "球表面积公式是 4πR²，题目给半径或直径时容易一步算错。",
+      "fix": "先写 R²，再写 S=4πR²=4π×R²；与选项核对数量级。",
+      "id": "mistake_math-s073_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找几何体的对称轴或底面外接圆圆心，想一想外接球球心必须落在哪条线上。",
+    "在对称轴上设球心坐标，用两个顶点到球心距离相等列方程（如 OA=OE）。",
+    "解出球心高度后算 R²=OA²，最后代入 S=4πR²，注意球心可能在底面下方。"
+  ],
+  "example_problems": [
+    {
+      "question": "《九章算术》中的刍甍：底面 ABCD 为正方形，EF∥平面 ABCD，四边形 ABFE、CDEF 为两个全等等腰梯形，EF=1/2 AB=2，且 AE=√6，求刍甍外接球的表面积。",
+      "answer": "68π（选 C）",
+      "steps": [
+        "由 EF=2 且 EF=AB/2 得正方形边长 AB=4。",
+        "取底面中心为原点，A(-2,-2,0)、B(2,-2,0)、C(2,2,0)、D(-2,2,0)，由对称性设 E(-1,0,h)、F(1,0,h)。",
+        "由 AE²=1²+2²+h²=6 得 h=1，所以 E(-1,0,1)、F(1,0,1)。",
+        "设外接球心 O(0,0,t)；OA²=8+t²，OE²=1+(t-1)²=t²-2t+2。",
+        "令 OA²=OE²：8+t²=t²-2t+2，解得 t=-3。",
+        "R²=OA²=8+9=17，S=4πR²=68π。"
+      ],
+      "check": "OA²=OE²=17，球心到 A/B/C/D/E/F 的距离平方均为 17；4π×17=68π。",
+      "variants": [
+        "若把 AE 改为 √10，其余不变，刍甍外接球表面积是多少？（重新列式验证）"
+      ],
+      "id": "example_math-s073_01"
+    },
+    {
+      "question": "长方体 ABCD-A₁B₁C₁D₁ 的长、宽、高分别为 2、3、6，求其外接球的表面积。",
+      "answer": "49π",
+      "steps": [
+        "长方体体对角线是外接球直径：d²=2²+3²+6²=4+9+36=49。",
+        "R²=(d/2)²=49/4。",
+        "S=4πR²=4π×49/4=49π。"
+      ],
+      "check": "长方体中心到八个顶点距离相等，d=7，R=7/2，S=4π×49/4=49π。",
+      "variants": [
+        "长、宽、高分别为 1、2、2 的长方体，外接球表面积为多少？（9π）"
+      ],
+      "id": "example_math-s073_02"
+    }
+  ],
+  "visual_needs": [
+    "solid-3d",
+    "geometry-2d",
+    "formula",
+    "flow",
+    "labeled"
+  ],
+  "source": "自写讲义；依据普通高中数学课程标准（2017年版2020年修订）立体几何初步、人教A版高中数学必修第二册第八章立体几何初步外接球专题",
+  "id": "math-s073",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "立体几何初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "manual-fix:2026-12-21",
+    "generated_at": "2026-12-21",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：外接球球心到多面体每个顶点的距离都等于 R；球表面积 S=4πR²。",
+    "能在题目情境中运用：底面多边形有外接圆时，球心在过其外心且垂直于底面的直线上。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "《九章算术》中的刍甍：底面 ABCD 为正方形，EF∥平面 ABCD，四边形 ABFE、CDEF 为两个全等等腰梯形，EF=1/2 AB=2，且 AE=√6，求刍甍外接球的表面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把几何体中心或底面中心直接当作外接球球心。（原因：外接球心必须到所有顶点等距，通常不在底面中心；对称轴上还要用等距方程确定高度。）",
+      "partial": "能复述部分结论（如：外接球球心到多面体每个顶点的距离都等于 R；球表面积 S=4πR²。），但步骤不完整或缺少依据与检查。",
+      "full": "68π（选 C）；并能说明依据：由 EF=2 且 EF=AB/2 得正方形边长 AB=4。；检查：OA²=OE²=17，球心到 A/B/C/D/E/F 的距离平方均为 17；4π×17=68π。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s073_01",
+        "pattern": "把几何体中心或底面中心直接当作外接球球心。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把几何体中心或底面中心直接当作外接球球心。",
+        "next_move": "设球心在对称轴上并引入未知高度，利用 OA=OE 或 OA=OB 列方程求解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s073_02",
+        "pattern": "把直径或某条棱长直接当成半径 R。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把直径或某条棱长直接当成半径 R。",
+        "next_move": "先求球心坐标，再算 R²=OA²，最后代 S=4πR²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s073_03",
+        "pattern": "求出 R 后忘记平方或漏乘 4π。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：求出 R 后忘记平方或漏乘 4π。",
+        "next_move": "先写 R²，再写 S=4πR²=4π×R²；与选项核对数量级。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-s033",
+      "strength": "soft",
+      "reason": "AI复核：球表面积公式与几何体表面积是基础，但主题已给出公式",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "球表面积公式与几何体表面积是基础，但主题已给出公式"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

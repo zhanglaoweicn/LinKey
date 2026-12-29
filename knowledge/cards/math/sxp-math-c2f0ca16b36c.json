@@ -1,0 +1,202 @@
+{
+  "title": "数量积的坐标表达：用坐标快速算点积、垂直与夹角",
+  "definition": "平面向量的数量积可写成对应坐标乘积之和：若a=(x1,y1)、b=(x2,y2)，则a·b=x1x2+y1y2，结果是一个实数。",
+  "key_points": [
+    "同一坐标系中，先把向量写成有序数对。",
+    "核心公式：a·b=x1x2+y1y2，结果是实数。",
+    "计算顺序：横乘横、纵乘纵，再相加。",
+    "非零向量垂直，当且仅当数量积为0。",
+    "夹角余弦可用点积除以两向量模的乘积。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立坐标视角",
+      "detail": "把两个平面向量放入同一直角坐标系，观察它们的横、纵分量；所有计算都从同一组坐标轴出发。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c2f0ca16b36c_01"
+    },
+    {
+      "step": "写成基底分解",
+      "detail": "若a=(x1,y1)、b=(x2,y2)，可理解为a由横向分量x1和纵向分量y1合成，b同理。",
+      "visual": "flow",
+      "id": "step_sxp-math-c2f0ca16b36c_02"
+    },
+    {
+      "step": "展开数量积",
+      "detail": "利用分配律展开：同类单位方向自乘得1，横、纵单位方向相乘得0，交叉项消失，只剩对应坐标乘积之和。",
+      "visual": "formula",
+      "id": "step_sxp-math-c2f0ca16b36c_03"
+    },
+    {
+      "step": "形成计算流程",
+      "detail": "先确认坐标顺序，再把横坐标相乘、纵坐标相乘，最后相加；结果带正负，不再写成有序数对。",
+      "visual": "flow",
+      "id": "step_sxp-math-c2f0ca16b36c_04"
+    },
+    {
+      "step": "连接垂直与夹角",
+      "detail": "当两向量均非零时，点积为0可判垂直；若求夹角，用点积除以两个向量模的乘积得到余弦值。",
+      "visual": "formula",
+      "id": "step_sxp-math-c2f0ca16b36c_05"
+    },
+    {
+      "step": "回看图形意义",
+      "detail": "对非零向量，点积为正表示夹角为锐角，为负表示钝角，为0表示直角；坐标计算要与图形感觉一致。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c2f0ca16b36c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把(3,-2)·(-4,5)算成(3×-4,-2×5)=(-12,-10)。",
+      "why": "数量积结果是实数，不是把每个分量分别相乘后仍保留向量形式。",
+      "fix": "把两个乘积相加：-12+(-10)=-22。",
+      "id": "mistake_sxp-math-c2f0ca16b36c_01"
+    },
+    {
+      "wrong": "看到b=(k,-3)时，把a的第二坐标乘成+a2×3。",
+      "why": "纵坐标本身带负号，公式中必须使用带符号的坐标值。",
+      "fix": "先圈出坐标符号，再代入x1x2+y1y2。",
+      "id": "mistake_sxp-math-c2f0ca16b36c_02"
+    },
+    {
+      "wrong": "只要算得a·b=0，就说a与b垂直。",
+      "why": "零向量与任意向量的点积也是0，但零向量没有确定方向。",
+      "fix": "先确认两个向量都非零，再用点积为0判垂直。",
+      "id": "mistake_sxp-math-c2f0ca16b36c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目要的是数量积数值、垂直关系，还是夹角信息。",
+    "方法：把每个向量转成坐标形式，再选用对应的坐标公式或判定条件。",
+    "关键步：代入时保留坐标符号，按横乘横、纵乘纵、再相加整理。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：已知向量a=(3,-2)，b=(-4,5)，求a·b。",
+      "answer": "-22",
+      "steps": [
+        "写出坐标公式：a·b=x1x2+y1y2。",
+        "代入数值：a·b=3×(-4)+(-2)×5。",
+        "先乘后加：3×(-4)=-12，(-2)×5=-10，所以a·b=-12-10=-22。"
+      ],
+      "check": "两个乘积都是负数，和为负数；结果是一个实数，与数量积类型一致。",
+      "variants": [
+        "变式：若u=(5,-1)，v=(2,4)，求u·v（6）。",
+        "变式：若u=(-1,6)，v=(3,2)，求u·v（9）。"
+      ],
+      "id": "example_sxp-math-c2f0ca16b36c_01"
+    },
+    {
+      "question": "自编题：已知向量p=(2,-1)，q=(k,3)，且p⊥q，求k。",
+      "answer": "k=3/2",
+      "steps": [
+        "p、q均非零；由垂直判定，p·q=0。",
+        "按坐标计算并合并：p·q=2×k+(-1)×3=2k-3。",
+        "令2k-3=0，移项得2k=3。",
+        "化系数为1，得k=3/2。"
+      ],
+      "check": "代回k=3/2，q=(3/2,3)，p·q=2×3/2+(-1)×3=3-3=0；p非零且q的第二坐标为3，故垂直成立。",
+      "variants": [
+        "变式：若p=(4,-2)，q=(k,5)，且p⊥q，求k（k=5/2）。",
+        "变式：若p=(1,3)，q=(-6,k)，且p⊥q，求k（k=2）。"
+      ],
+      "id": "example_sxp-math-c2f0ca16b36c_02"
+    },
+    {
+      "question": "自编题：已知向量a=(1,2)，b=(2,0)，求a与b夹角的余弦值。",
+      "answer": "√5/5",
+      "steps": [
+        "先求数量积：a·b=1×2+2×0=2。",
+        "求模长：|a|=√(1²+2²)=√5，|b|=√(2²+0²)=2。",
+        "由夹角公式：cosθ=a·b/(|a||b|)=2/(√5×2)=1/√5=√5/5。"
+      ],
+      "check": "a在第一象限，b沿横轴正方向，夹角为锐角；结果√5/5为正且小于1，符合余弦范围。",
+      "variants": [
+        "变式：若a=(3,4)，b=(1,0)，求夹角余弦（3/5）。",
+        "变式：若a=(0,5)，b=(3,4)，求夹角余弦（4/5）。"
+      ],
+      "id": "example_sxp-math-c2f0ca16b36c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "grid",
+    "angle"
+  ],
+  "source": "自写讲义；依据平面向量数量积的坐标表示、必修第二册第9章平面向量目录",
+  "id": "sxp-math-c2f0ca16b36c",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.3 向量基本定理及坐标表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:46:53",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同一坐标系中，先把向量写成有序数对。",
+    "能在题目情境中运用：核心公式：a·b=x1x2+y1y2，结果是实数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：已知向量a=(3,-2)，b=(-4,5)，求a·b。",
+    "response_levels": {
+      "gap": "出现典型错误：把(3,-2)·(-4,5)算成(3×-4,-2×5)=(-12,-10)。（原因：数量积结果是实数，不是把每个分量分别相乘后仍保留向量形式。）",
+      "partial": "能复述部分结论（如：同一坐标系中，先把向量写成有序数对。），但步骤不完整或缺少依据与检查。",
+      "full": "-22；并能说明依据：写出坐标公式：a·b=x1x2+y1y2。；检查：两个乘积都是负数，和为负数；结果是一个实数，与数量积类型一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c2f0ca16b36c_01",
+        "pattern": "把(3,-2)·(-4,5)算成(3×-4,-2×5)=(-12,-10)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把(3,-2)·(-4,5)算成(3×-4,-2×5)=(-12,-10)。",
+        "next_move": "把两个乘积相加：-12+(-10)=-22。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c2f0ca16b36c_02",
+        "pattern": "看到b=(k,-3)时，把a的第二坐标乘成+a2×3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到b=(k,-3)时，把a的第二坐标乘成+a2×3。",
+        "next_move": "先圈出坐标符号，再代入x1x2+y1y2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c2f0ca16b36c_03",
+        "pattern": "只要算得a·b=0，就说a与b垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要算得a·b=0，就说a与b垂直。",
+        "next_move": "先确认两个向量都非零，再用点积为0判垂直。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

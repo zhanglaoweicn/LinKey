@@ -1,0 +1,227 @@
+{
+  "title": "匀变速直线运动的基本规律与制动边界：三式联动与停车截时法",
+  "definition": "匀变速直线运动是加速度恒定的直线运动，可用速度—时间、位移—时间、速度—位移三式描述；制动题要先判停再算位移。",
+  "key_points": [
+    "适用前提：同一直线、加速度恒定；先选正方向，矢量量带符号。",
+    "三式联用：v=v₀+at，x=v₀t+1/2at²，v²-v₀²=2ax。",
+    "制动边界：先求停车时间，给定时间超过它就截到停车点。",
+    "单位先换SI：km/h÷3.6，g按题干取值；最后核对量纲。",
+    "涉及受力求a时，按实际情境画受力图，需学完第四章后再用。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "读题后选研究对象和正方向，把初速度、加速度、位移写成带符号量；先换算为SI单位，再用流程图串起“判阶段—选公式—做验算”。",
+      "visual": "flow",
+      "id": "step_sxp-physics-7878aeaa9261_01"
+    },
+    {
+      "step": "2",
+      "detail": "按实际情境画受力图：水平制动、竖直上抛、斜面运动受力不同。若已学第四章，可由合力求a；第二章新授题中a通常由条件或图像给出。",
+      "visual": "forces",
+      "id": "step_sxp-physics-7878aeaa9261_02"
+    },
+    {
+      "step": "3",
+      "detail": "a恒定时，用v=v₀+at求速度，用x=v₀t+1/2at²求位移；不含时间时改用v²-v₀²=2ax。三式都带符号代入。",
+      "visual": "formula",
+      "id": "step_sxp-physics-7878aeaa9261_03"
+    },
+    {
+      "step": "4",
+      "detail": "遇到制动时长，先算t停=(0-v₀)/a（a与v₀反向）。若题给时间大于t停，末速度取0，位移只算到停车点，避免算出倒退。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-7878aeaa9261_04"
+    },
+    {
+      "step": "5",
+      "detail": "画v-t图看斜率是否恒定、面积是否表示位移；再用速度—位移式反查，最后核对单位、符号和结果是否符合实际。",
+      "visual": "motion-graph",
+      "id": "step_sxp-physics-7878aeaa9261_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "制动题直接把题给的5 s代入匀减速位移式，算出负速度后还继续算位移。",
+      "why": "匀减速只持续到停车；停车后不能再按同一加速度倒退。",
+      "fix": "先求停车时间，再比较题给时间，超时就截到停车点。",
+      "id": "mistake_sxp-physics-7878aeaa9261_01"
+    },
+    {
+      "wrong": "把36 km/h直接写成36 m/s代入公式。",
+      "why": "公式中的v、a、x、t要用统一的SI单位。",
+      "fix": "先换算：km/h÷3.6得到m/s，再代入。",
+      "id": "mistake_sxp-physics-7878aeaa9261_02"
+    },
+    {
+      "wrong": "所有匀变速题都画重力、支持力和制动力，并认定竖直方向平衡。",
+      "why": "受力由具体情境决定，竖直上抛、斜面运动等并不满足这种画法。",
+      "fix": "按实际情境画受力图；已学第四章后再由合力求a。",
+      "id": "mistake_sxp-physics-7878aeaa9261_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先定研究对象和正方向，让初速度、加速度、位移都带符号。",
+    "方法：先统一SI单位，再画过程图；a若需由力求，要用已学第四章的合力思路。",
+    "关键步：制动题先找停车时间，再比较题给时间，决定计算区间。"
+  ],
+  "example_problems": [
+    {
+      "question": "一辆小车沿直线运动，初速度为36 km/h，加速度为1.5 m/s²且与初速度同向。求2.0 s末速度和这2.0 s内位移。",
+      "answer": "2.0 s末速度为13 m/s，2.0 s内位移为23 m。",
+      "steps": [
+        "36 km/h=36÷3.6=10 m/s。",
+        "v=v₀+at=10+1.5×2.0=13 m/s。",
+        "x=v₀t+1/2at²=10×2.0+0.5×1.5×(2.0)²=23 m。"
+      ],
+      "check": "10 m/s与1.5 m/s²单位已统一；13²-10²=69，2×1.5×23=69，速度—位移式吻合。",
+      "variants": [
+        "若初速度改为18 km/h、加速度改为2.0 m/s²，求3.0 s末速度和位移。（答案：v=11 m/s，x=24 m）",
+        "若初速度和加速度不变，求2.0 s内平均速度。（答案：x/t=23/2.0=11.5 m/s）"
+      ],
+      "id": "example_sxp-physics-7878aeaa9261_01"
+    },
+    {
+      "question": "汽车以72 km/h行驶后开始制动，取g=10 N/kg，制动加速度大小恒为0.5g且方向与速度相反。求5.0 s末速度和5.0 s内位移。",
+      "answer": "5.0 s末汽车已停，速度为0；5.0 s内位移为40 m。",
+      "steps": [
+        "72 km/h=72÷3.6=20 m/s；取初速度方向为正方向，g=10 N/kg对应加速度大小10 m/s²，a=-0.5×10=-5 m/s²。",
+        "t停=(0-20)/(-5)=4.0 s，小于5.0 s。",
+        "停车后不再按同一加速度倒退，所以5.0 s末v=0。",
+        "x=20×4.0+0.5×(-5)×(4.0)²=40 m。"
+      ],
+      "check": "单位统一为m、s、m/s²；0²-20²=-400，2×(-5)×40=-400，速度—位移式吻合。",
+      "variants": [
+        "若制动加速度大小改为1.0g（仍取g=10 N/kg），其余不变，求5.0 s末速度和位移。（答案：t停=2.0 s，v=0，x=20 m）",
+        "若初速度改为36 km/h、制动加速度大小仍为0.5g（仍取g=10 N/kg），求3.0 s末速度和位移。（答案：t停=2.0 s，v=0，x=10 m）"
+      ],
+      "id": "example_sxp-physics-7878aeaa9261_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "number-line",
+    "motion-graph"
+  ],
+  "source": "自写讲义；依据匀变速直线运动规律及其应用、普通高中物理必修第一册第二章匀变速直线运动的研究与第四章运动和力的关系",
+  "id": "sxp-physics-7878aeaa9261",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第二章 匀变速直线运动的研究",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:41:01",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 08:41",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第二章 匀变速直线运动的研究",
+        "section_id": "pep_physics_bx1:2.1",
+        "section_title": "第二章 匀变速直线运动的研究",
+        "pages": [
+          40,
+          60
+        ],
+        "score": 5.459,
+        "quote": "v-t图像在匀变速直线运动中，如果物体的速度随时间均匀增加，这种运动叫作匀加速直线运动；如果物体的速度随时间均匀减小，这种运动叫作匀减速直线运动。速度与时间的关系除v-t 图像外，我们还可以用公式描述物体运动的速度与时间的关系。对于匀变速直线运动来说，我们可以把运动开始时刻（p.44）3 匀变速直线运动的位移与时间的关系v/(m.s 1)问题 ？v由做匀速直线运动物体的v-t图像可以看出，在时间t内的位移x 对应图中着色部分的矩形面积。那么，做匀变速直线运动的物体，在时间t内的位移与时间会有怎样的关系？O t t…"
+      },
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第四章 运动和力的关系",
+        "section_id": "pep_physics_bx1:4.1",
+        "section_title": "第四章 运动和力的关系",
+        "pages": [
+          87,
+          134
+        ],
+        "score": 1.571,
+        "quote": "作用力为恒力，所以物体沿水平方向做初速度为0的匀加速直线运动。由牛顿第二定律求出物体的加速度，再根据匀变速直线运动的速度与时间的关系式、位移与时间的关系式，就可以求出速度和位移。在国际单位制中运用牛顿第二定律F＝ma时，质量的单位必须用千克（kg），所（p.106）v＝at＝2 m/s2×5 s ＝10 m/s根据匀变速直线运动的位移与时间的关系式，有1 1 x＝ at2＝ ×2 m/s 2×25 s 2＝25 m 2 25 s末物体的速度是10 m/s，方向与恒力的方向相同；5 s内它的位移是25 m，方（p.1…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：适用前提：同一直线、加速度恒定；先选正方向，矢量量带符号。",
+    "能在题目情境中运用：三式联用：v=v₀+at，x=v₀t+1/2at²，v²-v₀²=2ax。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一辆小车沿直线运动，初速度为36 km/h，加速度为1.5 m/s²且与初速度同向。求2.0 s末速度和这2.0 s内位移。",
+    "response_levels": {
+      "gap": "出现典型错误：制动题直接把题给的5 s代入匀减速位移式，算出负速度后还继续算位移。（原因：匀减速只持续到停车；停车后不能再按同一加速度倒退。）",
+      "partial": "能复述部分结论（如：适用前提：同一直线、加速度恒定；先选正方向，矢量量带符号。），但步骤不完整或缺少依据与检查。",
+      "full": "2.0 s末速度为13 m/s，2.0 s内位移为23 m。；并能说明依据：36 km/h=36÷3.6=10 m/s。；检查：10 m/s与1.5 m/s²单位已统一；13²-10²=69，2×1.5×23=69，速度—位移式吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-7878aeaa9261_01",
+        "pattern": "制动题直接把题给的5 s代入匀减速位移式，算出负速度后还继续算位移。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：制动题直接把题给的5 s代入匀减速位移式，算出负速度后还继续算位移。",
+        "next_move": "先求停车时间，再比较题给时间，超时就截到停车点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-7878aeaa9261_02",
+        "pattern": "把36 km/h直接写成36 m/s代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把36 km/h直接写成36 m/s代入公式。",
+        "next_move": "先换算：km/h÷3.6得到m/s，再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-7878aeaa9261_03",
+        "pattern": "所有匀变速题都画重力、支持力和制动力，并认定竖直方向平衡。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：所有匀变速题都画重力、支持力和制动力，并认定竖直方向平衡。",
+        "next_move": "按实际情境画受力图；已学第四章后再由合力求a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:2.1",
+      "page": 40,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第二章 匀变速直线运动的研究",
+      "section_title": "第二章 匀变速直线运动的研究",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 5.459,
+      "review": "mapped"
+    }
+  ]
+}

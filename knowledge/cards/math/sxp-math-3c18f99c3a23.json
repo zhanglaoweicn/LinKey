@@ -1,0 +1,201 @@
+{
+  "title": "垂直平分线的判定：用等距点锁定中垂线",
+  "definition": "若点到线段两端距离相等，这个点就在该线段的垂直平分线上；若一条直线经过两个不同的等距点，它就是这条线段的垂直平分线。",
+  "key_points": [
+    "判定核心：PA=PB，则P在AB的垂直平分线上。",
+    "两个不同等距点P、Q确定的直线，就是AB的垂直平分线。",
+    "证明套路：取AB中点M，连PM，用SSS证全等得直角。",
+    "性质与判定方向相反，审题时先看清已知与所求。",
+    "尺规作图中，两圆弧半径必须相同，交点才等距。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "在纸上画线段AB，标出两类点：一类不满足到A、B等距；另一类点满足到A、B距离相等。让学生观察相等点可能落在哪里。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3c18f99c3a23_01"
+    },
+    {
+      "step": "2",
+      "detail": "把猜想写成判断链：等距点→取AB中点M→连PM→证PM垂直AB→过中点。先明确目标是证明点在线上，还是证明一条直线。",
+      "visual": "flow",
+      "id": "step_sxp-math-3c18f99c3a23_02"
+    },
+    {
+      "step": "3",
+      "detail": "若P不与M重合，取AB中点M，连PM。由PA=PB、AM=BM、PM公共，△PAM≌△PBM，得∠PMA=∠PMB；两角互补，所以都为90°。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3c18f99c3a23_03"
+    },
+    {
+      "step": "4",
+      "detail": "整理成符号：PA=PB推出P在中垂线上；QA=QB推出Q也在中垂线上。P、Q不同，则经过它们的直线就是AB的中垂线。",
+      "visual": "formula",
+      "id": "step_sxp-math-3c18f99c3a23_04"
+    },
+    {
+      "step": "5",
+      "detail": "作图时以A、B为圆心取相同半径画弧，交点为P、Q；相等半径保证PA=PB、QA=QB，再连接PQ。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3c18f99c3a23_05"
+    },
+    {
+      "step": "6",
+      "detail": "辨析方向：性质是由在中垂线上推出到两端等距；判定是由到两端等距推出在中垂线上。证明直线时不要只用一个等距点。",
+      "visual": "table",
+      "id": "step_sxp-math-3c18f99c3a23_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到PA=PB，就直接说PA所在直线是AB的垂直平分线。",
+      "why": "等距只说明点P在可能的轨迹上，直线PA不一定经过AB的中点，也不一定垂直AB。",
+      "fix": "若证明直线，再找一个等距点Q，连PQ；或取AB中点M，证明PM过中点且垂直AB。",
+      "id": "mistake_sxp-math-3c18f99c3a23_01"
+    },
+    {
+      "wrong": "已知P在AB的垂直平分线上，却写成PA=AB。",
+      "why": "垂直平分线性质给出的是点到线段两端距离相等，不是点到端点距离等于整条线段长。",
+      "fix": "把结论改为PA=PB，并确认A、B是线段两端点。",
+      "id": "mistake_sxp-math-3c18f99c3a23_02"
+    },
+    {
+      "wrong": "作垂直平分线时，两段圆弧半径取得不一样。",
+      "why": "半径不同，交点到A、B的距离就不相等，不能套用判定。",
+      "fix": "以A、B为圆心取相同且大于AB一半的半径画弧，再用两个交点连线。",
+      "id": "mistake_sxp-math-3c18f99c3a23_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清是证明一个点的位置，还是证明一条直线的身份。",
+    "方法：证明一条直线时，通常找这条线上的两个点，分别说明它们到线段两端等距。",
+    "关键步：把等距关系写成PA=PB、QA=QB；再用两点确定一条直线组织理由。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：点P不在线段AB所在直线上，PA=7 cm，PB=7 cm，M为AB中点。判断P是否在AB的垂直平分线上，并说明理由。",
+      "answer": "在。P到A、B距离相等，且可证明PM经过中点M并垂直AB。",
+      "steps": [
+        "已知PA=7 cm，PB=7 cm，所以PA=PB。",
+        "M为AB中点，所以AM=BM；连接PM，PM为公共边。",
+        "在△PAM和△PBM中，PA=PB、AM=BM、PM=PM，所以两三角形由SSS全等。",
+        "全等得∠PMA=∠PMB；两角组成平角，所以∠PMA=∠PMB=90°，即PM⊥AB。",
+        "PM经过中点M且垂直AB，故P在AB的垂直平分线上。"
+      ],
+      "check": "验算：PA与PB同为7 cm，满足等距；证明中得到PM⊥AB且AM=BM，与垂直平分线条件一致，单位为cm统一。",
+      "variants": [
+        "变式：若PA=6 cm，PB=6 cm，M仍为AB中点，P的位置如何？（P仍在AB的垂直平分线上）"
+      ],
+      "id": "example_sxp-math-3c18f99c3a23_01"
+    },
+    {
+      "question": "自编题：直线l上有两个不同点P、Q。已知PA=PB，QA=QB。判断l是否为线段AB的垂直平分线。",
+      "answer": "是。P、Q都到A、B等距，因此都在AB的垂直平分线上；过P、Q的直线l就是AB的垂直平分线。",
+      "steps": [
+        "由PA=PB，按判定可得点P在AB的垂直平分线上。",
+        "由QA=QB，按判定可得点Q也在AB的垂直平分线上。",
+        "P、Q是两个不同点，而过两点只有一条直线。",
+        "直线l经过P、Q，所以l与AB的垂直平分线重合。"
+      ],
+      "check": "验算：条件中给出了两个不同的等距点，满足判定一条直线所需的两个点；若只给一个点则信息不足。",
+      "variants": [
+        "变式：若直线l上只有一个点P满足PA=PB，能否断定l是AB的垂直平分线？（不能）"
+      ],
+      "id": "example_sxp-math-3c18f99c3a23_02"
+    },
+    {
+      "question": "自编题：点P到线段AB两端的距离分别为PA=(3x+1) cm，PB=(2x+5) cm。若想用判定说明P在AB的垂直平分线上，x应取多少？",
+      "answer": "x=4。",
+      "steps": [
+        "要用判定，需要满足PA=PB，列方程：3x+1=2x+5。",
+        "移项，得3x-2x=5-1。",
+        "合并同类项，得1·x=4。",
+        "因为x的系数是1，所以x=4。",
+        "当x=4时，P到A、B距离相等，可判定P在AB的垂直平分线上。"
+      ],
+      "check": "代回：PA=(3×4+1) cm=13 cm，PB=(2×4+5) cm=13 cm；两边单位相同且数值相等，等距条件成立。",
+      "variants": [
+        "变式：若PA=(4x-2) cm，PB=(3x+6) cm，求使P在AB垂直平分线上的x。（x=8）"
+      ],
+      "id": "example_sxp-math-3c18f99c3a23_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形与几何中三角形全等和轴对称相关条目、八年级上册数学目录",
+  "id": "sxp-math-3c18f99c3a23",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 4.6 线段的垂直平分线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:11:19",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判定核心：PA=PB，则P在AB的垂直平分线上。",
+    "能在题目情境中运用：两个不同等距点P、Q确定的直线，就是AB的垂直平分线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：点P不在线段AB所在直线上，PA=7 cm，PB=7 cm，M为AB中点。判断P是否在AB的垂直平分线上，并说明理由。",
+    "response_levels": {
+      "gap": "出现典型错误：看到PA=PB，就直接说PA所在直线是AB的垂直平分线。（原因：等距只说明点P在可能的轨迹上，直线PA不一定经过AB的中点，也不一定垂直AB。）",
+      "partial": "能复述部分结论（如：判定核心：PA=PB，则P在AB的垂直平分线上。），但步骤不完整或缺少依据与检查。",
+      "full": "在。P到A、B距离相等，且可证明PM经过中点M并垂直AB。；并能说明依据：已知PA=7 cm，PB=7 cm，所以PA=PB。；检查：验算：PA与PB同为7 cm，满足等距；证明中得到PM⊥AB且AM=BM，与垂直平分线条件一致，单位为cm统一。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3c18f99c3a23_01",
+        "pattern": "看到PA=PB，就直接说PA所在直线是AB的垂直平分线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到PA=PB，就直接说PA所在直线是AB的垂直平分线。",
+        "next_move": "若证明直线，再找一个等距点Q，连PQ；或取AB中点M，证明PM过中点且垂直AB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3c18f99c3a23_02",
+        "pattern": "已知P在AB的垂直平分线上，却写成PA=AB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知P在AB的垂直平分线上，却写成PA=AB。",
+        "next_move": "把结论改为PA=PB，并确认A、B是线段两端点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3c18f99c3a23_03",
+        "pattern": "作垂直平分线时，两段圆弧半径取得不一样。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作垂直平分线时，两段圆弧半径取得不一样。",
+        "next_move": "以A、B为圆心取相同且大于AB一半的半径画弧，再用两个交点连线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

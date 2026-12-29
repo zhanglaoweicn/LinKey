@@ -1,0 +1,199 @@
+{
+  "title": "二次根式性质与符号条件：先定条件，再用性质",
+  "definition": "二次根式写作√A（A≥0），表示A的算术平方根；它要求根号内非负、结果非负，并常用(√A)²=A与√(m²)=|m|处理化简。",
+  "key_points": [
+    "存在条件：根号内必须≥0；根式单独作分母时，根号内要>0。",
+    "基本性质：a≥0时，(√a)²=a；√a本身始终≥0。",
+    "平方再开方：√(a²)=|a|，先绝对值再按a正负化简。",
+    "判断顺序：先圈被开方数，再列不等式；分母单独排除0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：辨形",
+      "detail": "看到根号先圈住根号线覆盖的式子，判断它是被开方数；再观察根式是在分子、单独作分母，还是分母的一部分。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-93e4d761a86d_01"
+    },
+    {
+      "step": "第2步：定条件",
+      "detail": "根号内不在分母时列“被开方数≥0”；根式单独作分母时列“被开方数>0”；普通分母还要排除0。",
+      "visual": "flow",
+      "id": "step_sxp-math-93e4d761a86d_02"
+    },
+    {
+      "step": "第3步：用非负性",
+      "detail": "√a表示算术平方根，所以√a≥0。遇到(√a)²，先确认a≥0，再把平方和开方互相抵消成a。",
+      "visual": "formula",
+      "id": "step_sxp-math-93e4d761a86d_03"
+    },
+    {
+      "step": "第4步：辨两性质",
+      "detail": "比较(√a)²=a和√(a²)=|a|：前者要求a≥0；后者对任意实数a成立，但结果必须取非负值。",
+      "visual": "formula",
+      "id": "step_sxp-math-93e4d761a86d_04"
+    },
+    {
+      "step": "第5步：去绝对值",
+      "detail": "遇到√(整式²)，先整体写成绝对值，再看已知条件能不能去绝对值；没有条件时通常保留绝对值。",
+      "visual": "number-line",
+      "id": "step_sxp-math-93e4d761a86d_05"
+    },
+    {
+      "step": "第6步：走流程",
+      "detail": "解题流程：读式→圈被开方数→列条件→按移项、合并、化系数求解→写限制→代回端点或易错值检查。",
+      "visual": "flow",
+      "id": "step_sxp-math-93e4d761a86d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "求√(x-4)中x的范围时，写成x>4。",
+      "why": "把“非负”错当成“正”，漏掉等号；根号内为0时式子仍有意义。",
+      "fix": "列x-4≥0，移项得x≥4；只有根式单独作分母才用>0。",
+      "id": "mistake_sxp-math-93e4d761a86d_01"
+    },
+    {
+      "wrong": "把√((a-5)²)直接化成a-5。",
+      "why": "只看见平方和开方抵消，忘了结果不能为负。",
+      "fix": "先写|a-5|；若a≥5化为a-5，若a<5化为5-a。",
+      "id": "mistake_sxp-math-93e4d761a86d_02"
+    },
+    {
+      "wrong": "求√(2x+1)/(x-3)有意义时，只写2x+1≥0。",
+      "why": "只盯住根号，漏了整个分式的分母不能为0。",
+      "fix": "再列x-3≠0，合并为x≥-1/2且x≠3。",
+      "id": "mistake_sxp-math-93e4d761a86d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先不要急着化简，先找根号覆盖范围和所在位置。",
+    "方法：根号内不在分母列≥0；根式单独作分母列>0；普通分母另排除0。",
+    "关键步：把不等式按移项、合并、化系数写完整，再看等号端点能否取到并回代核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "求式子√(3-2x)有意义时x的取值范围。",
+      "answer": "x≤3/2",
+      "steps": [
+        "根式√(3-2x)不在分母，列3-2x≥0。",
+        "移项，得-2x≥-3。",
+        "两边除以-2并改变不等号方向，得x≤3/2。",
+        "所以x的取值范围是x≤3/2。"
+      ],
+      "check": "把x=3/2代入，3-2×3/2=0，根号内非负；把x=2代入，3-4=-1，不可取，端点判断与步骤一致。",
+      "variants": [
+        "求√(5-x)有意义时x的取值范围。（x≤5）",
+        "求√(2x+8)有意义时x的取值范围。（x≥-4）"
+      ],
+      "id": "example_sxp-math-93e4d761a86d_01"
+    },
+    {
+      "question": "化简√((2a-6)²)。",
+      "answer": "|2a-6|",
+      "steps": [
+        "令m=2a-6，原式变为√(m²)。",
+        "由平方后再开方取非负值，√(m²)=|m|。",
+        "代回m=2a-6，得|2a-6|。"
+      ],
+      "check": "取a=4，左边√4=2，右边|8-6|=2；取a=1，左边√16=4，右边|2-6|=4，结果一致。",
+      "variants": [
+        "化简√((3y+6)²)。（|3y+6|）",
+        "已知m≥1，化简√((m-1)²)。（m-1）"
+      ],
+      "id": "example_sxp-math-93e4d761a86d_02"
+    },
+    {
+      "question": "求式子1/√(x-1)有意义时x的取值范围。",
+      "answer": "x>1",
+      "steps": [
+        "因为√(x-1)单独作分母，分母不能为0，所以根号内必须x-1>0。",
+        "由x-1>0，移项得x>1。",
+        "所以x的取值范围是x>1。"
+      ],
+      "check": "取x=1，√(x-1)=0，分母为0，不可取；取x=2，√(x-1)=1，分母非零，可取；与x>1一致。",
+      "variants": [
+        "求1/√(x+2)有意义时x的取值范围。（x>-2）",
+        "求√(x-4)/(x+1)有意义时x的取值范围。（x≥4）"
+      ],
+      "id": "example_sxp-math-93e4d761a86d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "number-line",
+    "formula"
+  ],
+  "source": "自写讲义；依据<二次根式概念及性质>、<八年级上册数学目录·第3章 二次根式>",
+  "id": "sxp-math-93e4d761a86d",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第3章 二次根式 · 3.1 二次根式的概念及性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:03:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：存在条件：根号内必须≥0；根式单独作分母时，根号内要>0。",
+    "能在题目情境中运用：基本性质：a≥0时，(√a)²=a；√a本身始终≥0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求式子√(3-2x)有意义时x的取值范围。",
+    "response_levels": {
+      "gap": "出现典型错误：求√(x-4)中x的范围时，写成x>4。（原因：把“非负”错当成“正”，漏掉等号；根号内为0时式子仍有意义。）",
+      "partial": "能复述部分结论（如：存在条件：根号内必须≥0；根式单独作分母时，根号内要>0。），但步骤不完整或缺少依据与检查。",
+      "full": "x≤3/2；并能说明依据：根式√(3-2x)不在分母，列3-2x≥0。；检查：把x=3/2代入，3-2×3/2=0，根号内非负；把x=2代入，3-4=-1，不可取，端点判断与步骤一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-93e4d761a86d_01",
+        "pattern": "求√(x-4)中x的范围时，写成x>4。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：求√(x-4)中x的范围时，写成x>4。",
+        "next_move": "列x-4≥0，移项得x≥4；只有根式单独作分母才用>0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-93e4d761a86d_02",
+        "pattern": "把√((a-5)²)直接化成a-5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把√((a-5)²)直接化成a-5。",
+        "next_move": "先写|a-5|；若a≥5化为a-5，若a<5化为5-a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-93e4d761a86d_03",
+        "pattern": "求√(2x+1)/(x-3)有意义时，只写2x+1≥0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求√(2x+1)/(x-3)有意义时，只写2x+1≥0。",
+        "next_move": "再列x-3≠0，合并为x≥-1/2且x≠3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

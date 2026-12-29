@@ -1,0 +1,182 @@
+{
+  "title": "点关于坐标轴的对称：先定轴，再判保留与改号",
+  "definition": "点关于坐标轴对称，就是把点沿垂直于对称轴的方向翻到另一侧；关于 x 轴时横坐标不变、纵坐标变相反数，关于 y 轴时纵坐标不变、横坐标变相反数。",
+  "key_points": [
+    "关于 x 轴：横坐标不变，纵坐标取相反数。",
+    "关于 y 轴：纵坐标不变，横坐标取相反数。",
+    "点在对称轴上时，关于该轴对称后仍是该点本身。",
+    "先看对称轴，再定哪个坐标保留、哪个坐标变号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先用流程判断：对称轴是哪一条？若关于 x 轴，关注纵坐标；若关于 y 轴，关注横坐标；轴上点先单独识别。",
+      "visual": "flow",
+      "id": "step_sxp-math-bc4143ce60bd_01"
+    },
+    {
+      "step": 2,
+      "detail": "画坐标系标出示例点 A(-3,4)，想象点沿垂直于对称轴的方向翻到另一侧，观察横、纵位置怎样变化。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bc4143ce60bd_02"
+    },
+    {
+      "step": 3,
+      "detail": "归纳关于 x 轴的规则：左右位置不变，即横坐标保留；上下位置到 x 轴距离相等、方向相反，即纵坐标变相反数。",
+      "visual": "grid",
+      "id": "step_sxp-math-bc4143ce60bd_03"
+    },
+    {
+      "step": 4,
+      "detail": "归纳关于 y 轴的规则：上下位置不变，即纵坐标保留；左右位置到 y 轴距离相等、方向相反，即横坐标变相反数。",
+      "visual": "grid",
+      "id": "step_sxp-math-bc4143ce60bd_04"
+    },
+    {
+      "step": 5,
+      "detail": "处理特殊点：在 x 轴上则 y=0，关于 x 轴不变；在 y 轴上则 x=0，关于 y 轴不变；原点对两轴都不变。",
+      "visual": "table",
+      "id": "step_sxp-math-bc4143ce60bd_05"
+    },
+    {
+      "step": 6,
+      "detail": "解题顺序：读点坐标和对称轴→圈定保留坐标→把另一坐标改号→写新点坐标，再用距离和符号核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-bc4143ce60bd_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把点 A(2,5) 关于 x 轴的对称点写成 A'(-2,5)。",
+      "why": "把 x 轴对称误当成 y 轴对称，改错了横坐标。",
+      "fix": "先确认关于 x 轴，就保留横坐标 2，只把纵坐标 5 改为 -5。",
+      "id": "mistake_sxp-math-bc4143ce60bd_01"
+    },
+    {
+      "wrong": "把点 B(-4,3) 关于 y 轴的对称点写成 B'(-4,-3)。",
+      "why": "把 y 轴对称误当成 x 轴对称，改错了纵坐标。",
+      "fix": "关于 y 轴保留纵坐标 3，只把横坐标 -4 改为 4。",
+      "id": "mistake_sxp-math-bc4143ce60bd_02"
+    },
+    {
+      "wrong": "认为点 C(0,-6) 关于 y 轴对称后是 (0,6)。",
+      "why": "看到负号就想改号，没有注意点在 y 轴上。",
+      "fix": "横坐标为 0 的点在 y 轴上，关于 y 轴翻折位置不变，仍为 (0,-6)。",
+      "id": "mistake_sxp-math-bc4143ce60bd_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清题目说的是关于 x 轴还是关于 y 轴，别凭坐标正负猜。",
+    "方法：在草稿图上定位点，画出它到对称轴的垂直线段，观察翻折方向。",
+    "关键步：确定与对称轴平行的那个坐标保留，另一个坐标只改变符号，再代回点名。"
+  ],
+  "example_problems": [
+    {
+      "question": "点 A(-3,4) 关于 x 轴的对称点为 A'，再把 A' 关于 y 轴对称得到 A''。求 A'、A'' 的坐标。",
+      "answer": "A'(-3,-4)，A''(3,-4)。",
+      "steps": [
+        "关于 x 轴对称，横坐标保留，纵坐标取相反数，所以 A'=(-3,-4)。",
+        "关于 y 轴对称，纵坐标保留，横坐标取相反数，所以 A''=(3,-4)。"
+      ],
+      "check": "验算：A 与 A' 横坐标相同，纵坐标 4 和 -4 到 x 轴距离都是 4；A' 与 A'' 纵坐标相同，横坐标 -3 和 3 到 y 轴距离都是 3。",
+      "variants": [
+        "点 B(6,-2) 关于 x 轴的对称点为（6，2）",
+        "点 D(0,-5) 关于 y 轴的对称点为（0，-5）"
+      ],
+      "id": "example_sxp-math-bc4143ce60bd_01"
+    },
+    {
+      "question": "已知点 P(a,b) 与点 Q(-2,5) 关于 y 轴对称，求 a、b 的值。",
+      "answer": "a=2，b=5。",
+      "steps": [
+        "关于 y 轴对称时，纵坐标相同，横坐标互为相反数。",
+        "Q 的纵坐标是 5，所以 b=5。",
+        "Q 的横坐标是 -2，它的相反数是 2，所以 a=2。"
+      ],
+      "check": "验算：P(2,5) 与 Q(-2,5) 的纵坐标相同，横坐标到 y 轴的距离都是 2，符合关于 y 轴对称。",
+      "variants": [
+        "点 M(m,-7) 与 N(4,-7) 关于 y 轴对称，则 m=（-4）",
+        "点 R(-1,n) 与 S(-1,9) 关于 x 轴对称，则 n=（-9）"
+      ],
+      "id": "example_sxp-math-bc4143ce60bd_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据图形与坐标相关条目、七年级上册数学第五章位置与坐标目录",
+  "id": "sxp-math-bc4143ce60bd",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第五章 位置与坐标 · 3 轴对称与坐标变化",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:14:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：关于 x 轴：横坐标不变，纵坐标取相反数。",
+    "能在题目情境中运用：关于 y 轴：纵坐标不变，横坐标取相反数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "点 A(-3,4) 关于 x 轴的对称点为 A'，再把 A' 关于 y 轴对称得到 A''。求 A'、A'' 的坐标。",
+    "response_levels": {
+      "gap": "出现典型错误：把点 A(2,5) 关于 x 轴的对称点写成 A'(-2,5)。（原因：把 x 轴对称误当成 y 轴对称，改错了横坐标。）",
+      "partial": "能复述部分结论（如：关于 x 轴：横坐标不变，纵坐标取相反数。），但步骤不完整或缺少依据与检查。",
+      "full": "A'(-3,-4)，A''(3,-4)。；并能说明依据：关于 x 轴对称，横坐标保留，纵坐标取相反数，所以 A'=(-3,-4)。；检查：验算：A 与 A' 横坐标相同，纵坐标 4 和 -4 到 x 轴距离都是 4；A' 与 A'' 纵坐标相同，横坐标 -3 和 3 到 y 轴距离都是 3。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bc4143ce60bd_01",
+        "pattern": "把点 A(2,5) 关于 x 轴的对称点写成 A'(-2,5)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把点 A(2,5) 关于 x 轴的对称点写成 A'(-2,5)。",
+        "next_move": "先确认关于 x 轴，就保留横坐标 2，只把纵坐标 5 改为 -5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bc4143ce60bd_02",
+        "pattern": "把点 B(-4,3) 关于 y 轴的对称点写成 B'(-4,-3)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把点 B(-4,3) 关于 y 轴的对称点写成 B'(-4,-3)。",
+        "next_move": "关于 y 轴保留纵坐标 3，只把横坐标 -4 改为 4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bc4143ce60bd_03",
+        "pattern": "认为点 C(0,-6) 关于 y 轴对称后是 (0,6)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为点 C(0,-6) 关于 y 轴对称后是 (0,6)。",
+        "next_move": "横坐标为 0 的点在 y 轴上，关于 y 轴翻折位置不变，仍为 (0,-6)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

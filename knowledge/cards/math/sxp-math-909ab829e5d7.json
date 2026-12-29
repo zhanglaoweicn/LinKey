@@ -1,0 +1,248 @@
+{
+  "title": "函数单调性的判读与验证：先看区间，再用定义作差",
+  "definition": "设函数f在区间I上有定义；任取x1<x2，若总有f(x1)<f(x2)称在I上递增，若总有f(x1)>f(x2)称在I上递减。",
+  "key_points": [
+    "先定区间，再谈升降；跨过顶点或断点可能改变趋势。",
+    "图象法适合快速判读：沿横轴从左向右，看函数值是升还是降。",
+    "定义法四步：任取、作差、定号、下结论。",
+    "作差后优先因式分解，把符号交给已知不等式判断。",
+    "单调区间逐段写，带间断点的两段不要硬合并。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确对象",
+      "detail": "先确定函数定义域，再明确要讨论的区间。单调性讲的是某一段上从左到右的变化，不能脱离区间说结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-909ab829e5d7_01"
+    },
+    {
+      "step": "图象判读",
+      "detail": "看图象时沿横轴从左向右移动：图象上升对应函数值增大，图象下降对应函数值减小；在顶点、断点处分段。",
+      "visual": "plot",
+      "id": "step_sxp-math-909ab829e5d7_02"
+    },
+    {
+      "step": "翻译定义",
+      "detail": "定义验证从任取两个数开始：设x1<x2，比较f(x1)与f(x2)。若前者小则增，若前者大则减。",
+      "visual": "formula",
+      "id": "step_sxp-math-909ab829e5d7_03"
+    },
+    {
+      "step": "作差定号",
+      "detail": "常用作差法：算f(x2)-f(x1)，再因式分解、配方或通分判定符号。不能用几个特殊点代替任意两点。",
+      "visual": "formula",
+      "id": "step_sxp-math-909ab829e5d7_04"
+    },
+    {
+      "step": "处理二次型",
+      "detail": "二次函数先看对称轴，把区间切到轴两侧；一侧减、一侧增。验证时把对称轴信息转化为因式符号。",
+      "visual": "flow",
+      "id": "step_sxp-math-909ab829e5d7_05"
+    },
+    {
+      "step": "规范表达",
+      "detail": "结论要写成“在某区间上递增或递减”。端点能否写入看函数在该点是否有定义，分段结果不要随意合并。",
+      "visual": "table",
+      "id": "step_sxp-math-909ab829e5d7_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只看解析式是二次式，就说它处处递增或处处递减。",
+      "why": "二次函数在对称轴两侧趋势通常相反，整体不能一眼定性。",
+      "fix": "先配方或用对称轴公式找分界点，再分段写单调区间。",
+      "id": "mistake_sxp-math-909ab829e5d7_01"
+    },
+    {
+      "wrong": "验证增函数时算f(x1)-f(x2)>0。",
+      "why": "在x1<x2时，这个差的正负方向与增函数要求相反。",
+      "fix": "统一算f(x2)-f(x1)：增函数要求大于0，减函数要求小于0。",
+      "id": "mistake_sxp-math-909ab829e5d7_02"
+    },
+    {
+      "wrong": "把两段递减区间用并集写成一个单调区间。",
+      "why": "单调性要求在区间内任取两点比较，跨过无定义点时不满足条件。",
+      "fix": "带间断点的函数要逐段写，例如分别写在断点两侧。",
+      "id": "mistake_sxp-math-909ab829e5d7_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找定义域和图象分界点，单调性一定要落在具体区间上说。",
+    "方法：验证时设x1<x2，计算f(x2)-f(x1)，再把符号判断转化为因式判断。",
+    "关键步：先用x2-x1>0定一个因子，再结合区间端点与分界点比较另一个因子，最后按符号对应增减。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：判断f(x)=x^2-2x-3的单调区间，并说明分界点。",
+      "answer": "在(-∞,1]上递减，在[1,+∞)上递增，分界点是x=1。",
+      "steps": [
+        "配方得f(x)=(x-1)^2-4，图象开口向上，对称轴是x=1。",
+        "当x≤1时，x从左向右靠近1，(x-1)^2变小，所以函数值随x增大而减小。",
+        "当x≥1时，x从1向右远离1，(x-1)^2变大，所以函数值随x增大而增大。",
+        "因此以x=1为分界点，左侧递减，右侧递增。"
+      ],
+      "check": "取-1、0、1、2，函数值依次为0、-3、-4、-3，先降后升，和结论一致。",
+      "variants": [
+        "g(x)=x^2+4x+1的单调区间是什么？（在(-∞,-2]上递减，在[-2,+∞)上递增）",
+        "p(x)=2-x^2的单调区间是什么？（在(-∞,0]上递增，在[0,+∞)上递减）"
+      ],
+      "id": "example_sxp-math-909ab829e5d7_01"
+    },
+    {
+      "question": "自编题：用定义验证f(x)=x^2-4x+3在[2,+∞)上的单调性。",
+      "answer": "f(x)在[2,+∞)上递增。",
+      "steps": [
+        "任取x1,x2∈[2,+∞)，且x1<x2，则2≤x1<x2。",
+        "计算f(x2)-f(x1)=(x2^2-4x2+3)-(x1^2-4x1+3)=(x2-x1)(x1+x2)-4(x2-x1)=(x2-x1)(x1+x2-4)。",
+        "因为x2-x1>0；又x1≥2且x2>x1，所以x1+x2>4，即x1+x2-4>0。",
+        "两个因子都为正，所以f(x2)-f(x1)>0，即f(x1)<f(x2)，故在[2,+∞)上递增。"
+      ],
+      "check": "验算：取2和3，f(2)=-1，f(3)=0，差为1；公式给出(3-2)(2+3-4)=1，一致。",
+      "variants": [
+        "把f(x)=x^2-4x+3改看区间(-∞,2]，其单调性怎样？（递减）",
+        "验证q(x)=x^2+6x+1在[-3,+∞)上的单调性。（递增）"
+      ],
+      "id": "example_sxp-math-909ab829e5d7_02"
+    },
+    {
+      "question": "自编题：验证f(x)=5-2x在全体实数上的单调性。",
+      "answer": "f(x)在实数集上递减。",
+      "steps": [
+        "任取实数x1,x2，且x1<x2。",
+        "计算f(x2)-f(x1)=(5-2x2)-(5-2x1)=-2x2+2x1=-2(x2-x1)。",
+        "因为x2-x1>0，所以-2(x2-x1)<0，即f(x2)-f(x1)<0。",
+        "于是f(x2)<f(x1)，所以f(x)在实数集上递减。"
+      ],
+      "check": "验算：取x1=1,x2=4，f(1)=3，f(4)=-3，差为-6；公式给出-2×(4-1)=-6，一致。",
+      "variants": [
+        "f(x)=7+3x在实数集上的单调性怎样？（递增）",
+        "f(x)=1-4x在实数集上的单调性怎样？（递减）"
+      ],
+      "id": "example_sxp-math-909ab829e5d7_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot",
+    "table"
+  ],
+  "source": "自写讲义；依据函数的基本性质、普通高中教科书·数学必修第一册·第三章 函数的概念与性质（3.2、3.3）",
+  "id": "sxp-math-909ab829e5d7",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:44:39",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.3",
+        "section_title": "3.3 幂函数",
+        "pages": [
+          96,
+          99
+        ],
+        "score": 2.559,
+        "quote": "图3.3-1探究观察函数图象并结合函数解析式，将你发现的结论写在表3.3-1内.表3.3-1<table><tr><td></td><td>y=x</td><td>y=x2</td><td>y=x3</td><td>y=x1/2</td><td>y=x-1</td></tr><tr><td>定义域</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>值域</td><td></td><td></td><td></td><td></td><td><…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.2",
+        "section_title": "3.2 函数的基本性质",
+        "pages": [
+          83,
+          95
+        ],
+        "score": 2.514,
+        "quote": "1. 根据下图说出函数的单调区间及在每一单调区间上的单调性.(第1题)（p.92）2. 画出下列函数的图象，并根据图象说出函数 $ y = f(x) $ 的单调区间及在每一单调区间上的单调性.(1) $ y = x^{2} - 5x - 6 $;(2) $ y = 9 - x^{2} $.3. 证明：(1) 函数  $ f(x) = -2x + 1 $  是减函数；（p.93）(2) 求  $ f(x) $ ， $ g(x) $  的最小值.8.（1）根据函数单调性的定义证明函数 $ y = x + \\frac{9…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定区间，再谈升降；跨过顶点或断点可能改变趋势。",
+    "能在题目情境中运用：图象法适合快速判读：沿横轴从左向右，看函数值是升还是降。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：判断f(x)=x^2-2x-3的单调区间，并说明分界点。",
+    "response_levels": {
+      "gap": "出现典型错误：只看解析式是二次式，就说它处处递增或处处递减。（原因：二次函数在对称轴两侧趋势通常相反，整体不能一眼定性。）",
+      "partial": "能复述部分结论（如：先定区间，再谈升降；跨过顶点或断点可能改变趋势。），但步骤不完整或缺少依据与检查。",
+      "full": "在(-∞,1]上递减，在[1,+∞)上递增，分界点是x=1。；并能说明依据：配方得f(x)=(x-1)^2-4，图象开口向上，对称轴是x=1。；检查：取-1、0、1、2，函数值依次为0、-3、-4、-3，先降后升，和结论一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-909ab829e5d7_01",
+        "pattern": "只看解析式是二次式，就说它处处递增或处处递减。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看解析式是二次式，就说它处处递增或处处递减。",
+        "next_move": "先配方或用对称轴公式找分界点，再分段写单调区间。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-909ab829e5d7_02",
+        "pattern": "验证增函数时算f(x1)-f(x2)>0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：验证增函数时算f(x1)-f(x2)>0。",
+        "next_move": "统一算f(x2)-f(x1)：增函数要求大于0，减函数要求小于0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-909ab829e5d7_03",
+        "pattern": "把两段递减区间用并集写成一个单调区间。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两段递减区间用并集写成一个单调区间。",
+        "next_move": "带间断点的函数要逐段写，例如分别写在断点两侧。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.3",
+      "page": 96,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.3 幂函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.559,
+      "review": "mapped"
+    }
+  ]
+}

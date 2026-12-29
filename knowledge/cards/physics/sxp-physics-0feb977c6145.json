@@ -1,0 +1,219 @@
+{
+  "title": "力的合成与分解及矢量运算：平行四边形定则与等效替换",
+  "definition": "力的合成与分解是把几个共点力等效成一个力，或把一个力等效成几个分力，并按平行四边形定则处理矢量大小与方向的方法。",
+  "key_points": [
+    "合力与分力只是等效替换，不能与原来的力同时重复参与受力分析。",
+    "共点力合成用平行四边形定则：共起点作邻边，对角线表示合力。",
+    "大小不变时，夹角越小合力越大；反向时合力大小等于两力大小之差的绝对值。",
+    "分解无唯一答案，常按实际作用效果或互相垂直方向分解。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨对象与共点条件",
+      "detail": "先圈出研究对象，确认各力作用线交于一点；受力图只画物体实际受到的力，别把合力也当外力画上去。",
+      "visual": "forces",
+      "id": "step_sxp-physics-0feb977c6145_01"
+    },
+    {
+      "step": "统一标度画力",
+      "detail": "选统一标度，用带箭头线段表示力：箭头指方向，线段长按同一比例表示大小，并标出已知量和所求量。",
+      "visual": "forces",
+      "id": "step_sxp-physics-0feb977c6145_02"
+    },
+    {
+      "step": "作平行四边形求合力",
+      "detail": "合成两个共点力时，让两力共起点，补成平行四边形；从共同起点指向对角顶点的箭头表示合力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-0feb977c6145_03"
+    },
+    {
+      "step": "读大小与方向",
+      "detail": "读图或计算时，合力方向由箭头确定，大小由对角线按标度量出；简单直角情形可用勾股关系。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-0feb977c6145_04"
+    },
+    {
+      "step": "定方向再分解",
+      "detail": "分解一个力前先定两个方向：可按实际作用效果，也可选互相垂直方向；再以该力为对角线作平行四边形。",
+      "visual": "forces",
+      "id": "step_sxp-physics-0feb977c6145_05"
+    },
+    {
+      "step": "多力逐个合成",
+      "detail": "多个力合成时按流程推进：选两力—作合力—并入下一力—重复到最后一个，得到总合力。",
+      "visual": "flow",
+      "id": "step_sxp-physics-0feb977c6145_06"
+    },
+    {
+      "step": "等效检查",
+      "detail": "最后做等效检查：合成图要能替代原力组；分解图各分力再合成应回到原力，方向与大小都要核对。",
+      "visual": "flow",
+      "id": "step_sxp-physics-0feb977c6145_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两个力大小直接相加，忽略夹角。",
+      "why": "力是矢量，方向不同时作用效果不能只按数值相加。",
+      "fix": "先画力图，再按平行四边形定则求合力。",
+      "id": "mistake_sxp-physics-0feb977c6145_01"
+    },
+    {
+      "wrong": "分解力时随手画两条边，不说明分解方向。",
+      "why": "没有限制时分解结果不唯一，方向不定就没有确定答案。",
+      "fix": "先根据作用效果或题目指定方向确定两条分力方向。",
+      "id": "mistake_sxp-physics-0feb977c6145_02"
+    },
+    {
+      "wrong": "合力、分力和原来的力在受力分析中同时画出。",
+      "why": "合力与分力是等效替换，同时计入会造成重复计算。",
+      "fix": "受力分析只画实际受到的力，计算时另画等效图。",
+      "id": "mistake_sxp-physics-0feb977c6145_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清题目要合成还是分解，圈出已知力和所求力。",
+    "方法：把力画成共起点的箭头，再用平行四边形定则表示等效关系。",
+    "关键步：先确定夹角或分力方向，再按同一标度作对角线或邻边，最后核对等效性。"
+  ],
+  "example_problems": [
+    {
+      "question": "小环受两个共点力：3 N向东、4 N向北。求合力的大小和方向。",
+      "answer": "合力为5 N，方向为东偏北约53°（也可说北偏东约37°）。",
+      "steps": [
+        "以小环为起点，向东画3 N、向北画4 N，两个力互相垂直。",
+        "补成矩形，合力是从起点指向对角顶点的对角线。",
+        "对角线长R=√(3²+4²) N=5 N。",
+        "由3-4-5直角三角形，合力与向东方向夹角约53°。"
+      ],
+      "check": "量纲核对：平方后按N²相加，开方后为N；分量核对：5 N合力的东向分量为3 N、北向分量为4 N，能还原原力。",
+      "variants": [
+        "若3 N向东、4 N向南，合力是多少？（5 N，方向东偏南约53°）",
+        "若两力改为6 N向东、8 N向北，合力是多少？（10 N，方向东偏北约53°）"
+      ],
+      "id": "example_sxp-physics-0feb977c6145_01"
+    },
+    {
+      "question": "物块质量2 kg放在倾角37°的斜面上，题干取g=10 N/kg，sin37°=0.6，cos37°=0.8。把重力分解为沿斜面和垂直斜面的分力。",
+      "answer": "重力为20 N；沿斜面向下分力为12 N，垂直斜面压向斜面的分力为16 N。",
+      "steps": [
+        "质量已是国际单位，m=2 kg；重力G=mg=2 kg×10 N/kg=20 N。",
+        "重力方向竖直向下。按作用效果，把它分解为沿斜面下滑和压紧斜面两个互相垂直的分力。",
+        "沿斜面分力G₁=G sin37°=20 N×0.6=12 N。",
+        "垂直斜面分力G₂=G cos37°=20 N×0.8=16 N。"
+      ],
+      "check": "量纲核对：kg×N/kg=N，两个分力单位均为N；数值核对：12²+16²=20²，两个分力合成后回到竖直向下的重力。",
+      "variants": [
+        "若m=5 kg、倾角仍为37°，两分力各是多少？（沿斜面30 N，垂直斜面40 N；g=10 N/kg）",
+        "若倾角改为0°，m=2 kg，重力怎样分解？（沿斜面0 N，垂直斜面20 N）"
+      ],
+      "id": "example_sxp-physics-0feb977c6145_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<力的合成与分解>、<普通高中教科书物理必修第一册第三章相互作用——力>",
+  "id": "sxp-physics-0feb977c6145",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第三章 相互作用——力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:32:12",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第三章 相互作用——力",
+        "section_id": "pep_physics_bx1:3.1",
+        "section_title": "第三章 相互作用——力",
+        "pages": [
+          61,
+          86
+        ],
+        "score": 2.565,
+        "quote": "这就变成了“探究力的分解规律”的实验。由于各个力的数据都没有改变，因此，力的分解也遵从平行四边形定则。需要指出的是，如果没有限制，对于同一条对角线，F可以作出无数个不同的平行四边形（图3.4-5）。也就是说，同一个力 F 可以分解为无数对大小、方向不同的分力。（p.79）一O 个已知力究竟应该怎样分解，要根据具体问题来确定。如果两个以上的共点力作用在一个物体上，也可以应用平行四边形定则求出它们的合力。先求出任意两个力的图3.4-5 力的分解 合力，再求出这个合力跟第三个力的合力，直到把所有的力都合成进去，最后得到的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：合力与分力只是等效替换，不能与原来的力同时重复参与受力分析。",
+    "能在题目情境中运用：共点力合成用平行四边形定则：共起点作邻边，对角线表示合力。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小环受两个共点力：3 N向东、4 N向北。求合力的大小和方向。",
+    "response_levels": {
+      "gap": "出现典型错误：把两个力大小直接相加，忽略夹角。（原因：力是矢量，方向不同时作用效果不能只按数值相加。）",
+      "partial": "能复述部分结论（如：合力与分力只是等效替换，不能与原来的力同时重复参与受力分析。），但步骤不完整或缺少依据与检查。",
+      "full": "合力为5 N，方向为东偏北约53°（也可说北偏东约37°）。；并能说明依据：以小环为起点，向东画3 N、向北画4 N，两个力互相垂直。；检查：量纲核对：平方后按N²相加，开方后为N；分量核对：5 N合力的东向分量为3 N、北向分量为4 N，能还原原力。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-0feb977c6145_01",
+        "pattern": "把两个力大小直接相加，忽略夹角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两个力大小直接相加，忽略夹角。",
+        "next_move": "先画力图，再按平行四边形定则求合力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-0feb977c6145_02",
+        "pattern": "分解力时随手画两条边，不说明分解方向。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：分解力时随手画两条边，不说明分解方向。",
+        "next_move": "先根据作用效果或题目指定方向确定两条分力方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-0feb977c6145_03",
+        "pattern": "合力、分力和原来的力在受力分析中同时画出。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：合力、分力和原来的力在受力分析中同时画出。",
+        "next_move": "受力分析只画实际受到的力，计算时另画等效图。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:3.1",
+      "page": 61,
+      "quote": "如果两个以上的共点力作用在一个物体上，也可以应用平行四边形定则求出它们的合力。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.328
+    }
+  ]
+}

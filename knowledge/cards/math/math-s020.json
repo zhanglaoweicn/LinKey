@@ -1,0 +1,217 @@
+{
+  "title": "诱导公式：用对称与参考角化任意角为锐角",
+  "definition": "诱导公式利用终边关于坐标轴或原点的对称关系，把任意角的三角函数值转化为参考角的三角函数值，核心是“符号看象限、名变看奇偶”。",
+  "key_points": [
+    "终边相同的角：k·360°+α的三角函数值与α相同。",
+    "关于x轴对称的角α与-α：sin、tan变号，cos不变。",
+    "关于y轴对称的角α与π-α：sin不变，cos、tan变号。",
+    "关于原点对称的角α与π+α：sin、cos变号，tan不变。",
+    "口诀“奇变偶不变，符号看象限”，判断符号时把α暂当锐角。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先画单位圆，把任意角写成k·360°+θ或π的整数倍±θ，找到终边与x轴所夹的参考角。",
+      "visual": "angle",
+      "id": "step_math-s020_01"
+    },
+    {
+      "step": 2,
+      "detail": "在图中标出原角终边所在象限，用单位圆上点的坐标符号判断sin、cos、tan的正负。",
+      "visual": "plot",
+      "id": "step_math-s020_02"
+    },
+    {
+      "step": 3,
+      "detail": "归纳关于x轴对称的公式：sin(-α)=-sinα，cos(-α)=cosα，tan(-α)=-tanα。",
+      "visual": "formula",
+      "id": "step_math-s020_03"
+    },
+    {
+      "step": 4,
+      "detail": "归纳关于y轴、原点对称的公式：π-α只改cos、tan的符号；π+α只改sin、cos的符号。",
+      "visual": "formula",
+      "id": "step_math-s020_04"
+    },
+    {
+      "step": 5,
+      "detail": "处理π/2±α：函数名要变，符号由变换后整体角所在象限决定，形成“奇变偶不变”的判断流程。",
+      "visual": "formula",
+      "id": "step_math-s020_05"
+    },
+    {
+      "step": 6,
+      "detail": "应用示范：sin210°=sin(180°+30°)=-sin30°=-1/2；先判第三象限正弦为负，再取参考角函数值。",
+      "visual": "plot",
+      "id": "step_math-s020_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把sin(π+α)直接写成sinα，认为加π后函数值不变。",
+      "why": "只记了函数名不变，漏看π+α的整体角在第三象限，正弦应为负。",
+      "fix": "先判断π+α所在象限，再依据“符号看象限”写成-sinα。",
+      "id": "mistake_math-s020_01"
+    },
+    {
+      "wrong": "把cos(π/2+α)写成cosα，忘记改变函数名。",
+      "why": "没有识别π/2是奇数倍，未使用“奇变偶不变”的变名规则。",
+      "fix": "π/2+α中π/2为奇数倍，cos变sin，再由第二象限余弦为负得-sinα。",
+      "id": "mistake_math-s020_02"
+    },
+    {
+      "wrong": "判断符号时直接看α所在象限，而不看变换后的整体角。",
+      "why": "公式中的符号由变换后的角所在的象限决定，α只是辅助判断的锐角。",
+      "fix": "把α暂视为锐角，画出π±α或π/2±α的整体终边，再判原函数名在该象限的符号。",
+      "id": "mistake_math-s020_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把角化成k·360°+θ或π/2的整数倍±θ，再找参考角。",
+    "方法：分两步判断——函数名是否改变，整体角所在象限的符号是什么。",
+    "关键步：把α暂当锐角画终边，先确定整体角所在象限，再写对应函数名的正负。"
+  ],
+  "example_problems": [
+    {
+      "question": "求sin210°的值。",
+      "answer": "-1/2",
+      "steps": [
+        "把210°写成180°+30°。",
+        "利用sin(180°+θ)=-sinθ。",
+        "sin210°=-sin30°=-1/2。"
+      ],
+      "check": "210°在第三象限，正弦为负；|sin210°|=sin30°=1/2，所以值为-1/2，符号与大小一致。",
+      "variants": [
+        "求cos240°（答案：-1/2）",
+        "求tan225°（答案：1）"
+      ],
+      "id": "example_math-s020_01"
+    },
+    {
+      "question": "化简sin(π-α)+cos(π/2+α)。",
+      "answer": "0",
+      "steps": [
+        "sin(π-α)=sinα。",
+        "cos(π/2+α)=-sinα。",
+        "原式=sinα+(-sinα)=0。"
+      ],
+      "check": "取α=30°：sin150°=1/2，cos120°=-1/2，相加为0，与化简结果一致。",
+      "variants": [
+        "化简sin(π+α)+cos(π/2-α)（答案：0）",
+        "化简cos(π-α)+cosα（答案：0）"
+      ],
+      "id": "example_math-s020_02"
+    },
+    {
+      "question": "已知sinα=3/5，α∈(π/2,π)，求cos(π-α)+sin(π+α)。",
+      "answer": "1/5",
+      "steps": [
+        "由sin²α+cos²α=1得cos²α=1-9/25=16/25。",
+        "α在第二象限，cosα<0，所以cosα=-4/5。",
+        "cos(π-α)=-cosα=4/5。",
+        "sin(π+α)=-sinα=-3/5。",
+        "原式=4/5+(-3/5)=1/5。"
+      ],
+      "check": "α≈143.13°时，π-α≈36.87°，cos≈4/5；π+α≈323.13°，sin≈-3/5；相加得1/5。",
+      "variants": [
+        "已知cosα=-4/5，α∈(π/2,π)，求sin(π-α)（答案：3/5）",
+        "已知sinα=3/5，α∈(π/2,π)，求cos(π+α)（答案：4/5）"
+      ],
+      "id": "example_math-s020_03"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "angle",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据普通高中数学课程标准“三角函数”主题、人教A版必修第一册第五章三角函数目录",
+  "id": "math-s020",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：终边相同的角：k·360°+α的三角函数值与α相同。",
+    "能在题目情境中运用：关于x轴对称的角α与-α：sin、tan变号，cos不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求sin210°的值。",
+    "response_levels": {
+      "gap": "出现典型错误：把sin(π+α)直接写成sinα，认为加π后函数值不变。（原因：只记了函数名不变，漏看π+α的整体角在第三象限，正弦应为负。）",
+      "partial": "能复述部分结论（如：终边相同的角：k·360°+α的三角函数值与α相同。），但步骤不完整或缺少依据与检查。",
+      "full": "-1/2；并能说明依据：把210°写成180°+30°。；检查：210°在第三象限，正弦为负；|sin210°|=sin30°=1/2，所以值为-1/2，符号与大小一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s020_01",
+        "pattern": "把sin(π+α)直接写成sinα，认为加π后函数值不变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把sin(π+α)直接写成sinα，认为加π后函数值不变。",
+        "next_move": "先判断π+α所在象限，再依据“符号看象限”写成-sinα。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s020_02",
+        "pattern": "把cos(π/2+α)写成cosα，忘记改变函数名。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把cos(π/2+α)写成cosα，忘记改变函数名。",
+        "next_move": "π/2+α中π/2为奇数倍，cos变sin，再由第二象限余弦为负得-sinα。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s020_03",
+        "pattern": "判断符号时直接看α所在象限，而不看变换后的整体角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断符号时直接看α所在象限，而不看变换后的整体角。",
+        "next_move": "把α暂视为锐角，画出π±α或π/2±α的整体终边，再判原函数名在该象限的符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.3",
+      "page": 195,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.3 诱导公式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.117,
+      "review": "mapped"
+    }
+  ]
+}

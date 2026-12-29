@@ -1,0 +1,240 @@
+{
+  "title": "电压：电压表读数与串并联电压规律",
+  "definition": "电压是使电路中自由电荷定向移动形成电流的原因，电源提供电压，单位是伏特（V），可用电压表测量。",
+  "key_points": [
+    "电压单位换算：1 V=1000 mV，1 kV=1000 V。",
+    "电压表要并联在被测元件两端，电流从正接线柱流入、负接线柱流出。",
+    "读数先看量程，再定分度值：0~3 V每小格0.1 V，0~15 V每小格0.5 V。",
+    "串联电路总电压等于各用电器两端电压之和。",
+    "并联电路各支路两端电压相等，都等于电源电压。"
+  ],
+  "prerequisites": [
+    "physics-054",
+    "physics-055"
+  ],
+  "teaching_steps": [
+    {
+      "step": "认识电压的作用",
+      "detail": "从闭合电路中灯泡发光入手，说明电源提供电压，电压推动自由电荷定向移动形成电流；没有电压，闭合电路中一般不能持续形成电流。",
+      "visual": "circuit",
+      "id": "step_physics-058_01"
+    },
+    {
+      "step": "建立单位与换算",
+      "detail": "介绍伏特、毫伏、千伏，强调先换算成国际单位再代入计算；例如1.5 V=1500 mV，0.2 kV=200 V。",
+      "visual": "number-line",
+      "id": "step_physics-058_02"
+    },
+    {
+      "step": "电压表的连接",
+      "detail": "电压表与被测元件并联，正接线柱靠近电源正极一侧，负接线柱接另一侧；不能把电压表直接串联在电路中。",
+      "visual": "circuit",
+      "id": "step_physics-058_03"
+    },
+    {
+      "step": "量程选择与读数",
+      "detail": "先估测电压，选择合适量程；读数时确认量程和分度值，指针偏转格数乘分度值得到电压值。",
+      "visual": "labeled",
+      "id": "step_physics-058_04"
+    },
+    {
+      "step": "串联电压规律",
+      "detail": "在串联电路中，总电压等于各部分电压之和；已知总电压和一部分电压，可用减法求另一部分电压。",
+      "visual": "circuit",
+      "id": "step_physics-058_05"
+    },
+    {
+      "step": "并联电压规律",
+      "detail": "在并联电路中，各支路两端电压相等，且等于电源电压；测量任一支路电压时，电压表示数相同。",
+      "visual": "circuit",
+      "id": "step_physics-058_06"
+    },
+    {
+      "step": "例题演练与核对",
+      "detail": "用读数题和串并联计算题训练：先写量程、分度值或电路规律，再代入数值，最后用“各部分之和等于总电压”或“格数×分度值”核对。",
+      "visual": "table",
+      "id": "step_physics-058_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电压表串联在电路中测灯泡电压。",
+      "why": "电压表内阻很大，串联后电路电流很小，灯泡不亮，且示数不能表示灯泡两端电压。",
+      "fix": "明确电压表应并联在被测元件两端，并检查正负接线柱连接。",
+      "id": "mistake_physics-058_01"
+    },
+    {
+      "wrong": "读数时只看指针位置，不先看所选量程。",
+      "why": "同一指针位置在0~3 V和0~15 V量程下对应电压不同，分度值也不同。",
+      "fix": "先确认量程，再求分度值，最后用偏转格数乘分度值。",
+      "id": "mistake_physics-058_02"
+    },
+    {
+      "wrong": "认为并联电路各支路电压之和等于电源电压。",
+      "why": "把串联电压规律错用到并联电路；并联各支路两端电压相等。",
+      "fix": "先判断电路连接方式，串联用求和，并联用相等。",
+      "id": "mistake_physics-058_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目问的是电压表读数，还是串联、并联电路中的电压关系。",
+    "读数题先看量程和分度值；电路题先画简图并标出已知电压和待求电压。",
+    "串联时抓住总电压与各部分电压的关系，并联时抓住各支路电压与电源电压的关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "某电压表选用0~3 V量程，指针偏转8个小格，读数为多少伏？若同一指针位置误按0~15 V量程读数，又是多少伏？",
+      "answer": "0~3 V量程读数为0.8 V；0~15 V量程读数为4 V。",
+      "steps": [
+        "0~3 V量程每小格为0.1 V，读数=8×0.1 V=0.8 V。",
+        "0~15 V量程每小格为0.5 V，同一位置读数=8×0.5 V=4 V。"
+      ],
+      "check": "0.8 V÷0.1 V=8格；4 V÷0.5 V=8格，格数一致，量纲均为V。",
+      "variants": "若0~3 V量程下指针偏转12个小格，读数为多少？（1.2 V）",
+      "id": "example_physics-058_01"
+    },
+    {
+      "question": "电源由2节干电池串联组成，每节电压1.5 V。两灯串联，测得灯L1两端电压为2.0 V，求灯L2两端电压；若两灯改为并联，测得L1两端电压为多少？",
+      "answer": "串联时U2=1.0 V；并联时U1'=3.0 V。",
+      "steps": [
+        "电源电压U=2×1.5 V=3.0 V。",
+        "串联总电压等于各部分电压之和，U2=U-U1=3.0 V-2.0 V=1.0 V。",
+        "并联各支路电压等于电源电压，U1'=U=3.0 V。"
+      ],
+      "check": "串联：2.0 V+1.0 V=3.0 V，等于电源电压；并联：3.0 V=3.0 V，量纲均为V。",
+      "variants": "两灯串联，电源电压3.0 V，若L1两端电压为1.2 V，则L2两端电压为多少？（1.8 V）",
+      "id": "example_physics-058_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "labeled",
+    "table"
+  ],
+  "source": "自写讲义；依据“电流和电路”课标条目、人教版九年级全一册《电压 电阻》目录",
+  "id": "physics-058",
+  "subject": "physics",
+  "grade": "九年级上",
+  "chapter": "电压 电阻",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:57",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电压单位换算：1 V=1000 mV，1 kV=1000 V。",
+    "能在题目情境中运用：电压表要并联在被测元件两端，电流从正接线柱流入、负接线柱流出。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某电压表选用0~3 V量程，指针偏转8个小格，读数为多少伏？若同一指针位置误按0~15 V量程读数，又是多少伏？",
+    "response_levels": {
+      "gap": "出现典型错误：把电压表串联在电路中测灯泡电压。（原因：电压表内阻很大，串联后电路电流很小，灯泡不亮，且示数不能表示灯泡两端电压。）",
+      "partial": "能复述部分结论（如：电压单位换算：1 V=1000 mV，1 kV=1000 V。），但步骤不完整或缺少依据与检查。",
+      "full": "0~3 V量程读数为0.8 V；0~15 V量程读数为4 V。；并能说明依据：0~3 V量程每小格为0.1 V，读数=8×0.1 V=0.8 V。；检查：0.8 V÷0.1 V=8格；4 V÷0.5 V=8格，格数一致，量纲均为V。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-058_01",
+        "pattern": "把电压表串联在电路中测灯泡电压。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电压表串联在电路中测灯泡电压。",
+        "next_move": "明确电压表应并联在被测元件两端，并检查正负接线柱连接。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-058_02",
+        "pattern": "读数时只看指针位置，不先看所选量程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：读数时只看指针位置，不先看所选量程。",
+        "next_move": "先确认量程，再求分度值，最后用偏转格数乘分度值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-058_03",
+        "pattern": "认为并联电路各支路电压之和等于电源电压。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为并联电路各支路电压之和等于电源电压。",
+        "next_move": "先判断电路连接方式，串联用求和，并联用相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-054",
+      "strength": "hard",
+      "reason": "教研通过：电路与电流是电压前置",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：电路与电流是电压前置",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-055",
+      "strength": "hard",
+      "reason": "教研通过：串并联电压规律是主题核心",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：串并联电压规律是主题核心",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:4.2",
+      "page": 67,
+      "quote": "实验结果显示，串联电池组两端的电压等于每节电池两端电压之和。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.439
+    },
+    {
+      "field": "key_points[4]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:4.2",
+      "page": 67,
+      "quote": "并联电路的电压规律如果两个或两个以上的用电器并联，那么各支路用电器两端的电压与电源两端电压的关系如何？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.31
+    }
+  ]
+}

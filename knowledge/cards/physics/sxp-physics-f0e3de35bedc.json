@@ -1,0 +1,219 @@
+{
+  "title": "吸热与放热的计算：认准温差、统一单位、代入 Q=cmΔt",
+  "definition": "物体吸收或放出热量的多少由比热容、质量和温度变化共同决定，吸热升温用 Q吸=cm(t末-t初)，放热降温用 Q放=cm(t初-t末)。",
+  "key_points": [
+    "升温用 Q吸=cm(t末-t初)，降温用 Q放=cm(t初-t末)。",
+    "先判断吸放热，再取 Δt 的正值，避免符号颠倒。",
+    "质量先换 kg，温差按 ℃数值等同 K，单位保持一致。",
+    "只适用于无物态变化的吸放热计算，有热损失要另作说明。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨对象与过程",
+      "detail": "先明确研究对象是哪一个物体，再看温度是升高还是降低；升高记吸热，降低记放热，末温与初温不要颠倒。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f0e3de35bedc_01"
+    },
+    {
+      "step": "统一单位",
+      "detail": "把质量换成 kg，温差按 ℃数值等同 K，比热容用 J/(kg·K) 或 J/(kg·℃)；若给 500 g 水，先写成 0.5 kg。",
+      "visual": "table",
+      "id": "step_sxp-physics-f0e3de35bedc_02"
+    },
+    {
+      "step": "选定公式",
+      "detail": "升温用 Q吸=cm(t末-t初)，降温用 Q放=cm(t初-t末)；统一记成 Q=cmΔt 时，Δt 表示温度变化的正值。",
+      "visual": "formula",
+      "id": "step_sxp-physics-f0e3de35bedc_03"
+    },
+    {
+      "step": "代入计算",
+      "detail": "按 c、m、Δt 的顺序代入，先算温差，再算乘积；结果单位是 J，数值较大时可写成 kJ。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f0e3de35bedc_04"
+    },
+    {
+      "step": "核对结果",
+      "detail": "检查符号、单位、数量级：水的比热容约 4.2×10^3 J/(kg·℃)，1 kg 水升 1 ℃约需 4.2×10^3 J。",
+      "visual": "table",
+      "id": "step_sxp-physics-f0e3de35bedc_05"
+    },
+    {
+      "step": "迁移情境",
+      "detail": "若给吸热相等或放热相等，可令 Q1=Q2；只在没有额外热损失且无物态变化时，才用热量相等建立关系。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f0e3de35bedc_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把末温减初温写成初温减末温，算出吸热量为负。",
+      "why": "没有先判断温度升高还是降低，公式中的温差方向混乱。",
+      "fix": "升温用 t末-t初，降温用 t初-t末，或先取 Δt 的绝对值。",
+      "id": "mistake_sxp-physics-f0e3de35bedc_01"
+    },
+    {
+      "wrong": "把 500 g 直接代入公式，却让 c 的单位是 J/(kg·℃)。",
+      "why": "质量单位与比热容单位不匹配，结果会放大 1000 倍。",
+      "fix": "先把 500 g 换成 0.5 kg，再代入公式。",
+      "id": "mistake_sxp-physics-f0e3de35bedc_02"
+    },
+    {
+      "wrong": "看到温度从 80 ℃降到 20 ℃，写成 Δt=20 ℃-80 ℃。",
+      "why": "把温差当作末温减初温，忽略放热题要取降低量。",
+      "fix": "放热降温取 Δt=80 ℃-20 ℃=60 ℃，再用 Q放=cmΔt。",
+      "id": "mistake_sxp-physics-f0e3de35bedc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出物体、初温、末温，判断温度是升高还是降低。",
+    "方法：升高按吸热式，降低按放热式；质量先换成 kg。",
+    "关键步：先算温差，再乘 c 和 m，最后用单位检查数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明把 2 kg 水从 20 ℃加热到 70 ℃，水的比热容为 4.2×10^3 J/(kg·℃)，求水吸收的热量。",
+      "answer": "4.2×10^5 J",
+      "steps": [
+        "m=2 kg，Δt=70 ℃-20 ℃=50 ℃。",
+        "Q吸=cmΔt=4.2×10^3 J/(kg·℃)×2 kg×50 ℃=4.2×10^5 J。"
+      ],
+      "check": "单位：J/(kg·℃)×kg×℃=J；数量级：1 kg 水升 1 ℃需 4.2×10^3 J，2 kg 升 50 ℃的结果为 4.2×10^5 J，合理。",
+      "variants": [
+        "若只加热到 45 ℃，其他条件不变，水吸收多少热量？（2.1×10^5 J）",
+        "若水量改为 0.5 kg，仍从 20 ℃升到 70 ℃，水吸收多少热量？（1.05×10^5 J）"
+      ],
+      "id": "example_sxp-physics-f0e3de35bedc_01"
+    },
+    {
+      "question": "一块 0.8 kg 的铝件从 180 ℃冷却到 80 ℃，铝的比热容为 0.88×10^3 J/(kg·℃)，求铝件放出的热量。",
+      "answer": "7.04×10^4 J",
+      "steps": [
+        "m=0.8 kg，温度降低，Δt=180 ℃-80 ℃=100 ℃。",
+        "Q放=cmΔt=0.88×10^3 J/(kg·℃)×0.8 kg×100 ℃=7.04×10^4 J。"
+      ],
+      "check": "单位相乘后只剩 J；铝的比热容小于水，0.8 kg 铝降 100 ℃放出的热量约 7×10^4 J，数量级合理。",
+      "variants": [
+        "若铝件降到 130 ℃，其他条件不变，放出多少热量？（3.52×10^4 J）",
+        "若铝件质量为 1.6 kg，仍从 180 ℃降到 80 ℃，放出多少热量？（1.408×10^5 J）"
+      ],
+      "id": "example_sxp-physics-f0e3de35bedc_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据比热容与热量计算、义务教育教科书·物理九年级全一册·第十三章 内能·第3节 比热容",
+  "id": "sxp-physics-f0e3de35bedc",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十章 机械能、内能及其转化 · 第三节 比热容",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:37:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十三章 内能",
+        "section_id": "pep_physics_9:1.3",
+        "section_title": "第3节 比热容",
+        "pages": [
+          18,
+          23
+        ],
+        "score": 1.67,
+        "quote": "浸没在液体中时，可认为液体每秒吸收的热量相同。请思考怎样得到相同质量的水和油、怎样比较水和油吸收热量的多少。设计表格，记录并分析实验数据。实验结果表明，不同物质，在质量相等、升高的温度相同时，吸收的热量不同。食用油怎样表示不同物质这种性质上的差别呢?（p.18）只温度传感器通过数据采集线与计算机相连接。在计算机上打开与此仪器配套的专用软件，点击“开始记录”，同时打开红外加热器开关，对盛有水和油的试管进行加热，在计算机上可以得到相应的实验图线。热量的计算比热容在数值上等于单位质量的某种物质温度升高1 °C所吸收的热量…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：升温用 Q吸=cm(t末-t初)，降温用 Q放=cm(t初-t末)。",
+    "能在题目情境中运用：先判断吸放热，再取 Δt 的正值，避免符号颠倒。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明把 2 kg 水从 20 ℃加热到 70 ℃，水的比热容为 4.2×10^3 J/(kg·℃)，求水吸收的热量。",
+    "response_levels": {
+      "gap": "出现典型错误：把末温减初温写成初温减末温，算出吸热量为负。（原因：没有先判断温度升高还是降低，公式中的温差方向混乱。）",
+      "partial": "能复述部分结论（如：升温用 Q吸=cm(t末-t初)，降温用 Q放=cm(t初-t末)。），但步骤不完整或缺少依据与检查。",
+      "full": "4.2×10^5 J；并能说明依据：m=2 kg，Δt=70 ℃-20 ℃=50 ℃。；检查：单位：J/(kg·℃)×kg×℃=J；数量级：1 kg 水升 1 ℃需 4.2×10^3 J，2 kg 升 50 ℃的结果为 4.2×10^5 J，合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-f0e3de35bedc_01",
+        "pattern": "把末温减初温写成初温减末温，算出吸热量为负。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把末温减初温写成初温减末温，算出吸热量为负。",
+        "next_move": "升温用 t末-t初，降温用 t初-t末，或先取 Δt 的绝对值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f0e3de35bedc_02",
+        "pattern": "把 500 g 直接代入公式，却让 c 的单位是 J/(kg·℃)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 500 g 直接代入公式，却让 c 的单位是 J/(kg·℃)。",
+        "next_move": "先把 500 g 换成 0.5 kg，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f0e3de35bedc_03",
+        "pattern": "看到温度从 80 ℃降到 20 ℃，写成 Δt=20 ℃-80 ℃。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到温度从 80 ℃降到 20 ℃，写成 Δt=20 ℃-80 ℃。",
+        "next_move": "放热降温取 Δt=80 ℃-20 ℃=60 ℃，再用 Q放=cmΔt。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:1.3",
+      "page": 21,
+      "quote": "温度变化时，热量的计算公式为Q 吸=cm(t-t0)，Q 放=cm(t0-t)。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.338
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:1.3",
+      "page": 21,
+      "quote": "温度变化时，热量的计算公式为Q 吸=cm(t-t0)，Q 放=cm(t0-t)。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.35
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "title": "二倍角余弦与降幂：三式互化与平方化简",
+  "definition": "把cos2α看成cos(α+α)，展开并用sin²α+cos²α=1得到三种等价式，再反解平方项形成降幂公式。",
+  "key_points": [
+    "母式来自cos(α+α)：cos2α=cos²α−sin²α。",
+    "同角关系可换出cos2α=2cos²α−1=1−2sin²α。",
+    "降幂式：cos²α=(1+cos2α)/2，sin²α=(1−cos2α)/2。",
+    "化简时先统一角与函数名，再选能消项的等价式。",
+    "含平方项时先降幂，再合并常数项与cos2α项。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "追根：二倍角就是和角",
+      "detail": "把cos2α看成cos(α+α)，用余弦和角式展开：cosαcosα−sinαsinα，得到母式cos2α=cos²α−sin²α。",
+      "visual": "formula",
+      "id": "step_sxp-math-59ec7275274d_01"
+    },
+    {
+      "step": "三式分流：保留不同函数名",
+      "detail": "在母式中用sin²α+cos²α=1替换：只留cos得cos2α=2cos²α−1；只留sin得cos2α=1−2sin²α。",
+      "visual": "flow",
+      "id": "step_sxp-math-59ec7275274d_02"
+    },
+    {
+      "step": "反解平方项：得到降幂",
+      "detail": "把二倍角式看作关于平方项的方程：移项、合并、除以2，得到cos²α=(1+cos2α)/2，sin²α=(1−cos2α)/2。",
+      "visual": "formula",
+      "id": "step_sxp-math-59ec7275274d_03"
+    },
+    {
+      "step": "几何核对：单位圆投影",
+      "detail": "单位圆上点P(cosα,sinα)满足横纵坐标平方和为1；二倍角三式体现两组平方的差，降幂就是把平方写成平均值。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-59ec7275274d_04"
+    },
+    {
+      "step": "化简流程：先定角再定式",
+      "detail": "遇到cos²u或sin²u，先确认u就是半角位置；再代降幂式，把平方化成cos2u，最后与同类项合并。",
+      "visual": "flow",
+      "id": "step_sxp-math-59ec7275274d_05"
+    },
+    {
+      "step": "取值与方程：双向使用",
+      "detail": "求值时可直接降幂；解方程时可先移项化系数，或用cos²u=(1+cos2u)/2转成二倍角，再按区间筛角。",
+      "visual": "formula",
+      "id": "step_sxp-math-59ec7275274d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把cos2α写成2cosα。",
+      "why": "角倍增不是函数值倍增，左边是二倍角的余弦。",
+      "fix": "先按cos(α+α)展开，得到cos²α−sin²α。",
+      "id": "mistake_sxp-math-59ec7275274d_01"
+    },
+    {
+      "wrong": "把cos²α降幂写成(1−cos2α)/2。",
+      "why": "符号对应错，cos²α对应加号。",
+      "fix": "由cos2α=2cos²α−1移项除以2，得(1+cos2α)/2。",
+      "id": "mistake_sxp-math-59ec7275274d_02"
+    },
+    {
+      "wrong": "化简sin²x−cos²x时写成cos2x。",
+      "why": "顺序相反，cos2x=cos²x−sin²x。",
+      "fix": "整体取负，sin²x−cos²x=−cos2x。",
+      "id": "mistake_sxp-math-59ec7275274d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把二倍角看成一个角与自身相加，不要把它拆成两个单角相乘。",
+    "方法：展开余弦和角式后，再用sin²α+cos²α=1替换，决定保留sin²还是cos²。",
+    "关键步：若题目要降幂，把平方项当成未知量移项、合并、化系数；最后检查符号是否与函数名匹配。"
+  ],
+  "example_problems": [
+    {
+      "question": "化简 5cos²x−3sin²x。",
+      "answer": "1+4cos2x",
+      "steps": [
+        "用降幂式替换平方项：cos²x=(1+cos2x)/2，sin²x=(1−cos2x)/2。",
+        "代入得5(1+cos2x)/2−3(1−cos2x)/2。",
+        "合并常数：5/2−3/2=1；合并cos2x项：5/2+3/2=4。",
+        "所以原式化为1+4cos2x。"
+      ],
+      "check": "取x=0，左边5，右边1+4=5；取x=π/2，左边−3，右边1−4=−3，结果吻合。",
+      "variants": [
+        "化简 3cos²x−sin²x（答案：1+2cos2x）",
+        "化简 4cos²x−6sin²x（答案：−1+5cos2x）"
+      ],
+      "id": "example_sxp-math-59ec7275274d_01"
+    },
+    {
+      "question": "已知 cosθ=3/5，求 sin²(θ/2)。",
+      "answer": "1/5",
+      "steps": [
+        "把降幂式中的α取为θ/2，则cosθ=1−2sin²(θ/2)。",
+        "代入3/5=1−2sin²(θ/2)，移项得2sin²(θ/2)=1−3/5=2/5。",
+        "化系数得sin²(θ/2)=1/5。"
+      ],
+      "check": "反代：1−2×1/5=3/5，与已知cosθ一致；平方值非负，合理。",
+      "variants": [
+        "已知cosθ=−1/3，求sin²(θ/2)（答案：2/3）",
+        "已知cosθ=1/2，求cos²(θ/2)（答案：3/4）"
+      ],
+      "id": "example_sxp-math-59ec7275274d_02"
+    },
+    {
+      "question": "解方程 2cos²x−1=1/2，其中 x∈[0,2π)。",
+      "answer": "x=π/6，5π/6，7π/6，11π/6",
+      "steps": [
+        "先移项：2cos²x=1/2+1=3/2。",
+        "化系数：cos²x=3/4。",
+        "开方：cosx=√3/2或cosx=−√3/2。",
+        "在[0,2π)按单位圆筛角：π/6，5π/6，7π/6，11π/6。"
+      ],
+      "check": "逐一代入cos²x=3/4，得2×3/4−1=1/2；端点0不满足，右端2π不取，一周内四个角已列全。",
+      "variants": [
+        "解 2cos²x−1=0，x∈[0,2π)（答案：π/4，3π/4，5π/4，7π/4）",
+        "解 1−2sin²x=1/2，x∈[0,2π)（答案：π/6，5π/6，7π/6，11π/6）"
+      ],
+      "id": "example_sxp-math-59ec7275274d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据三角恒等变换、普通高中教科书·数学必修第一册·第五章 三角函数·5.5 三角恒等变换",
+  "id": "sxp-math-59ec7275274d",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:15:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.5",
+        "section_title": "5.5 三角恒等变换",
+        "pages": [
+          222,
+          237
+        ],
+        "score": 1.766,
+        "quote": "2. 两角和与差的正弦、余弦、正切公式思考由公式 $C_{(\\alpha - \\beta)}$ 出发，你能推导出两角和与差的三角函数的其他公式吗？下面以公式  $ C_{(\\alpha-\\beta)} $  为基础来推导其他公式.例如，比较  $ \\cos(\\alpha-\\beta) $  与  $ \\cos(\\alpha+\\beta) $ ，并注意到  $ \\alpha+\\beta $  与  $ \\alpha-\\beta $  之间的联系： $ \\alpha+\\beta=\\alpha-(-\\beta) $ ，则…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 1.685,
+        "quote": "2. 回顾三角函数的定义方法，说说它与幂函数、指数函数的定义方法的共性和差异性.3. 单位圆在三角函数的研究中有非常重要的作用。你能借助单位圆，自己归纳一下研究三角函数的图象与性质的过程与方法吗？4. 两角差的余弦公式 $C_{(\\alpha - \\beta)}$ 不仅是和（差）角公式的基础，也可以看成诱导公式的一般化。（p.260）(2) 如何根据第 (1) 小题并运用正弦函数的性质, 得到函数 $ y = \\sin x, x \\in [0, 2\\pi] $ 的图象?（3）如何根据第（2）小题并通过平行移动坐标轴…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：母式来自cos(α+α)：cos2α=cos²α−sin²α。",
+    "能在题目情境中运用：同角关系可换出cos2α=2cos²α−1=1−2sin²α。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "化简 5cos²x−3sin²x。",
+    "response_levels": {
+      "gap": "出现典型错误：把cos2α写成2cosα。（原因：角倍增不是函数值倍增，左边是二倍角的余弦。）",
+      "partial": "能复述部分结论（如：母式来自cos(α+α)：cos2α=cos²α−sin²α。），但步骤不完整或缺少依据与检查。",
+      "full": "1+4cos2x；并能说明依据：用降幂式替换平方项：cos²x=(1+cos2x)/2，sin²x=(1−cos2x)/2。；检查：取x=0，左边5，右边1+4=5；取x=π/2，左边−3，右边1−4=−3，结果吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-59ec7275274d_01",
+        "pattern": "把cos2α写成2cosα。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把cos2α写成2cosα。",
+        "next_move": "先按cos(α+α)展开，得到cos²α−sin²α。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-59ec7275274d_02",
+        "pattern": "把cos²α降幂写成(1−cos2α)/2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把cos²α降幂写成(1−cos2α)/2。",
+        "next_move": "由cos2α=2cos²α−1移项除以2，得(1+cos2α)/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-59ec7275274d_03",
+        "pattern": "化简sin²x−cos²x时写成cos2x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：化简sin²x−cos²x时写成cos2x。",
+        "next_move": "整体取负，sin²x−cos²x=−cos2x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.5",
+      "page": 222,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.5 三角恒等变换",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.766,
+      "review": "mapped"
+    }
+  ]
+}

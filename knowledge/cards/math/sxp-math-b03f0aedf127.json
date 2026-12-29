@@ -1,0 +1,251 @@
+{
+  "title": "一次函数与方程：由一次式转化为一元一次方程",
+  "definition": "在本卡中，把 y=kx+b（k、b为已知数）看作一次式，给出 y 就代入得到一元一次方程，解出 x 后回代检查题意。",
+  "key_points": [
+    "已知 y 求 x：把 y 的数值代入关系式，得到一元一次方程。",
+    "有括号先去括号，有同类项先合并，负号要随项一起移动。",
+    "移项要变号；最终化系数为1前不要写结论。",
+    "结果要代回原式，并结合份数、人数等实际意义判断。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确范围",
+      "detail": "先说明本卡只在七上一元一次方程范围内使用：把 y=kx+b 看成一次式，给出 y 后求 x，不研究图象和增减性。",
+      "visual": "formula",
+      "id": "step_sxp-math-b03f0aedf127_01"
+    },
+    {
+      "step": "建立流程",
+      "detail": "按“读题意—写关系式—代入已知量—解一元一次方程—回代检查”的顺序推进，先让学生说出每步目的。",
+      "visual": "flow",
+      "id": "step_sxp-math-b03f0aedf127_02"
+    },
+    {
+      "step": "处理括号",
+      "detail": "遇到 y=2(x+3)-4 这类式子，先去括号，再合并常数；移项时跨等号必须变号。",
+      "visual": "formula",
+      "id": "step_sxp-math-b03f0aedf127_03"
+    },
+    {
+      "step": "规范求解",
+      "detail": "把含 x 的项放一边，常数放另一边；合并同类项后化系数为1，得到未知量的值。",
+      "visual": "formula",
+      "id": "step_sxp-math-b03f0aedf127_04"
+    },
+    {
+      "step": "结合意义",
+      "detail": "用线段图表示“固定部分+每份相同部分=总量”，再看求出的份数是否为非负整数。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b03f0aedf127_05"
+    },
+    {
+      "step": "对照纠错",
+      "detail": "把“代入错对象”“移项不变号”“只算出数不检查题意”三类错误放到流程旁对照纠正。",
+      "visual": "flow",
+      "id": "step_sxp-math-b03f0aedf127_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y=10 代入 y=3x-5 时写成 3y-5=10。",
+      "why": "没有分清已知的是 y 的值，未知的是 x。",
+      "fix": "先在式子上圈出 y，再用 10 替换 y，得到 10=3x-5。",
+      "id": "mistake_sxp-math-b03f0aedf127_01"
+    },
+    {
+      "wrong": "由 10=3x-5 得 10-5=3x。",
+      "why": "移项时把 -5 搬到另一边没有变成 +5。",
+      "fix": "记住“过等号要变号”，应写成 10+5=3x。",
+      "id": "mistake_sxp-math-b03f0aedf127_02"
+    },
+    {
+      "wrong": "解得份数 x=7.5 后直接答 7.5 份。",
+      "why": "实际问题中的份数通常要取非负整数。",
+      "fix": "回代原式后，再检查数值是否符合题目中的实际意义。",
+      "id": "mistake_sxp-math-b03f0aedf127_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目给了谁的值：若给的是 y，就先替换 y，不要替换 x。",
+    "代入后把问题转成一元一次方程；有括号先去括号，有同类项先合并。",
+    "移项时记得变号，最后化系数为1，并把结果放回原关系和题意中检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知式子 y=3x-5。当 y=10 时，求 x。",
+      "answer": "x=5",
+      "steps": [
+        "把 y=10 代入 y=3x-5，得 10=3x-5。",
+        "移项，得 10+5=3x。",
+        "合并同类项，得 15=3x。",
+        "化系数为1，得 x=5。"
+      ],
+      "check": "代回：3×5-5=10，与给定的 y 相同，计算正确。",
+      "variants": [
+        "当 y=4 时，求 x（x=3）",
+        "当 y=-2 时，求 x（x=1）"
+      ],
+      "id": "example_sxp-math-b03f0aedf127_01"
+    },
+    {
+      "question": "已知 y=2(x+3)-4。当 y=12 时，求 x。",
+      "answer": "x=5",
+      "steps": [
+        "把 y=12 代入，得 12=2(x+3)-4。",
+        "去括号，得 12=2x+6-4。",
+        "合并同类项，得 12=2x+2。",
+        "移项，得 12-2=2x。",
+        "合并同类项，得 10=2x。",
+        "化系数为1，得 x=5。"
+      ],
+      "check": "代回：2×(5+3)-4=16-4=12，与给定的 y 相同，计算正确。",
+      "variants": [
+        "当 y=6 时，求 x（x=2）",
+        "当 y=18 时，求 x（x=8）"
+      ],
+      "id": "example_sxp-math-b03f0aedf127_02"
+    },
+    {
+      "question": "某打印店收费按 y=4x+6 计算，其中 x 表示打印份数，y 表示总费用（元）。若总费用为 34 元，求打印份数。",
+      "answer": "7份",
+      "steps": [
+        "把 y=34 代入 y=4x+6，得 34=4x+6。",
+        "移项，得 34-6=4x。",
+        "合并同类项，得 28=4x。",
+        "化系数为1，得 x=7。",
+        "x=7 是非负整数，符合题意，所以打印份数为 7 份。"
+      ],
+      "check": "代回：4×7+6=34；量纲核对：元/份×份+元=元，与总费用单位一致。",
+      "variants": [
+        "总费用为 26 元时求打印份数（5份）",
+        "总费用为 46 元时求打印份数（10份）"
+      ],
+      "id": "example_sxp-math-b03f0aedf127_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据一元一次方程及其应用、义务教育教科书·数学七年级上册·第三章 一元一次方程",
+  "id": "sxp-math-b03f0aedf127",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第六章 一次函数 · 4 一次函数的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 22:10:47",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 22:10",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第三章 一元一次方程",
+        "section_id": "pep_math_7a_2024:3.3",
+        "section_title": "３．３解一元一次方程（二）",
+        "pages": [
+          100,
+          106
+        ],
+        "score": 1.77,
+        "quote": "———去括号与去分母当方程的形式较复杂时，解方程的步骤也相应更多些．本节重点讨论如何利用“去括号”和“去分母”解一元一次方程．问题１ 某工厂加强节能措施，去年下半年与上半年相比，月平均用电量减少２０００ｋＷ·ｈ（千瓦·时），全年用电１５万ｋＷ·ｈ．这个工厂去年上半年（p.100）即２８狓＋２１狓＋６狓＋４２狓＝１３８６．合并同类项，得９７狓＝１３８６．系数化为１，得狓＝１３８６ ９７．为更全面地讨论问题，我们再以方程３狓＋１２－２＝３狓－２１０－２狓＋３５为例，看看解有分数系数的一元一次方程的步骤．这个方程中各分母…"
+      },
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第三章 一元一次方程",
+        "section_id": "pep_math_7a_2024:3.2",
+        "section_title": "３．２解一元一次方程（一）",
+        "pages": [
+          93,
+          99
+        ],
+        "score": 1.71,
+        "quote": "———合并同类项与移项我们已经知道，直接利用等式的基本性质可以解简单的方程，本节重点讨论如何利用“合并同类项”和“移项”解一元一次方程．约公元８２０年，中亚细亚数学家阿尔花拉子米写了一本代数书，重点论述怎样解方程．这本书的拉丁文译本取名为《对消与还原》．“对消”与“还（p.93）本，这批书共（３狓＋２０）本．每人分４本，需要４狓本，减去缺的２５本，这批书共（４狓－２５）本．这批书的总数是一个定值，表示它的两个式子应相等，根据这一相等关系列得方程３狓＋２０＝４狓－２５．Ꮵ方程３狓＋２０＝４狓－２５的两边都有含狓的项（…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：已知 y 求 x：把 y 的数值代入关系式，得到一元一次方程。",
+    "能在题目情境中运用：有括号先去括号，有同类项先合并，负号要随项一起移动。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知式子 y=3x-5。当 y=10 时，求 x。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y=10 代入 y=3x-5 时写成 3y-5=10。（原因：没有分清已知的是 y 的值，未知的是 x。）",
+      "partial": "能复述部分结论（如：已知 y 求 x：把 y 的数值代入关系式，得到一元一次方程。），但步骤不完整或缺少依据与检查。",
+      "full": "x=5；并能说明依据：把 y=10 代入 y=3x-5，得 10=3x-5。；检查：代回：3×5-5=10，与给定的 y 相同，计算正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b03f0aedf127_01",
+        "pattern": "把 y=10 代入 y=3x-5 时写成 3y-5=10。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y=10 代入 y=3x-5 时写成 3y-5=10。",
+        "next_move": "先在式子上圈出 y，再用 10 替换 y，得到 10=3x-5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b03f0aedf127_02",
+        "pattern": "由 10=3x-5 得 10-5=3x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 10=3x-5 得 10-5=3x。",
+        "next_move": "记住“过等号要变号”，应写成 10+5=3x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b03f0aedf127_03",
+        "pattern": "解得份数 x=7.5 后直接答 7.5 份。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解得份数 x=7.5 后直接答 7.5 份。",
+        "next_move": "回代原式后，再检查数值是否符合题目中的实际意义。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:3.3",
+      "page": 100,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第三章 一元一次方程",
+      "section_title": "３．３解一元一次方程（二）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.77,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "title": "插针法测玻璃折射率：用光路还原求sin i/sin r",
+  "definition": "插针法测玻璃折射率是用四枚针确定入射线和出射线，反推玻璃内折射光路，测出入射角与折射角后由n=sin i/sin r求玻璃相对空气折射率的方法。",
+  "key_points": [
+    "P1、P2确定入射线；P3、P4按挡像确定出射线。",
+    "P1P2延长交aa′于O；P3P4反向延长交bb′于O′。",
+    "连接OO′得玻璃内光路，过O作法线测i、r。",
+    "空气射入玻璃时n=sin i/sin r，多次测量取平均。",
+    "针距适当大、判读视线稳定，可减小对准误差。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "铺纸定界面",
+      "detail": "在木板上铺白纸，放好玻璃砖后沿两表面描出aa′、bb′，再移开玻璃砖保留界面线，为确定入射点和出射点作基准。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-402dcbef8e2a_01"
+    },
+    {
+      "step": "插入射针",
+      "detail": "在aa′一侧斜插P1、P2，两针间距适当大，用这两枚针的位置确定入射光线方向。",
+      "visual": "ray",
+      "id": "step_sxp-physics-402dcbef8e2a_02"
+    },
+    {
+      "step": "插出射针",
+      "detail": "透过玻璃砖观察P1、P2的像，在bb′一侧先插P3挡住两像，再插P4挡住两像和P3。",
+      "visual": "ray",
+      "id": "step_sxp-physics-402dcbef8e2a_03"
+    },
+    {
+      "step": "还原光路",
+      "detail": "取下器材，连接P1P2并延长交aa′于O；连接P3P4并反向延长交bb′于O′；再连接OO′。",
+      "visual": "ray",
+      "id": "step_sxp-physics-402dcbef8e2a_04"
+    },
+    {
+      "step": "测角计算",
+      "detail": "过O作法线，量出入射角i和折射角r，按n=sin i/sin r求折射率；改变入射方向重复测量。",
+      "visual": "formula",
+      "id": "step_sxp-physics-402dcbef8e2a_05"
+    },
+    {
+      "step": "整理数据",
+      "detail": "列表记录各组正弦值，先用原始值算各组商再平均，最后统一按题目要求保留小数位。",
+      "visual": "flow",
+      "id": "step_sxp-physics-402dcbef8e2a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把P3、P4反向延长后与第一界面相交，当作入射点。",
+      "why": "出射光线在玻璃砖另一侧，反向延长只能回到第二界面确定出射点O′。",
+      "fix": "P1P2延长交aa′得O；P3P4反向延长交bb′得O′，再连OO′。",
+      "id": "mistake_sxp-physics-402dcbef8e2a_01"
+    },
+    {
+      "wrong": "把入射针和出射针挨得很近，觉得这样更好对准。",
+      "why": "针距太小会放大方向判断误差，连线稍偏就会使角度误差增大。",
+      "fix": "两针间距适当大，读数时视线稳定并让针影重合。",
+      "id": "mistake_sxp-physics-402dcbef8e2a_02"
+    },
+    {
+      "wrong": "先把每个n四舍五入到两位，再取平均。",
+      "why": "中间舍入会改变最终结果，边界值可能与原始数据直接计算不一致。",
+      "fix": "保留原始正弦值和每组商，到最后一步再统一取近似数。",
+      "id": "mistake_sxp-physics-402dcbef8e2a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把实验转化为“入射线—玻璃内线—出射线”的几何还原。",
+    "方法：用两针确定一条直线；出射侧两针的连线反向延长只定位出射点。",
+    "关键步：在入射点作法线，确认i是空气中入射线与法线夹角，r是玻璃内线与法线夹角，再按题给正弦值逐组计算。"
+  ],
+  "example_problems": [
+    {
+      "question": "一束光从空气射入平行玻璃砖，插针作图后量得入射角i=45.0°、折射角r=28.0°。取sin45.0°=0.707、sin28.0°=0.469，求玻璃折射率。",
+      "answer": "n≈1.51",
+      "steps": [
+        "由空气射入玻璃，取空气折射率约为1，n=sin i/sin r。",
+        "代入题给原始正弦值：n=0.707/0.469≈1.5075。",
+        "按题目要求保留两位小数，n≈1.51。"
+      ],
+      "check": "i>r且sin i>sin r，所得n>1符合玻璃相对空气；正弦比值无单位；反代1.51×0.469≈0.708，与0.707接近。",
+      "variants": [
+        "若测得sin i=0.600、sin r=0.397，n约是多少？（1.51）",
+        "若把与界面夹角30°误当入射角，而真实入射角是60°，sin i会变大还是变小？（变大）"
+      ],
+      "id": "example_sxp-physics-402dcbef8e2a_01"
+    },
+    {
+      "question": "某同学用插针法得到三组正弦值：sin i/sin r依次为0.500/0.334、0.707/0.469、0.866/0.574。先用原始给定值逐组计算，再取平均；结果保留两位小数，求折射率。",
+      "answer": "n≈1.50",
+      "steps": [
+        "逐组用原始给定值计算，不提前四舍五入：n1=0.500/0.334≈1.4970。",
+        "n2=0.707/0.469≈1.5075，n3=0.866/0.574≈1.5087。",
+        "平均值=(1.4970+1.5075+1.5087)/3≈1.5044。",
+        "最后统一保留两位小数，n≈1.50。"
+      ],
+      "check": "每组sin i均大于sin r，n均大于1；平均值为1.5044，第三位小数为4，保留两位为1.50；比值无单位，且不能先舍入再平均。",
+      "variants": [
+        "若三组商已经算得1.4970、1.5075、1.5087，先平均再保留两位是多少？（1.50）",
+        "若同一组数据改为sin i=0.500、sin r=0.333，n约是多少？（1.50）"
+      ],
+      "id": "example_sxp-physics-402dcbef8e2a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "ray",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据光的折射定律、选择性必修第一册第四章光目录",
+  "id": "sxp-physics-402dcbef8e2a",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "第四章 光 · 第一节 光的折射",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:36:28",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 09:36",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：P1、P2确定入射线；P3、P4按挡像确定出射线。",
+    "能在题目情境中运用：P1P2延长交aa′于O；P3P4反向延长交bb′于O′。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一束光从空气射入平行玻璃砖，插针作图后量得入射角i=45.0°、折射角r=28.0°。取sin45.0°=0.707、sin28.0°=0.469，求玻璃折射率。",
+    "response_levels": {
+      "gap": "出现典型错误：把P3、P4反向延长后与第一界面相交，当作入射点。（原因：出射光线在玻璃砖另一侧，反向延长只能回到第二界面确定出射点O′。）",
+      "partial": "能复述部分结论（如：P1、P2确定入射线；P3、P4按挡像确定出射线。），但步骤不完整或缺少依据与检查。",
+      "full": "n≈1.51；并能说明依据：由空气射入玻璃，取空气折射率约为1，n=sin i/sin r。；检查：i>r且sin i>sin r，所得n>1符合玻璃相对空气；正弦比值无单位；反代1.51×0.469≈0.708，与0.707接近。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-402dcbef8e2a_01",
+        "pattern": "把P3、P4反向延长后与第一界面相交，当作入射点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把P3、P4反向延长后与第一界面相交，当作入射点。",
+        "next_move": "P1P2延长交aa′得O；P3P4反向延长交bb′得O′，再连OO′。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-402dcbef8e2a_02",
+        "pattern": "把入射针和出射针挨得很近，觉得这样更好对准。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把入射针和出射针挨得很近，觉得这样更好对准。",
+        "next_move": "两针间距适当大，读数时视线稳定并让针影重合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-402dcbef8e2a_03",
+        "pattern": "先把每个n四舍五入到两位，再取平均。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：先把每个n四舍五入到两位，再取平均。",
+        "next_move": "保留原始正弦值和每组商，到最后一步再统一取近似数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

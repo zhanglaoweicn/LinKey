@@ -1,0 +1,191 @@
+{
+  "title": "能量量子化：用能量子台阶模型理解分立能量",
+  "definition": "微观粒子吸收或发射的能量只能取分立的数值，最小单元叫能量子，频率为ν的能量子能量E=hν，因此能量变化呈台阶式而非连续滑动。",
+  "key_points": [
+    "能量量子化：能量只能取某些分立值，不能任意连续变化。",
+    "频率为ν的光，其能量子（光子）能量E=hν，h为普朗克常量。",
+    "h≈6.63×10^-34 J·s，数值很小，所以宏观能量变化看似连续。",
+    "吸收或发射能量时，以能量子的整数倍进行。",
+    "光子能量与频率成正比，与波长成反比：E=hc/λ。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立台阶模型",
+      "detail": "用同一台阶上的小球只能停留在若干高度，类比微观能量只能取分立值；先分清“连续变化”与“跳跃变化”。",
+      "visual": "illustration",
+      "id": "step_physics-s060_01"
+    },
+    {
+      "step": "引入能量子",
+      "detail": "普朗克提出：频率为ν的振子能量只能取hν的整数倍，最小一份为能量子E=hν。",
+      "visual": "formula",
+      "id": "step_physics-s060_02"
+    },
+    {
+      "step": "读普朗克常量",
+      "detail": "h≈6.63×10^-34 J·s，数量级很小；宏观能量变化包含极多能量子，故看起来连续。",
+      "visual": "number-line",
+      "id": "step_physics-s060_03"
+    },
+    {
+      "step": "联系光的频率与波长",
+      "detail": "由c=λν得ν=c/λ，所以E=hν=hc/λ；频率越高，单个光子能量越大。",
+      "visual": "plot",
+      "id": "step_physics-s060_04"
+    },
+    {
+      "step": "调压电路定性观察",
+      "detail": "用调压电路改变白炽灯电压，观察灯丝温度与发光颜色变化，定性感受辐射随温度变化，不展开黑体辐射定律。",
+      "visual": "circuit",
+      "id": "step_physics-s060_05"
+    },
+    {
+      "step": "能量转移用整份",
+      "detail": "用箭头标出振子吸收或放出一份能量子，强调能量转移是一份一份的，不是连续施力。",
+      "visual": "forces",
+      "id": "step_physics-s060_06"
+    },
+    {
+      "step": "例题示范",
+      "detail": "先统一波长单位为米，再由ν=c/λ求频率，最后E=hν求一份能量；保留有效数字并核对量纲。",
+      "visual": "table",
+      "id": "step_physics-s060_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "能量可以像水位一样任意连续降低。",
+      "why": "把宏观经验直接迁移到微观，没注意存在最小能量单元。",
+      "fix": "用台阶或能级图，强调能量差至少一个hν。",
+      "id": "mistake_physics-s060_01"
+    },
+    {
+      "wrong": "频率越高，光子能量越小。",
+      "why": "把E=hν记反，或把频率与波长的关系混淆。",
+      "fix": "E与ν成正比；由ν=c/λ知波长越短，频率越高，能量越大。",
+      "id": "mistake_physics-s060_02"
+    },
+    {
+      "wrong": "计算时直接把nm代入公式。",
+      "why": "单位未统一，h的单位含秒，c的单位含米每秒。",
+      "fix": "先把nm换成m，再代入并检查量纲。",
+      "id": "mistake_physics-s060_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题目给的是频率还是波长，确定用E=hν还是E=hc/λ。",
+    "方法：若给波长，先用c=λν求频率，或直接代E=hc/λ。",
+    "关键步：把波长换成米、频率换成赫兹，检查h与c的单位能否约成焦耳。"
+  ],
+  "example_problems": [
+    {
+      "question": "某单色光的波长λ=500 nm。取普朗克常量h=6.63×10^-34 J·s，光速c=3.0×10^8 m/s，统一取g=10 N/kg（本题不涉及重力）。求该光一个光子的能量，结果保留两位有效数字。",
+      "answer": "约4.0×10^-19 J",
+      "steps": [
+        "统一单位：λ=500 nm=500×10^-9 m=5.00×10^-7 m。",
+        "求频率：ν=c/λ=3.0×10^8/(5.00×10^-7)=6.0×10^14 Hz。",
+        "求光子能量：E=hν=6.63×10^-34×6.0×10^14。",
+        "计算并保留两位有效数字：E≈3.98×10^-19 J≈4.0×10^-19 J。"
+      ],
+      "check": "量纲：J·s×(m/s)/m=J；用E=hc/λ复核：6.63×10^-34×3.0×10^8/(5.00×10^-7)≈4.0×10^-19 J，一致。",
+      "variants": [
+        "把波长改为600 nm，求单个光子能量。（约3.3×10^-19 J）",
+        "某光子频率为5.0×10^14 Hz，求其能量。（约3.3×10^-19 J）"
+      ],
+      "id": "example_physics-s060_01"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "illustration",
+    "forces",
+    "plot",
+    "formula",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“能量量子化”条目、人教版必修第三册“电磁感应与电磁波初步”目录",
+  "id": "physics-s060",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "电磁感应与电磁波初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：能量量子化：能量只能取某些分立值，不能任意连续变化。",
+    "能在题目情境中运用：频率为ν的光，其能量子（光子）能量E=hν，h为普朗克常量。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某单色光的波长λ=500 nm。取普朗克常量h=6.63×10^-34 J·s，光速c=3.0×10^8 m/s，统一取g=10 N/kg（本题不涉及重力）。求该光一个光子的能量，结果保留两位有效数字。",
+    "response_levels": {
+      "gap": "出现典型错误：能量可以像水位一样任意连续降低。（原因：把宏观经验直接迁移到微观，没注意存在最小能量单元。）",
+      "partial": "能复述部分结论（如：能量量子化：能量只能取某些分立值，不能任意连续变化。），但步骤不完整或缺少依据与检查。",
+      "full": "约4.0×10^-19 J；并能说明依据：统一单位：λ=500 nm=500×10^-9 m=5.00×10^-7 m。；检查：量纲：J·s×(m/s)/m=J；用E=hc/λ复核：6.63×10^-34×3.0×10^8/(5.00×10^-7)≈4.0×10^-19 J，一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s060_01",
+        "pattern": "能量可以像水位一样任意连续降低。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：能量可以像水位一样任意连续降低。",
+        "next_move": "用台阶或能级图，强调能量差至少一个hν。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s060_02",
+        "pattern": "频率越高，光子能量越小。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：频率越高，光子能量越小。",
+        "next_move": "E与ν成正比；由ν=c/λ知波长越短，频率越高，能量越大。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s060_03",
+        "pattern": "计算时直接把nm代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算时直接把nm代入公式。",
+        "next_move": "先把nm换成m，再代入并检查量纲。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:5.1",
+      "page": 130,
+      "quote": "也就是说，光本身就是由一个个不可分割的能量子组成的，频率为ν的光的能量子为hν，h为普朗克常量。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.484
+    }
+  ]
+}

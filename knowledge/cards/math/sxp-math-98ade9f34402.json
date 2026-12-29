@@ -1,0 +1,227 @@
+{
+  "title": "代入消元法解二元一次方程组：用一个未知数替换另一个未知数",
+  "definition": "把方程组中某个方程变形成用一个未知数表示另一个未知数，再代入另一方程化成一元一次方程求解，最后回求另一个未知数的方法。",
+  "key_points": [
+    "优先选系数为1或-1的未知数变形，计算更短。",
+    "变形时必须保持等式等价，移项要变号。",
+    "代入另一方程时，把整个代数式加括号。",
+    "求出一个未知数后回代，并代回原方程验算。",
+    "本方法只调用移项、合并、去括号、化系数为1。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "选变形方程",
+      "detail": "先找系数为1或-1的未知数。若没有，再选系数较简单的方程。目标是写成x=含y的式子，或y=含x的式子。",
+      "visual": "flow",
+      "id": "step_sxp-math-98ade9f34402_01"
+    },
+    {
+      "step": "等值变形",
+      "detail": "变形时按移项、合并同类项、化系数的顺序处理。每动一项都要保持等号两边相等，移项记得变号。",
+      "visual": "formula",
+      "id": "step_sxp-math-98ade9f34402_02"
+    },
+    {
+      "step": "整体代入",
+      "detail": "把上一步得到的表达式整体代入另一个方程。代入后未知数个数减少，得到一元一次方程；括号不能漏。",
+      "visual": "flow",
+      "id": "step_sxp-math-98ade9f34402_03"
+    },
+    {
+      "step": "解一元方程",
+      "detail": "解这个一元一次方程：先去括号，再移项、合并同类项，最后把未知数系数化为1，求出第一个未知数。",
+      "visual": "formula",
+      "id": "step_sxp-math-98ade9f34402_04"
+    },
+    {
+      "step": "回代验算",
+      "detail": "把已求出的数代回变形后的表达式，算出另一个未知数。最后把两数代回原来的两个方程逐式验算。",
+      "visual": "table",
+      "id": "step_sxp-math-98ade9f34402_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "由x+2y=7得x=7+2y。",
+      "why": "移项时没有变号，破坏了等式关系。",
+      "fix": "移项要变号，应得x=7-2y。",
+      "id": "mistake_sxp-math-98ade9f34402_01"
+    },
+    {
+      "wrong": "把y=11-2x代入x-3y=2，写成x-3·11-2x=2。",
+      "why": "把代数式拆开代入，漏掉了整体括号。",
+      "fix": "应写成x-3(11-2x)=2，再按去括号计算。",
+      "id": "mistake_sxp-math-98ade9f34402_02"
+    },
+    {
+      "wrong": "得到-7y=-14后，直接写y=-14。",
+      "why": "没有把未知数系数化为1。",
+      "fix": "两边同除以-7，得y=2。",
+      "id": "mistake_sxp-math-98ade9f34402_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看两个方程里哪个未知数系数为1或-1，决定先表示谁。",
+    "把这个未知数用另一个未知数表示，再整体代入没有变形的那个方程。",
+    "代入后先去括号，再移项、合并同类项、化系数为1，最后回代验算。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程组：x+2y=7，3x-y=7。",
+      "answer": "x=3，y=2。",
+      "steps": [
+        "由x+2y=7，移项得x=7-2y。",
+        "把x=7-2y代入3x-y=7，得3(7-2y)-y=7。",
+        "去括号，得21-6y-y=7；合并同类项，得21-7y=7。",
+        "移项，得-7y=7-21；合并同类项，得-7y=-14。",
+        "系数化为1，得y=2。",
+        "把y=2代回x=7-2y，得x=7-2×2=3。"
+      ],
+      "check": "代回原方程：3+2×2=7，3×3-2=7；两式都成立，所以解正确。",
+      "variants": [
+        "x+3y=10，2x-y=6（x=4，y=2）"
+      ],
+      "id": "example_sxp-math-98ade9f34402_01"
+    },
+    {
+      "question": "解方程组：2x+y=11，x-3y=2。",
+      "answer": "x=5，y=1。",
+      "steps": [
+        "由2x+y=11，移项得y=11-2x。",
+        "把y=11-2x代入x-3y=2，得x-3(11-2x)=2。",
+        "去括号，得x-33+6x=2；合并同类项，得7x-33=2。",
+        "移项，得7x=2+33；合并同类项，得7x=35。",
+        "系数化为1，得x=5。",
+        "把x=5代回y=11-2x，得y=11-2×5=1。"
+      ],
+      "check": "代回原方程：2×5+1=11，5-3×1=2；两式都成立，所以解正确。",
+      "variants": [
+        "3x+y=13，x-2y=-5（x=3，y=4）"
+      ],
+      "id": "example_sxp-math-98ade9f34402_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据一元一次方程的解法（合并同类项与移项、去括号与去分母）、义务教育教科书·数学七年级上册·第三章 一元一次方程·3.2、3.3",
+  "id": "sxp-math-98ade9f34402",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第3章 一次方程（组） · 3.6 二元一次方程组的解法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 22:15:04",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 22:15",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第三章 一元一次方程",
+        "section_id": "pep_math_7a_2024:3.3",
+        "section_title": "３．３解一元一次方程（二）",
+        "pages": [
+          100,
+          106
+        ],
+        "score": 2.687,
+        "quote": "———去括号与去分母当方程的形式较复杂时，解方程的步骤也相应更多些．本节重点讨论如何利用“去括号”和“去分母”解一元一次方程．问题１ 某工厂加强节能措施，去年下半年与上半年相比，月平均用电量减少２０００ｋＷ·ｈ（千瓦·时），全年用电１５万ｋＷ·ｈ．这个工厂去年上半年（p.100）即２８狓＋２１狓＋６狓＋４２狓＝１３８６．合并同类项，得９７狓＝１３８６．系数化为１，得狓＝１３８６ ９７．为更全面地讨论问题，我们再以方程３狓＋１２－２＝３狓－２１０－２狓＋３５为例，看看解有分数系数的一元一次方程的步骤．这个方程中各分母…"
+      },
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第三章 一元一次方程",
+        "section_id": "pep_math_7a_2024:3.2",
+        "section_title": "３．２解一元一次方程（一）",
+        "pages": [
+          93,
+          99
+        ],
+        "score": 2.651,
+        "quote": "———合并同类项与移项我们已经知道，直接利用等式的基本性质可以解简单的方程，本节重点讨论如何利用“合并同类项”和“移项”解一元一次方程．约公元８２０年，中亚细亚数学家阿尔花拉子米写了一本代数书，重点论述怎样解方程．这本书的拉丁文译本取名为《对消与还原》．“对消”与“还（p.93）计算机４狓台．根据问题中的相等关系：前年购买量＋去年购买量＋今年购买量＝１４０台，列得方程狓＋２狓＋４狓＝１４０．把含有狓的项合并同类项，得７狓＝１４０．下面的框图表示了解这个方程的流程：狓＋２狓＋４狓＝１４０ 回顾本题列方程 的过程，可以…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：优先选系数为1或-1的未知数变形，计算更短。",
+    "能在题目情境中运用：变形时必须保持等式等价，移项要变号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程组：x+2y=7，3x-y=7。",
+    "response_levels": {
+      "gap": "出现典型错误：由x+2y=7得x=7+2y。（原因：移项时没有变号，破坏了等式关系。）",
+      "partial": "能复述部分结论（如：优先选系数为1或-1的未知数变形，计算更短。），但步骤不完整或缺少依据与检查。",
+      "full": "x=3，y=2。；并能说明依据：由x+2y=7，移项得x=7-2y。；检查：代回原方程：3+2×2=7，3×3-2=7；两式都成立，所以解正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-98ade9f34402_01",
+        "pattern": "由x+2y=7得x=7+2y。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由x+2y=7得x=7+2y。",
+        "next_move": "移项要变号，应得x=7-2y。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-98ade9f34402_02",
+        "pattern": "把y=11-2x代入x-3y=2，写成x-3·11-2x=2。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把y=11-2x代入x-3y=2，写成x-3·11-2x=2。",
+        "next_move": "应写成x-3(11-2x)=2，再按去括号计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-98ade9f34402_03",
+        "pattern": "得到-7y=-14后，直接写y=-14。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：得到-7y=-14后，直接写y=-14。",
+        "next_move": "两边同除以-7，得y=2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:3.3",
+      "page": 100,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第三章 一元一次方程",
+      "section_title": "３．３解一元一次方程（二）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.687,
+      "review": "mapped"
+    }
+  ]
+}

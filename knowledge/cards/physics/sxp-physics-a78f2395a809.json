@@ -1,0 +1,214 @@
+{
+  "title": "电流的微观解释：用截面计数建立电流表达式",
+  "definition": "只要大量电荷在导线中做有方向的净迁移，就表现为电流；金属导体中按单位时间穿过截面的电荷量量度，微观关系为 I=neSv，其中 n、e、S、v 分别表示自由电子数密度、元电荷大小、横截面积和漂移速率。",
+  "key_points": [
+    "金属导电依靠自由电子，无电压时热运动杂乱，净通过量近似为零。",
+    "加电压后电子在热运动上叠加定向漂移，漂移速率远小于热运动速率。",
+    "约定电流方向按正电荷移动方向，金属中电子漂移方向与它相反。",
+    "取时间 t 内长 vt 的柱体，电子数为 nSvt，电荷量大小为 neSvt。",
+    "由 I=q/t 得 I=neSv，电流受 n、e、S、v 共同影响。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从闭合电路切入",
+      "detail": "先用闭合电路图定位导线中的任一横截面，追问开关闭合后为什么该截面有电荷通过；把研究重点放在“单位时间有多少电子穿过截面”。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-a78f2395a809_01"
+    },
+    {
+      "step": "区分热运动与漂移",
+      "detail": "无电压时自由电子运动方向不停变化，长期看通过截面的正负效果抵消；加电压后，电子运动叠加一个统一方向的缓慢漂移。",
+      "visual": "particle",
+      "id": "step_sxp-physics-a78f2395a809_02"
+    },
+    {
+      "step": "建立柱体计数模型",
+      "detail": "设横截面积为 S、自由电子数密度为 n、漂移速率为 v。时间 t 内能穿过截面的电子位于长 vt 的柱体内，其体积是 Svt。",
+      "visual": "flow",
+      "id": "step_sxp-physics-a78f2395a809_03"
+    },
+    {
+      "step": "由电荷量过渡到电流",
+      "detail": "该柱体内电子数为 nSvt，每个电子电荷量大小为 e，所以通过截面的电荷量大小 q=neSvt；再按电流定义 I=q/t 处理。",
+      "visual": "formula",
+      "id": "step_sxp-physics-a78f2395a809_04"
+    },
+    {
+      "step": "判定方向关系",
+      "detail": "画三条方向线：约定电流方向、导体内电场方向、电子漂移方向。金属中电子带负电，漂移方向与约定电流方向相反。",
+      "visual": "ray",
+      "id": "step_sxp-physics-a78f2395a809_05"
+    },
+    {
+      "step": "归纳适用条件",
+      "detail": "收束模型：v 指漂移速率，不是热运动速率；n 指可自由移动的电子数密度，不是所有电子总数密度。公式用于载流子明确的导体。",
+      "visual": "table",
+      "id": "step_sxp-physics-a78f2395a809_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 10^5 m/s 量级的热运动速率直接代入 I=neSv。",
+      "why": "热运动方向杂乱，对穿过截面的净电荷贡献相互抵消；公式中的 v 是加电压后的平均漂移速率。",
+      "fix": "先写清 v 的含义，再判断题给的是“热运动”还是“定向漂移”。",
+      "id": "mistake_sxp-physics-a78f2395a809_01"
+    },
+    {
+      "wrong": "把金属中电子漂移箭头画成电流方向。",
+      "why": "电流方向是人为规定的正电荷定向移动方向，电子带负电，方向与它相反。",
+      "fix": "画电路时先标电流方向，再在同一导线上用反向箭头标电子漂移。",
+      "id": "mistake_sxp-physics-a78f2395a809_02"
+    },
+    {
+      "wrong": "认为同种材料电流越大，电子漂移速率一定越大，不管横截面积。",
+      "why": "I=neSv 中 S 也参与决定电流，比较 v 必须同时看 I、n、S。",
+      "fix": "求 v 时先变形为 v=I/(neS)，把横截面积换算为平方米后再比较。",
+      "id": "mistake_sxp-physics-a78f2395a809_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把问题改成“单位时间有多少电荷穿过截面”，不要急着记公式。",
+    "方法：取一小段时间 t，沿漂移方向截取长度 vt 的柱体，体积由横截面积相乘得到。",
+    "关键步：用柱体体积求电子数，再乘单个电子电荷量大小，最后回到电流的比值定义。"
+  ],
+  "example_problems": [
+    {
+      "question": "一段铜导线横截面积为 2.0 mm²，自由电子数密度为 8.0×10²⁸ m⁻³，电子电荷量大小取 1.6×10⁻¹⁹ C。若自由电子漂移速率为 2.5×10⁻⁵ m/s，求导线中的电流。",
+      "answer": "0.64 A",
+      "steps": [
+        "先换算单位：S=2.0 mm²=2.0×10⁻⁶ m²；n、e、v 已是国际单位制中的量。",
+        "取时间 t，则穿过截面的电荷量大小 q=neSvt。",
+        "由电流定义 I=q/t=neSv，代入 I=8.0×10²⁸×1.6×10⁻¹⁹×2.0×10⁻⁶×2.5×10⁻⁵ A=0.64 A。"
+      ],
+      "check": "nSv 的单位为 m⁻³·m²·m/s=s⁻¹；再乘 e 得 C/s，即 A。用 1 s 核对：通过电子数约 4.0×10¹⁸ 个，电荷量约 0.64 C，与 0.64 A 一致。",
+      "variants": [
+        "若横截面积增至 4.0 mm²，n、v 不变，电流变为多少？（1.28 A）",
+        "若电流为 0.32 A，n、e、S 不变，漂移速率是多少？（1.25×10⁻⁵ m/s）"
+      ],
+      "id": "example_sxp-physics-a78f2395a809_01"
+    },
+    {
+      "question": "某金属丝中电流为 3.2 A，横截面积为 1.0 mm²，自由电子数密度为 5.0×10²⁸ m⁻³，电子电荷量大小取 1.6×10⁻¹⁹ C。求自由电子的平均漂移速率。",
+      "answer": "4.0×10⁻⁴ m/s",
+      "steps": [
+        "先换算单位：S=1.0 mm²=1.0×10⁻⁶ m²；I、n、e 已是国际单位制中的量。",
+        "由 q=neSvt 和 I=q/t 得 v=I/(neS)。",
+        "代入 v=3.2/[5.0×10²⁸×1.6×10⁻¹⁹×1.0×10⁻⁶] m/s=4.0×10⁻⁴ m/s。"
+      ],
+      "check": "把结果代回：neSv=5.0×10²⁸×1.6×10⁻¹⁹×1.0×10⁻⁶×4.0×10⁻⁴=3.2 C/s，与题给电流一致；结果为 m/s，且远小于热运动常见量级。",
+      "variants": [
+        "若横截面积改为 2.0 mm²，其他条件不变，漂移速率为多少？（2.0×10⁻⁴ m/s）",
+        "若电流改为 6.4 A，其他条件不变，漂移速率为多少？（8.0×10⁻⁴ m/s）"
+      ],
+      "id": "example_sxp-physics-a78f2395a809_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "ray",
+    "particle",
+    "formula"
+  ],
+  "source": "自写讲义；依据电流、普通高中物理必修第三册·电路及其应用",
+  "id": "sxp-physics-a78f2395a809",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十章 电路及其应用 · 第一节 简单串联、并联组合电路",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:38:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 2.201,
+        "quote": "出来。如图11.1-3，设导体的横截面积为S ，自由电子数密度（单S v位体积内的自由电子数）为n，自由电子定向移动的平均速率为v，则时间t内通过某一横截面的自由电子数为nSvt。由于电子电荷 vt量为e，因此，时间t内通过横截面的电荷量q＝neSvt。（p.60）根据电流q 图11.1-3 导体左端的自的公式 I ＝ ，就可以得到电流和自由电子定向移动平均速率 由电子到达右端 t的关系I＝neSv通常情况下，自由电子无规则热运动的速率约为105 m/s。导体两端加上电压，自由电子定向移动的平均速率约为10 -4…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：金属导电依靠自由电子，无电压时热运动杂乱，净通过量近似为零。",
+    "能在题目情境中运用：加电压后电子在热运动上叠加定向漂移，漂移速率远小于热运动速率。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一段铜导线横截面积为 2.0 mm²，自由电子数密度为 8.0×10²⁸ m⁻³，电子电荷量大小取 1.6×10⁻¹⁹ C。若自由电子漂移速率为 2.5×10⁻⁵ m/s，求导线中的电流。",
+    "response_levels": {
+      "gap": "出现典型错误：把 10^5 m/s 量级的热运动速率直接代入 I=neSv。（原因：热运动方向杂乱，对穿过截面的净电荷贡献相互抵消；公式中的 v 是加电压后的平均漂移速率。）",
+      "partial": "能复述部分结论（如：金属导电依靠自由电子，无电压时热运动杂乱，净通过量近似为零。），但步骤不完整或缺少依据与检查。",
+      "full": "0.64 A；并能说明依据：先换算单位：S=2.0 mm²=2.0×10⁻⁶ m²；n、e、v 已是国际单位制中的量。；检查：nSv 的单位为 m⁻³·m²·m/s=s⁻¹；再乘 e 得 C/s，即 A。用 1 s 核对：通过电子数约 4.0×10¹⁸ 个，电荷量约 0.64 C，与 0.64 A 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-a78f2395a809_01",
+        "pattern": "把 10^5 m/s 量级的热运动速率直接代入 I=neSv。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 10^5 m/s 量级的热运动速率直接代入 I=neSv。",
+        "next_move": "先写清 v 的含义，再判断题给的是“热运动”还是“定向漂移”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-a78f2395a809_02",
+        "pattern": "把金属中电子漂移箭头画成电流方向。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把金属中电子漂移箭头画成电流方向。",
+        "next_move": "画电路时先标电流方向，再在同一导线上用反向箭头标电子漂移。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-a78f2395a809_03",
+        "pattern": "认为同种材料电流越大，电子漂移速率一定越大，不管横截面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为同种材料电流越大，电子漂移速率一定越大，不管横截面积。",
+        "next_move": "求 v 时先变形为 v=I/(neS)，把横截面积换算为平方米后再比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "quote": "由于电子电荷 vt量为e，因此，时间t内通过横截面的电荷量q＝neSvt。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.364
+    }
+  ]
+}

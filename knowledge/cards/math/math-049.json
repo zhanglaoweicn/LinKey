@@ -1,0 +1,202 @@
+{
+  "title": "二次根式：被开方数非负与最简化简",
+  "definition": "二次根式是形如√a（a≥0）的式子，表示非负数a的算术平方根；判断有意义、化简和运算都要紧扣被开方数非负与结果非负。",
+  "key_points": [
+    "形如√a且a≥0的式子叫二次根式；a<0时在实数范围内无意义。",
+    "核心性质：(√a)^2=a（a≥0）；√(a^2)=|a|，不能随意写成a。",
+    "最简二次根式：被开方数不含能开方的因数，分母不含根号。",
+    "加减法先化成最简二次根式，再合并同类二次根式。",
+    "乘除法可用√a·√b=√(ab)、√a/√b=√(a/b)（a≥0，b>0）。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "回顾平方根，引出二次根式",
+      "detail": "从非负数a的算术平方根出发，把√a（a≥0）作为研究对象；强调根号下的数必须非负，结果也取非负。",
+      "visual": "formula",
+      "id": "step_math-049_01"
+    },
+    {
+      "step": "判定有意义的条件",
+      "detail": "对√(2x-6)与1/√(x-4)分别列条件：被开方数≥0，分母中的根式还要被开方数>0；解不等式后取交集。",
+      "visual": "number-line",
+      "id": "step_math-049_02"
+    },
+    {
+      "step": "掌握两条核心性质",
+      "detail": "先验证(√a)^2=a；再说明√(a^2)=|a|，因为开方结果非负，需看a的符号去绝对值。",
+      "visual": "formula",
+      "id": "step_math-049_03"
+    },
+    {
+      "step": "化简到最简二次根式",
+      "detail": "把被开方数分解出平方因子，如√50=√(25×2)=5√2；分母有理化时分子分母同乘恰当根式。",
+      "visual": "formula",
+      "id": "step_math-049_04"
+    },
+    {
+      "step": "进行加减与乘除运算",
+      "detail": "先各自化成最简二次根式，再把同类二次根式合并；乘除时先用性质合并根号，最后检查是否最简。",
+      "visual": "flow",
+      "id": "step_math-049_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "√(a^2)=a，直接去掉根号。",
+      "why": "忽略算术平方根非负，未考虑a为负数时结果应为|a|。",
+      "fix": "先写成|a|，再根据a的符号去绝对值。",
+      "id": "mistake_math-049_01"
+    },
+    {
+      "wrong": "√(a+b)=√a+√b。",
+      "why": "把根号对加法分配，误用不成立的运算律。",
+      "fix": "根号内先合并或整体化简，不能拆成两项分别开方。",
+      "id": "mistake_math-049_02"
+    },
+    {
+      "wrong": "√(2x-6)中只要求2x-6>0，或忽略分母根式需>0。",
+      "why": "混淆被开方数非负与分母不能为零。",
+      "fix": "偶次根号内≥0；若根式在分母，则根号内>0。",
+      "id": "mistake_math-049_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先问根号下的式子有没有意义，再看能否化成最简形式。",
+    "方法：遇到平方因子先提取，遇到分母根号先有理化，遇到加减先化最简。",
+    "关键步：√(a^2)先写|a|，分母根式要求被开方数大于零，最后检查结果非负。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：√50 + √18 - √8。",
+      "answer": "6√2",
+      "steps": [
+        "分别把50、18、8分解出平方因子：50=25×2，18=9×2，8=4×2。",
+        "于是√50=5√2，√18=3√2，√8=2√2。",
+        "原式=5√2+3√2-2√2。",
+        "合并同类二次根式，系数5+3-2=6，得6√2。"
+      ],
+      "check": "近似验算：√50≈7.071，√18≈4.243，√8≈2.828，原式≈8.486；6√2≈8.485，误差来自四舍五入。",
+      "variants": "变式：计算√32+√8-√2（答案：5√2）。",
+      "id": "example_math-049_01"
+    },
+    {
+      "question": "求使√(2x-6)+1/√(x-4)有意义的x的取值范围。",
+      "answer": "x>4",
+      "steps": [
+        "第一项√(2x-6)有意义，需2x-6≥0，移项得2x≥6，化系数得x≥3。",
+        "第二项1/√(x-4)有意义，需x-4>0（分母不为零且根号内非负），解得x>4。",
+        "两个条件同时满足，取交集：x≥3与x>4的交集为x>4。",
+        "所以x的取值范围是x>4。"
+      ],
+      "check": "取x=5代入：√4+1/√1=2+1=3，有意义；x=4时分母为0，x=3时第二项根号内为负，均不符合。",
+      "variants": "变式：求使√(x-1)+1/√(2x-6)有意义的x范围（答案：x>3）。",
+      "id": "example_math-049_02"
+    },
+    {
+      "question": "当a<2时，化简√((a-2)^2)。",
+      "answer": "2-a",
+      "steps": [
+        "由√(x^2)=|x|，得√((a-2)^2)=|a-2|。",
+        "因为a<2，所以a-2<0。",
+        "负数的绝对值等于它的相反数：|a-2|=-(a-2)=2-a。",
+        "所以化简结果为2-a。"
+      ],
+      "check": "取a=0验算：左边√((-2)^2)=√4=2，右边2-0=2，相等；且结果非负。",
+      "variants": "变式：当a>2时，化简√((a-2)^2)（答案：a-2）。",
+      "id": "example_math-049_03"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "number-line",
+    "flow"
+  ],
+  "source": "自写讲义；依据“二次根式”课标条目、人教版八年级下册第十六章目录",
+  "id": "math-049",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "二次根式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：形如√a且a≥0的式子叫二次根式；a<0时在实数范围内无意义。",
+    "能在题目情境中运用：核心性质：(√a)^2=a（a≥0）；√(a^2)=|a|，不能随意写成a。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：√50 + √18 - √8。",
+    "response_levels": {
+      "gap": "出现典型错误：√(a^2)=a，直接去掉根号。（原因：忽略算术平方根非负，未考虑a为负数时结果应为|a|。）",
+      "partial": "能复述部分结论（如：形如√a且a≥0的式子叫二次根式；a<0时在实数范围内无意义。），但步骤不完整或缺少依据与检查。",
+      "full": "6√2；并能说明依据：分别把50、18、8分解出平方因子：50=25×2，18=9×2，8=4×2。；检查：近似验算：√50≈7.071，√18≈4.243，√8≈2.828，原式≈8.486；6√2≈8.485，误差来自四舍五入。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-049_01",
+        "pattern": "√(a^2)=a，直接去掉根号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√(a^2)=a，直接去掉根号。",
+        "next_move": "先写成|a|，再根据a的符号去绝对值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-049_02",
+        "pattern": "√(a+b)=√a+√b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√(a+b)=√a+√b。",
+        "next_move": "根号内先合并或整体化简，不能拆成两项分别开方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-049_03",
+        "pattern": "√(2x-6)中只要求2x-6>0，或忽略分母根式需>0。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：√(2x-6)中只要求2x-6>0，或忽略分母根式需>0。",
+        "next_move": "偶次根号内≥0；若根式在分母，则根号内>0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:1.1",
+      "page": 8,
+      "book_title": "义务教育教科书·数学八年级下册",
+      "chapter_title": "第十六章 二次根式",
+      "section_title": "16.1 二次根式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.997,
+      "review": "mapped"
+    }
+  ]
+}

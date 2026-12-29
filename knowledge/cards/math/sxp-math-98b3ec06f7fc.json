@@ -1,0 +1,194 @@
+{
+  "title": "把两平行平面的距离化为一个平面内任一点到另一面的垂距：任取一点，作垂线",
+  "definition": "两个平行平面间的距离，就是在其中一个平面任取一点，向另一个平面作垂线所得垂线段的长度；这个长度与所取点的位置无关。",
+  "key_points": [
+    "先确认两平面平行，再谈两平面距离。",
+    "在任一平面内任取一点，向另一平面作垂线。",
+    "垂足到该点的线段长度，就是两平面距离。",
+    "不同取点得到的垂距相等，斜线段不能代替距离。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认对象",
+      "detail": "给出两平面 α∥β，强调距离只有在平行时稳定。用两条平行截线示意，先排除相交情形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-98b3ec06f7fc_01"
+    },
+    {
+      "step": "操作流程",
+      "detail": "在 α 内任取 P，过 P 作 β 的垂线，垂足为 H；指出 PH 是点 P 到 β 的垂距。",
+      "visual": "flow",
+      "id": "step_sxp-math-98b3ec06f7fc_02"
+    },
+    {
+      "step": "归纳定义",
+      "detail": "因为 α∥β，任取点的垂距都代表同一间隔，所以 PH 的长可表示两平面距离。",
+      "visual": "formula",
+      "id": "step_sxp-math-98b3ec06f7fc_03"
+    },
+    {
+      "step": "书写格式",
+      "detail": "先写 α∥β，再写 PH⊥β，H∈β，最后写 d(α,β)=PH；避免只凭图判断。",
+      "visual": "formula",
+      "id": "step_sxp-math-98b3ec06f7fc_04"
+    },
+    {
+      "step": "辨析提升",
+      "detail": "若从 P 连到 β 上非垂足的 K，PK 是斜线段，长度大于垂距，不表示两平面距离。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-98b3ec06f7fc_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把平面内一点到另一平面内任意一点的连线长度当作距离。",
+      "why": "这条线可能倾斜，不是垂直间隔。",
+      "fix": "先作垂线，确认垂足后再取线段长度。",
+      "id": "mistake_sxp-math-98b3ec06f7fc_01"
+    },
+    {
+      "wrong": "认为只有在特殊位置取点才能求两平面距离。",
+      "why": "平行平面间隔处处相等，任一点的垂距都相同。",
+      "fix": "在指定平面内任取一点，作到另一平面的垂线即可。",
+      "id": "mistake_sxp-math-98b3ec06f7fc_02"
+    },
+    {
+      "wrong": "已有斜线段长为13 cm，就直接写两平面距离为13 cm。",
+      "why": "斜线段不是最短的垂距。",
+      "fix": "另作垂线段，把垂线段长度作为距离；斜线只作检验。",
+      "id": "mistake_sxp-math-98b3ec06f7fc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断两平面是否平行；不平行就不要套用两平面距离的说法。",
+    "方法：在其中一个平面内选一点，向另一个平面作垂线，并标出垂足。",
+    "关键步：把这条垂线段同时看成点的垂距和两平面的共同间隔，再比较不同取点的结果。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 α∥β，P∈α，过 P 作 PH⊥β，垂足为 H，且 PH=6 cm。Q 是 α 内另一点，求 Q 到 β 的距离。",
+      "answer": "6 cm",
+      "steps": [
+        "PH 是点 P 到平面 β 的垂距，长度 PH=6 cm。",
+        "因为 α∥β，两平面间的间隔处处相等，α 内任一点到 β 的垂距都等于 PH。",
+        "Q∈α，所以 Q 到 β 的距离等于 6 cm。"
+      ],
+      "check": "从 Q 向 β 作垂线，垂线段应与 PH 等长；6 cm 是长度单位，符合距离格式。",
+      "variants": [
+        "若 PH=9 cm，Q 仍为 α 内任一点，则 Q 到 β 的距离为（答案：9 cm）。",
+        "若把 Q 改取在 β 内，则 Q 到 β 的距离为（答案：0 cm）。"
+      ],
+      "id": "example_sxp-math-98b3ec06f7fc_01"
+    },
+    {
+      "question": "α∥β，P、Q 都在 α 内。P 到 β 的垂距为 (3x+2) cm，Q 到 β 的垂距为 (2x+7) cm，求两平面的距离。",
+      "answer": "17 cm",
+      "steps": [
+        "同一组平行平面中，任一点到另一平面的垂距相等。",
+        "因此 3x+2=2x+7。",
+        "移项，得 3x-2x=7-2。",
+        "合并同类项，得 x=5。",
+        "代回 3x+2，得 3×5+2=17，所以两平面距离为 17 cm。"
+      ],
+      "check": "再代回另一个表达式：2×5+7=17，两个垂距一致；结果单位为 cm。",
+      "variants": [
+        "若两个垂距为 (4x+1) cm 与 (3x+6) cm，则两平面距离为（答案：21 cm）。",
+        "若两个垂距为 (5x-2) cm 与 (3x+8) cm，则 x 为（答案：5）。"
+      ],
+      "id": "example_sxp-math-98b3ec06f7fc_02"
+    },
+    {
+      "question": "α∥β，P∈α，PH⊥β，H∈β，PH=5 cm。Q∈α，K∈β，且 QK 是斜线段，QK=13 cm。求 Q 到 β 的距离。",
+      "answer": "5 cm",
+      "steps": [
+        "PH 是 P 到 β 的垂距，所以两平面距离为 5 cm。",
+        "QK 的端点分别在两平面内，但它不是垂线段，不能直接表示距离。",
+        "从 Q 向 β 作垂线，所得垂距等于两平面距离，故为 5 cm。"
+      ],
+      "check": "斜线长 13 cm 大于垂距 5 cm，符合垂线段最短；单位均为 cm。",
+      "variants": [
+        "若斜线段 QK=20 cm，垂距仍为 5 cm，则两平面距离为（答案：5 cm）。",
+        "若 PH=7 cm，而 QK=10 cm，则 Q 到 β 的距离为（答案：7 cm）。"
+      ],
+      "id": "example_sxp-math-98b3ec06f7fc_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据立体几何初步、必修第三册第10章空间直线与平面目录",
+  "id": "sxp-math-98b3ec06f7fc",
+  "subject": "math",
+  "grade": "必修第三册",
+  "chapter": "第10章 空间直线与平面 · 10.4 平面与平面的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:22:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认两平面平行，再谈两平面距离。",
+    "能在题目情境中运用：在任一平面内任取一点，向另一平面作垂线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 α∥β，P∈α，过 P 作 PH⊥β，垂足为 H，且 PH=6 cm。Q 是 α 内另一点，求 Q 到 β 的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把平面内一点到另一平面内任意一点的连线长度当作距离。（原因：这条线可能倾斜，不是垂直间隔。）",
+      "partial": "能复述部分结论（如：先确认两平面平行，再谈两平面距离。），但步骤不完整或缺少依据与检查。",
+      "full": "6 cm；并能说明依据：PH 是点 P 到平面 β 的垂距，长度 PH=6 cm。；检查：从 Q 向 β 作垂线，垂线段应与 PH 等长；6 cm 是长度单位，符合距离格式。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-98b3ec06f7fc_01",
+        "pattern": "把平面内一点到另一平面内任意一点的连线长度当作距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把平面内一点到另一平面内任意一点的连线长度当作距离。",
+        "next_move": "先作垂线，确认垂足后再取线段长度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-98b3ec06f7fc_02",
+        "pattern": "认为只有在特殊位置取点才能求两平面距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为只有在特殊位置取点才能求两平面距离。",
+        "next_move": "在指定平面内任取一点，作到另一平面的垂线即可。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-98b3ec06f7fc_03",
+        "pattern": "已有斜线段长为13 cm，就直接写两平面距离为13 cm。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已有斜线段长为13 cm，就直接写两平面距离为13 cm。",
+        "next_move": "另作垂线段，把垂线段长度作为距离；斜线只作检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "title": "借助相似与位似解释视标的同比例放缩：抓住统一放缩倍数",
+  "definition": "视标同比例放缩就是把同一轮廓按一个固定倍数放大或缩小：对应线段比相同、形状不变；若对应点与同一中心共线且距离按该倍数变化，则是位似放缩。",
+  "key_points": [
+    "对应角保持相等，对应边都乘同一个正数 k。",
+    "k>1 为放大，0<k<1 为缩小，长度比等于 k。",
+    "位似是特殊的相似：对应点连线都过同一中心。",
+    "制作视力表时，外形、缺口和线宽必须同步放缩。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察视标，提出放缩问题",
+      "detail": "先出示两个大小不同的同形视标，让学生只看轮廓：哪些没变，哪些变了。把“形状不变、尺寸变”转成“对应长度是否按同一倍数变化”的问题。",
+      "visual": "illustration",
+      "id": "step_sxp-math-4f98a8daf28d_01"
+    },
+    {
+      "step": "标点比较，建立相似依据",
+      "detail": "在每个视标上标记关键点并编号，如外框端点、缺口端点。连接对应点，比较对应角是否相等、对应边比是否相同，得到相似的判断依据。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4f98a8daf28d_02"
+    },
+    {
+      "step": "引入统一倍数 k",
+      "detail": "把共同边比记为 k。k>1 表示放大，0<k<1 表示缩小；对应边、线宽、缺口尺寸都要乘 k，形状才保持不变。",
+      "visual": "formula",
+      "id": "step_sxp-math-4f98a8daf28d_03"
+    },
+    {
+      "step": "用位似解释作图",
+      "detail": "制作时常用同侧位似：取中心 O，连接 O 与原图关键点；在每条射线上取像点，使 OP'=k·OP。所有点用同一 k，所得图形就是位似像。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4f98a8daf28d_04"
+    },
+    {
+      "step": "形成制作流程",
+      "detail": "按流程制作：确定基准视标→选定各行放缩倍数→计算尺寸→描点连线→逐项检查。学生按流程完成一张简化视力表。",
+      "visual": "flow",
+      "id": "step_sxp-math-4f98a8daf28d_05"
+    },
+    {
+      "step": "回看成品，检查同比例",
+      "detail": "回看成品：同一列视标应能通过同一中心、同一倍数互相得到；若某一行看起来“胖了”或“瘦了”，就要追查漏乘的长度。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4f98a8daf28d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把视标的高乘 2，宽和缺口只乘 1.5。",
+      "why": "只改变部分长度会破坏对应关系，视标虽然变大，却不再与原图相似。",
+      "fix": "先确定一个 k，再把外框、缺口和线宽等所有对应长度都乘 k。",
+      "id": "mistake_sxp-math-4f98a8daf28d_01"
+    },
+    {
+      "wrong": "作位似图时，只要对应点连线经过中心就算完成。",
+      "why": "共线只说明方向正确，若 OP' 与 OP 的比不相同，像会被拉歪或大小失衡。",
+      "fix": "在每条射线上按同一个 k 取点，使 OP'=k·OP，再连接像点。",
+      "id": "mistake_sxp-math-4f98a8daf28d_02"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找出两个视标上能一一对应的点，观察形状是否只发生大小变化。",
+    "方法：列对应边的比；只有所有比相等，才能用同一个放缩倍数描述它们。",
+    "关键步：若用位似作图，先定中心，再沿射线按比例取像点，并核对每条对应线段。"
+  ],
+  "example_problems": [
+    {
+      "question": "自制视力表中，基准视标高 24 mm、宽 18 mm、缺口长 6 mm、笔画宽 3 mm。若新视标与它相似，且高为 40 mm，求放缩倍数、新视标的宽、缺口长和笔画宽。",
+      "answer": "放缩倍数为 5/3；新视标宽 30 mm，缺口长 10 mm，笔画宽 5 mm。",
+      "steps": [
+        "设放缩倍数为 k。由对应高得 24k=40。",
+        "方程已是未知数项等于常数的形式，化系数为 1：k=40/24=5/3。",
+        "新宽：18×5/3=30（mm）。",
+        "新缺口长：6×5/3=10（mm）；新笔画宽：3×5/3=5（mm）。"
+      ],
+      "check": "24×5/3=40，18×5/3=30，6×5/3=10，3×5/3=5；各项长度都乘同一倍数，量纲仍为 mm，结果自洽。",
+      "variants": [
+        "若基准宽 15 mm，放缩倍数为 4/3，求新宽（20 mm）。",
+        "若新视标高 36 mm、基准高 24 mm，求放缩倍数（3/2）。"
+      ],
+      "id": "example_sxp-math-4f98a8daf28d_01"
+    },
+    {
+      "question": "以点 O 为位似中心，把线段 AB 按同侧位似缩小为原来的 1/2。已知 OA=12 cm，OB=18 cm，AB=9 cm，求 OA'、OB'、A'B'。",
+      "answer": "OA'=6 cm，OB'=9 cm，A'B'=4.5 cm。",
+      "steps": [
+        "同侧位似的放缩倍数为 k=1/2。",
+        "OA'=12×1/2=6（cm）。",
+        "OB'=18×1/2=9（cm）。",
+        "A'B'=9×1/2=4.5（cm）。"
+      ],
+      "check": "6/12=1/2，9/18=1/2，4.5/9=1/2；三个长度比相等，单位为 cm，说明同比例缩小成立。",
+      "variants": [
+        "若 OA=16 cm、k=3/4，求 OA'（12 cm）。",
+        "若 AB=14 cm、k=2，求 A'B'（28 cm）。"
+      ],
+      "id": "example_sxp-math-4f98a8daf28d_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据<相似与位似的直观应用>、<八年级下册数学综合与实践目录>",
+  "id": "sxp-math-4f98a8daf28d",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "综合与实践 · 制作视力表",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:32:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：对应角保持相等，对应边都乘同一个正数 k。",
+    "能在题目情境中运用：k>1 为放大，0<k<1 为缩小，长度比等于 k。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自制视力表中，基准视标高 24 mm、宽 18 mm、缺口长 6 mm、笔画宽 3 mm。若新视标与它相似，且高为 40 mm，求放缩倍数、新视标的宽、缺口长和笔画宽。",
+    "response_levels": {
+      "gap": "出现典型错误：把视标的高乘 2，宽和缺口只乘 1.5。（原因：只改变部分长度会破坏对应关系，视标虽然变大，却不再与原图相似。）",
+      "partial": "能复述部分结论（如：对应角保持相等，对应边都乘同一个正数 k。），但步骤不完整或缺少依据与检查。",
+      "full": "放缩倍数为 5/3；新视标宽 30 mm，缺口长 10 mm，笔画宽 5 mm。；并能说明依据：设放缩倍数为 k。由对应高得 24k=40。；检查：24×5/3=40，18×5/3=30，6×5/3=10，3×5/3=5；各项长度都乘同一倍数，量纲仍为 mm，结果自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4f98a8daf28d_01",
+        "pattern": "把视标的高乘 2，宽和缺口只乘 1.5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把视标的高乘 2，宽和缺口只乘 1.5。",
+        "next_move": "先确定一个 k，再把外框、缺口和线宽等所有对应长度都乘 k。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4f98a8daf28d_02",
+        "pattern": "作位似图时，只要对应点连线经过中心就算完成。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作位似图时，只要对应点连线经过中心就算完成。",
+        "next_move": "在每条射线上按同一个 k 取点，使 OP'=k·OP，再连接像点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

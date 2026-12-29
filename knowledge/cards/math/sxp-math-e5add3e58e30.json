@@ -1,0 +1,263 @@
+{
+  "title": "圆锥曲线弦作底的三角形面积：弦长、垂距与联立流程",
+  "definition": "把椭圆弦AB当作底，三角形顶点P到直线AB的垂距作高，面积等于二分之一乘弦长乘垂距，弦长由联立方程和韦达定理求出。",
+  "key_points": [
+    "面积核心：S=1/2·|AB|·d(P,直线AB)。",
+    "斜弦设y=kx+m，联立后用韦达求|x₁−x₂|。",
+    "弦长：|AB|=√(1+k²)|x₁−x₂|；竖直弦另算。",
+    "垂距用一般式，直线方程同乘非零数不影响距离。",
+    "先判斜率是否存在，再代入面积式并检验交点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "看到“弦作底”先标出A、B、P：底是弦AB，高是P到直线AB的垂距。流程是设直线、联立椭圆、求弦长、求垂距、算面积。",
+      "visual": "flow",
+      "id": "step_sxp-math-e5add3e58e30_01"
+    },
+    {
+      "step": 2,
+      "detail": "非竖直弦设l:y=kx+m，交椭圆于A(x₁,y₁)、B(x₂,y₂)。代入并整理成ax²+bx+c=0，再用韦达定理得到两根和、两根积，进而求|x₁−x₂|。",
+      "visual": "formula",
+      "id": "step_sxp-math-e5add3e58e30_02"
+    },
+    {
+      "step": 3,
+      "detail": "由横坐标差恢复弦长：因为y₁−y₂=k(x₁−x₂)，所以|AB|=√((x₁−x₂)²+(y₁−y₂)²)=√(1+k²)|x₁−x₂|。",
+      "visual": "formula",
+      "id": "step_sxp-math-e5add3e58e30_03"
+    },
+    {
+      "step": 4,
+      "detail": "把直线写成kx−y+m=0，P(x₀,y₀)到它的距离为|kx₀−y₀+m|/√(k²+1)。与前一步相乘时根号因子可约去。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e5add3e58e30_04"
+    },
+    {
+      "step": 5,
+      "detail": "面积合并：S=1/2·√(1+k²)|x₁−x₂|·|kx₀−y₀+m|/√(k²+1)=1/2|x₁−x₂||kx₀−y₀+m|。若P在直线上，面积为0。",
+      "visual": "formula",
+      "id": "step_sxp-math-e5add3e58e30_05"
+    },
+    {
+      "step": 6,
+      "detail": "若弦竖直，设x=t，直接代入椭圆求两交点纵坐标差作弦长，高为|x₀−t|。用立体示意只帮助观察底高垂直，计算仍回到原平面。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-e5add3e58e30_06"
+    },
+    {
+      "step": 7,
+      "detail": "收尾核对：判别式大于0才有两交点；方程同乘常数后直线不变；面积量纲应为长度平方。",
+      "visual": "table",
+      "id": "step_sxp-math-e5add3e58e30_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把点P到弦端点A的距离当高。",
+      "why": "高必须垂直于直线AB，不是到端点的连线长度。",
+      "fix": "先化直线一般式，再用点到直线距离公式。",
+      "id": "mistake_sxp-math-e5add3e58e30_01"
+    },
+    {
+      "wrong": "联立后直接用|x₁−x₂|当弦长。",
+      "why": "横坐标差只是弦在x轴上的投影，斜弦长度还要乘斜率修正因子。",
+      "fix": "非竖直弦用√(1+k²)|x₁−x₂|，竖直弦另算纵差。",
+      "id": "mistake_sxp-math-e5add3e58e30_02"
+    },
+    {
+      "wrong": "设直线时漏掉x=t的情形。",
+      "why": "斜截式不能表示竖直线，容易少解。",
+      "fix": "先判断斜率是否存在；若弦竖直，用x=t代入椭圆求纵坐标差。",
+      "id": "mistake_sxp-math-e5add3e58e30_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找底和高：弦AB作底，第三点到直线AB的垂距作高。",
+    "非竖直弦设y=kx+m，联立椭圆，转化为一元二次方程，用韦达联系两根。",
+    "把√(1+k²)的弦长因子与点到直线距离中的√(k²+1)对齐，再决定是否化简。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：椭圆E:x²/9+y²/4=1与直线l:y=x−1交于A、B，点P(0,3)。求△PAB的面积。",
+      "answer": "48√3/13",
+      "steps": [
+        "设交点横坐标为x₁、x₂。把y=x−1代入椭圆：x²/9+(x−1)²/4=1。",
+        "两边乘36并展开：4x²+9(x²−2x+1)=36，即4x²+9x²−18x+9=36。",
+        "移项合并得13x²−18x−27=0。于是x₁+x₂=18/13，x₁x₂=−27/13。",
+        "判别式Δ=(−18)²−4·13·(−27)=1728=(24√3)²，所以|x₁−x₂|=√Δ/13=24√3/13。",
+        "直线斜率k=1，故|AB|=√(1+1²)|x₁−x₂|=√2·24√3/13=24√6/13。",
+        "直线化为x−y−1=0，P到l的距离d=|0−3−1|/√2=2√2。",
+        "S=1/2·|AB|·d=1/2·24√6/13·2√2=48√3/13。"
+      ],
+      "check": "Δ>0说明确有两个交点；弦长与距离相乘再取半，单位为长度平方。也可用化简式1/2|x₁−x₂||kx₀−y₀+m|=1/2·24√3/13·4=48√3/13复核。",
+      "variants": [
+        "变式：若上题点改为P(0,1)（答案：24√3/13）。",
+        "变式：若上题点改为P(0,−1)（答案：0，因为P在直线上）。"
+      ],
+      "id": "example_sxp-math-e5add3e58e30_01"
+    },
+    {
+      "question": "自编题：椭圆x²/16+y²/4=1的右焦点为F，过F且斜率为1的直线交椭圆于A、B，原点为O。求△OAB的面积。",
+      "answer": "8√6/5",
+      "steps": [
+        "由a²=16，b²=4得c²=12，右焦点F(2√3,0)，直线l:y=x−2√3。",
+        "代入椭圆：x²/16+(x−2√3)²/4=1。乘16并展开：x²+4(x²−4√3x+12)=16。",
+        "移项合并得5x²−16√3x+32=0。两根和为16√3/5，两根积为32/5。",
+        "判别式Δ=(−16√3)²−4·5·32=768−640=128=(8√2)²，所以|x₁−x₂|=8√2/5。",
+        "斜率k=1，故|AB|=√2·8√2/5=16/5。",
+        "直线化为x−y−2√3=0，O到它的距离d=|−2√3|/√2=√6。",
+        "S=1/2·16/5·√6=8√6/5。"
+      ],
+      "check": "Δ>0，两个交点存在；代入化简式得S=1/2·8√2/5·2√3=8√6/5，与前算一致，单位为长度平方。",
+      "variants": [
+        "变式：若直线斜率为−1（答案：8√6/5）。",
+        "变式：若把顶点改为左焦点(−2√3,0)（答案：16√6/5）。"
+      ],
+      "id": "example_sxp-math-e5add3e58e30_02"
+    },
+    {
+      "question": "自编题：椭圆x²/25+y²/9=1与直线x=3交于A、B，点P(−2,0)。求△PAB的面积。",
+      "answer": "12",
+      "steps": [
+        "竖直线不能用y=kx+m，直接把x=3代入椭圆：9/25+y²/9=1。",
+        "移项得y²/9=16/25，化系数得y²=144/25，所以两交点为(3,12/5)、(3,−12/5)。",
+        "弦长|AB|=12/5−(−12/5)=24/5。",
+        "P(−2,0)到直线x=3的距离为|−2−3|=5。",
+        "S=1/2·24/5·5=12。"
+      ],
+      "check": "代回椭圆核验：3²/25+(12/5)²/9=9/25+16/25=1，交点成立；面积量纲为长度平方。",
+      "variants": [
+        "变式：若点改为P(3,2)（答案：0，因为P在直线x=3上）。",
+        "变式：若直线改为x=−3（答案：12/5）。"
+      ],
+      "id": "example_sxp-math-e5add3e58e30_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "geometry-2d",
+    "plot",
+    "table"
+  ],
+  "source": "自写讲义；依据<圆锥曲线的方程>、<普通高中教科书·数学选择性必修第一册·第三章 圆锥曲线的方程·3.1 椭圆>",
+  "id": "sxp-math-e5add3e58e30",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.1 椭圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:33:52",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 2.773,
+        "quote": "这两个定点叫做椭圆的焦点（focus），两焦点间的距离叫做椭圆的焦距（focus distance），焦距的一半称为半焦距。由椭圆的定义可知，上述移动的笔尖（动点）画出的轨迹是椭圆.下面我们根据椭圆的几何特征，选择适当的坐标系，建立椭圆的方程.（p.110）(2) 长轴长是短轴长的 3 倍，且经过点  $ P(3,0) $ ;(3) 焦距是 8，离心率等于 0.8.5. 已知 $P$ 是椭圆 $\\frac{x^2}{5} + \\frac{y^2}{4} = 1$ 上的一点，且以点 $P$ 及焦点 $F_1, F_2…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.2",
+        "section_title": "3.2 双曲线",
+        "pages": [
+          123,
+          134
+        ],
+        "score": 1.907,
+        "quote": "总之，点M与两个定点 $ F_{1} $ ， $ F_{2} $ 距离的差的绝对值 $ |AB| $ 是一个常数 $ (|AB|<|F_{1}F_{2}|) $ 。这时，两圆交点的轨迹是不同于椭圆的曲线，它分左右两支。（p.123）一般地, 我们把平面内与两个定点 $F_{1}, F_{2}$ 的距离的差的绝对值等于非零常数 (小于 $|F_{1}F_{2}|$) 的点的轨迹叫做双曲线 (hyperbola). 这两个定点叫做双曲线的焦点, 两焦点间的距离叫做双曲线的焦距.（p.124）$$从上述过程可以看到，双曲…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：面积核心：S=1/2·|AB|·d(P,直线AB)。",
+    "能在题目情境中运用：斜弦设y=kx+m，联立后用韦达求|x₁−x₂|。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：椭圆E:x²/9+y²/4=1与直线l:y=x−1交于A、B，点P(0,3)。求△PAB的面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把点P到弦端点A的距离当高。（原因：高必须垂直于直线AB，不是到端点的连线长度。）",
+      "partial": "能复述部分结论（如：面积核心：S=1/2·|AB|·d(P,直线AB)。），但步骤不完整或缺少依据与检查。",
+      "full": "48√3/13；并能说明依据：设交点横坐标为x₁、x₂。把y=x−1代入椭圆：x²/9+(x−1)²/4=1。；检查：Δ>0说明确有两个交点；弦长与距离相乘再取半，单位为长度平方。也可用化简式1/2|x₁−x₂||kx₀−y₀+m|=1/2·24√3/13·4=48√3/13复核。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e5add3e58e30_01",
+        "pattern": "把点P到弦端点A的距离当高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把点P到弦端点A的距离当高。",
+        "next_move": "先化直线一般式，再用点到直线距离公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e5add3e58e30_02",
+        "pattern": "联立后直接用|x₁−x₂|当弦长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：联立后直接用|x₁−x₂|当弦长。",
+        "next_move": "非竖直弦用√(1+k²)|x₁−x₂|，竖直弦另算纵差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e5add3e58e30_03",
+        "pattern": "设直线时漏掉x=t的情形。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：设直线时漏掉x=t的情形。",
+        "next_move": "先判断斜率是否存在；若弦竖直，用x=t代入椭圆求纵坐标差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.1",
+      "page": 110,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.1 椭圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.773,
+      "review": "mapped"
+    }
+  ]
+}

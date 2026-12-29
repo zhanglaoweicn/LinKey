@@ -1,0 +1,246 @@
+{
+  "title": "正弦余弦图象的对称性：用轴与中心定位对称",
+  "definition": "正弦、余弦图象的对称性是指图象关于某些竖直直线成轴对称、关于某些点成中心对称，可看相位在左右等距处的相等或相反关系。",
+  "key_points": [
+    "y=sin x 的对称轴为 x=π/2+kπ，中心为 (kπ,0)（k∈Z）。",
+    "y=cos x 的对称轴为 x=kπ，中心为 (π/2+kπ,0)（k∈Z）。",
+    "轴对称判据：f(a+t)=f(a-t)，对任意允许的 t 成立。",
+    "中心对称判据：f(a+t)+f(a-t)=2b，先定中线 y=b。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从单位圆到图象",
+      "detail": "把角 x 看成单位圆上的转动量，点的纵坐标给出 sin x，横坐标给出 cos x；图象上的等距转角，对应圆上关于直径或坐标轴配对的点。",
+      "visual": "angle",
+      "id": "step_sxp-math-cc692d1734c6_01"
+    },
+    {
+      "step": "认识两类对称",
+      "detail": "轴对称是沿竖直线折叠后重合；中心对称是绕某点旋转半周后重合。先看峰谷与零点：峰谷常给轴，零点常给中心。",
+      "visual": "flow",
+      "id": "step_sxp-math-cc692d1734c6_02"
+    },
+    {
+      "step": "推出正弦轴心",
+      "detail": "sin x 在 x=π/2+kπ 处取最大或最小，所以这些竖线是轴；在 x=kπ 处过零，左右值相反，所以 (kπ,0) 是中心。",
+      "visual": "plot",
+      "id": "step_sxp-math-cc692d1734c6_03"
+    },
+    {
+      "step": "推出余弦轴心",
+      "detail": "cos x 在 x=kπ 处取最大或最小，所以轴为 x=kπ；在 x=π/2+kπ 处为零，左右值相反，所以中心为 (π/2+kπ,0)。",
+      "visual": "plot",
+      "id": "step_sxp-math-cc692d1734c6_04"
+    },
+    {
+      "step": "形成判定流程",
+      "detail": "若求轴，设 x=a，比较 f(a+t) 与 f(a-t)；若求中心，设中心 (a,b)，比较 f(a+t)+f(a-t) 是否恒为 2b，再解参数。",
+      "visual": "flow",
+      "id": "step_sxp-math-cc692d1734c6_05"
+    },
+    {
+      "step": "处理含相位图象",
+      "detail": "遇到 y=sin(ωx+φ) 或 y=cos(ωx+φ)，先把相位 ωx+φ 当作整体套用基本轴心，再移项、合并、化系数求 x。",
+      "visual": "formula",
+      "id": "step_sxp-math-cc692d1734c6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y=sin x 的对称轴写成 x=kπ。",
+      "why": "把零点当成峰谷位置；零点处主要表现中心对称。",
+      "fix": "先找最大值或最小值位置 x=π/2+kπ。",
+      "id": "mistake_sxp-math-cc692d1734c6_01"
+    },
+    {
+      "wrong": "把 y=cos x 的对称中心写成 (kπ,0)。",
+      "why": "把余弦的轴和中心混在一起；kπ 处是峰谷。",
+      "fix": "中心看零点 x=π/2+kπ。",
+      "id": "mistake_sxp-math-cc692d1734c6_02"
+    },
+    {
+      "wrong": "求中心时只算横坐标，不说明纵坐标。",
+      "why": "基本正弦、余弦曲线的中心在 x 轴上；若图象上下平移，中线会改变。",
+      "fix": "由 f(a+t)+f(a-t)=2b 同时确定 a 与 b。",
+      "id": "mistake_sxp-math-cc692d1734c6_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目要求的是折叠重合，还是绕点转半周重合。",
+    "轴对称比较离同一直线等远的左右两点；中心对称比较这两点相对某条中线的位置。",
+    "设对称线为 x=a 或中心为 (a,b)，把 a+t 与 a-t 代入函数，用诱导公式整理成恒成立条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "不求图象，写出 y=sin x 与 y=cos x 的对称轴和对称中心（k∈Z）。",
+      "answer": "y=sin x：轴 x=π/2+kπ，中心 (kπ,0)；y=cos x：轴 x=kπ，中心 (π/2+kπ,0)。",
+      "steps": [
+        "正弦曲线在相位 π/2+kπ 处达到峰或谷，峰谷所在竖线可使左右等距点函数值相等。",
+        "正弦曲线在相位 kπ 处过零，左右等距点函数值互为相反数，中心落在 x 轴。",
+        "余弦曲线在相位 kπ 处达到峰或谷，在相位 π/2+kπ 处过零，仿上得到轴心。",
+        "所以 sin 的轴为 x=π/2+kπ，中心为 (kπ,0)；cos 的轴为 x=kπ，中心为 (π/2+kπ,0)。"
+      ],
+      "check": "取 k=0，sin(π/2+t)=sin(π/2-t)，sin t+sin(-t)=0；cos t=cos(-t)，cos(π/2+t)+cos(π/2-t)=0，均成立。",
+      "variants": [
+        "求 y=-sin x 的对称轴和中心（轴：x=π/2+kπ，中心：(kπ,0)，k∈Z）。",
+        "求 y=cos x+2 的对称轴和中心（轴：x=kπ，中心：(π/2+kπ,2)，k∈Z）。"
+      ],
+      "id": "example_sxp-math-cc692d1734c6_01"
+    },
+    {
+      "question": "求 y=sin(2x+π/6) 的所有对称轴。",
+      "answer": "x=π/6+kπ/2（k∈Z）。",
+      "steps": [
+        "把 2x+π/6 看成相位；正弦对称轴出现在相位 π/2+kπ。",
+        "列式 2x+π/6=π/2+kπ。",
+        "移项并合并：2x=π/2-π/6+kπ=π/3+kπ。",
+        "两边除以 2，得 x=π/6+kπ/2，所以对称轴为 x=π/6+kπ/2（k∈Z）。"
+      ],
+      "check": "取 k=0，x=π/6 时相位为 π/2；左右偏移 t 后相位为 π/2±2t，sin(π/2+2t)=sin(π/2-2t)，轴对称成立，角度按弧度计。",
+      "variants": [
+        "求 y=sin(2x-π/6) 的对称轴（x=π/3+kπ/2，k∈Z）。",
+        "求 y=sin(x/2+π/6) 的对称轴（x=2π/3+2kπ，k∈Z）。"
+      ],
+      "id": "example_sxp-math-cc692d1734c6_02"
+    },
+    {
+      "question": "求 y=cos(2x-π/3) 的所有对称中心。",
+      "answer": "(5π/12+kπ/2, 0)（k∈Z）。",
+      "steps": [
+        "把 2x-π/3 看成相位；余弦零点对应中心，相位满足 π/2+kπ。",
+        "列式 2x-π/3=π/2+kπ。",
+        "移项并合并：2x=π/2+π/3+kπ=5π/6+kπ。",
+        "两边除以 2，得 x=5π/12+kπ/2；基本余弦曲线中线为 y=0，所以中心为 (5π/12+kπ/2,0)。"
+      ],
+      "check": "取 k=0，x=5π/12 时相位为 π/2；左右偏移 t 后相位为 π/2±2t，cos(π/2+2t)+cos(π/2-2t)=0，中心成立。",
+      "variants": [
+        "求 y=cos(2x+π/3) 的对称中心（(π/12+kπ/2,0)，k∈Z）。",
+        "求 y=cos(2x-π/6) 的对称中心（(π/3+kπ/2,0)，k∈Z）。"
+      ],
+      "id": "example_sxp-math-cc692d1734c6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "plot",
+    "grid"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书数学必修第一册第五章三角函数目录",
+  "id": "sxp-math-cc692d1734c6",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:14:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 2.231,
+        "quote": "如图 5.4-1，在直角坐标系中画出以原点 O 为圆心的单位圆， $ \\odot O $  与 x 轴正半轴的交点为 A(1, 0). 在单位圆上，将点 A 绕着点 O 旋转  $ x_{0} $  弧度至点 B，根据正弦函数的定义，点 B 的纵坐标  $ y_{0} = \\sin x_{0} $ . 由此，以  $ x_{0} $  为横坐标， $ y_{0} $  为纵坐标画点，即得到函数图象上的点  $ T(x_{0}, \\sin x_{0}) $ .（p.203）由周期函数的定义可知，原函数的周期为  $…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 1.704,
+        "quote": "以 $t$ 为横坐标，$h$ 为纵坐标，画出这个函数在一个周期的闭区间上的图象，并回答下列问题：(第2题)(1) 小球在开始振动（即 t=0）时的位置在哪里？(2) 小球的最高点和最低点与平衡位置的距离分别是多少?(3) 经过多少时间小球往复运动一次?（p.256）够借助直角坐标系中的单位圆，建立角的变化与单位圆上点的变化之间的对应关系，从而建立正弦函数、余弦函数。因此，正弦函数、余弦函数的性质与圆的几何性质（主要是对称性）之间存在着非常紧密的联系。例如，和单位圆相关的“勾股定理”与同角三角函数的基本关系有内在的一…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：y=sin x 的对称轴为 x=π/2+kπ，中心为 (kπ,0)（k∈Z）。",
+    "能在题目情境中运用：y=cos x 的对称轴为 x=kπ，中心为 (π/2+kπ,0)（k∈Z）。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "不求图象，写出 y=sin x 与 y=cos x 的对称轴和对称中心（k∈Z）。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y=sin x 的对称轴写成 x=kπ。（原因：把零点当成峰谷位置；零点处主要表现中心对称。）",
+      "partial": "能复述部分结论（如：y=sin x 的对称轴为 x=π/2+kπ，中心为 (kπ,0)（k∈Z）。），但步骤不完整或缺少依据与检查。",
+      "full": "y=sin x：轴 x=π/2+kπ，中心 (kπ,0)；y=cos x：轴 x=kπ，中心 (π/2+kπ,0)。；并能说明依据：正弦曲线在相位 π/2+kπ 处达到峰或谷，峰谷所在竖线可使左右等距点函数值相等。；检查：取 k=0，sin(π/2+t)=sin(π/2-t)，sin t+sin(-t)=0；cos t=cos(-t)，cos(π/2+t)+cos(π/2-t)=0，均成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cc692d1734c6_01",
+        "pattern": "把 y=sin x 的对称轴写成 x=kπ。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y=sin x 的对称轴写成 x=kπ。",
+        "next_move": "先找最大值或最小值位置 x=π/2+kπ。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cc692d1734c6_02",
+        "pattern": "把 y=cos x 的对称中心写成 (kπ,0)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y=cos x 的对称中心写成 (kπ,0)。",
+        "next_move": "中心看零点 x=π/2+kπ。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cc692d1734c6_03",
+        "pattern": "求中心时只算横坐标，不说明纵坐标。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求中心时只算横坐标，不说明纵坐标。",
+        "next_move": "由 f(a+t)+f(a-t)=2b 同时确定 a 与 b。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.4",
+      "page": 203,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.4 三角函数的图象与性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.231,
+      "review": "mapped"
+    }
+  ]
+}

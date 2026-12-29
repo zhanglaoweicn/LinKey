@@ -1,0 +1,241 @@
+{
+  "title": "把长度、质量的复名数改写成小数：锁定大单位，小单位除以进率",
+  "definition": "把长度、质量的复名数改写成小数，就是选定一个较大单位作目标单位，把较小单位的数按进率化成大单位的小数部分，再与大单位数值相加。",
+  "key_points": [
+    "先确定改成哪个较大单位，如米、千克、吨。",
+    "小单位数除以对应进率，得到大单位的小数部分。",
+    "长度常用：1 m=100 cm，1 km=1000 m。",
+    "质量常用：1 kg=1000 g，1 t=1000 kg。",
+    "整数部分加小数部分；小数末尾0可化简，中间0不能丢。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认目标单位",
+      "detail": "先看清题目要求改成米、千克还是吨。目标单位决定整数部分来自哪个大单位，也决定小单位要除以几。",
+      "visual": "flow",
+      "id": "step_sxp-math-82639d9ac428_01"
+    },
+    {
+      "step": "找对应进率",
+      "detail": "回忆同类单位间的进率：米和厘米按100，吨和千克、千克和克按1000。进率找错，小数点位置就会错。",
+      "visual": "table",
+      "id": "step_sxp-math-82639d9ac428_02"
+    },
+    {
+      "step": "化小单位",
+      "detail": "用较小单位的数值除以进率，得到以目标单位表示的小数部分。例如45 cm改为m，要算45÷100。",
+      "visual": "formula",
+      "id": "step_sxp-math-82639d9ac428_03"
+    },
+    {
+      "step": "合成小数",
+      "detail": "把目标单位中已有的整数部分与刚得到的小数部分相加，并在结果后写明目标单位，如“几米”“几千克”。",
+      "visual": "flow",
+      "id": "step_sxp-math-82639d9ac428_04"
+    },
+    {
+      "step": "处理占位",
+      "detail": "若小单位换成的大单位数不足1，要在小数点后按进率位数补0占位；小数末尾的0可按小数性质化简。",
+      "visual": "number-line",
+      "id": "step_sxp-math-82639d9ac428_05"
+    },
+    {
+      "step": "反向检查",
+      "detail": "把小数部分乘回进率，看能否还原小单位；再核对答案单位是否统一，避免把“米”的结果写成“厘米”。",
+      "visual": "formula",
+      "id": "step_sxp-math-82639d9ac428_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 3 m 45 cm 写成 3.45 cm。",
+      "why": "数值用了米的写法，单位却写成厘米，目标单位没有统一。",
+      "fix": "先圈出“以米为单位”，算45÷100=0.45 m，再写3.45 m。",
+      "id": "mistake_sxp-math-82639d9ac428_01"
+    },
+    {
+      "wrong": "把 1 t 30 kg 写成 1.3 t。",
+      "why": "把30除以100算错了；吨和千克的进率是1000，30 kg只占0.03 t。",
+      "fix": "用30÷1000=0.03 t，再与1 t合并，写1.03 t。",
+      "id": "mistake_sxp-math-82639d9ac428_02"
+    },
+    {
+      "wrong": "把 2 kg 80 g 写成 2.8 kg。",
+      "why": "80 g换成kg时少看了两个0，实际是0.08 kg。",
+      "fix": "按1 kg=1000 g算80÷1000=0.08，再写2.08 kg。",
+      "id": "mistake_sxp-math-82639d9ac428_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先读清要改成哪个单位，答案后面就写这个单位。",
+    "方法：把小单位的数除以它到大单位的进率，先求小数部分。",
+    "关键步：用大单位数值加小数部分，再把小数部分乘回进率检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "一条手工彩带长 4 m 28 cm，把它改写成以米为单位的小数。",
+      "answer": "4.28 m",
+      "steps": [
+        "1 m=100 cm，所以厘米换米要除以100。",
+        "28÷100=0.28，即28 cm=0.28 m。",
+        "4 m+0.28 m=4.28 m。"
+      ],
+      "check": "把小数部分乘回：0.28×100=28 cm，还原为4 m 28 cm，结果单位为米。",
+      "variants": [
+        "5 m 7 cm（5.07 m）",
+        "6 m 40 cm（6.4 m）"
+      ],
+      "id": "example_sxp-math-82639d9ac428_01"
+    },
+    {
+      "question": "一袋燕麦重 2 kg 650 g，把它改写成以千克为单位的小数。",
+      "answer": "2.65 kg",
+      "steps": [
+        "1 kg=1000 g，所以克换千克要除以1000。",
+        "650÷1000=0.65，即650 g=0.65 kg。",
+        "2 kg+0.65 kg=2.65 kg。"
+      ],
+      "check": "0.65×1000=650 g，还原为2 kg 650 g；答案仍以千克为单位。",
+      "variants": [
+        "5 kg 80 g（5.08 kg）",
+        "9 kg 6 g（9.006 kg）"
+      ],
+      "id": "example_sxp-math-82639d9ac428_02"
+    },
+    {
+      "question": "一台小型货车的限载量写作 3 t 40 kg，把它改写成以吨为单位的小数。",
+      "answer": "3.04 t",
+      "steps": [
+        "1 t=1000 kg，所以千克换吨要除以1000。",
+        "40÷1000=0.04，即40 kg=0.04 t。",
+        "3 t+0.04 t=3.04 t。"
+      ],
+      "check": "0.04×1000=40 kg，结果仍表示吨；3.4 t会对应400 kg，不符合题意。",
+      "variants": [
+        "2 t 9 kg（2.009 t）",
+        "8 t 120 kg（8.12 t）"
+      ],
+      "id": "example_sxp-math-82639d9ac428_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据小数的意义和性质、义务教育教科书·数学四年级下册（小数的意义和性质、小数的加法和减法）",
+  "id": "sxp-math-82639d9ac428",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "五 小数的意义和加减法 · 小数的意义和加减法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 11:39:01",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "4 小数的意义和性质",
+        "section_id": "pep_math_4b:4.1",
+        "section_title": "4 小数的意义和性质",
+        "pages": [
+          37,
+          61
+        ],
+        "score": 2.046,
+        "quote": "72.060 2.070.0050 31.014.40 72.603 下面的数如果在末尾添上“0”，哪些数的大小不变？哪些数的大小有变化？3.4 18 0.06 700 3.0908 104.03 150 10.01 42.004 不改变数的大小，把下面各数改写成小数部分是三位的小数。（p.46）4. 小数与单位换算按照身高从高到低给下面的小朋友排序。低给下面的80 cm 1 m 45 cm 1.32 m 0.95 m这些数据太乱了， 改成相同计量怎么比呢？单位的数。在实际生活和计算中，有时需要把不同计量单位的数据…"
+      },
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "6 小数的加法和减法",
+        "section_id": "pep_math_4b:6.1",
+        "section_title": "6 小数的加法和减法",
+        "pages": [
+          74,
+          83
+        ],
+        "score": 1.446,
+        "quote": "6 下面的计算正确吗？把错误的改正确。12.5 23.4 5 7.16+ 3.79 - 13.4 - 1.26 - 350.4 10 0 4.26 7.137 用小数计算下面各题。分 1 t 30 kg + 980 kg 5 元6 角2 分+ 3 元零9（p.77）练习十九1 计算下面各题。5.6+2.7+4.5 9.14-1.43-4.5777+2.7+2.8+25 0.38+0.36+2.648.7-5.69+2.03 5.26+3.43+0.7451.27-8.03-1.34 1.29+3.7+0.71+6.…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确定改成哪个较大单位，如米、千克、吨。",
+    "能在题目情境中运用：小单位数除以对应进率，得到大单位的小数部分。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一条手工彩带长 4 m 28 cm，把它改写成以米为单位的小数。",
+    "response_levels": {
+      "gap": "出现典型错误：把 3 m 45 cm 写成 3.45 cm。（原因：数值用了米的写法，单位却写成厘米，目标单位没有统一。）",
+      "partial": "能复述部分结论（如：先确定改成哪个较大单位，如米、千克、吨。），但步骤不完整或缺少依据与检查。",
+      "full": "4.28 m；并能说明依据：1 m=100 cm，所以厘米换米要除以100。；检查：把小数部分乘回：0.28×100=28 cm，还原为4 m 28 cm，结果单位为米。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-82639d9ac428_01",
+        "pattern": "把 3 m 45 cm 写成 3.45 cm。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 3 m 45 cm 写成 3.45 cm。",
+        "next_move": "先圈出“以米为单位”，算45÷100=0.45 m，再写3.45 m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-82639d9ac428_02",
+        "pattern": "把 1 t 30 kg 写成 1.3 t。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 1 t 30 kg 写成 1.3 t。",
+        "next_move": "用30÷1000=0.03 t，再与1 t合并，写1.03 t。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-82639d9ac428_03",
+        "pattern": "把 2 kg 80 g 写成 2.8 kg。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 2 kg 80 g 写成 2.8 kg。",
+        "next_move": "按1 kg=1000 g算80÷1000=0.08，再写2.08 kg。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:4.1",
+      "page": 37,
+      "quote": "0.95 m= cm小丽这样想： 小明这样想：0.95 m 1 m=100 cm，0.95 m=（…",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.432
+    }
+  ]
+}

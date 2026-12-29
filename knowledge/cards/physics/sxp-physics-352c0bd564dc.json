@@ -1,0 +1,229 @@
+{
+  "title": "声传递信息的应用：用回声路径判断目标",
+  "definition": "声传递信息是利用声波在介质中传播并遇到目标后反射的特点，通过接收反射声的方向、时间和强弱，判断物体位置、状态或内部情况。",
+  "key_points": [
+    "路径：发声→介质传播→遇目标反射→接收→判断。",
+    "回声定位抓两点：来声方向定方位，往返时间定距离。",
+    "超声波方向性强、遇界面易反射，可用于探伤和成像。",
+    "看目的分类：获知情况是传信息，使物体变化是传能量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "先出示蝙蝠夜间避虫、倒车雷达提示障碍两个情境，让学生猜共同点：都要发出声并接收返回声，从返回声中获得目标线索。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-352c0bd564dc_01"
+    },
+    {
+      "step": "建立流程",
+      "detail": "把过程画成箭头：发声体发波，介质传波，目标反射，接收器收波，再由方向和时间作出判断。强调没有接收环节就不能提取信息。",
+      "visual": "flow",
+      "id": "step_sxp-physics-352c0bd564dc_02"
+    },
+    {
+      "step": "画声线辨路程",
+      "detail": "画两条近似直线：去程从声源到目标，回程从目标到接收点。让学生标出声波走过的总路程，避免把往返时间当成单程时间。",
+      "visual": "ray",
+      "id": "step_sxp-physics-352c0bd564dc_03"
+    },
+    {
+      "step": "归纳测距关系",
+      "detail": "测距时先统一单位，再用速度乘时间求声波总路程，最后取单程距离。若声速为340 m/s，1 s对应往返总路程340 m。",
+      "visual": "formula",
+      "id": "step_sxp-physics-352c0bd564dc_04"
+    },
+    {
+      "step": "图像看趋势",
+      "detail": "用横轴为目标距离、纵轴为回声时间的散点图，让学生观察点怎样变化：目标越远，往返路程越长，回声等待时间也越长。",
+      "visual": "plot",
+      "id": "step_sxp-physics-352c0bd564dc_05"
+    },
+    {
+      "step": "应用分类",
+      "detail": "归类练习：导盲、测深、B超、探伤都是获取情况；清洗眼镜、击碎结石是让物体发生变化，归到传能量一类。",
+      "visual": "table",
+      "id": "step_sxp-physics-352c0bd564dc_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "回声测距时直接用s=vt求距离。",
+      "why": "计时从发声开始到回声返回结束，声波走的是去程加回程。",
+      "fix": "先求总路程，再取一半；列式时写成s=vt/2更清楚。",
+      "id": "mistake_sxp-physics-352c0bd564dc_01"
+    },
+    {
+      "wrong": "认为蝙蝠靠发出的声音本身判断昆虫，不需要听回声。",
+      "why": "若没有反射回来的声，就缺少目标位置和时间线索。",
+      "fix": "按发声、反射、接收、判断四步重述过程。",
+      "id": "mistake_sxp-physics-352c0bd564dc_02"
+    },
+    {
+      "wrong": "把超声清洗眼镜也说成声传递信息。",
+      "why": "清洗靠声引起振动把污物去掉，目的不是获得目标情况。",
+      "fix": "看应用目的：知道情况是传信息，产生改变是传能量。",
+      "id": "mistake_sxp-physics-352c0bd564dc_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看接收者最终得到了什么：是目标的情况，还是只是有声音响？",
+    "把过程拆成发声、传播、遇物反射、接收、判断五个环节。",
+    "画出去程和回程，确认题目中的时间对应哪一段路程，再决定怎样处理总路程。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明对着远处山崖喊一声，手机显示从发声到听到回声用时1200 ms。若空气中声速为340 m/s，山崖离小明多远？",
+      "answer": "204 m。",
+      "steps": [
+        "把时间换成国际单位：1200 ms=1.200 s。",
+        "声波往返总路程：s总=340 m/s×1.200 s=408 m。",
+        "山崖到人的单程距离：d=s总÷2=408 m÷2=204 m。"
+      ],
+      "check": "量纲：m/s×s=m。反代：204 m×2=408 m，408 m÷340 m/s=1.200 s，等于1200 ms。",
+      "variants": [
+        "若用时800 ms，声速不变，山崖离小明多远？（136 m）",
+        "若山崖离小明102 m，声速340 m/s，听到回声要多久？（0.60 s）"
+      ],
+      "id": "example_sxp-physics-352c0bd564dc_01"
+    },
+    {
+      "question": "探伤仪向钢板发出超声脉冲，0.20 ms后收到某缺陷反射回来的信号。已知超声在该钢板中的速度为5.0×10^3 m/s，缺陷距探头多深？",
+      "answer": "0.50 m。",
+      "steps": [
+        "换算时间：0.20 ms=2.0×10^-4 s。",
+        "超声往返总路程：s总=5.0×10^3 m/s×2.0×10^-4 s=1.0 m。",
+        "缺陷深度为单程距离：d=s总÷2=0.50 m。"
+      ],
+      "check": "量纲核对：m/s×s=m。反代：0.50 m×2÷(5.0×10^3 m/s)=2.0×10^-4 s=0.20 ms。",
+      "variants": [
+        "若回波延迟0.10 ms，其他不变，缺陷深度是多少？（0.25 m）",
+        "若缺陷深0.80 m，回波延迟应是多少？（0.32 ms）"
+      ],
+      "id": "example_sxp-physics-352c0bd564dc_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "ray",
+    "plot",
+    "table"
+  ],
+  "source": "自写讲义；依据声可以传递信息和能量、义务教育教科书·物理八年级上册·第二章 声现象·第3节 声的利用",
+  "id": "sxp-physics-352c0bd564dc",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第二章 声现象 · 3 声的利用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:35:39",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第二章 声现象",
+        "section_id": "pep_physics_8a:2.3",
+        "section_title": "第3节 声的利用",
+        "pages": [
+          43,
+          46
+        ],
+        "score": 1.815,
+        "quote": "认目标。它们的这些“绝技”靠的是什么？原来，蝙蝠在飞行时会发出超声波（图2.3-2），这些声波碰到墙壁或昆虫时会反射回来，根据回声到来的方位和时间，蝙蝠可以确定目标的位置。蝙蝠采用的方法叫做回声定位。图2.3-2 蝙蝠靠超声波发现昆虫现在，采用这个原理制成的超声导盲（p.44）也随之起伏。我们说，扔石头的能量通过水波传给了树叶。声波也是一种波动，那么，声波能传递能量吗？演 示如图2.3-5所示，将扬声器对准烛焰，播放音乐，你看到了什么现象？这说明了什么问题？声波传递能量的性质应用在社会生活的很多方图2.3-5 发声…"
+      },
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第二章 声现象",
+        "section_id": "pep_physics_8a:2.4",
+        "section_title": "第4节 噪声的危害和控制",
+        "pages": [
+          47,
+          51
+        ],
+        "score": 1.656,
+        "quote": "控制噪声噪声会严重影响人们的工作和生活，因此控制噪声十分重要。我们知道，声音从产生到引起听觉有这样三个阶段：声源的振动产生声音——空气等介质传播声音——鼓膜的振动引起听觉因此，控制噪声也要从这三个方面着手，即防止噪声产生——阻断噪声传播——防止噪声进入耳朵（p.49）不同发声体的材料、结构不同，发出声音的音色也不同。3. 声的利用声作为一种波，既可以传递信息，又可以传递能量。人们把高于20 000 Hz的声叫做超声波，把低于20 Hz的声叫做次声波。次声波传播的距离很远。超声波产生的振动比可闻声更强烈。（p.50）…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：路径：发声→介质传播→遇目标反射→接收→判断。",
+    "能在题目情境中运用：回声定位抓两点：来声方向定方位，往返时间定距离。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明对着远处山崖喊一声，手机显示从发声到听到回声用时1200 ms。若空气中声速为340 m/s，山崖离小明多远？",
+    "response_levels": {
+      "gap": "出现典型错误：回声测距时直接用s=vt求距离。（原因：计时从发声开始到回声返回结束，声波走的是去程加回程。）",
+      "partial": "能复述部分结论（如：路径：发声→介质传播→遇目标反射→接收→判断。），但步骤不完整或缺少依据与检查。",
+      "full": "204 m。；并能说明依据：把时间换成国际单位：1200 ms=1.200 s。；检查：量纲：m/s×s=m。反代：204 m×2=408 m，408 m÷340 m/s=1.200 s，等于1200 ms。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-352c0bd564dc_01",
+        "pattern": "回声测距时直接用s=vt求距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：回声测距时直接用s=vt求距离。",
+        "next_move": "先求总路程，再取一半；列式时写成s=vt/2更清楚。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-352c0bd564dc_02",
+        "pattern": "认为蝙蝠靠发出的声音本身判断昆虫，不需要听回声。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为蝙蝠靠发出的声音本身判断昆虫，不需要听回声。",
+        "next_move": "按发声、反射、接收、判断四步重述过程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-352c0bd564dc_03",
+        "pattern": "把超声清洗眼镜也说成声传递信息。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把超声清洗眼镜也说成声传递信息。",
+        "next_move": "看应用目的：知道情况是传信息，产生改变是传能量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:2.3",
+      "page": 43,
+      "book_title": "义务教育教科书·物理八年级上册",
+      "chapter_title": "第二章 声现象",
+      "section_title": "第3节 声的利用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.815,
+      "review": "mapped"
+    }
+  ]
+}

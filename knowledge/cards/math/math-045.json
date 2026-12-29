@@ -1,0 +1,209 @@
+{
+  "title": "因式分解：提公因式与公式法",
+  "definition": "因式分解是把一个多项式改写成几个整式的积，与整式乘法方向相反，常用提公因式、平方差公式和完全平方公式。",
+  "key_points": [
+    "先看各项：系数取最大公因数，字母取最低次幂，确保每项都含公因式。",
+    "两项平方相减可试平方差；三项首尾为平方且中间为±2倍积可试完全平方。",
+    "分解结果必须是乘积形式，括号内要检查是否还能继续分解。",
+    "用展开还原原式作验算，符号和项数都要核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨方向：和差化积",
+      "detail": "因式分解的终点是几个整式的积，不是把多项式算成一个和差；先确认题目要求的是分解而不是展开。",
+      "visual": "flow",
+      "id": "step_math-045_01"
+    },
+    {
+      "step": "一提：找公因式",
+      "detail": "系数取各项系数的最大公因数，字母取各项都含有的字母的最低次幂；公因式要提干净，括号内不能漏项。",
+      "visual": "formula",
+      "id": "step_math-045_02"
+    },
+    {
+      "step": "二套：识别平方差",
+      "detail": "形如 a²-b² 的两项式，可写成 (a+b)(a-b)；注意两项都要是平方形式且中间是减号。",
+      "visual": "formula",
+      "id": "step_math-045_03"
+    },
+    {
+      "step": "三套：识别完全平方",
+      "detail": "形如 a²±2ab+b² 的三项式，可写成 (a±b)²；检查首尾平方项和中间两倍积的符号。",
+      "visual": "formula",
+      "id": "step_math-045_04"
+    },
+    {
+      "step": "先提后套，分解彻底",
+      "detail": "有公因式先提，再观察括号内能否套公式或继续分组；每一层括号都要检查是否还能分解。",
+      "visual": "flow",
+      "id": "step_math-045_05"
+    },
+    {
+      "step": "展开验算",
+      "detail": "把分解结果乘回去，逐项核对是否等于原式；若不等，回查公因式、公式结构和符号。",
+      "visual": "table",
+      "id": "step_math-045_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "2x²+4x=2x(x+4)",
+      "why": "右边展开得2x²+8x，与原式不等，提公因式后括号内系数算错。",
+      "fix": "提取2x后，4x÷2x=2，应写2x(x+2)，并用展开核对。",
+      "id": "mistake_math-045_01"
+    },
+    {
+      "wrong": "x²-9=(x-3)²",
+      "why": "平方差应分解为和与差的积，完全平方会多出中间项-6x。",
+      "fix": "先判两项平方相减，写(x+3)(x-3)，展开检查中间项抵消。",
+      "id": "mistake_math-045_02"
+    },
+    {
+      "wrong": "4x²+12x+9=(2x+9)²",
+      "why": "中间项不是2·2x·9=36x，首尾虽是平方但中间两倍积不匹配。",
+      "fix": "确认中间项为2·2x·3=12x，写(2x+3)²。",
+      "id": "mistake_math-045_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先问自己‘题目要积还是要和’，把结果写成乘积形式。",
+    "方法：先提公因式；剩下两项看平方差，三项看完全平方，结构不符再考虑分组。",
+    "关键步：提完后检查括号内是否还能分解，并选一个简单值或展开核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "把 6x³y-9x²y² 因式分解。",
+      "answer": "3x²y(2x-3y)",
+      "steps": [
+        "系数6与9的最大公因数是3；字母x最低次为x²，y最低次为y，所以公因式是3x²y。",
+        "原式=3x²y·2x-3x²y·3y=3x²y(2x-3y)。",
+        "括号内2x-3y没有公因式，也不能套平方差或完全平方，已分解彻底。"
+      ],
+      "check": "展开：3x²y(2x-3y)=6x³y-9x²y²，与原式相同。",
+      "variants": [
+        "分解 4a²b+8ab²（答案：4ab(a+2b)）",
+        "分解 10m³n-15m²n²（答案：5m²n(2m-3n)）"
+      ],
+      "id": "example_math-045_01"
+    },
+    {
+      "question": "把 x⁴-16 因式分解。",
+      "answer": "(x²+4)(x+2)(x-2)",
+      "steps": [
+        "先看平方差：x⁴-16=(x²)²-4²，可写(x²+4)(x²-4)。",
+        "括号x²-4仍是平方差，继续写(x+2)(x-2)。",
+        "x²+4在实数范围内不能再分解，所以结果为(x²+4)(x+2)(x-2)。"
+      ],
+      "check": "展开：(x²+4)(x²-4)=x⁴-16；再展开(x+2)(x-2)=x²-4，结果一致。",
+      "variants": [
+        "分解 9a²-25b²（答案：(3a+5b)(3a-5b)）",
+        "分解 1-49m²（答案：(1+7m)(1-7m)）"
+      ],
+      "id": "example_math-045_02"
+    },
+    {
+      "question": "把 4x²-12xy+9y² 因式分解。",
+      "answer": "(2x-3y)²",
+      "steps": [
+        "首项4x²=(2x)²，末项9y²=(3y)²，中间项绝对值12xy=2·(2x)·(3y)。",
+        "中间项为负，所以符合a²-2ab+b²，写(2x-3y)²。",
+        "检查括号内无公因式，且已是完全平方，分解彻底。"
+      ],
+      "check": "展开：(2x-3y)²=4x²-12xy+9y²，与原式相同。",
+      "variants": [
+        "分解 9a²+24ab+16b²（答案：(3a+4b)²）",
+        "分解 x²-10x+25（答案：(x-5)²）"
+      ],
+      "id": "example_math-045_03"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）数与代数领域“整式与因式分解”条目、人教版八年级上册第十四章“整式的乘法与因式分解”目录",
+  "id": "math-045",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "整式的乘法与因式分解",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看各项：系数取最大公因数，字母取最低次幂，确保每项都含公因式。",
+    "能在题目情境中运用：两项平方相减可试平方差；三项首尾为平方且中间为±2倍积可试完全平方。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把 6x³y-9x²y² 因式分解。",
+    "response_levels": {
+      "gap": "出现典型错误：2x²+4x=2x(x+4)（原因：右边展开得2x²+8x，与原式不等，提公因式后括号内系数算错。）",
+      "partial": "能复述部分结论（如：先看各项：系数取最大公因数，字母取最低次幂，确保每项都含公因式。），但步骤不完整或缺少依据与检查。",
+      "full": "3x²y(2x-3y)；并能说明依据：系数6与9的最大公因数是3；字母x最低次为x²，y最低次为y，所以公因式是3x²y。；检查：展开：3x²y(2x-3y)=6x³y-9x²y²，与原式相同。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-045_01",
+        "pattern": "2x²+4x=2x(x+4)",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：2x²+4x=2x(x+4)",
+        "next_move": "提取2x后，4x÷2x=2，应写2x(x+2)，并用展开核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-045_02",
+        "pattern": "x²-9=(x-3)²",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：x²-9=(x-3)²",
+        "next_move": "先判两项平方相减，写(x+3)(x-3)，展开检查中间项抵消。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-045_03",
+        "pattern": "4x²+12x+9=(2x+9)²",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：4x²+12x+9=(2x+9)²",
+        "next_move": "确认中间项为2·2x·3=12x，写(2x+3)²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:4.1",
+      "page": 123,
+      "quote": "这个多项式是两个数的平方差的形式．由于整式的乘法与因式分解是方向相反的变形，把整式乘法的平方差公式（犪＋犫）（犪－犫）＝犪２－犫２的等号两边互换位置，就得到犪２－犫２＝（犪＋犫）（犪－犫），基础，单项式的乘法是关键．整式的除法也与此类似．因式分解是与整式的乘法方向相反的变形．整式的乘法是把几个整式相乘，得到一个新的整式；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.345
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "title": "相似三角形的对应线段比：锁定对应，统一比例方向",
+  "definition": "若两个三角形相似，则按同一对应关系确定的对应边、高、中线、角平分线和周长等线段，长度比都等于这两个三角形的相似比。",
+  "key_points": [
+    "先锁定对应顶点，再按同一方向写相似比。",
+    "对应高、中线、角平分线、周长之比都等于相似比。",
+    "线段比用相似比，面积比才是相似比的平方。",
+    "求未知线段时，列比例后交叉相乘并化简。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：确定对应关系",
+      "detail": "先由相似记法或相等角确定对应顶点，给两组三角形按顺序命名；对应关系错了，后面所有线段比都会错位。",
+      "visual": "flow",
+      "id": "step_sxp-math-13d178394f18_01"
+    },
+    {
+      "step": "步骤2：写出基准相似比",
+      "detail": "把第一个三角形与第二个三角形的对应边写成同一方向，如 AB:DE=AC:DF=BC:EF，这个比就是后续线段比的基准。",
+      "visual": "formula",
+      "id": "step_sxp-math-13d178394f18_02"
+    },
+    {
+      "step": "步骤3：识别对应线段",
+      "detail": "在图中画出一组对应高、中线或角平分线，标出垂足、中点或角平分线上的点，确认它们连接的是对应顶点与对应边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-13d178394f18_03"
+    },
+    {
+      "step": "步骤4：迁移性质",
+      "detail": "由相似关系可得：基准相似比等于任意一组对应线段比。求某条线段时，只把同类线段放在一起比较，不跨类型混用。",
+      "visual": "formula",
+      "id": "step_sxp-math-13d178394f18_04"
+    },
+    {
+      "step": "步骤5：规范解题流程",
+      "detail": "解题按“定对应—写相似比—找目标线段—列比例—代入化简—核对单位”推进，流程化书写能减少方向颠倒。",
+      "visual": "flow",
+      "id": "step_sxp-math-13d178394f18_05"
+    },
+    {
+      "step": "步骤6：检查答案",
+      "detail": "检查时看两点：比例两边是否同为“第一个:第二个”，所求是否确为线段；若题目问面积，就不能直接照搬线段比。",
+      "visual": "table",
+      "id": "step_sxp-math-13d178394f18_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我把 AB:DE=3:5 写成后，又把对应高写成 5:3 去求。",
+      "why": "两个比值方向相反，前一个比是第一个三角形比第二个三角形，后一个却倒过来了。",
+      "fix": "列式前先写固定顺序“第一个:第二个”，所有对应线段都按这个方向排列。",
+      "id": "mistake_sxp-math-13d178394f18_01"
+    },
+    {
+      "wrong": "相似比是2:3，我就把对应中线比写成4:9。",
+      "why": "把线段比按面积比平方了，误把性质套错对象。",
+      "fix": "记住线段比仍为2:3；只有对应面积比才是2²:3²。",
+      "id": "mistake_sxp-math-13d178394f18_02"
+    },
+    {
+      "wrong": "我看图上位置差不多，就把左边三角形的短边对应到右边三角形的长边。",
+      "why": "没有按照相等角或相似记法确定对应顶点，只凭图形外观猜测。",
+      "fix": "先用相似记法或角相等锁定对应顶点，再由顶点对应推出线段对应。",
+      "id": "mistake_sxp-math-13d178394f18_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看相似记法和相等角，确定三组对应顶点。",
+    "方法：把已知的一组对应边与要求的一类对应线段写成同向比例。",
+    "关键步：统一“第一个:第二个”的方向后代入已知长度，先化简再求未知量。"
+  ],
+  "example_problems": [
+    {
+      "question": "△ABC∽△DEF，顶点顺序为 A↔D、B↔E、C↔F，AB=6 cm，DE=9 cm。AM 是△ABC 中从 A 到 BC 的高，DN 是△DEF 中对应高，AM=4 cm，求 DN。",
+      "answer": "DN=6 cm",
+      "steps": [
+        "由 AB 对应 DE，相似比（△ABC:△DEF）=AB:DE=6:9=2:3。",
+        "对应高之比等于相似比。设 DN=x cm，则 AM:DN=4:x=2:3。",
+        "交叉相乘得 4×3=2x，即 2x=12。",
+        "两边同除以2，得 x=6，所以 DN=6 cm。"
+      ],
+      "check": "验算：4:6=2:3，且 6:9=2:3；长度单位均为 cm，比例一致。",
+      "variants": [
+        "变式1：若 AB=8 cm、DE=12 cm、AM=5 cm，求对应高 DN。（7.5 cm）",
+        "变式2：若 AM=4.5 cm、DN=7.5 cm、DE=10 cm，求 AB。（6 cm）"
+      ],
+      "id": "example_sxp-math-13d178394f18_01"
+    },
+    {
+      "question": "△PQR∽△XYZ，顶点 P↔X、Q↔Y、R↔Z，PQ:XY=5:8。PM 是△PQR 中从 P 到 QR 的中线，XN 是△XYZ 中对应中线，PM=10 cm，求 XN。",
+      "answer": "XN=16 cm",
+      "steps": [
+        "相似比（△PQR:△XYZ）=PQ:XY=5:8。",
+        "对应中线比等于相似比。设 XN=x cm，则 PM:XN=10:x=5:8。",
+        "交叉相乘得 5x=80。",
+        "两边同除以5，得 x=16，所以 XN=16 cm。"
+      ],
+      "check": "验算：10:16=5:8；中线都是长度，单位 cm，与相似比核对一致。",
+      "variants": [
+        "变式1：若 PQ:XY=3:7，PM=9 cm，求 XN。（21 cm）",
+        "变式2：若 PM=12 cm、XN=20 cm、XY=15 cm，求 PQ。（9 cm）"
+      ],
+      "id": "example_sxp-math-13d178394f18_02"
+    },
+    {
+      "question": "△ABC∽△A₁B₁C₁，顶点 A↔A₁、B↔B₁、C↔C₁，且 AB:A₁B₁=3:5。AD 是△ABC 中从 A 出发的角平分线，A₁D₁ 是对应角平分线。若两角平分线相差 4 cm，求较长的一条 A₁D₁。",
+      "answer": "A₁D₁=10 cm",
+      "steps": [
+        "由 AB:A₁B₁=3:5，得相似比为3:5。",
+        "对应角平分线比等于相似比。设 AD=3k cm，A₁D₁=5k cm。",
+        "由两角平分线相差4 cm，得 5k-3k=4。",
+        "合并同类项得 2k=4；两边同除以2，得 k=2。",
+        "代入 A₁D₁=5k，得 A₁D₁=5×2=10 cm。"
+      ],
+      "check": "验算：AD=3×2=6 cm，A₁D₁=10 cm，6:10=3:5，且 10-6=4；单位 cm 一致。",
+      "variants": [
+        "变式1：若相似比为4:9，两对应高相差10 cm，求较长的高。（18 cm）",
+        "变式2：若 AD=7.2 cm、A₁D₁=12 cm、A₁B₁=20 cm，求 AB。（12 cm）"
+      ],
+      "id": "example_sxp-math-13d178394f18_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据相似三角形的性质、九年级上册第28章相似三角形目录",
+  "id": "sxp-math-13d178394f18",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 28.2 相似三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:21:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先锁定对应顶点，再按同一方向写相似比。",
+    "能在题目情境中运用：对应高、中线、角平分线、周长之比都等于相似比。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "△ABC∽△DEF，顶点顺序为 A↔D、B↔E、C↔F，AB=6 cm，DE=9 cm。AM 是△ABC 中从 A 到 BC 的高，DN 是△DEF 中对应高，AM=4 cm，求 DN。",
+    "response_levels": {
+      "gap": "出现典型错误：我把 AB:DE=3:5 写成后，又把对应高写成 5:3 去求。（原因：两个比值方向相反，前一个比是第一个三角形比第二个三角形，后一个却倒过来了。）",
+      "partial": "能复述部分结论（如：先锁定对应顶点，再按同一方向写相似比。），但步骤不完整或缺少依据与检查。",
+      "full": "DN=6 cm；并能说明依据：由 AB 对应 DE，相似比（△ABC:△DEF）=AB:DE=6:9=2:3。；检查：验算：4:6=2:3，且 6:9=2:3；长度单位均为 cm，比例一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-13d178394f18_01",
+        "pattern": "我把 AB:DE=3:5 写成后，又把对应高写成 5:3 去求。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我把 AB:DE=3:5 写成后，又把对应高写成 5:3 去求。",
+        "next_move": "列式前先写固定顺序“第一个:第二个”，所有对应线段都按这个方向排列。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-13d178394f18_02",
+        "pattern": "相似比是2:3，我就把对应中线比写成4:9。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：相似比是2:3，我就把对应中线比写成4:9。",
+        "next_move": "记住线段比仍为2:3；只有对应面积比才是2²:3²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-13d178394f18_03",
+        "pattern": "我看图上位置差不多，就把左边三角形的短边对应到右边三角形的长边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我看图上位置差不多，就把左边三角形的短边对应到右边三角形的长边。",
+        "next_move": "先用相似记法或角相等锁定对应顶点，再由顶点对应推出线段对应。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "title": "用长宽高区分六面总面积和体积：先看求面还是求空间",
+  "definition": "长、宽、高围成长方体时，六面总面积（表面积）是六个面的面积合起来，用平方单位；体积是它占空间的大小，用立方单位。",
+  "key_points": [
+    "总面积看面：先找三组相同面，算2×(长×宽+长×高+宽×高)。",
+    "体积看空间：长×宽×高，表示每层个数乘层数。",
+    "单位不同：总面积用cm²、dm²、m²；体积用cm³、dm³、m³。",
+    "读题抓词：包、贴、覆盖、粉刷多求面；装、占、容纳多求空间。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨对象",
+      "detail": "先问题目求什么：求包装纸、贴纸、六个面大小，锁定六面总面积；求盒子能装多少、占多大空间，锁定体积。",
+      "visual": "flow",
+      "id": "step_sxp-math-b924faa1f8cd_01"
+    },
+    {
+      "step": "列三组面",
+      "detail": "把长方体想成一对上下面、一对前后面、一对左右面。上下面用长×宽，前后面用长×高，左右面用宽×高。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-b924faa1f8cd_02"
+    },
+    {
+      "step": "算六面总面积",
+      "detail": "每组面都有2个，所以六面总面积=2×(长×宽+长×高+宽×高)。算完写平方单位，表示面的大小。",
+      "visual": "formula",
+      "id": "step_sxp-math-b924faa1f8cd_03"
+    },
+    {
+      "step": "算体积",
+      "detail": "体积=长×宽×高。可理解为底层摆长×宽个小方块，再叠高层；算完写立方单位，表示空间大小。",
+      "visual": "formula",
+      "id": "step_sxp-math-b924faa1f8cd_04"
+    },
+    {
+      "step": "查单位和题意",
+      "detail": "最后核对单位：面积单位是平方，体积单位是立方；若题目给分米、求厘米相关量，先统一单位再计算。",
+      "visual": "table",
+      "id": "step_sxp-math-b924faa1f8cd_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把长×宽×高当作六面总面积。",
+      "why": "只算了三个方向相乘，得到的是占空间大小，不是六个面的面积和。",
+      "fix": "先分组算面，再用2×(长×宽+长×高+宽×高)，单位写平方。",
+      "id": "mistake_sxp-math-b924faa1f8cd_01"
+    },
+    {
+      "wrong": "算六面总面积时漏乘2。",
+      "why": "三组面各有两个相同的面，只算一组就少了一半。",
+      "fix": "列式时先写三组面面积和，再整体乘2，并检查是否覆盖上下面、前后面、左右面。",
+      "id": "mistake_sxp-math-b924faa1f8cd_02"
+    },
+    {
+      "wrong": "体积算完写cm²。",
+      "why": "体积表示空间大小，不能用面积单位。",
+      "fix": "看到长、宽、高三个长度相乘，就把单位立方化，如cm³、dm³、m³。",
+      "id": "mistake_sxp-math-b924faa1f8cd_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着套公式，先判断题目要的是外面的面，还是里面的空间。",
+    "求面就把六个面分成三对，分别用两个长度相乘；求空间就把三个长度相乘。",
+    "列式后看单位：平方单位对应面，立方单位对应空间；最后检查有没有漏掉一对面。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个封闭长方体纸盒长8 cm、宽5 cm、高4 cm。做这个纸盒的六个面，需要多少平方厘米纸板？",
+      "answer": "184平方厘米",
+      "steps": [
+        "三组面面积：上下面8×5=40，前后面8×4=32，左右面5×4=20。",
+        "三组各2个：40+32+20=92，92×2=184。"
+      ],
+      "check": "三组面都成对出现，40、32、20各算两次；结果是平方单位，符合求六面总面积。",
+      "variants": [
+        "封闭盒子长6 cm、宽4 cm、高3 cm，需纸板多少平方厘米？（108平方厘米）",
+        "封闭盒子长1 dm、宽8 cm、高5 cm，需纸板多少平方厘米？（340平方厘米）"
+      ],
+      "id": "example_sxp-math-b924faa1f8cd_01"
+    },
+    {
+      "question": "一个长方体水箱长7 dm、宽3 dm、高4 dm。它占空间多少立方分米？",
+      "answer": "84立方分米",
+      "steps": [
+        "底层一行摆7个、摆3行：7×3=21。",
+        "叠4层：21×4=84。"
+      ],
+      "check": "长、宽、高三个长度相乘，单位是dm×dm×dm=dm³，表示空间大小。",
+      "variants": [
+        "长9 dm、宽2 dm、高5 dm的长方体体积是多少立方分米？（90立方分米）",
+        "一个长方体长6 cm、宽4 cm、高2 cm，体积是多少立方厘米？（48立方厘米）"
+      ],
+      "id": "example_sxp-math-b924faa1f8cd_02"
+    },
+    {
+      "question": "一个长方体长10 cm、宽6 cm、高5 cm。小明要给它六面包包装纸，列式为10×6×5=300 cm³。请指出错在哪，并给出正确列式和结果。",
+      "answer": "300 cm³是体积列式，不是包装纸面积；正确需要280平方厘米。",
+      "steps": [
+        "六面包包装纸，求的是六个面的总面积，不是空间大小。",
+        "六个面分成三对：10×6=60，10×5=50，6×5=30。",
+        "三对面积和乘2：2×(60+50+30)=280，单位是cm²。"
+      ],
+      "check": "包装纸覆盖的是面，结果应是平方厘米；2×(60+50+30)中三组面各出现两次。",
+      "variants": [
+        "给长12 cm、宽7 cm、高4 cm的盒子六面贴膜，错误列式为12×7×4。正确需多少平方厘米？（320平方厘米）",
+        "题目问盒子占空间大小，长12 cm、宽7 cm、高4 cm，应算多少？（336立方厘米）"
+      ],
+      "id": "example_sxp-math-b924faa1f8cd_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "table"
+  ],
+  "source": "自写讲义；依据图形与几何、五年级下册数学目录",
+  "id": "sxp-math-b924faa1f8cd",
+  "subject": "math",
+  "grade": "五年级下",
+  "chapter": "期末复习 · 期末复习",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 15:06:16",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：总面积看面：先找三组相同面，算2×(长×宽+长×高+宽×高)。",
+    "能在题目情境中运用：体积看空间：长×宽×高，表示每层个数乘层数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个封闭长方体纸盒长8 cm、宽5 cm、高4 cm。做这个纸盒的六个面，需要多少平方厘米纸板？",
+    "response_levels": {
+      "gap": "出现典型错误：把长×宽×高当作六面总面积。（原因：只算了三个方向相乘，得到的是占空间大小，不是六个面的面积和。）",
+      "partial": "能复述部分结论（如：总面积看面：先找三组相同面，算2×(长×宽+长×高+宽×高)。），但步骤不完整或缺少依据与检查。",
+      "full": "184平方厘米；并能说明依据：三组面面积：上下面8×5=40，前后面8×4=32，左右面5×4=20。；检查：三组面都成对出现，40、32、20各算两次；结果是平方单位，符合求六面总面积。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b924faa1f8cd_01",
+        "pattern": "把长×宽×高当作六面总面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把长×宽×高当作六面总面积。",
+        "next_move": "先分组算面，再用2×(长×宽+长×高+宽×高)，单位写平方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b924faa1f8cd_02",
+        "pattern": "算六面总面积时漏乘2。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：算六面总面积时漏乘2。",
+        "next_move": "列式时先写三组面面积和，再整体乘2，并检查是否覆盖上下面、前后面、左右面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b924faa1f8cd_03",
+        "pattern": "体积算完写cm²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：体积算完写cm²。",
+        "next_move": "看到长、宽、高三个长度相乘，就把单位立方化，如cm³、dm³、m³。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

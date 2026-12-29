@@ -1,0 +1,193 @@
+{
+  "title": "等差数列：抓首项与公差定通项",
+  "definition": "若一个数列中任意相邻两项的差始终保持同一个值，就称它为等差数列，这个固定差值叫公差；抓住首项和公差即可生成整个数列。",
+  "key_points": [
+    "判定看相邻差：a_{n+1}-a_n是否为同一常数。",
+    "通项由首项和公差生成：a_n=a_1+(n-1)d。",
+    "任意两项可定公差：d=(a_n-a_m)/(n-m)，其中m≠n。",
+    "解题先设a_1与d，再把已知条件翻译成方程。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 识别等差数列",
+      "detail": "观察相邻两项的差是否恒定；若a_{n+1}-a_n=d为常数，则数列为等差数列，d就是公差。",
+      "visual": "formula",
+      "id": "step_math-s057_01"
+    },
+    {
+      "step": "2. 写出通项公式",
+      "detail": "从首项出发，每向后走一项增加一个d，所以第n项为a_n=a_1+(n-1)d。注意是n-1个公差。",
+      "visual": "formula",
+      "id": "step_math-s057_02"
+    },
+    {
+      "step": "3. 由两项求公差",
+      "detail": "若已知第m项和第n项，则a_n-a_m=(n-m)d，因此d=(a_n-a_m)/(n-m)，分母是下标差而不是项数差加1。",
+      "visual": "formula",
+      "id": "step_math-s057_03"
+    },
+    {
+      "step": "4. 列方程求首项和公差",
+      "detail": "把a_3=7、a_8=22分别代入a_n=a_1+(n-1)d，得到a_1+2d=7与a_1+7d=22，两式相减得5d=15。",
+      "visual": "table",
+      "id": "step_math-s057_04"
+    },
+    {
+      "step": "5. 求指定项",
+      "detail": "先由5d=15得d=3，再代回a_1+2d=7，移项得a_1=1；于是a_15=a_1+14d=1+14×3=43。",
+      "visual": "plot",
+      "id": "step_math-s057_05"
+    },
+    {
+      "step": "6. 解项数方程",
+      "detail": "若a_n=99，先写a_n=3+(n-1)×4=4n-1；令4n-1=99，移项得4n=100，化系数得n=25。",
+      "visual": "number-line",
+      "id": "step_math-s057_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把a_3写成a_1+3d",
+      "why": "把第3项误认为要加3个公差，多算了一项。",
+      "fix": "通项中公差个数是n-1，a_3=a_1+2d。",
+      "id": "mistake_math-s057_01"
+    },
+    {
+      "wrong": "由a_3=7、a_8=22求d时写成d=(22-7)/(8-3+1)",
+      "why": "把两项之间的间隔数算成下标差加1。",
+      "fix": "两项下标差就是间隔数：d=(a_n-a_m)/(n-m)。",
+      "id": "mistake_math-s057_02"
+    },
+    {
+      "wrong": "解4n-1=99时写成4n=99-1",
+      "why": "移项时没有改变符号。",
+      "fix": "先移项得4n=99+1=100，再化系数得n=25。",
+      "id": "mistake_math-s057_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看相邻两项的差是否恒定，确定首项和公差这两个基本量。",
+    "若给出两项，用a_n-a_m=(n-m)d求公差，再用某一项代回求首项。",
+    "把已知条件代入a_n=a_1+(n-1)d列方程，先移项、合并，再化系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知等差数列{a_n}中，a_3=7，a_8=22，求a_1、d以及a_15。",
+      "answer": "a_1=1，d=3，a_15=43。",
+      "steps": [
+        "由a_8-a_3=(8-3)d=5d，且22-7=15，得5d=15，所以d=3。",
+        "由a_3=a_1+2d，得7=a_1+2×3，即7=a_1+6；移项得a_1=1。",
+        "由a_15=a_1+14d，得a_15=1+14×3=1+42=43。"
+      ],
+      "check": "代回检验：a_3=1+2×3=7，a_8=1+7×3=22，均与题设一致。",
+      "variants": "已知等差数列{b_n}中，b_2=5，b_7=20，求b_12。（35）",
+      "id": "example_math-s057_01"
+    },
+    {
+      "question": "等差数列3，7，11，…中，99是第几项？",
+      "answer": "第25项。",
+      "steps": [
+        "相邻两项差为4，首项为3，所以a_n=3+(n-1)×4=4n-1。",
+        "令4n-1=99，移项得4n=99+1，即4n=100。",
+        "化系数得n=25，所以99是第25项。"
+      ],
+      "check": "代回检验：a_25=3+24×4=3+96=99，且n=25为正整数。",
+      "variants": "等差数列5，9，13，…中，101是第几项？（第25项）",
+      "id": "example_math-s057_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "formula",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据“数列”课标主题、人教A版选择性必修第二册第四章数列目录",
+  "id": "math-s057",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判定看相邻差：a_{n+1}-a_n是否为同一常数。",
+    "能在题目情境中运用：通项由首项和公差生成：a_n=a_1+(n-1)d。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知等差数列{a_n}中，a_3=7，a_8=22，求a_1、d以及a_15。",
+    "response_levels": {
+      "gap": "出现典型错误：把a_3写成a_1+3d（原因：把第3项误认为要加3个公差，多算了一项。）",
+      "partial": "能复述部分结论（如：判定看相邻差：a_{n+1}-a_n是否为同一常数。），但步骤不完整或缺少依据与检查。",
+      "full": "a_1=1，d=3，a_15=43。；并能说明依据：由a_8-a_3=(8-3)d=5d，且22-7=15，得5d=15，所以d=3。；检查：代回检验：a_3=1+2×3=7，a_8=1+7×3=22，均与题设一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s057_01",
+        "pattern": "把a_3写成a_1+3d",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a_3写成a_1+3d",
+        "next_move": "通项中公差个数是n-1，a_3=a_1+2d。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s057_02",
+        "pattern": "由a_3=7、a_8=22求d时写成d=(22-7)/(8-3+1)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由a_3=7、a_8=22求d时写成d=(22-7)/(8-3+1)",
+        "next_move": "两项下标差就是间隔数：d=(a_n-a_m)/(n-m)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s057_03",
+        "pattern": "解4n-1=99时写成4n=99-1",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解4n-1=99时写成4n=99-1",
+        "next_move": "先移项得4n=99+1=100，再化系数得n=25。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb2",
+      "section_id": "pep_math_xb2:1.2",
+      "page": 17,
+      "book_title": "普通高中教科书·数学选择性必修第二册",
+      "chapter_title": "第四章 数列",
+      "section_title": "4.2 等差数列",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.901,
+      "review": "mapped"
+    }
+  ]
+}

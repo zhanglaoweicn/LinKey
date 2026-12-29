@@ -1,0 +1,206 @@
+{
+  "title": "气体摩尔体积及使用条件：先判状态与条件，再用 V_m 计算",
+  "definition": "气体摩尔体积是一定温度、压强下单位物质的量气体所占的体积，V_m=V/n；22.4 L·mol⁻¹只适用于标准状况（0 ℃、101 kPa）下的气体。",
+  "key_points": [
+    "先判对象：只有气态物质才谈气体摩尔体积，液体、固体不适用。",
+    "再判条件：V_m随温度、压强改变，不写条件就套22.4易错。",
+    "标况下气体近似取22.4 L·mol⁻¹，n=V/22.4（V用L）。",
+    "非标况若未给新的V_m，不能硬套22.4 L·mol⁻¹。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "同温同压下，1 mol 氢气和1 mol氧气的分子数相同，气体体积也近似相同；液态水或铁块不能这样比较。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-003dd159d3b9_01"
+    },
+    {
+      "step": "建立概念",
+      "detail": "用 V_m=V/n 表示单位物质的量的气体体积，单位常用 L·mol⁻¹；可把它想成“1 mol气体占多大空间”。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-003dd159d3b9_02"
+    },
+    {
+      "step": "判断流程",
+      "detail": "题中出现体积与物质的量互算时，先问是不是气体，再问是不是标准状况或题目是否给出该条件下 V_m；两步都明确后再代入公式。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-003dd159d3b9_03"
+    },
+    {
+      "step": "标况计算",
+      "detail": "在0 ℃、101 kPa下，气体 V_m 近似取22.4 L·mol⁻¹；用 n=V/V_m 或 V=nV_m，体积统一用L、物质的量用mol。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-003dd159d3b9_04"
+    },
+    {
+      "step": "微观解释",
+      "detail": "气体粒子间空隙较大，温度、压强改变会明显改变粒子间距，所以同一份气体体积会变；不能把22.4当成固定每摩尔体积。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-003dd159d3b9_05"
+    },
+    {
+      "step": "辨析训练",
+      "detail": "对“常温常压”“标准状况下的液体”“已知某条件下 V_m”三类表述，先圈状态与条件，再选择是否使用标况近似值。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-003dd159d3b9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到“22.4 L·mol⁻¹”就把任何物质的体积都除以22.4。",
+      "why": "22.4对应标准状况下的气体，液体、固体或非标况气体不能套用。",
+      "fix": "先圈物质状态和温度压强，只有标况气体才用22.4。",
+      "id": "mistake_sxp-chemistry-003dd159d3b9_01"
+    },
+    {
+      "wrong": "常温常压下1 mol O₂的体积直接写成22.4 L。",
+      "why": "常温常压不是标准状况，条件改变，V_m不再取22.4。",
+      "fix": "题干若不是0 ℃、101 kPa，优先寻找是否给了该条件下V_m。",
+      "id": "mistake_sxp-chemistry-003dd159d3b9_02"
+    },
+    {
+      "wrong": "计算时把mL直接代入 V/22.4。",
+      "why": "22.4的单位是 L·mol⁻¹，体积单位必须先换成L。",
+      "fix": "先把mL除以1000换成L，再代入公式并写明单位。",
+      "id": "mistake_sxp-chemistry-003dd159d3b9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着算，先圈出题目中的物质状态、温度和压强。",
+    "方法：把已知量写成 V、n 或 V_m 的形式，判断要走 V=nV_m 还是 n=V/V_m。",
+    "关键步：确认能否取标况近似值；若不能，就寻找题目给出的该条件下 V_m。"
+  ],
+  "example_problems": [
+    {
+      "question": "在标准状况下，某实验收集到4.48 L H₂，求其物质的量。",
+      "answer": "0.200 mol",
+      "steps": [
+        "标准状况下 H₂ 是气体，可取 V_m=22.4 L·mol⁻¹。",
+        "n=V/V_m=4.48 L÷22.4 L·mol⁻¹=0.200 mol。"
+      ],
+      "check": "验算：22.4 L·mol⁻¹×0.200 mol=4.48 L；量纲为 L·mol⁻¹×mol=L。",
+      "variants": [
+        "标准状况下11.2 L O₂的物质的量是多少？（0.500 mol）"
+      ],
+      "id": "example_sxp-chemistry-003dd159d3b9_01"
+    },
+    {
+      "question": "标准状况下需要0.75 mol CO₂，求这些气体的体积。",
+      "answer": "16.8 L",
+      "steps": [
+        "标准状况下 CO₂ 为气体，V_m 近似取22.4 L·mol⁻¹。",
+        "V=nV_m=0.75 mol×22.4 L·mol⁻¹=16.8 L。"
+      ],
+      "check": "验算：16.8 L÷22.4 L·mol⁻¹=0.75 mol；结果为体积，单位是L。",
+      "variants": [
+        "标准状况下2.50 mol N₂的体积是多少？（56.0 L）"
+      ],
+      "id": "example_sxp-chemistry-003dd159d3b9_02"
+    },
+    {
+      "question": "某实验条件下，某气体 V_m=24.0 L·mol⁻¹。若收集该气体3.60 L，求其物质的量；若错用22.4 L·mol⁻¹，结果会偏大还是偏小？",
+      "answer": "n=0.150 mol；错用22.4 L·mol⁻¹会得到约0.161 mol，偏大。",
+      "steps": [
+        "题给的是某实验条件，使用该条件下的 V_m=24.0 L·mol⁻¹。",
+        "n=V/V_m=3.60 L÷24.0 L·mol⁻¹=0.150 mol。",
+        "错算：3.60 L÷22.4 L·mol⁻¹≈0.161 mol，0.161>0.150，所以偏大。"
+      ],
+      "check": "验算：24.0 L·mol⁻¹×0.150 mol=3.60 L，与题给体积一致；22.4不是题给条件下的 V_m，不能替代。",
+      "variants": [
+        "某条件下 V_m=24.0 L·mol⁻¹，0.250 mol该气体体积是多少？（6.00 L）"
+      ],
+      "id": "example_sxp-chemistry-003dd159d3b9_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "molecule-3d",
+    "formula",
+    "particle"
+  ],
+  "source": "自写讲义；依据物质的量及其计算、高中化学必修第一册目录（第二章 海水中的重要元素——钠和氯）",
+  "id": "sxp-chemistry-003dd159d3b9",
+  "subject": "chemistry",
+  "grade": "必修第一册",
+  "chapter": "第二章 海水中的重要元素——钠和氯",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 18:31:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先判对象：只有气态物质才谈气体摩尔体积，液体、固体不适用。",
+    "能在题目情境中运用：再判条件：V_m随温度、压强改变，不写条件就套22.4易错。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在标准状况下，某实验收集到4.48 L H₂，求其物质的量。",
+    "response_levels": {
+      "gap": "出现典型错误：看到“22.4 L·mol⁻¹”就把任何物质的体积都除以22.4。（原因：22.4对应标准状况下的气体，液体、固体或非标况气体不能套用。）",
+      "partial": "能复述部分结论（如：先判对象：只有气态物质才谈气体摩尔体积，液体、固体不适用。），但步骤不完整或缺少依据与检查。",
+      "full": "0.200 mol；并能说明依据：标准状况下 H₂ 是气体，可取 V_m=22.4 L·mol⁻¹。；检查：验算：22.4 L·mol⁻¹×0.200 mol=4.48 L；量纲为 L·mol⁻¹×mol=L。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-003dd159d3b9_01",
+        "pattern": "看到“22.4 L·mol⁻¹”就把任何物质的体积都除以22.4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“22.4 L·mol⁻¹”就把任何物质的体积都除以22.4。",
+        "next_move": "先圈物质状态和温度压强，只有标况气体才用22.4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-003dd159d3b9_02",
+        "pattern": "常温常压下1 mol O₂的体积直接写成22.4 L。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：常温常压下1 mol O₂的体积直接写成22.4 L。",
+        "next_move": "题干若不是0 ℃、101 kPa，优先寻找是否给了该条件下V_m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-003dd159d3b9_03",
+        "pattern": "计算时把mL直接代入 V/22.4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算时把mL直接代入 V/22.4。",
+        "next_move": "先把mL除以1000换成L，再代入公式并写明单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_chem_bx1",
+      "section_id": "pep_chem_bx1:3.3",
+      "page": 58,
+      "quote": "例如，在0 ℃和101 kPa（通常称为标准状 m况）的条件下，气体摩尔体积约为22.4 L / mol ；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.408
+    }
+  ]
+}

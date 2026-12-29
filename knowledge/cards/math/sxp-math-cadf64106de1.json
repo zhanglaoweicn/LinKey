@@ -1,0 +1,209 @@
+{
+  "title": "未知数作减数或除数时怎样求解：先转化再化简",
+  "definition": "当未知数在减号后或除号后时，用等式性质先让它单独站到等号一边，化成 x=数，再代回检验，作除数时还要保证 x不为0。",
+  "key_points": [
+    "作减数：先两边同时加 x，把未知数变成等号一边的加数。",
+    "作减数：再两边同时减已知数，化成 x=数后检验。",
+    "作除数：先记住 x 不能为0，再两边同时乘 x。",
+    "作除数：化成 bx=a（b不为0），再两边除以 b 求 x。",
+    "解完都代回原式，检查等式成立且除数不为0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨身份",
+      "detail": "先看未知数在减号后还是除号后：a-x=b 中 x 是减数；a÷x=b 中 x 是除数。原式作除数的 x 不能为0。",
+      "visual": "flow",
+      "id": "step_sxp-math-cadf64106de1_01"
+    },
+    {
+      "step": "作减数先转成加法",
+      "detail": "遇到 a-x=b，等式两边同时加 x，得 a=b+x；未知数不再是“被减去的量”，而成了等号一边的加数。",
+      "visual": "formula",
+      "id": "step_sxp-math-cadf64106de1_02"
+    },
+    {
+      "step": "作减数再化出 x",
+      "detail": "由 a=b+x，两边同时减 b，得 a-b=x，再写成 x=a-b；算出后把值代回原式核对。",
+      "visual": "formula",
+      "id": "step_sxp-math-cadf64106de1_03"
+    },
+    {
+      "step": "作除数先去除法",
+      "detail": "遇到 a÷x=b，先记住 x 不为0；等式两边同时乘 x，得 a=bx。为便于计算，可写成 bx=a。",
+      "visual": "formula",
+      "id": "step_sxp-math-cadf64106de1_04"
+    },
+    {
+      "step": "作除数再化系数并检验",
+      "detail": "由 bx=a，且 b 不为0，两边同时除以 b，得 x=a÷b。最后代回原式，确认等式成立且除数没有变成0。",
+      "visual": "flow",
+      "id": "step_sxp-math-cadf64106de1_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "8-x=3，直接写成 x=8+3=11。",
+      "why": "把减数和差的关系用反了；未知数在减号后，不等于被减数加差。",
+      "fix": "先两边加 x 得 8=3+x，再两边减3，得 x=5并检验。",
+      "id": "mistake_sxp-math-cadf64106de1_01"
+    },
+    {
+      "wrong": "24÷x=6，直接写成 x=24×6=144。",
+      "why": "把除数和商相乘了；除数不能这样直接求。",
+      "fix": "两边乘 x 得 24=6x，再两边除以6，得 x=4并检验。",
+      "id": "mistake_sxp-math-cadf64106de1_02"
+    },
+    {
+      "wrong": "解出 x=0 后，仍把它当作除法方程的解。",
+      "why": "0不能作除数，代入原式会出现无意义的式子。",
+      "fix": "先写出 x不为0，再代回原式确认除数不为0且等式成立。",
+      "id": "mistake_sxp-math-cadf64106de1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出 x 在减号后还是除号后，判断它当前的身份。",
+    "方法：作减数用“两边加 x”转成加法；作除数用“两边乘 x”转成乘法。",
+    "关键步：化成 x=数 或 kx=数 后再算；最后代回原式，除数的题要排除0。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：15 - x = 8。",
+      "answer": "x=7",
+      "steps": [
+        "x 在减号后，是减数，按作减数的流程处理。",
+        "两边同时加 x：15-x+x=8+x，化简得 15=8+x。",
+        "两边同时减8：15-8=x，化成 x=7。"
+      ],
+      "check": "代回原式：15-7=8，左右相等，所以 x=7 正确。",
+      "variants": [
+        "20-x=13（x=7）",
+        "14-x=6（x=8）"
+      ],
+      "id": "example_sxp-math-cadf64106de1_01"
+    },
+    {
+      "question": "解方程：48 ÷ x = 6。",
+      "answer": "x=8",
+      "steps": [
+        "x 在除号后，是除数，原式要求 x 不为0。",
+        "两边同时乘 x：48÷x×x=6×x，化简得 48=6x。",
+        "把 48=6x 写成 6x=48；两边同时除以6，得 x=8。"
+      ],
+      "check": "代回原式：48÷8=6，左右相等；8不为0，符合除数要求。",
+      "variants": [
+        "35÷x=5（x=7）",
+        "72÷x=9（x=8）"
+      ],
+      "id": "example_sxp-math-cadf64106de1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据式与方程、人教版数学五年级上册目录·5 简易方程",
+  "id": "sxp-math-cadf64106de1",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "原稿补充·简易方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 13:01:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_5a",
+        "book_title": "义务教育教科书·数学五年级上册",
+        "chapter_title": "5 简易方程",
+        "section_id": "pep_math_5a:5.1",
+        "section_title": "5 简易方程",
+        "pages": [
+          57,
+          88
+        ],
+        "score": 1.391,
+        "quote": "x元 x元 x元 3x=2.42.4元像100+x=250，3x=2.4……这样，根据等量关系列出的含有未知数的等式是方程。你能自己写出一些方程吗？x+5=18 x+x+x+x=35 8- x=35x=30 x÷4=6 3x+6=126（x- 2）=24 （x+4）÷2=3 x+y=5（p.68）2x- 4+4=20+42x=242x÷2=24÷2x=12 黑色皮有12块。你是怎样列方程的？记住最后要检验。答：黑色皮共有 块。大家一起讨论：列方程解决实际问题有哪些步骤？1．找出未知数，用字母x表示；2．分析实际问题…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：作减数：先两边同时加 x，把未知数变成等号一边的加数。",
+    "能在题目情境中运用：作减数：再两边同时减已知数，化成 x=数后检验。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：15 - x = 8。",
+    "response_levels": {
+      "gap": "出现典型错误：8-x=3，直接写成 x=8+3=11。（原因：把减数和差的关系用反了；未知数在减号后，不等于被减数加差。）",
+      "partial": "能复述部分结论（如：作减数：先两边同时加 x，把未知数变成等号一边的加数。），但步骤不完整或缺少依据与检查。",
+      "full": "x=7；并能说明依据：x 在减号后，是减数，按作减数的流程处理。；检查：代回原式：15-7=8，左右相等，所以 x=7 正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cadf64106de1_01",
+        "pattern": "8-x=3，直接写成 x=8+3=11。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：8-x=3，直接写成 x=8+3=11。",
+        "next_move": "先两边加 x 得 8=3+x，再两边减3，得 x=5并检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cadf64106de1_02",
+        "pattern": "24÷x=6，直接写成 x=24×6=144。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：24÷x=6，直接写成 x=24×6=144。",
+        "next_move": "两边乘 x 得 24=6x，再两边除以6，得 x=4并检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cadf64106de1_03",
+        "pattern": "解出 x=0 后，仍把它当作除法方程的解。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出 x=0 后，仍把它当作除法方程的解。",
+        "next_move": "先写出 x不为0，再代回原式确认除数不为0且等式成立。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_5a",
+      "section_id": "pep_math_5a:5.1",
+      "page": 57,
+      "book_title": "义务教育教科书·数学五年级上册",
+      "chapter_title": "5 简易方程",
+      "section_title": "5 简易方程",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.391,
+      "review": "mapped"
+    }
+  ]
+}

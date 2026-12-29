@@ -1,0 +1,209 @@
+{
+  "title": "反比例函数的图象与性质：看 k 定象限、列表描点读增减",
+  "definition": "反比例函数形如 y=k/x（k≠0），也可写成 xy=k；图象是两支不相连的双曲线，k 的正负决定象限与增减方向，点坐标乘积恒为 k。",
+  "key_points": [
+    "解析式 y=k/x（k≠0），等价于 xy=k，图象上点的横纵坐标乘积不变。",
+    "k>0 时图象在一、三象限；k<0 时在二、四象限。",
+    "每个分支内，k>0 时 y 随 x 增大而减小；k<0 时增大。",
+    "画图先列表避开 x=0，再描点连线；图象关于原点中心对称。",
+    "比较函数值先看是否同支，异号 x 要分象限判断。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先识别模型：若两个变量乘积固定为 k，则可写 xy=k，进一步写成 y=k/x，且 k≠0、x≠0。",
+      "visual": "formula",
+      "id": "step_sxp-math-bffcb1d6d92d_01"
+    },
+    {
+      "step": 2,
+      "detail": "选 k=6 与 k=-6 分别列表，x 取正负两组且避开 0，计算对应 y，观察每组点的 xy 是否保持不变。",
+      "visual": "table",
+      "id": "step_sxp-math-bffcb1d6d92d_02"
+    },
+    {
+      "step": 3,
+      "detail": "在坐标系中描出表中点，按 x<0 与 x>0 分成两支分别平滑连接，不穿过 y 轴，也不经过原点。",
+      "visual": "plot",
+      "id": "step_sxp-math-bffcb1d6d92d_03"
+    },
+    {
+      "step": 4,
+      "detail": "从图象归纳：k>0 时两支落在一、三象限；k<0 时两支落在二、四象限。增减性只在同一分支内讨论。",
+      "visual": "flow",
+      "id": "step_sxp-math-bffcb1d6d92d_04"
+    },
+    {
+      "step": 5,
+      "detail": "取点 (x,y)，因 xy=k，所以 (-x)(-y)=k，说明 (-x,-y) 也在图象上，图象关于原点中心对称。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bffcb1d6d92d_05"
+    },
+    {
+      "step": 6,
+      "detail": "解题按流程走：判 k 正负→定象限→明同支→用代入或增减比较→回代检查，跨分支时优先代入算值。",
+      "visual": "flow",
+      "id": "step_sxp-math-bffcb1d6d92d_06"
+    },
+    {
+      "step": 7,
+      "detail": "求 k 时用已知点的横纵坐标相乘；求未知坐标时先把已知量代入 y=k/x，再整理、化系数，最后下结论。",
+      "visual": "formula",
+      "id": "step_sxp-math-bffcb1d6d92d_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y=2/x 的图象连成一条穿过原点的曲线。",
+      "why": "忽略 x=0 时式子无意义，左右两支被 y 轴隔开。",
+      "fix": "列表时避开 0，分正负两栏描点，各支分别平滑连接。",
+      "id": "mistake_sxp-math-bffcb1d6d92d_01"
+    },
+    {
+      "wrong": "看到 k>0 就说 y 随 x 增大而增大。",
+      "why": "把一次函数的经验直接搬来，还漏掉同一分支的限制。",
+      "fix": "先在同支内取两点验证：k>0 时减，k<0 时增；跨支改为代入比较。",
+      "id": "mistake_sxp-math-bffcb1d6d92d_02"
+    },
+    {
+      "wrong": "比较 y=6/x 上 (-1,y1)、(2,y2) 时，因 -1<2 且 k>0，就说 y1>y2。",
+      "why": "两点横坐标异号，不在同一分支，不能套用同支增减性。",
+      "fix": "先代入算 y1=-6、y2=3，再比较，得到 y1<y2。",
+      "id": "mistake_sxp-math-bffcb1d6d92d_03"
+    }
+  ],
+  "hints_ladder": [
+    "先盯住解析式里的 k：它决定乘积 xy 的符号，也帮助判断图象落在哪两个象限。",
+    "画图和比较时都先避开 x=0；同号 x 属于同一分支，异号 x 要分象限处理。",
+    "把点代入 xy=k 验证 k；比较函数值时，要么代入算值，要么先确认两点是否在同一支。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知反比例函数 y=k/x 经过点 A(2,3)。求它的解析式，判断图象所在象限，并说明点 B(-3,-2) 是否在图象上。",
+      "answer": "解析式为 y=6/x；图象在一、三象限；点 B 在图象上。",
+      "steps": [
+        "把 A(2,3) 代入 xy=k，得 k=2×3=6。",
+        "因此解析式为 y=6/x。因为 k=6>0，所以图象在一、三象限。",
+        "把 B(-3,-2) 的坐标相乘，得 (-3)×(-2)=6，与 k 相同。",
+        "所以 B 满足 xy=6，点 B 在图象上。"
+      ],
+      "check": "把 x=2 代入 y=6/x，得 y=3，与点 A 一致；点 B 的坐标乘积为 6，也与 k 一致。",
+      "variants": [
+        "若点 C(-4,-1.5) 是否在该图象上？（在，因为 (-4)×(-1.5)=6）",
+        "若点 D(3,-2) 是否在该图象上？（不在，因为 3×(-2)=-6）"
+      ],
+      "id": "example_sxp-math-bffcb1d6d92d_01"
+    },
+    {
+      "question": "反比例函数 y=-12/x 的图象上有 A(-3,y1)、B(2,y2)、C(4,y3)，比较 y1、y2、y3 的大小。",
+      "answer": "y2<y3<y1。",
+      "steps": [
+        "分别代入：y1=-12÷(-3)=4，y2=-12÷2=-6，y3=-12÷4=-3。",
+        "把得到的值按从小到大排列：-6<-3<4。",
+        "对应回原来的记号，得到 y2<y3<y1。"
+      ],
+      "check": "k=-12<0，A 在第二象限纵坐标为正，B、C 在第四象限纵坐标为负；同在第四支时 2<4，函数值由 -6 变到 -3，确实增大。",
+      "variants": [
+        "若函数改为 y=12/x，点 (-3,y1)、(2,y2) 的函数值大小如何？（y1<y2）",
+        "若函数仍为 y=-12/x，点 (2,y1)、(6,y2) 的函数值大小如何？（y1<y2）"
+      ],
+      "id": "example_sxp-math-bffcb1d6d92d_02"
+    },
+    {
+      "question": "已知反比例函数 y=k/x 经过点 P(3,2)。当 y=-6 时求 x，并写出对应点所在象限。",
+      "answer": "x=-1；对应点为 (-1,-6)，在第三象限。",
+      "steps": [
+        "把 P(3,2) 代入 xy=k，得 k=3×2=6，所以函数为 y=6/x。",
+        "令 y=-6，得到 -6=6/x；两边乘 x（x≠0），得 -6x=6。",
+        "两边同除以 -6，化系数为 x=-1。",
+        "对应点为 (-1,-6)，横纵坐标都为负，所以在第三象限。"
+      ],
+      "check": "把 x=-1 代回 y=6/x，得 y=-6；坐标乘积 (-1)×(-6)=6，与 k 一致。",
+      "variants": [
+        "若该函数经过 P(-4,3)，当 y=2 时，x 的值是多少？（x=-6）",
+        "若该函数经过 P(2,5)，当 y=-10 时，x 的值是多少？（x=-1）"
+      ],
+      "id": "example_sxp-math-bffcb1d6d92d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "plot",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据反比例函数图象与性质条目、九年级上册数学第三章目录",
+  "id": "sxp-math-bffcb1d6d92d",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第三章 反比例函数 · 2 反比例函数的图象与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:34:50",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：解析式 y=k/x（k≠0），等价于 xy=k，图象上点的横纵坐标乘积不变。",
+    "能在题目情境中运用：k>0 时图象在一、三象限；k<0 时在二、四象限。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知反比例函数 y=k/x 经过点 A(2,3)。求它的解析式，判断图象所在象限，并说明点 B(-3,-2) 是否在图象上。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y=2/x 的图象连成一条穿过原点的曲线。（原因：忽略 x=0 时式子无意义，左右两支被 y 轴隔开。）",
+      "partial": "能复述部分结论（如：解析式 y=k/x（k≠0），等价于 xy=k，图象上点的横纵坐标乘积不变。），但步骤不完整或缺少依据与检查。",
+      "full": "解析式为 y=6/x；图象在一、三象限；点 B 在图象上。；并能说明依据：把 A(2,3) 代入 xy=k，得 k=2×3=6。；检查：把 x=2 代入 y=6/x，得 y=3，与点 A 一致；点 B 的坐标乘积为 6，也与 k 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bffcb1d6d92d_01",
+        "pattern": "把 y=2/x 的图象连成一条穿过原点的曲线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y=2/x 的图象连成一条穿过原点的曲线。",
+        "next_move": "列表时避开 0，分正负两栏描点，各支分别平滑连接。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bffcb1d6d92d_02",
+        "pattern": "看到 k>0 就说 y 随 x 增大而增大。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到 k>0 就说 y 随 x 增大而增大。",
+        "next_move": "先在同支内取两点验证：k>0 时减，k<0 时增；跨支改为代入比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bffcb1d6d92d_03",
+        "pattern": "比较 y=6/x 上 (-1,y1)、(2,y2) 时，因 -1<2 且 k>0，就说 y1>y2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较 y=6/x 上 (-1,y1)、(2,y2) 时，因 -1<2 且 k>0，就说 y1>y2。",
+        "next_move": "先代入算 y1=-6、y2=3，再比较，得到 y1<y2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

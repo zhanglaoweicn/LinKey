@@ -1,0 +1,233 @@
+{
+  "title": "正弦型函数单调区间：整体角换元与目标段反解",
+  "definition": "正弦型函数单调区间是把内层角 t=ωx+φ 限制在 sin t 的增段或减段后反解出的 x 区间，竖直平移不改增减，Aω<0 时增减互换。",
+  "key_points": [
+    "设 t=ωx+φ，先把 y=A sin t+B 的单调性转为 t 的区间问题。",
+    "sin t 增段取[-π/2+2kπ,π/2+2kπ]，减段取[π/2+2kπ,3π/2+2kπ]。",
+    "Aω>0 时目标段不变；Aω<0 时增、减目标互换。",
+    "解 α≤ωx+φ≤β 时先减 φ，再除以 ω；ω<0 要交换两端。",
+    "有定义域限制时，通区间还要与给定 x 范围取交。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：识别函数结构",
+      "detail": "把函数整理成 y=A sin(ωx+φ)+B，A≠0、ω≠0；令 t=ωx+φ。B 只上下平移，不参与增减判断。",
+      "visual": "flow",
+      "id": "step_sxp-math-251a50f321b4_01"
+    },
+    {
+      "step": "第2步：回忆基准区间",
+      "detail": "在 t 轴上画出 sin t 的波形：增段为[-π/2+2kπ,π/2+2kπ]，减段为[π/2+2kπ,3π/2+2kπ]，k∈Z。",
+      "visual": "plot",
+      "id": "step_sxp-math-251a50f321b4_02"
+    },
+    {
+      "step": "第3步：判断增减是否翻转",
+      "detail": "看乘积 Aω：它为正时，原函数增减与 sin t 对应段一致；它为负时，原函数增减与 sin t 对应段相反。",
+      "visual": "flow",
+      "id": "step_sxp-math-251a50f321b4_03"
+    },
+    {
+      "step": "第4步：列不等式并反解",
+      "detail": "求增区间就选相应目标段 α≤t≤β，代入 α≤ωx+φ≤β；先减 φ，再除以 ω，ω<0 时不等号反向。",
+      "visual": "formula",
+      "id": "step_sxp-math-251a50f321b4_04"
+    },
+    {
+      "step": "第5步：写成通式并取交",
+      "detail": "把反解结果写成含 k∈Z 的通式；若题目限定 x∈[m,n]，逐个筛 k 并取交，别把整段通区间照抄。",
+      "visual": "number-line",
+      "id": "step_sxp-math-251a50f321b4_05"
+    },
+    {
+      "step": "第6步：快速验算方向",
+      "detail": "验算时取区间端点算内层角，看是否落在目标段；再取一个中点比较函数值走势，确认增减方向。",
+      "visual": "plot",
+      "id": "step_sxp-math-251a50f321b4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到“增区间”就把 ωx+φ 放进 sin 的增段，连 A<0、ω<0 都不看。",
+      "why": "Aω<0 会让 x 增大时函数值走势与 sin t 相反。",
+      "fix": "先算 Aω 的符号，据此决定用 sin 增段还是减段。",
+      "id": "mistake_sxp-math-251a50f321b4_01"
+    },
+    {
+      "wrong": "解 π/2≤-2x+π/3≤3π/2 时，除以 -2 后仍按同向写成 -π/12≤x≤-7π/12。",
+      "why": "不等式两边除以负数时方向必须改变，端点顺序会交换。",
+      "fix": "先移项得 π/6≤-2x≤7π/6，再除以 -2 并交换两端。",
+      "id": "mistake_sxp-math-251a50f321b4_02"
+    },
+    {
+      "wrong": "写完通式后忘记 k∈Z，遇到 x∈[0,π] 也不取交。",
+      "why": "单调区间按周期重复，限定域内只保留交集部分。",
+      "fix": "通式末尾补 k∈Z；若有范围限制，再筛 k 并取交。",
+      "id": "mistake_sxp-math-251a50f321b4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把括号里的整体看成一个角，别急着求 x。",
+    "方法：写出 sin t 的增段和减段，再判断 Aω 是否让增减翻转。",
+    "关键步：把 α≤ωx+φ≤β 先减 φ 再除以 ω；除数为负时一定交换端点。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 y=2 sin(2x+π/6) 的单调递增区间。",
+      "answer": "[-π/3+kπ, π/6+kπ]，k∈Z。",
+      "steps": [
+        "令 t=2x+π/6，A=2，ω=2，Aω>0，增区间对应 sin t 的增段。",
+        "写不等式：-π/2+2kπ≤2x+π/6≤π/2+2kπ。",
+        "两边减 π/6，得 -2π/3+2kπ≤2x≤π/3+2kπ。",
+        "两边除以正数 2，得 -π/3+kπ≤x≤π/6+kπ。"
+      ],
+      "check": "把两端代回 t：分别为 -π/2+2kπ、π/2+2kπ，正落在 sin 的增段；端点为弧度，数值口径一致。",
+      "variants": [
+        "求 y=2 sin(2x+π/6) 的单调递减区间。（答案：[π/6+kπ, 2π/3+kπ]，k∈Z）",
+        "求 y=2 sin(2x-π/3) 的单调递增区间。（答案：[-π/12+kπ, 5π/12+kπ]，k∈Z）"
+      ],
+      "id": "example_sxp-math-251a50f321b4_01"
+    },
+    {
+      "question": "求函数 y=-3 sin(-2x+π/3) 在 x∈[0,π] 上的单调递减区间。",
+      "answer": "[5π/12,11π/12]。",
+      "steps": [
+        "令 t=-2x+π/3，A=-3，ω=-2，Aω=6>0，减区间对应 sin t 的减段。",
+        "写不等式：π/2+2kπ≤-2x+π/3≤3π/2+2kπ。",
+        "两边减 π/3，得 π/6+2kπ≤-2x≤7π/6+2kπ。",
+        "除以 -2 并交换两端，得 -7π/12-kπ≤x≤-π/12-kπ；令 m=-k，得 -7π/12+mπ≤x≤-π/12+mπ。",
+        "与 [0,π] 取交：m=0 区间在负半轴，m=1 得 [5π/12,11π/12]，m=2 超过 π。"
+      ],
+      "check": "x=5π/12、11π/12 时 t 分别为 -π/2、-3π/2，处于同一减段；取中点 x=2π/3，y=0，位于端点函数值 3 与 -3 之间，方向吻合，端点单位仍为弧度。",
+      "variants": [
+        "求 y=-3 sin(-2x+π/3) 在 x∈[0,π] 上的单调递增区间。（答案：[0,5π/12]∪[11π/12,π]）",
+        "求 y=-3 sin(2x+π/3) 的单调递减区间。（答案：[-5π/12+kπ, π/12+kπ]，k∈Z）"
+      ],
+      "id": "example_sxp-math-251a50f321b4_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "plot"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书数学必修第一册第五章三角函数",
+  "id": "sxp-math-251a50f321b4",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:17:06",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 2.242,
+        "quote": "你能画一张本章公式的“逻辑图”吗？推导这些公式的过程中用到了哪些数学思想方法？5. 函数  $ y = A \\sin(\\omega x + \\varphi) $  在刻画周期现象时有着非常重要的作用，其中参数  $ \\omega, \\varphi, A $  都有相应的实际意义。（p.260）(2) 如何根据第 (1) 小题并运用正弦函数的性质, 得到函数 $ y = \\sin x, x \\in [0, 2\\pi] $ 的图象?（3）如何根据第（2）小题并通过平行移动坐标轴，得到函数 $ y = \\sin (x +…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 2.207,
+        "quote": "思考你能求出函数  $ y=\\sin\\left(-\\frac{1}{2}x+\\frac{\\pi}{3}\\right) $， $ x\\in[-2\\pi,2\\pi] $ 的单调递增区间吗？练习1. 观察正弦曲线和余弦曲线，写出满足下列条件的 x 所在的区间：（p.214）5. 求函数  $ y=3\\sin\\left(2x+\\frac{\\pi}{4}\\right) $， $ x\\in[0,\\pi] $ 的单调递减区间.（p.214）18. 已知函数  $ y = f(x) $  ( $ x \\in R $ ) 是周期函数…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：设 t=ωx+φ，先把 y=A sin t+B 的单调性转为 t 的区间问题。",
+    "能在题目情境中运用：sin t 增段取[-π/2+2kπ,π/2+2kπ]，减段取[π/2+2kπ,3π/2+2kπ]。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 y=2 sin(2x+π/6) 的单调递增区间。",
+    "response_levels": {
+      "gap": "出现典型错误：看到“增区间”就把 ωx+φ 放进 sin 的增段，连 A<0、ω<0 都不看。（原因：Aω<0 会让 x 增大时函数值走势与 sin t 相反。）",
+      "partial": "能复述部分结论（如：设 t=ωx+φ，先把 y=A sin t+B 的单调性转为 t 的区间问题。），但步骤不完整或缺少依据与检查。",
+      "full": "[-π/3+kπ, π/6+kπ]，k∈Z。；并能说明依据：令 t=2x+π/6，A=2，ω=2，Aω>0，增区间对应 sin t 的增段。；检查：把两端代回 t：分别为 -π/2+2kπ、π/2+2kπ，正落在 sin 的增段；端点为弧度，数值口径一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-251a50f321b4_01",
+        "pattern": "看到“增区间”就把 ωx+φ 放进 sin 的增段，连 A<0、ω<0 都不看。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“增区间”就把 ωx+φ 放进 sin 的增段，连 A<0、ω<0 都不看。",
+        "next_move": "先算 Aω 的符号，据此决定用 sin 增段还是减段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-251a50f321b4_02",
+        "pattern": "解 π/2≤-2x+π/3≤3π/2 时，除以 -2 后仍按同向写成 -π/12≤x≤-7π/12。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 π/2≤-2x+π/3≤3π/2 时，除以 -2 后仍按同向写成 -π/12≤x≤-7π/12。",
+        "next_move": "先移项得 π/6≤-2x≤7π/6，再除以 -2 并交换两端。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-251a50f321b4_03",
+        "pattern": "写完通式后忘记 k∈Z，遇到 x∈[0,π] 也不取交。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：写完通式后忘记 k∈Z，遇到 x∈[0,π] 也不取交。",
+        "next_move": "通式末尾补 k∈Z；若有范围限制，再筛 k 并取交。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.7",
+      "page": 249,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.7 三角函数的应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.242,
+      "review": "mapped"
+    }
+  ]
+}

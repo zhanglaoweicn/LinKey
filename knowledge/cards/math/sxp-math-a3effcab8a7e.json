@@ -1,0 +1,184 @@
+{
+  "title": "用线段图分析比几倍多或少几的问题：先定一份，再补短段",
+  "definition": "把作为一份的数画成一条线段，按几倍画几段同样长的线段，再多就补一小段、少就少一小段，由图确定先乘后加或减。",
+  "key_points": [
+    "先找作为1份的数，把它画成第一条线段。",
+    "几倍就画几段同样长，段数不能乱。",
+    "多几在末端补短段，少几从末端去掉短段。",
+    "看图先算几倍是多少，再加减多或少的数。",
+    "结果带回题意读一遍，检查多、少方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定向",
+      "detail": "先圈出作为1份的数，再圈出几倍和多几或少几；明确求的是谁，避免把两个数量颠倒。",
+      "visual": "flow",
+      "id": "step_sxp-math-a3effcab8a7e_01"
+    },
+    {
+      "step": "画基准线段",
+      "detail": "把1份的数写在线段上方，线段长度只表示这一份，不急着添上多出或少掉的部分。",
+      "visual": "bars",
+      "id": "step_sxp-math-a3effcab8a7e_02"
+    },
+    {
+      "step": "画倍数线段",
+      "detail": "要表示几倍，就画几段与基准线段同样长的小段，并在每小段旁标出同一份的数。",
+      "visual": "bars",
+      "id": "step_sxp-math-a3effcab8a7e_03"
+    },
+    {
+      "step": "补多或少",
+      "detail": "若是多几，在几倍线段后面接一小段并标多几；若是少几，把末段画短一截并标少几。",
+      "visual": "bars",
+      "id": "step_sxp-math-a3effcab8a7e_04"
+    },
+    {
+      "step": "列式计算",
+      "detail": "线段图显示：先求几段一共是多少，用乘法；多几就再加，少几就再减，最后写清单位。",
+      "visual": "formula",
+      "id": "step_sxp-math-a3effcab8a7e_05"
+    },
+    {
+      "step": "回图检查",
+      "detail": "把结果放回图中读一遍：多几的结果应比几倍多，少几的结果应比几倍少，单位要一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-a3effcab8a7e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到多5，就把5也乘3。",
+      "why": "把多出的5当成每一份都多，线段图上它只是一小段。",
+      "fix": "先算3倍是多少，再把5加一次。",
+      "id": "mistake_sxp-math-a3effcab8a7e_01"
+    },
+    {
+      "wrong": "题目说少7，列式时写成几倍的数加7。",
+      "why": "把少的方向看反，图中应是几倍线段短一截。",
+      "fix": "先画几倍总量，再减去少的7。",
+      "id": "mistake_sxp-math-a3effcab8a7e_02"
+    },
+    {
+      "wrong": "倍数线段各段画得不一样长，就开始列式。",
+      "why": "每段不等长就不能表示同一个一份，倍数关系会乱。",
+      "fix": "先对齐等长分段，再处理多或少的小段。",
+      "id": "mistake_sxp-math-a3effcab8a7e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找出谁被看作1份，圈出几倍和多几或少几。",
+    "方法：画两条线段，倍数线段要用几段同长小段表示。",
+    "关键步：先算同长小段合起来是多少，再看图上多出的短段或小缺段决定加还是减。"
+  ],
+  "example_problems": [
+    {
+      "question": "学校非遗社团做剪纸作品。三年级做了12件，五年级做的比三年级的3倍多5件。五年级做了多少件？",
+      "answer": "41件",
+      "steps": [
+        "三年级的12件是1份，画1条线段标12件；五年级的线段先画3段同样长，再接一小段标多5件。",
+        "先求3份：12×3=36（件）。",
+        "再把多出的5件添上：36+5=41（件）。"
+      ],
+      "check": "41-5=36，36是3个12，所以五年级确实比三年级的3倍多5件；单位统一为件。",
+      "variants": [
+        "三年级做14件，六年级比三年级的2倍多6件，六年级做多少件？（34件）",
+        "三年级做12件，五年级比三年级的4倍多5件，五年级做多少件？（53件）"
+      ],
+      "id": "example_sxp-math-a3effcab8a7e_01"
+    },
+    {
+      "question": "非遗社团整理竹编材料。红色竹签有20根，蓝色竹签比红色竹签的4倍少7根。蓝色竹签有多少根？",
+      "answer": "73根",
+      "steps": [
+        "红色20根作1份；蓝色线段先画4段与红色线段同长，再在末段标出少7根。",
+        "先求4份：20×4=80（根）。",
+        "少了7根就减去：80-7=73（根）。"
+      ],
+      "check": "73+7=80，80是4个20，所以蓝色确实比红色4倍少7根；单位统一为根。",
+      "variants": [
+        "红色竹签18根，蓝色比红色的3倍少5根，蓝色有多少根？（49根）",
+        "红色竹签20根，蓝色比红色的5倍少8根，蓝色有多少根？（92根）"
+      ],
+      "id": "example_sxp-math-a3effcab8a7e_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "bars",
+    "formula"
+  ],
+  "source": "自写讲义；依据数量关系、小学数学三年级上册目录",
+  "id": "sxp-math-a3effcab8a7e",
+  "subject": "math",
+  "grade": "三年级上",
+  "chapter": "第二单元 非遗文化进校园——解决问题 · 信息窗3 比一个数的几倍多或少几",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 14:55:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找作为1份的数，把它画成第一条线段。",
+    "能在题目情境中运用：几倍就画几段同样长，段数不能乱。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "学校非遗社团做剪纸作品。三年级做了12件，五年级做的比三年级的3倍多5件。五年级做了多少件？",
+    "response_levels": {
+      "gap": "出现典型错误：看到多5，就把5也乘3。（原因：把多出的5当成每一份都多，线段图上它只是一小段。）",
+      "partial": "能复述部分结论（如：先找作为1份的数，把它画成第一条线段。），但步骤不完整或缺少依据与检查。",
+      "full": "41件；并能说明依据：三年级的12件是1份，画1条线段标12件；五年级的线段先画3段同样长，再接一小段标多5件。；检查：41-5=36，36是3个12，所以五年级确实比三年级的3倍多5件；单位统一为件。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a3effcab8a7e_01",
+        "pattern": "看到多5，就把5也乘3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到多5，就把5也乘3。",
+        "next_move": "先算3倍是多少，再把5加一次。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a3effcab8a7e_02",
+        "pattern": "题目说少7，列式时写成几倍的数加7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题目说少7，列式时写成几倍的数加7。",
+        "next_move": "先画几倍总量，再减去少的7。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a3effcab8a7e_03",
+        "pattern": "倍数线段各段画得不一样长，就开始列式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：倍数线段各段画得不一样长，就开始列式。",
+        "next_move": "先对齐等长分段，再处理多或少的小段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "title": "读马拉松路线图并画出符合距离要求的赛程：顺着箭头分段累加",
+  "definition": "读懂路线图中的起点、途经点和各段标注距离，按行进顺序把相邻路段相加或相减，画出总长符合要求且到达终点的赛程。",
+  "key_points": [
+    "先找起点、终点和箭头，按行进顺序列出经过点。",
+    "每段只读相邻两点间的数，估算只作预判。",
+    "分段累加已走路程，用目标距离减出还差多少。",
+    "岔路口要逐条算总长，比较后再选路线。",
+    "画好后再标每段长度和累计长度，从头核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读清路线方向",
+      "detail": "先看起点、终点和箭头方向，确认只能沿箭头走；再用手指顺着路线点读每个经过点，暂时不计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-edf5a0a3c6e3_01"
+    },
+    {
+      "step": "把图变成流程表",
+      "detail": "把路线图改成流程表：写上“从哪到哪”和这段千米数。每读一段打一个勾，防止漏段或重复。",
+      "visual": "table",
+      "id": "step_sxp-math-edf5a0a3c6e3_02"
+    },
+    {
+      "step": "分段累加路程",
+      "detail": "按行进顺序累加本段长度，同时写出累计长度。估算只帮助判断大约范围，最后以标注数准确相加为准。",
+      "visual": "number-line",
+      "id": "step_sxp-math-edf5a0a3c6e3_03"
+    },
+    {
+      "step": "比较并调整路线",
+      "detail": "到岔路口时，分别算几条路线的总长，再和目标距离比较；不足时找能补上的连续路段，超过就换路线。",
+      "visual": "flow",
+      "id": "step_sxp-math-edf5a0a3c6e3_04"
+    },
+    {
+      "step": "画出赛程并验算",
+      "detail": "用箭头把选定路线画出来，在每段旁标长度，在关键点旁标累计长度，最后从头到尾再算一次核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-edf5a0a3c6e3_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到路线交叉就改成从交叉点转弯。",
+      "why": "路线图只按标出的点和箭头走，交叉处不一定能改变行进方向。",
+      "fix": "用手指沿箭头从一个点走到下一个点，再记录。",
+      "id": "mistake_sxp-math-edf5a0a3c6e3_01"
+    },
+    {
+      "wrong": "把同一段路线的长度重复加两次。",
+      "why": "同一段路在一条赛程中走过几次才算几次，不能因为看图时看过两遍就重复计算。",
+      "fix": "每读一段就在图上打勾，并在流程表中划掉已算路段。",
+      "id": "mistake_sxp-math-edf5a0a3c6e3_02"
+    },
+    {
+      "wrong": "只画箭头，不标每段长度和累计长度。",
+      "why": "别人看不出是否按赛程顺序行进，也不方便检查总长。",
+      "fix": "每段旁边写“本段长”，到关键点写“到这里共长”。",
+      "id": "mistake_sxp-math-edf5a0a3c6e3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住起点和箭头，按箭头所指顺序前进。",
+    "方法：把每一段写成“从某点到某点，几千米”，列成流程表。",
+    "关键步：算到目标附近时，用目标距离减已走距离，再找刚好能补上的连续路段。"
+  ],
+  "example_problems": [
+    {
+      "question": "简化路线图从A点出发到F点：A→B为3千米，B→C为2千米，C→F为5千米；A→B为3千米，B→D为4千米，D→F为2千米；A→E为2千米，E→D为3千米，D→F为2千米；A→E为2千米，E→C为4千米，C→F为5千米。请画一条全程10千米的赛程。",
+      "answer": "画A→B→C→F，全程10千米。",
+      "steps": [
+        "上路A→B→C→F：3+2+5=10千米。",
+        "中路A→B→D→F：3+4+2=9千米。",
+        "下路A→E→D→F：2+3+2=7千米。",
+        "绕路A→E→C→F：2+4+5=11千米。",
+        "与目标10千米比较，只画A→B→C→F。"
+      ],
+      "check": "3+2+5=10千米；其他路线分别为9千米、7千米、11千米，只有10千米符合。",
+      "variants": [
+        "若目标改为9千米，应画哪条路线？（A→B→D→F）",
+        "若目标改为11千米，应画哪条路线？（A→E→C→F）"
+      ],
+      "id": "example_sxp-math-edf5a0a3c6e3_01"
+    },
+    {
+      "question": "简化路线从S点出发到T点：S→A为4千米，A→B为5千米，B→P为1千米，P→C为1千米，C→T为1千米。图上允许在P与C之间往返。请设计一条从S到T、全长14千米的赛程。",
+      "answer": "画S→A→B→P→C→P→C→T，全长14千米。",
+      "steps": [
+        "先按不往返的路线顺走：4+5+1+1+1=12千米。",
+        "还差：14-12=2千米。",
+        "在P与C之间加一个来回：C→P为1千米，P→C为1千米，共2千米。",
+        "把这段插在第一次到C后，画成S→A→B→P→C→P→C→T。",
+        "总长：4+5+1+1+1+1+1=14千米。"
+      ],
+      "check": "累计到T为4、9、10、11、12、13、14千米，终点是T，单位都是千米。",
+      "variants": [
+        "若目标改为12千米，应画哪条路线？（S→A→B→P→C→T）",
+        "若只允许在P与C之间加一个往返，目标改为16千米，能完成吗？（不能，只能从12千米增加到14千米）"
+      ],
+      "id": "example_sxp-math-edf5a0a3c6e3_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据综合与实践、三年级上册数学目录",
+  "id": "sxp-math-edf5a0a3c6e3",
+  "subject": "math",
+  "grade": "三年级上",
+  "chapter": "七 马拉松的路线设计 · 读上海马拉松路线图，估计并设计赛程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 16:57:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找起点、终点和箭头，按行进顺序列出经过点。",
+    "能在题目情境中运用：每段只读相邻两点间的数，估算只作预判。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "简化路线图从A点出发到F点：A→B为3千米，B→C为2千米，C→F为5千米；A→B为3千米，B→D为4千米，D→F为2千米；A→E为2千米，E→D为3千米，D→F为2千米；A→E为2千米，E→C为4千米，C→F为5千米。请画一条全程10千米的赛程。",
+    "response_levels": {
+      "gap": "出现典型错误：看到路线交叉就改成从交叉点转弯。（原因：路线图只按标出的点和箭头走，交叉处不一定能改变行进方向。）",
+      "partial": "能复述部分结论（如：先找起点、终点和箭头，按行进顺序列出经过点。），但步骤不完整或缺少依据与检查。",
+      "full": "画A→B→C→F，全程10千米。；并能说明依据：上路A→B→C→F：3+2+5=10千米。；检查：3+2+5=10千米；其他路线分别为9千米、7千米、11千米，只有10千米符合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-edf5a0a3c6e3_01",
+        "pattern": "看到路线交叉就改成从交叉点转弯。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到路线交叉就改成从交叉点转弯。",
+        "next_move": "用手指沿箭头从一个点走到下一个点，再记录。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-edf5a0a3c6e3_02",
+        "pattern": "把同一段路线的长度重复加两次。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把同一段路线的长度重复加两次。",
+        "next_move": "每读一段就在图上打勾，并在流程表中划掉已算路段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-edf5a0a3c6e3_03",
+        "pattern": "只画箭头，不标每段长度和累计长度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只画箭头，不标每段长度和累计长度。",
+        "next_move": "每段旁边写“本段长”，到关键点写“到这里共长”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

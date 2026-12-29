@@ -1,0 +1,244 @@
+{
+  "title": "多项式：认项、定次与合并同类项",
+  "definition": "多项式是几个单项式用加号或减号连接成的整式；每个单项式叫它的项，不含字母的项叫常数项。",
+  "key_points": [
+    "判断多项式先看是否由单项式相加、相减组成，不能只看字母。",
+    "拆项时连同项前符号一起写，常数项也是一项。",
+    "多项式的次数取最高次项的次数，不是各项次数之和。",
+    "多项式的项数按加减号分出的项计数，化简后可能变化。",
+    "同类项合并只改变系数，不改变字母部分。"
+  ],
+  "prerequisites": [
+    "math-j3-c04-kp01"
+  ],
+  "teaching_steps": [
+    {
+      "step": "复习单项式",
+      "detail": "单项式是数与字母的积，单独一个数或字母也可看作单项式；先能认出单项式，才能把多项式拆成项。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp03_01"
+    },
+    {
+      "step": "由和式识别多项式",
+      "detail": "看到如 3x²-2x+5 的式子，先问：它是否由几个单项式用加减连接？是，则整体是多项式。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp03_02"
+    },
+    {
+      "step": "拆项带符号",
+      "detail": "把 3x²-2x+5 拆成 3x²、-2x、5；减号后面的项要把负号作为系数的一部分。",
+      "visual": "labeled",
+      "id": "step_math-j3-c04-kp03_03"
+    },
+    {
+      "step": "分别定次数",
+      "detail": "分别求各项次数：3x² 为2次，-2x 为1次，5 为0次；取最大次数2，所以是二次多项式。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp03_04"
+    },
+    {
+      "step": "数项与常数项",
+      "detail": "按加减号分出的单项式个数数项，3x²、-2x、5 共三项；5 不含字母，是常数项。",
+      "visual": "bars",
+      "id": "step_math-j3-c04-kp03_05"
+    },
+    {
+      "step": "合并同类项后再判断",
+      "detail": "若有多项含同一字母部分，如5x²与-2x²，只把系数相加，结果为3x²；再按化简后式子重新定项和次数。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp03_06"
+    },
+    {
+      "step": "易错回查",
+      "detail": "回查每项符号、最高次数、常数项是否漏算；判断以合并同类项后的多项式为准。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp03_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 3x²-2x+5 的项写成 3x²、2x、5。",
+      "why": "只看数字和字母，漏掉减号后面项的负号。",
+      "fix": "拆项时把项前符号一起写：3x²、-2x、5。",
+      "id": "mistake_math-j3-c04-kp03_01"
+    },
+    {
+      "wrong": "认为 2x²y+3xy 的次数是2+1+1+1=5。",
+      "why": "把各项次数相加，误以为总次数是累加。",
+      "fix": "分别算各项次数，取最高次项次数；本例最高为3。",
+      "id": "mistake_math-j3-c04-kp03_02"
+    },
+    {
+      "wrong": "说 3x²-2x+5 只有两项，因为5不含字母。",
+      "why": "把常数项排除在项之外。",
+      "fix": "常数项是零次单项式，也要算作一项，本例为三项。",
+      "id": "mistake_math-j3-c04-kp03_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断式子是否由几个单项式用加减连接而成。",
+    "方法：拆项时连符号一起带走，再分别求每项次数。",
+    "关键步：次数取最高次项，项数按加减号分出的项数计，常数项要算一项。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断多项式 2x³-5x+1 是几次几项式。",
+      "answer": "三次三项式",
+      "steps": [
+        "拆项：2x³、-5x、1。",
+        "各项次数：2x³ 为3次，-5x 为1次，1 为0次。",
+        "最高次数为3，所以是三次多项式。",
+        "共有三个单项式，所以是三项式。"
+      ],
+      "check": "验算：项数3，最高次数3；没有同类项可合并，结论不变。",
+      "variants": [
+        "3a²b-ab²+4 是几次几项式？（三次三项式）"
+      ],
+      "id": "example_math-j3-c04-kp03_01"
+    },
+    {
+      "question": "写出多项式 4x²y-3xy²+2xy-7 的项、最高次项和次数。",
+      "answer": "项为4x²y、-3xy²、2xy、-7；最高次项为4x²y和-3xy²；次数为3。",
+      "steps": [
+        "按加减号拆项，项前符号保留：4x²y、-3xy²、2xy、-7。",
+        "求各项次数：4x²y 为2+1=3次，-3xy² 为1+2=3次，2xy 为1+1=2次，-7 为0次。",
+        "最高次数是3，最高次项有两项：4x²y和-3xy²。",
+        "因此该多项式为三次四项式。"
+      ],
+      "check": "验算：四项中最高次数均为3，没有超过3的项；常数项-7按0次计。",
+      "variants": [
+        "写出 -2m³n+mn-6 的项和次数。（项为-2m³n、mn、-6；次数为4）"
+      ],
+      "id": "example_math-j3-c04-kp03_02"
+    },
+    {
+      "question": "合并同类项：5x²-3x+2-2x²+4x-1，并说明结果中的项数和次数。",
+      "answer": "3x²+x+1，二次三项式",
+      "steps": [
+        "找同类项：5x²与-2x²；-3x与4x；2与-1。",
+        "合并系数：5+(-2)=3，得3x²；-3+4=1，得x；2+(-1)=1，得常数1。",
+        "结果为3x²+x+1。",
+        "结果有3x²、x、1共三项，最高次项3x²为2次，所以是二次三项式。"
+      ],
+      "check": "验算：取x=1，原式=5-3+2-2+4-1=5；结果=3+1+1=5，值相同。",
+      "variants": [
+        "合并同类项：2a²-5a+3-a²+7a-4，并说明项数和次数。（a²+2a-1，二次三项式）"
+      ],
+      "id": "example_math-j3-c04-kp03_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula",
+    "labeled",
+    "bars"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）数与代数领域整式条目、人教版七年级上册第二章整式的加减目录",
+  "id": "math-j3-c04-kp03",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "整式的加减",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:31",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判断多项式先看是否由单项式相加、相减组成，不能只看字母。",
+    "能在题目情境中运用：拆项时连同项前符号一起写，常数项也是一项。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断多项式 2x³-5x+1 是几次几项式。",
+    "response_levels": {
+      "gap": "出现典型错误：把 3x²-2x+5 的项写成 3x²、2x、5。（原因：只看数字和字母，漏掉减号后面项的负号。）",
+      "partial": "能复述部分结论（如：判断多项式先看是否由单项式相加、相减组成，不能只看字母。），但步骤不完整或缺少依据与检查。",
+      "full": "三次三项式；并能说明依据：拆项：2x³、-5x、1。；检查：验算：项数3，最高次数3；没有同类项可合并，结论不变。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c04-kp03_01",
+        "pattern": "把 3x²-2x+5 的项写成 3x²、2x、5。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 3x²-2x+5 的项写成 3x²、2x、5。",
+        "next_move": "拆项时把项前符号一起写：3x²、-2x、5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp03_02",
+        "pattern": "认为 2x²y+3xy 的次数是2+1+1+1=5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 2x²y+3xy 的次数是2+1+1+1=5。",
+        "next_move": "分别算各项次数，取最高次项次数；本例最高为3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp03_03",
+        "pattern": "说 3x²-2x+5 只有两项，因为5不含字母。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：说 3x²-2x+5 只有两项，因为5不含字母。",
+        "next_move": "常数项是零次单项式，也要算作一项，本例为三项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-j3-c04-kp01",
+      "strength": "hard",
+      "reason": "教研通过：多项式的项即单项式",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：多项式的项即单项式",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:2.1",
+      "page": 61,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第二章 整式的加减",
+      "section_title": "２．１整式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.173,
+      "review": "mapped"
+    }
+  ]
+}

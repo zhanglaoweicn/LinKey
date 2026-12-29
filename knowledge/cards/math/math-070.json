@@ -1,0 +1,199 @@
+{
+  "title": "圆的有关性质：用弦心距与同弧角转化",
+  "definition": "圆是平面内到定点距离等于定长的点的集合；垂径、圆心角与圆周角等性质，把半径、弦、弦心距和弧所对的角联系起来，是解决圆中长度与角度问题的基本工具。",
+  "key_points": [
+    "圆上各点到圆心距离相等；直径是圆中最长的弦。",
+    "垂直于弦的直径平分弦及弦所对的两条弧；弦心距、半弦、半径构成直角三角形。",
+    "同圆或等圆中，相等圆心角所对弦相等、弧相等，弦心距也相等。",
+    "同弧所对圆周角等于圆心角的一半；直径所对圆周角是直角。",
+    "圆内接四边形对角互补，任一外角等于它的内对角。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确对象",
+      "detail": "先在图中标出圆心O、半径r、弦AB及所对弧；圆上点到O的距离都等于r，过圆心的弦是直径。",
+      "visual": "labeled",
+      "id": "step_math-070_01"
+    },
+    {
+      "step": "转化垂径",
+      "detail": "遇弦AB作OC⊥AB于C，连OA；由垂径定理得AC=BC，且OC平分弦所对弧，于是Rt△OAC的三边为r、d、半弦。",
+      "visual": "geometry-2d",
+      "id": "step_math-070_02"
+    },
+    {
+      "step": "处理弧角",
+      "detail": "在同圆中比较圆心角与所对弧、弦：旋转使圆心角重合，半径相等可推出对应弦、弧相等；解题先找等弧或等圆心角。",
+      "visual": "angle",
+      "id": "step_math-070_03"
+    },
+    {
+      "step": "圆周角模型",
+      "detail": "同弧所对圆周角是圆心角的一半；连半径构造等腰三角形，利用外角或三角形内角和推出角关系。",
+      "visual": "angle",
+      "id": "step_math-070_04"
+    },
+    {
+      "step": "直径与四边形",
+      "detail": "直径所对圆周角为90°；圆内接四边形对角互补，可借同弧所对圆周角转移角。",
+      "visual": "geometry-2d",
+      "id": "step_math-070_05"
+    },
+    {
+      "step": "列式检验",
+      "detail": "长度题设半弦x、弦心距d、半径r，用r²=d²+x²列方程；角度题先标同弧，再按圆心角与圆周角关系列式，最后检查图形位置。",
+      "visual": "formula",
+      "id": "step_math-070_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到直径平分弦，就写成“平分弦的直径一定垂直于弦”。",
+      "why": "忽略了被平分的弦不能是直径这一条件；直径被直径平分时不一定垂直。",
+      "fix": "先判断弦不是直径，或改用垂径定理的完整条件。",
+      "id": "mistake_math-070_01"
+    },
+    {
+      "wrong": "由∠AOB=80°直接得∠ACB=160°。",
+      "why": "把圆周角与圆心角关系颠倒，同弧所对圆周角应为圆心角的一半。",
+      "fix": "记住：同弧所对圆心角是圆周角的2倍，先确定两角对的是同一弧。",
+      "id": "mistake_math-070_02"
+    },
+    {
+      "wrong": "圆内接四边形中认为∠A=∠C。",
+      "why": "把平行四边形性质套到圆内接四边形；圆内接四边形是互补不是相等。",
+      "fix": "用对角互补∠A+∠C=180°列式，不能凭图形像平行四边形判断。",
+      "id": "mistake_math-070_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看图中圆心、半径、弦和弧，判断题目求长度还是角度。",
+    "长度题作弦心距并连半径；角度题找同弧或等弧，联系圆心角与圆周角。",
+    "把半弦、弦心距、半径放入直角三角形列式；角的关系写成等式再代已知，不急着下结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "⊙O的半径为5，弦AB的弦心距OC=3，求AB的长。",
+      "answer": "8",
+      "steps": [
+        "作OC⊥AB于C，连OA；由垂径定理得AC=BC。",
+        "在Rt△OAC中，OA=5，OC=3。",
+        "由勾股定理AC=√(5²−3²)=√16=4。",
+        "AB=2AC=8。"
+      ],
+      "check": "4²+3²=25，且AB=8小于直径10，结果合理。",
+      "variants": [
+        "⊙O半径13，弦心距5，求弦长。（答案：24）",
+        "⊙O半径10，弦长16，求弦心距。（答案：6）"
+      ],
+      "id": "example_math-070_01"
+    },
+    {
+      "question": "圆O中，A、B、C在圆上，C在优弧AB上，∠AOB=80°，求∠ACB。",
+      "answer": "40°",
+      "steps": [
+        "∠ACB与∠AOB所对的是同一条弧AB（劣弧）。",
+        "同弧所对圆周角等于圆心角的一半。",
+        "∠ACB=80°/2=40°。"
+      ],
+      "check": "圆心角80°对应圆周角40°，圆周角小于90°，且C在优弧上取劣弧所对角。",
+      "variants": [
+        "若∠ACB=35°，求∠AOB。（答案：70°）",
+        "AB为直径，点C在圆上，∠ABC=25°，求∠BAC。（答案：65°）"
+      ],
+      "id": "example_math-070_02"
+    },
+    {
+      "question": "四边形ABCD内接于⊙O，∠A=75°，∠B=85°，求∠C和∠D。",
+      "answer": "∠C=105°，∠D=95°",
+      "steps": [
+        "圆内接四边形对角互补，所以∠A+∠C=180°。",
+        "∠C=180°−75°=105°。",
+        "同理∠B+∠D=180°，∠D=180°−85°=95°。"
+      ],
+      "check": "∠A+∠B+∠C+∠D=75°+85°+105°+95°=360°，符合四边形内角和。",
+      "variants": [
+        "圆内接四边形中∠A:∠C=2:3，求∠A。（答案：72°）",
+        "圆内接四边形ABCD中∠B=100°，求∠D。（答案：80°）"
+      ],
+      "id": "example_math-070_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）“图形的性质”主题、人教版九年级上册第二十四章“圆”目录",
+  "id": "math-070",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：圆上各点到圆心距离相等；直径是圆中最长的弦。",
+    "能在题目情境中运用：垂直于弦的直径平分弦及弦所对的两条弧；弦心距、半弦、半径构成直角三角形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "⊙O的半径为5，弦AB的弦心距OC=3，求AB的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到直径平分弦，就写成“平分弦的直径一定垂直于弦”。（原因：忽略了被平分的弦不能是直径这一条件；直径被直径平分时不一定垂直。）",
+      "partial": "能复述部分结论（如：圆上各点到圆心距离相等；直径是圆中最长的弦。），但步骤不完整或缺少依据与检查。",
+      "full": "8；并能说明依据：作OC⊥AB于C，连OA；由垂径定理得AC=BC。；检查：4²+3²=25，且AB=8小于直径10，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-070_01",
+        "pattern": "看到直径平分弦，就写成“平分弦的直径一定垂直于弦”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到直径平分弦，就写成“平分弦的直径一定垂直于弦”。",
+        "next_move": "先判断弦不是直径，或改用垂径定理的完整条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-070_02",
+        "pattern": "由∠AOB=80°直接得∠ACB=160°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由∠AOB=80°直接得∠ACB=160°。",
+        "next_move": "记住：同弧所对圆心角是圆周角的2倍，先确定两角对的是同一弧。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-070_03",
+        "pattern": "圆内接四边形中认为∠A=∠C。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：圆内接四边形中认为∠A=∠C。",
+        "next_move": "用对角互补∠A+∠C=180°列式，不能凭图形像平行四边形判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

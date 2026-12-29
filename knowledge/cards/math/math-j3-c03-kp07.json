@@ -1,0 +1,225 @@
+{
+  "title": "整体代入：把相同结构看作整体求值",
+  "definition": "整体代入是把已知代数式或其中相同的部分看作一个整体，直接替换到待求式中，从而避免求出每个字母的值。",
+  "key_points": [
+    "先找已知式与待求式中的相同结构，把它圈成一个整体。",
+    "整体替换时保留括号，避免符号和运算顺序出错。",
+    "待求式有重复整体时，先合并同类项再代入。",
+    "没有现成整体时，用分配律或拆项凑出已知整体，再代入。"
+  ],
+  "prerequisites": [
+    "math-j3-c03-kp02",
+    "math-j3-c03-kp03"
+  ],
+  "teaching_steps": [
+    {
+      "step": "观察比较",
+      "detail": "比较已知与待求，圈出相同字母组合，如 x+y、a-b，判断能否整体替换。",
+      "visual": "flow",
+      "id": "step_math-j3-c03-kp07_01"
+    },
+    {
+      "step": "标记整体",
+      "detail": "用括号或临时字母标记整体，明确它代表已知值，不拆成单个字母。",
+      "visual": "formula",
+      "id": "step_math-j3-c03-kp07_02"
+    },
+    {
+      "step": "整体代换",
+      "detail": "把待求式中的相同结构整体换成已知值，替换时加括号。",
+      "visual": "flow",
+      "id": "step_math-j3-c03-kp07_03"
+    },
+    {
+      "step": "化简求值",
+      "detail": "先合并同类项或去括号，再按运算顺序计算。",
+      "visual": "formula",
+      "id": "step_math-j3-c03-kp07_04"
+    },
+    {
+      "step": "回溯核对",
+      "detail": "用一组满足已知的数值代入检验，或检查每步是否等值变形。",
+      "visual": "flow",
+      "id": "step_math-j3-c03-kp07_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "已知 x+y=5，求 3(x+y)+2 时写成 3x+y+2。",
+      "why": "把整体 x+y 拆开，只给 x 乘 3，破坏了整体结构。",
+      "fix": "整体替换必须保留括号：3(5)+2。",
+      "id": "mistake_math-j3-c03-kp07_01"
+    },
+    {
+      "wrong": "已知 a-b=3，求 5(a-b)-2(a-b)+4 时去括号写成 5a-5b-2a-2b+4。",
+      "why": "括号前是负号时，去括号没有变号。",
+      "fix": "可先把 a-b 合并为整体，或去括号时注意负号变号。",
+      "id": "mistake_math-j3-c03-kp07_02"
+    },
+    {
+      "wrong": "已知 x+y=6，求 2x+2y-5 时直接认为 x=3，y=3。",
+      "why": "把整体值随意平均拆给每个字母。",
+      "fix": "先写成 2(x+y)-5，再把 x+y 整体代入。",
+      "id": "mistake_math-j3-c03-kp07_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找已知式和待求式中完全相同的部分，不要急着求每个字母。",
+    "方法：把相同部分用括号圈成一个整体，用已知值整体替换。",
+    "关键步：若待求式没有相同部分，先用分配律或合并同类项变形，凑出已知整体后再代入。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 x+y=5，求 3(x+y)+2 的值。",
+      "answer": 17,
+      "steps": [
+        "观察待求式 3(x+y)+2 中出现与已知相同的整体 x+y。",
+        "把 x+y 整体替换为 5，得 3×5+2。",
+        "计算 3×5+2=15+2=17。"
+      ],
+      "check": "取 x=2，y=3，则 x+y=5，3(x+y)+2=3×5+2=17，与答案一致。",
+      "variants": [
+        "已知 a+b=4，求 3(a+b)-2 的值（10）"
+      ],
+      "id": "example_math-j3-c03-kp07_01"
+    },
+    {
+      "question": "已知 a-b=3，求 5(a-b)-2(a-b)+4 的值。",
+      "answer": 13,
+      "steps": [
+        "待求式 5(a-b)-2(a-b)+4 中 a-b 重复出现，把 a-b 看作整体。",
+        "合并同类项：5(a-b)-2(a-b)=(5-2)(a-b)=3(a-b)。",
+        "原式=3(a-b)+4，整体代入 a-b=3，得 3×3+4=9+4=13。"
+      ],
+      "check": "取 a=5，b=2，则 a-b=3，原式=5×3-2×3+4=15-6+4=13，与答案一致。",
+      "variants": [
+        "已知 x-y=2，求 7(x-y)-3(x-y)+1 的值（9）"
+      ],
+      "id": "example_math-j3-c03-kp07_02"
+    },
+    {
+      "question": "已知 x+y=6，求 2x+2y-5 的值。",
+      "answer": 7,
+      "steps": [
+        "观察待求式 2x+2y-5 中的 2x+2y 与已知 x+y 有倍数关系。",
+        "利用分配律：2x+2y=2(x+y)。",
+        "原式=2(x+y)-5，整体代入 x+y=6，得 2×6-5=12-5=7。"
+      ],
+      "check": "取 x=1，y=5，则 x+y=6，2x+2y-5=2×1+2×5-5=2+10-5=7，与答案一致。",
+      "variants": [
+        "已知 m+n=3，求 4m+4n+2 的值（14）"
+      ],
+      "id": "example_math-j3-c03-kp07_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据课标“代数式”条目、七年级上册“代数式”章节目录",
+  "id": "math-j3-c03-kp07",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "代数式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 21:21",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找已知式与待求式中的相同结构，把它圈成一个整体。",
+    "能在题目情境中运用：整体替换时保留括号，避免符号和运算顺序出错。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 x+y=5，求 3(x+y)+2 的值。",
+    "response_levels": {
+      "gap": "出现典型错误：已知 x+y=5，求 3(x+y)+2 时写成 3x+y+2。（原因：把整体 x+y 拆开，只给 x 乘 3，破坏了整体结构。）",
+      "partial": "能复述部分结论（如：先找已知式与待求式中的相同结构，把它圈成一个整体。），但步骤不完整或缺少依据与检查。",
+      "full": "17；并能说明依据：观察待求式 3(x+y)+2 中出现与已知相同的整体 x+y。；检查：取 x=2，y=3，则 x+y=5，3(x+y)+2=3×5+2=17，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c03-kp07_01",
+        "pattern": "已知 x+y=5，求 3(x+y)+2 时写成 3x+y+2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知 x+y=5，求 3(x+y)+2 时写成 3x+y+2。",
+        "next_move": "整体替换必须保留括号：3(5)+2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c03-kp07_02",
+        "pattern": "已知 a-b=3，求 5(a-b)-2(a-b)+4 时去括号写成 5a-5b-2a-2b+4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知 a-b=3，求 5(a-b)-2(a-b)+4 时去括号写成 5a-5b-2a-2b+4。",
+        "next_move": "可先把 a-b 合并为整体，或去括号时注意负号变号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c03-kp07_03",
+        "pattern": "已知 x+y=6，求 2x+2y-5 时直接认为 x=3，y=3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知 x+y=6，求 2x+2y-5 时直接认为 x=3，y=3。",
+        "next_move": "先写成 2(x+y)-5，再把 x+y 整体代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-j3-c03-kp02",
+      "strength": "hard",
+      "reason": "教研通过：整体代换的对象就是代数式",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：整体代换的对象就是代数式",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "math-j3-c03-kp03",
+      "strength": "soft",
+      "reason": "教研通过：整体代入前常需先列式",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：整体代入前常需先列式",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

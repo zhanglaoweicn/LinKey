@@ -1,0 +1,213 @@
+{
+  "title": "无线电波的发射和接收：调谐选频与检波还原",
+  "definition": "无线电波是频率较低的电磁波；发射需高频振荡、开放电路和调制，接收需调谐选频、检波还原。",
+  "key_points": [
+    "发射三要素：高频振荡电流、开放电路、把信息调制到载波上。",
+    "调幅改变载波振幅，调频改变载波频率；二者都让信息随电磁波传播。",
+    "接收流程：天线感应→调谐电路电谐振选频→检波取出低频信号→放大还原。",
+    "真空波速 c=3×10^8 m/s，λ=c/f；选台实质是让调谐频率与目标频率一致。",
+    "天线与地线构成开放电路，可增强电磁波向外辐射；闭合LC电路主要内部振荡。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境导入",
+      "detail": "先让学生想一想：广播电台的声音为什么能传到远方？引导学生说出需要先产生电磁波，再解决“有效发射”和“接收还原”两个问题。",
+      "visual": "illustration",
+      "id": "step_physics-s096_01"
+    },
+    {
+      "step": "发射原理",
+      "detail": "LC振荡电路可产生高频振荡电流；把电容、线圈与天线、地线连成开放电路，电场和磁场才能向空间辐射。",
+      "visual": "circuit",
+      "id": "step_physics-s096_02"
+    },
+    {
+      "step": "调制",
+      "detail": "把声音等低频信号加载到高频载波上叫调制。调幅使载波振幅随信号变化，调频使载波频率随信号变化。",
+      "visual": "chart",
+      "id": "step_physics-s096_03"
+    },
+    {
+      "step": "接收调谐",
+      "detail": "接收天线感应出多种频率的微弱电流；调节调谐电路的可变电容，使其固有频率与目标电台频率相同，发生电谐振而选出该台。",
+      "visual": "circuit",
+      "id": "step_physics-s096_04"
+    },
+    {
+      "step": "检波放大",
+      "detail": "检波（解调）从高频调幅波中取出包络或低频成分，再经放大送入扬声器；调谐负责选台，检波负责还原信息。",
+      "visual": "flow",
+      "id": "step_physics-s096_05"
+    },
+    {
+      "step": "定量关系",
+      "detail": "电磁波在真空传播速度 c=3×10^8 m/s，波长 λ=c/f；频率越高，波长越短，可结合选台频率估算波长。",
+      "visual": "formula",
+      "id": "step_physics-s096_06"
+    },
+    {
+      "step": "课堂辨析",
+      "detail": "用表格对比调谐与检波：调谐改变接收电路固有频率选频，检波把高频信号中的信息取出；避免把两者混为一谈。",
+      "visual": "table",
+      "id": "step_physics-s096_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "天线接收到电磁波后，扬声器就能直接发出声音。",
+      "why": "天线感应的是高频微弱电流，人耳不能直接识别，且高频振动不能有效驱动扬声器。",
+      "fix": "先调谐选频，再检波取出低频信号，最后放大。",
+      "id": "mistake_physics-s096_01"
+    },
+    {
+      "wrong": "只要电路中有电流就能向远处发射无线电波。",
+      "why": "普通低频电流和闭合LC电路辐射很弱；需要足够高频率和开放电路。",
+      "fix": "用高频振荡电流并采用开放电路，即天线和地线。",
+      "id": "mistake_physics-s096_02"
+    },
+    {
+      "wrong": "调谐就是检波，都是把声音取出来。",
+      "why": "调谐是电谐振选频，检波是解调还原信息，功能不同。",
+      "fix": "按“选频—解调—放大”的顺序区分。",
+      "id": "mistake_physics-s096_03"
+    }
+  ],
+  "hints_ladder": [
+    "先抓住发射端：要形成有效辐射，电流必须满足什么条件？",
+    "再把接收过程拆成“天线感应—选频—解调—放大”四环。",
+    "关键比较调谐与检波：前者靠电谐振改变固有频率，后者从高频波中取低频信息。"
+  ],
+  "example_problems": [
+    {
+      "question": "某调频电台的载波频率为 100 MHz，求它在真空中的波长（c=3.0×10^8 m/s）。",
+      "answer": "λ=3.0 m",
+      "steps": [
+        "先换算：100 MHz=100×10^6 Hz=1.0×10^8 Hz。",
+        "由 λ=c/f 得 λ=3.0×10^8 m/s ÷ 1.0×10^8 Hz=3.0 m。"
+      ],
+      "check": "量纲：m/s÷Hz=m；反算 λf=3.0×1.0×10^8=3.0×10^8 m/s=c。",
+      "variants": "若频率改为 50 MHz，波长是多少？（6.0 m）；若波长测得 1.5 m，对应频率是多少？（2.0×10^8 Hz，即 200 MHz）",
+      "id": "example_physics-s096_01"
+    },
+    {
+      "question": "某收音机调谐电路的电感 L=2.0 μH，可变电容调到 C=50 pF。求该调谐电路的固有频率（取 π≈3.14）。",
+      "answer": "约 1.6×10^7 Hz（约 16 MHz）",
+      "steps": [
+        "换算：L=2.0 μH=2.0×10^-6 H，C=50 pF=5.0×10^-11 F。",
+        "LC=2.0×10^-6×5.0×10^-11=1.0×10^-16 s^2，√LC=1.0×10^-8 s。",
+        "f=1/(2π√LC)=1/(2×3.14×1.0×10^-8)≈1.59×10^7 Hz。"
+      ],
+      "check": "量纲：√(H·F)=s，1/s=Hz；数量级在短波范围，合理。",
+      "variants": "若电容增至 200 pF，其他不变，频率约变为多少？（约 8.0×10^6 Hz）；若要接收 1.0×10^8 Hz 的电台，LC 乘积应约为多少？（约 2.5×10^-18 s^2）",
+      "id": "example_physics-s096_02"
+    },
+    {
+      "question": "要接收波长为 300 m 的中波电台，调谐电路的固有频率应调为多少？（c=3.0×10^8 m/s）",
+      "answer": "1.0×10^6 Hz（1 MHz）",
+      "steps": [
+        "由 λ=c/f 得 f=c/λ。",
+        "代入：f=3.0×10^8 m/s ÷ 300 m=1.0×10^6 Hz。",
+        "即调谐电路固有频率应调到 1 MHz，与目标电台频率一致才能发生电谐振。"
+      ],
+      "check": "量纲：m/s÷m=1/s=Hz；反算 λ=c/f=3.0×10^8÷1.0×10^6=300 m。",
+      "variants": "若目标波长变为 150 m，应调为多少？（2.0×10^6 Hz）；若调谐频率为 500 kHz，对应波长多少？（600 m）",
+      "id": "example_physics-s096_03"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "illustration",
+    "chart",
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据“电磁振荡与电磁波”课标条目、人教版选择性必修第二册目录",
+  "id": "physics-s096",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "电磁振荡与电磁波",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：发射三要素：高频振荡电流、开放电路、把信息调制到载波上。",
+    "能在题目情境中运用：调幅改变载波振幅，调频改变载波频率；二者都让信息随电磁波传播。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某调频电台的载波频率为 100 MHz，求它在真空中的波长（c=3.0×10^8 m/s）。",
+    "response_levels": {
+      "gap": "出现典型错误：天线接收到电磁波后，扬声器就能直接发出声音。（原因：天线感应的是高频微弱电流，人耳不能直接识别，且高频振动不能有效驱动扬声器。）",
+      "partial": "能复述部分结论（如：发射三要素：高频振荡电流、开放电路、把信息调制到载波上。），但步骤不完整或缺少依据与检查。",
+      "full": "λ=3.0 m；并能说明依据：先换算：100 MHz=100×10^6 Hz=1.0×10^8 Hz。；检查：量纲：m/s÷Hz=m；反算 λf=3.0×1.0×10^8=3.0×10^8 m/s=c。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s096_01",
+        "pattern": "天线接收到电磁波后，扬声器就能直接发出声音。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：天线接收到电磁波后，扬声器就能直接发出声音。",
+        "next_move": "先调谐选频，再检波取出低频信号，最后放大。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s096_02",
+        "pattern": "只要电路中有电流就能向远处发射无线电波。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要电路中有电流就能向远处发射无线电波。",
+        "next_move": "用高频振荡电流并采用开放电路，即天线和地线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s096_03",
+        "pattern": "调谐就是检波，都是把声音取出来。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：调谐就是检波，都是把声音取出来。",
+        "next_move": "按“选频—解调—放大”的顺序区分。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:4.1",
+      "page": 75,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第四章 电磁振荡与电磁波",
+      "section_title": "第四章 电磁振荡与电磁波",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.821,
+      "review": "mapped"
+    }
+  ]
+}

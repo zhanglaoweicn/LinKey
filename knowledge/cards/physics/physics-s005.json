@@ -1,0 +1,181 @@
+{
+  "title": "实验：探究小车速度随时间变化的规律：纸带测速与v-t图像拟合",
+  "definition": "本实验用打点计时器记录小车在恒定牵引下的运动，通过纸带测等时间间隔位移并计算各计数点速度，再作v-t图像判断速度是否随时间均匀变化，并由直线斜率求加速度。",
+  "key_points": [
+    "打点计时器按固定时间间隔打点，纸带上相邻计数点的时间由频率和取点间隔决定。",
+    "用一段位移的平均速度近似该段中间时刻的瞬时速度，测量段应关于该计数点对称。",
+    "以t为横轴、v为纵轴描点并拟合直线；直线表明速度随时间均匀变化。",
+    "v-t图像斜率等于加速度，取直线上相距较远两点计算可减小误差。",
+    "操作时先接通电源再释放小车，选点迹清晰且间距逐渐增大的纸带。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确计时原理",
+      "detail": "打点计时器每隔0.02 s打一个点（50 Hz）。纸带上相邻计数点时间间隔等于取点间隔数与0.02 s的乘积。用纸带位移研究速度变化，需先明确时间轴。",
+      "visual": "labeled",
+      "id": "step_physics-s005_01"
+    },
+    {
+      "step": "规范操作与取点",
+      "detail": "固定计时器，纸带穿过限位孔并连接小车；先接通电源，待打点稳定后释放小车。选取点迹清晰、间距逐渐增大的一段，舍去开头密集点，每5个打点间隔取一个计数点，得T=0.10 s。",
+      "visual": "illustration",
+      "id": "step_physics-s005_02"
+    },
+    {
+      "step": "测位移并算速度",
+      "detail": "用刻度尺测相邻计数点间距并换算为米；把某计数点两侧相邻间距之和除以2T，作为该计数点的瞬时速度近似值，填入t、v表格。",
+      "visual": "table",
+      "id": "step_physics-s005_03"
+    },
+    {
+      "step": "作v-t图像",
+      "detail": "以t为横轴、v为纵轴建立坐标系，描出各计数点速度；用直尺拟合一条尽量穿过多数点的平滑直线，观察点是否近似均匀分布。",
+      "visual": "motion-graph",
+      "id": "step_physics-s005_04"
+    },
+    {
+      "step": "求加速度与结论",
+      "detail": "若v-t图像为直线，说明小车速度随时间均匀变化；在拟合直线上取相距较远的两点，用a=Δv/Δt求斜率，即加速度，注意单位统一。",
+      "visual": "motion-graph",
+      "id": "step_physics-s005_05"
+    },
+    {
+      "step": "误差与改进",
+      "detail": "误差主要来自长度测量、计时器频率偏离、摩擦和描点拟合；可多次测量取平均、正确取点、用直线拟合而非逐点连线来减小影响。",
+      "visual": "chart",
+      "id": "step_physics-s005_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "先释放小车，再接通打点计时器电源。",
+      "why": "纸带开头未记录完整时间，点迹不完整且计时起点不准。",
+      "fix": "先接通电源，待打点稳定后再释放小车。",
+      "id": "mistake_physics-s005_01"
+    },
+    {
+      "wrong": "把相邻计数点间距直接当作该点瞬时速度。",
+      "why": "间距是位移，速度需除以对应时间；且应用该点两侧对称段的平均速度近似。",
+      "fix": "用v≈(x_n+x_{n+1})/(2T)计算中间时刻速度。",
+      "id": "mistake_physics-s005_02"
+    },
+    {
+      "wrong": "在v-t图像上任取一个数据点求斜率。",
+      "why": "单点测量误差大，逐点连线会放大误差。",
+      "fix": "用拟合直线上相距较远的两点求Δv/Δt。",
+      "id": "mistake_physics-s005_03"
+    }
+  ],
+  "hints_ladder": [
+    "先抓住“等时间间隔”：明确打点周期和取点间隔，所有时间量都用秒表示。",
+    "再从纸带位移求速度：取某计数点两侧对称的一段，用平均速度代替中间时刻瞬时速度。",
+    "最后把t、v列成表，描点后拟合直线，用直线上相距较远的两点算斜率；单位先统一为m和s。"
+  ],
+  "example_problems": [
+    {
+      "question": "打点计时器频率为50 Hz，每5个打点间隔取一个计数点，相邻计数点时间间隔T=0.10 s。纸带相邻计数点间距x1=2.00 cm、x2=4.00 cm、x3=6.00 cm、x4=8.00 cm。求打第2个计数点时的速度v2和纸带运动的加速度a。",
+      "answer": "v2=0.50 m/s，a=2.0 m/s²。",
+      "steps": [
+        "统一单位：x1=0.0200 m，x2=0.0400 m，x3=0.0600 m，x4=0.0800 m；T=5×0.02 s=0.10 s。",
+        "第2个计数点是x2与x3所对应位移段的中间时刻，v2≈(x2+x3)/(2T)=(0.0400+0.0600)/(0.20)=0.50 m/s。",
+        "相邻间距差Δx=0.0200 m，由Δx=aT²得a=0.0200/(0.10)^2=2.0 m/s²。"
+      ],
+      "check": "量纲核对：位移/时间得m/s，位移/时间²得m/s²；数值核对：Δx=aT²为0.0200=2.0×0.0100，成立。",
+      "variants": "若同上T=0.10 s，x1=1.50 cm、x2=3.50 cm、x3=5.50 cm、x4=7.50 cm，求v2与a。（v2=0.450 m/s，a=2.0 m/s²）",
+      "id": "example_physics-s005_01"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "table",
+    "labeled"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准必修课程“机械运动与物理模型”相关条目、人教版普通高中物理必修第一册第二章“匀变速直线运动的研究”目录",
+  "id": "physics-s005",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "匀变速直线运动的研究",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：打点计时器按固定时间间隔打点，纸带上相邻计数点的时间由频率和取点间隔决定。",
+    "能在题目情境中运用：用一段位移的平均速度近似该段中间时刻的瞬时速度，测量段应关于该计数点对称。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "打点计时器频率为50 Hz，每5个打点间隔取一个计数点，相邻计数点时间间隔T=0.10 s。纸带相邻计数点间距x1=2.00 cm、x2=4.00 cm、x3=6.00 cm、x4=8.00 cm。求打第2个计数点时的速度v2和纸带运动的加速度a。",
+    "response_levels": {
+      "gap": "出现典型错误：先释放小车，再接通打点计时器电源。（原因：纸带开头未记录完整时间，点迹不完整且计时起点不准。）",
+      "partial": "能复述部分结论（如：打点计时器按固定时间间隔打点，纸带上相邻计数点的时间由频率和取点间隔决定。），但步骤不完整或缺少依据与检查。",
+      "full": "v2=0.50 m/s，a=2.0 m/s²。；并能说明依据：统一单位：x1=0.0200 m，x2=0.0400 m，x3=0.0600 m，x4=0.0800 m；T=5×0.02 s=0.10 s。；检查：量纲核对：位移/时间得m/s，位移/时间²得m/s²；数值核对：Δx=aT²为0.0200=2.0×0.0100，成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s005_01",
+        "pattern": "先释放小车，再接通打点计时器电源。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：先释放小车，再接通打点计时器电源。",
+        "next_move": "先接通电源，待打点稳定后再释放小车。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s005_02",
+        "pattern": "把相邻计数点间距直接当作该点瞬时速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把相邻计数点间距直接当作该点瞬时速度。",
+        "next_move": "用v≈(x_n+x_{n+1})/(2T)计算中间时刻速度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s005_03",
+        "pattern": "在v-t图像上任取一个数据点求斜率。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在v-t图像上任取一个数据点求斜率。",
+        "next_move": "用拟合直线上相距较远的两点求Δv/Δt。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:2.1",
+      "page": 40,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第二章 匀变速直线运动的研究",
+      "section_title": "第二章 匀变速直线运动的研究",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.1,
+      "review": "mapped"
+    }
+  ]
+}

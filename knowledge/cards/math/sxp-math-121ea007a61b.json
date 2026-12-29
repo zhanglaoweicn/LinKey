@@ -1,0 +1,173 @@
+{
+  "title": "用过道宽度和家具尺寸建立转弯条件：俯视图投影判定法",
+  "definition": "把家具看成矩形，用长边与过道方向的夹角表示姿态，比较它在水平、竖直方向上的投影；两投影都不超过对应过道宽时，该姿态可转过拐角。",
+  "key_points": [
+    "画俯视图：标出水平过道宽A、竖直过道宽B，家具长L、宽W。",
+    "设长边与水平方向夹角为θ，只在0°到90°内试摆。",
+    "水平投影h=Lcosθ+Wsinθ，竖直投影v=Lsinθ+Wcosθ。",
+    "转弯条件为h≤A且v≤B，两条都要满足。",
+    "解宽度范围时先移项，再除以正系数，最后取公共范围。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题建模",
+      "detail": "把家具、墙角、过道都画在俯视图上，忽略高度；把家具简化为长L、宽W的矩形，过道宽记为A、B。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-121ea007a61b_01"
+    },
+    {
+      "step": "选定姿态",
+      "detail": "设长边与水平方向夹角为θ。θ从0°到90°变化，每取一个θ就得到一种斜放姿态，先不急着求最优角。",
+      "visual": "angle",
+      "id": "step_sxp-math-121ea007a61b_02"
+    },
+    {
+      "step": "作投影分解",
+      "detail": "矩形在水平方向占h=Lcosθ+Wsinθ；在竖直方向占v=Lsinθ+Wcosθ。长、宽都要投影，不能只看长边。",
+      "visual": "formula",
+      "id": "step_sxp-math-121ea007a61b_03"
+    },
+    {
+      "step": "建立转弯条件",
+      "detail": "若h≤A并且v≤B，说明该姿态的占地范围不超过两条过道给出的限制；任一不满足就换角度。",
+      "visual": "flow",
+      "id": "step_sxp-math-121ea007a61b_04"
+    },
+    {
+      "step": "代入求范围",
+      "detail": "把A、B、L、W或θ代入不等式。解关于W时先移项，再化系数；若系数为正，不等号方向不变。",
+      "visual": "formula",
+      "id": "step_sxp-math-121ea007a61b_05"
+    },
+    {
+      "step": "检验结论",
+      "detail": "把求得的W或θ代回两式，检查单位都是长度，并确认两个投影均不超过对应过道宽。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-121ea007a61b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只比较家具长度和过道宽度，例如L<B就判定能转。",
+      "why": "斜放后占用宽度由长和宽共同决定，还会随角度变化。",
+      "fix": "画俯视图，分别算h和v，再与A、B比较。",
+      "id": "mistake_sxp-math-121ea007a61b_01"
+    },
+    {
+      "wrong": "把h和v相加后只和一个过道宽比较。",
+      "why": "两个方向限制不同，相加会掩盖某一方向超限。",
+      "fix": "列两条不等式h≤A、v≤B，取同时满足。",
+      "id": "mistake_sxp-math-121ea007a61b_02"
+    },
+    {
+      "wrong": "解0.866W≤0.9时把不等号反向。",
+      "why": "0.866是正数，除以正数不改变不等号方向。",
+      "fix": "先判断系数正负，正数直除，负数才反向。",
+      "id": "mistake_sxp-math-121ea007a61b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把问题画成俯视图，只研究拐角处的矩形能否放得下。",
+    "方法：设长边与水平方向夹角θ，把长和宽分别投影到水平、竖直两个方向。",
+    "关键步：写出h≤A与v≤B两个不等式，求公共满足的宽度范围；最后代回检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "某直角过道的水平宽A=3.0m、竖直宽B=2.4m。搬运一只矩形柜，柜长L=3.0m、宽为W m。试按柜长边与水平方向成30°的姿态转弯。求W的最大可取宽度；若柜宽0.60m，判断此姿态能否通过。",
+      "answer": "W≤6-3√3≈0.804m；最大可取约0.804m（保留两位小数为0.80m）；0.60m柜子在此姿态下能通过。",
+      "steps": [
+        "取sin30°=1/2，cos30°=√3/2≈0.866。",
+        "水平占用h=Lcos30°+Wsin30°=3×0.866+0.5W≈2.598+0.5W。",
+        "竖直占用v=Lsin30°+Wcos30°=3×0.5+0.866W≈1.5+0.866W。",
+        "由h≤A：2.598+0.5W≤3.0；移项得0.5W≤0.402；化系数得W≤0.804。",
+        "由v≤B：1.5+0.866W≤2.4；移项得0.866W≤0.9；化系数得W≤1.04。",
+        "取公共范围W≤0.804；所以最大可取约0.804m。0.60≤0.804，所以该姿态能转。"
+      ],
+      "check": "代回W=0.60：h≈2.598+0.30=2.898m≤3.0m，v≈1.50+0.520=2.020m≤2.4m；两项单位都是m，与过道宽单位一致。",
+      "variants": [
+        "若柜宽改为0.90m，其余条件不变，仍取30°，能否通过？（不能，h≈3.048m>3.0m）",
+        "若过道水平宽改为2.8m，其余条件不变，W最大约多少？（约0.404m）",
+        "若θ改为0°，长边平行水平方向，条件变成什么？（h=L≤A且v=W≤B）"
+      ],
+      "id": "example_sxp-math-121ea007a61b_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据数学建模活动、必修第四册目录",
+  "id": "sxp-math-121ea007a61b",
+  "subject": "math",
+  "grade": "必修第四册",
+  "chapter": "第2部分 数学建模活动A · 6 家具搬运",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:15:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：画俯视图：标出水平过道宽A、竖直过道宽B，家具长L、宽W。",
+    "能在题目情境中运用：设长边与水平方向夹角为θ，只在0°到90°内试摆。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某直角过道的水平宽A=3.0m、竖直宽B=2.4m。搬运一只矩形柜，柜长L=3.0m、宽为W m。试按柜长边与水平方向成30°的姿态转弯。求W的最大可取宽度；若柜宽0.60m，判断此姿态能否通过。",
+    "response_levels": {
+      "gap": "出现典型错误：只比较家具长度和过道宽度，例如L<B就判定能转。（原因：斜放后占用宽度由长和宽共同决定，还会随角度变化。）",
+      "partial": "能复述部分结论（如：画俯视图：标出水平过道宽A、竖直过道宽B，家具长L、宽W。），但步骤不完整或缺少依据与检查。",
+      "full": "W≤6-3√3≈0.804m；最大可取约0.804m（保留两位小数为0.80m）；0.60m柜子在此姿态下能通过。；并能说明依据：取sin30°=1/2，cos30°=√3/2≈0.866。；检查：代回W=0.60：h≈2.598+0.30=2.898m≤3.0m，v≈1.50+0.520=2.020m≤2.4m；两项单位都是m，与过道宽单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-121ea007a61b_01",
+        "pattern": "只比较家具长度和过道宽度，例如L<B就判定能转。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只比较家具长度和过道宽度，例如L<B就判定能转。",
+        "next_move": "画俯视图，分别算h和v，再与A、B比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-121ea007a61b_02",
+        "pattern": "把h和v相加后只和一个过道宽比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把h和v相加后只和一个过道宽比较。",
+        "next_move": "列两条不等式h≤A、v≤B，取同时满足。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-121ea007a61b_03",
+        "pattern": "解0.866W≤0.9时把不等号反向。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解0.866W≤0.9时把不等号反向。",
+        "next_move": "先判断系数正负，正数直除，负数才反向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

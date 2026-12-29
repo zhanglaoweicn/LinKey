@@ -1,0 +1,196 @@
+{
+  "title": "分子动理论的基本内容：微粒模型与统计估算",
+  "definition": "物质由大量分子组成，分子永不停息地做无规则热运动且温度越高越剧烈，分子间同时存在引力和斥力，其合力随分子间距变化。",
+  "key_points": [
+    "物体由大量分子组成，分子直径数量级约10⁻¹⁰ m；阿伏伽德罗常数约6.02×10²³ mol⁻¹。",
+    "分子热运动永不停息且无规则，温度越高越剧烈；扩散现象和布朗运动可提供证据。",
+    "布朗运动是悬浮微粒的运动，不是分子运动，但它反映液体分子的无规则热运动。",
+    "分子间同时存在引力和斥力，r=r₀时合力为零，r<r₀时斥力占优，r>r₀时引力占优。",
+    "宏观估算用N=nN_A=(m/M)N_A，摩尔质量须用kg/mol，先统一国际单位再代入。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境与问题",
+      "detail": "展示扩散、布朗运动现象，提问：肉眼看不到分子，凭什么说分子在运动？明确研究对象是分子和悬浮微粒。",
+      "visual": "particle",
+      "id": "step_physics-s101_01"
+    },
+    {
+      "step": "建立物质微粒模型",
+      "detail": "说明物体由大量分子组成，分子尺寸约10⁻¹⁰ m；用阿伏伽德罗常数把摩尔质量、质量与分子数联系起来。",
+      "visual": "molecule-3d",
+      "id": "step_physics-s101_02"
+    },
+    {
+      "step": "解释布朗运动",
+      "detail": "用液体分子对悬浮微粒的不平衡撞击解释布朗运动；强调布朗运动不是分子运动，是分子热运动的间接反映。",
+      "visual": "particle",
+      "id": "step_physics-s101_03"
+    },
+    {
+      "step": "分析分子力",
+      "detail": "用F-r曲线展示引力和斥力同时存在，r=r₀时合力为零；r<r₀时斥力为主，r>r₀时引力为主。",
+      "visual": "plot",
+      "id": "step_physics-s101_04"
+    },
+    {
+      "step": "统计估算示范",
+      "detail": "以1 g水为例：m=1.0×10⁻³ kg，M=1.8×10⁻² kg/mol，n=m/M，N=nN_A；强调单位与数量级。",
+      "visual": "formula",
+      "id": "step_physics-s101_05"
+    },
+    {
+      "step": "当堂检测与小结",
+      "detail": "判断布朗运动、分子力、温度与速率等易错表述；归结为“微粒模型+无规则运动+分子力+统计估算”。",
+      "visual": "labeled",
+      "id": "step_physics-s101_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "布朗运动就是分子运动。",
+      "why": "布朗运动是悬浮微粒受液体分子不平衡撞击而做的无规则运动，微粒由大量分子组成。",
+      "fix": "先分清运动主体：看到的是悬浮微粒，不是单个分子；布朗运动间接反映分子热运动。",
+      "id": "mistake_physics-s101_01"
+    },
+    {
+      "wrong": "分子间要么只有引力，要么只有斥力。",
+      "why": "引力和斥力同时存在，只是不同间距下合力表现为引力或斥力。",
+      "fix": "用F-r曲线判断：r=r₀合力为零，r<r₀斥力占优，r>r₀引力占优。",
+      "id": "mistake_physics-s101_02"
+    },
+    {
+      "wrong": "温度升高时，每个分子的速率都增大。",
+      "why": "温度升高对应分子热运动更剧烈，统计上平均速率增大，并非每个分子速率都增大。",
+      "fix": "表述为“分子热运动更剧烈，平均速率增大”，避免对单个分子下结论。",
+      "id": "mistake_physics-s101_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清运动主体——是分子本身，还是悬浮在液体中的微粒。",
+    "方法：估算分子数时，用摩尔质量把宏观质量换算成物质的量，再用阿伏伽德罗常数。",
+    "关键步：把所有量先化成kg、mol等国际单位，注意摩尔质量不要误用g/mol直接代入。"
+  ],
+  "example_problems": [
+    {
+      "question": "估算1.0 g水中所含水分子的个数。已知水的摩尔质量M=1.8×10⁻² kg/mol，阿伏伽德罗常数N_A=6.0×10²³ mol⁻¹。",
+      "answer": "约3.3×10²²个。",
+      "steps": [
+        "m=1.0 g=1.0×10⁻³ kg。",
+        "n=m/M=(1.0×10⁻³ kg)/(1.8×10⁻² kg/mol)=5.6×10⁻² mol。",
+        "N=nN_A=5.6×10⁻² mol×6.0×10²³ mol⁻¹≈3.4×10²²，取两位有效数字为3.3×10²²个。"
+      ],
+      "check": "量纲：kg/(kg·mol⁻¹)=mol，mol×mol⁻¹为个数；1 g水约0.056 mol，数量级10²²合理。",
+      "variants": [
+        "18 g水中所含水分子数（约6.0×10²³个）",
+        "1.0 kg水中所含水分子数（约3.3×10²⁵个）"
+      ],
+      "id": "example_physics-s101_01"
+    },
+    {
+      "question": "油膜法估测分子大小：一滴油酸酒精溶液中纯油酸体积V=1.0×10⁻³ cm³，在水面形成单分子油膜面积S=0.20 m²。把油酸分子看成球形且紧密排列，估算分子直径。",
+      "answer": "5.0×10⁻⁹ m。",
+      "steps": [
+        "V=1.0×10⁻³ cm³=1.0×10⁻³×10⁻⁶ m³=1.0×10⁻⁹ m³。",
+        "单分子油膜厚度近似等于分子直径：d=V/S。",
+        "d=(1.0×10⁻⁹ m³)/(0.20 m²)=5.0×10⁻⁹ m。"
+      ],
+      "check": "量纲：m³/m²=m；结果与分子直径10⁻¹⁰~10⁻⁹ m数量级相符。",
+      "variants": [
+        "若V=2.0×10⁻⁹ m³、S=0.40 m²，则d约为多少（5.0×10⁻⁹ m）",
+        "若测得d=4.0×10⁻⁹ m、S=0.25 m²，则纯油酸体积V约为多少（1.0×10⁻⁹ m³）"
+      ],
+      "id": "example_physics-s101_02"
+    }
+  ],
+  "visual_needs": [
+    "particle",
+    "plot",
+    "molecule-3d",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“分子动理论”条目、人教版普通高中教科书物理选择性必修第三册第一章“分子动理论”目录",
+  "id": "physics-s101",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "分子动理论",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：物体由大量分子组成，分子直径数量级约10⁻¹⁰ m；阿伏伽德罗常数约6.02×10²³ mol⁻¹。",
+    "能在题目情境中运用：分子热运动永不停息且无规则，温度越高越剧烈；扩散现象和布朗运动可提供证据。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "估算1.0 g水中所含水分子的个数。已知水的摩尔质量M=1.8×10⁻² kg/mol，阿伏伽德罗常数N_A=6.0×10²³ mol⁻¹。",
+    "response_levels": {
+      "gap": "出现典型错误：布朗运动就是分子运动。（原因：布朗运动是悬浮微粒受液体分子不平衡撞击而做的无规则运动，微粒由大量分子组成。）",
+      "partial": "能复述部分结论（如：物体由大量分子组成，分子直径数量级约10⁻¹⁰ m；阿伏伽德罗常数约6.02×10²³ mol⁻¹。），但步骤不完整或缺少依据与检查。",
+      "full": "约3.3×10²²个。；并能说明依据：m=1.0 g=1.0×10⁻³ kg。；检查：量纲：kg/(kg·mol⁻¹)=mol，mol×mol⁻¹为个数；1 g水约0.056 mol，数量级10²²合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s101_01",
+        "pattern": "布朗运动就是分子运动。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：布朗运动就是分子运动。",
+        "next_move": "先分清运动主体：看到的是悬浮微粒，不是单个分子；布朗运动间接反映分子热运动。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s101_02",
+        "pattern": "分子间要么只有引力，要么只有斥力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：分子间要么只有引力，要么只有斥力。",
+        "next_move": "用F-r曲线判断：r=r₀合力为零，r<r₀斥力占优，r>r₀引力占优。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s101_03",
+        "pattern": "温度升高时，每个分子的速率都增大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：温度升高时，每个分子的速率都增大。",
+        "next_move": "表述为“分子热运动更剧烈，平均速率增大”，避免对单个分子下结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:1.1",
+      "page": 2,
+      "quote": "这说明温度越高布朗运动越剧烈。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.356
+    }
+  ]
+}

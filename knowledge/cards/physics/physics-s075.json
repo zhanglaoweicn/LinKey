@@ -1,0 +1,202 @@
+{
+  "title": "波的干涉：用路程差判断加强点与减弱点",
+  "definition": "两列频率相同、相位差恒定、振动方向相同的波相遇时，叠加后使某些区域振动始终加强、另一些区域振动始终减弱，形成稳定干涉图样。",
+  "key_points": [
+    "相干条件：频率相同、相位差恒定、振动方向相同，三者缺一不可。",
+    "同相波源：路程差Δr=nλ为加强，Δr=(2n+1)λ/2为减弱。",
+    "加强点振幅最大但仍在振动；减弱点振幅最小，等幅时振幅为零。",
+    "波长由λ=v/f计算，代入前先统一为国际单位。",
+    "干涉图样稳定，加强、减弱位置不随时间移动。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察干涉现象",
+      "detail": "在水波槽中同时激发两个同相点源，观察稳定花纹：有的方向振动强、有的方向几乎不动，说明两列波相遇发生叠加。",
+      "visual": "illustration",
+      "id": "step_physics-s075_01"
+    },
+    {
+      "step": "归纳相干条件",
+      "detail": "归纳相干条件：频率相同、相位差恒定、振动方向相同；用波线追踪两列波到达同一点，判断叠加是否稳定。",
+      "visual": "ray",
+      "id": "step_physics-s075_02"
+    },
+    {
+      "step": "建立路程差判据",
+      "detail": "引入路程差Δr：同相源到某点的路程差为整数倍波长时加强，为半波长奇数倍时减弱；用几何作图标出加强、减弱点。",
+      "visual": "geometry-2d",
+      "id": "step_physics-s075_03"
+    },
+    {
+      "step": "定量计算与图像验证",
+      "detail": "由v=fλ得λ=v/f，先换算国际单位，再算Δr/λ；用振动图像比较加强点与减弱点的振幅。",
+      "visual": "plot",
+      "id": "step_physics-s075_04"
+    },
+    {
+      "step": "解释图样稳定性",
+      "detail": "相干波源使各点相位差固定，加强、减弱位置固定；换用频率不同的波源，图样不稳定，不能形成稳定干涉。",
+      "visual": "chart",
+      "id": "step_physics-s075_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为加强点就是位移始终最大的点，减弱点就是始终静止的点。",
+      "why": "把振幅最大误当成位移不变，忽略质点仍在做振动。",
+      "fix": "加强点指振幅最大，位移仍随时间变化；等幅反相的减弱点振幅才为零。",
+      "id": "mistake_physics-s075_01"
+    },
+    {
+      "wrong": "看到路程差是半波长的奇数倍，就一律判为加强点。",
+      "why": "忘记先判断两波源是同相还是反相，条件会互换。",
+      "fix": "同相源整数倍波长加强、半波长奇数倍减弱；反相源条件对调。",
+      "id": "mistake_physics-s075_02"
+    },
+    {
+      "wrong": "认为频率不同的两列波也能形成稳定干涉图样。",
+      "why": "忽略相位差恒定这一相干条件，只记住频率相同。",
+      "fix": "稳定干涉要求频率相同、相位差恒定、振动方向相同。",
+      "id": "mistake_physics-s075_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看两波源是否同相，再确认频率相同、相位差恒定。",
+    "方法：用λ=v/f求波长，把路程差写成波长的倍数。",
+    "关键步：同相源时，整数倍波长加强，半整数倍波长减弱；反相源条件对调。"
+  ],
+  "example_problems": [
+    {
+      "question": "水波槽中两同相波源频率为5 Hz，水波速度为0.5 m/s，P点到两波源的路程差为0.15 m。P点是加强点还是减弱点？",
+      "answer": "减弱点（振动最弱）",
+      "steps": [
+        "统一单位：f=5 Hz，v=0.5 m/s。",
+        "由λ=v/f得λ=0.5/5=0.10 m。",
+        "Δr/λ=0.15/0.10=1.5，即Δr=1.5λ=(2×1+1)λ/2。",
+        "同相波源的路程差为半波长奇数倍时振动减弱，故P点为减弱点。"
+      ],
+      "check": "量纲：v/f的单位为(m/s)/(1/s)=m；1.5×0.10 m=0.15 m，与题设一致。",
+      "variants": [
+        "若频率改为10 Hz、波速仍为0.5 m/s，P点路程差仍为0.15 m，P点振动如何？（λ=0.05 m，Δr=3λ，P点为加强点）",
+        "若保持原波长0.10 m但两波源反相，P点振动如何？（Δr=1.5λ，反相源半波长奇数倍为加强，P点为加强点）"
+      ],
+      "id": "example_physics-s075_01"
+    },
+    {
+      "question": "两同相波源频率为4 Hz，波速为0.8 m/s。Q点到两源的路程差为0.5 m，判断Q点振动情况；并求相邻加强点对应的最小非零路程差。",
+      "answer": "Q点为减弱点；相邻加强点最小非零路程差为0.20 m。",
+      "steps": [
+        "由λ=v/f得λ=0.8/4=0.20 m。",
+        "Δr/λ=0.5/0.20=2.5，即Δr=2.5λ=(2×2+1)λ/2，Q点为减弱点。",
+        "加强条件为Δr=nλ，最小非零值对应n=1，故为0.20 m。"
+      ],
+      "check": "量纲：0.8/4的单位为m；2.5×0.20 m=0.5 m，与题设一致。",
+      "variants": [
+        "若波速改为0.4 m/s、频率仍为4 Hz，Q点路程差仍为0.5 m，Q点如何？（λ=0.10 m，Δr=5λ，Q点为加强点）",
+        "若两波源反相，其他条件不变，Q点如何？（Δr=2.5λ，反相源半波长奇数倍为加强，Q点为加强点）"
+      ],
+      "id": "example_physics-s075_02"
+    }
+  ],
+  "visual_needs": [
+    "ray",
+    "plot",
+    "lens",
+    "geometry-2d",
+    "illustration"
+  ],
+  "source": "自写讲义；依据“机械波”课标条目、人教版《物理》选择性必修第一册第三章“机械波”目录",
+  "id": "physics-s075",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "机械波",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：相干条件：频率相同、相位差恒定、振动方向相同，三者缺一不可。",
+    "能在题目情境中运用：同相波源：路程差Δr=nλ为加强，Δr=(2n+1)λ/2为减弱。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "水波槽中两同相波源频率为5 Hz，水波速度为0.5 m/s，P点到两波源的路程差为0.15 m。P点是加强点还是减弱点？",
+    "response_levels": {
+      "gap": "出现典型错误：认为加强点就是位移始终最大的点，减弱点就是始终静止的点。（原因：把振幅最大误当成位移不变，忽略质点仍在做振动。）",
+      "partial": "能复述部分结论（如：相干条件：频率相同、相位差恒定、振动方向相同，三者缺一不可。），但步骤不完整或缺少依据与检查。",
+      "full": "减弱点（振动最弱）；并能说明依据：统一单位：f=5 Hz，v=0.5 m/s。；检查：量纲：v/f的单位为(m/s)/(1/s)=m；1.5×0.10 m=0.15 m，与题设一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s075_01",
+        "pattern": "认为加强点就是位移始终最大的点，减弱点就是始终静止的点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为加强点就是位移始终最大的点，减弱点就是始终静止的点。",
+        "next_move": "加强点指振幅最大，位移仍随时间变化；等幅反相的减弱点振幅才为零。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s075_02",
+        "pattern": "看到路程差是半波长的奇数倍，就一律判为加强点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到路程差是半波长的奇数倍，就一律判为加强点。",
+        "next_move": "同相源整数倍波长加强、半波长奇数倍减弱；反相源条件对调。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s075_03",
+        "pattern": "认为频率不同的两列波也能形成稳定干涉图样。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为频率不同的两列波也能形成稳定干涉图样。",
+        "next_move": "稳定干涉要求频率相同、相位差恒定、振动方向相同。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:3.1",
+      "page": 81,
+      "quote": "可见，频率相同、相位差恒定、振动方向相同的两列波叠加时，某些区域的振动总是加强，某些区域的振动总76 高中物理选择性必修第一册",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.43
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:3.1",
+      "page": 81,
+      "quote": "可见，频率相同、相位差恒定、振动方向相同的两列波叠加时，某些区域的振动总是加强，某些区域的振动总76 高中物理选择性必修第一册",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.371
+    }
+  ]
+}

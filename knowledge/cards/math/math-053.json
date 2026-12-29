@@ -1,0 +1,193 @@
+{
+  "title": "勾股定理的逆定理：由三边平方关系判定直角三角形",
+  "definition": "若三角形三边a、b、c满足a²+b²=c²（c为最长边），则这个三角形是直角三角形，且c所对的角为直角。",
+  "key_points": [
+    "先确认c为最长边，再比较两短边平方和与最长边平方。",
+    "平方和等于最长边平方时，最长边所对角是直角。",
+    "逆定理用于由边长判定形状，不能反过来求边长。",
+    "常见勾股数3,4,5；5,12,13；6,8,10可提高判断速度。",
+    "判定前要检查三边能否构成三角形。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "找最长边",
+      "detail": "比较三边长度，确定最长边c，另两边记为a、b；若两边相等，任选其一为a。",
+      "visual": "geometry-2d",
+      "id": "step_math-053_01"
+    },
+    {
+      "step": "算平方和",
+      "detail": "分别计算a²与b²，再相加得a²+b²；计算时先平方再相加，不要先加后平方。",
+      "visual": "formula",
+      "id": "step_math-053_02"
+    },
+    {
+      "step": "算最长边平方",
+      "detail": "计算c²，并与a²+b²并列写，便于比较。",
+      "visual": "formula",
+      "id": "step_math-053_03"
+    },
+    {
+      "step": "比较判定",
+      "detail": "若a²+b²=c²，则三角形为直角三角形，c所对角为直角；若不等，则不是直角三角形。",
+      "visual": "geometry-2d",
+      "id": "step_math-053_04"
+    },
+    {
+      "step": "验证前提",
+      "detail": "确认三边满足三角形不等式，且c确实最长；否则平方关系不能作为判定依据。",
+      "visual": "labeled",
+      "id": "step_math-053_05"
+    },
+    {
+      "step": "规范书写",
+      "detail": "写清最长边、平方和、平方值、结论四步，避免只写“是”或“不是”。",
+      "visual": "flow",
+      "id": "step_math-053_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到6、8、10就直接说是直角三角形，不写比较过程。",
+      "why": "只凭印象或勾股数，未验证平方关系，遇到非勾股数容易误判。",
+      "fix": "先标最长边，再算两短边平方和与最长边平方，比较后下结论。",
+      "id": "mistake_math-053_01"
+    },
+    {
+      "wrong": "把a²+b²=c²中的c随便当成任意一边。",
+      "why": "逆定理要求c是最长边，否则平方和关系不对应直角。",
+      "fix": "先确定最长边并令它为c，再代入比较。",
+      "id": "mistake_math-053_02"
+    },
+    {
+      "wrong": "三边为2、3、6也套平方关系。",
+      "why": "2+3<6，不能构成三角形，平方关系无意义。",
+      "fix": "先用三角形不等式检查三边能否构成三角形。",
+      "id": "mistake_math-053_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把三条边按长度排序，锁定最长边。",
+    "方法：计算两短边的平方和，再计算最长边的平方。",
+    "关键步：比较两个平方结果是否相等，并注意最长边所对的角。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知三角形三边长为6、8、10，判断这个三角形是不是直角三角形。",
+      "answer": "是直角三角形，10所对的角为直角。",
+      "steps": [
+        "最长边为10，两短边为6和8。",
+        "两短边平方和：6²+8²=36+64=100。",
+        "最长边平方：10²=100。",
+        "因为100=100，所以6²+8²=10²。",
+        "由勾股定理的逆定理，该三角形是直角三角形。"
+      ],
+      "check": "6²+8²=100=10²，且6+8>10，三边能构成三角形。",
+      "variants": "若三边为7、24、25，判断形状。（直角三角形）",
+      "id": "example_math-053_01"
+    },
+    {
+      "question": "已知三角形三边长为4、5、6，判断这个三角形是不是直角三角形。",
+      "answer": "不是直角三角形。",
+      "steps": [
+        "最长边为6，两短边为4和5。",
+        "两短边平方和：4²+5²=16+25=41。",
+        "最长边平方：6²=36。",
+        "因为41≠36，所以4²+5²≠6²。",
+        "由勾股定理的逆定理，该三角形不是直角三角形。"
+      ],
+      "check": "4²+5²=41，6²=36，41≠36；且4+5>6，三边能构成三角形。",
+      "variants": "若三边为8、15、17，判断形状。（直角三角形）",
+      "id": "example_math-053_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据<图形与几何·勾股定理及其逆定理>、<人教版八年级下册第十七章>",
+  "id": "math-053",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "勾股定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认c为最长边，再比较两短边平方和与最长边平方。",
+    "能在题目情境中运用：平方和等于最长边平方时，最长边所对角是直角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知三角形三边长为6、8、10，判断这个三角形是不是直角三角形。",
+    "response_levels": {
+      "gap": "出现典型错误：看到6、8、10就直接说是直角三角形，不写比较过程。（原因：只凭印象或勾股数，未验证平方关系，遇到非勾股数容易误判。）",
+      "partial": "能复述部分结论（如：先确认c为最长边，再比较两短边平方和与最长边平方。），但步骤不完整或缺少依据与检查。",
+      "full": "是直角三角形，10所对的角为直角。；并能说明依据：最长边为10，两短边为6和8。；检查：6²+8²=100=10²，且6+8>10，三边能构成三角形。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-053_01",
+        "pattern": "看到6、8、10就直接说是直角三角形，不写比较过程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到6、8、10就直接说是直角三角形，不写比较过程。",
+        "next_move": "先标最长边，再算两短边平方和与最长边平方，比较后下结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-053_02",
+        "pattern": "把a²+b²=c²中的c随便当成任意一边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a²+b²=c²中的c随便当成任意一边。",
+        "next_move": "先确定最长边并令它为c，再代入比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-053_03",
+        "pattern": "三边为2、3、6也套平方关系。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：三边为2、3、6也套平方关系。",
+        "next_move": "先用三角形不等式检查三边能否构成三角形。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:2.2",
+      "page": 37,
+      "quote": "因为 a²+b²=c²，所以 A'B'=c。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.302
+    }
+  ]
+}

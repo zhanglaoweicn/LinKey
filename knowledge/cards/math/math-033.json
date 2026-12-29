@@ -1,0 +1,218 @@
+{
+  "title": "与三角形有关的线段：抓定义词与三边不等式",
+  "definition": "三角形中由顶点、边或边的中点确定的特殊线段，包括边、高、中线、角平分线，是研究三角形形状与位置关系的基本要素。",
+  "key_points": [
+    "三边关系：任意两边之和大于第三边，任意两边之差小于第三边。",
+    "高：从顶点向对边所在直线作垂线，顶点到垂足的线段；钝角三角形的高可在形外。",
+    "中线：连接顶点与对边中点的线段，分对边为相等两段。",
+    "角平分线：从顶点引射线平分内角并与对边相交，得到两个相等角。",
+    "三条中线、三条角平分线分别交于一点；作高时要注意对边所在直线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认基本元素",
+      "detail": "在△ABC中标出三个顶点、三条边和三个内角，明确本课研究的线段包括边、高、中线、角平分线，先看端点落在哪里。",
+      "visual": "geometry-2d",
+      "id": "step_math-033_01"
+    },
+    {
+      "step": "探究三边关系",
+      "detail": "取两边长3和8，设第三边为x。由任意两边之和大于第三边得x<11；由任意两边之差小于第三边得x>5，所以5<x<11。",
+      "visual": "number-line",
+      "id": "step_math-033_02"
+    },
+    {
+      "step": "画高",
+      "detail": "从顶点A向对边BC所在直线作垂线，垂足为D，线段AD就是高；锐角三角形的高在形内，钝角三角形有高落在形外。",
+      "visual": "angle",
+      "id": "step_math-033_03"
+    },
+    {
+      "step": "画中线",
+      "detail": "取BC的中点D，连接AD，AD为中线；由中点得BD=DC=BC/2，标图时先找中点再连线。",
+      "visual": "geometry-2d",
+      "id": "step_math-033_04"
+    },
+    {
+      "step": "画角平分线",
+      "detail": "作∠BAC的平分线交BC于D，AD为角平分线；由定义得∠BAD=∠CAD，图中用相同角标记。",
+      "visual": "angle",
+      "id": "step_math-033_05"
+    },
+    {
+      "step": "辨析与标注",
+      "detail": "高看垂直符号，中线看相等线段，角平分线看相等角；表示线段用两个端点字母，避免只写一个字母造成歧义。",
+      "visual": "labeled",
+      "id": "step_math-033_06"
+    },
+    {
+      "step": "例题迁移",
+      "detail": "三边问题先列不等式求范围；中线问题用BD=DC=BC/2；角平分线问题用∠BAC=2∠BAD，逐步代值计算。",
+      "visual": "formula",
+      "id": "step_math-033_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "三角形的高一定在三角形内部。",
+      "why": "只凭锐角三角形的图形成结论，忽略钝角三角形有两条高落在形外。",
+      "fix": "分别画锐角、直角、钝角三角形，向对边所在直线作垂线，确认垂足位置。",
+      "id": "mistake_math-033_01"
+    },
+    {
+      "wrong": "中线也能平分角，所以中线和角平分线一样。",
+      "why": "把“分对边为两等段”与“分内角为两等角”混淆，没有抓住定义中的关键词。",
+      "fix": "用BD=DC判断中线，用∠BAD=∠CAD判断角平分线，并分别标注中点与等角。",
+      "id": "mistake_math-033_02"
+    },
+    {
+      "wrong": "判断三边能否成三角形，只检查一次两边和大于第三边。",
+      "why": "忽略“任意”二字，未检查另外两组两边之和，也未注意两边之差的范围。",
+      "fix": "先找最长边，验证最长边小于另两边之和；同时用两边之差小于第三边确定范围。",
+      "id": "mistake_math-033_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出题目说的是边、高、中线还是角平分线，回到各自定义中找关键词。",
+    "三边问题先找最长边或列不等式；线段位置问题先画图并标直角、中点或等角。",
+    "把三边关系写成两边之差<第三边<两边之和，或把中点、等角关系写成等式再代入计算。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知一个三角形的两边长分别为3和8，第三边长是整数x，求x的取值范围及最大可能值。",
+      "answer": "5<x<11，最大整数x=10",
+      "steps": [
+        "设第三边长为x。",
+        "由三角形三边关系，任意两边之差小于第三边：8-3<x，即x>5。",
+        "任意两边之和大于第三边：x<8+3，即x<11。",
+        "合并得5<x<11。",
+        "其中整数x可取6、7、8、9、10，故最大值为10。"
+      ],
+      "check": "当x=10时，3+8=11>10，3+10=13>8，8+10=18>3，且5<10<11，符合条件。",
+      "variants": "两边长为5和9，第三边长为整数x，求x可取的最小值与最大值。（最小5，最大13）",
+      "id": "example_math-033_01"
+    },
+    {
+      "question": "在△ABC中，AD是BC边上的中线，BC=12，求BD与DC的长。",
+      "answer": "BD=DC=6",
+      "steps": [
+        "因为AD是BC边上的中线，所以D是BC的中点。",
+        "由中点定义得BD=DC。",
+        "又BC=BD+DC=2BD。",
+        "把BC=12代入：2BD=12。",
+        "系数化为1，得BD=6，所以DC=6。"
+      ],
+      "check": "BD+DC=6+6=12=BC，且D为BC中点，符合中线定义。",
+      "variants": "在△ABC中，AD是BC边上的中线，BC=9，求BD的长。（4.5）",
+      "id": "example_math-033_02"
+    },
+    {
+      "question": "在△ABC中，AD平分∠BAC，∠BAC=74°，求∠BAD的度数。",
+      "answer": "37°",
+      "steps": [
+        "因为AD平分∠BAC，所以∠BAD=∠CAD。",
+        "由∠BAC=∠BAD+∠CAD，得∠BAC=2∠BAD。",
+        "把∠BAC=74°代入：2∠BAD=74°。",
+        "系数化为1，得∠BAD=37°。"
+      ],
+      "check": "∠BAD+∠CAD=37°+37°=74°=∠BAC，且两角相等，符合角平分线定义。",
+      "variants": "在△ABC中，AD平分∠BAC，∠BAC=96°，求∠BAD的度数。（48°）",
+      "id": "example_math-033_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准“图形的性质”三角形条目、人教版八年级上册第十一章“三角形”目录",
+  "id": "math-033",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：三边关系：任意两边之和大于第三边，任意两边之差小于第三边。",
+    "能在题目情境中运用：高：从顶点向对边所在直线作垂线，顶点到垂足的线段；钝角三角形的高可在形外。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知一个三角形的两边长分别为3和8，第三边长是整数x，求x的取值范围及最大可能值。",
+    "response_levels": {
+      "gap": "出现典型错误：三角形的高一定在三角形内部。（原因：只凭锐角三角形的图形成结论，忽略钝角三角形有两条高落在形外。）",
+      "partial": "能复述部分结论（如：三边关系：任意两边之和大于第三边，任意两边之差小于第三边。），但步骤不完整或缺少依据与检查。",
+      "full": "5<x<11，最大整数x=10；并能说明依据：设第三边长为x。；检查：当x=10时，3+8=11>10，3+10=13>8，8+10=18>3，且5<10<11，符合条件。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-033_01",
+        "pattern": "三角形的高一定在三角形内部。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：三角形的高一定在三角形内部。",
+        "next_move": "分别画锐角、直角、钝角三角形，向对边所在直线作垂线，确认垂足位置。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-033_02",
+        "pattern": "中线也能平分角，所以中线和角平分线一样。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：中线也能平分角，所以中线和角平分线一样。",
+        "next_move": "用BD=DC判断中线，用∠BAD=∠CAD判断角平分线，并分别标注中点与等角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-033_03",
+        "pattern": "判断三边能否成三角形，只检查一次两边和大于第三边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断三边能否成三角形，只检查一次两边和大于第三边。",
+        "next_move": "先找最长边，验证最长边小于另两边之和；同时用两边之差小于第三边确定范围。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十一章 三角形",
+      "section_title": "第十一章 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.936,
+      "review": "mapped"
+    }
+  ]
+}

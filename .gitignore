@@ -1,0 +1,64 @@
+node_modules/
+.venv/
+data-home/
+vendor/
+src-tauri/target/
+src-tauri/gen/schemas/
+src-tauri/runtime/
+out/
+dist/
+*.log
+.updater-keys/
+.build-cache/
+# 运行产物与误置目录:根目录 data/ 是某次进程以仓库根为 DEEPTUTOR_HOME
+# 产生的用户配置(含 auth.json),绝不能入库;rustrustup/ 是构建会话把
+# RUSTUP_HOME 配成相对路径时就地安装的 1.8GB 工具链副本。
+data/
+__pycache__/
+rustrustup/
+.workbuddy/
+
+# 本地测试/截图产物（2026-11-27 清理时统一忽略）
+.tmp-*
+current-port.txt
+current-backend-port.txt
+composer-spacing.png
+process-*.png
+
+# 品牌大物料与临时图不入库（git 只放源码与小资产）
+promo-video/
+tmp-*.jpg
+
+# 本机云端服务配置/管理员 token（勿入库）
+cloud_lessons_api.txt
+cloud_solution_admin_token.txt
+/knowledge-synced/
+
+# 开发测试数据目录（含本地模型配置，勿入库）
+data-dev-home/
+
+# 本地测试依赖与运行产物
+.pytest-deps/
+practice/
+
+# 云端批量生成的微课产物（500+ 节、约 1.4GB）：随安装包/云端对象存储分发，不入 Git；
+# 仓库只跟踪 manifest 与内置基线课（已跟踪文件不受此规则影响）。
+knowledge/lessons/*/*/
+
+# WorkBuddy 专家包等临时发布 zip 产物
+linkey-stem-tutor*.zip
+linkey-tutor*.zip
+homework-tutor*.zip
+
+# 本机云部署临时环境文件
+.env.local
+cloudbaserc.json
+
+# 本地调试/工作目录与临时笔记（不入库）
+/work/
+/.zcode/
+*.miora
+/knowledge/lessons/
+# Local captures and model responses
+/docs/test-runs/
+/docs/eval-reports/

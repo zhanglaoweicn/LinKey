@@ -1,0 +1,199 @@
+{
+  "title": "连续两次轴对称与平移、旋转的联系：看两轴位置，定合成结果",
+  "definition": "连续两次轴对称会在图形上留下一个等效的单次变换：两轴平行时合成平移，两轴相交时合成旋转，重合时图形不动。",
+  "key_points": [
+    "先看清顺序：先关于第一条轴翻折，再关于第二条轴翻折。",
+    "两轴平行：合成平移，方向垂直两轴，由第一轴指向第二轴。",
+    "平移距离等于两轴距离的2倍，取任一点量垂直距离可验证。",
+    "两轴相交：中心为交点，转角为按翻折顺序所取夹角的2倍。",
+    "重合时两次翻折互相抵消，图形回到原位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1 提出问题",
+      "detail": "拿一个简单图形按两条固定直线连续翻折两次，让学生猜：两次翻折能不能只看成一次平移或一次旋转？先记录翻折先后。",
+      "visual": "flow",
+      "id": "step_sxp-math-aa575d04083f_01"
+    },
+    {
+      "step": "步骤2 回顾单次翻折",
+      "detail": "回忆一次轴对称的特征：对应点连线被对称轴垂直平分，对称轴上的点不动。后续比较两次翻折后的首尾位置。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-aa575d04083f_02"
+    },
+    {
+      "step": "步骤3 探究平行两轴",
+      "detail": "在两条平行轴 a、b 上，取一点 A，先作关于 a 的对称点 A1，再作关于 b 的对称点 A2；连接并观察 A、A1、A2 的位置。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-aa575d04083f_03"
+    },
+    {
+      "step": "步骤4 归纳平移结论",
+      "detail": "量出 a、b 的垂直距离 d。沿过 A 且垂直两轴的线看，A1 是 A 关于 a 的“镜像”，A2 又是 A1 关于 b 的“镜像”，首尾相隔 d+d。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-aa575d04083f_04"
+    },
+    {
+      "step": "步骤5 探究相交两轴",
+      "detail": "让两条轴交于 O，取不在轴上的点 A，依次作出 A1、A2。连接 OA、OA1、OA2，比较线段长度和角的变化。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-aa575d04083f_05"
+    },
+    {
+      "step": "步骤6 归纳旋转特征",
+      "detail": "把 O 与 A、A1、A2 连接。轴对称保持距离，所以 OA=OA1=OA2；两条轴都过 O，O 不动，这符合绕 O 转动的特征。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-aa575d04083f_06"
+    },
+    {
+      "step": "步骤7 明确方向和顺序",
+      "detail": "若先关于 a、再关于 b，旋转方向按从 a 转到 b 的方向取，旋转角是由第一轴到第二轴夹角的2倍；换顺序要改方向。",
+      "visual": "flow",
+      "id": "step_sxp-math-aa575d04083f_07"
+    },
+    {
+      "step": "步骤8 形成判断流程",
+      "detail": "用流程图收束：标先后→判两轴位置→平行求2倍间距和方向；相交求2倍夹角和中心；重合判不动。",
+      "visual": "flow",
+      "id": "step_sxp-math-aa575d04083f_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两次平行轴对称的结果写成两轴间距 d 的平移。",
+      "why": "只量了一条轴到另一条轴的距离，忘了每个点经历两次等距翻折后首尾相隔两个间距。",
+      "fix": "先画垂线路径，把首尾距离拆成 d+d，得到平移距离为2d。",
+      "id": "mistake_sxp-math-aa575d04083f_01"
+    },
+    {
+      "wrong": "两条轴相交时，把旋转角写成两轴夹角的一半。",
+      "why": "误把一次翻折带来的方向改变当成两次翻折合成后的总改变。",
+      "fix": "用同一条射线连续翻折两次，把两次方向改变相加，转角为夹角的2倍。",
+      "id": "mistake_sxp-math-aa575d04083f_02"
+    },
+    {
+      "wrong": "交换两条轴的先后顺序，仍画成同一方向的平移或旋转。",
+      "why": "没有把第一次轴和第二次轴标清楚，合成方向依赖翻折顺序。",
+      "fix": "图上写清“先 a 后 b”：平行看 a 到 b，相交看 a 转到 b。",
+      "id": "mistake_sxp-math-aa575d04083f_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着算，观察两条对称轴的位置：它们平行、相交，还是重合。",
+    "给每个点按先后标出原位置、第一次像、第二次像，再连对应点看变化。",
+    "沿垂直两轴的方向量一量，或绕交点比一比角度；注意翻折顺序。"
+  ],
+  "example_problems": [
+    {
+      "question": "在方格图中，a、b 是两条相距 3 cm 的平行竖线，a 在左、b 在右。点 P 在 a 左侧 1 cm 处，先在过 P 的水平线上作 P 关于 a 的对称点 P1，再作 P1 关于 b 的对称点 P2。求 P 到 P2 的方向和距离。",
+      "answer": "P2 在 P 的右侧 6 cm；合成结果是从 a 指向 b 的平移，平移距离 6 cm。",
+      "steps": [
+        "过 P 的水平线垂直 a、b；a、b 间距为 3 cm。",
+        "P 在 a 左侧 1 cm，关于 a 对称后 P1 在 a 右侧 1 cm。",
+        "a 到 b 为 3 cm，所以 P1 在 b 左侧 2 cm。",
+        "P1 关于 b 对称后，P2 在 b 右侧 2 cm。",
+        "以 a 为参照，P 在 a 左 1 cm，P2 在 a 右 3+2=5 cm，故 P 到 P2 为 1+5=6 cm，方向向右，即从 a 到 b。"
+      ],
+      "check": "用两轴间距核对：2×3=6 cm，方向垂直两轴并由先轴指向后轴，单位为 cm。",
+      "variants": [
+        "若两平行轴相距 4 cm，先关于左轴、再关于右轴翻折，点 P 的像相对 P 怎样移动？（向右平移 8 cm）",
+        "若同样相距 4 cm，但先关于右轴、再关于左轴翻折，点 P 的像相对 P 怎样移动？（向左平移 8 cm）"
+      ],
+      "id": "example_sxp-math-aa575d04083f_01"
+    },
+    {
+      "question": "直线 a、b 交于 O，按从 a 到 b 的方向成 30°。点 A 满足 OA 在 a 的下方，且 OA 与 a 成 20°。先把 A 关于 a 对称到 A1，再把 A1 关于 b 对称到 A2。说明两次翻折相当于怎样的旋转。",
+      "answer": "相当于绕 O 按从 a 到 b 的方向旋转 60°。",
+      "steps": [
+        "两轴都经过 O，所以 O 两次都不动，可作为旋转中心。",
+        "OA 在 a 下方 20°，关于 a 对称后，OA1 在 a 上方 20°。",
+        "b 在 a 上方 30°，所以 OA1 在 b 下方 10°。",
+        "关于 b 对称后，OA2 在 b 上方 10°。",
+        "从 OA 到 OA2 的转角为 20°+30°+10°=60°，方向为从 a 到 b。"
+      ],
+      "check": "角度核对：20°+30°+10°=60°，也等于 2×30°；轴对称保持到 O 的距离，故 OA=OA2，符合绕 O 旋转。",
+      "variants": [
+        "若两轴夹角改为 25°，其他位置关系不变，合成旋转角是多少？（50°）",
+        "若两轴夹角为 25°，但先关于 b、再关于 a 翻折，合成结果怎样？（绕 O 反向旋转 50°）"
+      ],
+      "id": "example_sxp-math-aa575d04083f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形的变化条目、七年级下册目录",
+  "id": "sxp-math-aa575d04083f",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第9章 图形的变换 · 数学探究 平移、轴对称、旋转之间的联系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:47:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看清顺序：先关于第一条轴翻折，再关于第二条轴翻折。",
+    "能在题目情境中运用：两轴平行：合成平移，方向垂直两轴，由第一轴指向第二轴。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在方格图中，a、b 是两条相距 3 cm 的平行竖线，a 在左、b 在右。点 P 在 a 左侧 1 cm 处，先在过 P 的水平线上作 P 关于 a 的对称点 P1，再作 P1 关于 b 的对称点 P2。求 P 到 P2 的方向和距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把两次平行轴对称的结果写成两轴间距 d 的平移。（原因：只量了一条轴到另一条轴的距离，忘了每个点经历两次等距翻折后首尾相隔两个间距。）",
+      "partial": "能复述部分结论（如：先看清顺序：先关于第一条轴翻折，再关于第二条轴翻折。），但步骤不完整或缺少依据与检查。",
+      "full": "P2 在 P 的右侧 6 cm；合成结果是从 a 指向 b 的平移，平移距离 6 cm。；并能说明依据：过 P 的水平线垂直 a、b；a、b 间距为 3 cm。；检查：用两轴间距核对：2×3=6 cm，方向垂直两轴并由先轴指向后轴，单位为 cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-aa575d04083f_01",
+        "pattern": "把两次平行轴对称的结果写成两轴间距 d 的平移。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两次平行轴对称的结果写成两轴间距 d 的平移。",
+        "next_move": "先画垂线路径，把首尾距离拆成 d+d，得到平移距离为2d。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-aa575d04083f_02",
+        "pattern": "两条轴相交时，把旋转角写成两轴夹角的一半。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两条轴相交时，把旋转角写成两轴夹角的一半。",
+        "next_move": "用同一条射线连续翻折两次，把两次方向改变相加，转角为夹角的2倍。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-aa575d04083f_03",
+        "pattern": "交换两条轴的先后顺序，仍画成同一方向的平移或旋转。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：交换两条轴的先后顺序，仍画成同一方向的平移或旋转。",
+        "next_move": "图上写清“先 a 后 b”：平行看 a 到 b，相交看 a 转到 b。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "title": "用分配律把数乘一次式展开：逐项相乘，符号同行",
+  "definition": "把 m(bx+n) 这样的数乘一次式展开，就是用外面的数 m 分别乘括号里的 bx 和 n，再把两个积相加，写成不含括号的同值形式。",
+  "key_points": [
+    "先认结构：括号外是一个数，括号内是两项和或两项差。",
+    "乘加法用 a(b+c)=ab+ac；乘减法用 a(b-c)=ab-ac。",
+    "逐项相乘：外面的数乘到括号内每一项，不能只乘第一项。",
+    "遇到减号，展开后保留这项前面的减号，避免符号变错。",
+    "展开后把数字乘法算清，并整理成字母部分加数字部分。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清结构",
+      "detail": "先看括号外是哪一个数，再看括号内是两项相加还是两项相减。可以圈出括号外的数，给括号内两项作标记，明确每一项的位置。",
+      "visual": "labeled",
+      "id": "step_sxp-math-ba019e25027a_01"
+    },
+    {
+      "step": "说出规律",
+      "detail": "一个数乘两项和，可以拆成这个数先乘第一项，再加上它乘第二项；如果括号内是两项差，就对应写成两个乘积相减。",
+      "visual": "formula",
+      "id": "step_sxp-math-ba019e25027a_02"
+    },
+    {
+      "step": "逐项展开",
+      "detail": "从括号内第一项开始，外面的数依次乘到每一项。乘含字母的项时，数字写在字母前；乘纯数字项时，把数字乘法直接算清。",
+      "visual": "flow",
+      "id": "step_sxp-math-ba019e25027a_03"
+    },
+    {
+      "step": "留意符号",
+      "detail": "括号内若是减法，减号后面的那一项也要乘外面的数。遇到负数作因数，按已学的乘法规则判断每个积的正负。",
+      "visual": "formula",
+      "id": "step_sxp-math-ba019e25027a_04"
+    },
+    {
+      "step": "整理结果",
+      "detail": "展开后检查括号是否已经去掉，再把能算的数字乘法算完，最后把结果整理成字母部分加数字部分的形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-ba019e25027a_05"
+    },
+    {
+      "step": "代入检验",
+      "detail": "选一个简单数代入原式和展开后的式子分别计算。若两个结果相同，说明没有漏乘、重复乘或符号弄反。",
+      "visual": "table",
+      "id": "step_sxp-math-ba019e25027a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "3(2x+5)=6x+5",
+      "why": "只把 3 乘给了 2x，漏乘了括号里的 5。",
+      "fix": "把 3 分别乘 2x 和 5，写成 3×2x+3×5。",
+      "id": "mistake_sxp-math-ba019e25027a_01"
+    },
+    {
+      "wrong": "4(x-2)=4x+8",
+      "why": "把括号里的减号丢掉了，第二项的符号发生变化。",
+      "fix": "把减法看成两项相减，写成 4×x-4×2。",
+      "id": "mistake_sxp-math-ba019e25027a_02"
+    },
+    {
+      "wrong": "-2(x+3)=-2x+6",
+      "why": "负因数只乘了含 x 的项，乘 3 时符号算错。",
+      "fix": "-2 乘 x 得 -2x，乘 3 得 -6，合起来是 -2x-6。",
+      "id": "mistake_sxp-math-ba019e25027a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把括号外的数看成一个“分发者”，它要发给括号里的每一项。",
+    "方法：把 a(b+c) 想成 a×b+a×c；若括号里是减法，就把两处乘积相减。",
+    "关键步：按“第一项、第二项”的顺序逐个乘，并检查符号和漏乘；最后再整理数字乘法。"
+  ],
+  "example_problems": [
+    {
+      "question": "展开：4(2x+3)。",
+      "answer": "8x+12",
+      "steps": [
+        "识别括号外的数是 4，括号内两项是 2x 和 3。",
+        "分别相乘：4×2x=8x，4×3=12。",
+        "括号内是加法，所以把两个积相加，得 8x+12。"
+      ],
+      "check": "取 x=1，原式 4(2+3)=20；展开式 8+12=20，两个结果一致。",
+      "variants": [
+        "展开 5(3x+2)（答案：15x+10）",
+        "展开 7(2x+1)（答案：14x+7）"
+      ],
+      "id": "example_sxp-math-ba019e25027a_01"
+    },
+    {
+      "question": "展开：3(5x-4)。",
+      "answer": "15x-12",
+      "steps": [
+        "识别括号外的数是 3，括号内两项是 5x 和 4，中间是减号。",
+        "分别相乘：3×5x=15x，3×4=12。",
+        "括号内是减法，所以两个积相减，得 15x-12。"
+      ],
+      "check": "取 x=2，原式 3(10-4)=18；展开式 30-12=18，两个结果一致。",
+      "variants": [
+        "展开 6(2x-1)（答案：12x-6）",
+        "展开 2(4x-7)（答案：8x-14）"
+      ],
+      "id": "example_sxp-math-ba019e25027a_02"
+    },
+    {
+      "question": "展开：-2(x+5)。",
+      "answer": "-2x-10",
+      "steps": [
+        "识别括号外的数是 -2，括号内两项是 x 和 5。",
+        "分别相乘：-2×x=-2x，-2×5=-10。",
+        "括号内是加法，第二个积本身为负数，写作 -2x-10。"
+      ],
+      "check": "取 x=3，原式 -2(3+5)=-16；展开式 -6-10=-16，两个结果一致。",
+      "variants": [
+        "展开 -3(x+2)（答案：-3x-6）",
+        "展开 -4(x-1)（答案：-4x+4）"
+      ],
+      "id": "example_sxp-math-ba019e25027a_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据<数与代数中代数式与运算条目>、<六年级上册第2章简单的代数式目录>",
+  "id": "sxp-math-ba019e25027a",
+  "subject": "math",
+  "grade": "六年级上",
+  "chapter": "第2章 简单的代数式 · 2.3 一次式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:22:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先认结构：括号外是一个数，括号内是两项和或两项差。",
+    "能在题目情境中运用：乘加法用 a(b+c)=ab+ac；乘减法用 a(b-c)=ab-ac。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "展开：4(2x+3)。",
+    "response_levels": {
+      "gap": "出现典型错误：3(2x+5)=6x+5（原因：只把 3 乘给了 2x，漏乘了括号里的 5。）",
+      "partial": "能复述部分结论（如：先认结构：括号外是一个数，括号内是两项和或两项差。），但步骤不完整或缺少依据与检查。",
+      "full": "8x+12；并能说明依据：识别括号外的数是 4，括号内两项是 2x 和 3。；检查：取 x=1，原式 4(2+3)=20；展开式 8+12=20，两个结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ba019e25027a_01",
+        "pattern": "3(2x+5)=6x+5",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：3(2x+5)=6x+5",
+        "next_move": "把 3 分别乘 2x 和 5，写成 3×2x+3×5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ba019e25027a_02",
+        "pattern": "4(x-2)=4x+8",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：4(x-2)=4x+8",
+        "next_move": "把减法看成两项相减，写成 4×x-4×2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ba019e25027a_03",
+        "pattern": "-2(x+3)=-2x+6",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：-2(x+3)=-2x+6",
+        "next_move": "-2 乘 x 得 -2x，乘 3 得 -6，合起来是 -2x-6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

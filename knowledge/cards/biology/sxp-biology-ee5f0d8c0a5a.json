@@ -1,0 +1,200 @@
+{
+  "title": "PCR扩增、理想倍增与电泳对照鉴定：四要素控反应、倍增算拷贝、电泳作对照",
+  "definition": "PCR是在体外用模板DNA、成对引物、耐热DNA聚合酶和脱氧核苷酸，经变性、复性、延伸循环使目标片段按近似指数方式扩增，并用对照电泳判断产物是否符合预期。",
+  "key_points": [
+    "反应四要素：模板、成对引物、4种脱氧核苷酸、耐热DNA聚合酶。",
+    "循环三步：高温变性、低温复性、适温延伸；温度决定链分离与合成。",
+    "理想倍增：第n轮目标拷贝约为初始量×2^n，实际会受试剂和酶活限制。",
+    "电泳对照：Marker看长度，阳性管验体系，阴性或空白管查污染。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确扩增任务与对照",
+      "detail": "先确定待扩增片段和引物位置，引物夹住目标区，决定扩增边界；同时设置待测、阳性、阴性或空白对照。",
+      "visual": "flow",
+      "id": "step_sxp-biology-ee5f0d8c0a5a_01"
+    },
+    {
+      "step": "组装反应体系",
+      "detail": "向各管加入相同基础成分：模板或替代液、成对引物、4种脱氧核苷酸、反应缓冲液和耐热DNA聚合酶；除模板差异外保持一致。",
+      "visual": "table",
+      "id": "step_sxp-biology-ee5f0d8c0a5a_02"
+    },
+    {
+      "step": "展开温度循环",
+      "detail": "开始时先让模板充分分开；每轮按高温变性、低温复性、适温延伸推进，使引物结合并在酶作用下沿模板合成新链。",
+      "visual": "flow",
+      "id": "step_sxp-biology-ee5f0d8c0a5a_03"
+    },
+    {
+      "step": "建立理想倍增模型",
+      "detail": "若每轮目标片段都成功复制，数量逐轮翻倍；从第0轮N0出发，第n轮写作N0×2^n，同时注明这只是理想估计。",
+      "visual": "formula",
+      "id": "step_sxp-biology-ee5f0d8c0a5a_04"
+    },
+    {
+      "step": "电泳分离并观察",
+      "detail": "制胶、加样、通电。DNA带负电向正极移动，短片段阻力小、迁移快；用Marker定位长度，观察待测条带是否落在预期大小。",
+      "visual": "flow",
+      "id": "step_sxp-biology-ee5f0d8c0a5a_05"
+    },
+    {
+      "step": "按对照判读结果",
+      "detail": "先判对照：阳性有条带且阴性或空白无条带时，结果才可信；再看待测大小和亮度。若对照异常，先查污染、酶、引物或加样。",
+      "visual": "table",
+      "id": "step_sxp-biology-ee5f0d8c0a5a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把PCR的每一轮都看成只复制出一条新链。",
+      "why": "双链DNA两条模板都可被复制，目标片段在理想条件下每轮整体翻倍。",
+      "fix": "用第0轮N0、第1轮2N0、第2轮4N0画流程，再写N0×2^n。",
+      "id": "mistake_sxp-biology-ee5f0d8c0a5a_01"
+    },
+    {
+      "wrong": "认为循环温度越高越有利于引物结合。",
+      "why": "高温主要使双链解开；引物结合需要降到适宜复性温度，过高会难结合。",
+      "fix": "把三步按变性、复性、延伸排序，并给每步写出目的。",
+      "id": "mistake_sxp-biology-ee5f0d8c0a5a_02"
+    },
+    {
+      "wrong": "只要待测管出现条带，就判定扩增成功。",
+      "why": "阳性管无条带或阴性管有条带时，体系或污染问题会使结果不可信。",
+      "fix": "先判对照是否成立，再看待测条带位置和亮度是否符合预期。",
+      "id": "mistake_sxp-biology-ee5f0d8c0a5a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清PCR本身、数量推算和电泳判读三件事，不要混在一起。",
+    "方法：把反应成分按模板、引物、原料、酶列成表，再给温度循环画箭头。",
+    "关键步：把初始量到各轮数量写成连续链条，再把待测条带与Marker和对照逐项核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "某待测样品中目标DNA片段初始为10个拷贝，理想扩增5轮后理论上有多少个拷贝？若继续扩增到第6轮，比第5轮多多少个拷贝？",
+      "answer": "第5轮为320个拷贝；第6轮比第5轮多320个拷贝。",
+      "steps": [
+        "初始量N0=10，理想条件下每轮翻倍。",
+        "第5轮N5=10×2^5=10×32=320。",
+        "第6轮N6=10×2^6=640，增量为640-320=320。"
+      ],
+      "check": "逐轮核对：10、20、40、80、160、320、640，与算式一致；单位为拷贝。",
+      "variants": [
+        "若初始为25个拷贝，理想4轮后是多少？（25×16=400个拷贝）",
+        "若理想6轮后为640个拷贝，初始量是多少？（640÷64=10个拷贝）"
+      ],
+      "id": "example_sxp-biology-ee5f0d8c0a5a_01"
+    },
+    {
+      "question": "一次PCR电泳中设置待测管、阳性对照管、阴性对照管。结果为：阳性对照在预期大小处有条带，阴性对照无条带，待测管在比预期更短的位置出现条带。能否直接认定目标片段扩增成功？",
+      "answer": "不能。阴性无带、阳性有带说明对照基本成立，但待测条带位置不在预期大小，不能直接认定为目标片段，应复核引物位置、复性温度等条件后再判。",
+      "steps": [
+        "先看阴性对照：无条带，暂未提示污染。",
+        "再看阳性对照：有预期条带，说明体系与程序基本可用。",
+        "最后看待测管：条带比预期短，大小不符合目标片段。",
+        "因此只能说明出现了扩增产物，不能确认其就是目标片段。"
+      ],
+      "check": "核对判读顺序：先对照后待测；三管现象均被使用，未把有条带直接等同于目标片段正确。",
+      "variants": [
+        "若阴性对照也出现预期条带，待测结果可信吗？（不可信，需排查污染或加样交叉）",
+        "若阳性对照无条带而待测有条带，说明什么？（体系或对照管异常，不能据此确认待测结果）"
+      ],
+      "id": "example_sxp-biology-ee5f0d8c0a5a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据基因工程及其应用、选择性必修3生物技术与工程第三章基因工程第一节基因工程及其技术",
+  "id": "sxp-biology-ee5f0d8c0a5a",
+  "subject": "biology",
+  "grade": "选择性必修3生物技术与工程",
+  "chapter": "第三章 基因工程 · 第一节 基因工程及其技术",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-16 19:40:01",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：反应四要素：模板、成对引物、4种脱氧核苷酸、耐热DNA聚合酶。",
+    "能在题目情境中运用：循环三步：高温变性、低温复性、适温延伸；温度决定链分离与合成。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某待测样品中目标DNA片段初始为10个拷贝，理想扩增5轮后理论上有多少个拷贝？若继续扩增到第6轮，比第5轮多多少个拷贝？",
+    "response_levels": {
+      "gap": "出现典型错误：把PCR的每一轮都看成只复制出一条新链。（原因：双链DNA两条模板都可被复制，目标片段在理想条件下每轮整体翻倍。）",
+      "partial": "能复述部分结论（如：反应四要素：模板、成对引物、4种脱氧核苷酸、耐热DNA聚合酶。），但步骤不完整或缺少依据与检查。",
+      "full": "第5轮为320个拷贝；第6轮比第5轮多320个拷贝。；并能说明依据：初始量N0=10，理想条件下每轮翻倍。；检查：逐轮核对：10、20、40、80、160、320、640，与算式一致；单位为拷贝。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-biology-ee5f0d8c0a5a_01",
+        "pattern": "把PCR的每一轮都看成只复制出一条新链。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把PCR的每一轮都看成只复制出一条新链。",
+        "next_move": "用第0轮N0、第1轮2N0、第2轮4N0画流程，再写N0×2^n。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-ee5f0d8c0a5a_02",
+        "pattern": "认为循环温度越高越有利于引物结合。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为循环温度越高越有利于引物结合。",
+        "next_move": "把三步按变性、复性、延伸排序，并给每步写出目的。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-ee5f0d8c0a5a_03",
+        "pattern": "只要待测管出现条带，就判定扩增成功。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要待测管出现条带，就判定扩增成功。",
+        "next_move": "先判对照是否成立，再看待测条带位置和亮度是否符合预期。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_bio_xb3",
+      "section_id": "pep_bio_xb3:3.2",
+      "page": 88,
+      "quote": "上述过程可以在PCR扩增仪（PCR仪）中自动完成，探究·实践DNA 片段的扩增及电泳鉴定利用PCR可以在体外进行DNA片段的 目的要求扩增。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.155,
+      "review": "ai_reviewed",
+      "review_model": "deepseek-v4.1-flash",
+      "review_batch": "2026-12-23"
+    }
+  ]
+}

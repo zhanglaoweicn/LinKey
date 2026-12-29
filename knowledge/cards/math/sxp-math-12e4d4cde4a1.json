@@ -1,0 +1,237 @@
+{
+  "title": "指数函数求导：抓底数、看内层、补因子",
+  "definition": "指数函数求导是按底数套用指数增长率公式：d(e^x)/dx=e^x，d(a^x)/dx=a^x ln a，复合时再乘内层导数。",
+  "key_points": [
+    "e^x 的导数仍是 e^x，这是自然底数的核心优势。",
+    "a^x 的导数为 a^x ln a，底数满足 a>0 且 a≠1。",
+    "遇到 e^{u(x)}，先写外层结果，再乘 u'(x)。",
+    "a^{u(x)} 的导数为 a^{u(x)} ln a 再乘 u'(x)。",
+    "先辨认底数和内层，避免漏乘内层或漏写 ln a。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨结构",
+      "detail": "先判断自变量位置：形如 e^x 或 a^x 时，变量在指数；若指数中还有 u(x)，标记为复合指数函数。",
+      "visual": "flow",
+      "id": "step_sxp-math-12e4d4cde4a1_01"
+    },
+    {
+      "step": "记自然底数公式",
+      "detail": "自然底数 e 最简洁：e^x 的导数还是 e^x。它可作为复合形式 e^{u(x)} 的外层求导模板。",
+      "visual": "formula",
+      "id": "step_sxp-math-12e4d4cde4a1_02"
+    },
+    {
+      "step": "推广到一般底数",
+      "detail": "当底数 a>0 且 a≠1 时，a^x 的导数等于原函数乘 ln a，即 (a^x)'=a^x ln a。",
+      "visual": "formula",
+      "id": "step_sxp-math-12e4d4cde4a1_03"
+    },
+    {
+      "step": "走复合流程",
+      "detail": "先认内层 u(x)，再求外层指数函数，最后乘 u'(x)；一般底数还要保留 ln a 这个因子。",
+      "visual": "flow",
+      "id": "step_sxp-math-12e4d4cde4a1_04"
+    },
+    {
+      "step": "处理四则运算",
+      "detail": "遇到常数倍、和差时，先拆成若干指数项，逐项求导，再按原来的加减关系合并结果。",
+      "visual": "flow",
+      "id": "step_sxp-math-12e4d4cde4a1_05"
+    },
+    {
+      "step": "做结构验算",
+      "detail": "检查三件事：底数是否为 e、内层是否漏乘、一般底数是否漏写 ln a；再用简单点核对符号。",
+      "visual": "formula",
+      "id": "step_sxp-math-12e4d4cde4a1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 (2^x)' 写成 x·2^{x-1}。",
+      "why": "把幂函数 x^n 的降次规则错用于变量在指数的函数。",
+      "fix": "先判断变量位置；指数变量用 (a^x)'=a^x ln a。",
+      "id": "mistake_sxp-math-12e4d4cde4a1_01"
+    },
+    {
+      "wrong": "求 (e^{3x})' 时只写 e^{3x}。",
+      "why": "外层求导后没有乘内层 3x 的导数。",
+      "fix": "设 u=3x，按外层导数乘 u' 的流程补上因子 3。",
+      "id": "mistake_sxp-math-12e4d4cde4a1_02"
+    },
+    {
+      "wrong": "把 (5^x)' 写成 5^x。",
+      "why": "把自然底数 e 的特殊公式套给了一般底数。",
+      "fix": "底数不是 e 时，在 5^x 后补 ln5。",
+      "id": "mistake_sxp-math-12e4d4cde4a1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断自变量在底数位置还是指数位置。",
+    "方法：底数为 e 时结果结构最简；底数不是 e 时，要关注底数带来的自然对数因子。",
+    "关键步：若是复合形式，先锁定内层 u(x)，外层求导后乘内层导数，并逐项检查是否遗漏因子。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 y=4^x 的导数。",
+      "answer": "y'=4^x ln4。",
+      "steps": [
+        "底数 4 是常数，自变量 x 在指数位置，属于一般底数指数函数。",
+        "套用一般底数公式，保留原函数 4^x，再乘常数底数的自然对数。",
+        "所以 y'=4^x ln4。"
+      ],
+      "check": "取 x=0，导数值为 ln4>0；函数 4^x 为增函数，导数符号为正，核对合理。",
+      "variants": "求 y=7^x 的导数。（答案：y'=7^x ln7）",
+      "id": "example_sxp-math-12e4d4cde4a1_01"
+    },
+    {
+      "question": "求函数 f(x)=3e^{2x}-5^x 的导数。",
+      "answer": "f'(x)=6e^{2x}-5^x ln5。",
+      "steps": [
+        "按差的求导法则，分别对 3e^{2x} 与 5^x 求导。",
+        "对 3e^{2x}，内层为 2x，导数为 2；系数为 3，得 3×2e^{2x}=6e^{2x}。",
+        "对 5^x，变量在指数位置，得 5^x ln5。",
+        "两项相减，得到 f'(x)=6e^{2x}-5^x ln5。"
+      ],
+      "check": "把 x=0 代入导数式得 6-ln5；原式两项导数在 0 处分别为 6 与 ln5，差为 6-ln5，核对一致。",
+      "variants": "求 g(x)=2e^{3x}+4^x 的导数。（答案：g'(x)=6e^{3x}+4^x ln4）",
+      "id": "example_sxp-math-12e4d4cde4a1_02"
+    },
+    {
+      "question": "已知 h(x)=e^{2x}，当 h'(x)=6 时，求 x。",
+      "answer": "x=(ln3)/2。",
+      "steps": [
+        "先求导：内层 2x 的导数为 2，所以 h'(x)=2e^{2x}。",
+        "由条件得 2e^{2x}=6。",
+        "两边同时除以 2，得 e^{2x}=3。",
+        "两边取自然对数，得 2x=ln3。",
+        "两边同时除以 2，得 x=(ln3)/2。"
+      ],
+      "check": "代回：h'((ln3)/2)=2e^{ln3}=2×3=6，满足条件。",
+      "variants": "已知 h(x)=e^{3x}，当 h'(x)=9 时，求 x。（答案：x=(ln3)/3）",
+      "id": "example_sxp-math-12e4d4cde4a1_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据指数函数与导数运算、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数；普通高中教科书·数学选择性必修第一册·第五章 导数及其应用·5.2 导数的运算",
+  "id": "sxp-math-12e4d4cde4a1",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.2 导数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:33:40",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 1.997,
+        "quote": "(2) 经过几年该地 GDP 能达到 3900 亿元人民币?探究与发现互为反函数的两个函数图象间的关系我们知道，指数函数  $ y=a^{x}(a>0 $ ，且  $ a\\neq1) $  与对数函数  $ y=\\log_{a} x(a>0 $ ，且  $ a\\neq1) $  互为反函数。（p.142）为什么？4. 根据上述探究过程，你可以得到什么结论？5. 上述结论对于指数函数  $ y=a^{x}(a>0 $ ，且  $ a\\neq1) $  及其反函数  $ y=\\log_{a}x(a>0 $ ，且  $…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.1",
+        "section_title": "4.1 指数",
+        "pages": [
+          111,
+          128
+        ],
+        "score": 1.62,
+        "quote": "图4.2-4为了得到指数函数 $ y = a^{x} (a > 0 $，且 $ a \\neq 1) $ 的性质，我们还需要画出更多的具体指数函数的图象进行观察.探究画出函数 $ y = \\left(\\frac{1}{2}\\right)^x $ 的图象，并与函数 $ y = 2^x $ 的图象进行比较，它们有什么关系？（p.123）探究选取底数 $a(a > 0$，且 $a \\neq 1)$ 的若干个不同的值，在同一直角坐标系内画出相应的指数函数的图象。观察这些图象的位置、公共点和变化趋势，它们有哪些共性？由此你能概…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：e^x 的导数仍是 e^x，这是自然底数的核心优势。",
+    "能在题目情境中运用：a^x 的导数为 a^x ln a，底数满足 a>0 且 a≠1。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 y=4^x 的导数。",
+    "response_levels": {
+      "gap": "出现典型错误：把 (2^x)' 写成 x·2^{x-1}。（原因：把幂函数 x^n 的降次规则错用于变量在指数的函数。）",
+      "partial": "能复述部分结论（如：e^x 的导数仍是 e^x，这是自然底数的核心优势。），但步骤不完整或缺少依据与检查。",
+      "full": "y'=4^x ln4。；并能说明依据：底数 4 是常数，自变量 x 在指数位置，属于一般底数指数函数。；检查：取 x=0，导数值为 ln4>0；函数 4^x 为增函数，导数符号为正，核对合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-12e4d4cde4a1_01",
+        "pattern": "把 (2^x)' 写成 x·2^{x-1}。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 (2^x)' 写成 x·2^{x-1}。",
+        "next_move": "先判断变量位置；指数变量用 (a^x)'=a^x ln a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-12e4d4cde4a1_02",
+        "pattern": "求 (e^{3x})' 时只写 e^{3x}。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 (e^{3x})' 时只写 e^{3x}。",
+        "next_move": "设 u=3x，按外层导数乘 u' 的流程补上因子 3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-12e4d4cde4a1_03",
+        "pattern": "把 (5^x)' 写成 5^x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 (5^x)' 写成 5^x。",
+        "next_move": "底数不是 e 时，在 5^x 后补 ln5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.3",
+      "page": 137,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.4 对数函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.997,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "title": "二面角的法向量求法：两面法向量定夹角",
+  "definition": "二面角的法向量求法，是先分别找两个面的法向量，用点积公式求它们夹角，再由图形判断它与所求二面角相等或互补，从而得到二面角大小。",
+  "key_points": [
+    "建系后，每个面取两条不共线向量。",
+    "法向量与该面内两条向量都垂直。",
+    "余弦绝对值先给参考角，锐钝还需结合图形。",
+    "法向量夹角和二面角可能相等，也可能互补。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认准二面角",
+      "detail": "先认准公共棱与两个半平面，明确所求二面角沿哪条棱展开，避免把两个面本身的夹角名称写混。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9a1cba6ad510_01"
+    },
+    {
+      "step": "建立坐标系",
+      "detail": "取棱上一点作原点，让棱或坐标简单的线段作轴；写出相关点坐标，保证两个面都能方便表示。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-9a1cba6ad510_02"
+    },
+    {
+      "step": "取面内向量",
+      "detail": "在每个面内选两条不共线向量，优先选起点相同、坐标差简单的向量，后续点积计算会更快。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9a1cba6ad510_03"
+    },
+    {
+      "step": "求两个法向量",
+      "detail": "设某面法向量为n=(x,y,z)，令它分别点乘面内两向量为0；先移项、合并、化系数，再取简单非零值。",
+      "visual": "formula",
+      "id": "step_sxp-math-9a1cba6ad510_04"
+    },
+    {
+      "step": "计算参考余弦",
+      "detail": "用 |n1·n2|/(|n1||n2|) 计算参考余弦：先算点积与模长，再取绝对值，别急着写最终角。",
+      "visual": "formula",
+      "id": "step_sxp-math-9a1cba6ad510_05"
+    },
+    {
+      "step": "判断锐钝定答案",
+      "detail": "回到立体图或垂棱截面判断锐钝：锐角取正余弦，钝角取负余弦；答案可写余弦值或对应角。",
+      "visual": "flow",
+      "id": "step_sxp-math-9a1cba6ad510_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两个法向量夹角直接当作二面角，不看锐钝。",
+      "why": "两法向量方向可反向，夹角可能与二面角互补。",
+      "fix": "先取绝对值求参考角，再用截面图判定锐钝。",
+      "id": "mistake_sxp-math-9a1cba6ad510_01"
+    },
+    {
+      "wrong": "一个面只取一条向量就设法向量。",
+      "why": "一条向量不能确定平面方向，方程组缺少约束。",
+      "fix": "每个面取两条不共线向量，再令法向量同时垂直它们。",
+      "id": "mistake_sxp-math-9a1cba6ad510_02"
+    },
+    {
+      "wrong": "解方程组时把自由变量取为0。",
+      "why": "自由变量全取0会得到零向量，不能作法向量。",
+      "fix": "令自由变量取1或2，检查所得向量非零。",
+      "id": "mistake_sxp-math-9a1cba6ad510_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先找公共棱，再分别盯住两个面。",
+    "方法提示：每个面取两条不共线向量，设法向量并解两个点积为零的方程。",
+    "关键步提示：算出余弦绝对值后，用截面图判断所求二面角是锐还是钝，再决定是否添负号。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：三棱锥P-ABC中，A(0,0,0)，B(2,0,0)，C(0,2,0)，P(0,0,2)。求二面角P-BC-A的余弦值。",
+      "answer": "√3/3",
+      "steps": [
+        "底面ABC在z=0平面，取法向量n1=(0,0,1)。",
+        "在面PBC中，BC=C-B=(-2,2,0)，BP=P-B=(-2,0,2)。",
+        "设面PBC法向量n2=(x,y,z)。由n2·BC=0得-2x+2y=0，移项得2y=2x，化系数得y=x；由n2·BP=0得-2x+2z=0，移项得2z=2x，化系数得z=x。",
+        "取x=1，得n2=(1,1,1)。",
+        "n1·n2=1，|n1|=1，|n2|=√3，所以参考余弦为1/√3=√3/3。A与P在BC同侧，二面角为锐角，余弦取正。"
+      ],
+      "check": "取BC中点M(1,1,0)，MA=(-1,-1,0)，MP=(-1,-1,2)，cos∠AMP=2/(√2·√6)=√3/3；余弦在[0,1]，坐标长度单位一致。",
+      "variants": "变式：若P(0,0,4)，其余不变，求二面角P-BC-A的余弦值（1/3）。",
+      "id": "example_sxp-math-9a1cba6ad510_01"
+    },
+    {
+      "question": "自编：三棱锥P-ABC中，A(0,0,0)，B(2,0,0)，C(0,2,0)，P(3,3,2)。求二面角P-BC-A的余弦值。",
+      "answer": "-√6/3",
+      "steps": [
+        "底面ABC在z=0平面，取法向量n1=(0,0,1)。",
+        "在面PBC中，BC=C-B=(-2,2,0)，BP=P-B=(1,3,2)。",
+        "设面PBC法向量n2=(x,y,z)。由n2·BC=0得-2x+2y=0，移项得2y=2x，化系数得y=x；由n2·BP=0得x+3y+2z=0，代y=x后合并得4x+2z=0，移项得2z=-4x，化系数得z=-2x。",
+        "取x=1，得n2=(1,1,-2)。",
+        "n1·n2=-2，|n1|=1，|n2|=√6，所以余弦为-2/√6=-√6/3。A的投影与P的投影在BC两侧，所求二面角为钝角，保留负值。"
+      ],
+      "check": "取BC中点M(1,1,0)，MA=(-1,-1,0)，MP=(2,2,2)，cos∠AMP=-4/(√2·2√3)=-√6/3；余弦在[-1,0)，与钝角一致。",
+      "variants": "变式：若P(3,3,4)，其余不变，求二面角P-BC-A的余弦值（-√3/3）。",
+      "id": "example_sxp-math-9a1cba6ad510_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据空间向量与立体几何、选择性必修第二册第6章空间向量与立体几何·6.3空间向量的应用目录",
+  "id": "sxp-math-9a1cba6ad510",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第6章 空间向量与立体几何 · 6.3 空间向量的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:22:53",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：建系后，每个面取两条不共线向量。",
+    "能在题目情境中运用：法向量与该面内两条向量都垂直。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：三棱锥P-ABC中，A(0,0,0)，B(2,0,0)，C(0,2,0)，P(0,0,2)。求二面角P-BC-A的余弦值。",
+    "response_levels": {
+      "gap": "出现典型错误：把两个法向量夹角直接当作二面角，不看锐钝。（原因：两法向量方向可反向，夹角可能与二面角互补。）",
+      "partial": "能复述部分结论（如：建系后，每个面取两条不共线向量。），但步骤不完整或缺少依据与检查。",
+      "full": "√3/3；并能说明依据：底面ABC在z=0平面，取法向量n1=(0,0,1)。；检查：取BC中点M(1,1,0)，MA=(-1,-1,0)，MP=(-1,-1,2)，cos∠AMP=2/(√2·√6)=√3/3；余弦在[0,1]，坐标长度单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9a1cba6ad510_01",
+        "pattern": "把两个法向量夹角直接当作二面角，不看锐钝。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两个法向量夹角直接当作二面角，不看锐钝。",
+        "next_move": "先取绝对值求参考角，再用截面图判定锐钝。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9a1cba6ad510_02",
+        "pattern": "一个面只取一条向量就设法向量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：一个面只取一条向量就设法向量。",
+        "next_move": "每个面取两条不共线向量，再令法向量同时垂直它们。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9a1cba6ad510_03",
+        "pattern": "解方程组时把自由变量取为0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解方程组时把自由变量取为0。",
+        "next_move": "令自由变量取1或2，检查所得向量非零。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

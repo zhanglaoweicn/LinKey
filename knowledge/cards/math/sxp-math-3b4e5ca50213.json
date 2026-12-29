@@ -1,0 +1,229 @@
+{
+  "title": "对数函数单调性与比较：先定底数，再化同底",
+  "definition": "对数函数y=log_a x（a>0且a≠1）的定义域是x>0：a>1时随x增大而增大，0<a<1时随x增大而减小，比较大小先看底数。",
+  "key_points": [
+    "定义域为(0,+∞)，图象都过(1,0)，比较前先查真数为正。",
+    "a>1时随x增大而增大；0<a<1时随x增大而减小。",
+    "同底比较看真数；异底比较先化同底，或找0、1等中间量。",
+    "底数互为倒数时，可用log_(1/a)x=-log_a x快速换向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先写出y=log_a x的限制：a>0且a≠1，x>0。定义域和底数范围决定后面的比较方向，不能跳过。",
+      "visual": "formula",
+      "id": "step_sxp-math-3b4e5ca50213_01"
+    },
+    {
+      "step": 2,
+      "detail": "把底数分成a>1与0<a<1两支。形成流程：看底数→定增减→看真数大小→定函数值大小。",
+      "visual": "flow",
+      "id": "step_sxp-math-3b4e5ca50213_02"
+    },
+    {
+      "step": 3,
+      "detail": "同底时，两个真数同为正。底数大于1，真数大则值大；底数在0与1之间，真数大反而值小。",
+      "visual": "flow",
+      "id": "step_sxp-math-3b4e5ca50213_03"
+    },
+    {
+      "step": 4,
+      "detail": "异底时先尝试化同底；若不便捷，找中间量夹住，例如0、1、2。中间量要与两边都能用指数式核验。",
+      "visual": "number-line",
+      "id": "step_sxp-math-3b4e5ca50213_04"
+    },
+    {
+      "step": 5,
+      "detail": "比较log_2 5与log_3 8：因2^2=4<5，得log_2 5>2；因3^2=9>8，得log_3 8<2。",
+      "visual": "formula",
+      "id": "step_sxp-math-3b4e5ca50213_05"
+    },
+    {
+      "step": 6,
+      "detail": "回扣易错：底数在(0,1)时不等号会反向；真数非正无意义。做完用指数式还原，核对数量关系。",
+      "visual": "table",
+      "id": "step_sxp-math-3b4e5ca50213_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到底数不同，就直接比较真数大小。",
+      "why": "对数函数增减性还受底数影响，底数在(0,1)时方向会反转。",
+      "fix": "先化同底或取中间量，再按对应单调性判断。",
+      "id": "mistake_sxp-math-3b4e5ca50213_01"
+    },
+    {
+      "wrong": "比较log_2 3与log_(1/2)5时，认为3<5所以前者小于后者。",
+      "why": "log_(1/2)5是负数，而log_2 3是正数，不能只看真数。",
+      "fix": "先判断符号，再用0或同底变形搭桥。",
+      "id": "mistake_sxp-math-3b4e5ca50213_02"
+    },
+    {
+      "wrong": "忽略真数必须为正，把log_2(-1)也拿去比较。",
+      "why": "对数式中真数必须大于0，否则在实数范围内无意义。",
+      "fix": "比较前先列真数限制，不满足的直接排除。",
+      "id": "mistake_sxp-math-3b4e5ca50213_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着算值，先认底数范围与真数是否为正。",
+    "方法：同底用单调性；异底优先化同底，不方便就找0、1等中间量。",
+    "关键步：把每个对数放到同一条比较链中，确认每一步不等号方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "比较log_(2/3)0.4与log_(2/3)0.6的大小。",
+      "answer": "log_(2/3)0.4>log_(2/3)0.6。",
+      "steps": [
+        "真数0.4与0.6都大于0，底数2/3满足0<2/3<1。",
+        "函数y=log_(2/3)x在(0,+∞)上递减。",
+        "因为0.4<0.6，递减时真数较小的函数值较大，所以log_(2/3)0.4>log_(2/3)0.6。"
+      ],
+      "check": "(2/3)^2=4/9>0.4>(2/3)^3=8/27，所以log_(2/3)0.4在2与3之间；又2/3>0.6>(2/3)^2=4/9，所以log_(2/3)0.6在1与2之间，结论吻合。",
+      "variants": [
+        "比较log_(2/3)0.25与log_(2/3)0.5（答案：>）",
+        "比较log_(3/4)0.2与log_(3/4)0.6（答案：>）"
+      ],
+      "id": "example_sxp-math-3b4e5ca50213_01"
+    },
+    {
+      "question": "比较log_2 5与log_3 8的大小。",
+      "answer": "log_2 5>log_3 8。",
+      "steps": [
+        "真数5、8为正，底数2、3都大于1，两个对数函数均递增。",
+        "由2^2=4<5，得log_2 5>2。",
+        "由3^2=9>8，得log_3 8<2。",
+        "于是log_2 5>2>log_3 8，故log_2 5>log_3 8。"
+      ],
+      "check": "用指数式还原核对：2^2小于5，说明以2为底到5的指数超过2；3^2大于8，说明以3为底到8的指数不足2，链式比较无矛盾。",
+      "variants": [
+        "比较log_2 6与log_3 8（答案：>）",
+        "比较log_(1/2)3与log_3 2（答案：<）"
+      ],
+      "id": "example_sxp-math-3b4e5ca50213_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据课标条目“对数函数的概念与性质”、教材册次目录“普通高中教科书数学必修第一册第四章指数函数与对数函数（4.3对数，4.4对数函数）”",
+  "id": "sxp-math-3b4e5ca50213",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:50:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 3.748,
+        "quote": "图4.4-2思考我们知道，底数互为倒数的两个指数函数的图象关于 $y$ 轴对称。对于底数互为倒数的两个对数函数，比如 $y = \\log_2 x$ 和 $y = \\log_{\\frac{1}{2}} x$ ，它们的图象是否也有某种对称关系呢？（p.139）探究选取底数 $a(a > 0$，且 $a \\neq 1)$ 的若干个不同的值，在同一直角坐标系内画出相应的对数函数的图象。观察这些图象的位置、公共点和变化趋势，它们有哪些共性？由此你能概括出对数函数 $y = \\log_a x (a > 0$，且 $a \\neq…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.2",
+        "section_title": "4.3 对数",
+        "pages": [
+          129,
+          136
+        ],
+        "score": 2.77,
+        "quote": "$$x = \\log_ {a} N,$$其中 $a$ 叫做对数的底数，$N$ 叫做真数.例如，由于 $2 = 1.11^{x}$，所以 $x$ 就是以1.11为底2的对数，记作 $x = \\log_{1.11}2$；再如，由于 $4^{2} = 16$，所以以4为底16的对数是2，记作 $\\log_416 = 2$.（p.129）在引入对数之后，自然应研究对数的运算性质。你认为可以怎样研究？探究我们知道了对数与指数间的关系，能否利用指数幂运算性质得出相应的对数运算性质呢？设$$M = a ^ {m}, N = a…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：定义域为(0,+∞)，图象都过(1,0)，比较前先查真数为正。",
+    "能在题目情境中运用：a>1时随x增大而增大；0<a<1时随x增大而减小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "比较log_(2/3)0.4与log_(2/3)0.6的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：看到底数不同，就直接比较真数大小。（原因：对数函数增减性还受底数影响，底数在(0,1)时方向会反转。）",
+      "partial": "能复述部分结论（如：定义域为(0,+∞)，图象都过(1,0)，比较前先查真数为正。），但步骤不完整或缺少依据与检查。",
+      "full": "log_(2/3)0.4>log_(2/3)0.6。；并能说明依据：真数0.4与0.6都大于0，底数2/3满足0<2/3<1。；检查：(2/3)^2=4/9>0.4>(2/3)^3=8/27，所以log_(2/3)0.4在2与3之间；又2/3>0.6>(2/3)^2=4/9，所以log_(2/3)0.6在1与2之间，结论吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3b4e5ca50213_01",
+        "pattern": "看到底数不同，就直接比较真数大小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到底数不同，就直接比较真数大小。",
+        "next_move": "先化同底或取中间量，再按对应单调性判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3b4e5ca50213_02",
+        "pattern": "比较log_2 3与log_(1/2)5时，认为3<5所以前者小于后者。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较log_2 3与log_(1/2)5时，认为3<5所以前者小于后者。",
+        "next_move": "先判断符号，再用0或同底变形搭桥。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3b4e5ca50213_03",
+        "pattern": "忽略真数必须为正，把log_2(-1)也拿去比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：忽略真数必须为正，把log_2(-1)也拿去比较。",
+        "next_move": "比较前先列真数限制，不满足的直接排除。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.3",
+      "page": 137,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.4 对数函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.748,
+      "review": "mapped"
+    }
+  ]
+}

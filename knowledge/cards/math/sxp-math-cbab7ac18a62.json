@@ -1,0 +1,177 @@
+{
+  "title": "用字母表示图形或数列的变化规律：抓住起始量和每次增加量",
+  "definition": "用字母表示变化中的位置或个数，先找出起始量和每次增加量，再用“起始量＋增加量×（n－1）”简洁表达规律。",
+  "key_points": [
+    "把第几个图形或第几个数用n表示。",
+    "先找起始量，再看每次增加多少。",
+    "增加次数比位置数少1，所以常用n－1。",
+    "代入具体n值，就能求指定位置的数量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确字母含义",
+      "detail": "先约定：n表示第几个图形或第几个数，从1开始数。字母在这里表示位置，不直接表示数量。",
+      "visual": "flow",
+      "id": "step_sxp-math-cbab7ac18a62_01"
+    },
+    {
+      "step": "观察前三个",
+      "detail": "画出第1、第2、第3个图形，或列出前3个数，圈出相同部分和新添部分，记录对应数量。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cbab7ac18a62_02"
+    },
+    {
+      "step": "整理变化数据",
+      "detail": "把记录排成两列：位置1、2、3和数量。比较相邻数量，判断每次是否增加同样多。",
+      "visual": "table",
+      "id": "step_sxp-math-cbab7ac18a62_03"
+    },
+    {
+      "step": "写出关系式",
+      "detail": "关系式写成：总数量＝起始数量＋每次增加数量×（n－1）。这里n－1表示从起点之后增加的次数。",
+      "visual": "formula",
+      "id": "step_sxp-math-cbab7ac18a62_04"
+    },
+    {
+      "step": "检验并应用",
+      "detail": "把n＝1、2、3代回关系式，核对是否和原图、原数列一致；确认后再代题目指定的n。",
+      "visual": "flow",
+      "id": "step_sxp-math-cbab7ac18a62_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到图形中有n个五边形，就写小棒数也是n根。",
+      "why": "把图形个数和材料根数混在一起，漏掉每个五边形本身需要的5根。",
+      "fix": "先数第1个材料数，再看共用边后每添1个增加几根。",
+      "id": "mistake_sxp-math-cbab7ac18a62_01"
+    },
+    {
+      "wrong": "数列3，7，11，15中，把第n个数写成n＋4。",
+      "why": "只看见从3到7加了4，却没把起始数和增加次数连起来。",
+      "fix": "写成3＋4×（n－1），并用n＝1、2检验。",
+      "id": "mistake_sxp-math-cbab7ac18a62_02"
+    },
+    {
+      "wrong": "求第5个图形时把n代成4。",
+      "why": "把增加次数当成位置数，少算了一次起点。",
+      "fix": "题目问第5个就代n＝5；n－1只在关系式里表示增加次数。",
+      "id": "mistake_sxp-math-cbab7ac18a62_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清题目要数的是图形材料、图形个数，还是第几个数。",
+    "方法：把前3个图案画出来或把前3个数写下，圈出每次新增加的部分。",
+    "关键步：用起始数量加上增加次数乘每次增加量，再代入指定位置检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "第n个图形由n个五边形连成一排，相邻两个五边形共用1条边。第1个图形要5根小棒，照这样摆，第8个图形要多少根小棒？",
+      "answer": "关系式：小棒数＝5＋4×（n－1）；第8个图形要5＋4×7＝33根小棒。",
+      "steps": [
+        "第1个五边形需要5根小棒。",
+        "每增加1个五边形，因为共用1条边，只添4根小棒。",
+        "从第1个到第8个，共增加8－1＝7次。",
+        "增加的小棒数是4×7＝28根，总数是5＋28＝33根。"
+      ],
+      "check": "把n＝1代入关系式得5根；把n＝2代入得5＋4＝9根，和题意一致。第8个结果是33根，单位是根，量纲正确。",
+      "variants": [
+        "第12个图形要多少根小棒？（49根）"
+      ],
+      "id": "example_sxp-math-cbab7ac18a62_01"
+    },
+    {
+      "question": "一列数：7，11，15，19，……每次都按同样的规律往后写。第15个数是多少？",
+      "answer": "关系式：第n个数＝7＋4×（n－1）；第15个数是7＋4×14＝63。",
+      "steps": [
+        "第1个数是7。",
+        "11－7＝4，15－11＝4，19－15＝4，所以每次增加4。",
+        "从第1个到第15个，经历15－1＝14次增加。",
+        "第15个数是7＋4×14＝63。"
+      ],
+      "check": "把n＝1代入得7，把n＝2代入得11，和开头一致；每次增加4，所以第15个数63合理。数列没有单位。",
+      "variants": [
+        "这列数的第20个数是多少？（83）"
+      ],
+      "id": "example_sxp-math-cbab7ac18a62_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据用字母表示数量关系、五年级上册第七单元目录",
+  "id": "sxp-math-cbab7ac18a62",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "七 用字母表示数量关系（一） · 用字母记录年龄、拼五边形和行程的数量关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 14:21:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：把第几个图形或第几个数用n表示。",
+    "能在题目情境中运用：先找起始量，再看每次增加多少。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "第n个图形由n个五边形连成一排，相邻两个五边形共用1条边。第1个图形要5根小棒，照这样摆，第8个图形要多少根小棒？",
+    "response_levels": {
+      "gap": "出现典型错误：看到图形中有n个五边形，就写小棒数也是n根。（原因：把图形个数和材料根数混在一起，漏掉每个五边形本身需要的5根。）",
+      "partial": "能复述部分结论（如：把第几个图形或第几个数用n表示。），但步骤不完整或缺少依据与检查。",
+      "full": "关系式：小棒数＝5＋4×（n－1）；第8个图形要5＋4×7＝33根小棒。；并能说明依据：第1个五边形需要5根小棒。；检查：把n＝1代入关系式得5根；把n＝2代入得5＋4＝9根，和题意一致。第8个结果是33根，单位是根，量纲正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cbab7ac18a62_01",
+        "pattern": "看到图形中有n个五边形，就写小棒数也是n根。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到图形中有n个五边形，就写小棒数也是n根。",
+        "next_move": "先数第1个材料数，再看共用边后每添1个增加几根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cbab7ac18a62_02",
+        "pattern": "数列3，7，11，15中，把第n个数写成n＋4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：数列3，7，11，15中，把第n个数写成n＋4。",
+        "next_move": "写成3＋4×（n－1），并用n＝1、2检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cbab7ac18a62_03",
+        "pattern": "求第5个图形时把n代成4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求第5个图形时把n代成4。",
+        "next_move": "题目问第5个就代n＝5；n－1只在关系式里表示增加次数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

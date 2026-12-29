@@ -1,0 +1,188 @@
+{
+  "title": "利用提升重物的实验数据比较输入功与有用功：用 Gh 与 Fs 对齐比较",
+  "definition": "把同一次提升中的有用功 Gh 与动力做功 Fs 用实验数据算出并比较，可判断投入的功是否少于把重物抬高所需的功。",
+  "key_points": [
+    "有用功只算提升重物：W有=Gh。",
+    "输入功算拉力做功：W入=Fs，s 是拉力端路程。",
+    "先统一单位：N、m、J；g 取 10N/kg。",
+    "实验常看 W入≥W有；差额来自摩擦、机械自重。",
+    "比较时对应同一提升过程，不能混用数据。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确比较对象",
+      "detail": "先明确比较对象：同一次把重物提升的过程，记录重物升高 h、拉力端移动 s、拉力 F 和重物重力 G，数据要一一对应。",
+      "visual": "flow",
+      "id": "step_sxp-physics-3bffee1b2b6f_01"
+    },
+    {
+      "step": "标出力的位置",
+      "detail": "画受力草图：重物受向下的重力和机械给它的支持或拉力；手在绳端或斜面方向施力。标清哪个力对应哪段位移。",
+      "visual": "forces",
+      "id": "step_sxp-physics-3bffee1b2b6f_02"
+    },
+    {
+      "step": "整理实验数据",
+      "detail": "读数后先换单位：质量换成 kg，长度换成 m，再按 g=10N/kg 由 G=mg 求重力；拉力用 N，位移用 m。",
+      "visual": "table",
+      "id": "step_sxp-physics-3bffee1b2b6f_03"
+    },
+    {
+      "step": "计算有用功",
+      "detail": "只把真正提升重物所做的功记为有用功：用 W有=Gh。高度 h 是重物竖直上升量，不是绳端或斜面长度。",
+      "visual": "formula",
+      "id": "step_sxp-physics-3bffee1b2b6f_04"
+    },
+    {
+      "step": "计算输入功",
+      "detail": "把人对机械输入的功记为输入功：用 W入=Fs。F 是测力计示数，s 是拉力作用点沿拉力方向移动的距离。",
+      "visual": "formula",
+      "id": "step_sxp-physics-3bffee1b2b6f_05"
+    },
+    {
+      "step": "比较并解释",
+      "detail": "把两数按同一过程比较：若差值不为零，多出的部分用于克服摩擦、机械自重等；比较结论要回到实验数据，不凭感觉判断。",
+      "visual": "bars",
+      "id": "step_sxp-physics-3bffee1b2b6f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把拉力端移动距离 s 当成重物升高 h 来算输入功。",
+      "why": "输入功看的是拉力作用点移动的路程，不是重物位置变化。",
+      "fix": "先圈出测力计拉的端点，位移取该端沿拉力方向的路程。",
+      "id": "mistake_sxp-physics-3bffee1b2b6f_01"
+    },
+    {
+      "wrong": "质量 200g 直接代入 G=mg，算成 200×10N。",
+      "why": "g 的单位是 N/kg，质量必须先换成 kg。",
+      "fix": "先把 200g 化成 0.2kg，再用 G=mg。",
+      "id": "mistake_sxp-physics-3bffee1b2b6f_02"
+    },
+    {
+      "wrong": "看到装置省力，就直接说它省功。",
+      "why": "省力只说明所需力小，移动距离常变大，还可能有摩擦。",
+      "fix": "用同一过程的数据算 Gh 和 Fs 后比较。",
+      "id": "mistake_sxp-physics-3bffee1b2b6f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：抓住两类功：重物真正被抬高需要的功，以及人通过拉力投入的功。",
+    "方法：前者用重力乘重物升高高度，后者用拉力乘拉力端移动距离。",
+    "关键步：先把质量、长度换成 kg、m，再分别算出 Gh 和 Fs，最后比较同一过程的大小。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：取 g=10N/kg。用某提升装置把质量 2kg 的物体匀速提高 20cm，弹簧测力计示数为 7.0N，绳自由端移动 60cm。求有用功、输入功及两者的差。",
+      "answer": "W有=4.0J，W入=4.2J，输入功比有用功多 0.2J。",
+      "steps": [
+        "m=2kg，h=20cm=0.20m，s=60cm=0.60m，F=7.0N。",
+        "G=mg=2kg×10N/kg=20N。",
+        "W有=Gh=20N×0.20m=4.0J。",
+        "W入=Fs=7.0N×0.60m=4.2J。",
+        "差值 W入-W有=4.2J-4.0J=0.2J。"
+      ],
+      "check": "量纲：N×m=J；比较：4.2J>4.0J，差值为非负；各数据来自同一次提升，未把 h 与 s 混用。",
+      "variants": [
+        "变式：若升高 30cm，绳端移动 90cm，其余条件不变，则有用功和输入功分别是多少？（答案：6.0J，6.3J）"
+      ],
+      "id": "example_sxp-physics-3bffee1b2b6f_01"
+    },
+    {
+      "question": "自编题：取 g=10N/kg。沿斜面把质量 5kg 的箱子拉到高 0.40m 的平台，斜面长 1.2m，沿斜面的拉力为 25N。求输入功、有用功，并说明输入功多出多少。",
+      "answer": "W有=20J，W入=30J，输入功多 10J。",
+      "steps": [
+        "m=5kg，h=0.40m，s=1.2m，F=25N，单位已符合国际单位制。",
+        "G=mg=5kg×10N/kg=50N。",
+        "W有=Gh=50N×0.40m=20J。",
+        "W入=Fs=25N×1.2m=30J。",
+        "多出的功：30J-20J=10J。"
+      ],
+      "check": "量纲：kg×N/kg=N，N×m=J；拉力沿斜面，位移取斜面长 1.2m；30J>20J，差额为非负。",
+      "variants": [
+        "变式：若高度改为 0.20m、斜面长改为 0.80m、拉力改为 20N，其余不变，则输入功比有用功多多少？（答案：6J）"
+      ],
+      "id": "example_sxp-physics-3bffee1b2b6f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "table",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据机械和功、八年级下册第九章 机械和功",
+  "id": "sxp-physics-3bffee1b2b6f",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第九章 机械和功 · 第五节 探究使用机械是否省功",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:08:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：有用功只算提升重物：W有=Gh。",
+    "能在题目情境中运用：输入功算拉力做功：W入=Fs，s 是拉力端路程。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：取 g=10N/kg。用某提升装置把质量 2kg 的物体匀速提高 20cm，弹簧测力计示数为 7.0N，绳自由端移动 60cm。求有用功、输入功及两者的差。",
+    "response_levels": {
+      "gap": "出现典型错误：把拉力端移动距离 s 当成重物升高 h 来算输入功。（原因：输入功看的是拉力作用点移动的路程，不是重物位置变化。）",
+      "partial": "能复述部分结论（如：有用功只算提升重物：W有=Gh。），但步骤不完整或缺少依据与检查。",
+      "full": "W有=4.0J，W入=4.2J，输入功比有用功多 0.2J。；并能说明依据：m=2kg，h=20cm=0.20m，s=60cm=0.60m，F=7.0N。；检查：量纲：N×m=J；比较：4.2J>4.0J，差值为非负；各数据来自同一次提升，未把 h 与 s 混用。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-3bffee1b2b6f_01",
+        "pattern": "把拉力端移动距离 s 当成重物升高 h 来算输入功。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把拉力端移动距离 s 当成重物升高 h 来算输入功。",
+        "next_move": "先圈出测力计拉的端点，位移取该端沿拉力方向的路程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-3bffee1b2b6f_02",
+        "pattern": "质量 200g 直接代入 G=mg，算成 200×10N。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：质量 200g 直接代入 G=mg，算成 200×10N。",
+        "next_move": "先把 200g 化成 0.2kg，再用 G=mg。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-3bffee1b2b6f_03",
+        "pattern": "看到装置省力，就直接说它省功。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到装置省力，就直接说它省功。",
+        "next_move": "用同一过程的数据算 Gh 和 Fs 后比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

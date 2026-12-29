@@ -1,0 +1,187 @@
+{
+  "title": "面面垂直的判定：找垂线，证线面垂直",
+  "definition": "若平面β内有一条直线l垂直平面α，则α与β垂直；证明核心是先证线面垂直，再由所含垂线推出面面垂直。",
+  "key_points": [
+    "判定主线：线⊥面 ⇒ 面⊥面。",
+    "证线⊥面：垂直同面内两条相交直线。",
+    "交点要写明：m、n⊂α且m∩n=P。",
+    "垂线必须属于另一个平面，不能只画在外面。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 生活观察",
+      "detail": "观察墙角：墙面上有一条竖直线贴着地面立起，先猜两面是否垂直，再把“贴着地面立起”翻成数学语言。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-4636de8fbdf1_01"
+    },
+    {
+      "step": "2. 写成符号",
+      "detail": "把猜想写成符号：l⊂β，l⊥α。这里l叫α的垂线，β含有这条垂线，判定只需抓住这条线。",
+      "visual": "formula",
+      "id": "step_sxp-math-4636de8fbdf1_02"
+    },
+    {
+      "step": "3. 拆成证明链",
+      "detail": "证明l⊥α时，在α内选两条相交直线m、n，证明l⊥m、l⊥n，并写出m∩n=P。",
+      "visual": "flow",
+      "id": "step_sxp-math-4636de8fbdf1_03"
+    },
+    {
+      "step": "4. 标清图形关系",
+      "detail": "画二维示意：α、β用两个平面片表示；在α内标m、n和P，在β内标l，确认l⊂β、m,n⊂α。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4636de8fbdf1_04"
+    },
+    {
+      "step": "5. 规范书写",
+      "detail": "规范书写按两段走：先由l⊥m、l⊥n、m∩n=P得l⊥α；再由l⊂β得α⊥β。",
+      "visual": "formula",
+      "id": "step_sxp-math-4636de8fbdf1_05"
+    },
+    {
+      "step": "6. 回看条件",
+      "detail": "回看条件：相交、同面、垂直、所含关系缺一不可；把漏写条件的地方补成完整句。",
+      "visual": "table",
+      "id": "step_sxp-math-4636de8fbdf1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只证l⊥m，就写l⊥α，进而写α⊥β。",
+      "why": "线面垂直需要平面内两条相交直线都垂直；一条线不够，推理链缺条件。",
+      "fix": "补出n⊂α、m∩n=P和l⊥n，再依次推出线面垂直、面面垂直。",
+      "id": "mistake_sxp-math-4636de8fbdf1_01"
+    },
+    {
+      "wrong": "在α内找一条线，在β内找一条线，证明这两线垂直后就说两面垂直。",
+      "why": "判定对象不是随意两线，而是一个平面含有另一个平面的垂线。",
+      "fix": "先固定一个目标平面，证某条直线垂直它，再确认该直线属于另一个平面。",
+      "id": "mistake_sxp-math-4636de8fbdf1_02"
+    },
+    {
+      "wrong": "写了l⊥m、l⊥n，却没说明m、n相交。",
+      "why": "若m、n不相交，线面垂直判定的条件不完整。",
+      "fix": "写出m,n⊂α且m∩n=P，最好在图中标出交点。",
+      "id": "mistake_sxp-math-4636de8fbdf1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别直接比较两个平面，先找一条能连接两平面的直线。",
+    "方法：把目标转成“这条直线垂直目标平面”，再回忆线面垂直判定需要哪些条件。",
+    "关键步：在目标平面内锁定两条相交直线，逐一说明它们与所找直线垂直，并写清交点。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知a、b是平面α内的两条相交直线，a∩b=O；直线l⊂β，且l与a、b都交于O，l⊥a，l⊥b。判断α与β的位置关系，并写出推理链。",
+      "answer": "α⊥β。",
+      "steps": [
+        "因为a、b⊂α且a∩b=O，所以a、b是α内两条相交直线。",
+        "因为l⊥a、l⊥b，且a、b相交，所以l⊥α。",
+        "因为l⊂β，所以平面β含有平面α的一条垂线。",
+        "由面面垂直的判定，可得α⊥β。"
+      ],
+      "check": "核对：a、b在α内且相交，l垂直二者，l又在β内；每一步只用了已学判定条件。",
+      "variants": [
+        "若把a∩b=O改成a∥b，其余不变，原推理还成立吗？（不成立）",
+        "若只保留l⊥a，删去l⊥b，能否按原法推出l⊥α？（不能）"
+      ],
+      "id": "example_sxp-math-4636de8fbdf1_01"
+    },
+    {
+      "question": "已知AB、CD是平面α内两条相交直线，AB∩CD=O；O、C在CD上且C≠O，直线PO⊂β，PO⊥AB，∠POC=90°。判断α与β是否垂直，并说明理由。",
+      "answer": "α与β垂直。",
+      "steps": [
+        "由∠POC=90°，得PO⊥OC。",
+        "因为O、C在CD上，所以OC在CD上，故PO⊥CD。",
+        "AB、CD都在α内且相交于O，又PO⊥AB、PO⊥CD，所以PO⊥α。",
+        "PO⊂β，即β含有α的一条垂线，因此α⊥β。"
+      ],
+      "check": "核对：90°转为垂直；OC在CD上；AB、CD相交且同在α内；PO在β内，条件链完整。",
+      "variants": [
+        "若∠POC=60°，其余不变，还能由它得到PO⊥CD吗？（不能）",
+        "若AB∥CD，其余不变，原证明缺哪项关键条件？（缺两条相交直线）"
+      ],
+      "id": "example_sxp-math-4636de8fbdf1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "solid-3d",
+    "table"
+  ],
+  "source": "自写讲义；依据立体几何初步中面面垂直判定条目、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-4636de8fbdf1",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:06:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判定主线：线⊥面 ⇒ 面⊥面。",
+    "能在题目情境中运用：证线⊥面：垂直同面内两条相交直线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知a、b是平面α内的两条相交直线，a∩b=O；直线l⊂β，且l与a、b都交于O，l⊥a，l⊥b。判断α与β的位置关系，并写出推理链。",
+    "response_levels": {
+      "gap": "出现典型错误：只证l⊥m，就写l⊥α，进而写α⊥β。（原因：线面垂直需要平面内两条相交直线都垂直；一条线不够，推理链缺条件。）",
+      "partial": "能复述部分结论（如：判定主线：线⊥面 ⇒ 面⊥面。），但步骤不完整或缺少依据与检查。",
+      "full": "α⊥β。；并能说明依据：因为a、b⊂α且a∩b=O，所以a、b是α内两条相交直线。；检查：核对：a、b在α内且相交，l垂直二者，l又在β内；每一步只用了已学判定条件。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4636de8fbdf1_01",
+        "pattern": "只证l⊥m，就写l⊥α，进而写α⊥β。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只证l⊥m，就写l⊥α，进而写α⊥β。",
+        "next_move": "补出n⊂α、m∩n=P和l⊥n，再依次推出线面垂直、面面垂直。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4636de8fbdf1_02",
+        "pattern": "在α内找一条线，在β内找一条线，证明这两线垂直后就说两面垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在α内找一条线，在β内找一条线，证明这两线垂直后就说两面垂直。",
+        "next_move": "先固定一个目标平面，证某条直线垂直它，再确认该直线属于另一个平面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4636de8fbdf1_03",
+        "pattern": "写了l⊥m、l⊥n，却没说明m、n相交。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：写了l⊥m、l⊥n，却没说明m、n相交。",
+        "next_move": "写出m,n⊂α且m∩n=P，最好在图中标出交点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

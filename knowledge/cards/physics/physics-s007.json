@@ -1,0 +1,219 @@
+{
+  "title": "匀变速直线运动的位移与时间的关系：面积法与公式法求位移",
+  "definition": "在匀变速直线运动中，初速度为v0、加速度为a的物体经过时间t的位移为x=v0t+½at²，也可由v-t图线与时间轴围成的有向面积求得。",
+  "key_points": [
+    "公式x=v0t+½at²适用于匀变速直线运动，a与v0同向取正，反向取负。",
+    "位移等于v-t图线与时间轴围成的有向面积，面积正负表示位移方向。",
+    "平均速度等于初、末速度的算术平均值，即v̄=(v0+v)/2，仅适用于匀变速直线运动。",
+    "解题先定正方向、统一国际单位，再代入公式；末速度未知时也可直接用位移公式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立面积表示位移的直观",
+      "detail": "先用匀速直线运动的v-t图：图线与时间轴围成矩形，面积v t就是位移，建立“面积表示位移”的直观。",
+      "visual": "motion-graph",
+      "id": "step_physics-s007_01"
+    },
+    {
+      "step": "由v-t图推导位移公式",
+      "detail": "把匀变速v-t图分成矩形和三角形：矩形面积v0t，三角形面积½(v-v0)t=½at²，合起来得到x=v0t+½at²。",
+      "visual": "formula",
+      "id": "step_physics-s007_02"
+    },
+    {
+      "step": "明确方向与单位",
+      "detail": "规定正方向；a与v0同向取正、反向取负；把已知量统一成国际单位（m、s、m/s、m/s²）后再代入。",
+      "visual": "number-line",
+      "id": "step_physics-s007_03"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题流程：读题标已知→画v-t草图→判断匀变速→选公式→代入计算→用平均速度或末速度验算。",
+      "visual": "flow",
+      "id": "step_physics-s007_04"
+    },
+    {
+      "step": "联系平均速度",
+      "detail": "匀变速直线运动中平均速度等于初末速度的算术平均，位移也可写成x=(v0+v)t/2，但只适用于匀变速。",
+      "visual": "formula",
+      "id": "step_physics-s007_05"
+    },
+    {
+      "step": "辨析运动图像",
+      "detail": "辨析图像：v-t图的面积是位移，斜率是加速度；x-t图的斜率是速度，曲线不是运动轨迹。",
+      "visual": "motion-graph",
+      "id": "step_physics-s007_06"
+    },
+    {
+      "step": "示范基础例题",
+      "detail": "示范基础题：先定正方向，写出x=v0t+½at²，逐项代入，注意½只乘at²，最后用末速度法核对。",
+      "visual": "table",
+      "id": "step_physics-s007_07"
+    },
+    {
+      "step": "变式与刹车判断",
+      "detail": "变式训练：改变初速度、加速度或时间，并加入刹车停止判断，强调先判断停止时间再选有效时间段。",
+      "visual": "chart",
+      "id": "step_physics-s007_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把x=v0t+½at²写成x=v0t+at²，漏掉½。",
+      "why": "把三角形面积公式与矩形面积混淆，没有注意三角形面积是½底×高。",
+      "fix": "回到v-t图：三角形面积=½×时间×速度变化量，强调½只乘at²。",
+      "id": "mistake_physics-s007_01"
+    },
+    {
+      "wrong": "加速度方向与初速度相反时，仍把a代入正值。",
+      "why": "没有先规定正方向，忽略加速度和位移的矢量性。",
+      "fix": "先设初速度方向为正，反向加速度取负值，代入后检查位移正负。",
+      "id": "mistake_physics-s007_02"
+    },
+    {
+      "wrong": "认为x-t图像中的曲线形状就是物体的运动轨迹。",
+      "why": "混淆位置—时间图像与空间轨迹，误把纵轴位置当空间坐标。",
+      "fix": "明确x-t图纵轴表示位置，斜率表示速度；轨迹需看实际运动路径。",
+      "id": "mistake_physics-s007_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断是否为匀变速直线运动，明确所求时间段的初速度、加速度和时间。",
+    "方法：优先画v-t草图，用“面积=位移”或选x=v0t+½at²；若知道初末速度也可用平均速度。",
+    "关键步：先定正方向并统一单位，注意a的符号，代入后检查位移正负与数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "一辆小车在平直轨道上以初速度6 m/s、加速度3 m/s²做匀加速直线运动，求前4 s内的位移和平均速度。",
+      "answer": "位移48 m，平均速度12 m/s。",
+      "steps": [
+        "规定初速度方向为正方向，已知v0=6 m/s，a=3 m/s²，t=4 s。",
+        "代入x=v0t+½at²：x=6×4+½×3×4²。",
+        "计算得x=24+24=48 m。",
+        "平均速度v̄=x/t=48/4=12 m/s。"
+      ],
+      "check": "用末速度v=6+3×4=18 m/s，平均速度(6+18)/2=12 m/s，x=12×4=48 m，量纲均为m，结果一致。",
+      "variants": [
+        "若加速度改为1 m/s²，前4 s内位移为多少？（答案：32 m）",
+        "求该运动第4 s内位移。（答案：16.5 m）"
+      ],
+      "id": "example_physics-s007_01"
+    },
+    {
+      "question": "一辆汽车以12 m/s的初速度在平直公路上匀减速刹车，加速度大小为3 m/s²，求刹车后5 s内的位移。",
+      "answer": "24 m。",
+      "steps": [
+        "规定初速度方向为正方向，v0=12 m/s，a=-3 m/s²。",
+        "先求停止时间：0=v0+at，t停=12/3=4 s。",
+        "5 s>4 s，汽车在4 s时已停止，5 s内位移等于4 s内位移。",
+        "代入x=v0t+½at²（t=4 s）：x=12×4+½×(-3)×4²=48-24=24 m。"
+      ],
+      "check": "用平均速度法：停止前平均速度(12+0)/2=6 m/s，x=6×4=24 m，与公式结果一致；位移单位为m。",
+      "variants": [
+        "若求刹车后3 s内位移，结果是多少？（答案：22.5 m）",
+        "若求刹车后6 s内位移，结果是多少？（答案：24 m）"
+      ],
+      "id": "example_physics-s007_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "formula",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据“匀变速直线运动”课标条目、高中物理必修第一册“匀变速直线运动的研究”章节目录",
+  "id": "physics-s007",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "匀变速直线运动的研究",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：公式x=v0t+½at²适用于匀变速直线运动，a与v0同向取正，反向取负。",
+    "能在题目情境中运用：位移等于v-t图线与时间轴围成的有向面积，面积正负表示位移方向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一辆小车在平直轨道上以初速度6 m/s、加速度3 m/s²做匀加速直线运动，求前4 s内的位移和平均速度。",
+    "response_levels": {
+      "gap": "出现典型错误：把x=v0t+½at²写成x=v0t+at²，漏掉½。（原因：把三角形面积公式与矩形面积混淆，没有注意三角形面积是½底×高。）",
+      "partial": "能复述部分结论（如：公式x=v0t+½at²适用于匀变速直线运动，a与v0同向取正，反向取负。），但步骤不完整或缺少依据与检查。",
+      "full": "位移48 m，平均速度12 m/s。；并能说明依据：规定初速度方向为正方向，已知v0=6 m/s，a=3 m/s²，t=4 s。；检查：用末速度v=6+3×4=18 m/s，平均速度(6+18)/2=12 m/s，x=12×4=48 m，量纲均为m，结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s007_01",
+        "pattern": "把x=v0t+½at²写成x=v0t+at²，漏掉½。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把x=v0t+½at²写成x=v0t+at²，漏掉½。",
+        "next_move": "回到v-t图：三角形面积=½×时间×速度变化量，强调½只乘at²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s007_02",
+        "pattern": "加速度方向与初速度相反时，仍把a代入正值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：加速度方向与初速度相反时，仍把a代入正值。",
+        "next_move": "先设初速度方向为正，反向加速度取负值，代入后检查位移正负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s007_03",
+        "pattern": "认为x-t图像中的曲线形状就是物体的运动轨迹。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：认为x-t图像中的曲线形状就是物体的运动轨迹。",
+        "next_move": "明确x-t图纵轴表示位置，斜率表示速度；轨迹需看实际运动路径。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:2.1",
+      "page": 40,
+      "quote": "x＝v0 1 t＋2 at2这就是匀变速直线运动的位移与时间的关系式 ①。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.378
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:2.1",
+      "page": 40,
+      "quote": "x＝v0 1 t＋2 at2这就是匀变速直线运动的位移与时间的关系式 ①。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.406
+    }
+  ]
+}

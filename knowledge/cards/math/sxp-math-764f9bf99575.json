@@ -1,0 +1,186 @@
+{
+  "title": "数量积判定垂直：用点积为零识别直角关系",
+  "definition": "两个非零向量垂直，当且仅当它们的数量积为0；坐标中就是对应坐标乘积之和等于0。",
+  "key_points": [
+    "先取方向向量：线段AB可取向量AB或向量BA。",
+    "非零向量a、b垂直等价于a·b=0。",
+    "坐标公式：a=(x1,y1)，b=(x2,y2)，a·b=x1×x2+y1×y2。",
+    "证明线段垂直时，要把几何关系转成点积为0的方程。",
+    "零向量没有确定方向，不能代表线段方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "在图上标出要判垂直的两条线段，分别选取它们的方向向量；线段AB可取向量AB，线段CD可取向量CD。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-764f9bf99575_01"
+    },
+    {
+      "step": 2,
+      "detail": "用数量积定义a·b=|a||b|cosθ理解：非零向量点积为0时，夹角余弦为0，夹角为90°。",
+      "visual": "formula",
+      "id": "step_sxp-math-764f9bf99575_02"
+    },
+    {
+      "step": 3,
+      "detail": "把向量写成坐标。若a=(x1,y1)，b=(x2,y2)，则a·b=x1×x2+y1×y2；对应坐标相乘后求和。",
+      "visual": "formula",
+      "id": "step_sxp-math-764f9bf99575_03"
+    },
+    {
+      "step": 4,
+      "detail": "形成解题流程：取方向向量→写坐标→算数量积→令数量积等于0→回译为线段垂直。",
+      "visual": "flow",
+      "id": "step_sxp-math-764f9bf99575_04"
+    },
+    {
+      "step": 5,
+      "detail": "代入题目数据后先合并同类项，再移项、化系数；只有算得数量积为0，才写垂直结论。",
+      "visual": "formula",
+      "id": "step_sxp-math-764f9bf99575_05"
+    },
+    {
+      "step": 6,
+      "detail": "最后检查两个方向向量是否为非零向量，并把向量垂直结论翻译成原图中的线段或直线垂直。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-764f9bf99575_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把a·b算成x1×y1+x2×y2。",
+      "why": "把同一向量的横纵坐标相乘，再把两个向量分量错配了。",
+      "fix": "按向量配对：第一坐标乘第一坐标，第二坐标乘第二坐标，再相加。",
+      "id": "mistake_sxp-math-764f9bf99575_01"
+    },
+    {
+      "wrong": "算出a·b=2后仍说两向量垂直。",
+      "why": "非零向量的数量积不是0，夹角就不是90°。",
+      "fix": "先把数量积化简为0，再结合方向向量非零写垂直结论。",
+      "id": "mistake_sxp-math-764f9bf99575_02"
+    },
+    {
+      "wrong": "用零向量点积为0证明两条线段垂直。",
+      "why": "零向量没有确定方向，不能代表线段方向。",
+      "fix": "先核对线段两端点不同，确保所取方向向量不是零向量。",
+      "id": "mistake_sxp-math-764f9bf99575_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先回到图形，找出要判垂直的两条线段，并给它们各取一个方向向量。",
+    "方法：把方向向量写成坐标，用对应坐标乘积之和表示数量积。",
+    "关键步：用数量积为0建立方程，先合并同类项，再移项、化系数，暂不急着写结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知A(0,0)，B(4,2)，C(1,5)，D(2,t)。若AB与CD垂直，求t的值。",
+      "answer": "t=3。",
+      "steps": [
+        "向量AB=(4-0,2-0)=(4,2)，向量CD=(2-1,t-5)=(1,t-5)。",
+        "由垂直条件得向量AB·向量CD=0，即4×1+2(t-5)=0。",
+        "展开并合并同类项：4+2t-10=0，得2t-6=0。",
+        "移项得2t=6，化系数得t=3。"
+      ],
+      "check": "代回t=3，向量CD=(1,-2)，数量积为4×1+2×(-2)=0；两个向量均非零，所以AB与CD垂直。",
+      "variants": [
+        "变式1：若D(2,8)，AB与CD是否垂直？（不垂直，数量积为10）",
+        "变式2：若把条件改为向量BA与向量CD垂直，t是多少？（t=3）"
+      ],
+      "id": "example_sxp-math-764f9bf99575_01"
+    },
+    {
+      "question": "已知P(1,1)，Q(4,3)，R(2,5)，S(4,2)，判断直线PQ与RS是否垂直，并说明理由。",
+      "answer": "垂直。",
+      "steps": [
+        "向量PQ=(4-1,3-1)=(3,2)，向量RS=(4-2,2-5)=(2,-3)。",
+        "计算数量积：向量PQ·向量RS=3×2+2×(-3)=6-6=0。",
+        "两个方向向量都不是零向量，因此由数量积为0可判定两直线垂直。"
+      ],
+      "check": "从方向看，PQ是右3上2，RS是右2下3；对应坐标乘积之和为0，核对无误。",
+      "variants": [
+        "变式1：若S改为(5,2)，直线PQ与RS是否垂直？（不垂直，数量积为3）",
+        "变式2：若Q改为(7,5)，其余不变，直线PQ与RS是否垂直？（垂直，数量积为0）"
+      ],
+      "id": "example_sxp-math-764f9bf99575_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据平面向量的数量积、必修第二册第9章平面向量目录",
+  "id": "sxp-math-764f9bf99575",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.4 向量应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:45:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先取方向向量：线段AB可取向量AB或向量BA。",
+    "能在题目情境中运用：非零向量a、b垂直等价于a·b=0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知A(0,0)，B(4,2)，C(1,5)，D(2,t)。若AB与CD垂直，求t的值。",
+    "response_levels": {
+      "gap": "出现典型错误：把a·b算成x1×y1+x2×y2。（原因：把同一向量的横纵坐标相乘，再把两个向量分量错配了。）",
+      "partial": "能复述部分结论（如：先取方向向量：线段AB可取向量AB或向量BA。），但步骤不完整或缺少依据与检查。",
+      "full": "t=3。；并能说明依据：向量AB=(4-0,2-0)=(4,2)，向量CD=(2-1,t-5)=(1,t-5)。；检查：代回t=3，向量CD=(1,-2)，数量积为4×1+2×(-2)=0；两个向量均非零，所以AB与CD垂直。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-764f9bf99575_01",
+        "pattern": "把a·b算成x1×y1+x2×y2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a·b算成x1×y1+x2×y2。",
+        "next_move": "按向量配对：第一坐标乘第一坐标，第二坐标乘第二坐标，再相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-764f9bf99575_02",
+        "pattern": "算出a·b=2后仍说两向量垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出a·b=2后仍说两向量垂直。",
+        "next_move": "先把数量积化简为0，再结合方向向量非零写垂直结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-764f9bf99575_03",
+        "pattern": "用零向量点积为0证明两条线段垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用零向量点积为0证明两条线段垂直。",
+        "next_move": "先核对线段两端点不同，确保所取方向向量不是零向量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

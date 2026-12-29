@@ -1,0 +1,202 @@
+{
+  "title": "种群基因库与基因频率的计算：用四要素理清统计口径",
+  "definition": "某一种群所有个体所含全部基因构成该种群的基因库，基因频率是特定等位基因在该位点全部等位基因中的占比，计算前先统一统计范围。",
+  "key_points": [
+    "四要素：种群范围、基因位点、基因型数、统计口径。",
+    "N为个体总数，A频率=(2×AA数+Aa数)/(2N)，a频率=(2×aa数+Aa数)/(2N)。",
+    "先由基因型拆出等位基因，再按同一位点计数。",
+    "前后比较同一等位基因频率，可判断进化是否发生。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先锁定四要素：研究对象是哪一种群、统计哪个位点、个体基因型如何记录、数据是否来自同一时间同一区域；口径不同，后面的分子和分母都会改变。",
+      "visual": "tree",
+      "id": "step_sxp-biology-535e7dd0b8ea_01"
+    },
+    {
+      "step": 2,
+      "detail": "用概念树展开：种群由个体组成，个体在该位点携带两个等位基因，所有等位基因汇成基因库；基因频率只看某等位基因在全部等位基因中的比例。",
+      "visual": "tree",
+      "id": "step_sxp-biology-535e7dd0b8ea_02"
+    },
+    {
+      "step": 3,
+      "detail": "用系谱式记录做过渡：在少量家系中先标出AA、Aa、aa，再把每个个体的两个等位基因拆开计数；家系只帮助追踪来源，统计对象仍放回整个种群。",
+      "visual": "pedigree",
+      "id": "step_sxp-biology-535e7dd0b8ea_03"
+    },
+    {
+      "step": 4,
+      "detail": "展示计算流程：先求总数N，再算该位点等位基因总数2N，接着用2×AA数+Aa数求A数、用2×aa数+Aa数求a数，最后分别除以2N。",
+      "visual": "flow",
+      "id": "step_sxp-biology-535e7dd0b8ea_04"
+    },
+    {
+      "step": 5,
+      "detail": "用表格对照易错分母：基因型频数以个体数N为分母，基因频率以等位基因数2N为分母；一个问多少个体，一个问多少等位基因。",
+      "visual": "table",
+      "id": "step_sxp-biology-535e7dd0b8ea_05"
+    },
+    {
+      "step": 6,
+      "detail": "设置前后两次调查的对照情境，保持地区、位点、统计口径一致；若目标等位基因频率改变，就按进化实质作出判断，不凭个体数量多少下结论。",
+      "visual": "bars",
+      "id": "step_sxp-biology-535e7dd0b8ea_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我直接用（AA+Aa）/N算A频率。",
+      "why": "这算的是含A个体比例，不是A等位基因比例；Aa个体只贡献一个A。",
+      "fix": "把AA拆成2个A、Aa拆成1个A，分子写2×AA数+Aa数，分母写2N。",
+      "id": "mistake_sxp-biology-535e7dd0b8ea_01"
+    },
+    {
+      "wrong": "我把基因频率的分母写成种群个体数N。",
+      "why": "基因频率统计的是某位点全部等位基因，不是个体总数。",
+      "fix": "先算该位点等位基因总数2N，再用目标等位基因数去除。",
+      "id": "mistake_sxp-biology-535e7dd0b8ea_02"
+    },
+    {
+      "wrong": "我看到后代基因型种类变多，就说种群一定进化了。",
+      "why": "基因型组合变化不等于等位基因比例变化，进化判断要看基因频率。",
+      "fix": "比较同一位点同一等位基因的前后频率，再作出判断。",
+      "id": "mistake_sxp-biology-535e7dd0b8ea_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先把题目中的种群范围和基因位点圈出，确认统计的是个体还是等位基因。",
+    "方法提示：把AA、Aa、aa拆成A和a两种等位基因，列出各自贡献后再选分母。",
+    "关键步提示：先用基因型数求目标等位基因总数，再与同一位点的等位基因总数相除，并检查两部分是否互补。"
+  ],
+  "example_problems": [
+    {
+      "question": "某昆虫种群在同一区域被调查100只，某常染色体位点有A、a两种等位基因，基因型数为AA=36只、Aa=48只、aa=16只。求A和a的基因频率。",
+      "answer": "A=0.60，a=0.40。",
+      "steps": [
+        "种群个体数N=100，二倍体在该位点共有2N=200个等位基因。",
+        "A数=2×36+48=120。",
+        "a数=2×16+48=80。",
+        "A频率=120/200=0.60，a频率=80/200=0.40。"
+      ],
+      "check": "120+80=200，与2N相等；0.60+0.40=1.00，频率互补，结果自洽。",
+      "variants": [
+        "变式：若AA=20只、Aa=60只、aa=20只，求A和a频率（A=0.50，a=0.50）。"
+      ],
+      "id": "example_sxp-biology-535e7dd0b8ea_01"
+    },
+    {
+      "question": "同一蛾类种群春季调查80只，基因型AA=24、Aa=32、aa=24；秋季在同区域同位点调查100只，基因型AA=10、Aa=40、aa=50。判断该位点等位基因频率是否改变，并说明与进化的关系。",
+      "answer": "春季A=0.50、a=0.50；秋季A=0.30、a=0.70；该位点等位基因频率改变，说明该种群发生了进化变化。",
+      "steps": [
+        "春季总等位基因数=2×80=160，A数=2×24+32=80，a数=2×24+32=80。",
+        "春季A频率=80/160=0.50，a频率=80/160=0.50。",
+        "秋季总等位基因数=2×100=200，A数=2×10+40=60，a数=2×50+40=140。",
+        "秋季A频率=60/200=0.30，a频率=140/200=0.70。",
+        "比较同一位点，A频率由0.50变为0.30，a频率由0.50变为0.70，频率发生改变。"
+      ],
+      "check": "0.50+0.50=1，0.30+0.70=1；A减少0.20，a增加0.20，且两次分母分别用各自的2N。",
+      "variants": [
+        "变式：若秋季改为AA=40、Aa=40、aa=20，A频率为多少（A=0.60）。"
+      ],
+      "id": "example_sxp-biology-535e7dd0b8ea_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "pedigree",
+    "tree",
+    "table",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据生物进化与适应、普通高中教科书生物学必修2《遗传与进化》第4章 生物的进化",
+  "id": "sxp-biology-535e7dd0b8ea",
+  "subject": "biology",
+  "grade": "必修2遗传与进化",
+  "chapter": "第4章 生物的进化 · 第2节 生物进化理论在不断发展",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-16 23:46:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：四要素：种群范围、基因位点、基因型数、统计口径。",
+    "能在题目情境中运用：N为个体总数，A频率=(2×AA数+Aa数)/(2N)，a频率=(2×aa数+Aa数)/(2N)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某昆虫种群在同一区域被调查100只，某常染色体位点有A、a两种等位基因，基因型数为AA=36只、Aa=48只、aa=16只。求A和a的基因频率。",
+    "response_levels": {
+      "gap": "出现典型错误：我直接用（AA+Aa）/N算A频率。（原因：这算的是含A个体比例，不是A等位基因比例；Aa个体只贡献一个A。）",
+      "partial": "能复述部分结论（如：四要素：种群范围、基因位点、基因型数、统计口径。），但步骤不完整或缺少依据与检查。",
+      "full": "A=0.60，a=0.40。；并能说明依据：种群个体数N=100，二倍体在该位点共有2N=200个等位基因。；检查：120+80=200，与2N相等；0.60+0.40=1.00，频率互补，结果自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-biology-535e7dd0b8ea_01",
+        "pattern": "我直接用（AA+Aa）/N算A频率。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我直接用（AA+Aa）/N算A频率。",
+        "next_move": "把AA拆成2个A、Aa拆成1个A，分子写2×AA数+Aa数，分母写2N。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-535e7dd0b8ea_02",
+        "pattern": "我把基因频率的分母写成种群个体数N。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我把基因频率的分母写成种群个体数N。",
+        "next_move": "先算该位点等位基因总数2N，再用目标等位基因数去除。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-535e7dd0b8ea_03",
+        "pattern": "我看到后代基因型种类变多，就说种群一定进化了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我看到后代基因型种类变多，就说种群一定进化了。",
+        "next_move": "比较同一位点同一等位基因的前后频率，再作出判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_bio_bx2",
+      "section_id": "pep_bio_bx2:6.2",
+      "page": 116,
+      "quote": "在一个种群基因库中，某个基因占全部等位基因数的比值，叫作基因频率。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.24,
+      "review": "ai_reviewed",
+      "review_model": "deepseek-v4.1-flash",
+      "review_batch": "2026-12-23"
+    }
+  ]
+}

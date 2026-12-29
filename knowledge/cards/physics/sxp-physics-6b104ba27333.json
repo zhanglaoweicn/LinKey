@@ -1,0 +1,230 @@
+{
+  "title": "电功公式及单位对应：先统一单位再选公式",
+  "definition": "电功是电流做功所对应的电能转化量，用符号W表示，基本式W=UIt，取伏、安、秒代入时结果为焦。",
+  "key_points": [
+    "基本式W=UIt：U用伏、I用安、t用秒，结果单位为焦。",
+    "已知功率可用W=Pt；求焦耳时P用瓦、t用秒。",
+    "千瓦时是生活电能单位，1 kW·h=3.6×10^6 J。",
+    "变形公式要配单位：U=W/(It)、I=W/(Ut)、t=W/(UI)。",
+    "电路题先锁定所求元件，再取它两端的U、通过它的I和时间t。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "从电灯发光、电炉发热入手：电能减少的同时出现光、热等效果，说明电流在做功；强调用电器消耗电能的数值等于电流做功的数值。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-6b104ba27333_01"
+    },
+    {
+      "step": "建立公式",
+      "detail": "把电功想成“电压推动、电流通过、时间累积”三件事共同作用，沿流程确认：先找U，再找I，最后找t，才进入W=UIt。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6b104ba27333_02"
+    },
+    {
+      "step": "对照单位",
+      "detail": "列单位表：伏、安、秒对应焦；瓦、秒对应焦；千瓦时是生活电能单位，换焦时用3.6×10^6这个倍率。",
+      "visual": "table",
+      "id": "step_sxp-physics-6b104ba27333_03"
+    },
+    {
+      "step": "识别电路",
+      "detail": "在简单电路图上标电源、开关、灯泡、电流表、电压表，判断电压表测谁、电流表测谁，保证U和I属于同一用电器。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-6b104ba27333_04"
+    },
+    {
+      "step": "规范解题",
+      "detail": "解题按五步走：圈研究对象、统一单位、选基本式或功率式、代入计算、写单位并核对数量级。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6b104ba27333_05"
+    },
+    {
+      "step": "错因回看",
+      "detail": "回看典型错因：把分钟当秒、把kW·h当J、把电源电压误当灯泡电压；逐项改正后再给结论。",
+      "visual": "table",
+      "id": "step_sxp-physics-6b104ba27333_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把t=2 min直接写进W=UIt，最后答案写J。",
+      "why": "公式取伏、安、秒时，电功单位才是焦耳；分钟未换算会使结果小60倍。",
+      "fix": "先把2 min换成120 s，再代入；若题目给小时，先换成秒。",
+      "id": "mistake_sxp-physics-6b104ba27333_01"
+    },
+    {
+      "wrong": "把1 kW·h看成1 J，算生活用电量时数量级很小。",
+      "why": "千瓦时是较大的电能单位，和焦耳相差3.6×10^6倍。",
+      "fix": "统一换成焦耳：1 kW·h=3.6×10^6 J；生活计量时再单独用kW·h表示。",
+      "id": "mistake_sxp-physics-6b104ba27333_02"
+    },
+    {
+      "wrong": "串联两个灯泡时，把电源电压直接当作其中一个灯泡的电压。",
+      "why": "串联时各用电器分压，电功要配该灯泡自身的U和I。",
+      "fix": "先画电路并标清测量对象，再根据题意确定分压或读表数值。",
+      "id": "mistake_sxp-physics-6b104ba27333_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清求电功还是求电功率，并圈出对应的用电器。",
+    "方法：把题中单位整理到伏、安、秒或瓦、秒，别让分钟和小时混进公式。",
+    "关键步：选定W=UIt或W=Pt后，代入同一对象的量，核对结果单位应为焦耳。"
+  ],
+  "example_problems": [
+    {
+      "question": "某小灯泡接在电路中，电压表示数为6 V，电流表示数为0.25 A，通电2 min。求这段时间内电流对灯泡做的功。",
+      "answer": "180 J。",
+      "steps": [
+        "电压表、电流表读数对应同一灯泡，取U=6 V、I=0.25 A。",
+        "把时间换成国际单位：t=2 min=2×60 s=120 s。",
+        "用W=UIt=6 V×0.25 A×120 s=180 V·A·s=180 J。"
+      ],
+      "check": "量纲核对：V·A·s=J；也可用P=UI=1.5 W，P×t=1.5×120=180 J，结果一致。",
+      "variants": [
+        "若通电5 min，其他不变，电流做功为多少？（450 J）",
+        "若电压变为12 V、电流仍为0.25 A、通电2 min，电流做功为多少？（360 J）"
+      ],
+      "id": "example_sxp-physics-6b104ba27333_01"
+    },
+    {
+      "question": "一台小风扇工作1.5 h消耗电能2.7 kW·h。把电能换算成焦耳，并求它的平均功率。",
+      "answer": "电能为9.72×10^6 J；平均功率为1.8×10^3 W，即1.8 kW。",
+      "steps": [
+        "先换国际单位：电能值=2.7 kW·h=2.7×3.6×10^6 J=9.72×10^6 J。",
+        "时间换成秒：t=1.5 h=1.5×3600 s=5400 s。",
+        "平均功率P=W/t=9.72×10^6 J÷5400 s=1.8×10^3 W。"
+      ],
+      "check": "量纲核对：J÷s=W；若用生活口径，2.7 kW·h÷1.5 h=1.8 kW，与换算结果一致。",
+      "variants": [
+        "若消耗1.8 kW·h、工作0.5 h，平均功率为多少？（3.6×10^3 W）",
+        "若某用电器功率为900 W，工作2 h消耗电能为多少焦耳？（6.48×10^6 J）"
+      ],
+      "id": "example_sxp-physics-6b104ba27333_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据电能和电功、人教版义务教育教科书物理九年级全一册目录中第十八章电功率第1节电能 电功与第2节电功率",
+  "id": "sxp-physics-6b104ba27333",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十三章 电功和电功率 · 第一节 电能和电功",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:32:01",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十八章 电功率",
+        "section_id": "pep_physics_9:6.1",
+        "section_title": "第1节 电能 电功",
+        "pages": [
+          94,
+          97
+        ],
+        "score": 2.082,
+        "quote": "“度”，就是电能的单位，它的学名叫做千瓦时，符号是kW · h。在物理学中，常用的能量单位是焦耳。1千瓦时比1焦耳大得多。它们之间的关系是1 kW · h = 1×103 W×3 600 s = 3.6×106 J电能的计量用电器在一段时间内消耗的电能，可以通过电（p.95）电炉工作时，可以说电能转化成了内能，也可以说电流做功使电炉的内能增加……在日常生活中，我们常说消耗了多少电能，而很少说电流做了多少功，其实，两种说法是一样的。电流做功的多少跟电流的大小、电压的高低、通电时间的长短都有关系。加在用电器上的电压越高…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十八章 电功率",
+        "section_id": "pep_physics_9:6.2",
+        "section_title": "第2节 电功率",
+        "pages": [
+          98,
+          102
+        ],
+        "score": 1.984,
+        "quote": "“千瓦时”的来历前面我们讲到电能时曾经提到“千瓦时”这个单位，现在可以知道它的由来了。W将公式P = 变形后，可得到W = Pt，W 是 tt这段时间电流通过用电器所做的功，也是用电器消耗的电能，式中W、P、t 的单位分别是焦、瓦、秒。如果 P 和 t 的单位分别用千瓦、小时，那么它（p.100）在这个问题中，如果电功率的单位用瓦、时间 的铭牌，从中可以查到这个用电器的电功率。大型用电器的的单位用秒，所得电能的单位是什么？能不能换算 电功率可以从说明书中查得。成千瓦时？想想议议一位电视记者在讲到某工厂上半年共节电5…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：基本式W=UIt：U用伏、I用安、t用秒，结果单位为焦。",
+    "能在题目情境中运用：已知功率可用W=Pt；求焦耳时P用瓦、t用秒。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某小灯泡接在电路中，电压表示数为6 V，电流表示数为0.25 A，通电2 min。求这段时间内电流对灯泡做的功。",
+    "response_levels": {
+      "gap": "出现典型错误：把t=2 min直接写进W=UIt，最后答案写J。（原因：公式取伏、安、秒时，电功单位才是焦耳；分钟未换算会使结果小60倍。）",
+      "partial": "能复述部分结论（如：基本式W=UIt：U用伏、I用安、t用秒，结果单位为焦。），但步骤不完整或缺少依据与检查。",
+      "full": "180 J。；并能说明依据：电压表、电流表读数对应同一灯泡，取U=6 V、I=0.25 A。；检查：量纲核对：V·A·s=J；也可用P=UI=1.5 W，P×t=1.5×120=180 J，结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-6b104ba27333_01",
+        "pattern": "把t=2 min直接写进W=UIt，最后答案写J。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把t=2 min直接写进W=UIt，最后答案写J。",
+        "next_move": "先把2 min换成120 s，再代入；若题目给小时，先换成秒。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6b104ba27333_02",
+        "pattern": "把1 kW·h看成1 J，算生活用电量时数量级很小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把1 kW·h看成1 J，算生活用电量时数量级很小。",
+        "next_move": "统一换成焦耳：1 kW·h=3.6×10^6 J；生活计量时再单独用kW·h表示。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6b104ba27333_03",
+        "pattern": "串联两个灯泡时，把电源电压直接当作其中一个灯泡的电压。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：串联两个灯泡时，把电源电压直接当作其中一个灯泡的电压。",
+        "next_move": "先画电路并标清测量对象，再根据题意确定分压或读表数值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.1",
+      "page": 94,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第十八章 电功率",
+      "section_title": "第1节 电能 电功",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.082,
+      "review": "mapped"
+    }
+  ]
+}

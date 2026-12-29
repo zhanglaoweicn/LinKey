@@ -1,0 +1,198 @@
+{
+  "title": "圆的对称性：抓圆心、直径与垂径定理",
+  "definition": "圆的对称性指圆绕圆心旋转任意角度都与自身重合，且每条直径所在直线都是对称轴、圆心是中心对称的对称中心。",
+  "key_points": [
+    "圆关于任一直径所在直线轴对称，直径所在直线均可作对称轴。",
+    "圆关于圆心中心对称，圆心是唯一对称中心。",
+    "圆内若直径与弦垂直，那么弦及两条对应弧都会被它分成相等部分。",
+    "若过圆心的直线平分非直径弦，则它垂直于这条弦。",
+    "常用辅助线：连半径、作垂线，构造半径、弦心距与半弦的直角三角形。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察对称",
+      "detail": "用折叠或动态图观察：任取一条过圆心的直线，圆的两侧完全重合；转动这条直线，结论仍成立，由此确认对称轴不只有水平或竖直两条。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2a11909179a1_01"
+    },
+    {
+      "step": "梳理中心对称",
+      "detail": "让圆绕圆心旋转半周，圆仍与原图重合，所以圆心是中心对称的中心；再用流程图记录“圆—圆心—直径直线—对称性质”的关系。",
+      "visual": "flow",
+      "id": "step_sxp-math-2a11909179a1_02"
+    },
+    {
+      "step": "证明垂径定理",
+      "detail": "画弦AB，过O作OM⊥AB并延长交圆于C、D。连OA、OB，由OA=OB、OM公共，且∠OMA=∠OMB=90°，得△OMA≌△OMB，故AM=BM；再由相等圆心角推出两弧分别相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2a11909179a1_03"
+    },
+    {
+      "step": "归纳适用条件",
+      "detail": "把结论压缩成识别口诀：过圆心且垂直弦，就能平分弦和两条弧；这里“垂直”和“过圆心”缺一不可，弦可以是一般弦，也可以是直径。",
+      "visual": "flow",
+      "id": "step_sxp-math-2a11909179a1_04"
+    },
+    {
+      "step": "探究逆定理",
+      "detail": "若过圆心的直线OM平分非直径弦AB，连OA、OB，由OA=OB、AM=BM、OM公共得两三角形全等；两个邻补角相等，所以OM⊥AB，并可推出弧相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2a11909179a1_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "遇到弦长、弦心距、半径：先找中点或垂足，再连半径构造直角三角形，用半径²=半弦²+弦心距²；遇到线段代数式，先由平分关系列等式再解。",
+      "visual": "flow",
+      "id": "step_sxp-math-2a11909179a1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为圆只有两条对称轴，因为画不出无数条。",
+      "why": "把水平、竖直直径当成全部对称轴，没抓住任意过圆心的直线都能折叠重合。",
+      "fix": "判断对称轴时只看直线是否经过圆心；转动直径观察重合。",
+      "id": "mistake_sxp-math-2a11909179a1_01"
+    },
+    {
+      "wrong": "看到一条过圆心的直线平分弦，就立刻断定它垂直于弦。",
+      "why": "忽略逆定理中弦不能是直径；若弦本身是直径，圆心就是它的中点，任意过圆心的直线都平分它。",
+      "fix": "先确认被平分的弦不是直径，再用“平分非直径弦的直径垂直于弦”。",
+      "id": "mistake_sxp-math-2a11909179a1_02"
+    },
+    {
+      "wrong": "用垂径定理求距离时，把整条弦长当作直角三角形的直角边代入。",
+      "why": "过圆心作垂线后，垂足是弦的中点，直角三角形里的边是半弦。",
+      "fix": "先写AM=AB/2，再在直角三角形中用半径、弦心距、半弦列勾股关系。",
+      "id": "mistake_sxp-math-2a11909179a1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题中给的是垂直于弦的直径，还是平分弦的过圆心直线。",
+    "方法：补出圆心、垂足或中点，连接半径，把长度问题放进直角三角形。",
+    "关键步：先确定半弦、弦心距、半径三者中已知和未知的量，再选择定理或勾股关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "圆O的半径为13，弦AB长10，求圆心O到弦AB的距离。",
+      "answer": "12",
+      "steps": [
+        "过O作OM⊥AB，垂足为M。",
+        "由垂径定理，M是AB中点，所以AM=AB/2=10/2=5。",
+        "连接OA，则OA=13，在直角三角形OMA中，OM²+AM²=OA²。",
+        "代入得OM²+5²=13²，即OM²=169-25=144，所以OM=12。"
+      ],
+      "check": "核对：12²+5²=144+25=169=13²，且半弦5小于半径13，结果合理。",
+      "variants": [
+        "若圆O半径为10，弦AB长12，则圆心到弦AB的距离为（8）。"
+      ],
+      "id": "example_sxp-math-2a11909179a1_01"
+    },
+    {
+      "question": "圆O中，直径CD垂直弦AB于点M，已知AM=3x+2，BM=x+10，求弦AB的长。",
+      "answer": "28",
+      "steps": [
+        "由直径CD过圆心且CD⊥AB，根据垂径定理得AM=BM。",
+        "列等式3x+2=x+10。",
+        "移项得3x-x=10-2，合并同类项得2x=8，化系数得x=4。",
+        "于是AM=3×4+2=14，BM=4+10=14，所以AB=AM+BM=28。"
+      ],
+      "check": "核对：3×4+2=14，4+10=14，两段相等；AB=14+14=28，符合垂直直径平分弦。",
+      "variants": [
+        "若AM=4x-8，BM=x+7，则弦AB长为（24）。"
+      ],
+      "id": "example_sxp-math-2a11909179a1_02"
+    },
+    {
+      "question": "圆O中，直线OM经过圆心，交弦AB于点M，AM=BM=7，且AB不是直径。判断OM与AB的位置关系，并说明理由。",
+      "answer": "OM⊥AB。",
+      "steps": [
+        "由AM=BM=7，M是弦AB的中点。",
+        "连接OA、OB，则OA=OB；又有OM公共、AM=BM，所以△OMA≌△OMB。",
+        "全等得∠OMA=∠OMB，这两个角是邻补角，因此各为90°。",
+        "所以OM⊥AB；由于AB不是直径，符合平分非直径弦的逆定理。"
+      ],
+      "check": "核对：M为中点且AB非直径，逆定理应给出垂直；若OM不垂直AB，则与两邻补角相等均为90°矛盾。",
+      "variants": [
+        "若AB是直径，过O的任意直线都平分AB，能否都判为垂直AB？（不能）"
+      ],
+      "id": "example_sxp-math-2a11909179a1_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆的性质、九年级下册第五章圆",
+  "id": "sxp-math-2a11909179a1",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第五章 圆 · 2 圆的对称性",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:00:50",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：圆关于任一直径所在直线轴对称，直径所在直线均可作对称轴。",
+    "能在题目情境中运用：圆关于圆心中心对称，圆心是唯一对称中心。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "圆O的半径为13，弦AB长10，求圆心O到弦AB的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：认为圆只有两条对称轴，因为画不出无数条。（原因：把水平、竖直直径当成全部对称轴，没抓住任意过圆心的直线都能折叠重合。）",
+      "partial": "能复述部分结论（如：圆关于任一直径所在直线轴对称，直径所在直线均可作对称轴。），但步骤不完整或缺少依据与检查。",
+      "full": "12；并能说明依据：过O作OM⊥AB，垂足为M。；检查：核对：12²+5²=144+25=169=13²，且半弦5小于半径13，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2a11909179a1_01",
+        "pattern": "认为圆只有两条对称轴，因为画不出无数条。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为圆只有两条对称轴，因为画不出无数条。",
+        "next_move": "判断对称轴时只看直线是否经过圆心；转动直径观察重合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2a11909179a1_02",
+        "pattern": "看到一条过圆心的直线平分弦，就立刻断定它垂直于弦。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到一条过圆心的直线平分弦，就立刻断定它垂直于弦。",
+        "next_move": "先确认被平分的弦不是直径，再用“平分非直径弦的直径垂直于弦”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2a11909179a1_03",
+        "pattern": "用垂径定理求距离时，把整条弦长当作直角三角形的直角边代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用垂径定理求距离时，把整条弦长当作直角三角形的直角边代入。",
+        "next_move": "先写AM=AB/2，再在直角三角形中用半径、弦心距、半弦列勾股关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

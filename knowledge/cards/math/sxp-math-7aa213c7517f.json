@@ -1,0 +1,179 @@
+{
+  "title": "找出珠串中重复的一组，接着排列图案：圈一组，按次序接着涂",
+  "definition": "观察珠串时，先找出连续重复的一组珠子，再看空白位置在这一组里的第几个，就照着涂上相同颜色。",
+  "key_points": [
+    "先从左到右读出珠串的颜色或形状。",
+    "找出反复出现、不能再分成更小的一组。",
+    "空白在第几个位置，就涂组内同位置的珠子。",
+    "涂完把每组重新读一遍，顺序要完全相同。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读串找线索",
+      "detail": "从最左边开始一颗一颗读，把看到的颜色或形状按顺序说出来，先不急着给空白涂色。",
+      "visual": "flow",
+      "id": "step_sxp-math-7aa213c7517f_01"
+    },
+    {
+      "step": "圈出重复的一组",
+      "detail": "在两个相同片段中圈出较短的一组，例如红、黄、蓝反复出现，就把这三颗看成一组。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-7aa213c7517f_02"
+    },
+    {
+      "step": "照组往后排",
+      "detail": "把圈出的一组向空白方向继续摆：第一颗对第一颗，第二颗对第二颗，位置不能跳。",
+      "visual": "flow",
+      "id": "step_sxp-math-7aa213c7517f_03"
+    },
+    {
+      "step": "确定空白颜色",
+      "detail": "看空白落在组的第几个位置，就找原来这一组同位置的珠子，照它的颜色涂。",
+      "visual": "flow",
+      "id": "step_sxp-math-7aa213c7517f_04"
+    },
+    {
+      "step": "回读验规律",
+      "detail": "涂好后从左往右分组读，每一组都要和圈出的那一组一样；不一样就重新定位空白。",
+      "visual": "flow",
+      "id": "step_sxp-math-7aa213c7517f_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到串里有红色，就把所有空白都涂成红色。",
+      "why": "只看一种颜色，没有比较整组的先后顺序。",
+      "fix": "先圈出重复的一组，再看空白对应的位置。",
+      "id": "mistake_sxp-math-7aa213c7517f_01"
+    },
+    {
+      "wrong": "把两组珠子圈在一起，当成一个大组。",
+      "why": "没有找较短的重复片段，后面容易配错位置。",
+      "fix": "圈好后再分一分，看看里面是否还有相同小组。",
+      "id": "mistake_sxp-math-7aa213c7517f_02"
+    },
+    {
+      "wrong": "从空白处往前随便数几颗，然后照着涂。",
+      "why": "起点不固定，数到第几个位置会乱。",
+      "fix": "每次都从重复组的第一颗开始数。",
+      "id": "mistake_sxp-math-7aa213c7517f_03"
+    }
+  ],
+  "hints_ladder": [
+    "先沿珠串从左往右读，把颜色和顺序记清楚。",
+    "找一段在后面又照样子出现的小组，并把它圈出来。",
+    "看空白落在这一组的第几个位置，再找同位置的珠子。"
+  ],
+  "example_problems": [
+    {
+      "question": "一串珠子从左到右是：红、黄、蓝、红、黄、蓝、红、□、蓝。□处应涂什么颜色？",
+      "answer": "□处涂黄色。",
+      "steps": [
+        "从左往右读成：红、黄、蓝｜红、黄、蓝｜红、□、蓝。",
+        "前面两组都是红、黄、蓝，所以重复的一组是红、黄、蓝。",
+        "第三组中，红是第1颗，蓝是第3颗，□在第2颗。",
+        "重复组的第2颗是黄，所以□涂黄色。"
+      ],
+      "check": "验算：补成红、黄、蓝｜红、黄、蓝｜红、黄、蓝，三组顺序相同。",
+      "variants": [
+        "红、黄、蓝、红、□、蓝，□处涂（黄色）。",
+        "红、黄、蓝、□、黄、蓝，□处涂（红色）。"
+      ],
+      "id": "example_sxp-math-7aa213c7517f_01"
+    },
+    {
+      "question": "一串珠子从左到右是：绿、绿、紫、绿、绿、紫、□、绿、紫。□处应涂什么颜色？",
+      "answer": "□处涂绿色。",
+      "steps": [
+        "从左往右读成：绿、绿、紫｜绿、绿、紫｜□、绿、紫。",
+        "前两组相同，重复的一组是绿、绿、紫。",
+        "第三组要按绿、绿、紫排列，已有第2颗绿和第3颗紫，缺第1颗。",
+        "重复组第1颗是绿，所以□涂绿色。"
+      ],
+      "check": "验算：补成绿、绿、紫｜绿、绿、紫｜绿、绿、紫，每组第1、第2颗都是绿，第3颗都是紫。",
+      "variants": [
+        "绿、绿、紫、绿、□、紫，□处涂（绿色）。",
+        "橙、橙、白、橙、橙、□，□处涂（白色）。"
+      ],
+      "id": "example_sxp-math-7aa213c7517f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "cell-diagram",
+    "illustration"
+  ],
+  "source": "自写讲义；依据简单规律观察条目、一年级下册数学目录中的数学广场",
+  "id": "sxp-math-7aa213c7517f",
+  "subject": "math",
+  "grade": "一年级下",
+  "chapter": "七 数学广场 · 观察串珠规律，给空白珠子涂色",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 11:28:28",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先从左到右读出珠串的颜色或形状。",
+    "能在题目情境中运用：找出反复出现、不能再分成更小的一组。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一串珠子从左到右是：红、黄、蓝、红、黄、蓝、红、□、蓝。□处应涂什么颜色？",
+    "response_levels": {
+      "gap": "出现典型错误：看到串里有红色，就把所有空白都涂成红色。（原因：只看一种颜色，没有比较整组的先后顺序。）",
+      "partial": "能复述部分结论（如：先从左到右读出珠串的颜色或形状。），但步骤不完整或缺少依据与检查。",
+      "full": "□处涂黄色。；并能说明依据：从左往右读成：红、黄、蓝｜红、黄、蓝｜红、□、蓝。；检查：验算：补成红、黄、蓝｜红、黄、蓝｜红、黄、蓝，三组顺序相同。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7aa213c7517f_01",
+        "pattern": "看到串里有红色，就把所有空白都涂成红色。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到串里有红色，就把所有空白都涂成红色。",
+        "next_move": "先圈出重复的一组，再看空白对应的位置。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7aa213c7517f_02",
+        "pattern": "把两组珠子圈在一起，当成一个大组。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两组珠子圈在一起，当成一个大组。",
+        "next_move": "圈好后再分一分，看看里面是否还有相同小组。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7aa213c7517f_03",
+        "pattern": "从空白处往前随便数几颗，然后照着涂。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：从空白处往前随便数几颗，然后照着涂。",
+        "next_move": "每次都从重复组的第一颗开始数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

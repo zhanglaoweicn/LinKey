@@ -1,0 +1,190 @@
+{
+  "title": "折叠中的空间关系：抓住折痕与不变量",
+  "definition": "折叠是把平面图形沿折痕转成空间图形，折痕两侧当作刚性面转动，长度和角度在各自面内保持不变，再判断点线面的位置关系。",
+  "key_points": [
+    "折痕上的点在本次折叠中保持不动，两侧图形整体转动。",
+    "同一块面内边长、角度不变；跨折痕的关系要重新判断。",
+    "两平面相交于折痕，常借折痕排除相交或平行。",
+    "证线面垂直，要找面内两条相交线都与它垂直。",
+    "证面面垂直，常先证一个面内含另一个面的垂线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "标折痕",
+      "detail": "先给展开图的顶点、折痕和各块面编号，圈出折后可能重合的点，明确哪一条边或哪一块面保持不动。",
+      "visual": "flow",
+      "id": "step_sxp-math-7f2161a03bfe_01"
+    },
+    {
+      "step": "记不变量",
+      "detail": "把每块面当作硬纸片：本面内长度、角度不变；折痕上点不动；跨折痕的共线、平行不能直接沿用。口诀：点不动、长不变、角保留、关系重判。",
+      "visual": "formula",
+      "id": "step_sxp-math-7f2161a03bfe_02"
+    },
+    {
+      "step": "画折后图",
+      "detail": "用折痕作公共边画出两个面，先放固定部分，再转动折叠部分；只把已确定重合的点接到一起。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-7f2161a03bfe_03"
+    },
+    {
+      "step": "判点线位置",
+      "detail": "看两条线是否同在一个面内；若分别在不同面，先查它们是否落在折痕上，再排除相交和平行。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-7f2161a03bfe_04"
+    },
+    {
+      "step": "判垂直关系",
+      "detail": "找目标线与平面内两条相交线的直角关系；直角来自折叠前同一面内的直角或折叠保持的角。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-7f2161a03bfe_05"
+    },
+    {
+      "step": "整理解题链",
+      "detail": "按标号、定位、保量、判定、回检五步书写，最后检查是否把平面图形的性质误搬到了空间。",
+      "visual": "flow",
+      "id": "step_sxp-math-7f2161a03bfe_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把折叠前共线的两条线段，折后仍画成一条直线。",
+      "why": "跨过折痕后，两块面方向改变，原来共线可能变成折线。",
+      "fix": "只在同一块面内沿用共线；跨折痕要按折后两面重新看。",
+      "id": "mistake_sxp-math-7f2161a03bfe_01"
+    },
+    {
+      "wrong": "看到两条空间直线不相交，就马上判定它们平行。",
+      "why": "空间中不相交还可能是异面，不能只靠平面图形印象。",
+      "fix": "先找共同平面；找不到共同平面时考虑异面。",
+      "id": "mistake_sxp-math-7f2161a03bfe_02"
+    },
+    {
+      "wrong": "只要一条线垂直于面内一条线，就说它垂直这个平面。",
+      "why": "线面垂直需要面内两条相交线同时与它垂直。",
+      "fix": "补找第二条相交线，并说明两条线都在该平面内。",
+      "id": "mistake_sxp-math-7f2161a03bfe_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着画立体图，给折痕、顶点和折后重合点在展开图上编号。",
+    "方法：每块面都按硬纸片处理，保留本面内的长度和角度，再看两面如何相接。",
+    "关键步：判垂直找面内两条相交线，判位置先查是否同平面。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：边长为4的正方形纸片ABCD沿对角线AC折起，使点D到D'，且四点A、B、C、D'不共面。求AD'、CD'的长，并判断AB与CD'的位置关系。",
+      "answer": "AD'=4，CD'=4；AB与CD'异面。",
+      "steps": [
+        "折叠沿AC进行，A、C保持不动，三角形ADC整体转到三角形ACD'，点D对应点D'。",
+        "折叠保持同一面内的长度，所以AD'=AD=4，CD'=CD=4。",
+        "折后平面ABC与平面ACD'都经过A、C，且两平面不重合，因此它们的交线是AC。",
+        "AB在平面ABC内且AB∩AC=A；CD'在平面ACD'内且CD'∩AC=C。A、C不同，所以AB与CD'不相交。",
+        "若AB∥CD'，两条平行线确定一个平面，这个平面含A、B、C、D'，于是D'在平面ABC内，与四点不共面矛盾。",
+        "所以AB与CD'既不相交也不平行，位置关系为异面。"
+      ],
+      "check": "数值核对：AC=4√2，AD'^2+CD'^2=4^2+4^2=32=AC^2，符合折叠前三角形ADC的直角关系；位置核对：已排除相交和平行，只剩异面。",
+      "variants": [
+        "边长改为6，其他条件不变，求AD'、CD'并判断AB与CD'的位置关系。（AD'=6，CD'=6，异面）",
+        "若不折起，D'与D重合，判断AB与CD'的位置关系。（平行）"
+      ],
+      "id": "example_sxp-math-7f2161a03bfe_01"
+    },
+    {
+      "question": "自编题：长方形纸片ABCD中，AB=8，BC=6，E、F分别是AB、CD的中点。沿EF折起，使两部分不在同一平面内。求AE、BE、EF的长，并判断EF与平面AEB的位置关系。",
+      "answer": "AE=4，BE=4，EF=6；EF⊥平面AEB。",
+      "steps": [
+        "E是AB中点，所以AE=EB=AB÷2=8÷2=4；F是CD中点，四边形EBCF为长方形，得EF=BC=6。",
+        "在折前长方形中，AB⊥BC，且EF∥BC，所以EF⊥AE、EF⊥EB。",
+        "折叠绕EF转动，EF上的点不动；AE、EB各自所在面内的直角保持，所以折后仍有EF⊥AE、EF⊥EB。",
+        "折后两部分不共面，A、E、B不在同一直线上，因此AE与EB是平面AEB内两条相交线。",
+        "EF同时垂直于平面AEB内两条相交线AE、EB，根据线面垂直判定，EF⊥平面AEB。"
+      ],
+      "check": "长度核对：折后AE、BE仍分别为4，EF仍为6；条件核对：AE、EB相交于E，并都垂直EF，满足线面垂直判定。",
+      "variants": [
+        "若AB=10，BC=4，仍取中点沿EF折起，求AE、BE、EF并判断位置。（AE=5，BE=5，EF=4；EF⊥平面AEB）",
+        "若E不是中点，取AE=3、EB=5，过E作EF∥BC折起，判断EF与平面AEB。（EF⊥平面AEB）"
+      ],
+      "id": "example_sxp-math-7f2161a03bfe_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据空间点线面位置关系、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-7f2161a03bfe",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:23:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：折痕上的点在本次折叠中保持不动，两侧图形整体转动。",
+    "能在题目情境中运用：同一块面内边长、角度不变；跨折痕的关系要重新判断。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：边长为4的正方形纸片ABCD沿对角线AC折起，使点D到D'，且四点A、B、C、D'不共面。求AD'、CD'的长，并判断AB与CD'的位置关系。",
+    "response_levels": {
+      "gap": "出现典型错误：把折叠前共线的两条线段，折后仍画成一条直线。（原因：跨过折痕后，两块面方向改变，原来共线可能变成折线。）",
+      "partial": "能复述部分结论（如：折痕上的点在本次折叠中保持不动，两侧图形整体转动。），但步骤不完整或缺少依据与检查。",
+      "full": "AD'=4，CD'=4；AB与CD'异面。；并能说明依据：折叠沿AC进行，A、C保持不动，三角形ADC整体转到三角形ACD'，点D对应点D'。；检查：数值核对：AC=4√2，AD'^2+CD'^2=4^2+4^2=32=AC^2，符合折叠前三角形ADC的直角关系；位置核对：已排除相交和平行，只剩异面。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7f2161a03bfe_01",
+        "pattern": "把折叠前共线的两条线段，折后仍画成一条直线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把折叠前共线的两条线段，折后仍画成一条直线。",
+        "next_move": "只在同一块面内沿用共线；跨折痕要按折后两面重新看。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7f2161a03bfe_02",
+        "pattern": "看到两条空间直线不相交，就马上判定它们平行。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两条空间直线不相交，就马上判定它们平行。",
+        "next_move": "先找共同平面；找不到共同平面时考虑异面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7f2161a03bfe_03",
+        "pattern": "只要一条线垂直于面内一条线，就说它垂直这个平面。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要一条线垂直于面内一条线，就说它垂直这个平面。",
+        "next_move": "补找第二条相交线，并说明两条线都在该平面内。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

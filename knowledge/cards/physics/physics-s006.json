@@ -1,0 +1,199 @@
+{
+  "title": "匀变速直线运动的速度与时间的关系：用v-t图像与公式抓住加速度",
+  "definition": "在匀变速直线运动中，加速度保持不变，末速度等于初速度加上加速度与时间的乘积，即 v=v0+at；v-t 图像是一条倾斜直线，其斜率表示加速度。",
+  "key_points": [
+    "速度公式：v=v0+at，适用于加速度恒定的直线运动。",
+    "先规定正方向，a与v0同向取正、反向取负，再代入公式。",
+    "v-t图像为倾斜直线，斜率大小表示加速度大小，斜率正负表示加速度方向。",
+    "速度变化量Δv=at，只表示速度改变多少，不等于末速度。",
+    "解题先统一单位，把已知量代入，结果需检查方向与合理性。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确情境与正方向",
+      "detail": "先画出运动情境，标出初速度v0、加速度a和时间t；规定初速度方向为正方向，与正方向相反的加速度取负值。",
+      "visual": "labeled",
+      "id": "step_physics-s006_01"
+    },
+    {
+      "step": "建立v-t图像",
+      "detail": "在v-t坐标系中描出t=0时刻的v0点，再按a的正负画倾斜直线：a>0向上倾斜，a<0向下倾斜。",
+      "visual": "motion-graph",
+      "id": "step_physics-s006_02"
+    },
+    {
+      "step": "从图像读速度变化",
+      "detail": "从v-t图读出任意时刻对应纵坐标，比较相同时间间隔内速度的增加量，发现速度均匀变化。",
+      "visual": "motion-graph",
+      "id": "step_physics-s006_03"
+    },
+    {
+      "step": "归纳速度公式",
+      "detail": "由图线斜率k=Δv/Δt得Δv=aΔt，结合初速度v0，归纳末速度v=v0+at。",
+      "visual": "formula",
+      "id": "step_physics-s006_04"
+    },
+    {
+      "step": "代入计算与检验",
+      "detail": "把已知量统一为国际单位后代入v=v0+at，算出结果；检查单位、方向和与实际情境是否相符。",
+      "visual": "table",
+      "id": "step_physics-s006_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到加速度就直接写v=at",
+      "why": "漏掉初速度，把速度变化量当成末速度。",
+      "fix": "先写v=v0+at，再代入已知量计算。",
+      "id": "mistake_physics-s006_01"
+    },
+    {
+      "wrong": "a为负时仍把at加在v0上，得末速度变大",
+      "why": "没有按正方向处理负号，混淆了加速度方向与大小。",
+      "fix": "先规定正方向，a反向取负，再按代数和计算。",
+      "id": "mistake_physics-s006_02"
+    },
+    {
+      "wrong": "v-t图倾斜越大，就认为速度越大",
+      "why": "混淆斜率与纵坐标，斜率反映加速度，纵坐标才反映瞬时速度。",
+      "fix": "读速度看纵轴高度，读加速度看直线斜率。",
+      "id": "mistake_physics-s006_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目给的是初速度、加速度和时间，还是要求末速度；明确运动方向。",
+    "选择速度公式v=v0+at，并先规定正方向，把反向加速度写成负值。",
+    "先算at得到速度变化量，再与v0代数相加；注意单位换算和结果方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "一辆玩具小车沿直线运动，t=0时速度v0=6 m/s，加速度a=1.5 m/s²，加速4 s后速度多大？若保持该加速度再加速2 s，末速度又多大？",
+      "answer": "12 m/s；15 m/s",
+      "steps": [
+        "由v=v0+at，代入v0=6 m/s，a=1.5 m/s²，t=4 s。",
+        "v=6+1.5×4=12 m/s。",
+        "再加速2 s时，以12 m/s为新的初速度：v'=12+1.5×2=15 m/s。"
+      ],
+      "check": "单位均为国际单位；Δv=1.5×4=6 m/s，6+6=12 m/s；再Δv=3 m/s，12+3=15 m/s，量纲一致。",
+      "variants": [
+        "若小车从6 m/s加速到18 m/s，加速度仍为1.5 m/s²，需要多长时间？（8 s）",
+        "若加速度改为2 m/s²，从6 m/s加速4 s，末速度多大？（14 m/s）"
+      ],
+      "id": "example_physics-s006_01"
+    },
+    {
+      "question": "汽车以15 m/s的速度沿直线行驶，司机发现情况后开始刹车，加速度大小为2.5 m/s²，方向与运动方向相反。刹车3 s时汽车速度多大？",
+      "answer": "7.5 m/s",
+      "steps": [
+        "规定运动方向为正方向，则v0=15 m/s，a=-2.5 m/s²，t=3 s。",
+        "由v=v0+at得v=15+(-2.5)×3。",
+        "计算得v=15-7.5=7.5 m/s，方向仍沿原运动方向。"
+      ],
+      "check": "Δv=(-2.5)×3=-7.5 m/s，速度减少7.5 m/s；15-7.5=7.5 m/s，正负号与规定方向一致。",
+      "variants": [
+        "若刹车5 s，速度多大？（2.5 m/s）",
+        "若要求汽车在6 s内停下，初速度仍为15 m/s，加速度大小应为多少？（2.5 m/s²）"
+      ],
+      "id": "example_physics-s006_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据“匀变速直线运动”课标条目、人教版必修第一册第二章“匀变速直线运动的研究”目录",
+  "id": "physics-s006",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "匀变速直线运动的研究",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：速度公式：v=v0+at，适用于加速度恒定的直线运动。",
+    "能在题目情境中运用：先规定正方向，a与v0同向取正、反向取负，再代入公式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一辆玩具小车沿直线运动，t=0时速度v0=6 m/s，加速度a=1.5 m/s²，加速4 s后速度多大？若保持该加速度再加速2 s，末速度又多大？",
+    "response_levels": {
+      "gap": "出现典型错误：看到加速度就直接写v=at（原因：漏掉初速度，把速度变化量当成末速度。）",
+      "partial": "能复述部分结论（如：速度公式：v=v0+at，适用于加速度恒定的直线运动。），但步骤不完整或缺少依据与检查。",
+      "full": "12 m/s；15 m/s；并能说明依据：由v=v0+at，代入v0=6 m/s，a=1.5 m/s²，t=4 s。；检查：单位均为国际单位；Δv=1.5×4=6 m/s，6+6=12 m/s；再Δv=3 m/s，12+3=15 m/s，量纲一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s006_01",
+        "pattern": "看到加速度就直接写v=at",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到加速度就直接写v=at",
+        "next_move": "先写v=v0+at，再代入已知量计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s006_02",
+        "pattern": "a为负时仍把at加在v0上，得末速度变大",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：a为负时仍把at加在v0上，得末速度变大",
+        "next_move": "先规定正方向，a反向取负，再按代数和计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s006_03",
+        "pattern": "v-t图倾斜越大，就认为速度越大",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：v-t图倾斜越大，就认为速度越大",
+        "next_move": "读速度看纵轴高度，读加速度看直线斜率。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:2.1",
+      "page": 45,
+      "quote": "根据匀变速直线运动速度与时间的关系式，有v＝v0＋at＝10 m/s＋0.6 m/s2×10 s＝ 16 m/s",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.362
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:2.1",
+      "page": 45,
+      "quote": "根据匀变速直线运动速度与时间的关系式，有v＝v0＋at＝10 m/s＋0.6 m/s2×10 s＝ 16 m/s",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.323
+    }
+  ]
+}

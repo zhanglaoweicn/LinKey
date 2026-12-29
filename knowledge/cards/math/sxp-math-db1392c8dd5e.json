@@ -1,0 +1,186 @@
+{
+  "title": "三边成比例判定相似：配边、算比、定对应",
+  "definition": "当两个三角形按某一对应关系得到的三组对应边比相等时，这两个三角形相似，这个公共比就是相似比。",
+  "key_points": [
+    "先把可能对应的边按长短或字母顺序配好，比值方向要统一。",
+    "三组中每一组都对应同一比值，才能判定两个三角形相似。",
+    "写相似式时，顶点顺序必须与对应边顺序一致。",
+    "检查比例可用化简或交叉相乘，避免只凭图形大小猜测。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "画出两个三角形，只给出三边长度，不量角。追问：能否只靠边的倍数关系判断形状相同？",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-db1392c8dd5e_01"
+    },
+    {
+      "step": "确定对应边",
+      "detail": "把短、中、长边依次配对，或按题目给出的顶点顺序配对；同一题从始至终保持比值方向一致。",
+      "visual": "labeled",
+      "id": "step_sxp-math-db1392c8dd5e_02"
+    },
+    {
+      "step": "列出三组比",
+      "detail": "若△ABC与△DEF中AB/DE=BC/EF=AC/DF，就写成统一等式；每项都是前一个三角形的边比后一个三角形的边。",
+      "visual": "formula",
+      "id": "step_sxp-math-db1392c8dd5e_03"
+    },
+    {
+      "step": "完成判定",
+      "detail": "比较三组化简后的比。三组比都相等，得到△ABC∽△DEF；只要有一组不等，就不能用这条方法判定。",
+      "visual": "flow",
+      "id": "step_sxp-math-db1392c8dd5e_04"
+    },
+    {
+      "step": "明确相似比",
+      "detail": "公共比k是从前一个三角形到后一个三角形的相似比；若反写相似式，比值变为倒数。",
+      "visual": "formula",
+      "id": "step_sxp-math-db1392c8dd5e_05"
+    },
+    {
+      "step": "回看图形",
+      "detail": "在图上给对应边标同色，核对最长对应最长、最短对应最短，避免图形摆放造成的误判。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-db1392c8dd5e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两组边成比例就写△ABC∽△DEF。",
+      "why": "三边判定需要三组对应边比都相等，两组不足。",
+      "fix": "补算第三组，三组统一方向后再判定。",
+      "id": "mistake_sxp-math-db1392c8dd5e_01"
+    },
+    {
+      "wrong": "把AB/DE、BC/DF、AC/EF混在一起比较。",
+      "why": "边没有按同一对应关系配对，公共比会被打乱。",
+      "fix": "先标对应点，按短中长或题设顺序列三比。",
+      "id": "mistake_sxp-math-db1392c8dd5e_02"
+    },
+    {
+      "wrong": "图中两个三角形看起来差不多，就直接判定相似。",
+      "why": "图形大小与摆放会误导视觉，不能替代数值检验。",
+      "fix": "只用边长计算三组比值，再给结论。",
+      "id": "mistake_sxp-math-db1392c8dd5e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：判定目标是相似，已知全是边长，就优先寻找三边比例关系。",
+    "方法：把两个三角形的边按短、中、长配成三对，并统一写成前一个比后一个。",
+    "关键步：分别化简三组比；只有当三个化简结果完全一致，才在对应顶点顺序下写结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "△ABC中AB=6，BC=8，AC=10；△DEF中DE=9，EF=12，DF=15。判断两三角形是否相似，若相似写出相似式与相似比。",
+      "answer": "相似，△ABC∽△DEF，相似比为2:3。",
+      "steps": [
+        "按题意配边：AB↔DE，BC↔EF，AC↔DF。",
+        "计算第一组：AB/DE=6/9=2/3。",
+        "计算第二组：BC/EF=8/12=2/3。",
+        "计算第三组：AC/DF=10/15=2/3。",
+        "三组对应边比相等，所以△ABC∽△DEF，公共比为2/3，即相似比为2:3。"
+      ],
+      "check": "交叉核对：6×3=9×2，8×3=12×2，10×3=15×2，三组均成立；各边使用同一长度单位。",
+      "variants": [
+        "△MNP边长分别为3、5、6，△QRS对应边分别为6、10、12，判断是否相似（答案：相似，相似比1:2）",
+        "△ABC边长分别为5、7、9，△DEF对应边分别为10、14、19，判断是否相似（答案：不相似）"
+      ],
+      "id": "example_sxp-math-db1392c8dd5e_01"
+    },
+    {
+      "question": "△ABC中AB=4，BC=6，AC=8；△DEF中DE=6，EF=9，DF=x+6。若按A↔D、B↔E、C↔F对应，且两三角形相似，求x并写出相似比。",
+      "answer": "x=6，△ABC∽△DEF，相似比为2:3。",
+      "steps": [
+        "按对应点列出三组边：AB↔DE，BC↔EF，AC↔DF。",
+        "已知两组比：AB/DE=4/6=2/3，BC/EF=6/9=2/3。",
+        "第三组也应为2/3，所以8/(x+6)=2/3。",
+        "交叉相乘得24=2(x+6)，去括号得24=2x+12，移项得12=2x，化系数得x=6。",
+        "此时DF=12，AC/DF=8/12=2/3，三组比相等，所以△ABC∽△DEF，相似比为2:3。"
+      ],
+      "check": "代回x=6，DF=12；4×3=6×2，6×3=9×2，8×3=12×2均成立。△DEF三边为6、9、12，满足三角形边关系，长度单位一致。",
+      "variants": [
+        "若DF=x+4，其他条件不变，求x并写出相似比（答案：x=8，相似比2:3）"
+      ],
+      "id": "example_sxp-math-db1392c8dd5e_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据相似三角形的判定、九年级上册第二十八章相似三角形目录",
+  "id": "sxp-math-db1392c8dd5e",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 28.2 相似三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:51:12",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先把可能对应的边按长短或字母顺序配好，比值方向要统一。",
+    "能在题目情境中运用：三组中每一组都对应同一比值，才能判定两个三角形相似。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "△ABC中AB=6，BC=8，AC=10；△DEF中DE=9，EF=12，DF=15。判断两三角形是否相似，若相似写出相似式与相似比。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两组边成比例就写△ABC∽△DEF。（原因：三边判定需要三组对应边比都相等，两组不足。）",
+      "partial": "能复述部分结论（如：先把可能对应的边按长短或字母顺序配好，比值方向要统一。），但步骤不完整或缺少依据与检查。",
+      "full": "相似，△ABC∽△DEF，相似比为2:3。；并能说明依据：按题意配边：AB↔DE，BC↔EF，AC↔DF。；检查：交叉核对：6×3=9×2，8×3=12×2，10×3=15×2，三组均成立；各边使用同一长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-db1392c8dd5e_01",
+        "pattern": "看到两组边成比例就写△ABC∽△DEF。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两组边成比例就写△ABC∽△DEF。",
+        "next_move": "补算第三组，三组统一方向后再判定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-db1392c8dd5e_02",
+        "pattern": "把AB/DE、BC/DF、AC/EF混在一起比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把AB/DE、BC/DF、AC/EF混在一起比较。",
+        "next_move": "先标对应点，按短中长或题设顺序列三比。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-db1392c8dd5e_03",
+        "pattern": "图中两个三角形看起来差不多，就直接判定相似。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：图中两个三角形看起来差不多，就直接判定相似。",
+        "next_move": "只用边长计算三组比值，再给结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

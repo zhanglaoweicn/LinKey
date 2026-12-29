@@ -1,0 +1,242 @@
+{
+  "title": "串联电路中的欧姆定律应用：先总阻后总流再分压",
+  "definition": "串联电路中，先用各电阻之和求总电阻，再用电源电压除以总电阻求电流，最后按U_i=IR_i求各段电压，且各处电流相等。",
+  "key_points": [
+    "串联只有一条通路，各处电流相等：I=I1=I2。",
+    "电源电压等于各串联部分电压之和：U=U1+U2。",
+    "串联总电阻等于各电阻之和：R总=R1+R2。",
+    "解题顺序：统一单位→求总阻→求总流→求分段量。",
+    "电阻越大，分得的电压越大；电流不按电阻分配。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读图定对象",
+      "detail": "看电源、开关和两个电阻是否首尾相接，确认只有一条电流路径；只把要研究的电阻计入串联总阻。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-5340c7f28a24_01"
+    },
+    {
+      "step": "写出三个关系",
+      "detail": "在图上标I、U总、R1、R2，写出I=I1=I2、U总=U1+U2、R总=R1+R2，先建立量之间联系。",
+      "visual": "formula",
+      "id": "step_sxp-physics-5340c7f28a24_02"
+    },
+    {
+      "step": "按流程计算",
+      "detail": "把电压换成V、电流换成A、电阻换成Ω；先求R总，再用I=U总/R总，最后用U_i=IR_i求分段电压。",
+      "visual": "flow",
+      "id": "step_sxp-physics-5340c7f28a24_03"
+    },
+    {
+      "step": "代入自编例题",
+      "detail": "如U总=6 V、R1=10 Ω、R2=20 Ω：R总=30 Ω，I=0.2 A，U1=2 V，U2=4 V。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-5340c7f28a24_04"
+    },
+    {
+      "step": "回头检验",
+      "detail": "核对I各段相等、U1+U2=U总、单位A×Ω=V；若电阻变大，它分到的电压应随之变大。",
+      "visual": "bars",
+      "id": "step_sxp-physics-5340c7f28a24_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把串联电路各处电流相加，认为总电流等于各电阻电流之和。",
+      "why": "串联电路没有分支，同一股电流依次通过每个电阻，各处电流相等。",
+      "fix": "先标出I=I1=I2，再用I=U总/R总求同一个电流。",
+      "id": "mistake_sxp-physics-5340c7f28a24_01"
+    },
+    {
+      "wrong": "直接用电源电压除以某一个电阻来求串联电流。",
+      "why": "电源电压由所有串联电阻共同承担，不能只看其中一个电阻。",
+      "fix": "先把各串联电阻相加求R总，再用U总除以R总。",
+      "id": "mistake_sxp-physics-5340c7f28a24_02"
+    },
+    {
+      "wrong": "把mA或kΩ直接代入公式，不做单位换算。",
+      "why": "欧姆定律计算需统一为V、A、Ω，混用单位会使数值出错。",
+      "fix": "先把mA除以1000化为A，把kΩ乘1000化为Ω，再代入。",
+      "id": "mistake_sxp-physics-5340c7f28a24_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看电路图，确认电阻是否首尾相接，标出电源总电压和每个电阻。",
+    "方法：统一单位后，把串联电路压成等效电阻，再按总阻、总流、分段电压列式。",
+    "关键步：先写准R总的表达式，再用同一个电流乘各电阻；只看题目要求的量。"
+  ],
+  "example_problems": [
+    {
+      "question": "电源电压为6 V，R1=10 Ω、R2=20 Ω串联。求电路电流和R2两端电压。",
+      "answer": "电路电流为0.2 A，R2两端电压为4 V。",
+      "steps": [
+        "单位已是V、Ω，直接代入串联公式。",
+        "总电阻：R总=R1+R2=10 Ω+20 Ω=30 Ω。",
+        "总电流：I=U总/R总=6 V÷30 Ω=0.2 A。",
+        "串联电流相等，所以R2两端电压：U2=IR2=0.2 A×20 Ω=4 V。"
+      ],
+      "check": "验算：U1=0.2 A×10 Ω=2 V，U1+U2=2 V+4 V=6 V；A×Ω=V，量纲正确。",
+      "variants": [
+        "若R2改为30 Ω、电源仍为6 V，则电路电流为（0.15 A）。",
+        "若电源改为9 V、R1和R2不变，则R2两端电压为（6 V）。"
+      ],
+      "id": "example_sxp-physics-5340c7f28a24_01"
+    },
+    {
+      "question": "两个电阻串联，R1=2 kΩ、R2=3 kΩ，接在10 V电源上。求电路电流（用mA表示）和R1两端电压。",
+      "answer": "电路电流为2 mA，R1两端电压为4 V。",
+      "steps": [
+        "先换单位：2 kΩ=2000 Ω，3 kΩ=3000 Ω。",
+        "总电阻：R总=2000 Ω+3000 Ω=5000 Ω。",
+        "总电流：I=10 V÷5000 Ω=0.002 A=2 mA。",
+        "串联电流相等，R1两端电压：U1=0.002 A×2000 Ω=4 V。"
+      ],
+      "check": "验算：U2=0.002 A×3000 Ω=6 V，U1+U2=10 V；V÷Ω=A，mA换成A后再代入，量纲正确。",
+      "variants": [
+        "若R2改为2 kΩ、电源仍为10 V，则R1两端电压为（5 V）。",
+        "若电源改为15 V、R1和R2不变，则电路电流为（3 mA）。"
+      ],
+      "id": "example_sxp-physics-5340c7f28a24_02"
+    },
+    {
+      "question": "串联电路中电源电压9 V，R1=12 Ω，电流表读数0.25 A。求另一电阻R2及其两端电压。",
+      "answer": "R2=24 Ω，R2两端电压为6 V。",
+      "steps": [
+        "单位已是V、A、Ω，按欧姆定律求总阻。",
+        "R总=U总/I=9 V÷0.25 A=36 Ω。",
+        "串联总阻为分阻之和，R2=R总-R1=36 Ω-12 Ω=24 Ω。",
+        "U2=IR2=0.25 A×24 Ω=6 V。"
+      ],
+      "check": "验算：R1两端电压U1=0.25 A×12 Ω=3 V，3 V+6 V=9 V；A×Ω=V，结果自洽。",
+      "variants": [
+        "若电源改为12 V、电流为0.25 A、R1仍为12 Ω，则R2为（36 Ω）。",
+        "若R1改为18 Ω、电源9 V、电流0.25 A，则R2两端电压为（4.5 V）。"
+      ],
+      "id": "example_sxp-physics-5340c7f28a24_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据欧姆定律及其应用、义务教育教科书·物理九年级全一册·第十七章 欧姆定律",
+  "id": "sxp-physics-5340c7f28a24",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十二章 欧姆定律 · 第四节 欧姆定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:15:05",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.2",
+        "section_title": "第2节 欧姆定律",
+        "pages": [
+          85,
+          86
+        ],
+        "score": 3.332,
+        "quote": "通过上节课的探究可以发现，通过导体的电流跟导体两端的电压成正比，跟导体的电阻成反比。这是不是普遍规律呢？早在19世纪20年代，德国物理学家欧姆就对电流跟电阻和电压之间的关系进行了大量实验研究，发现对大多数导体而言，上面的规律是成立的，并进一步归纳得出了下面的欧姆定律（Ohm’s law）。（p.85）R 30 Ω由欧姆定律我们看到，在电源电压不变的情况下，可以通过改变电路中的电阻来改变电流。78 物理 九年级（p.85）I 0.3 A通过例题2可以看出一种测量电阻的方法，即首先通过测量未知电阻两端的电压和通过该电阻…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.3",
+        "section_title": "第3节 电阻的测量",
+        "pages": [
+          87,
+          93
+        ],
+        "score": 2.0,
+        "quote": "电流可以用电流表测量，电压可以用电压表测量。那么，用什么方法测量电阻呢？根据前面学过的欧姆定律知道，可以通过对电流和电压的测量来间接地测出导体的电阻。想想议议 本章第2节图17.2-1所示的电路就可以测量电阻，对于这样测量电阻的方法，有时又简称为“伏（p.87）除以各分电阻之和。另外还可以看出，当串联电路中的一个电阻改变时，电路中的电流及另一个电阻（p.90）（2）当滑动变阻器接入电路的电阻R3为20 Ω时，通过电阻R1的电 S流I1′和电路的总电流I′。图17.4-2解 （1）根据并联电路电压的特点，电阻R1和R…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：串联只有一条通路，各处电流相等：I=I1=I2。",
+    "能在题目情境中运用：电源电压等于各串联部分电压之和：U=U1+U2。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "电源电压为6 V，R1=10 Ω、R2=20 Ω串联。求电路电流和R2两端电压。",
+    "response_levels": {
+      "gap": "出现典型错误：把串联电路各处电流相加，认为总电流等于各电阻电流之和。（原因：串联电路没有分支，同一股电流依次通过每个电阻，各处电流相等。）",
+      "partial": "能复述部分结论（如：串联只有一条通路，各处电流相等：I=I1=I2。），但步骤不完整或缺少依据与检查。",
+      "full": "电路电流为0.2 A，R2两端电压为4 V。；并能说明依据：单位已是V、Ω，直接代入串联公式。；检查：验算：U1=0.2 A×10 Ω=2 V，U1+U2=2 V+4 V=6 V；A×Ω=V，量纲正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-5340c7f28a24_01",
+        "pattern": "把串联电路各处电流相加，认为总电流等于各电阻电流之和。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把串联电路各处电流相加，认为总电流等于各电阻电流之和。",
+        "next_move": "先标出I=I1=I2，再用I=U总/R总求同一个电流。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-5340c7f28a24_02",
+        "pattern": "直接用电源电压除以某一个电阻来求串联电流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：直接用电源电压除以某一个电阻来求串联电流。",
+        "next_move": "先把各串联电阻相加求R总，再用U总除以R总。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-5340c7f28a24_03",
+        "pattern": "把mA或kΩ直接代入公式，不做单位换算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把mA或kΩ直接代入公式，不做单位换算。",
+        "next_move": "先把mA除以1000化为A，把kΩ乘1000化为Ω，再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:5.2",
+      "page": 85,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第十七章 欧姆定律",
+      "section_title": "第2节 欧姆定律",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.332,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "title": "相似三角形的性质：用相似比串起边、线与面积",
+  "definition": "相似三角形是形状相同的三角形：对应角相等、对应边成比例，对应高、中线、角平分线和周长按同一相似比变化，面积按相似比平方变化。",
+  "key_points": [
+    "先锁定对应关系：等角顶点对齐，避免边、高、面积配错。",
+    "相似比 k=对应边比；k>1 表示前图相对后图放大，0<k<1 表示缩小。",
+    "对应高、中线、角平分线、周长之比都等于 k。",
+    "面积之比等于 k²；先用边长比求 k，再平方。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "在两个三角形上标出相等角，把相等角对应的顶点排成同一顺序；后续所有边、高、中线、角平分线都按这个顺序配对。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-349727649974_01"
+    },
+    {
+      "step": 2,
+      "detail": "用一组对应边写出相似比 k=前三角形边/后三角形边，再用另外两组边复核，方向必须前后统一。",
+      "visual": "formula",
+      "id": "step_sxp-math-349727649974_02"
+    },
+    {
+      "step": 3,
+      "detail": "对应角相等，对应边成比例。做题时先写顶点顺序，再列出比例式；若顺序写反，后面周长和面积都会跟着错。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-349727649974_03"
+    },
+    {
+      "step": 4,
+      "detail": "长度类结论可按流程处理：找对应顶点→取对应边→求 k→转到周长或对应高、中线、角平分线，最后检查单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-349727649974_04"
+    },
+    {
+      "step": 5,
+      "detail": "面积不是按 k 变化：对应底按 k 变，对应高也按 k 变，乘积变成 k²，所以面积比写成 k 的平方。",
+      "visual": "formula",
+      "id": "step_sxp-math-349727649974_05"
+    },
+    {
+      "step": 6,
+      "detail": "解题时按“先判相似、再排顺序、后求 k、最后分类计算”执行；求面积先平方，求长度不平方。",
+      "visual": "flow",
+      "id": "step_sxp-math-349727649974_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两个三角形的面积比也写成相似比。",
+      "why": "面积由底和高共同变化，不能只算一次 k。",
+      "fix": "先求边长相似比 k，再平方得到面积比。",
+      "id": "mistake_sxp-math-349727649974_01"
+    },
+    {
+      "wrong": "由图形看起来相似，就直接写面积比等于边长比。",
+      "why": "相似性质必须先有相似依据，且面积比与长度比规则不同。",
+      "fix": "先由条件确认相似并排好顶点，再按长度或面积选公式。",
+      "id": "mistake_sxp-math-349727649974_02"
+    },
+    {
+      "wrong": "把 AB 对 DF、BC 对 DE，导致 k 一会儿是 1/2 一会儿是 2。",
+      "why": "对应顶点没按相等角或题目给出的顺序对齐。",
+      "fix": "先标相等角，按顶点顺序写比例式。",
+      "id": "mistake_sxp-math-349727649974_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把相似三角形的对应顶点按顺序写清楚。",
+    "方法：用一组已知对应边求相似比 k，再判断要求的是长度、周长还是面积。",
+    "关键步：长度类量与 k 同级变化，面积先想底和高的变化乘积；代入前复查对应关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知△ABC∽△DEF，对应关系为 A↔D，B↔E，C↔F。若 AB=6，DE=9，BC=8，求 EF。",
+      "answer": "EF=12",
+      "steps": [
+        "由对应关系可知 AB 对 DE，BC 对 EF。",
+        "相似比 k=AB/DE=6/9=2/3，因此 BC/EF=2/3。",
+        "代入 BC=8：8/EF=2/3，交叉相乘得 2EF=24，化系数得 EF=12。"
+      ],
+      "check": "把 EF=12 代入，BC/EF=8/12=2/3，与 AB/DE=6/9=2/3 相同；两边都是长度，单位一致。",
+      "variants": [
+        "若 AB=10、DE=15、BC=12，则 EF=（18）。"
+      ],
+      "id": "example_sxp-math-349727649974_01"
+    },
+    {
+      "question": "两个相似三角形的面积比为 25∶49（小∶大），小三角形的一条边长为 10，求大三角形的对应边长。",
+      "answer": "14",
+      "steps": [
+        "设小三角形到大三角形的相似比为 k。",
+        "面积比小∶大=25∶49，所以 k²=25/49；取正值得 k=5/7。",
+        "对应边长比也是 5/7。设大三角形对应边为 x，则 10/x=5/7，交叉相乘得 5x=70，化系数得 x=14。"
+      ],
+      "check": "10∶14=5∶7，平方后为 25∶49，与面积比一致；边长取正值，单位一致。",
+      "variants": [
+        "若面积比为 9∶16（小∶大），小三角形对应边为 6，则大三角形对应边为（8）。"
+      ],
+      "id": "example_sxp-math-349727649974_02"
+    },
+    {
+      "question": "已知△PQR∽△XYZ，P↔X，Q↔Y，R↔Z。若 QR=12，YZ=18，△PQR 中 QR 边上的高 PM=5，求△XYZ 中 YZ 边上的高 XN。",
+      "answer": "XN=7.5",
+      "steps": [
+        "由对应顺序可知 QR 对 YZ，PM 对 XN。",
+        "相似比 k=QR/YZ=12/18=2/3，因此对应高之比 PM/XN=2/3。",
+        "代入 PM=5：5/XN=2/3，交叉相乘得 2XN=15，化系数得 XN=15/2=7.5。"
+      ],
+      "check": "5∶7.5=2∶3，与 12∶18=2∶3 一致；高为长度，取正值且单位一致。",
+      "variants": [
+        "若 QR=9、YZ=15、PM=6，则 XN=（10）。"
+      ],
+      "id": "example_sxp-math-349727649974_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据图形的相似、八年级下册数学第九章 图形的相似目录",
+  "id": "sxp-math-349727649974",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第九章 图形的相似 · 8 相似三角形的性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:22:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先锁定对应关系：等角顶点对齐，避免边、高、面积配错。",
+    "能在题目情境中运用：相似比 k=对应边比；k>1 表示前图相对后图放大，0<k<1 表示缩小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知△ABC∽△DEF，对应关系为 A↔D，B↔E，C↔F。若 AB=6，DE=9，BC=8，求 EF。",
+    "response_levels": {
+      "gap": "出现典型错误：把两个三角形的面积比也写成相似比。（原因：面积由底和高共同变化，不能只算一次 k。）",
+      "partial": "能复述部分结论（如：先锁定对应关系：等角顶点对齐，避免边、高、面积配错。），但步骤不完整或缺少依据与检查。",
+      "full": "EF=12；并能说明依据：由对应关系可知 AB 对 DE，BC 对 EF。；检查：把 EF=12 代入，BC/EF=8/12=2/3，与 AB/DE=6/9=2/3 相同；两边都是长度，单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-349727649974_01",
+        "pattern": "把两个三角形的面积比也写成相似比。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两个三角形的面积比也写成相似比。",
+        "next_move": "先求边长相似比 k，再平方得到面积比。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-349727649974_02",
+        "pattern": "由图形看起来相似，就直接写面积比等于边长比。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由图形看起来相似，就直接写面积比等于边长比。",
+        "next_move": "先由条件确认相似并排好顶点，再按长度或面积选公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-349727649974_03",
+        "pattern": "把 AB 对 DF、BC 对 DE，导致 k 一会儿是 1/2 一会儿是 2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 AB 对 DF、BC 对 DE，导致 k 一会儿是 1/2 一会儿是 2。",
+        "next_move": "先标相等角，按顶点顺序写比例式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

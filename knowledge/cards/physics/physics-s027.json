@@ -1,0 +1,195 @@
+{
+  "title": "生活中的圆周运动：找圆心、定半径、列径向方程",
+  "definition": "生活中的圆周运动是把转弯、拱桥、摩天轮等情境抽象为质点绕圆心运动，先找圆心和半径，再分析沿半径的合力如何提供向心力，并用牛顿第二定律求解。",
+  "key_points": [
+    "速度方向沿轨迹切线；向心加速度指向圆心，只改变速度方向。",
+    "向心力是沿半径方向的合力，不是额外新增的性质力。",
+    "水平转弯常由静摩擦力提供向心力，最大速度受最大静摩擦力限制。",
+    "拱形桥顶列 mg-N=mv²/r；凹形桥底列 N-mg=mv²/r，支持力不能为负。",
+    "解题先定圆心和半径，再画真实受力、列径向方程，最后检查临界与量纲。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认圆周轨迹",
+      "detail": "先看运动轨迹：汽车转弯、摩天轮座舱、拱桥上的车都可抽象为质点绕某圆心运动。标出圆心O和半径r，速度方向沿轨迹切线；速度大小可变，但方向在变，因此是变速运动。",
+      "visual": "motion-graph",
+      "id": "step_physics-s027_01"
+    },
+    {
+      "step": "分析真实受力",
+      "detail": "受力分析只画真实力：重力、支持力、摩擦力、绳的拉力等。不要额外画“向心力”；沿半径指向圆心的合力才提供向心力，沿切线方向的合力改变速率。",
+      "visual": "forces",
+      "id": "step_physics-s027_02"
+    },
+    {
+      "step": "列径向方程",
+      "detail": "取指向圆心为正方向，由牛顿第二定律写 F径向=mv²/r=mω²r。已知v、r求力，或已知力求v、r；先统一国际单位再代入。",
+      "visual": "formula",
+      "id": "step_physics-s027_03"
+    },
+    {
+      "step": "对照生活模型",
+      "detail": "水平弯道由静摩擦力提供向心力；拱形桥顶由mg-N提供；凹形桥底由N-mg提供；绳或轨道约束类先判断弹力方向。",
+      "visual": "labeled",
+      "id": "step_physics-s027_04"
+    },
+    {
+      "step": "规范求解与检查",
+      "detail": "按“定圆心→定半径→画受力→列径向方程→解未知量→检查支持力或摩擦力是否非负、是否超过最大值”的顺序完成；取g=10N/kg时题干要注明。",
+      "visual": "flow",
+      "id": "step_physics-s027_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为向心力是物体受到的又一个力，在受力图上额外画一个向心力。",
+      "why": "向心力是按效果命名的合力，不是新性质力。",
+      "fix": "先画真实力，再找沿半径指向圆心的合力作为向心力。",
+      "id": "mistake_physics-s027_01"
+    },
+    {
+      "wrong": "拱形桥顶支持力用 N=mg+mv²/r。",
+      "why": "桥顶圆心在下方，mg与N反向，径向合力应为mg-N。",
+      "fix": "规定指向圆心为正，按径向合力列式后再解N。",
+      "id": "mistake_physics-s027_02"
+    },
+    {
+      "wrong": "认为转弯速度越大越安全，因为向心力大。",
+      "why": "所需向心力随v²增大，超过最大静摩擦力会侧滑。",
+      "fix": "用f_max=μmg得v_max=√(μgr)，比较实际速度与临界速度。",
+      "id": "mistake_physics-s027_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断轨迹圆心在哪、半径是哪一段，速度方向沿轨迹切线。",
+    "方法：只画真实受力，把沿半径指向圆心的合力作为向心力，列F径=mv²/r。",
+    "关键步：桥面问题先设支持力方向，按指向圆心为正；解出后检查N≥0，再用g=10N/kg代入。"
+  ],
+  "example_problems": [
+    {
+      "question": "一辆质量m=1.5t的汽车通过半径r=50m的水平圆形弯道，轮胎与路面间最大静摩擦因数μ=0.4。取g=10N/kg，求汽车不打滑的最大速度（结果保留一位小数）。",
+      "answer": "约14.1m/s",
+      "steps": [
+        "统一单位：m=1.5t=1500kg，r=50m，μ=0.4，g=10N/kg。",
+        "水平弯道向心力由静摩擦力提供，最大静摩擦力f_max=μmg=0.4×1500×10=6000N。",
+        "列径向方程f_max=mv_max²/r，得v_max=√(f_max r/m)=√(6000×50/1500)=√200≈14.1m/s。"
+      ],
+      "check": "量纲核对：√(N·m/kg)=√(kg·m/s²·m/kg)=m/s；v_max≈14.1m/s符合速度单位。",
+      "variants": [
+        "若弯道半径改为80m，其他条件不变，最大速度约为多少？（约17.9m/s）",
+        "若汽车质量改为2.0t，其他条件不变，最大速度是否改变？（不变，仍约14.1m/s，质量在方程中约去）"
+      ],
+      "id": "example_physics-s027_01"
+    },
+    {
+      "question": "质量m=800kg的小汽车以v=10m/s通过半径r=40m的拱形桥最高点，取g=10N/kg，求桥面对车的支持力大小，并判断车是否离开桥面。",
+      "answer": "N=6000N，车不会离开桥面",
+      "steps": [
+        "拱形桥最高点圆心在车下方，取竖直向下为径向正方向。",
+        "受力为重力mg向下、支持力N向上，径向合力为mg-N。",
+        "由mg-N=mv²/r得N=mg-mv²/r=800×10-800×10²/40=8000-2000=6000N。",
+        "N=6000N>0，车仍与桥面接触；临界离开条件为v=√(gr)=20m/s。"
+      ],
+      "check": "量纲核对：mg与mv²/r均为N；N=6000N小于mg=8000N，符合桥顶支持力变小的实际。",
+      "variants": [
+        "若速度增至20m/s，最高点支持力为多少？（0N，临界离开）",
+        "若桥面半径改为20m，速度仍为10m/s，支持力为多少？（4000N）"
+      ],
+      "id": "example_physics-s027_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "forces",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“圆周运动”条目、人教版高中物理必修第二册第六章“圆周运动”目录",
+  "id": "physics-s027",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "圆周运动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：速度方向沿轨迹切线；向心加速度指向圆心，只改变速度方向。",
+    "能在题目情境中运用：向心力是沿半径方向的合力，不是额外新增的性质力。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一辆质量m=1.5t的汽车通过半径r=50m的水平圆形弯道，轮胎与路面间最大静摩擦因数μ=0.4。取g=10N/kg，求汽车不打滑的最大速度（结果保留一位小数）。",
+    "response_levels": {
+      "gap": "出现典型错误：认为向心力是物体受到的又一个力，在受力图上额外画一个向心力。（原因：向心力是按效果命名的合力，不是新性质力。）",
+      "partial": "能复述部分结论（如：速度方向沿轨迹切线；向心加速度指向圆心，只改变速度方向。），但步骤不完整或缺少依据与检查。",
+      "full": "约14.1m/s；并能说明依据：统一单位：m=1.5t=1500kg，r=50m，μ=0.4，g=10N/kg。；检查：量纲核对：√(N·m/kg)=√(kg·m/s²·m/kg)=m/s；v_max≈14.1m/s符合速度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s027_01",
+        "pattern": "认为向心力是物体受到的又一个力，在受力图上额外画一个向心力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为向心力是物体受到的又一个力，在受力图上额外画一个向心力。",
+        "next_move": "先画真实力，再找沿半径指向圆心的合力作为向心力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s027_02",
+        "pattern": "拱形桥顶支持力用 N=mg+mv²/r。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：拱形桥顶支持力用 N=mg+mv²/r。",
+        "next_move": "规定指向圆心为正，按径向合力列式后再解N。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s027_03",
+        "pattern": "认为转弯速度越大越安全，因为向心力大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为转弯速度越大越安全，因为向心力大。",
+        "next_move": "用f_max=μmg得v_max=√(μgr)，比较实际速度与临界速度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:2.1",
+      "page": 27,
+      "book_title": "普通高中教科书·物理必修第二册",
+      "chapter_title": "第六章 圆周运动",
+      "section_title": "第六章 圆周运动",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.593,
+      "review": "mapped"
+    }
+  ]
+}

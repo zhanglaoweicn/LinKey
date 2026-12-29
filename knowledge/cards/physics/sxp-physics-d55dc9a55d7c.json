@@ -1,0 +1,218 @@
+{
+  "title": "液体表面张力：从表面层受力到现象判断",
+  "definition": "液体表面张力是表层分子吸引效应造成的液面收缩力，方向在液面切平面内、垂直边界线，指向缩小液面面积的一侧。",
+  "key_points": [
+    "表层分子比内部稀疏，平均间距略超平衡距离，吸引作用占优势。",
+    "沿液面切向、垂直边界线画力，方向指向液面收缩的一侧。",
+    "同体积下球形表面积最小，所以小液滴趋于圆润。",
+    "肥皂膜有前后两个表面，边界受力常按两面计算。",
+    "表面张力系数越大，同样边界上的拉力越大，单位常用 N/m。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 现象切入",
+      "detail": "用棉线环、肥皂膜和刺针设计观察：膜完整时棉线松弛，刺破一侧后余膜收缩，棉线被拉向有膜的一边。先让学生抓住面积变小这一共同特征。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-d55dc9a55d7c_01"
+    },
+    {
+      "step": "2. 微观归因",
+      "detail": "把液体内部与靠近外侧的薄层对比：内部分子受周围作用较均衡，表层分子外侧同类分子少，平均间距偏大，吸引作用更明显，于是液面表现收缩倾向。",
+      "visual": "particle",
+      "id": "step_sxp-physics-d55dc9a55d7c_02"
+    },
+    {
+      "step": "3. 方向建模",
+      "detail": "在液面边界任选一小段，先画切线平面，再画垂直该边界且指向液面缩小方向的力；不要在未说明重力或支持力时把张力画成竖直方向。",
+      "visual": "forces",
+      "id": "step_sxp-physics-d55dc9a55d7c_03"
+    },
+    {
+      "step": "4. 定量表达",
+      "detail": "把边界长度记为 L，表面张力系数记为 γ。单个液面给边界的拉力大小 F=γL；肥皂膜有前后两面时，合力 F=2γL。长度先换成米再代入。",
+      "visual": "formula",
+      "id": "step_sxp-physics-d55dc9a55d7c_04"
+    },
+    {
+      "step": "5. 现象应用",
+      "detail": "用收缩趋势解释水滴成球、水黾站立、细针轻放可暂浮等现象；同时提醒这些例子还受重力、浮力或接触情况影响，不能只凭一个因素下结论。",
+      "visual": "flow",
+      "id": "step_sxp-physics-d55dc9a55d7c_05"
+    },
+    {
+      "step": "6. 辨析小结",
+      "detail": "按看边界、定方向、数液面、代公式、核单位的流程收束，把实验现象、微观原因和计算题连成一条线。",
+      "visual": "flow",
+      "id": "step_sxp-physics-d55dc9a55d7c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把表面张力方向画成竖直向下或竖直向上。",
+      "why": "张力由液面收缩效应产生，方向属于液面切平面，不受题图摆放方向随意决定。",
+      "fix": "先找液面边界，再沿液面且垂直边界指向收缩侧画箭头。",
+      "id": "mistake_sxp-physics-d55dc9a55d7c_01"
+    },
+    {
+      "wrong": "肥皂膜题目只用 F=γL 计算。",
+      "why": "肥皂膜前后两面都与边界作用，漏掉一面会使拉力少一半。",
+      "fix": "先数有效液面数：单液面用 γL，双面膜用 2γL。",
+      "id": "mistake_sxp-physics-d55dc9a55d7c_02"
+    },
+    {
+      "wrong": "认为分子间距越小，分子力越表现为引力。",
+      "why": "分子力随距离变化；小于平衡距离时排斥占优势，略大于平衡距离时吸引才占优势。",
+      "fix": "先比较平均间距与平衡距离，再判断主导作用。",
+      "id": "mistake_sxp-physics-d55dc9a55d7c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先锁定液面和边界，张力属于液面切向作用，不等于重力。",
+    "方法提示：画微观示意图比较表层与内部的分子疏密，再画边界受力图。",
+    "关键步提示：先数清单面还是双面，再把边界长度换成米后乘单位长度拉力。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：矩形铁丝框中形成肥皂膜，可动横杆长 5.0 cm，肥皂膜表面张力系数 γ=0.040 N/m。若横杆静止，忽略摩擦和杆重，求液膜对横杆的拉力大小。",
+      "answer": "4.0×10^-3 N",
+      "steps": [
+        "换算：L=5.0 cm=5.0×10^-2 m。",
+        "判断：肥皂膜有前后两个表面，合力 F=2γL。",
+        "代入：F=2×0.040 N/m×5.0×10^-2 m=4.0×10^-3 N。"
+      ],
+      "check": "量纲核对：(N/m)·m=N；数值核对：单位长度拉力为 0.040 N/m，双面且长度 0.050 m，结果 0.0040 N 合理。",
+      "variants": [
+        "若换成单面液膜、长度仍为 5.0 cm、γ=0.040 N/m，求拉力。（答案：2.0×10^-3 N）",
+        "若肥皂膜 γ 不变、可动横杆长增为 10 cm，求拉力。（答案：8.0×10^-3 N）"
+      ],
+      "id": "example_sxp-physics-d55dc9a55d7c_01"
+    },
+    {
+      "question": "自编题：在洁净塑料片上分别滴一小滴水和较大一滴水。小水滴更鼓、更接近球帽，大水滴更扁。请用水面收缩效应和重力影响解释。",
+      "answer": "小水滴受表面张力影响更明显，液面收缩使表面积尽量减小，因此更鼓；水量增大后重力影响增强，水滴被压扁。",
+      "steps": [
+        "小水滴体积小，表面收缩效应对形状的影响更显眼。",
+        "同体积时球形表面积最小，所以液面趋向减小表面积。",
+        "水量增大后重力作用不可忽略，形状由收缩趋势和重力共同决定，水滴变扁。"
+      ],
+      "check": "核对：若只由重力决定，小水滴也应完全摊开；小水滴更鼓说明表面张力确实参与了形状形成。",
+      "variants": [
+        "把同样水滴放到更不易被水铺开的塑料面上，水滴通常更鼓。（答案：固液作用较弱，表面收缩效应更明显。）",
+        "若液体表面张力系数更小，小液滴保持鼓起的倾向会怎样？（答案：减弱。）"
+      ],
+      "id": "example_sxp-physics-d55dc9a55d7c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "particle",
+    "illustration",
+    "formula"
+  ],
+  "source": "自写讲义；依据“液体表面张力的现象及微观解释”、普通高中教科书·物理选择性必修第三册·第二章 气体、固体和液体",
+  "id": "sxp-physics-d55dc9a55d7c",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "第十一章 气体、液体和固体 · 第四节 液体的基本性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:05:19",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb3",
+        "book_title": "普通高中教科书·物理选择性必修第三册",
+        "chapter_title": "第二章 气体、固体和液体",
+        "section_id": "pep_physics_xb3:2.1",
+        "section_title": "第二章 气体、固体和液体",
+        "pages": [
+          23,
+          49
+        ],
+        "score": 1.867,
+        "quote": "观察结果表明，用烧热的针刺破棉线某一侧的薄膜后，另一半肥皂膜就会立即收缩把松弛的棉线绷紧，并且始终 ഘ༹向着肥皂膜一侧收缩，液体的表面具有收缩趋势。՗௬ᅂ༹为什么液体表面具有收缩趋势呢？原来，液体表面有一层跟气体接触的薄层，叫作表面层。表面层与液体内部的微（p.42）观结构不同（图2.5-3甲）。在第一章我们已经了解了分子间 ो的作用力跟分子间距离的关系问题。在液体内部，分子间平均距离r略小于r0，分子间的作用力表现为斥力；在表面层，N 1分子比较稀疏，分子间距离r略大于r0，分子间的作用力表 F12现为引力。（p…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：表层分子比内部稀疏，平均间距略超平衡距离，吸引作用占优势。",
+    "能在题目情境中运用：沿液面切向、垂直边界线画力，方向指向液面收缩的一侧。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：矩形铁丝框中形成肥皂膜，可动横杆长 5.0 cm，肥皂膜表面张力系数 γ=0.040 N/m。若横杆静止，忽略摩擦和杆重，求液膜对横杆的拉力大小。",
+    "response_levels": {
+      "gap": "出现典型错误：把表面张力方向画成竖直向下或竖直向上。（原因：张力由液面收缩效应产生，方向属于液面切平面，不受题图摆放方向随意决定。）",
+      "partial": "能复述部分结论（如：表层分子比内部稀疏，平均间距略超平衡距离，吸引作用占优势。），但步骤不完整或缺少依据与检查。",
+      "full": "4.0×10^-3 N；并能说明依据：换算：L=5.0 cm=5.0×10^-2 m。；检查：量纲核对：(N/m)·m=N；数值核对：单位长度拉力为 0.040 N/m，双面且长度 0.050 m，结果 0.0040 N 合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-d55dc9a55d7c_01",
+        "pattern": "把表面张力方向画成竖直向下或竖直向上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把表面张力方向画成竖直向下或竖直向上。",
+        "next_move": "先找液面边界，再沿液面且垂直边界指向收缩侧画箭头。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-d55dc9a55d7c_02",
+        "pattern": "肥皂膜题目只用 F=γL 计算。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：肥皂膜题目只用 F=γL 计算。",
+        "next_move": "先数有效液面数：单液面用 γL，双面膜用 2γL。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-d55dc9a55d7c_03",
+        "pattern": "认为分子间距越小，分子力越表现为引力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为分子间距越小，分子力越表现为引力。",
+        "next_move": "先比较平均间距与平衡距离，再判断主导作用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:2.1",
+      "page": 23,
+      "book_title": "普通高中教科书·物理选择性必修第三册",
+      "chapter_title": "第二章 气体、固体和液体",
+      "section_title": "第二章 气体、固体和液体",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.867,
+      "review": "mapped"
+    }
+  ]
+}

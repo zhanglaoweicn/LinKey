@@ -1,0 +1,278 @@
+{
+  "title": "用横纵坐标差和勾股定理求平面两点间距离：先作直角三角形，再用坐标差计算",
+  "definition": "平面内两点的距离，等于先把它们的横、纵坐标分别相减，求出水平和竖直直角边，再按勾股定理取算术平方根得到的数。",
+  "key_points": [
+    "横坐标差的绝对值是水平直角边长，纵坐标差的绝对值是竖直直角边长。",
+    "距离公式是√((x2-x1)²+(y2-y1)²)，平方后差值符号不影响结果。",
+    "作辅助直角三角形时，先找同横坐标或同纵坐标的拐点。",
+    "最后一定要开算术平方根，距离不能为负数。"
+  ],
+  "prerequisites": [
+    "sxp-math-8254600a8d3a",
+    "sxp-math-c671d45db28f",
+    "sxp-math-a263a02dc980"
+  ],
+  "teaching_steps": [
+    {
+      "step": "读点定位",
+      "detail": "在坐标系中标出A(x1,y1)、B(x2,y2)，先分清横、纵坐标，避免把横纵坐标配错。",
+      "visual": "grid",
+      "id": "step_sxp-math-d542d8db7660_01"
+    },
+    {
+      "step": "构造直角三角形",
+      "detail": "过其中一点作水平线、过另一点作竖直线交于C，得到直角三角形ACB，AB是斜边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d542d8db7660_02"
+    },
+    {
+      "step": "求两条直角边",
+      "detail": "水平边长等于|x2-x1|，竖直边长等于|y2-y1|；只关心长度，所以可取绝对值。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d542d8db7660_03"
+    },
+    {
+      "step": "联系勾股定理",
+      "detail": "在Rt△ACB中，AB²=AC²+CB²，所以AB=√(AC²+CB²)。这就是两点距离公式的来源。",
+      "visual": "formula",
+      "id": "step_sxp-math-d542d8db7660_04"
+    },
+    {
+      "step": "代入坐标计算",
+      "detail": "把坐标差代入√((x2-x1)²+(y2-y1)²)，先算括号内差，再平方、相加、开方。",
+      "visual": "flow",
+      "id": "step_sxp-math-d542d8db7660_05"
+    },
+    {
+      "step": "核对结果",
+      "detail": "检查距离是否非负，数量级是否与图形相符；若两点横或纵坐标相同，公式仍可用。",
+      "visual": "formula",
+      "id": "step_sxp-math-d542d8db7660_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把距离写成(x2-x1)+(y2-y1)，把两段长度直接相加。",
+      "why": "水平段和竖直段是直角边，连线是斜边，斜边不是两直角边相加。",
+      "fix": "先分别平方再相加，最后开算术平方根。",
+      "id": "mistake_sxp-math-d542d8db7660_01"
+    },
+    {
+      "wrong": "看到坐标差为负就认为距离为负。",
+      "why": "距离表示长度，不能为负；坐标差平方后符号会被消去。",
+      "fix": "可以先取绝对值，或直接把负差平方处理。",
+      "id": "mistake_sxp-math-d542d8db7660_02"
+    },
+    {
+      "wrong": "把横坐标差和纵坐标差配反，例如用横差当竖直边。",
+      "why": "横坐标变化对应水平方向，纵坐标变化对应竖直方向，配反会使图形关系混乱。",
+      "fix": "先描点并画出水平、竖直辅助线，再确定两条直角边。",
+      "id": "mistake_sxp-math-d542d8db7660_03"
+    }
+  ],
+  "hints_ladder": [
+    "先在图上描出两个点，想想从一点走到另一点可以怎样分成水平和竖直两段。",
+    "把水平长度和竖直长度看成直角三角形两条直角边，连线是斜边。",
+    "用横差、纵差分别求两条直角边，再平方相加并开算术平方根。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知A(-2,1)、B(4,9)，求AB的长。",
+      "answer": "10",
+      "steps": [
+        "横坐标差为4-(-2)=6，纵坐标差为9-1=8。",
+        "两直角边长分别为6和8，连线AB为斜边。",
+        "AB=√(6²+8²)=√(36+64)=√100=10。"
+      ],
+      "check": "核对：6²+8²=36+64=100=10²，满足勾股关系；距离为正，结果合理。",
+      "variants": [
+        "C(-3,5)、D(4,5)的距离。（答案：7）",
+        "E(2,-6)、F(2,1)的距离。（答案：7）"
+      ],
+      "id": "example_sxp-math-d542d8db7660_01"
+    },
+    {
+      "question": "已知P(3,-2)、Q(-1,2)，求PQ的长。",
+      "answer": "4√2",
+      "steps": [
+        "横坐标差为-1-3=-4，纵坐标差为2-(-2)=4。",
+        "平方得(-4)²=16，4²=16。",
+        "PQ=√(16+16)=√32=√(16×2)=4√2。"
+      ],
+      "check": "核对：4√2约为5.66；横、纵方向各差4，斜边应大于4且小于8，结果合理。",
+      "variants": [
+        "M(1,5)、N(-3,1)的距离。（答案：4√2）",
+        "R(-2,0)、S(2,4)的距离。（答案：4√2）"
+      ],
+      "id": "example_sxp-math-d542d8db7660_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据平面直角坐标系与勾股定理的应用、义务教育教科书·数学八年级下册目录",
+  "id": "sxp-math-d542d8db7660",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第24章 平面直角坐标系 · 24.2 两点间的距离公式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:48:25",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 03:48",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十七章 勾股定理",
+        "section_id": "pep_math_8b:2.1",
+        "section_title": "17.1 勾股定理",
+        "pages": [
+          28,
+          36
+        ],
+        "score": 1.326,
+        "quote": "解：可以看出，BD=OD-OB.在 Rt△AOB 中，根据勾股定理，$$O B ^ {2} = A B ^ {2} - O A ^ {2} = 2. 6 ^ {2} - 2. 4 ^ {2} = 1.$$$$O B = \\sqrt {1} = 1.（p.31）$$在 Rt△COD 中，根据勾股定理，$$O D ^ {2} = C D ^ {2} - O C ^ {2} = 2. 6 ^ {2} - (2. 4 - 0. 5) ^ {2} = 3. 1 5.$$$$O D = \\sqrt {3 . 1 5} \\app…"
+      },
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十七章 勾股定理",
+        "section_id": "pep_math_8b:2.2",
+        "section_title": "17.2 勾股定理的逆定理",
+        "pages": [
+          37,
+          46
+        ],
+        "score": 1.26,
+        "quote": "根据勾股定理，A'B'²=B'C'²+A'C'²=a²+b²。因为 a²+b²=c²，所以 A'B'=c。在△ABC 和 △A'B'C' 中，BC=a=B'C'，AC=b=A'C'，AB=c=A'B'，所以 △ABC≌△A'B'C'。因此 ∠C=∠C'=90°，即 △ABC 是直角三角形。（p.38）请你从有关书籍或互联网上再找一些证明勾股定理的方法，并与同学交流.（p.42）你作判断的依据是什么？4. 证明勾股定理的逆定理运用了什么方法？5. 一个命题成立，它的逆命题未必成立。请举例说明。（p.43）"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：横坐标差的绝对值是水平直角边长，纵坐标差的绝对值是竖直直角边长。",
+    "能在题目情境中运用：距离公式是√((x2-x1)²+(y2-y1)²)，平方后差值符号不影响结果。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知A(-2,1)、B(4,9)，求AB的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把距离写成(x2-x1)+(y2-y1)，把两段长度直接相加。（原因：水平段和竖直段是直角边，连线是斜边，斜边不是两直角边相加。）",
+      "partial": "能复述部分结论（如：横坐标差的绝对值是水平直角边长，纵坐标差的绝对值是竖直直角边长。），但步骤不完整或缺少依据与检查。",
+      "full": "10；并能说明依据：横坐标差为4-(-2)=6，纵坐标差为9-1=8。；检查：核对：6²+8²=36+64=100=10²，满足勾股关系；距离为正，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d542d8db7660_01",
+        "pattern": "把距离写成(x2-x1)+(y2-y1)，把两段长度直接相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把距离写成(x2-x1)+(y2-y1)，把两段长度直接相加。",
+        "next_move": "先分别平方再相加，最后开算术平方根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d542d8db7660_02",
+        "pattern": "看到坐标差为负就认为距离为负。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到坐标差为负就认为距离为负。",
+        "next_move": "可以先取绝对值，或直接把负差平方处理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d542d8db7660_03",
+        "pattern": "把横坐标差和纵坐标差配反，例如用横差当竖直边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把横坐标差和纵坐标差配反，例如用横差当竖直边。",
+        "next_move": "先描点并画出水平、竖直辅助线，再确定两条直角边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "sxp-math-8254600a8d3a",
+      "strength": "soft",
+      "reason": "AI复核：正负量建模有助理解坐标差符号变化",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "正负量建模有助理解坐标差符号变化"
+        }
+      ]
+    },
+    {
+      "id": "sxp-math-c671d45db28f",
+      "strength": "soft",
+      "reason": "AI复核：正负数意义支撑坐标差的符号理解",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "正负数意义支撑坐标差的符号理解"
+        }
+      ]
+    },
+    {
+      "id": "sxp-math-a263a02dc980",
+      "strength": "soft",
+      "reason": "AI复核：有序数对与坐标读写是距离公式基础",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "有序数对与坐标读写是距离公式基础"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:2.1",
+      "page": 28,
+      "book_title": "义务教育教科书·数学八年级下册",
+      "chapter_title": "第十七章 勾股定理",
+      "section_title": "17.1 勾股定理",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.326,
+      "review": "mapped"
+    }
+  ]
+}

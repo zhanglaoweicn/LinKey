@@ -1,0 +1,189 @@
+{
+  "title": "算术平方根与根号表示：先看非负再找平方数",
+  "definition": "若非负数x满足x²=a（a≥0），就把这个唯一的非负数x叫做a的算术平方根，记作√a。",
+  "key_points": [
+    "被开方数a必须非负；负数在实数范围内没有算术平方根。",
+    "√a表示a的算术平方根，本身也非负，即√a≥0。",
+    "√9=3，不能写成±3；±3是9的两个平方根。",
+    "先算根号内的值，再找平方等于它的非负数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看对象",
+      "detail": "见到√a先圈出a，叫被开方数；根号表示它的非负平方根。",
+      "visual": "flow",
+      "id": "step_sxp-math-76a6c5fee41d_01"
+    },
+    {
+      "step": "判非负",
+      "detail": "先看a是否≥0。若a<0，在实数范围内没有算术平方根，根号式无意义。",
+      "visual": "flow",
+      "id": "step_sxp-math-76a6c5fee41d_02"
+    },
+    {
+      "step": "找平方数",
+      "detail": "a≥0时，想哪个非负数的平方等于a。常用：1²=1，2²=4，3²=9，4²=16。",
+      "visual": "table",
+      "id": "step_sxp-math-76a6c5fee41d_03"
+    },
+    {
+      "step": "定唯一值",
+      "detail": "找到的平方数对应的非负数就是√a；例如√16=4，因为4≥0且4²=16。",
+      "visual": "formula",
+      "id": "step_sxp-math-76a6c5fee41d_04"
+    },
+    {
+      "step": "辨符号",
+      "detail": "若问平方根要写正负两值；若写√a只写非负值。√25=5，25的平方根是±5。",
+      "visual": "formula",
+      "id": "step_sxp-math-76a6c5fee41d_05"
+    },
+    {
+      "step": "回代验算",
+      "detail": "把结果平方，检查是否回到被开方数，同时检查结果是否非负；两步都满足才算对。",
+      "visual": "flow",
+      "id": "step_sxp-math-76a6c5fee41d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把√9写成±3。",
+      "why": "把算术平方根和平方根混在一起，根号只表示非负值。",
+      "fix": "看到根号先限定结果≥0，所以√9=3；若题目问9的平方根，才写±3。",
+      "id": "mistake_sxp-math-76a6c5fee41d_01"
+    },
+    {
+      "wrong": "认为√((-5)²)=-5。",
+      "why": "只盯住根号内出现负数，忽略算术平方根结果不能为负。",
+      "fix": "先算(-5)²=25，再取非负数5，所以√((-5)²)=5。",
+      "id": "mistake_sxp-math-76a6c5fee41d_02"
+    },
+    {
+      "wrong": "把√4+√9算成√13。",
+      "why": "误把根号当成可随意合并的外壳。",
+      "fix": "先分别求值：√4=2，√9=3，所以和为5。",
+      "id": "mistake_sxp-math-76a6c5fee41d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先辨认题目求的是算术平方根，还是平方根；根号只表示前者。",
+    "方法：圈出根号内的数，确认它非负，再想哪个非负数的平方等于它。",
+    "关键步：得到候选值后平方回代，并检查它是否≥0；别把正负号一起写进根号结果。"
+  ],
+  "example_problems": [
+    {
+      "question": "求√81的值，并说明81的平方根是什么。",
+      "answer": "√81=9；81的平方根是±9。",
+      "steps": [
+        "圈出被开方数81，81≥0，可以求算术平方根。",
+        "想非负数平方：9²=81。",
+        "根号只取非负值，所以√81=9；平方根包含9和-9。"
+      ],
+      "check": "9²=81且9≥0；(-9)²=81，9²=81，两个平方根都满足平方等于81。",
+      "variants": "求√121的值及121的平方根（√121=11；平方根为±11）。",
+      "id": "example_sxp-math-76a6c5fee41d_01"
+    },
+    {
+      "question": "计算√(7²)+√((-7)²)。",
+      "answer": "14。",
+      "steps": [
+        "先算根号内：7²=49，(-7)²=49。",
+        "取各自的算术平方根：√49=7，√49=7，因为结果必须非负。",
+        "相加得7+7=14。"
+      ],
+      "check": "两个被开方数均为49，结果7均非负，且7²=49；7+7=14。",
+      "variants": "计算√(4²)+√((-4)²)（8）。",
+      "id": "example_sxp-math-76a6c5fee41d_02"
+    },
+    {
+      "question": "一个正方形展板的面积是64平方分米，它的边长是多少分米？",
+      "answer": "8分米。",
+      "steps": [
+        "正方形面积等于边长乘边长，边长应取非负值。",
+        "面积为64，所以边长是64的算术平方根，即√64。",
+        "因为8²=64且8≥0，所以边长为8分米。"
+      ],
+      "check": "8×8=64平方分米；边长单位是分米，与面积单位对应。",
+      "variants": "面积为144平方厘米的正方形边长（12厘米）。",
+      "id": "example_sxp-math-76a6c5fee41d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据<实数及其运算>、<七年级上册数学目录·第四章 实数>",
+  "id": "sxp-math-76a6c5fee41d",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第四章 实数 · 2 平方根与立方根",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:46:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：被开方数a必须非负；负数在实数范围内没有算术平方根。",
+    "能在题目情境中运用：√a表示a的算术平方根，本身也非负，即√a≥0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求√81的值，并说明81的平方根是什么。",
+    "response_levels": {
+      "gap": "出现典型错误：把√9写成±3。（原因：把算术平方根和平方根混在一起，根号只表示非负值。）",
+      "partial": "能复述部分结论（如：被开方数a必须非负；负数在实数范围内没有算术平方根。），但步骤不完整或缺少依据与检查。",
+      "full": "√81=9；81的平方根是±9。；并能说明依据：圈出被开方数81，81≥0，可以求算术平方根。；检查：9²=81且9≥0；(-9)²=81，9²=81，两个平方根都满足平方等于81。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-76a6c5fee41d_01",
+        "pattern": "把√9写成±3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把√9写成±3。",
+        "next_move": "看到根号先限定结果≥0，所以√9=3；若题目问9的平方根，才写±3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-76a6c5fee41d_02",
+        "pattern": "认为√((-5)²)=-5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为√((-5)²)=-5。",
+        "next_move": "先算(-5)²=25，再取非负数5，所以√((-5)²)=5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-76a6c5fee41d_03",
+        "pattern": "把√4+√9算成√13。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把√4+√9算成√13。",
+        "next_move": "先分别求值：√4=2，√9=3，所以和为5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

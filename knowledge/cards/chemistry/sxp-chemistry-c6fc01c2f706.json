@@ -1,0 +1,203 @@
+{
+  "title": "相对分子质量的计算：按化学式逐项相加",
+  "definition": "相对分子质量是依据化学式中各原子的相对原子质量与原子个数，逐项相乘后求和得到的无单位比值。",
+  "key_points": [
+    "读化学式时，右下角数字只表示它前面原子或括号整体的个数。",
+    "某元素部分＝该元素相对原子质量×该元素原子总数。",
+    "有括号时，括号外下标要乘进括号内每种原子。",
+    "化学式前的数字只表示粒子个数，不算进单个粒子的相对质量。",
+    "结果为相对数值，通常不写单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看模型，认原子",
+      "detail": "让学生观察H₂O分子模型：1个氧原子连着2个氢原子。把模型中原子个数翻译成化学式右下角数字，明确数字只属于紧跟的原子。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-c6fc01c2f706_01"
+    },
+    {
+      "step": "定流程，防漏数",
+      "detail": "按“读化学式—列原子数—乘相对原子质量—求和—写结果”的流程计算，先不做口算跳步，避免漏数或重复数。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-c6fc01c2f706_02"
+    },
+    {
+      "step": "做基础示范",
+      "detail": "以H₂O示范：H为2个，O为1个；贡献分别是2×1与1×16，相加得18。强调结果表示相对大小，不写克。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-c6fc01c2f706_03"
+    },
+    {
+      "step": "突破括号结构",
+      "detail": "处理Ca(OH)₂时，先把括号拆开：Ca为1个，O和H各为2个。括号外下标要乘到括号内每一种原子上。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-c6fc01c2f706_04"
+    },
+    {
+      "step": "联系方程式质量比",
+      "detail": "联系方程式2H₂ + O₂ → 2H₂O（点燃）：Mr(H₂)=2，Mr(O₂)=32，Mr(H₂O)=18；按系数得4、32、36，左右相等。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-c6fc01c2f706_05"
+    },
+    {
+      "step": "归类中外数字",
+      "detail": "用表格核对三类数字：下标管组成，系数管粒子个数，相对原子质量管每种原子的轻重；计算后回查原子总数。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-c6fc01c2f706_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把H₂O的相对分子质量算成1+16=17，漏掉氢原子个数。",
+      "why": "右下角2表示每个水分子含2个氢原子。",
+      "fix": "先按元素列原子总数，再乘相对原子质量：2×1+16=18。",
+      "id": "mistake_sxp-chemistry-c6fc01c2f706_01"
+    },
+    {
+      "wrong": "把2H₂O的相对分子质量算成36。",
+      "why": "化学式前的2表示粒子个数，不是一个分子的组成。",
+      "fix": "问单个粒子的相对分子质量时只看H₂O，得18；求两个粒子的相对质量和才乘2。",
+      "id": "mistake_sxp-chemistry-c6fc01c2f706_02"
+    },
+    {
+      "wrong": "把Ca(OH)₂中氧、氢都只算1个。",
+      "why": "括号外下标作用于括号内每个原子。",
+      "fix": "拆成Ca1、O2、H2，再算40+2×16+2×1=74。",
+      "id": "mistake_sxp-chemistry-c6fc01c2f706_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清题目问的是单个粒子，还是多个粒子的相对质量和。",
+    "方法：按读式、拆数、相乘、求和四步走；遇到括号先把括号拆开。",
+    "关键步：逐项写“相对原子质量×原子总数”，相加后再核对下标、括号和化学式前数字。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知H-1、O-16。求一个水分子的相对分子质量，并说明2H₂O中前面的2是否计入这个结果。",
+      "answer": "一个水分子的相对分子质量为18；前面的2不计入。",
+      "steps": [
+        "读出H₂O中H原子2个、O原子1个。",
+        "氢原子贡献：2×1=2；氧原子贡献：1×16=16。",
+        "逐项相加：2+16=18。",
+        "2H₂O中的2只表示两个水分子，不改变单个水分子的组成。"
+      ],
+      "check": "回数原子为2个H和1个O；相对数值相加为18，结果与步骤一致；相对分子质量不写g。",
+      "variants": [
+        "求H₂O₂的相对分子质量（H-1，O-16）（34）",
+        "求两个H₂O粒子的相对质量和（H-1，O-16）（36）"
+      ],
+      "id": "example_sxp-chemistry-c6fc01c2f706_01"
+    },
+    {
+      "question": "已知Ca-40、O-16、H-1。计算Ca(OH)₂的相对分子质量。",
+      "answer": "Ca(OH)₂的相对分子质量为74。",
+      "steps": [
+        "括号内有O和H，括号外下标2表示O、H各2个。",
+        "Ca贡献：1×40=40；O贡献：2×16=32；H贡献：2×1=2。",
+        "把三部分相加：40+32+2=74。"
+      ],
+      "check": "拆括号后原子总数为Ca1、O2、H2；逐项贡献相加得74；结果无质量单位。",
+      "variants": [
+        "Mg(OH)₂的相对分子质量（Mg-24，O-16，H-1）（58）",
+        "Al(OH)₃的相对分子质量（Al-27，O-16，H-1）（78）"
+      ],
+      "id": "example_sxp-chemistry-c6fc01c2f706_02"
+    },
+    {
+      "question": "已知H-1、O-16。对于方程式2H₂ + O₂ → 2H₂O（点燃），求按方程式中化学式前数字对应的相对质量和之比，并核对质量守恒。",
+      "answer": "相对质量和之比为4∶32∶36，即1∶8∶9；反应物总相对质量和为36，生成物为36，守恒。",
+      "steps": [
+        "检查方程式左右原子数：左H为4、O为2，右H为4、O为2，方程式已配平。",
+        "先算单个粒子的相对质量：H₂为2×1=2，O₂为2×16=32，H₂O为2×1+16=18。",
+        "再乘化学式前的数字：2×2=4，1×32=32，2×18=36。",
+        "化简比为1∶8∶9，并用4+32=36核对两侧相对质量和。"
+      ],
+      "check": "质量比来自化学式前数字×单个粒子的相对质量，不是只算单个分子；左右总相对质量和相等，符合质量守恒；比值无单位。",
+      "variants": [
+        "2Mg + O₂ → 2MgO按化学式中前面的数字求相对质量和之比（Mg-24，O-16）（48∶32∶80＝3∶2∶5）",
+        "2CO + O₂ → 2CO₂按化学式中前面的数字求相对质量和之比（C-12，O-16）（56∶32∶88＝7∶4∶11）"
+      ],
+      "id": "example_sxp-chemistry-c6fc01c2f706_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据物质组成的表示相关条目、八年级全一册第四单元自然界的水目录",
+  "id": "sxp-chemistry-c6fc01c2f706",
+  "subject": "chemistry",
+  "grade": "八年级全一册",
+  "chapter": "第四单元 自然界的水 · 课题3 物质组成的表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 06:13:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：读化学式时，右下角数字只表示它前面原子或括号整体的个数。",
+    "能在题目情境中运用：某元素部分＝该元素相对原子质量×该元素原子总数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知H-1、O-16。求一个水分子的相对分子质量，并说明2H₂O中前面的2是否计入这个结果。",
+    "response_levels": {
+      "gap": "出现典型错误：把H₂O的相对分子质量算成1+16=17，漏掉氢原子个数。（原因：右下角2表示每个水分子含2个氢原子。）",
+      "partial": "能复述部分结论（如：读化学式时，右下角数字只表示它前面原子或括号整体的个数。），但步骤不完整或缺少依据与检查。",
+      "full": "一个水分子的相对分子质量为18；前面的2不计入。；并能说明依据：读出H₂O中H原子2个、O原子1个。；检查：回数原子为2个H和1个O；相对数值相加为18，结果与步骤一致；相对分子质量不写g。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-c6fc01c2f706_01",
+        "pattern": "把H₂O的相对分子质量算成1+16=17，漏掉氢原子个数。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把H₂O的相对分子质量算成1+16=17，漏掉氢原子个数。",
+        "next_move": "先按元素列原子总数，再乘相对原子质量：2×1+16=18。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-c6fc01c2f706_02",
+        "pattern": "把2H₂O的相对分子质量算成36。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把2H₂O的相对分子质量算成36。",
+        "next_move": "问单个粒子的相对分子质量时只看H₂O，得18；求两个粒子的相对质量和才乘2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-c6fc01c2f706_03",
+        "pattern": "把Ca(OH)₂中氧、氢都只算1个。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把Ca(OH)₂中氧、氢都只算1个。",
+        "next_move": "拆成Ca1、O2、H2，再算40+2×16+2×1=74。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "id": "physics-gap-004",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "电磁感应",
+  "title": "导体切割磁感线的感应电动势：E=BLv 的适用与方向",
+  "definition": "导体棒垂直切割匀强磁场磁感线时产生动生电动势 E=BLv；速度与磁场不垂直时取垂直于磁场的分量。",
+  "key_points": [
+    "B、L、v 三者两两垂直时 E=BLv；否则用有效长度或垂直分量。",
+    "导体棒相当于电源，内部电流从低电势流向高电势。",
+    "感应电流方向用右手定则判断，再结合外电路分析电势高低。",
+    "若导体棒有内阻 r，路端电压 U=IR外，不是 E。"
+  ],
+  "prerequisites": [
+    "physics-s087"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_physics-gap-004_01",
+      "step": "找有效切割",
+      "detail": "标出磁场 B、导体长度 L 和速度 v，确认三者方向，必要时取有效长度或垂直分量。",
+      "visual": "illustration"
+    },
+    {
+      "id": "step_physics-gap-004_02",
+      "step": "算电动势",
+      "detail": "用 E=BLv 求动生电动势；若 v 与 B 夹角为 θ，用 E=BLv sinθ。",
+      "visual": "formula"
+    },
+    {
+      "id": "step_physics-gap-004_03",
+      "step": "定电源与方向",
+      "detail": "把切割导体看成电源，用右手定则判断电流方向，标出导体内部低电势到高电势。",
+      "visual": "flow"
+    },
+    {
+      "id": "step_physics-gap-004_04",
+      "step": "接外电路检验",
+      "detail": "结合闭合电路欧姆定律求电流、安培力和路端电压，检查能量转化方向。",
+      "visual": "circuit"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_physics-gap-004_01",
+      "wrong": "导体棒切割磁感线时，把路端电压直接写成 E=BLv。",
+      "why": "忽略导体棒内阻 r，把电动势当成路端电压。",
+      "fix": "先按闭合电路求 I=E/(R+r)，再算 U=IR。"
+    },
+    {
+      "id": "mistake_physics-gap-004_02",
+      "wrong": "v 与 B 不垂直时仍直接套 E=BLv。",
+      "why": "没有取垂直于磁场的速度分量或有效长度。",
+      "fix": "把速度分解或用 E=BLv sinθ，必要时画侧视图。"
+    }
+  ],
+  "hints_ladder": [
+    "先确认 B、L、v 是否两两垂直。",
+    "不垂直时，把哪一个量分解到垂直于磁场的平面？",
+    "导体棒是电源还是用电器？它的内部电流方向怎么判断？"
+  ],
+  "example_problems": [
+    {
+      "id": "example_physics-gap-004_01",
+      "question": "长 L=0.5 m 的导体棒在 B=0.4 T 的匀强磁场中以 v=2 m/s 垂直切割磁感线，导体棒电阻 r=0.1 Ω，外接 R=0.3 Ω。求电动势、电流和路端电压。",
+      "answer": "E=0.4 V；I=1 A；U=0.3 V。",
+      "steps": [
+        "B、L、v 两两垂直，E=BLv=0.4×0.5×2=0.4 V。",
+        "闭合电路：I=E/(R+r)=0.4/(0.3+0.1)=1 A。",
+        "路端电压 U=IR=1×0.3=0.3 V。"
+      ],
+      "check": "内阻压降 Ir=0.1 V，E=U+Ir=0.3+0.1=0.4 V，能量守恒成立。",
+      "variants": [
+        "若导体棒速度变为原来的 2 倍、外电阻不变，电流和路端电压如何变化？（I=2 A，U=0.6 V）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "illustration",
+    "circuit",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中物理选择性必修第二册“电磁感应”；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能判断切割导体棒的有效长度和垂直速度分量",
+    "能用 E=BLv 计算电动势并按闭合电路求路端电压",
+    "能用右手定则或楞次定律判断感应电流方向"
+  ],
+  "diagnostic": {
+    "prompt": "长 L=0.5 m 的导体棒在 B=0.4 T 的匀强磁场中以 v=2 m/s 垂直切割磁感线，导体棒电阻 r=0.1 Ω，外接 R=0.3 Ω。求电动势、电流和路端电压。",
+    "response_levels": {
+      "gap": "出现典型错误：导体棒切割磁感线时，把路端电压直接写成 E=BLv。（原因：忽略导体棒内阻 r，把电动势当成路端电压。）",
+      "partial": "能复述部分结论（如：B、L、v 三者两两垂直时 E=BLv；否则用有效长度或垂直分量。），但步骤不完整或缺少依据与检查。",
+      "full": "E=0.4 V；I=1 A；U=0.3 V。；并能说明依据：B、L、v 两两垂直，E=BLv=0.4×0.5×2=0.4 V。；检查：内阻压降 Ir=0.1 V，E=U+Ir=0.3+0.1=0.4 V，能量守恒成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-gap-004_01",
+        "pattern": "导体棒切割磁感线时，把路端电压直接写成 E=BLv。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：导体棒切割磁感线时，把路端电压直接写成 E=BLv。",
+        "next_move": "先按闭合电路求 I=E/(R+r)，再算 U=IR。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-gap-004_02",
+        "pattern": "v 与 B 不垂直时仍直接套 E=BLv。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：v 与 B 不垂直时仍直接套 E=BLv。",
+        "next_move": "把速度分解或用 E=BLv sinθ，必要时画侧视图。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-s087",
+      "strength": "hard",
+      "reason": "切割磁感线电动势是法拉第电磁感应定律 E=nΔΦ/Δt 的导体棒特例。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "切割磁感线电动势是法拉第电磁感应定律 E=nΔΦ/Δt 的导体棒特例。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "导体切割磁感线",
+    "切割磁感线",
+    "动生电动势",
+    "E=BLv",
+    "感应电动势",
+    "导体棒",
+    "电势高低",
+    "右手定则"
+  ]
+}

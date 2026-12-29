@@ -1,0 +1,239 @@
+{
+  "title": "法拉第电磁感应定律：用磁通量变化率求电动势",
+  "definition": "闭合电路中平均感应电动势的大小等于匝数乘以每匝磁通量变化率，即 E=nΔΦ/Δt；方向用楞次定律判定。",
+  "key_points": [
+    "先定对象：单匝线圈、n匝线圈，或一段切割磁感线的导体。",
+    "磁通量 Φ=BS cosθ，θ 是磁场与面积法线夹角；单位 Wb。",
+    "各匝磁通量相同时，E=nΔΦ/Δt 求平均电动势，图像斜率绝对值反映变化快慢。",
+    "导体长度、运动方向和磁场方向相互垂直时 E=Blv；不垂直时取有效切割分量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从现象进入定量问题",
+      "detail": "从磁铁插入线圈、导线切割磁感线两类实验入手，引导学生把现象归因于磁场、面积或方向改变，并明确本课定量对象是感应电动势。",
+      "visual": "flow",
+      "id": "step_sxp-physics-50f5e1e3add7_01"
+    },
+    {
+      "step": "建立磁通量模型",
+      "detail": "建立磁通量模型：Φ=BS cosθ，θ 取磁场与面积法线的夹角。改变 B、S 或方向都能改变 Φ，先会算 ΔΦ 再谈感应电动势。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-50f5e1e3add7_02"
+    },
+    {
+      "step": "归纳定律表达",
+      "detail": "归纳定律：n 匝线圈的平均感应电动势大小 E=nΔΦ/Δt。强调 ΔΦ/Δt 是变化快慢，不是磁通量本身；单位关系为 1 Wb/s=1 V。",
+      "visual": "formula",
+      "id": "step_sxp-physics-50f5e1e3add7_03"
+    },
+    {
+      "step": "接入闭合电路",
+      "detail": "画出含等效电动势、电阻和开关的闭合回路，说明电动势确定后，电流还要看回路是否闭合和总电阻，常用 I=E/R 求平均电流。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-50f5e1e3add7_04"
+    },
+    {
+      "step": "处理切割模型",
+      "detail": "处理切割模型：当导体长度、运动方向和磁场方向相互垂直时 E=Blv；若不是垂直切割，取垂直磁感线的有效速度分量代入。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-50f5e1e3add7_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "形成解题流程：定对象→找 B、S、方向变化→统一国际单位→算单匝 ΔΦ→判断匝数 n→求 E；若求电流，再接闭合电路欧姆定律。",
+      "visual": "flow",
+      "id": "step_sxp-physics-50f5e1e3add7_06"
+    },
+    {
+      "step": "用图像辨析变化率",
+      "detail": "用 Φ-t 图比较两段过程：水平线表示 Φ 不变，E 为 0；斜线越陡，ΔΦ/Δt 越大，E 越大。区分 Φ、ΔΦ 和变化率。",
+      "visual": "plot",
+      "id": "step_sxp-physics-50f5e1e3add7_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把磁通量大的时刻当成感应电动势大的时刻。",
+      "why": "电动势看磁通量变化率，不看某一时刻磁通量本身的大小。",
+      "fix": "先画 Φ-t 图，比较斜率或 ΔΦ/Δt。",
+      "id": "mistake_sxp-physics-50f5e1e3add7_01"
+    },
+    {
+      "wrong": "线圈匝数 n 直接乘到 B、S 或 Δt 上。",
+      "why": "n 表示各匝磁通量变化的贡献累加，只乘单匝的变化率。",
+      "fix": "先算单匝 ΔΦ/Δt，最后再乘 n。",
+      "id": "mistake_sxp-physics-50f5e1e3add7_02"
+    },
+    {
+      "wrong": "导线斜着切割磁感线时仍直接用 E=Blv。",
+      "why": "只有垂直切割的有效速度分量对应最大电动势。",
+      "fix": "把速度分解，用 v⊥=v sinα 后再代入 E=Blv⊥。",
+      "id": "mistake_sxp-physics-50f5e1e3add7_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确认是哪类模型，是线圈中磁场、面积或方向改变，还是导体切割磁感线。",
+    "方法：线圈模型优先找每匝 ΔΦ 和 Δt；切割模型优先找 B、l、v 及有效切割分量。",
+    "关键步：统一国际单位，写出单匝 ΔΦ，判断要不要乘 n，若求电流再结合闭合电路欧姆定律。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：一个 50 匝圆形线圈与 20 Ω 电阻组成闭合回路，线圈电阻忽略。匀强磁场垂直线圈平面，磁感应强度在 0.20 s 内由 0.30 T 均匀增至 0.90 T，线圈面积为 40 cm²。求平均感应电动势和通过电阻的平均电流。",
+      "answer": "平均感应电动势为 0.60 V，平均电流为 3.0×10^-2 A。",
+      "steps": [
+        "统一单位：S=40 cm²=4.0×10^-3 m²；Δt=0.20 s；R=20 Ω。",
+        "磁场垂直线圈平面且均匀变化，单匝磁通量变化量 ΔΦ=ΔB·S=(0.90-0.30)×4.0×10^-3=2.4×10^-3 Wb。",
+        "E=nΔΦ/Δt=50×2.4×10^-3÷0.20=0.60 V。",
+        "I=E/R=0.60÷20=3.0×10^-2 A。"
+      ],
+      "check": "量纲核对：Wb/s=V，电动势单位为 V；0.60 V 除以 20 Ω 得 A。因磁感应强度均匀变化，结果为这段时间的平均值。",
+      "variants": [
+        "若磁感应强度改为在 0.40 s 内由 0.30 T 增至 0.90 T，其他不变，平均电动势为多少？（0.30 V）",
+        "若线圈匝数改为 100 匝，其他条件不变，平均电流为多少？（6.0×10^-2 A）"
+      ],
+      "id": "example_sxp-physics-50f5e1e3add7_01"
+    },
+    {
+      "question": "自编：一根长 25 cm 的金属棒在磁感应强度为 0.40 T 的匀强磁场中运动，棒长方向、运动方向和磁场方向相互垂直，速度大小为 2.0 m/s。棒通过导轨与 5.0 Ω 电阻组成闭合回路，其他电阻不计。求棒两端产生的电动势和回路电流。",
+      "answer": "棒两端电动势为 0.20 V，回路电流为 4.0×10^-2 A。",
+      "steps": [
+        "统一单位：l=25 cm=0.25 m；B=0.40 T；v=2.0 m/s；R=5.0 Ω。",
+        "三者相互垂直，直接用法拉第定律的切割形式：E=Blv=0.40×0.25×2.0=0.20 V。",
+        "回路总电阻为 5.0 Ω，I=E/R=0.20÷5.0=4.0×10^-2 A。"
+      ],
+      "check": "量纲核对：T·m·m/s=V；0.20 V 除以 5.0 Ω 得 A。速度加倍时 E 与 I 均加倍，关系自洽。",
+      "variants": [
+        "若速度降为 1.0 m/s，其他不变，电动势为多少？（0.10 V）",
+        "若电阻改为 10 Ω，原速度下回路电流为多少？（2.0×10^-2 A）"
+      ],
+      "id": "example_sxp-physics-50f5e1e3add7_02"
+    },
+    {
+      "question": "自编：某 20 匝线圈的单匝磁通量随时间变化：前 0.20 s 内由 0.010 Wb 均匀增至 0.050 Wb，随后 0.20 s 内保持不变。求两个时间段内的平均感应电动势大小。",
+      "answer": "前 0.20 s 为 4.0 V；后 0.20 s 为 0。",
+      "steps": [
+        "前段单匝磁通量变化量 ΔΦ=0.050-0.010=0.040 Wb，Δt=0.20 s。",
+        "E=nΔΦ/Δt=20×0.040÷0.20=4.0 V。",
+        "后段磁通量不变，ΔΦ=0，所以 E=0。"
+      ],
+      "check": "磁通量单位已是 Wb，时间单位已是 s，Wb/s=V；后段变化率为零，电动势为零，符合定律。",
+      "variants": [
+        "若前段磁通量在 0.10 s 内完成同样变化，前段平均电动势为多少？（8.0 V）",
+        "若后段在 0.20 s 内由 0.050 Wb 均匀降到 0.010 Wb，平均电动势大小为多少？（4.0 V）"
+      ],
+      "id": "example_sxp-physics-50f5e1e3add7_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "plot",
+    "labeled"
+  ],
+  "source": "自写讲义；依据电磁感应定律及其应用、普通高中教科书·物理选择性必修第二册·第二章 电磁感应",
+  "id": "sxp-physics-50f5e1e3add7",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第六章 电磁感应定律 · 第二节 法拉第电磁感应定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:59:03",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第二章 电磁感应",
+        "section_id": "pep_physics_xb2:2.1",
+        "section_title": "第二章 电磁感应",
+        "pages": [
+          28,
+          52
+        ],
+        "score": 4.021,
+        "quote": "2 法拉第电磁感应定律问题 ？穿过闭合导体回路的磁通量发生变化，闭合导体回路中就有感应电流。感应电流的大小跟哪些因素有关呢？在用导线切割磁感线产生感应电流的实验中，导线切割磁感线的速度越快、磁体的磁场越强，产生的感应电流就越大。在向线圈中插入条形磁体的实验中，磁体的磁场（p.35）ΔΦ E＝n （2） 学到的楞次定律判定。ΔtI C N N1 导线切割磁感线时的感应电动势l v根据法拉第电磁感应定律，只要知道磁通量的变化率，B就可以算出感应电动势。一种情况是，导线做切割磁感线运动而使磁通量变化，这时法拉第电磁感应定…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定对象：单匝线圈、n匝线圈，或一段切割磁感线的导体。",
+    "能在题目情境中运用：磁通量 Φ=BS cosθ，θ 是磁场与面积法线夹角；单位 Wb。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：一个 50 匝圆形线圈与 20 Ω 电阻组成闭合回路，线圈电阻忽略。匀强磁场垂直线圈平面，磁感应强度在 0.20 s 内由 0.30 T 均匀增至 0.90 T，线圈面积为 40 cm²。求平均感应电动势和通过电阻的平均电流。",
+    "response_levels": {
+      "gap": "出现典型错误：把磁通量大的时刻当成感应电动势大的时刻。（原因：电动势看磁通量变化率，不看某一时刻磁通量本身的大小。）",
+      "partial": "能复述部分结论（如：先定对象：单匝线圈、n匝线圈，或一段切割磁感线的导体。），但步骤不完整或缺少依据与检查。",
+      "full": "平均感应电动势为 0.60 V，平均电流为 3.0×10^-2 A。；并能说明依据：统一单位：S=40 cm²=4.0×10^-3 m²；Δt=0.20 s；R=20 Ω。；检查：量纲核对：Wb/s=V，电动势单位为 V；0.60 V 除以 20 Ω 得 A。因磁感应强度均匀变化，结果为这段时间的平均值。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-50f5e1e3add7_01",
+        "pattern": "把磁通量大的时刻当成感应电动势大的时刻。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把磁通量大的时刻当成感应电动势大的时刻。",
+        "next_move": "先画 Φ-t 图，比较斜率或 ΔΦ/Δt。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-50f5e1e3add7_02",
+        "pattern": "线圈匝数 n 直接乘到 B、S 或 Δt 上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：线圈匝数 n 直接乘到 B、S 或 Δt 上。",
+        "next_move": "先算单匝 ΔΦ/Δt，最后再乘 n。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-50f5e1e3add7_03",
+        "pattern": "导线斜着切割磁感线时仍直接用 E=Blv。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：导线斜着切割磁感线时仍直接用 E=Blv。",
+        "next_move": "把速度分解，用 v⊥=v sinα 后再代入 E=Blv⊥。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:2.1",
+      "page": 28,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第二章 电磁感应",
+      "section_title": "第二章 电磁感应",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.021,
+      "review": "mapped"
+    }
+  ]
+}

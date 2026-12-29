@@ -1,0 +1,190 @@
+{
+  "title": "点到平面的向量距离：用单位法向量投影求距离",
+  "definition": "点到平面的距离等于连接平面内任一点与该点的向量在平面法向量方向上的投影长度，可用 |AP·n|/|n| 计算。",
+  "key_points": [
+    "先锁定平面内一点 A 与一个非零法向量 n。",
+    "构造向量 AP，坐标计算用终点 P 减起点 A。",
+    "求 n 时，令它同时垂直平面内两条不共线向量。",
+    "距离是 AP 在法线方向上的投影长度，结果非负。",
+    "点积正负只表示所在侧，公式必须取绝对值。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确距离的几何方向",
+      "detail": "把目标改成沿法线方向的最短距离：先在平面内取一点 A，再找一个垂直于平面的非零向量 n。",
+      "visual": "flow",
+      "id": "step_sxp-math-0447a42f756c_01"
+    },
+    {
+      "step": "构造连接向量",
+      "detail": "设待求点为 P，构造 AP。若用坐标，AP=(P的横坐标-A的横坐标，P的纵坐标-A的纵坐标，P的竖坐标-A的竖坐标)。",
+      "visual": "formula",
+      "id": "step_sxp-math-0447a42f756c_02"
+    },
+    {
+      "step": "求平面法向量",
+      "detail": "若平面给出两条不共线方向向量 u、v，设 n=(x,y,z)，由 n·u=0、n·v=0 解方程，取一个简单非零解。",
+      "visual": "formula",
+      "id": "step_sxp-math-0447a42f756c_03"
+    },
+    {
+      "step": "转化为投影长度",
+      "detail": "把 AP 投影到 n 的方向：投影长度等于 |AP·n|/|n|。它表示 AP 中真正垂直于平面的部分。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0447a42f756c_04"
+    },
+    {
+      "step": "规范计算顺序",
+      "detail": "计算时按“对应坐标相乘再相加”求 AP·n，按“坐标平方和开根号”求 |n|，最后取绝对值并化简。",
+      "visual": "flow",
+      "id": "step_sxp-math-0447a42f756c_05"
+    },
+    {
+      "step": "检查符号与意义",
+      "detail": "检查几何意义：若点积为 0，点在平面内；点积为正或负只说明位于法向量指向的一侧，距离仍取非负值。",
+      "visual": "formula",
+      "id": "step_sxp-math-0447a42f756c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 |AP| 直接当作点到平面的距离。",
+      "why": "AP 可能斜着指向平面，只有垂直分量才是距离。",
+      "fix": "先求法向量 n，再用 |AP·n|/|n|。",
+      "id": "mistake_sxp-math-0447a42f756c_01"
+    },
+    {
+      "wrong": "算完点积为负数，就写距离为负数。",
+      "why": "点积符号反映方向，距离表示长度不能为负。",
+      "fix": "对点积取绝对值，保持距离非负。",
+      "id": "mistake_sxp-math-0447a42f756c_02"
+    },
+    {
+      "wrong": "求法向量时把 n·u=0、n·v=0 当作普通加法方程。",
+      "why": "点积要求对应坐标相乘后再求和。",
+      "fix": "先展开坐标形式，再移项、合并、化系数。",
+      "id": "mistake_sxp-math-0447a42f756c_03"
+    }
+  ],
+  "hints_ladder": [
+    "先想清楚：从点向平面作最短线段时，这条线段和平面是什么关系？",
+    "取平面内一点 A 和法向量 n，再连接 AP，把问题转成向量投影。",
+    "算 AP·n 和 |n|，把点积绝对值除以模长，再检查是否为非负长度。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：已知平面 α 内有 A(1,0,2)、方向向量 u=(2,1,0)、v=(0,1,1)，点 P(3,2,5)。求 P 到平面 α 的距离。",
+      "answer": "4/3",
+      "steps": [
+        "取平面内一点 A(1,0,2)，构造 AP=(3-1,2-0,5-2)=(2,2,3)。",
+        "设法向量 n=(x,y,z)。由 n·u=0 得 2x+y=0，移项得 y=-2x；由 n·v=0 得 y+z=0，移项得 z=-y=2x。",
+        "取 x=1，得 n=(1,-2,2)。此时 n·u=2-2=0，n·v=-2+2=0，法向量可用。",
+        "计算 AP·n=2×1+2×(-2)+3×2=2-4+6=4。",
+        "计算 |n|=√(1²+(-2)²+2²)=√9=3。",
+        "所以 d=|AP·n|/|n|=|4|/3=4/3。"
+      ],
+      "check": "核对：|n|=3，AP·n=4，沿法线投影长为 4/3；若 P 在平面内点积应为 0，这里不为 0，结果为长度单位，非负。",
+      "variants": [
+        "变式：若 P 改为 (3,2,1)，求距离（答案：4/3）。",
+        "变式：若法向量改取 (2,-4,4)，距离是否改变（答案：不变，仍为 4/3）。"
+      ],
+      "id": "example_sxp-math-0447a42f756c_01"
+    },
+    {
+      "question": "自编题：四点 A(1,2,3)，B(2,0,1)，C(0,2,1)，D(1,1,4)。求点 A 到平面 BCD 的距离。",
+      "answer": "√2/2",
+      "steps": [
+        "取平面 BCD 内一点 B，构造两条方向向量：BC=(0-2,2-0,1-1)=(-2,2,0)，BD=(1-2,1-0,4-1)=(-1,1,3)。",
+        "设法向量 n=(x,y,z)。由 n·BC=0 得 -2x+2y=0，移项并化系数得 y=x；由 n·BD=0 得 -x+y+3z=0。",
+        "把 y=x 代入 -x+y+3z=0，合并得 3z=0，化系数得 z=0；取 x=1，得 n=(1,1,0)。",
+        "构造 BA=(1-2,2-0,3-1)=(-1,2,2)。",
+        "计算 BA·n=(-1)×1+2×1+2×0=1。",
+        "计算 |n|=√(1²+1²+0²)=√2，所以 d=|1|/√2=√2/2。"
+      ],
+      "check": "核对：n·BC=-2+2=0，n·BD=-1+1=0，说明 n 垂直于平面；点积为 1，除以模长 √2 后为非负长度 √2/2。",
+      "variants": [
+        "变式：若 A 改为 (1,1,3)，求距离（答案：0，点在平面 BCD 内）。",
+        "变式：若 D 改为 (1,1,5)，求点 A 到平面 BCD 的距离（答案：√2/2）。"
+      ],
+      "id": "example_sxp-math-0447a42f756c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据空间向量与立体几何、选择性必修第二册第6章空间向量与立体几何·6.3空间向量的应用目录",
+  "id": "sxp-math-0447a42f756c",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第6章 空间向量与立体几何 · 6.3 空间向量的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:12:40",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先锁定平面内一点 A 与一个非零法向量 n。",
+    "能在题目情境中运用：构造向量 AP，坐标计算用终点 P 减起点 A。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：已知平面 α 内有 A(1,0,2)、方向向量 u=(2,1,0)、v=(0,1,1)，点 P(3,2,5)。求 P 到平面 α 的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把 |AP| 直接当作点到平面的距离。（原因：AP 可能斜着指向平面，只有垂直分量才是距离。）",
+      "partial": "能复述部分结论（如：先锁定平面内一点 A 与一个非零法向量 n。），但步骤不完整或缺少依据与检查。",
+      "full": "4/3；并能说明依据：取平面内一点 A(1,0,2)，构造 AP=(3-1,2-0,5-2)=(2,2,3)。；检查：核对：|n|=3，AP·n=4，沿法线投影长为 4/3；若 P 在平面内点积应为 0，这里不为 0，结果为长度单位，非负。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0447a42f756c_01",
+        "pattern": "把 |AP| 直接当作点到平面的距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 |AP| 直接当作点到平面的距离。",
+        "next_move": "先求法向量 n，再用 |AP·n|/|n|。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0447a42f756c_02",
+        "pattern": "算完点积为负数，就写距离为负数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算完点积为负数，就写距离为负数。",
+        "next_move": "对点积取绝对值，保持距离非负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0447a42f756c_03",
+        "pattern": "求法向量时把 n·u=0、n·v=0 当作普通加法方程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求法向量时把 n·u=0、n·v=0 当作普通加法方程。",
+        "next_move": "先展开坐标形式，再移项、合并、化系数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

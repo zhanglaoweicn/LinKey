@@ -1,0 +1,186 @@
+{
+  "title": "正方形的性质与对称性：用边角对角线串联性质",
+  "definition": "正方形是有直角且一组邻边相等的平行四边形，兼有矩形和菱形性质，对角线交点为对称中心，两条对角线和两条对边中点连线为对称轴。",
+  "key_points": [
+    "边角：四边相等、四角均为直角，对边平行。",
+    "对角线：相等、互相垂直平分，并且平分四个顶角。",
+    "轴对称：两条对角线和两条对边中点连线共四条对称轴。",
+    "中心与旋转：交点是对称中心，绕交点转90°与原图重合。",
+    "解题抓手：找等腰直角三角形，用勾股或45°关系。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：辨清身份",
+      "detail": "先让学生说出正方形与平行四边形、矩形、菱形的关系：有直角保证矩形特征，有等边保证菱形特征；用流程图标出“从一般到特殊”。",
+      "visual": "flow",
+      "id": "step_sxp-math-bdb7f79bd9eb_01"
+    },
+    {
+      "step": "第2步：梳理边角",
+      "detail": "从定义出发，标出AB=BC=CD=DA，AB∥CD，AD∥BC，四个角都等于90°，强调求长度和角度时可直接调用这些条件。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bdb7f79bd9eb_02"
+    },
+    {
+      "step": "第3步：研究对角线",
+      "detail": "连接AC、BD交于O。由矩形背景得两条对角线相等，由菱形背景得两条对角线互相垂直平分，再观察四个小三角形的关系。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bdb7f79bd9eb_03"
+    },
+    {
+      "step": "第4步：提炼角平分",
+      "detail": "正方形的对角线与边组成等腰直角三角形，所以每个顶角被对角线分成两个45°角；示范用∠BAC=45°沟通边与角。",
+      "visual": "angle",
+      "id": "step_sxp-math-bdb7f79bd9eb_04"
+    },
+    {
+      "step": "第5步：验证对称性",
+      "detail": "用纸片折叠或画图检查：沿两条对角线折叠可重合，沿过中心且分别平行于两组边的直线折叠也可重合，共四条对称轴。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bdb7f79bd9eb_05"
+    },
+    {
+      "step": "第6步：形成解题流程",
+      "detail": "按“识图→标已知→选性质→列式求值→检查合理性”处理题目；优先寻找直角三角形、等腰三角形和对称分段。",
+      "visual": "flow",
+      "id": "step_sxp-math-bdb7f79bd9eb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把正方形的对称轴只写成两条对角线。",
+      "why": "只看到对角线能把正方形对折，忽略过中心且平行于边的两条中线也能使两侧重合。",
+      "fix": "按“对角线2条+对边中点连线2条”记忆，并用折叠图逐条验证。",
+      "id": "mistake_sxp-math-bdb7f79bd9eb_01"
+    },
+    {
+      "wrong": "认为正方形的对角线相等但不垂直。",
+      "why": "只套用了矩形性质，没有把正方形的菱形属性合并进来。",
+      "fix": "列性质来源：矩形给出直角和相等对角线，菱形给出四边相等和垂直对角线。",
+      "id": "mistake_sxp-math-bdb7f79bd9eb_02"
+    },
+    {
+      "wrong": "求边长a的正方形对角线时直接写成2a。",
+      "why": "把对角线关系与周长关系混淆，少了直角三角形推导。",
+      "fix": "连接对角线，得到两直角边均为a的直角三角形，再用a²+a²=d²推得正确结果。",
+      "id": "mistake_sxp-math-bdb7f79bd9eb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题眼落在边、角、对角线还是对称性上，不要急着套结论。",
+    "方法：把正方形补上对角线，优先寻找等腰直角三角形或等腰三角形。",
+    "关键步：设未知段或未知角为x，利用勾股关系、45°关系或内角和列式，最后回看所求对象。"
+  ],
+  "example_problems": [
+    {
+      "question": "正方形花坛ABCD的边长为9米，连接两条对角线AC、BD，交点为O。求对角线AC和OA的长。",
+      "answer": "AC=9√2米，OA=9√2/2米。",
+      "steps": [
+        "设AB=BC=9米，且∠ABC=90°，连接AC。",
+        "在直角三角形ABC中，由勾股定理得AC²=AB²+BC²=9²+9²=162。",
+        "因为AC表示长度，取正值，AC=√162=9√2米。",
+        "正方形对角线互相平分，所以OA=AC÷2=9√2÷2=9√2/2米。"
+      ],
+      "check": "验算：两条直角边均为9米，斜边应大于9米，9√2≈12.73符合；OA约为6.36米，正好是AC的一半，单位为米。",
+      "variants": [
+        "边长为6厘米的正方形，对角线长是（6√2厘米）。",
+        "对角线长为10厘米的正方形，边长是（5√2厘米）。"
+      ],
+      "id": "example_sxp-math-bdb7f79bd9eb_01"
+    },
+    {
+      "question": "正方形ABCD中，点E在对角线AC上，且AE=AB，求∠ABE的度数。",
+      "answer": "∠ABE=67.5°。",
+      "steps": [
+        "正方形的对角线平分顶角，所以∠BAE=45°。",
+        "因为AE=AB，所以△ABE是等腰三角形，底角∠ABE=∠BEA。",
+        "设∠ABE=x，则∠BEA=x，由内角和得45°+x+x=180°。",
+        "移项并合并得2x=180°-45°=135°，化系数得x=67.5°。"
+      ],
+      "check": "验算：45°+67.5°+67.5°=180°；且BE位于∠ABC内部，所以∠ABE小于90°，结果合理。",
+      "variants": [
+        "正方形ABCD中，E在AC上且AE=AD，则∠ADE=（67.5°）。",
+        "正方形ABCD中，E在BD上且BE=BC，则∠BCE=（67.5°）。"
+      ],
+      "id": "example_sxp-math-bdb7f79bd9eb_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据图形的性质、九年级上册第一章特殊平行四边形目录",
+  "id": "sxp-math-bdb7f79bd9eb",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第一章 特殊平行四边形 · 4 正方形的性质与判定",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:01:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：边角：四边相等、四角均为直角，对边平行。",
+    "能在题目情境中运用：对角线：相等、互相垂直平分，并且平分四个顶角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "正方形花坛ABCD的边长为9米，连接两条对角线AC、BD，交点为O。求对角线AC和OA的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把正方形的对称轴只写成两条对角线。（原因：只看到对角线能把正方形对折，忽略过中心且平行于边的两条中线也能使两侧重合。）",
+      "partial": "能复述部分结论（如：边角：四边相等、四角均为直角，对边平行。），但步骤不完整或缺少依据与检查。",
+      "full": "AC=9√2米，OA=9√2/2米。；并能说明依据：设AB=BC=9米，且∠ABC=90°，连接AC。；检查：验算：两条直角边均为9米，斜边应大于9米，9√2≈12.73符合；OA约为6.36米，正好是AC的一半，单位为米。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bdb7f79bd9eb_01",
+        "pattern": "把正方形的对称轴只写成两条对角线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把正方形的对称轴只写成两条对角线。",
+        "next_move": "按“对角线2条+对边中点连线2条”记忆，并用折叠图逐条验证。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bdb7f79bd9eb_02",
+        "pattern": "认为正方形的对角线相等但不垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为正方形的对角线相等但不垂直。",
+        "next_move": "列性质来源：矩形给出直角和相等对角线，菱形给出四边相等和垂直对角线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bdb7f79bd9eb_03",
+        "pattern": "求边长a的正方形对角线时直接写成2a。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：求边长a的正方形对角线时直接写成2a。",
+        "next_move": "连接对角线，得到两直角边均为a的直角三角形，再用a²+a²=d²推得正确结果。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

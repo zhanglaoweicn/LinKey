@@ -1,0 +1,170 @@
+{
+  "title": "坐标平面中用割补法计算面积：先围方再作差",
+  "definition": "在坐标平面里，把不规则多边形补成或分成矩形、直角三角形，利用横纵坐标差求边长，再用整体与部分相加减求面积的思路叫割补法。",
+  "key_points": [
+    "先描点连线，确认图形顶点顺序和边的走向。",
+    "横平边长度取横坐标差，竖直边长度取纵坐标差。",
+    "补成外接矩形时，最后要减去多补的直角三角形。",
+    "用分割法复算，可检查加减方向是否弄反。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "在坐标纸上按顶点顺序描点、连线，先看清哪几条边水平或竖直。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4f5e9a6d5f34_01"
+    },
+    {
+      "step": "2",
+      "detail": "水平边用横坐标相减取正差，竖直边用纵坐标相减取正差，得到可计算的底和高。",
+      "visual": "formula",
+      "id": "step_sxp-math-4f5e9a6d5f34_02"
+    },
+    {
+      "step": "3",
+      "detail": "若图形缺一角，可补成边平行于坐标轴的长方形，把缺的部分看成直角三角形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4f5e9a6d5f34_03"
+    },
+    {
+      "step": "4",
+      "detail": "按“总面积－补上部分面积”列式；若采用分割，则按“各部分面积相加”列式。",
+      "visual": "flow",
+      "id": "step_sxp-math-4f5e9a6d5f34_04"
+    },
+    {
+      "step": "5",
+      "detail": "面积单位是平方单位，横纵坐标差不能直接当面积，必须乘出矩形或三角形面积。",
+      "visual": "formula",
+      "id": "step_sxp-math-4f5e9a6d5f34_05"
+    },
+    {
+      "step": "6",
+      "detail": "换一种割补方式复算，若结果一致，说明图形范围、边长和加减方向基本正确。",
+      "visual": "flow",
+      "id": "step_sxp-math-4f5e9a6d5f34_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把斜边DA也用横坐标差或纵坐标差当长度。",
+      "why": "横纵坐标差只适合水平边或竖直边，斜边没有直接落在网格线上。",
+      "fix": "保留斜边作为补形边界，通过计算外接矩形与缺角三角形求面积。",
+      "id": "mistake_sxp-math-4f5e9a6d5f34_01"
+    },
+    {
+      "wrong": "补成长方形后，用长方形面积加上缺角三角形面积。",
+      "why": "缺角不属于原图形，补上的只是辅助部分。",
+      "fix": "补法用总面积减去缺角；割法才把原图内的部分相加。",
+      "id": "mistake_sxp-math-4f5e9a6d5f34_02"
+    },
+    {
+      "wrong": "把横坐标差4、纵坐标差3写成面积7。",
+      "why": "4和3表示长度，面积要用平方单位，不能把两个长度直接相加。",
+      "fix": "先判断形状，再用长×宽或底×高÷2。",
+      "id": "mistake_sxp-math-4f5e9a6d5f34_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看图形是否接近一个边平行于坐标轴的长方形。",
+    "方法：把缺的一角补上，或把斜边旁的部分切下来。",
+    "关键步：先求外接长方形面积，再求补上小直角三角形面积并作差。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：在平面直角坐标系中，四边形ABCD的顶点依次为A(1,1)，B(5,1)，C(5,4)，D(2,4)，求它的面积。",
+      "answer": "10.5平方单位",
+      "steps": [
+        "按A、B、C、D描点连线：AB水平，BC竖直，CD水平，图形在x=1到x=5、y=1到y=4之间。",
+        "补成外接矩形：长为5-1=4，宽为4-1=3，矩形面积=4×3=12。",
+        "多补的是左上角直角三角形，直角边分别为2-1=1和4-1=3，面积=1×3÷2=1.5。",
+        "原四边形面积=外接矩形面积-补上三角形面积=12-1.5=10.5。"
+      ],
+      "check": "从D向AB作垂线到E(2,1)：右侧矩形面积=(5-2)×3=9，左侧三角形面积=(2-1)×3÷2=1.5，合计10.5，与补法一致；单位为平方单位。",
+      "variants": [
+        "把上例D改为(3,4)，其余不变，面积为（9平方单位）。",
+        "把C改为(5,6)，D改为(3,6)，其余不变，面积为（15平方单位）。"
+      ],
+      "id": "example_sxp-math-4f5e9a6d5f34_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据平面直角坐标系中的图形面积计算、七年级上册第五章位置与坐标目录",
+  "id": "sxp-math-4f5e9a6d5f34",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第五章 位置与坐标 · 2 平面直角坐标系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:06:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先描点连线，确认图形顶点顺序和边的走向。",
+    "能在题目情境中运用：横平边长度取横坐标差，竖直边长度取纵坐标差。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：在平面直角坐标系中，四边形ABCD的顶点依次为A(1,1)，B(5,1)，C(5,4)，D(2,4)，求它的面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把斜边DA也用横坐标差或纵坐标差当长度。（原因：横纵坐标差只适合水平边或竖直边，斜边没有直接落在网格线上。）",
+      "partial": "能复述部分结论（如：先描点连线，确认图形顶点顺序和边的走向。），但步骤不完整或缺少依据与检查。",
+      "full": "10.5平方单位；并能说明依据：按A、B、C、D描点连线：AB水平，BC竖直，CD水平，图形在x=1到x=5、y=1到y=4之间。；检查：从D向AB作垂线到E(2,1)：右侧矩形面积=(5-2)×3=9，左侧三角形面积=(2-1)×3÷2=1.5，合计10.5，与补法一致；单位为平方单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4f5e9a6d5f34_01",
+        "pattern": "把斜边DA也用横坐标差或纵坐标差当长度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把斜边DA也用横坐标差或纵坐标差当长度。",
+        "next_move": "保留斜边作为补形边界，通过计算外接矩形与缺角三角形求面积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4f5e9a6d5f34_02",
+        "pattern": "补成长方形后，用长方形面积加上缺角三角形面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：补成长方形后，用长方形面积加上缺角三角形面积。",
+        "next_move": "补法用总面积减去缺角；割法才把原图内的部分相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4f5e9a6d5f34_03",
+        "pattern": "把横坐标差4、纵坐标差3写成面积7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把横坐标差4、纵坐标差3写成面积7。",
+        "next_move": "先判断形状，再用长×宽或底×高÷2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "title": "解一元二次方程-配方法：把方程补成完全平方",
+  "definition": "配方法是利用等式性质把一元二次方程的一边补成完全平方式，再按平方根意义转化为两个一次方程来求解的方法。",
+  "key_points": [
+    "先整理成 x²+bx+c=0，二次项系数不是1就先除。",
+    "常数项移到右边，含 x 的项留在左边。",
+    "两边同加一次项系数一半的平方，左边补成完全平方。",
+    "写成(x+m)²=n后，n≥0时开平方，n<0时无实数根。",
+    "开方时保留±，再分别解两个一次方程。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "整理方程",
+      "detail": "先去括号、移项、合并同类项，把方程整理成 ax²+bx+c=0；若 a≠1，两边同除以 a，使二次项系数变为1。",
+      "visual": "formula",
+      "id": "step_sxp-math-335ec6c62fdb_01"
+    },
+    {
+      "step": "移出常数项",
+      "detail": "把常数项移到等号右边，使左边只剩 x²+bx；记录 b，并算出(b/2)²，作为要补上的小正方形面积。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-335ec6c62fdb_02"
+    },
+    {
+      "step": "两边同补",
+      "detail": "根据等式性质，两边同时加(b/2)²，保证同解；左边成为 x²+bx+(b/2)²，右边同步算成一个数。",
+      "visual": "formula",
+      "id": "step_sxp-math-335ec6c62fdb_03"
+    },
+    {
+      "step": "写成平方",
+      "detail": "用完全平方公式把左边写成(x+b/2)²；可用边长 x+b/2 的正方形面积图理解为什么这样写。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-335ec6c62fdb_04"
+    },
+    {
+      "step": "判断并开方",
+      "detail": "若右边 n≥0，根据平方根意义得 x+b/2=±√n；若 n<0，则平方不可能为负，原方程无实数根。",
+      "visual": "flow",
+      "id": "step_sxp-math-335ec6c62fdb_05"
+    },
+    {
+      "step": "求解并验算",
+      "detail": "分 x+b/2=√n 与 x+b/2=-√n 两支求 x；最后把结果代回原方程检查等号是否成立。",
+      "visual": "flow",
+      "id": "step_sxp-math-335ec6c62fdb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "由 x²+6x=7 直接开方，写成 x=-3±√7。",
+      "why": "左边 x²+6x 不是某个式子的平方，不能直接套用平方根意义。",
+      "fix": "先两边加9，得(x+3)²=16，再开平方。",
+      "id": "mistake_sxp-math-335ec6c62fdb_01"
+    },
+    {
+      "wrong": "由(x-4)²=9 只得 x-4=3，所以 x=7。",
+      "why": "开平方时漏掉负平方根，少求了一个根。",
+      "fix": "写成 x-4=±3，分别得到 x=7 和 x=1。",
+      "id": "mistake_sxp-math-335ec6c62fdb_02"
+    },
+    {
+      "wrong": "解 2x²+8x-10=0 时，不先除以2，直接加16。",
+      "why": "二次项系数不是1时，一次项系数不能照搬为4来配对。",
+      "fix": "先除以2成 x²+4x-5=0，再移常数并加4。",
+      "id": "mistake_sxp-math-335ec6c62fdb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看二次项和一次项，目标是把含 x 的一边变成一个括号的平方。",
+    "方法：先化二次项系数为1并移常数，再找一次项系数一半的平方补到两边。",
+    "关键步：补完后写成(x+m)²=n，先判断 n 的正负，再决定怎样开平方。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：x²+6x-7=0。",
+      "answer": "x=1 或 x=-7。",
+      "steps": [
+        "移项：x²+6x=7。",
+        "一次项系数是6，一半的平方是9；两边同加9：x²+6x+9=16。",
+        "配成平方：(x+3)²=16。",
+        "开平方：x+3=±4。",
+        "分别移项：x=1 或 x=-7。"
+      ],
+      "check": "代回：1²+6×1-7=0，(-7)²+6×(-7)-7=0，均成立。",
+      "variants": [
+        "x²+6x+5=0（答案：x=-1 或 x=-5）",
+        "x²+8x-9=0（答案：x=1 或 x=-9）"
+      ],
+      "id": "example_sxp-math-335ec6c62fdb_01"
+    },
+    {
+      "question": "解方程：2x²+8x-10=0。",
+      "answer": "x=1 或 x=-5。",
+      "steps": [
+        "两边同除以2：x²+4x-5=0。",
+        "移项、合并：x²+4x=5。",
+        "一次项系数是4，一半的平方是4；两边同加4：x²+4x+4=9。",
+        "配成平方：(x+2)²=9。",
+        "开平方：x+2=±3，所以 x=1 或 x=-5。"
+      ],
+      "check": "代回：2×1²+8×1-10=0，2×(-5)²+8×(-5)-10=0，均成立。",
+      "variants": [
+        "3x²+12x-15=0（答案：x=1 或 x=-5）",
+        "2x²+8x+6=0（答案：x=-1 或 x=-3）"
+      ],
+      "id": "example_sxp-math-335ec6c62fdb_02"
+    },
+    {
+      "question": "解方程：x²-4x+7=0。",
+      "answer": "无实数根。",
+      "steps": [
+        "移项：x²-4x=-7。",
+        "一次项系数是-4，一半的平方是4；两边同加4：x²-4x+4=-3。",
+        "配成平方：(x-2)²=-3。",
+        "任何实数的平方都不小于0，不可能等于-3，所以原方程无实数根。"
+      ],
+      "check": "若存在实数根，则(x-2)²=-3，与平方非负矛盾；故结论成立。",
+      "variants": [
+        "x²-6x+12=0（答案：无实数根）",
+        "x²-2x+5=0（答案：无实数根）"
+      ],
+      "id": "example_sxp-math-335ec6c62fdb_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<一元二次方程及其解法>、<八年级上册第21章一元二次方程>",
+  "id": "sxp-math-335ec6c62fdb",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第21章 一元二次方程 · 21.2 一元二次方程的解法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:14:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先整理成 x²+bx+c=0，二次项系数不是1就先除。",
+    "能在题目情境中运用：常数项移到右边，含 x 的项留在左边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：x²+6x-7=0。",
+    "response_levels": {
+      "gap": "出现典型错误：由 x²+6x=7 直接开方，写成 x=-3±√7。（原因：左边 x²+6x 不是某个式子的平方，不能直接套用平方根意义。）",
+      "partial": "能复述部分结论（如：先整理成 x²+bx+c=0，二次项系数不是1就先除。），但步骤不完整或缺少依据与检查。",
+      "full": "x=1 或 x=-7。；并能说明依据：移项：x²+6x=7。；检查：代回：1²+6×1-7=0，(-7)²+6×(-7)-7=0，均成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-335ec6c62fdb_01",
+        "pattern": "由 x²+6x=7 直接开方，写成 x=-3±√7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 x²+6x=7 直接开方，写成 x=-3±√7。",
+        "next_move": "先两边加9，得(x+3)²=16，再开平方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-335ec6c62fdb_02",
+        "pattern": "由(x-4)²=9 只得 x-4=3，所以 x=7。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：由(x-4)²=9 只得 x-4=3，所以 x=7。",
+        "next_move": "写成 x-4=±3，分别得到 x=7 和 x=1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-335ec6c62fdb_03",
+        "pattern": "解 2x²+8x-10=0 时，不先除以2，直接加16。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 2x²+8x-10=0 时，不先除以2，直接加16。",
+        "next_move": "先除以2成 x²+4x-5=0，再移常数并加4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "title": "家庭电路中电流过大的原因：用“电阻—功率”双路径判断干路电流",
+  "definition": "家庭电路中电流过大通常由短路（火线与零线直接连通使电阻极小）或用电器总功率过大（并联用电器增多使干路电流增大）引起，可分别用I=U/R和I=P/U判断。",
+  "key_points": [
+    "家庭电路电压通常为220V，各用电器并联，干路电流等于各支路电流之和。",
+    "短路时火线与零线不经过用电器直接连通，电阻极小，电压基本不变，干路电流骤增。",
+    "总功率过大时并联用电器总功率P总增大，由I=P/U可知干路电流增大。",
+    "保险丝或空气开关在电流过大时切断电路，起保护作用。",
+    "判断原因先看电阻是否异常小，再看总功率是否超限，再比较额定电流。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识家庭电路连接",
+      "detail": "家庭电路中各用电器并联在火线与零线之间，干路电流等于各支路电流之和；电源电压通常为220V，为后续比较电流大小做准备。",
+      "visual": "circuit",
+      "id": "step_physics-071_01"
+    },
+    {
+      "step": "分析短路",
+      "detail": "若火线与零线不经过用电器直接连通，短路处电阻很小而电压仍约为220V，由I=U/R可知干路电流会突然变得很大。",
+      "visual": "formula",
+      "id": "step_physics-071_02"
+    },
+    {
+      "step": "分析总功率过大",
+      "detail": "同时接入多个大功率用电器时，并联总功率P总增大；由I=P/U可知，在电压不变时干路电流随总功率增大。",
+      "visual": "circuit",
+      "id": "step_physics-071_03"
+    },
+    {
+      "step": "归纳保护装置",
+      "detail": "两种原因都会使干路电流超过导线或开关允许值；保险丝因电流热效应熔断，空气开关因电流过大跳闸，从而切断电路。",
+      "visual": "table",
+      "id": "step_physics-071_04"
+    },
+    {
+      "step": "建模判断",
+      "detail": "解题时先列P总或R短路，再用I=P/U或I=U/R求干路电流，最后与额定电流比较，说明是否跳闸或熔断。",
+      "visual": "flow",
+      "id": "step_physics-071_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为短路时电源电压变大，所以电流变大。",
+      "why": "把电源电压与导线分压混淆，误以为电流增大一定由电压升高引起。",
+      "fix": "短路时电源电压基本不变，是短路处电阻趋近于零导致I=U/R很大。",
+      "id": "mistake_physics-071_01"
+    },
+    {
+      "wrong": "认为用电器越多总电阻越大，干路电流越小。",
+      "why": "把并联电阻规律记反，误按串联规律判断家庭电路。",
+      "fix": "家庭用电器并联，并联总电阻减小；同时总功率增大，干路电流增大。",
+      "id": "mistake_physics-071_02"
+    },
+    {
+      "wrong": "把总功率过大和短路当成同一种原因。",
+      "why": "两者都会使干路电流过大，但短路是电阻极小，总功率过大是用电器总功率大。",
+      "fix": "先看是否火线零线直接连通，再看是否多个大功率用电器同时工作。",
+      "id": "mistake_physics-071_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目给的是“短路电阻”还是“用电器总功率”，这两类信息对应不同判断路径。",
+    "短路用I=U/R，总功率过大用I=P/U；家庭电路电压通常按220V处理。",
+    "把已知量统一成国际单位后代入，算出的干路电流要与空气开关或保险丝的额定电流比较。"
+  ],
+  "example_problems": [
+    {
+      "question": "某家庭电路电压为220V，空气开关允许通过的最大电流为10A。某次同时使用电热水壶（1000W）、电饭锅（800W）和照明灯（总功率200W）。求此时干路电流；判断空气开关是否会跳闸。",
+      "answer": "干路总功率为2000W，I=P/U=2000W/220V≈9.09A；小于10A，不会跳闸。",
+      "steps": [
+        "总功率P总=1000W+800W+200W=2000W。",
+        "由P=UI得I=P/U。",
+        "代入I=2000W/220V≈9.09A。",
+        "9.09A<10A，空气开关不会因过流跳闸。"
+      ],
+      "check": "验算：P=UI=220V×9.09A≈2000W，量纲为W；电流单位A。",
+      "variants": [
+        "若再接入一个1200W的电吹风，总功率变为3200W，干路电流约为14.5A，空气开关会跳闸。（14.5A）"
+      ],
+      "id": "example_physics-071_01"
+    },
+    {
+      "question": "某家庭电路电压220V，因绝缘损坏火线与零线直接连通，短路处电阻约为0.5Ω，导线电阻忽略。求短路电流；若空气开关额定电流为10A，会有什么现象？",
+      "answer": "I=U/R=220V/0.5Ω=440A，远大于10A，空气开关迅速跳闸切断电路。",
+      "steps": [
+        "识别短路：火线与零线直接连通，电阻很小。",
+        "由欧姆定律I=U/R。",
+        "代入I=220V/0.5Ω=440A。",
+        "440A>10A，空气开关跳闸保护。"
+      ],
+      "check": "验算：U=IR=440A×0.5Ω=220V，量纲V；电流单位A。",
+      "variants": [
+        "若短路处电阻为0.8Ω，短路电流为275A，仍远大于10A。（275A）"
+      ],
+      "id": "example_physics-071_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "formula",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准（2022年版）“电和磁”主题、人教版九年级全一册第十九章《生活用电》目录",
+  "id": "physics-071",
+  "subject": "physics",
+  "grade": "九年级下",
+  "chapter": "生活用电",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:7.3",
+      "page": 120,
+      "quote": "把保险丝或空气开关接在电路中，可以保证电路中的电流过大时，自动切断电路，起到保险的作用。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.596
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:7.3",
+      "page": 120,
+      "quote": "我国家庭电路的电压是220 V。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.341
+    }
+  ],
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：家庭电路电压通常为220V，各用电器并联，干路电流等于各支路电流之和。",
+    "能在题目情境中运用：短路时火线与零线不经过用电器直接连通，电阻极小，电压基本不变，干路电流骤增。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某家庭电路电压为220V，空气开关允许通过的最大电流为10A。某次同时使用电热水壶（1000W）、电饭锅（800W）和照明灯（总功率200W）。求此时干路电流；判断空气开关是否会跳闸。",
+    "response_levels": {
+      "gap": "出现典型错误：认为短路时电源电压变大，所以电流变大。（原因：把电源电压与导线分压混淆，误以为电流增大一定由电压升高引起。）",
+      "partial": "能复述部分结论（如：家庭电路电压通常为220V，各用电器并联，干路电流等于各支路电流之和。），但步骤不完整或缺少依据与检查。",
+      "full": "干路总功率为2000W，I=P/U=2000W/220V≈9.09A；小于10A，不会跳闸。；并能说明依据：总功率P总=1000W+800W+200W=2000W。；检查：验算：P=UI=220V×9.09A≈2000W，量纲为W；电流单位A。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-071_01",
+        "pattern": "认为短路时电源电压变大，所以电流变大。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：认为短路时电源电压变大，所以电流变大。",
+        "next_move": "短路时电源电压基本不变，是短路处电阻趋近于零导致I=U/R很大。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-071_02",
+        "pattern": "认为用电器越多总电阻越大，干路电流越小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为用电器越多总电阻越大，干路电流越小。",
+        "next_move": "家庭用电器并联，并联总电阻减小；同时总功率增大，干路电流增大。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-071_03",
+        "pattern": "把总功率过大和短路当成同一种原因。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把总功率过大和短路当成同一种原因。",
+        "next_move": "先看是否火线零线直接连通，再看是否多个大功率用电器同时工作。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_physics-071_01",
+      "claim": "支撑 key_points[3]",
+      "source": "pep_physics_9 pep_physics_9:7.3",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:7.3",
+      "page": 120,
+      "quote": "把保险丝或空气开关接在电路中，可以保证电路中的电流过大时，自动切断电路，起到保险的作用。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

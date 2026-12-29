@@ -1,0 +1,185 @@
+{
+  "title": "烙饼问题：让锅不空着",
+  "definition": "烙饼问题就是在锅一次最多烙两张、每张饼两面都要烙的条件下，通过安排先后和交替，让锅尽量不空，从而用最少时间完成。",
+  "key_points": [
+    "先认清限制：一锅最多两张，每张要烙正反两面。",
+    "每面用时相同，锅空着就浪费时间。",
+    "两张饼可同时各烙一面，三张饼用交替法最省时。",
+    "多张饼先两张一组，剩三张再交替完成。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题圈条件",
+      "detail": "读题圈条件：一锅最多放两张，每张饼都有正面和反面，两面都要烙；目标是总用时最少。",
+      "visual": "flow",
+      "id": "step_sxp-math-85cdbfc58d60_01"
+    },
+    {
+      "step": "数清任务量",
+      "detail": "把任务看成“面”：一张饼有2个面，3张饼有6个面；锅一次最多烙2个面，所以至少要3轮。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-85cdbfc58d60_02"
+    },
+    {
+      "step": "发现浪费",
+      "detail": "若先烙完两张再烙第三张，后一段常只放一张，锅有空位，时间会被浪费。",
+      "visual": "flow",
+      "id": "step_sxp-math-85cdbfc58d60_03"
+    },
+    {
+      "step": "学习交替",
+      "detail": "以每面3分钟为例：第1轮A正、B正；第2轮A反、C正；第3轮B反、C反，共3轮。",
+      "visual": "flow",
+      "id": "step_sxp-math-85cdbfc58d60_04"
+    },
+    {
+      "step": "抓住关键",
+      "detail": "交替的关键是插入：第三张的一面补进空位，让每张饼的两面都完成，同时锅尽量满。",
+      "visual": "flow",
+      "id": "step_sxp-math-85cdbfc58d60_05"
+    },
+    {
+      "step": "推广安排",
+      "detail": "更多张数时，先两张一组轮着烙；若剩三张，就用上面的交替法，最后数轮数算时间。",
+      "visual": "table",
+      "id": "step_sxp-math-85cdbfc58d60_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "三张饼就按两张、一张分开烙，算成4份每面时间。",
+      "why": "后一段锅里常只有一张，空位没有利用。",
+      "fix": "把第三张插进空位，尽量让每轮烙满两张。",
+      "id": "mistake_sxp-math-85cdbfc58d60_01"
+    },
+    {
+      "wrong": "看到“最多两张”后，认为每次必须只烙一张，方便记录。",
+      "why": "把“最多”理解成“只能”，没有同时安排两个面。",
+      "fix": "用A、B、C标记饼，每轮写出锅里两张饼的面。",
+      "id": "mistake_sxp-math-85cdbfc58d60_02"
+    },
+    {
+      "wrong": "交替烙时只记第几轮，不记哪张饼的哪一面。",
+      "why": "容易重复烙同一面或漏烙某一面。",
+      "fix": "画小表，每烙完一面就划掉，直到每张两面都划完。",
+      "id": "mistake_sxp-math-85cdbfc58d60_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：不要一张张烙，先观察锅里的空位还能补哪一张饼。",
+    "方法提示：把每张饼拆成正面、反面两个任务，数清总任务数。",
+    "关键步提示：每轮安排两张饼的不同面，让第三张插进空位，并检查每张正反都出现。"
+  ],
+  "example_problems": [
+    {
+      "question": "平底锅一次最多烙2张饼，每张饼两面都要烙，每面3分钟。烙3张饼最少多少分钟？",
+      "answer": "9分钟",
+      "steps": [
+        "3张饼共有3×2=6个面要烙。",
+        "锅一次最多烙2个面，所以至少6÷2=3轮。",
+        "每轮3分钟，3轮共3×3=9分钟。",
+        "安排可为：第1轮A正、B正；第2轮A反、C正；第3轮B反、C反。"
+      ],
+      "check": "3轮每轮烙2个面，共2×3=6个面，正好是3张饼的正反面；时间按“轮数×每面用时”计算，结果是分钟。",
+      "variants": [
+        "若每面4分钟，烙3张饼最少多少分钟？（12分钟）",
+        "若锅一次最多烙2张、每面2分钟，烙3张饼最少多少分钟？（6分钟）"
+      ],
+      "id": "example_sxp-math-85cdbfc58d60_01"
+    },
+    {
+      "question": "平底锅一次最多烙2张饼，每张饼两面都要烙，每面2分钟。烙5张饼最少多少分钟？",
+      "answer": "10分钟",
+      "steps": [
+        "先烙前2张：第1轮A正、B正；第2轮A反、B反，共2轮，用时2×2=4分钟。",
+        "剩3张按交替法：第3轮D正、E正；第4轮D反、F正；第5轮E反、F反。",
+        "剩3张用3轮，每轮2分钟，共3×2=6分钟。",
+        "总用时4+6=10分钟。"
+      ],
+      "check": "5张饼共有5×2=10个面；每轮最多2个面，至少10÷2=5轮；每轮2分钟，所以至少5×2=10分钟，安排正好达到。",
+      "variants": [
+        "每面3分钟，烙5张饼最少多少分钟？（15分钟）",
+        "每面2分钟，烙7张饼最少多少分钟？（14分钟）"
+      ],
+      "id": "example_sxp-math-85cdbfc58d60_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "cell-diagram"
+  ],
+  "source": "自写讲义；依据综合与实践、五年级上册目录",
+  "id": "sxp-math-85cdbfc58d60",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "智慧广场 合理安排时间 · 安排先后与并行工序、交替烙饼",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 13:54:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先认清限制：一锅最多两张，每张要烙正反两面。",
+    "能在题目情境中运用：每面用时相同，锅空着就浪费时间。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "平底锅一次最多烙2张饼，每张饼两面都要烙，每面3分钟。烙3张饼最少多少分钟？",
+    "response_levels": {
+      "gap": "出现典型错误：三张饼就按两张、一张分开烙，算成4份每面时间。（原因：后一段锅里常只有一张，空位没有利用。）",
+      "partial": "能复述部分结论（如：先认清限制：一锅最多两张，每张要烙正反两面。），但步骤不完整或缺少依据与检查。",
+      "full": "9分钟；并能说明依据：3张饼共有3×2=6个面要烙。；检查：3轮每轮烙2个面，共2×3=6个面，正好是3张饼的正反面；时间按“轮数×每面用时”计算，结果是分钟。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-85cdbfc58d60_01",
+        "pattern": "三张饼就按两张、一张分开烙，算成4份每面时间。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：三张饼就按两张、一张分开烙，算成4份每面时间。",
+        "next_move": "把第三张插进空位，尽量让每轮烙满两张。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-85cdbfc58d60_02",
+        "pattern": "看到“最多两张”后，认为每次必须只烙一张，方便记录。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“最多两张”后，认为每次必须只烙一张，方便记录。",
+        "next_move": "用A、B、C标记饼，每轮写出锅里两张饼的面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-85cdbfc58d60_03",
+        "pattern": "交替烙时只记第几轮，不记哪张饼的哪一面。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：交替烙时只记第几轮，不记哪张饼的哪一面。",
+        "next_move": "画小表，每烙完一面就划掉，直到每张两面都划完。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

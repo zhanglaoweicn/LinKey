@@ -1,0 +1,201 @@
+{
+  "title": "万有引力定律：从质量与距离到引力计算",
+  "definition": "任何两个有质量的物体都相互吸引，引力大小与两物体质量乘积成正比、与它们间距离的平方成反比，方向沿两物体连线。",
+  "key_points": [
+    "公式为F=G m₁m₂/r²；G是引力常量，通常取6.67×10⁻¹¹ N·m²/kg²。",
+    "r是两质点间距离；均匀球体取球心距，不能误用表面间距或离地高度。",
+    "引力方向沿两物体连线，大小相等、方向相反，分别作用在两个物体上。",
+    "地面附近重力可近似看作万有引力；粗略计算可用mg，g=10N/kg需题干注明。",
+    "天体做匀速圆周运动时，常由万有引力提供向心力，联立F=GMm/r²与向心力公式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境与问题",
+      "detail": "呈现苹果下落、月球绕地球运动两种现象，提出“地面与天体的运动能否用同一引力规律解释”的问题，明确本课研究引力大小与方向。",
+      "visual": "illustration",
+      "id": "step_physics-s029_01"
+    },
+    {
+      "step": "建模与受力",
+      "detail": "把相距较远的两物体视为质点，或把均匀球体等效为球心处的质点；在图上画出两物体间沿连线的相互吸引力。",
+      "visual": "forces",
+      "id": "step_physics-s029_02"
+    },
+    {
+      "step": "公式建构",
+      "detail": "写出F=G m₁m₂/r²，说明G为引力常量及常用值；强调F与质量乘积成正比、与距离平方成反比。",
+      "visual": "formula",
+      "id": "step_physics-s029_03"
+    },
+    {
+      "step": "单位与量纲",
+      "detail": "先统一为kg、m、N，再代入；用G的单位N·m²/kg²核对结果单位应为N，避免km、g等混用。",
+      "visual": "table",
+      "id": "step_physics-s029_04"
+    },
+    {
+      "step": "典型计算",
+      "detail": "用两质点引力或地球对表面物体的引力做示范：先列公式，再代数据，最后检查数量级和单位。",
+      "visual": "bars",
+      "id": "step_physics-s029_05"
+    },
+    {
+      "step": "天体圆周运动",
+      "detail": "对绕中心天体做匀速圆周运动的卫星，列GMm/r²=mv²/r，明确r是轨道半径；比较不同轨道半径下v的大小。",
+      "visual": "forces",
+      "id": "step_physics-s029_06"
+    },
+    {
+      "step": "归纳与易错",
+      "detail": "归纳“找对象—画连线—定r—代单位—联立方程”的流程，提醒r取球心距、引力是相互作用力。",
+      "visual": "labeled",
+      "id": "step_physics-s029_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把r当成物体到地球表面的高度，直接代入F=Gm₁m₂/r²。",
+      "why": "忽略地球半径，均匀球体应取球心距。",
+      "fix": "先求r=R+h，再代入；地面附近r≈R。",
+      "id": "mistake_physics-s029_01"
+    },
+    {
+      "wrong": "质量大的物体受到的引力更大，所以地球吸引苹果的力大于苹果吸引地球的力。",
+      "why": "混淆引力大小与作用反作用；两物体间引力大小相等。",
+      "fix": "用牛顿第三定律判断：两力大小相等、方向相反、作用在不同物体上。",
+      "id": "mistake_physics-s029_02"
+    },
+    {
+      "wrong": "只有天体之间才有万有引力，地面两个物体之间没有引力。",
+      "why": "认为G很小就可忽略为不存在。",
+      "fix": "任何有质量物体间都有引力；地面物体间因G小通常忽略，但不能说没有。",
+      "id": "mistake_physics-s029_03"
+    }
+  ],
+  "hints_ladder": [
+    "先确定研究对象和施力物体，画出沿两物体连线的引力方向。",
+    "把物体简化为质点或均匀球体，确认r是质点间或球心间距离，并把各量换成国际单位。",
+    "若涉及圆周运动，把万有引力与向心力公式联立，注意轨道半径与离地高度的关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "两质点质量分别为2 kg和3 kg，相距0.5 m，取G=6.67×10⁻¹¹ N·m²/kg²，求它们之间的万有引力大小。",
+      "answer": "1.60×10⁻⁹ N",
+      "steps": [
+        "F=G m₁m₂/r²。",
+        "代入：F=6.67×10⁻¹¹×2×3/(0.5)²。",
+        "分母0.25 m²，F=6.67×10⁻¹¹×24=1.6008×10⁻⁹ N。",
+        "取三位有效数字，得1.60×10⁻⁹ N。"
+      ],
+      "check": "量纲：N·m²/kg²×kg²/m²=N；数值约1.6×10⁻⁹ N，符合G很小导致地面物体间引力很小的直觉。",
+      "variants": "若两质量都变为原来的2倍、距离变为原来的1/2，其他条件不变，引力变为多少？（2.56×10⁻⁸ N）",
+      "id": "example_physics-s029_01"
+    },
+    {
+      "question": "某卫星绕地球做匀速圆周运动，轨道半径r=6.8×10⁶ m，地球质量M=6.0×10²⁴ kg，G=6.67×10⁻¹¹ N·m²/kg²，求卫星线速度大小。",
+      "answer": "约7.7×10³ m/s",
+      "steps": [
+        "万有引力提供向心力：GMm/r²=mv²/r。",
+        "约去m得v=√(GM/r)。",
+        "代入：GM=6.67×10⁻¹¹×6.0×10²⁴=4.002×10¹⁴ m³/s²。",
+        "v=√(4.002×10¹⁴/6.8×10⁶)=√(5.885×10⁷)≈7.67×10³ m/s。",
+        "取两位有效数字，约7.7×10³ m/s。"
+      ],
+      "check": "量纲：GM/r 的单位为m²/s²，开方后为m/s；结果约7.7 km/s，处于地球卫星常见速度量级，合理。",
+      "variants": "若轨道半径变为原来的4倍，其他条件不变，线速度变为原来的多少倍？（1/2，约3.8×10³ m/s）",
+      "id": "example_physics-s029_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "formula",
+    "illustration",
+    "table",
+    "bars",
+    "labeled"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“万有引力定律”条目、人教版高中物理必修第二册“万有引力与宇宙航行”目录",
+  "id": "physics-s029",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "万有引力与宇宙航行",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：公式为F=G m₁m₂/r²；G是引力常量，通常取6.67×10⁻¹¹ N·m²/kg²。",
+    "能在题目情境中运用：r是两质点间距离；均匀球体取球心距，不能误用表面间距或离地高度。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "两质点质量分别为2 kg和3 kg，相距0.5 m，取G=6.67×10⁻¹¹ N·m²/kg²，求它们之间的万有引力大小。",
+    "response_levels": {
+      "gap": "出现典型错误：把r当成物体到地球表面的高度，直接代入F=Gm₁m₂/r²。（原因：忽略地球半径，均匀球体应取球心距。）",
+      "partial": "能复述部分结论（如：公式为F=G m₁m₂/r²；G是引力常量，通常取6.67×10⁻¹¹ N·m²/kg²。），但步骤不完整或缺少依据与检查。",
+      "full": "1.60×10⁻⁹ N；并能说明依据：F=G m₁m₂/r²。；检查：量纲：N·m²/kg²×kg²/m²=N；数值约1.6×10⁻⁹ N，符合G很小导致地面物体间引力很小的直觉。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s029_01",
+        "pattern": "把r当成物体到地球表面的高度，直接代入F=Gm₁m₂/r²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把r当成物体到地球表面的高度，直接代入F=Gm₁m₂/r²。",
+        "next_move": "先求r=R+h，再代入；地面附近r≈R。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s029_02",
+        "pattern": "质量大的物体受到的引力更大，所以地球吸引苹果的力大于苹果吸引地球的力。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：质量大的物体受到的引力更大，所以地球吸引苹果的力大于苹果吸引地球的力。",
+        "next_move": "用牛顿第三定律判断：两力大小相等、方向相反、作用在不同物体上。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s029_03",
+        "pattern": "只有天体之间才有万有引力，地面两个物体之间没有引力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只有天体之间才有万有引力，地面两个物体之间没有引力。",
+        "next_move": "任何有质量物体间都有引力；地面物体间因G小通常忽略，但不能说没有。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:3.1",
+      "page": 56,
+      "quote": "于是我们大胆地把以上结论推广到宇宙中的一切物体之间：自然界中任何两个物体都相互吸引，引力的方向在它们的连线上，引力的大小与物体的质量 m1 和 m2 的乘积成正比、与它们之间距离r 的二次方成反比，即引力常量牛顿得出了万有引力与物体质量及它们之间距离的关 有人曾问李政道教授，系，但却无法算出两个天体之间万有引力的大小，因为他不在他做学生时，刚一接触知道引力常",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.33
+    }
+  ]
+}

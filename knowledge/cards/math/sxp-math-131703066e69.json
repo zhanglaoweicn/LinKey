@@ -1,0 +1,187 @@
+{
+  "title": "使两点重合，以折痕的对称性确定垂直平分线：用“镜面”找折痕",
+  "definition": "把纸上两点A、B对折到重合时，压出的折痕是A、B连线的垂直平分线；折痕上的点到A、B距离相等。",
+  "key_points": [
+    "把A折到B，压出的折痕就是AB的垂直平分线。",
+    "折痕与AB交于中点M，且与AB成直角。",
+    "折痕上任一点P满足PA=PB，可用来验痕。",
+    "坐标题中先找中点，再看AB是横向还是竖向。",
+    "求长度时构造直角三角形，用勾股关系计算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "提出折纸任务",
+      "detail": "出示纸上两点A、B，让学生先猜：怎样折一次才能让A落到B上？追问折痕必须经过哪里、朝哪个方向。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-131703066e69_01"
+    },
+    {
+      "step": "完成对折操作",
+      "detail": "实际对折，使A与B完全重合后压平展开。把压痕记为l，把A、B连线与l的交点记为M，保留折前折后位置。",
+      "visual": "flow",
+      "id": "step_sxp-math-131703066e69_02"
+    },
+    {
+      "step": "观察对称特征",
+      "detail": "观察A、B关于l成镜像：A到l的距离等于B到l的距离，M在l上且AM=BM；再检查l与AB成90°。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-131703066e69_03"
+    },
+    {
+      "step": "提炼数学关系",
+      "detail": "归纳符号关系：l经过AB中点M，l⊥AB；任取P在l上，由对称或全等可得PA=PB，所以l可作为AB的垂直平分线。",
+      "visual": "formula",
+      "id": "step_sxp-math-131703066e69_04"
+    },
+    {
+      "step": "形成操作流程",
+      "detail": "形成操作链：定位A、B→对折重合→压出折痕→标出M→验证AM=BM与直角→用PA=PB复核。",
+      "visual": "flow",
+      "id": "step_sxp-math-131703066e69_05"
+    },
+    {
+      "step": "迁移到计算题",
+      "detail": "应用时先判断题型：求位置就找中点和垂直方向；求长度就把P、A、M放入直角三角形，用勾股关系计算。",
+      "visual": "formula",
+      "id": "step_sxp-math-131703066e69_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把连接A、B的线段直接当作折痕。",
+      "why": "沿AB折时，A、B仍在折痕上，不会互换位置，不能实现两点重合。",
+      "fix": "先让A落到B再压痕，折痕应过AB中点并与AB垂直。",
+      "id": "mistake_sxp-math-131703066e69_01"
+    },
+    {
+      "wrong": "只检查折痕经过AB中点，就认定对折成功。",
+      "why": "只过中点的直线方向不唯一，A不一定落到B上。",
+      "fix": "同时检查AM=BM和折痕与AB成直角，或用PA=PB复核。",
+      "id": "mistake_sxp-math-131703066e69_02"
+    },
+    {
+      "wrong": "把AB的长度说成折痕的长度。",
+      "why": "折痕通常按直线方向描述，其在纸上的长短取决于纸张边界，不由AB长度直接决定。",
+      "fix": "用中点、垂直和等距描述折痕位置，不把AB长度当折痕长度。",
+      "id": "mistake_sxp-math-131703066e69_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：把折纸看成“镜面反射”，先找A、B在折叠中分别落到哪里。",
+    "方法提示：让A与B互为镜像，折痕上的点在折叠前后位置不变。",
+    "关键步：设折痕与AB交于M，先证AM=BM，再证折痕与AB所成角为90°，最后利用折痕上点不动比较PA、PB。"
+  ],
+  "example_problems": [
+    {
+      "question": "纸上A、B相距6cm，对折使A、B重合，折痕为l，M为AB与l的交点。点P在l上，PA=5cm，求PM的长。",
+      "answer": "4cm",
+      "steps": [
+        "由折痕性质，M是AB中点，AM=AB÷2=6÷2=3cm。",
+        "l⊥AB，所以△PAM是直角三角形，PA为斜边。",
+        "由勾股关系PM²+AM²=PA²，得PM²+3²=5²。",
+        "PM²=25-9=16，PM=4cm。"
+      ],
+      "check": "3²+4²=5²，AM=3cm与AB=6cm一致；长度单位为cm，且折痕上点到A、B等距，数值自洽。",
+      "variants": [
+        "若AB=8cm，PA=5cm，求PM的长。（答案：3cm）",
+        "若AB=6cm，PM=4cm，求PA的长。（答案：5cm）"
+      ],
+      "id": "example_sxp-math-131703066e69_01"
+    },
+    {
+      "question": "在方格纸中，A(2,3)，B(8,3)。按对折思想确定使A、B重合的折痕所在直线，并写出这条直线的表示。",
+      "answer": "直线x=5",
+      "steps": [
+        "AB两端纵坐标相同，所以AB是水平线段。",
+        "中点横坐标为(2+8)÷2=5，纵坐标为(3+3)÷2=3，M(5,3)。",
+        "折痕过M且与水平线段AB垂直，因此折痕是竖直线。",
+        "竖直线过M(5,3)，表示为x=5。"
+      ],
+      "check": "A到x=5距离为|2-5|=3，B到x=5距离为|8-5|=3；折痕过M(5,3)，等距且过中点，位置正确。",
+      "variants": [
+        "A(1,4)，B(7,4)，求使两点重合的折痕所在直线。（答案：x=4）",
+        "A(3,2)，B(3,10)，求使两点重合的折痕所在直线。（答案：y=6）"
+      ],
+      "id": "example_sxp-math-131703066e69_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据轴对称与线段垂直平分线相关要求、九年级下册数学综合与实践目录",
+  "id": "sxp-math-131703066e69",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "综合与实践 · 折纸与数学",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:25:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：把A折到B，压出的折痕就是AB的垂直平分线。",
+    "能在题目情境中运用：折痕与AB交于中点M，且与AB成直角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "纸上A、B相距6cm，对折使A、B重合，折痕为l，M为AB与l的交点。点P在l上，PA=5cm，求PM的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把连接A、B的线段直接当作折痕。（原因：沿AB折时，A、B仍在折痕上，不会互换位置，不能实现两点重合。）",
+      "partial": "能复述部分结论（如：把A折到B，压出的折痕就是AB的垂直平分线。），但步骤不完整或缺少依据与检查。",
+      "full": "4cm；并能说明依据：由折痕性质，M是AB中点，AM=AB÷2=6÷2=3cm。；检查：3²+4²=5²，AM=3cm与AB=6cm一致；长度单位为cm，且折痕上点到A、B等距，数值自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-131703066e69_01",
+        "pattern": "把连接A、B的线段直接当作折痕。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把连接A、B的线段直接当作折痕。",
+        "next_move": "先让A落到B再压痕，折痕应过AB中点并与AB垂直。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-131703066e69_02",
+        "pattern": "只检查折痕经过AB中点，就认定对折成功。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只检查折痕经过AB中点，就认定对折成功。",
+        "next_move": "同时检查AM=BM和折痕与AB成直角，或用PA=PB复核。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-131703066e69_03",
+        "pattern": "把AB的长度说成折痕的长度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把AB的长度说成折痕的长度。",
+        "next_move": "用中点、垂直和等距描述折痕位置，不把AB长度当折痕长度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

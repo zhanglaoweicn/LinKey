@@ -1,0 +1,185 @@
+{
+  "title": "进位加法（两位数加两位数）：先加个位满十进一",
+  "definition": "进位加法是两位数相加时先把相同数位对齐，从个位加起，个位满十就向十位进1，再继续算十位的方法。",
+  "key_points": [
+    "相同数位对齐，个位对个位，十位对十位。",
+    "从个位算起，个位满十向十位进1。",
+    "十位相加时别漏掉进上来的1。",
+    "结果可用交换加数再算一遍检查。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认任务",
+      "detail": "创设买物情境：故事书28元、彩笔17元，问一共要付多少钱；若问剩余才是减法，本课先用加法。",
+      "visual": "illustration",
+      "id": "step_sxp-math-e1788536ea2f_01"
+    },
+    {
+      "step": "对齐写竖式",
+      "detail": "把28和17上下写好，个位8和7对齐，十位2和1对齐，强调数位对齐后再计算。",
+      "visual": "table",
+      "id": "step_sxp-math-e1788536ea2f_02"
+    },
+    {
+      "step": "算个位",
+      "detail": "先算个位：8加7得15。个位只写5，把满出来的1送到十位，可在十位旁记小1。",
+      "visual": "flow",
+      "id": "step_sxp-math-e1788536ea2f_03"
+    },
+    {
+      "step": "算十位",
+      "detail": "再算十位：2加1得3，再加上进上来的1得4，所以结果是45元。",
+      "visual": "formula",
+      "id": "step_sxp-math-e1788536ea2f_04"
+    },
+    {
+      "step": "理流程",
+      "detail": "把方法连成流程：对齐数位、从个位加、满十进一、十位加进位，边说边算。",
+      "visual": "flow",
+      "id": "step_sxp-math-e1788536ea2f_05"
+    },
+    {
+      "step": "会检查",
+      "detail": "检查时交换两个加数再算：17加28也得到45；单位仍是元，表示两件物品总价。",
+      "visual": "formula",
+      "id": "step_sxp-math-e1788536ea2f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "28+17=35，因为十位只算2+1。",
+      "why": "漏掉个位进上来的1。",
+      "fix": "算十位时把进上来的1也加上，写成2+1+1。",
+      "id": "mistake_sxp-math-e1788536ea2f_01"
+    },
+    {
+      "wrong": "28+17=415，把8+7的15整个写在个位。",
+      "why": "个位满十后没有把1送到十位。",
+      "fix": "个位只写5，把1进到十位，再算十位。",
+      "id": "mistake_sxp-math-e1788536ea2f_02"
+    },
+    {
+      "wrong": "28+17=45后，只把原式照抄一遍当检查。",
+      "why": "照抄不能发现进位错误。",
+      "fix": "交换加数再算，或看结果是不是比两个加数都大。",
+      "id": "mistake_sxp-math-e1788536ea2f_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看问题是不是求两样物品合起来的总数，想清楚该用加法。",
+    "把两个数上下写好，个位对个位、十位对十位，从个位开始算。",
+    "个位相加满十时，只把个位上的数写下来，再把1送到十位，十位计算时带上它。"
+  ],
+  "example_problems": [
+    {
+      "question": "买一本28元的故事书和一盒17元的彩笔，一共要付多少钱？",
+      "answer": "45元",
+      "steps": [
+        "列竖式：28和17上下对齐，个位8对7，十位2对1。",
+        "个位：8+7=15，个位写5，向十位进1。",
+        "十位：2+1+1=4，十位写4。",
+        "合起来是45，所以一共要付45元。"
+      ],
+      "check": "交换加数再算：17+28，个位7+8=15，十位1+2+1=4，仍是45；单位是元，符合钱数相加。",
+      "variants": [
+        "买36元的书和19元的笔，一共多少元？（55元）",
+        "算一算：48+27=（75）"
+      ],
+      "id": "example_sxp-math-e1788536ea2f_01"
+    },
+    {
+      "question": "一年级做了26朵红花，二年级做了38朵黄花，两个年级一共做了多少朵花？",
+      "answer": "64朵",
+      "steps": [
+        "列竖式：26和38数位对齐。",
+        "个位：6+8=14，个位写4，向十位进1。",
+        "十位：2+3+1=6，十位写6。",
+        "合起来是64，所以一共做了64朵。"
+      ],
+      "check": "交换加数再算：38+26，个位8+6=14，十位3+2+1=6，仍是64；单位是朵，符合花朵总数。",
+      "variants": [
+        "29+45=（74）",
+        "上午做了27朵，下午做了16朵，一共做了多少朵？（43朵）"
+      ],
+      "id": "example_sxp-math-e1788536ea2f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据<数与运算>、<二年级上册目录：两位数加、减两位数>",
+  "id": "sxp-math-e1788536ea2f",
+  "subject": "math",
+  "grade": "二年级上",
+  "chapter": "五 两位数加、减两位数 · 买物品、算剩余，比较进位加和退位减",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:15:06",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：相同数位对齐，个位对个位，十位对十位。",
+    "能在题目情境中运用：从个位算起，个位满十向十位进1。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "买一本28元的故事书和一盒17元的彩笔，一共要付多少钱？",
+    "response_levels": {
+      "gap": "出现典型错误：28+17=35，因为十位只算2+1。（原因：漏掉个位进上来的1。）",
+      "partial": "能复述部分结论（如：相同数位对齐，个位对个位，十位对十位。），但步骤不完整或缺少依据与检查。",
+      "full": "45元；并能说明依据：列竖式：28和17上下对齐，个位8对7，十位2对1。；检查：交换加数再算：17+28，个位7+8=15，十位1+2+1=4，仍是45；单位是元，符合钱数相加。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e1788536ea2f_01",
+        "pattern": "28+17=35，因为十位只算2+1。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：28+17=35，因为十位只算2+1。",
+        "next_move": "算十位时把进上来的1也加上，写成2+1+1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e1788536ea2f_02",
+        "pattern": "28+17=415，把8+7的15整个写在个位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：28+17=415，把8+7的15整个写在个位。",
+        "next_move": "个位只写5，把1进到十位，再算十位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e1788536ea2f_03",
+        "pattern": "28+17=45后，只把原式照抄一遍当检查。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：28+17=45后，只把原式照抄一遍当检查。",
+        "next_move": "交换加数再算，或看结果是不是比两个加数都大。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

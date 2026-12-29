@@ -1,0 +1,230 @@
+{
+  "title": "求值中的角关系变换：拆角、配角与公式衔接",
+  "definition": "把待求角改写成已知角的和、差、倍或诱导关系，再选用同角关系、和差角公式、二倍角公式，把三角值转成可计算量。",
+  "key_points": [
+    "先找角关系：待求角能否写成已知角的和、差、倍或相反数。",
+    "再定公式：和差角展开，二倍角选含已知量的形式。",
+    "补值时先判象限，正弦、余弦的符号不能凭感觉。",
+    "算后回代合并，并检查值域与角所在范围是否相符。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：认清已知角与目标角",
+      "detail": "先不做三角计算，给每个角贴上身份：哪个完全已知，哪个只知某一函数值，目标角由它们怎样拼成。",
+      "visual": "flow",
+      "id": "step_sxp-math-79769e2bb560_01"
+    },
+    {
+      "step": "第2步：画出角的关系",
+      "detail": "把目标角画成射线的叠加或旋转，观察它是A+B、A-B、2A，还是可由周期、相反角、互余关系改写。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-79769e2bb560_02"
+    },
+    {
+      "step": "第3步：匹配三角公式",
+      "detail": "角和、角差用正弦或余弦的和差公式；出现2A时，从二倍角的几种形式中选只含已知量的一种。",
+      "visual": "formula",
+      "id": "step_sxp-math-79769e2bb560_03"
+    },
+    {
+      "step": "第4步：补值并定符号",
+      "detail": "缺另一函数值时用同角平方关系补齐；开方前先看角的范围，确定正负后再代入。",
+      "visual": "formula",
+      "id": "step_sxp-math-79769e2bb560_04"
+    },
+    {
+      "step": "第5步：按序代入计算",
+      "detail": "按“求中间量—选主公式—代入—合并同类项”计算，分母和符号单独圈出，避免跳步。",
+      "visual": "formula",
+      "id": "step_sxp-math-79769e2bb560_05"
+    },
+    {
+      "step": "第6步：回看结果合理性",
+      "detail": "回看两个核对点：结果是否在[-1,1]内；若题目给了象限，结果符号是否与角的位置相容。",
+      "visual": "flow",
+      "id": "step_sxp-math-79769e2bb560_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到sin(α+β)就直接写成sinα+sinβ。",
+      "why": "把三角函数误当成线性运算，忽略了和角公式的乘积结构。",
+      "fix": "先写成sinαcosβ+cosαsinβ，再逐项代入数值。",
+      "id": "mistake_sxp-math-79769e2bb560_01"
+    },
+    {
+      "wrong": "由cosα=3/5就直接写sinα=4/5。",
+      "why": "没有利用角所在范围判断符号，正弦可能为负。",
+      "fix": "先看象限；若在第四象限，应取sinα=-4/5。",
+      "id": "mistake_sxp-math-79769e2bb560_02"
+    },
+    {
+      "wrong": "已知sinα=4/5，仍先求cosα再代入cos2α。",
+      "why": "没有选择更省中间量的二倍角形式，容易在符号上出错。",
+      "fix": "只求cos2α时可用cos2α=1-2sin²α，避开求cosα。",
+      "id": "mistake_sxp-math-79769e2bb560_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把目标角与已知角连线，看看是和、差、倍，还是只差一个周期或符号。",
+    "方法：角和用和差角公式，角倍用二倍角公式；若缺另一函数值，用同角平方关系补齐。",
+    "关键步：补值时先由角的范围定正负，再代入原式合并；最后检查答案是否落在合理区间。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知sinα=3/5，α∈(π/2,π)；cosβ=5/13，β∈(0,π/2)，求cos(α+β)。",
+      "answer": "-56/65",
+      "steps": [
+        "α在第二象限，cosα<0；由sin²α+cos²α=1，得cosα=-√(1-9/25)=-4/5。",
+        "β在第一象限，sinβ>0；由sin²β+cos²β=1，得sinβ=√(1-25/169)=12/13。",
+        "用和角公式：cos(α+β)=cosαcosβ-sinαsinβ。",
+        "代入得(-4/5)(5/13)-(3/5)(12/13)=(-20-36)/65=-56/65。"
+      ],
+      "check": "另算sin(α+β)=sinαcosβ+cosαsinβ=(15-48)/65=-33/65；(-56/65)²+(-33/65)²=1，且答案在[-1,1]。",
+      "variants": [
+        "变式：已知sinα=5/13，α∈(π/2,π)，cosβ=4/5，β∈(0,π/2)，求cos(α+β)（答案：-63/65）。"
+      ],
+      "id": "example_sxp-math-79769e2bb560_01"
+    },
+    {
+      "question": "已知sinα=4/5，α∈(0,π/2)，求cos(2α-π/3)。",
+      "answer": "(-7+24√3)/50",
+      "steps": [
+        "α在第一象限，cosα>0；由同角平方关系得cosα=√(1-16/25)=3/5。",
+        "先算倍角：cos2α=cos²α-sin²α=9/25-16/25=-7/25；sin2α=2sinαcosα=24/25。",
+        "再用差角公式：cos(2α-π/3)=cos2αcosπ/3+sin2αsinπ/3。",
+        "特殊角值为cosπ/3=1/2，sinπ/3=√3/2。",
+        "代入得(-7/25)(1/2)+(24/25)(√3/2)=(-7+24√3)/50。"
+      ],
+      "check": "另算sin(2α-π/3)=(24+7√3)/50，两式平方和为1；估值约为0.691，落在[-1,1]内。",
+      "variants": [
+        "变式：已知cosα=3/5，α∈(0,π/2)，求sin(2α+π/6)（答案：(24√3-7)/50）。"
+      ],
+      "id": "example_sxp-math-79769e2bb560_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据三角恒等变换、普通高中教科书数学必修第一册第五章三角函数目录",
+  "id": "sxp-math-79769e2bb560",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:59:46",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.5",
+        "section_title": "5.5 三角恒等变换",
+        "pages": [
+          222,
+          237
+        ],
+        "score": 2.335,
+        "quote": "3. 二倍角的正弦、余弦、正切公式以公式  $ C_{(\\alpha-\\beta)} $  为基础，我们已经得到六个和（差）角公式，下面将以和（差）角公式为基础来推导倍角公式.探究你能利用  $ S_{(\\alpha\\pm\\beta)} $ ， $ C_{(\\alpha\\pm\\beta)} $ ， $ T_{(\\alpha\\pm\\beta)} $  推导出  $ \\sin 2\\alpha $ ， $ \\cos 2\\alpha $ ， $ \\tan 2\\alpha $  的公式吗？（p.227）学习了和（差）角公式、…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 1.718,
+        "quote": "(1) 把点 P 的纵坐标 y 叫做  $ \\alpha $  的正弦函数（sine function），记作  $ \\sin \\alpha $ ，即$$y = \\sin \\alpha ;$$(2) 把点 P 的横坐标 x 叫做  $ \\alpha $  的余弦函数（cosine function），记作  $ \\cos \\alpha $ ，即（p.185）学习了三角函数的定义，接下来研究它们的一些性质.探究根据任意角的三角函数定义，先将正弦、余弦、正切函数在弧度制下的定义域填入表5.2-1，再将这三种函数的值在各…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找角关系：待求角能否写成已知角的和、差、倍或相反数。",
+    "能在题目情境中运用：再定公式：和差角展开，二倍角选含已知量的形式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知sinα=3/5，α∈(π/2,π)；cosβ=5/13，β∈(0,π/2)，求cos(α+β)。",
+    "response_levels": {
+      "gap": "出现典型错误：看到sin(α+β)就直接写成sinα+sinβ。（原因：把三角函数误当成线性运算，忽略了和角公式的乘积结构。）",
+      "partial": "能复述部分结论（如：先找角关系：待求角能否写成已知角的和、差、倍或相反数。），但步骤不完整或缺少依据与检查。",
+      "full": "-56/65；并能说明依据：α在第二象限，cosα<0；由sin²α+cos²α=1，得cosα=-√(1-9/25)=-4/5。；检查：另算sin(α+β)=sinαcosβ+cosαsinβ=(15-48)/65=-33/65；(-56/65)²+(-33/65)²=1，且答案在[-1,1]。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-79769e2bb560_01",
+        "pattern": "看到sin(α+β)就直接写成sinα+sinβ。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到sin(α+β)就直接写成sinα+sinβ。",
+        "next_move": "先写成sinαcosβ+cosαsinβ，再逐项代入数值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-79769e2bb560_02",
+        "pattern": "由cosα=3/5就直接写sinα=4/5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由cosα=3/5就直接写sinα=4/5。",
+        "next_move": "先看象限；若在第四象限，应取sinα=-4/5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-79769e2bb560_03",
+        "pattern": "已知sinα=4/5，仍先求cosα再代入cos2α。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知sinα=4/5，仍先求cosα再代入cos2α。",
+        "next_move": "只求cos2α时可用cos2α=1-2sin²α，避开求cosα。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.5",
+      "page": 222,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.5 三角恒等变换",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.335,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "title": "弧、弦、圆心角：抓住同圆等圆中的角弧弦互推",
+  "definition": "在同圆或等圆中，圆心角及其所对的弧、弦由同一组端点确定，一组相等时另外两组也相等。",
+  "key_points": [
+    "所有结论先锁定同圆或等圆，半径不同不能直接比。",
+    "圆心角、所对弧、所对弦必须按同一组端点配对。",
+    "同圆或等圆中，圆心角相等、弧相等、弦相等可互推。",
+    "旋转重合是核心理由：两边重合则端点、弧、弦同时重合。",
+    "弧的度数等于所对圆心角的度数，计算先找对应关系。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别三类对象",
+      "detail": "先看顶点是否在圆心，边是不是两条半径；再找这两条半径与圆的交点，确定角所对的弧和弦。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bcc8a4916ad9_01"
+    },
+    {
+      "step": "理解旋转理由",
+      "detail": "想象把∠AOB绕圆心转动，让OA贴到OC；若两角相等，OB也贴到OD，端点重合，弧和弦随之重合。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bcc8a4916ad9_02"
+    },
+    {
+      "step": "提炼互推关系",
+      "detail": "把结论整理成链：同圆或等圆中，圆心角相等、所对弧相等、所对弦相等三者可互相推出。",
+      "visual": "formula",
+      "id": "step_sxp-math-bcc8a4916ad9_03"
+    },
+    {
+      "step": "建立解题流程",
+      "detail": "解题按顺序做：先圈定同圆或等圆，再配好端点，最后判断已知的是角、弧还是弦，并沿链转化。",
+      "visual": "flow",
+      "id": "step_sxp-math-bcc8a4916ad9_04"
+    },
+    {
+      "step": "处理度数关系",
+      "detail": "计算弧的度数时，看它所对应的圆心角度数；若题目给弧比，就先转成圆心角比，再判断弦是否相等。",
+      "visual": "formula",
+      "id": "step_sxp-math-bcc8a4916ad9_05"
+    },
+    {
+      "step": "规范书写收尾",
+      "detail": "收尾检查写清条件与对象：角要写成∠AOB，弦写成线段AB，弧写成弧AB，避免对象错位。",
+      "visual": "labeled",
+      "id": "step_sxp-math-bcc8a4916ad9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两个圆里的圆心角相等，就直接说弦相等。",
+      "why": "在同圆或等圆中，相等圆心角才对应相等弦；不同半径会让同样张角的弦变长或变短。",
+      "fix": "先写清同圆或等圆，再调用角、弧、弦互推关系。",
+      "id": "mistake_sxp-math-bcc8a4916ad9_01"
+    },
+    {
+      "wrong": "把∠AOB所对的弦写成弧AB。",
+      "why": "弦是连接端点的线段，弧是圆周上的一段曲线，两者对象不同。",
+      "fix": "端点连线写成线段AB；圆周曲线写成弧AB，并标清小弧或大弧。",
+      "id": "mistake_sxp-math-bcc8a4916ad9_02"
+    },
+    {
+      "wrong": "认为同端点之间只有一条弧。",
+      "why": "同两个端点可确定小弧和大弧，圆心角通常对应图中指定的那一段弧。",
+      "fix": "先按弧号或图中圆心角内部确定所对弧，再进行相等判断。",
+      "id": "mistake_sxp-math-bcc8a4916ad9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把题目中的圆心角、弧、弦按端点配成同一组。",
+    "方法：确认是不是同圆或等圆；若是，就用角、弧、弦互推关系。",
+    "关键步：沿圆心转动已知角，或把弧度数转成圆心角度数，找出相等的一组。"
+  ],
+  "example_problems": [
+    {
+      "question": "⊙O中，∠AOB=68°，∠COD=68°，点A、B、C、D都在圆上。判断弧AB与弧CD、弦AB与弦CD的关系。",
+      "answer": "弧AB=弧CD，弦AB=弦CD。",
+      "steps": [
+        "两角都在⊙O中，满足同圆条件，且∠AOB=68°=∠COD。",
+        "相等的圆心角所对的弧相等，所以弧AB=弧CD。",
+        "相等的圆心角所对的弦相等，所以弦AB=弦CD。"
+      ],
+      "check": "把OA旋到OC时，因两角同为68°，OB也会与OD重合，两个端点同时重合，弧和弦均能重合，结论成立。",
+      "variants": [
+        "同圆中∠AOB=56°，∠COD=56°，判断对应弧和弦（对应弧相等，弦相等）。",
+        "两个不同圆中各有一个68°圆心角，能否直接判断弦相等（不能，缺少同圆或等圆条件）。"
+      ],
+      "id": "example_sxp-math-bcc8a4916ad9_01"
+    },
+    {
+      "question": "⊙O中，小弧AB的度数为132°，小弧CD的度数为44°。求∠AOB、∠COD，并判断这两段小弧所对的弦是否相等。",
+      "answer": "∠AOB=132°，∠COD=44°；所对弦不相等。",
+      "steps": [
+        "小弧AB对应圆心角∠AOB，小弧CD对应圆心角∠COD。",
+        "弧的度数等于所对圆心角的度数，所以∠AOB=132°，∠COD=44°。",
+        "132°≠44°，两段小弧不相等；若两弦相等，则所对弧应相等，矛盾，所以弦不相等。"
+      ],
+      "check": "度数单位一致，132°与44°可直接比较；等弦会反推出等弧，与已知弧度数不同冲突，核对无误。",
+      "variants": [
+        "⊙O中小弧MN=75°，求∠MON（75°）。",
+        "⊙O中小弧EF=90°，小弧GH=100°，判断对应弦是否相等（不相等）。"
+      ],
+      "id": "example_sxp-math-bcc8a4916ad9_02"
+    },
+    {
+      "question": "等圆⊙O₁和⊙O₂中，弦A₁B₁=A₂B₂，且∠A₁O₁B₁=(3x+10)°，∠A₂O₂B₂=(2x+35)°。求x及两个圆心角的度数。",
+      "answer": "x=25，两个圆心角都是85°。",
+      "steps": [
+        "等圆中相等弦所对的圆心角相等，所以3x+10=2x+35。",
+        "移项，得3x-2x=35-10。",
+        "合并同类项，得x=25。",
+        "代入∠A₁O₁B₁：3×25+10=75+10=85°；代入另一个角：2×25+35=50+35=85°。"
+      ],
+      "check": "两个圆心角同为85°，符合等圆中相等弦对应相等圆心角；角度为正且小于180°，结果合理。",
+      "variants": [
+        "等圆中两弦相等，∠EOF=(5y-20)°，∠E′O′F′=(3y+16)°，求y和角（y=18，角为70°）。",
+        "等圆中两弦相等，∠AOB=(4t+6)°，∠COD=(2t+30)°，求t和角（t=12，角为54°）。"
+      ],
+      "id": "example_sxp-math-bcc8a4916ad9_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据圆的基本性质与圆心角关系、人教版数学九年级上册·第二十四章 圆·24.1.3 弧、弦、圆心角",
+  "id": "sxp-math-bcc8a4916ad9",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.3 圆的对称性",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:48:50",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十四章 圆",
+        "section_id": "pep_math_9a:4.1",
+        "section_title": "第二十四章 圆",
+        "pages": [
+          85,
+          132
+        ],
+        "score": 1.489,
+        "quote": "半径相等．在同圆或等圆中，能够互相重合的弧叫做等弧．!\"#$%&'０８（p.87）来研究在同一个圆中，圆心角及其所对的弧、弦之间的关系．Ꮵ AĄBĄ B 如图２４．１９，⊙犗中，当圆心角∠犃犗犅＝ ∠犃′犗犅′时，它们所对的弧犃犅︵和犃′犅′︵、弦犃犅和 OA 犃′犅′相等吗？为什么？图２４．１９我们把∠犃犗犅连同犃犅︵绕圆心犗旋转，使射线犗犃与犗犃′重合．（p.91）在同圆或等圆中，相等的圆心角所对的弧相等，所对的弦也相等． 同圆或等圆中，同样，还可以得到： 两个圆心角、两条弧、两条弦中如果有一组 在同圆或等…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：所有结论先锁定同圆或等圆，半径不同不能直接比。",
+    "能在题目情境中运用：圆心角、所对弧、所对弦必须按同一组端点配对。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "⊙O中，∠AOB=68°，∠COD=68°，点A、B、C、D都在圆上。判断弧AB与弧CD、弦AB与弦CD的关系。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两个圆里的圆心角相等，就直接说弦相等。（原因：在同圆或等圆中，相等圆心角才对应相等弦；不同半径会让同样张角的弦变长或变短。）",
+      "partial": "能复述部分结论（如：所有结论先锁定同圆或等圆，半径不同不能直接比。），但步骤不完整或缺少依据与检查。",
+      "full": "弧AB=弧CD，弦AB=弦CD。；并能说明依据：两角都在⊙O中，满足同圆条件，且∠AOB=68°=∠COD。；检查：把OA旋到OC时，因两角同为68°，OB也会与OD重合，两个端点同时重合，弧和弦均能重合，结论成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bcc8a4916ad9_01",
+        "pattern": "看到两个圆里的圆心角相等，就直接说弦相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个圆里的圆心角相等，就直接说弦相等。",
+        "next_move": "先写清同圆或等圆，再调用角、弧、弦互推关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bcc8a4916ad9_02",
+        "pattern": "把∠AOB所对的弦写成弧AB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把∠AOB所对的弦写成弧AB。",
+        "next_move": "端点连线写成线段AB；圆周曲线写成弧AB，并标清小弧或大弧。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bcc8a4916ad9_03",
+        "pattern": "认为同端点之间只有一条弧。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为同端点之间只有一条弧。",
+        "next_move": "先按弧号或图中圆心角内部确定所对弧，再进行相等判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:4.1",
+      "page": 85,
+      "quote": "半径相等．在同圆或等圆中，能够互相重合的弧叫做等弧．!",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.359
+    }
+  ]
+}

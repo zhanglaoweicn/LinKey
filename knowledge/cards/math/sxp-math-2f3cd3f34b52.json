@@ -1,0 +1,240 @@
+{
+  "title": "对数函数求导：先辨结构再套链式法则",
+  "definition": "对数函数求导是先确认真数为正，再把 log_a u 化成 ln u / ln a，用链式法则得到导数的过程。",
+  "key_points": [
+    "先定定义域：真数 u(x)>0，底数 a>0 且 a≠1。",
+    "核心特例：(ln u)′=u′/u，关键是别漏乘 u′。",
+    "一般底公式：(log_a u)′=u′/(u ln a)，ln a 不能丢。",
+    "复合结构按“外层对数→内层函数→相乘”处理。",
+    "乘积、商、幂真数可先拆对数，再逐项求导。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨明结构",
+      "detail": "先圈出底数 a、真数 u(x) 和内层表达式；记录条件：a>0 且 a≠1，且在所讨论区间内 u(x)>0。",
+      "visual": "flow",
+      "id": "step_sxp-math-2f3cd3f34b52_01"
+    },
+    {
+      "step": "换底转化",
+      "detail": "一般底先化为自然对数：log_a u = ln u / ln a。ln a 是常数，求导时作为系数保留。",
+      "visual": "formula",
+      "id": "step_sxp-math-2f3cd3f34b52_02"
+    },
+    {
+      "step": "链式求导",
+      "detail": "遇到 ln u(x)，外层先按 ln 处理，再乘内层导数，即先找 u，再写 u′，最后合成 u′/u。",
+      "visual": "flow",
+      "id": "step_sxp-math-2f3cd3f34b52_03"
+    },
+    {
+      "step": "合并公式",
+      "detail": "把换底与链式合并：log_a u 的导数等于 u′ 除以 u 与 ln a 的乘积；底数小于1时导数符号会相反。",
+      "visual": "formula",
+      "id": "step_sxp-math-2f3cd3f34b52_04"
+    },
+    {
+      "step": "化简提速",
+      "detail": "若真数是乘积、商或幂，且各因子为正，先拆成和差与常数倍，再逐项求导，最后通分化简。",
+      "visual": "flow",
+      "id": "step_sxp-math-2f3cd3f34b52_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "求 ln(3x+1) 的导数时写成 1/(3x+1)。",
+      "why": "只做了外层求导，漏乘内层 3x+1 的导数。",
+      "fix": "按链式法则写成 (3x+1)′/(3x+1)=3/(3x+1)。",
+      "id": "mistake_sxp-math-2f3cd3f34b52_01"
+    },
+    {
+      "wrong": "求 log_2 x 的导数时写成 1/x。",
+      "why": "把 log_2 x 当成 ln x，漏掉换底产生的常数 1/ln2。",
+      "fix": "先换底或使用公式，得 1/(x ln2)。",
+      "id": "mistake_sxp-math-2f3cd3f34b52_02"
+    },
+    {
+      "wrong": "把 ln(x²) 直接化成 2ln x，并认为定义域仍是全体非零实数。",
+      "why": "2ln x 只覆盖 x>0，原式在 x<0 也有意义。",
+      "fix": "若只用 2ln x，需限定 x>0；讨论原式时先记 x≠0。",
+      "id": "mistake_sxp-math-2f3cd3f34b52_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出底数、真数和内层函数；把定义域限制写在旁边。",
+    "方法：一般底先换成自然对数，常数因子提到导数符号外，再用基本公式。",
+    "关键步：外层求完仍要看内层，乘上内层导数；最后核对底数带来的常数因子。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 f(x)=log_3(2x+1)，求 f′(x)。",
+      "answer": "f′(x)=2/((2x+1)ln3)，定义域 x>-1/2。",
+      "steps": [
+        "1. 取真数 u=2x+1，底数 a=3；由 2x+1>0 得 x>-1/2。",
+        "2. 求内层导数：u′=2。",
+        "3. 用一般底求导式：f′(x)=u′/(u ln a)。",
+        "4. 代入 u=2x+1、u′=2、a=3，得 f′(x)=2/((2x+1)ln3)。"
+      ],
+      "check": "换底核对：f(x)=ln(2x+1)/ln3，导数为 (1/ln3)·2/(2x+1)，与答案一致；且 x>-1/2、ln3>0 时导数为正。",
+      "variants": [
+        "① 求 g(x)=log_5(4x-1) 的导数。（答案：4/((4x-1)ln5)，x>1/4）",
+        "② 求 h(x)=log_{1/2}(3x+2) 的导数。（答案：3/((3x+2)ln(1/2))，x>-2/3）"
+      ],
+      "id": "example_sxp-math-2f3cd3f34b52_01"
+    },
+    {
+      "question": "求 y=ln(x²+4x+7) 的导数。",
+      "answer": "y′=(2x+4)/(x²+4x+7)，定义域为全体实数。",
+      "steps": [
+        "1. 设 u=x²+4x+7，则 y=ln u。",
+        "2. 配方：u=(x+2)²+3>0，所以定义域为全体实数。",
+        "3. 求内层导数：u′=2x+4。",
+        "4. 由 (ln u)′=u′/u，得 y′=(2x+4)/(x²+4x+7)。"
+      ],
+      "check": "结构核对：分子是内层二次式的导数，分母是原真数；在 x=-2 处 y′=0，与内层取最小值相符。",
+      "variants": [
+        "求 y=ln(3x²+1) 的导数。（答案：6x/(3x²+1)）",
+        "求 y=ln((x+1)²+2) 的导数。（答案：2(x+1)/((x+1)²+2)）"
+      ],
+      "id": "example_sxp-math-2f3cd3f34b52_02"
+    },
+    {
+      "question": "已知 x>1，求 f(x)=ln(x³/(x+1)) 的导数。",
+      "answer": "f′(x)=(2x+3)/(x(x+1))。",
+      "steps": [
+        "1. 由 x>1 可知 x³>0、x+1>0，先拆对数：f(x)=3ln x-ln(x+1)。",
+        "2. 分别求导：3ln x 的导数为 3/x；ln(x+1) 的导数为 1/(x+1)。",
+        "3. 相减得 f′(x)=3/x-1/(x+1)。",
+        "4. 通分：f′(x)=[3(x+1)-x]/[x(x+1)]=(2x+3)/(x(x+1))。"
+      ],
+      "check": "直接核对：令 v=x³/(x+1)，则 v′=x²(2x+3)/(x+1)²，v′/v=(2x+3)/(x(x+1))，结果一致。",
+      "variants": [
+        "已知 x>2，求 f(x)=ln(x²/(x-1)) 的导数。（答案：(x-2)/(x(x-1))）",
+        "已知 x>0，求 g(x)=ln(x²+1)-ln x 的导数。（答案：2x/(x²+1)-1/x）"
+      ],
+      "id": "example_sxp-math-2f3cd3f34b52_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据导数及其应用、普通高中数学必修第一册第四章指数函数与对数函数与选择性必修第一册第五章导数及其应用目录",
+  "id": "sxp-math-2f3cd3f34b52",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.2 导数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:51:15",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 2.614,
+        "quote": "为此，将 $ x = \\log_a y (a > 0 $，且 $ a \\neq 1) $ 中的字母 $ x $ 和 $ y $ 对调，写成 $ y = \\log_a x (a > 0 $，且 $ a \\neq 1) $。一般地，函数 $ y = \\log_a x (a > 0 $，且 $ a \\neq 1) $ 叫做对数函数（logarithmic function），其中 $ x $ 是自变量，定义域是 $(0, +\\infty)$.（p.137）$$\\log_ {0. 3} 1. 8 > \\log_ {0. 3…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.4",
+        "section_title": "4.5 函数的应用（二）",
+        "pages": [
+          149,
+          174
+        ],
+        "score": 1.535,
+        "quote": "思考我们已经学习了用二次函数的观点认识一元二次方程，知道一元二次方程的实数根就是相应二次函数的零点。像 $\\ln x + 2x - 6 = 0$ 这样不能用公式求解的方程，是否也能采用类似的方法，用相应的函数研究它的解的情况呢？与二次函数的零点一样，对于一般函数 $ y = f(x) $，我们把使 $ f(x) = 0 $ 的实数 $ x $ 叫做函数 $ y = f(x) $ 的零点（zero）.（p.149）二分法是求方程近似解的一般性方法。不同类型的函数具有不同的增长方式，通过比较，我们认识了对数函数、线性函…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定定义域：真数 u(x)>0，底数 a>0 且 a≠1。",
+    "能在题目情境中运用：核心特例：(ln u)′=u′/u，关键是别漏乘 u′。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 f(x)=log_3(2x+1)，求 f′(x)。",
+    "response_levels": {
+      "gap": "出现典型错误：求 ln(3x+1) 的导数时写成 1/(3x+1)。（原因：只做了外层求导，漏乘内层 3x+1 的导数。）",
+      "partial": "能复述部分结论（如：先定定义域：真数 u(x)>0，底数 a>0 且 a≠1。），但步骤不完整或缺少依据与检查。",
+      "full": "f′(x)=2/((2x+1)ln3)，定义域 x>-1/2。；并能说明依据：1. 取真数 u=2x+1，底数 a=3；由 2x+1>0 得 x>-1/2。；检查：换底核对：f(x)=ln(2x+1)/ln3，导数为 (1/ln3)·2/(2x+1)，与答案一致；且 x>-1/2、ln3>0 时导数为正。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2f3cd3f34b52_01",
+        "pattern": "求 ln(3x+1) 的导数时写成 1/(3x+1)。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：求 ln(3x+1) 的导数时写成 1/(3x+1)。",
+        "next_move": "按链式法则写成 (3x+1)′/(3x+1)=3/(3x+1)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2f3cd3f34b52_02",
+        "pattern": "求 log_2 x 的导数时写成 1/x。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：求 log_2 x 的导数时写成 1/x。",
+        "next_move": "先换底或使用公式，得 1/(x ln2)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2f3cd3f34b52_03",
+        "pattern": "把 ln(x²) 直接化成 2ln x，并认为定义域仍是全体非零实数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 ln(x²) 直接化成 2ln x，并认为定义域仍是全体非零实数。",
+        "next_move": "若只用 2ln x，需限定 x>0；讨论原式时先记 x≠0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.3",
+      "page": 137,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.4 对数函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.614,
+      "review": "mapped"
+    }
+  ]
+}

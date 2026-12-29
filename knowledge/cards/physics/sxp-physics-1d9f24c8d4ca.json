@@ -1,0 +1,250 @@
+{
+  "title": "简谐运动的模型、图像与描述：用回复力与 x-t 图像定位状态",
+  "definition": "简谐运动是物体在平衡位置附近往复运动，且回复力始终指向平衡位置、大小与相对平衡位置的位移大小成正比的运动。",
+  "key_points": [
+    "模型：弹簧振子可抽象为质点与轻弹簧；平衡位置是位移零点。",
+    "动力学：F=-kx、a 与 x 反向；负号体现回复作用。",
+    "图像：x-t 曲线呈正弦式；纵轴是相对平衡位置的位移。",
+    "描述量：A定幅度，T与f定快慢，φ定初始状态。",
+    "判据：力或加速度与位移反向且成正比，可判为简谐运动。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立模型与坐标",
+      "detail": "以水平弹簧振子为例，忽略摩擦，把物体看成质点；先标出平衡位置，规定正方向，位移x只表示相对平衡位置的有向距离。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-1d9f24c8d4ca_01"
+    },
+    {
+      "step": "画出回复力",
+      "detail": "把物体拉到平衡位置右侧后释放，弹力向左；拉到左侧时弹力向右。可见回复力总把物体拉回平衡位置，大小随离平衡位置的距离增大而增大。",
+      "visual": "forces",
+      "id": "step_sxp-physics-1d9f24c8d4ca_02"
+    },
+    {
+      "step": "形成判断流程",
+      "detail": "按‘找平衡位置→定正方向→读x正负→判回复力与加速度方向→推下一刻运动’的顺序分析，可避免只凭感觉判断运动方向。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1d9f24c8d4ca_03"
+    },
+    {
+      "step": "读取x-t图像",
+      "detail": "记录各时刻的x并连成曲线。图上最高、最低点给出振幅；相邻同状态点间隔给出周期；曲线斜率正负表示物体沿正方向或负方向运动。",
+      "visual": "plot",
+      "id": "step_sxp-physics-1d9f24c8d4ca_04"
+    },
+    {
+      "step": "写出数学描述",
+      "detail": "用x=A sin(ωt+φ)描述正弦式变化，其中A、ω、φ分别确定幅度、快慢和初始状态；周期与角频率关系为T=2π/ω，频率为f=1/T。",
+      "visual": "formula",
+      "id": "step_sxp-physics-1d9f24c8d4ca_05"
+    },
+    {
+      "step": "完成一轮检测",
+      "detail": "给出某时刻x和运动方向，让学生先在受力图上判F与a，再在x-t图上找对应点，最后用A、T、f、φ说出振动状态。",
+      "visual": "grid",
+      "id": "step_sxp-physics-1d9f24c8d4ca_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把x当成物体从释放点起走过的路程。",
+      "why": "图像与公式中的x是相对平衡位置的有向位移，路程只累计长度，不能带正负。",
+      "fix": "读题先画平衡位置和正方向，再判断x的正负和大小。",
+      "id": "mistake_sxp-physics-1d9f24c8d4ca_01"
+    },
+    {
+      "wrong": "认为物体经过平衡位置时速度也为零。",
+      "why": "平衡位置处回复力为零，物体却常以较大速度通过；受力与速度不是同一件事。",
+      "fix": "用F=-kx判回复力，用x-t图像斜率判速度方向。",
+      "id": "mistake_sxp-physics-1d9f24c8d4ca_02"
+    },
+    {
+      "wrong": "把周期T越大理解成振动越快。",
+      "why": "T表示完成一次全振动所用时间，时间越长单位时间内振动次数越少。",
+      "fix": "先写f=1/T，再检查T用s、f用Hz。",
+      "id": "mistake_sxp-physics-1d9f24c8d4ca_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确定平衡位置和正方向；位移、回复力、加速度都相对平衡位置表达。",
+    "方法：画受力图判回复力方向，画x-t图读A、T和斜率，必要时再写x=A sin(ωt+φ)对照。",
+    "关键步：把题给时刻的位置与运动方向合并定位，再选择图像读数、公式代入或F=-kx计算。"
+  ],
+  "example_problems": [
+    {
+      "question": "某质点做简谐运动，位移随时间满足 x=6.0 cm·sin(2πt+π/6)，t 以 s 为单位。取 g=10N/kg（本题未用到）。求振幅、周期、频率、t=0 时位移与速度方向，并求 t=1/6 s 时位移。",
+      "answer": "A=6.0×10^-2 m；T=1.0 s；f=1.0 Hz；t=0 时 x=3.0×10^-2 m，速度沿正方向；t=1/6 s 时 x=6.0×10^-2 m。",
+      "steps": [
+        "先换算单位：6.0 cm=6.0×10^-2 m。",
+        "与 x=A sin(ωt+φ) 对照：A=6.0×10^-2 m，ω=2π rad/s，φ=π/6。",
+        "由 T=2π/ω，得 T=2π/(2π)=1.0 s；由 f=1/T，得 f=1.0 Hz。",
+        "t=0 时相位为π/6，x=A sin(π/6)=3.0×10^-2 m；随后相位增大，正弦值增大，所以速度沿正方向。",
+        "t=1/6 s 时相位为 2π×1/6+π/6=π/2，x=A sin(π/2)=6.0×10^-2 m。"
+      ],
+      "check": "T 的单位为 s，f 的单位为 Hz；任一时刻位移大小不超过 A=0.060 m，且 t=1/6 s 时位移达到正向最大值，计算自洽。",
+      "variants": [
+        "若表达式改为 x=6.0 cm·sin(2πt+5π/6)，t=0 时速度方向如何？（沿负方向，因为相位增大时正弦值减小）",
+        "若只把振幅写成0.060 m而时间单位仍为s，周期是多少？（1.0 s）"
+      ],
+      "id": "example_sxp-physics-1d9f24c8d4ca_01"
+    },
+    {
+      "question": "某质点从平衡位置向正方向运动开始计时，第一次到达正向最大位移用时0.20 s。取 g=10N/kg（本题未用到）。求周期；若按正弦曲线记录，0.10 s 时位移是振幅的多少倍？",
+      "answer": "T=0.80 s；0.10 s 时 x/A=√2/2≈0.71。",
+      "steps": [
+        "从平衡位置向正方向运动到正向最大位移，经历四分之一周期。",
+        "因此 T/4=0.20 s，解得 T=0.80 s。",
+        "0.10 s=T/8，对应相位为 2π×1/8=π/4。",
+        "所以 x/A=sin(π/4)=√2/2≈0.71。"
+      ],
+      "check": "0.20 s 确为0.80 s的四分之一；0.10 s 位于平衡位置和正向最大位移之间，x/A≈0.71在0与1之间，合理。",
+      "variants": [
+        "若第一次到达正向最大位移用时0.40 s，周期是多少？（1.6 s）",
+        "若从平衡位置向负方向运动开始计时，第一次到达负向最大位移用时0.20 s，周期是多少？（0.80 s）"
+      ],
+      "id": "example_sxp-physics-1d9f24c8d4ca_02"
+    },
+    {
+      "question": "水平弹簧振子取平衡位置为原点、向右为正，劲度系数 k=50 N/m。取 g=10N/kg（本题未用到）。物体在 x=-2.0 cm 和 x=+3.0 cm 处时，回复力的方向和大小分别是什么？",
+      "answer": "x=-2.0 cm 时，回复力为 +1.0 N，方向向右；x=+3.0 cm 时，回复力为 -1.5 N，方向向左。",
+      "steps": [
+        "先换算单位：-2.0 cm=-2.0×10^-2 m，+3.0 cm=+3.0×10^-2 m。",
+        "用回复力关系 F=-kx。",
+        "当 x=-2.0×10^-2 m 时，F=-50×(-2.0×10^-2)=+1.0 N，正号表示向右。",
+        "当 x=+3.0×10^-2 m 时，F=-50×3.0×10^-2=-1.5 N，负号表示向左。"
+      ],
+      "check": "N/m 乘 m 得 N，量纲正确；两个结果都指向平衡位置，且 |x| 较大的位置回复力大小也较大。",
+      "variants": [
+        "若 x=+1.0 cm、k=100 N/m，回复力是多少？（-1.0 N，向左）",
+        "若 x=-4.0 cm、k=25 N/m，回复力是多少？（+1.0 N，向右）"
+      ],
+      "id": "example_sxp-physics-1d9f24c8d4ca_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "plot",
+    "formula",
+    "motion-graph"
+  ],
+  "source": "自写讲义；依据机械振动与简谐运动、普通高中教科书·物理选择性必修第一册·第二章机械振动",
+  "id": "sxp-physics-1d9f24c8d4ca",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "第二章 机械振动 · 第一节 机械振动 简谐运动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:55:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第一章 运动的描述",
+        "section_id": "pep_physics_bx1:1.1",
+        "section_title": "第一章 运动的描述",
+        "pages": [
+          15,
+          39
+        ],
+        "score": 2.323,
+        "quote": "点间的平均速度v，只需测出D、G间的位移Δx和所用的时间Δt，就可以算出平均速度v＝ΔtΔx请根据上述方法，计算上节实验中运动的纸带某些点间的平均速度。22 高中物理必修第一册（p.27）乙 速度减小时的情况即加速运动，加速度的方向与初速度的方向相同；如果速图1.4-1 加速度方向与速度方向的关系示意图 度减小，即减速运动，加速度的方向与初速度的方向相反。思考与讨论对运动的物体而言，可以问“它运动了多远”，这是路程或位移的概念；（p.33）地方加以完善。以后每学习完一章，请你用自己擅长的方法对这一章进行小结，写出自…"
+      },
+      {
+        "book_id": "pep_physics_xb1",
+        "book_title": "普通高中教科书·物理选择性必修第一册",
+        "chapter_title": "第二章 机械振动",
+        "section_id": "pep_physics_xb1:1.1",
+        "section_title": "第二章 机械振动",
+        "pages": [
+          2,
+          17
+        ],
+        "score": 1.609,
+        "quote": "动量物理学家始终在寻求自 上面的实验提示我们，对于发生碰撞的两个物体来说，然界万物运动的规律，其 它们的mv之和在碰撞前后可能是不变的。这使我们意识中包括在多变的世界里找 到，mv这个物理量具有特别的意义。出某些不变量。物理学中把质量和速度的乘积mv 定义为物体的动量（p.9）量的变化量，需要先选定坐标轴的方向，确定碰撞前后钢球的动量，然后用碰撞后的动量减图1.1-3去碰撞前的动量求得动量的变化量。解 取水平向右为坐标轴的方向。碰撞前钢球的速度为 6 m/s，碰撞前钢球的动量为p＝mv＝0.1 × 6 kg·m/s…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：模型：弹簧振子可抽象为质点与轻弹簧；平衡位置是位移零点。",
+    "能在题目情境中运用：动力学：F=-kx、a 与 x 反向；负号体现回复作用。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某质点做简谐运动，位移随时间满足 x=6.0 cm·sin(2πt+π/6)，t 以 s 为单位。取 g=10N/kg（本题未用到）。求振幅、周期、频率、t=0 时位移与速度方向，并求 t=1/6 s 时位移。",
+    "response_levels": {
+      "gap": "出现典型错误：把x当成物体从释放点起走过的路程。（原因：图像与公式中的x是相对平衡位置的有向位移，路程只累计长度，不能带正负。）",
+      "partial": "能复述部分结论（如：模型：弹簧振子可抽象为质点与轻弹簧；平衡位置是位移零点。），但步骤不完整或缺少依据与检查。",
+      "full": "A=6.0×10^-2 m；T=1.0 s；f=1.0 Hz；t=0 时 x=3.0×10^-2 m，速度沿正方向；t=1/6 s 时 x=6.0×10^-2 m。；并能说明依据：先换算单位：6.0 cm=6.0×10^-2 m。；检查：T 的单位为 s，f 的单位为 Hz；任一时刻位移大小不超过 A=0.060 m，且 t=1/6 s 时位移达到正向最大值，计算自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-1d9f24c8d4ca_01",
+        "pattern": "把x当成物体从释放点起走过的路程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把x当成物体从释放点起走过的路程。",
+        "next_move": "读题先画平衡位置和正方向，再判断x的正负和大小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1d9f24c8d4ca_02",
+        "pattern": "认为物体经过平衡位置时速度也为零。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为物体经过平衡位置时速度也为零。",
+        "next_move": "用F=-kx判回复力，用x-t图像斜率判速度方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1d9f24c8d4ca_03",
+        "pattern": "把周期T越大理解成振动越快。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把周期T越大理解成振动越快。",
+        "next_move": "先写f=1/T，再检查T用s、f用Hz。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:1.1",
+      "page": 15,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第一章 运动的描述",
+      "section_title": "第一章 运动的描述",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.323,
+      "review": "mapped"
+    }
+  ]
+}

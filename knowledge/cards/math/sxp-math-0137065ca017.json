@@ -1,0 +1,182 @@
+{
+  "title": "根据裁剪尺寸计算无盖长方体包装盒的容积：剪角折边与代入求积",
+  "definition": "把长方形纸板四角剪去同样大小的小正方形后折成无盖盒，高就是剪去小正方形的边长，底面长宽分别减少两倍该边长，容积等于高乘底面积。",
+  "key_points": [
+    "四角剪同边长小正方形，折起后小正方形边长就是盒高。",
+    "底面长=原长-2×剪边长，底面宽=原宽-2×剪边长。",
+    "容积公式：V=x(a-2x)(b-2x)，先算底面长宽再相乘。",
+    "代入前检查x>0、a-2x>0、b-2x>0，避免无效尺寸。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先看原纸板的长和宽，再找出四角被剪去的小正方形；沿虚线折起时，被剪去的角不再进入盒底。",
+      "visual": "flow",
+      "id": "step_sxp-math-0137065ca017_01"
+    },
+    {
+      "step": 2,
+      "detail": "折起后，每块侧面的竖边来自剪口边，竖边长度就是小正方形边长，所以盒高等于这个边长。",
+      "visual": "labeled",
+      "id": "step_sxp-math-0137065ca017_02"
+    },
+    {
+      "step": 3,
+      "detail": "沿长方向看，两端各少一个剪边长，共少两倍；沿宽方向同理，得到底面长和底面宽。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0137065ca017_03"
+    },
+    {
+      "step": 4,
+      "detail": "长方体容积等于底面积乘高。把底面长、底面宽、高依次代入，得到V=(a-2x)(b-2x)x。",
+      "visual": "formula",
+      "id": "step_sxp-math-0137065ca017_04"
+    },
+    {
+      "step": 5,
+      "detail": "代入具体数值前，先确认剪边长和底面长宽都为正；计算时按底面长、底面宽、高、容积的顺序写清。",
+      "visual": "flow",
+      "id": "step_sxp-math-0137065ca017_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把盒高写成2x，理由是四角都剪了小正方形。",
+      "why": "四角剪去的数量影响底面两边，不影响折起后的高度；高度只等于一个剪边长。",
+      "fix": "先看一块剪口折起形成一条竖边，盒高=x。",
+      "id": "mistake_sxp-math-0137065ca017_01"
+    },
+    {
+      "wrong": "底面长写成a-x、宽写成b-x。",
+      "why": "长和宽的两端各被剪去一个x，只减一次会少扣一端。",
+      "fix": "用“两端各减x”画箭头，写成a-2x、b-2x。",
+      "id": "mistake_sxp-math-0137065ca017_02"
+    },
+    {
+      "wrong": "直接用原纸板面积乘x求容积。",
+      "why": "原纸板还包括被剪掉的部分，不等于盒底面积。",
+      "fix": "先算折成盒后的底面积(a-2x)(b-2x)，再乘高。",
+      "id": "mistake_sxp-math-0137065ca017_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着乘，先在纸板上标出剪去的小正方形和折线。",
+    "方法：沿长、宽两个方向分别看，两端各少一个剪边长；折起后的竖边就是高。",
+    "关键步：先写出底面长和底面宽，再用底面积乘高；代入前检查三个尺寸都为正。"
+  ],
+  "example_problems": [
+    {
+      "question": "一张长方形纸板长30cm、宽20cm，四角各剪去边长4cm的小正方形，沿虚线折成无盖长方体盒。求盒子的容积。",
+      "answer": "1056cm³",
+      "steps": [
+        "记剪去小正方形边长为x，则x=4cm。",
+        "底面长：30-2×4=22（cm）。",
+        "底面宽：20-2×4=12（cm）。",
+        "盒高：4cm。",
+        "容积：22×12×4=1056（cm³）。"
+      ],
+      "check": "尺寸22cm、12cm、4cm均为正；底面积22×12=264cm²，再乘4cm得1056cm³，单位为体积单位。",
+      "variants": [
+        "同纸板四角剪去边长3cm的小正方形，求容积。（答案：1008cm³）",
+        "同纸板四角剪去边长5cm的小正方形，求容积。（答案：1000cm³）"
+      ],
+      "id": "example_sxp-math-0137065ca017_01"
+    },
+    {
+      "question": "一张长方形纸板长40cm、宽25cm。方案A剪去边长2cm的小正方形，方案B剪去边长5cm的小正方形，分别折成无盖盒。哪种方案容积更大？",
+      "answer": "方案A为1512cm³，方案B为2250cm³；方案B更大。",
+      "steps": [
+        "方案A：底面长40-2×2=36（cm），底面宽25-2×2=21（cm），高2cm。",
+        "方案A容积：36×21×2=1512（cm³）。",
+        "方案B：底面长40-2×5=30（cm），底面宽25-2×5=15（cm），高5cm。",
+        "方案B容积：30×15×5=2250（cm³）。",
+        "比较：2250>1512，所以方案B更大。"
+      ],
+      "check": "两方案底面尺寸均为正；cm²×cm得到cm³；2250与1512同为cm³，数值比较有效。",
+      "variants": [
+        "同纸板剪去边长3cm的小正方形，求容积。（答案：1938cm³）",
+        "同纸板剪去边长6cm的小正方形，求容积。（答案：2184cm³）"
+      ],
+      "id": "example_sxp-math-0137065ca017_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据综合与实践、七年级下册数学第4章平面内的两条直线目录",
+  "id": "sxp-math-0137065ca017",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第4章 平面内的两条直线 · 综合与实践：长方体包装盒的设计与制作",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:46:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：四角剪同边长小正方形，折起后小正方形边长就是盒高。",
+    "能在题目情境中运用：底面长=原长-2×剪边长，底面宽=原宽-2×剪边长。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一张长方形纸板长30cm、宽20cm，四角各剪去边长4cm的小正方形，沿虚线折成无盖长方体盒。求盒子的容积。",
+    "response_levels": {
+      "gap": "出现典型错误：把盒高写成2x，理由是四角都剪了小正方形。（原因：四角剪去的数量影响底面两边，不影响折起后的高度；高度只等于一个剪边长。）",
+      "partial": "能复述部分结论（如：四角剪同边长小正方形，折起后小正方形边长就是盒高。），但步骤不完整或缺少依据与检查。",
+      "full": "1056cm³；并能说明依据：记剪去小正方形边长为x，则x=4cm。；检查：尺寸22cm、12cm、4cm均为正；底面积22×12=264cm²，再乘4cm得1056cm³，单位为体积单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0137065ca017_01",
+        "pattern": "把盒高写成2x，理由是四角都剪了小正方形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把盒高写成2x，理由是四角都剪了小正方形。",
+        "next_move": "先看一块剪口折起形成一条竖边，盒高=x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0137065ca017_02",
+        "pattern": "底面长写成a-x、宽写成b-x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：底面长写成a-x、宽写成b-x。",
+        "next_move": "用“两端各减x”画箭头，写成a-2x、b-2x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0137065ca017_03",
+        "pattern": "直接用原纸板面积乘x求容积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：直接用原纸板面积乘x求容积。",
+        "next_move": "先算折成盒后的底面积(a-2x)(b-2x)，再乘高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

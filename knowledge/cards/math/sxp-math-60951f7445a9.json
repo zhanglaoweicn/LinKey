@@ -1,0 +1,215 @@
+{
+  "title": "用交集、并集表示两种条件之间的关系：把条件翻译成集合",
+  "definition": "把每个条件对应为满足条件的对象集合，‘且’对应交集，‘或’对应并集，包含关系可判断一个条件能否推出另一个条件。",
+  "key_points": [
+    "把条件P对应集合A={x|x满足P}，条件Q对应集合B={x|x满足Q}。",
+    "“P且Q”对应A∩B；“P或Q”对应A∪B。",
+    "A⊆B表示满足P一定满足Q；B⊆A表示满足Q一定满足P。",
+    "先写集合，再判“且/或”，最后用重叠圈核对公共部分与合并部分。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "把条件写成集合",
+      "detail": "先固定讨论范围，如实数范围或1～10的整数范围；再把条件P写成A={x|x满足P}，条件Q写成B={x|x满足Q}。",
+      "visual": "formula",
+      "id": "step_sxp-math-60951f7445a9_01"
+    },
+    {
+      "step": "识别“同时满足”",
+      "detail": "若题意要求两个条件都成立，就找同时属于A和B的元素，写作A∩B。画出两个重叠的封闭曲线，公共区域就是目标。",
+      "visual": "venn",
+      "id": "step_sxp-math-60951f7445a9_02"
+    },
+    {
+      "step": "识别“至少一个满足”",
+      "detail": "若题意说满足其中任意一个或两者都满足，就合并A与B的元素，写作A∪B；重叠元素只保留一次。",
+      "visual": "venn",
+      "id": "step_sxp-math-60951f7445a9_03"
+    },
+    {
+      "step": "用包含关系读条件强弱",
+      "detail": "若A⊆B，则落在A中的元素一定落在B中，说明满足P必满足Q；若B⊆A，则反向成立。",
+      "visual": "flow",
+      "id": "step_sxp-math-60951f7445a9_04"
+    },
+    {
+      "step": "按流程解题",
+      "detail": "固定范围→写两个集合→抓关键词“且/或”→选交或并→列举或化简结果→回读题意检查是否漏掉边界。",
+      "visual": "flow",
+      "id": "step_sxp-math-60951f7445a9_05"
+    },
+    {
+      "step": "用特殊元素核对",
+      "detail": "取一个只满足条件P的元素、一个只满足条件Q的元素、一个同时满足的元素，分别检查它们是否在结果中。",
+      "visual": "table",
+      "id": "step_sxp-math-60951f7445a9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到“或”就写成A∩B，认为只能二选一。",
+      "why": "集合中的“或”表示至少一个成立，包括两个条件同时成立的情况。",
+      "fix": "题目出现“至少一个”“有一项成立”时优先写A∪B。",
+      "id": "mistake_sxp-math-60951f7445a9_01"
+    },
+    {
+      "wrong": "由A⊆B说成“满足Q一定满足P”。",
+      "why": "把包含方向读反；A⊆B只保证A中元素都在B中。",
+      "fix": "画小圈在大圈内，按“小圈条件成立，大圈条件必成立”记忆。",
+      "id": "mistake_sxp-math-60951f7445a9_02"
+    },
+    {
+      "wrong": "把A∩B写成把两个集合的元素个数相加。",
+      "why": "交集取公共元素，重复元素不会相加，也不是计数问题。",
+      "fix": "先列元素或区间，再只保留同时属于两者的对象。",
+      "id": "mistake_sxp-math-60951f7445a9_03"
+    }
+  ],
+  "hints_ladder": [
+    "先确定题目讨论的是哪些对象，不要急着写∩或∪。",
+    "把两个条件分别写成集合，再圈出题干中的“且”和“或”。",
+    "检查每个候选元素落在哪个区域：公共区域、单侧区域，还是都不属于。"
+  ],
+  "example_problems": [
+    {
+      "question": "在实数范围内，设A={x|x<5}，B={x|x>2}。分别表示“x<5且x>2”和“x<5或x>2”对应的集合，并化简结果。",
+      "answer": "“且”对应A∩B={x|2<x<5}；“或”对应A∪B=R。",
+      "steps": [
+        "把两个条件转为集合：A={x∈R|x<5}，B={x∈R|x>2}。",
+        "“且”要同时满足x<5与x>2，合并不等式得2<x<5，所以A∩B={x|2<x<5}。",
+        "“或”要至少满足一个条件：x<5时已在A中；x≥5时必有x>2，在B中，因此全体实数都被覆盖，A∪B=R。"
+      ],
+      "check": "取x=3，满足两个条件，落在A∩B中；取x=6，只满足x>2，落在A∪B中；若x不满足x<5，则x≥5>2，说明并集覆盖全体实数。",
+      "variants": [
+        "在实数范围内，C={x|x≤1}，D={x|x≥-2}，求“且”和“或”对应集合（答案：C∩D={x|-2≤x≤1}，C∪D=R）。"
+      ],
+      "id": "example_sxp-math-60951f7445a9_01"
+    },
+    {
+      "question": "在整数1～10中，条件P为“x是偶数”，条件Q为“x是3的倍数”。用集合表示P、Q，并求同时满足P、Q与至少满足一个条件的对象。",
+      "answer": "P={2,4,6,8,10}，Q={3,6,9}；同时满足为P∩Q={6}；至少满足一个为P∪Q={2,3,4,6,8,9,10}。",
+      "steps": [
+        "列出1～10中的偶数：P={2,4,6,8,10}。",
+        "列出1～10中3的倍数：Q={3,6,9}。",
+        "公共元素只有6，所以P∩Q={6}。",
+        "合并两个集合，去掉重复元素6，得P∪Q={2,3,4,6,8,9,10}。"
+      ],
+      "check": "逐个核对1～10：6是唯一同时在两集合中的数；2、4、8、10只在P中，3、9只在Q中，1、5、7都不在任一集合中，结果无漏无重。",
+      "variants": [
+        "在整数1～12中，A为偶数集合，B为4的倍数集合，求A∩B与A∪B并指出包含方向（答案：A∩B={4,8,12}，A∪B={2,4,6,8,10,12}，B⊆A）。"
+      ],
+      "id": "example_sxp-math-60951f7445a9_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "venn",
+    "table"
+  ],
+  "source": "自写讲义；依据集合与常用逻辑用语、普通高中数学必修第一册第一章集合与常用逻辑用语",
+  "id": "sxp-math-60951f7445a9",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合 · 问题与探究：集合运算的运算律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:10:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.2",
+        "section_title": "1.2 集合间的基本关系",
+        "pages": [
+          14,
+          16
+        ],
+        "score": 1.262,
+        "quote": "$$A \\subseteq B (\\text {或} B \\supseteq A),$$读作 “A 包含于 B”（或 “B 包含 A”）.在数学中，我们经常用平面上封闭曲线的内部代表集合，这种图称为 Venn 图。这样，上述集合 A 与集合 B 的包含关系，可以用图 1.2-1 表示。（p.14）(5) $\\{0\\}$ $\\{x|x^2 = x\\}$;(6) $\\{2, 1\\}$ $\\{x|x^2 - 3x + 2 = 0\\}$.3. 判断下列两个集合之间的关系：(1) $ A=\\{x\\mid x<0\\} $ ，…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：把条件P对应集合A={x|x满足P}，条件Q对应集合B={x|x满足Q}。",
+    "能在题目情境中运用：“P且Q”对应A∩B；“P或Q”对应A∪B。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在实数范围内，设A={x|x<5}，B={x|x>2}。分别表示“x<5且x>2”和“x<5或x>2”对应的集合，并化简结果。",
+    "response_levels": {
+      "gap": "出现典型错误：看到“或”就写成A∩B，认为只能二选一。（原因：集合中的“或”表示至少一个成立，包括两个条件同时成立的情况。）",
+      "partial": "能复述部分结论（如：把条件P对应集合A={x|x满足P}，条件Q对应集合B={x|x满足Q}。），但步骤不完整或缺少依据与检查。",
+      "full": "“且”对应A∩B={x|2<x<5}；“或”对应A∪B=R。；并能说明依据：把两个条件转为集合：A={x∈R|x<5}，B={x∈R|x>2}。；检查：取x=3，满足两个条件，落在A∩B中；取x=6，只满足x>2，落在A∪B中；若x不满足x<5，则x≥5>2，说明并集覆盖全体实数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-60951f7445a9_01",
+        "pattern": "看到“或”就写成A∩B，认为只能二选一。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“或”就写成A∩B，认为只能二选一。",
+        "next_move": "题目出现“至少一个”“有一项成立”时优先写A∪B。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-60951f7445a9_02",
+        "pattern": "由A⊆B说成“满足Q一定满足P”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由A⊆B说成“满足Q一定满足P”。",
+        "next_move": "画小圈在大圈内，按“小圈条件成立，大圈条件必成立”记忆。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-60951f7445a9_03",
+        "pattern": "把A∩B写成把两个集合的元素个数相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把A∩B写成把两个集合的元素个数相加。",
+        "next_move": "先列元素或区间，再只保留同时属于两者的对象。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.2",
+      "page": 14,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.2 集合间的基本关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.262,
+      "review": "mapped"
+    }
+  ]
+}

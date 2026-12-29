@@ -1,0 +1,193 @@
+{
+  "title": "相似多边形的周长比与面积比：先定相似比，再分流周长与面积",
+  "definition": "相似多边形的对应边比叫相似比，周长比等于相似比，面积比等于相似比的平方。",
+  "key_points": [
+    "先把顶点按对应顺序排好，防止拿错对应边。",
+    "周长比=对应边比=相似比，放大几倍周长也放大几倍。",
+    "面积比=相似比的平方，不能和周长比混用。",
+    "逆向题先化成最简比，再用设份数或交叉相乘求量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认准相似比",
+      "detail": "用相同顺序读多边形名称，把配对边写成比并化成最简；这个最简比就是后续计算使用的相似比。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-aa2b038f2ee7_01"
+    },
+    {
+      "step": "观察周长来源",
+      "detail": "周长是各边长相加；每条对应边都按同一倍数变化，所以总长度也按同一倍数变化。可用条形示意帮助理解。",
+      "visual": "bars",
+      "id": "step_sxp-math-aa2b038f2ee7_02"
+    },
+    {
+      "step": "推出周长比",
+      "detail": "若小多边形与大多边形的相似比为 a:b，则周长比也是 a:b；求未知周长时列比例并交叉相乘。",
+      "visual": "formula",
+      "id": "step_sxp-math-aa2b038f2ee7_03"
+    },
+    {
+      "step": "理解面积变化",
+      "detail": "可把多边形分成对应相似三角形，三角形面积随两个对应边同倍变化，故整体面积按相似比的平方变化。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-aa2b038f2ee7_04"
+    },
+    {
+      "step": "推出面积比",
+      "detail": "相似比是 a:b 时，面积比是 a²:b²；若题目给面积差，可把两面积设为 a²x、b²x 后合并求解。",
+      "visual": "formula",
+      "id": "step_sxp-math-aa2b038f2ee7_05"
+    },
+    {
+      "step": "按流程解题",
+      "detail": "解题顺序：配对应顶点→求最简相似比→判断题型是周长还是面积→列比例或设份数→代回检查。",
+      "visual": "flow",
+      "id": "step_sxp-math-aa2b038f2ee7_06"
+    },
+    {
+      "step": "易混点辨析",
+      "detail": "相似比2:3时，周长比是2:3，面积比是4:9；若从大到小比较，两个比都要同步倒过来。",
+      "visual": "table",
+      "id": "step_sxp-math-aa2b038f2ee7_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到相似比2:3，就把面积比也写成2:3。",
+      "why": "面积随两个方向同时变化，应按平方关系处理。",
+      "fix": "周长用相似比的一次方，面积用相似比的二次方；写比前先标清方向。",
+      "id": "mistake_sxp-math-aa2b038f2ee7_01"
+    },
+    {
+      "wrong": "不按对应顺序，拿一个多边形的短边去配另一个多边形的长边。",
+      "why": "对应顶点错会让相似比错，后续周长和面积全错。",
+      "fix": "先按命名顺序或图形位置列对应边，再化成最简比。",
+      "id": "mistake_sxp-math-aa2b038f2ee7_02"
+    },
+    {
+      "wrong": "面积比为4:9时，认为面积多5份就是总面积。",
+      "why": "4:9只说明份数差是5份，还需具体差量或其中一个面积才能求实际值。",
+      "fix": "设面积为4x、9x，用差量或已知面积先求x。",
+      "id": "mistake_sxp-math-aa2b038f2ee7_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确认两个多边形是否相似，并找齐对应顶点与对应边。",
+    "方法：把对应边比化成最简，作为相似比；周长题和面积题分开列式。",
+    "关键步：周长按相似比的一次方处理，面积按相似比的二次方处理，最后核对比较方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "四边形ABCD与四边形EFGH相似，顶点依次对应，已知AB:EF=2:3，四边形ABCD的周长为24 cm、面积为18 cm²。求四边形EFGH的周长和面积。",
+      "answer": "周长36 cm，面积40.5 cm²。",
+      "steps": [
+        "由AB:EF=2:3，且顶点依次对应，可得相似比为2:3。",
+        "设EFGH周长为P。周长比等于相似比，24:P=2:3，交叉相乘得2P=72，化系数得P=36。",
+        "设EFGH面积为S。面积比等于相似比的平方，18:S=2²:3²=4:9，交叉相乘得4S=162，化系数得S=40.5。"
+      ],
+      "check": "36÷24=1.5，与3÷2一致；40.5÷18=2.25，与(3÷2)²一致，单位分别为cm和cm²。",
+      "variants": [
+        "若相似比为3:5，较小多边形周长为21 cm，则较大多边形周长为多少？（35 cm）",
+        "若相似比为3:5，较小多边形面积为27 cm²，则较大多边形面积为多少？（75 cm²）"
+      ],
+      "id": "example_sxp-math-aa2b038f2ee7_01"
+    },
+    {
+      "question": "两个相似五边形甲、乙按对应顺序排列，对应边比为3:5。甲的周长为18 cm，乙的面积比甲多64 cm²。求乙的周长和甲、乙的面积。",
+      "answer": "乙周长30 cm；甲面积36 cm²，乙面积100 cm²。",
+      "steps": [
+        "对应边比为3:5，所以相似比为3:5。",
+        "设乙周长为P。18:P=3:5，交叉相乘得3P=90，化系数得P=30。",
+        "面积比为3²:5²=9:25。设甲面积为9x cm²，乙面积为25x cm²。",
+        "由乙比甲多64 cm²，得25x-9x=64，合并同类项得16x=64，化系数得x=4。",
+        "甲面积为9×4=36 cm²，乙面积为25×4=100 cm²。"
+      ],
+      "check": "30÷18=5÷3；100÷36=25÷9=(5÷3)²；100-36=64，条件吻合。",
+      "variants": [
+        "对应边比为4:7，乙面积比甲多33 cm²，求甲、乙面积。（甲16 cm²，乙49 cm²）",
+        "对应边比为4:7，甲周长20 cm，求乙周长。（35 cm）"
+      ],
+      "id": "example_sxp-math-aa2b038f2ee7_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "bars",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据相似图形性质条目、九年级上册第4章相似三角形目录",
+  "id": "sxp-math-aa2b038f2ee7",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第4章 相似三角形 · 4.7 相似多边形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:22:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先把顶点按对应顺序排好，防止拿错对应边。",
+    "能在题目情境中运用：周长比=对应边比=相似比，放大几倍周长也放大几倍。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "四边形ABCD与四边形EFGH相似，顶点依次对应，已知AB:EF=2:3，四边形ABCD的周长为24 cm、面积为18 cm²。求四边形EFGH的周长和面积。",
+    "response_levels": {
+      "gap": "出现典型错误：看到相似比2:3，就把面积比也写成2:3。（原因：面积随两个方向同时变化，应按平方关系处理。）",
+      "partial": "能复述部分结论（如：先把顶点按对应顺序排好，防止拿错对应边。），但步骤不完整或缺少依据与检查。",
+      "full": "周长36 cm，面积40.5 cm²。；并能说明依据：由AB:EF=2:3，且顶点依次对应，可得相似比为2:3。；检查：36÷24=1.5，与3÷2一致；40.5÷18=2.25，与(3÷2)²一致，单位分别为cm和cm²。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-aa2b038f2ee7_01",
+        "pattern": "看到相似比2:3，就把面积比也写成2:3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到相似比2:3，就把面积比也写成2:3。",
+        "next_move": "周长用相似比的一次方，面积用相似比的二次方；写比前先标清方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-aa2b038f2ee7_02",
+        "pattern": "不按对应顺序，拿一个多边形的短边去配另一个多边形的长边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不按对应顺序，拿一个多边形的短边去配另一个多边形的长边。",
+        "next_move": "先按命名顺序或图形位置列对应边，再化成最简比。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-aa2b038f2ee7_03",
+        "pattern": "面积比为4:9时，认为面积多5份就是总面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：面积比为4:9时，认为面积多5份就是总面积。",
+        "next_move": "设面积为4x、9x，用差量或已知面积先求x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "title": "归纳法证明不等式：奠基、假设与递推放缩",
+  "definition": "用数学归纳法证明与正整数 n 有关的不等式，先验证起始值，再假设 n=k 成立，借不等式性质、基本不等式或相邻差推出 n=k+1 成立，从而覆盖所有目标正整数。",
+  "key_points": [
+    "起始值由题设决定，不能一律从 n=1 开始。",
+    "归纳假设写成完整不等式，标明 k≥n0。",
+    "递推步的核心是找出 k 到 k+1 的变化量。",
+    "放缩要有依据，并保留正数、等号等条件。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定位命题",
+      "detail": "先写出 P(n)：明确不等式只对哪些正整数成立，并找最小起始值 n0。课堂常用“先圈 n 的范围，再写目标式”的流程。",
+      "visual": "flow",
+      "id": "step_sxp-math-a370c5aebdfd_01"
+    },
+    {
+      "step": "验证起点",
+      "detail": "把 n=n0 代入原不等式，算出左右值并比较；起点不是机械写 n=1，若题设从 n=2 或 n=3 开始，要按题设验。",
+      "visual": "formula",
+      "id": "step_sxp-math-a370c5aebdfd_02"
+    },
+    {
+      "step": "写归纳假设",
+      "detail": "假设 n=k 时 P(k) 成立，把完整不等式写出来，并标注 k≥n0。假设必须原样保留，后面只能把它当作已知条件使用。",
+      "visual": "formula",
+      "id": "step_sxp-math-a370c5aebdfd_03"
+    },
+    {
+      "step": "改写目标",
+      "detail": "把 n=k+1 的目标写成含 k 的形式，和 P(k) 对比，找出新增项、变化项或需要补上的差值。",
+      "visual": "flow",
+      "id": "step_sxp-math-a370c5aebdfd_04"
+    },
+    {
+      "step": "构造放缩",
+      "detail": "由 P(k) 出发，用不等式性质、同向相加、正数分母比较或基本不等式，逐步得到 P(k+1)；每步注明条件。",
+      "visual": "formula",
+      "id": "step_sxp-math-a370c5aebdfd_05"
+    },
+    {
+      "step": "回扣结论",
+      "detail": "最后把所得式子整理成 P(k+1) 的原样，再说明由数学归纳法推广到所有目标正整数；若用到基本不等式，补等号条件。",
+      "visual": "flow",
+      "id": "step_sxp-math-a370c5aebdfd_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只验证 n=1、2、3 都成立，就写“对一切 n 成立”。",
+      "why": "有限个例子不能覆盖无限多个正整数，缺少从 k 到 k+1 的传递。",
+      "fix": "验完起点后，补上 P(k)⇒P(k+1) 的完整证明。",
+      "id": "mistake_sxp-math-a370c5aebdfd_01"
+    },
+    {
+      "wrong": "递推步把“假设 n=k 成立”改成“假设 n=k+1 成立”。",
+      "why": "这会使目标变成假设本身，属于循环论证。",
+      "fix": "假设固定在 k，证明目标必须是 k+1 的命题。",
+      "id": "mistake_sxp-math-a370c5aebdfd_02"
+    },
+    {
+      "wrong": "把 √(ab)≤(a+b)/2 直接用于任意实数 a、b。",
+      "why": "该结论要求 a、b 非负；否则根式可能无意义，或右边未必大于左边。",
+      "fix": "先写出 a≥0、b≥0，再用 (√a-√b)²≥0 或基本不等式说明。",
+      "id": "mistake_sxp-math-a370c5aebdfd_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看命题是否只含一个正整数参数，找最小的起始值。",
+    "把 n=k 的结论完整写出，再把 n=k+1 的目标向它靠拢。",
+    "重点比较两式相差的部分；用正数分母、不等式性质或基本不等式补上缺口。"
+  ],
+  "example_problems": [
+    {
+      "question": "证明：对任意正整数 n，2^n≥n+1。",
+      "answer": "命题成立：对任意正整数 n，2^n≥n+1。",
+      "steps": [
+        "记 P(n)：2^n≥n+1。",
+        "奠基：n=1 时，2^1=2，1+1=2，故 P(1) 成立。",
+        "假设：设 k≥1 且 P(k) 成立，即 2^k≥k+1。",
+        "递推：2^{k+1}=2·2^k≥2(k+1)=2k+2。",
+        "比较目标：2k+2-(k+2)=k≥1，因此 2k+2≥k+2。",
+        "故 2^{k+1}≥(k+1)+1，即 P(k+1) 成立；由数学归纳法，结论成立。"
+      ],
+      "check": "验算：n=1 左右相等；递推中 k≥1，乘 2 不改变不等号方向，最后差为 k>0。",
+      "variants": [
+        "证明：对任意正整数 n，3^n≥1+2n（答案：成立，n=1 取等，递推用 3(1+2k)≥3+2k）。"
+      ],
+      "id": "example_sxp-math-a370c5aebdfd_01"
+    },
+    {
+      "question": "设 S_n=1+1/2^2+1/3^2+…+1/n^2，证明 S_n≤2-1/n。",
+      "answer": "命题成立：对任意正整数 n，S_n≤2-1/n。",
+      "steps": [
+        "记 P(n)：S_n≤2-1/n。",
+        "奠基：n=1 时，S_1=1，右边 2-1=1，故 P(1) 成立。",
+        "假设：设 k≥1 且 S_k≤2-1/k。",
+        "递推：S_{k+1}=S_k+1/(k+1)^2≤2-1/k+1/(k+1)^2。",
+        "补差：1/k-1/(k+1)=1/[k(k+1)]，而 k(k+1)≤(k+1)^2，所以 1/(k+1)^2≤1/[k(k+1)]。",
+        "于是 -1/k+1/(k+1)^2≤-1/(k+1)，故 S_{k+1}≤2-1/(k+1)，即 P(k+1) 成立。",
+        "由数学归纳法，结论对所有正整数 n 成立。"
+      ],
+      "check": "验算：n=1 取等；分母 k、k+1 均为正，比较 1/(k+1)^2 与 1/[k(k+1)] 时可直接比较分母大小。",
+      "variants": [
+        "证明：对任意正整数 n，S_n≤2（答案：成立，因为 2-1/n<2）。",
+        "若把右端改为 2-1/(n+1)，命题是否成立（答案：成立，但比原结论松）。"
+      ],
+      "id": "example_sxp-math-a370c5aebdfd_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据数学归纳法及不等式性质与基本不等式、普通高中教科书·数学选择性必修第一册·第四章 数列及普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式",
+  "id": "sxp-math-a370c5aebdfd",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.4 数学归纳法（拓展）",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:18:14",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 1.241,
+        "quote": "基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式. 能否直接利用不等式的性质推导出基本不等式呢？下面我们来分析一下.要证$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {①}（p.51）图2.2-1如图 2.2-1，可证  $ \\triangle ACD \\sim \\triangle DCB $ ，因而  $ CD = \\sqrt{ab} $ 。由于 CD 小于或等于…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 1.178,
+        "quote": "为此，我们需要先研究不等式的性质。实际上，在初中我们已经通过具体实例归纳出了一些不等式的性质。那么，这些性质为什么是正确的？还有其他不等式的性质吗？回答这些问题要用到关于两个实数大小关系的基本事实。由于数轴上的点与实数一一对应，所以可以利用数轴上点的位置关系来规定实数的大小关系：如图2.1-2，设 $a, b$ 是两个实数，它们在数轴上所对应的点分别是 $A, B$。（p.45）可以发现，性质 1，2 反映了相等关系自身的特性，性质 3，4，5 是从运算的角度提出的，反映了等式在运算中保持的不变性.运算中的不变性就…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：起始值由题设决定，不能一律从 n=1 开始。",
+    "能在题目情境中运用：归纳假设写成完整不等式，标明 k≥n0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "证明：对任意正整数 n，2^n≥n+1。",
+    "response_levels": {
+      "gap": "出现典型错误：只验证 n=1、2、3 都成立，就写“对一切 n 成立”。（原因：有限个例子不能覆盖无限多个正整数，缺少从 k 到 k+1 的传递。）",
+      "partial": "能复述部分结论（如：起始值由题设决定，不能一律从 n=1 开始。），但步骤不完整或缺少依据与检查。",
+      "full": "命题成立：对任意正整数 n，2^n≥n+1。；并能说明依据：记 P(n)：2^n≥n+1。；检查：验算：n=1 左右相等；递推中 k≥1，乘 2 不改变不等号方向，最后差为 k>0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a370c5aebdfd_01",
+        "pattern": "只验证 n=1、2、3 都成立，就写“对一切 n 成立”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只验证 n=1、2、3 都成立，就写“对一切 n 成立”。",
+        "next_move": "验完起点后，补上 P(k)⇒P(k+1) 的完整证明。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a370c5aebdfd_02",
+        "pattern": "递推步把“假设 n=k 成立”改成“假设 n=k+1 成立”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：递推步把“假设 n=k 成立”改成“假设 n=k+1 成立”。",
+        "next_move": "假设固定在 k，证明目标必须是 k+1 的命题。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a370c5aebdfd_03",
+        "pattern": "把 √(ab)≤(a+b)/2 直接用于任意实数 a、b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 √(ab)≤(a+b)/2 直接用于任意实数 a、b。",
+        "next_move": "先写出 a≥0、b≥0，再用 (√a-√b)²≥0 或基本不等式说明。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.2",
+      "page": 51,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.2 基本不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.241,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "title": "用小型风力发电机解释机械能转为电能：从能量流程到电路验证",
+  "definition": "风使叶片转动并带动发电机内导体切割磁感线，闭合电路产生感应电流，风的机械能经发电机转化为电能。",
+  "key_points": [
+    "风推动叶片转动，风的机械能转移到轮轴。",
+    "闭合电路的一部分导体切割磁感线，会产生感应电流。",
+    "能量链：风能→叶片机械能→电能→用电器耗能。",
+    "输出电能小于输入机械能，损耗常表现为热和声。",
+    "调研可用电压、电流、时间比较发电效果。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境观察",
+      "detail": "给小型风力发电机接上小灯泡，用风扇吹风时灯泡发光，停风后熄灭；让学生说出能量从哪里来、到哪里去。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-5d7bb016cd4c_01"
+    },
+    {
+      "step": "画能量流程",
+      "detail": "把过程写成箭头：风的机械能→叶片和转轴的机械能→发电机输出电能→灯泡的光能和内能，强调环节不能跳。",
+      "visual": "flow",
+      "id": "step_sxp-physics-5d7bb016cd4c_02"
+    },
+    {
+      "step": "做受力观察",
+      "detail": "观察风推叶片、轴承阻碍转动、支架承受重力的方向；只分析力的作用效果，不引入复杂转动公式。",
+      "visual": "forces",
+      "id": "step_sxp-physics-5d7bb016cd4c_03"
+    },
+    {
+      "step": "补电路条件",
+      "detail": "画出发电机、开关、小灯泡和电流表组成的闭合回路；说明电路断开时灯泡不亮，回路闭合才便于输出电能。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-5d7bb016cd4c_04"
+    },
+    {
+      "step": "解释发电原因",
+      "detail": "用磁体与线圈相对运动模型说明导体切割磁感线产生感应电流；转得更快时，通常电压表示数更大。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-5d7bb016cd4c_05"
+    },
+    {
+      "step": "调研与计算",
+      "detail": "记录风速档位、电压、电流和工作时间，用P=UI、W=Pt、η=P输出/P输入比较效果，并说明单位要先换成A、s、W。",
+      "visual": "table",
+      "id": "step_sxp-physics-5d7bb016cd4c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为叶片不转、只要对着风吹就能发电。",
+      "why": "把风的存在等同于发电机工作，忽略导体与磁场的相对运动和闭合电路。",
+      "fix": "先看叶片是否带动内部导体切割磁感线，再看电路是否闭合。",
+      "id": "mistake_sxp-physics-5d7bb016cd4c_01"
+    },
+    {
+      "wrong": "把电压表示数当成输出电能。",
+      "why": "电压只是电学量之一，电能还与电流和通电时间有关。",
+      "fix": "先用P=UI求功率，再用W=Pt或W=UIt求电能。",
+      "id": "mistake_sxp-physics-5d7bb016cd4c_02"
+    },
+    {
+      "wrong": "效率算成输入功率除以输出功率。",
+      "why": "分子分母颠倒，效率表示有用输出占输入的比例。",
+      "fix": "固定写成η=P输出/P输入×100%，结果不应大于100%。",
+      "id": "mistake_sxp-physics-5d7bb016cd4c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清风的机械能、转轴机械能和电能分别出现在哪一步。",
+    "方法：画流程图后再选公式，功率用P=UI，电能用W=Pt，效率用η=P输出/P输入。",
+    "关键步：先把mA、min等换成A、s，再按“输出量÷输入量”列式并检查百分号。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个小型风力发电机接上电阻负载，电压表读数为6.0 V，电流表读数为0.20 A；风轮从风中获得的机械功率为2.0 W，连续工作5 min。求输出电功率、这段时间内输出的电能和能量转化效率。",
+      "answer": "输出电功率为1.2 W；输出电能为360 J；效率为60%。",
+      "steps": [
+        "先统一单位：U=6.0 V，I=0.20 A，P输入=2.0 W，t=5 min=300 s。",
+        "输出电功率P输出=UI=6.0 V×0.20 A=1.2 W。",
+        "输出电能W=P输出t=1.2 W×300 s=360 J。",
+        "效率η=P输出/P输入×100%=1.2 W÷2.0 W×100%=60%。"
+      ],
+      "check": "单位核对：V×A=W，W×s=J；效率中功率单位W与W相除为纯数，60%小于100%，且输出功率1.2 W小于输入功率2.0 W，数量关系合理。",
+      "variants": [
+        "若风轮输入机械功率改为3.0 W，其余不变，效率是多少？（答案：40%）",
+        "若只工作2 min，其余不变，输出电能是多少？（答案：144 J）"
+      ],
+      "id": "example_sxp-physics-5d7bb016cd4c_01"
+    },
+    {
+      "question": "小组用同一风扇档位测试两台小风机。甲机输出2.0 V、100 mA，乙机输出3.0 V、200 mA。求乙机输出电功率是甲机的几倍。",
+      "answer": "甲机0.20 W，乙机0.60 W，乙机是甲机的3倍。",
+      "steps": [
+        "先换算电流：100 mA=0.100 A，200 mA=0.200 A。",
+        "甲机P甲=U甲I甲=2.0 V×0.100 A=0.20 W。",
+        "乙机P乙=U乙I乙=3.0 V×0.200 A=0.60 W。",
+        "倍数=P乙/P甲=0.60 W÷0.20 W=3。"
+      ],
+      "check": "单位核对：mA换成A后，V×A得到W；倍数中W与W相除无单位，3倍与两组电压、电流都增大相符。",
+      "variants": [
+        "若乙机电流改为150 mA，其余不变，乙机输出功率是多少？（答案：0.45 W）",
+        "若乙机电流改为150 mA，其余不变，乙机功率是甲机的几倍？（答案：2.25倍）"
+      ],
+      "id": "example_sxp-physics-5d7bb016cd4c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "forces",
+    "table"
+  ],
+  "source": "自写讲义；依据电磁感应与能量转化、九年级全一册第十九章《电能从哪里来》目录",
+  "id": "sxp-physics-5d7bb016cd4c",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十九章 电能从哪里来 · 实践活动：调研电磁学对人类社会的影响",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 16:36:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：风推动叶片转动，风的机械能转移到轮轴。",
+    "能在题目情境中运用：闭合电路的一部分导体切割磁感线，会产生感应电流。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个小型风力发电机接上电阻负载，电压表读数为6.0 V，电流表读数为0.20 A；风轮从风中获得的机械功率为2.0 W，连续工作5 min。求输出电功率、这段时间内输出的电能和能量转化效率。",
+    "response_levels": {
+      "gap": "出现典型错误：认为叶片不转、只要对着风吹就能发电。（原因：把风的存在等同于发电机工作，忽略导体与磁场的相对运动和闭合电路。）",
+      "partial": "能复述部分结论（如：风推动叶片转动，风的机械能转移到轮轴。），但步骤不完整或缺少依据与检查。",
+      "full": "输出电功率为1.2 W；输出电能为360 J；效率为60%。；并能说明依据：先统一单位：U=6.0 V，I=0.20 A，P输入=2.0 W，t=5 min=300 s。；检查：单位核对：V×A=W，W×s=J；效率中功率单位W与W相除为纯数，60%小于100%，且输出功率1.2 W小于输入功率2.0 W，数量关系合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-5d7bb016cd4c_01",
+        "pattern": "认为叶片不转、只要对着风吹就能发电。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为叶片不转、只要对着风吹就能发电。",
+        "next_move": "先看叶片是否带动内部导体切割磁感线，再看电路是否闭合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-5d7bb016cd4c_02",
+        "pattern": "把电压表示数当成输出电能。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电压表示数当成输出电能。",
+        "next_move": "先用P=UI求功率，再用W=Pt或W=UIt求电能。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-5d7bb016cd4c_03",
+        "pattern": "效率算成输入功率除以输出功率。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：效率算成输入功率除以输出功率。",
+        "next_move": "固定写成η=P输出/P输入×100%，结果不应大于100%。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "title": "金属晶体与离子晶体：用均摊法数晶胞微粒，用作用力判类型",
+  "definition": "金属晶体由金属阳离子和自由电子通过金属键构成，离子晶体由阴、阳离子通过离子键构成；两者都可用晶胞均摊法确定微粒数目，再由数目比写化学式。",
+  "key_points": [
+    "金属键无方向性和饱和性，金属晶体中自由电子为整个晶体共有。",
+    "离子键无方向性和饱和性，阴、阳离子按电荷和半径关系配位。",
+    "立方晶胞计数：顶点1/8、棱1/4、面心1/2、体心1。",
+    "用阴、阳离子最简整数比写化学式，并用电荷守恒核对。",
+    "比较熔沸点须看离子电荷、半径及金属键强弱，不能只看晶体类型。"
+  ],
+  "prerequisites": [
+    "chemistry-s003"
+  ],
+  "teaching_steps": [
+    {
+      "step": "辨认晶体类型",
+      "detail": "先依据构成微粒和微粒间作用力区分金属晶体与离子晶体：金属晶体含金属阳离子和自由电子，离子晶体含阴、阳离子，并标注作用力类型。",
+      "visual": "labeled",
+      "id": "step_chemistry-s045_01"
+    },
+    {
+      "step": "观察晶胞位置",
+      "detail": "用三维晶胞模型观察顶点、棱、面心、体心的微粒位置，明确只有属于该晶胞的部分才计入。",
+      "visual": "crystal-3d",
+      "id": "step_chemistry-s045_02"
+    },
+    {
+      "step": "均摊法计数",
+      "detail": "按位置均摊：顶点乘1/8、棱乘1/4、面心乘1/2、体心乘1；分别统计阴、阳离子数目。",
+      "visual": "particle",
+      "id": "step_chemistry-s045_03"
+    },
+    {
+      "step": "写化学式并核对",
+      "detail": "将阴、阳离子数目约成最简整数比，写出化学式；用阴、阳离子电荷总数相等核对。",
+      "visual": "chem-eq",
+      "id": "step_chemistry-s045_04"
+    },
+    {
+      "step": "解释性质差异",
+      "detail": "结合微粒间作用力强弱解释熔点、硬度差异：离子电荷高、半径小通常作用力强；金属键强弱也影响金属性质。",
+      "visual": "illustration",
+      "id": "step_chemistry-s045_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "离子晶体中阴、阳离子的配位数之比就是化学式下标之比。",
+      "why": "配位数描述最近异号离子数，化学式下标由晶胞中微粒总数比决定，二者不是同一概念。",
+      "fix": "先均摊计数求总数比，再写化学式；配位数单独按最近邻数判断。",
+      "id": "mistake_chemistry-s045_01"
+    },
+    {
+      "wrong": "金属晶体中有自由电子，所以金属晶体显负电。",
+      "why": "自由电子与金属阳离子所带电荷总量相等，晶体整体电中性。",
+      "fix": "计数时分别看阳离子和自由电子，整体电荷代数和为0。",
+      "id": "mistake_chemistry-s045_02"
+    },
+    {
+      "wrong": "立方晶胞顶点微粒占1/2或面心占1/8。",
+      "why": "均摊系数由该位置被几个晶胞共用决定。",
+      "fix": "顶点被8个晶胞共用取1/8，面心被2个共用取1/2。",
+      "id": "mistake_chemistry-s045_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目给的是金属晶体还是离子晶体，再圈出晶胞中微粒所在的位置。",
+    "把顶点、棱、面心、体心分别归类，按对应均摊系数乘，不要把所有微粒都按同一种比例处理。",
+    "分别得到阴、阳离子总数后约成最简比，并用正负电荷总数相等检查化学式是否合理。"
+  ],
+  "example_problems": [
+    {
+      "question": "比较NaF、NaCl、NaBr、NaI的熔点高低，并说明理由。",
+      "answer": "NaF > NaCl > NaBr > NaI。",
+      "steps": [
+        "四种晶体均为离子晶体，阴、阳离子电荷数均为1。",
+        "阴离子半径：F⁻<Cl⁻<Br⁻<I⁻。",
+        "离子电荷相同时，离子半径越小，阴、阳离子间作用力越强，熔点越高。"
+      ],
+      "check": "按半径顺序核对：F⁻最小，NaF作用力最强，故熔点最高；I⁻最大，NaI最低，顺序与答案一致。",
+      "variants": [
+        "将NaF换成MgO，与CaO比较熔点高低（MgO>CaO，因Mg²⁺、O²⁻半径更小、电荷更高，作用力更强）。"
+      ],
+      "id": "example_chemistry-s045_01"
+    },
+    {
+      "question": "某立方晶胞中，Cl⁻位于8个顶点和6个面心，Na⁺位于12条棱的中点和1个体心。求一个晶胞中Cl⁻、Na⁺的数目及该晶体的化学式。",
+      "answer": "Cl⁻为4个，Na⁺为4个，化学式为NaCl。",
+      "steps": [
+        "Cl⁻：顶点8×1/8=1，面心6×1/2=3，共1+3=4。",
+        "Na⁺：棱心12×1/4=3，体心1×1=1，共3+1=4。",
+        "Cl⁻与Na⁺数目比为4:4=1:1，故化学式为NaCl。"
+      ],
+      "check": "各位置均摊系数均≤1；Cl⁻总数4、Na⁺总数4，阴阳离子电荷数均为1，正负电荷总数相等，化学式合理。",
+      "variants": [
+        "若Cs⁺位于体心、Cl⁻位于8个顶点，求一个晶胞中Cs⁺、Cl⁻数目比及化学式（Cs⁺1个，Cl⁻8×1/8=1个，比1:1，化学式CsCl）。"
+      ],
+      "id": "example_chemistry-s045_02"
+    },
+    {
+      "question": "金属钠和氯化钠受热熔化时，分别破坏哪种作用力？",
+      "answer": "钠熔化破坏金属键；氯化钠熔化破坏离子键。",
+      "steps": [
+        "钠是金属晶体，构成微粒为Na⁺和自由电子，微粒间作用力为金属键。",
+        "氯化钠是离子晶体，构成微粒为Na⁺和Cl⁻，微粒间作用力为离子键。",
+        "熔化时微粒间作用力被破坏，故分别破坏金属键和离子键。"
+      ],
+      "check": "先判晶体类型再判作用力：金属晶体对应金属键，离子晶体对应离子键，二者不混淆。",
+      "variants": [
+        "判断铁和氧化镁熔化时破坏的作用力类型（铁破坏金属键；氧化镁破坏离子键）。"
+      ],
+      "id": "example_chemistry-s045_03"
+    }
+  ],
+  "visual_needs": [
+    "particle",
+    "molecule-3d",
+    "chem-eq",
+    "labeled",
+    "illustration",
+    "crystal-3d",
+    "cell-diagram",
+    "forces",
+    "table"
+  ],
+  "source": "自写讲义；依据普通高中化学课程标准（2017年版2020年修订）选择性必修2课程内容“晶体结构与性质”、人教版选择性必修2《物质结构与性质》目录“第三章 晶体结构与性质”。",
+  "id": "chemistry-s045",
+  "subject": "chemistry",
+  "grade": "选择性必修2",
+  "chapter": "晶体结构与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:18",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：金属键无方向性和饱和性，金属晶体中自由电子为整个晶体共有。",
+    "能在题目情境中运用：离子键无方向性和饱和性，阴、阳离子按电荷和半径关系配位。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "比较NaF、NaCl、NaBr、NaI的熔点高低，并说明理由。",
+    "response_levels": {
+      "gap": "出现典型错误：离子晶体中阴、阳离子的配位数之比就是化学式下标之比。（原因：配位数描述最近异号离子数，化学式下标由晶胞中微粒总数比决定，二者不是同一概念。）",
+      "partial": "能复述部分结论（如：金属键无方向性和饱和性，金属晶体中自由电子为整个晶体共有。），但步骤不完整或缺少依据与检查。",
+      "full": "NaF > NaCl > NaBr > NaI。；并能说明依据：四种晶体均为离子晶体，阴、阳离子电荷数均为1。；检查：按半径顺序核对：F⁻最小，NaF作用力最强，故熔点最高；I⁻最大，NaI最低，顺序与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_chemistry-s045_01",
+        "pattern": "离子晶体中阴、阳离子的配位数之比就是化学式下标之比。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：离子晶体中阴、阳离子的配位数之比就是化学式下标之比。",
+        "next_move": "先均摊计数求总数比，再写化学式；配位数单独按最近邻数判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s045_02",
+        "pattern": "金属晶体中有自由电子，所以金属晶体显负电。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：金属晶体中有自由电子，所以金属晶体显负电。",
+        "next_move": "计数时分别看阳离子和自由电子，整体电荷代数和为0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s045_03",
+        "pattern": "立方晶胞顶点微粒占1/2或面心占1/8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：立方晶胞顶点微粒占1/2或面心占1/8。",
+        "next_move": "顶点被8个晶胞共用取1/8，面心被2个共用取1/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "chemistry-s003",
+      "strength": "soft",
+      "reason": "教研通过：电子转移视角辅助键型理解",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：电子转移视角辅助键型理解",
+          "source_method": "ai_proposal_2026-12-20_chem",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb2",
+      "section_id": "pep_chem_xb2:3.3",
+      "page": 90,
+      "book_title": "普通高中教科书·化学选择性必修第二册",
+      "chapter_title": "第三章 晶体结构与性质",
+      "section_title": "第三节 金属晶体与离子晶体",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.61,
+      "review": "mapped"
+    }
+  ]
+}

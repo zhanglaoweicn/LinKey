@@ -1,0 +1,216 @@
+{
+  "title": "手性分子与镜像不可重合：用模型叠合判手性",
+  "definition": "手性分子指分子与镜像像左右手一样不能完全重合，常因四面体碳连接四种不同原子或基团，形成互为镜像的一对异构体。",
+  "key_points": [
+    "先找可能的四面体中心，再比较它连接的四个基团是否互不相同。",
+    "四面体碳连四种不同基团时，镜像通常不能靠旋转和平移重合。",
+    "判断时看整个基团是否相同，不能只数中心碳周围原子个数。",
+    "分子式相同不代表构型相同，空间排列会改变镜像关系。",
+    "手性差异会影响部分物理、生理性质，比较时不能只看连接顺序。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从左右手引出镜像关系",
+      "detail": "展示手与手套：外观成对但左右不能自然叠合。提出分子也有类似情况，本课用“能否重合”而不是“看起来像不像”判断。",
+      "visual": "illustration",
+      "id": "step_sxp-chemistry-17016cafa6b2_01"
+    },
+    {
+      "step": "建立手性的判据",
+      "detail": "把分子和镜像都看作刚性模型，只允许旋转、平移；若怎样摆放都不能逐原子对齐，就称为手性分子。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-17016cafa6b2_02"
+    },
+    {
+      "step": "寻找手性中心",
+      "detail": "在模型中锁定四面体碳，写出它连接的四个原子或基团；只有四个对象互不相同，才满足最常见判据。",
+      "visual": "labeled",
+      "id": "step_sxp-chemistry-17016cafa6b2_03"
+    },
+    {
+      "step": "完成镜像叠合检验",
+      "detail": "对含疑似手性碳的分子搭出镜像模型，先固定一个基团，再尝试旋转；观察其余三个位置能否同时对应。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-17016cafa6b2_04"
+    },
+    {
+      "step": "形成判断流程",
+      "detail": "按“画结构—找四面体碳—列四基团—比是否相同—试镜像重合”的顺序判断，避免凭平面式直觉下结论。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-17016cafa6b2_05"
+    },
+    {
+      "step": "联系性质与表达",
+      "detail": "说明一对镜像异构体分子式相同、连接顺序相同，但空间构型不同；性质比较时要注明构型或用模型辅助表达。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-17016cafa6b2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到分子式相同，就认定镜像一定能重合。",
+      "why": "忽略原子在空间的排列，平面式上相似不代表三维构型相同。",
+      "fix": "搭出两个模型，只旋转和平移后检查是否能逐原子对齐。",
+      "id": "mistake_sxp-chemistry-17016cafa6b2_01"
+    },
+    {
+      "wrong": "只要碳连着四个原子，就把这个碳叫手性碳。",
+      "why": "四个位置可能是相同基团，例如两个甲基或两个氯原子。",
+      "fix": "先展开取代基，再逐个比较四个基团整体是否相同。",
+      "id": "mistake_sxp-chemistry-17016cafa6b2_02"
+    },
+    {
+      "wrong": "把纸上的结构式翻过来，就判断为镜像可重合。",
+      "why": "纸面翻转不等于分子在三维空间旋转，楔线式的方向信息容易丢失。",
+      "fix": "用楔线式或球棍模型记录空间方向，再作叠合检验。",
+      "id": "mistake_sxp-chemistry-17016cafa6b2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住空间构型，不要只比较分子式和平面写法。",
+    "方法：找出可能是四面体中心的原子，把四个取代基逐一列出并比较。",
+    "关键步：把镜像模型只做旋转和平移，记录是否能逐原子对齐，不要把镜像再翻回原样。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断 CH3CH(OH)CH2CH3 是否有手性碳；它的镜像能否与自身重合？",
+      "answer": "有1个手性碳，即连 OH、H、CH3、CH2CH3 的碳；镜像不能与自身重合。",
+      "steps": [
+        "把结构写成 CH3—CH(OH)—CH2CH3。",
+        "检查第2个碳：它按四面体连接 H、OH、CH3、CH2CH3。",
+        "四个基团两两不同，因此该碳是手性中心。",
+        "镜像模型只旋转、平移不能逐原子对齐。"
+      ],
+      "check": "核对中心碳四价；四个基团数齐且互异；判断过程没有改变化学式，不涉及质量守恒计算。",
+      "variants": [
+        "CH3CH(OH)CH3 是否有手性碳？（无：该碳连接两个相同的 CH3）"
+      ],
+      "id": "example_sxp-chemistry-17016cafa6b2_01"
+    },
+    {
+      "question": "判断 CH3CH2CHCl2 是否存在手性碳。",
+      "answer": "不存在手性碳；连氯的碳连接两个相同的 Cl，不满足四个基团互不相同。",
+      "steps": [
+        "展开为 CH3—CH2—CHCl2。",
+        "检查末端连氯碳：连接 H、Cl、Cl、CH2CH3。",
+        "两个 Cl 完全相同，不满足四基团互异。",
+        "其余碳也没有连接四种不同基团，因此不是手性中心。"
+      ],
+      "check": "核对中心碳四价且未丢原子；两个相同取代基使镜像可按判据重合，推理未改变化学式。",
+      "variants": [
+        "CH3CHClCH3 是否有手性碳？（无：该碳连接两个相同的 CH3）"
+      ],
+      "id": "example_sxp-chemistry-17016cafa6b2_02"
+    },
+    {
+      "question": "比较 CHClBrF 与 CH2ClBr：哪个分子可能具有手性中心？",
+      "answer": "CHClBrF 可能具有手性中心；CH2ClBr 没有。",
+      "steps": [
+        "CHClBrF 的中心碳连接 H、Cl、Br、F。",
+        "这四种取代基不同，满足四面体碳的常见判据。",
+        "CH2ClBr 的中心碳连接 H、H、Cl、Br。",
+        "两个 H 相同，不能形成该手性中心。"
+      ],
+      "check": "核对两分子中心碳均为四价；元素种类和原子数未改变；结论只由取代基是否互异推出。",
+      "variants": [
+        "CHBrClI 是否有手性中心？（有：中心碳连接 H、Br、Cl、I 四种基团）",
+        "CH2BrCl 是否有手性中心？（无：中心碳连接两个 H）"
+      ],
+      "id": "example_sxp-chemistry-17016cafa6b2_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "molecule-3d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据物质结构与性质模块“分子空间结构与物质性质”学习主题、选择性必修2《物质结构与性质》专题4“分子空间结构与物质性质”第一单元“分子的空间结构”目录",
+  "id": "sxp-chemistry-17016cafa6b2",
+  "subject": "chemistry",
+  "grade": "选择性必修2物质结构与性质",
+  "chapter": "专题4 分子空间结构与物质性质 · 第一单元 分子的空间结构",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 18:00:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找可能的四面体中心，再比较它连接的四个基团是否互不相同。",
+    "能在题目情境中运用：四面体碳连四种不同基团时，镜像通常不能靠旋转和平移重合。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断 CH3CH(OH)CH2CH3 是否有手性碳；它的镜像能否与自身重合？",
+    "response_levels": {
+      "gap": "出现典型错误：看到分子式相同，就认定镜像一定能重合。（原因：忽略原子在空间的排列，平面式上相似不代表三维构型相同。）",
+      "partial": "能复述部分结论（如：先找可能的四面体中心，再比较它连接的四个基团是否互不相同。），但步骤不完整或缺少依据与检查。",
+      "full": "有1个手性碳，即连 OH、H、CH3、CH2CH3 的碳；镜像不能与自身重合。；并能说明依据：把结构写成 CH3—CH(OH)—CH2CH3。；检查：核对中心碳四价；四个基团数齐且互异；判断过程没有改变化学式，不涉及质量守恒计算。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-17016cafa6b2_01",
+        "pattern": "看到分子式相同，就认定镜像一定能重合。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到分子式相同，就认定镜像一定能重合。",
+        "next_move": "搭出两个模型，只旋转和平移后检查是否能逐原子对齐。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-17016cafa6b2_02",
+        "pattern": "只要碳连着四个原子，就把这个碳叫手性碳。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要碳连着四个原子，就把这个碳叫手性碳。",
+        "next_move": "先展开取代基，再逐个比较四个基团整体是否相同。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-17016cafa6b2_03",
+        "pattern": "把纸上的结构式翻过来，就判断为镜像可重合。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把纸上的结构式翻过来，就判断为镜像可重合。",
+        "next_move": "用楔线式或球棍模型记录空间方向，再作叠合检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb2",
+      "section_id": "pep_chem_xb2:2.2",
+      "page": 44,
+      "book_title": "普通高中教科书·化学选择性必修第二册",
+      "chapter_title": "第二章 分子结构与性质",
+      "section_title": "第二节 分子的空间结构",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.041,
+      "review": "mapped"
+    }
+  ]
+}

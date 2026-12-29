@@ -1,0 +1,218 @@
+{
+  "title": "沉淀溶解平衡：用Ksp与Qc判断沉淀的生成、溶解和转化",
+  "definition": "沉淀溶解平衡指难溶电解质饱和溶液中，沉淀溶解与离子结合成沉淀的速率相等、各离子浓度保持不变的状态；其平衡常数用溶度积Ksp表示，并可用Qc与Ksp比较判断沉淀生成或溶解。",
+  "key_points": [
+    "难溶电解质并非完全不溶；饱和溶液中存在动态平衡，Ksp在温度不变时保持不变。",
+    "对AaBb(s)⇌aA^m+ + bB^n-，Ksp=[A^m+]^a[B^n-]^b，纯固体不写入表达式。",
+    "溶度积规则：Qc<Ksp时沉淀溶解，Qc=Ksp时平衡，Qc>Ksp时析出沉淀。",
+    "同离子效应降低难溶电解质溶解度；沉淀转化方向由Ksp和实际离子浓度共同决定。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "宏观到微观：饱和溶液真的“静止”吗",
+      "detail": "从饱和AgCl溶液外观不再溶解出发，引导学生推测微观上溶解与沉淀仍在同时进行；用粒子图表达动态平衡，强调宏观浓度不变而微观速率相等。",
+      "visual": "illustration",
+      "id": "step_chemistry-s034_01"
+    },
+    {
+      "step": "建立沉淀溶解平衡方程式",
+      "detail": "写出AgCl(s)⇌Ag⁺(aq)+Cl⁻(aq)；强调固体是纯物质，其“浓度”视为常数，平衡时离子浓度乘积为Ksp。",
+      "visual": "chem-eq",
+      "id": "step_chemistry-s034_02"
+    },
+    {
+      "step": "写出Ksp表达式",
+      "detail": "对AgCl，Ksp=c(Ag⁺)c(Cl⁻)；对Mg(OH)₂，Ksp=c(Mg²⁺)c²(OH⁻)。指数来自方程式计量数，单位随形式变化。",
+      "visual": "formula",
+      "id": "step_chemistry-s034_03"
+    },
+    {
+      "step": "用Qc判据判断沉淀生成或溶解",
+      "detail": "把任意时刻离子浓度代入Qc；与同温度Ksp比较：Qc<Ksp溶解，Qc=Ksp平衡，Qc>Ksp沉淀。",
+      "visual": "plot",
+      "id": "step_chemistry-s034_04"
+    },
+    {
+      "step": "同离子效应定量分析",
+      "detail": "在0.010 mol/L NaCl中，Cl⁻使AgCl溶解平衡左移；设c(Ag⁺)=s，得s(0.010+s)=Ksp，近似求s。",
+      "visual": "table",
+      "id": "step_chemistry-s034_05"
+    },
+    {
+      "step": "沉淀转化：从一种难溶物到另一种",
+      "detail": "AgCl加I⁻可转化为AgI；总反应K=Ksp(AgCl)/Ksp(AgI)，K越大转化趋势越强，结合水合离子和晶格变化理解。",
+      "visual": "molecule-3d",
+      "id": "step_chemistry-s034_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把Ksp当作难溶物的溶解度，认为Ksp越大溶解度一定越大。",
+      "why": "不同物质化学式计量数不同，Ksp与溶解度的换算关系不同，不能直接比较。",
+      "fix": "先写溶解平衡和Ksp表达式，再按计量数换算溶解度，不能直接比Ksp。",
+      "id": "mistake_chemistry-s034_01"
+    },
+    {
+      "wrong": "比较Qc与Ksp时漏掉离子浓度的指数，如把Mg(OH)₂的Qc写成c(Mg²⁺)c(OH⁻)。",
+      "why": "Qc表达式必须与Ksp表达式一致，指数为方程式计量数。",
+      "fix": "先写平衡式，再按计量数写浓度幂乘积。",
+      "id": "mistake_chemistry-s034_02"
+    },
+    {
+      "wrong": "认为沉淀转化总是从Ksp大的物质转化为Ksp小的物质，忽略离子浓度。",
+      "why": "转化方向由Qc与Ksp比较决定，Ksp只是平衡常数的一部分。",
+      "fix": "写出总反应K，结合实际离子浓度判断。",
+      "id": "mistake_chemistry-s034_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目问“是否沉淀”“溶解度”还是“转化趋势”，再选Ksp或Qc。",
+    "方法：写出沉淀溶解平衡式和Ksp表达式，注意固体不写入、指数取计量数。",
+    "关键步：把已知浓度代入Qc或设未知溶解度，联立Ksp；近似前先检查近似条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "25 ℃时AgCl的Ksp=1.8×10⁻¹⁰。把足量AgCl固体放入0.010 mol/L NaCl溶液中充分搅拌，设温度不变且溶液体积不变，求饱和时c(Ag⁺)。",
+      "answer": "c(Ag⁺)≈1.8×10⁻⁸ mol/L。",
+      "steps": [
+        "设平衡时c(Ag⁺)=s mol/L。",
+        "由AgCl(s)⇌Ag⁺+Cl⁻，有c(Cl⁻)=0.010+s。",
+        "Ksp=c(Ag⁺)c(Cl⁻)=s(0.010+s)=1.8×10⁻¹⁰。",
+        "因s远小于0.010，近似0.010+s≈0.010，得s≈1.8×10⁻¹⁰/0.010=1.8×10⁻⁸。",
+        "复核近似：1.8×10⁻⁸/0.010=1.8×10⁻⁶，误差可忽略。"
+      ],
+      "check": "量纲：Ksp/(mol/L)=mol/L，结果单位正确；代回Qc=[Ag⁺][Cl⁻]≈1.8×10⁻¹⁰=Ksp，且s远小于0.010，近似成立。",
+      "variants": [
+        "将0.010 mol/L NaCl换成0.010 mol/L AgNO3，求饱和c(Cl⁻)。（答：1.8×10⁻⁸ mol/L）",
+        "若改为纯水，求AgCl溶解度。（答：约1.3×10⁻⁵ mol/L）"
+      ],
+      "id": "example_chemistry-s034_01"
+    },
+    {
+      "question": "25 ℃时Ksp(AgCl)=1.8×10⁻¹⁰，Ksp(AgI)=8.5×10⁻¹⁷。写出AgCl(s)+I⁻(aq)⇌AgI(s)+Cl⁻(aq)的平衡常数K，并判断该转化趋势。",
+      "answer": "K≈2.1×10⁶，平衡强烈偏向生成AgI的方向。",
+      "steps": [
+        "反应可看作AgCl溶解与AgI沉淀的耦合：AgCl(s)⇌Ag⁺+Cl⁻，K1=Ksp(AgCl)。",
+        "Ag⁺+I⁻⇌AgI(s)，其平衡常数为1/Ksp(AgI)。",
+        "总反应K=K1×(1/Ksp(AgI))=Ksp(AgCl)/Ksp(AgI)。",
+        "代入：K=(1.8×10⁻¹⁰)/(8.5×10⁻¹⁷)=2.1×10⁶。",
+        "K很大，说明平衡强烈偏向生成AgI的方向。"
+      ],
+      "check": "核对指数：10⁻¹⁰/10⁻¹⁷=10⁷，1.8/8.5≈0.212，故K≈2.1×10⁶；K无量纲，数量级合理。",
+      "variants": [
+        "把AgI换成AgBr（Ksp=5.0×10⁻¹³），求AgCl转化为AgBr的K。（答：约3.6×10²）",
+        "判断AgI能否明显转化为AgCl。（答：K=Ksp(AgI)/Ksp(AgCl)≈4.7×10⁻⁷，趋势很小，不能明显转化）"
+      ],
+      "id": "example_chemistry-s034_02"
+    }
+  ],
+  "visual_needs": [
+    "particle",
+    "molecule-3d",
+    "plot",
+    "illustration",
+    "table",
+    "chem-eq",
+    "formula"
+  ],
+  "source": "自写讲义；依据“水溶液中的离子反应与平衡”、人教版选择性必修1《化学反应原理》第三章《水溶液中的离子反应与平衡》目录",
+  "id": "chemistry-s034",
+  "subject": "chemistry",
+  "grade": "选择性必修1",
+  "chapter": "水溶液中的离子反应与平衡",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：难溶电解质并非完全不溶；饱和溶液中存在动态平衡，Ksp在温度不变时保持不变。",
+    "能在题目情境中运用：对AaBb(s)⇌aA^m+ + bB^n-，Ksp=[A^m+]^a[B^n-]^b，纯固体不写入表达式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "25 ℃时AgCl的Ksp=1.8×10⁻¹⁰。把足量AgCl固体放入0.010 mol/L NaCl溶液中充分搅拌，设温度不变且溶液体积不变，求饱和时c(Ag⁺)。",
+    "response_levels": {
+      "gap": "出现典型错误：把Ksp当作难溶物的溶解度，认为Ksp越大溶解度一定越大。（原因：不同物质化学式计量数不同，Ksp与溶解度的换算关系不同，不能直接比较。）",
+      "partial": "能复述部分结论（如：难溶电解质并非完全不溶；饱和溶液中存在动态平衡，Ksp在温度不变时保持不变。），但步骤不完整或缺少依据与检查。",
+      "full": "c(Ag⁺)≈1.8×10⁻⁸ mol/L。；并能说明依据：设平衡时c(Ag⁺)=s mol/L。；检查：量纲：Ksp/(mol/L)=mol/L，结果单位正确；代回Qc=[Ag⁺][Cl⁻]≈1.8×10⁻¹⁰=Ksp，且s远小于0.010，近似成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_chemistry-s034_01",
+        "pattern": "把Ksp当作难溶物的溶解度，认为Ksp越大溶解度一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把Ksp当作难溶物的溶解度，认为Ksp越大溶解度一定越大。",
+        "next_move": "先写溶解平衡和Ksp表达式，再按计量数换算溶解度，不能直接比Ksp。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s034_02",
+        "pattern": "比较Qc与Ksp时漏掉离子浓度的指数，如把Mg(OH)₂的Qc写成c(Mg²⁺)c(OH⁻)。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：比较Qc与Ksp时漏掉离子浓度的指数，如把Mg(OH)₂的Qc写成c(Mg²⁺)c(OH⁻)。",
+        "next_move": "先写平衡式，再按计量数写浓度幂乘积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s034_03",
+        "pattern": "认为沉淀转化总是从Ksp大的物质转化为Ksp小的物质，忽略离子浓度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为沉淀转化总是从Ksp大的物质转化为Ksp小的物质，忽略离子浓度。",
+        "next_move": "写出总反应K，结合实际离子浓度判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:4.4",
+      "page": 92,
+      "quote": "A. 沉淀的速率和溶解的速率相等B. 难溶电解质在水中形成饱和溶液",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.298,
+      "review": "ai_reviewed",
+      "review_model": "deepseek-v4.1-flash",
+      "review_batch": "2026-12-23"
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:4.4",
+      "page": 84,
+      "quote": "Q = Ksp，沉淀与溶解处于平衡状态；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.293,
+      "review": "ai_reviewed",
+      "review_model": "deepseek-v4.1-flash",
+      "review_batch": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# 本机 rustup shim 代理的 MinGW-Builds gcc 安装不完整（缺 CRT），
+# 显式指向 MSYS2 mingw64 的完整 gcc 作为链接器。
+[target.x86_64-pc-windows-gnu]
+linker = "C:/msys64/mingw64/bin/gcc.exe"

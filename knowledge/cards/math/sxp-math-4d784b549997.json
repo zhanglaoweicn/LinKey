@@ -1,0 +1,187 @@
+{
+  "title": "两位数减两位数：个位不够减时向十位退一：竖式退一四步法",
+  "definition": "两位数减两位数时，若个位不够减，就从十位退1个十当成10个一，十位少1后个位加10，再分别算出个位和十位。",
+  "key_points": [
+    "先看个位：小减大不够时，必须向十位退1。",
+    "退来的1个十化成10个一，加到个位再减。",
+    "十位要先少1，再减减数十位，不能忘记。",
+    "验算可用得数加去掉的数，看是否回到原数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题列式",
+      "detail": "收玉米时原有52个，运走28个，求还剩多少个。先列式：52－28。",
+      "visual": "illustration",
+      "id": "step_sxp-math-4d784b549997_01"
+    },
+    {
+      "step": "判断个位",
+      "detail": "看个位：2个一减8个一不够减，按方法向十位退1个十。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-4d784b549997_02"
+    },
+    {
+      "step": "完成退位",
+      "detail": "十位的5少1变4；退来的1个十换成10个一，个位2变12。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-4d784b549997_03"
+    },
+    {
+      "step": "算个位",
+      "detail": "个位先算12－8＝4，把4写在个位。",
+      "visual": "flow",
+      "id": "step_sxp-math-4d784b549997_04"
+    },
+    {
+      "step": "算十位",
+      "detail": "十位再算4－2＝2，把2写在十位，得24。",
+      "visual": "flow",
+      "id": "step_sxp-math-4d784b549997_05"
+    },
+    {
+      "step": "检查写法",
+      "detail": "用24＋28检查是否回到52；竖式数位要对齐，从个位算起。",
+      "visual": "table",
+      "id": "step_sxp-math-4d784b549997_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "52－28，个位写成8－2＝6，十位5－2＝3，得36。",
+      "why": "个位2不够减8，不能把上下两个数交换位置。",
+      "fix": "从十位退1，个位变12－8＝4，十位4－2＝2，得24。",
+      "id": "mistake_sxp-math-4d784b549997_01"
+    },
+    {
+      "wrong": "个位算成12－8＝4，十位仍算5－2＝3，得34。",
+      "why": "退位后十位已经少1，不能照原来的十位移植计算。",
+      "fix": "退位后十位5变4，再算4－2＝2，得24。",
+      "id": "mistake_sxp-math-4d784b549997_02"
+    },
+    {
+      "wrong": "把退来的1直接当成1个一，个位仍按2减8去想。",
+      "why": "没有把十位上的1个十换成10个一。",
+      "fix": "记住退1当10，个位变成2＋10＝12后再减。",
+      "id": "mistake_sxp-math-4d784b549997_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看个位够不够减；不够时不要硬减。",
+    "从十位退1个十，换成10个一并加到个位。",
+    "退位后十位要先少1，再算十位，个位用加10后的数减。"
+  ],
+  "example_problems": [
+    {
+      "question": "篮子里有63个玉米，拿走27个，还剩多少个？",
+      "answer": "36个",
+      "steps": [
+        "列式：63－27。",
+        "个位3减7不够，从十位退1；十位6变5，个位3变13。",
+        "个位：13－7＝6。",
+        "十位：5－2＝3。",
+        "所以63－27＝36。"
+      ],
+      "check": "36＋27＝63，说明得数正确；单位是个，表示剩下的玉米个数。",
+      "variants": [
+        "72－29＝（43）",
+        "54－18＝（36）"
+      ],
+      "id": "example_sxp-math-4d784b549997_01"
+    },
+    {
+      "question": "仓库里有70个玉米，运走46个，还剩多少个？",
+      "answer": "24个",
+      "steps": [
+        "列式：70－46。",
+        "个位0减6不够，从十位退1；十位7变6，个位0变10。",
+        "个位：10－6＝4。",
+        "十位：6－4＝2。",
+        "所以70－46＝24。"
+      ],
+      "check": "24＋46＝70，得数能回到原来的总数；单位是个，结果比70小。",
+      "variants": [
+        "80－37＝（43）",
+        "91－56＝（35）"
+      ],
+      "id": "example_sxp-math-4d784b549997_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "cell-diagram",
+    "table"
+  ],
+  "source": "自写讲义；依据数与运算中的100以内加减法条目、二年级上册第一单元100以内数加与减（二）目录",
+  "id": "sxp-math-4d784b549997",
+  "subject": "math",
+  "grade": "二年级上",
+  "chapter": "第一单元 100以内数加与减（二） · 收玉米",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 07:06:39",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看个位：小减大不够时，必须向十位退1。",
+    "能在题目情境中运用：退来的1个十化成10个一，加到个位再减。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "篮子里有63个玉米，拿走27个，还剩多少个？",
+    "response_levels": {
+      "gap": "出现典型错误：52－28，个位写成8－2＝6，十位5－2＝3，得36。（原因：个位2不够减8，不能把上下两个数交换位置。）",
+      "partial": "能复述部分结论（如：先看个位：小减大不够时，必须向十位退1。），但步骤不完整或缺少依据与检查。",
+      "full": "36个；并能说明依据：列式：63－27。；检查：36＋27＝63，说明得数正确；单位是个，表示剩下的玉米个数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4d784b549997_01",
+        "pattern": "52－28，个位写成8－2＝6，十位5－2＝3，得36。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：52－28，个位写成8－2＝6，十位5－2＝3，得36。",
+        "next_move": "从十位退1，个位变12－8＝4，十位4－2＝2，得24。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4d784b549997_02",
+        "pattern": "个位算成12－8＝4，十位仍算5－2＝3，得34。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：个位算成12－8＝4，十位仍算5－2＝3，得34。",
+        "next_move": "退位后十位5变4，再算4－2＝2，得24。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4d784b549997_03",
+        "pattern": "把退来的1直接当成1个一，个位仍按2减8去想。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把退来的1直接当成1个一，个位仍按2减8去想。",
+        "next_move": "记住退1当10，个位变成2＋10＝12后再减。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

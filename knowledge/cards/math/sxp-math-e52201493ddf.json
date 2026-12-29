@@ -1,0 +1,191 @@
+{
+  "title": "分组分解法及与公式法的组合：分组找同式，凑方再拆差",
+  "definition": "把多项式按共同结构分成几组，先在组内提公因式或凑成平方差、完全平方，再把各组结果继续分解到不能再分为止。",
+  "key_points": [
+    "分组前先看项数、符号和相同字母，目标是组内可提公因式或成公式。",
+    "四项常用二二分；遇到三项加一项，优先把三项凑成完全平方。",
+    "分组后若出现相同因式，要作为整体提取，不能停在几个括号相加。",
+    "平方差：a²-b²=(a+b)(a-b)；完全平方：a²±2ab+b²=(a±b)²。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察结构",
+      "detail": "先看项数、符号和相同字母：四项多试二二分，三项加一项多试把三项配成完全平方，再看剩下的一项能否构成平方差。",
+      "visual": "flow",
+      "id": "step_sxp-math-e52201493ddf_01"
+    },
+    {
+      "step": "二二分尝试",
+      "detail": "二二分时，让每组先提因式。若两组括号里的式子相同，就把它看成一个整体提出；提出负号时，括号内各项都要变号。",
+      "visual": "formula",
+      "id": "step_sxp-math-e52201493ddf_02"
+    },
+    {
+      "step": "凑公式",
+      "detail": "三一分时，先检查前三项能否写成a²±2ab+b²；若能，改写成平方形式，再与余项组成a²-b²，最后用平方差公式。",
+      "visual": "formula",
+      "id": "step_sxp-math-e52201493ddf_03"
+    },
+    {
+      "step": "规范书写",
+      "detail": "书写顺序固定为：观察结构、合理分组、组内分解、整体提取、公式再拆。每一步都写清恒等变形，不在脑中跳步。",
+      "visual": "flow",
+      "id": "step_sxp-math-e52201493ddf_04"
+    },
+    {
+      "step": "检查收尾",
+      "detail": "收尾时逐个看因式是否还能分：常数因数可合并，含字母的因式检查是否还能提公因式或套公式；最后展开核对原式。",
+      "visual": "table",
+      "id": "step_sxp-math-e52201493ddf_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "ax+ay-bx-by=(a+b)(x+y)",
+      "why": "后两项提的是-b，不是+b；把-b看成+b会改变原式符号，展开也多出2bx+2by。",
+      "fix": "写成a(x+y)-b(x+y)，再提共同因式(x+y)，得(a-b)(x+y)。",
+      "id": "mistake_sxp-math-e52201493ddf_01"
+    },
+    {
+      "wrong": "x²-2xy+y²-z²=(x-y)²-z²后停止",
+      "why": "两个平方相减还能继续分解，停在平方差前一步没有完成因式分解。",
+      "fix": "把x-y看作a、z看作b，继续用a²-b²=(a+b)(a-b)，写成(x-y+z)(x-y-z)。",
+      "id": "mistake_sxp-math-e52201493ddf_02"
+    },
+    {
+      "wrong": "a²-b²+2bc-c²=a²-(b+c)²",
+      "why": "添括号时符号处理错：-(b+c)²展开为-b²-2bc-c²，中间项符号不符。",
+      "fix": "把后三项写成-(b²-2bc+c²)=-(b-c)²，再用平方差。",
+      "id": "mistake_sxp-math-e52201493ddf_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着展开，观察能否四项两两分组，或把其中三项凑成完整平方。",
+    "方法：二二分时寻找相同括号；三一分时先写成某个式子的平方，再看是否为平方差。",
+    "关键步：提负号进括号要逐项变号；出现两个平方相减时，再按平方差公式继续拆。"
+  ],
+  "example_problems": [
+    {
+      "question": "分解因式：ax+ay-bx-by。",
+      "answer": "(a-b)(x+y)。",
+      "steps": [
+        "前两项提a，后两项提-b：ax+ay-bx-by=a(x+y)-b(x+y)。",
+        "两项中出现相同因式(x+y)，把它作为整体提出：a(x+y)-b(x+y)=(x+y)(a-b)。",
+        "按习惯把字母因式写在后，得到(a-b)(x+y)。"
+      ],
+      "check": "展开(a-b)(x+y)=ax+ay-bx-by，与原式一致，且两个因式都不能再分。",
+      "variants": [
+        "mx-my+nx-ny（(m+n)(x-y)）",
+        "pq-pr+sq-sr（(p+s)(q-r)）"
+      ],
+      "id": "example_sxp-math-e52201493ddf_01"
+    },
+    {
+      "question": "分解因式：x²-2xy+y²-z²。",
+      "answer": "(x-y+z)(x-y-z)。",
+      "steps": [
+        "前三项符合完全平方形式：x²-2xy+y²=(x-y)²。",
+        "原式=(x-y)²-z²，是两个平方相减。",
+        "由a²-b²=(a+b)(a-b)，得(x-y)²-z²=(x-y+z)(x-y-z)。"
+      ],
+      "check": "把(x-y+z)(x-y-z)先看成[(x-y)+z][(x-y)-z]，展开得(x-y)²-z²，再展开为x²-2xy+y²-z²。",
+      "variants": [
+        "m²+2mn+n²-p²（(m+n+p)(m+n-p)）",
+        "4t²+4tu+u²-9v²（(2t+u+3v)(2t+u-3v)）"
+      ],
+      "id": "example_sxp-math-e52201493ddf_02"
+    },
+    {
+      "question": "分解因式：a²-b²+2bc-c²。",
+      "answer": "(a-b+c)(a+b-c)。",
+      "steps": [
+        "把后三项合成一个整体：a²-b²+2bc-c²=a²-(b²-2bc+c²)。",
+        "括号内是完全平方：b²-2bc+c²=(b-c)²，所以原式=a²-(b-c)²。",
+        "按平方差公式：a²-(b-c)²=[a+(b-c)][a-(b-c)]=(a+b-c)(a-b+c)。"
+      ],
+      "check": "展开(a+b-c)(a-b+c)，可看成[a+(b-c)][a-(b-c)]，得a²-(b-c)²=a²-b²+2bc-c²，原式恢复。",
+      "variants": [
+        "x²-y²+2yz-z²（(x+y-z)(x-y+z)）",
+        "9p²-q²+2qr-r²（(3p+q-r)(3p-q+r)）"
+      ],
+      "id": "example_sxp-math-e52201493ddf_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据整式的乘法与因式分解、七年级上册第12章因式分解目录",
+  "id": "sxp-math-e52201493ddf",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第12章 因式分解 · 12.2 因式分解的方法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:58:23",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：分组前先看项数、符号和相同字母，目标是组内可提公因式或成公式。",
+    "能在题目情境中运用：四项常用二二分；遇到三项加一项，优先把三项凑成完全平方。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "分解因式：ax+ay-bx-by。",
+    "response_levels": {
+      "gap": "出现典型错误：ax+ay-bx-by=(a+b)(x+y)（原因：后两项提的是-b，不是+b；把-b看成+b会改变原式符号，展开也多出2bx+2by。）",
+      "partial": "能复述部分结论（如：分组前先看项数、符号和相同字母，目标是组内可提公因式或成公式。），但步骤不完整或缺少依据与检查。",
+      "full": "(a-b)(x+y)。；并能说明依据：前两项提a，后两项提-b：ax+ay-bx-by=a(x+y)-b(x+y)。；检查：展开(a-b)(x+y)=ax+ay-bx-by，与原式一致，且两个因式都不能再分。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e52201493ddf_01",
+        "pattern": "ax+ay-bx-by=(a+b)(x+y)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：ax+ay-bx-by=(a+b)(x+y)",
+        "next_move": "写成a(x+y)-b(x+y)，再提共同因式(x+y)，得(a-b)(x+y)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e52201493ddf_02",
+        "pattern": "x²-2xy+y²-z²=(x-y)²-z²后停止",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：x²-2xy+y²-z²=(x-y)²-z²后停止",
+        "next_move": "把x-y看作a、z看作b，继续用a²-b²=(a+b)(a-b)，写成(x-y+z)(x-y-z)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e52201493ddf_03",
+        "pattern": "a²-b²+2bc-c²=a²-(b+c)²",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：a²-b²+2bc-c²=a²-(b+c)²",
+        "next_move": "把后三项写成-(b²-2bc+c²)=-(b-c)²，再用平方差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

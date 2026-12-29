@@ -1,0 +1,193 @@
+{
+  "title": "向心加速度：用矢量差和公式判断方向与大小",
+  "definition": "向心加速度是匀速圆周运动中描述速度方向改变快慢的矢量，大小 a=v²/r=ω²r，方向沿半径指向圆心。",
+  "key_points": [
+    "向心加速度只改变速度方向，不改变速度大小。",
+    "大小可用 a=v²/r 或 a=ω²r 计算，且 v=ωr。",
+    "方向沿半径指向圆心，始终与速度方向垂直。",
+    "匀速圆周运动中向心加速度大小不变、方向时刻改变。",
+    "由 ω=2π/T 可得 a=4π²r/T²，计算前先统一单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "锁定圆周运动的参量",
+      "detail": "明确质点做匀速圆周运动，标出半径 r、速度 v、角速度 ω 或周期 T；速度沿切线，加速度用来描述速度矢量如何变化。",
+      "visual": "labeled",
+      "id": "step_physics-s026_01"
+    },
+    {
+      "step": "用矢量差找变化量方向",
+      "detail": "取两个相邻时刻的速度矢量，大小相等而方向不同；按 Δv=v末-v初 作矢量减法，观察 Δv 的方向。",
+      "visual": "geometry-2d",
+      "id": "step_physics-s026_02"
+    },
+    {
+      "step": "由相似关系推出大小公式",
+      "detail": "在极短时间 Δt 内，速度矢量三角形与半径三角形对应边成比例，有 Δv/v≈Δs/r；再用 v=Δs/Δt，得到 a=v²/r。",
+      "visual": "formula",
+      "id": "step_physics-s026_03"
+    },
+    {
+      "step": "改用角速度或周期表达",
+      "detail": "由 v=ωr 得 a=ω²r；由 ω=2π/T 得 a=4π²r/T²。先统一国际单位，再选最方便的式子代入。",
+      "visual": "formula",
+      "id": "step_physics-s026_04"
+    },
+    {
+      "step": "在运动图像中观察方向变化",
+      "detail": "用 motion-graph 标出不同位置的速度箭头：速率不变，箭头方向不断改变；加速度箭头与速度箭头垂直并指向圆心。",
+      "visual": "motion-graph",
+      "id": "step_physics-s026_05"
+    },
+    {
+      "step": "例题演算与验算",
+      "detail": "按“统一单位—选公式—代入—保留有效数字”演算；用另一等价公式复算，并检查结果单位为 m/s²。",
+      "visual": "table",
+      "id": "step_physics-s026_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "匀速圆周运动的加速度为零，因为速率不变。",
+      "why": "把“速度大小不变”误当成“速度不变”，忽略速度方向的变化。",
+      "fix": "速度是矢量，方向变化也会产生加速度；匀速圆周运动有向心加速度。",
+      "id": "mistake_physics-s026_01"
+    },
+    {
+      "wrong": "向心加速度方向沿圆周切线。",
+      "why": "把加速度方向与速度方向混淆。",
+      "fix": "速度沿切线，向心加速度沿半径指向圆心，两者垂直。",
+      "id": "mistake_physics-s026_02"
+    },
+    {
+      "wrong": "由 a=v²/r 得半径 r 越大，向心加速度一定越大。",
+      "why": "没有控制速度 v 不变，误把 r 与 a 的关系绝对化。",
+      "fix": "v 一定时 r 越大 a 越小；ω 一定时由 a=ω²r 可知 r 越大 a 越大。",
+      "id": "mistake_physics-s026_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断速度矢量怎样变化——匀速圆周运动中速率不变，改变的是哪个方面？",
+    "方法：作初、末速度矢量，用 Δv=v末-v初 找速度变化量的方向。",
+    "关键步：取极短时间，注意速度与半径垂直，比较速度矢量三角形与半径三角形的对应边。"
+  ],
+  "example_problems": [
+    {
+      "question": "某质点做匀速圆周运动，半径 r=0.50 m，周期 T=2.0 s。取 π≈3.14，求向心加速度的大小（结果保留两位有效数字）。",
+      "answer": "约 4.9 m/s²（准确值为 π²/2 m/s²）。",
+      "steps": [
+        "统一单位：r=0.50 m，T=2.0 s。",
+        "求角速度：ω=2π/T=2π/2.0=π rad/s。",
+        "代入 a=ω²r=π²×0.50≈4.93 m/s²。",
+        "保留两位有效数字，a≈4.9 m/s²。"
+      ],
+      "check": "量纲：ω²r 的单位为 (rad/s)²·m=m/s²；用 a=4π²r/T² 得 4π²×0.50/4=π²/2≈4.93，结果一致。",
+      "variants": "若半径改为 0.20 m、周期改为 1.0 s，a 为多少？（0.80π² m/s²，约 7.9 m/s²）",
+      "id": "example_physics-s026_01"
+    },
+    {
+      "question": "一质点沿半径 R 的圆周做匀速圆周运动。某时刻速度大小为 v，方向沿切线。经过极短时间后速度方向转过一个小角度。试说明向心加速度的方向与速度方向的关系，并写出大小公式。",
+      "answer": "向心加速度方向与速度方向垂直并指向圆心；大小 a=v²/R。",
+      "steps": [
+        "速度大小不变，速度变化只来自方向改变。",
+        "用矢量减法 Δv=v末-v初，Δv 与速度垂直。",
+        "取极短时间，Δv/Δt 的方向即加速度方向。",
+        "由几何关系得 Δv/v≈Δs/R，结合 v=Δs/Δt 得 a=v²/R。"
+      ],
+      "check": "方向：Δv 与 v 垂直，故 a 与 v 垂直；量纲：v²/R 为 (m/s)²/m=m/s²。",
+      "variants": "若角速度为 ω、半径为 R，向心加速度大小如何表示？（a=ω²R）",
+      "id": "example_physics-s026_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "geometry-2d",
+    "formula",
+    "labeled",
+    "table"
+  ],
+  "source": "自写讲义；依据 圆周运动、必修第二册第六章 圆周运动",
+  "id": "physics-s026",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "圆周运动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：向心加速度只改变速度方向，不改变速度大小。",
+    "能在题目情境中运用：大小可用 a=v²/r 或 a=ω²r 计算，且 v=ωr。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某质点做匀速圆周运动，半径 r=0.50 m，周期 T=2.0 s。取 π≈3.14，求向心加速度的大小（结果保留两位有效数字）。",
+    "response_levels": {
+      "gap": "出现典型错误：匀速圆周运动的加速度为零，因为速率不变。（原因：把“速度大小不变”误当成“速度不变”，忽略速度方向的变化。）",
+      "partial": "能复述部分结论（如：向心加速度只改变速度方向，不改变速度大小。），但步骤不完整或缺少依据与检查。",
+      "full": "约 4.9 m/s²（准确值为 π²/2 m/s²）。；并能说明依据：统一单位：r=0.50 m，T=2.0 s。；检查：量纲：ω²r 的单位为 (rad/s)²·m=m/s²；用 a=4π²r/T² 得 4π²×0.50/4=π²/2≈4.93，结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s026_01",
+        "pattern": "匀速圆周运动的加速度为零，因为速率不变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：匀速圆周运动的加速度为零，因为速率不变。",
+        "next_move": "速度是矢量，方向变化也会产生加速度；匀速圆周运动有向心加速度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s026_02",
+        "pattern": "向心加速度方向沿圆周切线。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：向心加速度方向沿圆周切线。",
+        "next_move": "速度沿切线，向心加速度沿半径指向圆心，两者垂直。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s026_03",
+        "pattern": "由 a=v²/r 得半径 r 越大，向心加速度一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 a=v²/r 得半径 r 越大，向心加速度一定越大。",
+        "next_move": "v 一定时 r 越大 a 越小；ω 一定时由 a=ω²r 可知 r 越大 a 越大。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:2.1",
+      "page": 36,
+      "quote": "图6.3-1 匀速圆周运动的加速度方向与线速度方向的关系匀速圆周运动的加速度大小上一节我们学习了向心力大小的表达式。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.361
+    }
+  ]
+}

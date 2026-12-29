@@ -1,0 +1,199 @@
+{
+  "title": "稀释计算与溶质守恒：抓住溶质不变，顺推逆求加水量",
+  "definition": "稀释计算的核心是利用稀释前后溶质质量不变，用原溶液质量乘原质量分数求出溶质质量，再除以稀释后溶液总质量求新质量分数或反求需加水的质量。",
+  "key_points": [
+    "稀释只加水，溶质质量不变，溶液质量和溶剂质量增加。",
+    "核心等式：m1×w1=m2×w2，其中w用小数参与计算。",
+    "需加水质量=稀释后溶液质量-稀释前溶液质量。",
+    "求得结果要回代检验：新质量分数=溶质质量÷稀释后溶液质量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入：什么变了，什么没变",
+      "detail": "出示一杯较浓盐水变稀的情境，让学生说出哪些量变了、哪些量没变，再用流程串起“原溶液→加水→稀溶液”。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-dafb73b63a7c_01"
+    },
+    {
+      "step": "统一符号与单位",
+      "detail": "约定m1、w1表示稀释前溶液质量和质量分数，m2、w2表示稀释后对应量；计算时先把百分数化成小数。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-dafb73b63a7c_02"
+    },
+    {
+      "step": "建立溶质守恒关系",
+      "detail": "抓住只加水这一点：NaCl的质量在稀释前后相等，因此可建立m1×w1=m2×w2的守恒关系。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-dafb73b63a7c_03"
+    },
+    {
+      "step": "求加水质量",
+      "detail": "若求加水质量，先由守恒关系求m2，再用m2-m1求加入水的质量；不要把“溶质质量”当成“加水质量”。",
+      "visual": "bars",
+      "id": "step_sxp-chemistry-dafb73b63a7c_04"
+    },
+    {
+      "step": "连接到配制实验",
+      "detail": "把计算落到实验：按需要称取或量取原溶液与水，在烧杯中混合并用玻璃棒搅拌，最后贴签标明溶质和质量分数。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-dafb73b63a7c_05"
+    },
+    {
+      "step": "回代检验",
+      "detail": "完成计算后回代：用所得溶质质量除以稀释后溶液质量，看是否等于目标质量分数，同时检查单位是否统一。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-dafb73b63a7c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "需加水的质量=稀溶液质量-溶质质量。",
+      "why": "稀溶液质量减溶质质量，剩下的是其中水的总质量，包含原溶液中已有的水。",
+      "fix": "先算溶质质量并锁定原溶液质量，再用稀溶液总质量减原溶液总质量。",
+      "id": "mistake_sxp-chemistry-dafb73b63a7c_01"
+    },
+    {
+      "wrong": "把12.5%代入公式时直接写成12.5。",
+      "why": "质量分数表示溶质质量占溶液总质量的比例，参与运算应使用小数或分数。",
+      "fix": "先把百分数除以100，如12.5%=0.125，再代入计算。",
+      "id": "mistake_sxp-chemistry-dafb73b63a7c_02"
+    },
+    {
+      "wrong": "稀释后NaCl质量变小，因为质量分数降低了。",
+      "why": "只加水且没有洒失时，NaCl本身没有减少，降低的是溶质在总溶液中所占比例。",
+      "fix": "先写m1×w1=m2×w2，确认稀释前后溶质质量相等再求其他量。",
+      "id": "mistake_sxp-chemistry-dafb73b63a7c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断稀释操作中哪些量变化、哪个量守恒。",
+    "方法：设稀释前、后的溶液质量和质量分数，写出溶质质量相等的表达式。",
+    "关键步：把百分数化为小数，先确定溶质质量和稀溶液总质量，再由总质量关系求加水量并回代检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "实验室有80 g溶质质量分数为12.5%的NaCl溶液，要把它稀释成5%的NaCl溶液，需要加入多少克水？",
+      "answer": "需要加入120 g水；稀释后溶液质量为200 g。",
+      "steps": [
+        "稀释前溶质质量=80×0.125=10（g）。",
+        "稀释后溶液质量=10÷0.05=200（g）。",
+        "加入水的质量=200-80=120（g）。"
+      ],
+      "check": "80×0.125=10（g），200×0.05=10（g）；80+120=200（g），溶质质量前后相等，单位统一为g。",
+      "variants": [
+        "把60 g质量分数为10%的NaCl溶液稀释成4%，需加水多少克？（90 g）",
+        "把50 g质量分数为16%的NaCl溶液加水40 g后，所得质量分数是多少？（约8.9%）"
+      ],
+      "id": "example_sxp-chemistry-dafb73b63a7c_01"
+    },
+    {
+      "question": "把150 g质量分数为8%的NaCl溶液加入50 g水，所得溶液的质量分数是多少？",
+      "answer": "所得溶液的质量分数为6%。",
+      "steps": [
+        "溶质质量=150×0.08=12（g）。",
+        "稀释后溶液质量=150+50=200（g）。",
+        "所得质量分数=12÷200=0.06=6%。"
+      ],
+      "check": "稀释后溶液总质量随加水增加到200 g；12÷200=0.06，换算为6%，且150+50=200（g）。",
+      "variants": [
+        "把200 g质量分数为5%的NaCl溶液加水50 g，所得质量分数是多少？（4%）",
+        "把120 g质量分数为15%的NaCl溶液加水180 g，所得质量分数是多少？（6%）"
+      ],
+      "id": "example_sxp-chemistry-dafb73b63a7c_02"
+    },
+    {
+      "question": "要配制300 g质量分数为6%的NaCl溶液，需取质量分数为15%的NaCl溶液多少克？需加水多少克？",
+      "answer": "需取120 g质量分数为15%的NaCl溶液，加水180 g。",
+      "steps": [
+        "目标溶液中溶质质量=300×0.06=18（g）。",
+        "设需原溶液质量为m，则m×0.15=18，m=18÷0.15=120（g）。",
+        "加水质量=300-120=180（g）。"
+      ],
+      "check": "120×0.15=18（g），300×0.06=18（g）；120+180=300（g），溶质守恒、质量关系相符。",
+      "variants": [
+        "配制240 g质量分数为5%的NaCl溶液，需质量分数为20%的NaCl溶液多少克？加水多少克？（60 g，180 g）",
+        "配制500 g质量分数为4%的NaCl溶液，需质量分数为10%的NaCl溶液多少克？加水多少克？（200 g，300 g）"
+      ],
+      "id": "example_sxp-chemistry-dafb73b63a7c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "bars",
+    "table"
+  ],
+  "source": "自写讲义；依据溶液、九年级上册化学教材目录",
+  "id": "sxp-chemistry-dafb73b63a7c",
+  "subject": "chemistry",
+  "grade": "九年级上",
+  "chapter": "学生实验 · 一定溶质质量分数的氯化钠溶液的配制",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 06:37:52",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：稀释只加水，溶质质量不变，溶液质量和溶剂质量增加。",
+    "能在题目情境中运用：核心等式：m1×w1=m2×w2，其中w用小数参与计算。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "实验室有80 g溶质质量分数为12.5%的NaCl溶液，要把它稀释成5%的NaCl溶液，需要加入多少克水？",
+    "response_levels": {
+      "gap": "出现典型错误：需加水的质量=稀溶液质量-溶质质量。（原因：稀溶液质量减溶质质量，剩下的是其中水的总质量，包含原溶液中已有的水。）",
+      "partial": "能复述部分结论（如：稀释只加水，溶质质量不变，溶液质量和溶剂质量增加。），但步骤不完整或缺少依据与检查。",
+      "full": "需要加入120 g水；稀释后溶液质量为200 g。；并能说明依据：稀释前溶质质量=80×0.125=10（g）。；检查：80×0.125=10（g），200×0.05=10（g）；80+120=200（g），溶质质量前后相等，单位统一为g。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-dafb73b63a7c_01",
+        "pattern": "需加水的质量=稀溶液质量-溶质质量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：需加水的质量=稀溶液质量-溶质质量。",
+        "next_move": "先算溶质质量并锁定原溶液质量，再用稀溶液总质量减原溶液总质量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-dafb73b63a7c_02",
+        "pattern": "把12.5%代入公式时直接写成12.5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把12.5%代入公式时直接写成12.5。",
+        "next_move": "先把百分数除以100，如12.5%=0.125，再代入计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-dafb73b63a7c_03",
+        "pattern": "稀释后NaCl质量变小，因为质量分数降低了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：稀释后NaCl质量变小，因为质量分数降低了。",
+        "next_move": "先写m1×w1=m2×w2，确认稀释前后溶质质量相等再求其他量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

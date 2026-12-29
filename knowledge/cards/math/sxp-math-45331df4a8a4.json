@@ -1,0 +1,191 @@
+{
+  "title": "点坐标与向量坐标：终点减起点，位置看原点",
+  "definition": "在平面直角坐标系中，点的坐标是从原点到该点的位置向量坐标，任一向量的坐标等于终点坐标减去起点坐标。",
+  "key_points": [
+    "点P(x,y)对应位置向量OP=(x,y)，原点是参照起点。",
+    "向量AB=(xB-xA,yB-yA)，顺序为先终点后起点。",
+    "同向等长向量坐标相同，平移向量不改变坐标。",
+    "向量相等转化为横、纵坐标分别相等，逐项解方程。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨对象",
+      "detail": "先分清三类对象：点P(x,y)给出位置；向量AB给出从A到B的位移；求未知点时先设坐标，再回到“终点减起点”。",
+      "visual": "flow",
+      "id": "step_sxp-math-45331df4a8a4_01"
+    },
+    {
+      "step": "建公式",
+      "detail": "以原点O为参照，点P(x,y)对应向量OP=(x,y)。一般地，向量AB=OB-OA=(xB-xA,yB-yA)，口诀是终点减起点。",
+      "visual": "formula",
+      "id": "step_sxp-math-45331df4a8a4_02"
+    },
+    {
+      "step": "看图形",
+      "detail": "在坐标系中画A(xA,yA)、B(xB,yB)，向量AB从A指向B。横向变化看xB-xA，纵向变化看yB-yA，坐标差表示位移。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-45331df4a8a4_03"
+    },
+    {
+      "step": "求未知点",
+      "detail": "求未知点走固定流程：设终点为(x,y)，写出“终点坐标-起点坐标”，令它等于已知向量；横、纵坐标分别成方程，先移项再化系数。",
+      "visual": "flow",
+      "id": "step_sxp-math-45331df4a8a4_04"
+    },
+    {
+      "step": "做核对",
+      "detail": "核对时注意方向：从A到B与从B到A坐标互为相反数；起点是原点时点坐标才可直接当作向量坐标。",
+      "visual": "formula",
+      "id": "step_sxp-math-45331df4a8a4_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到A(2,3)、B(5,7)，就把向量AB写成(2+5,3+7)。",
+      "why": "把向量坐标当成点坐标相加，忽略起点到终点的方向。",
+      "fix": "固定公式终点减起点，写作向量AB=(5-2,7-3)。",
+      "id": "mistake_sxp-math-45331df4a8a4_01"
+    },
+    {
+      "wrong": "把向量BA和向量AB写成同一个坐标。",
+      "why": "向量有方向，交换起点终点会变号。",
+      "fix": "先圈出起点和终点，向量BA=-向量AB。",
+      "id": "mistake_sxp-math-45331df4a8a4_02"
+    },
+    {
+      "wrong": "设P(x,y)，已知A(1,4)、向量AP=(3,-2)，写成P=(1-3,4+2)。",
+      "why": "从A到P的方向看反，移项符号出错。",
+      "fix": "由向量AP=P-A，得P=A+向量AP，移项后再算。",
+      "id": "mistake_sxp-math-45331df4a8a4_03"
+    }
+  ],
+  "hints_ladder": [
+    "先把点看成从原点出发的位置向量。",
+    "求普通向量坐标时，统一用终点坐标减起点坐标。",
+    "设未知点坐标为(x,y)，按向量相等逐项列方程并化简。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知A(2,-1)，B(5,3)，求向量AB与向量BA的坐标。",
+      "answer": "向量AB=(3,4)，向量BA=(-3,-4)。",
+      "steps": [
+        "向量AB的起点是A(2,-1)，终点是B(5,3)。",
+        "横坐标：5-2=3；纵坐标：3-(-1)=4，所以向量AB=(3,4)。",
+        "交换起点终点，向量BA=(2-5,-1-3)=(-3,-4)。"
+      ],
+      "check": "验算：向量AB+向量BA=(0,0)，符合反向关系；坐标无量纲，不需单位换算。",
+      "variants": [
+        "变式：已知C(-2,4)、D(1,-3)，求向量CD与向量DC。（向量CD=(3,-7)，向量DC=(-3,7)）"
+      ],
+      "id": "example_sxp-math-45331df4a8a4_01"
+    },
+    {
+      "question": "已知点M(-1,2)，向量MN=(4,-5)，求点N的坐标。",
+      "answer": "N=(3,-3)。",
+      "steps": [
+        "设N=(x,y)。",
+        "由向量MN=N-M，得(x-(-1),y-2)=(4,-5)。",
+        "对应坐标相等：x+1=4，y-2=-5。",
+        "移项：x=4-1=3，y=-5+2=-3。"
+      ],
+      "check": "验算：向量MN=(3-(-1),-3-2)=(4,-5)，与条件一致；坐标无量纲。",
+      "variants": [
+        "变式：已知A(3,-2)，向量AB=(-5,6)，求B。（B=(-2,4)）"
+      ],
+      "id": "example_sxp-math-45331df4a8a4_02"
+    },
+    {
+      "question": "已知P(2,1)，Q(x,y)，且2倍向量PQ=(6,-4)，求Q的坐标。",
+      "answer": "Q=(5,-1)。",
+      "steps": [
+        "向量PQ=(x-2,y-1)。",
+        "由2倍向量PQ=(6,-4)，得(2x-4,2y-2)=(6,-4)。",
+        "对应坐标相等：2x-4=6，2y-2=-4。",
+        "移项得2x=10，2y=-2；化系数得x=5，y=-1。"
+      ],
+      "check": "验算：向量PQ=(5-2,-1-1)=(3,-2)，2倍向量PQ=(6,-4)，与条件一致；坐标无量纲。",
+      "variants": [
+        "变式：已知R(1,-1)，S(x,y)，且3倍向量RS=(-6,9)，求S。（S=(-1,2)）"
+      ],
+      "id": "example_sxp-math-45331df4a8a4_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据平面向量的坐标表示、普通高中数学必修第二册目录",
+  "id": "sxp-math-45331df4a8a4",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.3 向量基本定理及坐标表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:02:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：点P(x,y)对应位置向量OP=(x,y)，原点是参照起点。",
+    "能在题目情境中运用：向量AB=(xB-xA,yB-yA)，顺序为先终点后起点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知A(2,-1)，B(5,3)，求向量AB与向量BA的坐标。",
+    "response_levels": {
+      "gap": "出现典型错误：看到A(2,3)、B(5,7)，就把向量AB写成(2+5,3+7)。（原因：把向量坐标当成点坐标相加，忽略起点到终点的方向。）",
+      "partial": "能复述部分结论（如：点P(x,y)对应位置向量OP=(x,y)，原点是参照起点。），但步骤不完整或缺少依据与检查。",
+      "full": "向量AB=(3,4)，向量BA=(-3,-4)。；并能说明依据：向量AB的起点是A(2,-1)，终点是B(5,3)。；检查：验算：向量AB+向量BA=(0,0)，符合反向关系；坐标无量纲，不需单位换算。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-45331df4a8a4_01",
+        "pattern": "看到A(2,3)、B(5,7)，就把向量AB写成(2+5,3+7)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到A(2,3)、B(5,7)，就把向量AB写成(2+5,3+7)。",
+        "next_move": "固定公式终点减起点，写作向量AB=(5-2,7-3)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-45331df4a8a4_02",
+        "pattern": "把向量BA和向量AB写成同一个坐标。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把向量BA和向量AB写成同一个坐标。",
+        "next_move": "先圈出起点和终点，向量BA=-向量AB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-45331df4a8a4_03",
+        "pattern": "设P(x,y)，已知A(1,4)、向量AP=(3,-2)，写成P=(1-3,4+2)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设P(x,y)，已知A(1,4)、向量AP=(3,-2)，写成P=(1-3,4+2)。",
+        "next_move": "由向量AP=P-A，得P=A+向量AP，移项后再算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

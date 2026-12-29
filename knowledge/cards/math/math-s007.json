@@ -1,0 +1,221 @@
+{
+  "title": "基本不等式：一正二定三相等求最值",
+  "definition": "对任意正数a、b，算术平均数不小于几何平均数，即(a+b)/2≥√(ab)，当且仅当a=b时取等号，可用于证明不等式和求最值。",
+  "key_points": [
+    "使用前提是a>0、b>0；等号条件a=b，两个条件缺一不可。",
+    "常用变形：ab≤((a+b)/2)^2；和定积最大，积定和最小。",
+    "求最值按“一正、二定、三相等”：先验正，再凑定值，最后查等号。",
+    "配凑手段：拆项、添项、凑系数，把目标化为和定或积定。",
+    "证明可作差：a+b-2√(ab)=(√a-√b)^2≥0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别正数条件",
+      "detail": "先标注a>0、b>0；若式子含分母或根号，先确认取值范围，避免直接套用公式。",
+      "visual": "number-line",
+      "id": "step_math-s007_01"
+    },
+    {
+      "step": "写出基本不等式",
+      "detail": "对正数a、b，有(a+b)/2≥√(ab)；等价形式为ab≤((a+b)/2)^2。",
+      "visual": "formula",
+      "id": "step_math-s007_02"
+    },
+    {
+      "step": "理解等号条件",
+      "detail": "等号成立当且仅当a=b；若a、b为变量，需解等号方程并检查是否落在定义域。",
+      "visual": "plot",
+      "id": "step_math-s007_03"
+    },
+    {
+      "step": "口诀化使用",
+      "detail": "求最值按“一正、二定、三相等”：先判断正数，再找和定或积定，最后验证等号可达。",
+      "visual": "flow",
+      "id": "step_math-s007_04"
+    },
+    {
+      "step": "配凑定值",
+      "detail": "目标不明显时，通过拆项、添项、凑系数，把两项变成和定或积定，再用不等式。",
+      "visual": "formula",
+      "id": "step_math-s007_05"
+    },
+    {
+      "step": "完成最值判断",
+      "detail": "由不等式得到下界或上界后，必须说明等号能取到，才能把界写成最值。",
+      "visual": "number-line",
+      "id": "step_math-s007_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到x+1/x就直接写≥2，即使题目只给x≠0。",
+      "why": "基本不等式要求两项为正；x<0时x与1/x均为负，不能直接用。",
+      "fix": "先判断符号；x<0时令t=-x>0，转化为求-(t+1/t)的最大值。",
+      "id": "mistake_math-s007_01"
+    },
+    {
+      "wrong": "已知a+b=10，求ab最大值时写ab≤(a+b)/2=5。",
+      "why": "把√(ab)的上界误当成ab的上界，漏掉了平方。",
+      "fix": "由√(ab)≤(a+b)/2=5，两边平方得ab≤25，并检验a=b=5。",
+      "id": "mistake_math-s007_02"
+    },
+    {
+      "wrong": "求x+4/(x-1)（x>1）最小值时直接写≥2√4=4。",
+      "why": "没有把x配成(x-1)+1，参与公式的两项并不是x-1与4/(x-1)，等号也不成立。",
+      "fix": "先变形x+4/(x-1)=(x-1)+4/(x-1)+1，再对正数两项用基本不等式。",
+      "id": "mistake_math-s007_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看参与不等式的两个量是否都为正，再找它们的和或积是否为定值。",
+    "方法：把目标整理成“两项相加”或“两项相乘”的形式，套(a+b)/2≥√(ab)。",
+    "关键步：列等号成立方程，解出变量后回到题目定义域检查能否取到。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知x>0，求x+4/x的最小值。",
+      "answer": "4",
+      "steps": [
+        "先看范围：x>0，所以x与4/x都为正，满足基本不等式的前提。",
+        "套公式：x+4/x≥2√(x·4/x)=2√4=4。",
+        "找等号：令x=4/x，移项得x^2=4；因x>0，所以x=2。",
+        "下结论：x=2时原式=2+2=4，故最小值为4。"
+      ],
+      "check": "取x=2得4；取x=1得1+4=5>4，最小值确为4。",
+      "variants": [
+        "已知x>0，求x+9/x的最小值（6）",
+        "已知x<0，求x+4/x的最大值（-4）"
+      ],
+      "id": "example_math-s007_01"
+    },
+    {
+      "question": "已知a>0、b>0且a+b=8，求ab的最大值。",
+      "answer": "16",
+      "steps": [
+        "先看条件：a>0、b>0，且a+b=8为定值，适合“和定积最大”。",
+        "由基本不等式√(ab)≤(a+b)/2=4。",
+        "两边平方得ab≤16。",
+        "令等号成立：a=b，结合a+b=8，解得a=b=4。",
+        "下结论：ab的最大值为16。"
+      ],
+      "check": "a=b=4时ab=16；a=3,b=5时ab=15<16，最大值16。",
+      "variants": [
+        "已知a,b>0且a+b=10，求ab的最大值（25）",
+        "已知a,b>0且ab=9，求a+b的最小值（6）"
+      ],
+      "id": "example_math-s007_02"
+    },
+    {
+      "question": "已知x>1，求x+1/(x-1)的最小值。",
+      "answer": "3",
+      "steps": [
+        "先看范围：x>1，所以x-1>0，1/(x-1)>0。",
+        "配凑：x+1/(x-1)=(x-1)+1/(x-1)+1。",
+        "对正数(x-1)与1/(x-1)用基本不等式，得(x-1)+1/(x-1)≥2√1=2。",
+        "所以原式≥2+1=3。",
+        "找等号：令x-1=1/(x-1)，移项得(x-1)^2=1；因x-1>0，所以x-1=1，x=2。",
+        "下结论：x=2时原式=2+1=3，故最小值为3。"
+      ],
+      "check": "x=2得3；x=3得3+1/2=3.5>3，最小值确为3。",
+      "variants": [
+        "已知x>1，求x+4/(x-1)的最小值（5）",
+        "已知x>2，求x+1/(x-2)的最小值（4）"
+      ],
+      "id": "example_math-s007_03"
+    }
+  ],
+  "visual_needs": [
+    "number-line",
+    "plot",
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据普通高中数学课程标准“一元二次函数、方程和不等式”主题、人教A版必修第一册第二章目录",
+  "id": "math-s007",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：使用前提是a>0、b>0；等号条件a=b，两个条件缺一不可。",
+    "能在题目情境中运用：常用变形：ab≤((a+b)/2)^2；和定积最大，积定和最小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知x>0，求x+4/x的最小值。",
+    "response_levels": {
+      "gap": "出现典型错误：看到x+1/x就直接写≥2，即使题目只给x≠0。（原因：基本不等式要求两项为正；x<0时x与1/x均为负，不能直接用。）",
+      "partial": "能复述部分结论（如：使用前提是a>0、b>0；等号条件a=b，两个条件缺一不可。），但步骤不完整或缺少依据与检查。",
+      "full": "4；并能说明依据：先看范围：x>0，所以x与4/x都为正，满足基本不等式的前提。；检查：取x=2得4；取x=1得1+4=5>4，最小值确为4。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s007_01",
+        "pattern": "看到x+1/x就直接写≥2，即使题目只给x≠0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到x+1/x就直接写≥2，即使题目只给x≠0。",
+        "next_move": "先判断符号；x<0时令t=-x>0，转化为求-(t+1/t)的最大值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s007_02",
+        "pattern": "已知a+b=10，求ab最大值时写ab≤(a+b)/2=5。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：已知a+b=10，求ab最大值时写ab≤(a+b)/2=5。",
+        "next_move": "由√(ab)≤(a+b)/2=5，两边平方得ab≤25，并检验a=b=5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s007_03",
+        "pattern": "求x+4/(x-1)（x>1）最小值时直接写≥2√4=4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求x+4/(x-1)（x>1）最小值时直接写≥2√4=4。",
+        "next_move": "先变形x+4/(x-1)=(x-1)+4/(x-1)+1，再对正数两项用基本不等式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.2",
+      "page": 51,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.2 基本不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.162,
+      "review": "mapped"
+    }
+  ]
+}

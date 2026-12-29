@@ -1,0 +1,232 @@
+{
+  "title": "不等式的传递与相加：串起同向链，合并左右两边",
+  "definition": "不等式的传递是同向关系首尾相接推出两端关系；相加是同向不等式对应两边分别相加后仍保持同向，严格性按原式保留。",
+  "key_points": [
+    "传递看链条：a>b 且 b>c 时，中间量 b 可消去，得 a>c。",
+    "相加看方向：a>b 与 c>d 同向，对应相加得 a+c>b+d。",
+    "严格与非严格可混合：a≥b、b>c 可推出 a>c。",
+    "化简优先：含式子的不等式先移项、合并、化系数，再串接。",
+    "乘负号会改向；相加、传递本身不改方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别比较方向",
+      "detail": "把每个不等式看成一条有方向的比较关系，先标出“左大”还是“右大”，再决定能否串接。",
+      "visual": "number-line",
+      "id": "step_sxp-math-d0761b08906b_01"
+    },
+    {
+      "step": "理解传递",
+      "detail": "若 a>b 且 b>c，公共量 b 一前一后，按同一方向接成 a>b>c，于是两端可直接比较。",
+      "visual": "flow",
+      "id": "step_sxp-math-d0761b08906b_02"
+    },
+    {
+      "step": "掌握相加",
+      "detail": "把两个同向不等式的左边放一起、右边放一起，写作 a>b、c>d 推出 a+c>b+d。",
+      "visual": "formula",
+      "id": "step_sxp-math-d0761b08906b_03"
+    },
+    {
+      "step": "先化简再使用",
+      "detail": "含式子的不等式先移项、合并、化系数；若系数为正直接化简，若为负要改向，再参与传递或相加。",
+      "visual": "formula",
+      "id": "step_sxp-math-d0761b08906b_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "化简条件→统一方向→找公共量或左右对应→相加或传递→回写结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-d0761b08906b_05"
+    },
+    {
+      "step": "做最后核对",
+      "detail": "核对两点：有没有把方向看反；有没有把不能相减的条件硬相减。乘负号时必须改向。",
+      "visual": "table",
+      "id": "step_sxp-math-d0761b08906b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "由 a>b、c>d 直接写 a-c>b-d。",
+      "why": "同向相加保持方向，但相减不是这条规则的直接结果；差的大小还取决于两个正差谁更大。",
+      "fix": "先改成 a-c>b-d 等价于 a-b>c-d；条件不足就写“不能确定”，不要硬推。",
+      "id": "mistake_sxp-math-d0761b08906b_01"
+    },
+    {
+      "wrong": "把 a>b、b>c 接成 c<a<b。",
+      "why": "中间量的位置被调换了，关系链没有按同一方向走。",
+      "fix": "先排成 a>b>c，再读两端关系，得到 a 与 c 的比较。",
+      "id": "mistake_sxp-math-d0761b08906b_02"
+    },
+    {
+      "wrong": "从 a>b、c>d 推出 a+c<b+d。",
+      "why": "左右两边配对后方向应保持一致，只有两边乘负号这类操作才改向。",
+      "fix": "列成两列：左列 a、c，右列 b、d；同向相加写左和大于右和。",
+      "id": "mistake_sxp-math-d0761b08906b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出所有不等号，判断它们是同向还是反向。",
+    "方法：传递找公共量，相加找左右两边，同向合并最稳。",
+    "关键步：把链条按同一方向重排，再决定先传递还是先相加；写结论前核对不等号。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 2x-1>7，7>3y+1，求 x 与 y 的大小关系，并判断 x-y 是否大于 2。",
+      "answer": "x>y，且 x-y>2。",
+      "steps": [
+        "由 2x-1>7，两边加 1 得 2x>8，再除以正数 2 得 x>4。",
+        "由 7>3y+1，两边减 1 得 6>3y，再除以正数 3 得 2>y，即 y<2。",
+        "由 x>4 与 y<2 得 x>4>2>y，所以 x>y。",
+        "由 y<2 两边乘 -1 并改向，得 -y>-2；与 x>4 同向相加，得 x-y>2。"
+      ],
+      "check": "取 x=5、y=1，原条件为 9>7 与 7>4，均成立；此时 x-y=4>2。临界差为 2，两个严格条件使实际差大于 2。",
+      "variants": [
+        "若 3a-2>10，10>2b+4，判断 a 与 b 的大小。（答案：a>b）",
+        "若 m>5，n<1，判断 m-n 与 4 的大小。（答案：m-n>4）"
+      ],
+      "id": "example_sxp-math-d0761b08906b_01"
+    },
+    {
+      "question": "设 A=3p+2，B=2p+5，C=p+10。若 A>B 且 B>C，求 p 的取值范围，并判断 A 与 C 的大小。",
+      "answer": "p>5；A>C。",
+      "steps": [
+        "由 A>B 得 3p+2>2p+5，移项合并得 p>3。",
+        "由 B>C 得 2p+5>p+10，移项合并得 p>5。",
+        "同时满足 p>3 与 p>5，取更严格的范围 p>5。",
+        "又因 A>B 且 B>C，按传递关系得 A>C。"
+      ],
+      "check": "取 p=6，A=20，B=17，C=16，满足 A>B>C 和 p>5；取 p=4 时 B>C 不成立，说明 p>5 的限制必要。",
+      "variants": [
+        "若 A=2t+1，B=t+6，C=t-1，且 A>B、B>C，求 t 的范围。（答案：t>5）",
+        "若甲数>乙数，乙数>丙数，丙数>7，判断甲数与 7 的大小。（答案：甲数>7）"
+      ],
+      "id": "example_sxp-math-d0761b08906b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据不等式的性质、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式",
+  "id": "sxp-math-d0761b08906b",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:01:50",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 3.235,
+        "quote": "$$类比等式的性质 3～5，可以猜想不等式还有如下性质：性质 3 如果 a > b，那么  $ a + c > b + c $ .这就是说，不等式的两边都加上同一个实数，所得不等式与原不等式同向.如图 2.1-5，把数轴上的两个点 A 与 B 同时沿相同方向移动相等的距离，得到另两个点  $ A_{1} $  与  $ B_{1} $ ，A 与 B 和  $ A_{1} $  与  $ B_{1} $  的左右位置关系不会改变。（p.48）不等式两边同乘一个负数，所得不等式与原不等式反向.利用这些基本性质，我们还可…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 3.123,
+        "quote": "基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式. 能否直接利用不等式的性质推导出基本不等式呢？下面我们来分析一下.要证$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {①}（p.51）只要把上述过程倒过来，就能直接推出基本不等式了.探究在图 2.2-1 中，AB 是圆的直径，点 C 是 AB 上一点，AC=a，BC=b。过点 C 作垂直于 AB 的弦 DE，连接 A…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：传递看链条：a>b 且 b>c 时，中间量 b 可消去，得 a>c。",
+    "能在题目情境中运用：相加看方向：a>b 与 c>d 同向，对应相加得 a+c>b+d。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 2x-1>7，7>3y+1，求 x 与 y 的大小关系，并判断 x-y 是否大于 2。",
+    "response_levels": {
+      "gap": "出现典型错误：由 a>b、c>d 直接写 a-c>b-d。（原因：同向相加保持方向，但相减不是这条规则的直接结果；差的大小还取决于两个正差谁更大。）",
+      "partial": "能复述部分结论（如：传递看链条：a>b 且 b>c 时，中间量 b 可消去，得 a>c。），但步骤不完整或缺少依据与检查。",
+      "full": "x>y，且 x-y>2。；并能说明依据：由 2x-1>7，两边加 1 得 2x>8，再除以正数 2 得 x>4。；检查：取 x=5、y=1，原条件为 9>7 与 7>4，均成立；此时 x-y=4>2。临界差为 2，两个严格条件使实际差大于 2。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d0761b08906b_01",
+        "pattern": "由 a>b、c>d 直接写 a-c>b-d。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 a>b、c>d 直接写 a-c>b-d。",
+        "next_move": "先改成 a-c>b-d 等价于 a-b>c-d；条件不足就写“不能确定”，不要硬推。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d0761b08906b_02",
+        "pattern": "把 a>b、b>c 接成 c<a<b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 a>b、b>c 接成 c<a<b。",
+        "next_move": "先排成 a>b>c，再读两端关系，得到 a 与 c 的比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d0761b08906b_03",
+        "pattern": "从 a>b、c>d 推出 a+c<b+d。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：从 a>b、c>d 推出 a+c<b+d。",
+        "next_move": "列成两列：左列 a、c，右列 b、d；同向相加写左和大于右和。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.1",
+      "page": 44,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.1 等式性质与不等式性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.235,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "title": "表面涂色正方体的分类计数：按位置分层数",
+  "definition": "把每条棱分成 n 份（n≥2）的大正方体表面涂色后，小正方体涂色面的个数只由位置决定：顶点、棱中、面内和内部四类。",
+  "key_points": [
+    "先看位置，再数数量：顶点、棱中、面内、内部互不重叠。",
+    "顶点处有3面涂色；棱上去掉两端才是2面涂色。",
+    "每个面去掉四边，里面的小方块才是1面涂色。",
+    "内部小方块没有涂色；n=1时唯一小方块六面涂色。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "读题定位：先确认每条棱被分成几份，记作 n，并明确只给大正方体的外表面涂色。",
+      "visual": "flow",
+      "id": "step_sxp-math-cc1c1ab06e2b_01"
+    },
+    {
+      "step": "2",
+      "detail": "按位置分流：小方块若在顶点、棱中、面内、内部，就分别对应3面、2面、1面、0面涂色，先形成判断流程。",
+      "visual": "flow",
+      "id": "step_sxp-math-cc1c1ab06e2b_02"
+    },
+    {
+      "step": "3",
+      "detail": "数顶点和棱中：顶点固定8个；每条棱中间有 n-2 个，12条棱共有 12×(n-2) 个。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-cc1c1ab06e2b_03"
+    },
+    {
+      "step": "4",
+      "detail": "数面内和内部：每个面去掉四边，里面有 (n-2)×(n-2) 个，6个面共 6×(n-2)×(n-2) 个；内部共 (n-2)×(n-2)×(n-2) 个。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-cc1c1ab06e2b_04"
+    },
+    {
+      "step": "5",
+      "detail": "汇总验算：把四类相加，应等于 n×n×n；再检查每类有没有重复或漏掉，尤其棱两端别再算一次。",
+      "visual": "table",
+      "id": "step_sxp-math-cc1c1ab06e2b_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两面涂色直接算成 12×n 个。",
+      "why": "把顶点上的小方块也算进去了，顶点处已经是三面涂色。",
+      "fix": "每条棱先去掉两个端点，算 n-2 后再乘12。",
+      "id": "mistake_sxp-math-cc1c1ab06e2b_01"
+    },
+    {
+      "wrong": "一面涂色按 n×n×6 来算。",
+      "why": "把边上的小方块也算进面内，它们还有别的面被涂色。",
+      "fix": "每个面只看去掉四边后的 n-2 行、n-2 列，再乘6。",
+      "id": "mistake_sxp-math-cc1c1ab06e2b_02"
+    },
+    {
+      "wrong": "最后分类数相加不核对总数。",
+      "why": "容易漏掉内部或重复计数，结果看起来合理却不可靠。",
+      "fix": "用四类之和与 n×n×n 比较；若求至少一面，也可用总数减内部无涂色。",
+      "id": "mistake_sxp-math-cc1c1ab06e2b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着数涂色面，先判断小方块所在的位置。",
+    "方法：按顶点、棱中、面内、内部四类画一个分类流程，逐类记录。",
+    "关键步：棱上先去掉两端，面上先去掉四边；每类算清“每份多少、共有几份”后再相加。"
+  ],
+  "example_problems": [
+    {
+      "question": "用125个棱长1 cm的小正方体拼成一个大正方体，再把大正方体外表面涂色。求三面、两面、一面、没有涂色的小正方体各有多少个。",
+      "answer": "三面涂色8个，两面涂色36个，一面涂色54个，没有涂色27个。",
+      "steps": [
+        "125=5×5×5，所以每条棱有5个小正方体，总数是125个。",
+        "三面涂色在8个顶点，所以是8个。",
+        "两面涂色在棱中，每条棱有5-2=3个，12条棱共有12×3=36个。",
+        "一面涂色在每个面里面，每个面有(5-2)×(5-2)=3×3=9个，6个面共有6×9=54个。",
+        "没有涂色在内部，共(5-2)×(5-2)×(5-2)=3×3×3=27个。"
+      ],
+      "check": "8+36+54+27=125，和小正方体总数相同；每类都按位置分开，没有重复计数，单位为“个”。",
+      "variants": [
+        "若每条棱分成4份，依次求三面、两面、一面、无涂色的小正方体个数。（8个、24个、24个、8个）",
+        "若每条棱分成6份，依次求三面、两面、一面、无涂色的小正方体个数。（8个、48个、96个、64个）"
+      ],
+      "id": "example_sxp-math-cc1c1ab06e2b_01"
+    },
+    {
+      "question": "把每条棱分成6份的大正方体表面涂色，求至少有一面涂色的小正方体有多少个。",
+      "answer": "至少有一面涂色的小正方体有152个。",
+      "steps": [
+        "总小正方体数为6×6×6=216个。",
+        "完全没有涂色的在内部，每条方向去掉两端后剩6-2=4个。",
+        "内部无涂色数为4×4×4=64个。",
+        "至少一面涂色=总数-无涂色，216-64=152个。"
+      ],
+      "check": "按分类算：8+12×4+6×4×4=8+48+96=152，与上面结果相同，单位为“个”。",
+      "variants": [
+        "若每条棱分成5份，求至少一面涂色的小正方体个数。（98个）",
+        "若每条棱分成4份，求没有涂色的小正方体个数。（8个）"
+      ],
+      "id": "example_sxp-math-cc1c1ab06e2b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "cell-diagram",
+    "table"
+  ],
+  "source": "自写讲义；依据长方体和正方体的认识与表面积、义务教育教科书·数学五年级下册·长方体和正方体",
+  "id": "sxp-math-cc1c1ab06e2b",
+  "subject": "math",
+  "grade": "五年级下",
+  "chapter": "表面涂色的正方体 · 表面涂色的正方体",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 16:04:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_5b",
+        "book_title": "义务教育教科书·数学五年级下册",
+        "chapter_title": "3 长方体和正方体",
+        "section_id": "pep_math_5b:3.1",
+        "section_title": "3 长方体和正方体",
+        "pages": [
+          23,
+          49
+        ],
+        "score": 1.99,
+        "quote": "3 cm 4 cm 3 cm （ ）个 （ ）个 （ ）个7 下图分别是长方体或正方体一个顶点处的 3 条棱。（单位：cm）7 7 7 9 7 7 4 4 7从以下图形中选择6个面（可重复选择），围出上面的长方体或正方体。③ ④ ⑤ ② 4 4 4 ⑥ ① 7 7 9 9 4 7（p.27）3. 长方体和正方体的体积体积和体积单位说一说：乌鸦是怎样喝到水的？实验观察：1. 准备两个同样大小的空杯子，将其中一杯装满水；2. 取一块小石头放进空杯子里，将第一杯中的水倒进这个杯子里；3. 换一块大一点的石头再试一试。你发…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看位置，再数数量：顶点、棱中、面内、内部互不重叠。",
+    "能在题目情境中运用：顶点处有3面涂色；棱上去掉两端才是2面涂色。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用125个棱长1 cm的小正方体拼成一个大正方体，再把大正方体外表面涂色。求三面、两面、一面、没有涂色的小正方体各有多少个。",
+    "response_levels": {
+      "gap": "出现典型错误：把两面涂色直接算成 12×n 个。（原因：把顶点上的小方块也算进去了，顶点处已经是三面涂色。）",
+      "partial": "能复述部分结论（如：先看位置，再数数量：顶点、棱中、面内、内部互不重叠。），但步骤不完整或缺少依据与检查。",
+      "full": "三面涂色8个，两面涂色36个，一面涂色54个，没有涂色27个。；并能说明依据：125=5×5×5，所以每条棱有5个小正方体，总数是125个。；检查：8+36+54+27=125，和小正方体总数相同；每类都按位置分开，没有重复计数，单位为“个”。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cc1c1ab06e2b_01",
+        "pattern": "把两面涂色直接算成 12×n 个。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两面涂色直接算成 12×n 个。",
+        "next_move": "每条棱先去掉两个端点，算 n-2 后再乘12。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cc1c1ab06e2b_02",
+        "pattern": "一面涂色按 n×n×6 来算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：一面涂色按 n×n×6 来算。",
+        "next_move": "每个面只看去掉四边后的 n-2 行、n-2 列，再乘6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cc1c1ab06e2b_03",
+        "pattern": "最后分类数相加不核对总数。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：最后分类数相加不核对总数。",
+        "next_move": "用四类之和与 n×n×n 比较；若求至少一面，也可用总数减内部无涂色。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_5b",
+      "section_id": "pep_math_5b:3.1",
+      "page": 23,
+      "book_title": "义务教育教科书·数学五年级下册",
+      "chapter_title": "3 长方体和正方体",
+      "section_title": "3 长方体和正方体",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.99,
+      "review": "mapped"
+    }
+  ]
+}

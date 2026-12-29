@@ -1,0 +1,194 @@
+{
+  "title": "两边对角条件的多解：先定候选再验内角和",
+  "definition": "已知两边及其中一边的对角时，三角形可能无解、唯一或两解；先用正弦定理求另一角正弦，再用内角和与边角对应逐个筛选。",
+  "key_points": [
+    "先标清已知角及其对边，避免把两边夹角误用为已知角。",
+    "设s=b sinA/a，s>1必无解；s≤1只给候选，仍需验内角和。",
+    "正弦函数在同一正弦值下常给锐角与钝角，补角也可能成立。",
+    "每个候选角都要满足A+B<180°，再用正弦定理求第三边。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "标型",
+      "detail": "画△ABC，约定A、a相对，B、b相对。已知a、b、A属于“两边对角”型，不是夹角型；把已知量圈出，先写对应式a/sinA=b/sinB=c/sinC。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6c90dc3a69db_01"
+    },
+    {
+      "step": "化正弦值",
+      "detail": "由a/sinA=b/sinB，先做乘除：a sinB=b sinA，所以sinB=b sinA/a。这个值本质上是“已知边b相对高”的比例，先判断是否超过1。",
+      "visual": "formula",
+      "id": "step_sxp-math-6c90dc3a69db_02"
+    },
+    {
+      "step": "列候选角",
+      "detail": "若s=b sinA/a>1，无解；若s=1，B=90°只是候选；若0<s<1，取B1和B2=180°-B1作候选。此时不要急着写最终答案。",
+      "visual": "flow",
+      "id": "step_sxp-math-6c90dc3a69db_03"
+    },
+    {
+      "step": "验内角和",
+      "detail": "对B1、B2逐一验内角和：只有A+B<180°才能继续。再算C=180°-A-B，并用c/sinC=a/sinA求c；不满足的候选立即舍去。",
+      "visual": "formula",
+      "id": "step_sxp-math-6c90dc3a69db_04"
+    },
+    {
+      "step": "看图理解",
+      "detail": "固定A和边b后，C在一条射线上确定；以C为圆心、a为半径作圆，与另一射线可能0、1、2个交点，对应无解、一解、两解。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6c90dc3a69db_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到sinB=√3/2就只写B=60°，直接求c。",
+      "why": "同一个正弦值在0°到180°内可能对应两个角，漏掉补角会少算一种三角形。",
+      "fix": "先写出B1与180°-B1，再逐个用A+B<180°筛选。",
+      "id": "mistake_sxp-math-6c90dc3a69db_01"
+    },
+    {
+      "wrong": "算出B=120°后不检查A+B，把它和其他角一起列入答案。",
+      "why": "若A+B≥180°，第三角不存在或为0°，不能成三角形。",
+      "fix": "每求一个候选角先验A+B<180°，通过后再求C和c。",
+      "id": "mistake_sxp-math-6c90dc3a69db_02"
+    },
+    {
+      "wrong": "把a、b与A、B的对应关系写反，列成a/sinB=b/sinA。",
+      "why": "正弦定理的边角必须相对，对应错会得到错误正弦值。",
+      "fix": "按顶点字母配边：a对A、b对B、c对C，再列比例。",
+      "id": "mistake_sxp-math-6c90dc3a69db_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先按a对A、b对B、c对C画图标量，判断这是两边对角型。",
+    "方法：用正弦定理把未知角正弦化成已知边角的比值，先别急着开角。",
+    "关键步：把0°到180°内所有候选角都代入A+B<180°检查，保留通过者再求第三边。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，A=30°，a=4，b=4√3，求B、C、c。",
+      "answer": "两解：B=60°，C=90°，c=8；或B=120°，C=30°，c=4。",
+      "steps": [
+        "列比例：4/sin30°=4√3/sinB。",
+        "化简：4÷(1/2)=8，所以8=4√3/sinB；两边乘sinB得8sinB=4√3，两边除以8得sinB=√3/2。",
+        "在0°<B<180°内，B1=60°，B2=180°-60°=120°。",
+        "验候选：30°+60°=90°<180°，30°+120°=150°<180°，两解均保留。",
+        "算第三角：C1=180°-30°-60°=90°，C2=180°-30°-120°=30°。",
+        "由c/sinC=4/sin30°=8，得c1=8sin90°=8，c2=8sin30°=4。"
+      ],
+      "check": "验算：8/sin90°=8，4√3/sin60°=8，4√3/sin120°=8；另一组中4/sin30°=8，4/sin30°=8。两组内角和均为180°，边长单位一致。",
+      "variants": [
+        "变式：A=30°，a=4，b=4，求三角形个数与c（答案：B=30°有效，B=150°因A+B=180°无效，故一解；C=120°，c=4√3）。"
+      ],
+      "id": "example_sxp-math-6c90dc3a69db_01"
+    },
+    {
+      "question": "在△ABC中，A=30°，a=4，b=8，求B、C、c。",
+      "answer": "一解：B=90°，C=60°，c=4√3。",
+      "steps": [
+        "列比例：4/sin30°=8/sinB。",
+        "化简：8=8/sinB；两边乘sinB得8sinB=8，两边除以8得sinB=1。",
+        "在三角形内角范围内，B=90°。",
+        "验内角和：30°+90°=120°<180°，所以C=180°-30°-90°=60°。",
+        "由c/sin60°=4/sin30°=8，得c=8sin60°=4√3。"
+      ],
+      "check": "验算：4/sin30°=8，8/sin90°=8，4√3/sin60°=8；且30°+90°+60°=180°，边长单位一致。",
+      "variants": [
+        "变式：A=30°，a=6，b=12，求B、C、c（答案：sinB=1，B=90°，C=60°，c=6√3）。"
+      ],
+      "id": "example_sxp-math-6c90dc3a69db_02"
+    },
+    {
+      "question": "在△ABC中，A=30°，a=4，b=10，判断三角形是否存在。",
+      "answer": "无解，不存在这样的三角形。",
+      "steps": [
+        "列比例：4/sin30°=10/sinB。",
+        "化简：8=10/sinB；两边乘sinB得8sinB=10，两边除以8得sinB=5/4。",
+        "三角形内角的正弦值不超过1，而5/4>1，矛盾，所以无解。"
+      ],
+      "check": "验算：若存在，则8sinB=10必成立，但sinB=5/4超出正弦值范围；几何上高h=10sin30°=5>a=4，边a不够长，故无交点。",
+      "variants": [
+        "变式：A=30°，a=4，b=9，判断是否有解（答案：sinB=9/8>1，无解；也可看高h=9/2>a=4）。"
+      ],
+      "id": "example_sxp-math-6c90dc3a69db_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据解三角形、必修第二册第11章解三角形",
+  "id": "sxp-math-6c90dc3a69db",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第11章 解三角形 · 11.2 正弦定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:10:41",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先标清已知角及其对边，避免把两边夹角误用为已知角。",
+    "能在题目情境中运用：设s=b sinA/a，s>1必无解；s≤1只给候选，仍需验内角和。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，A=30°，a=4，b=4√3，求B、C、c。",
+    "response_levels": {
+      "gap": "出现典型错误：看到sinB=√3/2就只写B=60°，直接求c。（原因：同一个正弦值在0°到180°内可能对应两个角，漏掉补角会少算一种三角形。）",
+      "partial": "能复述部分结论（如：先标清已知角及其对边，避免把两边夹角误用为已知角。），但步骤不完整或缺少依据与检查。",
+      "full": "两解：B=60°，C=90°，c=8；或B=120°，C=30°，c=4。；并能说明依据：列比例：4/sin30°=4√3/sinB。；检查：验算：8/sin90°=8，4√3/sin60°=8，4√3/sin120°=8；另一组中4/sin30°=8，4/sin30°=8。两组内角和均为180°，边长单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6c90dc3a69db_01",
+        "pattern": "看到sinB=√3/2就只写B=60°，直接求c。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到sinB=√3/2就只写B=60°，直接求c。",
+        "next_move": "先写出B1与180°-B1，再逐个用A+B<180°筛选。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6c90dc3a69db_02",
+        "pattern": "算出B=120°后不检查A+B，把它和其他角一起列入答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出B=120°后不检查A+B，把它和其他角一起列入答案。",
+        "next_move": "每求一个候选角先验A+B<180°，通过后再求C和c。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6c90dc3a69db_03",
+        "pattern": "把a、b与A、B的对应关系写反，列成a/sinB=b/sinA。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a、b与A、B的对应关系写反，列成a/sinB=b/sinA。",
+        "next_move": "按顶点字母配边：a对A、b对B、c对C，再列比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

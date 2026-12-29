@@ -1,0 +1,232 @@
+{
+  "title": "安培力的方向、大小与适用条件：左手定则与夹角公式",
+  "definition": "安培力是磁场对通电导线的作用力，方向由电流方向与磁场方向共同按左手定则确定，大小在匀强磁场中为 F=BIl sinθ，其中 θ 为电流方向与磁场方向夹角。",
+  "key_points": [
+    "判方向：手心正对磁感线来向，四指顺电流，拇指指受力。",
+    "大小式：F=BIl sinθ，θ 为电流方向与磁场方向夹角。",
+    "垂直时 F=BIl 最大；平行时 F=0。",
+    "l 只取处在磁场中的导线长度，先换成米。",
+    "非匀强或方向变化时，先分段判断再合成。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立通电导线情境",
+      "detail": "把一段直导线接入电源，放入磁体间隙，观察通电后导线偏转；在图上分别标出电流方向、磁场方向和可能的受力方向。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-e069129ea1fa_01"
+    },
+    {
+      "step": "判定安培力方向",
+      "detail": "用手势定方向：手心正对磁感线来向，四指顺着电流，拇指给安培力方向；若电流或磁场反向，受力方向随之反向。",
+      "visual": "forces",
+      "id": "step_sxp-physics-e069129ea1fa_02"
+    },
+    {
+      "step": "拆清夹角作用",
+      "detail": "把磁场分解为垂直导线和平行导线两部分，平行部分不产生安培力；所以夹角越接近 90°，受力越接近最大。",
+      "visual": "angle",
+      "id": "step_sxp-physics-e069129ea1fa_03"
+    },
+    {
+      "step": "归纳大小公式",
+      "detail": "匀强磁场中直导线的大小写作 F=BIl sinθ。代入前把厘米化米、毫安化安，并确认 θ 取电流与磁场的夹角。",
+      "visual": "formula",
+      "id": "step_sxp-physics-e069129ea1fa_04"
+    },
+    {
+      "step": "明确适用边界",
+      "detail": "套公式前先看适用条件：磁场是否近似匀强、导线是否近似直、l 是否只在磁场中；条件不满足时先分段处理。",
+      "visual": "flow",
+      "id": "step_sxp-physics-e069129ea1fa_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按流程走：标 I 与 B → 判力向 → 找 θ → 统一国际单位 → 代式 → 用量纲和极端情况检查。",
+      "visual": "flow",
+      "id": "step_sxp-physics-e069129ea1fa_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电子定向移动方向当作电流方向去判力。",
+      "why": "规定的电流方向与电子移动方向相反，手势中四指应沿电流方向。",
+      "fix": "先画导线中的电流箭头，再判安培力方向。",
+      "id": "mistake_sxp-physics-e069129ea1fa_01"
+    },
+    {
+      "wrong": "看到导线长 20 cm 就直接把 20 cm 代入 l。",
+      "why": "只有处在磁场中的那段受安培力，场外长度不能计入。",
+      "fix": "圈出磁场区域内的导线段，换算成米后代入。",
+      "id": "mistake_sxp-physics-e069129ea1fa_02"
+    },
+    {
+      "wrong": "把导线与磁场的夹角取成导线与纸面边缘的夹角。",
+      "why": "公式中的 θ 是电流方向和磁场方向的夹角，不是任意图形角。",
+      "fix": "先在导线处画磁场箭头和电流箭头，再标二者夹角。",
+      "id": "mistake_sxp-physics-e069129ea1fa_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先在同一图上标出电流方向和磁场方向，不要先算数值。",
+    "方法提示：方向题按左手定则；大小题先找电流与磁场的夹角。",
+    "关键步提示：代入前统一国际单位，并确认 l 只对应磁场内的导线段。"
+  ],
+  "example_problems": [
+    {
+      "question": "纸面上有一根水平直导线，电流从左向右，磁场垂直纸面向里。试判断导线所受安培力方向。",
+      "answer": "竖直向上（纸面内向上）。",
+      "steps": [
+        "在图上标出电流方向：水平向右；磁场方向：垂直纸面向里。",
+        "按左手定则让手心正对磁感线来向，四指沿电流向右，拇指指向纸面上方。"
+      ],
+      "check": "验算：安培力应同时垂直于电流和磁场；在纸面内满足条件的方向是向上或向下，定则给出向上。",
+      "variants": [
+        "若电流改为从右向左，受力方向是什么（答案：竖直向下）。",
+        "若磁场改为垂直纸面向外，受力方向是什么（答案：竖直向下）。"
+      ],
+      "id": "example_sxp-physics-e069129ea1fa_01"
+    },
+    {
+      "question": "匀强磁场磁感应强度为 0.50 T，一根长 25 cm 的直导线与磁场方向成 30°角，导线中电流为 4.0 A。求导线受到的安培力大小。",
+      "answer": "0.25 N",
+      "steps": [
+        "把长度换成国际单位：25 cm=0.25 m。",
+        "θ=30°，代入 F=BIl sinθ：F=0.50×4.0×0.25×sin30°。",
+        "sin30°=0.5，所以 F=0.25 N。"
+      ],
+      "check": "量纲核对：T·A·m=N。极端核对：同条件下垂直时为 0.50 N，平行为 0，30°得到 0.25 N 合理。",
+      "variants": [
+        "若夹角改为 90°，安培力是多少（答案：0.50 N）。",
+        "若夹角改为 0°，安培力是多少（答案：0）。"
+      ],
+      "id": "example_sxp-physics-e069129ea1fa_02"
+    },
+    {
+      "question": "一根长 20 cm 的直导线垂直放在匀强磁场中，只有 8.0 cm 处在磁场区域内。磁感应强度 0.40 T，电流 3.0 A，求导线受到的安培力大小。",
+      "answer": "0.096 N（即 9.6×10^-2 N）",
+      "steps": [
+        "处在磁场中的长度才有效，l=8.0 cm=0.080 m。",
+        "导线与磁场垂直，θ=90°，所以 F=BIl sin90°。",
+        "代入：F=0.40×3.0×0.080×1=0.096 N。"
+      ],
+      "check": "量纲核对：T·A·m=N；若误用 20 cm 会得 0.24 N，但场外 12 cm 不受该磁场作用，不能计入。",
+      "variants": [
+        "若整根 20 cm 都进入同一匀强磁场且仍垂直，安培力是多少（答案：0.24 N）。",
+        "若磁场方向与导线平行，安培力是多少（答案：0）。"
+      ],
+      "id": "example_sxp-physics-e069129ea1fa_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "forces",
+    "angle",
+    "formula"
+  ],
+  "source": "自写讲义；依据磁场对通电导线的作用、普通高中教科书·物理选择性必修第二册·第一章 安培力与洛伦兹力",
+  "id": "sxp-physics-e069129ea1fa",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第五章 磁场 · 第一节 安培力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 16:55:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第一章 安培力与洛伦兹力",
+        "section_id": "pep_physics_xb2:1.1",
+        "section_title": "第一章 安培力与洛伦兹力",
+        "pages": [
+          2,
+          27
+        ],
+        "score": 2.308,
+        "quote": "这个力的方向该如何判断？它的大小除了与磁感应强度有关外，还与哪些因素有关？在必修课中，我们已经知道了磁场对通电导线有作用力，并从这个现象入手定义了物理量——磁感应强度B。_ 安培在研究磁场与电流的相互作用方面作出了杰出的贡献，为了纪念他，人们把通电导线在磁场中受的力称为安（p.7）流方向有关。你能尝试把各种情况下三者的方向画出来，进行归纳分析，找到规律吗？众多事实表明，通电导线在磁场中所受安培力的方向与电流方向、磁感应强度的方向都垂直（图1.1-2）。安培力的方向可用以下方法判定：伸开左手，使拇指与其余四个手指垂直…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判方向：手心正对磁感线来向，四指顺电流，拇指指受力。",
+    "能在题目情境中运用：大小式：F=BIl sinθ，θ 为电流方向与磁场方向夹角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "纸面上有一根水平直导线，电流从左向右，磁场垂直纸面向里。试判断导线所受安培力方向。",
+    "response_levels": {
+      "gap": "出现典型错误：把电子定向移动方向当作电流方向去判力。（原因：规定的电流方向与电子移动方向相反，手势中四指应沿电流方向。）",
+      "partial": "能复述部分结论（如：判方向：手心正对磁感线来向，四指顺电流，拇指指受力。），但步骤不完整或缺少依据与检查。",
+      "full": "竖直向上（纸面内向上）。；并能说明依据：在图上标出电流方向：水平向右；磁场方向：垂直纸面向里。；检查：验算：安培力应同时垂直于电流和磁场；在纸面内满足条件的方向是向上或向下，定则给出向上。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-e069129ea1fa_01",
+        "pattern": "把电子定向移动方向当作电流方向去判力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电子定向移动方向当作电流方向去判力。",
+        "next_move": "先画导线中的电流箭头，再判安培力方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-e069129ea1fa_02",
+        "pattern": "看到导线长 20 cm 就直接把 20 cm 代入 l。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到导线长 20 cm 就直接把 20 cm 代入 l。",
+        "next_move": "圈出磁场区域内的导线段，换算成米后代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-e069129ea1fa_03",
+        "pattern": "把导线与磁场的夹角取成导线与纸面边缘的夹角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把导线与磁场的夹角取成导线与纸面边缘的夹角。",
+        "next_move": "先在导线处画磁场箭头和电流箭头，再标二者夹角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:1.1",
+      "page": 2,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第一章 安培力与洛伦兹力",
+      "section_title": "第一章 安培力与洛伦兹力",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.308,
+      "review": "mapped"
+    }
+  ]
+}

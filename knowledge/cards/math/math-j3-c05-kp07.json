@@ -1,0 +1,215 @@
+{
+  "title": "利用等式性质变形：两边同变，逐步化归",
+  "definition": "等式两边同时加上或减去同一个数、同时乘同一个数或同时除以一个不为0的数，所得结果仍是等式；据此把方程逐步化成x=a的形式。",
+  "key_points": [
+    "等式两边加（减）同一个数，等式仍成立。",
+    "等式两边乘同一个数，等式仍成立。",
+    "等式两边除以同一个不为0的数，等式仍成立。",
+    "变形必须两边同时、同一个对象，不能只动一边。",
+    "解方程的移项、合并、系数化为1，本质都是等式性质。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "用天平感受等式",
+      "detail": "把等式想象成平衡的天平：左右两边相等。变形时只能在天平两边同时放上或拿走相同的砝码，平衡才不被破坏。",
+      "visual": "illustration",
+      "id": "step_math-j3-c05-kp07_01"
+    },
+    {
+      "step": "性质1：同加同减",
+      "detail": "若a=b，则a+c=b+c，a-c=b-c。方程两边同时加上或减去同一个数（或整式），等式仍成立；这是移项的依据。",
+      "visual": "formula",
+      "id": "step_math-j3-c05-kp07_02"
+    },
+    {
+      "step": "性质2：同乘",
+      "detail": "若a=b，则ac=bc。方程两边同时乘同一个数，等式仍成立；注意乘的是同一个数，不是只乘含未知数的项。",
+      "visual": "formula",
+      "id": "step_math-j3-c05-kp07_03"
+    },
+    {
+      "step": "性质3：同除",
+      "detail": "若a=b且c≠0，则a÷c=b÷c。两边同时除以同一个不为0的数，等式仍成立；除以0无意义，所以必须强调除数不为0。",
+      "visual": "formula",
+      "id": "step_math-j3-c05-kp07_04"
+    },
+    {
+      "step": "变形路线",
+      "detail": "把方程化成x=a：先观察哪一边有未知数；用两边加或减把常数项移走（移项），再合并同类项，最后两边除以未知数系数（系数化为1）。",
+      "visual": "flow",
+      "id": "step_math-j3-c05-kp07_05"
+    },
+    {
+      "step": "示范：2x-5=7",
+      "detail": "两边加5，得2x=12（移项）；右边已合并；两边除以2，得x=6（系数化为1）。每一步都写清两边同时进行的运算。",
+      "visual": "formula",
+      "id": "step_math-j3-c05-kp07_06"
+    },
+    {
+      "step": "验算",
+      "detail": "把x=6代回原方程：左边2×6-5=7，右边=7，左右相等，所以x=6是解。验算能发现变形中的符号或漏项错误。",
+      "visual": "formula",
+      "id": "step_math-j3-c05-kp07_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "解2x-5=7时，只在左边加5，写成2x=7。",
+      "why": "忘了等式两边要同时加同一个数，右边也应加5。",
+      "fix": "每步先写“两边加5”，再把左右都变：2x-5+5=7+5。",
+      "id": "mistake_math-j3-c05-kp07_01"
+    },
+    {
+      "wrong": "由2x=12得x=6时，只把2x除以2，12不变。",
+      "why": "除法要作用于等式两边，右边也要除以2。",
+      "fix": "写成两边除以2：(2x)÷2=12÷2。",
+      "id": "mistake_math-j3-c05-kp07_02"
+    },
+    {
+      "wrong": "移项时把-5从左边移到右边，仍写成-5。",
+      "why": "移项本质是两边加5，符号应改变；直接搬会漏变号。",
+      "fix": "先写“两边加5”，化简后右边为7+5=12。",
+      "id": "mistake_math-j3-c05-kp07_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看目标：方程最后要变成“x=一个数”，想清楚最后一步该用哪种逆运算。",
+    "每一步只做一种等式变形，并写全“两边同时加/减/乘/除以同一个数”。",
+    "遇到未知数项和常数项混在一起，先用两边加或减把常数项移走，再合并同类项，最后才化系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：3x-4=11。",
+      "answer": "x=5。",
+      "steps": [
+        "移项：两边同时加4，得3x-4+4=11+4，即3x=15。",
+        "合并：右边11+4=15，左边常数项消去，得3x=15。",
+        "系数化为1：两边同时除以3，得x=5。",
+        "结论：原方程的解是x=5。"
+      ],
+      "check": "把x=5代入原方程：左边3×5-4=15-4=11，右边=11，左右相等，所以x=5是解。",
+      "variants": [
+        "解方程：5x+3=18（x=3）",
+        "解方程：4x-9=7（x=4）"
+      ],
+      "id": "example_math-j3-c05-kp07_01"
+    },
+    {
+      "question": "解方程：x÷2+3=8。",
+      "answer": "x=10。",
+      "steps": [
+        "移项：两边同时减3，得x÷2+3-3=8-3，即x÷2=5。",
+        "合并：右边8-3=5，得x÷2=5。",
+        "系数化为1：两边同时乘2，得x=10。",
+        "结论：原方程的解是x=10。"
+      ],
+      "check": "把x=10代入原方程：左边10÷2+3=5+3=8，右边=8，左右相等，所以x=10是解。",
+      "variants": [
+        "解方程：x÷3-2=4（x=18）",
+        "解方程：x÷4+5=9（x=16）"
+      ],
+      "id": "example_math-j3-c05-kp07_02"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据《义务教育数学课程标准（2022年版）》“方程与不等式”、人教版七年级上册第三章“一元一次方程”",
+  "id": "math-j3-c05-kp07",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "一元一次方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 21:23",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：等式两边加（减）同一个数，等式仍成立。",
+    "能在题目情境中运用：等式两边乘同一个数，等式仍成立。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：3x-4=11。",
+    "response_levels": {
+      "gap": "出现典型错误：解2x-5=7时，只在左边加5，写成2x=7。（原因：忘了等式两边要同时加同一个数，右边也应加5。）",
+      "partial": "能复述部分结论（如：等式两边加（减）同一个数，等式仍成立。），但步骤不完整或缺少依据与检查。",
+      "full": "x=5。；并能说明依据：移项：两边同时加4，得3x-4+4=11+4，即3x=15。；检查：把x=5代入原方程：左边3×5-4=15-4=11，右边=11，左右相等，所以x=5是解。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c05-kp07_01",
+        "pattern": "解2x-5=7时，只在左边加5，写成2x=7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解2x-5=7时，只在左边加5，写成2x=7。",
+        "next_move": "每步先写“两边加5”，再把左右都变：2x-5+5=7+5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c05-kp07_02",
+        "pattern": "由2x=12得x=6时，只把2x除以2，12不变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由2x=12得x=6时，只把2x除以2，12不变。",
+        "next_move": "写成两边除以2：(2x)÷2=12÷2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c05-kp07_03",
+        "pattern": "移项时把-5从左边移到右边，仍写成-5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：移项时把-5从左边移到右边，仍写成-5。",
+        "next_move": "先写“两边加5”，化简后右边为7+5=12。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:3.1",
+      "page": 85,
+      "quote": "×3÷3图３．１２等式的性质２ 等式两边乘同一个数，或除以同一个不为０的数，结果仍相等．如果犪＝犫，那么犪犮＝犫犮；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.337
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:3.1",
+      "page": 85,
+      "quote": "×3÷3图３．１２等式的性质２ 等式两边乘同一个数，或除以同一个不为０的数，结果仍相等．如果犪＝犫，那么犪犮＝犫犮；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.381
+    }
+  ]
+}

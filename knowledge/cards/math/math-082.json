@@ -1,0 +1,200 @@
+{
+  "title": "锐角三角函数：边角比值的建模方法",
+  "definition": "在直角三角形中，锐角A的正弦、余弦、正切分别是∠A的对边与斜边、邻边与斜边、对边与邻边的比值，用来建立边与角的对应关系。",
+  "key_points": [
+    "正弦=对边/斜边，余弦=邻边/斜边，正切=对边/邻边；使用前必须确认直角三角形。",
+    "同角关系：sin²A+cos²A=1，tanA=sinA/cosA，适用于0°<A<90°。",
+    "30°、45°、60°的函数值可借助等边三角形和等腰直角三角形推导并熟记。",
+    "解题先找直角和参照锐角，再标对边、邻边、斜边；缺边用勾股定理。",
+    "锐角增大时sinA、tanA增大，cosA减小，可结合图像判断变化趋势。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "锁定直角与参照角",
+      "detail": "在直角三角形中先确认直角，再选定一个锐角A；斜边是直角所对的边，对边是∠A对面的边，邻边是组成∠A的另一条直角边。",
+      "visual": "angle",
+      "id": "step_math-082_01"
+    },
+    {
+      "step": "写出三个比值",
+      "detail": "设∠C=90°，斜边为c，∠A对边为a、邻边为b，则sinA=a/c，cosA=b/c，tanA=a/b；比值只与角的大小有关，与三角形大小无关。",
+      "visual": "formula",
+      "id": "step_math-082_02"
+    },
+    {
+      "step": "推导特殊角",
+      "detail": "取等腰直角三角形得45°的sin=cos=√2/2、tan=1；取等边三角形作高，得30°与60°的函数值，可列表记忆。",
+      "visual": "geometry-2d",
+      "id": "step_math-082_03"
+    },
+    {
+      "step": "证明同角关系",
+      "detail": "仍设a²+b²=c²，则sin²A+cos²A=(a²+b²)/c²=1；tanA=(a/c)/(b/c)=a/b=sinA/cosA。",
+      "visual": "formula",
+      "id": "step_math-082_04"
+    },
+    {
+      "step": "建立解题流程",
+      "detail": "先画图并标注三边，若已知两边先用勾股定理求第三边；再根据所求选择正弦、余弦或正切；最后代入并约分。",
+      "visual": "flow",
+      "id": "step_math-082_05"
+    },
+    {
+      "step": "观察变化趋势",
+      "detail": "在0°到90°内取多个角作图：sinA与tanA随角增大而增大，cosA随角增大而减小；注意90°时tan无定义，本课只讨论锐角。",
+      "visual": "plot",
+      "id": "step_math-082_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把sinA写成∠A的邻边除以斜边。",
+      "why": "对边、邻边的位置没有围绕参照角确认，只凭字母顺序猜。",
+      "fix": "先在∠A开口两侧找邻边，再找∠A对面那条边为对边，斜边始终是直角所对边。",
+      "id": "mistake_math-082_01"
+    },
+    {
+      "wrong": "在非直角三角形中直接套sinA=对边/斜边。",
+      "why": "锐角三角函数定义建立在直角三角形中，斜边概念不成立。",
+      "fix": "先作高或寻找直角，构造直角三角形后再用定义。",
+      "id": "mistake_math-082_02"
+    },
+    {
+      "wrong": "把tan30°记成√3，把tan60°记成√3/3。",
+      "why": "30°与60°的特殊值表混淆，没有用边比推导。",
+      "fix": "画含30°的直角三角形，用对边:邻边确认tan30°=√3/3，交换角后tan60°=√3。",
+      "id": "mistake_math-082_03"
+    }
+  ],
+  "hints_ladder": [
+    "先回到图形：直角在哪里？你要研究的锐角是哪一个？",
+    "围绕这个锐角标出对边、邻边和斜边，再判断已知和未知分别对应哪条边。",
+    "若三边不全，先用勾股定理补出缺边；然后按“对/斜、邻/斜、对/邻”选择函数并代入。"
+  ],
+  "example_problems": [
+    {
+      "question": "在直角三角形ABC中，∠C=90°，AB=5，BC=3，求∠A的正弦、余弦、正切值。",
+      "answer": "sinA=3/5，cosA=4/5，tanA=3/4。",
+      "steps": [
+        "由∠C=90°知AB为斜边，BC是∠A的对边，AC是∠A的邻边。",
+        "用勾股定理：AC²=AB²-BC²=25-9=16，所以AC=4。",
+        "sinA=BC/AB=3/5。",
+        "cosA=AC/AB=4/5。",
+        "tanA=BC/AC=3/4。"
+      ],
+      "check": "sin²A+cos²A=9/25+16/25=1，且tanA=(3/5)/(4/5)=3/4，三个结果均为比值，无单位。",
+      "variants": [
+        "在Rt△ABC中，∠C=90°，AB=13，BC=5，求cosA。（答案：12/13）",
+        "在Rt△ABC中，∠C=90°，AC=8，tanA=3/4，求BC。（答案：6）"
+      ],
+      "id": "example_math-082_01"
+    },
+    {
+      "question": "计算：2sin30°+√3tan60°-cos45°。",
+      "answer": "4-√2/2。",
+      "steps": [
+        "代入特殊角值：sin30°=1/2，tan60°=√3，cos45°=√2/2。",
+        "先算乘法：2sin30°=2×1/2=1，√3tan60°=√3×√3=3。",
+        "原式=1+3-√2/2。",
+        "合并整数项，得4-√2/2。"
+      ],
+      "check": "4-√2/2≈4-0.707=3.293，结果为正，且各项均为特殊角函数值，代入无误。",
+      "variants": [
+        "计算：sin45°cos45°+tan30°。（答案：1/2+√3/3）"
+      ],
+      "id": "example_math-082_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "angle",
+    "formula",
+    "geometry-2d",
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准“锐角三角函数”相关条目、人教版九年级下册“锐角三角函数”章目录",
+  "id": "math-082",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "锐角三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：正弦=对边/斜边，余弦=邻边/斜边，正切=对边/邻边；使用前必须确认直角三角形。",
+    "能在题目情境中运用：同角关系：sin²A+cos²A=1，tanA=sinA/cosA，适用于0°<A<90°。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在直角三角形ABC中，∠C=90°，AB=5，BC=3，求∠A的正弦、余弦、正切值。",
+    "response_levels": {
+      "gap": "出现典型错误：把sinA写成∠A的邻边除以斜边。（原因：对边、邻边的位置没有围绕参照角确认，只凭字母顺序猜。）",
+      "partial": "能复述部分结论（如：正弦=对边/斜边，余弦=邻边/斜边，正切=对边/邻边；使用前必须确认直角三角形。），但步骤不完整或缺少依据与检查。",
+      "full": "sinA=3/5，cosA=4/5，tanA=3/4。；并能说明依据：由∠C=90°知AB为斜边，BC是∠A的对边，AC是∠A的邻边。；检查：sin²A+cos²A=9/25+16/25=1，且tanA=(3/5)/(4/5)=3/4，三个结果均为比值，无单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-082_01",
+        "pattern": "把sinA写成∠A的邻边除以斜边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把sinA写成∠A的邻边除以斜边。",
+        "next_move": "先在∠A开口两侧找邻边，再找∠A对面那条边为对边，斜边始终是直角所对边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-082_02",
+        "pattern": "在非直角三角形中直接套sinA=对边/斜边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在非直角三角形中直接套sinA=对边/斜边。",
+        "next_move": "先作高或寻找直角，构造直角三角形后再用定义。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-082_03",
+        "pattern": "把tan30°记成√3，把tan60°记成√3/3。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把tan30°记成√3，把tan60°记成√3/3。",
+        "next_move": "画含30°的直角三角形，用对边:邻边确认tan30°=√3/3，交换角后tan60°=√3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:3.2",
+      "page": 78,
+      "quote": "即无论 Rt△ABC 的大小如何，只要给定锐角 A，则 ∠A 的对边与斜边、邻边与斜边、对边与邻边的比就随之确定，由此定义了锐角三角函数。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.366
+    }
+  ]
+}

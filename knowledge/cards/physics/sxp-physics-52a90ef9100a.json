@@ -1,0 +1,219 @@
+{
+  "title": "压强公式与面积单位：先换面积再代入 p=F/S",
+  "definition": "压强描述压力作用效果，用压力与受力面积的比值表示；在国际单位制中，F 取 N、S 取 m²，商的单位是 Pa。",
+  "key_points": [
+    "p=F/S 中，F 是垂直压在受力面上的力，S 是实际接触面积。",
+    "面积先换成 m²：1 m²=10⁴ cm²，1 cm²=10⁻⁴ m²。",
+    "同一压力，面积越小压强越大；同一面积，压力越大压强越大。",
+    "1 Pa=1 N/m²，结果可写 N/m² 或 Pa，但不能用 cm² 直接代入。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引题",
+      "detail": "从书包带勒手、图钉尖端入墙等现象出发，让学生按“找压力—看接触面积—说效果”描述，形成比较压强需要先定 F 和 S 的意识。",
+      "visual": "flow",
+      "id": "step_sxp-physics-52a90ef9100a_01"
+    },
+    {
+      "step": "认清压力与受力面积",
+      "detail": "画水平桌面上的物块，标出重力、支持力和物块对桌面的压力；强调压力作用于桌面，受力面积只取实际接触部分，不取物体表面积。",
+      "visual": "forces",
+      "id": "step_sxp-physics-52a90ef9100a_02"
+    },
+    {
+      "step": "建立公式",
+      "detail": "用同压力不同面积、同面积不同压力两组图比较，归纳效果随 F 增大而增强、随 S 增大而减弱，因此用 F 与 S 的比值表示压强。",
+      "visual": "formula",
+      "id": "step_sxp-physics-52a90ef9100a_03"
+    },
+    {
+      "step": "落实面积换算",
+      "detail": "面积换算按“看单位—找进率—平方处理—代入公式”走：1 m=100 cm，所以 1 m²=10⁴ cm²，反过来 1 cm²=10⁻⁴ m²。",
+      "visual": "flow",
+      "id": "step_sxp-physics-52a90ef9100a_04"
+    },
+    {
+      "step": "形成解题模板",
+      "detail": "解题按四步：先判断题中压力是否等于物重，再把面积换成 m²，代入 p=F/S，最后用 N/m²=Pa 检查答案，并说明接触面积变化对压强的影响。",
+      "visual": "forces",
+      "id": "step_sxp-physics-52a90ef9100a_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把整个物体表面积当作受力面积代入 S。",
+      "why": "受力面积是相互接触并相互挤压的那部分面积，整个表面积通常不参与压强计算。",
+      "fix": "先在图中圈出接触面，只把接触面的面积换成 m²。",
+      "id": "mistake_sxp-physics-52a90ef9100a_01"
+    },
+    {
+      "wrong": "看到 20 cm² 就直接写成 20 m² 代入。",
+      "why": "面积单位换算要按长度进率的平方进行，不能只换长度单位。",
+      "fix": "先把 cm² 乘 10⁻⁴ 变成 m²，即 20 cm²=2.0×10⁻³ m²。",
+      "id": "mistake_sxp-physics-52a90ef9100a_02"
+    },
+    {
+      "wrong": "物体在水平面上时一律令 F=G。",
+      "why": "只有物体静止在水平面且竖直方向无其他外力时，压力才常等于重力。",
+      "fix": "先画受力图；有上提、下压或竖直外力时重新求压力。",
+      "id": "mistake_sxp-physics-52a90ef9100a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断要求的是谁对谁的压强，找准受压的面。",
+    "方法：画出受力关系，确定压力 F；再把接触面积换成 m²。",
+    "关键步：代入前核对 F 的单位和 S 的指数，算完用 N/m² 检查单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个文具盒静止放在水平桌面上，重力为 12 N，与桌面的接触面积为 30 cm²，求文具盒对桌面的压强。",
+      "answer": "4.0×10³ Pa",
+      "steps": [
+        "水平静止且无其他竖直外力，文具盒对桌面的压力 F=G=12 N。",
+        "接触面积 S=30 cm²=30×10⁻⁴ m²=3.0×10⁻³ m²。",
+        "代入公式：p=F/S=12/(3.0×10⁻³)=4.0×10³ Pa。"
+      ],
+      "check": "验算：4.0×10³×3.0×10⁻³=12 N；量纲：N/m²=Pa。",
+      "variants": [
+        "若接触面积改为 60 cm²、压力仍为 12 N，压强为多少？（2.0×10³ Pa）",
+        "若压力增为 24 N、接触面积仍为 30 cm²，压强为多少？（8.0×10³ Pa）"
+      ],
+      "id": "example_sxp-physics-52a90ef9100a_01"
+    },
+    {
+      "question": "小明把一个质量为 2 kg 的收纳盒平放在水平桌面上，接触面积为 200 cm²，取 g=10N/kg，求收纳盒对桌面的压强。",
+      "answer": "1.0×10³ Pa",
+      "steps": [
+        "先求重力：G=mg=2 kg×10 N/kg=20 N。",
+        "静止平放且无其他竖直外力，所以压力 F=20 N。",
+        "面积 S=200 cm²=200×10⁻⁴ m²=2.0×10⁻² m²。",
+        "代入公式：p=F/S=20/(2.0×10⁻²)=1.0×10³ Pa。"
+      ],
+      "check": "验算：1.0×10³×2.0×10⁻²=20 N；量纲：N/m²=Pa，结果与压力一致。",
+      "variants": [
+        "接触面积减为 100 cm²，质量仍为 2 kg，压强为多少？（2.0×10³ Pa）",
+        "质量增为 3 kg，接触面积仍为 200 cm²，压强为多少？（1.5×10³ Pa）"
+      ],
+      "id": "example_sxp-physics-52a90ef9100a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula"
+  ],
+  "source": "自写讲义；依据压力作用效果与压强计算、义务教育教科书·物理八年级下册·第九章 压强",
+  "id": "sxp-physics-52a90ef9100a",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第八章 压强 · 压力的作用效果",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:28:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.1",
+        "section_title": "第1节 压强",
+        "pages": [
+          33,
+          36
+        ],
+        "score": 1.534,
+        "quote": "如果用p表示压强、F表示压力、S表示物体的受力面积，那么有$$p = \\frac {F}{S}$$压强在数值上等于物体单位面积所受的压力。压强越大，压力产生的效果越明显。（p.34）在国际单位制中，力的单位是牛，面积的单位是平方米，压强的单位则是牛每平方米，它有一个专用名称叫做帕斯卡（pascal），简称帕，符号是Pa。例题 水平桌面上放一本书，书所受的重力为3 N，与桌面的接触面积为 $ 5 \\times 10^{-2} $ m $ ^{2} $，计算书对桌面的压强。（p.35）解 书对桌面的压力等于它所受的重力…"
+      },
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.2",
+        "section_title": "第2节 液体的压强",
+        "pages": [
+          37,
+          42
+        ],
+        "score": 1.264,
+        "quote": "静止在桌面上的水杯，对支承它的桌面有压力，因而对桌面产生压强。杯中的水对杯底也有压强吗？想想做做家里洗菜池中没有水时，要提起池底排水口的橡皮塞很容易；洗菜池装满水时，要提起橡皮塞就比较费力，这说明水对池底的橡皮塞有向下的压力，水对橡皮塞有压强。（p.37）$$平面受到的压强$$p = \\frac {F}{S} = \\rho g h$$因此，液面下深度为 h 处液体的压强为$$p = \\rho g h$$图9.2-3人们在水中活动要承受一定的压强。屏住呼吸的潜水员在浅海中采集海参、珍珠贝；背着氧气瓶的潜水员在浅海中可…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：p=F/S 中，F 是垂直压在受力面上的力，S 是实际接触面积。",
+    "能在题目情境中运用：面积先换成 m²：1 m²=10⁴ cm²，1 cm²=10⁻⁴ m²。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个文具盒静止放在水平桌面上，重力为 12 N，与桌面的接触面积为 30 cm²，求文具盒对桌面的压强。",
+    "response_levels": {
+      "gap": "出现典型错误：把整个物体表面积当作受力面积代入 S。（原因：受力面积是相互接触并相互挤压的那部分面积，整个表面积通常不参与压强计算。）",
+      "partial": "能复述部分结论（如：p=F/S 中，F 是垂直压在受力面上的力，S 是实际接触面积。），但步骤不完整或缺少依据与检查。",
+      "full": "4.0×10³ Pa；并能说明依据：水平静止且无其他竖直外力，文具盒对桌面的压力 F=G=12 N。；检查：验算：4.0×10³×3.0×10⁻³=12 N；量纲：N/m²=Pa。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-52a90ef9100a_01",
+        "pattern": "把整个物体表面积当作受力面积代入 S。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把整个物体表面积当作受力面积代入 S。",
+        "next_move": "先在图中圈出接触面，只把接触面的面积换成 m²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-52a90ef9100a_02",
+        "pattern": "看到 20 cm² 就直接写成 20 m² 代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 20 cm² 就直接写成 20 m² 代入。",
+        "next_move": "先把 cm² 乘 10⁻⁴ 变成 m²，即 20 cm²=2.0×10⁻³ m²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-52a90ef9100a_03",
+        "pattern": "物体在水平面上时一律令 F=G。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：物体在水平面上时一律令 F=G。",
+        "next_move": "先画受力图；有上提、下压或竖直外力时重新求压力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.1",
+      "page": 33,
+      "quote": "压强越大，压力产生的效果越明显。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.345
+    }
+  ]
+}

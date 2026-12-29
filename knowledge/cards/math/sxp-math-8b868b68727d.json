@@ -1,0 +1,205 @@
+{
+  "title": "空间共点共线共面证明：抓公共元素，定平面与交线",
+  "definition": "空间共点、共线、共面证明，就是把点、线、面关系转化为基本事实：先找能确定平面的对象，再证目标同属一面或同在两平面的公共线上。",
+  "key_points": [
+    "共面：找相交或平行两线定面，再证其余点在线或面内。",
+    "共线：证明两点同属两个相交平面，落在唯一交线上。",
+    "共点：先证一点同时在三条目标线上，常借交线传递。",
+    "书写时标明对象、依据、结论，不凭图形直观下结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "先判定证明目标",
+      "detail": "读题先圈结论：证点在线上、证多点一线、证多点同面。把已知中的点在线上、线在面内、面面交点改写成符号，形成证明路线。",
+      "visual": "flow",
+      "id": "step_sxp-math-8b868b68727d_01"
+    },
+    {
+      "step": "整理可用基本事实",
+      "detail": "可用：两点定一条直线；不共线三点定一个平面；两相交直线定一个平面；两平行直线定一个平面；两相交平面只有一条公共直线。",
+      "visual": "formula",
+      "id": "step_sxp-math-8b868b68727d_02"
+    },
+    {
+      "step": "建立共面证明模板",
+      "detail": "先选相交或平行的两条已知直线确定平面α，再证明关键直线有两个点落在α内，从而把整条线纳入该面。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-8b868b68727d_03"
+    },
+    {
+      "step": "建立共线证明模板",
+      "detail": "若两点都同时属于平面α和β，就抓住α、β相交的唯一公共直线；只要两平面确为相交且不重合，这两点只能同落在该交线上。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-8b868b68727d_04"
+    },
+    {
+      "step": "建立共点证明模板",
+      "detail": "先由两条线相交得到点P，再证P还在第三个对象上；常把第三条线表示为两个平面的交线，转而证明P属于这两个平面。",
+      "visual": "flow",
+      "id": "step_sxp-math-8b868b68727d_05"
+    },
+    {
+      "step": "规范书写并回查",
+      "detail": "每步写清谁属于谁和依据：点在线、线在面、面交线。末尾检查是否把图形看似相交误当真实相交，是否漏证两平面不重合。",
+      "visual": "table",
+      "id": "step_sxp-math-8b868b68727d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "图上三条线看起来交于一点，就写三线共点。",
+      "why": "空间图形受视角影响，视觉交点不等于几何交点；异面直线也可能在图上相交。",
+      "fix": "用同属平面或同过一点的关系证明，写出交点来源和依据。",
+      "id": "mistake_sxp-math-8b868b68727d_01"
+    },
+    {
+      "wrong": "证明共面时，只说明两个点在平面内，就说任意点也在平面内。",
+      "why": "只有这两个点所在直线的对象可被纳入平面，其他点还需另证。",
+      "fix": "先纳入整条直线，再证目标点在该直线上或另行纳入。",
+      "id": "mistake_sxp-math-8b868b68727d_02"
+    },
+    {
+      "wrong": "两个平面有一个公共点，就直接把任意公共点连成线。",
+      "why": "两个相交平面的公共点形成唯一一条公共直线，但不能随意指定不在这条线上的点。",
+      "fix": "先确定交线，再证明候选点同时属于两个平面。",
+      "id": "mistake_sxp-math-8b868b68727d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断要证的是共点、共线还是共面，把结论翻译成点、线、面的从属关系。",
+    "方法：共面优先找两条相交或平行直线定面；共线优先找两个相交平面的公共直线。",
+    "关键步：把候选对象逐一放进同一个面或同一条交线，每放入一次都写出依据。"
+  ],
+  "example_problems": [
+    {
+      "question": "在空间四边形ABCD中，E、F、G、H分别取在AB、AD、CB、CD上，且EF∥BD，GH∥BD，EF与GH不重合。求证E、F、G、H四点共面。",
+      "answer": "EF∥GH，两条平行直线确定平面α，E、F、G、H都在α内，故四点共面。",
+      "steps": [
+        "在△ABD中，E∈AB、F∈AD且EF∥BD；在△CBD中，G∈CB、H∈CD且GH∥BD。",
+        "由平行于同一直线的两条直线互相平行，得EF∥GH。",
+        "两条平行直线确定一个平面α，且E、F在EF上，G、H在GH上。",
+        "所以E、F、G、H都在α内，即四点共面。"
+      ],
+      "check": "逻辑验算：本题无数值，核对每一步均由平行传递和两平行线定面推出；四个点分别落在两条确定平面的直线上。",
+      "variants": [
+        "若点K在EF上，其他条件不变，K、G、H共面吗？（共面）",
+        "若GH改为平行CE，其他条件不变，还能直接推出EF∥GH吗？（不能）"
+      ],
+      "id": "example_sxp-math-8b868b68727d_01"
+    },
+    {
+      "question": "在三棱锥P-ABC中，D、E分别在线段PA、PB的内部，且DE不平行AB，直线DE与平面ABC交于点M。求证M、A、B三点共线。",
+      "answer": "M是平面PAB与平面ABC的公共点，故在交线AB上，所以M、A、B共线。",
+      "steps": [
+        "D∈PA、E∈PB，而PA、PB都在平面PAB内，所以D、E∈平面PAB。",
+        "D、E确定直线DE，且D、E都在平面PAB内，故DE⊂平面PAB。",
+        "M∈DE，所以M∈平面PAB；题设又给M∈平面ABC。",
+        "平面PAB与平面ABC相交于AB，M是公共点，故M∈AB。",
+        "因此M、A、B三点共线。"
+      ],
+      "check": "逻辑验算：本题无数值，核对M同时属于两个平面后才落在交线AB上，没有把空间位置当成平面图形。",
+      "variants": [
+        "若D在PA、E在PC上，DE与平面ABC交于M，则M在哪条直线上？（AC）",
+        "若DE∥AB，则本例中DE与平面ABC的交点M是否存在？（不存在有限交点）"
+      ],
+      "id": "example_sxp-math-8b868b68727d_02"
+    },
+    {
+      "question": "在三棱锥S-ABC中，D、E、F分别取在棱SA、SB、SC的内部，DE与AB交于M，平面DEF与平面ABC交于直线l。求证DE、AB、l三线共点。",
+      "answer": "三线共点于M=DE∩AB，因为M也属于平面DEF与平面ABC的交线l。",
+      "steps": [
+        "D∈SA、E∈SB，故D、E∈平面SAB，直线DE⊂平面SAB。",
+        "M∈DE且M∈AB，所以M∈平面SAB；又AB⊂平面ABC，故M∈平面ABC。",
+        "D、E∈平面DEF，M∈DE，所以M∈平面DEF。",
+        "M同时在平面DEF和平面ABC内，而两平面交于l，所以M∈l。",
+        "于是M∈DE、M∈AB、M∈l，三线共点于M。"
+      ],
+      "check": "逻辑验算：本题无数值，核对M先由DE∩AB得到，再由两平面公共点落入交线l，结论三处同点。",
+      "variants": [
+        "若D、E分别取在SB、SC上，M=DE∩BC，F取在SA上，l=平面DEF∩平面ABC，则DE、BC、l怎样？（共点于M）",
+        "若l改为平面DEF与平面SAB的交线，它还经过M吗？（经过，M∈DE且M∈平面SAB）"
+      ],
+      "id": "example_sxp-math-8b868b68727d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据立体几何初步、必修第二册第13章目录",
+  "id": "sxp-math-8b868b68727d",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:19:37",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：共面：找相交或平行两线定面，再证其余点在线或面内。",
+    "能在题目情境中运用：共线：证明两点同属两个相交平面，落在唯一交线上。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在空间四边形ABCD中，E、F、G、H分别取在AB、AD、CB、CD上，且EF∥BD，GH∥BD，EF与GH不重合。求证E、F、G、H四点共面。",
+    "response_levels": {
+      "gap": "出现典型错误：图上三条线看起来交于一点，就写三线共点。（原因：空间图形受视角影响，视觉交点不等于几何交点；异面直线也可能在图上相交。）",
+      "partial": "能复述部分结论（如：共面：找相交或平行两线定面，再证其余点在线或面内。），但步骤不完整或缺少依据与检查。",
+      "full": "EF∥GH，两条平行直线确定平面α，E、F、G、H都在α内，故四点共面。；并能说明依据：在△ABD中，E∈AB、F∈AD且EF∥BD；在△CBD中，G∈CB、H∈CD且GH∥BD。；检查：逻辑验算：本题无数值，核对每一步均由平行传递和两平行线定面推出；四个点分别落在两条确定平面的直线上。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8b868b68727d_01",
+        "pattern": "图上三条线看起来交于一点，就写三线共点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：图上三条线看起来交于一点，就写三线共点。",
+        "next_move": "用同属平面或同过一点的关系证明，写出交点来源和依据。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8b868b68727d_02",
+        "pattern": "证明共面时，只说明两个点在平面内，就说任意点也在平面内。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明共面时，只说明两个点在平面内，就说任意点也在平面内。",
+        "next_move": "先纳入整条直线，再证目标点在该直线上或另行纳入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8b868b68727d_03",
+        "pattern": "两个平面有一个公共点，就直接把任意公共点连成线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两个平面有一个公共点，就直接把任意公共点连成线。",
+        "next_move": "先确定交线，再证明候选点同时属于两个平面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

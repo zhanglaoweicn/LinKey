@@ -1,0 +1,186 @@
+{
+  "title": "等差数列前n项和的最值：对称轴取整与项号判号",
+  "definition": "等差数列前n项和的最值，就是在正整数n中比较S_n=na_1+n(n-1)d/2的取值，也可看相邻差a_n的符号变化确定累计和何时转折。",
+  "key_points": [
+    "S_n=na_1+n(n-1)d/2，是正整数上的二次式。",
+    "d<0时开口向下，最大值在对称轴附近整数点。",
+    "d>0时开口向上，最小值在对称轴附近整数点。",
+    "相邻差S_n-S_{n-1}=a_n，项号符号变化给出转折点。",
+    "对称轴附近要取正整数，半整数时比较两侧项。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：建立求和式",
+      "detail": "先把前n项和写成S_n=na_1+n(n-1)d/2，明确n只能取正整数，再把S_n看成离散排列的二次式。",
+      "visual": "formula",
+      "id": "step_sxp-math-2bab999d0b8f_01"
+    },
+    {
+      "step": "第2步：判断开口方向",
+      "detail": "展开得S_n=(d/2)n^2+(a_1-d/2)n。d<0开口向下找最大，d>0开口向上找最小；d=0时按na_1单调性处理。",
+      "visual": "formula",
+      "id": "step_sxp-math-2bab999d0b8f_02"
+    },
+    {
+      "step": "第3步：定位对称轴",
+      "detail": "连续轴的位置是n_0=1/2-a_1/d。它只是定位工具，不能直接当项数；真正候选是离它最近的正整数。",
+      "visual": "formula",
+      "id": "step_sxp-math-2bab999d0b8f_03"
+    },
+    {
+      "step": "第4步：取整数候选",
+      "detail": "把n_0附近的1到2个正整数代入S_n比较；若n_0为半整数，两邻点并列最值；若靠近边界，不忘n=1。",
+      "visual": "flow",
+      "id": "step_sxp-math-2bab999d0b8f_04"
+    },
+    {
+      "step": "第5步：用项号法判向",
+      "detail": "用项号法：S_n-S_{n-1}=a_n。d<0若a_n≥0、a_{n+1}≤0则S_n最大，a_1≤0取n=1；d>0若a_n≤0、a_{n+1}≥0则S_n最小，a_1≥0取n=1；零差时并列。",
+      "visual": "number-line",
+      "id": "step_sxp-math-2bab999d0b8f_05"
+    },
+    {
+      "step": "第6步：规范作答",
+      "detail": "作答时写清三件事：目标量、取得时的n、对应S_n值。若用二次式，补算相邻整数；若用项号法，补验两端符号。",
+      "visual": "flow",
+      "id": "step_sxp-math-2bab999d0b8f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把对称轴算出的小数n_0直接当作项数n。",
+      "why": "项数是正整数，小数项数没有实际意义。",
+      "fix": "取n_0两侧正整数，分别代入S_n比较。",
+      "id": "mistake_sxp-math-2bab999d0b8f_01"
+    },
+    {
+      "wrong": "看到d<0就断言S_1最大。",
+      "why": "负公差时前项和常先增后减，峰值可能在中间。",
+      "fix": "用a_n≥0、a_{n+1}≤0或对称轴定位。",
+      "id": "mistake_sxp-math-2bab999d0b8f_02"
+    },
+    {
+      "wrong": "只比较a_1和a_n就定最大最小。",
+      "why": "前项和是逐项累加，端点项不能代表累计和。",
+      "fix": "比较S_n，或用S_n-S_{n-1}=a_n看增减。",
+      "id": "mistake_sxp-math-2bab999d0b8f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目要最大还是最小，并观察公差正负。",
+    "方法：把S_n写成关于n的二次式，或看相邻差a_n。",
+    "关键步：找到对称轴或符号转折点，再取附近正整数代入比较。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知等差数列{a_n}中，a_1=19，d=-3，求S_n的最大值及取得最大值的n。",
+      "answer": "当n=7时，S_n取得最大值70。",
+      "steps": [
+        "写求和式：S_n=n/2[2×19+(n-1)×(-3)]=n(41-3n)/2。",
+        "二次项系数为-3/2<0，开口向下，存在最大值。",
+        "对称轴n_0=41/6≈6.83，取邻近正整数6、7。",
+        "S_6=6(41-18)/2=69，S_7=7(41-21)/2=70，所以最大值为70。"
+      ],
+      "check": "验算：a_7=19+6×(-3)=1>0，a_8=19+7×(-3)=-2<0，累计和第7项后由增转减；S_7=70>S_6=69。",
+      "variants": [
+        "若a_1=17，d=-4，求S_n最大值及n（n=5，最大值为45）。",
+        "若a_1=20，d=-3，求S_n最大值及n（n=7，最大值为77）。"
+      ],
+      "id": "example_sxp-math-2bab999d0b8f_01"
+    },
+    {
+      "question": "已知等差数列{a_n}中，a_1=-10，d=3，求S_n的最小值及取得最小值的n。",
+      "answer": "当n=4时，S_n取得最小值-22。",
+      "steps": [
+        "写求和式：S_n=n/2[2×(-10)+(n-1)×3]=n(3n-23)/2。",
+        "二次项系数为3/2>0，开口向上，存在最小值。",
+        "对称轴n_0=23/6≈3.83，取邻近正整数3、4。",
+        "S_3=3(9-23)/2=-21，S_4=4(12-23)/2=-22，所以最小值为-22。"
+      ],
+      "check": "验算：a_4=-10+3×3=-1<0，a_5=-10+3×4=2>0，累计和先减后增；S_4=-22<S_3=-21。",
+      "variants": [
+        "若a_1=-12，d=5，求S_n最小值及n（n=3，最小值为-21）。",
+        "若a_1=-8，d=3，求S_n最小值及n（n=3，最小值为-15）。"
+      ],
+      "id": "example_sxp-math-2bab999d0b8f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据<等差数列前n项和>、<选择性必修第一册第4章数列目录>",
+  "id": "sxp-math-2bab999d0b8f",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.2 等差数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:00:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：S_n=na_1+n(n-1)d/2，是正整数上的二次式。",
+    "能在题目情境中运用：d<0时开口向下，最大值在对称轴附近整数点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知等差数列{a_n}中，a_1=19，d=-3，求S_n的最大值及取得最大值的n。",
+    "response_levels": {
+      "gap": "出现典型错误：把对称轴算出的小数n_0直接当作项数n。（原因：项数是正整数，小数项数没有实际意义。）",
+      "partial": "能复述部分结论（如：S_n=na_1+n(n-1)d/2，是正整数上的二次式。），但步骤不完整或缺少依据与检查。",
+      "full": "当n=7时，S_n取得最大值70。；并能说明依据：写求和式：S_n=n/2[2×19+(n-1)×(-3)]=n(41-3n)/2。；检查：验算：a_7=19+6×(-3)=1>0，a_8=19+7×(-3)=-2<0，累计和第7项后由增转减；S_7=70>S_6=69。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2bab999d0b8f_01",
+        "pattern": "把对称轴算出的小数n_0直接当作项数n。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把对称轴算出的小数n_0直接当作项数n。",
+        "next_move": "取n_0两侧正整数，分别代入S_n比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2bab999d0b8f_02",
+        "pattern": "看到d<0就断言S_1最大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到d<0就断言S_1最大。",
+        "next_move": "用a_n≥0、a_{n+1}≤0或对称轴定位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2bab999d0b8f_03",
+        "pattern": "只比较a_1和a_n就定最大最小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只比较a_1和a_n就定最大最小。",
+        "next_move": "比较S_n，或用S_n-S_{n-1}=a_n看增减。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

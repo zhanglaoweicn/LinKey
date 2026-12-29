@@ -1,0 +1,228 @@
+{
+  "title": "电动势与闭合电路欧姆定律：电源—内阻—外电路三步建模",
+  "definition": "电动势E=W非/q表示电源把其他形式能转化为电能的本领；闭合电路中电流由E与内外总电阻共同决定。",
+  "key_points": [
+    "电动势E=W非/q，单位V，由电源本身决定，与外电路无关。",
+    "内阻r是电源内部的等效阻碍，闭合电路总电阻为R+r。",
+    "闭合电路欧姆定律：I=E/(R+r)，等价为E=U外+Ir。",
+    "路端电压U=E-Ir；外阻增大时电流变小、路端电压变大。",
+    "测E、r可用U-I图：纵截距是E，斜率绝对值是r。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "从电池给小灯泡供电入手，用流程图标出能量路径：化学能→电能→内、外电路热能，提出“电源内部是否也分压”的问题。",
+      "visual": "flow",
+      "id": "step_sxp-physics-dfd166c77eeb_01"
+    },
+    {
+      "step": 2,
+      "detail": "把电源内正电荷受的力分成两类：静电场力阻碍其到高电势端，电源内非静电力完成搬运；用E=W非/q定义电动势。",
+      "visual": "forces",
+      "id": "step_sxp-physics-dfd166c77eeb_02"
+    },
+    {
+      "step": 3,
+      "detail": "画闭合回路并标出电源E、内阻r、外阻R和电流方向；强调r虽在电源内，仍参与串联分压。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-dfd166c77eeb_03"
+    },
+    {
+      "step": 4,
+      "detail": "从能量守恒出发：电源给电荷的能量等于内、外电路转化能量之和，推得E=IR+Ir，进而得到I=E/(R+r)。",
+      "visual": "formula",
+      "id": "step_sxp-physics-dfd166c77eeb_04"
+    },
+    {
+      "step": 5,
+      "detail": "把U=E-Ir看成一次函数，画U-I图：纵截距读E，斜率绝对值求r；用两组数据快速估测电源参数。",
+      "visual": "chart",
+      "id": "step_sxp-physics-dfd166c77eeb_05"
+    },
+    {
+      "step": 6,
+      "detail": "用“断路—正常接入—短路”流程比较：断路I=0时U=E；接入时U<E；短路电流很大，实验不可长时间尝试。",
+      "visual": "flow",
+      "id": "step_sxp-physics-dfd166c77eeb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电动势当成电源两端电压，接上负载后仍认为U=E。",
+      "why": "闭合电路中内阻也分得电压，端电压会随电流变化。",
+      "fix": "先判断电路状态；闭合时用U=E-Ir，断路时才取U=E。",
+      "id": "mistake_sxp-physics-dfd166c77eeb_01"
+    },
+    {
+      "wrong": "列总电阻时只写外电阻R，漏写电源内阻r。",
+      "why": "电源内部有能量损耗，不能把电源看成无代价供能。",
+      "fix": "画电路图时把r画在电源旁，总电阻写成R+r。",
+      "id": "mistake_sxp-physics-dfd166c77eeb_02"
+    },
+    {
+      "wrong": "把mA、kΩ直接代入公式，最后又随意换单位。",
+      "why": "E、I、R、U未统一到V、A、Ω，数值会差数量级。",
+      "fix": "先换成国际单位再代入，算出结果后按题意转换。",
+      "id": "mistake_sxp-physics-dfd166c77eeb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清电源内、外电路，把实际电源看成理想电源E与内阻r串联。",
+    "方法：求电流用I=E/(R+r)，求端电压用U=IR或U=E-Ir，能量题再接功率关系。",
+    "关键步：统一单位后列E=U外+Ir，先求公共电流，再按题目对象选择公式。"
+  ],
+  "example_problems": [
+    {
+      "question": "某电源电动势为6.0 V、内阻为0.50 Ω，外接电阻2.5 Ω。求电路电流、路端电压、电源内部损耗功率。",
+      "answer": "I=2.0 A，U=5.0 V，电源内部损耗功率P内=2.0 W。",
+      "steps": [
+        "先统一单位：E=6.0 V，r=0.50 Ω，R=2.5 Ω。",
+        "总电阻R总=R+r=2.5 Ω+0.50 Ω=3.0 Ω。",
+        "由闭合电路欧姆定律，I=E/R总=6.0 V/3.0 Ω=2.0 A。",
+        "路端电压U=IR=2.0 A×2.5 Ω=5.0 V。",
+        "内部损耗功率P内=I²r=(2.0 A)²×0.50 Ω=2.0 W。"
+      ],
+      "check": "量纲核对：V÷Ω=A，A×Ω=V，A²×Ω=W；能量核对：EI=12.0 W，UI+P内=10.0 W+2.0 W=12.0 W，吻合。",
+      "variants": [
+        "若外接电阻改为4.0 Ω，其他不变，求电流和路端电压（I≈1.33 A，U≈5.33 V）。"
+      ],
+      "id": "example_sxp-physics-dfd166c77eeb_01"
+    },
+    {
+      "question": "用两组读数估测电源参数：当电流为0.20 A时端电压为2.90 V；当电流为0.60 A时端电压为2.70 V。求电动势E和内阻r。",
+      "answer": "E=3.00 V，r=0.50 Ω。",
+      "steps": [
+        "两组数据已是V、A，不必换算。",
+        "由U=E-Ir可知，U随I线性变化，斜率绝对值就是r。",
+        "r=(2.90 V-2.70 V)/(0.60 A-0.20 A)=0.20 V/0.40 A=0.50 Ω。",
+        "代入第一组：E=U1+I1r=2.90 V+0.20 A×0.50 Ω=3.00 V。"
+      ],
+      "check": "把第二组代入U=E-Ir：3.00 V-0.60 A×0.50 Ω=2.70 V，与读数一致；V/A=Ω，量纲正确。",
+      "variants": [
+        "若某电源U-I图纵截距为4.5 V、斜率绝对值为0.80 Ω，求其电动势和内阻（E=4.5 V，r=0.80 Ω）。"
+      ],
+      "id": "example_sxp-physics-dfd166c77eeb_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "forces",
+    "formula",
+    "chart"
+  ],
+  "source": "自写讲义；依据电动势和闭合电路欧姆定律、普通高中教科书物理必修第三册第十二章 电能 能量守恒定律与第十一章 电路及其应用",
+  "id": "sxp-physics-dfd166c77eeb",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十章 电路及其应用 · 第五节 闭合电路欧姆定律、电源电动势及内阻",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 17:12:06",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 1.695,
+        "quote": "物理量的测量需要测量金属电阻丝的电阻R、长度l和直径d三个物理量。电阻的测量 按实验电路图连接实物电路。改变滑动变阻器滑片的位置，读取多组电压、电流值，通过U-I图像求得电阻R。电阻丝有效长度的测量 电阻丝长度的测量工具应选用刻度尺。需要注意，在测量电阻丝的长度时，测量的并不是（p.70）R x R x A Av 甲 乙图11-83. 某同学想通过测绘小灯泡的I-U图像来图11-7 研究小灯泡的电阻随电压变化的规律。所用器2. 在测电阻的实验中，待测电阻Rx 约为 材如下：200 Ω，电压表的内阻约为2 kΩ，电流…"
+      },
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十二章 电能 能量守恒定律",
+        "section_id": "pep_physics_bx3:4.1",
+        "section_title": "第十二章 电能 能量守恒定律",
+        "pages": [
+          83,
+          107
+        ],
+        "score": 1.213,
+        "quote": "电动势由电源中非静电力的特性决定，跟外电路无关。对于常用的干电池来说，电动势跟电池的体积无关。闭合电路欧姆定律及其能量分析导体中的电流I跟导体两端的电压U成正比，跟导体的电阻R成反比。这是我们在初中学过的部分电路欧姆定律（Ohm’s law），即（p.89）3 实验：电池电动势和内阻的测量实验思路电动势和内阻都是电源的重要参数。根据闭合电路欧姆定律，有多种方法可以测定电池的电动势和内阻。请你思考并提出一两种实验设计方案。如图12.3-1，根据闭合电路的欧姆定律，电源电动势 E、内阻 r，与路端电压U、电流 I 的关…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电动势E=W非/q，单位V，由电源本身决定，与外电路无关。",
+    "能在题目情境中运用：内阻r是电源内部的等效阻碍，闭合电路总电阻为R+r。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某电源电动势为6.0 V、内阻为0.50 Ω，外接电阻2.5 Ω。求电路电流、路端电压、电源内部损耗功率。",
+    "response_levels": {
+      "gap": "出现典型错误：把电动势当成电源两端电压，接上负载后仍认为U=E。（原因：闭合电路中内阻也分得电压，端电压会随电流变化。）",
+      "partial": "能复述部分结论（如：电动势E=W非/q，单位V，由电源本身决定，与外电路无关。），但步骤不完整或缺少依据与检查。",
+      "full": "I=2.0 A，U=5.0 V，电源内部损耗功率P内=2.0 W。；并能说明依据：先统一单位：E=6.0 V，r=0.50 Ω，R=2.5 Ω。；检查：量纲核对：V÷Ω=A，A×Ω=V，A²×Ω=W；能量核对：EI=12.0 W，UI+P内=10.0 W+2.0 W=12.0 W，吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-dfd166c77eeb_01",
+        "pattern": "把电动势当成电源两端电压，接上负载后仍认为U=E。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电动势当成电源两端电压，接上负载后仍认为U=E。",
+        "next_move": "先判断电路状态；闭合时用U=E-Ir，断路时才取U=E。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-dfd166c77eeb_02",
+        "pattern": "列总电阻时只写外电阻R，漏写电源内阻r。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：列总电阻时只写外电阻R，漏写电源内阻r。",
+        "next_move": "画电路图时把r画在电源旁，总电阻写成R+r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-dfd166c77eeb_03",
+        "pattern": "把mA、kΩ直接代入公式，最后又随意换单位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把mA、kΩ直接代入公式，最后又随意换单位。",
+        "next_move": "先换成国际单位再代入，算出结果后按题意转换。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:4.1",
+      "page": 83,
+      "quote": "电动势由电源中非静电力的特性决定，跟外电路无关。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.409
+    }
+  ]
+}

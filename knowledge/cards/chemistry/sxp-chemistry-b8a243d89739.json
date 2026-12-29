@@ -1,0 +1,187 @@
+{
+  "title": "用原子守恒配平方程式：先写准、数清、调系数",
+  "definition": "用原子守恒配平方程式，是在化学式正确的前提下，只改化学式前的系数，使反应前后各元素原子数相等，表达真实定量关系。",
+  "key_points": [
+    "化学式先写准，配平只改系数，不改右下角下标。",
+    "先数各元素原子总数，列小表比较左右两边。",
+    "先找两边各只出现在一种物质中的元素，定初步系数。",
+    "系数要乘遍整个化学式，括号内原子数也要跟着乘。",
+    "配平后回数并约成最简整数比，条件另写在箭头上。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "写骨架",
+      "detail": "先按反应事实写出反应物和生成物的化学式，暂不配平；检查每个化学式是否正确，因为下标表示物质组成，调整系数时不能改下标。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-b8a243d89739_01"
+    },
+    {
+      "step": "列原子台账",
+      "detail": "把涉及的元素列成左右两栏，逐项数原子。遇到带括号的化学式，先算括号内原子数，再乘括号外个数和化学式前系数。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-b8a243d89739_02"
+    },
+    {
+      "step": "找突破口",
+      "detail": "优先处理两边各只出现在一种物质中的元素；若一边原子数一奇一偶，可先用最小公倍数把该元素统一。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-b8a243d89739_03"
+    },
+    {
+      "step": "调系数",
+      "detail": "把求出的系数写在化学式前，重新数受影响的元素，再定其余系数。每一步只动系数，保持每个物质的化学式不变。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-b8a243d89739_04"
+    },
+    {
+      "step": "用模型理解系数",
+      "detail": "借助分子模型理解系数：2个水分子共有4个氢原子和2个氧原子；模型只帮助计数，不能替代左右逐元素核对。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-b8a243d89739_05"
+    },
+    {
+      "step": "验算定稿",
+      "detail": "最后回数所有元素，确认左右原子数相等；若系数还有公因数要同除化简，再把点燃、加热、催化剂等条件标清。",
+      "visual": "particle",
+      "id": "step_sxp-chemistry-b8a243d89739_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把H₂O配成H₂O₂来凑氧原子数。",
+      "why": "改下标就改变了物质，不再是原来的化学反应。",
+      "fix": "只改化学式前系数，例如2H₂O表示两个水分子。",
+      "id": "mistake_sxp-chemistry-b8a243d89739_01"
+    },
+    {
+      "wrong": "把2Ca(OH)₂中的氧原子只算成2个。",
+      "why": "系数要乘遍整个化学式，括号内原子数也要乘。",
+      "fix": "2Ca(OH)₂中Ca、O、H分别为2、4、4个。",
+      "id": "mistake_sxp-chemistry-b8a243d89739_02"
+    },
+    {
+      "wrong": "配平后留下2、4、2这样的系数不化简。",
+      "why": "系数比应写成最简整数比，否则不是规范方程式。",
+      "fix": "同除以2，写成1、2、1，系数1通常省略。",
+      "id": "mistake_sxp-chemistry-b8a243d89739_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别动下标，观察左、右两边各出现了哪些元素。",
+    "方法：列一个原子数小表，从最容易被统一的元素开始找倍数关系。",
+    "关键步：每定一个系数，就重新数受影响元素，最后把整式约成最简整数比。"
+  ],
+  "example_problems": [
+    {
+      "question": "某兴趣小组记录氢气在氧气中燃烧生成水，请写出配平后的方程式，并说明三者的质量比。",
+      "answer": "2H₂ + O₂ → 2H₂O（条件：点燃）；氢气、氧气、水的质量比为1∶8∶9。",
+      "steps": [
+        "写骨架：H₂ + O₂ → H₂O（条件：点燃）。",
+        "氧原子左2右1，先在H₂O前试配2。",
+        "右边氢变4个，在H₂前配2，得到答案。"
+      ],
+      "check": "回数：左边H为4、O为2，右边H为4、O为2；质量核对：2×2=4份H₂，1×32=32份O₂，2×18=36份H₂O，4+32=36，且比为1∶8∶9。",
+      "variants": [
+        "配平：Mg + O₂ → MgO（条件：点燃）（答案：2Mg + O₂ → 2MgO）",
+        "配平：Fe + O₂ → Fe₃O₄（条件：点燃）（答案：3Fe + 2O₂ → Fe₃O₄）"
+      ],
+      "id": "example_sxp-chemistry-b8a243d89739_01"
+    },
+    {
+      "question": "实验室用氯酸钾在二氧化锰催化、加热条件下制氧气，请把反应方程式配平，并说明二氧化锰为什么要写在箭头上。",
+      "answer": "2KClO₃ → 2KCl + 3O₂↑（条件：加热，MnO₂作催化剂）；MnO₂不是反应物或生成物，不计入左右原子数。",
+      "steps": [
+        "写骨架：KClO₃ → KCl + O₂（条件：加热，MnO₂作催化剂）。",
+        "MnO₂在箭头上，只表示催化剂，不列入反应前后原子数。",
+        "氧原子数要同时照顾3和2，取最小公倍数6：KClO₃前配2，O₂前配3。",
+        "这时K和Cl左边各2个，给KCl前配2。"
+      ],
+      "check": "回数：左边K2、Cl2、O6，右边K2、Cl2、O6；质量核对：2×122.5=245份，2×74.5+3×32=149+96=245份，守恒。",
+      "variants": [
+        "配平：H₂O₂ → H₂O + O₂（条件：MnO₂作催化剂）（答案：2H₂O₂ → 2H₂O + O₂↑）",
+        "配平：Al + O₂ → Al₂O₃（条件：点燃）（答案：4Al + 3O₂ → 2Al₂O₃）"
+      ],
+      "id": "example_sxp-chemistry-b8a243d89739_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "particle",
+    "table"
+  ],
+  "source": "自写讲义；依据质量守恒定律和化学方程式条目、八年级全一册化学第五单元目录",
+  "id": "sxp-chemistry-b8a243d89739",
+  "subject": "chemistry",
+  "grade": "八年级全一册",
+  "chapter": "第五单元 化学反应的定量关系 · 课题2 化学方程式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 05:55:03",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：化学式先写准，配平只改系数，不改右下角下标。",
+    "能在题目情境中运用：先数各元素原子总数，列小表比较左右两边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某兴趣小组记录氢气在氧气中燃烧生成水，请写出配平后的方程式，并说明三者的质量比。",
+    "response_levels": {
+      "gap": "出现典型错误：把H₂O配成H₂O₂来凑氧原子数。（原因：改下标就改变了物质，不再是原来的化学反应。）",
+      "partial": "能复述部分结论（如：化学式先写准，配平只改系数，不改右下角下标。），但步骤不完整或缺少依据与检查。",
+      "full": "2H₂ + O₂ → 2H₂O（条件：点燃）；氢气、氧气、水的质量比为1∶8∶9。；并能说明依据：写骨架：H₂ + O₂ → H₂O（条件：点燃）。；检查：回数：左边H为4、O为2，右边H为4、O为2；质量核对：2×2=4份H₂，1×32=32份O₂，2×18=36份H₂O，4+32=36，且比为1∶8∶9。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-b8a243d89739_01",
+        "pattern": "把H₂O配成H₂O₂来凑氧原子数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把H₂O配成H₂O₂来凑氧原子数。",
+        "next_move": "只改化学式前系数，例如2H₂O表示两个水分子。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-b8a243d89739_02",
+        "pattern": "把2Ca(OH)₂中的氧原子只算成2个。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把2Ca(OH)₂中的氧原子只算成2个。",
+        "next_move": "2Ca(OH)₂中Ca、O、H分别为2、4、4个。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-b8a243d89739_03",
+        "pattern": "配平后留下2、4、2这样的系数不化简。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：配平后留下2、4、2这样的系数不化简。",
+        "next_move": "同除以2，写成1、2、1，系数1通常省略。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

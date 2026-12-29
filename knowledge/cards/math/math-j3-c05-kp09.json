@@ -1,0 +1,196 @@
+{
+  "title": "合并同类项解方程：先合并再化系数",
+  "definition": "合并同类项解方程，是先把方程中含未知数的同类项与常数同类项分别合并，化成 ax=b（a≠0）的形式，再利用等式性质求出未知数。",
+  "key_points": [
+    "只合并同类项：含未知数且字母、指数相同的项才能合并，常数项与常数项合并。",
+    "合并后应化成 ax=b（a≠0）的简洁形式，便于下一步求解。",
+    "系数化1时两边同除以未知数的系数，注意系数为负时的符号。",
+    "求出解后代回原方程检验，左右两边相等才算正确。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别同类项",
+      "detail": "观察方程两边，标出含同一个未知数且字母、指数相同的项，以及常数项；不同类项不能合并。",
+      "visual": "labeled",
+      "id": "step_math-j3-c05-kp09_01"
+    },
+    {
+      "step": "分别合并",
+      "detail": "把含未知数的项按符号相加，常数项也按符号相加，得到较短的方程。",
+      "visual": "formula",
+      "id": "step_math-j3-c05-kp09_02"
+    },
+    {
+      "step": "化成 ax=b",
+      "detail": "合并后若还有常数项在等号一侧，按等式性质移项，使方程变为 ax=b（a≠0）。",
+      "visual": "formula",
+      "id": "step_math-j3-c05-kp09_03"
+    },
+    {
+      "step": "系数化1",
+      "detail": "两边同时除以未知数的系数 a，得到 x=b/a；注意 a 的符号，且除数不能为0。",
+      "visual": "formula",
+      "id": "step_math-j3-c05-kp09_04"
+    },
+    {
+      "step": "代回检验",
+      "detail": "把求得的 x 代入原方程，分别算左右两边，相等则解正确。",
+      "visual": "flow",
+      "id": "step_math-j3-c05-kp09_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 3x+2 合并成 5x。",
+      "why": "只把数字相加，忽略字母和指数是否相同。",
+      "fix": "合并前先看字母和指数，同类项才合并，不同类项保留。",
+      "id": "mistake_math-j3-c05-kp09_01"
+    },
+    {
+      "wrong": "计算 2x-5x 时得到 3x。",
+      "why": "把减法当加法，或漏写负号。",
+      "fix": "按带符号系数相加：2-5=-3，得 -3x。",
+      "id": "mistake_math-j3-c05-kp09_02"
+    },
+    {
+      "wrong": "解 5x=10 时得到 x=5。",
+      "why": "把系数5当作解，未两边同除。",
+      "fix": "两边同除以5，得 x=2，并代回检验。",
+      "id": "mistake_math-j3-c05-kp09_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着求 x，先看方程里哪些项可以合并。",
+    "含 x 的项放一起、常数放一起，合并时每一项都带着符号。",
+    "合并成 ax=b 后，两边同除以 a，让 x 的系数变成1，最后代回原方程检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：3x+2x-4=11。",
+      "answer": "x=3",
+      "steps": [
+        "合并左边含 x 的同类项：3x+2x=5x，得 5x-4=11。",
+        "移项：把 -4 移到右边，得 5x=11+4，即 5x=15。",
+        "系数化1：两边同除以5，得 x=3。",
+        "结论：原方程的解为 x=3。"
+      ],
+      "check": "把 x=3 代入左边：3×3+2×3-4=9+6-4=11，右边=11，左右相等，解正确。",
+      "variants": [
+        "5x-2x+6=15（x=3）",
+        "4x+3x-5=16（x=3）"
+      ],
+      "id": "example_math-j3-c05-kp09_01"
+    },
+    {
+      "question": "解方程：7x-3x+2=18。",
+      "answer": "x=4",
+      "steps": [
+        "合并左边含 x 的同类项：7x-3x=4x，得 4x+2=18。",
+        "移项：把2移到右边，得 4x=18-2，即 4x=16。",
+        "系数化1：两边同除以4，得 x=4。",
+        "结论：原方程的解为 x=4。"
+      ],
+      "check": "把 x=4 代入左边：7×4-3×4+2=28-12+2=18，右边=18，左右相等，解正确。",
+      "variants": [
+        "9x-5x+3=19（x=4）",
+        "6x-2x-1=15（x=4）"
+      ],
+      "id": "example_math-j3-c05-kp09_02"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）一元一次方程条目、人教版七年级上册第三章一元一次方程目录",
+  "id": "math-j3-c05-kp09",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "一元一次方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:43",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：只合并同类项：含未知数且字母、指数相同的项才能合并，常数项与常数项合并。",
+    "能在题目情境中运用：合并后应化成 ax=b（a≠0）的简洁形式，便于下一步求解。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：3x+2x-4=11。",
+    "response_levels": {
+      "gap": "出现典型错误：把 3x+2 合并成 5x。（原因：只把数字相加，忽略字母和指数是否相同。）",
+      "partial": "能复述部分结论（如：只合并同类项：含未知数且字母、指数相同的项才能合并，常数项与常数项合并。），但步骤不完整或缺少依据与检查。",
+      "full": "x=3；并能说明依据：合并左边含 x 的同类项：3x+2x=5x，得 5x-4=11。；检查：把 x=3 代入左边：3×3+2×3-4=9+6-4=11，右边=11，左右相等，解正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c05-kp09_01",
+        "pattern": "把 3x+2 合并成 5x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 3x+2 合并成 5x。",
+        "next_move": "合并前先看字母和指数，同类项才合并，不同类项保留。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c05-kp09_02",
+        "pattern": "计算 2x-5x 时得到 3x。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：计算 2x-5x 时得到 3x。",
+        "next_move": "按带符号系数相加：2-5=-3，得 -3x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c05-kp09_03",
+        "pattern": "解 5x=10 时得到 x=5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 5x=10 时得到 x=5。",
+        "next_move": "两边同除以5，得 x=2，并代回检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:3.3",
+      "page": 100,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第三章 一元一次方程",
+      "section_title": "３．３解一元一次方程（二）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.484,
+      "review": "mapped"
+    }
+  ]
+}

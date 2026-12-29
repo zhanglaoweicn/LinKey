@@ -1,0 +1,238 @@
+{
+  "title": "对数换底公式：统一底数后相除",
+  "definition": "对数换底公式把 log_a(b) 化为同底两对数之商：log_a(b)=log_c(b)/log_c(a)，条件是 a>0,a≠1,b>0,c>0,c≠1，便于计算与比较。",
+  "key_points": [
+    "公式：log_a(b)=log_c(b)/log_c(a)，新底 c 要合法。",
+    "推导核心：设 x=log_a(b)，转成 a^x=b 后取 c 底对数。",
+    "常用新底是 lg 或 ln，因为计算工具通常能直接求值。",
+    "比较大小先统一底数，再看底数大于 1 还是小于 1。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "遇到 log_2(3) 这类非常用底对数，而工具常给 lg 或 ln。先明确目标：把原底 2 换成计算更方便的新底。",
+      "visual": "flow",
+      "id": "step_sxp-math-5378caec7a80_01"
+    },
+    {
+      "step": 2,
+      "detail": "设 x=log_a(b)。由对数定义得到 a^x=b；两边都取以 c 为底的对数，利用幂的对数性质得到 x·log_c(a)=log_c(b)。",
+      "visual": "formula",
+      "id": "step_sxp-math-5378caec7a80_02"
+    },
+    {
+      "step": 3,
+      "detail": "因为 a≠1 且 c 合法，log_c(a)≠0。两边同除以 log_c(a)，得到换底公式，并标出 a、b、c 的取值范围。",
+      "visual": "formula",
+      "id": "step_sxp-math-5378caec7a80_03"
+    },
+    {
+      "step": 4,
+      "detail": "操作流程：一选合法新底，二把原真数放在分子、原底放在分母，三算商，四按题意取近似值或化简。",
+      "visual": "flow",
+      "id": "step_sxp-math-5378caec7a80_04"
+    },
+    {
+      "step": 5,
+      "detail": "求值时常选 lg 或 ln；比较大小时先全部换到同一底，再结合对应对数函数的增减性判断。",
+      "visual": "table",
+      "id": "step_sxp-math-5378caec7a80_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 log_2(3) 写成 lg(2)/lg(3)",
+      "why": "把原底和原真数放反了；换底后分子应是原真数，分母应是原底。",
+      "fix": "按 log_a(b)=log_c(b)/log_c(a) 先写框架，再代入 a=2,b=3。",
+      "id": "mistake_sxp-math-5378caec7a80_01"
+    },
+    {
+      "wrong": "认为新底可以取 1，于是写成 log_2(3)=log_1(3)/log_1(2)",
+      "why": "以 1 为底的对数不满足本课条件，分母也会失去意义。",
+      "fix": "每次换底先检查 c>0 且 c≠1，优先选 10 或 e。",
+      "id": "mistake_sxp-math-5378caec7a80_02"
+    },
+    {
+      "wrong": "换底后把 log_c(b)/log_c(a) 约成 b/a",
+      "why": "对数之商不是真数之商，不能把 log 符号直接消去。",
+      "fix": "保留两个对数完成计算，只有同底对数相减等运算性质可用。",
+      "id": "mistake_sxp-math-5378caec7a80_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把待求或待比较的对数统一到同一种底，常用 lg 或 ln。",
+    "方法：设待求对数为 x，先由对数定义写成指数式，再两边取同底对数。",
+    "关键步：取对数后得到 x 乘 log_c(a) 等于 log_c(b)，接下来只做同除，别把分子分母写反。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 lg2≈0.3010，lg3≈0.4771，求 log_2(3) 的近似值，结果保留三位小数。",
+      "answer": "约 1.585",
+      "steps": [
+        "选新底 c=10，由换底公式得 log_2(3)=lg3/lg2。",
+        "代入近似值：lg3/lg2≈0.4771/0.3010。",
+        "计算 0.4771÷0.3010≈1.585，所以原式约为 1.585。"
+      ],
+      "check": "反查：1.585×0.3010≈0.4771，说明 2^1.585 的常用对数约等于 3 的常用对数，验算通过。",
+      "variants": [
+        "已知 lg2≈0.3010，lg5≈0.6990，求 log_2(5)（答案：约 2.322）",
+        "已知 ln2≈0.6931，ln7≈1.9459，求 log_2(7)（答案：约 2.807）"
+      ],
+      "id": "example_sxp-math-5378caec7a80_01"
+    },
+    {
+      "question": "化简 log_3(8)·log_2(9)。",
+      "answer": "6",
+      "steps": [
+        "统一取常用底：log_3(8)=lg8/lg3，log_2(9)=lg9/lg2。",
+        "分解真数：lg8=3lg2，lg9=2lg3。",
+        "相乘得 (3lg2/lg3)·(2lg3/lg2)=3×2=6。"
+      ],
+      "check": "把结果代回换底形式：lg8·lg9/(lg3·lg2)=6lg2·lg3/(lg3·lg2)=6，且各对数有意义。",
+      "variants": [
+        "log_5(27)·log_3(25)（答案：6）",
+        "log_4(27)·log_3(16)（答案：6）"
+      ],
+      "id": "example_sxp-math-5378caec7a80_02"
+    },
+    {
+      "question": "解方程：2log_2(x)-log_4(9)=log_2(3)，其中 x>0。",
+      "answer": "x=3",
+      "steps": [
+        "先换底：log_4(9)=lg9/lg4=(2lg3)/(2lg2)=lg3/lg2=log_2(3)。",
+        "原方程化为 2log_2(x)-log_2(3)=log_2(3)。",
+        "移项并合并：2log_2(x)=2log_2(3)。",
+        "两边同除以 2：log_2(x)=log_2(3)，由对数函数一一对应得 x=3。"
+      ],
+      "check": "定义域 x>0 满足；代回 x=3，左边为 2log_2(3)-log_4(9)=2log_2(3)-log_2(3)=log_2(3)，与右边一致。",
+      "variants": [
+        "2log_3(x)-log_9(16)=log_3(4)（答案：x=4）",
+        "2log_4(x)-log_16(81)=log_4(9)（答案：x=9）"
+      ],
+      "id": "example_sxp-math-5378caec7a80_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据对数换底公式、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数·4.3 对数",
+  "id": "sxp-math-5378caec7a80",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:52:26",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.2",
+        "section_title": "4.3 对数",
+        "pages": [
+          129,
+          136
+        ],
+        "score": 3.457,
+        "quote": "这样，如果能将其他底的对数转换为以10或e为底的对数，就能方便地求出这些对数。探究(1) 利用计算工具求  $ \\ln 2 $ ， $ \\ln 3 $  的近似值；(2) 根据对数的定义, 你能利用 $\\ln 2$, $\\ln 3$ 的值求 $\\log_23$ 的值吗?（p.132）b > 0;c > 0, \\text {且} c \\neq 1).$$我们把上式叫做对数换底公式.在 4.2.1 的问题 1 中，求经过多少年 B 地景区的游客人次是 2001 年的 2 倍，就是计算  $ x=\\log_{1.11}2…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 2.634,
+        "quote": "在 4.2 节中，我们用指数函数模型研究了呈指数增长或衰减变化规律的问题。对这样的问题，在引入对数后，我们还可以从另外的角度，对其蕴含的规律作进一步的研究。（p.137）$$\\log_ {0. 3} 1. 8 > \\log_ {0. 3} 2. 7.$$(3) $\\log_a 5.1$ 和 $\\log_a 5.9$ 可看作函数 $y = \\log_a x$ 的两个函数值。对数函数的单调性取决于底数 $a$ 是大于 1 还是小于 1，因此需要对底数 $a$ 进行讨论。（p.140）例 4 溶液酸碱度的测量.溶液酸碱度…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：公式：log_a(b)=log_c(b)/log_c(a)，新底 c 要合法。",
+    "能在题目情境中运用：推导核心：设 x=log_a(b)，转成 a^x=b 后取 c 底对数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 lg2≈0.3010，lg3≈0.4771，求 log_2(3) 的近似值，结果保留三位小数。",
+    "response_levels": {
+      "gap": "出现典型错误：把 log_2(3) 写成 lg(2)/lg(3)（原因：把原底和原真数放反了；换底后分子应是原真数，分母应是原底。）",
+      "partial": "能复述部分结论（如：公式：log_a(b)=log_c(b)/log_c(a)，新底 c 要合法。），但步骤不完整或缺少依据与检查。",
+      "full": "约 1.585；并能说明依据：选新底 c=10，由换底公式得 log_2(3)=lg3/lg2。；检查：反查：1.585×0.3010≈0.4771，说明 2^1.585 的常用对数约等于 3 的常用对数，验算通过。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5378caec7a80_01",
+        "pattern": "把 log_2(3) 写成 lg(2)/lg(3)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 log_2(3) 写成 lg(2)/lg(3)",
+        "next_move": "按 log_a(b)=log_c(b)/log_c(a) 先写框架，再代入 a=2,b=3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5378caec7a80_02",
+        "pattern": "认为新底可以取 1，于是写成 log_2(3)=log_1(3)/log_1(2)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为新底可以取 1，于是写成 log_2(3)=log_1(3)/log_1(2)",
+        "next_move": "每次换底先检查 c>0 且 c≠1，优先选 10 或 e。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5378caec7a80_03",
+        "pattern": "换底后把 log_c(b)/log_c(a) 约成 b/a",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：换底后把 log_c(b)/log_c(a) 约成 b/a",
+        "next_move": "保留两个对数完成计算，只有同底对数相减等运算性质可用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.2",
+      "page": 129,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.3 对数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.457,
+      "review": "mapped"
+    }
+  ]
+}

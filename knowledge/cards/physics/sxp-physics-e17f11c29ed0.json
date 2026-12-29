@@ -1,0 +1,179 @@
+{
+  "title": "同一直线上二力的合成：先判方向，再算大小",
+  "definition": "把作用在同一物体同一直线上的两个力等效成一个力：同向相加、反向相减，方向跟同向力或较大力一致，等大反向时合力为0。",
+  "key_points": [
+    "先确认两个力作用在同一物体、同一直线上，再讨论合成。",
+    "同向：合力大小等于两力之和，方向与两力相同。",
+    "反向：用较大力减较小力，方向跟较大力相同。",
+    "等大反向时合力为0，但物体仍受到原来的两个力。",
+    "合力是等效替代，不是物体额外受到的第三个力。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "生活情境入题",
+      "detail": "展示两人推同一箱子：同向推时效果更明显，反向拉时效果相互削弱。让学生先说“哪个方向更强”，不急于计算。",
+      "visual": "forces",
+      "id": "step_sxp-physics-e17f11c29ed0_01"
+    },
+    {
+      "step": "画出两个力",
+      "detail": "把箱子看成受力物体，在同一水平线上画带箭头的力，箭头旁标大小和方向；确认研究对象相同、都在同一直线上。",
+      "visual": "forces",
+      "id": "step_sxp-physics-e17f11c29ed0_02"
+    },
+    {
+      "step": "建立判断流程",
+      "detail": "按“是否同一物体→是否同一直线→同向还是反向→选规则”的顺序判断，避免拿到数字就相加。",
+      "visual": "flow",
+      "id": "step_sxp-physics-e17f11c29ed0_03"
+    },
+    {
+      "step": "归纳合成规则",
+      "detail": "同向时用两力之和，方向不变；反向时用较大力减较小力，方向跟较大力一致；相等反向时合力为0。",
+      "visual": "formula",
+      "id": "step_sxp-physics-e17f11c29ed0_04"
+    },
+    {
+      "step": "规范解题",
+      "detail": "先写方向，再换算单位并代入，最后核对答案单位是否为N、方向是否与较大力或同向力一致。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-e17f11c29ed0_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "反向的3 N和5 N，合力写成8 N。",
+      "why": "只把数字相加，没有比较箭头方向。",
+      "fix": "先画箭头判反向，再用5 N-3 N，并写出方向随5 N的力。",
+      "id": "mistake_sxp-physics-e17f11c29ed0_01"
+    },
+    {
+      "wrong": "两个力相等反向时，合力方向写成向右。",
+      "why": "把“有受力”误认为“一定有合力方向”。",
+      "fix": "相等反向相互抵消，合力为0，不标方向。",
+      "id": "mistake_sxp-physics-e17f11c29ed0_02"
+    },
+    {
+      "wrong": "画受力图时又添一个合力箭头。",
+      "why": "把合力当成真实存在的第三个力。",
+      "fix": "受力图只画实际力，合力在旁边用等效箭头表示。",
+      "id": "mistake_sxp-physics-e17f11c29ed0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先盯住两个力箭头，判断它们是同向、反向，还是等大反向。",
+    "方法提示：同向时考虑相加；反向时先比较大小，再决定用哪个方向作合力方向。",
+    "关键步提示：草稿上先写清“大小算式”和“方向依据”，再代入数值并核对单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "小车在水平面上受两个同向拉力：向左的拉力为0.6 kN，另一拉力为350 N，方向也向左。求这两个力的合力大小和方向。",
+      "answer": "950 N，方向向左。",
+      "steps": [
+        "先统一单位：0.6 kN=600 N。",
+        "两个力同向，合力大小=600 N+350 N=950 N。",
+        "合力方向与两个分力相同，即向左。"
+      ],
+      "check": "单位均为N；同向合成应大于任一分力，950 N大于600 N和350 N，方向一致。",
+      "variants": [
+        "若两个拉力大小不变但都改为向右，合力为多少？（950 N，向右）",
+        "若向左拉力改为0.4 kN、另一个仍为350 N且同向，合力为多少？（750 N，向左）"
+      ],
+      "id": "example_sxp-physics-e17f11c29ed0_01"
+    },
+    {
+      "question": "木箱受到水平向右的拉力180 N，同时受到水平向左的摩擦力120 N。求这两个力的合力大小和方向。",
+      "answer": "60 N，方向向右。",
+      "steps": [
+        "画出两力：180 N向右，120 N向左，方向相反。",
+        "用较大力减较小力：180 N-120 N=60 N。",
+        "合力方向跟较大的力相同，即向右。"
+      ],
+      "check": "单位均为N；反向合成应小于较大力180 N，60 N符合；方向指向较大力一侧。",
+      "variants": [
+        "若拉力变为100 N向右、摩擦力120 N向左，合力为多少？（20 N，向左）",
+        "若摩擦力也变为180 N且方向向左，合力为多少？（0 N，无方向）"
+      ],
+      "id": "example_sxp-physics-e17f11c29ed0_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "number-line",
+    "formula"
+  ],
+  "source": "自写讲义；依据力的合成教学条目、八年级全一册第七章力与运动目录",
+  "id": "sxp-physics-e17f11c29ed0",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第七章 力与运动 · 力的合成",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:35:34",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认两个力作用在同一物体、同一直线上，再讨论合成。",
+    "能在题目情境中运用：同向：合力大小等于两力之和，方向与两力相同。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小车在水平面上受两个同向拉力：向左的拉力为0.6 kN，另一拉力为350 N，方向也向左。求这两个力的合力大小和方向。",
+    "response_levels": {
+      "gap": "出现典型错误：反向的3 N和5 N，合力写成8 N。（原因：只把数字相加，没有比较箭头方向。）",
+      "partial": "能复述部分结论（如：先确认两个力作用在同一物体、同一直线上，再讨论合成。），但步骤不完整或缺少依据与检查。",
+      "full": "950 N，方向向左。；并能说明依据：先统一单位：0.6 kN=600 N。；检查：单位均为N；同向合成应大于任一分力，950 N大于600 N和350 N，方向一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-e17f11c29ed0_01",
+        "pattern": "反向的3 N和5 N，合力写成8 N。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：反向的3 N和5 N，合力写成8 N。",
+        "next_move": "先画箭头判反向，再用5 N-3 N，并写出方向随5 N的力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-e17f11c29ed0_02",
+        "pattern": "两个力相等反向时，合力方向写成向右。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两个力相等反向时，合力方向写成向右。",
+        "next_move": "相等反向相互抵消，合力为0，不标方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-e17f11c29ed0_03",
+        "pattern": "画受力图时又添一个合力箭头。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：画受力图时又添一个合力箭头。",
+        "next_move": "受力图只画实际力，合力在旁边用等效箭头表示。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

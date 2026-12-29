@@ -1,0 +1,232 @@
+{
+  "title": "滑轮组的承重绳段分析：先隔离动滑轮，再数受力绳段",
+  "definition": "承重绳段数 n 是把动滑轮与重物作为整体后，能向上拉住这个整体的绳段数；理想滑轮组中它决定省力倍数和绳端位移倍数。",
+  "key_points": [
+    "先圈出动滑轮和重物，把它们看成一个整体。",
+    "只数对隔离整体有上拉作用的绳段，定滑轮不算。",
+    "理想情况下同一根绳张力相等，设拉力为F，则总上拉为nF。",
+    "绳端移动距离 s=nh，h 为重物上升高度。",
+    "常见绕法中，绳头固定在动滑轮多为奇数段，固定在支架多为偶数段。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清装置角色",
+      "detail": "先找重物、动滑轮、定滑轮和自由端。判断谁随重物一起上升，凡是随重物上升的滑轮都并入隔离整体。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-c44d41cf9ff5_01"
+    },
+    {
+      "step": "画出隔离整体",
+      "detail": "用虚线框把重物和动滑轮圈成整体，只保留外力：重力向下，若干绳段向上拉。定滑轮只改方向，不进入隔离体。",
+      "visual": "forces",
+      "id": "step_sxp-physics-c44d41cf9ff5_02"
+    },
+    {
+      "step": "逐段追踪绳子",
+      "detail": "只要某段绳与隔离整体相连，并对它有向上拉力，就计入 n；只绕定滑轮的转向段不计。沿绳从固定端追到自由端最稳。",
+      "visual": "flow",
+      "id": "step_sxp-physics-c44d41cf9ff5_03"
+    },
+    {
+      "step": "列出平衡关系",
+      "detail": "缓慢匀速提升时，隔离整体受力平衡。忽略绳重、摩擦和动滑轮重时，绳中张力都等于自由端拉力 F，所以 nF=G。",
+      "visual": "formula",
+      "id": "step_sxp-physics-c44d41cf9ff5_04"
+    },
+    {
+      "step": "对应位移关系",
+      "detail": "同一根绳长度不变，动滑轮上升 h 时，n 段绳各缩短 h，自由端需移动 nh，即 s=nh。",
+      "visual": "flow",
+      "id": "step_sxp-physics-c44d41cf9ff5_05"
+    },
+    {
+      "step": "用结果反查",
+      "detail": "把 n 代回 F=G/n 与 s=nh 检查：n 越大，拉力应越小，绳端移动应越长；若结论相反，先重数绳段。",
+      "visual": "table",
+      "id": "step_sxp-physics-c44d41cf9ff5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两个滑轮就写 n=2，以为几个滑轮就是几段承重绳。",
+      "why": "滑轮个数不等于承重绳段数；定滑轮或支架上的绳头不一定托住动滑轮。",
+      "fix": "先隔离动滑轮和重物，只数对隔离整体有上拉作用的绳段。",
+      "id": "mistake_sxp-physics-c44d41cf9ff5_01"
+    },
+    {
+      "wrong": "数漏固定在动滑轮上的绳头，只算绕过轮槽的两段。",
+      "why": "固定端连在动滑轮上，随整体上升，同样提供一个向上的拉力。",
+      "fix": "沿绳从固定端追到自由端，凡拉住隔离整体的绳段都做记号。",
+      "id": "mistake_sxp-physics-c44d41cf9ff5_02"
+    },
+    {
+      "wrong": "把绳端位移写成 s=G/nh，认为 n 越大绳端走得更短。",
+      "why": "省力伴随费距离，绳长不变使多段绳缩短量累加到自由端。",
+      "fix": "把 F=G/n 与 s=nh 配套使用，再用单位检查。",
+      "id": "mistake_sxp-physics-c44d41cf9ff5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看谁和重物一起运动，把随重物上升的动滑轮也放进研究对象。",
+    "方法：画隔离图，在研究对象上标出所有向上的绳拉力，再逐段追踪绳子的连接。",
+    "关键步：只计入能对隔离整体产生上拉的绳段；定滑轮旁的转向绳段先不要急着算。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 g=10N/kg。一个质量为12kg的重物由一根绳提升：绳头固定在动滑轮上，依次绕过上方定滑轮A、下方动滑轮、上方定滑轮B后为自由端。忽略动滑轮重、绳重和摩擦，匀速拉绳。求承重绳段数n、自由端拉力F和重物上升0.20m时绳端移动距离s。",
+      "answer": "n=3，F=40N，s=0.60m。",
+      "steps": [
+        "质量已是国际单位，重力 G=mg=12kg×10N/kg=120N。",
+        "固定端连在动滑轮上算1段；绳绕过动滑轮的两侧各算1段，共 n=3。",
+        "匀速且忽略额外重力和摩擦，nF=G，故 F=120N÷3=40N。",
+        "高度已是国际单位，由 s=nh，s=3×0.20m=0.60m。"
+      ],
+      "check": "量纲：mg为N，F为N，s为m；关系：40N×3=120N，0.60m÷3=0.20m，验算一致。",
+      "variants": [
+        "若物重改为90N且仍为3段承重，匀速拉力为多少？（30N）",
+        "若重物上升0.10m，绳端要移动多少？（0.30m）"
+      ],
+      "id": "example_sxp-physics-c44d41cf9ff5_01"
+    },
+    {
+      "question": "已知 g=10N/kg。一个质量为5kg的钩码由动滑轮托住，绳的一端固定在上方支架，绕过动滑轮后再绕过定滑轮，手拉自由端使钩码匀速上升。忽略动滑轮重、绳重和摩擦。求n、拉力F；若绳端向下移动0.80m，钩码上升多少？",
+      "answer": "n=2，F=25N，钩码上升0.40m。",
+      "steps": [
+        "5kg、0.80m已是国际单位，钩码重力 G=mg=5kg×10N/kg=50N。",
+        "绳绕过动滑轮的两侧都能向上拉动滑轮，定滑轮只改方向，故 n=2。",
+        "匀速时 nF=G，即 2F=50N，F=25N。",
+        "由 s=nh 得 h=s÷n=0.80m÷2=0.40m。"
+      ],
+      "check": "量纲：N和m正确；25N×2=50N，2×0.40m=0.80m，验算一致。",
+      "variants": [
+        "若同一绕法匀速提升80N物体，拉力为多少？（40N）",
+        "若绳端移动1.20m，钩码上升多少？（0.60m）"
+      ],
+      "id": "example_sxp-physics-c44d41cf9ff5_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "illustration",
+    "formula"
+  ],
+  "source": "自写讲义；依据滑轮及其工作特点、义务教育教科书·物理八年级下册·第十二章 简单机械目录",
+  "id": "sxp-physics-c44d41cf9ff5",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第十一章 简单机械 · 滑轮及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 16:35:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第十二章 简单机械",
+        "section_id": "pep_physics_8b:6.2",
+        "section_title": "第2节 滑轮",
+        "pages": [
+          85,
+          88
+        ],
+        "score": 1.924,
+        "quote": "3. 什么情况下使用定滑轮，什么情况下使用动滑轮？研究时可以参考图12.2-3，分别安装定滑轮（图12.2-3乙）和动滑轮（图12.2-3丙）进行实验。自己设计表格，用来记录实验时弹簧测力计拉力的大小和方向，以及测力计和钩码移动的距离。分析实验数据，得出你的结论。（p.86）图 12.2-4 是一个动滑轮和一个定滑轮组成的滑轮组。图 12.2-4 甲中的重物由三段绳子通过动滑轮吊着，每段绳子都要承担物重。用这个滑轮组提起重物，如果忽略动滑轮的自重、绳重及摩擦，只要用物重  $ \\frac{1}{3} $  的力就可…"
+      },
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第十二章 简单机械",
+        "section_id": "pep_physics_8b:6.3",
+        "section_title": "第3节 机械效率",
+        "pages": [
+          89,
+          96
+        ],
+        "score": 1.328,
+        "quote": "实验测量滑轮组的机械效率1. 用弹簧测力计测量钩码所受的重力 G 并填入表格。2. 按照图 12.3-2 安装滑轮组，分别记下钩码和绳端的位置。3. 缓慢拉动弹簧测力计，使钩码升高，读出拉力 F 的值，用刻度尺测出钩码上升的高度 h 和绳端移动的距离 s，将这三个量填入表格。（p.91）4. 算出有用功  $ W_{有} $  、总功  $ W_{总} $  、机械效率  $ \\eta $  并填入表格。改变钩码的数量，重复上面的实验。图12.3-2<table><tr><td>次数</td><td>钩码所受的重力…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先圈出动滑轮和重物，把它们看成一个整体。",
+    "能在题目情境中运用：只数对隔离整体有上拉作用的绳段，定滑轮不算。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 g=10N/kg。一个质量为12kg的重物由一根绳提升：绳头固定在动滑轮上，依次绕过上方定滑轮A、下方动滑轮、上方定滑轮B后为自由端。忽略动滑轮重、绳重和摩擦，匀速拉绳。求承重绳段数n、自由端拉力F和重物上升0.20m时绳端移动距离s。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两个滑轮就写 n=2，以为几个滑轮就是几段承重绳。（原因：滑轮个数不等于承重绳段数；定滑轮或支架上的绳头不一定托住动滑轮。）",
+      "partial": "能复述部分结论（如：先圈出动滑轮和重物，把它们看成一个整体。），但步骤不完整或缺少依据与检查。",
+      "full": "n=3，F=40N，s=0.60m。；并能说明依据：质量已是国际单位，重力 G=mg=12kg×10N/kg=120N。；检查：量纲：mg为N，F为N，s为m；关系：40N×3=120N，0.60m÷3=0.20m，验算一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-c44d41cf9ff5_01",
+        "pattern": "看到两个滑轮就写 n=2，以为几个滑轮就是几段承重绳。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个滑轮就写 n=2，以为几个滑轮就是几段承重绳。",
+        "next_move": "先隔离动滑轮和重物，只数对隔离整体有上拉作用的绳段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-c44d41cf9ff5_02",
+        "pattern": "数漏固定在动滑轮上的绳头，只算绕过轮槽的两段。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：数漏固定在动滑轮上的绳头，只算绕过轮槽的两段。",
+        "next_move": "沿绳从固定端追到自由端，凡拉住隔离整体的绳段都做记号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-c44d41cf9ff5_03",
+        "pattern": "把绳端位移写成 s=G/nh，认为 n 越大绳端走得更短。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把绳端位移写成 s=G/nh，认为 n 越大绳端走得更短。",
+        "next_move": "把 F=G/n 与 s=nh 配套使用，再用单位检查。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:6.2",
+      "page": 85,
+      "book_title": "义务教育教科书·物理八年级下册",
+      "chapter_title": "第十二章 简单机械",
+      "section_title": "第2节 滑轮",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.924,
+      "review": "mapped"
+    }
+  ]
+}

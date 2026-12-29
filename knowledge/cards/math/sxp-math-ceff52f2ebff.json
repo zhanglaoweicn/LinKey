@@ -1,0 +1,194 @@
+{
+  "title": "二次根式的加减：化简后找同类，合并系数",
+  "definition": "二次根式加减，是先把每个根式化为最简形式，再把被开方数相同的项合并系数，被开方数不同的项只保留原式。",
+  "key_points": [
+    "先化简：把根式化成最简形式，露出相同的根式部分。",
+    "后合并：被开方数相同才合并系数，根式部分保持不变。",
+    "判别只看化简后的被开方数，不能按原来的根号内数硬判。",
+    "去括号时负号要分配到位，最后再检查是否还能化简。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察题型",
+      "detail": "看到二次根式加减，先别急着合并；把每个根式当作带根号的同类项候选，目标是找出化简后完全相同的根式部分。",
+      "visual": "flow",
+      "id": "step_sxp-math-ceff52f2ebff_01"
+    },
+    {
+      "step": "逐项化简",
+      "detail": "把根号内能开方的因数提出，例如含12、18、50的根式先变成系数乘最简根式；这一步决定后面能否合并。",
+      "visual": "formula",
+      "id": "step_sxp-math-ceff52f2ebff_02"
+    },
+    {
+      "step": "判定能否合并",
+      "detail": "化简后被开方数相同，才可写成a√m±b√m=(a±b)√m；若m与n不同，a√m与b√n不能直接合并。",
+      "visual": "formula",
+      "id": "step_sxp-math-ceff52f2ebff_03"
+    },
+    {
+      "step": "处理括号",
+      "detail": "有括号先按运算律展开，括号前是负号时，括号内每一项都变号；再把同类根式靠近摆放。",
+      "visual": "flow",
+      "id": "step_sxp-math-ceff52f2ebff_04"
+    },
+    {
+      "step": "合并系数",
+      "detail": "只对同类根式的系数做加减，根式部分照抄；不同根式按原式保留，结果还要检查有没有可继续化简处。",
+      "visual": "formula",
+      "id": "step_sxp-math-ceff52f2ebff_05"
+    },
+    {
+      "step": "形成流程",
+      "detail": "解题顺序固定为化简、判别、去括号、合并、复查。把流程写在草稿边栏，能减少漏化简、错合并。",
+      "visual": "flow",
+      "id": "step_sxp-math-ceff52f2ebff_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "√2+√3=√5",
+      "why": "把根号下的数直接相加，忽略只有同类根式才能合并。",
+      "fix": "2与3都已最简且不同，结果保留为√2+√3。",
+      "id": "mistake_sxp-math-ceff52f2ebff_01"
+    },
+    {
+      "wrong": "2√3+3√3=5√6",
+      "why": "合并时把被开方数也相加了，根式部分应保持不变。",
+      "fix": "相同根式只合并系数，得到(2+3)√3=5√3。",
+      "id": "mistake_sxp-math-ceff52f2ebff_02"
+    },
+    {
+      "wrong": "5√8-√8=4√8后直接交卷",
+      "why": "合并没有错，但没有化到最简，√8还能继续化简。",
+      "fix": "先化√8=2√2，原式为10√2-2√2=8√2；若先得4√8，也要再化成8√2。",
+      "id": "mistake_sxp-math-ceff52f2ebff_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先别按根号下的原数相加减，先看每个根式能否化简。",
+    "方法提示：把能提出完全平方因数的根式写成系数乘最简根式，再寻找相同被开方数。",
+    "关键步提示：合并时只加减系数；遇到括号，括号前的负号要逐项分配，最后复查最简。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：3√12-2√27+√75。",
+      "answer": "5√3",
+      "steps": [
+        "化简：√12=2√3，√27=3√3，√75=5√3。",
+        "代入：原式=3×2√3-2×3√3+5√3。",
+        "合并系数：原式=(6-6+5)√3=5√3。"
+      ],
+      "check": "系数核对为6-6+5=5，且被开方数3没有平方因数；近似核对：左式约8.660，5√3约8.660，一致。",
+      "variants": [
+        "计算：2√18+√8-3√2。（答案：5√2）"
+      ],
+      "id": "example_sxp-math-ceff52f2ebff_01"
+    },
+    {
+      "question": "计算：(4√20-√45)-2(√5-√80)。",
+      "answer": "11√5",
+      "steps": [
+        "化简：√20=2√5，√45=3√5，√80=4√5。",
+        "去括号：原式=4×2√5-3√5-2√5+2×4√5。",
+        "合并系数：原式=(8-3-2+8)√5=11√5。"
+      ],
+      "check": "负号分配核对：-2(√5-√80)=-2√5+2√80；系数8-3-2+8=11，且5没有平方因数。",
+      "variants": [
+        "计算：(3√12-√27)-2(√3-√75)。（答案：11√3）"
+      ],
+      "id": "example_sxp-math-ceff52f2ebff_02"
+    },
+    {
+      "question": "计算：5√2-3√8+2√32-√50。",
+      "answer": "2√2",
+      "steps": [
+        "化简：√8=2√2，√32=4√2，√50=5√2。",
+        "代入：原式=5√2-3×2√2+2×4√2-5√2。",
+        "合并系数：原式=(5-6+8-5)√2=2√2。"
+      ],
+      "check": "系数核对为5-6+8-5=2，被开方数2没有平方因数；近似核对：左式约2.829，2√2约2.829，一致。",
+      "variants": [
+        "计算：5√3+√12-2√27。（答案：√3）"
+      ],
+      "id": "example_sxp-math-ceff52f2ebff_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<数与式中的二次根式运算>、<八年级上册数学第3章二次根式目录>",
+  "id": "sxp-math-ceff52f2ebff",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第3章 二次根式 · 3.3 二次根式的加法和减法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:06:37",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化简：把根式化成最简形式，露出相同的根式部分。",
+    "能在题目情境中运用：后合并：被开方数相同才合并系数，根式部分保持不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：3√12-2√27+√75。",
+    "response_levels": {
+      "gap": "出现典型错误：√2+√3=√5（原因：把根号下的数直接相加，忽略只有同类根式才能合并。）",
+      "partial": "能复述部分结论（如：先化简：把根式化成最简形式，露出相同的根式部分。），但步骤不完整或缺少依据与检查。",
+      "full": "5√3；并能说明依据：化简：√12=2√3，√27=3√3，√75=5√3。；检查：系数核对为6-6+5=5，且被开方数3没有平方因数；近似核对：左式约8.660，5√3约8.660，一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ceff52f2ebff_01",
+        "pattern": "√2+√3=√5",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√2+√3=√5",
+        "next_move": "2与3都已最简且不同，结果保留为√2+√3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ceff52f2ebff_02",
+        "pattern": "2√3+3√3=5√6",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：2√3+3√3=5√6",
+        "next_move": "相同根式只合并系数，得到(2+3)√3=5√3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ceff52f2ebff_03",
+        "pattern": "5√8-√8=4√8后直接交卷",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：5√8-√8=4√8后直接交卷",
+        "next_move": "先化√8=2√2，原式为10√2-2√2=8√2；若先得4√8，也要再化成8√2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

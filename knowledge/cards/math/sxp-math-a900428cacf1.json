@@ -1,0 +1,207 @@
+{
+  "title": "用一次函数图象解不等式：看交点、定左右、写范围",
+  "definition": "把不等式两边分别看成直线对应的函数值，比较两条图象的高低，以交点横坐标为分界，写出满足条件的自变量范围。",
+  "key_points": [
+    "先把不等式改写成两个函数值的大小比较。",
+    "图象越高，对应的函数值越大；越低则越小。",
+    "交点横坐标是分界点，令两边相等求得。",
+    "严格不等号不含交点，非严格不等号含交点。",
+    "一边是0时，可把它看成x轴来比较。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确比较对象",
+      "detail": "把待解不等式写成“左边函数值”和“右边函数值”比较的形式；若一边是0，就把它看成水平直线y=0。",
+      "visual": "formula",
+      "id": "step_sxp-math-a900428cacf1_01"
+    },
+    {
+      "step": "建立两条直线",
+      "detail": "令左边为y1=ax+b，右边为y2=cx+d，在同一坐标系中画出两条直线，标出坐标轴和大致位置。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a900428cacf1_02"
+    },
+    {
+      "step": "求分界横坐标",
+      "detail": "令y1=y2，即ax+b=cx+d；先移项，再合并同类项，最后化系数为1，得到交点横坐标x0。",
+      "visual": "formula",
+      "id": "step_sxp-math-a900428cacf1_03"
+    },
+    {
+      "step": "判断上下关系",
+      "detail": "在x0两侧各取一个简单数代入y1、y2比较大小，也可观察图象走向，确定答案在x0左侧还是右侧。",
+      "visual": "number-line",
+      "id": "step_sxp-math-a900428cacf1_04"
+    },
+    {
+      "step": "读图写出范围",
+      "detail": "若求y1>y2，取y1图象在y2上方部分对应的x；若求y1<y2，取y1图象在y2下方部分对应的x。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a900428cacf1_05"
+    },
+    {
+      "step": "处理边界并检验",
+      "detail": "大于、小于不取交点；不小于、不大于取交点。最后把边界值和一侧代表数代回原式，确认不等号方向。",
+      "visual": "flow",
+      "id": "step_sxp-math-a900428cacf1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到y1>y2，就直接把交点左边当答案。",
+      "why": "没有判断哪条图象在上方，左右不能死记。",
+      "fix": "在交点两侧各取一个数代入比较，或观察图象高低。",
+      "id": "mistake_sxp-math-a900428cacf1_01"
+    },
+    {
+      "wrong": "解y1≥y2时把交点横坐标排除。",
+      "why": "等号表示两条图象在交点处函数值相等，应满足条件。",
+      "fix": "看到≥、≤就保留交点；看到>、<才排除交点。",
+      "id": "mistake_sxp-math-a900428cacf1_02"
+    },
+    {
+      "wrong": "求交点时只令ax=cx，漏掉常数项。",
+      "why": "图象相交要求完整函数值相等，不能只看含x的项。",
+      "fix": "从ax+b=cx+d出发，移项、合并、化系数后再下结论。",
+      "id": "mistake_sxp-math-a900428cacf1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着机械变形，把不等式想成“两条直线谁在上、谁在下”。",
+    "方法：把两边分别记作y1、y2，令y1=y2求出分界横坐标。",
+    "关键步：在分界点两侧各取一个简单数比较函数值，再结合不等号决定是否取分界点。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知y1=2x-1，y2=-x+5，利用图象解不等式2x-1>-x+5。",
+      "answer": "x>2",
+      "steps": [
+        "设y1=2x-1，y2=-x+5，原不等式表示y1>y2。",
+        "求两条直线的交点：令2x-1=-x+5。",
+        "移项得2x+x=5+1；合并得3x=6；化系数得x=2，交点为(2,3)。",
+        "在交点两侧取值：x=0时，y1=-1，y2=5，y1<y2；x=3时，y1=5，y2=2，y1>y2。",
+        "图象上x=2右侧y1在y2上方；原不等号不含等号，所以解集为x>2。"
+      ],
+      "check": "把x=2代入两边都得3，不满足严格大于；把x=3代入得5>2，满足。边界和方向核对无误。",
+      "variants": [
+        "2x-1≥-x+5（x≥2）",
+        "2x-1<-x+5（x<2）"
+      ],
+      "id": "example_sxp-math-a900428cacf1_01"
+    },
+    {
+      "question": "直线l1：y=-2x+8与l2：y=x+2如图比较，求不等式-2x+8≤x+2的解集。",
+      "answer": "x≥2",
+      "steps": [
+        "设y1=-2x+8，y2=x+2，目标是比较y1≤y2。",
+        "求交点：令-2x+8=x+2。",
+        "移项得-2x-x=2-8；合并得-3x=-6；化系数得x=2，交点为(2,4)。",
+        "取x=0，y1=8，y2=2，y1>y2；取x=3，y1=2，y2=5，y1<y2。",
+        "图象上x=2右侧y1在y2下方；原不等号含等号，所以解集为x≥2。"
+      ],
+      "check": "x=2时两边都等于4，满足≤；x=1时6≤3不成立，x=3时2≤5成立，答案方向正确。",
+      "variants": [
+        "-2x+8<x+2（x>2）",
+        "-2x+8≥x+2（x≤2）"
+      ],
+      "id": "example_sxp-math-a900428cacf1_02"
+    },
+    {
+      "question": "某文具店有两种购买方案：A方案费用yA=2x+10，B方案费用yB=3x+4，其中x表示购买件数。利用图象判断怎样购买时A方案费用不超过B方案。",
+      "answer": "x≥6，即购买6件及以上时A方案费用不超过B方案。",
+      "steps": [
+        "A方案费用为yA=2x+10，B方案费用为yB=3x+4；“A不超过B”表示yA≤yB。",
+        "写出不等式：2x+10≤3x+4。",
+        "移项得2x-3x≤4-10。",
+        "合并得-x≤-6。",
+        "化系数，两边同除以-1并改变不等号方向，得x≥6。",
+        "两条费用直线的交点横坐标为6；在交点右侧，A方案图象在B方案下方，所以购买6件及以上更省或相同。"
+      ],
+      "check": "买5件时A为20元、B为19元，A不超过B不成立；买6件时都是22元，成立；买7件时A为24元、B为25元，成立。",
+      "variants": [
+        "若问A方案比B方案贵，即2x+10>3x+4，则x<6。",
+        "若B方案改为yB=3x+1，问A不超过B，则x≥9。"
+      ],
+      "id": "example_sxp-math-a900428cacf1_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "number-line"
+  ],
+  "source": "自写讲义；依据一次函数及其应用、八年级上册第5章一次函数目录",
+  "id": "sxp-math-a900428cacf1",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第5章 一次函数 · 5.5 一次函数的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:18:49",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先把不等式改写成两个函数值的大小比较。",
+    "能在题目情境中运用：图象越高，对应的函数值越大；越低则越小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知y1=2x-1，y2=-x+5，利用图象解不等式2x-1>-x+5。",
+    "response_levels": {
+      "gap": "出现典型错误：看到y1>y2，就直接把交点左边当答案。（原因：没有判断哪条图象在上方，左右不能死记。）",
+      "partial": "能复述部分结论（如：先把不等式改写成两个函数值的大小比较。），但步骤不完整或缺少依据与检查。",
+      "full": "x>2；并能说明依据：设y1=2x-1，y2=-x+5，原不等式表示y1>y2。；检查：把x=2代入两边都得3，不满足严格大于；把x=3代入得5>2，满足。边界和方向核对无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a900428cacf1_01",
+        "pattern": "看到y1>y2，就直接把交点左边当答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到y1>y2，就直接把交点左边当答案。",
+        "next_move": "在交点两侧各取一个数代入比较，或观察图象高低。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a900428cacf1_02",
+        "pattern": "解y1≥y2时把交点横坐标排除。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解y1≥y2时把交点横坐标排除。",
+        "next_move": "看到≥、≤就保留交点；看到>、<才排除交点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a900428cacf1_03",
+        "pattern": "求交点时只令ax=cx，漏掉常数项。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：求交点时只令ax=cx，漏掉常数项。",
+        "next_move": "从ax+b=cx+d出发，移项、合并、化系数后再下结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

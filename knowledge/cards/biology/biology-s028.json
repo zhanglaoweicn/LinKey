@@ -1,0 +1,220 @@
+{
+  "title": "基因指导蛋白质的合成：转录与翻译的流程配对法",
+  "definition": "基因指导蛋白质的合成包括转录和翻译：DNA的模板链把碱基序列转录成mRNA，核糖体再按mRNA上的密码子顺序把氨基酸连接成蛋白质。",
+  "key_points": [
+    "转录以DNA的一条链为模板，按碱基互补配对合成mRNA，需要RNA聚合酶和游离核糖核苷酸。",
+    "翻译在核糖体上进行，tRNA上的反密码子与mRNA密码子配对，把相应氨基酸运到核糖体。",
+    "mRNA上相邻3个碱基组成1个密码子，决定1个氨基酸；终止密码子不编码氨基酸。",
+    "真核细胞中转录主要在细胞核，翻译在细胞质；原核细胞无核膜，可边转录边翻译。",
+    "信息流为DNA→mRNA→蛋白质；计算时先按3个碱基一组，再扣除终止密码子。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定位两步过程",
+      "detail": "基因表达分两步：以DNA为模板合成mRNA叫转录；以mRNA为模板合成蛋白质叫翻译。先画箭头：DNA→mRNA→蛋白质，并标注场所。",
+      "visual": "flow",
+      "id": "step_biology-s028_01"
+    },
+    {
+      "step": "拆解转录条件",
+      "detail": "转录需要模板（DNA中一条链）、原料（四种核糖核苷酸）、酶（RNA聚合酶）、能量。配对时DNA的A配RNA的U，T配A，C配G，G配C。",
+      "visual": "table",
+      "id": "step_biology-s028_02"
+    },
+    {
+      "step": "区分场所与产物",
+      "detail": "真核细胞转录主要在细胞核，产物mRNA经核孔到细胞质；翻译在核糖体。原核细胞没有核膜，转录和翻译可同时进行。",
+      "visual": "cell-diagram",
+      "id": "step_biology-s028_03"
+    },
+    {
+      "step": "看懂翻译工具",
+      "detail": "核糖体是装配机器，mRNA是模板，tRNA是搬运工。tRNA一端的反密码子与mRNA密码子互补配对，另一端携带特定氨基酸。",
+      "visual": "molecule-3d",
+      "id": "step_biology-s028_04"
+    },
+    {
+      "step": "建立数量关系",
+      "detail": "mRNA上从起始密码子开始每3个碱基为一组；一组密码子对应一个氨基酸；终止密码子只让翻译停止，不产生氨基酸。",
+      "visual": "flow",
+      "id": "step_biology-s028_05"
+    },
+    {
+      "step": "用关系图检查配对",
+      "detail": "画DNA模板链—mRNA—tRNA反密码子三层关系图：DNA的A对mRNA的U，mRNA的A对tRNA的U；逐组核对方向与配对，防止把复制和转录混淆。",
+      "visual": "pedigree",
+      "id": "step_biology-s028_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "转录产生的mRNA与DNA模板链碱基序列完全相同",
+      "why": "误以为转录和DNA复制一样，忽略RNA中用U替换T，且转录是按模板链互补配对。",
+      "fix": "转录时模板链的A对应mRNA的U，T对应A，C对应G，G对应C。",
+      "id": "mistake_biology-s028_01"
+    },
+    {
+      "wrong": "mRNA上任意相邻三个碱基都能决定一个氨基酸",
+      "why": "忽略密码子要从起始密码子开始按三联体连续读取，终止密码子不编码氨基酸。",
+      "fix": "先找起始密码子，再每3个碱基一组读取，遇到终止密码子只停止翻译。",
+      "id": "mistake_biology-s028_02"
+    },
+    {
+      "wrong": "一个tRNA可以携带多种氨基酸",
+      "why": "混淆了tRNA的专一性，把tRNA当成随意装载氨基酸的运输工具。",
+      "fix": "一种tRNA通常只携带一种氨基酸；一种氨基酸可由多种tRNA携带。",
+      "id": "mistake_biology-s028_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目问的是转录、翻译，还是两者数量关系，再回到模板和产物。",
+    "方法：用“模板—配对—产物”三栏表，把DNA、mRNA、tRNA逐项对照，不凭记忆背配对。",
+    "关键步：翻译题先找起始密码子，从该处起每3个碱基一组，遇到终止密码子只停不算氨基酸。"
+  ],
+  "example_problems": [
+    {
+      "question": "某mRNA片段为5'-AUG GCA UAA-3'，已知UAA为终止密码子。该片段翻译产物含有几个氨基酸？",
+      "answer": "2个氨基酸。",
+      "steps": [
+        "识别起始密码子AUG，并从AUG开始按三联体读取。",
+        "依次读出AUG、GCA、UAA三个密码子。",
+        "UAA是终止密码子，不编码氨基酸；AUG、GCA各编码1个氨基酸。",
+        "因此产物含2个氨基酸。"
+      ],
+      "check": "片段共9个碱基，9÷3=3个密码子；3个密码子中1个为终止，3-1=2，与答案一致。",
+      "variants": [
+        "变式：若mRNA片段为5'-AUG UUU UAG-3'，UAG为终止密码子，产物有几个氨基酸？（答案：2个）"
+      ],
+      "id": "example_biology-s028_01"
+    },
+    {
+      "question": "某DNA模板链片段为3'-TAC CGT ATT-5'，请写出以该链为模板转录出的mRNA碱基序列（按5'→3'方向书写）。",
+      "answer": "5'-AUG GCA UAA-3'。",
+      "steps": [
+        "转录以DNA模板链为模板，RNA与模板链互补配对。",
+        "配对规则：模板A→RNA U，模板T→RNA A，模板C→RNA G，模板G→RNA C。",
+        "逐组转换：TAC→AUG，CGT→GCA，ATT→UAA。",
+        "按mRNA的5'→3'方向连写为AUG GCA UAA。"
+      ],
+      "check": "模板与mRNA长度均为9个碱基；逐组核对T-A、A-U、C-G配对，三组均成立。",
+      "variants": [
+        "变式：若模板链片段为3'-TAC GGA TAA-5'，转录出的mRNA序列是什么？（答案：5'-AUG CCU AUU-3'）"
+      ],
+      "id": "example_biology-s028_02"
+    }
+  ],
+  "visual_needs": [
+    "pedigree",
+    "flow",
+    "cell-diagram",
+    "table",
+    "molecule-3d"
+  ],
+  "source": "自写讲义；依据<基因的表达>、<人教版高中生物必修2《遗传与进化》目录>",
+  "id": "biology-s028",
+  "subject": "biology",
+  "grade": "必修2 遗传与进化",
+  "chapter": "基因的表达",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_bio_bx2",
+      "section_id": "pep_bio_bx2:4.2",
+      "page": 80,
+      "quote": "转录是以DNA的一条链为模板，按照碱基互补配对原则，在细胞核内合成mRNA 的过程。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.575
+    },
+    {
+      "field": "definition",
+      "book_id": "pep_bio_bx2",
+      "section_id": "pep_bio_bx2:4.2",
+      "page": 80,
+      "quote": "本章小结理解概念● 基因的表达是指基因通过mRNA指导蛋白质的合成，包括遗传信息的转录和翻译两个阶段。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.34
+    }
+  ],
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：转录以DNA的一条链为模板，按碱基互补配对合成mRNA，需要RNA聚合酶和游离核糖核苷酸。",
+    "能在题目情境中运用：翻译在核糖体上进行，tRNA上的反密码子与mRNA密码子配对，把相应氨基酸运到核糖体。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某mRNA片段为5'-AUG GCA UAA-3'，已知UAA为终止密码子。该片段翻译产物含有几个氨基酸？",
+    "response_levels": {
+      "gap": "出现典型错误：转录产生的mRNA与DNA模板链碱基序列完全相同（原因：误以为转录和DNA复制一样，忽略RNA中用U替换T，且转录是按模板链互补配对。）",
+      "partial": "能复述部分结论（如：转录以DNA的一条链为模板，按碱基互补配对合成mRNA，需要RNA聚合酶和游离核糖核苷酸。），但步骤不完整或缺少依据与检查。",
+      "full": "2个氨基酸。；并能说明依据：识别起始密码子AUG，并从AUG开始按三联体读取。；检查：片段共9个碱基，9÷3=3个密码子；3个密码子中1个为终止，3-1=2，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_biology-s028_01",
+        "pattern": "转录产生的mRNA与DNA模板链碱基序列完全相同",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：转录产生的mRNA与DNA模板链碱基序列完全相同",
+        "next_move": "转录时模板链的A对应mRNA的U，T对应A，C对应G，G对应C。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_biology-s028_02",
+        "pattern": "mRNA上任意相邻三个碱基都能决定一个氨基酸",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：mRNA上任意相邻三个碱基都能决定一个氨基酸",
+        "next_move": "先找起始密码子，再每3个碱基一组读取，遇到终止密码子只停止翻译。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_biology-s028_03",
+        "pattern": "一个tRNA可以携带多种氨基酸",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：一个tRNA可以携带多种氨基酸",
+        "next_move": "一种tRNA通常只携带一种氨基酸；一种氨基酸可由多种tRNA携带。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_biology-s028_01",
+      "claim": "支撑 key_points[0]",
+      "source": "pep_bio_bx2 pep_bio_bx2:4.2",
+      "book_id": "pep_bio_bx2",
+      "section_id": "pep_bio_bx2:4.2",
+      "page": 80,
+      "quote": "转录是以DNA的一条链为模板，按照碱基互补配对原则，在细胞核内合成mRNA 的过程。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

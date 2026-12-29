@@ -1,0 +1,190 @@
+{
+  "title": "解两步方程：先还原加减再还原乘除：倒着拆运算，未知数单独留下",
+  "definition": "解两步方程时，按与列式相反的顺序，先在等式两边还原加减，再在等式两边还原乘除，直到未知数单独留下。",
+  "key_points": [
+    "先找运算顺序：未知数先乘除后加减时，求解要倒着拆。",
+    "等式两边同时加减同一个数，等式仍然成立。",
+    "等式两边同时乘或除以同一个非零数，等式仍然成立。",
+    "去掉加减后，再看未知数是乘几还是除以几，用相反运算还原。",
+    "求出后代入原方程验算，左右相等才说明答案可靠。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认结构，找顺序",
+      "detail": "让学生圈出未知数，说出它先经历乘除还是加减，再经历哪一步；求解时从最后一步往回拆。如3x+7=28，先乘3再加7。",
+      "visual": "flow",
+      "id": "step_sxp-math-ad9178b71491_01"
+    },
+    {
+      "step": "先还原加减",
+      "detail": "最后一步是加7，就在等式两边同时减7：3x+7-7=28-7，化简得3x=21。强调两边都要变。",
+      "visual": "formula",
+      "id": "step_sxp-math-ad9178b71491_02"
+    },
+    {
+      "step": "再还原乘除",
+      "detail": "现在只剩乘3，就在等式两边同时除以3：3x÷3=21÷3，化简得x=7。",
+      "visual": "formula",
+      "id": "step_sxp-math-ad9178b71491_03"
+    },
+    {
+      "step": "代回验算",
+      "detail": "把x=7代回原方程：3×7+7=28，左右相等，说明解正确。",
+      "visual": "table",
+      "id": "step_sxp-math-ad9178b71491_04"
+    },
+    {
+      "step": "归纳流程",
+      "detail": "归纳流程：读结构→去加减→去乘除→写答案→验算；遇到减法就用加法还原，遇到除法就用乘法还原。",
+      "visual": "flow",
+      "id": "step_sxp-math-ad9178b71491_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "解3x+7=28时，写成3x=28+7",
+      "why": "把还原加减做成了同向运算，等式右边被改变，左右不再相等。",
+      "fix": "两边都减7，得到3x=21。",
+      "id": "mistake_sxp-math-ad9178b71491_01"
+    },
+    {
+      "wrong": "解4x-6=18时，先算4x=18-6",
+      "why": "没有用相反运算还原减6，反而又减了一次。",
+      "fix": "两边都加6，得4x=24，再两边除以4。",
+      "id": "mistake_sxp-math-ad9178b71491_02"
+    },
+    {
+      "wrong": "解x÷3+5=11时，算出x÷3=6后直接写x=6÷3",
+      "why": "还原除以3应乘3，不是继续除以3。",
+      "fix": "两边乘3，得x=18。",
+      "id": "mistake_sxp-math-ad9178b71491_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看未知数在式子里按顺序经历了什么，求解时从最后一步往回拆。",
+    "方法：最后一步是加就两边减，最后一步是减就两边加；等式两边要同时做。",
+    "关键步：把加减部分清掉后，再看清未知数前面是乘几或除以几，用相反运算让它单独留下。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：3x+7=28。",
+      "answer": "x=7",
+      "steps": [
+        "两边同时减7：3x+7-7=28-7，化简得3x=21。",
+        "两边同时除以3：3x÷3=21÷3，化简得x=7。"
+      ],
+      "check": "验算：3×7+7=21+7=28，与原方程右边相等。",
+      "variants": [
+        "2x+9=25（x=8）",
+        "5x+4=29（x=5）"
+      ],
+      "id": "example_sxp-math-ad9178b71491_01"
+    },
+    {
+      "question": "解方程：6x-11=31。",
+      "answer": "x=7",
+      "steps": [
+        "两边同时加11：6x-11+11=31+11，化简得6x=42。",
+        "两边同时除以6：6x÷6=42÷6，化简得x=7。"
+      ],
+      "check": "验算：6×7-11=42-11=31，与原方程右边相等。",
+      "variants": [
+        "4x-5=23（x=7）",
+        "8x-9=39（x=6）"
+      ],
+      "id": "example_sxp-math-ad9178b71491_02"
+    },
+    {
+      "question": "解方程：x÷4+6=13。",
+      "answer": "x=28",
+      "steps": [
+        "两边同时减6：x÷4+6-6=13-6，化简得x÷4=7。",
+        "两边同时乘4：x÷4×4=7×4，化简得x=28。"
+      ],
+      "check": "验算：28÷4+6=7+6=13，与原方程右边相等。",
+      "variants": [
+        "x÷5+3=8（x=25）",
+        "x÷2-4=9（x=26）"
+      ],
+      "id": "example_sxp-math-ad9178b71491_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据等量关系与简单方程、四年级下册数学第五单元认识方程",
+  "id": "sxp-math-ad9178b71491",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "第五单元 认识方程 · 猜数游戏",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 16:10:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找运算顺序：未知数先乘除后加减时，求解要倒着拆。",
+    "能在题目情境中运用：等式两边同时加减同一个数，等式仍然成立。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：3x+7=28。",
+    "response_levels": {
+      "gap": "出现典型错误：解3x+7=28时，写成3x=28+7（原因：把还原加减做成了同向运算，等式右边被改变，左右不再相等。）",
+      "partial": "能复述部分结论（如：先找运算顺序：未知数先乘除后加减时，求解要倒着拆。），但步骤不完整或缺少依据与检查。",
+      "full": "x=7；并能说明依据：两边同时减7：3x+7-7=28-7，化简得3x=21。；检查：验算：3×7+7=21+7=28，与原方程右边相等。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ad9178b71491_01",
+        "pattern": "解3x+7=28时，写成3x=28+7",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解3x+7=28时，写成3x=28+7",
+        "next_move": "两边都减7，得到3x=21。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ad9178b71491_02",
+        "pattern": "解4x-6=18时，先算4x=18-6",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解4x-6=18时，先算4x=18-6",
+        "next_move": "两边都加6，得4x=24，再两边除以4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ad9178b71491_03",
+        "pattern": "解x÷3+5=11时，算出x÷3=6后直接写x=6÷3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解x÷3+5=11时，算出x÷3=6后直接写x=6÷3",
+        "next_move": "两边乘3，得x=18。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

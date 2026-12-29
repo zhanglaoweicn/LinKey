@@ -1,0 +1,208 @@
+{
+  "title": "热机：四冲程与效率的能量转化分析法",
+  "definition": "热机是把燃料燃烧释放的内能转化为机械能的机器，汽油机的一个工作循环包括吸气、压缩、做功、排气四个冲程。",
+  "key_points": [
+    "四冲程汽油机一个工作循环：吸气、压缩、做功、排气，曲轴转两周，对外做功一次。",
+    "压缩冲程中机械能转化为内能；做功冲程中内能转化为机械能。",
+    "燃料完全燃烧放热 Q放=mq；热机效率 η=W有用/Q放，效率总小于1。",
+    "做功冲程是动力冲程，其余三个冲程主要依靠飞轮惯性完成。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识热机的工作本质",
+      "detail": "从燃料燃烧放热入手，说明热机把内能转化为机械能；强调工作物质吸热、膨胀做功、排出废气的能量流向。",
+      "visual": "illustration",
+      "id": "step_physics-050_01"
+    },
+    {
+      "step": "梳理四冲程循环",
+      "detail": "按吸气、压缩、做功、排气顺序认识四个冲程；明确一个循环曲轴转两周、活塞往复四次、对外做功一次。",
+      "visual": "labeled",
+      "id": "step_physics-050_02"
+    },
+    {
+      "step": "分析冲程中的能量转化",
+      "detail": "压缩冲程活塞对气体做功，机械能转化为内能；做功冲程高温高压燃气推动活塞，内能转化为机械能；其余冲程靠飞轮惯性。",
+      "visual": "flow",
+      "id": "step_physics-050_03"
+    },
+    {
+      "step": "建立放热与效率的计算模型",
+      "detail": "先统一质量、热值单位，用 Q放=mq 求燃料完全燃烧放出的热量；再用 η=W有用/Q放 求效率，结果化为百分数。",
+      "visual": "formula",
+      "id": "step_physics-050_04"
+    },
+    {
+      "step": "用能流图解释效率小于1",
+      "detail": "把燃料放热分为有用机械功和废气、散热、摩擦等损失；用条形图比较各部分能量，理解效率不可能达到100%。",
+      "visual": "plot",
+      "id": "step_physics-050_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为压缩冲程中内能转化为机械能",
+      "why": "压缩时活塞对气体做功，气体内能增大，能量转化方向判断反了。",
+      "fix": "记住压缩：机械能→内能；做功：内能→机械能。",
+      "id": "mistake_physics-050_01"
+    },
+    {
+      "wrong": "认为热机效率可以大于100%",
+      "why": "把效率与功率混淆，忽略废气、散热和摩擦等能量损失。",
+      "fix": "效率是有用功占燃料完全燃烧放热的比例，η=W有用/Q放，必然小于1。",
+      "id": "mistake_physics-050_02"
+    },
+    {
+      "wrong": "认为汽油机飞轮每转一圈就做功一次",
+      "why": "四冲程循环中曲轴转两周才完成一个循环，只做功一次。",
+      "fix": "先换算转速，再用“两转一循环、一循环做功一次”求做功次数。",
+      "id": "mistake_physics-050_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目问的是效率、做功次数还是能量转化，圈出“转/分钟”“热值”“有用功”等关键词。",
+    "求效率时先算燃料完全燃烧放热 Q放=mq，再用有用功与 Q放相除；求做功次数时抓住“曲轴转两周做功一次”。",
+    "把转速 r/min 换算成 r/s，再用总转数除以2得做功次数；效率计算中检查 W 与 Q放 的单位是否都为 J。"
+  ],
+  "example_problems": [
+    {
+      "question": "一台汽油机消耗汽油0.5kg，汽油热值为4.6×10^7 J/kg，对外输出有用功6.9×10^6 J。求该汽油机的效率。",
+      "answer": "30%",
+      "steps": [
+        "燃料质量 m=0.5kg，热值 q=4.6×10^7 J/kg，Q放=mq=0.5×4.6×10^7=2.3×10^7 J。",
+        "有用功 W有用=6.9×10^6 J。",
+        "η=W有用/Q放=6.9×10^6/(2.3×10^7)=0.30=30%。"
+      ],
+      "check": "量纲核对：J/J为纯数；6.9×10^6 J 小于2.3×10^7 J，效率小于1，结果合理。",
+      "variants": [
+        "汽油机效率为30%，消耗汽油100g，热值为4.6×10^7 J/kg，求有用功。（答案：1.38×10^6 J）"
+      ],
+      "id": "example_physics-050_01"
+    },
+    {
+      "question": "某四冲程汽油机飞轮转速为3000 r/min，求该汽油机每秒做功多少次。",
+      "answer": "25次",
+      "steps": [
+        "转速换算：3000 r/min=3000/60 r/s=50 r/s。",
+        "四冲程汽油机曲轴每转2周完成一个工作循环，对外做功1次。",
+        "每秒做功次数=50/2=25次。"
+      ],
+      "check": "单位核对：r/s除以2得到次/s；50 r/s对应25次/s，量纲一致。",
+      "variants": [
+        "若飞轮转速为2400 r/min，每秒做功多少次？（答案：20次）"
+      ],
+      "id": "example_physics-050_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "illustration",
+    "labeled",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据“内能”课标条目、人教版九年级全一册第十四章“内能的利用”",
+  "id": "physics-050",
+  "subject": "physics",
+  "grade": "九年级上",
+  "chapter": "内能的利用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：四冲程汽油机一个工作循环：吸气、压缩、做功、排气，曲轴转两周，对外做功一次。",
+    "能在题目情境中运用：压缩冲程中机械能转化为内能；做功冲程中内能转化为机械能。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一台汽油机消耗汽油0.5kg，汽油热值为4.6×10^7 J/kg，对外输出有用功6.9×10^6 J。求该汽油机的效率。",
+    "response_levels": {
+      "gap": "出现典型错误：认为压缩冲程中内能转化为机械能（原因：压缩时活塞对气体做功，气体内能增大，能量转化方向判断反了。）",
+      "partial": "能复述部分结论（如：四冲程汽油机一个工作循环：吸气、压缩、做功、排气，曲轴转两周，对外做功一次。），但步骤不完整或缺少依据与检查。",
+      "full": "30%；并能说明依据：燃料质量 m=0.5kg，热值 q=4.6×10^7 J/kg，Q放=mq=0.5×4.6×10^7=2.3×10^7 J。；检查：量纲核对：J/J为纯数；6.9×10^6 J 小于2.3×10^7 J，效率小于1，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-050_01",
+        "pattern": "认为压缩冲程中内能转化为机械能",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为压缩冲程中内能转化为机械能",
+        "next_move": "记住压缩：机械能→内能；做功：内能→机械能。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-050_02",
+        "pattern": "认为热机效率可以大于100%",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：认为热机效率可以大于100%",
+        "next_move": "效率是有用功占燃料完全燃烧放热的比例，η=W有用/Q放，必然小于1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-050_03",
+        "pattern": "认为汽油机飞轮每转一圈就做功一次",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为汽油机飞轮每转一圈就做功一次",
+        "next_move": "先换算转速，再用“两转一循环、一循环做功一次”求做功次数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:2.1",
+      "page": 24,
+      "quote": "多数汽油机是由吸气、压缩、做功、排气四个冲程的不断循环 ᤋి来保证连续工作的。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.41
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:2.1",
+      "page": 24,
+      "quote": "多数汽油机是由吸气、压缩、做功、排气四个冲程的不断循环 ᤋి来保证连续工作的。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.387
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:2.3",
+      "page": 34,
+      "quote": "的：摩擦生热，机械能转化为内能；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.483
+    }
+  ]
+}

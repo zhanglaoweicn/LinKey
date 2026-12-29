@@ -1,0 +1,219 @@
+{
+  "title": "浮力：称重法与阿基米德原理双线求解",
+  "definition": "浸在液体或气体中的物体受到液体或气体竖直向上的托力叫浮力，其大小等于物体排开的液体或气体所受的重力。",
+  "key_points": [
+    "浮力方向竖直向上，施力物体是液体或气体。",
+    "浮力产生原因是液体对物体上下表面的压力差。",
+    "阿基米德原理：F浮=G排=ρ液gV排，ρ液为液体密度。",
+    "称重法：F浮=G-F示，适用于弹簧测力计测浮力。",
+    "浸没时V排=V物；漂浮时F浮=G。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境感知",
+      "detail": "用手按压空矿泉水瓶入水，感受向上的托力；观察不同浸入深度时弹簧测力计示数变化，引出浮力方向与大小问题。",
+      "visual": "forces",
+      "id": "step_physics-037_01"
+    },
+    {
+      "step": "压力差分析",
+      "detail": "以浸没长方体为例，液体对下表面向上的压力大于对上表面向下的压力，二者的压力差就是浮力，方向竖直向上。",
+      "visual": "forces",
+      "id": "step_physics-037_02"
+    },
+    {
+      "step": "阿基米德原理",
+      "detail": "用弹簧测力计测物体重力和示数，再收集排开液体测其重力，比较发现F浮=G排=ρ液gV排；强调ρ液不是物体密度。",
+      "visual": "table",
+      "id": "step_physics-037_03"
+    },
+    {
+      "step": "称重法",
+      "detail": "空气中读数G，浸在液体中读数F示，则F浮=G-F示；示数差就是液体对物体的托力大小。",
+      "visual": "forces",
+      "id": "step_physics-037_04"
+    },
+    {
+      "step": "公式应用",
+      "detail": "先统一单位：cm3换算为m3；浸没时V排=V物，部分浸入时V排等于浸入部分体积；代入F浮=ρ液gV排。",
+      "visual": "formula",
+      "id": "step_physics-037_05"
+    },
+    {
+      "step": "浮沉条件",
+      "detail": "浸没物体只受浮力和重力：F浮>G上浮，F浮=G悬浮，F浮<G下沉；漂浮时F浮=G。",
+      "visual": "forces",
+      "id": "step_physics-037_06"
+    },
+    {
+      "step": "方法小结",
+      "detail": "遇到浮力题先画受力图，判断用称重法还是阿基米德原理；检查ρ液、V排和单位，最后用平衡条件验算。",
+      "visual": "flow",
+      "id": "step_physics-037_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为物体浸得越深，受到的浮力越大。",
+      "why": "误将液体压强随深度增大等同于浮力增大；浸没后V排不变，浮力不变。",
+      "fix": "先判断是否浸没，再用F浮=ρ液gV排分析。",
+      "id": "mistake_physics-037_01"
+    },
+    {
+      "wrong": "在F浮=ρ液gV排中把ρ液写成物体密度。",
+      "why": "混淆液体密度和物体密度，误以为物体越密浮力越大。",
+      "fix": "公式中ρ只取排开液体的密度。",
+      "id": "mistake_physics-037_02"
+    },
+    {
+      "wrong": "体积用cm3直接代入公式，算出浮力偏大很多。",
+      "why": "单位未统一，1 cm3=10^-6 m3。",
+      "fix": "先换算成m3再代入。",
+      "id": "mistake_physics-037_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确定物体排开的是哪种液体，明确要求的是浮力还是重力。",
+    "方法：若有弹簧测力计示数，优先称重法；已知体积和液体密度，用阿基米德原理。",
+    "关键步：抓V排和ρ液，先统一国际单位再乘g。"
+  ],
+  "example_problems": [
+    {
+      "question": "弹簧测力计下挂一金属块，空气中示数5.4 N，浸没在水中示数3.4 N，g取10 N/kg。求金属块受到的浮力。",
+      "answer": "2.0 N",
+      "steps": [
+        "F浮=G-F示",
+        "=5.4 N-3.4 N",
+        "=2.0 N"
+      ],
+      "check": "量纲：N-N=N；浮力方向竖直向上，与示数减小量一致。",
+      "variants": "若浸没在密度为0.8×10^3 kg/m3的酒精中，示数为3.8 N，求浮力。（1.6 N）",
+      "id": "example_physics-037_01"
+    },
+    {
+      "question": "一物体体积为200 cm3，浸没在水中，g取10 N/kg，ρ水=1.0×10^3 kg/m3。求浮力。",
+      "answer": "2 N",
+      "steps": [
+        "V排=V物=200 cm3=200×10^-6 m3=2×10^-4 m3",
+        "F浮=ρ水gV排=1.0×10^3×10×2×10^-4",
+        "=2 N"
+      ],
+      "check": "量纲：kg/m3×N/kg×m3=N；浸没时V排=V物。",
+      "variants": "若该物体浸没在密度为0.8×10^3 kg/m3的酒精中，求浮力。（1.6 N）",
+      "id": "example_physics-037_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "formula",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据‘浮力’课标条目、人教版八年级下册第十章《浮力》目录",
+  "id": "physics-037",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "浮力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:4.3",
+      "page": 61,
+      "quote": "学到了什么1. 浮力的大小浸在液体中的物体受到向上的浮力，浮力的大小等于它排开的液体所受的重力。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.613
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:4.2",
+      "page": 57,
+      "quote": "这就是著名的阿基米德原理。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.303
+    }
+  ],
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：浮力方向竖直向上，施力物体是液体或气体。",
+    "能在题目情境中运用：浮力产生原因是液体对物体上下表面的压力差。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "弹簧测力计下挂一金属块，空气中示数5.4 N，浸没在水中示数3.4 N，g取10 N/kg。求金属块受到的浮力。",
+    "response_levels": {
+      "gap": "出现典型错误：认为物体浸得越深，受到的浮力越大。（原因：误将液体压强随深度增大等同于浮力增大；浸没后V排不变，浮力不变。）",
+      "partial": "能复述部分结论（如：浮力方向竖直向上，施力物体是液体或气体。），但步骤不完整或缺少依据与检查。",
+      "full": "2.0 N；并能说明依据：F浮=G-F示；检查：量纲：N-N=N；浮力方向竖直向上，与示数减小量一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-037_01",
+        "pattern": "认为物体浸得越深，受到的浮力越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为物体浸得越深，受到的浮力越大。",
+        "next_move": "先判断是否浸没，再用F浮=ρ液gV排分析。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-037_02",
+        "pattern": "在F浮=ρ液gV排中把ρ液写成物体密度。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：在F浮=ρ液gV排中把ρ液写成物体密度。",
+        "next_move": "公式中ρ只取排开液体的密度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-037_03",
+        "pattern": "体积用cm3直接代入公式，算出浮力偏大很多。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：体积用cm3直接代入公式，算出浮力偏大很多。",
+        "next_move": "先换算成m3再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_physics-037_01",
+      "claim": "支撑 definition",
+      "source": "pep_physics_8b pep_physics_8b:4.3",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:4.3",
+      "page": 61,
+      "quote": "学到了什么1. 浮力的大小浸在液体中的物体受到向上的浮力，浮力的大小等于它排开的液体所受的重力。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

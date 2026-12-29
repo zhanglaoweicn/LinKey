@@ -1,0 +1,240 @@
+{
+  "title": "电阻的意义与单位：同压比流认识阻碍程度",
+  "definition": "电阻反映导体让电流通过的难易程度，数值越大表示越难让电流通过，常用R表示，国际单位为欧姆（Ω），另有千欧和兆欧。",
+  "key_points": [
+    "同电压下，电流越小，说明导体对电流阻碍越强，电阻越大。",
+    "电阻用R表示，国际单位是欧姆（Ω），简称欧。",
+    "1 kΩ=10^3 Ω，1 MΩ=10^6 Ω，计算前先统一成Ω。",
+    "温度等条件不变时，电阻主要由导体自身情况决定。",
+    "用电压表、电流表读数，可按R=U/I间接求电阻。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "用同一电源分别接两段不同金属丝，观察电流表读数不同。追问：电压相同，为什么电流不同？引导学生把注意力放在“阻碍电流通过的本领”上。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-ce0f10a801e8_01"
+    },
+    {
+      "step": 2,
+      "detail": "归纳比较方法：保持导体两端电压相同，电流小的导体阻碍更强。把这种阻碍程度命名为电阻，用R表示，并强调它是描述导体性质的量。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ce0f10a801e8_02"
+    },
+    {
+      "step": 3,
+      "detail": "认识单位：欧姆（Ω）是国际单位，千欧（kΩ）、兆欧（MΩ）用于较大阻值。练习换算时先把kΩ、MΩ化成Ω，再代入公式。",
+      "visual": "formula",
+      "id": "step_sxp-physics-ce0f10a801e8_03"
+    },
+    {
+      "step": 4,
+      "detail": "补充测量思路：电压表并联在被测导体两端，电流表串联在电路中；读出U、I后，用R=U/I求阻值，计算时写明单位。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-ce0f10a801e8_04"
+    },
+    {
+      "step": 5,
+      "detail": "回看两个金属丝实验：若读数为0.30 A和0.15 A，电压相同，则后者电流更小、阻碍更强。用条形对比呈现“电流—电阻”的反向关系。",
+      "visual": "bars",
+      "id": "step_sxp-physics-ce0f10a801e8_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "电阻就是电流，电流越小电阻越小。",
+      "why": "把通过导体的电流和导体阻碍电流的性质混为一谈；只有电压相同时，电流小才说明阻碍强。",
+      "fix": "比较时先说明同电压，再用电流大小判断阻碍程度，并用R表示电阻。",
+      "id": "mistake_sxp-physics-ce0f10a801e8_01"
+    },
+    {
+      "wrong": "2 kΩ代入计算时写成2 Ω。",
+      "why": "没有先统一单位，kΩ与Ω相差10^3倍。",
+      "fix": "先写2 kΩ=2×10^3 Ω，再代入；最后把结果换回合适单位。",
+      "id": "mistake_sxp-physics-ce0f10a801e8_02"
+    },
+    {
+      "wrong": "电压从3 V增到6 V，就说电阻也变为2倍。",
+      "why": "忽略温度等条件不变时，电阻是导体自身属性，并非由电压单独决定。",
+      "fix": "先固定材料、长度、横截面积、温度等条件，再用U/I求阻值并比较。",
+      "id": "mistake_sxp-physics-ce0f10a801e8_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先抓住比较导电性能的关键条件——电压是否相同。",
+    "方法：看电流表读数，电流越小说明导体阻碍电流的作用越强。",
+    "关键步：遇到kΩ或MΩ时先换成Ω，再用R=U/I列式并检查单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "把甲、乙两根电阻丝分别接在6 V电源两端，电流表读数分别为0.30 A和0.15 A。温度不变时，哪根电阻丝阻碍作用更强？它们电阻各是多少？",
+      "answer": "乙阻碍作用更强；R甲=20 Ω，R乙=40 Ω。",
+      "steps": [
+        "单位已是国际单位：U=6 V，I甲=0.30 A，I乙=0.15 A。",
+        "按R=U/I计算：R甲=6÷0.30=20 Ω，R乙=6÷0.15=40 Ω。",
+        "比较阻值：40 Ω>20 Ω，所以乙的阻碍作用更强。"
+      ],
+      "check": "量纲：V÷A=Ω；代回U=IR：20 Ω×0.30 A=6 V，40 Ω×0.15 A=6 V，与题设一致。",
+      "variants": [
+        "若甲接3 V电源时电流为0.15 A，则R甲=（20 Ω）。",
+        "若乙电阻写成0.04 kΩ，则它等于（40 Ω）。"
+      ],
+      "id": "example_sxp-physics-ce0f10a801e8_01"
+    },
+    {
+      "question": "一只电阻标为2.2 kΩ，接到3.3 V电压两端。通过它的电流是多少安？合多少毫安？",
+      "answer": "I=1.5×10^-3 A，合1.5 mA。",
+      "steps": [
+        "先换算成国际单位：R=2.2 kΩ=2.2×10^3 Ω=2200 Ω，U=3.3 V。",
+        "用I=U/R=3.3 V÷2200 Ω=0.0015 A。",
+        "换成毫安：0.0015 A=1.5 mA。"
+      ],
+      "check": "量纲：V÷Ω=A；反算R=3.3 V÷0.0015 A=2200 Ω=2.2 kΩ，和题设一致。",
+      "variants": [
+        "若R=4.4 kΩ、U=3.3 V，则I=（0.75 mA）。",
+        "若I=0.002 A、R=3 kΩ，则U=（6 V）。"
+      ],
+      "id": "example_sxp-physics-ce0f10a801e8_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据‘认识电阻及单位换算’、‘义务教育教科书·物理九年级全一册·第十六章 电压 电阻·第3节 电阻；第十七章 欧姆定律·第3节 电阻的测量’",
+  "id": "sxp-physics-ce0f10a801e8",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十二章 欧姆定律 · 第一节 不同物质的导电性能",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:49:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.3",
+        "section_title": "第3节 电阻的测量",
+        "pages": [
+          87,
+          93
+        ],
+        "score": 2.197,
+        "quote": "电流可以用电流表测量，电压可以用电压表测量。那么，用什么方法测量电阻呢？根据前面学过的欧姆定律知道，可以通过对电流和电压的测量来间接地测出导体的电阻。想想议议 本章第2节图17.2-1所示的电路就可以测量电阻，对于这样测量电阻的方法，有时又简称为“伏（p.87）（1）请你根据表中电压和电流的数据计算每次的电阻，填在表格中；（2）对比不同电压下小灯泡的电阻值，你有什么发现？把你的发现写成一句具有概括性的结论。82 物理 九年级（p.89）学到了什么1. 欧姆定律导体中的电流跟导体两端的电压成正比，跟导体的电阻成反比。…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十六章 电压 电阻",
+        "section_id": "pep_physics_9:4.3",
+        "section_title": "第3节 电阻",
+        "pages": [
+          70,
+          74
+        ],
+        "score": 1.38,
+        "quote": "大。那么，为什么会有这种差别呢?原来，导体虽然容易导电，但是对电流也有一定的阻碍作用。在相同的电压下，通过铜丝的电流较大，表明铜丝对电流的阻碍作用较小；通过镍铬合金丝的电流较小，表明镍铬合金丝对电流的阻碍作用较大。在物理学中，用电阻（resistance）来表示导体（p.70）对电流阻碍作用的大小。导体的电阻越大，表示导体对电流的阻碍作用越大。导体的电阻通常用字母R 表示，单位是欧姆（ohm），简称欧，符号是Ω。比较大的单位有千欧（kΩ）、兆欧（MΩ），它们的换算关系是1 kΩ = 1 000 Ω = 10 3 Ω…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同电压下，电流越小，说明导体对电流阻碍越强，电阻越大。",
+    "能在题目情境中运用：电阻用R表示，国际单位是欧姆（Ω），简称欧。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把甲、乙两根电阻丝分别接在6 V电源两端，电流表读数分别为0.30 A和0.15 A。温度不变时，哪根电阻丝阻碍作用更强？它们电阻各是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：电阻就是电流，电流越小电阻越小。（原因：把通过导体的电流和导体阻碍电流的性质混为一谈；只有电压相同时，电流小才说明阻碍强。）",
+      "partial": "能复述部分结论（如：同电压下，电流越小，说明导体对电流阻碍越强，电阻越大。），但步骤不完整或缺少依据与检查。",
+      "full": "乙阻碍作用更强；R甲=20 Ω，R乙=40 Ω。；并能说明依据：单位已是国际单位：U=6 V，I甲=0.30 A，I乙=0.15 A。；检查：量纲：V÷A=Ω；代回U=IR：20 Ω×0.30 A=6 V，40 Ω×0.15 A=6 V，与题设一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-ce0f10a801e8_01",
+        "pattern": "电阻就是电流，电流越小电阻越小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电阻就是电流，电流越小电阻越小。",
+        "next_move": "比较时先说明同电压，再用电流大小判断阻碍程度，并用R表示电阻。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ce0f10a801e8_02",
+        "pattern": "2 kΩ代入计算时写成2 Ω。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：2 kΩ代入计算时写成2 Ω。",
+        "next_move": "先写2 kΩ=2×10^3 Ω，再代入；最后把结果换回合适单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ce0f10a801e8_03",
+        "pattern": "电压从3 V增到6 V，就说电阻也变为2倍。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电压从3 V增到6 V，就说电阻也变为2倍。",
+        "next_move": "先固定材料、长度、横截面积、温度等条件，再用U/I求阻值并比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:4.3",
+      "page": 70,
+      "quote": "导体的电阻越大，表示导体对电流的阻碍作用越大。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.41
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:4.3",
+      "page": 70,
+      "quote": "导体的电阻通常用字母R 表示，单位是欧姆（ohm），简称欧，符号是Ω。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.419
+    },
+    {
+      "field": "key_points[4]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:5.3",
+      "page": 87,
+      "quote": "电流可以用电流表测量，电压可以用电压表测量。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.323
+    }
+  ]
+}

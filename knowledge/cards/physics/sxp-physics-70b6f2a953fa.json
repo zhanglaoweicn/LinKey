@@ -1,0 +1,218 @@
+{
+  "title": "打点计时器记录时间与位移：用等时点迹读数",
+  "definition": "打点计时器接交变电源后按固定周期在纸带上留下点迹，纸带随物体运动，利用点序计时、利用点间长度读出相应位移。",
+  "key_points": [
+    "实验室常用电磁打点计时器，约8 V交变电源；50 Hz时相邻点间隔0.02 s。",
+    "纸带连着物体，点迹按顺序记录不同时刻的位置。",
+    "从第m点到第n点，有n-m个间隔，时间为(n-m)T。",
+    "用刻度尺量点间长度；先统一成米，再代入计算。",
+    "点距越疏，相等时间内位移越大；点距均匀表示快慢稳定。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "观察打点计时器、纸带和限位结构，明确它的作用：把运动物体在不同时刻的位置按顺序留在纸带上。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-70b6f2a953fa_01"
+    },
+    {
+      "step": "2",
+      "detail": "说明计时依据：接50 Hz交变电源时，每隔0.02 s打一个点；若频率改变，要先按频率重新确定相邻点间隔。",
+      "visual": "formula",
+      "id": "step_sxp-physics-70b6f2a953fa_02"
+    },
+    {
+      "step": "3",
+      "detail": "固定计时器，穿好纸带并让它与物体相连。实验时先接通电源，待打点稳定后再释放物体，结束及时断电取带。",
+      "visual": "flow",
+      "id": "step_sxp-physics-70b6f2a953fa_03"
+    },
+    {
+      "step": "4",
+      "detail": "选取清晰点并编号。两点之间数的是间隔数，不是点数；从第m点到第n点，时间为(n-m)T。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-70b6f2a953fa_04"
+    },
+    {
+      "step": "5",
+      "detail": "用刻度尺量出所选两点间的长度，把厘米换成米后再计算。为减小读数误差，可量多个连续间隔。",
+      "visual": "table",
+      "id": "step_sxp-physics-70b6f2a953fa_05"
+    },
+    {
+      "step": "6",
+      "detail": "整理纸带信息：先看点迹是否清楚，再核对时间、长度和单位；最后根据点距变化判断运动过程是否均匀。",
+      "visual": "flow",
+      "id": "step_sxp-physics-70b6f2a953fa_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把纸带上6个点经历的时间算成6×0.02 s。",
+      "why": "点表示时刻，时间间隔数比点数少1，时间由间隔数决定。",
+      "fix": "先数从第m点到第n点共有n-m个间隔，再乘相邻点间隔T。",
+      "id": "mistake_sxp-physics-70b6f2a953fa_01"
+    },
+    {
+      "wrong": "先拉纸带后接通电源，或还没稳定就开始记录。",
+      "why": "起始阶段可能漏点，纸带点迹不能对应完整的运动过程。",
+      "fix": "先接通电源，待打点稳定后再释放或拉动纸带，结束及时断电。",
+      "id": "mistake_sxp-physics-70b6f2a953fa_02"
+    },
+    {
+      "wrong": "把厘米读数直接当米代入，或只量很小的一段点距。",
+      "why": "单位不统一会使结果错误，短距离测量的相对误差也更大。",
+      "fix": "统一换算成米，选多个清晰间隔测量，再按题意计算。",
+      "id": "mistake_sxp-physics-70b6f2a953fa_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清题目问的是时间还是位移，并在纸带上找准对应的起止点。",
+    "时间看两个点之间隔了几个间隔；位移看这两点在刻度尺上的位置差。",
+    "先按频率求每间隔时间，再数间隔数；测长度后把厘米换成米，最后代回题意检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "一台电磁打点计时器接50 Hz交变电源，纸带随小车运动。纸带上选出连续7个清晰点，记为A到G；刻度尺读得A点位置为2.00 cm，G点位置为9.60 cm。求A到G经历的时间和A到G的位移大小。",
+      "answer": "A到G经历0.12 s，位移大小为0.0760 m。",
+      "steps": [
+        "50 Hz表示每秒打点50次，相邻点间隔T=1/f=1/50 s=0.02 s。",
+        "连续7个点从A到G含两端，间隔数为7-1=6。",
+        "时间t=6×0.02 s=0.12 s。",
+        "先把长度换成国际单位：x_A=2.00 cm=0.0200 m，x_G=9.60 cm=0.0960 m。",
+        "位移大小Δx=x_G-x_A=0.0960 m-0.0200 m=0.0760 m。"
+      ],
+      "check": "时间单位为s，位移单位为m；0.0760 m换回厘米是7.60 cm，等于9.60 cm-2.00 cm；6个间隔乘0.02 s与50 Hz一致。",
+      "variants": [
+        "若同样50 Hz下，A到G改为A到K共11个连续点，A到K经历多久？（0.20 s）"
+      ],
+      "id": "example_sxp-physics-70b6f2a953fa_01"
+    },
+    {
+      "question": "打点计时器频率仍为50 Hz，纸带上C、D、E为连续三点。量得CD=1.8 cm、DE=2.6 cm，求C到E经历的时间和C到E的位移大小。",
+      "answer": "C到E经历0.04 s，位移大小为0.044 m。",
+      "steps": [
+        "相邻点间隔T=1/f=1/50 s=0.02 s。",
+        "C、D、E连续三点，从C到E共有2个间隔。",
+        "时间t=2×0.02 s=0.04 s。",
+        "先换算长度：CD=1.8 cm=0.018 m，DE=2.6 cm=0.026 m。",
+        "位移大小Δx=0.018 m+0.026 m=0.044 m。"
+      ],
+      "check": "时间量纲为s；位移量纲为m，0.044 m=4.4 cm，等于1.8 cm+2.6 cm；两个间隔对应0.04 s。",
+      "variants": [
+        "若C到E之间有5个间隔、总长度为12.5 cm，时间和位移分别是多少？（0.10 s，0.125 m）"
+      ],
+      "id": "example_sxp-physics-70b6f2a953fa_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据用打点计时器测量时间和位移、普通高中教科书·物理必修第一册·第一章 运动的描述",
+  "id": "sxp-physics-70b6f2a953fa",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第一章 运动的描述",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:29:58",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第一章 运动的描述",
+        "section_id": "pep_physics_bx1:1.1",
+        "section_title": "第一章 运动的描述",
+        "pages": [
+          15,
+          39
+        ],
+        "score": 2.814,
+        "quote": "位移和时间的测量生活中，人们可以用多种方法记录某一时刻物体运动的位置，从而推断出它在一段时间内的位移。例如，可以用照相的方法记录物体的位置，用钟表记录物体运动的时刻，也可以用频闪照相的方法同时记录物体运动的时刻和线圈 接电源 位置。学校实验室中常用打点计时器来记录时间和位移。（p.23）振片 电磁打点计时器是一种使用交变电源的计时仪器振针（图1.2-7），工作电压约为8 V，能够按照相同的时间间隔，在纸带上连续打点。当电源频率是50 Hz 时，每隔永久磁体0.02 s打一次点。如果把纸带和运动的物体连在一起，纸纸带…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：实验室常用电磁打点计时器，约8 V交变电源；50 Hz时相邻点间隔0.02 s。",
+    "能在题目情境中运用：纸带连着物体，点迹按顺序记录不同时刻的位置。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一台电磁打点计时器接50 Hz交变电源，纸带随小车运动。纸带上选出连续7个清晰点，记为A到G；刻度尺读得A点位置为2.00 cm，G点位置为9.60 cm。求A到G经历的时间和A到G的位移大小。",
+    "response_levels": {
+      "gap": "出现典型错误：把纸带上6个点经历的时间算成6×0.02 s。（原因：点表示时刻，时间间隔数比点数少1，时间由间隔数决定。）",
+      "partial": "能复述部分结论（如：实验室常用电磁打点计时器，约8 V交变电源；50 Hz时相邻点间隔0.02 s。），但步骤不完整或缺少依据与检查。",
+      "full": "A到G经历0.12 s，位移大小为0.0760 m。；并能说明依据：50 Hz表示每秒打点50次，相邻点间隔T=1/f=1/50 s=0.02 s。；检查：时间单位为s，位移单位为m；0.0760 m换回厘米是7.60 cm，等于9.60 cm-2.00 cm；6个间隔乘0.02 s与50 Hz一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-70b6f2a953fa_01",
+        "pattern": "把纸带上6个点经历的时间算成6×0.02 s。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把纸带上6个点经历的时间算成6×0.02 s。",
+        "next_move": "先数从第m点到第n点共有n-m个间隔，再乘相邻点间隔T。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-70b6f2a953fa_02",
+        "pattern": "先拉纸带后接通电源，或还没稳定就开始记录。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：先拉纸带后接通电源，或还没稳定就开始记录。",
+        "next_move": "先接通电源，待打点稳定后再释放或拉动纸带，结束及时断电。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-70b6f2a953fa_03",
+        "pattern": "把厘米读数直接当米代入，或只量很小的一段点距。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把厘米读数直接当米代入，或只量很小的一段点距。",
+        "next_move": "统一换算成米，选多个清晰间隔测量，再按题意计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:1.1",
+      "page": 15,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第一章 运动的描述",
+      "section_title": "第一章 运动的描述",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.814,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "title": "过圆上一点尺规作切线：半径垂线法",
+  "definition": "过圆上一点作切线，就是在圆上该点处作一条与经过该点的半径垂直的直线；尺规作图可转化为作该半径所在直线的垂线。",
+  "key_points": [
+    "核心转化：切线问题转为过圆上点作半径的垂线。",
+    "先连圆心与圆上点，得到该点处半径所在直线。",
+    "以该点为中点截取等距两点，再作这两点的垂直平分线。",
+    "判定依据：圆上点处垂直半径的直线就是切线。",
+    "作弧半径要大于截得线段的一半，保证两弧相交。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读图定位",
+      "detail": "已知圆心O、圆上点P，先用直尺连接OP，把目标转成过P作OP的垂线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-dc24b04b401e_01"
+    },
+    {
+      "step": "截取等距点",
+      "detail": "用圆规以P为圆心取适当半径画弧，交OP所在直线于A、B；此时PA=PB，P是AB中点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-dc24b04b401e_02"
+    },
+    {
+      "step": "作两弧交点",
+      "detail": "分别以A、B为圆心，取相同且大于AB一半的半径画弧，在AB两侧交于M、N。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-dc24b04b401e_03"
+    },
+    {
+      "step": "连交点成线",
+      "detail": "连接M、N成直线MN。因AM=BM、AN=BN，M、N都在AB的垂直平分线上，所以MN过P并垂直AB。",
+      "visual": "formula",
+      "id": "step_sxp-math-dc24b04b401e_04"
+    },
+    {
+      "step": "判定切线",
+      "detail": "AB与OP在同一直线上，故MN垂直OP；又P在圆上，符合圆上点处切线判定。",
+      "visual": "formula",
+      "id": "step_sxp-math-dc24b04b401e_05"
+    },
+    {
+      "step": "流程收束",
+      "detail": "连半径→截等距点→作垂直平分线→判定切线；检查是否过P、是否垂直OP。",
+      "visual": "flow",
+      "id": "step_sxp-math-dc24b04b401e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把连接圆心O和圆上点P的线段OP当作切线。",
+      "why": "OP沿半径方向穿过圆内，只在端点P接触圆的说法不成立；切线要与半径垂直。",
+      "fix": "先连OP，再作过P且垂直OP的直线。",
+      "id": "mistake_sxp-math-dc24b04b401e_01"
+    },
+    {
+      "wrong": "以P为圆心画弧时，只在OP一侧取到A，就急着以A为圆心画弧。",
+      "why": "只有一点不能确定过P的垂线，P也不是线段中点。",
+      "fix": "让弧交OP所在直线于两点A、B，使PA=PB。",
+      "id": "mistake_sxp-math-dc24b04b401e_02"
+    },
+    {
+      "wrong": "作A、B两弧时取半径1 cm，而AB的一半是2 cm。",
+      "why": "两个等圆半径都小于AB的一半时没有交点，作不出垂直平分线。",
+      "fix": "取共同半径大于AB的一半，再连接两弧交点。",
+      "id": "mistake_sxp-math-dc24b04b401e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先想切线与过切点的半径有什么位置关系。",
+    "方法：把问题转成过P作OP的垂线，可借助线段垂直平分线完成。",
+    "关键步：先让P成为OP所在直线上一段的中点，再用两等半径弧找这段的垂直平分线。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知⊙O中，OP=3 cm，P为圆上一点。以P为圆心、2 cm为半径作弧，交直线OP于A、B；再以A、B为圆心、2.5 cm为半径作弧交于M、N。求直线MN与OP的关系，并说明MN是否为⊙O在P处的切线。",
+      "answer": "MN过P且MN⊥OP；MN是⊙O在P处的切线。",
+      "steps": [
+        "以P为圆心、2 cm为半径作弧，交直线OP于A、B，所以PA=PB=2 cm，P是AB中点。",
+        "AB=PA+PB=2+2=4 cm。",
+        "以A、B为圆心、同取2.5 cm为半径作弧，因2.5>AB/2=2 cm，两弧能在AB两侧相交，设交点为M、N。",
+        "AM=BM，AN=BN，所以M、N都在线段AB的垂直平分线上，直线MN就是AB的垂直平分线。",
+        "A、P、B在OP所在直线上，所以AB所在直线与OP重合，MN⊥OP且经过P。",
+        "OP是半径，P在圆上，过圆上点且垂直该点半径的直线是切线，故MN是切线。"
+      ],
+      "check": "长度核对：AB=4 cm，半长为2 cm，小于作弧半径2.5 cm，交点存在；位置核对：MN⊥OP且交于圆上点P，满足切线判定。",
+      "variants": [
+        "若OP由3 cm改为4 cm，仍按PA=PB=2 cm作弧，结论怎样？（MN仍过P且垂直OP，仍是切线）",
+        "若以A、B为圆心的共同半径改为1.8 cm，会出现什么情况？（两弧不相交，不能作出所需的垂直平分线）"
+      ],
+      "id": "example_sxp-math-dc24b04b401e_01"
+    },
+    {
+      "question": "点A在⊙O上，半径OA与水平线成30°。过A作切线t，求t与水平线所成的锐角；另一直线s经过A且与OA成80°，判断s是否可能为切线。",
+      "answer": "t与水平线所成锐角为60°；s不可能是过A的切线。",
+      "steps": [
+        "切线必须过圆上点A且垂直该点半径OA，所以t⊥OA。",
+        "取t的一个方向，它与水平正向夹角为30°+90°=120°。",
+        "直线与水平线的锐角取补角，故为180°-120°=60°。",
+        "s与OA成80°，不等于90°，所以s不垂直OA，不能成为切线。"
+      ],
+      "check": "角度核对：60°+30°=90°，说明t⊥OA；判定核对：80°≠90°，s不满足垂直半径条件。",
+      "variants": [
+        "若OA与水平线成40°，过A切线的锐角是多少？（50°）",
+        "若某直线经过A且与OA成90°，它是否可能为切线？（可能，因为A在圆上且该线垂直半径OA）"
+      ],
+      "id": "example_sxp-math-dc24b04b401e_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆的位置关系学习条目、九年级上册数学第三章圆目录",
+  "id": "sxp-math-dc24b04b401e",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.5 点与圆、直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:41:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心转化：切线问题转为过圆上点作半径的垂线。",
+    "能在题目情境中运用：先连圆心与圆上点，得到该点处半径所在直线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知⊙O中，OP=3 cm，P为圆上一点。以P为圆心、2 cm为半径作弧，交直线OP于A、B；再以A、B为圆心、2.5 cm为半径作弧交于M、N。求直线MN与OP的关系，并说明MN是否为⊙O在P处的切线。",
+    "response_levels": {
+      "gap": "出现典型错误：把连接圆心O和圆上点P的线段OP当作切线。（原因：OP沿半径方向穿过圆内，只在端点P接触圆的说法不成立；切线要与半径垂直。）",
+      "partial": "能复述部分结论（如：核心转化：切线问题转为过圆上点作半径的垂线。），但步骤不完整或缺少依据与检查。",
+      "full": "MN过P且MN⊥OP；MN是⊙O在P处的切线。；并能说明依据：以P为圆心、2 cm为半径作弧，交直线OP于A、B，所以PA=PB=2 cm，P是AB中点。；检查：长度核对：AB=4 cm，半长为2 cm，小于作弧半径2.5 cm，交点存在；位置核对：MN⊥OP且交于圆上点P，满足切线判定。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dc24b04b401e_01",
+        "pattern": "把连接圆心O和圆上点P的线段OP当作切线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把连接圆心O和圆上点P的线段OP当作切线。",
+        "next_move": "先连OP，再作过P且垂直OP的直线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dc24b04b401e_02",
+        "pattern": "以P为圆心画弧时，只在OP一侧取到A，就急着以A为圆心画弧。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：以P为圆心画弧时，只在OP一侧取到A，就急着以A为圆心画弧。",
+        "next_move": "让弧交OP所在直线于两点A、B，使PA=PB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dc24b04b401e_03",
+        "pattern": "作A、B两弧时取半径1 cm，而AB的一半是2 cm。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作A、B两弧时取半径1 cm，而AB的一半是2 cm。",
+        "next_move": "取共同半径大于AB的一半，再连接两弧交点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

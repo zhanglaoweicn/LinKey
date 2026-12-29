@@ -1,0 +1,199 @@
+{
+  "title": "梯形的定义与等腰梯形的性质：先定底腰，再用性质求解",
+  "definition": "梯形是只有一组对边平行的四边形，平行的两边叫底，不平行的两边叫腰；两腰相等的梯形叫等腰梯形。",
+  "key_points": [
+    "识别梯形：先数平行对边，必须恰好只有一组。",
+    "梯形中，平行的两边叫底；另两边叫腰，底角按同一底区分。",
+    "等腰梯形两腰相等；同一底上的两个角相等，两条对角线相等。",
+    "求角常用同底角相等和平行线同旁内角互补。",
+    "求边常从周长、腰相等和已知底入手列一元一次方程。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：从生活图形抽象梯形",
+      "detail": "观察梯子、堤坝截面等图形，只保留四边形边界；按流程判断：先看是否四边形，再数平行对边，恰好一组时命名为梯形。",
+      "visual": "flow",
+      "id": "step_sxp-math-73774069c432_01"
+    },
+    {
+      "step": "步骤2：标出底和腰",
+      "detail": "在图上标出两条平行边为底，另两边为腰；再强调“只有一组”：两组对边都平行时不是本课所讲的梯形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-73774069c432_02"
+    },
+    {
+      "step": "步骤3：认识等腰梯形",
+      "detail": "若两条腰相等，就得到等腰梯形。结合图形观察并猜想：同一底上的两个角相等，两条对角线也相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-73774069c432_03"
+    },
+    {
+      "step": "步骤4：梳理性质来路",
+      "detail": "设AB为较长底，AB∥CD，AD=BC。从C、D向AB作高，两侧直角三角形全等，得∠A=∠B；再用AB公共、AD=BC和夹角相等证△DAB≌△CBA，得对角线相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-73774069c432_04"
+    },
+    {
+      "step": "步骤5：形成解题流程",
+      "detail": "解题按流程走：标平行边定底，查两腰是否相等；求角优先用同底角相等和平行线同旁内角互补，求边优先拆周长列式。",
+      "visual": "flow",
+      "id": "step_sxp-math-73774069c432_05"
+    },
+    {
+      "step": "步骤6：回看结论是否用对条件",
+      "detail": "收束时三问：平行边是否只有一组？使用的是一般梯形还是等腰梯形？结论里的角是否同一底、对角线是否等腰条件支持？",
+      "visual": "table",
+      "id": "step_sxp-math-73774069c432_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要有一组对边平行，这个四边形就是梯形。",
+      "why": "平行四边形也有两组对边平行，若按本课定义会把它误算成梯形。",
+      "fix": "先数平行对边组数：恰好一组才是梯形，两组则不是。",
+      "id": "mistake_sxp-math-73774069c432_01"
+    },
+    {
+      "wrong": "等腰梯形中四个角都相等。",
+      "why": "同一底上的两个角才相等，跨上下底的相邻角通常互补。",
+      "fix": "先标出两底，再成对写角，如∠A=∠B、∠D=∠C。",
+      "id": "mistake_sxp-math-73774069c432_02"
+    },
+    {
+      "wrong": "任意梯形的对角线都相等。",
+      "why": "对角线相等是等腰梯形的性质，普通梯形没有这个保证。",
+      "fix": "先验证两腰相等或题目已说明等腰，再使用对角线相等。",
+      "id": "mistake_sxp-math-73774069c432_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找平行边，确认图形是不是“只有一组对边平行”的四边形。",
+    "方法：再比较两条腰；若腰相等，就把同底角相等、对角线相等列入可用性质。",
+    "关键步：求角先写明哪两个角同底，再用互补关系补角；求边先把周长写成两底加两腰。"
+  ],
+  "example_problems": [
+    {
+      "question": "等腰梯形ABCD中，AB∥CD，AD=BC，∠A=65°。求∠B、∠C、∠D的度数。",
+      "answer": "∠B=65°，∠C=115°，∠D=115°。",
+      "steps": [
+        "由AB∥CD，且AD=BC，可知ABCD是等腰梯形，AB与CD是两底。",
+        "同一底AB上的两个角相等，所以∠B=∠A=65°。",
+        "AB∥CD，AD为截线，所以∠A+∠D=180°，故∠D=180°-65°=115°。",
+        "同理，BC为截线，∠B+∠C=180°，故∠C=180°-65°=115°。"
+      ],
+      "check": "角和核对：65°+65°+115°+115°=360°；同底角∠A=∠B、∠D=∠C，符合等腰梯形性质。",
+      "variants": [
+        "变式：等腰梯形ABCD中，AB∥CD，AD=BC，若∠A=72°，则∠B=（72°），∠C=∠D=（108°）。"
+      ],
+      "id": "example_sxp-math-73774069c432_01"
+    },
+    {
+      "question": "等腰梯形EFGH中，EF∥GH，EF=8，GH=12，周长为34，求腰FG的长。",
+      "answer": "FG=7。",
+      "steps": [
+        "等腰梯形两腰相等，所以FG=EH。设FG=EH=x。",
+        "根据周长：EF+GH+FG+EH=34，代入得8+12+x+x=34。",
+        "合并常数和同类项：20+2x=34。",
+        "移项：2x=34-20=14；化系数为1：x=14÷2=7。",
+        "所以FG=7。"
+      ],
+      "check": "周长核对：8+12+7+7=34；两腰均为7，满足等腰梯形条件。",
+      "variants": [
+        "变式：等腰梯形EFGH中，EF∥GH，EF=9，GH=15，周长为40，则腰长为（8）。"
+      ],
+      "id": "example_sxp-math-73774069c432_02"
+    },
+    {
+      "question": "等腰梯形PQRS中，PQ∥RS，PS=QR，若对角线PR=13，求QS。",
+      "answer": "QS=13。",
+      "steps": [
+        "由PQ∥RS、PS=QR，可知它是等腰梯形。",
+        "等腰梯形的两条对角线相等，所以PR=QS。",
+        "已知PR=13，因此QS=13。"
+      ],
+      "check": "性质核对：两条对角线在同一等腰梯形中互换仍相等，QS=13与PR=13一致。",
+      "variants": [
+        "变式：等腰梯形PQRS中，PQ∥RS，PS=QR，若QS=20，则PR=（20）。"
+      ],
+      "id": "example_sxp-math-73774069c432_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据四边形认识与性质、八年级上册第五章四边形目录",
+  "id": "sxp-math-73774069c432",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第五章 四边形 · 4 梯形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:52:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：识别梯形：先数平行对边，必须恰好只有一组。",
+    "能在题目情境中运用：梯形中，平行的两边叫底；另两边叫腰，底角按同一底区分。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "等腰梯形ABCD中，AB∥CD，AD=BC，∠A=65°。求∠B、∠C、∠D的度数。",
+    "response_levels": {
+      "gap": "出现典型错误：只要有一组对边平行，这个四边形就是梯形。（原因：平行四边形也有两组对边平行，若按本课定义会把它误算成梯形。）",
+      "partial": "能复述部分结论（如：识别梯形：先数平行对边，必须恰好只有一组。），但步骤不完整或缺少依据与检查。",
+      "full": "∠B=65°，∠C=115°，∠D=115°。；并能说明依据：由AB∥CD，且AD=BC，可知ABCD是等腰梯形，AB与CD是两底。；检查：角和核对：65°+65°+115°+115°=360°；同底角∠A=∠B、∠D=∠C，符合等腰梯形性质。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-73774069c432_01",
+        "pattern": "只要有一组对边平行，这个四边形就是梯形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要有一组对边平行，这个四边形就是梯形。",
+        "next_move": "先数平行对边组数：恰好一组才是梯形，两组则不是。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-73774069c432_02",
+        "pattern": "等腰梯形中四个角都相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：等腰梯形中四个角都相等。",
+        "next_move": "先标出两底，再成对写角，如∠A=∠B、∠D=∠C。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-73774069c432_03",
+        "pattern": "任意梯形的对角线都相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：任意梯形的对角线都相等。",
+        "next_move": "先验证两腰相等或题目已说明等腰，再使用对角线相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

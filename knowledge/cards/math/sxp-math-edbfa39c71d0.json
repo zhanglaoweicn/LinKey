@@ -1,0 +1,231 @@
+{
+  "title": "给定函数族x³−3ax的极值讨论：导数符号分类法",
+  "definition": "讨论 x³−3ax 的极值时，先求导，再按 a 的符号判断导数零点与符号变化，从而确定无极值或极大、极小点。",
+  "key_points": [
+    "导数为 3(x²−a)，临界点由 x²=a 决定。",
+    "a≤0 时导数不变号，函数无极值。",
+    "a>0 时临界点为 ±√a，符号呈正、负、正。",
+    "x=−√a 处极大值 2a√a，x=√a 处极小值 −2a√a。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "求导定位临界点",
+      "detail": "f′(x)=3x²−3a=3(x²−a)。令 f′(x)=0：3(x²−a)=0，化系数得 x²−a=0，移项得 x²=a。",
+      "visual": "formula",
+      "id": "step_sxp-math-edbfa39c71d0_01"
+    },
+    {
+      "step": "先分参数再求根",
+      "detail": "若 a<0，x²=a 无实根；若 a=0，只有 x=0；若 a>0，开方得 x=±√a。根的存在决定后续符号讨论。",
+      "visual": "flow",
+      "id": "step_sxp-math-edbfa39c71d0_02"
+    },
+    {
+      "step": "处理 a≤0",
+      "detail": "a<0 时 f′(x)=3(x²−a)>0；a=0 时 f′(x)=3x²≥0 且只在 x=0 为 0。两侧同号，不产生极值。",
+      "visual": "number-line",
+      "id": "step_sxp-math-edbfa39c71d0_03"
+    },
+    {
+      "step": "建立 a>0 符号表",
+      "detail": "临界点把数轴分成三段：x<−√a、−√a<x<√a、x>√a。取样可知 f′ 的符号依次为 +、−、+。",
+      "visual": "table",
+      "id": "step_sxp-math-edbfa39c71d0_04"
+    },
+    {
+      "step": "由变号定极值",
+      "detail": "在 −√a 处，f′ 由 + 变 −，取极大；在 √a 处，f′ 由 − 变 +，取极小。判断依据是导数变号，不是导数为 0 本身。",
+      "visual": "flow",
+      "id": "step_sxp-math-edbfa39c71d0_05"
+    },
+    {
+      "step": "代入求函数值",
+      "detail": "f(−√a)=−a√a+3a√a=2a√a；f(√a)=a√a−3a√a=−2a√a。计算时先算立方项，再合并同类项。",
+      "visual": "formula",
+      "id": "step_sxp-math-edbfa39c71d0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "令 f′(x)=0 后直接写 x=±√a。",
+      "why": "忽略 a<0 时 x²=a 无实根，a=0 时只有一个零点。",
+      "fix": "先讨论 a<0、a=0、a>0，再决定是否有实根。",
+      "id": "mistake_sxp-math-edbfa39c71d0_01"
+    },
+    {
+      "wrong": "看到 f′(0)=0 就把 x=0 判为极值点。",
+      "why": "a=0 时导数在 0 两侧同号，不满足变号条件。",
+      "fix": "列出导数符号表，检查左右两侧符号是否改变。",
+      "id": "mistake_sxp-math-edbfa39c71d0_02"
+    },
+    {
+      "wrong": "把极大值和极大值点混写。",
+      "why": "极值是函数值，极值点是对应的自变量或点。",
+      "fix": "写清“x=−√a 为极大值点，f(−√a)=2a√a 为极大值”。",
+      "id": "mistake_sxp-math-edbfa39c71d0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看参数 a 的正负，不要默认它大于 0。",
+    "方法：求导后把 3(x²−a)=0 化为 x²=a，再判断有没有实根。",
+    "关键步：若有两根，就在两根之间和两侧各取代表值，比较 f′ 的符号变化。"
+  ],
+  "example_problems": [
+    {
+      "question": "设 a=3，求 f(x)=x³−3ax 的极值。",
+      "answer": "极大值为 6√3，在 x=−√3 处取得；极小值为 −6√3，在 x=√3 处取得。",
+      "steps": [
+        "代入 a=3，得 f(x)=x³−9x，f′(x)=3x²−9=3(x²−3)。",
+        "令 f′(x)=0：3(x²−3)=0，化系数得 x²−3=0，移项得 x²=3，开方得 x=±√3。",
+        "在 −√3 左侧取 −2，f′(−2)=3>0；在 0 处 f′(0)=−9<0；在 2 处 f′(2)=3>0。",
+        "所以 f′ 在 −√3 处由 + 变 −，在 √3 处由 − 变 +。",
+        "f(−√3)=(−√3)³−9(−√3)=−3√3+9√3=6√3；f(√3)=(√3)³−9√3=3√3−9√3=−6√3。"
+      ],
+      "check": "代回导函数：f′(±√3)=3(3−3)=0；三点取样符号为 +、−、+，与极大、极小判断一致。",
+      "variants": [
+        "当 a=4 时，求 x³−3ax 的极值。（极大值 16，x=−2；极小值 −16，x=2）"
+      ],
+      "id": "example_sxp-math-edbfa39c71d0_01"
+    },
+    {
+      "question": "设 a=−2，判断 f(x)=x³−3ax 是否有极值。",
+      "answer": "无极值。",
+      "steps": [
+        "代入 a=−2，得 f(x)=x³+6x，f′(x)=3x²+6=3(x²+2)。",
+        "令 f′(x)=0：3(x²+2)=0，化系数得 x²+2=0，移项得 x²=−2。",
+        "平方数不可能为负数，所以方程无实数解，没有临界点。",
+        "又 x²+2>0，所以 f′(x)>0 恒成立，函数单调递增，无极值。"
+      ],
+      "check": "取 x=−1、0、1，f′ 分别为 9、6、9，均为正；与恒成立结论一致。",
+      "variants": [
+        "当 a=0 时，判断 x³−3ax 是否有极值。（无极值）",
+        "当 a=−5 时，判断 x³−3ax 是否有极值。（无极值）"
+      ],
+      "id": "example_sxp-math-edbfa39c71d0_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据利用导数研究函数的单调性与极值、选择性必修第一册第5章导数及其应用",
+  "id": "sxp-math-edbfa39c71d0",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.3 导数在研究函数中的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:27:46",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.4",
+        "section_title": "4.5 函数的应用（二）",
+        "pages": [
+          149,
+          174
+        ],
+        "score": 1.311,
+        "quote": "下面从考察二次函数存在零点时函数图象的特征，以及零点附近函数值的变化规律入手.（p.149）对于模型 $ y = 1.002^{x} $，由函数图象，并利用信息技术，可知在区间(805, 806)内有一个点 $ x_{0} $ 满足 $ 1.002^{x_{0}} = 5 $，由于它在区间[10, 1000]上单调递增，因此当 $ x > x_{0} $ 时，$ y > 5 $，所以该模型也不符合要求；（p.160）综合运用7. 设函数 $ f(x) = ax^2 + bx + c (a > 0, b, c \\in…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 1.25,
+        "quote": "再由初始状态  $ (t=0) $  的电流约为 4.33 A，可得  $ \\sin\\varphi=0.866 $ ，因此  $ \\varphi $  约为  $ \\frac{\\pi}{3} $ 。所以电流 i 随时间 t 变化的函数解析式是（p.251）你能借助匀速圆周运动或其他周期现象（如简谐振动、单摆等），说明这些参数的意义，以及它们的变化对函数图象的影响吗？6. 你能针对现实生活中的某种周期现象，用适当的方法搜集数据，并利用这些数据为这种周期现象建立一个函数模型吗？复习参考题5复习巩固（p.260）21.…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：导数为 3(x²−a)，临界点由 x²=a 决定。",
+    "能在题目情境中运用：a≤0 时导数不变号，函数无极值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设 a=3，求 f(x)=x³−3ax 的极值。",
+    "response_levels": {
+      "gap": "出现典型错误：令 f′(x)=0 后直接写 x=±√a。（原因：忽略 a<0 时 x²=a 无实根，a=0 时只有一个零点。）",
+      "partial": "能复述部分结论（如：导数为 3(x²−a)，临界点由 x²=a 决定。），但步骤不完整或缺少依据与检查。",
+      "full": "极大值为 6√3，在 x=−√3 处取得；极小值为 −6√3，在 x=√3 处取得。；并能说明依据：代入 a=3，得 f(x)=x³−9x，f′(x)=3x²−9=3(x²−3)。；检查：代回导函数：f′(±√3)=3(3−3)=0；三点取样符号为 +、−、+，与极大、极小判断一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-edbfa39c71d0_01",
+        "pattern": "令 f′(x)=0 后直接写 x=±√a。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：令 f′(x)=0 后直接写 x=±√a。",
+        "next_move": "先讨论 a<0、a=0、a>0，再决定是否有实根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-edbfa39c71d0_02",
+        "pattern": "看到 f′(0)=0 就把 x=0 判为极值点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 f′(0)=0 就把 x=0 判为极值点。",
+        "next_move": "列出导数符号表，检查左右两侧符号是否改变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-edbfa39c71d0_03",
+        "pattern": "把极大值和极大值点混写。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把极大值和极大值点混写。",
+        "next_move": "写清“x=−√a 为极大值点，f(−√a)=2a√a 为极大值”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.4",
+      "page": 149,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.5 函数的应用（二）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.311,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "title": "单位换算与近似数：进率换算与四舍五入",
+  "definition": "单位换算与近似数是借助进率把同一数量改写成指定单位，近似数按保留数位四舍五入，得到接近原数且便于表达的数。",
+  "key_points": [
+    "先找进率，再判断是大化小还是小化大。",
+    "大化小乘进率，小数点右移；小化大除以进率，小数点左移。",
+    "复名数拆成主单位和低单位，分别换算后相加。",
+    "取近似数看保留位的下一位，满5进1，不满5舍去。",
+    "结果必须带新单位，并用约等号表示近似关系。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定目标",
+      "detail": "先圈出原数量、原单位和目标单位，问自己：只换单位，还是还要取近似数？没有目标单位或保留要求，先不要动小数点。",
+      "visual": "flow",
+      "id": "step_sxp-math-10cac2afb4e8_01"
+    },
+    {
+      "step": "找进率",
+      "detail": "按单位类别写出进率：1 m=100 cm，1 dm=10 cm，1 km=1000 m，1 kg=1000 g，1 t=1000 kg。进率写错，后面全错。",
+      "visual": "table",
+      "id": "step_sxp-math-10cac2afb4e8_02"
+    },
+    {
+      "step": "定方向",
+      "detail": "大单位变小单位，数量变多，用乘法；小单位变大单位，数量变少，用除法。可用“单位变大数变小”帮助判断。",
+      "visual": "flow",
+      "id": "step_sxp-math-10cac2afb4e8_03"
+    },
+    {
+      "step": "移动小数点",
+      "detail": "乘10、100、1000，小数点右移1、2、3位；除以10、100、1000，小数点左移1、2、3位。位数不够时用0补位。",
+      "visual": "number-line",
+      "id": "step_sxp-math-10cac2afb4e8_04"
+    },
+    {
+      "step": "处理复名数",
+      "detail": "如3 kg 250 g这样的复名数，先保留3 kg不变，再把250 g除以1000化成0.25 kg，最后相加为3.25 kg。",
+      "visual": "formula",
+      "id": "step_sxp-math-10cac2afb4e8_05"
+    },
+    {
+      "step": "四舍五入取近似",
+      "detail": "先定保留到哪一位，再看它后一位：后一位是0～4就舍去，是5～9就向前一位进1；结果前用约等号。",
+      "visual": "flow",
+      "id": "step_sxp-math-10cac2afb4e8_06"
+    },
+    {
+      "step": "回代核对",
+      "detail": "把答案换回原单位或用乘法反查，检查数值大小和单位是否合理；如小单位换大单位后，数值通常会变小。",
+      "visual": "table",
+      "id": "step_sxp-math-10cac2afb4e8_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把350 cm写成35 m。",
+      "why": "把厘米换米时进率100看成10，小数点只左移一位。",
+      "fix": "先写350÷100，再把小数点左移两位，得到3.5 m。",
+      "id": "mistake_sxp-math-10cac2afb4e8_01"
+    },
+    {
+      "wrong": "把2.05 t写成2 t 5 kg。",
+      "why": "把0.05吨误按100千克换算，忘了1吨=1000千克。",
+      "fix": "0.05×1000=50，所以2.05 t=2 t 50 kg。",
+      "id": "mistake_sxp-math-10cac2afb4e8_02"
+    },
+    {
+      "wrong": "把4.96保留一位小数写成4.9。",
+      "why": "百分位是6，应向十分位进1，不能因为十分位是9就停在4.9。",
+      "fix": "看百分位6，十分位9进1后满十，结果约等于5.0，保留一位小数的0不能省。",
+      "id": "mistake_sxp-math-10cac2afb4e8_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先找原单位和目标单位，判断要乘进率还是除以进率；若题目要近似数，再圈出保留数位。",
+    "方法提示：单位换算写成“原数×进率或÷进率=新数”；取近似数时只看保留位的下一位，按四舍五入决定舍或进。",
+    "关键步提示：复名数要先拆再合；小数点移动位数等于进率中0的个数，移动后别忘检查单位和数值大小。"
+  ],
+  "example_problems": [
+    {
+      "question": "一段彩带长2.6 m，改用厘米作单位是多少厘米？一袋面粉重3400 g，改用千克作单位是多少千克？",
+      "answer": "260 cm；3.4 kg",
+      "steps": [
+        "米换厘米：1 m=100 cm，大单位变小单位，用乘法，2.6×100=260。",
+        "所以2.6 m=260 cm。",
+        "克换千克：1 kg=1000 g，小单位变大单位，用除法，3400÷1000=3.4。",
+        "所以3400 g=3.4 kg。"
+      ],
+      "check": "260 cm÷100=2.6 m，3.4 kg×1000=3400 g；单位还原后与原数相同。",
+      "variants": [
+        "4.05 m =（ ）cm（答案：405 cm）",
+        "560 g =（ ）kg（答案：0.56 kg）",
+        "7.2 km =（ ）m（答案：7200 m）"
+      ],
+      "id": "example_sxp-math-10cac2afb4e8_01"
+    },
+    {
+      "question": "一只小狗重3 kg 250 g，改成用千克作单位是多少千克？一根绳子长5 m 6 dm，改成用米作单位是多少米？",
+      "answer": "3.25 kg；5.6 m",
+      "steps": [
+        "3 kg 250 g是复名数，3 kg部分保持为3 kg。",
+        "250 g换kg：250÷1000=0.25 kg。",
+        "合并：3+0.25=3.25 kg。",
+        "5 m 6 dm中，6 dm换m：6÷10=0.6 m。",
+        "合并：5+0.6=5.6 m。"
+      ],
+      "check": "3.25 kg=3 kg+0.25 kg，0.25×1000=250 g；5.6 m=5 m+0.6 m，0.6×10=6 dm，分拆后与原复名数一致。",
+      "variants": [
+        "2 kg 50 g =（ ）kg（答案：2.05 kg）",
+        "8 m 3 dm =（ ）m（答案：8.3 m）",
+        "6 km 400 m =（ ）km（答案：6.4 km）"
+      ],
+      "id": "example_sxp-math-10cac2afb4e8_02"
+    },
+    {
+      "question": "一只小猫体重2.356 kg。请分别保留整数、一位小数、两位小数写出近似体重；再把原体重改成用克作单位是多少克？",
+      "answer": "约2 kg；约2.4 kg；约2.36 kg；2356 g",
+      "steps": [
+        "保留整数，看十分位3，3小于5，舍去小数部分，约2 kg。",
+        "保留一位小数，看百分位5，满5向十分位进1，3变4，约2.4 kg。",
+        "保留两位小数，看千分位6，满5向百分位进1，5变6，约2.36 kg。",
+        "千克换克：1 kg=1000 g，2.356×1000=2356，得2356 g。"
+      ],
+      "check": "2.356的十分位、百分位、千分位判断与三步舍入一致；2356 g÷1000=2.356 kg，换算可还原。",
+      "variants": [
+        "4.273 kg保留一位小数是（ ）kg（答案：4.3 kg）",
+        "7.508 m保留两位小数是（ ）m（答案：7.51 m）",
+        "1.249 kg保留整数是（ ）kg（答案：1 kg）"
+      ],
+      "id": "example_sxp-math-10cac2afb4e8_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据数的认识、义务教育教科书·数学四年级下册·小数的意义和性质目录",
+  "id": "sxp-math-10cac2afb4e8",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "五 动物世界——小数的意义和性质 · 单位换算与近似数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 09:24:06",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "4 小数的意义和性质",
+        "section_id": "pep_math_4b:4.1",
+        "section_title": "4 小数的意义和性质",
+        "pages": [
+          37,
+          61
+        ],
+        "score": 1.295,
+        "quote": "4. 小数与单位换算按照身高从高到低给下面的小朋友排序。低给下面的80 cm 1 m 45 cm 1.32 m 0.95 m这些数据太乱了， 改成相同计量怎么比呢？单位的数。在实际生活和计算中，有时需要把不同计量单位的数据进行改写。1 把上面的数据改成用“米”作单位的数据。（p.51）做一做24 dm=（ ）m 1450 g=（ ）kg6 km 350 m=（ ）km 8 t 40 kg=（ ）t2 把上页的数据改成用“厘米”作单位的数据。0.95 m= cm小丽这样想： 小明这样想：0.95 m 1 m=100…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找进率，再判断是大化小还是小化大。",
+    "能在题目情境中运用：大化小乘进率，小数点右移；小化大除以进率，小数点左移。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一段彩带长2.6 m，改用厘米作单位是多少厘米？一袋面粉重3400 g，改用千克作单位是多少千克？",
+    "response_levels": {
+      "gap": "出现典型错误：把350 cm写成35 m。（原因：把厘米换米时进率100看成10，小数点只左移一位。）",
+      "partial": "能复述部分结论（如：先找进率，再判断是大化小还是小化大。），但步骤不完整或缺少依据与检查。",
+      "full": "260 cm；3.4 kg；并能说明依据：米换厘米：1 m=100 cm，大单位变小单位，用乘法，2.6×100=260。；检查：260 cm÷100=2.6 m，3.4 kg×1000=3400 g；单位还原后与原数相同。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-10cac2afb4e8_01",
+        "pattern": "把350 cm写成35 m。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把350 cm写成35 m。",
+        "next_move": "先写350÷100，再把小数点左移两位，得到3.5 m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-10cac2afb4e8_02",
+        "pattern": "把2.05 t写成2 t 5 kg。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把2.05 t写成2 t 5 kg。",
+        "next_move": "0.05×1000=50，所以2.05 t=2 t 50 kg。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-10cac2afb4e8_03",
+        "pattern": "把4.96保留一位小数写成4.9。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把4.96保留一位小数写成4.9。",
+        "next_move": "看百分位6，十分位9进1后满十，结果约等于5.0，保留一位小数的0不能省。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:4.1",
+      "page": 37,
+      "book_title": "义务教育教科书·数学四年级下册",
+      "chapter_title": "4 小数的意义和性质",
+      "section_title": "4 小数的意义和性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.295,
+      "review": "mapped"
+    }
+  ]
+}

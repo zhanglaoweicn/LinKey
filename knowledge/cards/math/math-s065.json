@@ -1,0 +1,170 @@
+{
+  "title": "二项式定理：通项定位与系数计算",
+  "definition": "二项式定理说明(a+b)^n可展开为Σ_{r=0}^{n}C(n,r)a^{n-r}b^r，利用通项能快速定位并计算指定项。",
+  "key_points": [
+    "通项T_{r+1}=C(n,r)a^{n-r}b^r，其中r=0,1,…,n。",
+    "二项式系数是C(n,r)，项的系数还要乘a^{n-r}b^r中的数值与符号。",
+    "求指定项先合并字母指数，再令指数等于目标值解出r。",
+    "二项式系数具有对称性C(n,r)=C(n,n-r)，中间项系数通常最大。",
+    "赋值法可求系数和：令a=b=1，展开式右边为2^n。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从选法看展开",
+      "detail": "把(a+b)^n看成n个括号相乘，每个括号选a或b；按选中b的个数r合并同类项，共n+1类。",
+      "visual": "tree",
+      "id": "step_math-s065_01"
+    },
+    {
+      "step": "写出通项",
+      "detail": "第r+1项为T_{r+1}=C(n,r)a^{n-r}b^r，其中C(n,r)来自n个位置中选r个取b，r=0,1,…,n。",
+      "visual": "formula",
+      "id": "step_math-s065_02"
+    },
+    {
+      "step": "认识二项式系数",
+      "detail": "C(n,0),C(n,1),…,C(n,n)叫二项式系数，具有对称性C(n,r)=C(n,n-r)；n=6时可列表观察增减与最大。",
+      "visual": "table",
+      "id": "step_math-s065_03"
+    },
+    {
+      "step": "求指定项的方法",
+      "detail": "先把a^{n-r}b^r的字母部分合并成一个幂，令其指数等于目标指数，解出r；再代回通项算数值系数。",
+      "visual": "formula",
+      "id": "step_math-s065_04"
+    },
+    {
+      "step": "区分两类系数",
+      "detail": "项的系数=二项式系数×a^{n-r}的数值×b^r的数值；负号要随r的奇偶进入，不能只写C(n,r)。",
+      "visual": "chart",
+      "id": "step_math-s065_05"
+    },
+    {
+      "step": "例题定位演示",
+      "detail": "对(2x-1/x)^6，通项中x的指数为6-2r；令6-2r=0得r=3，再代回通项完成定位与计算。",
+      "visual": "table",
+      "id": "step_math-s065_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把二项式系数C(n,r)直接当作项的系数，忘记乘a^{n-r}和b^r中的数值与符号。",
+      "why": "二项式系数只由位置选择数决定，项的系数还含底数的幂和负号。",
+      "fix": "写通项后把数值部分单独圈出，先算C(n,r)，再乘a^{n-r}b^r的数值。",
+      "id": "mistake_math-s065_01"
+    },
+    {
+      "wrong": "求常数项时只令r=0，或把x的指数合并成6-r。",
+      "why": "通项中b的x在分母，指数是负的，必须合并为6-2r。",
+      "fix": "先把(1/x)^r写成x^{-r}，再与x^{6-r}相加指数。",
+      "id": "mistake_math-s065_02"
+    },
+    {
+      "wrong": "解出r后不回代，直接把r当作答案。",
+      "why": "r只定位第几项，题目问的是该项的系数或项，需要代回通项。",
+      "fix": "解出r后检查范围并代回T_{r+1}计算完整结果。",
+      "id": "mistake_math-s065_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目要的是某一项的系数、常数项还是二项式系数，明确目标指数。",
+    "写出通项T_{r+1}=C(n,r)a^{n-r}b^r，把含x的幂合并成一个指数。",
+    "令x的指数等于目标值解出r，再代回通项算数值；注意负号和底数幂不要漏。"
+  ],
+  "example_problems": [
+    {
+      "question": "求(2x-1/x)^6展开式中的常数项。",
+      "answer": "-160",
+      "steps": [
+        "设通项T_{r+1}=C(6,r)(2x)^{6-r}(-1/x)^r。",
+        "合并x的指数：x^{6-r}·x^{-r}=x^{6-2r}，系数部分为C(6,r)2^{6-r}(-1)^r。",
+        "常数项要求x指数为0，令6-2r=0，解得r=3。",
+        "代回：C(6,3)2^{3}(-1)^3=20×8×(-1)=-160。"
+      ],
+      "check": "r=3在0≤r≤6内；指数6-2×3=0；系数20×8×(-1)=-160，计算与定义一致。",
+      "variants": [
+        "求(2x-1/x)^6展开式中x^2的系数（240）",
+        "求(2x-1/x)^6展开式中x^4的系数（-192）"
+      ],
+      "id": "example_math-s065_01"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "tree",
+    "table",
+    "chart"
+  ],
+  "source": "自写讲义；依据计数原理、选择性必修第三册计数原理",
+  "id": "math-s065",
+  "subject": "math",
+  "grade": "选择性必修第三册",
+  "chapter": "计数原理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：通项T_{r+1}=C(n,r)a^{n-r}b^r，其中r=0,1,…,n。",
+    "能在题目情境中运用：二项式系数是C(n,r)，项的系数还要乘a^{n-r}b^r中的数值与符号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求(2x-1/x)^6展开式中的常数项。",
+    "response_levels": {
+      "gap": "出现典型错误：把二项式系数C(n,r)直接当作项的系数，忘记乘a^{n-r}和b^r中的数值与符号。（原因：二项式系数只由位置选择数决定，项的系数还含底数的幂和负号。）",
+      "partial": "能复述部分结论（如：通项T_{r+1}=C(n,r)a^{n-r}b^r，其中r=0,1,…,n。），但步骤不完整或缺少依据与检查。",
+      "full": "-160；并能说明依据：设通项T_{r+1}=C(6,r)(2x)^{6-r}(-1/x)^r。；检查：r=3在0≤r≤6内；指数6-2×3=0；系数20×8×(-1)=-160，计算与定义一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s065_01",
+        "pattern": "把二项式系数C(n,r)直接当作项的系数，忘记乘a^{n-r}和b^r中的数值与符号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把二项式系数C(n,r)直接当作项的系数，忘记乘a^{n-r}和b^r中的数值与符号。",
+        "next_move": "写通项后把数值部分单独圈出，先算C(n,r)，再乘a^{n-r}b^r的数值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s065_02",
+        "pattern": "求常数项时只令r=0，或把x的指数合并成6-r。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求常数项时只令r=0，或把x的指数合并成6-r。",
+        "next_move": "先把(1/x)^r写成x^{-r}，再与x^{6-r}相加指数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s065_03",
+        "pattern": "解出r后不回代，直接把r当作答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出r后不回代，直接把r当作答案。",
+        "next_move": "解出r后检查范围并代回T_{r+1}计算完整结果。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

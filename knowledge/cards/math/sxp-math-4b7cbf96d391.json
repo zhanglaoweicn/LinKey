@@ -1,0 +1,245 @@
+{
+  "title": "幂函数的判定：三看法识别标准式",
+  "definition": "幂函数是形如 y=x^α 的函数，其中 x 为自变量、α 为常数；判定核心是底数只能是x、指数恒定、系数恰为1且无额外项。",
+  "key_points": [
+    "标准式只有一线：右边必须是x的常数次幂。",
+    "底数必须是单独的自变量x，不能是x+1或2x。",
+    "指数可为常数，正负整数、分数都先看是否恒定。",
+    "系数为1，且没有加减项；定义域按式子有意义确定。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立标准式",
+      "detail": "把目标式记成 y=x^α：左边只有函数值，右边是单独的 x 的常数次幂。α可正、可负、可为分数；定义域由式子有意义确定。",
+      "visual": "formula",
+      "id": "step_sxp-math-4b7cbf96d391_01"
+    },
+    {
+      "step": "第一看：底数",
+      "detail": "先看底数：幂的底数必须就是自变量x，不能是x+1、2x、x^2等整体；底数不合格直接排除。",
+      "visual": "flow",
+      "id": "step_sxp-math-4b7cbf96d391_02"
+    },
+    {
+      "step": "第二看：指数",
+      "detail": "再看指数：指数必须是常数，不能含x；如3、-2、1/2符合，x+1不符合。",
+      "visual": "formula",
+      "id": "step_sxp-math-4b7cbf96d391_03"
+    },
+    {
+      "step": "第三看：系数与附加项",
+      "detail": "最后看系数和附加项：x^α前的系数必须是1，后面不能加常数或其他项；有2x^3、x^2+1都不能算。",
+      "visual": "flow",
+      "id": "step_sxp-math-4b7cbf96d391_04"
+    },
+    {
+      "step": "整理判定流程",
+      "detail": "把判定整理成表：底数x、指数常数、系数1、无额外项，四项全过才是；只要一项不过，写出被违背的条件即可。",
+      "visual": "table",
+      "id": "step_sxp-math-4b7cbf96d391_05"
+    },
+    {
+      "step": "补看定义域",
+      "detail": "对负指数和分数指数，先写出式子有意义的范围，如x^(-2)要x≠0，x^(1/2)要x≥0；定义域不改变判定标准。",
+      "visual": "number-line",
+      "id": "step_sxp-math-4b7cbf96d391_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到x的乘方就判为幂函数，如 y=2x^3 也是幂函数。",
+      "why": "忽略标准式系数必须为1。",
+      "fix": "先把式子与y=x^α比较，系数不是1就排除。",
+      "id": "mistake_sxp-math-4b7cbf96d391_01"
+    },
+    {
+      "wrong": "把 y=(x+1)^2 当作幂函数。",
+      "why": "底数是x+1，不是单独的自变量x。",
+      "fix": "先看底数是否只有x，底数不单独就排除。",
+      "id": "mistake_sxp-math-4b7cbf96d391_02"
+    },
+    {
+      "wrong": "认为 y=x^(-2) 不是幂函数，因为指数不是正数。",
+      "why": "指数只要求为常数，可以为负数。",
+      "fix": "确认指数恒定、底数为x，再注明x≠0即可。",
+      "id": "mistake_sxp-math-4b7cbf96d391_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先整体观察解析式，不要只看到乘方就下结论。",
+    "方法：按底数、指数、系数与附加项顺序逐项核对。",
+    "关键步：把式子尝试写成 y=x^α；若还要留下额外因子或加减项，就停在那里说明理由。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断 f(x)=x^(-3) 是否为幂函数，并写出定义域。",
+      "answer": "是，定义域为 x≠0。",
+      "steps": [
+        "写成标准形 y=x^α，可得 α=-3。",
+        "指数 -3 是常数，底数是单独的自变量 x。",
+        "x^(-3) 前的系数是1，且没有加减项。",
+        "负指数要求 x≠0，因此定义域为 x≠0。"
+      ],
+      "check": "验算：取α=-3代回y=x^α，右端为x^(-3)；零不能作负指数底数，定义域与解析式一致。",
+      "variants": [
+        "g(x)=x^(1/2)（是，定义域x≥0）",
+        "g(x)=x^(-1)（是，定义域x≠0）"
+      ],
+      "id": "example_sxp-math-4b7cbf96d391_01"
+    },
+    {
+      "question": "判断 h(x)=3x^2 是否为幂函数。",
+      "answer": "不是。",
+      "steps": [
+        "先把式子看成3与x^2的乘积，即系数是3。",
+        "标准式y=x^α要求x^α前的系数为1。",
+        "这里保留下来的系数3无法由y=x^α产生，所以不是幂函数。"
+      ],
+      "check": "验算：取x=2，h(2)=3×4=12，而x^2=4；两式不同，说明不能改写成标准式。",
+      "variants": [
+        "y=-x^3（不是，系数为-1）",
+        "y=4x^(-2)（不是，系数为4）"
+      ],
+      "id": "example_sxp-math-4b7cbf96d391_02"
+    },
+    {
+      "question": "判断 q(x)=(x+2)^2-4 是否为幂函数。",
+      "answer": "不是。",
+      "steps": [
+        "先看底数：括号内是x+2，不是单独的自变量x。",
+        "若展开合并，q(x)=x^2+4x，仍多出4x这一附加项。",
+        "标准式只允许x^α单独出现，因此q(x)不是幂函数。"
+      ],
+      "check": "验算：取x=1，q(1)=(1+2)^2-4=5；若误当成x^2则为1，二者不相等。",
+      "variants": [
+        "y=(x-1)^3（不是，底数不是x）",
+        "y=x^2+1（不是，有额外常数项）"
+      ],
+      "id": "example_sxp-math-4b7cbf96d391_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据幂函数、普通高中教科书·数学必修第一册·第三章 函数的概念与性质·3.3 幂函数",
+  "id": "sxp-math-4b7cbf96d391",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:04:58",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.3",
+        "section_title": "3.3 幂函数",
+        "pages": [
+          96,
+          99
+        ],
+        "score": 3.833,
+        "quote": "前面学习了函数的概念，利用函数概念和对图象的观察，研究了函数的一些性质。本节我们利用这些知识研究一类新的函数。先看几个实例。(1) 如果张红以 1 元/kg 的价格购买了某种蔬菜 w kg, 那么她需要支付 p = w 元, 这里 p 是 w 的函数;（p.96）$\\sqrt{S}$ 也可以表示为 $S^{\\frac{1}{2}}$观察观察（1）～（5）中的函数解析式，它们有什么共同特征？实际上，这些函数的解析式都具有幂的形式，而且都是以幂的底数为自变量；幂的指数都是常数，分别是1，2，3， $ \\frac{1}{…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.4",
+        "section_title": "3.4 函数的应用（一）",
+        "pages": [
+          100,
+          110
+        ],
+        "score": 3.218,
+        "quote": "在研究这些基本性质时，一般是先从几何直观（观察图象）入手，然后运用自然语言描述函数的图象特征，最后抽象到用数学符号刻画相应的数量特征。研究某个函数的性质，则要利用单调性、奇偶性等定义，通过推理、运算来实现。这是一个渐进的过程，也是数学学习和研究中经常使用的方法。（p.106）请你带着下面的问题，复习一下全章内容吧！1. 通过本章学习，你对函数概念有什么新的认识？2. 你能结合具体实例，分析、比较函数的各种表示方法的特点吗？3. 函数的性质一般包括哪些方面？为什么要研究这些性质？你能总结一下研究函数性质的一般过程和方…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：标准式只有一线：右边必须是x的常数次幂。",
+    "能在题目情境中运用：底数必须是单独的自变量x，不能是x+1或2x。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断 f(x)=x^(-3) 是否为幂函数，并写出定义域。",
+    "response_levels": {
+      "gap": "出现典型错误：看到x的乘方就判为幂函数，如 y=2x^3 也是幂函数。（原因：忽略标准式系数必须为1。）",
+      "partial": "能复述部分结论（如：标准式只有一线：右边必须是x的常数次幂。），但步骤不完整或缺少依据与检查。",
+      "full": "是，定义域为 x≠0。；并能说明依据：写成标准形 y=x^α，可得 α=-3。；检查：验算：取α=-3代回y=x^α，右端为x^(-3)；零不能作负指数底数，定义域与解析式一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4b7cbf96d391_01",
+        "pattern": "看到x的乘方就判为幂函数，如 y=2x^3 也是幂函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到x的乘方就判为幂函数，如 y=2x^3 也是幂函数。",
+        "next_move": "先把式子与y=x^α比较，系数不是1就排除。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4b7cbf96d391_02",
+        "pattern": "把 y=(x+1)^2 当作幂函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y=(x+1)^2 当作幂函数。",
+        "next_move": "先看底数是否只有x，底数不单独就排除。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4b7cbf96d391_03",
+        "pattern": "认为 y=x^(-2) 不是幂函数，因为指数不是正数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 y=x^(-2) 不是幂函数，因为指数不是正数。",
+        "next_move": "确认指数恒定、底数为x，再注明x≠0即可。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.3",
+      "page": 96,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.3 幂函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.833,
+      "review": "mapped"
+    }
+  ]
+}

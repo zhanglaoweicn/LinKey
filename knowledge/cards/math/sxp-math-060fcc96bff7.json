@@ -1,0 +1,230 @@
+{
+  "title": "正多边形和圆：用中心角、边心距搭桥",
+  "definition": "正多边形和圆的关系可用外接圆统一描述：各顶点在同一圆上时形成外接圆，圆心到各边距离相等并确定内切圆，相邻顶点所对圆心角把圆周等分。",
+  "key_points": [
+    "正 n 边形顶点等分外接圆，中心角为 360°÷n。",
+    "连接圆心与顶点，可把正多边形分成 n 个全等三角形。",
+    "边心距是圆心到边的垂线段，垂足平分该边。",
+    "面积可用 S=1/2×周长×边心距。",
+    "常用勾股定理和特殊角求半径、边长、边心距。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立图形",
+      "detail": "先把正多边形放在圆中：连接圆心与每个顶点。半径相等，相邻顶点间的弦相等，于是圆被等分成同样的弧。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-060fcc96bff7_01"
+    },
+    {
+      "step": "抓住中心角",
+      "detail": "设边数为 n，每个中心角等于 360°÷n。这个角决定小三角形的形状，正六边形为 60°，正方形为 90°。",
+      "visual": "angle",
+      "id": "step_sxp-math-060fcc96bff7_02"
+    },
+    {
+      "step": "认识边心距",
+      "detail": "从圆心向任一边作垂线，垂足平分该边；这条垂线段叫边心距，也是内切圆半径。用它作小三角形的高。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-060fcc96bff7_03"
+    },
+    {
+      "step": "推导面积公式",
+      "detail": "若边长为 a、边心距为 r，一个小三角形面积是 ar/2，n 个合起来为 nar/2。又 na 是周长 C，所以 S=Cr/2。",
+      "visual": "formula",
+      "id": "step_sxp-math-060fcc96bff7_04"
+    },
+    {
+      "step": "形成计算流程",
+      "detail": "做题按流程走：看边数→求中心角→利用垂径和勾股求边长或边心距→求周长→代入面积公式。",
+      "visual": "flow",
+      "id": "step_sxp-math-060fcc96bff7_05"
+    },
+    {
+      "step": "处理反求问题",
+      "detail": "遇到反求题，先把已知量对应到 R、a、r 中的哪一个；列式后先化简系数再求解，最后回代检查大小关系。",
+      "visual": "labeled",
+      "id": "step_sxp-math-060fcc96bff7_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把正六边形外接圆半径直接当作边心距代入面积公式。",
+      "why": "外接圆半径连接圆心和顶点，边心距垂直边；正六边形中边长等于外接圆半径，但边心距更短。",
+      "fix": "先向边作垂线，标出 OM⊥AB，确认 OM 才是边心距。",
+      "id": "mistake_sxp-math-060fcc96bff7_01"
+    },
+    {
+      "wrong": "计算中心角时用 180°÷n。",
+      "why": "中心角围绕圆心一周，总和是 360°，不是 180°。",
+      "fix": "统一用 360°÷n，例如正六边形为 60°，正方形为 90°。",
+      "id": "mistake_sxp-math-060fcc96bff7_02"
+    },
+    {
+      "wrong": "把面积公式写成 S=C·R。",
+      "why": "把多边形分成三角形后，小三角形的高是边心距 r，不是外接圆半径 R。",
+      "fix": "先求出边心距 r，再用 S=1/2×C×r。",
+      "id": "mistake_sxp-math-060fcc96bff7_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把图形补成圆心到各顶点的放射状分割，观察能否分成全等三角形。",
+    "方法：求中心角，再向一边作垂线，利用垂径和勾股找边长、边心距的关系。",
+    "关键步：正六边形中先判定小三角形类型，再作垂线求高；若反求，先化系数后求解。"
+  ],
+  "example_problems": [
+    {
+      "question": "半径为 6 cm 的圆内接正六边形，求它的周长和面积。",
+      "answer": "周长为 36 cm，面积为 54√3 cm²。",
+      "steps": [
+        "正六边形中心角为 360°÷6=60°。连接圆心 O 与相邻顶点 A、B，OA=OB=6 cm，且∠AOB=60°，所以△OAB 是等边三角形，边长 AB=6 cm。",
+        "作 OM⊥AB，垂足 M 平分 AB，所以 AM=3 cm。由勾股定理，OM²=OA²-AM²=6²-3²=27，得 OM=3√3 cm。",
+        "周长 C=6×AB=6×6=36 cm。面积 S=1/2×C×OM=1/2×36×3√3=54√3 cm²。"
+      ],
+      "check": "验算：每个小三角形面积为 1/2×6×3√3=9√3 cm²，6 个共 54√3 cm²；边心距 3√3 cm 小于半径 6 cm，大小关系合理。",
+      "variants": [
+        "半径为 3 cm 的圆内接正六边形，求周长和面积（答案：18 cm，27√3/2 cm²）。"
+      ],
+      "id": "example_sxp-math-060fcc96bff7_01"
+    },
+    {
+      "question": "已知圆内接正方形边长为 8 cm，求这个圆的半径、正方形的边心距和面积。",
+      "answer": "外接圆半径为 4√2 cm，边心距为 4 cm，面积为 64 cm²。",
+      "steps": [
+        "正方形对角线是外接圆直径。由勾股定理，对角线 d²=8²+8²=128，所以 d=8√2 cm，外接圆半径 R=d/2=4√2 cm。",
+        "设边心距为 r，取一边中点 M，则半边长为 4 cm。由 R²=r²+4²，得 r²=(4√2)²-4²=32-16=16，所以 r=4 cm。",
+        "周长 C=4×8=32 cm。面积 S=1/2×C×r=1/2×32×4=64 cm²。"
+      ],
+      "check": "验算：正方形面积也等于边长平方，8²=64 cm²，与公式结果一致；R=4√2 cm 大于 r=4 cm，符合图形关系。",
+      "variants": [
+        "圆内接正方形边长为 10 cm，求外接圆半径和边心距（答案：5√2 cm，5 cm）。"
+      ],
+      "id": "example_sxp-math-060fcc96bff7_02"
+    },
+    {
+      "question": "一个圆内接正六边形的边心距为 4√3 cm，求外接圆半径、周长和面积。",
+      "answer": "外接圆半径为 8 cm，周长为 48 cm，面积为 96√3 cm²。",
+      "steps": [
+        "正六边形中心角为 60°，连接圆心与相邻两顶点得到等边三角形。设外接圆半径为 R，则该等边三角形边长为 R，边心距是它的高。",
+        "等边三角形高为边长的 √3/2 倍，所以 4√3=(√3/2)R。两边同除以 √3，得 4=R/2；两边乘 2，得 R=8 cm。",
+        "正六边形边长等于 R，故周长 C=6×8=48 cm。面积 S=1/2×C×r=1/2×48×4√3=96√3 cm²。"
+      ],
+      "check": "验算：把 R=8 cm 代回高，(√3/2)×8=4√3 cm，与已知边心距一致；面积单位为 cm²，量纲正确。",
+      "variants": [
+        "圆内接正六边形的边心距为 5√3 cm，求外接圆半径、周长和面积（答案：10 cm，60 cm，150√3 cm²）。"
+      ],
+      "id": "example_sxp-math-060fcc96bff7_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle",
+    "labeled"
+  ],
+  "source": "自写讲义；依据正多边形与圆、义务教育教科书·数学九年级上册·第二十四章 圆",
+  "id": "sxp-math-060fcc96bff7",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.6 正多边形与圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:55:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十四章 圆",
+        "section_id": "pep_math_9a:4.1",
+        "section_title": "第二十四章 圆",
+        "pages": [
+          85,
+          132
+        ],
+        "score": 1.341,
+        "quote": "例 如图２４．３４，有一个亭子，它的地基是半径为４ｍ的正六边形，求地基的周长和面积（结果保留小数点后一位）．F EO A DRrB P C图２４．３４解：如图２４．３４，连接犗犅，犗犆．因为六边形犃犅犆犇犈犉是正六边形，所以它的中心角等于３６０° ６＝６０°，△犗犅犆是等边三角形，从而正六边形的边长等（p.113）３．分别求半径为犚的圆内接正三角形、正方形的边长、边心距和面积．!\"#$%&'６０１（p.113）１．画一个半径为２ｃｍ的正五边形，再作出这个正五边形的各条对角线，画出一个五角星．２．用等分圆周的方…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：正 n 边形顶点等分外接圆，中心角为 360°÷n。",
+    "能在题目情境中运用：连接圆心与顶点，可把正多边形分成 n 个全等三角形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "半径为 6 cm 的圆内接正六边形，求它的周长和面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把正六边形外接圆半径直接当作边心距代入面积公式。（原因：外接圆半径连接圆心和顶点，边心距垂直边；正六边形中边长等于外接圆半径，但边心距更短。）",
+      "partial": "能复述部分结论（如：正 n 边形顶点等分外接圆，中心角为 360°÷n。），但步骤不完整或缺少依据与检查。",
+      "full": "周长为 36 cm，面积为 54√3 cm²。；并能说明依据：正六边形中心角为 360°÷6=60°。连接圆心 O 与相邻顶点 A、B，OA=OB=6 cm，且∠AOB=60°，所以△OAB 是等边三角形，边长 AB=6 cm。；检查：验算：每个小三角形面积为 1/2×6×3√3=9√3 cm²，6 个共 54√3 cm²；边心距 3√3 cm 小于半径 6 cm，大小关系合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-060fcc96bff7_01",
+        "pattern": "把正六边形外接圆半径直接当作边心距代入面积公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把正六边形外接圆半径直接当作边心距代入面积公式。",
+        "next_move": "先向边作垂线，标出 OM⊥AB，确认 OM 才是边心距。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-060fcc96bff7_02",
+        "pattern": "计算中心角时用 180°÷n。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算中心角时用 180°÷n。",
+        "next_move": "统一用 360°÷n，例如正六边形为 60°，正方形为 90°。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-060fcc96bff7_03",
+        "pattern": "把面积公式写成 S=C·R。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把面积公式写成 S=C·R。",
+        "next_move": "先求出边心距 r，再用 S=1/2×C×r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:4.1",
+      "page": 85,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十四章 圆",
+      "section_title": "第二十四章 圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.341,
+      "review": "mapped"
+    }
+  ]
+}

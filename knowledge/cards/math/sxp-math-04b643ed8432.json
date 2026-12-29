@@ -1,0 +1,180 @@
+{
+  "title": "线面平行的判定与基础应用：找平面内平行线",
+  "definition": "若平面外的直线与平面内一条直线平行，则这条直线与该平面平行；判断时关键是在平面内找到这条“参照线”。",
+  "key_points": [
+    "判定三条件：直线在面外、平面内有直线、两线平行。",
+    "常用造线：三角形中位线、平行四边形对边、成比例截线。",
+    "书写顺序：先证线在面外，再证面内有平行线。",
+    "结论边界：线面平行不表示与平面内所有直线平行。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境观察",
+      "detail": "观察天花板与墙面的交线：它可看作一条直线，与地面没有公共点。把生活图转成几何图，标出待证直线a和目标平面α。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-04b643ed8432_01"
+    },
+    {
+      "step": "提炼判定",
+      "detail": "把“a∥α”的可证形式写成：找b⊂α，使a∥b，且a不在α内。强调这是充分判定，不是凭感觉猜位置。",
+      "visual": "formula",
+      "id": "step_sxp-math-04b643ed8432_02"
+    },
+    {
+      "step": "固化流程",
+      "detail": "固定流程：标目标平面→在面内找参照线→证两线平行→说明待证线在面外→写结论。用箭头图板书。",
+      "visual": "flow",
+      "id": "step_sxp-math-04b643ed8432_03"
+    },
+    {
+      "step": "寻找参照线",
+      "detail": "若面内没有现成平行线，就优先看中点、成比例截线、平行四边形对边；新造的线必须落在目标平面内。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-04b643ed8432_04"
+    },
+    {
+      "step": "规范书写",
+      "detail": "回看证明：平行关系写清“谁∥谁”，面内关系写“谁⊂谁”，面外关系用交线说明，最后才得到线面平行。",
+      "visual": "formula",
+      "id": "step_sxp-math-04b643ed8432_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要一条直线和平面内某条直线不相交，就判定线面平行。",
+      "why": "空间中两直线不相交还可能异面，不能推出两线平行。",
+      "fix": "必须证明两线平行，且待证直线不在平面内。",
+      "id": "mistake_sxp-math-04b643ed8432_01"
+    },
+    {
+      "wrong": "证明时只写出两条线平行，直接得到线面平行。",
+      "why": "缺少待证直线不在平面内的条件，可能这条线就在平面内。",
+      "fix": "先说明该直线不在平面内，再套用判定条件。",
+      "id": "mistake_sxp-math-04b643ed8432_02"
+    },
+    {
+      "wrong": "得出线面平行后，认为它和平面内任意直线都平行。",
+      "why": "线面平行只保证直线与平面无公共点，平面内仍有与它异面的直线。",
+      "fix": "只说它与所找的那条面内直线平行，避免扩大结论。",
+      "id": "mistake_sxp-math-04b643ed8432_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把目标锁定为线面平行，再问自己平面内哪条线可能与它同向。",
+    "方法：面内没有现成线时，优先看中点、等比分点、平行四边形；这些结构能造出平行线。",
+    "关键步：落笔前检查三件事：参照线在面内、待证线不在面内、两线确实平行。"
+  ],
+  "example_problems": [
+    {
+      "question": "在三棱锥P-ABC中，D、E分别是PA、PB的中点。证明DE∥平面ABC。",
+      "answer": "DE∥平面ABC。",
+      "steps": [
+        "在△PAB中，D、E分别是PA、PB的中点，所以DE∥AB。",
+        "AB⊂平面ABC，AB是平面PAB与平面ABC的交线。",
+        "DE⊂平面PAB，且DE∥AB、DE≠AB，所以DE不在平面ABC内。",
+        "由线面平行判定，DE∥平面ABC。"
+      ],
+      "check": "位置核对：若DE落在底面ABC内，它应等于交线AB；但DE∥AB且不重合，故面外条件成立。无长度数值，不涉及量纲。",
+      "variants": [
+        "若AB=10，求DE的长。（5）",
+        "若D、E仍为PA、PB上的点且PD:DA=PE:EB=2:1，判断DE与平面ABC的关系。（DE∥平面ABC）"
+      ],
+      "id": "example_sxp-math-04b643ed8432_01"
+    },
+    {
+      "question": "在三棱锥A-BCD中，E在AD上，F在AC上，AE:ED=AF:FC=2:1，CD=12。证明EF∥平面BCD，并求EF的长。",
+      "answer": "EF∥平面BCD，EF=8。",
+      "steps": [
+        "由AE:ED=2:1，得AD=AE+ED，AE/AD=2/(2+1)=2/3；同理AF/AC=2/3。",
+        "在△ACD中，AE/AD=AF/AC，所以EF∥CD。",
+        "CD⊂平面BCD；EF在侧面ACD内且EF∥CD但不与CD重合，因此EF不在平面BCD内。",
+        "由线面平行判定，EF∥平面BCD。",
+        "由△AEF∽△ADC，EF/CD=AE/AD=2/3，所以EF=12×2/3=8。"
+      ],
+      "check": "数值核对：AE/AD=AF/AC=2/3，故EF/CD也应为2/3；12×2/3=8。位置核对：参照线CD在底面，EF不在底面，判定条件齐全。",
+      "variants": [
+        "若AE:ED=AF:FC=1:2，CD=12，求EF并判断EF与平面BCD的关系。（EF=4，EF∥平面BCD）",
+        "若CD=9且AE:ED=AF:FC=2:1，求EF。（6）"
+      ],
+      "id": "example_sxp-math-04b643ed8432_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据空间直线与平面的平行关系、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-04b643ed8432",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:20:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判定三条件：直线在面外、平面内有直线、两线平行。",
+    "能在题目情境中运用：常用造线：三角形中位线、平行四边形对边、成比例截线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在三棱锥P-ABC中，D、E分别是PA、PB的中点。证明DE∥平面ABC。",
+    "response_levels": {
+      "gap": "出现典型错误：只要一条直线和平面内某条直线不相交，就判定线面平行。（原因：空间中两直线不相交还可能异面，不能推出两线平行。）",
+      "partial": "能复述部分结论（如：判定三条件：直线在面外、平面内有直线、两线平行。），但步骤不完整或缺少依据与检查。",
+      "full": "DE∥平面ABC。；并能说明依据：在△PAB中，D、E分别是PA、PB的中点，所以DE∥AB。；检查：位置核对：若DE落在底面ABC内，它应等于交线AB；但DE∥AB且不重合，故面外条件成立。无长度数值，不涉及量纲。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-04b643ed8432_01",
+        "pattern": "只要一条直线和平面内某条直线不相交，就判定线面平行。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要一条直线和平面内某条直线不相交，就判定线面平行。",
+        "next_move": "必须证明两线平行，且待证直线不在平面内。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-04b643ed8432_02",
+        "pattern": "证明时只写出两条线平行，直接得到线面平行。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明时只写出两条线平行，直接得到线面平行。",
+        "next_move": "先说明该直线不在平面内，再套用判定条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-04b643ed8432_03",
+        "pattern": "得出线面平行后，认为它和平面内任意直线都平行。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：得出线面平行后，认为它和平面内任意直线都平行。",
+        "next_move": "只说它与所找的那条面内直线平行，避免扩大结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

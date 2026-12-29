@@ -1,0 +1,235 @@
+{
+  "title": "并联电路中的欧姆定律应用：定电压、算支路、求干流",
+  "definition": "并联电路各支路接在同一对端点上，支路电压相等，先按 I=U/R 求各支路电流，再用 I干=I1+I2 汇总得到总电流。",
+  "key_points": [
+    "并联各支路接在同一对端点上，支路电压相等。",
+    "支路电流用 I=U/R 计算，电压相同，电阻越小电流越大。",
+    "干路电流等于各支路电流之和，常用 I=I1+I2。",
+    "已知干流和一路电流时，先求另一支路电流，再求电阻。",
+    "求总等效电阻可用 R=U/I干，结果应小于最小支路电阻。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨电路",
+      "detail": "先沿导线找电流分叉和汇合位置，确认两个用电器是否并列接在同一对端点上；把并联部分圈出，防止把干路电流误当支路电流。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-8ee76159e923_01"
+    },
+    {
+      "step": "定电压",
+      "detail": "在并联部分标出各支路电压。若电源只接这一并联部分，支路电压等于电源电压；若题中给电流表或电压表，先判断它测的是哪一段。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-8ee76159e923_02"
+    },
+    {
+      "step": "算支路",
+      "detail": "先把电压、电阻、电流统一为 V、Ω、A 再代入。对每条支路分别用 I=U/R 求电流；电阻为 kΩ 时先乘 1000 换成 Ω，结果若需 mA 再换算。",
+      "visual": "formula",
+      "id": "step_sxp-physics-8ee76159e923_03"
+    },
+    {
+      "step": "求干流",
+      "detail": "根据分流处电流关系，把各支路电流相加得到干路电流；画箭头表示电流从干路流入分支、在另一端汇合，核对每条支路电流方向。",
+      "visual": "flow",
+      "id": "step_sxp-physics-8ee76159e923_04"
+    },
+    {
+      "step": "逆推未知量",
+      "detail": "若给干路电流和一条支路电流，先用 I另=I干-I知 求未知支路电流，再用 R=U/I另 求电阻；最后把结果代回支路电流检查。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-8ee76159e923_05"
+    },
+    {
+      "step": "归纳链条",
+      "detail": "形成固定思路：看连接→定并联电压→算各支路电流→求干路电流或逆推电阻。解题时每写一步都带上物理量下标，避免串路、并路混用。",
+      "visual": "flow",
+      "id": "step_sxp-physics-8ee76159e923_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把干路电流当作每条支路电流直接代入 I=U/R。",
+      "why": "并联电路在分叉处会分流，各支路电流通常不同。",
+      "fix": "先利用支路电压求各支路电流，再用支路电流相加求干路电流。",
+      "id": "mistake_sxp-physics-8ee76159e923_01"
+    },
+    {
+      "wrong": "认为并联电路中电阻越大，分得的电压越大。",
+      "why": "分压是串联电路的常见特征；并联支路接在同一对端点上，电压相同。",
+      "fix": "先确认并联端点，再令各支路电压等于并联部分两端电压。",
+      "id": "mistake_sxp-physics-8ee76159e923_02"
+    },
+    {
+      "wrong": "把 2 kΩ 直接当作 2 Ω，或把 10 mA 直接当作 10 A 代入。",
+      "why": "代入欧姆定律前应统一为 V、Ω、A，单位不一致会导致数值错误。",
+      "fix": "先换算单位：1 kΩ=1000 Ω，1 mA=0.001 A，再计算。",
+      "id": "mistake_sxp-physics-8ee76159e923_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在图上标出电流分叉点和汇合点，明确哪部分是并联。",
+    "方法：并联支路电压相同，逐支路用 I=U/R 建立电流表达式。",
+    "关键步：用干路电流等于支路电流之和列式；若求电阻，先求该支路电流。"
+  ],
+  "example_problems": [
+    {
+      "question": "两个定值电阻 R1=12 Ω、R2=20 Ω 并联在 6 V 电源两端，闭合开关后，求两条支路电流和干路电流。",
+      "answer": "I1=0.5 A，I2=0.3 A，I干=0.8 A。",
+      "steps": [
+        "并联支路电压相等：U1=U2=6 V。",
+        "I1=U1/R1=6 V/12 Ω=0.5 A。",
+        "I2=U2/R2=6 V/20 Ω=0.3 A。",
+        "I干=I1+I2=0.5 A+0.3 A=0.8 A。"
+      ],
+      "check": "量纲：V/Ω=A；验算：R总=U/I干=6 V/0.8 A=7.5 Ω，小于较小支路电阻 12 Ω，符合并联特点。",
+      "variants": "若 R2 改为 30 Ω，其余不变，干路电流为多少？（0.7 A）",
+      "id": "example_sxp-physics-8ee76159e923_01"
+    },
+    {
+      "question": "电源电压为 9 V，R1=18 Ω 与未知电阻 R2 并联，电流表串联在干路中，示数为 0.8 A，求 R2 的阻值。",
+      "answer": "R2=30 Ω。",
+      "steps": [
+        "并联支路电压相等：U1=U2=9 V。",
+        "R1 支路电流 I1=9 V/18 Ω=0.5 A。",
+        "R2 支路电流 I2=I干-I1=0.8 A-0.5 A=0.3 A。",
+        "R2=U2/I2=9 V/0.3 A=30 Ω。"
+      ],
+      "check": "代回：9 V/30 Ω=0.3 A，0.5 A+0.3 A=0.8 A；等效电阻 9 V/0.8 A=11.25 Ω，小于 18 Ω 和 30 Ω。",
+      "variants": "若干路电流改为 1.1 A，其余不变，R2 为多少？（15 Ω）",
+      "id": "example_sxp-physics-8ee76159e923_02"
+    },
+    {
+      "question": "某并联电路接在 12 V 电源上，两支路电阻分别为 R1=2 kΩ、R2=3 kΩ，求干路电流，并用 mA 表示结果。",
+      "answer": "I干=0.010 A=10 mA。",
+      "steps": [
+        "先换算单位：2 kΩ=2000 Ω，3 kΩ=3000 Ω。",
+        "并联支路电压相等：U1=U2=12 V。",
+        "I1=12 V/2000 Ω=0.006 A，I2=12 V/3000 Ω=0.004 A。",
+        "I干=0.006 A+0.004 A=0.010 A=10 mA。"
+      ],
+      "check": "量纲：V/Ω=A；代回等效电阻 R总=12 V/0.010 A=1200 Ω，小于 2000 Ω；10 mA=0.010 A。",
+      "variants": "若 R2 改为 6 kΩ，其余不变，干路电流为多少？（8 mA）",
+      "id": "example_sxp-physics-8ee76159e923_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据欧姆定律及并联电路电流规律、义务教育教科书·物理九年级全一册·第十七章 欧姆定律·第2节 欧姆定律与第十五章 电流和电路·第5节 串、并联电路中电流的规律",
+  "id": "sxp-physics-8ee76159e923",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十二章 欧姆定律 · 第四节 欧姆定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 16:26:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.2",
+        "section_title": "第2节 欧姆定律",
+        "pages": [
+          85,
+          86
+        ],
+        "score": 3.362,
+        "quote": "的两个量，就可以利用欧姆定律求出第三个量。例题1 一辆汽车的车灯接在12 V电源两端，灯丝电阻为30 Ω，求通过灯丝的电流。解 已知灯丝两端电压U=12 V，灯丝电阻R =30 Ω。根据欧姆定律，可求得通过灯丝的电流U 12 V I = = = 0.4 A（p.85）R 30 Ω由欧姆定律我们看到，在电源电压不变的情况下，可以通过改变电路中的电阻来改变电流。78 物理 九年级（p.85）例题2 如图17.2-1所示，闭合开关后，电压 V表的示数为6 V，电流表的示数为0.3 A，求电阻RR的阻值。A解 电阻R两端的…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十五章 电流和电路",
+        "section_id": "pep_physics_9:3.5",
+        "section_title": "第5节 串、并联电路中",
+        "pages": [
+          56,
+          61
+        ],
+        "score": 2.427,
+        "quote": "流过A、B、C各点的电流可能有什么关系？请做出猜想。图15.5-3 并联电路中的电流实 验探究并联电路中干路电流与各支路电流的关系1. 设计实验电路。请在下面空白处分别画出用电流表测量A、B、C三点电流的电路图。50 物理 九年级（p.57）L1 L2A1 A2 A3图15.5-64. 小明用三个电流表和两个小灯泡做实验，检验并联电路干路电流是否等于各支路电流之和，其连接的电路如图15.5-7所示。这个电路中有一根导线接错了，请在这根导线上打“×”，表示这根导线不能这样连接，然后画出正确的连接位置。（p.59）使电…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：并联各支路接在同一对端点上，支路电压相等。",
+    "能在题目情境中运用：支路电流用 I=U/R 计算，电压相同，电阻越小电流越大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "两个定值电阻 R1=12 Ω、R2=20 Ω 并联在 6 V 电源两端，闭合开关后，求两条支路电流和干路电流。",
+    "response_levels": {
+      "gap": "出现典型错误：把干路电流当作每条支路电流直接代入 I=U/R。（原因：并联电路在分叉处会分流，各支路电流通常不同。）",
+      "partial": "能复述部分结论（如：并联各支路接在同一对端点上，支路电压相等。），但步骤不完整或缺少依据与检查。",
+      "full": "I1=0.5 A，I2=0.3 A，I干=0.8 A。；并能说明依据：并联支路电压相等：U1=U2=6 V。；检查：量纲：V/Ω=A；验算：R总=U/I干=6 V/0.8 A=7.5 Ω，小于较小支路电阻 12 Ω，符合并联特点。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-8ee76159e923_01",
+        "pattern": "把干路电流当作每条支路电流直接代入 I=U/R。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把干路电流当作每条支路电流直接代入 I=U/R。",
+        "next_move": "先利用支路电压求各支路电流，再用支路电流相加求干路电流。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-8ee76159e923_02",
+        "pattern": "认为并联电路中电阻越大，分得的电压越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为并联电路中电阻越大，分得的电压越大。",
+        "next_move": "先确认并联端点，再令各支路电压等于并联部分两端电压。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-8ee76159e923_03",
+        "pattern": "把 2 kΩ 直接当作 2 Ω，或把 10 mA 直接当作 10 A 代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 2 kΩ 直接当作 2 Ω，或把 10 mA 直接当作 10 A 代入。",
+        "next_move": "先换算单位：1 kΩ=1000 Ω，1 mA=0.001 A，再计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:3.5",
+      "page": 56,
+      "quote": "并联电路干路中的电流等于各支路中的电流之和。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.514
+    }
+  ]
+}

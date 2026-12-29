@@ -1,0 +1,199 @@
+{
+  "title": "复数的开方与单位根（拓展）：辐角等分法",
+  "definition": "把非零复数写成r(cosθ+i sinθ)后，n次方根就是模取n次算术根、辐角平均分成n份并每次加2π/n得到的n个点；单位根是z^n=1的这些根。",
+  "key_points": [
+    "先化三角形式：r(cosθ+i sinθ)，其中r=|z|。",
+    "若w^n=z，则|w|=r^(1/n)，n个辐角相差2π/n。",
+    "单位根都在单位圆上，正n边形等分圆周。",
+    "z≠0时有n个不同根；z=0时只有0。",
+    "常用三次单位根：1与-1/2±√3/2 i。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确任务",
+      "detail": "把求w使w^n=z转成“模怎样、辐角怎样”的问题；先区分z=0与z≠0，非零复数才谈辐角等分。",
+      "visual": "flow",
+      "id": "step_sxp-math-44d43cbc7c40_01"
+    },
+    {
+      "step": "化为三角形式",
+      "detail": "把z写成r(cosθ+i sinθ)，r=|z|。θ用一个代表辐角即可，随后用θ+2kπ补足所有同终边角。",
+      "visual": "formula",
+      "id": "step_sxp-math-44d43cbc7c40_02"
+    },
+    {
+      "step": "比较模",
+      "detail": "设w=ρ(cosφ+i sinφ)。由w^n的模为ρ^n，与z的模r相等，取非负ρ，得ρ=r^(1/n)。",
+      "visual": "formula",
+      "id": "step_sxp-math-44d43cbc7c40_03"
+    },
+    {
+      "step": "比较辐角",
+      "detail": "由nφ=θ+2kπ，得φ=(θ+2kπ)/n。k取0,1,...,n-1即可，多取只会重复，少取会漏根。",
+      "visual": "formula",
+      "id": "step_sxp-math-44d43cbc7c40_04"
+    },
+    {
+      "step": "画出位置",
+      "detail": "在复平面先画半径r^(1/n)的圆，再按2π/n等分辐角；单位根半径为1，顶点构成正n边形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-44d43cbc7c40_05"
+    },
+    {
+      "step": "代回核验",
+      "detail": "把每个根的模乘方n次、角乘n倍，检查是否回到z的模与辐角；再数根的个数是否为n。",
+      "visual": "flow",
+      "id": "step_sxp-math-44d43cbc7c40_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只写一个根：r^(1/n)[cos(θ/n)+i sin(θ/n)]。",
+      "why": "θ只是众多辐角中的一个，漏掉θ+2kπ会漏掉其余根。",
+      "fix": "先写θ+2kπ，再令k=0,1,...,n-1。",
+      "id": "mistake_sxp-math-44d43cbc7c40_01"
+    },
+    {
+      "wrong": "把根写成cos(2kπ/n)，丢掉i sin(2kπ/n)。",
+      "why": "单位根是复数，单写余弦只得到实部，位置不在复平面上完整表示。",
+      "fix": "保留cos+i sin；也可写成坐标(cos, sin)。",
+      "id": "mistake_sxp-math-44d43cbc7c40_02"
+    },
+    {
+      "wrong": "认为0的n次方根也有n个不同值。",
+      "why": "0没有确定辐角，等分角的做法不适用。",
+      "fix": "单独处理：解w^n=0只得到w=0。",
+      "id": "mistake_sxp-math-44d43cbc7c40_03"
+    }
+  ],
+  "hints_ladder": [
+    "先把目标复数写成模和辐角，不要急着代数展开。",
+    "设未知根为ρ(cosφ+i sinφ)，比较模得到ρ，比较辐角得到φ。",
+    "把辐角写为θ+2kπ，再只取k=0到n-1，并用几何等分检查个数。"
+  ],
+  "example_problems": [
+    {
+      "question": "求复数-16的四次方根。",
+      "answer": "4个根为√2+√2i，-√2+√2i，-√2-√2i，√2-√2i。",
+      "steps": [
+        "把目标复数写成三角形式：-16=16(cosπ+i sinπ)。",
+        "设根w=ρ(cosφ+i sinφ)，则ρ^4=16；因ρ≥0，所以ρ=2。",
+        "辐角满足4φ=π+2kπ，所以φ=π/4+kπ/2，k=0,1,2,3。",
+        "代入四个角π/4、3π/4、5π/4、7π/4，得到2(cosφ+i sinφ)，化为代数形式即为答案。"
+      ],
+      "check": "每个根模为2，四次方模为16；角乘4后分别为π、3π、5π、7π，都与π同终边，所以四次方均为-16；共4个互异根。",
+      "variants": [
+        "求-81的四次方根。（答案：3[cos(π/4+kπ/2)+i sin(π/4+kπ/2)]，k=0,1,2,3）"
+      ],
+      "id": "example_sxp-math-44d43cbc7c40_01"
+    },
+    {
+      "question": "求方程z^3=1的所有根，并指出它们在复平面上的位置。",
+      "answer": "1，-1/2+√3/2 i，-1/2-√3/2 i；三点在单位圆上，等分圆周。",
+      "steps": [
+        "方程已化到标准形式z^3=1，无需移项合并；写成1(cos0+i sin0)。",
+        "设z=ρ(cosφ+i sinφ)，则ρ^3=1；因ρ≥0，所以ρ=1。",
+        "辐角满足3φ=0+2kπ，所以φ=2kπ/3，k=0,1,2。",
+        "代入k=0,1,2，角度为0、2π/3、4π/3，得到1、-1/2+√3/2 i、-1/2-√3/2 i。"
+      ],
+      "check": "三数模均为1；角的3倍分别为0、2π、4π，均与0同终边，故立方都等于1；单位圆上三点间隔2π/3。",
+      "variants": [
+        "求1的四次单位根。（答案：1，i，-1，-i）"
+      ],
+      "id": "example_sxp-math-44d43cbc7c40_02"
+    },
+    {
+      "question": "解方程z^3=8i。",
+      "answer": "z=√3+i 或 z=-√3+i 或 z=-2i。",
+      "steps": [
+        "方程已无同类项可合并，右端已独立；写成8i=8(cosπ/2+i sinπ/2)。",
+        "设z=ρ(cosφ+i sinφ)，则ρ^3=8；因ρ≥0，所以ρ=2。",
+        "辐角满足3φ=π/2+2kπ，所以φ=π/6+2kπ/3，k=0,1,2。",
+        "当k=0,1,2时，φ依次为π/6、5π/6、3π/2，对应2(cosφ+i sinφ)，即√3+i、-√3+i、-2i。"
+      ],
+      "check": "三个根的模都是2，立方后模为8；角乘3得π/2、5π/2、9π/2，均与π/2同终边，所以立方为8i；互异且个数为3。",
+      "variants": [
+        "解方程z^3=-8i。（答案：2[cos(-π/6+2kπ/3)+i sin(-π/6+2kπ/3)]，k=0,1,2）"
+      ],
+      "id": "example_sxp-math-44d43cbc7c40_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<复数三角形式与复数开方>、<必修第二册第12章复数目录>",
+  "id": "sxp-math-44d43cbc7c40",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第12章 复数 · 12.4 复数的三角形式、复数的开方（拓展）",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:44:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化三角形式：r(cosθ+i sinθ)，其中r=|z|。",
+    "能在题目情境中运用：若w^n=z，则|w|=r^(1/n)，n个辐角相差2π/n。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求复数-16的四次方根。",
+    "response_levels": {
+      "gap": "出现典型错误：只写一个根：r^(1/n)[cos(θ/n)+i sin(θ/n)]。（原因：θ只是众多辐角中的一个，漏掉θ+2kπ会漏掉其余根。）",
+      "partial": "能复述部分结论（如：先化三角形式：r(cosθ+i sinθ)，其中r=|z|。），但步骤不完整或缺少依据与检查。",
+      "full": "4个根为√2+√2i，-√2+√2i，-√2-√2i，√2-√2i。；并能说明依据：把目标复数写成三角形式：-16=16(cosπ+i sinπ)。；检查：每个根模为2，四次方模为16；角乘4后分别为π、3π、5π、7π，都与π同终边，所以四次方均为-16；共4个互异根。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-44d43cbc7c40_01",
+        "pattern": "只写一个根：r^(1/n)[cos(θ/n)+i sin(θ/n)]。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：只写一个根：r^(1/n)[cos(θ/n)+i sin(θ/n)]。",
+        "next_move": "先写θ+2kπ，再令k=0,1,...,n-1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-44d43cbc7c40_02",
+        "pattern": "把根写成cos(2kπ/n)，丢掉i sin(2kπ/n)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把根写成cos(2kπ/n)，丢掉i sin(2kπ/n)。",
+        "next_move": "保留cos+i sin；也可写成坐标(cos, sin)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-44d43cbc7c40_03",
+        "pattern": "认为0的n次方根也有n个不同值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为0的n次方根也有n个不同值。",
+        "next_move": "单独处理：解w^n=0只得到w=0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

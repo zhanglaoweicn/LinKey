@@ -1,0 +1,224 @@
+{
+  "title": "多次测量取平均值：剔除异常后求有效平均",
+  "definition": "同一物理量在相同条件下测几次，确认并剔除明显错误后把有效读数相加除以次数，所得平均值作为较可靠结果。",
+  "key_points": [
+    "同一对象、同一方法、同一工具条件下重复测量。",
+    "明显读错或写错的数据先复测确认，再决定是否剔除。",
+    "有效数据个数是参与计算的数据个数，不是记录总次数。",
+    "平均值位数与单次记录精度相称，不能随意多写小数。",
+    "它能减小读数波动的影响，不能弥补方法错误。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确测量任务",
+      "detail": "先提出任务：测同一物体的同一长度。强调起点、终点、尺的放法和读数姿势保持一致，否则平均的是不同条件下的数，没有意义。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6d7db76be800_01"
+    },
+    {
+      "step": "规范重复测量",
+      "detail": "按规范测3～5次，每次立即记录数值和单位。读数时视线正对刻度，估读位数保持一致，不凭印象补数。",
+      "visual": "table",
+      "id": "step_sxp-physics-6d7db76be800_02"
+    },
+    {
+      "step": "筛查可疑数据",
+      "detail": "检查记录：先找抄错、单位漏写、读数明显跳变的数据；对可疑值重新测量，确认错误才剔除，正常波动要保留。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6d7db76be800_03"
+    },
+    {
+      "step": "计算有效平均",
+      "detail": "把有效数据统一到同一单位，需要计算时先换成国际单位制；再求和、除以有效数据个数，得到平均值。",
+      "visual": "formula",
+      "id": "step_sxp-physics-6d7db76be800_04"
+    },
+    {
+      "step": "表达并回查结果",
+      "detail": "按原测量精度保留结果，写出单位和约为。回看结果是否落在有效数据附近，形成测量—检查—平均—表达的流程。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6d7db76be800_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把几次读数相加后不除以次数，直接写总和。",
+      "why": "平均值表示单次较可靠结果，不表示几次的总和。",
+      "fix": "用有效数据总和除以参与计算的数据个数。",
+      "id": "mistake_sxp-physics-6d7db76be800_01"
+    },
+    {
+      "wrong": "看到某个数据偏离大，就直接删掉。",
+      "why": "正常波动不能随意删，随意删会人为改变结果。",
+      "fix": "先复测核实；确认读错、写错或操作失误后再剔除。",
+      "id": "mistake_sxp-physics-6d7db76be800_02"
+    },
+    {
+      "wrong": "把18.4 cm的平均值写成18.400 cm。",
+      "why": "多写小数位会让人误以为尺子更精密。",
+      "fix": "保留位数与单次读数一致，并写清单位。",
+      "id": "mistake_sxp-physics-6d7db76be800_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断数据是否来自同一对象、同一方法，并找出需复测确认的异常记录。",
+    "把有效读数统一单位后相加，再除以有效读数的个数，别漏单位。",
+    "最后按仪器分度值决定保留位数，检查平均值是否落在有效数据附近。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明用分度值为1 mm的刻度尺测量同一本练习册的宽度，四次记录为18.42 cm、18.40 cm、18.58 cm、18.41 cm。复测后确认18.58 cm是读错。请把数据换成米后求较合理的宽度结果。",
+      "answer": "0.1841 m",
+      "steps": [
+        "确认18.58 cm为错误数据，不参与平均。",
+        "换算：18.42 cm=0.1842 m，18.40 cm=0.1840 m，18.41 cm=0.1841 m。",
+        "求平均：(0.1842+0.1840+0.1841) m÷3=0.5523 m÷3=0.1841 m。",
+        "按原读数精度保留到0.0001 m。"
+      ],
+      "check": "量纲为m；换回cm为18.41 cm，落在有效读数范围内；0.5523÷3=0.1841，计算一致。",
+      "variants": [
+        "三次读数为0.1231 m、0.1232 m、0.1233 m，求平均值（0.1232 m）",
+        "某次读数写错单位，复测确认后应如何处理（剔除错误记录并补测有效数据）"
+      ],
+      "id": "example_sxp-physics-6d7db76be800_01"
+    },
+    {
+      "question": "小红用分度值为0.1 s的停表测同一小球从斜面顶端到标记线的时间，三次记录为2.4 s、2.5 s、2.4 s。求平均时间。",
+      "answer": "2.4 s",
+      "steps": [
+        "三次数据波动正常，都参与平均。",
+        "求平均：(2.4+2.5+2.4) s÷3=7.3 s÷3≈2.43 s。",
+        "停表读数保留到0.1 s，因此结果写2.4 s。"
+      ],
+      "check": "量纲为s；2.4 s在2.4～2.5 s之间；按0.1 s保留没有夸大精度。",
+      "variants": [
+        "三次为2.4 s、2.4 s、2.5 s，按0.1 s记录平均值（2.4 s）",
+        "若一次按表过早且已确认操作错误，能否参与平均（不能）"
+      ],
+      "id": "example_sxp-physics-6d7db76be800_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据长度和时间的测量、义务教育教科书·物理八年级上册·第一章 机械运动·第1节 长度和时间的测量",
+  "id": "sxp-physics-6d7db76be800",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第一章 机械运动 · 1 长度和时间的测量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:57:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.1",
+        "section_title": "第1节 长度和时间的测量",
+        "pages": [
+          15,
+          20
+        ],
+        "score": 2.584,
+        "quote": "长度的测量为了准确测量长度，人们设计、制造出了各种测量长度的工具。我们可以根据对测量结果的要求选择不同的测量工具。图1.1-1是一些常用的测量长度的工具。仔细观察你自己的刻度尺，回答下面的问题。直尺卷尺三角尺图1.1-1 常用的长度测量工具（p.16）（3）记录时，不但要记录数值，还必须注明测量单位。没有单位的记录是毫无意义的。2. 使用刻度尺测量长度0 1cm 2 3 4 5 6 7 8 9 10测量作业本和物理课本的长度和宽度，将测量结果填入下表。图1.1-4测量对象 长度 宽度课 本（p.17）动的次数是 次…"
+      },
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.4",
+        "section_title": "第4节 测量平均速度",
+        "pages": [
+          28,
+          31
+        ],
+        "score": 2.525,
+        "quote": "实验步骤如下。1. 把小车放在斜面顶端，金属片放在斜面底端，用刻度尺测出小车将要通过的路程s1，把s1和后面测得的数据填入下表中。2. 用停表测量小车从斜面顶端滑下到撞击金属片的时间t1。3. 根据测得的s1、t1，利用公式v1 = s1t1 算出小车通过斜面全程的平均速度v1。（p.28）请简要列出两条可能的原因。3. 学校操场上跑道的长度是已知的。怎样利用这条跑道和手表，测定自己正常步行时、竞走时、长跑时的平均速度？4. 有一个量程为2 m的卷尺，请你设计一个简单的方法估测你家到学校的路程，写出具体的步骤。学到…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同一对象、同一方法、同一工具条件下重复测量。",
+    "能在题目情境中运用：明显读错或写错的数据先复测确认，再决定是否剔除。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明用分度值为1 mm的刻度尺测量同一本练习册的宽度，四次记录为18.42 cm、18.40 cm、18.58 cm、18.41 cm。复测后确认18.58 cm是读错。请把数据换成米后求较合理的宽度结果。",
+    "response_levels": {
+      "gap": "出现典型错误：把几次读数相加后不除以次数，直接写总和。（原因：平均值表示单次较可靠结果，不表示几次的总和。）",
+      "partial": "能复述部分结论（如：同一对象、同一方法、同一工具条件下重复测量。），但步骤不完整或缺少依据与检查。",
+      "full": "0.1841 m；并能说明依据：确认18.58 cm为错误数据，不参与平均。；检查：量纲为m；换回cm为18.41 cm，落在有效读数范围内；0.5523÷3=0.1841，计算一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-6d7db76be800_01",
+        "pattern": "把几次读数相加后不除以次数，直接写总和。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把几次读数相加后不除以次数，直接写总和。",
+        "next_move": "用有效数据总和除以参与计算的数据个数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6d7db76be800_02",
+        "pattern": "看到某个数据偏离大，就直接删掉。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到某个数据偏离大，就直接删掉。",
+        "next_move": "先复测核实；确认读错、写错或操作失误后再剔除。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6d7db76be800_03",
+        "pattern": "把18.4 cm的平均值写成18.400 cm。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把18.4 cm的平均值写成18.400 cm。",
+        "next_move": "保留位数与单次读数一致，并写清单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:1.1",
+      "page": 15,
+      "book_title": "义务教育教科书·物理八年级上册",
+      "chapter_title": "第一章 机械运动",
+      "section_title": "第1节 长度和时间的测量",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.584,
+      "review": "mapped"
+    }
+  ]
+}

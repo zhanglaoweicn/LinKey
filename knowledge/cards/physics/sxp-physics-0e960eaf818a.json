@@ -1,0 +1,218 @@
+{
+  "title": "动量守恒的条件与一维应用：选系统、判外力、定正方向、列守恒式",
+  "definition": "当系统合外力为零、某方向合外力为零，或短暂强作用中外力冲量可忽略时，系统总动量或该方向总动量在过程前后保持不变。",
+  "key_points": [
+    "先圈定研究对象，区分系统内力与外力。",
+    "合外力为零，或某方向合外力为零，该方向动量守恒。",
+    "碰撞、爆炸时间短且内力远大于外力时，可近似守恒。",
+    "一维问题先定正方向，速度带符号代入 p=mv。",
+    "列式 m1v1+m2v2=m1v1′+m2v2′，再解未知量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确系统与过程",
+      "detail": "先让学生用框圈出参与相互作用的物体，再写明研究的起止时刻；过程不清时，动量守恒式容易列错。",
+      "visual": "flow",
+      "id": "step_sxp-physics-0e960eaf818a_01"
+    },
+    {
+      "step": "画受力图判外力",
+      "detail": "画系统受力图，只保留系统外部施力；两物体间的推、拉、碰撞力画在系统内部，不作为合外力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-0e960eaf818a_02"
+    },
+    {
+      "step": "选择守恒方向",
+      "detail": "若水平面光滑，竖直方向有重力和支持力但水平外力为零，就优先选水平方向使用守恒关系。",
+      "visual": "forces",
+      "id": "step_sxp-physics-0e960eaf818a_03"
+    },
+    {
+      "step": "规定正方向",
+      "detail": "用数轴规定正方向，反向速度写成负值；公式中的 v 是代数量，不是速率。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-0e960eaf818a_04"
+    },
+    {
+      "step": "建立守恒方程",
+      "detail": "按作用前后总动量相等列式：作用前各物体动量代数和等于作用后各物体动量代数和。",
+      "visual": "formula",
+      "id": "step_sxp-physics-0e960eaf818a_05"
+    },
+    {
+      "step": "求解并核对",
+      "detail": "解出未知量后看符号判方向，并回代比较初末总动量；近似守恒要说明外力冲量可忽略。",
+      "visual": "flow",
+      "id": "step_sxp-physics-0e960eaf818a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把相互作用的两个物体分开，分别单独列动量守恒式。",
+      "why": "动量守恒针对一个系统；若只取一个物体，另一个物体对它的作用就是外力。",
+      "fix": "先画系统边界，把相互作用双方纳入同一系统后再判断合外力。",
+      "id": "mistake_sxp-physics-0e960eaf818a_01"
+    },
+    {
+      "wrong": "未定正方向，直接把相向运动的速率都代成正值。",
+      "why": "动量是矢量，一维问题中方向必须用正负号体现。",
+      "fix": "先选正方向，再把反向速度写成负值代入公式。",
+      "id": "mistake_sxp-physics-0e960eaf818a_02"
+    },
+    {
+      "wrong": "看到物体受重力，就断定动量一定不守恒。",
+      "why": "短暂强作用中，重力等外力的冲量可能远小于内力冲量，可近似忽略。",
+      "fix": "比较外力冲量与内力作用效果，说明可近似守恒的具体方向。",
+      "id": "mistake_sxp-physics-0e960eaf818a_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目中相互作用发生在哪两个物体之间，确定研究系统和作用时间。",
+    "画受力图，只比较系统外力；若某方向外力可忽略，就选该方向列守恒关系。",
+    "选定正方向后，把速度改为带符号的代数量，再写作用前后总动量相等的关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "光滑水平轨道上，甲滑块质量 0.20 kg，以 0.60 m/s 向右运动；乙滑块质量 0.30 kg，以 0.20 m/s 向左运动。两者碰后粘在一起，求碰后共同速度。",
+      "answer": "0.12 m/s，向右。",
+      "steps": [
+        "取向右为正方向；质量单位 kg、速度单位 m/s 已是国际单位制。",
+        "系统取甲、乙两滑块；轨道光滑，碰撞时间很短，水平方向外力冲量可忽略，故水平方向动量守恒。",
+        "由 m1v1+m2v2=(m1+m2)v，得 v=[0.20×0.60+0.30×(-0.20)]/(0.20+0.30)=0.12 m/s。",
+        "v 为正，说明共同速度向右。"
+      ],
+      "check": "初总动量 0.20×0.60-0.30×0.20=0.060 kg·m/s；末总动量 0.50×0.12=0.060 kg·m/s，量纲为 kg·m/s，核对通过。",
+      "variants": [
+        "若乙改为以 0.20 m/s 向右运动，其他条件不变，求碰后共同速度（0.36 m/s，向右）",
+        "若乙速度改为 0.40 m/s 向左，其他条件同原题，求碰后共同速度（0 m/s，静止）"
+      ],
+      "id": "example_sxp-physics-0e960eaf818a_01"
+    },
+    {
+      "question": "在光滑水平面上，两辆小车夹着一根质量不计的压缩轻弹簧，初始总动量为 0。释放弹簧后，甲车质量 0.40 kg，以 0.30 m/s 向右运动；乙车质量 0.60 kg，求乙车速度。",
+      "answer": "0.20 m/s，向左。",
+      "steps": [
+        "取向右为正方向；质量单位 kg、速度单位 m/s 已是国际单位制。",
+        "系统取两车和轻弹簧；水平外力为 0，初总动量为 0，故水平方向动量守恒。",
+        "由 0=m甲v甲+m乙v乙，得 v乙=-(0.40×0.30)/0.60=-0.20 m/s。",
+        "v乙 为负，说明乙车向左运动。"
+      ],
+      "check": "初总动量为 0；末总动量 0.40×0.30+0.60×(-0.20)=0 kg·m/s，量纲为 kg·m/s，核对通过。",
+      "variants": [
+        "若乙车质量为 0.80 kg，甲车仍以 0.30 m/s 向右运动，求乙车速度（0.15 m/s，向左）"
+      ],
+      "id": "example_sxp-physics-0e960eaf818a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "number-line",
+    "formula"
+  ],
+  "source": "自写讲义；依据动量守恒定律、普通高中教科书·物理选择性必修第一册·第一章 动量守恒定律",
+  "id": "sxp-physics-0e960eaf818a",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "第一章 动量 · 第三节 动量守恒定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:38:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb1",
+        "book_title": "普通高中教科书·物理选择性必修第一册",
+        "chapter_title": "第一章 动量守恒定律",
+        "section_id": "pep_physics_xb1:2.1",
+        "section_title": "第一节中我们通过分析一辆运动的小车碰撞",
+        "pages": [
+          17,
+          65
+        ],
+        "score": 2.298,
+        "quote": "m1）的两部分组成的。考虑到燃料几乎用完，火箭的炸裂过程可以看作炸裂的两部分相互作用的过程。这两部分组成的系统是我们的研究对象。在炸裂过程中，火箭受到重力的作用，所受外力的矢量和不为0，但是所受的重力远小于爆炸时的作用力，所以可以认为系统满足动量守恒定律。（p.20）4 实验：验证动量守恒定律本节课我们通过实验验证动量守恒定律。实验思路动量守恒定律的适用条件是系统不受外力，或者所受外力的矢量和为0。我们生活中的物体受到各种力的作用，难以满足这种理想化的条件。但是，在某些情况下，可以近似满足动量守恒的条件。（p.22…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先圈定研究对象，区分系统内力与外力。",
+    "能在题目情境中运用：合外力为零，或某方向合外力为零，该方向动量守恒。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "光滑水平轨道上，甲滑块质量 0.20 kg，以 0.60 m/s 向右运动；乙滑块质量 0.30 kg，以 0.20 m/s 向左运动。两者碰后粘在一起，求碰后共同速度。",
+    "response_levels": {
+      "gap": "出现典型错误：把相互作用的两个物体分开，分别单独列动量守恒式。（原因：动量守恒针对一个系统；若只取一个物体，另一个物体对它的作用就是外力。）",
+      "partial": "能复述部分结论（如：先圈定研究对象，区分系统内力与外力。），但步骤不完整或缺少依据与检查。",
+      "full": "0.12 m/s，向右。；并能说明依据：取向右为正方向；质量单位 kg、速度单位 m/s 已是国际单位制。；检查：初总动量 0.20×0.60-0.30×0.20=0.060 kg·m/s；末总动量 0.50×0.12=0.060 kg·m/s，量纲为 kg·m/s，核对通过。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-0e960eaf818a_01",
+        "pattern": "把相互作用的两个物体分开，分别单独列动量守恒式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把相互作用的两个物体分开，分别单独列动量守恒式。",
+        "next_move": "先画系统边界，把相互作用双方纳入同一系统后再判断合外力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-0e960eaf818a_02",
+        "pattern": "未定正方向，直接把相向运动的速率都代成正值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：未定正方向，直接把相向运动的速率都代成正值。",
+        "next_move": "先选正方向，再把反向速度写成负值代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-0e960eaf818a_03",
+        "pattern": "看到物体受重力，就断定动量一定不守恒。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到物体受重力，就断定动量一定不守恒。",
+        "next_move": "比较外力冲量与内力作用效果，说明可近似守恒的具体方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:2.1",
+      "page": 17,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第一章 动量守恒定律",
+      "section_title": "第一节中我们通过分析一辆运动的小车碰撞",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.298,
+      "review": "mapped"
+    }
+  ]
+}

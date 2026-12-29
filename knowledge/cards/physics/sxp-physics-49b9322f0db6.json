@@ -1,0 +1,215 @@
+{
+  "title": "测量电池电动势和内阻：伏安法与 U-I 图像处理",
+  "definition": "测量电池电动势和内阻，就是用电压表、电流表测出多组路端电压U与电流I，利用U=E-Ir，通过图像截距和斜率求电源参数的方法。",
+  "key_points": [
+    "闭合电路满足U=E-Ir，路端电压随电流增大而减小。",
+    "改变滑动变阻器，测多组U、I，作U-I图线。",
+    "图线纵截距表示E，斜率绝对值为r。",
+    "电压表并联电源两端，电流表串联外电路，注意量程与极性。",
+    "电流不宜过大，读数要稳定，避免电池发热影响结果。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确实验任务与原理",
+      "detail": "先抛出问题：电池上标的电压为何会随负载变化？引导学生用闭合电路欧姆定律写出U=E-Ir，明确本实验要获得多组U、I。",
+      "visual": "formula",
+      "id": "step_sxp-physics-49b9322f0db6_01"
+    },
+    {
+      "step": "认识电路连接",
+      "detail": "画出接线：电池、开关、滑动变阻器、电流表串联成外电路，电压表并联在电源两端；检查正负接线柱和量程，开关闭合前滑片置阻值最大处。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-49b9322f0db6_02"
+    },
+    {
+      "step": "规范操作流程",
+      "detail": "按流程操作：断开接线→检查→闭合开关→缓慢调节滑片→待示数稳定后同时读U、I→断开开关；每次读数后避免长时间通电。",
+      "visual": "flow",
+      "id": "step_sxp-physics-49b9322f0db6_03"
+    },
+    {
+      "step": "整理实验数据",
+      "detail": "把数据列表，横轴取电流I、纵轴取路端电压U，描点后画拟合直线；不强行连折线，偏离较远的点结合实验记录分析。",
+      "visual": "plot",
+      "id": "step_sxp-physics-49b9322f0db6_04"
+    },
+    {
+      "step": "由图像提取参数",
+      "detail": "用直线求参数：读出纵截距；在直线上取相距较远两点计算ΔU/ΔI，得到斜率。若只给两组读数，也可联立U=E-Ir求解。",
+      "visual": "formula",
+      "id": "step_sxp-physics-49b9322f0db6_05"
+    },
+    {
+      "step": "回看误差与答案表达",
+      "detail": "回顾误差：电流过大或通电过久会使电池状态变化；电表内阻和读数分辨率会影响结果，表达答案时写明单位和有效数字。",
+      "visual": "table",
+      "id": "step_sxp-physics-49b9322f0db6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把U-I图线斜率直接当作内阻r。",
+      "why": "由U=E-Ir可知图线斜率为负值，内阻应取斜率绝对值。",
+      "fix": "计算r=-(ΔU/ΔI)=|ΔU/ΔI|，并核对单位为Ω。",
+      "id": "mistake_sxp-physics-49b9322f0db6_01"
+    },
+    {
+      "wrong": "只测一组U、I就算E和r。",
+      "why": "一个方程中有E、r两个未知量，不能唯一确定，且读数误差影响大。",
+      "fix": "至少测两组，通常用多组数据作拟合直线。",
+      "id": "mistake_sxp-physics-49b9322f0db6_02"
+    },
+    {
+      "wrong": "把电压表串联、电流表并联在电池两端。",
+      "why": "接法会使测量对象错误，还可能造成近似短路，损坏电表和电池。",
+      "fix": "先断开开关再接线；电压表并联测路端电压，电流表串联测电流。",
+      "id": "mistake_sxp-physics-49b9322f0db6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：本实验不要在电池上直接读参数，而是改变外电阻，观察路端电压怎样随电流变化。",
+    "方法：把闭合电路欧姆定律整理成U关于I的一次函数，横轴取I、纵轴取U。",
+    "关键步：从拟合直线离原点较近且易读的位置取两点计算变化率，再把图线延长到纵轴读数；代入公式前统一单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编实验：一节待测电池的两次读数为：电压表1.42 V、电流表120 mA；调节滑片后，电压表1.24 V、电流表360 mA。求电池电动势E和内阻r。",
+      "answer": "E=1.51 V，r=0.75 Ω。",
+      "steps": [
+        "先换算单位：120 mA=0.120 A，360 mA=0.360 A。",
+        "由U=E-Ir，两组数据满足1.42=E-0.120r，1.24=E-0.360r。",
+        "两式相减得0.18=0.240r，所以r=0.75 Ω。",
+        "代回E=1.42+0.120×0.75=1.51 V。"
+      ],
+      "check": "量纲核对：r=(V)/(A)=Ω；代回第二组，1.51-0.360×0.75=1.24 V，与读数一致。",
+      "variants": [
+        "若两次电流为0.10 A、0.30 A，电压为1.45 V、1.33 V，求E、r。（E=1.51 V，r=0.60 Ω）",
+        "若图像纵截距为1.48 V，斜率绝对值为0.40 Ω，写出U-I关系式。（U=1.48-0.40I）"
+      ],
+      "id": "example_sxp-physics-49b9322f0db6_01"
+    },
+    {
+      "question": "根据多组数据作出U-I图线，拟合直线经过A(0.20 A,1.40 V)、B(0.60 A,1.20 V)，延长后与纵轴交于1.50 V。求E、r。",
+      "answer": "E=1.50 V，r=0.50 Ω。",
+      "steps": [
+        "横轴I单位为A，纵轴U单位为V，直线满足U=E-Ir。",
+        "斜率k=(1.20-1.40)/(0.60-0.20)=-0.50 V/A。",
+        "因k=-r，所以r=0.50 Ω；纵截距对应I=0时的U，读得E=1.50 V。"
+      ],
+      "check": "量纲核对：V/A=Ω；代入A点，1.50-0.20×0.50=1.40 V；代入B点，1.50-0.60×0.50=1.20 V。",
+      "variants": [
+        "若直线过(0.10 A,1.44 V)、(0.50 A,1.28 V)，纵截距1.48 V，求r。（0.40 Ω）",
+        "若纵轴截距不易读，能否只用图线上相距较远两点求斜率？（能，斜率绝对值给内阻；再代入一点求电动势）"
+      ],
+      "id": "example_sxp-physics-49b9322f0db6_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "plot",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据闭合电路欧姆定律及其应用、普通高中教科书物理必修第三册目录第十一章 电路及其应用",
+  "id": "sxp-physics-49b9322f0db6",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十章 电路及其应用 · 第六节 电源电动势和内阻的测量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:02:42",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 1.385,
+        "quote": "物理量的测量需要测量金属电阻丝的电阻R、长度l和直径d三个物理量。电阻的测量 按实验电路图连接实物电路。改变滑动变阻器滑片的位置，读取多组电压、电流值，通过U-I图像求得电阻R。电阻丝有效长度的测量 电阻丝长度的测量工具应选用刻度尺。需要注意，在测量电阻丝的长度时，测量的并不是（p.70）Ig Rg R 从电路的角度看，表头就是一个电阻，同样遵从欧姆定律。表头与其他电阻的不同在于，通过表头的电流是可以从刻度盘上读出来的。VU 表头的电阻Rg 叫作电流表的内阻。指针偏转到最大刻度时的电流 Ig 叫作满偏电流。表头通过…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：闭合电路满足U=E-Ir，路端电压随电流增大而减小。",
+    "能在题目情境中运用：改变滑动变阻器，测多组U、I，作U-I图线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编实验：一节待测电池的两次读数为：电压表1.42 V、电流表120 mA；调节滑片后，电压表1.24 V、电流表360 mA。求电池电动势E和内阻r。",
+    "response_levels": {
+      "gap": "出现典型错误：把U-I图线斜率直接当作内阻r。（原因：由U=E-Ir可知图线斜率为负值，内阻应取斜率绝对值。）",
+      "partial": "能复述部分结论（如：闭合电路满足U=E-Ir，路端电压随电流增大而减小。），但步骤不完整或缺少依据与检查。",
+      "full": "E=1.51 V，r=0.75 Ω。；并能说明依据：先换算单位：120 mA=0.120 A，360 mA=0.360 A。；检查：量纲核对：r=(V)/(A)=Ω；代回第二组，1.51-0.360×0.75=1.24 V，与读数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-49b9322f0db6_01",
+        "pattern": "把U-I图线斜率直接当作内阻r。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把U-I图线斜率直接当作内阻r。",
+        "next_move": "计算r=-(ΔU/ΔI)=|ΔU/ΔI|，并核对单位为Ω。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-49b9322f0db6_02",
+        "pattern": "只测一组U、I就算E和r。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只测一组U、I就算E和r。",
+        "next_move": "至少测两组，通常用多组数据作拟合直线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-49b9322f0db6_03",
+        "pattern": "把电压表串联、电流表并联在电池两端。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电压表串联、电流表并联在电池两端。",
+        "next_move": "先断开开关再接线；电压表并联测路端电压，电流表串联测电流。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "quote": "改变滑动变阻器滑片的位置，读取多组电压、电流值，通过U-I图像求得电阻R。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.391
+    }
+  ]
+}

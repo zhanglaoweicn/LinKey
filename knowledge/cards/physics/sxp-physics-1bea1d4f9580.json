@@ -1,0 +1,248 @@
+{
+  "title": "电磁波的传播、电磁波谱与换算：抓传播机制、统一单位、会排序",
+  "definition": "电磁波是变化的电场和磁场相互带动、向外传播的能量形式，真空中波速为光速，按波长或频率排列即电磁波谱。",
+  "key_points": [
+    "传播本质：电场变化牵动磁场，磁场变化又牵动电场，扰动向外推进。",
+    "真空和空气中波速近似 c=3.0×10^8 m/s，传播不需要介质。",
+    "核心公式 v=λf；先统一单位，再求波速、波长或频率。",
+    "同一介质中波速一定，频率越大，波长越短。",
+    "谱序：无线电波、红外线、可见光、紫外线、X射线、γ射线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立图景",
+      "detail": "从手机通信、电视遥控、太阳光入手，让学生画出“波源—空间传播—接收”流程图，明确电磁波可携带信息或能量。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1bea1d4f9580_01"
+    },
+    {
+      "step": "理解传播机制",
+      "detail": "用两条相互垂直、随时间变化的箭头表示电场与磁场；一处变化会牵动邻近场量，形成向外推进的电磁扰动。",
+      "visual": "forces",
+      "id": "step_sxp-physics-1bea1d4f9580_02"
+    },
+    {
+      "step": "抽象公式",
+      "detail": "定义波长 λ、频率 f、波速 v。真空中取 c=3.0×10^8 m/s，空气中近似相同；统一用 v=λf 连接三量。",
+      "visual": "formula",
+      "id": "step_sxp-physics-1bea1d4f9580_03"
+    },
+    {
+      "step": "专项换算",
+      "detail": "训练 kHz、MHz、GHz 与 cm、μm、nm 的换算：先转成 Hz、m，再代入公式，避免数量级错误。",
+      "visual": "table",
+      "id": "step_sxp-physics-1bea1d4f9580_04"
+    },
+    {
+      "step": "认识电磁波谱",
+      "detail": "画一条“波长变短、频率变大”的谱线，依次标出无线电波、红外线、可见光、紫外线、X射线、γ射线。",
+      "visual": "ray",
+      "id": "step_sxp-physics-1bea1d4f9580_05"
+    },
+    {
+      "step": "联系特性与应用",
+      "detail": "用表格对应典型用途：无线电通信、红外遥控、紫外消毒、X射线检查；强调用途来自不同波段的特性。",
+      "visual": "table",
+      "id": "step_sxp-physics-1bea1d4f9580_06"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "按“圈已知量—换国际单位—选公式变形—代入计算—量纲核对”走一遍，最后判断答案数量级是否合理。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1bea1d4f9580_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为电磁波传播必须依赖空气或其他介质。",
+      "why": "把机械波的传播条件套到了电磁波上。",
+      "fix": "记住真空中也能传播，空气中波速可近似取光速。",
+      "id": "mistake_sxp-physics-1bea1d4f9580_01"
+    },
+    {
+      "wrong": "把 100 MHz 直接当作 100 Hz 代入公式。",
+      "why": "单位没有统一，结果会相差 10^6 倍。",
+      "fix": "先换算：1 MHz=10^6 Hz，再代入 v=λf。",
+      "id": "mistake_sxp-physics-1bea1d4f9580_02"
+    },
+    {
+      "wrong": "认为频率越高，波长越长。",
+      "why": "忽略了同一介质中波速一定这一条件。",
+      "fix": "用 λ=v/f 判断，频率增大时波长减小。",
+      "id": "mistake_sxp-physics-1bea1d4f9580_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题眼是传播机制、公式换算，还是电磁波谱排序。",
+    "方法：把波长换成 m、频率换成 Hz，真空或空气中取 c=3.0×10^8 m/s。",
+    "关键步：用 v=λf 建立三量关系，再结合谱序判断频率与波长的增减。"
+  ],
+  "example_problems": [
+    {
+      "question": "某调频广播信号的频率为 100 MHz，若它在真空中传播，求其波长。",
+      "answer": "3.0 m",
+      "steps": [
+        "频率换算：100 MHz=100×10^6 Hz=1.00×10^8 Hz。",
+        "真空中波速 c=3.0×10^8 m/s。",
+        "由 c=λf 得 λ=c/f=(3.0×10^8)/(1.00×10^8)=3.0 m。"
+      ],
+      "check": "量纲核对：(m/s)÷(1/s)=m；代回 f=c/λ=1.00×10^8 Hz，与已知一致。",
+      "variants": [
+        "若真空中波长为 1.5 m，求频率（2.0×10^8 Hz）。",
+        "若频率改为 50 MHz，求真空波长（6.0 m）。"
+      ],
+      "id": "example_sxp-physics-1bea1d4f9580_01"
+    },
+    {
+      "question": "某无线设备发出的电磁波在空气中频率约为 2.4 GHz，空气波速近似取 3.0×10^8 m/s，求波长，结果保留两位有效数字。",
+      "answer": "0.13 m（约 13 cm）",
+      "steps": [
+        "频率换算：2.4 GHz=2.4×10^9 Hz。",
+        "由 v=λf 得 λ=v/f=(3.0×10^8)/(2.4×10^9)=0.125 m。",
+        "按两位有效数字取舍，λ≈0.13 m，即约 13 cm。"
+      ],
+      "check": "未舍入值 0.125 m 代回得 f=v/λ=2.4×10^9 Hz；舍入后 0.13 m 数量级合理。",
+      "variants": [
+        "若空气中波长为 0.10 m，求频率（3.0×10^9 Hz）。",
+        "若频率为 5.0 GHz，求空气波长（0.060 m）。"
+      ],
+      "id": "example_sxp-physics-1bea1d4f9580_02"
+    },
+    {
+      "question": "把无线电波、可见光、紫外线、X射线按频率从小到大排列，并说明与波长的对应关系。",
+      "answer": "无线电波、可见光、紫外线、X射线；对应波长从大到小。",
+      "steps": [
+        "在电磁波谱中，从无线电波到 X射线，波长依次变短。",
+        "同一介质中波速一定，由 v=λf 可知波长越短，频率越大。",
+        "因此按频率从小到大排列与按波长从大到小排列一致。"
+      ],
+      "check": "核对：频率递增与波长递减对应，符合 v=λf；本题为排序，不涉及数值单位换算。",
+      "variants": [
+        "把上述四类波按波长由短到长排列（X射线、紫外线、可见光、无线电波）。",
+        "若某波频率高于紫外线且低于 γ射线，可能是哪类波（X射线）。"
+      ],
+      "id": "example_sxp-physics-1bea1d4f9580_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "ray",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据电磁场与电磁波初步、普通高中教科书·物理必修第三册·第十三章 电磁感应与电磁波初步",
+  "id": "sxp-physics-1bea1d4f9580",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十一章 电磁场与电磁波初步 · 第四节 电磁场与电磁波",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 17:12:31",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十三章 电磁感应与电磁波初步",
+        "section_id": "pep_physics_bx3:5.1",
+        "section_title": "第十三章 电磁感应与电磁波初步",
+        "pages": [
+          108,
+          143
+        ],
+        "score": 2.581,
+        "quote": "的电场，那么它就在空间引起周期性变化的磁场；这个变化的磁场又引起新的变化的电场（图13.4-1）。于是，变化的电场和变化的磁场交替产生，由近及远地向周围传播。一个伟大的预言诞生了—— 空间可能存在电磁波（electromagnetic wave）。（p.125）无线电波、红外线、可见光、紫外线、X射线、γ射线，都是电磁波。可见光只是电磁波中的一小部分。按电磁波的波长或频率大小的顺序把它们排列起来，就是电磁波谱。不同电磁波由于具有不同的波长（或频率），因此具有不同的特性。利用这些特性，电磁波在生产、生活中有广泛的应用…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "key_points[4]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:5.1",
+      "page": 125,
+      "quote": "无线电波、红外线、可见光、紫外线、X射线、γ射线，都是电磁波。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.821
+    }
+  ],
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：传播本质：电场变化牵动磁场，磁场变化又牵动电场，扰动向外推进。",
+    "能在题目情境中运用：真空和空气中波速近似 c=3.0×10^8 m/s，传播不需要介质。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某调频广播信号的频率为 100 MHz，若它在真空中传播，求其波长。",
+    "response_levels": {
+      "gap": "出现典型错误：认为电磁波传播必须依赖空气或其他介质。（原因：把机械波的传播条件套到了电磁波上。）",
+      "partial": "能复述部分结论（如：传播本质：电场变化牵动磁场，磁场变化又牵动电场，扰动向外推进。），但步骤不完整或缺少依据与检查。",
+      "full": "3.0 m；并能说明依据：频率换算：100 MHz=100×10^6 Hz=1.00×10^8 Hz。；检查：量纲核对：(m/s)÷(1/s)=m；代回 f=c/λ=1.00×10^8 Hz，与已知一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-1bea1d4f9580_01",
+        "pattern": "认为电磁波传播必须依赖空气或其他介质。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为电磁波传播必须依赖空气或其他介质。",
+        "next_move": "记住真空中也能传播，空气中波速可近似取光速。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1bea1d4f9580_02",
+        "pattern": "把 100 MHz 直接当作 100 Hz 代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 100 MHz 直接当作 100 Hz 代入公式。",
+        "next_move": "先换算：1 MHz=10^6 Hz，再代入 v=λf。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1bea1d4f9580_03",
+        "pattern": "认为频率越高，波长越长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为频率越高，波长越长。",
+        "next_move": "用 λ=v/f 判断，频率增大时波长减小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_sxp-physics-1bea1d4f9580_01",
+      "claim": "支撑 key_points[4]",
+      "source": "pep_physics_bx3 pep_physics_bx3:5.1",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:5.1",
+      "page": 125,
+      "quote": "无线电波、红外线、可见光、紫外线、X射线、γ射线，都是电磁波。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

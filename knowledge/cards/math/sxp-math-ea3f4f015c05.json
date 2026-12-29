@@ -1,0 +1,203 @@
+{
+  "title": "根与系数关系及代数应用：先化一般式再整体代入",
+  "definition": "一元二次方程化成 ax²+bx+c=0(a≠0) 后，若两个实数根为 x1、x2，则 x1+x2=-b/a，x1x2=c/a，可据此直接计算相关代数式。",
+  "key_points": [
+    "先整理为一般式，读出 a、b、c，且 a≠0。",
+    "有两个实数根时，和为 -b/a，积为 c/a。",
+    "把与两根有关的式子先化为和与积，再整体代入。",
+    "求未知系数时常设两根，列和积方程。",
+    "涉及分母时检查积不为0，最后代回核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "化一般式",
+      "detail": "把方程各项移到左边并合并同类项，写成 ax²+bx+c=0，圈出 a、b、c，检查 a 是否不为0。",
+      "visual": "formula",
+      "id": "step_sxp-math-ea3f4f015c05_01"
+    },
+    {
+      "step": "确认用公式的条件",
+      "detail": "若方程有两个实数根 x1、x2，先用 Δ=b²-4ac 确认根存在；随后把两根和与积作为两个整体。",
+      "visual": "flow",
+      "id": "step_sxp-math-ea3f4f015c05_02"
+    },
+    {
+      "step": "建立根与系数关系",
+      "detail": "写出 x1+x2=-b/a、x1x2=c/a。和取 b 的相反数，积取 c，二者都除以 a。",
+      "visual": "formula",
+      "id": "step_sxp-math-ea3f4f015c05_03"
+    },
+    {
+      "step": "转化代数式",
+      "detail": "遇到 x1²+x2²、(x1-x2)²、1/x1+1/x2，先改写成 x1+x2 与 x1x2 的组合。",
+      "visual": "formula",
+      "id": "step_sxp-math-ea3f4f015c05_04"
+    },
+    {
+      "step": "处理含参问题",
+      "detail": "若题目给根之间的关系或未知系数，设两根为 m、n，列出 m+n、mn 的等量关系再求。",
+      "visual": "flow",
+      "id": "step_sxp-math-ea3f4f015c05_05"
+    },
+    {
+      "step": "核对结果",
+      "detail": "最后把结果代回原方程或题设核对；出现倒数、分母时，先确认 x1x2 不为0。",
+      "visual": "flow",
+      "id": "step_sxp-math-ea3f4f015c05_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "没化一般式，就按原式直接写 x1+x2=-b、x1x2=c。",
+      "why": "原式可能右边还有项，b、c 未合并，a 也可能不是1。",
+      "fix": "先移项合并成 ax²+bx+c=0，再标出 a、b、c 后代入。",
+      "id": "mistake_sxp-math-ea3f4f015c05_01"
+    },
+    {
+      "wrong": "把两根和写成 b/a。",
+      "why": "漏掉一次项系数的相反数；和不是直接照抄 b。",
+      "fix": "记成“和取反、积照写”，分母都是 a。",
+      "id": "mistake_sxp-math-ea3f4f015c05_02"
+    },
+    {
+      "wrong": "算 1/x1+1/x2 时不检查 x1x2 是否为0。",
+      "why": "分母为0没有意义；当 c=0 时可能有一根为0。",
+      "fix": "先由 x1x2=c/a 判断积，非零时再通分。",
+      "id": "mistake_sxp-math-ea3f4f015c05_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把方程统一整理成一般式，明确题目求的是两根本身，还是与两根有关的式子。",
+    "方法：设两根为 m、n，把 m+n、mn 当作整体；复杂式子优先改写成这两个整体。",
+    "关键步：列好和积关系后代回题设，最后检查根是否存在、分母是否有意义；不要急着求每个根。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知方程 2x²-5x-3=0 的两根为 x1、x2，求 x1+x2、x1x2、x1²+x2²。",
+      "answer": "x1+x2=5/2，x1x2=-3/2，x1²+x2²=37/4。",
+      "steps": [
+        "化为一般式已是 2x²-5x-3=0，所以 a=2，b=-5，c=-3。",
+        "由根与系数关系，x1+x2=-b/a=5/2，x1x2=c/a=-3/2。",
+        "把平方和改写为 x1²+x2²=(x1+x2)²-2x1x2。",
+        "代入得 (5/2)²-2×(-3/2)=25/4+3=37/4。"
+      ],
+      "check": "验算：原方程可分解为 (2x+1)(x-3)=0，两根为 -1/2、3；其和、积、平方和分别是 5/2、-3/2、37/4。",
+      "variants": [
+        "若方程 3x²+7x-2=0 的两根为 a、b，求 a+b 和 ab。（答案：a+b=-7/3，ab=-2/3）",
+        "若方程 2x²+3x-5=0 的两根为 a、b，求 a²+b²。（答案：29/4）"
+      ],
+      "id": "example_sxp-math-ea3f4f015c05_01"
+    },
+    {
+      "question": "已知关于 x 的方程 x²-(k+2)x+2k=0 的两根为 m、n，且 m+n=mn，求 k 的值，并写出此时方程。",
+      "answer": "k=2；此时方程为 x²-4x+4=0。",
+      "steps": [
+        "原方程已是一般式 x²-(k+2)x+2k=0，所以 a=1，b=-(k+2)，c=2k。",
+        "设两根为 m、n，则 m+n=-b/a=k+2，mn=c/a=2k。",
+        "条件 m+n=mn 给出 k+2=2k。",
+        "移项得 2=2k-k，合并得 2=k，化系数为 k=2。",
+        "代回 k=2，方程为 x²-4x+4=0，即 (x-2)²=0。"
+      ],
+      "check": "验算：k=2 时方程为 (x-2)²=0，两根都是2，m+n=4，mn=4，条件成立。",
+      "variants": [
+        "若 x²-(k-1)x+6=0 的两根和为5，求 k。（答案：k=6）",
+        "若 x²-(k+3)x+2k=0 的两根积为8，求 k。（答案：k=4）"
+      ],
+      "id": "example_sxp-math-ea3f4f015c05_02"
+    },
+    {
+      "question": "已知方程 x²-4x+1=0 的两根为 p、q，求 (p-q)² 和 1/p+1/q。",
+      "answer": "(p-q)²=12，1/p+1/q=4。",
+      "steps": [
+        "原方程为 x²-4x+1=0，a=1，b=-4，c=1。",
+        "设两根为 p、q，则 p+q=4，pq=1。",
+        "把差平方改写为 (p-q)²=(p+q)²-4pq。",
+        "代入得 4²-4×1=12。",
+        "因 pq=1≠0，通分得 1/p+1/q=(p+q)/(pq)=4/1=4。"
+      ],
+      "check": "验算：pq=1≠0，所以倒数式有意义；再用和与积复核，(p-q)²=(p+q)²-4pq=12，倒数式结果为4。",
+      "variants": [
+        "若方程 x²-6x+2=0 的两根为 r、s，求 (r-s)²。（答案：28）",
+        "若方程 2x²-4x+1=0 的两根为 u、v，求 1/u+1/v。（答案：4）"
+      ],
+      "id": "example_sxp-math-ea3f4f015c05_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<一元二次方程根与系数的关系>、<八年级上册数学第21章一元二次方程目录>",
+  "id": "sxp-math-ea3f4f015c05",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第21章 一元二次方程 · 21.4 一元二次方程根与系数的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:53:26",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先整理为一般式，读出 a、b、c，且 a≠0。",
+    "能在题目情境中运用：有两个实数根时，和为 -b/a，积为 c/a。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知方程 2x²-5x-3=0 的两根为 x1、x2，求 x1+x2、x1x2、x1²+x2²。",
+    "response_levels": {
+      "gap": "出现典型错误：没化一般式，就按原式直接写 x1+x2=-b、x1x2=c。（原因：原式可能右边还有项，b、c 未合并，a 也可能不是1。）",
+      "partial": "能复述部分结论（如：先整理为一般式，读出 a、b、c，且 a≠0。），但步骤不完整或缺少依据与检查。",
+      "full": "x1+x2=5/2，x1x2=-3/2，x1²+x2²=37/4。；并能说明依据：化为一般式已是 2x²-5x-3=0，所以 a=2，b=-5，c=-3。；检查：验算：原方程可分解为 (2x+1)(x-3)=0，两根为 -1/2、3；其和、积、平方和分别是 5/2、-3/2、37/4。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ea3f4f015c05_01",
+        "pattern": "没化一般式，就按原式直接写 x1+x2=-b、x1x2=c。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：没化一般式，就按原式直接写 x1+x2=-b、x1x2=c。",
+        "next_move": "先移项合并成 ax²+bx+c=0，再标出 a、b、c 后代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ea3f4f015c05_02",
+        "pattern": "把两根和写成 b/a。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把两根和写成 b/a。",
+        "next_move": "记成“和取反、积照写”，分母都是 a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ea3f4f015c05_03",
+        "pattern": "算 1/x1+1/x2 时不检查 x1x2 是否为0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算 1/x1+1/x2 时不检查 x1x2 是否为0。",
+        "next_move": "先由 x1x2=c/a 判断积，非零时再通分。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

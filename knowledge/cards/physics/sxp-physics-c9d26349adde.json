@@ -1,0 +1,228 @@
+{
+  "title": "家庭用电记录与节电方案：读表—算能—比方案",
+  "definition": "本知识点用家庭电能表读数记录一段时间消耗的电能，再用功率与时间关系及电费数据找出耗电大头，形成可执行节电方案。",
+  "key_points": [
+    "电能表前后读数相减得用电量，单位常用kW·h，即1度电。",
+    "计算电功先统一国际单位：P用W、t用s，得J，再换算kW·h。",
+    "同一用电器：W=Pt；功率越大、使用时间越长，耗电越多。",
+    "节电要抓耗电占比大的设备，比较效果、成本与可行性。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确任务",
+      "detail": "以学生熟悉的家庭电费单为情境，提出任务链：先读表记录，再算电能和费用，最后比较不同节电办法。",
+      "visual": "flow",
+      "id": "step_sxp-physics-c9d26349adde_01"
+    },
+    {
+      "step": "学会读表",
+      "detail": "强调用月末读数减月初读数，得到这段时间的用电量。记录时要看清小数位，并注明单位kW·h。",
+      "visual": "table",
+      "id": "step_sxp-physics-c9d26349adde_02"
+    },
+    {
+      "step": "统一单位",
+      "detail": "回顾1 kW·h=3.6×10^6 J。用W=Pt计算时，先把功率换成W、时间换成s，算出J后再换回kW·h。",
+      "visual": "formula",
+      "id": "step_sxp-physics-c9d26349adde_03"
+    },
+    {
+      "step": "建立台账",
+      "detail": "列出用电器、功率、每天使用时间、估算耗电量和备注，避免只看功率大小而忽略使用时长。",
+      "visual": "table",
+      "id": "step_sxp-physics-c9d26349adde_04"
+    },
+    {
+      "step": "比较方案",
+      "detail": "围绕高耗电项目提出措施，如减少待机、缩短高功率设备使用时间、换用更高效设备，并按节省量排序。",
+      "visual": "bars",
+      "id": "step_sxp-physics-c9d26349adde_05"
+    },
+    {
+      "step": "形成方案",
+      "detail": "让学生写清措施、预计节省电量、执行办法和复查日期，形成能落地的家庭节电记录方案。",
+      "visual": "flow",
+      "id": "step_sxp-physics-c9d26349adde_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电能表两次读数相加当作用电量。",
+      "why": "电能表读数是累计量，某一时间段的用电量应取两次读数之差。",
+      "fix": "用月末读数减月初读数，并在结果后写清单位kW·h。",
+      "id": "mistake_sxp-physics-c9d26349adde_01"
+    },
+    {
+      "wrong": "看到功率大的用电器就一定判断它最耗电。",
+      "why": "耗电量不仅与功率有关，还与工作时间有关。",
+      "fix": "先按统一单位计算功率与时间的乘积，再比较耗电量。",
+      "id": "mistake_sxp-physics-c9d26349adde_02"
+    },
+    {
+      "wrong": "用W=Pt时把小时直接当秒代入。",
+      "why": "功率单位用W、时间单位用s时，结果才是J，单位混用会差3600倍。",
+      "fix": "先把时间化成秒，算出J后再除以3.6×10^6换成kW·h。",
+      "id": "mistake_sxp-physics-c9d26349adde_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目要记录的是一段时间内的用电量，不是某一瞬间的电流或电压。",
+    "读表题找两次读数差；用电器耗电用功率乘工作时间，并先统一单位。",
+    "把时间化成秒代入求焦耳，再除以3.6×10^6换成千瓦时，最后比较各方案。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明家月初电能表读数为3256.8 kW·h，月末读数为3324.6 kW·h。当地每度电0.60元，求这个月用电量和电费。",
+      "answer": "用电量为67.8 kW·h，电费为40.68元。",
+      "steps": [
+        "用月末读数减月初读数：3324.6 kW·h－3256.8 kW·h=67.8 kW·h。",
+        "1度电=1 kW·h，所以电费=67.8×0.60元=40.68元。",
+        "与国际单位核对：67.8 kW·h=67.8×3.6×10^6 J=2.4408×10^8 J。"
+      ],
+      "check": "读数差为正，符合累计电能表；67.8度×0.60元/度=40.68元，单位与数量级合理。",
+      "variants": [
+        "若月初读数为1204.5 kW·h，月末读数为1251.3 kW·h，则本月用电量为（46.8 kW·h）。",
+        "若本月用电量为46.8 kW·h，电价为0.55元/度，则电费为（25.74元）。"
+      ],
+      "id": "example_sxp-physics-c9d26349adde_01"
+    },
+    {
+      "question": "某用电器功率为1000 W，每天工作2 h。方案A把每天工作时间降到1.5 h；方案B换成800 W但仍每天工作2 h。按每月30天计算，哪个方案每月少用的电更多？若每度电0.60元，两个方案每月分别少花多少钱？",
+      "answer": "方案A每月少用15 kW·h，少花9.00元；方案B每月少用12 kW·h，少花7.20元；方案A更省电。",
+      "steps": [
+        "按国际单位换算时间：原方案t=2 h×30=60 h=216000 s；方案A t=1.5 h×30=45 h=162000 s；方案B t=60 h=216000 s。",
+        "原方案W=1000 W×216000 s=2.16×10^8 J=60 kW·h；方案A W=1000 W×162000 s=1.62×10^8 J=45 kW·h；方案B W=800 W×216000 s=1.728×10^8 J=48 kW·h。",
+        "少用电：方案A为60－45=15 kW·h，方案B为60－48=12 kW·h；少花钱分别为15×0.60=9.00元、12×0.60=7.20元。"
+      ],
+      "check": "功率乘时间所得单位为W·s，即J；再除以3.6×10^6换成kW·h。60、45、48 kW·h与功率和时间的比例关系一致，方案A节省更多。",
+      "variants": [
+        "若1200 W用电器每天工作1 h，按30天计算，月用电量为（36 kW·h）。",
+        "若1000 W用电器每天2 h改为750 W每天2 h，按30天计算，每月少用电（15 kW·h）。"
+      ],
+      "id": "example_sxp-physics-c9d26349adde_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "bars"
+  ],
+  "source": "自写讲义；依据电能和电功的计量、义务教育教科书·物理九年级全一册·第十八章 电功率·第1节 电能 电功",
+  "id": "sxp-physics-c9d26349adde",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十三章 电功和电功率 · 第一节 电能和电功",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 04:07:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十八章 电功率",
+        "section_id": "pep_physics_9:6.1",
+        "section_title": "第1节 电能 电功",
+        "pages": [
+          94,
+          97
+        ],
+        "score": 1.862,
+        "quote": "电热器把电能转化为内能，可以烧水、使电热孵化器中的小鸡破壳而出；电视机、电脑依靠电能工作，把各种信息加工后传达给我们；人造卫星展开太阳能电池板，把太阳能转化为电能提供给卫星上的用电器……每个家庭都用电。我们使用的电主要由电网提供，不同家庭用电的多少不同。（p.94）时的电流不应超过额定最大在220 V的电路中使用。电流。“600 revs/（kW · h）”表示接在 “50 ~”表示这个电能表在频率这个电能表上的用电器，每消 为50 Hz的交流电路中使用。耗1 kW · h的电能，电能表上的转盘转过600转。（p.…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十八章 电功率",
+        "section_id": "pep_physics_9:6.2",
+        "section_title": "第2节 电功率",
+        "pages": [
+          98,
+          102
+        ],
+        "score": 1.825,
+        "quote": "“千瓦时”的来历前面我们讲到电能时曾经提到“千瓦时”这个单位，现在可以知道它的由来了。W将公式P = 变形后，可得到W = Pt，W 是 tt这段时间电流通过用电器所做的功，也是用电器消耗的电能，式中W、P、t 的单位分别是焦、瓦、秒。如果 P 和 t 的单位分别用千瓦、小时，那么它（p.100）（按30天计算）解 P = 150 W = 0.15 kWt = 3 h × 30 = 90 hW 由 P = 变形，得tW = Pt一个月内消耗的电能是W = Pt = 0.15 kW × 90 h = 13.5 kW…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电能表前后读数相减得用电量，单位常用kW·h，即1度电。",
+    "能在题目情境中运用：计算电功先统一国际单位：P用W、t用s，得J，再换算kW·h。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明家月初电能表读数为3256.8 kW·h，月末读数为3324.6 kW·h。当地每度电0.60元，求这个月用电量和电费。",
+    "response_levels": {
+      "gap": "出现典型错误：把电能表两次读数相加当作用电量。（原因：电能表读数是累计量，某一时间段的用电量应取两次读数之差。）",
+      "partial": "能复述部分结论（如：电能表前后读数相减得用电量，单位常用kW·h，即1度电。），但步骤不完整或缺少依据与检查。",
+      "full": "用电量为67.8 kW·h，电费为40.68元。；并能说明依据：用月末读数减月初读数：3324.6 kW·h－3256.8 kW·h=67.8 kW·h。；检查：读数差为正，符合累计电能表；67.8度×0.60元/度=40.68元，单位与数量级合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-c9d26349adde_01",
+        "pattern": "把电能表两次读数相加当作用电量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电能表两次读数相加当作用电量。",
+        "next_move": "用月末读数减月初读数，并在结果后写清单位kW·h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-c9d26349adde_02",
+        "pattern": "看到功率大的用电器就一定判断它最耗电。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到功率大的用电器就一定判断它最耗电。",
+        "next_move": "先按统一单位计算功率与时间的乘积，再比较耗电量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-c9d26349adde_03",
+        "pattern": "用W=Pt时把小时直接当秒代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用W=Pt时把小时直接当秒代入。",
+        "next_move": "先把时间化成秒，算出J后再除以3.6×10^6换成kW·h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.1",
+      "page": 94,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第十八章 电功率",
+      "section_title": "第1节 电能 电功",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.862,
+      "review": "mapped"
+    }
+  ]
+}

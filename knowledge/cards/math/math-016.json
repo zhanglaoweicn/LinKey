@@ -1,0 +1,179 @@
+{
+  "title": "相交线：用边的关系识别对顶角与邻补角",
+  "definition": "两条直线相交于一点会形成四个角；相邻两角互补，相对两角相等，解题时先按边的位置关系辨认角，再进行角度计算。",
+  "key_points": [
+    "两条直线相交只有一个交点，围绕交点形成四个角。",
+    "有一条公共边、另一边互为反向延长线的两个角是邻补角，和为180°。",
+    "两边分别互为反向延长线的两个角是对顶角，大小相等。",
+    "判断角的关系先看边的位置，不能只凭图形大小猜测。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "画图标角",
+      "detail": "画两条相交直线AB、CD，交点为O；按顺序标出∠AOC、∠AOD、∠BOC、∠BOD，先不写度数。",
+      "visual": "geometry-2d",
+      "id": "step_math-016_01"
+    },
+    {
+      "step": "辨认邻补角",
+      "detail": "看∠AOC与∠AOD：公共边为OA，OC与OD互为反向延长线，所以它们是邻补角，和为180°。",
+      "visual": "angle",
+      "id": "step_math-016_02"
+    },
+    {
+      "step": "辨认对顶角",
+      "detail": "看∠AOC与∠BOD：OA与OB互为反向延长线，OC与OD互为反向延长线，所以它们是对顶角，相等。",
+      "visual": "labeled",
+      "id": "step_math-016_03"
+    },
+    {
+      "step": "性质求角",
+      "detail": "已知一个角求其余角：先找它的邻补角做180°减法，再找它的对顶角直接相等，最后用位置核对。",
+      "visual": "illustration",
+      "id": "step_math-016_04"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两个角相等就判为对顶角。",
+      "why": "只看大小忽略位置关系，图形中可能有其他相等角干扰。",
+      "fix": "先检查两个角的两边是否分别互为反向延长线，再下结论。",
+      "id": "mistake_math-016_01"
+    },
+    {
+      "wrong": "把邻补角当成对顶角，直接写相等。",
+      "why": "混淆邻补角与对顶角的边的关系和数量关系。",
+      "fix": "邻补角有公共边且和为180°，对顶角无公共边且相等。",
+      "id": "mistake_math-016_02"
+    },
+    {
+      "wrong": "认为两条直线相交形成的四个角都相等。",
+      "why": "把两条直线垂直的特殊情形当成一般相交情形。",
+      "fix": "一般相交时对顶角相等、邻补角互补；只有垂直时四个角才都是90°。",
+      "id": "mistake_math-016_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出交点，把四个角按顺序标号，明确题目要求的是哪两个角。",
+    "用边的关系判断：有公共边且另一边反向延长是邻补角；两边都反向延长是对顶角。",
+    "求未知角时，邻补角用180°减去已知角，对顶角直接照抄已知角，再检查位置对应。"
+  ],
+  "example_problems": [
+    {
+      "question": "直线AB与CD相交于点O，已知∠AOC=35°，求∠AOD、∠BOC、∠BOD的度数。",
+      "answer": "∠AOD=145°，∠BOC=145°，∠BOD=35°。",
+      "steps": [
+        "∠AOD与∠AOC有公共边OA，OD与OC互为反向延长线，是邻补角，所以∠AOD=180°-35°=145°。",
+        "∠BOC与∠AOC有公共边OC，OB与OA互为反向延长线，是邻补角，所以∠BOC=180°-35°=145°。",
+        "∠BOD与∠AOC的两边分别互为反向延长线，是对顶角，所以∠BOD=35°。"
+      ],
+      "check": "∠AOD+∠AOC=145°+35°=180°，∠BOD+∠BOC=35°+145°=180°，且∠AOD=∠BOC，符合邻补与对顶关系。",
+      "variants": "若∠AOC=40°，求∠AOD与∠BOD的度数。（∠AOD=140°，∠BOD=40°）",
+      "id": "example_math-016_01"
+    },
+    {
+      "question": "∠1与∠2是邻补角，且∠1比∠2小40°，求∠1和∠2的度数。",
+      "answer": "∠1=70°，∠2=110°。",
+      "steps": [
+        "设∠1=x°，则∠2=(x+40)°。",
+        "由邻补角关系列式：x+(x+40)=180。",
+        "合并同类项：2x+40=180。",
+        "移项：2x=140。",
+        "化系数为1：x=70，所以∠1=70°，∠2=110°。"
+      ],
+      "check": "70°+110°=180°，且110°-70°=40°，同时满足邻补角和为180°与两角差为40°。",
+      "variants": "若∠1比∠2大30°，求∠1、∠2的度数。（∠1=105°，∠2=75°）",
+      "id": "example_math-016_02"
+    }
+  ],
+  "visual_needs": [
+    "illustration",
+    "geometry-2d",
+    "angle",
+    "labeled"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准“图形与几何”领域、人教版七年级下册第五章“相交线与平行线”目录",
+  "id": "math-016",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "相交线与平行线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：两条直线相交只有一个交点，围绕交点形成四个角。",
+    "能在题目情境中运用：有一条公共边、另一边互为反向延长线的两个角是邻补角，和为180°。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "直线AB与CD相交于点O，已知∠AOC=35°，求∠AOD、∠BOC、∠BOD的度数。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两个角相等就判为对顶角。（原因：只看大小忽略位置关系，图形中可能有其他相等角干扰。）",
+      "partial": "能复述部分结论（如：两条直线相交只有一个交点，围绕交点形成四个角。），但步骤不完整或缺少依据与检查。",
+      "full": "∠AOD=145°，∠BOC=145°，∠BOD=35°。；并能说明依据：∠AOD与∠AOC有公共边OA，OD与OC互为反向延长线，是邻补角，所以∠AOD=180°-35°=145°。；检查：∠AOD+∠AOC=145°+35°=180°，∠BOD+∠BOC=35°+145°=180°，且∠AOD=∠BOC，符合邻补与对顶关系。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-016_01",
+        "pattern": "看到两个角相等就判为对顶角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个角相等就判为对顶角。",
+        "next_move": "先检查两个角的两边是否分别互为反向延长线，再下结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-016_02",
+        "pattern": "把邻补角当成对顶角，直接写相等。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把邻补角当成对顶角，直接写相等。",
+        "next_move": "邻补角有公共边且和为180°，对顶角无公共边且相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-016_03",
+        "pattern": "认为两条直线相交形成的四个角都相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为两条直线相交形成的四个角都相等。",
+        "next_move": "一般相交时对顶角相等、邻补角互补；只有垂直时四个角才都是90°。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:1.4",
+      "page": 34,
+      "quote": "当两条直线只有一个公共点时，这两条直线相交。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.457
+    }
+  ]
+}

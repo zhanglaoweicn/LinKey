@@ -1,0 +1,236 @@
+{
+  "title": "电势差、等势面与匀强电场关系：沿场降势、投影求差",
+  "definition": "电势差等于电场力做功与电荷量的比值，等势面上电势相同且沿面移动电荷时电场力不做功，匀强电场中沿场强方向电势均匀降低，满足 U=Ed（d 为沿场强方向距离）。",
+  "key_points": [
+    "电势差 U_AB=W_AB/q，只由两点位置决定，与移动路径无关。",
+    "场线箭头指向电势降低方向，正电荷受力方向与场强同向。",
+    "场线与等势面相交成直角；沿等势面移动电荷时电场力不做功。",
+    "匀强电场中场强大小、方向处处相同，场线等间距平行。",
+    "匀强电场可用 U=Ed，d 是两点沿场强方向的投影距离。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "从做功入手：让同一电荷在电场中换路径，发现电场力做功只看端点；据此定义电势差 U_AB=W_AB/q，并说明单位是伏。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ea62361cfcbe_01"
+    },
+    {
+      "step": 2,
+      "detail": "建立符号感：正电荷顺着场线移动，电场力做正功、电势降低；逆着场线移动则做负功，电势能相应增加。",
+      "visual": "forces",
+      "id": "step_sxp-physics-ea62361cfcbe_02"
+    },
+    {
+      "step": 3,
+      "detail": "认识等势面：把电势相同的点连成面；沿面移动时电场力与位移垂直，所以做功为零，场线与等势面成直角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-ea62361cfcbe_03"
+    },
+    {
+      "step": 4,
+      "detail": "推出匀强电场公式：场强处处相同，电势沿场方向均匀变化；取沿场强方向的距离 d，得到 U=Ed。",
+      "visual": "formula",
+      "id": "step_sxp-physics-ea62361cfcbe_04"
+    },
+    {
+      "step": 5,
+      "detail": "解题流程：先画场线和等势面，判定高低电势；再找两点沿场强方向的投影距离；最后按 W=qU 处理做功。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ea62361cfcbe_05"
+    },
+    {
+      "step": 6,
+      "detail": "易错辨析：两点直线距离未必等于有效距离；若连线斜穿场线，只取平行场强方向的分量；同一等势面电势差为零。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-ea62361cfcbe_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 U=Ed 中的 d 直接写成两点间的直线距离。",
+      "why": "只有沿场强方向的投影会造成电势变化，斜向距离会把差值放大。",
+      "fix": "先把两点连线投影到场线方向，或改用相邻等势面的垂直间距。",
+      "id": "mistake_sxp-physics-ea62361cfcbe_01"
+    },
+    {
+      "wrong": "看到电荷发生位移，就判定电场力一定做正功。",
+      "why": "做功正负受电荷正负与位移方向共同影响，负电荷受力与场强反向。",
+      "fix": "先画受力箭头，再用 W=qU 或力与位移夹角判断。",
+      "id": "mistake_sxp-physics-ea62361cfcbe_02"
+    },
+    {
+      "wrong": "认为等势面上电场强度为零。",
+      "why": "等势只表示沿面方向电势不变，垂直等势面方向仍可能存在场强。",
+      "fix": "记住场线与等势面成直角，疏密反映场强大小。",
+      "id": "mistake_sxp-physics-ea62361cfcbe_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看场线箭头，锁定电势降低的一侧，再判断两点谁的电势高。",
+    "方法：同一等势面直接判电势相等；跨等势面时，找沿场强方向的有效距离。",
+    "关键步：把几何距离化为沿场方向的分量，再核对 q 与 U 的正负。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：匀强电场中有两张平行等势面，电势差为 120 V，间距 4.0 cm。一个 +2.0×10^-6 C 的电荷从高电势面移到低电势面，求场强大小和电场力做功。",
+      "answer": "E=3.0×10^3 V/m；W=2.4×10^-4 J，电场力做正功。",
+      "steps": [
+        "先换算：d=4.0 cm=4.0×10^-2 m。",
+        "等势面间的垂直距离就是沿场强方向距离，E=U/d=120÷(4.0×10^-2)=3.0×10^3 V/m。",
+        "从高电势到低电势，U=120 V；W=qU=(2.0×10^-6)×120=2.4×10^-4 J。"
+      ],
+      "check": "量纲：V/m 是场强单位，C·V=J；回代 E d=3.0×10^3×4.0×10^-2=120 V，W/q=120 V，数值自洽。",
+      "variants": [
+        "若两等势面间距改为 6.0 cm、电势差仍为 120 V，场强为多少？（2.0×10^3 V/m）",
+        "若换成 -2.0×10^-6 C 的电荷从高电势面移到低电势面，电场力做功怎样？（做负功，大小 2.4×10^-4 J）"
+      ],
+      "id": "example_sxp-physics-ea62361cfcbe_01"
+    },
+    {
+      "question": "自编题：匀强电场场强方向水平向右，大小 500 V/m。A、B 两点的水平距离为 12 cm，竖直高度差为 5.0 cm，且 B 在 A 的右侧。求 U_AB；再把 +3.0×10^-8 C 电荷从 A 移到 B，求电场力做功。",
+      "answer": "U_AB=60 V；W_AB=1.8×10^-6 J；A 点电势比 B 点高。",
+      "steps": [
+        "换算水平投影：d=12 cm=0.12 m；竖直高度差 5.0 cm 不参与沿场距离。",
+        "场强向右，电势向右降低，B 在 A 右侧，所以 U_AB=Ed=500×0.12=60 V。",
+        "W_AB=qU_AB=(3.0×10^-8)×60=1.8×10^-6 J。"
+      ],
+      "check": "量纲：V/m×m=V，C×V=J；若用两点直线距离 13 cm 会得到错误值，正确投影 0.12 m 与 60 V 相符。",
+      "variants": [
+        "若 A、B 在同一竖直线上，其他条件不变，U_AB 为多少？（0 V）",
+        "若 B 在 A 左侧 0.12 m，场强仍向右，U_AB 为多少？（-60 V）"
+      ],
+      "id": "example_sxp-physics-ea62361cfcbe_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据电势差与电场强度的关系、普通高中教科书物理必修第三册第九章静电场及其应用与第十章静电场中的能量",
+  "id": "sxp-physics-ea62361cfcbe",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第九章 静电场 · 第五节 带电粒子在电场中的运动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:34:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十章 静电场中的能量",
+        "section_id": "pep_physics_bx3:2.1",
+        "section_title": "第十章 静电场中的能量",
+        "pages": [
+          30,
+          56
+        ],
+        "score": 1.677,
+        "quote": "电荷q 在电场中从A 点移动到B点时，静电力做的功WAB等于电荷在 A、B 两点的电势能之差。由此可以导出静电力做的功与电势差的关系WAB ＝ EpA －EpBWAB ＝ qφA －qφB＝ q（φA －φB）＝ qUAB（p.36）用来形象地描绘电场的。等势面与电场线有什么关系呢？图10.2-2在同一个等势面上，任何两点的电势都相等。所以，在同一个等势面上移动电荷时，静电力不做功。由此可知，等势面一定跟电场线垂直，即跟电场强度的方向垂直。这 这里讨论等势面与电场是因为，假如不垂直，电场强度就有一个沿着等势面的分…"
+      },
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第九章 静电场及其应用",
+        "section_id": "pep_physics_bx3:1.1",
+        "section_title": "第九章 静电场及其应用",
+        "pages": [
+          6,
+          29
+        ],
+        "score": 1.454,
+        "quote": "匀强电场如果电场中各点的电场强度的大小相等、方向相同，这个电场就叫作匀强电场。由于方向相同，匀强电场中的电场线应该是平行的；又由于电场强度大小相等，电场线的疏密程度应该是相同的。所以，匀强电场的电场线可以用间隔相等的平行线来表示。例如，相距很近的一对带等（p.21）比定义电场强度 E，等等。这样定义一个新的物理量的同时，也就确定了这个新的物理量与原有物理量之间的关系。比值定义包含“比较”的思想。例如，在电场强度概念建立的过程中，比较的是相同电荷量的试探电荷受静电力的大小。练习与应用1. 关于电场强度，小明有以下认识…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电势差 U_AB=W_AB/q，只由两点位置决定，与移动路径无关。",
+    "能在题目情境中运用：场线箭头指向电势降低方向，正电荷受力方向与场强同向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：匀强电场中有两张平行等势面，电势差为 120 V，间距 4.0 cm。一个 +2.0×10^-6 C 的电荷从高电势面移到低电势面，求场强大小和电场力做功。",
+    "response_levels": {
+      "gap": "出现典型错误：把 U=Ed 中的 d 直接写成两点间的直线距离。（原因：只有沿场强方向的投影会造成电势变化，斜向距离会把差值放大。）",
+      "partial": "能复述部分结论（如：电势差 U_AB=W_AB/q，只由两点位置决定，与移动路径无关。），但步骤不完整或缺少依据与检查。",
+      "full": "E=3.0×10^3 V/m；W=2.4×10^-4 J，电场力做正功。；并能说明依据：先换算：d=4.0 cm=4.0×10^-2 m。；检查：量纲：V/m 是场强单位，C·V=J；回代 E d=3.0×10^3×4.0×10^-2=120 V，W/q=120 V，数值自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-ea62361cfcbe_01",
+        "pattern": "把 U=Ed 中的 d 直接写成两点间的直线距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 U=Ed 中的 d 直接写成两点间的直线距离。",
+        "next_move": "先把两点连线投影到场线方向，或改用相邻等势面的垂直间距。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ea62361cfcbe_02",
+        "pattern": "看到电荷发生位移，就判定电场力一定做正功。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到电荷发生位移，就判定电场力一定做正功。",
+        "next_move": "先画受力箭头，再用 W=qU 或力与位移夹角判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ea62361cfcbe_03",
+        "pattern": "认为等势面上电场强度为零。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为等势面上电场强度为零。",
+        "next_move": "记住场线与等势面成直角，疏密反映场强大小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 30,
+      "quote": "所以，在同一个等势面上移动电荷时，静电力不做功。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.419
+    },
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:1.1",
+      "page": 6,
+      "quote": "由于方向相同，匀强电场中的电场线应该是平行的；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.4
+    }
+  ]
+}

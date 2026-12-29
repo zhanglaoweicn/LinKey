@@ -1,0 +1,187 @@
+{
+  "title": "利用密度数据比较轻质材料：先定条件再比密度",
+  "definition": "利用密度数据比较轻质材料，就是统一单位后用ρ=m/V判断：同体积时密度小者更轻，同质量时密度小者所需体积更大。",
+  "key_points": [
+    "先统一单位：kg/m³与g/cm³互换时进率为1000。",
+    "同体积比较：用m=ρV，密度越小，质量越小。",
+    "同质量比较：用V=m/ρ，密度越小，体积越大。",
+    "比较轻质材料时，必须先说清体积或质量哪个相同。",
+    "只读密度数值却不控条件，容易把“材料轻”和“零件轻”混淆。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境设疑",
+      "detail": "出示两块外观相近、体积相同的板材图片，问：若只想知道哪块做模型更轻，应直接比较什么？引出固定体积的思路。",
+      "visual": "flow",
+      "id": "step_sxp-physics-4861f92ac46f_01"
+    },
+    {
+      "step": "读表统一单位",
+      "detail": "给一张自编密度表，要求学生先圈出单位差异，把g/cm³换成kg/m³，并记录题中相同的是体积还是质量。",
+      "visual": "table",
+      "id": "step_sxp-physics-4861f92ac46f_02"
+    },
+    {
+      "step": "建立公式模型",
+      "detail": "同体积时用m=ρV；同质量时用V=m/ρ。强调ρ是材料本身属性，m和V会随着物体大小改变。",
+      "visual": "formula",
+      "id": "step_sxp-physics-4861f92ac46f_03"
+    },
+    {
+      "step": "按流程解题",
+      "detail": "按“定条件—统一单位—选公式—代入计算—比较结论”流程板演，学生照流程完成一题。",
+      "visual": "flow",
+      "id": "step_sxp-physics-4861f92ac46f_04"
+    },
+    {
+      "step": "错例辨析",
+      "detail": "展示两个错误判断：只凭手感选轻、不同体积直接比密度。让学生说明错在哪里，并把条件改写完整。",
+      "visual": "bars",
+      "id": "step_sxp-physics-4861f92ac46f_05"
+    },
+    {
+      "step": "归纳提升",
+      "detail": "回顾：密度小表示单位体积质量小；只有体积相同，才能直接由密度小推出做成零件更轻。",
+      "visual": "bars",
+      "id": "step_sxp-physics-4861f92ac46f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到甲的密度比乙小，就说甲做成的任何零件都比乙轻。",
+      "why": "零件的质量还由体积决定，没有限定体积时结论不成立。",
+      "fix": "先声明比较条件；同体积时用m=ρV比较质量。",
+      "id": "mistake_sxp-physics-4861f92ac46f_01"
+    },
+    {
+      "wrong": "把0.30 g/cm³直接当作0.30 kg/m³代入公式。",
+      "why": "两个单位相差1000倍，代入后质量或体积会错很多。",
+      "fix": "先换算：0.30 g/cm³=300 kg/m³，再统一用SI单位计算。",
+      "id": "mistake_sxp-physics-4861f92ac46f_02"
+    },
+    {
+      "wrong": "同质量比较时，认为密度大的样品体积更大。",
+      "why": "由V=m/ρ可知，质量一定时密度越大，体积反而越小。",
+      "fix": "把m放在分子、ρ放在分母，算完再用m³或cm³表示。",
+      "id": "mistake_sxp-physics-4861f92ac46f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题中固定的是体积还是质量，不要急着比较密度大小。",
+    "方法：统一到SI单位；固定体积选m=ρV，固定质量选V=m/ρ。",
+    "关键步：把相同量代入公式，比较另一个量；结论里注明比较条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：甲、乙两种板材的密度分别为0.45 g/cm³、0.30 g/cm³。用它们做两只体积均为200 cm³的模型件，哪只质量更小？小多少kg？",
+      "answer": "乙材料模型件更轻，质量小0.03 kg（30 g）。",
+      "steps": [
+        "换算：0.45 g/cm³=450 kg/m³，0.30 g/cm³=300 kg/m³；200 cm³=2.0×10^-4 m³。",
+        "同体积，用m=ρV：m甲=450×2.0×10^-4=0.09 kg。",
+        "m乙=300×2.0×10^-4=0.06 kg。",
+        "比较：0.06 kg<0.09 kg，乙件更轻，少0.09-0.06=0.03 kg。"
+      ],
+      "check": "量纲：kg/m³×m³=kg；差值0.09-0.06=0.03 kg；且乙密度更小，结论一致。",
+      "variants": [
+        "变式：体积同为3.0×10^-4 m³时，乙比甲轻多少kg？（0.045 kg）",
+        "变式：若体积改为100 cm³，乙比甲轻多少kg？（0.015 kg）"
+      ],
+      "id": "example_sxp-physics-4861f92ac46f_01"
+    },
+    {
+      "question": "自编题：同质量0.24 kg的甲、乙两块样品，甲密度为0.20×10³ kg/m³，乙密度为0.30×10³ kg/m³。哪块体积更大？大多少cm³？",
+      "answer": "甲样品体积更大，大400 cm³。",
+      "steps": [
+        "密度和质量已是SI单位，直接代入公式。",
+        "同质量，用V=m/ρ：V甲=0.24/(0.20×10³)=0.24/200=1.2×10^-3 m³。",
+        "V乙=0.24/(0.30×10³)=0.24/300=8.0×10^-4 m³。",
+        "换算：1.2×10^-3 m³=1200 cm³，8.0×10^-4 m³=800 cm³；差为400 cm³。"
+      ],
+      "check": "量纲：kg÷(kg/m³)=m³；由m³换cm³需乘1.0×10^6；甲密度较小，体积较大，吻合。",
+      "variants": [
+        "变式：质量改为0.36 kg，甲仍比乙体积大多少cm³？（600 cm³）",
+        "变式：若乙密度改为0.40×10³ kg/m³，甲比乙体积大多少cm³？（600 cm³）"
+      ],
+      "id": "example_sxp-physics-4861f92ac46f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据质量与密度主题、八年级下册物理第六章目录",
+  "id": "sxp-physics-4861f92ac46f",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第六章 质量和密度 · 第四节 探索新材料",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:06:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先统一单位：kg/m³与g/cm³互换时进率为1000。",
+    "能在题目情境中运用：同体积比较：用m=ρV，密度越小，质量越小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：甲、乙两种板材的密度分别为0.45 g/cm³、0.30 g/cm³。用它们做两只体积均为200 cm³的模型件，哪只质量更小？小多少kg？",
+    "response_levels": {
+      "gap": "出现典型错误：看到甲的密度比乙小，就说甲做成的任何零件都比乙轻。（原因：零件的质量还由体积决定，没有限定体积时结论不成立。）",
+      "partial": "能复述部分结论（如：先统一单位：kg/m³与g/cm³互换时进率为1000。），但步骤不完整或缺少依据与检查。",
+      "full": "乙材料模型件更轻，质量小0.03 kg（30 g）。；并能说明依据：换算：0.45 g/cm³=450 kg/m³，0.30 g/cm³=300 kg/m³；200 cm³=2.0×10^-4 m³。；检查：量纲：kg/m³×m³=kg；差值0.09-0.06=0.03 kg；且乙密度更小，结论一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-4861f92ac46f_01",
+        "pattern": "看到甲的密度比乙小，就说甲做成的任何零件都比乙轻。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到甲的密度比乙小，就说甲做成的任何零件都比乙轻。",
+        "next_move": "先声明比较条件；同体积时用m=ρV比较质量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-4861f92ac46f_02",
+        "pattern": "把0.30 g/cm³直接当作0.30 kg/m³代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把0.30 g/cm³直接当作0.30 kg/m³代入公式。",
+        "next_move": "先换算：0.30 g/cm³=300 kg/m³，再统一用SI单位计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-4861f92ac46f_03",
+        "pattern": "同质量比较时，认为密度大的样品体积更大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：同质量比较时，认为密度大的样品体积更大。",
+        "next_move": "把m放在分子、ρ放在分母，算完再用m³或cm³表示。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

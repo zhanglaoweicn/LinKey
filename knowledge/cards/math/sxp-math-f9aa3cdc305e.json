@@ -1,0 +1,179 @@
+{
+  "title": "分组法解鸡兔同笼：先分基础腿，再补多出的腿",
+  "definition": "把每个头看成一组，先给每组2条腿作基础，再用多出的腿每2条补成一只兔，最后用总头数减兔数得鸡数。",
+  "key_points": [
+    "每个头先看成一组，先分2条腿。",
+    "基础腿数=头的总数×2。",
+    "多出的腿=实际腿数-基础腿数。",
+    "每2条多出的腿对应1只兔，鸡数用总头数减兔数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题整理",
+      "detail": "圈出两个总数：头的总数和腿的总数；把每个头看成一组，先不急着判断哪组是鸡、哪组是兔。",
+      "visual": "table",
+      "id": "step_sxp-math-f9aa3cdc305e_01"
+    },
+    {
+      "step": "分基础腿",
+      "detail": "给每一组先分2条腿，基础腿数=头的总数×2；这些腿正好够鸡组使用。",
+      "visual": "flow",
+      "id": "step_sxp-math-f9aa3cdc305e_02"
+    },
+    {
+      "step": "找多出的腿",
+      "detail": "用实际腿数减基础腿数，得到多出来的腿；多出来的腿只来自兔组。",
+      "visual": "bars",
+      "id": "step_sxp-math-f9aa3cdc305e_03"
+    },
+    {
+      "step": "补成兔组",
+      "detail": "每个兔组比基础组多2条腿，所以多出的腿数每2条对应1只兔，用除法求兔数。",
+      "visual": "flow",
+      "id": "step_sxp-math-f9aa3cdc305e_04"
+    },
+    {
+      "step": "求鸡并验算",
+      "detail": "用头的总数减兔数求鸡数，再把兔腿和鸡腿相加验算，看是否回到题中腿数。",
+      "visual": "table",
+      "id": "step_sxp-math-f9aa3cdc305e_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把多出的腿数直接当作兔的只数。",
+      "why": "每只兔只比基础腿数多2条腿，不是多1条。",
+      "fix": "先用多出的腿数÷2求兔数。",
+      "id": "mistake_sxp-math-f9aa3cdc305e_01"
+    },
+    {
+      "wrong": "用总腿数÷2求鸡数。",
+      "why": "兔有4条腿，按每只2条分后会多出腿。",
+      "fix": "先按头数分基础腿，再补兔腿。",
+      "id": "mistake_sxp-math-f9aa3cdc305e_02"
+    },
+    {
+      "wrong": "用总头数减总腿数求鸡数。",
+      "why": "头数和腿数单位不同，不能直接相减。",
+      "fix": "用总头数减兔数求鸡数。",
+      "id": "mistake_sxp-math-f9aa3cdc305e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把每个头都当成一组，每组先分2条腿。",
+    "方法：算基础腿数，再用实际腿数减基础腿数，找出多出的腿。",
+    "关键步：多出的腿每2条补成一只兔，剩下按总头数处理。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明家的笼子里有鸡和兔，数头共有18个，数腿共有56条。鸡和兔各有多少只？",
+      "answer": "兔10只，鸡8只。",
+      "steps": [
+        "把18个头看成18组，每组先分2条腿：18×2=36（条）。",
+        "实际有56条腿，多出：56-36=20（条）。",
+        "每个兔组还要再补2条腿，所以兔有：20÷2=10（只）。",
+        "鸡有：18-10=8（只）。"
+      ],
+      "check": "验算：10只兔有10×4=40条腿，8只鸡有8×2=16条腿，共40+16=56条；头数10+8=18个，吻合。单位都是“只、个、条”，没有混用。",
+      "variants": [
+        "变式1：鸡兔同关，共15个头、46条腿，鸡兔各几只？（兔8只，鸡7只）",
+        "变式2：鸡兔同关，共20个头、58条腿，鸡兔各几只？（兔9只，鸡11只）"
+      ],
+      "id": "example_sxp-math-f9aa3cdc305e_01"
+    },
+    {
+      "question": "车棚里有自行车和四轮小汽车共12辆，一共34个轮子。两种车各有多少辆？",
+      "answer": "四轮小汽车5辆，自行车7辆。",
+      "steps": [
+        "把12辆车看成12组，每辆先按自行车分2个轮子：12×2=24（个）。",
+        "实际有34个轮子，多出：34-24=10（个）。",
+        "每辆四轮小汽车比2个轮子多2个，所以小汽车有：10÷2=5（辆）。",
+        "自行车有：12-5=7（辆）。"
+      ],
+      "check": "验算：5辆小汽车有5×4=20个轮子，7辆自行车有7×2=14个轮子，共20+14=34个；车辆数5+7=12辆。单位核对无误。",
+      "variants": [
+        "变式1：自行车和三轮车共9辆，共24个轮子，各有多少辆？（三轮车6辆，自行车3辆）",
+        "变式2：自行车和四轮小汽车共16辆，共50个轮子，各有多少辆？（四轮小汽车9辆，自行车7辆）"
+      ],
+      "id": "example_sxp-math-f9aa3cdc305e_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "bars",
+    "table"
+  ],
+  "source": "自写讲义；依据整数四则混合运算的应用、四年级上册数与运算目录",
+  "id": "sxp-math-f9aa3cdc305e",
+  "subject": "math",
+  "grade": "四年级上",
+  "chapter": "复习与关联·鸡兔同笼的原稿拓展",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 09:05:31",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：每个头先看成一组，先分2条腿。",
+    "能在题目情境中运用：基础腿数=头的总数×2。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明家的笼子里有鸡和兔，数头共有18个，数腿共有56条。鸡和兔各有多少只？",
+    "response_levels": {
+      "gap": "出现典型错误：把多出的腿数直接当作兔的只数。（原因：每只兔只比基础腿数多2条腿，不是多1条。）",
+      "partial": "能复述部分结论（如：每个头先看成一组，先分2条腿。），但步骤不完整或缺少依据与检查。",
+      "full": "兔10只，鸡8只。；并能说明依据：把18个头看成18组，每组先分2条腿：18×2=36（条）。；检查：验算：10只兔有10×4=40条腿，8只鸡有8×2=16条腿，共40+16=56条；头数10+8=18个，吻合。单位都是“只、个、条”，没有混用。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f9aa3cdc305e_01",
+        "pattern": "把多出的腿数直接当作兔的只数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把多出的腿数直接当作兔的只数。",
+        "next_move": "先用多出的腿数÷2求兔数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f9aa3cdc305e_02",
+        "pattern": "用总腿数÷2求鸡数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用总腿数÷2求鸡数。",
+        "next_move": "先按头数分基础腿，再补兔腿。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f9aa3cdc305e_03",
+        "pattern": "用总头数减总腿数求鸡数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用总头数减总腿数求鸡数。",
+        "next_move": "用总头数减兔数求鸡数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "title": "将包装彩带的捆扎路径分段计长：拆成直线段再求和",
+  "definition": "把彩带在礼盒表面或空间中走过的路线按转折处切开，逐段用棱长或周长关系求长，再相加得到总长，必要时另加打结用带。",
+  "key_points": [
+    "先画闭合或开口路线，标出每个转折点和方向。",
+    "相邻两段共用转折点，但长度只在各段各算一次。",
+    "绕一周常用长方形周长：2×(长+宽)等。",
+    "最后分清捆扎用带与打结余量，别漏加。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读图建模",
+      "detail": "先圈出盒子的长、宽、高，再按彩带从哪里起、到哪里止画箭头，确定是几圈、几段、是否打结。",
+      "visual": "flow",
+      "id": "step_sxp-math-b06163a6bd1d_01"
+    },
+    {
+      "step": "标转折点",
+      "detail": "在彩带每次转弯处做记号，把路线拆成横向、纵向、竖向直线段；每段只对应一个方向上的棱长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b06163a6bd1d_02"
+    },
+    {
+      "step": "逐段计长",
+      "detail": "绕长方形一周，长度等于2×(长+宽)、2×(长+高)或2×(宽+高)，要按图中实际经过的两条边选用。",
+      "visual": "formula",
+      "id": "step_sxp-math-b06163a6bd1d_03"
+    },
+    {
+      "step": "合并同类棱长",
+      "detail": "把同类棱长合并，如长出现m次、宽出现n次、高出现p次，总长=m×长+n×宽+p×高+余量。",
+      "visual": "formula",
+      "id": "step_sxp-math-b06163a6bd1d_04"
+    },
+    {
+      "step": "回图验算",
+      "detail": "代回图形数段，检查方向、圈数、共用边是否被重复计算，最后看单位是否统一。",
+      "visual": "bars",
+      "id": "step_sxp-math-b06163a6bd1d_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把十字捆扎算成4条长、4条宽、4条高。",
+      "why": "没有按实际路线分段，默认把两个方向都绕满，导致某些棱长被多算。",
+      "fix": "先在图上画一圈路线，逐段列出长、宽、高出现次数，再相加。",
+      "id": "mistake_sxp-math-b06163a6bd1d_01"
+    },
+    {
+      "wrong": "绕长方形一周只算长+宽。",
+      "why": "把半周当整周，漏掉相对的两条边。",
+      "fix": "用2×(长+宽)核对一周，半周才写长+宽。",
+      "id": "mistake_sxp-math-b06163a6bd1d_02"
+    },
+    {
+      "wrong": "打结处需要20cm，却只报捆扎路线的长度。",
+      "why": "把绕盒长度和实际用带长度混为一谈。",
+      "fix": "总用带=路线长度+打结或重叠余量。",
+      "id": "mistake_sxp-math-b06163a6bd1d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把盒子看成长方体，只关注长、宽、高三个方向。",
+    "方法：沿彩带走一遍，在每次转弯处断开，列出每段对应哪条棱。",
+    "关键步：数清长、宽、高各出现几次，再决定要不要另加打结余量。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个长方体礼盒长30cm、宽20cm、高15cm。彩带按十字形捆扎：一圈绕长和高形成的长方形，另一圈绕宽和高形成的长方形；打结另需25cm。求至少需要多少厘米彩带。",
+      "answer": "185 cm",
+      "steps": [
+        "长高圈：2×(30+15)=90 cm。",
+        "宽高圈：2×(20+15)=70 cm。",
+        "两圈捆扎路线：90+70=160 cm。",
+        "再加打结余量：160+25=185 cm。"
+      ],
+      "check": "量纲均为cm；分段核对为长2段共60cm、宽2段共40cm、高4段共60cm，路线共160cm，加25cm得185cm。",
+      "variants": [
+        "若打结余量改为18cm，其他不变，则需178cm。",
+        "若长改为35cm，宽、高和余量不变，则需195cm。"
+      ],
+      "id": "example_sxp-math-b06163a6bd1d_01"
+    },
+    {
+      "question": "礼盒长24cm、宽18cm、高10cm，彩带只绕长和宽形成的长方形一周，蝴蝶结另需30cm。若剪80cm彩带，够不够？若不够，还差多少？",
+      "answer": "不够，还差34 cm。",
+      "steps": [
+        "一周路线：2×(24+18)=84 cm。",
+        "实际需要：84+30=114 cm。",
+        "差额：114-80=34 cm，所以不够。"
+      ],
+      "check": "量纲均为cm；80cm连一周84cm都不到，更不可能再加30cm，差额34cm与前面计算一致。",
+      "variants": [
+        "若蝴蝶结只用16cm，其他不变，则80cm仍不够，还差20cm。",
+        "若剪120cm彩带，其他按原题，则剩6cm。"
+      ],
+      "id": "example_sxp-math-b06163a6bd1d_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何的长度计算、必修第四册数学建模活动目录",
+  "id": "sxp-math-b06163a6bd1d",
+  "subject": "math",
+  "grade": "必修第四册",
+  "chapter": "第3部分 数学建模活动B · 8 包装彩带",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:00:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先画闭合或开口路线，标出每个转折点和方向。",
+    "能在题目情境中运用：相邻两段共用转折点，但长度只在各段各算一次。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个长方体礼盒长30cm、宽20cm、高15cm。彩带按十字形捆扎：一圈绕长和高形成的长方形，另一圈绕宽和高形成的长方形；打结另需25cm。求至少需要多少厘米彩带。",
+    "response_levels": {
+      "gap": "出现典型错误：把十字捆扎算成4条长、4条宽、4条高。（原因：没有按实际路线分段，默认把两个方向都绕满，导致某些棱长被多算。）",
+      "partial": "能复述部分结论（如：先画闭合或开口路线，标出每个转折点和方向。），但步骤不完整或缺少依据与检查。",
+      "full": "185 cm；并能说明依据：长高圈：2×(30+15)=90 cm。；检查：量纲均为cm；分段核对为长2段共60cm、宽2段共40cm、高4段共60cm，路线共160cm，加25cm得185cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b06163a6bd1d_01",
+        "pattern": "把十字捆扎算成4条长、4条宽、4条高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把十字捆扎算成4条长、4条宽、4条高。",
+        "next_move": "先在图上画一圈路线，逐段列出长、宽、高出现次数，再相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b06163a6bd1d_02",
+        "pattern": "绕长方形一周只算长+宽。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：绕长方形一周只算长+宽。",
+        "next_move": "用2×(长+宽)核对一周，半周才写长+宽。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b06163a6bd1d_03",
+        "pattern": "打结处需要20cm，却只报捆扎路线的长度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：打结处需要20cm，却只报捆扎路线的长度。",
+        "next_move": "总用带=路线长度+打结或重叠余量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

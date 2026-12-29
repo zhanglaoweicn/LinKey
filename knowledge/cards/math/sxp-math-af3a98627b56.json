@@ -1,0 +1,182 @@
+{
+  "title": "证明同一点引出的两条切线长相等：连半径构造直角三角形用全等",
+  "definition": "从圆外一点向同一圆作两条切线时，这点到两个切点的线段长度相等，可由半径垂直切线与公共斜边构造直角三角形全等证明。",
+  "key_points": [
+    "切线半径垂直：切点处半径与切线成直角。",
+    "作图关键：连接 OA、OB、OP，得到两个直角三角形。",
+    "全等依据：OA=OB，OP 为公共斜边，用 HL 判定全等。",
+    "结论用途：对应边 PA、PB 相等，可用于求线段与周长。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确情境",
+      "detail": "设点 P 在⊙O外，PA、PB 分别切⊙O于 A、B。目标是比较 PA、PB，先把它们放入两个三角形中观察。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-af3a98627b56_01"
+    },
+    {
+      "step": "添加辅助线",
+      "detail": "连接 OA、OB、OP。由切线性质，切点处半径垂直切线，所以∠OAP=∠OBP=90°，两三角形都是直角三角形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-af3a98627b56_02"
+    },
+    {
+      "step": "寻找相等条件",
+      "detail": "在 Rt△OAP 与 Rt△OBP 中，OA、OB 是同圆半径，OA=OB；OP 是两三角形共有的斜边，OP=OP。",
+      "visual": "formula",
+      "id": "step_sxp-math-af3a98627b56_03"
+    },
+    {
+      "step": "判定全等",
+      "detail": "两个直角三角形满足斜边 OP 相等、直角边 OA 与 OB 相等，按“斜边、直角边”判定，两三角形全等。",
+      "visual": "flow",
+      "id": "step_sxp-math-af3a98627b56_04"
+    },
+    {
+      "step": "得到结论",
+      "detail": "全等三角形的对应边相等，因此与 OA、OB 对应的另外一条直角边 PA、PB 相等，结论成立。",
+      "visual": "formula",
+      "id": "step_sxp-math-af3a98627b56_05"
+    },
+    {
+      "step": "规范书写",
+      "detail": "书写证明时按“切点垂直—连辅助线—列相等条件—判全等—得对应边相等”的顺序，避免跳步。",
+      "visual": "flow",
+      "id": "step_sxp-math-af3a98627b56_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 PA、PB 当成同一个三角形的两条边，直接写半径相等所以切线相等。",
+      "why": "半径相等只能给 OA=OB，不能推出 PA=PB，缺少全等或勾股依据。",
+      "fix": "先连 OP，说明两个直角三角形斜边和一条直角边相等，再用 HL。",
+      "id": "mistake_sxp-math-af3a98627b56_01"
+    },
+    {
+      "wrong": "忘记写 OA⊥PA、OB⊥PB，直接把△OAP和△OBP当直角三角形。",
+      "why": "直角是全等判定的基础，切点处垂直关系必须由切线性质给出。",
+      "fix": "在证明开头标出∠OAP=∠OBP=90°。",
+      "id": "mistake_sxp-math-af3a98627b56_02"
+    },
+    {
+      "wrong": "把点 P 写在圆内也套用结论。",
+      "why": "圆内点不能引圆的切线，圆上点只能引一条真实切线，结论适用于圆外点作两条切线。",
+      "fix": "先判断点的位置，确认能作出两条切线再使用。",
+      "id": "mistake_sxp-math-af3a98627b56_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别直接比较两条切线，想想能把它们放进哪两个三角形。",
+    "方法：连接圆心与两个切点、圆心与外点，利用切点处半径垂直切线。",
+    "关键步：列出两个直角三角形的斜边和一条直角边分别相等，再选全等判定。"
+  ],
+  "example_problems": [
+    {
+      "question": "如图中点 P 在⊙O外，PA、PB 分别切⊙O于 A、B。已知 OA=5，OP=13，求 PA、PB 的长。",
+      "answer": "PA=PB=12。",
+      "steps": [
+        "由切线性质，OA⊥PA，所以△OAP是直角三角形。",
+        "在 Rt△OAP 中，由勾股定理得 PA²=OP²−OA²=13²−5²=169−25=144。",
+        "开方得 PA=12；由同一点引出的两条切线长相等，PB=PA=12。"
+      ],
+      "check": "核对：5²+12²=25+144=169=13²；PA、PB均为长度，单位一致。",
+      "variants": [
+        "若 OA=7，OP=25，求 PA、PB。（答案：PA=PB=24）"
+      ],
+      "id": "example_sxp-math-af3a98627b56_01"
+    },
+    {
+      "question": "点 P 在⊙O外，PA、PB 是两条切线，切点分别为 A、B。若 PA=3x−1，PB=x+7，求 x 及切线长。",
+      "answer": "x=4，PA=PB=11。",
+      "steps": [
+        "由同一点引出的两条切线长相等，得 3x−1=x+7。",
+        "移项，得 3x−x=7+1。",
+        "合并同类项，得 2x=8；两边同除以2，得 x=4。",
+        "代回：PA=3×4−1=11，PB=4+7=11。"
+      ],
+      "check": "验算：两条切线的表达式代回后都等于11；长度表达式单位一致。",
+      "variants": [
+        "若 PA=4x+2，PB=2x+10，求 x及切线长。（答案：x=4，切线长18）"
+      ],
+      "id": "example_sxp-math-af3a98627b56_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<圆的位置关系>、<九年级下册第三章 圆·3 直线和圆的位置关系>",
+  "id": "sxp-math-af3a98627b56",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第三章 圆 · 3 直线和圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:26:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：切线半径垂直：切点处半径与切线成直角。",
+    "能在题目情境中运用：作图关键：连接 OA、OB、OP，得到两个直角三角形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "如图中点 P 在⊙O外，PA、PB 分别切⊙O于 A、B。已知 OA=5，OP=13，求 PA、PB 的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把 PA、PB 当成同一个三角形的两条边，直接写半径相等所以切线相等。（原因：半径相等只能给 OA=OB，不能推出 PA=PB，缺少全等或勾股依据。）",
+      "partial": "能复述部分结论（如：切线半径垂直：切点处半径与切线成直角。），但步骤不完整或缺少依据与检查。",
+      "full": "PA=PB=12。；并能说明依据：由切线性质，OA⊥PA，所以△OAP是直角三角形。；检查：核对：5²+12²=25+144=169=13²；PA、PB均为长度，单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-af3a98627b56_01",
+        "pattern": "把 PA、PB 当成同一个三角形的两条边，直接写半径相等所以切线相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 PA、PB 当成同一个三角形的两条边，直接写半径相等所以切线相等。",
+        "next_move": "先连 OP，说明两个直角三角形斜边和一条直角边相等，再用 HL。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-af3a98627b56_02",
+        "pattern": "忘记写 OA⊥PA、OB⊥PB，直接把△OAP和△OBP当直角三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：忘记写 OA⊥PA、OB⊥PB，直接把△OAP和△OBP当直角三角形。",
+        "next_move": "在证明开头标出∠OAP=∠OBP=90°。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-af3a98627b56_03",
+        "pattern": "把点 P 写在圆内也套用结论。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把点 P 写在圆内也套用结论。",
+        "next_move": "先判断点的位置，确认能作出两条切线再使用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

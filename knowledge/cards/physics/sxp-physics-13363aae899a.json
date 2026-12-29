@@ -1,0 +1,225 @@
+{
+  "title": "位置、位移与位置—时间图像：先定坐标，再用坐标差读图",
+  "definition": "位置用坐标确定某时刻所在点，位移描述初末位置的有向变化，直线运动中用末坐标减初坐标表示，位置—时间图像展示位置随时间的变化。",
+  "key_points": [
+    "先选原点、正方向和单位，位置才有明确坐标。",
+    "位移只看初末位置，与中间绕行路线无关。",
+    "Δx为正指向正方向，为负指向负方向，大小取绝对值。",
+    "x-t图上一点表示该时刻的位置，线段表示位置变化过程。",
+    "图线斜率的正负看方向，陡缓看位置变化快慢。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立坐标",
+      "detail": "把运动路线抽象成一条直线：先选原点、正方向和单位，再用一个数表示位置。没有这三项，位置的正负无法解释。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-13363aae899a_01"
+    },
+    {
+      "step": "辨别位置与路程",
+      "detail": "同一个人从看台到旗杆，走近路或绕远路，终点位置相同；路程记录走了多长，位置只回答此刻在哪里。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-13363aae899a_02"
+    },
+    {
+      "step": "求位移",
+      "detail": "在直线上标出初位置和末位置，画一条从初到末的箭头；计算时只做末坐标减初坐标，正负直接给出方向。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-13363aae899a_03"
+    },
+    {
+      "step": "读位置—时间图像",
+      "detail": "横轴是时间，纵轴是位置。先找时刻，再向上读纵坐标；图上的点表示某时刻物体的位置，不是照片里的形状。",
+      "visual": "motion-graph",
+      "id": "step_sxp-physics-13363aae899a_04"
+    },
+    {
+      "step": "由图求位移",
+      "detail": "取两个时刻对应的纵坐标作差，得到这段时间的位移；不要把曲线长度、横轴间隔或面积当成位移。",
+      "visual": "plot",
+      "id": "step_sxp-physics-13363aae899a_05"
+    },
+    {
+      "step": "看方向与快慢",
+      "detail": "图线向上走表示位置沿正方向增大，向下走表示沿负方向变化，水平表示静止；线段越陡，位置变化越快。",
+      "visual": "motion-graph",
+      "id": "step_sxp-physics-13363aae899a_06"
+    },
+    {
+      "step": "形成流程",
+      "detail": "解题按定轴、找初末、算差、判方向、回图的顺序推进；遇到负号先解释方向，再决定是否取大小。",
+      "visual": "flow",
+      "id": "step_sxp-physics-13363aae899a_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把绕路的总长度当作位移大小。",
+      "why": "位移由初末位置决定，路径弯折不改变结果。",
+      "fix": "先圈出初、末坐标，算差后再求大小。",
+      "id": "mistake_sxp-physics-13363aae899a_01"
+    },
+    {
+      "wrong": "看到负号就说位移大小是负的。",
+      "why": "正负表示方向，大小不能为负。",
+      "fix": "保留负号说明负方向，另写大小为绝对值。",
+      "id": "mistake_sxp-physics-13363aae899a_02"
+    },
+    {
+      "wrong": "把位置—时间图像当作物体走过的路线。",
+      "why": "图像纵轴是位置坐标，横轴是时间，不是平面轨迹。",
+      "fix": "按时刻读纵坐标，再比较两时刻纵坐标差。",
+      "id": "mistake_sxp-physics-13363aae899a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定一维坐标轴，明确原点、正方向和单位。",
+    "方法：区分路程与位移：前者累加路径，后者看初末坐标差。",
+    "关键步：末坐标减初坐标，正负判方向；图像题比较两时刻纵坐标差。"
+  ],
+  "example_problems": [
+    {
+      "question": "在东西向直线上取向东为正。一辆玩具车从 x=120 cm 处出发，先后到达 x=350 cm 和 x=-80 cm。求全过程的位移大小、方向和路程。",
+      "answer": "位移大小为2.00 m，方向向西；路程为6.60 m。",
+      "steps": [
+        "先统一单位：120 cm=1.20 m，350 cm=3.50 m，-80 cm=-0.80 m。",
+        "初位置x初=1.20 m，末位置x末=-0.80 m。",
+        "Δx=x末-x初=-0.80 m-1.20 m=-2.00 m，负号表示向西。",
+        "路程s=|3.50-1.20| m+|-0.80-3.50| m=2.30 m+4.30 m=6.60 m。"
+      ],
+      "check": "各长度已化为米；位移大小2.00 m小于路程6.60 m，符合位移不超过路程。",
+      "variants": [
+        "若末位置改为x=80 cm，其他条件不变，位移是多少？（答案：0.40 m，方向向西）"
+      ],
+      "id": "example_sxp-physics-13363aae899a_01"
+    },
+    {
+      "question": "某物体沿南北方向运动，取北为正，位置—时间图像可读出：0 s时在-2 m，4 s时在6 m，4～7 s位置不变，7～10 s从6 m变到0 m。求各段位移、全过程位移，并比较0～4 s与7～10 s哪段位置变化更快。",
+      "answer": "0～4 s位移8 m向北；4～7 s位移0、静止；7～10 s位移6 m向南；全过程位移2 m向北；两段一样快。",
+      "steps": [
+        "单位已是米和秒，直接代入。0～4 s：Δx1=6-(-2)=8 m，方向向北。",
+        "4～7 s：Δx2=6-6=0，位置不变。",
+        "7～10 s：Δx3=0-6=-6 m，方向向南。",
+        "全过程：Δx=0-(-2)=2 m，方向向北。",
+        "变化快慢：0～4 s为8/4=2 m/s；7～10 s为6/3=2 m/s，两段一样快。"
+      ],
+      "check": "分段位移代数和8+0-6=2 m，与全过程一致；位移单位米，变化快慢单位米每秒。",
+      "variants": [
+        "若10 s时位置为-4 m，其他读数不变，全过程位移为多少？（答案：2 m，方向向南）"
+      ],
+      "id": "example_sxp-physics-13363aae899a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "number-line",
+    "motion-graph",
+    "plot"
+  ],
+  "source": "自写讲义；依据物理观念：机械运动的位置与变化、普通高中教科书·物理必修第一册·第一章 运动的描述",
+  "id": "sxp-physics-13363aae899a",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第一章 运动的描述",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:16:53",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第一章 运动的描述",
+        "section_id": "pep_physics_bx1:1.1",
+        "section_title": "第一章 运动的描述",
+        "pages": [
+          15,
+          39
+        ],
+        "score": 2.647,
+        "quote": "如图1.2-5，做直线运动的物体，它的初位置为x1，末位置为x2，则物体的位移应该是由x1指向x2的红色有向线段，其大小等于末位置与初位置坐标之差x2 －x1。ΔxO x1 x2 x/m图1.2-5 位置坐标的变化量表示位移由于常用Δx表示坐标之差，所以在研究直线运动时，（p.22）常用Δx表示位移，记为Δx＝x2 －x1若两坐标之差为正，则位移的方向指向x轴的正方向；若两坐标之差为负，则位移的方向指向x轴的负方向。思考与讨论某物体从A点运动到B点，坐标xA为5 m，xB为2 m，物体的位移大小等于多少？方向如何？…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先选原点、正方向和单位，位置才有明确坐标。",
+    "能在题目情境中运用：位移只看初末位置，与中间绕行路线无关。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在东西向直线上取向东为正。一辆玩具车从 x=120 cm 处出发，先后到达 x=350 cm 和 x=-80 cm。求全过程的位移大小、方向和路程。",
+    "response_levels": {
+      "gap": "出现典型错误：把绕路的总长度当作位移大小。（原因：位移由初末位置决定，路径弯折不改变结果。）",
+      "partial": "能复述部分结论（如：先选原点、正方向和单位，位置才有明确坐标。），但步骤不完整或缺少依据与检查。",
+      "full": "位移大小为2.00 m，方向向西；路程为6.60 m。；并能说明依据：先统一单位：120 cm=1.20 m，350 cm=3.50 m，-80 cm=-0.80 m。；检查：各长度已化为米；位移大小2.00 m小于路程6.60 m，符合位移不超过路程。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-13363aae899a_01",
+        "pattern": "把绕路的总长度当作位移大小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把绕路的总长度当作位移大小。",
+        "next_move": "先圈出初、末坐标，算差后再求大小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-13363aae899a_02",
+        "pattern": "看到负号就说位移大小是负的。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到负号就说位移大小是负的。",
+        "next_move": "保留负号说明负方向，另写大小为绝对值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-13363aae899a_03",
+        "pattern": "把位置—时间图像当作物体走过的路线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把位置—时间图像当作物体走过的路线。",
+        "next_move": "按时刻读纵坐标，再比较两时刻纵坐标差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:1.1",
+      "page": 15,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第一章 运动的描述",
+      "section_title": "第一章 运动的描述",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.647,
+      "review": "mapped"
+    }
+  ]
+}

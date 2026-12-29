@@ -1,0 +1,172 @@
+{
+  "title": "从射击场上方图推断四幅照片的观察位置：看标志、比左右、找视线",
+  "definition": "把上方图当作场地地图，先认准固定标志物，再用照片中的左右顺序、远近和遮挡关系沿视线反推拍摄点。",
+  "key_points": [
+    "先锁定靶位、挡板、看台等固定标志物。",
+    "照片左右顺序要与观察方向对应。",
+    "近处物体通常显得大，也可能遮住远处物体。",
+    "把关键标志连成视线，交点附近就是拍摄点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "给上方图标出固定物",
+      "detail": "先把上方图中的靶位、记分牌、黄灯和四个候选观察点贴上标签，明确每个点面朝场内。",
+      "visual": "labeled",
+      "id": "step_sxp-math-9febcb06c4b2_01"
+    },
+    {
+      "step": "从照片中找共同标志",
+      "detail": "逐张圈出照片里出现的固定标志物，至少选两个；只出现一次的小物件不作为主要证据。",
+      "visual": "illustration",
+      "id": "step_sxp-math-9febcb06c4b2_02"
+    },
+    {
+      "step": "比较左右顺序",
+      "detail": "比较左右顺序：从拍摄者看出去，照片左边的标志也应位于视线左侧；顺序相反就排除。",
+      "visual": "flow",
+      "id": "step_sxp-math-9febcb06c4b2_03"
+    },
+    {
+      "step": "比较远近和遮挡",
+      "detail": "比较远近和遮挡：近处标志常更大，挡住另一个标志时，拍摄点在前面标志一侧。",
+      "visual": "illustration",
+      "id": "step_sxp-math-9febcb06c4b2_04"
+    },
+    {
+      "step": "画出反推视线",
+      "detail": "把同一标志在照片中的位置转成上方图中的一条视线，画箭头指向场内，再反向找拍摄点。",
+      "visual": "ray",
+      "id": "step_sxp-math-9febcb06c4b2_05"
+    },
+    {
+      "step": "一一回代核对",
+      "detail": "两条视线汇合处作为候选点，最后把四幅照片都回代核对，确定一一对应关系。",
+      "visual": "flow",
+      "id": "step_sxp-math-9febcb06c4b2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只凭一座靶架显得大，就把照片判为最近处拍的。",
+      "why": "物体本身大小、画面范围也会影响看起来的大小，不能单独定位置。",
+      "fix": "至少找两个标志物，同时比对左右顺序和遮挡情况。",
+      "id": "mistake_sxp-math-9febcb06c4b2_01"
+    },
+    {
+      "wrong": "把上方图的上方直接当作照片的左方。",
+      "why": "照片的左右取决于拍摄者朝向，不能固定套用。",
+      "fix": "先确定观察点面朝哪里，再按拍摄者看出去判断左右。",
+      "id": "mistake_sxp-math-9febcb06c4b2_02"
+    },
+    {
+      "wrong": "看到两个物体重叠就认为它们挨得很近。",
+      "why": "重叠常表示一个物体挡住另一个，实际可能一前一后。",
+      "fix": "在上方图找出谁在前、谁在后，再沿视线核对。",
+      "id": "mistake_sxp-math-9febcb06c4b2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看上方图和照片里都出现了哪些固定标志物。",
+    "方法：选两个标志，比较从拍摄者看过去的左右先后。",
+    "关键步：把两个标志连成视线并反向延长，交点附近再结合遮挡核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "上方图：靶位T在北边中间，记分牌J在西南角，黄灯H在东南角；候选拍摄点A、B、C、D分别在南边、东边、北边、西边中间。四幅照片：①T在正中较远，J在左前、H在右前；②H在左近、J在左远、T在右前；③T很近并在中间，H在左远、J在右远；④T在左前，J在右近、H在右远。问四幅照片分别在哪里拍？",
+      "answer": "①A，②B，③C，④D。",
+      "steps": [
+        "先认方向：A面向北，B面向西，C面向南，D面向东。",
+        "从A看，西在左、东在右，T正前较远，J左前、H右前，配①。",
+        "从B看，南在左、北在右，H在左且离B近，J在左远，T在右前，配②。",
+        "从C看，东在左、西在右，T离C近，H左远、J右远，配③。",
+        "剩下从D看，北在左、南在右，T左前，J右近、H右远，配④。"
+      ],
+      "check": "核对：四个候选点各用一次；每张照片左右顺序、远近关系都与上方图一致。本题无长度数值，因此核对的是位置对应关系。",
+      "variants": [
+        "若某照片中H在左远、J在右远、T很近，最可能是哪一处拍？（答案：C处）",
+        "若从D处向东拍，T应出现在照片哪一侧？（答案：左侧）",
+        "若照片中J在右近、H在右远、T在左前，对应哪个拍摄点？（答案：D处）"
+      ],
+      "id": "example_sxp-math-9febcb06c4b2_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "labeled",
+    "illustration",
+    "ray"
+  ],
+  "source": "自写讲义；依据观察物体与空间观念、四年级下册数学好玩目录",
+  "id": "sxp-math-9febcb06c4b2",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "数学好玩 · 奥运中的数学",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 07:54:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先锁定靶位、挡板、看台等固定标志物。",
+    "能在题目情境中运用：照片左右顺序要与观察方向对应。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "上方图：靶位T在北边中间，记分牌J在西南角，黄灯H在东南角；候选拍摄点A、B、C、D分别在南边、东边、北边、西边中间。四幅照片：①T在正中较远，J在左前、H在右前；②H在左近、J在左远、T在右前；③T很近并在中间，H在左远、J在右远；④T在左前，J在右近、H在右远。问四幅照片分别在哪里拍？",
+    "response_levels": {
+      "gap": "出现典型错误：只凭一座靶架显得大，就把照片判为最近处拍的。（原因：物体本身大小、画面范围也会影响看起来的大小，不能单独定位置。）",
+      "partial": "能复述部分结论（如：先锁定靶位、挡板、看台等固定标志物。），但步骤不完整或缺少依据与检查。",
+      "full": "①A，②B，③C，④D。；并能说明依据：先认方向：A面向北，B面向西，C面向南，D面向东。；检查：核对：四个候选点各用一次；每张照片左右顺序、远近关系都与上方图一致。本题无长度数值，因此核对的是位置对应关系。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9febcb06c4b2_01",
+        "pattern": "只凭一座靶架显得大，就把照片判为最近处拍的。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只凭一座靶架显得大，就把照片判为最近处拍的。",
+        "next_move": "至少找两个标志物，同时比对左右顺序和遮挡情况。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9febcb06c4b2_02",
+        "pattern": "把上方图的上方直接当作照片的左方。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把上方图的上方直接当作照片的左方。",
+        "next_move": "先确定观察点面朝哪里，再按拍摄者看出去判断左右。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9febcb06c4b2_03",
+        "pattern": "看到两个物体重叠就认为它们挨得很近。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个物体重叠就认为它们挨得很近。",
+        "next_move": "在上方图找出谁在前、谁在后，再沿视线核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "title": "由元素质量分数求元素质量：先求占比再乘总量",
+  "definition": "某元素的质量等于含该元素物质的质量乘该元素在化学式中的质量分数，本质是总量按组成比例分配。",
+  "key_points": [
+    "先由化学式求质量分数：元素相对原子质量×原子个数÷相对分子质量。",
+    "再套核心式：元素质量=物质质量×该元素质量分数。",
+    "质量分数可写成小数或百分数参与计算，结果单位随物质质量。",
+    "若样品含杂质且杂质不含目标元素，先乘纯度求纯净物质量。",
+    "题目已给元素质量分数时，直接乘对应物质质量即可。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "设疑引入",
+      "detail": "用一袋标注成分的固体或一瓶水设疑：已知总质量和成分占比，怎样求其中某种元素有多少克？形成总量、占比、部分量的流程意识。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-3a84a5ae83dc_01"
+    },
+    {
+      "step": "回顾质量分数",
+      "detail": "以 MgO 为例，先算相对分子质量为 24+16=40，再算镁元素质量分数为 24/40=60%，明确百分数表示每份总质量中的镁占比。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-3a84a5ae83dc_02"
+    },
+    {
+      "step": "归纳流程",
+      "detail": "归纳四步流程：写准化学式；算相对分子质量；算目标元素质量分数；用物质质量乘该分数。强调先求比例，再求质量。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-3a84a5ae83dc_03"
+    },
+    {
+      "step": "示范计算",
+      "detail": "演示 80 g MgO 中镁的质量：w(Mg)=24/40=60%，m(Mg)=80 g×60%=48 g。对照氧元素质量 32 g，两部分合回 80 g。",
+      "visual": "bars",
+      "id": "step_sxp-chemistry-3a84a5ae83dc_04"
+    },
+    {
+      "step": "处理杂质信息",
+      "detail": "处理含杂质的题：若 200 g 样品中纯 MgO 占 80%，先求纯 MgO 为 160 g，再乘 60% 得镁 96 g；不能直接用 200 g 乘 60%。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-3a84a5ae83dc_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "算出 w(Mg)=60% 后，直接把答案写成 60% g。",
+      "why": "百分数表示比例，不是具体质量；缺少与目标物质总质量相乘。",
+      "fix": "记住 m(元素)=m(物质)×w(元素)，如 100 g×60%=60 g。",
+      "id": "mistake_sxp-chemistry-3a84a5ae83dc_01"
+    },
+    {
+      "wrong": "算 CO2 中氧元素质量分数时，分子只写 16。",
+      "why": "一个化学式中有两个氧原子，分子应计入全部目标原子的相对质量。",
+      "fix": "先数原子个数，写成 2×16/(12+2×16) 后再计算。",
+      "id": "mistake_sxp-chemistry-3a84a5ae83dc_02"
+    },
+    {
+      "wrong": "样品标注纯 MgO 占 80%，仍用样品总质量直接乘镁元素质量分数。",
+      "why": "杂质部分不属于纯 MgO，按纯 MgO 的组成比例计算会偏大。",
+      "fix": "若杂质不含目标元素，先求纯物质质量=样品质量×纯度，再乘元素质量分数。",
+      "id": "mistake_sxp-chemistry-3a84a5ae83dc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把题目分成两问——目标元素占多少、总共有多少该物质。",
+    "方法：由化学式求质量分数，再用“部分量=总量×所占比例”。",
+    "关键步：检查化学式中目标原子的个数、相对分子质量和样品是否纯净；列式时单位写在最后。"
+  ],
+  "example_problems": [
+    {
+      "question": "相对原子质量取 Mg-24、O-16，求 80 g 氧化镁 MgO 中镁元素的质量。",
+      "answer": "48 g",
+      "steps": [
+        "MgO 的相对分子质量：24+16=40。",
+        "镁元素质量分数：w(Mg)=24/40=60%。",
+        "镁元素质量：m(Mg)=80 g×60%=48 g。"
+      ],
+      "check": "氧元素质量为 80 g×16/40=32 g，48 g+32 g=80 g；单位为 g，结果合理。",
+      "variants": [
+        "相对原子质量同上，求 50 g MgO 中氧元素的质量（20 g）。"
+      ],
+      "id": "example_sxp-chemistry-3a84a5ae83dc_01"
+    },
+    {
+      "question": "相对原子质量取 Ca-40、C-12、O-16，求 100 g 碳酸钙 CaCO3 中碳元素的质量。",
+      "answer": "12 g",
+      "steps": [
+        "CaCO3 的相对分子质量：40+12+16×3=100。",
+        "碳元素质量分数：w(C)=12/100=12%。",
+        "碳元素质量：m(C)=100 g×12%=12 g。"
+      ],
+      "check": "钙、碳、氧的质量分别为 40 g、12 g、48 g，总和为 100 g；单位为 g。",
+      "variants": [
+        "相对原子质量同上，求 25 g CaCO3 中钙元素的质量（10 g）。"
+      ],
+      "id": "example_sxp-chemistry-3a84a5ae83dc_02"
+    },
+    {
+      "question": "相对原子质量取 H-1、C-12、N-14、O-16；某样品 200 g 中尿素 CO(NH2)2 的质量分数为 90%，杂质不含氮，求样品中氮元素的质量。",
+      "answer": "84 g",
+      "steps": [
+        "CO(NH2)2 的相对分子质量：12+16+2×14+4×1=60。",
+        "氮元素质量分数：w(N)=2×14/60=28/60。",
+        "纯尿素质量：200 g×90%=180 g。",
+        "样品中氮元素质量：180 g×28/60=84 g。"
+      ],
+      "check": "纯尿素 180 g 加杂质 20 g 等于样品 200 g；84 g 小于 180 g，单位仍为 g，计算一致。",
+      "variants": [
+        "相对原子质量同上，样品 150 g 中尿素质量分数为 80%，杂质不含氮，求氮元素质量（56 g）。"
+      ],
+      "id": "example_sxp-chemistry-3a84a5ae83dc_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "bars",
+    "table"
+  ],
+  "source": "自写讲义；依据物质组成的表示、八年级全一册第四单元 自然界的水",
+  "id": "sxp-chemistry-3a84a5ae83dc",
+  "subject": "chemistry",
+  "grade": "八年级全一册",
+  "chapter": "第四单元 自然界的水 · 课题3 物质组成的表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 06:04:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先由化学式求质量分数：元素相对原子质量×原子个数÷相对分子质量。",
+    "能在题目情境中运用：再套核心式：元素质量=物质质量×该元素质量分数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "相对原子质量取 Mg-24、O-16，求 80 g 氧化镁 MgO 中镁元素的质量。",
+    "response_levels": {
+      "gap": "出现典型错误：算出 w(Mg)=60% 后，直接把答案写成 60% g。（原因：百分数表示比例，不是具体质量；缺少与目标物质总质量相乘。）",
+      "partial": "能复述部分结论（如：先由化学式求质量分数：元素相对原子质量×原子个数÷相对分子质量。），但步骤不完整或缺少依据与检查。",
+      "full": "48 g；并能说明依据：MgO 的相对分子质量：24+16=40。；检查：氧元素质量为 80 g×16/40=32 g，48 g+32 g=80 g；单位为 g，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-3a84a5ae83dc_01",
+        "pattern": "算出 w(Mg)=60% 后，直接把答案写成 60% g。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出 w(Mg)=60% 后，直接把答案写成 60% g。",
+        "next_move": "记住 m(元素)=m(物质)×w(元素)，如 100 g×60%=60 g。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-3a84a5ae83dc_02",
+        "pattern": "算 CO2 中氧元素质量分数时，分子只写 16。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算 CO2 中氧元素质量分数时，分子只写 16。",
+        "next_move": "先数原子个数，写成 2×16/(12+2×16) 后再计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-3a84a5ae83dc_03",
+        "pattern": "样品标注纯 MgO 占 80%，仍用样品总质量直接乘镁元素质量分数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：样品标注纯 MgO 占 80%，仍用样品总质量直接乘镁元素质量分数。",
+        "next_move": "若杂质不含目标元素，先求纯物质质量=样品质量×纯度，再乘元素质量分数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

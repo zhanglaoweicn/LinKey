@@ -1,0 +1,190 @@
+{
+  "title": "从中华艺术宫的平面布局辨识嵌套正方形：提取方正骨架与同向取点判定",
+  "definition": "把建筑平面中的方形轮廓抽象为若干正方形，并用边长、直角或对角线证据判断它们是否层层套叠的方法。",
+  "key_points": [
+    "先从复杂轮廓中圈出四边形骨架，标出顶点与对应边。",
+    "外层常用四边相等且有直角判定为正方形。",
+    "内层取点要同向等距，连接相邻边上的对应点。",
+    "小直角三角形两直角边为分段长，斜边就是内层边长。",
+    "重复同一取点规则，可逐层检查是否形成嵌套。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 抽象外框",
+      "detail": "把中华艺术宫平面示意图简化为线段图：只保留外框和内部方形边，给外框顶点依次标 A、B、C、D，形成可证明的几何模型。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c7f6440a740d_01"
+    },
+    {
+      "step": "2. 找外层证据",
+      "detail": "观察外框四边是否等长、四角是否直角，并记录可用证据。若图中只有装饰性方框，不能凭像正方形就下结论。",
+      "visual": "labeled",
+      "id": "step_sxp-math-c7f6440a740d_02"
+    },
+    {
+      "step": "3. 建立内层骨架",
+      "detail": "在四边按同一方向取点 E、F、G、H，使 AE=BF=CG=DH。连接相邻点，先得到待判定的内层四边形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c7f6440a740d_03"
+    },
+    {
+      "step": "4. 借直角三角形算边",
+      "detail": "设外框边长为 a，取点长为 x，则相邻分段为 a-x。内边 EF 是直角三角形 EBF 的斜边，故 EF²=(a-x)²+x²。",
+      "visual": "formula",
+      "id": "step_sxp-math-c7f6440a740d_04"
+    },
+    {
+      "step": "5. 判定内层方形",
+      "detail": "由四边同样构造可得 EF=FG=GH=HE；再借全等直角三角形说明内角为直角，所以内层四边形是正方形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c7f6440a740d_05"
+    },
+    {
+      "step": "6. 逐层推广",
+      "detail": "把内层正方形当成新的外框，重复同向等距取点；每层都检查等边和直角，就能判断是否为嵌套结构。",
+      "visual": "flow",
+      "id": "step_sxp-math-c7f6440a740d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到布局图里方框很端正，就把图形直接写成正方形。",
+      "why": "示意图只说明形状印象，不等于给出边长、直角或对角线等判定条件。",
+      "fix": "先从题干或标注找判定依据，再写出“由……可得正方形”的理由。",
+      "id": "mistake_sxp-math-c7f6440a740d_01"
+    },
+    {
+      "wrong": "取点时一条边从左量、下一条边从右量，仍说同向等距。",
+      "why": "方向不一致会使相邻分段不配套，内层四边未必相等。",
+      "fix": "统一按顶点顺序 A→B→C→D→A 的同一端起量，并标出相等线段。",
+      "id": "mistake_sxp-math-c7f6440a740d_02"
+    },
+    {
+      "wrong": "把内层正方形的边误认为与原外框某条边平行。",
+      "why": "同向取点连成的内层正方形通常相对外框倾斜，它是小直角三角形的斜边。",
+      "fix": "先画出相邻边上的点，再用直角三角形确定它的长度和方向。",
+      "id": "mistake_sxp-math-c7f6440a740d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把建筑平面图抽象成外框正方形和内层四边形，别被装饰线干扰。",
+    "方法：在四条边上按同一方向取等长点，连接相邻点；用正方形判定而不是凭视觉。",
+    "关键步：设外框边长为 a、取点长为 x，找一个含内层边的小直角三角形，写出两条直角边。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编简化图：正方形 ABCD 边长 8 m，E、F、G、H 分别在 AB、BC、CD、DA 上，且 AE=BF=CG=DH=3 m。按顺序连接 E、F、G、H，判断 EFGH 是否为正方形，并求它的边长。",
+      "answer": "是正方形；EFGH 的边长为 √34 m。",
+      "steps": [
+        "由正方形 ABCD 边长 8 m 且 AE=BF=CG=DH=3 m，得 EB=FC=GD=HA=8-3=5 m。",
+        "∠EBF、∠FCG、∠GDH、∠HAE 都是直角。在 Rt△EBF 中，EF²=EB²+BF²=5²+3²=34。",
+        "同理，FG²=GH²=HE²=34，所以 EF=FG=GH=HE=√34 m。",
+        "Rt△EBF 与 Rt△HAE 中，EB=HA=5，BF=AE=3，故两三角形全等，得 ∠BFE=∠AEH。",
+        "又 ∠BEF+∠BFE=90°，所以 ∠BEF+∠AEH=90°。E 点处 EA 与 EB 成直线，故 ∠FEH=180°-90°=90°。",
+        "四边形 EFGH 四边相等且有一个直角，因此它是正方形；边长沿用上面结果 √34 m。"
+      ],
+      "check": "把 EF=√34 m 代回直角三角形：EF²=34=5²+3²；长度单位为 m，结果合理。",
+      "variants": [
+        "变式1：正方形边长 8 m，AE=BF=CG=DH=5 m，按同向取点连接，内层边长是多少？（答案：√34 m）",
+        "变式2：正方形边长 10 m，AE=BF=CG=DH=4 m，按同向取点连接，内层边长是多少？（答案：√52 m=2√13 m）"
+      ],
+      "id": "example_sxp-math-c7f6440a740d_01"
+    },
+    {
+      "question": "自编简化图：外层正方形 ABCD 边长 15 m，E、F、G、H 分别在 AB、BC、CD、DA 上，AE=BF=CG=DH=5 m，连接得第一层正方形 EFGH。再在 EF、FG、GH、HE 上按 E→F→G→H→E 方向取 P、Q、R、S，使 EP=FQ=GR=HS=√5 m，连接得第二层 PQRS。求第二层边长。",
+      "answer": "第二层 PQRS 的边长是 √85 m。",
+      "steps": [
+        "外层 AB=15 m，AE=5 m，所以 EB=10 m。又 BF=5 m，且 ∠EBF=90°。",
+        "在 Rt△EBF 中，EF²=10²+5²=125，所以 EF=√125=5√5 m。按例1同样判定，EFGH 为正方形。",
+        "第一层边长 EF=5√5 m，EP=√5 m，所以 FP=EF-EP=4√5 m。",
+        "在 Rt△PFQ 中，FQ=√5 m，∠PFQ=90°，故 PQ²=FP²+FQ²=(4√5)²+(√5)²=80+5=85。",
+        "所以 PQ=√85 m；同向等距取点使 PQRS 也满足四边相等且有直角，是第二层正方形。"
+      ],
+      "check": "5√5≈11.18，√5≈2.24，取点小于第一层边长；√85≈9.22，小于第一层边长，符合向内嵌套；且 85=80+5。",
+      "variants": [
+        "变式1：外层边长 12 m，第一层同向取点 4 m，第二层取点 2√5 m，求第二层边长。（答案：2√10 m）",
+        "变式2：外层边长 8 m，第一层同向取点 4 m，第二层取点 2√2 m，求第二层边长。（答案：4 m）"
+      ],
+      "id": "example_sxp-math-c7f6440a740d_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled",
+    "grid"
+  ],
+  "source": "自写讲义；依据图形与几何·图形的性质、八年级下册·第23章四边形目录",
+  "id": "sxp-math-c7f6440a740d",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第23章 四边形 · 阅读材料：几何与建筑窥探",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:12:05",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先从复杂轮廓中圈出四边形骨架，标出顶点与对应边。",
+    "能在题目情境中运用：外层常用四边相等且有直角判定为正方形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编简化图：正方形 ABCD 边长 8 m，E、F、G、H 分别在 AB、BC、CD、DA 上，且 AE=BF=CG=DH=3 m。按顺序连接 E、F、G、H，判断 EFGH 是否为正方形，并求它的边长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到布局图里方框很端正，就把图形直接写成正方形。（原因：示意图只说明形状印象，不等于给出边长、直角或对角线等判定条件。）",
+      "partial": "能复述部分结论（如：先从复杂轮廓中圈出四边形骨架，标出顶点与对应边。），但步骤不完整或缺少依据与检查。",
+      "full": "是正方形；EFGH 的边长为 √34 m。；并能说明依据：由正方形 ABCD 边长 8 m 且 AE=BF=CG=DH=3 m，得 EB=FC=GD=HA=8-3=5 m。；检查：把 EF=√34 m 代回直角三角形：EF²=34=5²+3²；长度单位为 m，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c7f6440a740d_01",
+        "pattern": "看到布局图里方框很端正，就把图形直接写成正方形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到布局图里方框很端正，就把图形直接写成正方形。",
+        "next_move": "先从题干或标注找判定依据，再写出“由……可得正方形”的理由。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c7f6440a740d_02",
+        "pattern": "取点时一条边从左量、下一条边从右量，仍说同向等距。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：取点时一条边从左量、下一条边从右量，仍说同向等距。",
+        "next_move": "统一按顶点顺序 A→B→C→D→A 的同一端起量，并标出相等线段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c7f6440a740d_03",
+        "pattern": "把内层正方形的边误认为与原外框某条边平行。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把内层正方形的边误认为与原外框某条边平行。",
+        "next_move": "先画出相邻边上的点，再用直角三角形确定它的长度和方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

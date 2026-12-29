@@ -1,0 +1,231 @@
+{
+  "title": "用注射器活塞的受力和横截面积估测大气压：测拉力、算面积、求压强",
+  "definition": "在忽略或修正摩擦时，把注射器内近似抽成真空并封住小孔，水平拉动活塞刚起动时用测力计读大气压力，再除以活塞横截面积得到大气压。",
+  "key_points": [
+    "先排尽筒内空气并封孔，使筒内气压尽量小。",
+    "慢拉活塞刚动时记拉力，近似为大气对活塞的压力。",
+    "活塞面积由注射器容积V与刻度长度L求得：S=V/L。",
+    "单位先换成国际单位：mL换m³，cm换m，最后用p=F/S。",
+    "摩擦、漏气、残留空气会造成偏差，要多次测量取平均。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立活塞受力模型",
+      "detail": "把活塞作为研究对象：外侧大气压产生向筒内的压力，筒内余气产生反向压力，拉力和摩擦沿筒轴方向。封孔且余气很小时，修正摩擦后拉力才近似等于大气压力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-7e26eca52e26_01"
+    },
+    {
+      "step": "梳理实验流程",
+      "detail": "操作顺序：推到底排空气→封住小孔→水平固定注射器→挂钩测力计→缓慢外拉→在活塞刚动时读数→重复测量。",
+      "visual": "flow",
+      "id": "step_sxp-physics-7e26eca52e26_02"
+    },
+    {
+      "step": "求活塞横截面积",
+      "detail": "读出注射器有刻度部分的容积V和对应长度L，用圆柱体体积关系V=SL变形得S=V/L。注意不是针筒全长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-7e26eca52e26_03"
+    },
+    {
+      "step": "完成压强计算",
+      "detail": "把mL换成m³、cm换成m，算出S后再用p=F/S；也可合并写成p=FL/V，但代入前必须统一国际单位。",
+      "visual": "formula",
+      "id": "step_sxp-physics-7e26eca52e26_04"
+    },
+    {
+      "step": "分析偏差来源",
+      "detail": "若筒内没抽净或漏气，筒内气压不为零，所需拉力变小；若摩擦不可忽略，外拉读数会偏大。画受力图判断方向。",
+      "visual": "forces",
+      "id": "step_sxp-physics-7e26eca52e26_05"
+    },
+    {
+      "step": "归纳可靠测量方法",
+      "detail": "用同一支注射器重复三次，去掉明显异常值取平均；改变注射器规格时，重新测V和L，不要照搬上一支的面积。",
+      "visual": "table",
+      "id": "step_sxp-physics-7e26eca52e26_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把弹簧测力计的最大示数当成大气压力，不管活塞是否刚开始动。",
+      "why": "拉动过程中摩擦和读数滞后会影响示数，最大示数不一定是需要的临界拉力。",
+      "fix": "缓慢水平拉，取活塞刚动且示数清楚时读数，多次测量取平均。",
+      "id": "mistake_sxp-physics-7e26eca52e26_01"
+    },
+    {
+      "wrong": "直接用注射器外壳总长去除容积求面积。",
+      "why": "活塞有效横截面积对应的是有刻度容积变化那段长度，不是针筒全长。",
+      "fix": "读有刻度部分容积V和对应刻度长度L，先统一单位再算S=V/L。",
+      "id": "mistake_sxp-physics-7e26eca52e26_02"
+    },
+    {
+      "wrong": "把mL和cm直接代入公式，得到压强写成N/cm²或Pa。",
+      "why": "公式p=F/S要求S用m²，混用单位会使数值相差很大。",
+      "fix": "先把mL换成m³、cm换成m，算得S为m²后再用p=F/S。",
+      "id": "mistake_sxp-physics-7e26eca52e26_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把活塞单独看成一个受力物体，判断拉力、大气压力、余气压力和摩擦分别朝哪边。",
+    "方法：封孔后缓慢外拉，记录活塞刚动瞬间的示数；再找有刻度部分的容积和长度。",
+    "关键步：先把容积和长度换成国际单位求出面积，再完成由力到压强的转换；最后检查偏差方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编实验：取一支注射器，有刻度部分容积为2.0 mL，对应刻度长度为2.0 cm。把活塞推到底排尽空气并封住小孔，水平缓慢拉动，活塞刚动时测力计示数为9.6 N。若忽略摩擦和筒内余气，估算大气压。计算取 g=10 N/kg。",
+      "answer": "9.6×10^4 Pa",
+      "steps": [
+        "V=2.0 mL=2.0×10^-6 m³；L=2.0 cm=2.0×10^-2 m。",
+        "S=V/L=(2.0×10^-6)/(2.0×10^-2)=1.0×10^-4 m²。",
+        "忽略摩擦和余气时，拉力F近似等于大气压力，F=9.6 N。",
+        "p=F/S=9.6/(1.0×10^-4)=9.6×10^4 Pa。"
+      ],
+      "check": "量纲：N/m²=Pa；反算pS=9.6×10^4×1.0×10^-4=9.6 N，与示数一致。",
+      "variants": [
+        "若有刻度容积仍为2.0 mL，对应长度变为4.0 cm，拉力仍为9.6 N，则大气压是多少？（1.92×10^5 Pa）",
+        "若面积为1.0×10^-4 m²，测得大气压为1.0×10^5 Pa，测力计示数应约为多少？（10 N）"
+      ],
+      "id": "example_sxp-physics-7e26eca52e26_01"
+    },
+    {
+      "question": "若活塞横截面积为1.0×10^-4 m²，实际大气压取1.0×10^5 Pa，筒内残留空气压强为2.0×10^4 Pa。忽略摩擦，水平外拉活塞刚动时测力计示数是多少？若按“筒内无空气”的方法估算，算得大气压是多少？计算取 g=10 N/kg。",
+      "answer": "测力计示数为8.0 N；按筒内无空气估算为8.0×10^4 Pa，结果偏小。",
+      "steps": [
+        "筒内余气会向外推活塞，所需拉力只对应内外压强差：Δp=p0-p内=1.0×10^5-2.0×10^4=8.0×10^4 Pa。",
+        "F=ΔpS=8.0×10^4×1.0×10^-4=8.0 N。",
+        "按筒内无空气处理：p估=F/S=8.0/(1.0×10^-4)=8.0×10^4 Pa。"
+      ],
+      "check": "p估+p内=8.0×10^4+2.0×10^4=1.0×10^5 Pa，与给定实际大气压一致；N/m²=Pa。",
+      "variants": [
+        "若筒内余气压为5.0×10^4 Pa，其他条件不变，测力计示数是多少？（5.0 N）",
+        "若外拉读数因摩擦比理论值大0.3 N，其他条件不变，按筒内无空气估算的大气压是多少？（8.3×10^4 Pa）"
+      ],
+      "id": "example_sxp-physics-7e26eca52e26_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据大气压强、义务教育教科书·物理八年级下册·第九章 压强·第3节 大气压强",
+  "id": "sxp-physics-7e26eca52e26",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第九章 压强和浮力 · 气体的压强",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:20:02",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.3",
+        "section_title": "第3节 大气压强",
+        "pages": [
+          43,
+          47
+        ],
+        "score": 1.954,
+        "quote": "图9.3-1 这些现象是大气压强引起的吗？（p.43）其中，活塞跟筒壁紧密接触但是可以上下滑动，A、B是只能向上开启的阀门。使用时，若提起活塞，阀门A受到大气压的作用而关闭，活塞的下面空气稀薄，气压小于外界的大气压。于是，低处的水受到大气压的作用推开阀门B进入圆筒（图9.3-8甲）；当压下活塞时，阀门B被水压下而关闭，水被阻不能向下流动，于是冲开阀门A进入圆筒的上部（图9.3-8乙）；（p.46）图9.3-104. 屋顶的面积是 $45 \\mathrm{~m}^{2}$, 大气对屋顶的压力有多大?这么大的压力为什么…"
+      },
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.1",
+        "section_title": "第1节 压强",
+        "pages": [
+          33,
+          36
+        ],
+        "score": 1.398,
+        "quote": "如果用p表示压强、F表示压力、S表示物体的受力面积，那么有$$p = \\frac {F}{S}$$压强在数值上等于物体单位面积所受的压力。压强越大，压力产生的效果越明显。（p.34）在国际单位制中，力的单位是牛，面积的单位是平方米，压强的单位则是牛每平方米，它有一个专用名称叫做帕斯卡（pascal），简称帕，符号是Pa。例题 水平桌面上放一本书，书所受的重力为3 N，与桌面的接触面积为 $ 5 \\times 10^{-2} $ m $ ^{2} $，计算书对桌面的压强。（p.35）解 书对桌面的压力等于它所受的重力…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先排尽筒内空气并封孔，使筒内气压尽量小。",
+    "能在题目情境中运用：慢拉活塞刚动时记拉力，近似为大气对活塞的压力。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编实验：取一支注射器，有刻度部分容积为2.0 mL，对应刻度长度为2.0 cm。把活塞推到底排尽空气并封住小孔，水平缓慢拉动，活塞刚动时测力计示数为9.6 N。若忽略摩擦和筒内余气，估算大气压。计算取 g=10 N/kg。",
+    "response_levels": {
+      "gap": "出现典型错误：把弹簧测力计的最大示数当成大气压力，不管活塞是否刚开始动。（原因：拉动过程中摩擦和读数滞后会影响示数，最大示数不一定是需要的临界拉力。）",
+      "partial": "能复述部分结论（如：先排尽筒内空气并封孔，使筒内气压尽量小。），但步骤不完整或缺少依据与检查。",
+      "full": "9.6×10^4 Pa；并能说明依据：V=2.0 mL=2.0×10^-6 m³；L=2.0 cm=2.0×10^-2 m。；检查：量纲：N/m²=Pa；反算pS=9.6×10^4×1.0×10^-4=9.6 N，与示数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-7e26eca52e26_01",
+        "pattern": "把弹簧测力计的最大示数当成大气压力，不管活塞是否刚开始动。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把弹簧测力计的最大示数当成大气压力，不管活塞是否刚开始动。",
+        "next_move": "缓慢水平拉，取活塞刚动且示数清楚时读数，多次测量取平均。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-7e26eca52e26_02",
+        "pattern": "直接用注射器外壳总长去除容积求面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：直接用注射器外壳总长去除容积求面积。",
+        "next_move": "读有刻度部分容积V和对应刻度长度L，先统一单位再算S=V/L。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-7e26eca52e26_03",
+        "pattern": "把mL和cm直接代入公式，得到压强写成N/cm²或Pa。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把mL和cm直接代入公式，得到压强写成N/cm²或Pa。",
+        "next_move": "先把mL换成m³、cm换成m，算得S为m²后再用p=F/S。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.3",
+      "page": 43,
+      "book_title": "义务教育教科书·物理八年级下册",
+      "chapter_title": "第九章 压强",
+      "section_title": "第3节 大气压强",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.954,
+      "review": "mapped"
+    }
+  ]
+}

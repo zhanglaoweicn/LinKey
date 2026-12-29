@@ -1,0 +1,220 @@
+{
+  "title": "牛顿第二定律及分方向应用：先定方向再列式",
+  "definition": "牛顿第二定律说明：物体加速度由合外力与质量共同决定，满足F合=ma且方向与合外力同向，分方向可分别列ΣF=ma。",
+  "key_points": [
+    "先选研究对象，只画它受到的外力，不画它施加给别人的力。",
+    "选坐标轴时，常让一轴沿加速度方向，另一轴与其垂直。",
+    "只分解不沿轴的力；列式时同一方向物理量才能相加。",
+    "有加速度的方向用ΣF=ma；无加速度方向合力为0。",
+    "合外力与加速度同向，速度方向可能不同；质量用kg。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定对象与方向",
+      "detail": "把题目中的物体单独圈出，先标出运动变化和加速度方向，再建立坐标轴；通常用x轴沿加速度方向，y轴垂直它，后续判断正负号更清楚。",
+      "visual": "flow",
+      "id": "step_sxp-physics-fba67c614ce1_01"
+    },
+    {
+      "step": "画受力图",
+      "detail": "按“场力、接触力、已知外力”的顺序画受力图：重力、支持力、摩擦力、拉力都要有来源；只画研究对象受到的外力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-fba67c614ce1_02"
+    },
+    {
+      "step": "分解斜向力",
+      "detail": "把斜着作用或与轴不一致的力做投影。若拉力与水平成θ，水平分力为Fcosθ，竖直分力为Fsinθ；角度从哪条轴量起要写清。",
+      "visual": "forces",
+      "id": "step_sxp-physics-fba67c614ce1_03"
+    },
+    {
+      "step": "分方向列方程",
+      "detail": "沿x方向写ΣFx=ma_x，沿y方向写ΣFy=ma_y。若物体被约束在水平面或斜面上，垂直该面的加速度通常取0，合力也为0。",
+      "visual": "formula",
+      "id": "step_sxp-physics-fba67c614ce1_04"
+    },
+    {
+      "step": "统一单位并求解",
+      "detail": "统一单位后代数据：质量用kg、力用N、位移用m、时间用s；先求未知的N或f，再求a，负号表示实际方向与假设正方向相反。",
+      "visual": "flow",
+      "id": "step_sxp-physics-fba67c614ce1_05"
+    },
+    {
+      "step": "回看结果",
+      "detail": "回看结果：a是否与合外力同向，量纲是否为m/s²，极限是否合理；最后才用运动学公式求速度或位移。",
+      "visual": "table",
+      "id": "step_sxp-physics-fba67c614ce1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把速度方向当成合外力方向，认为物体向右运动合力一定向右。",
+      "why": "加速度由合外力决定，速度方向只说明当前运动方向，不直接决定合力方向。",
+      "fix": "先由受力图求合力并判断加速度方向，再用运动学公式判断速度怎样变化。",
+      "id": "mistake_sxp-physics-fba67c614ce1_01"
+    },
+    {
+      "wrong": "斜向上拉力直接写成F=ma，不做分解。",
+      "why": "只有沿加速度方向的分力改变该方向运动，竖直分力还会影响支持力和摩擦力。",
+      "fix": "建立x-y轴，把斜力投影为Fcosθ和Fsinθ，再按方向列ΣF=ma。",
+      "id": "mistake_sxp-physics-fba67c614ce1_02"
+    },
+    {
+      "wrong": "竖直方向没有运动就写N=mg，忽略斜向上拉力的竖直分力。",
+      "why": "竖直加速度为0时，应令竖直合力为0，而不是任意两个力大小相等。",
+      "fix": "先写N+Fsinθ-mg=0，再由已知量求支持力N。",
+      "id": "mistake_sxp-physics-fba67c614ce1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出研究对象，画出加速度方向，再选一条轴与它平行。",
+    "方法：画完整受力图，把斜力投影到两条坐标轴上，别漏掉支持力或摩擦力。",
+    "关键步：沿加速度方向列ΣF=ma，垂直方向按该方向加速度列式，最后统一单位联立。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：质量20 kg的木箱在水平地面上受斜向右上方拉力F=100 N，拉力与水平成37°，动摩擦因数μ=0.20。木箱从静止开始运动，取g=10 N/kg，sin37°=0.60，cos37°=0.80。求加速度和2.0 s内位移。",
+      "answer": "a=2.6 m/s²，方向水平向右；2.0 s内位移s=5.2 m。",
+      "steps": [
+        "单位核对：m=20 kg、F=100 N、t=2.0 s均为国际单位制，μ无单位；g=10 N/kg。",
+        "竖直方向无加速度：N+Fsin37°-mg=0，N=mg-Fsin37°=20×10-100×0.60=140 N。",
+        "滑动摩擦力f=μN=0.20×140=28 N，方向与运动方向相反。",
+        "水平方向：Fcos37°-f=ma，a=(100×0.80-28)/20=52/20=2.6 m/s²。",
+        "由静止匀加速：s=1/2at²=1/2×2.6×(2.0)²=5.2 m。"
+      ],
+      "check": "量纲：N/kg=m/s²；位移单位m。竖直合力140+60-200=0，水平合力80-28=52 N与a方向一致；s=1/2×2.6×4=5.2 m核对无误。",
+      "variants": [
+        "（变式）若改为水平拉力100 N，其他条件不变，则a=3.0 m/s²，2.0 s内位移6.0 m。",
+        "（变式）若μ改为0.10，其他条件不变，则f=14 N，a=3.3 m/s²，2.0 s内位移6.6 m。"
+      ],
+      "id": "example_sxp-physics-fba67c614ce1_01"
+    },
+    {
+      "question": "自编题：物块质量2.0 kg，放在光滑斜面上，斜面倾角30°。物块受一个沿斜面向上的恒力F=5.0 N，取g=10 N/kg，sin30°=0.50，cos30°=0.866。求物块沿斜面的加速度和斜面对它的支持力。",
+      "answer": "a=2.5 m/s²，方向沿斜面向下；N=17.3 N。",
+      "steps": [
+        "单位核对：m=2.0 kg、F=5.0 N均为国际单位制；光滑表示摩擦力为0。",
+        "沿斜面取向下为正，重力沿斜面分力mgsin30°=2.0×10×0.50=10 N。",
+        "沿斜面列式：mgsin30°-F=ma，a=(10-5.0)/2.0=2.5 m/s²。",
+        "垂直斜面方向无加速度：N-mgcos30°=0，N=2.0×10×0.866=17.3 N。"
+      ],
+      "check": "量纲：N/kg=m/s²；重力分力10 N大于向上的5.0 N，所以a向下合理；N=17.3 N小于mg=20 N，符合斜面支持力特点。",
+      "variants": [
+        "（变式）若5.0 N恒力改为沿斜面向下，其他不变，则a=7.5 m/s²沿斜面向下，N=17.3 N。",
+        "（变式）若物块质量改为4.0 kg，恒力仍沿斜面向上5.0 N，则a=3.75 m/s²沿斜面向下，N=34.6 N。"
+      ],
+      "id": "example_sxp-physics-fba67c614ce1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据牛顿运动定律、普通高中教科书·物理必修第一册·第四章 运动和力的关系",
+  "id": "sxp-physics-fba67c614ce1",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第四章 运动和力的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 17:07:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第四章 运动和力的关系",
+        "section_id": "pep_physics_bx1:4.1",
+        "section_title": "第四章 运动和力的关系",
+        "pages": [
+          87,
+          134
+        ],
+        "score": 2.58,
+        "quote": "间的关系，还明确了加速度的方向与力的方向一致。思考与讨论取质量的单位是千克（kg），加速度的单位是米每二次方秒（m/s 2），根据上述牛顿第二定律中加速度与力、质量的关系，我们应该怎样确定力的单位？力的单位F ＝ kma中k的数值取决于F 、m、a的单位的选取。（p.100）由牛顿第二定律可以得到汽车的加速度1 563 N 2 ＝1.42 m/s a2＝mF合＝1 100 kg重新起步产生的加速度是1.42 m/s2，方向与运动方向相同。96 高中物理必修第一册（p.101）根据牛顿第二定律，有y方向 FN －mg…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先选研究对象，只画它受到的外力，不画它施加给别人的力。",
+    "能在题目情境中运用：选坐标轴时，常让一轴沿加速度方向，另一轴与其垂直。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：质量20 kg的木箱在水平地面上受斜向右上方拉力F=100 N，拉力与水平成37°，动摩擦因数μ=0.20。木箱从静止开始运动，取g=10 N/kg，sin37°=0.60，cos37°=0.80。求加速度和2.0 s内位移。",
+    "response_levels": {
+      "gap": "出现典型错误：把速度方向当成合外力方向，认为物体向右运动合力一定向右。（原因：加速度由合外力决定，速度方向只说明当前运动方向，不直接决定合力方向。）",
+      "partial": "能复述部分结论（如：先选研究对象，只画它受到的外力，不画它施加给别人的力。），但步骤不完整或缺少依据与检查。",
+      "full": "a=2.6 m/s²，方向水平向右；2.0 s内位移s=5.2 m。；并能说明依据：单位核对：m=20 kg、F=100 N、t=2.0 s均为国际单位制，μ无单位；g=10 N/kg。；检查：量纲：N/kg=m/s²；位移单位m。竖直合力140+60-200=0，水平合力80-28=52 N与a方向一致；s=1/2×2.6×4=5.2 m核对无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-fba67c614ce1_01",
+        "pattern": "把速度方向当成合外力方向，认为物体向右运动合力一定向右。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把速度方向当成合外力方向，认为物体向右运动合力一定向右。",
+        "next_move": "先由受力图求合力并判断加速度方向，再用运动学公式判断速度怎样变化。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-fba67c614ce1_02",
+        "pattern": "斜向上拉力直接写成F=ma，不做分解。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：斜向上拉力直接写成F=ma，不做分解。",
+        "next_move": "建立x-y轴，把斜力投影为Fcosθ和Fsinθ，再按方向列ΣF=ma。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-fba67c614ce1_03",
+        "pattern": "竖直方向没有运动就写N=mg，忽略斜向上拉力的竖直分力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：竖直方向没有运动就写N=mg，忽略斜向上拉力的竖直分力。",
+        "next_move": "先写N+Fsinθ-mg=0，再由已知量求支持力N。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:4.1",
+      "page": 87,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第四章 运动和力的关系",
+      "section_title": "第四章 运动和力的关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.58,
+      "review": "mapped"
+    }
+  ]
+}

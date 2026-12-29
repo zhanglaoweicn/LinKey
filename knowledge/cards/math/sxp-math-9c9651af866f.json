@@ -1,0 +1,200 @@
+{
+  "title": "三角形面积的边角公式：用两边夹角快速求面积",
+  "definition": "三角形面积的边角公式用两边及其夹角求面积：S=1/2ab sin C，其中a、b是夹∠C的两边，三个顶点可轮换写出对应式。",
+  "key_points": [
+    "核心式为S=1/2ab sin C，也可轮换写成另两式。",
+    "角必须是所选两边的夹角，即两边公共端点对应的角。",
+    "0°<内角<180°，正弦为正；钝角可用补角正弦处理。",
+    "已知三边时，先用余弦定理求角的余弦，再由正弦求面积。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从底高公式引入",
+      "detail": "从底高公式S=1/2×底×高出发：以一边为底，另一边向这条底作垂线，垂高等于邻边乘以夹角的正弦，得到边角公式。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9c9651af866f_01"
+    },
+    {
+      "step": "推导主公式",
+      "detail": "把△ABC按a、b夹角C标记：高h=b sin C，所以S=1/2ah=1/2ab sin C；同理轮换出另外两式。",
+      "visual": "formula",
+      "id": "step_sxp-math-9c9651af866f_02"
+    },
+    {
+      "step": "建立审题流程",
+      "detail": "用三句流程审题：先圈两条已知边，再找公共端点的角，最后确认sin值能否直接写出或需由余弦定理求出。",
+      "visual": "flow",
+      "id": "step_sxp-math-9c9651af866f_03"
+    },
+    {
+      "step": "处理常见输入",
+      "detail": "若给两边及夹角，直接代入公式；若给钝角，先把sin(180°-θ)化为sinθ，面积仍为正。",
+      "visual": "formula",
+      "id": "step_sxp-math-9c9651af866f_04"
+    },
+    {
+      "step": "三边求面积",
+      "detail": "若给三边，选两边的公共角，用余弦定理求cos；再用sin²+cos²=1求sin，最后代入面积式。",
+      "visual": "flow",
+      "id": "step_sxp-math-9c9651af866f_05"
+    },
+    {
+      "step": "回看图形对应",
+      "detail": "画图标出“边—角—高”的对应关系，检查角是否夹在所选两边之间，避免把邻角或对边角误代入。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9c9651af866f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把S=1/2ab sin C写成S=1/2ab cos C。",
+      "why": "面积来自高，高是邻边在垂直方向上的分量，应当用sin。",
+      "fix": "画垂高，把高写成b sin C或a sin C。",
+      "id": "mistake_sxp-math-9c9651af866f_01"
+    },
+    {
+      "wrong": "给两边a、b和角A就直接代S=1/2ab sin A。",
+      "why": "a、b的夹角是C，不是A，除非A正好是这两边的公共端点角。",
+      "fix": "先标出两边公共端点，角不对应就换用同角的邻边组合。",
+      "id": "mistake_sxp-math-9c9651af866f_02"
+    },
+    {
+      "wrong": "∠C=150°时把sin C写成负值。",
+      "why": "三角形内角满足0°<C<180°，其正弦为正；余弦才可能为负。",
+      "fix": "用sin150°=sin30°=1/2。",
+      "id": "mistake_sxp-math-9c9651af866f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目给的是两边夹角，还是三边，或由面积反求边。",
+    "方法：画出所选两边的公共端点，把高写成“邻边×sin夹角”，再代入面积式。",
+    "关键步：若角不对应两边，先换用同角的邻边组合；若正弦未知，先由余弦定理求余弦再转正弦。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，a=8，b=5，C=60°，求面积S。",
+      "answer": "10√3（平方单位）",
+      "steps": [
+        "a、b的公共端点是C，所以用S=1/2ab sin C。",
+        "代入得S=1/2×8×5×sin60°。",
+        "sin60°=√3/2，因此S=20×√3/2=10√3。"
+      ],
+      "check": "以b=5为底，高h=a sin C=8×√3/2=4√3，面积S=1/2×5×4√3=10√3，结果一致，单位为平方单位。",
+      "variants": [
+        "若a=6，b=7，C=30°，求S。（21/2）",
+        "若a=4，c=9，B=60°，求S。（9√3）"
+      ],
+      "id": "example_sxp-math-9c9651af866f_01"
+    },
+    {
+      "question": "在△ABC中，a=7，b=9，c=8，求面积S。",
+      "answer": "12√5（平方单位）",
+      "steps": [
+        "选a与c的夹角B，由余弦定理：cosB=(a²+c²-b²)/(2ac)。",
+        "代入得cosB=(49+64-81)/(2×7×8)=32/112=2/7。",
+        "由sin²B+cos²B=1，且B为三角形内角，sinB=√(1-4/49)=3√5/7。",
+        "S=1/2ac sinB=1/2×7×8×3√5/7=12√5。"
+      ],
+      "check": "以AB=8为底，高h=a sinB=7×3√5/7=3√5，面积S=1/2×8×3√5=12√5，结果一致，单位为平方单位。",
+      "variants": [
+        "若a=5，b=6，c=7，求S。（6√6）",
+        "若a=13，b=14，c=15，求S。（84）"
+      ],
+      "id": "example_sxp-math-9c9651af866f_02"
+    },
+    {
+      "question": "在△ABC中，b=6，A=30°，面积为12√3，求c。",
+      "answer": "c=8√3（长度单位）",
+      "steps": [
+        "b与c的公共端点是A，所以用S=1/2bc sinA。",
+        "代入得12√3=1/2×6×c×sin30°=3c/2。",
+        "两边乘2，得24√3=3c；再化系数为1，得c=8√3。"
+      ],
+      "check": "代回：1/2×6×8√3×1/2=12√3，与原面积一致；c表示边长，单位为长度单位。",
+      "variants": [
+        "若b=10，A=150°，S=25√3，求c。（10√3）",
+        "若a=4，B=60°，S=6√3，求c。（6）"
+      ],
+      "id": "example_sxp-math-9c9651af866f_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据解三角形、必修第二册第11章解三角形目录",
+  "id": "sxp-math-9c9651af866f",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第11章 解三角形 · 11.3 余弦定理、正弦定理的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:56:42",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心式为S=1/2ab sin C，也可轮换写成另两式。",
+    "能在题目情境中运用：角必须是所选两边的夹角，即两边公共端点对应的角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，a=8，b=5，C=60°，求面积S。",
+    "response_levels": {
+      "gap": "出现典型错误：把S=1/2ab sin C写成S=1/2ab cos C。（原因：面积来自高，高是邻边在垂直方向上的分量，应当用sin。）",
+      "partial": "能复述部分结论（如：核心式为S=1/2ab sin C，也可轮换写成另两式。），但步骤不完整或缺少依据与检查。",
+      "full": "10√3（平方单位）；并能说明依据：a、b的公共端点是C，所以用S=1/2ab sin C。；检查：以b=5为底，高h=a sin C=8×√3/2=4√3，面积S=1/2×5×4√3=10√3，结果一致，单位为平方单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9c9651af866f_01",
+        "pattern": "把S=1/2ab sin C写成S=1/2ab cos C。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把S=1/2ab sin C写成S=1/2ab cos C。",
+        "next_move": "画垂高，把高写成b sin C或a sin C。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9c9651af866f_02",
+        "pattern": "给两边a、b和角A就直接代S=1/2ab sin A。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：给两边a、b和角A就直接代S=1/2ab sin A。",
+        "next_move": "先标出两边公共端点，角不对应就换用同角的邻边组合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9c9651af866f_03",
+        "pattern": "∠C=150°时把sin C写成负值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：∠C=150°时把sin C写成负值。",
+        "next_move": "用sin150°=sin30°=1/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "title": "切线长定理与应用：同外点等长与线段转化",
+  "definition": "从圆外一点向同一圆作两条切线，两个切点到该点的线段相等，且圆心与该外点的连线平分这两条切线的夹角。",
+  "key_points": [
+    "识别条件：同圆、圆外一点、两条切线，切点分别是A、B。",
+    "结论：PA=PB；OP平分∠APB，且OA⊥PA、OB⊥PB。",
+    "证明主线：半径垂直切线，用斜边直角边证全等，再得对应边角相等。",
+    "常用模型：周长、线段和差、勾股求切线长或圆心距。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 识图定对象",
+      "detail": "先圈出点P在圆外，PA、PB分别切圆于A、B；连OA、OB、OP。让学生说清谁是外点、谁是切点、哪两条是切线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-23fea2398a63_01"
+    },
+    {
+      "step": "2. 找直角与全等",
+      "detail": "由半径垂直切线得OA⊥PA、OB⊥PB；在Rt△OPA和Rt△OPB中，OP为公共斜边，OA=OB，可用斜边直角边证全等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-23fea2398a63_02"
+    },
+    {
+      "step": "3. 提炼定理",
+      "detail": "全等给出PA=PB，∠APO=∠OPB。概括成：同外点两切线等长，圆心连外点平分外点夹角；同时写下可用等式和角式。",
+      "visual": "formula",
+      "id": "step_sxp-math-23fea2398a63_03"
+    },
+    {
+      "step": "4. 建立解题流程",
+      "detail": "审题先判同圆同外点；若求线段，先标出相等切线，再结合半径垂直切线、勾股定理或三角形周长列式。",
+      "visual": "flow",
+      "id": "step_sxp-math-23fea2398a63_04"
+    },
+    {
+      "step": "5. 处理计算关系",
+      "detail": "若给OP和半径r求切线长x，列OP²=r²+x²；若给切线长x和半径r求OP，仍用OP²=r²+x²，注意OP是斜边。",
+      "visual": "formula",
+      "id": "step_sxp-math-23fea2398a63_05"
+    },
+    {
+      "step": "6. 迁移到多切线模型",
+      "detail": "遇到多个外点引切线时，对每个外点分别配对等长线段，把已知长度换成同一组字母，再由线段和差求目标量。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-23fea2398a63_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把过P的任意两条直线都当成切线，直接写它们长度相等。",
+      "why": "定理要求两条线都与圆只有一个公共点，且从同一圆外点出发。",
+      "fix": "先检查切点标记和半径垂直关系，再使用切线长相等。",
+      "id": "mistake_sxp-math-23fea2398a63_01"
+    },
+    {
+      "wrong": "连OP后直接写OP⊥AB。",
+      "why": "OP确实垂直平分AB，但需要由全等或等距事实说明，不能凭图直觉下结论。",
+      "fix": "先证△OPA≌△OPB，或说明O、P都到A、B等距，再推出垂直平分。",
+      "id": "mistake_sxp-math-23fea2398a63_02"
+    },
+    {
+      "wrong": "求切线长时把OP当成直角边，列成OP²+OA²=PA²。",
+      "why": "切点处半径垂直切线，直角在A，OP连接圆心和外点，是斜边。",
+      "fix": "先标直角，再列OP²=OA²+PA²，求PA时移项得PA²=OP²−OA²。",
+      "id": "mistake_sxp-math-23fea2398a63_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断是不是从同一个圆外点引出的两条切线。",
+    "方法：连接圆心、外点和两个切点，把问题放进两个直角三角形。",
+    "关键步：找公共斜边和等半径，先说明两直角三角形全等，再按目标设未知数列式。"
+  ],
+  "example_problems": [
+    {
+      "question": "点P在⊙O外，PA、PB分别切⊙O于A、B，OA=5，OP=13，求PA的长。",
+      "answer": "PA=12。",
+      "steps": [
+        "由切线性质，OA⊥PA，所以△OPA是直角三角形，OP为斜边。",
+        "由勾股定理，OP²=OA²+PA²，代入得13²=5²+PA²。",
+        "移项得PA²=13²−5²=169−25=144。",
+        "PA表示长度，取正值，所以PA=12。"
+      ],
+      "check": "验算：5²+12²=25+144=169=13²；半径、切线长与圆心距单位一致，且12>0。",
+      "variants": [
+        "若OA=8，OP=17，则PA=（15）。",
+        "若OA=12，PA=9，则OP=（15）。"
+      ],
+      "id": "example_sxp-math-23fea2398a63_01"
+    },
+    {
+      "question": "圆O分别与△ABC的三边AB、AC、BC相切于D、E、F，AB=10，AC=8，BC=12，求AD、CE、BF的长。",
+      "answer": "AD=3，CE=5，BF=7。",
+      "steps": [
+        "由同一点引圆的两条切线相等，设AD=AE=x，BD=BF=y，CE=CF=z。",
+        "由边长拆分得x+y=10，x+z=8，y+z=12。",
+        "由x+y=10移项得y=10−x；由x+z=8移项得z=8−x。",
+        "把y、z代入y+z=12，得(10−x)+(8−x)=12，合并得18−2x=12。",
+        "移项得−2x=12−18=−6，化系数得x=3。",
+        "回代：y=10−3=7，z=8−3=5，所以AD=x=3，CE=z=5，BF=y=7。"
+      ],
+      "check": "验算：AB=AD+BD=3+7=10，AC=AE+CE=3+5=8，BC=BF+CF=7+5=12；三条边都拆分正确，切线长为正。",
+      "variants": [
+        "若AB=9，AC=7，BC=8，则AD=（4）。",
+        "若AB=11，AC=9，BC=10，则BF=（6）。"
+      ],
+      "id": "example_sxp-math-23fea2398a63_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<圆的位置关系与切线应用>、<九年级上册数学·圆章节目录>",
+  "id": "sxp-math-23fea2398a63",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.5 点与圆、直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:01:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：识别条件：同圆、圆外一点、两条切线，切点分别是A、B。",
+    "能在题目情境中运用：结论：PA=PB；OP平分∠APB，且OA⊥PA、OB⊥PB。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "点P在⊙O外，PA、PB分别切⊙O于A、B，OA=5，OP=13，求PA的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把过P的任意两条直线都当成切线，直接写它们长度相等。（原因：定理要求两条线都与圆只有一个公共点，且从同一圆外点出发。）",
+      "partial": "能复述部分结论（如：识别条件：同圆、圆外一点、两条切线，切点分别是A、B。），但步骤不完整或缺少依据与检查。",
+      "full": "PA=12。；并能说明依据：由切线性质，OA⊥PA，所以△OPA是直角三角形，OP为斜边。；检查：验算：5²+12²=25+144=169=13²；半径、切线长与圆心距单位一致，且12>0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-23fea2398a63_01",
+        "pattern": "把过P的任意两条直线都当成切线，直接写它们长度相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把过P的任意两条直线都当成切线，直接写它们长度相等。",
+        "next_move": "先检查切点标记和半径垂直关系，再使用切线长相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-23fea2398a63_02",
+        "pattern": "连OP后直接写OP⊥AB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：连OP后直接写OP⊥AB。",
+        "next_move": "先证△OPA≌△OPB，或说明O、P都到A、B等距，再推出垂直平分。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-23fea2398a63_03",
+        "pattern": "求切线长时把OP当成直角边，列成OP²+OA²=PA²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求切线长时把OP当成直角边，列成OP²+OA²=PA²。",
+        "next_move": "先标直角，再列OP²=OA²+PA²，求PA时移项得PA²=OP²−OA²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

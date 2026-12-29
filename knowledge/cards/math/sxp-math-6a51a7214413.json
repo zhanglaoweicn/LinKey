@@ -1,0 +1,169 @@
+{
+  "title": "画轴对称的图形（作对称图形）：找点、取等距、按序连接",
+  "definition": "画轴对称图形，就是把原图的每个关键点关于给定对称轴找到等距对应点，再按原来的连接关系把这些对应点连成图形。",
+  "key_points": [
+    "先选顶点、端点、交点等能确定形状的关键点。",
+    "过点作对称轴的垂线，并在另一侧取等距点。",
+    "对应点连线被对称轴垂直平分，轴上的点不动。",
+    "按原图顺序连接各对应点，检查形状和相对位置。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先让学生观察一个只画出左半边的图案，追问补全时哪些点能决定轮廓。明确不能凭感觉描，要把顶点、端点、转折点先找出来。",
+      "visual": "illustration",
+      "id": "step_sxp-math-6a51a7214413_01"
+    },
+    {
+      "step": 2,
+      "detail": "用流程图板书作图路线：认准对称轴→选关键点→作垂线→取等距点→按序连接→检查。说明每步都服务于同一个目标：让对应点沿轴翻折后重合。",
+      "visual": "flow",
+      "id": "step_sxp-math-6a51a7214413_02"
+    },
+    {
+      "step": 3,
+      "detail": "以直线l为轴示范三角形ABC：过A作l的垂线交于O，在另一侧取A′，使OA′=OA。强调O是AA′的中点，A′不是任意点的位置。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6a51a7214413_03"
+    },
+    {
+      "step": 4,
+      "detail": "对B、C重复同样作法。若某个关键点本身在l上，它的对称点仍是这个点，作图中不要把它移到另一侧。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6a51a7214413_04"
+    },
+    {
+      "step": 5,
+      "detail": "按原图中A、B、C的连接顺序连接A′、B′、C′；若原图有弯曲边，要先多取几个转折点，再逐段补画，避免形状走样。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6a51a7214413_05"
+    },
+    {
+      "step": 6,
+      "detail": "回看图形检查：每条对应点连线都垂直于l，中点都在l上；两侧距离相等，整体看上去能沿l合拢。",
+      "visual": "flow",
+      "id": "step_sxp-math-6a51a7214413_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把关键点沿着对称轴方向平移同样的格数。",
+      "why": "这样得到的是平移关系，不是翻折关系；对应点连线应垂直于对称轴。",
+      "fix": "先过该点作对称轴的垂线，再到另一侧取相等距离。",
+      "id": "mistake_sxp-math-6a51a7214413_01"
+    },
+    {
+      "wrong": "只凭眼睛估一个对称点，不检查距离。",
+      "why": "视觉估计容易偏上、偏下或远近不等，导致局部边长短不一或左右不对齐。",
+      "fix": "数格或量线段，确保对称轴在对应点连线的中点处。",
+      "id": "mistake_sxp-math-6a51a7214413_02"
+    },
+    {
+      "wrong": "连接对应点时随意跳点，先把远处的点连起来。",
+      "why": "连接顺序变了，原来的边和凹凸关系也会变。",
+      "fix": "按原图边的顺序逐段连接，最后检查封闭区域和交点。",
+      "id": "mistake_sxp-math-6a51a7214413_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着画完整图形，先找能决定轮廓的少数点。",
+    "方法：对每个关键点，都围绕给定轴找它的对应位置。",
+    "关键步：在连接前逐个核对该点与对应点的连线和轴的关系，并保证两侧距离相等。"
+  ],
+  "example_problems": [
+    {
+      "question": "在方格纸中，直线l为竖直对称轴。已知折线P-Q-R-S，P、Q、S在l左侧，R在l上；P、Q、R、S到l的距离依次为3格、1格、0格、4格。作出它关于l的对称折线，并写出各对应点的位置。",
+      "answer": "P′在l右侧3格且与P同高；Q′在l右侧1格且与Q同高；R′与R重合；S′在l右侧4格且与S同高；按P′-Q′-R′-S′连接，得到所求折线。",
+      "steps": [
+        "把P、Q、R、S看作关键点；R在轴上，要先标记为不动点。",
+        "l竖直，因此过P、Q、S作l的垂线是水平线，对称后高度不变。",
+        "沿垂线在l另一侧取P′、Q′、S′，使它们到l的距离分别等于3格、1格、4格。",
+        "令R′=R，再按P′-Q′-R′-S′的顺序连接，得到所求折线。"
+      ],
+      "check": "量距核对：P与P′、Q与Q′、S与S′到l的距离分别为3格、1格、4格；R在l上；对应点连线均与竖直的l垂直，符合轴对称。",
+      "variants": [
+        "若点T在l左侧2格且与Q同高，它的对称点在（l右侧2格且与Q同高）。",
+        "若对称轴改为水平线m，点U在m上方3格，它的对称点在（m下方3格、同一竖直线上）。"
+      ],
+      "id": "example_sxp-math-6a51a7214413_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据图形轴对称的认识与简单作图、七年级上册第二章轴对称",
+  "id": "sxp-math-6a51a7214413",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第二章 轴对称 · 3 利用轴对称进行设计",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:10:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先选顶点、端点、交点等能确定形状的关键点。",
+    "能在题目情境中运用：过点作对称轴的垂线，并在另一侧取等距点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在方格纸中，直线l为竖直对称轴。已知折线P-Q-R-S，P、Q、S在l左侧，R在l上；P、Q、R、S到l的距离依次为3格、1格、0格、4格。作出它关于l的对称折线，并写出各对应点的位置。",
+    "response_levels": {
+      "gap": "出现典型错误：把关键点沿着对称轴方向平移同样的格数。（原因：这样得到的是平移关系，不是翻折关系；对应点连线应垂直于对称轴。）",
+      "partial": "能复述部分结论（如：先选顶点、端点、交点等能确定形状的关键点。），但步骤不完整或缺少依据与检查。",
+      "full": "P′在l右侧3格且与P同高；Q′在l右侧1格且与Q同高；R′与R重合；S′在l右侧4格且与S同高；按P′-Q′-R′-S′连接，得到所求折线。；并能说明依据：把P、Q、R、S看作关键点；R在轴上，要先标记为不动点。；检查：量距核对：P与P′、Q与Q′、S与S′到l的距离分别为3格、1格、4格；R在l上；对应点连线均与竖直的l垂直，符合轴对称。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6a51a7214413_01",
+        "pattern": "把关键点沿着对称轴方向平移同样的格数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把关键点沿着对称轴方向平移同样的格数。",
+        "next_move": "先过该点作对称轴的垂线，再到另一侧取相等距离。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6a51a7214413_02",
+        "pattern": "只凭眼睛估一个对称点，不检查距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只凭眼睛估一个对称点，不检查距离。",
+        "next_move": "数格或量线段，确保对称轴在对应点连线的中点处。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6a51a7214413_03",
+        "pattern": "连接对应点时随意跳点，先把远处的点连起来。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：连接对应点时随意跳点，先把远处的点连起来。",
+        "next_move": "按原图边的顺序逐段连接，最后检查封闭区域和交点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

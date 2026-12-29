@@ -1,0 +1,199 @@
+{
+  "title": "用截面、切球和等长切线解释椭圆的焦点距离和：双球截面模型",
+  "definition": "平面截圆锥得到椭圆时，两颗同时切截面和圆锥面的球在截面上的切点就是焦点，借同点切线等长可把到两焦点的距离和化成沿母线的定长。",
+  "key_points": [
+    "截面与圆锥面的交线是椭圆；两球在截面上的切点标为两个焦点。",
+    "对同一球，从截线上一点引出的两条切线段相等。",
+    "把两段焦点距离搬到同一条母线，和变成两切点间的一段。",
+    "任意母线截出的这一段相同，所以距离和不随点改变。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立立体图",
+      "detail": "先画出圆锥与一个不经过顶点的截面，让截线闭合；把截线单独看作平面内的椭圆，标出截面内的两个待解释点。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-ec752e49756d_01"
+    },
+    {
+      "step": "放入两颗切球",
+      "detail": "在截面两侧各放一颗球，使球既贴住圆锥面又贴住截面；它们与截面的接触点记作F1、F2，与圆锥面的接触形成一圈切触圆。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-ec752e49756d_02"
+    },
+    {
+      "step": "连接一点与母线",
+      "detail": "在椭圆上取点P，过P作圆锥母线。该母线与两颗球的切触圆分别交于A、B，于是P、A、B在同一条直线上。",
+      "visual": "labeled",
+      "id": "step_sxp-math-ec752e49756d_03"
+    },
+    {
+      "step": "搬移长度",
+      "detail": "对上球，从P到球的切线有PF1和PA，所以PF1=PA；对下球，从P到球的切线有PF2和PB，所以PF2=PB。",
+      "visual": "formula",
+      "id": "step_sxp-math-ec752e49756d_04"
+    },
+    {
+      "step": "观察固定间隔",
+      "detail": "因为P在两切触圆之间，PA+PB=AB。换另一个椭圆点时，虽然分点变了，但同一对切触圆沿任意母线给出的AB保持不变。",
+      "visual": "flow",
+      "id": "step_sxp-math-ec752e49756d_05"
+    },
+    {
+      "step": "回到椭圆性质",
+      "detail": "把等式连起来：PF1+PF2=PA+PB=AB，AB与P无关，这就解释了椭圆上一点到两焦点距离和为什么是固定值。",
+      "visual": "formula",
+      "id": "step_sxp-math-ec752e49756d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "学生把F1、F2说成两颗球的球心。",
+      "why": "球心在空间中，不在截平面内；椭圆焦点是球与截面的切点。",
+      "fix": "先在立体图里标球心，再单独标截面切点，明确焦点落在截面上。",
+      "id": "mistake_sxp-math-ec752e49756d_01"
+    },
+    {
+      "wrong": "学生看到PF1和PA都连到上球，就直接相加或相减。",
+      "why": "同一点到同一球的两条切线应比较为相等，不是把两条切线长度再合成。",
+      "fix": "写成PF1=PA、PF2=PB，再用P在A、B之间处理PA+PB。",
+      "id": "mistake_sxp-math-ec752e49756d_02"
+    },
+    {
+      "wrong": "学生认为P换位置后A、B也换，所以AB会变。",
+      "why": "A、B沿各自切触圆移动，但两切触圆沿任意母线的间隔固定。",
+      "fix": "比较两条不同母线上的对应切点，用圆锥相似关系看出间隔相同。",
+      "id": "mistake_sxp-math-ec752e49756d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别展开坐标计算，盯住截面、两个切球和过P的一条圆锥母线。",
+    "方法：用同一点引同一球的两条切线等长，把焦点距离改写成母线上的长度。",
+    "关键步：比较不同P对应的两段母线长度之和，寻找那条不随P移动的固定间隔。"
+  ],
+  "example_problems": [
+    {
+      "question": "在双球截面模型中，两个切触圆沿过P的母线依次交于A、P、B，且PA=4，PB=6。两球与截面的切点为F1、F2，求PF1+PF2。",
+      "answer": "10",
+      "steps": [
+        "由同一外点到同一球的两条切线等长，PF1=PA=4。",
+        "同理，PF2=PB=6。",
+        "所以PF1+PF2=4+6=10。"
+      ],
+      "check": "A、P、B共线且P在A、B之间，PA+PB=4+6=10，与所求距离和一致；各量都是长度。",
+      "variants": [
+        "若沿母线两切点间AB=12，PA=5，求PF2（7）。"
+      ],
+      "id": "example_sxp-math-ec752e49756d_01"
+    },
+    {
+      "question": "椭圆的焦点为F1(-3,0)、F2(3,0)，长轴长为10。点P在椭圆上，且PF1=7，求PF2。",
+      "answer": "3",
+      "steps": [
+        "由焦点坐标得F1F2=6，但这题求的是到两焦点的距离和，先记长轴长10。",
+        "椭圆上一点到两焦点距离和等于长轴长，所以PF1+PF2=10。",
+        "设PF2=x，代入PF1=7，得7+x=10。",
+        "移项得x=10-7，合并计算得x=3。"
+      ],
+      "check": "7+3=10，与长轴长一致；10>6，满足点到两焦点距离和大于焦点间距，数值合理。",
+      "variants": [
+        "若焦点为(-4,0)、(4,0)，长轴长为12，PF1=9，求PF2（3）。"
+      ],
+      "id": "example_sxp-math-ec752e49756d_02"
+    },
+    {
+      "question": "在双球模型里，两切触圆沿任意母线的间隔为18。截线上一点P到上球截面切点的距离PF1=7，求它到另一焦点的距离PF2。",
+      "answer": "11",
+      "steps": [
+        "由同点切线等长，PF1等于P到上球切触圆所在母线段PA，所以PA=7。",
+        "两切触圆沿该母线间隔AB=18，且P在A、B之间。",
+        "设PF2=PB=x，则PA+PB=18，即7+x=18。",
+        "移项得x=18-7，计算得x=11。"
+      ],
+      "check": "7+11=18，与母线间隔一致；长度单位相同。",
+      "variants": [
+        "若间隔为16，PF1=6.2，求PF2（9.8）。"
+      ],
+      "id": "example_sxp-math-ec752e49756d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据圆锥曲线与方程、必修第二册专题 数学建模与数学探究",
+  "id": "sxp-math-ec752e49756d",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "专题 数学建模与数学探究 · 案例分析、课题研究",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:16:03",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：截面与圆锥面的交线是椭圆；两球在截面上的切点标为两个焦点。",
+    "能在题目情境中运用：对同一球，从截线上一点引出的两条切线段相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在双球截面模型中，两个切触圆沿过P的母线依次交于A、P、B，且PA=4，PB=6。两球与截面的切点为F1、F2，求PF1+PF2。",
+    "response_levels": {
+      "gap": "出现典型错误：学生把F1、F2说成两颗球的球心。（原因：球心在空间中，不在截平面内；椭圆焦点是球与截面的切点。）",
+      "partial": "能复述部分结论（如：截面与圆锥面的交线是椭圆；两球在截面上的切点标为两个焦点。），但步骤不完整或缺少依据与检查。",
+      "full": "10；并能说明依据：由同一外点到同一球的两条切线等长，PF1=PA=4。；检查：A、P、B共线且P在A、B之间，PA+PB=4+6=10，与所求距离和一致；各量都是长度。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ec752e49756d_01",
+        "pattern": "学生把F1、F2说成两颗球的球心。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：学生把F1、F2说成两颗球的球心。",
+        "next_move": "先在立体图里标球心，再单独标截面切点，明确焦点落在截面上。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ec752e49756d_02",
+        "pattern": "学生看到PF1和PA都连到上球，就直接相加或相减。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：学生看到PF1和PA都连到上球，就直接相加或相减。",
+        "next_move": "写成PF1=PA、PF2=PB，再用P在A、B之间处理PA+PB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ec752e49756d_03",
+        "pattern": "学生认为P换位置后A、B也换，所以AB会变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：学生认为P换位置后A、B也换，所以AB会变。",
+        "next_move": "比较两条不同母线上的对应切点，用圆锥相似关系看出间隔相同。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

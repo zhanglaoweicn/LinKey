@@ -1,0 +1,247 @@
+{
+  "title": "两角和差的余弦公式：用单位圆坐标关系拆角求值",
+  "definition": "两角和差的余弦公式是用 cosα、cosβ、sinα、sinβ 的乘积的和差表示 cos(α±β) 的恒等式，可把陌生角拆成已知角求余弦。",
+  "key_points": [
+    "差角公式：cos(α−β)=cosαcosβ+sinαsinβ。",
+    "和角公式：cos(α+β)=cosαcosβ−sinαsinβ。",
+    "把目标角写成已知角之和或差，再代入公式。",
+    "符号由加减决定：差取加号，和取减号；项序可交换。",
+    "特殊角值、象限符号和单位圆坐标要先用准。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认准单位圆坐标",
+      "detail": "单位圆上，角 t 的终边交点为(cos t，sin t)，所以横坐标就是 cos t，纵坐标就是 sin t。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-928e0773d77c_01"
+    },
+    {
+      "step": "把角差放进图形",
+      "detail": "在同一单位圆上画出 α、β 的终边，要研究 cos(α−β)，关键是看两条终边相差的角所对应的横坐标。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-928e0773d77c_02"
+    },
+    {
+      "step": "比较弦长推公式",
+      "detail": "设两终边交点为 P(cosα，sinα)、Q(cosβ，sinβ)。一边用两点距离算弦长平方，得 2−2(cosαcosβ+sinαsinβ)；整体转过 −β 后弦长不变，得 2−2cos(α−β)，比较即得差角公式。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-928e0773d77c_03"
+    },
+    {
+      "step": "由差角转到和角",
+      "detail": "把差角公式中的 β 换成 −β，利用 cos(−β)=cosβ、sin(−β)=−sinβ，得到 cos(α+β)=cosαcosβ−sinαsinβ。",
+      "visual": "formula",
+      "id": "step_sxp-math-928e0773d77c_04"
+    },
+    {
+      "step": "建立解题流程",
+      "detail": "解题按四步走：拆角、选公式、列值、化简。先找 30°、45°、60° 的组合，再判断目标是和角还是差角。",
+      "visual": "flow",
+      "id": "step_sxp-math-928e0773d77c_05"
+    },
+    {
+      "step": "学会逆向识别",
+      "detail": "逆向使用时，cosAcosB−sinAsinB 可看成 cos(A+B)，cosAcosB+sinAsinB 可看成 cos(A−B)。",
+      "visual": "formula",
+      "id": "step_sxp-math-928e0773d77c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 cos(α−β) 写成 cosαcosβ−sinαsinβ。",
+      "why": "把差角公式与和角公式的中间符号记反。",
+      "fix": "差取加号，和取减号；代入前先圈出是 α−β 还是 α+β。",
+      "id": "mistake_sxp-math-928e0773d77c_01"
+    },
+    {
+      "wrong": "计算 cos75° 时写成 cos45°cos30°+sin45°sin30°。",
+      "why": "75° 是 45°+30°，却套了差角公式。",
+      "fix": "先把目标角分解为已知角的和或差，再决定公式。",
+      "id": "mistake_sxp-math-928e0773d77c_02"
+    },
+    {
+      "wrong": "求 cos(α−β) 时只代入 cosα、cosβ，忽略正弦项。",
+      "why": "没有把公式中的两个乘积项都保留。",
+      "fix": "先写公式骨架再代值，确认余弦乘积与正弦乘积两项都在。",
+      "id": "mistake_sxp-math-928e0773d77c_03"
+    }
+  ],
+  "hints_ladder": [
+    "先观察目标角能否由 30°、45°、60° 等特殊角相加或相减得到。",
+    "若写成 α+β，就用和角公式；若写成 α−β，就用差角公式。",
+    "先列出所选特殊角的正弦、余弦值，再按公式骨架代入并化简，注意中间符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "求 cos75° 的值。",
+      "answer": "(√6−√2)/4",
+      "steps": [
+        "75°拆成45°+30°，选和角公式。",
+        "cos75°=cos(45°+30°)=cos45°cos30°−sin45°sin30°。",
+        "代入特殊值：cos45°=√2/2，cos30°=√3/2，sin45°=√2/2，sin30°=1/2。",
+        "原式=√2/2×√3/2−√2/2×1/2=√6/4−√2/4=(√6−√2)/4。"
+      ],
+      "check": "第一象限角的余弦为正；结果约为0.259，且小于 cos60°=0.5，符合 75°>60° 时余弦变小。",
+      "variants": [
+        "求 cos105° 的值（答案：(√2−√6)/4）。",
+        "求 cos15° 的值（答案：(√6+√2)/4）。"
+      ],
+      "id": "example_sxp-math-928e0773d77c_01"
+    },
+    {
+      "question": "已知 sinα=3/5，α 在第二象限；cosβ=5/13，β 在第四象限，求 cos(α−β)。",
+      "answer": "−56/65",
+      "steps": [
+        "由 sin²α+cos²α=1，移项得 cos²α=1−(3/5)²=16/25；第二象限余弦为负，所以 cosα=−4/5。",
+        "由 sin²β+cos²β=1，移项得 sin²β=1−(5/13)²=144/169；第四象限正弦为负，所以 sinβ=−12/13。",
+        "cos(α−β)=cosαcosβ+sinαsinβ。",
+        "代入得 (−4/5)×(5/13)+(3/5)×(−12/13)=−20/65−36/65=−56/65。"
+      ],
+      "check": "核对同角关系：(3/5)²+(−4/5)²=1，(5/13)²+(−12/13)²=1；且 |−56/65|<1，符号与 α−β 的余弦为负相符。",
+      "variants": [
+        "若 α 在第二象限、sinα=5/13，β 在第一象限、cosβ=3/5，求 cos(α−β)（答案：−16/65）。",
+        "若 α 在第三象限、cosα=−4/5，β 在第二象限、sinβ=5/13，求 cos(α−β)（答案：33/65）。"
+      ],
+      "id": "example_sxp-math-928e0773d77c_02"
+    },
+    {
+      "question": "化简 cos(60°−x)cos x−sin(60°−x)sin x。",
+      "answer": "1/2",
+      "steps": [
+        "把 60°−x 看成 A，把 x 看成 B，原式为 cosAcosB−sinAsinB。",
+        "由和角公式，原式=cos(A+B)=cos[(60°−x)+x]。",
+        "括号内化简为 60°，所以原式=cos60°=1/2。"
+      ],
+      "check": "取 x=30° 代入原式：cos30°cos30°−sin30°sin30°=3/4−1/4=1/2，与答案一致。",
+      "variants": [
+        "化简 cos(45°−x)cos x−sin(45°−x)sin x（答案：√2/2）。",
+        "化简 cos(60°+x)cos x+sin(60°+x)sin x（答案：1/2）。"
+      ],
+      "id": "example_sxp-math-928e0773d77c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据三角恒等变换、普通高中教科书·数学必修第一册·第五章 三角函数",
+  "id": "sxp-math-928e0773d77c",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:08:05",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.3",
+        "section_title": "5.3 诱导公式",
+        "pages": [
+          195,
+          202
+        ],
+        "score": 2.281,
+        "quote": "前面利用圆的几何性质，得到了同角三角函数之间的基本关系。我们知道，圆的最重要的性质是对称性，而对称性（如奇偶性）也是函数的重要性质。由此想到，可以利用圆的对称性，研究三角函数的对称性。探究1如图 5.3-1，在直角坐标系内，设任意角  $ \\alpha $  的终边与单位圆交于点  $ P_{1} $ .（p.195）(2) 如果作  $ P_{1} $  关于 x 轴（或 y 轴）的对称点  $ P_{3} $ （或  $ P_{4} $ ），那么又可以得到什么结论？图5.3-1下面，借助单位圆的对称性进行探究.…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.1",
+        "section_title": "5.1 任意角和弧度制",
+        "pages": [
+          175,
+          183
+        ],
+        "score": 2.071,
+        "quote": "如果继续旋转，那么所得到的角就超出这个范围了。所以，为了借助角的大小变化刻画圆周运动，需要先扩大角的范围。（p.175）我们规定：长度等于半径长的圆弧所对的圆心角叫做1弧度（radian）的角，弧度单位用符号rad表示，读作弧度.我们把半径为 1 的圆叫做单位圆。如图 5.1-11，在单位圆 O 中， $ \\widehat{AB} $  的长等于 1， $ \\angle AOB $  就是 1 弧度的角。（p.179）填写下列特殊角的度数与弧度数的对应表：<table><tr><td>度</td><td>0°</t…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：差角公式：cos(α−β)=cosαcosβ+sinαsinβ。",
+    "能在题目情境中运用：和角公式：cos(α+β)=cosαcosβ−sinαsinβ。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求 cos75° 的值。",
+    "response_levels": {
+      "gap": "出现典型错误：把 cos(α−β) 写成 cosαcosβ−sinαsinβ。（原因：把差角公式与和角公式的中间符号记反。）",
+      "partial": "能复述部分结论（如：差角公式：cos(α−β)=cosαcosβ+sinαsinβ。），但步骤不完整或缺少依据与检查。",
+      "full": "(√6−√2)/4；并能说明依据：75°拆成45°+30°，选和角公式。；检查：第一象限角的余弦为正；结果约为0.259，且小于 cos60°=0.5，符合 75°>60° 时余弦变小。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-928e0773d77c_01",
+        "pattern": "把 cos(α−β) 写成 cosαcosβ−sinαsinβ。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 cos(α−β) 写成 cosαcosβ−sinαsinβ。",
+        "next_move": "差取加号，和取减号；代入前先圈出是 α−β 还是 α+β。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-928e0773d77c_02",
+        "pattern": "计算 cos75° 时写成 cos45°cos30°+sin45°sin30°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算 cos75° 时写成 cos45°cos30°+sin45°sin30°。",
+        "next_move": "先把目标角分解为已知角的和或差，再决定公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-928e0773d77c_03",
+        "pattern": "求 cos(α−β) 时只代入 cosα、cosβ，忽略正弦项。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 cos(α−β) 时只代入 cosα、cosβ，忽略正弦项。",
+        "next_move": "先写公式骨架再代值，确认余弦乘积与正弦乘积两项都在。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.3",
+      "page": 195,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.3 诱导公式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.281,
+      "review": "mapped"
+    }
+  ]
+}

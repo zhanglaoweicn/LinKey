@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-zh="凸透镜成像">凸透镜成像：物距变化，像怎么变？</title>
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#fff;--stage:#eeece6;--ink:#141618;--text:#2a2e31;--muted:#61676c;--faint:#8b9196;
+  --line:#e4e1d9;--line-strong:#cbc7bd;--accent:#d9480f;--accent-soft:#fcebe2;--blue:#1f4fd8;--teal:#1b8a4a;--amber:#b87f1c;
+  --sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",ui-sans-serif,system-ui,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#111315;--surface:#181b1e;--stage:#0b0d0f;--ink:#f3f4f2;--text:#dadedc;--muted:#a1a7ab;--faint:#7a8085;--line:#272b2f;--line-strong:#3b4045;--accent:#ff7a45;--accent-soft:#2b1a11;--blue:#7aa5ff;--teal:#4cc38a;--amber:#e0aa4d}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+button{font:600 13px/1.2 var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;min-height:34px;padding:0 14px;cursor:pointer;transition:border-color .15s,background .15s}
+button:hover{border-color:var(--ink)}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 46px}
+.eyebrow{margin:0;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.14em}
+h1{margin:6px 0 8px;font-size:clamp(24px,2.4vw,32px);line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+.lead{margin:0;max-width:78ch;color:var(--muted);font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:16px;align-items:start;margin-top:18px}
+.stage-card,.panel section{border:1px solid var(--line);background:var(--surface);border-radius:18px;box-shadow:0 14px 34px -30px rgba(40,26,14,.42)}
+.stage-card{padding:16px;min-width:0}
+.stage-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.stage-title{font-size:13px;font-weight:700;color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11px;color:var(--muted)}
+.legend i{display:inline-block;width:16px;height:3px;border-radius:2px;margin-right:4px;vertical-align:middle}
+#optics{display:block;width:100%;height:auto;border-radius:14px;background:
+  radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--line) 80%,transparent) 1px,transparent 1.2px) 0 0/18px 18px,
+  var(--stage);border:1px solid var(--line)}
+.readout-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(116px,1fr));gap:1px;margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--line)}
+.readout{background:var(--surface);padding:9px 11px;min-width:0}
+.readout .k{display:block;font-size:11px;color:var(--muted)}
+.readout strong{display:block;margin-top:1px;font:700 18px/1.25 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);overflow-wrap:anywhere}
+.readout.nature strong{font-size:14px;line-height:1.35}
+.readout .u{display:block;font-size:11px;color:var(--faint)}
+.panel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.panel section{padding:14px 15px}
+.panel h2{margin:0 0 8px;font-size:13px;font-weight:700;color:var(--ink)}
+.panel p{margin:0 0 8px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:0;padding-left:18px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.control{display:block;margin-bottom:11px}
+.control:last-of-type{margin-bottom:6px}
+.control span.label{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.control output{font:600 12px/1 var(--mono);color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;margin-bottom:8px}
+.preset-row button{min-height:30px;padding:0 9px;font-size:11.5px;background:var(--bg)}
+.preset-row button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.btn-row button{min-height:30px;padding:0 12px;font-size:12px;background:var(--bg)}
+.formula{padding:9px 11px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font:500 12.5px/1.65 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.warn{padding:9px 11px;border-radius:10px;background:var(--accent-soft);color:var(--ink)}
+.hint{font-size:11.5px;color:var(--muted)}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.wrap{padding:18px 14px 40px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow" data-zh="物理 · 初中">物理 · 初中</p>
+    <h1 data-zh="凸透镜成像：物距变化，像怎么变？">凸透镜成像：物距变化，像怎么变？</h1>
+    <p class="lead">拖动物距、改变焦距，看物体、凸透镜、三条特殊光线和像的位置怎么一起变化；把“物近像远像变大”变成看得见的规律。</p>
+  </header>
+
+  <div class="layout">
+    <section class="stage-card" aria-label="凸透镜光路模拟">
+      <div class="stage-head">
+        <span class="stage-title" id="stage-title">光路与成像</span>
+        <div class="legend" aria-hidden="true">
+          <span><i style="background:#e8590c"></i>平行光线</span>
+          <span><i style="background:#1f4fd8"></i>过光心</span>
+          <span><i style="background:#1b8a4a"></i>过焦点</span>
+        </div>
+      </div>
+      <svg id="optics" data-part="optics" viewBox="0 0 800 430" role="img" aria-label="凸透镜成像光路图"></svg>
+      <div class="readout-row" id="readouts" aria-live="polite"></div>
+    </section>
+
+    <aside class="panel">
+      <section>
+        <h2>这个实验看什么</h2>
+        <ul>
+          <li>物距 u 与焦距 f 的关系怎样决定像的大小、正倒和虚实</li>
+          <li><b>u &gt; 2f</b>：倒立、缩小、实像；<b>f &lt; u &lt; 2f</b>：倒立、放大、实像</li>
+          <li><b>u &lt; f</b>：正立、放大、虚像；<b>u = f</b>：不成像</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>调一调</h2>
+        <label class="control">
+          <span class="label"><span>焦距 f</span><output id="f-out">10.0 cm</output></span>
+          <input id="f" type="range" min="5" max="20" step="0.5" value="10" aria-label="焦距">
+        </label>
+        <label class="control">
+          <span class="label"><span>物距 u（物体到透镜）</span><output id="u-out">30.0 cm</output></span>
+          <input id="u" type="range" min="2" max="60" step="0.5" value="30" aria-label="物距">
+        </label>
+        <label class="control">
+          <span class="label"><span>物体高度 h</span><output id="h-out">6.0 cm</output></span>
+          <input id="h" type="range" min="2" max="10" step="0.5" value="6" aria-label="物体高度">
+        </label>
+        <div class="preset-row" role="group" aria-label="物距预设">
+          <button type="button" data-preset="gt2">u &gt; 2f</button>
+          <button type="button" data-preset="eq2">u = 2f</button>
+          <button type="button" data-preset="between">f &lt; u &lt; 2f</button>
+          <button type="button" data-preset="eqf">u = f</button>
+          <button type="button" data-preset="ltf">u &lt; f</button>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="reset">重置</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>为什么</h2>
+        <p id="explain"></p>
+        <p class="formula" id="formula"></p>
+      </section>
+
+      <section>
+        <h2>别想错</h2>
+        <p class="warn" id="warn">实像由实际光线会聚而成，能在光屏上呈现；虚像由折射光线的反向延长线相交而成，不能呈现在光屏上。成实像时，物近像远像变大。</p>
+      </section>
+
+      <section>
+        <h2>对应课本</h2>
+        <p class="hint">初中物理 · 透镜及其应用 · 凸透镜成像规律</p>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  var state = { f: 10, u: 30, h: 6 };
+  var $ = function(id){ return document.getElementById(id); };
+  var svg = $("optics");
+  var W = 800, H = 430, AXIS = 250, LENS_X = 400;
+
+  function fmt(x, digits){
+    if (!isFinite(x)) return "—";
+    var d = digits === undefined ? 2 : digits;
+    return Number(x).toFixed(d);
+  }
+  function el(tag, attrs, text){
+    var node = document.createElementNS(NS, tag);
+    if (attrs) Object.keys(attrs).forEach(function(k){ node.setAttribute(k, attrs[k]); });
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+  function text(x, y, content, opts){
+    var o = opts || {};
+    return el("text", { x: x, y: y, "text-anchor": o.anchor || "middle", fill: o.fill || "var(--ink)", "font-size": o.size || 12.5, "font-weight": o.weight || 600, "font-family": "var(--sans)" }, content);
+  }
+  function line(x1, y1, x2, y2, stroke, width, dash){
+    var attrs = { x1: x1, y1: y1, x2: x2, y2: y2, stroke: stroke, "stroke-width": width || 2, "stroke-linecap": "round" };
+    if (dash) attrs["stroke-dasharray"] = dash;
+    return el("line", attrs);
+  }
+  function extendToX(x1, y1, x2, y2, targetX){
+    if (Math.abs(x2 - x1) < 1e-9) return y2;
+    return y1 + (y2 - y1) * (targetX - x1) / (x2 - x1);
+  }
+  function arrowTip(x, y, direction, color){
+    // direction: 1 = up arrow at tip (arrow pointing up), -1 = down
+    var d = direction > 0 ? -1 : 1;
+    return el("path", { d: "M " + x + " " + y + " L " + (x - 6) + " " + (y + d * 10) + " L " + (x + 6) + " " + (y + d * 10) + " Z", fill: color });
+  }
+
+  function compute(){
+    var f = state.f, u = state.u, h = state.h;
+    var noImage = Math.abs(u - f) < 0.01;
+    var v = noImage ? NaN : (u * f) / (u - f);
+    var m = noImage ? NaN : -v / u;
+    var imgH = noImage ? NaN : m * h;
+    var nature = "";
+    var key = "";
+    if (noImage) {
+      nature = "不成像（折射光平行）";
+      key = "none";
+    } else if (v > 0) {
+      var size = Math.abs(m);
+      var sizeText = Math.abs(size - 1) < 0.01 ? "等大" : (size > 1 ? "放大" : "缩小");
+      nature = "倒立 · " + sizeText + " · 实像";
+      key = "real";
+      if (Math.abs(u - 2 * f) < 0.01) nature = "倒立 · 等大 · 实像";
+    } else {
+      nature = "正立 · 放大 · 虚像";
+      key = "virtual";
+    }
+    return { f: f, u: u, h: h, noImage: noImage, v: v, m: m, imgH: imgH, nature: nature, key: key };
+  }
+
+  function renderSVG(res){
+    svg.textContent = "";
+    var f = res.f, u = res.u, h = res.h, v = res.v;
+    var maxDist = Math.max(u, 2 * f + 5, isFinite(v) ? Math.min(Math.abs(v), 80) : 0, 12);
+    var scale = Math.min(330 / maxDist, 9);
+    var axisY = AXIS;
+    var objX = LENS_X - u * scale;
+    var objTopY = axisY - h * scale;
+
+    // 主光轴
+    svg.appendChild(line(28, axisY, W - 28, axisY, "var(--line-strong)", 1.5, "6 6"));
+    // 透镜
+    var lensG = el("g", { "data-part": "convex-lens" });
+    lensG.appendChild(el("path", { d: "M " + LENS_X + " 72 C " + (LENS_X + 20) + " 150 " + (LENS_X + 20) + " 350 " + LENS_X + " 418 C " + (LENS_X - 20) + " 350 " + (LENS_X - 20) + " 150 " + LENS_X + " 72 Z", fill: "rgba(31,79,216,0.10)", stroke: "var(--blue)", "stroke-width": 2.5 }));
+    lensG.appendChild(line(LENS_X, 72, LENS_X, 418, "var(--blue)", 1, "4 5"));
+    lensG.appendChild(text(LENS_X, 62, "凸透镜", { fill: "var(--blue)", size: 12.5 }));
+    svg.appendChild(lensG);
+
+    // 焦点与二倍焦距刻度
+    var marks = el("g", { "data-part": "focal-marks" });
+    function mark(x, label, strong){
+      if (x < 30 || x > W - 30) return;
+      marks.appendChild(line(x, axisY - 7, x, axisY + 7, strong ? "var(--accent)" : "var(--faint)", strong ? 2 : 1.3));
+      marks.appendChild(text(x, axisY + 23, label, { size: 11, fill: strong ? "var(--accent)" : "var(--muted)", weight: strong ? 700 : 500 }));
+    }
+    mark(LENS_X - f * scale, "F", true);
+    mark(LENS_X + f * scale, "F′", true);
+    mark(LENS_X - 2 * f * scale, "2F", false);
+    mark(LENS_X + 2 * f * scale, "2F′", false);
+    marks.appendChild(el("circle", { cx: LENS_X, cy: axisY, r: 3.5, fill: "var(--ink)" }));
+    marks.appendChild(text(LENS_X + 12, axisY - 8, "O", { anchor: "start", size: 11.5, fill: "var(--muted)", weight: 600 }));
+    svg.appendChild(marks);
+
+    // 物体
+    var objG = el("g", { "data-part": "object-arrow" });
+    objG.appendChild(line(objX, axisY, objX, objTopY, "var(--teal)", 3.5));
+    objG.appendChild(arrowTip(objX, objTopY, 1, "var(--teal)"));
+    objG.appendChild(text(objX, objTopY - 10, "物", { fill: "var(--teal)", size: 12.5 }));
+    objG.appendChild(text(objX, axisY + 22, "u = " + fmt(u, 1) + " cm", { fill: "var(--muted)", size: 11, weight: 500 }));
+    svg.appendChild(objG);
+
+    // 特殊光线
+    var rays = el("g", { "data-part": "principal-rays" });
+    var P = { x: objX, y: objTopY };
+    var lensHit = { x: LENS_X, y: objTopY };
+    var rightEdgeY = extendToX(lensHit.x, lensHit.y, LENS_X + f * scale, axisY, W - 10);
+    // 1) 平行主光轴 → 过右侧焦点
+    rays.appendChild(line(P.x, P.y, lensHit.x, lensHit.y, "#e8590c", 2.2));
+    rays.appendChild(line(lensHit.x, lensHit.y, W - 10, rightEdgeY, "#e8590c", 2.2));
+    if (res.key === "virtual") {
+      var backY = extendToX(lensHit.x, lensHit.y, LENS_X + f * scale, axisY, 10);
+      rays.appendChild(line(lensHit.x, lensHit.y, 10, backY, "#e8590c", 1.6, "5 5"));
+    }
+    // 2) 过光心 → 方向不变
+    var centerEdgeY = extendToX(P.x, P.y, LENS_X, axisY, W - 10);
+    rays.appendChild(line(P.x, P.y, W - 10, centerEdgeY, "#1f4fd8", 2.2));
+    if (res.key === "virtual") {
+      var backCenterY = extendToX(P.x, P.y, LENS_X, axisY, 10);
+      rays.appendChild(line(P.x, P.y, 10, backCenterY, "#1f4fd8", 1.6, "5 5"));
+    }
+    // 3) 过左侧焦点 → 折射后平行主光轴（仅 u > f 时画，u = f 时该光线无定义）
+    if (u > f && Math.abs(u - f) > 0.01) {
+      var f1x = LENS_X - f * scale;
+      var f1y = axisY;
+      var lensHit3Y = extendToX(P.x, P.y, f1x, f1y, LENS_X);
+      rays.appendChild(line(P.x, P.y, LENS_X, lensHit3Y, "#1b8a4a", 2.2));
+      rays.appendChild(line(LENS_X, lensHit3Y, W - 10, lensHit3Y, "#1b8a4a", 2.2));
+    }
+    svg.appendChild(rays);
+
+    // 像
+    if (!res.noImage) {
+      var imgX = LENS_X + v * scale;
+      var imgTopY = axisY - res.imgH * scale;
+      var inView = imgX > 20 && imgX < W - 20;
+      if (inView) {
+        var imgG = el("g", { "data-part": "image-arrow" });
+        var stroke = res.key === "virtual" ? "var(--amber)" : "var(--accent)";
+        var dash = res.key === "virtual" ? "7 5" : null;
+        imgG.appendChild(line(imgX, axisY, imgX, imgTopY, stroke, 3.5, dash));
+        imgG.appendChild(arrowTip(imgX, imgTopY, imgTopY <= axisY ? 1 : -1, stroke));
+        imgG.appendChild(text(imgX, imgTopY <= axisY ? imgTopY - 10 : imgTopY + 20, (res.key === "virtual" ? "虚像" : "实像") + " · v = " + fmt(v, 1) + " cm", { fill: stroke, size: 11.5 }));
+        svg.appendChild(imgG);
+      } else {
+        svg.appendChild(text(W - 16, 24, "像距超出画面", { anchor: "end", fill: "var(--muted)", size: 11, weight: 500 }));
+      }
+    } else {
+      svg.appendChild(text(LENS_X, 32, "u = f：折射光线互相平行，不成像", { fill: "var(--accent)", size: 12.5 }));
+    }
+  }
+
+  function renderReadouts(res){
+    var vText = res.noImage ? "—" : fmt(res.v, 2);
+    var vUnit = res.noImage ? "不成像" : (res.v < 0 ? "cm（虚像，物同侧）" : "cm（实像，物异侧）");
+    var mText = res.noImage ? "—" : fmt(Math.abs(res.m), 2);
+    var hText = res.noImage ? "—" : fmt(Math.abs(res.imgH), 2);
+    var items = [
+      { k: "像距 v", v: vText, u: vUnit },
+      { k: "放大率 |m|", v: mText, u: "倍" },
+      { k: "像高 h′", v: hText, u: "cm" },
+      { k: "像的性质", v: res.nature, u: "相对物体", cls: "nature" }
+    ];
+    var row = $("readouts");
+    row.textContent = "";
+    items.forEach(function(item){
+      var box = document.createElement("div");
+      box.className = "readout" + (item.cls ? " " + item.cls : "");
+      var k = document.createElement("span"); k.className = "k"; k.textContent = item.k;
+      var v = document.createElement("strong"); v.textContent = item.v;
+      var u = document.createElement("span"); u.className = "u"; u.textContent = item.u;
+      box.appendChild(k); box.appendChild(v); box.appendChild(u);
+      row.appendChild(box);
+    });
+  }
+
+  function renderText(res){
+    var explain = $("explain");
+    var formula = $("formula");
+    if (res.noImage) {
+      explain.textContent = "u = f = " + fmt(res.f, 1) + " cm：物体正好在焦点上，从物体顶端射出的光经凸透镜折射后平行射出，无法会聚，所以不成像。";
+    } else if (res.key === "virtual") {
+      explain.textContent = "u = " + fmt(res.u, 1) + " cm < f = " + fmt(res.f, 1) + " cm：物体在焦点以内，折射光线发散，它们的反向延长线在物体同侧相交，成正立、放大的虚像（v 为负，像距 " + fmt(Math.abs(res.v), 2) + " cm）。";
+    } else {
+      explain.textContent = "由 1/f = 1/u + 1/v 得 v = " + fmt(res.v, 2) + " cm；放大率 |m| = |v/u| = " + fmt(Math.abs(res.m), 2) + "，像高 " + fmt(Math.abs(res.imgH), 2) + " cm。当前成" + res.nature + "。";
+    }
+    formula.textContent = "1/f = 1/u + 1/v  →  v = uf / (u − f)；m = −v / u；h′ = m·h";
+  }
+
+  function syncPresetButtons(){
+    var btns = document.querySelectorAll("[data-preset]");
+    for (var i = 0; i < btns.length; i++) {
+      var key = btns[i].dataset.preset;
+      var active = false;
+      var f = state.f, u = state.u;
+      if (key === "gt2") active = u > 2 * f + 0.01;
+      else if (key === "eq2") active = Math.abs(u - 2 * f) < 0.01;
+      else if (key === "between") active = u > f + 0.01 && u < 2 * f - 0.01;
+      else if (key === "eqf") active = Math.abs(u - f) < 0.01;
+      else if (key === "ltf") active = u < f - 0.01;
+      btns[i].setAttribute("aria-pressed", String(active));
+    }
+  }
+
+  function render(){
+    var res = compute();
+    $("f-out").textContent = fmt(state.f, 1) + " cm";
+    $("u-out").textContent = fmt(state.u, 1) + " cm";
+    $("h-out").textContent = fmt(state.h, 1) + " cm";
+    renderSVG(res);
+    renderReadouts(res);
+    renderText(res);
+    syncPresetButtons();
+  }
+
+  $("f").addEventListener("input", function(e){ state.f = Number(e.target.value); render(); });
+  $("u").addEventListener("input", function(e){ state.u = Number(e.target.value); render(); });
+  $("h").addEventListener("input", function(e){ state.h = Number(e.target.value); render(); });
+  $("reset").addEventListener("click", function(){
+    state = { f: 10, u: 30, h: 6 };
+    $("f").value = 10; $("u").value = 30; $("h").value = 6;
+    render();
+  });
+  var presetBtns = document.querySelectorAll("[data-preset]");
+  for (var i = 0; i < presetBtns.length; i++) {
+    presetBtns[i].addEventListener("click", function(e){
+      var key = e.currentTarget.dataset.preset;
+      var f = state.f;
+      var u = state.u;
+      if (key === "gt2") u = Math.min(60, 3 * f);
+      else if (key === "eq2") u = Math.min(60, 2 * f);
+      else if (key === "between") u = Math.min(60, 1.5 * f);
+      else if (key === "eqf") u = f;
+      else if (key === "ltf") u = Math.max(2, 0.5 * f);
+      state.u = Math.round(u * 2) / 2;
+      $("u").value = state.u;
+      render();
+    });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

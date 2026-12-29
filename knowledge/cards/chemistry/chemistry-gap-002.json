@@ -1,0 +1,170 @@
+{
+  "id": "chemistry-gap-002",
+  "subject": "chemistry",
+  "grade": "选择性必修1",
+  "chapter": "化学反应速率与化学平衡",
+  "title": "化学平衡图像分析：先看坐标与拐点，再判条件与移动",
+  "definition": "化学平衡图像分析先确认横纵坐标和曲线含义，再看起点、拐点、平台和斜率，最后用勒夏特列原理或速率关系判断条件改变与平衡移动。",
+  "key_points": [
+    "看清横纵坐标：时间、温度、压强、转化率、物质的量分数或速率。",
+    "“先拐先平数值大”：先达平衡曲线对应温度更高、压强更大或使用催化剂。",
+    "平台高低表示平衡状态：温度升高放热反应平衡逆向、吸热反应正向。",
+    "速率-时间图像中，改变条件瞬间正逆速率是否同等程度变化决定平衡是否移动。"
+  ],
+  "prerequisites": [
+    "chemistry-s028"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_chemistry-gap-002_01",
+      "step": "读坐标与曲线",
+      "detail": "确认横纵轴物理量、每条曲线对应的条件，标出起点和达平衡时间。",
+      "visual": "chart"
+    },
+    {
+      "id": "step_chemistry-gap-002_02",
+      "step": "看拐点与平台",
+      "detail": "比较曲线谁先拐、平台高或低，判断温度/压强/催化剂对速率和平衡的影响。",
+      "visual": "chart"
+    },
+    {
+      "id": "step_chemistry-gap-002_03",
+      "step": "判断平衡移动",
+      "detail": "结合反应吸放热、气体体积变化和勒夏特列原理，说明平衡向哪个方向移动。",
+      "visual": "flow"
+    },
+    {
+      "id": "step_chemistry-gap-002_04",
+      "step": "用速率关系核对",
+      "detail": "若给出 v-t 图，比较改变条件瞬间 v正、v逆相对大小，确认移动方向。",
+      "visual": "plot"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_chemistry-gap-002_01",
+      "wrong": "看到温度升高曲线更高就直接认为平衡正向移动。",
+      "why": "没有确认纵轴是反应物还是生成物、反应吸热还是放热。",
+      "fix": "先看纵轴含义，再结合反应热效应判断平衡移动方向。"
+    },
+    {
+      "id": "mistake_chemistry-gap-002_02",
+      "wrong": "把“先拐先平”理解为平衡转化率更大。",
+      "why": "混淆达平衡快慢与平衡状态高低。",
+      "fix": "先拐说明速率快（温度高/压强大/催化剂），平台高低才表示平衡转化率大小。"
+    }
+  ],
+  "hints_ladder": [
+    "横轴、纵轴分别是什么？曲线表示谁？",
+    "哪条曲线先达到平台？这通常说明什么？",
+    "平台更高是平衡转化率更大，还是仅仅达平衡更快？"
+  ],
+  "example_problems": [
+    {
+      "id": "example_chemistry-gap-002_01",
+      "question": "某可逆反应 A(g)+B(g)⇌C(g) ΔH<0（气体分子数减少）。在相同起始条件下，两条曲线分别表示 T1、T2 时 C 的百分含量随时间变化，且 T2 先达平台但平衡时 C% 较低。判断 T1、T2 的高低并说明平衡如何随温度移动。",
+      "answer": "T2>T1；温度升高平衡逆向移动，所以平衡时 C% 降低。",
+      "steps": [
+        "T2 曲线先拐先平，说明 T2 下反应速率更快，故 T2>T1。",
+        "平衡时 T2 对应的 C% 较低，说明温度升高时平衡向逆反应方向移动。",
+        "该反应 ΔH<0（放热），升高温度平衡逆向移动，与图像一致。"
+      ],
+      "check": "先拐先平判 T2 高；平台低判 C% 低；放热反应升温逆向，三者自洽。",
+      "variants": [
+        "若加压，平衡向哪个方向移动？C% 如何变化？（气体分子数减少，正向移动，C% 增大）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "chart",
+    "plot",
+    "flow"
+  ],
+  "source": "自写讲义；依据人教版普通高中化学选择性必修1“化学反应速率与化学平衡”；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能正确识别化学平衡图像中的坐标、曲线和关键点",
+    "能用先拐先平判断温度或压强高低",
+    "能结合反应热和气体计量数判断平衡移动方向"
+  ],
+  "diagnostic": {
+    "prompt": "某可逆反应 A(g)+B(g)⇌C(g) ΔH<0（气体分子数减少）。在相同起始条件下，两条曲线分别表示 T1、T2 时 C 的百分含量随时间变化，且 T2 先达平台但平衡时 C% 较低。判断 T1、T2 的高低并说明平衡如何随温度移动。",
+    "response_levels": {
+      "gap": "出现典型错误：看到温度升高曲线更高就直接认为平衡正向移动。（原因：没有确认纵轴是反应物还是生成物、反应吸热还是放热。）",
+      "partial": "能复述部分结论（如：看清横纵坐标：时间、温度、压强、转化率、物质的量分数或速率。），但步骤不完整或缺少依据与检查。",
+      "full": "T2>T1；温度升高平衡逆向移动，所以平衡时 C% 降低。；并能说明依据：T2 曲线先拐先平，说明 T2 下反应速率更快，故 T2>T1。；检查：先拐先平判 T2 高；平台低判 C% 低；放热反应升温逆向，三者自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_chemistry-gap-002_01",
+        "pattern": "看到温度升高曲线更高就直接认为平衡正向移动。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到温度升高曲线更高就直接认为平衡正向移动。",
+        "next_move": "先看纵轴含义，再结合反应热效应判断平衡移动方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-gap-002_02",
+        "pattern": "把“先拐先平”理解为平衡转化率更大。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把“先拐先平”理解为平衡转化率更大。",
+        "next_move": "先拐说明速率快（温度高/压强大/催化剂），平台高低才表示平衡转化率大小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "chemistry-s028",
+      "strength": "hard",
+      "reason": "图像分析最终要回到化学平衡移动和浓度商/平衡常数的判断。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "图像分析最终要回到化学平衡移动和浓度商/平衡常数的判断。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "化学平衡图像",
+    "平衡图像",
+    "先拐先平",
+    "转化率图像",
+    "速率时间图像",
+    "平衡移动",
+    "温度压强图像"
+  ]
+}

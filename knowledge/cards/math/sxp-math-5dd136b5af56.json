@@ -1,0 +1,266 @@
+{
+  "title": "笔算除法三位数除以一位数（首位不够除）：看前两位定商位",
+  "definition": "适用于三年级上课堂：笔算三位数除以一位数时，百位不够除就看前两位，商写在十位；除到哪一位商写哪一位，中间或末位不够商1就写0，0除以不是0的数得0。",
+  "key_points": [
+    "百位不够除时，改看前两位，商从十位写起。",
+    "除到哪一位，商就对齐写在哪一位。",
+    "中间或末位不够商1时，要在该位商0占位。",
+    "0除以不是0的数得0，末尾0也要处理。",
+    "验算用商×除数＋余数，余数要小于除数。"
+  ],
+  "prerequisites": [
+    "sxp-math-ba9b7a97e64e",
+    "sxp-math-89657542f6be"
+  ],
+  "teaching_steps": [
+    {
+      "step": "创设分物情境，先估商",
+      "detail": "把315袋苹果平均分到5个货架。300÷5=60，315比300多一些，所以每架约60多袋，商不可能是三位数。",
+      "visual": "flow",
+      "id": "step_sxp-math-5dd136b5af56_01"
+    },
+    {
+      "step": "判断首位够不够除",
+      "detail": "写竖式时先看百位3。3比5小，百位不够除，就不在百位写商；把前两位31看作31个十去除。",
+      "visual": "flow",
+      "id": "step_sxp-math-5dd136b5af56_02"
+    },
+    {
+      "step": "十位试商并乘减",
+      "detail": "31÷5商6，因为5×6=30、5×7=35太大，所以6写在十位。用31减30剩1，再落下个位5，合成15。",
+      "visual": "flow",
+      "id": "step_sxp-math-5dd136b5af56_03"
+    },
+    {
+      "step": "个位继续除并得商",
+      "detail": "15÷5=3，把3写在个位，得到63。这里每次除后都要乘、减、落，直到个位也处理完。",
+      "visual": "flow",
+      "id": "step_sxp-math-5dd136b5af56_04"
+    },
+    {
+      "step": "专门处理0的情况",
+      "detail": "算420÷6时，百位4不够除，看42商7个十；个位落下0，0÷6=0，必须在个位写0，结果是70。",
+      "visual": "flow",
+      "id": "step_sxp-math-5dd136b5af56_05"
+    },
+    {
+      "step": "验算并提醒余数",
+      "detail": "用商×除数核对无余数题；有余数时用商×除数＋余数核对。余数必须比除数小，才算分完。",
+      "visual": "table",
+      "id": "step_sxp-math-5dd136b5af56_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "315÷5时，看到百位3不够除，就在百位写0，写成063。",
+      "why": "最高位不够除时是改看前两位，不是在最高位补0。",
+      "fix": "看31÷5商6，商从十位写起，结果是两位数。",
+      "id": "mistake_sxp-math-5dd136b5af56_01"
+    },
+    {
+      "wrong": "420÷6算成7，认为42除完后面的0不用管。",
+      "why": "个位0也要参与除法，0÷6得0，商的个位不能空。",
+      "fix": "十位商7后落下0，在个位写0，再用70×6验算。",
+      "id": "mistake_sxp-math-5dd136b5af56_02"
+    },
+    {
+      "wrong": "123÷4算成3余3，个位3不够除就停住。",
+      "why": "除到个位时不够商1，也要写0占位，不能停止。",
+      "fix": "个位商0，余数3，写成30余3，并验算3<4。",
+      "id": "mistake_sxp-math-5dd136b5af56_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看被除数最高位和除数比大小，确定商从哪一位写起。",
+    "最高位不够除时，把前两位合起来试除，并用乘法口诀找合适的商。",
+    "每次按商、乘、减、落推进；落下后不够除，就在那一位商0，最后用乘法关系检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "果蔬展台有315袋苹果，平均放到5个货架，每个货架多少袋？",
+      "answer": "63袋",
+      "steps": [
+        "估一估：300÷5=60，315比300多一些，商在60多。",
+        "百位3比5小，不够除；看前两位31，31÷5商6，6写在十位。",
+        "5×6=30，31−30=1，落下个位5，合成15。",
+        "15÷5=3，把3写在个位，所以商是63。"
+      ],
+      "check": "63×5=315，与被除数相同，计算正确。",
+      "variants": [
+        "252袋苹果平均分给4个货架，每架多少袋？（63袋）",
+        "248袋苹果平均分给4个货架，每架多少袋？（62袋）"
+      ],
+      "id": "example_sxp-math-5dd136b5af56_01"
+    },
+    {
+      "question": "420张果蔬卡片平均分给6个小组，每组分到多少张？",
+      "answer": "70张",
+      "steps": [
+        "百位4比6小，不够除，看前两位42。",
+        "42÷6商7，7表示7个十，写在十位；6×7=42，42−42=0。",
+        "落下个位0，0÷6=0，个位商0不能漏，得到70。"
+      ],
+      "check": "70×6=420，与被除数相同，个位商0没有漏。",
+      "variants": [
+        "180张卡片平均分给3组，每组分多少张？（60张）",
+        "300张卡片平均分给5组，每组分多少张？（60张）"
+      ],
+      "id": "example_sxp-math-5dd136b5af56_02"
+    },
+    {
+      "question": "123颗草莓每4颗装一盒，可以装满多少盒，还剩多少颗？",
+      "answer": "30盒余3颗",
+      "steps": [
+        "百位1比4小，不够除，看前两位12。",
+        "12÷4商3，写在十位；4×3=12，12−12=0。",
+        "落下个位3，3比4小，不够商1，在个位商0，余3。",
+        "所以装满30盒，还剩3颗。"
+      ],
+      "check": "30×4+3=123，且余数3<4，结果合理。",
+      "variants": [
+        "111颗草莓每2颗装一盒，可以装满多少盒，还剩多少颗？（55盒余1颗）",
+        "218颗草莓每3颗装一盒，可以装满多少盒，还剩多少颗？（72盒余2颗）"
+      ],
+      "id": "example_sxp-math-5dd136b5af56_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据数与运算中的整数除法、三年级上册第三单元《探访果蔬博览会——多位数除以一位数》目录",
+  "id": "sxp-math-5dd136b5af56",
+  "subject": "math",
+  "grade": "三年级上",
+  "chapter": "第三单元 探访果蔬博览会——多位数除以一位数 · 信息窗3 首位不够除与0除以非零数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:56:06",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 11:56",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_3a",
+        "book_title": "义务教育教科书·数学三年级上册",
+        "chapter_title": "6 多位数乘一位数",
+        "section_id": "pep_math_3a:6.1",
+        "section_title": "6 多位数乘一位数",
+        "pages": [
+          61,
+          83
+        ],
+        "score": 1.315,
+        "quote": "3箱饮料一共有多少瓶？924× 9=24箱 大 小 10 箱是240 瓶，9 24× 9 的得数在180 比20 比30 瓶少。之间。一定比240 和270 20× 9=180 30× 9=2702 4× 3 96小组讨论：多位数乘一位数的乘法怎样计算？（p.67）从个位起，用一 哪一位上乘得的位数依次乘多位 积满几十，就……数的每一位。在乘法里，乘数也叫作因数。做一做列竖式计算。48× 7 92× 8 137× 6 179× 462（p.67）数字编码你知道邮政编码和公民身份号码中的数字或字母表示的含义吗？邮政编…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：百位不够除时，改看前两位，商从十位写起。",
+    "能在题目情境中运用：除到哪一位，商就对齐写在哪一位。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "果蔬展台有315袋苹果，平均放到5个货架，每个货架多少袋？",
+    "response_levels": {
+      "gap": "出现典型错误：315÷5时，看到百位3不够除，就在百位写0，写成063。（原因：最高位不够除时是改看前两位，不是在最高位补0。）",
+      "partial": "能复述部分结论（如：百位不够除时，改看前两位，商从十位写起。），但步骤不完整或缺少依据与检查。",
+      "full": "63袋；并能说明依据：估一估：300÷5=60，315比300多一些，商在60多。；检查：63×5=315，与被除数相同，计算正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5dd136b5af56_01",
+        "pattern": "315÷5时，看到百位3不够除，就在百位写0，写成063。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：315÷5时，看到百位3不够除，就在百位写0，写成063。",
+        "next_move": "看31÷5商6，商从十位写起，结果是两位数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5dd136b5af56_02",
+        "pattern": "420÷6算成7，认为42除完后面的0不用管。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：420÷6算成7，认为42除完后面的0不用管。",
+        "next_move": "十位商7后落下0，在个位写0，再用70×6验算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5dd136b5af56_03",
+        "pattern": "123÷4算成3余3，个位3不够除就停住。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：123÷4算成3余3，个位3不够除就停住。",
+        "next_move": "个位商0，余数3，写成30余3，并验算3<4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "sxp-math-ba9b7a97e64e",
+      "strength": "soft",
+      "reason": "AI复核：除法解决问题有助于理解笔算除法",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "除法解决问题有助于理解笔算除法"
+        }
+      ]
+    },
+    {
+      "id": "sxp-math-89657542f6be",
+      "strength": "hard",
+      "reason": "AI复核：有余数除法是笔算除法的基础",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "有余数除法是笔算除法的基础"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_3a",
+      "section_id": "pep_math_3a:6.1",
+      "page": 61,
+      "book_title": "义务教育教科书·数学三年级上册",
+      "chapter_title": "6 多位数乘一位数",
+      "section_title": "6 多位数乘一位数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.315,
+      "review": "mapped"
+    }
+  ]
+}

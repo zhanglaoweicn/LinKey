@@ -1,0 +1,229 @@
+{
+  "title": "距离比条件的圆轨迹：平方消根配方定圆心",
+  "definition": "平面内到两个定点距离之比等于常数k（k>0且k≠1）的动点轨迹是一个圆，k=1时退化为两定点连线的垂直平分线，求法是把距离比平方后整理成圆的标准方程。",
+  "key_points": [
+    "设动点P(x,y)，定点A、B，写出|PA|=k|PB|，两边平方消去根号。",
+    "展开整理成x²+y²+Dx+Ey+F=0的形式，再配方求圆心与半径。",
+    "k>0且k≠1时轨迹为圆；k=1时是线段AB的垂直平分线，不是圆。",
+    "圆心必在直线AB上，可由轨迹圆与AB的交点（内分点、外分点）确定直径。",
+    "配方后必须验证r²>0，再下结论，避免把无效方程误判为圆。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入：从等距到定比",
+      "detail": "先复习到A、B等距的点构成垂直平分线；再把条件改为距离成定比k，让学生画草图猜想k≠1时轨迹的形状，形成认知冲突。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f2ffb6197b9b_01"
+    },
+    {
+      "step": "设点列式：文字转成方程",
+      "detail": "设动点P(x,y)，两定点A(x₁,y₁)、B(x₂,y₂)。由|PA|=k|PB|，用两点间距离公式写出根式方程，并注明k>0且k≠1。",
+      "visual": "formula",
+      "id": "step_sxp-math-f2ffb6197b9b_02"
+    },
+    {
+      "step": "平方消根：代数化关键步",
+      "detail": "两边平方得|PA|²=k²|PB|²，根号消失。展开括号后移项、合并同类项，整理为x²+y²+Dx+Ey+F=0，系数中含参数k。",
+      "visual": "formula",
+      "id": "step_sxp-math-f2ffb6197b9b_03"
+    },
+    {
+      "step": "配方定型：求圆心半径",
+      "detail": "对x、y分别配方，写成(x-a)²+(y-b)²=r²。先算r²，确认为正才叫圆；若r²≤0，回查k是否误取1或展开出错。",
+      "visual": "flow",
+      "id": "step_sxp-math-f2ffb6197b9b_04"
+    },
+    {
+      "step": "特例辨析：k=1为何不是圆",
+      "detail": "把k=1代回，平方后x²、y²项抵消，只剩一次方程，即AB的垂直平分线。说明定比必须排除1，轨迹才会是圆。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f2ffb6197b9b_05"
+    },
+    {
+      "step": "几何回扣：直径端点验证",
+      "detail": "在直线AB上取满足|PA|:|PB|=k的内分点与外分点，它们恰是轨迹圆与AB的交点，其连线为直径，可快速核对圆心位置。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f2ffb6197b9b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "平方时漏掉比例系数的平方，写成|PA|²=k|PB|²。",
+      "why": "只有两边同时平方，比例系数才变为k²；漏平方会使后续圆心、半径全部出错。",
+      "fix": "先明确写出|PA|²=k²|PB|²，再代入两点间距离公式展开。",
+      "id": "mistake_sxp-math-f2ffb6197b9b_01"
+    },
+    {
+      "wrong": "k=1时仍按圆来配方，直接除以1-k²。",
+      "why": "k=1时分母为0，且二次项抵消，轨迹是垂直平分线而非圆。",
+      "fix": "先讨论k=1，直接得垂直平分线方程；仅当k≠1时才继续配方。",
+      "id": "mistake_sxp-math-f2ffb6197b9b_02"
+    },
+    {
+      "wrong": "配方后不检验r²的正负，直接宣称轨迹是圆。",
+      "why": "若r²≤0，方程不表示实圆，可能是计算错误或条件不满足。",
+      "fix": "算出r²后代入k与定点坐标验证为正，再写出圆心和半径。",
+      "id": "mistake_sxp-math-f2ffb6197b9b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把距离之比写成动点到两定点的距离等式，别急着套圆的标准方程。",
+    "方法：两边平方消去根号，展开后按x²、y²、x、y、常数项顺序合并。",
+    "关键步：对合并后的式子配方，观察二次项系数是否相同、r²是否为正，再判断轨迹类型。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知A(-1,0)、B(1,0)，动点P满足|PA|=2|PB|，求点P的轨迹方程，并指出圆心和半径。",
+      "answer": "(x-5/3)²+y²=16/9，圆心为(5/3,0)，半径为4/3。",
+      "steps": [
+        "设P(x,y)，由|PA|=2|PB|两边平方，得(x+1)²+y²=4[(x-1)²+y²]。",
+        "展开右边：4x²-8x+4+4y²；左边为x²+2x+1+y²。",
+        "移项合并：0=3x²-10x+3+3y²，即3x²+3y²-10x+3=0。",
+        "化系数：两边同除以3，得x²+y²-(10/3)x+1=0。",
+        "配方：x²-(10/3)x=(x-5/3)²-25/9，故(x-5/3)²+y²=25/9-1=16/9。",
+        "因为16/9>0，所以轨迹是以(5/3,0)为圆心、4/3为半径的圆。"
+      ],
+      "check": "取内分点(1/3,0)：|PA|=4/3，|PB|=2/3，比值为2；取外分点(3,0)：|PA|=4，|PB|=2，比值为2。两点均在圆上，且r²=16/9>0，量纲为长度平方，吻合。",
+      "variants": "变式：若把条件改为|PA|=|PB|，则轨迹是线段AB的垂直平分线，即y轴（x=0）。",
+      "id": "example_sxp-math-f2ffb6197b9b_01"
+    },
+    {
+      "question": "已知A(0,0)、B(0,3)，动点P满足|PA|=2|PB|，求点P的轨迹方程，并指出圆心和半径。",
+      "answer": "x²+(y-4)²=4，圆心为(0,4)，半径为2。",
+      "steps": [
+        "设P(x,y)，由|PA|=2|PB|平方得x²+y²=4[x²+(y-3)²]。",
+        "展开右边：4x²+4(y²-6y+9)=4x²+4y²-24y+36。",
+        "移项合并：0=3x²+3y²-24y+36，即3x²+3y²-24y+36=0。",
+        "化系数：两边同除以3，得x²+y²-8y+12=0。",
+        "配方：y²-8y=(y-4)²-16，代入得x²+(y-4)²=16-12=4。",
+        "因为4>0，所以轨迹是以(0,4)为圆心、2为半径的圆。"
+      ],
+      "check": "内分点(0,2)：|PA|=2，|PB|=1，比值为2；外分点(0,6)：|PA|=6，|PB|=3，比值为2。两点均在圆上，且r²=4>0，量纲为长度平方，吻合。",
+      "variants": "变式：若把比值改为|PB|=2|PA|，则轨迹为x²+(y+1)²=4（圆心(0,-1)，半径2）。",
+      "id": "example_sxp-math-f2ffb6197b9b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据平面解析几何初步、普通高中教科书·数学选择性必修第一册·第二章 直线和圆的方程",
+  "id": "sxp-math-f2ffb6197b9b",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第2章 圆与方程 · 2.1 圆的方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:41:44",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.4",
+        "section_title": "2.4 圆的方程",
+        "pages": [
+          87,
+          95
+        ],
+        "score": 1.49,
+        "quote": "类似于直线方程的建立过程，为建立圆的方程，我们首先考虑确定一个圆的几何要素.思考在平面直角坐标系中，如何确定一个圆呢？我们知道，圆是平面上到定点的距离等于定长的点的集合。在平面直角坐标系中，如果一个圆的圆心坐标和半径确定了，圆就唯一确定了。（p.87）因此，线段 $AB$ 的垂直平分线 $l'$ 的方程是 $y + \\frac{1}{2} = \\frac{1}{3}\\left(x - \\frac{3}{2}\\right)$，即（p.89）$$x - 3 y - 3 = 0.$$由垂径定理可知，圆心 C 也在线段 A…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.3",
+        "section_title": "2.3 直线的交点坐标与距离公式",
+        "pages": [
+          75,
+          86
+        ],
+        "score": 1.218,
+        "quote": "在平面几何中，我们对直线作了定性研究。引入平面直角坐标系后，我们用二元一次方程表示直线，直线的方程就是相应直线上每一点的坐标所满足的一个关系式。这样，我们可以通过方程把握直线上的点，进而用代数方法对直线进行定量研究，例如求两条直线的交点坐标，平面内与点、直线相关的距离问题等。（p.75）$$可以验证，当 A=0，或 B=0 时，上述公式仍然成立.思考上述方法中，我们根据点到直线距离的定义，将点到直线的距离转化为两点之间的距离，思路自然但运算量较大。反思求解过程，你发现引起复杂运算的原因了吗？由此能否给出简化运算的方…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：设动点P(x,y)，定点A、B，写出|PA|=k|PB|，两边平方消去根号。",
+    "能在题目情境中运用：展开整理成x²+y²+Dx+Ey+F=0的形式，再配方求圆心与半径。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知A(-1,0)、B(1,0)，动点P满足|PA|=2|PB|，求点P的轨迹方程，并指出圆心和半径。",
+    "response_levels": {
+      "gap": "出现典型错误：平方时漏掉比例系数的平方，写成|PA|²=k|PB|²。（原因：只有两边同时平方，比例系数才变为k²；漏平方会使后续圆心、半径全部出错。）",
+      "partial": "能复述部分结论（如：设动点P(x,y)，定点A、B，写出|PA|=k|PB|，两边平方消去根号。），但步骤不完整或缺少依据与检查。",
+      "full": "(x-5/3)²+y²=16/9，圆心为(5/3,0)，半径为4/3。；并能说明依据：设P(x,y)，由|PA|=2|PB|两边平方，得(x+1)²+y²=4[(x-1)²+y²]。；检查：取内分点(1/3,0)：|PA|=4/3，|PB|=2/3，比值为2；取外分点(3,0)：|PA|=4，|PB|=2，比值为2。两点均在圆上，且r²=16/9>0，量纲为长度平方，吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f2ffb6197b9b_01",
+        "pattern": "平方时漏掉比例系数的平方，写成|PA|²=k|PB|²。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：平方时漏掉比例系数的平方，写成|PA|²=k|PB|²。",
+        "next_move": "先明确写出|PA|²=k²|PB|²，再代入两点间距离公式展开。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f2ffb6197b9b_02",
+        "pattern": "k=1时仍按圆来配方，直接除以1-k²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：k=1时仍按圆来配方，直接除以1-k²。",
+        "next_move": "先讨论k=1，直接得垂直平分线方程；仅当k≠1时才继续配方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f2ffb6197b9b_03",
+        "pattern": "配方后不检验r²的正负，直接宣称轨迹是圆。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：配方后不检验r²的正负，直接宣称轨迹是圆。",
+        "next_move": "算出r²后代入k与定点坐标验证为正，再写出圆心和半径。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.4",
+      "page": 87,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.4 圆的方程",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.49,
+      "review": "mapped"
+    }
+  ]
+}

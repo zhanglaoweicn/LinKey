@@ -1,0 +1,245 @@
+{
+  "title": "周期与最小正周期：化标准形，抓系数验最小",
+  "definition": "若存在非零量T，使函数定义域内任一点横移T后仍可取值且函数值不变，T叫周期；正周期中最小的叫最小正周期。",
+  "key_points": [
+    "判周期先查定义域：x与x+T都要属于定义域。",
+    "sin、cos 的最小正周期是 2π；tan 的是 π。",
+    "A sin(ωx+φ)、A cos(ωx+φ) 的最小正周期是 2π/|ω|。",
+    "tan(ωx+φ) 的最小正周期是 π/|ω|。",
+    "先化标准形，再取ω绝对值，最后检验最小正性。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从图象认识重复",
+      "detail": "从图象看成重复图案：图象按某一横向距离平移后重合，这种重复距离引出周期概念；重复单元越短，周期越小。",
+      "visual": "plot",
+      "id": "step_sxp-math-5bb0a694aaca_01"
+    },
+    {
+      "step": "用定义判断周期",
+      "detail": "用定义把关：先看x与x+T是否同在定义域，再验f(x+T)=f(x)。周期不唯一，正整数倍仍是周期。",
+      "visual": "flow",
+      "id": "step_sxp-math-5bb0a694aaca_02"
+    },
+    {
+      "step": "读正弦、余弦周期",
+      "detail": "观察正弦、余弦曲线：完整波形重复一次需2π，半波只关于某点或某轴对称，并未形成完整图象重复。",
+      "visual": "plot",
+      "id": "step_sxp-math-5bb0a694aaca_03"
+    },
+    {
+      "step": "读正切周期",
+      "detail": "观察正切曲线：相邻竖直渐近线间是一支，图象每隔π重复一次；不要把零点到渐近线的距离当周期。",
+      "visual": "plot",
+      "id": "step_sxp-math-5bb0a694aaca_04"
+    },
+    {
+      "step": "提炼系数规律",
+      "detail": "把常见式写成A sin(ωx+φ)、A cos(ωx+φ)或tan(ωx+φ)：相位φ只平移图象，振幅A不拉长周期，真正改变快慢的是|ω|。",
+      "visual": "formula",
+      "id": "step_sxp-math-5bb0a694aaca_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题流程：化标准形→找ω→选正弦余弦或正切公式→代入→检查最小正性。遇到含参数的周期条件，先由周期等式化系数再求参数。",
+      "visual": "flow",
+      "id": "step_sxp-math-5bb0a694aaca_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 sin x 的最小正周期写成 π。",
+      "why": "把零点间隔或半周期当成了完整重复距离。",
+      "fix": "看完整波形，sin、cos 的最小正周期均为 2π。",
+      "id": "mistake_sxp-math-5bb0a694aaca_01"
+    },
+    {
+      "wrong": "求 y=sin(2x) 的周期时仍写 2π。",
+      "why": "只套母函数结论，忽略 x 前系数使图象横向压缩。",
+      "fix": "先取 ω=2，用 T=2π/|ω|，得到 T=π。",
+      "id": "mistake_sxp-math-5bb0a694aaca_02"
+    },
+    {
+      "wrong": "认为一个函数只有一个周期。",
+      "why": "混淆周期与最小正周期。",
+      "fix": "最小正周期只有一个；它的正整数倍也是周期。",
+      "id": "mistake_sxp-math-5bb0a694aaca_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确认题目要判断周期，还是求最小正周期。",
+    "方法：整理成标准三角形式，识别是正弦余弦型还是正切型。",
+    "关键步：盯住x的系数，取绝对值后代入对应周期关系，再检查是否存在更小正数。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 f(x)=3sin(2x+π/6) 的最小正周期。",
+      "answer": "π",
+      "steps": [
+        "该函数已是 A sin(ωx+φ) 形式，其中 ω=2。",
+        "正弦型最小正周期满足 T=2π/|ω|。",
+        "代入 ω=2，得 T=2π/2=π。"
+      ],
+      "check": "验算：f(x+π)=3sin(2x+2π+π/6)=f(x)。若正数t使其重复，则2t=2πn，最小正t为π。",
+      "variants": [
+        "求 y=4cos(3x-π/5) 的最小正周期（2π/3）",
+        "求 y=sin(x/2+π/4) 的最小正周期（4π）"
+      ],
+      "id": "example_sxp-math-5bb0a694aaca_01"
+    },
+    {
+      "question": "已知 g(x)=tan(kx+π/4) 的最小正周期为 π/2，且 k>0，求 k。",
+      "answer": "2",
+      "steps": [
+        "正切型最小正周期满足 T=π/|k|；因 k>0，所以 T=π/k。",
+        "由题意得 π/k=π/2。",
+        "两边同除以 π，得 1/k=1/2；两边乘 2k，得 2=k。",
+        "所以 k=2。"
+      ],
+      "check": "代入 k=2，g(x+π/2)=tan(2x+π+π/4)=tan(2x+π/4)=g(x)，且正切重复的最小正向增量对应π，故最小正周期为π/2。",
+      "variants": [
+        "求 y=tan(4x) 的最小正周期（π/4）",
+        "已知 y=tan(kx) 的最小正周期为 π/5，k>0（5）"
+      ],
+      "id": "example_sxp-math-5bb0a694aaca_02"
+    },
+    {
+      "question": "求函数 h(x)=2cos(πx) 的最小正周期。",
+      "answer": "2",
+      "steps": [
+        "余弦型标准形中 ω=π。",
+        "余弦型最小正周期满足 T=2π/|ω|。",
+        "代入得 T=2π/π=2。"
+      ],
+      "check": "验算：h(x+2)=2cos(πx+2π)=2cos(πx)=h(x)；若πt=2πn，最小正t为2。",
+      "variants": [
+        "求 y=cos(πx/3) 的最小正周期（6）",
+        "求 y=5sin(πx/2) 的最小正周期（4）"
+      ],
+      "id": "example_sxp-math-5bb0a694aaca_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中数学必修第一册第五章三角函数（5.4、5.6）目录",
+  "id": "sxp-math-5bb0a694aaca",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:17:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 1.967,
+        "quote": "一般地, 设函数 $f(x)$ 的定义域为 $D$, 如果存在一个非零常数 $T$, 使得对每一个 $x \\in D$ 都有 $x + T \\in D$, 且$$f (x + T) = f (x),$$那么函数 $f(x)$ 就叫做周期函数（periodic function）。（p.208）如果在周期函数 $f(x)$ 的所有周期中存在一个最小的正数，那么这个最小正数就叫做 $f(x)$ 的最小正周期.根据上述定义，我们有：正弦函数是周期函数， $ 2k\\pi(k\\in\\mathbf{Z} $ 且 $ k\\neq…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.6",
+        "section_title": "5.6 函数  $ y = A \\sin(\\omega x + \\varphi) $",
+        "pages": [
+          238,
+          248
+        ],
+        "score": 1.727,
+        "quote": "这说明，把正弦曲线 $y = \\sin x$ 上的所有点向左平移 $\\frac{\\pi}{6}$ 个单位长度，就得到 $y = \\sin \\left(x + \\frac{\\pi}{6}\\right)$ 的图象。分别说一说旋转 $ -\\frac{\\pi}{6} $ ,（p.240）3. 函数  $ y=\\frac{2}{3}\\sin\\left(\\frac{1}{2}x-\\frac{\\pi}{4}\\right) $  的图象与正弦曲线有什么关系？4. 函数  $ y=\\sin\\left(x+\\frac{\\pi}{12}…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判周期先查定义域：x与x+T都要属于定义域。",
+    "能在题目情境中运用：sin、cos 的最小正周期是 2π；tan 的是 π。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 f(x)=3sin(2x+π/6) 的最小正周期。",
+    "response_levels": {
+      "gap": "出现典型错误：把 sin x 的最小正周期写成 π。（原因：把零点间隔或半周期当成了完整重复距离。）",
+      "partial": "能复述部分结论（如：判周期先查定义域：x与x+T都要属于定义域。），但步骤不完整或缺少依据与检查。",
+      "full": "π；并能说明依据：该函数已是 A sin(ωx+φ) 形式，其中 ω=2。；检查：验算：f(x+π)=3sin(2x+2π+π/6)=f(x)。若正数t使其重复，则2t=2πn，最小正t为π。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5bb0a694aaca_01",
+        "pattern": "把 sin x 的最小正周期写成 π。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 sin x 的最小正周期写成 π。",
+        "next_move": "看完整波形，sin、cos 的最小正周期均为 2π。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5bb0a694aaca_02",
+        "pattern": "求 y=sin(2x) 的周期时仍写 2π。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 y=sin(2x) 的周期时仍写 2π。",
+        "next_move": "先取 ω=2，用 T=2π/|ω|，得到 T=π。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5bb0a694aaca_03",
+        "pattern": "认为一个函数只有一个周期。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：认为一个函数只有一个周期。",
+        "next_move": "最小正周期只有一个；它的正整数倍也是周期。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.4",
+      "page": 203,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.4 三角函数的图象与性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.967,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "title": "圆外点的切线长：用半径垂直切线构造直角三角形",
+  "definition": "从圆外一点向圆作切线，该点与切点间线段的长度称为切线长；若圆心距为 d、半径为 r，则两条切线长相等且等于√(d²-r²)。",
+  "key_points": [
+    "切线与过切点的半径垂直，这是构造直角三角形的关键。",
+    "设 OP=d、半径 r，则切线长 l=√(d²-r²)，前提 d>r。",
+    "同一圆外点引出的两条切线长相等，可用于求周长或线段和。",
+    "圆的方程先化标准式，读出圆心和半径再代入公式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：读图定位",
+      "detail": "先画圆 O、圆外点 P 和切点 A，再连 OP、OA、PA。观察要求的是 PA，不是 OP；把外点、切点、圆心放进同一幅图。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-aafb083db273_01"
+    },
+    {
+      "step": "步骤2：抓垂直关系",
+      "detail": "切线在切点处与半径垂直，所以 OA⊥PA，△OAP 是直角三角形，其中 OP 是斜边，OA 与 PA 是直角边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-aafb083db273_02"
+    },
+    {
+      "step": "步骤3：推公式",
+      "detail": "设 OP=d、OA=r、PA=l。由勾股定理得 d²=r²+l²，移项得 l²=d²-r²，因长度为正，所以 l=√(d²-r²)。",
+      "visual": "formula",
+      "id": "step_sxp-math-aafb083db273_03"
+    },
+    {
+      "step": "步骤4：接上坐标数据",
+      "detail": "遇到坐标题，按“圆方程→圆心与半径→OP 的长度→代入公式”的数据流处理，避免一上来就求切线方程。",
+      "visual": "flow",
+      "id": "step_sxp-math-aafb083db273_04"
+    },
+    {
+      "step": "步骤5：用双切线相等",
+      "detail": "从同一点还能作另一条切线 PB，切点为 B。由两组全等直角三角形可知 PA=PB，求两条切线总长时直接乘 2。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-aafb083db273_05"
+    },
+    {
+      "step": "步骤6：先判位置再用公式",
+      "detail": "使用前先核对 d>r：圆外点才满足这个条件；若算得 d≤r，要回到点的位置判断，不能硬套根式。",
+      "visual": "flow",
+      "id": "step_sxp-math-aafb083db273_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 OP 当作切线长，直接用两点距离公式求 OP。",
+      "why": "OP 连接圆心和外点，是直角三角形斜边；切线段是外点到切点的直角边。",
+      "fix": "先作半径到切点，明确垂直关系，再用平方关系求 PA。",
+      "id": "mistake_sxp-math-aafb083db273_01"
+    },
+    {
+      "wrong": "认为切线长等于 OP-r 或 OP+r。",
+      "why": "半径与切线垂直，三者不构成同一直线上的加减关系。",
+      "fix": "画直角三角形，把 OP 放在斜边位置，半径只参与平方差。",
+      "id": "mistake_sxp-math-aafb083db273_02"
+    },
+    {
+      "wrong": "圆的一般方程中，直接把常数项当作半径。",
+      "why": "一般方程含 x、y 的一次项，常数项不是半径；需先配方。",
+      "fix": "移项、配方、合并常数，化成标准式后再读圆心和半径。",
+      "id": "mistake_sxp-math-aafb083db273_03"
+    }
+  ],
+  "hints_ladder": [
+    "先把圆心 O、外点 P、切点 A 连起来，判断哪条线段才是题目要求的对象。",
+    "利用切线性质作直角三角形：区半径与切线在切点处垂直。",
+    "在直角三角形中把 OP、OA、PA 对应为斜边和直角边，先写平方关系再整理。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知圆 x²+y²=16，点 P(7,4)。从 P 向圆作切线，切点为 A，求 PA 的长。",
+      "answer": "7",
+      "steps": [
+        "由圆 x²+y²=16 得圆心 O(0,0)，半径 r=4。",
+        "用两点距离公式：OP²=(7-0)²+(4-0)²=49+16=65。",
+        "半径 OA 垂直切线 PA，所以 △OAP 为直角三角形，OP²=r²+PA²。",
+        "移项得 PA²=OP²-r²=65-16=49。",
+        "PA 为长度，取正值，PA=7。"
+      ],
+      "check": "验算：OA²+PA²=4²+7²=16+49=65=OP²，符合直角三角形关系；长度单位一致。",
+      "variants": [
+        "圆 x²+y²=9，点 P(5,4)，求切线长。（4√2）"
+      ],
+      "id": "example_sxp-math-aafb083db273_01"
+    },
+    {
+      "question": "圆 (x-2)²+(y+1)²=9，点 P(6,4)。从 P 引两条切线，切点为 A、B，求 PA+PB。",
+      "answer": "8√2",
+      "steps": [
+        "由标准式得圆心 O(2,-1)，半径 r=3。",
+        "OP²=(6-2)²+(4+1)²=16+25=41。",
+        "在直角三角形 OAP 中，PA²=OP²-r²=41-9=32。",
+        "PA=√32=4√2。",
+        "两切线长相等，PB=PA=4√2，所以 PA+PB=8√2。"
+      ],
+      "check": "验算：3²+(4√2)²=9+32=41=OP²；两条切线对应同一 OP 和同一半径，长度相等，结果仍为长度单位。",
+      "variants": [
+        "若上题圆半径变为 4，其余不变，求一条切线长。（5）"
+      ],
+      "id": "example_sxp-math-aafb083db273_02"
+    },
+    {
+      "question": "圆 x²+y²-4x+2y-11=0，点 P(7,5)，求从 P 到圆的切线长。",
+      "answer": "3√5",
+      "steps": [
+        "把常数项移到右边：x²-4x+y²+2y=11。",
+        "分别配方：x²-4x=(x-2)²-4，y²+2y=(y+1)²-1。",
+        "代入并合并：(x-2)²-4+(y+1)²-1=11，所以 (x-2)²+(y+1)²=16。",
+        "读出圆心 O(2,-1)，半径 r=4。",
+        "OP²=(7-2)²+(5+1)²=25+36=61。",
+        "切线长平方为 OP²-r²=61-16=45，故切线长为 √45=3√5。"
+      ],
+      "check": "验算：4²+(3√5)²=16+45=61=OP²；配方后的半径 4 与 OP²=61 均来自题设，数值一致。",
+      "variants": [
+        "圆 x²+y²-2x-4y+1=0，点 P(5,6)，求切线长。（2√7）"
+      ],
+      "id": "example_sxp-math-aafb083db273_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线与圆的位置关系、普通高中教科书·数学选择性必修第一册·第二章 直线和圆的方程·2.5 直线与圆、圆与圆的位置关系",
+  "id": "sxp-math-aafb083db273",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第2章 圆与方程 · 2.2 直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:28:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.5",
+        "section_title": "2.5 直线与圆、圆与圆的位置关系",
+        "pages": [
+          96,
+          109
+        ],
+        "score": 1.786,
+        "quote": "若相交，可以由方程组解得两交点坐标，利用两点间的距离公式求得弦长。我们还可以根据圆的方程求得圆心坐标与半径 r，从而求得圆心到直线的距离 d，通过比较 d 与 r 的大小，判断直线与圆的位置关系。若相交，则可利用勾股定理求得弦长。图2.5-1（p.97）小结一、本章知识结构二、回顾与思考本章在平面直角坐标系中探究确定直线、圆的几何要素，并利用坐标表示这些几何要素，进而得到直线、圆上的点的坐标所满足的关系式，建立直线的方程、圆的方程；通过它们的方程，用代数方法研究有关几何问题，包括两条直线的位置关系，特别是两条直线的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：切线与过切点的半径垂直，这是构造直角三角形的关键。",
+    "能在题目情境中运用：设 OP=d、半径 r，则切线长 l=√(d²-r²)，前提 d>r。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知圆 x²+y²=16，点 P(7,4)。从 P 向圆作切线，切点为 A，求 PA 的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把 OP 当作切线长，直接用两点距离公式求 OP。（原因：OP 连接圆心和外点，是直角三角形斜边；切线段是外点到切点的直角边。）",
+      "partial": "能复述部分结论（如：切线与过切点的半径垂直，这是构造直角三角形的关键。），但步骤不完整或缺少依据与检查。",
+      "full": "7；并能说明依据：由圆 x²+y²=16 得圆心 O(0,0)，半径 r=4。；检查：验算：OA²+PA²=4²+7²=16+49=65=OP²，符合直角三角形关系；长度单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-aafb083db273_01",
+        "pattern": "把 OP 当作切线长，直接用两点距离公式求 OP。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 OP 当作切线长，直接用两点距离公式求 OP。",
+        "next_move": "先作半径到切点，明确垂直关系，再用平方关系求 PA。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-aafb083db273_02",
+        "pattern": "认为切线长等于 OP-r 或 OP+r。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为切线长等于 OP-r 或 OP+r。",
+        "next_move": "画直角三角形，把 OP 放在斜边位置，半径只参与平方差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-aafb083db273_03",
+        "pattern": "圆的一般方程中，直接把常数项当作半径。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：圆的一般方程中，直接把常数项当作半径。",
+        "next_move": "移项、配方、合并常数，化成标准式后再读圆心和半径。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.5",
+      "page": 96,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.5 直线与圆、圆与圆的位置关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.786,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "title": "抛物线的水平平移：y=a(x−h)²：用顶点定位判断左右移动",
+  "definition": "形如 y=a(x−h)²（a≠0）的抛物线，是把 y=ax² 按 h 的符号水平平移得到：h>0 右移 h，h<0 左移 |h|，顶点为 (h,0)，对称轴为 x=h。",
+  "key_points": [
+    "顶点定位：令 x−h=0，得顶点横坐标 h，纵坐标为 0。",
+    "方向判断：h>0 右移 h，h<0 左移 |h|，括号内符号与移动方向相反。",
+    "形状不变：a 决定开口和宽窄，水平平移不改变抛物线形状。",
+    "对称轴：过顶点且垂直于 x 轴，直线为 x=h。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先观察基准式 y=ax²：顶点是 (0,0)，对称轴是 x=0；a>0 开口向上，a<0 开口向下，|a| 越大开口越窄。",
+      "visual": "plot",
+      "id": "step_sxp-math-516aefdf5d2c_01"
+    },
+    {
+      "step": 2,
+      "detail": "把基准图像每个点沿 x 轴移动 h 个单位（h 为负即向左）：点 (t,at²) 变为 (t+h,at²)。设新横坐标为 x，则 t=x−h，代入得 y=a(x−h)²。",
+      "visual": "flow",
+      "id": "step_sxp-math-516aefdf5d2c_02"
+    },
+    {
+      "step": 3,
+      "detail": "用顶点定位：括号内为 0 时函数值最大或最小。令 x−h=0，得 x=h，再代入得 y=0，所以顶点是 (h,0)。",
+      "visual": "plot",
+      "id": "step_sxp-math-516aefdf5d2c_03"
+    },
+    {
+      "step": 4,
+      "detail": "由顶点横坐标变化判断左右：h>0 表示从 0 移到正数，右移 h；h<0 表示移到负数，左移 |h|。不要只看括号里的正负号。",
+      "visual": "number-line",
+      "id": "step_sxp-math-516aefdf5d2c_04"
+    },
+    {
+      "step": 5,
+      "detail": "比较 y=a(x−h)² 与 y=ax²，系数 a 没变，所以开口方向、宽窄和形状都不变；改变的是顶点和对称轴的位置。",
+      "visual": "plot",
+      "id": "step_sxp-math-516aefdf5d2c_05"
+    },
+    {
+      "step": 6,
+      "detail": "解题按流程走：先化为 x−h 标准形，再看 a 定开口，令 x−h=0 定顶点，写出对称轴，最后比较顶点完成平移描述。",
+      "visual": "flow",
+      "id": "step_sxp-math-516aefdf5d2c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 y=2(x−3)²，就说它向左平移 3 个单位。",
+      "why": "把括号内减号直接当成数轴左移，没有用顶点或对应点判断方向。",
+      "fix": "先令 x−3=0 得顶点横坐标 3，再比较 (0,0) 到 (3,0)，判断为右移。",
+      "id": "mistake_sxp-math-516aefdf5d2c_01"
+    },
+    {
+      "wrong": "把 y=−(x−4)² 的顶点写成 (−4,0)。",
+      "why": "只抄括号里的数字，忽略了标准形是 x−h，且负号只影响开口。",
+      "fix": "整理为 x−4，得 h=4，顶点是 (4,0)；负号只说明开口向下。",
+      "id": "mistake_sxp-math-516aefdf5d2c_02"
+    },
+    {
+      "wrong": "认为 y=3(x−1)² 比 y=3x² 更窄。",
+      "why": "误以为平移会改变抛物线的形状，忽视了二次项系数没有变化。",
+      "fix": "比较系数 a，两式都有 a=3，开口和宽窄相同，只是位置变了。",
+      "id": "mistake_sxp-math-516aefdf5d2c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把解析式整理成 y=a(x−h)² 的样子，关注括号而不是只看常数。",
+    "方法：用顶点定位，令 x−h=0 找横坐标，再代入求纵坐标。",
+    "关键步：把新顶点与 (0,0) 比较；横坐标变大为右移，变小为左移，a 只判断开口。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知抛物线 y=2(x−3)²，求它的开口方向、顶点、对称轴，并说明它由 y=2x² 怎样平移得到。",
+      "answer": "开口向上；顶点 (3,0)；对称轴 x=3；由 y=2x² 向右平移 3 个单位得到。",
+      "steps": [
+        "与标准形 y=a(x−h)² 比较，得 a=2，h=3。",
+        "因为 a=2>0，所以抛物线开口向上。",
+        "令 x−3=0，得 x=3；代入 y=2(x−3)²，得 y=0，所以顶点是 (3,0)。",
+        "对称轴经过顶点且垂直于 x 轴，所以对称轴是直线 x=3。",
+        "因为 h=3>0，顶点从 (0,0) 移到 (3,0)，所以由 y=2x² 向右平移 3 个单位得到。"
+      ],
+      "check": "验算：y=2x² 上点 (1,2) 向右移 3 个单位变为 (4,2)；代入新式，y=2(4−3)²=2，吻合。",
+      "variants": [
+        "求 y=5(x−2)² 的顶点与对称轴（顶点 (2,0)，对称轴 x=2）",
+        "判断 y=−(x−6)² 相对 y=−x² 的平移方向与距离（向右平移 6 个单位）"
+      ],
+      "id": "example_sxp-math-516aefdf5d2c_01"
+    },
+    {
+      "question": "把抛物线 y=−x² 向左平移 4 个单位，写出新解析式，并说明顶点、对称轴和开口方向。",
+      "answer": "新解析式为 y=−(x+4)²；顶点 (−4,0)；对称轴 x=−4；开口向下。",
+      "steps": [
+        "原抛物线 y=−x² 中，a=−1，顶点是 (0,0)。",
+        "向左平移 4 个单位，等价于 h=−4。",
+        "代入 y=a(x−h)²，得 y=−(x−(−4))²=−(x+4)²。",
+        "由 h=−4 得顶点是 (−4,0)，对称轴是直线 x=−4。",
+        "因为 a=−1<0，所以新抛物线开口向下。"
+      ],
+      "check": "验算：原点 (1,−1) 向左移 4 个单位变为 (−3,−1)；代入新式，y=−(−3+4)²=−1，吻合。",
+      "variants": [
+        "把 y=3x² 向右平移 5 个单位，写新解析式（y=3(x−5)²）",
+        "把 y=−2x² 向左平移 1 个单位，写顶点和对称轴（顶点 (−1,0)，对称轴 x=−1）"
+      ],
+      "id": "example_sxp-math-516aefdf5d2c_02"
+    },
+    {
+      "question": "抛物线 y=a(x−h)² 的顶点为 (−2,0)，且经过点 (0,8)，开口向上。求 a、h 和解析式。",
+      "answer": "h=−2，a=2，解析式为 y=2(x+2)²。",
+      "steps": [
+        "由顶点 (−2,0) 与标准顶点 (h,0) 比较，得 h=−2。",
+        "把 h=−2 代入，解析式为 y=a(x+2)²。",
+        "把点 (0,8) 代入，得 8=a(0+2)²=4a。",
+        "由 4a=8，两边同时除以 4，化系数得 a=2。",
+        "所以解析式为 y=2(x+2)²；且 a=2>0，与开口向上相符。"
+      ],
+      "check": "验算：顶点处 x=−2，y=2(−2+2)²=0；点 (0,8) 满足 y=2(0+2)²=8，条件全部吻合。",
+      "variants": [
+        "抛物线 y=a(x−3)² 经过 (5,12)，求 a（a=3）",
+        "顶点为 (−4,0)、经过 (−2,−8) 且开口向下的抛物线解析式（y=−2(x+4)²）"
+      ],
+      "id": "example_sxp-math-516aefdf5d2c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "plot",
+    "number-line",
+    "grid"
+  ],
+  "source": "自写讲义；依据二次函数图像与性质、九年级上册第27章二次函数目录",
+  "id": "sxp-math-516aefdf5d2c",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第27章 二次函数 · 27.2 二次函数的图像与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:02:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：顶点定位：令 x−h=0，得顶点横坐标 h，纵坐标为 0。",
+    "能在题目情境中运用：方向判断：h>0 右移 h，h<0 左移 |h|，括号内符号与移动方向相反。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知抛物线 y=2(x−3)²，求它的开口方向、顶点、对称轴，并说明它由 y=2x² 怎样平移得到。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 y=2(x−3)²，就说它向左平移 3 个单位。（原因：把括号内减号直接当成数轴左移，没有用顶点或对应点判断方向。）",
+      "partial": "能复述部分结论（如：顶点定位：令 x−h=0，得顶点横坐标 h，纵坐标为 0。），但步骤不完整或缺少依据与检查。",
+      "full": "开口向上；顶点 (3,0)；对称轴 x=3；由 y=2x² 向右平移 3 个单位得到。；并能说明依据：与标准形 y=a(x−h)² 比较，得 a=2，h=3。；检查：验算：y=2x² 上点 (1,2) 向右移 3 个单位变为 (4,2)；代入新式，y=2(4−3)²=2，吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-516aefdf5d2c_01",
+        "pattern": "看到 y=2(x−3)²，就说它向左平移 3 个单位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 y=2(x−3)²，就说它向左平移 3 个单位。",
+        "next_move": "先令 x−3=0 得顶点横坐标 3，再比较 (0,0) 到 (3,0)，判断为右移。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-516aefdf5d2c_02",
+        "pattern": "把 y=−(x−4)² 的顶点写成 (−4,0)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y=−(x−4)² 的顶点写成 (−4,0)。",
+        "next_move": "整理为 x−4，得 h=4，顶点是 (4,0)；负号只说明开口向下。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-516aefdf5d2c_03",
+        "pattern": "认为 y=3(x−1)² 比 y=3x² 更窄。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 y=3(x−1)² 比 y=3x² 更窄。",
+        "next_move": "比较系数 a，两式都有 a=3，开口和宽窄相同，只是位置变了。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

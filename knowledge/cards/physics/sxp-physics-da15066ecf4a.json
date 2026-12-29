@@ -1,0 +1,252 @@
+{
+  "title": "功率及牵引力与速度的关系：用P=W/t与P=Fv解题",
+  "definition": "功率描述做功快慢，等于功与完成这些功所用时间之比；牵引力与速度同向时，可用P=Fv求牵引功率。",
+  "key_points": [
+    "平均功率用P=W/t，单位先化为J、s、W再代入。",
+    "牵引力与速度同向时，牵引功率P=Fv。",
+    "输出功率不变时，F=P/v；速度越大，牵引力越小。",
+    "匀速行驶时先由平衡条件找牵引力，再算功率。",
+    "上坡降速能增大牵引力，是功率一定关系的体现。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "用两台机器搬同一堆货物引出比较：只看做功多少不够，还要看用时。画出“做功W—用时t—做功快慢P”的流程图。",
+      "visual": "flow",
+      "id": "step_sxp-physics-da15066ecf4a_01"
+    },
+    {
+      "step": "建立功率式",
+      "detail": "给出平均功率P=W/t，说明W用J、t用s、P用W；若题目给kW或km/h，先换成W和m/s再算。",
+      "visual": "formula",
+      "id": "step_sxp-physics-da15066ecf4a_02"
+    },
+    {
+      "step": "推导牵引关系",
+      "detail": "沿位移方向的牵引力做功W=Fs，速度v=s/t，联立得P=Fv；强调这里研究牵引力与速度同向的情况。",
+      "visual": "flow",
+      "id": "step_sxp-physics-da15066ecf4a_03"
+    },
+    {
+      "step": "受力分析",
+      "detail": "画水平行驶汽车受力：重力、支持力、牵引力、阻力。匀速时牵引力与阻力平衡，牵引功率由牵引力做功决定。",
+      "visual": "forces",
+      "id": "step_sxp-physics-da15066ecf4a_04"
+    },
+    {
+      "step": "功率一定分析",
+      "detail": "保持输出功率不变，把P=Fv改写为F=P/v：速度升高，牵引力减小；上坡降速可获得更大牵引力。",
+      "visual": "bars",
+      "id": "step_sxp-physics-da15066ecf4a_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按“判对象—画受力—统一单位—选公式—代值—答物理意义”走，避免见数就套公式。",
+      "visual": "flow",
+      "id": "step_sxp-physics-da15066ecf4a_06"
+    },
+    {
+      "step": "辨析两类功率",
+      "detail": "给总功和总时间求平均功率；给某时刻速度求该时刻牵引功率，短时间段也可用平均速度近似。",
+      "visual": "motion-graph",
+      "id": "step_sxp-physics-da15066ecf4a_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我把72 km/h直接代进P=Fv，没有换成m/s。",
+      "why": "公式中速度应使用国际单位m/s，km/h直接代入会使功率数值错乱。",
+      "fix": "先把km/h除以3.6换成m/s，再把N、m/s代入P=Fv。",
+      "id": "mistake_sxp-physics-da15066ecf4a_01"
+    },
+    {
+      "wrong": "我觉得功率不变时，汽车速度越大牵引力也越大。",
+      "why": "由P=Fv可知，P固定时F与v反向变化，不能凭生活感觉判断。",
+      "fix": "先写成F=P/v，再比较速度变化对牵引力的影响。",
+      "id": "mistake_sxp-physics-da15066ecf4a_02"
+    },
+    {
+      "wrong": "我把重力当成牵引力代入P=Fv。",
+      "why": "水平路面牵引功率对应牵引力做功，重力与支持力不沿位移方向做功。",
+      "fix": "先画受力图，只选沿位移方向做功的牵引力。",
+      "id": "mistake_sxp-physics-da15066ecf4a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目求的是牵引功率还是牵引力，并画出牵引力与运动方向。",
+    "方法：统一单位，功率用W，速度用m/s，力用N；再选P=W/t或P=Fv。",
+    "关键步：功率一定时先把关系式改写成F=P/v；若给阻力，再用匀速条件找牵引力。"
+  ],
+  "example_problems": [
+    {
+      "question": "本卡取g=10 N/kg。一辆质量为1.2 t的汽车在水平路面匀速行驶，阻力为车重的0.05倍，速度为72 km/h，求汽车保持匀速时的牵引功率。",
+      "answer": "1.2×10^4 W，即12 kW。",
+      "steps": [
+        "单位换算：m=1.2 t=1200 kg，v=72 km/h=20 m/s。",
+        "车重G=mg=1200×10=12000 N，阻力f=0.05G=600 N。",
+        "匀速行驶时牵引力与阻力平衡，所以F=f=600 N。",
+        "牵引功率P=Fv=600×20=12000 W=12 kW。"
+      ],
+      "check": "用P/v核对：12000÷20=600 N，与阻力一致；N·m/s=J/s=W，量纲正确。",
+      "variants": [
+        "速度改为54 km/h，其余不变，求牵引功率。（答案：9 kW）"
+      ],
+      "id": "example_sxp-physics-da15066ecf4a_01"
+    },
+    {
+      "question": "本卡取g=10 N/kg。起重机以6.0 kW的恒定输出功率竖直匀速提升货物，货物速度为0.5 m/s，不计损耗，求牵引力大小和此时可匀速提升的最大质量。",
+      "answer": "牵引力为1.2×10^4 N，最大质量为1200 kg。",
+      "steps": [
+        "单位换算：P=6.0 kW=6000 W，v=0.5 m/s。",
+        "由P=Fv得F=P/v=6000÷0.5=12000 N。",
+        "匀速提升时牵引力等于重力，即F=mg。",
+        "m=F/g=12000÷10=1200 kg。"
+      ],
+      "check": "代回核对：mgv=1200×10×0.5=6000 W=6.0 kW；N·m/s=W，量纲正确。",
+      "variants": [
+        "输出功率改为4.8 kW、速度改为0.4 m/s，求最大提升质量。（答案：1200 kg）"
+      ],
+      "id": "example_sxp-physics-da15066ecf4a_02"
+    },
+    {
+      "question": "本卡取g=10 N/kg。电动机用5.0 s沿竖直方向匀速提升货物2.0 m，拉力恒为3000 N，求电动机对货物做功的平均功率，并用P=Fv核对。",
+      "answer": "平均功率为1200 W，即1.2 kW。",
+      "steps": [
+        "题中F=3000 N、s=2.0 m、t=5.0 s均为国际单位。",
+        "拉力做功W=Fs=3000×2.0=6000 J。",
+        "平均功率P=W/t=6000÷5.0=1200 W。",
+        "速度v=s/t=2.0÷5.0=0.40 m/s，Fv=3000×0.40=1200 W。"
+      ],
+      "check": "W/t与Fv结果一致；J/s=W，量纲正确。",
+      "variants": [
+        "时间改为4.0 s，拉力与位移不变，求平均功率。（答案：1500 W）"
+      ],
+      "id": "example_sxp-physics-da15066ecf4a_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "bars",
+    "motion-graph"
+  ],
+  "source": "自写讲义；依据功率及功率与速度的关系、普通高中教科书物理必修第二册·机械能守恒定律",
+  "id": "sxp-physics-da15066ecf4a",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "第七章 机械能守恒定律 · 第二节 功率",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 16:51:46",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第八章 机械能守恒定律",
+        "section_id": "pep_physics_bx2:4.1",
+        "section_title": "第八章 机械能守恒定律",
+        "pages": [
+          78,
+          114
+        ],
+        "score": 1.722,
+        "quote": "l 是物体在这段时间内的平均速度v，于是上式可以写成 tP＝Fv可见，一个沿着物体位移方向的力对物体做功的功率，等于这个力与物体速度的乘积。从以上推导过程来看，P＝Fv 中的速度v 是物体在恒力F作用下的平均速度，所以这里的功率P 是指从计时开（p.82）始到时刻t 的平均功率。如果时间间隔非常小，上述平均速度就可以看作瞬时速度，这个关系式也就可以反映瞬时速度与瞬时功率的关系。思考与讨论从P＝Fv可以看出，汽车、火车等交通工具和各种起重机械，当发动机的输出功率P一定时，牵引力F 与速度v 成反比。（p.82）变”，…"
+      },
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第七章 万有引力与宇宙航行",
+        "section_id": "pep_physics_bx2:3.1",
+        "section_title": "第七章 万有引力与宇宙航行",
+        "pages": [
+          48,
+          77
+        ],
+        "score": 1.333,
+        "quote": "体加速度，当时也能比较精确地测定月球与地球的距离、 受到的引力与地面物体受月球公转的周期，从而能够算出月球运动的向心加速度。到的引力的关系。正是在计算结果与预期符合得很好。这表明，地面物体所受地球 这个过程中，力与加速度的引力、月球所受地球的引力，与太阳、行星间的引力， 的关系在牛顿的思想中明（p.56）我们通常 4. 木星的卫星中有4 颗是伽利略发现的，分析物体的受力时是否需要考虑物体间的万有 称为伽利略卫星，其中三颗卫星的周期之比为引力？请你根据实际情况，应用合理的数据， 1∶2∶4。小华同学打算根据万有引力的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平均功率用P=W/t，单位先化为J、s、W再代入。",
+    "能在题目情境中运用：牵引力与速度同向时，牵引功率P=Fv。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "本卡取g=10 N/kg。一辆质量为1.2 t的汽车在水平路面匀速行驶，阻力为车重的0.05倍，速度为72 km/h，求汽车保持匀速时的牵引功率。",
+    "response_levels": {
+      "gap": "出现典型错误：我把72 km/h直接代进P=Fv，没有换成m/s。（原因：公式中速度应使用国际单位m/s，km/h直接代入会使功率数值错乱。）",
+      "partial": "能复述部分结论（如：平均功率用P=W/t，单位先化为J、s、W再代入。），但步骤不完整或缺少依据与检查。",
+      "full": "1.2×10^4 W，即12 kW。；并能说明依据：单位换算：m=1.2 t=1200 kg，v=72 km/h=20 m/s。；检查：用P/v核对：12000÷20=600 N，与阻力一致；N·m/s=J/s=W，量纲正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-da15066ecf4a_01",
+        "pattern": "我把72 km/h直接代进P=Fv，没有换成m/s。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我把72 km/h直接代进P=Fv，没有换成m/s。",
+        "next_move": "先把km/h除以3.6换成m/s，再把N、m/s代入P=Fv。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-da15066ecf4a_02",
+        "pattern": "我觉得功率不变时，汽车速度越大牵引力也越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我觉得功率不变时，汽车速度越大牵引力也越大。",
+        "next_move": "先写成F=P/v，再比较速度变化对牵引力的影响。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-da15066ecf4a_03",
+        "pattern": "我把重力当成牵引力代入P=Fv。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我把重力当成牵引力代入P=Fv。",
+        "next_move": "先画受力图，只选沿位移方向做功的牵引力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:4.1",
+      "page": 78,
+      "book_title": "普通高中教科书·物理必修第二册",
+      "chapter_title": "第八章 机械能守恒定律",
+      "section_title": "第八章 机械能守恒定律",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.722,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "title": "平面向量的基底分解：用不共线向量表示任意向量",
+  "definition": "在平面内，选定两个不共线向量作基底后，任意向量都能唯一写成它们的数乘之和，系数由分解方向或坐标方程确定。",
+  "key_points": [
+    "基底必须是不共线的两个平面向量。",
+    "表示形式唯一：p=xa+yb，x、y由基底确定。",
+    "作图看方向：过终点作两基底方向的平行线。",
+    "坐标法比较横纵坐标，逐个解系数。",
+    "共线向量只能表示同一直线方向，不能作基底。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别基底",
+      "detail": "先判断候选向量是否不共线：可用坐标交叉相乘不相等，或观察方向是否不同；只有不共线的一对才能作平面基底。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b74cb3ab53df_01"
+    },
+    {
+      "step": "明确分解目标",
+      "detail": "确定目标：把向量 p 写成 xa+yb。这里 x、y 是待定实数，表示沿基底 a、b 各取多少倍再相加。",
+      "visual": "formula",
+      "id": "step_sxp-math-b74cb3ab53df_02"
+    },
+    {
+      "step": "作图找分量",
+      "detail": "作图分解：把 p 的起点与 a、b 放在同一起点，过 p 的终点分别作与另一基底平行的线，交点给出两个分量长度。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b74cb3ab53df_03"
+    },
+    {
+      "step": "建立坐标式",
+      "detail": "坐标求解：设 a=(a1,a2)、b=(b1,b2)、p=(m,n)，则 xa+yb=(xa1+yb1,xa2+yb2)，与 (m,n) 对应相等。",
+      "visual": "formula",
+      "id": "step_sxp-math-b74cb3ab53df_04"
+    },
+    {
+      "step": "解出系数",
+      "detail": "解方程顺序：由两个坐标得二元一次方程，先去括号、移项、合并同类项，再化系数求出 x、y，最后回代。",
+      "visual": "flow",
+      "id": "step_sxp-math-b74cb3ab53df_05"
+    },
+    {
+      "step": "回看唯一性",
+      "detail": "回看唯一性：两基底方向不同，坐标方程能确定唯一一组系数；若两向量共线，就只剩同一方向，很多向量无法表示或表示不唯一。",
+      "visual": "table",
+      "id": "step_sxp-math-b74cb3ab53df_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 a=(1,2)、b=(2,4) 当作基底去分解任意向量。",
+      "why": "两向量坐标成比例，方向相同，只覆盖一条直线。",
+      "fix": "先检验不共线；成比例就换一组基底。",
+      "id": "mistake_sxp-math-b74cb3ab53df_01"
+    },
+    {
+      "wrong": "设 p=xa+yb 后，只比较横坐标就声称求出了 x、y。",
+      "why": "一个坐标只给一个方程，无法确定两个系数。",
+      "fix": "横、纵坐标分别列式，联立后解出两系数。",
+      "id": "mistake_sxp-math-b74cb3ab53df_02"
+    },
+    {
+      "wrong": "计算 PQ 时写成 PQ=OP-OQ。",
+      "why": "向量减法方向看错，差向量终点应与被减向量一致。",
+      "fix": "用 PQ=OQ-OP，或记住终点位置向量减起点位置向量。",
+      "id": "mistake_sxp-math-b74cb3ab53df_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看基底是否不共线；共线时不能承担两个独立方向。",
+    "方法：设目标向量等于 x倍第一基底加 y倍第二基底，再写坐标式。",
+    "关键步：横纵坐标分别列方程，先移项合并，再化系数；算完回代核验。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 a=(1,2)，b=(2,-1)，c=(8,1)。以 a、b 为基底，把 c 分解成 xa+yb。",
+      "answer": "c=2a+3b，即 x=2，y=3。",
+      "steps": [
+        "设 c=xa+yb，则 (8,1)=x(1,2)+y(2,-1)=(x+2y,2x-y)。",
+        "比较坐标得 x+2y=8，2x-y=1。",
+        "由 x+2y=8 得 x=8-2y；代入 2x-y=1，得 2(8-2y)-y=1。",
+        "去括号并合并：16-4y-y=1，16-5y=1。",
+        "移项得 -5y=1-16=-15，化系数得 y=3；回代得 x=8-2×3=2。"
+      ],
+      "check": "回代：2(1,2)+3(2,-1)=(2,4)+(6,-3)=(8,1)，与 c 相同；系数为一组实数，结果可核验。",
+      "variants": [
+        "若 c=(5,0)，其余不变，分解为？（答案：c=a+2b）",
+        "若 c=(7,4)，其余不变，分解为？（答案：c=3a+2b）"
+      ],
+      "id": "example_sxp-math-b74cb3ab53df_01"
+    },
+    {
+      "question": "在平面内，以不共线向量 e、f 为基底。已知 OP=3e-2f，OQ=-e+4f，求 PQ 的基底分解。",
+      "answer": "PQ=-4e+6f。",
+      "steps": [
+        "用终点位置向量减起点位置向量：PQ=OQ-OP。",
+        "代入：PQ=(-e+4f)-(3e-2f)。",
+        "去括号：PQ=-e+4f-3e+2f。",
+        "合并同类项：PQ=(-e-3e)+(4f+2f)=-4e+6f。"
+      ],
+      "check": "回加：OP+PQ=(3e-2f)+(-4e+6f)=-e+4f=OQ，方向从 P 到 Q，核验正确。",
+      "variants": [
+        "若 OP=e-3f，OQ=2e+f，求 PQ。（答案：PQ=e+4f）",
+        "若 OP=2e+f，OQ=-e+3f，求 PQ。（答案：PQ=-3e+2f）"
+      ],
+      "id": "example_sxp-math-b74cb3ab53df_02"
+    },
+    {
+      "question": "已知 a=(1,2)，b=(-2,-4)，c=(3,1)。判断 a、b 能否作一组基底；若能，求 c 的分解，若不能，说明 c 是否可由它们表示。",
+      "answer": "a、b 不能作基底；c 不能由它们表示。",
+      "steps": [
+        "比较 a、b 的坐标：(-2)/1=-2，(-4)/2=-2，所以 b=-2a。",
+        "两向量方向相同或相反，属于共线向量，不能作为平面的一组基底。",
+        "若某向量可由 a、b 表示，则它必与 a 同方向；设 xa+yb=(x-2y,2x-4y)=(x-2y)·(1,2)。",
+        "对 c=(3,1)，若是同方向，应满足第二坐标=2×第一坐标，即 1=2×3；但 1≠6，矛盾。"
+      ],
+      "check": "坐标核对：c=(3,1) 与 a=(1,2) 不成比例，因为 1/3≠2/1；所以不在 a、b 所在的同一直线方向上。",
+      "variants": [
+        "若 b=(2,4)，c=(3,6)，a、b 能否作基底？c 能否唯一分解？（答案：不能作基底；c 可表示但不唯一）",
+        "若 b=(2,4)，c=(3,1)，c 能否由它们表示？（答案：不能）"
+      ],
+      "id": "example_sxp-math-b74cb3ab53df_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据平面向量基本定理、必修第二册第9章平面向量·9.3向量基本定理及坐标表示",
+  "id": "sxp-math-b74cb3ab53df",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.3 向量基本定理及坐标表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:09:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：基底必须是不共线的两个平面向量。",
+    "能在题目情境中运用：表示形式唯一：p=xa+yb，x、y由基底确定。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 a=(1,2)，b=(2,-1)，c=(8,1)。以 a、b 为基底，把 c 分解成 xa+yb。",
+    "response_levels": {
+      "gap": "出现典型错误：把 a=(1,2)、b=(2,4) 当作基底去分解任意向量。（原因：两向量坐标成比例，方向相同，只覆盖一条直线。）",
+      "partial": "能复述部分结论（如：基底必须是不共线的两个平面向量。），但步骤不完整或缺少依据与检查。",
+      "full": "c=2a+3b，即 x=2，y=3。；并能说明依据：设 c=xa+yb，则 (8,1)=x(1,2)+y(2,-1)=(x+2y,2x-y)。；检查：回代：2(1,2)+3(2,-1)=(2,4)+(6,-3)=(8,1)，与 c 相同；系数为一组实数，结果可核验。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b74cb3ab53df_01",
+        "pattern": "把 a=(1,2)、b=(2,4) 当作基底去分解任意向量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 a=(1,2)、b=(2,4) 当作基底去分解任意向量。",
+        "next_move": "先检验不共线；成比例就换一组基底。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b74cb3ab53df_02",
+        "pattern": "设 p=xa+yb 后，只比较横坐标就声称求出了 x、y。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设 p=xa+yb 后，只比较横坐标就声称求出了 x、y。",
+        "next_move": "横、纵坐标分别列式，联立后解出两系数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b74cb3ab53df_03",
+        "pattern": "计算 PQ 时写成 PQ=OP-OQ。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：计算 PQ 时写成 PQ=OP-OQ。",
+        "next_move": "用 PQ=OQ-OP，或记住终点位置向量减起点位置向量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

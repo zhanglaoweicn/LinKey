@@ -1,0 +1,191 @@
+{
+  "title": "复数方程的代数求解：设元化实与实虚部分离",
+  "definition": "复数方程的代数求解，是把未知复数设成 x+yi，代入后按复数运算整理成 A+Bi=0，再由实部、虚部分别为零转成实数方程组求解。",
+  "key_points": [
+    "设 z=x+yi（x,y∈R），把复数方程转为实数未知量问题。",
+    "先移项、展开、合并同类项，整理为 A+Bi=0。",
+    "利用复数相等：A=0 且 B=0，列出实数方程组。",
+    "解方程组后回代原方程检验，避免运算漏项。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别方程结构",
+      "detail": "先看未知量是否只出现在加减、乘法和常数项中；若是，就把它当作待定复数处理。",
+      "visual": "flow",
+      "id": "step_sxp-math-062db649886a_01"
+    },
+    {
+      "step": "设出代数形式",
+      "detail": "设 z=x+yi，其中 x、y 为实数；把原式中所有 z 都替换成 x+yi，仍保持等号两边结构。",
+      "visual": "formula",
+      "id": "step_sxp-math-062db649886a_02"
+    },
+    {
+      "step": "展开并合并",
+      "detail": "按复数乘法展开，遇到 i² 立即换成 -1，再把实部、虚部分别合并，整理成 A+Bi=C+Di。",
+      "visual": "formula",
+      "id": "step_sxp-math-062db649886a_03"
+    },
+    {
+      "step": "转化为实数方程组",
+      "detail": "由复数相等，得到两个实数方程：实部 A=C，虚部 B=D；这一步把复数方程转成方程组。",
+      "visual": "formula",
+      "id": "step_sxp-math-062db649886a_04"
+    },
+    {
+      "step": "解实数方程组",
+      "detail": "用代入或加减消元解实数方程组，先移项、合并、化系数，再求出 x、y。",
+      "visual": "table",
+      "id": "step_sxp-math-062db649886a_05"
+    },
+    {
+      "step": "回代并书写结论",
+      "detail": "把 x、y 写回 z=x+yi，并代回原方程核对；若核对不成立，优先检查 i² 和虚部符号。",
+      "visual": "flow",
+      "id": "step_sxp-math-062db649886a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 z=x+yi 代入后只令实部为零，忽略虚部。",
+      "why": "复数等于 0 要求实部、虚部同时为 0，漏掉虚部会少约束。",
+      "fix": "整理成 A+Bi=0 后列出 A=0、B=0 两个方程。",
+      "id": "mistake_sxp-math-062db649886a_01"
+    },
+    {
+      "wrong": "展开时把 i² 当作 1。",
+      "why": "虚数单位满足 i²=-1，符号写反会改变方程组。",
+      "fix": "遇到 i² 先替换成 -1，再合并实部与虚部。",
+      "id": "mistake_sxp-math-062db649886a_02"
+    },
+    {
+      "wrong": "解出 x,y 后直接写 z=x+y，不恢复 i。",
+      "why": "代数形式中虚部要乘以 i。",
+      "fix": "最后写成 z=x+yi，并回代检验。",
+      "id": "mistake_sxp-math-062db649886a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把未知复数拆成实部和虚部两个未知数。",
+    "方法：设 z=x+yi，代入后利用 i²=-1 整理成 A+Bi。",
+    "关键步：由 A+Bi=0 得到 A=0、B=0，先解方程组再回代。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：(2+i)z=3-i。",
+      "answer": "z=1-i",
+      "steps": [
+        "设 z=x+yi，其中 x、y 为实数。",
+        "代入得 (2+i)(x+yi)=3-i。",
+        "展开：(2+i)(x+yi)=2x+2yi+ix+i²y。",
+        "用 i²=-1 合并：2x-y+(x+2y)i=3-i。",
+        "由复数相等得 2x-y=3，x+2y=-1。",
+        "由 2x-y=3 得 y=2x-3；代入 x+2y=-1，得 x+2(2x-3)=-1。",
+        "合并得 5x-6=-1，移项得 5x=5，化系数得 x=1；于是 y=-1。",
+        "写回 z=x+yi，得到 z=1-i。"
+      ],
+      "check": "回代：(2+i)(1-i)=2-2i+i-i²=3-i，与右边一致。",
+      "variants": [
+        "解方程：(1+2i)z=4+3i。（答案：z=2-i）",
+        "解方程：(3-i)z=7+i。（答案：z=2+i）"
+      ],
+      "id": "example_sxp-math-062db649886a_01"
+    },
+    {
+      "question": "解方程：(1+i)z+3-2i=2z+5i。",
+      "answer": "z=5-2i",
+      "steps": [
+        "移项，把含 z 的项放左边、常数项放右边：(1+i)z-2z=5i-3+2i。",
+        "合并同类项：(-1+i)z=-3+7i。",
+        "设 z=x+yi，代入得 (-1+i)(x+yi)=(-x-y)+(x-y)i。",
+        "由复数相等得 -x-y=-3，x-y=7。",
+        "两式相加得 -2y=4，化系数得 y=-2。",
+        "把 y=-2 代入 x-y=7，得 x+2=7，移项得 x=5。",
+        "写回 z=x+yi，得到 z=5-2i。"
+      ],
+      "check": "左边=(1+i)(5-2i)+3-2i=7+3i+3-2i=10+i；右边=2(5-2i)+5i=10+i，成立。",
+      "variants": [
+        "解方程：(1-i)z=1+3i。（答案：z=-1+2i）",
+        "解方程：(1+i)z-2+i=2z-6+3i。（答案：z=3+i）"
+      ],
+      "id": "example_sxp-math-062db649886a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据复数的四则运算、必修第二册第12章复数·12.2复数的运算",
+  "id": "sxp-math-062db649886a",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第12章 复数 · 12.2 复数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:43:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：设 z=x+yi（x,y∈R），把复数方程转为实数未知量问题。",
+    "能在题目情境中运用：先移项、展开、合并同类项，整理为 A+Bi=0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：(2+i)z=3-i。",
+    "response_levels": {
+      "gap": "出现典型错误：把 z=x+yi 代入后只令实部为零，忽略虚部。（原因：复数等于 0 要求实部、虚部同时为 0，漏掉虚部会少约束。）",
+      "partial": "能复述部分结论（如：设 z=x+yi（x,y∈R），把复数方程转为实数未知量问题。），但步骤不完整或缺少依据与检查。",
+      "full": "z=1-i；并能说明依据：设 z=x+yi，其中 x、y 为实数。；检查：回代：(2+i)(1-i)=2-2i+i-i²=3-i，与右边一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-062db649886a_01",
+        "pattern": "把 z=x+yi 代入后只令实部为零，忽略虚部。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 z=x+yi 代入后只令实部为零，忽略虚部。",
+        "next_move": "整理成 A+Bi=0 后列出 A=0、B=0 两个方程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-062db649886a_02",
+        "pattern": "展开时把 i² 当作 1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：展开时把 i² 当作 1。",
+        "next_move": "遇到 i² 先替换成 -1，再合并实部与虚部。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-062db649886a_03",
+        "pattern": "解出 x,y 后直接写 z=x+y，不恢复 i。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出 x,y 后直接写 z=x+y，不恢复 i。",
+        "next_move": "最后写成 z=x+yi，并回代检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

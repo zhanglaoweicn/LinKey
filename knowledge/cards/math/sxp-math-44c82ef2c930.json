@@ -1,0 +1,182 @@
+{
+  "title": "实际问题与反比例函数：抓不变量建立模型",
+  "definition": "当实际情境中两个相关量的乘积保持不变时，可用 y=k/x（k≠0）表示它们的关系，再结合取值范围和实际意义解决问题。",
+  "key_points": [
+    "先找乘积一定的两个量，再令其满足xy=k。",
+    "用一个已知点求k：把x、y代入k=xy。",
+    "写关系式时标明x>0及题目中的取值限制。",
+    "求出数值后回代检查，并用单位与实际意义作答。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题找量",
+      "detail": "读题圈出会变化的量，再找始终不变的量；把“总量=两个量相乘”写成等式，如面积、路程、工程总量常这样出现。",
+      "visual": "flow",
+      "id": "step_sxp-math-44c82ef2c930_01"
+    },
+    {
+      "step": "建立模型",
+      "detail": "若两个量x、y满足xy=k，且k为不为0的常量，就建立反比例模型y=k/x；先不要急着代数字。",
+      "visual": "formula",
+      "id": "step_sxp-math-44c82ef2c930_02"
+    },
+    {
+      "step": "求常量k",
+      "detail": "取题目中一组对应的x、y，代入k=xy求k。注意同一组数据必须来自同一时刻或同一对象。",
+      "visual": "formula",
+      "id": "step_sxp-math-44c82ef2c930_03"
+    },
+    {
+      "step": "明确范围",
+      "detail": "根据实际意义写范围：长度、时间、速度通常为正；若有“不少于”“最多”等限制，要一起写入。",
+      "visual": "number-line",
+      "id": "step_sxp-math-44c82ef2c930_04"
+    },
+    {
+      "step": "代入求解",
+      "detail": "把已知自变量代入y=k/x求函数值，或由函数值反求x；需要画图时，只取符合范围的图像分支。",
+      "visual": "chart",
+      "id": "step_sxp-math-44c82ef2c930_05"
+    },
+    {
+      "step": "检验作答",
+      "detail": "把结果代回原情境：检查乘积是否仍等于不变量、单位是否一致、方程另一个根是否符合实际。",
+      "visual": "flow",
+      "id": "step_sxp-math-44c82ef2c930_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到题目说一个量增大时另一个量减小，就直接写成y=kx。",
+      "why": "增减趋势不能判定模型，反比例关系的关键是xy是否为固定常量。",
+      "fix": "先列题意关系或多组对应值，验证xy是否相等，再确定模型。",
+      "id": "mistake_sxp-math-44c82ef2c930_01"
+    },
+    {
+      "wrong": "求出k和数值后忘记写自变量范围。",
+      "why": "实际问题中的长度、时间、速度等不能任意取负数或零。",
+      "fix": "结合情境写出x>0、x≤a等限制，并在最后舍去不合实际的根。",
+      "id": "mistake_sxp-math-44c82ef2c930_02"
+    },
+    {
+      "wrong": "把题目中任意一个已知数都当作k。",
+      "why": "k是同一组对应变量x、y的乘积，不等于所有出现的数据。",
+      "fix": "找出同一时刻或同一对象的一组x、y，用k=xy重新计算。",
+      "id": "mistake_sxp-math-44c82ef2c930_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找题目中始终不变的总量，再看哪两个量的乘积等于它。",
+    "方法：设一个量为x、另一个量为y，写成y=k/x，再用一组对应值求k。",
+    "关键步：计算所求量前先写自变量限制，求完把对应值乘回去核对是否等于不变量。"
+  ],
+  "example_problems": [
+    {
+      "question": "一块长方形宣传展板的面积固定为24平方米。设长为x米、宽为y米。（1）写出y关于x的函数关系式及自变量范围；（2）若长比宽多2米，求长和宽。",
+      "answer": "关系式为y=24/x（x>0）；长为6米，宽为4米。",
+      "steps": [
+        "设长为x米、宽为y米。面积不变，所以xy=24，整理为y=24/x，且x>0。",
+        "长比宽多2米，即x=y+2。把y=24/x代入，得x=24/x+2。",
+        "因为x>0，两边乘x，得x²=24+2x；移项得x²-2x-24=0。",
+        "因式分解得(x-6)(x+4)=0，所以x=6或x=-4；由x>0，取x=6。",
+        "代回y=24/x，得y=24/6=4。"
+      ],
+      "check": "6×4=24平方米，6-4=2米；长度单位一致，x=6满足x>0。",
+      "variants": "变式：面积为30平方米，长比宽多1米，求长和宽。（长6米，宽5米）",
+      "id": "example_sxp-math-44c82ef2c930_01"
+    },
+    {
+      "question": "一段配送路线全长120千米。汽车原平均速度为v千米/时，用时为t小时；若速度提高10千米/时，则用时比原来少1小时。求t关于v的函数关系式及原速度。",
+      "answer": "t=120/v（v>0）；原速度为30千米/时。",
+      "steps": [
+        "路程不变，所以vt=120，得到t=120/v；因为速度为正，所以v>0。",
+        "提速后速度为v+10，用时为120/(v+10)。时间少1小时，所以120/v-120/(v+10)=1。",
+        "去分母：两边乘v(v+10)，得120(v+10)-120v=v(v+10)。",
+        "展开左边并整理：1200=v²+10v；移项得v²+10v-1200=0。",
+        "因式分解得(v-30)(v+40)=0，所以v=30或v=-40；由v>0，取v=30。"
+      ],
+      "check": "原用时120÷30=4小时，提速后120÷40=3小时，4-3=1小时；单位为千米/时，符合题意。",
+      "variants": "变式：路程改为180千米，速度提高15千米/时，用时少1小时，求原速度。（原速度45千米/时）",
+      "id": "example_sxp-math-44c82ef2c930_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "chart",
+    "table"
+  ],
+  "source": "自写讲义；依据反比例函数及其应用条目、九年级上册数学目录",
+  "id": "sxp-math-44c82ef2c930",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第三章 反比例函数 · 3 反比例函数的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:29:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找乘积一定的两个量，再令其满足xy=k。",
+    "能在题目情境中运用：用一个已知点求k：把x、y代入k=xy。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一块长方形宣传展板的面积固定为24平方米。设长为x米、宽为y米。（1）写出y关于x的函数关系式及自变量范围；（2）若长比宽多2米，求长和宽。",
+    "response_levels": {
+      "gap": "出现典型错误：看到题目说一个量增大时另一个量减小，就直接写成y=kx。（原因：增减趋势不能判定模型，反比例关系的关键是xy是否为固定常量。）",
+      "partial": "能复述部分结论（如：先找乘积一定的两个量，再令其满足xy=k。），但步骤不完整或缺少依据与检查。",
+      "full": "关系式为y=24/x（x>0）；长为6米，宽为4米。；并能说明依据：设长为x米、宽为y米。面积不变，所以xy=24，整理为y=24/x，且x>0。；检查：6×4=24平方米，6-4=2米；长度单位一致，x=6满足x>0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-44c82ef2c930_01",
+        "pattern": "看到题目说一个量增大时另一个量减小，就直接写成y=kx。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到题目说一个量增大时另一个量减小，就直接写成y=kx。",
+        "next_move": "先列题意关系或多组对应值，验证xy是否相等，再确定模型。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-44c82ef2c930_02",
+        "pattern": "求出k和数值后忘记写自变量范围。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求出k和数值后忘记写自变量范围。",
+        "next_move": "结合情境写出x>0、x≤a等限制，并在最后舍去不合实际的根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-44c82ef2c930_03",
+        "pattern": "把题目中任意一个已知数都当作k。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把题目中任意一个已知数都当作k。",
+        "next_move": "找出同一时刻或同一对象的一组x、y，用k=xy重新计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

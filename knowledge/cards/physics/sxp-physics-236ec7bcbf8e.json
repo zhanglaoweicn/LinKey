@@ -1,0 +1,226 @@
+{
+  "title": "上浮、下沉与静止浮沉状态：受力比较判流程",
+  "definition": "把浸在液体中的物体先画受力图：只受重力和浮力时比F浮与G，判上浮、下沉或平衡；静止再分辨漂浮、悬浮、沉底。",
+  "key_points": [
+    "浸没时V排=V物，先算F浮=ρ液gV排，再与G=mg比大小。",
+    "F浮>G上浮，F浮<G下沉，F浮=G时可悬浮在液体内。",
+    "公式中的ρ液指液体或气体密度，不是物体密度；V排才是排开量。",
+    "漂浮、悬浮静止时F浮=G；沉底静止还受支持力，G=F浮+F支。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "展示同体积小块放入水中后可能出现的三种现象：上浮、悬在液中、下沉。先让学生猜原因，不急着给结论，建立“状态来自受力关系”的意识。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-236ec7bcbf8e_01"
+    },
+    {
+      "step": "受力建模",
+      "detail": "对完全浸没且未碰底的物体画受力图：向下的重力G，向上的浮力F浮。强调F浮由ρ液、g、V排决定，ρ液不是物体密度。",
+      "visual": "forces",
+      "id": "step_sxp-physics-236ec7bcbf8e_02"
+    },
+    {
+      "step": "建立判定流程",
+      "detail": "按“先换算单位→求F浮和G→比较大小→判运动趋势→再看是否到液面或底部”的顺序走流程，让学生说出每一步依据。",
+      "visual": "flow",
+      "id": "step_sxp-physics-236ec7bcbf8e_03"
+    },
+    {
+      "step": "辨别静止状态",
+      "detail": "漂浮、悬浮静止时只有重力和浮力平衡；沉底静止时多一个向上的支持力，不能写成F浮=G，应写G=F浮+F支。",
+      "visual": "forces",
+      "id": "step_sxp-physics-236ec7bcbf8e_04"
+    },
+    {
+      "step": "计算与验算",
+      "detail": "例题中先把cm、cm³换成m、m³，再代入公式；算完用“F浮与G是否相等或谁大”回扣状态，并检查力的单位是N。",
+      "visual": "formula",
+      "id": "step_sxp-physics-236ec7bcbf8e_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把ρ物代入F浮=ρgV排计算浮力。",
+      "why": "阿基米德原理中的ρ指排开液体的密度，不是物体自身密度。",
+      "fix": "先圈出“在某液体中”，写清ρ液；再统一g=10N/kg和V排的国际单位。",
+      "id": "mistake_sxp-physics-236ec7bcbf8e_01"
+    },
+    {
+      "wrong": "看到物体静止就说F浮=G。",
+      "why": "沉底静止还受容器底支持力，三力平衡时F浮并不单独等于G。",
+      "fix": "先画受力图：两力平衡才用F浮=G；三力平衡列G=F浮+F支。",
+      "id": "mistake_sxp-physics-236ec7bcbf8e_02"
+    },
+    {
+      "wrong": "cm³不换算，直接乘ρ液和g。",
+      "why": "ρ液用kg/m³时，V排必须用m³，否则算出的数值不是牛顿。",
+      "fix": "先换算1cm³=1×10⁻⁶m³，再代入；最后检查答案单位为N。",
+      "id": "mistake_sxp-physics-236ec7bcbf8e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看物体是完全浸没、部分露出，还是已接触容器底。",
+    "方法：浸没时画重力和浮力，算G=mg、F浮=ρ液gV排，单位先换成SI。",
+    "关键步：比较两力大小；若已静止，再按漂浮、悬浮、沉底重列平衡关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "把质量160g、体积200cm³的小物块完全浸没在水中后松手，判断松手瞬间运动趋势，并求最终静止时的状态和排开水的体积。（g=10N/kg，ρ水=1.0×10³kg/m³）",
+      "answer": "松手瞬间上浮；最终漂浮；V排=1.6×10⁻⁴m³=160cm³。",
+      "steps": [
+        "换算：m=160g=0.160kg，V物=200cm³=2.0×10⁻⁴m³。",
+        "浸没时V排=V物，F浮=ρ水gV排=1.0×10³×10×2.0×10⁻⁴=2.0N。",
+        "G=mg=0.160×10=1.6N；因为F浮>G，所以松手瞬间上浮。",
+        "到液面后排水体积变小，最终漂浮时F浮'=G，V排'=G/(ρ水g)=1.6/(1.0×10³×10)=1.6×10⁻⁴m³=160cm³。"
+      ],
+      "check": "V排'=1.6×10⁻⁴m³<V物=2.0×10⁻⁴m³，说明露出一部分；代回F浮'=1.0×10³×10×1.6×10⁻⁴=1.6N=G，单位为N，验算成立。",
+      "variants": [
+        "若m=0.24kg，其他不变，判断运动趋势（下沉并最终沉底：G=2.4N>F浮=2.0N）。"
+      ],
+      "id": "example_sxp-physics-236ec7bcbf8e_01"
+    },
+    {
+      "question": "体积100cm³的金属块浸没在水中后由静止释放，质量540g。判断运动趋势；若最终沉底静止，求容器底对它的支持力。（g=10N/kg，ρ水=1.0×10³kg/m³）",
+      "answer": "下沉；沉底静止时F支=4.4N。",
+      "steps": [
+        "换算：V=100cm³=1.0×10⁻⁴m³，m=540g=0.540kg。",
+        "F浮=ρ水gV排=1.0×10³×10×1.0×10⁻⁴=1.0N。",
+        "G=mg=0.540×10=5.4N；因为F浮<G，所以金属块下沉。",
+        "沉底静止时受G、F浮、F支，平衡得F支=G-F浮=5.4-1.0=4.4N。"
+      ],
+      "check": "F浮+F支=1.0N+4.4N=5.4N=G；F支为正，方向向上，符合容器底托住金属块的情况。",
+      "variants": [
+        "若改为V=200cm³且m仍为540g，其他不变，判断运动趋势（仍下沉并沉底：F浮=2.0N<G=5.4N）。"
+      ],
+      "id": "example_sxp-physics-236ec7bcbf8e_02"
+    },
+    {
+      "question": "一个质量60g、体积50cm³的密封小瓶完全浸没在某液体中恰能静止悬浮，求该液体密度。（g=10N/kg）",
+      "answer": "ρ液=1.2×10³kg/m³。",
+      "steps": [
+        "换算：m=60g=0.060kg，V物=50cm³=5.0×10⁻⁵m³。",
+        "悬浮时完全浸没，V排=V物=5.0×10⁻⁵m³，且F浮=G。",
+        "G=mg=0.060×10=0.60N，所以F浮=0.60N。",
+        "由F浮=ρ液gV排得ρ液=F浮/(gV排)=0.60/(10×5.0×10⁻⁵)=1.2×10³kg/m³。"
+      ],
+      "check": "代回原液体：F浮=1.2×10³×10×5.0×10⁻⁵=0.60N=G；密度单位为kg/m³，量纲核对成立。",
+      "variants": [
+        "若把该小瓶完全浸没在水中后松手，判断运动趋势（下沉：F浮=0.50N<G=0.60N）。"
+      ],
+      "id": "example_sxp-physics-236ec7bcbf8e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据物体的浮沉条件及应用、义务教育教科书·物理八年级下册·第十章 浮力",
+  "id": "sxp-physics-236ec7bcbf8e",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第九章 浮力 · 物体的浮与沉",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:27:23",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 12:27",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第十章 浮力",
+        "section_id": "pep_physics_8b:4.3",
+        "section_title": "第3节 物体的浮沉条件及应用",
+        "pages": [
+          61,
+          65
+        ],
+        "score": 1.675,
+        "quote": "通过分析可知，物体的浮沉条件如下：浮力大于重力时，物体上浮。浮力等于重力时，物体受力平衡，可以悬浮在液体内。图10.3-1 物体的浮沉浮力小于重力时，物体下沉。由于浸没在液体中的物体，其排开液体的体积跟物体自身的体积相等，因此物体的浮沉情况也可以用物体的密度跟液体密度的大小来描述。（p.61）学到了什么1. 浮力的大小浸在液体中的物体受到向上的浮力，浮力的大小等于它排开的液体所受的重力。这一原理也适用于气体。2. 物体的浮沉条件及应用浸没在液体中的物体受到重力和液体对它的浮力，如果浮力大于重力，物体上浮；如果浮力等…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：浸没时V排=V物，先算F浮=ρ液gV排，再与G=mg比大小。",
+    "能在题目情境中运用：F浮>G上浮，F浮<G下沉，F浮=G时可悬浮在液体内。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把质量160g、体积200cm³的小物块完全浸没在水中后松手，判断松手瞬间运动趋势，并求最终静止时的状态和排开水的体积。（g=10N/kg，ρ水=1.0×10³kg/m³）",
+    "response_levels": {
+      "gap": "出现典型错误：把ρ物代入F浮=ρgV排计算浮力。（原因：阿基米德原理中的ρ指排开液体的密度，不是物体自身密度。）",
+      "partial": "能复述部分结论（如：浸没时V排=V物，先算F浮=ρ液gV排，再与G=mg比大小。），但步骤不完整或缺少依据与检查。",
+      "full": "松手瞬间上浮；最终漂浮；V排=1.6×10⁻⁴m³=160cm³。；并能说明依据：换算：m=160g=0.160kg，V物=200cm³=2.0×10⁻⁴m³。；检查：V排'=1.6×10⁻⁴m³<V物=2.0×10⁻⁴m³，说明露出一部分；代回F浮'=1.0×10³×10×1.6×10⁻⁴=1.6N=G，单位为N，验算成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-236ec7bcbf8e_01",
+        "pattern": "把ρ物代入F浮=ρgV排计算浮力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把ρ物代入F浮=ρgV排计算浮力。",
+        "next_move": "先圈出“在某液体中”，写清ρ液；再统一g=10N/kg和V排的国际单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-236ec7bcbf8e_02",
+        "pattern": "看到物体静止就说F浮=G。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到物体静止就说F浮=G。",
+        "next_move": "先画受力图：两力平衡才用F浮=G；三力平衡列G=F浮+F支。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-236ec7bcbf8e_03",
+        "pattern": "cm³不换算，直接乘ρ液和g。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：cm³不换算，直接乘ρ液和g。",
+        "next_move": "先换算1cm³=1×10⁻⁶m³，再代入；最后检查答案单位为N。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:4.3",
+      "page": 61,
+      "book_title": "义务教育教科书·物理八年级下册",
+      "chapter_title": "第十章 浮力",
+      "section_title": "第3节 物体的浮沉条件及应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.675,
+      "review": "mapped"
+    }
+  ]
+}

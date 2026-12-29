@@ -1,0 +1,219 @@
+{
+  "title": "圆锥摆的受力与半径：受力分解与几何投影",
+  "definition": "圆锥摆是小球在水平面做圆周运动的状态；受重力和绳拉力，拉力竖直分力平衡重力、水平分力指向圆心提供向心力，半径等于绳长的水平投影。",
+  "key_points": [
+    "受力图只画重力和绳拉力，不另加向心力。",
+    "竖直方向无加速度，拉力竖直分力平衡重力。",
+    "水平方向合力指向圆心，充当向心力。",
+    "轨道半径是绳长的水平投影，不是绳长本身。",
+    "联立受力方程和几何关系，可求半径、拉力、角速度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立情景",
+      "detail": "先画小球在水平面转动的示意图，标出悬点、绳、运动平面和圆心；再用箭头标出重力与绳拉力，明确不额外画向心力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-08f78aaa61f0_01"
+    },
+    {
+      "step": "找半径",
+      "detail": "沿绳与竖直方向构成直角三角形，标明绳长L、竖直高度h、夹角θ和轨道半径r；说明r是绳长的水平投影。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-08f78aaa61f0_02"
+    },
+    {
+      "step": "分方向",
+      "detail": "把绳拉力分解：竖直分力向上，水平分力指向圆心；小球在竖直方向没有加速度，水平方向需要向心加速度。",
+      "visual": "forces",
+      "id": "step_sxp-physics-08f78aaa61f0_03"
+    },
+    {
+      "step": "列关系",
+      "detail": "按两个方向列式：竖直方向用拉力分力平衡重力，水平方向用拉力分力表示向心力；质量m在联立时常可约去。",
+      "visual": "formula",
+      "id": "step_sxp-physics-08f78aaa61f0_04"
+    },
+    {
+      "step": "解题流程",
+      "detail": "拿到题目先统一单位，厘米化米；再用几何关系求r或h，最后代入角速度、周期、拉力等目标量。",
+      "visual": "flow",
+      "id": "step_sxp-physics-08f78aaa61f0_05"
+    },
+    {
+      "step": "结果检查",
+      "detail": "回看答案：半径应为正且小于绳长；夹角越大，半径越大；拉力应大于重力，因它还要提供水平合力。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-08f78aaa61f0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "直接把绳长当作轨道半径代入向心力公式。",
+      "why": "半径是圆周轨迹到圆心的水平距离，绳长是斜边。",
+      "fix": "先画直角三角形，用绳长、夹角和水平投影求半径。",
+      "id": "mistake_sxp-physics-08f78aaa61f0_01"
+    },
+    {
+      "wrong": "在受力图上额外画一个向心力。",
+      "why": "向心力是合力的效果名称，不是新增加的力。",
+      "fix": "只画重力和拉力，再说明水平合力提供向心力。",
+      "id": "mistake_sxp-physics-08f78aaa61f0_02"
+    },
+    {
+      "wrong": "认为绳的拉力等于小球重力。",
+      "why": "重力只由拉力竖直分力平衡，拉力还有水平分力。",
+      "fix": "按竖直平衡和水平向心两个方向分别列方程。",
+      "id": "mistake_sxp-physics-08f78aaa61f0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确认小球所在平面和圆心，再判断哪些力是真实作用在小球上的力。",
+    "方法：沿竖直方向和指向圆心方向分别列式，不要把所有力混在一个方向里。",
+    "关键步：用拉力分力分别对应重力与向心力，再用绳、竖直高度、半径构成的直角三角形联系未知量。"
+  ],
+  "example_problems": [
+    {
+      "question": "一小球系在不可伸长轻绳下端做圆锥摆，绳长50 cm，绳与竖直方向夹角37°，质量0.20 kg，取g=10 N/kg，sin37°=0.60，cos37°=0.80。求轨道半径、绳拉力和角速度。",
+      "answer": "r=0.30 m，F拉=2.5 N，ω=5 rad/s。",
+      "steps": [
+        "换算：L=50 cm=0.50 m，m=0.20 kg。",
+        "几何：r=L sin37°=0.50×0.60=0.30 m。",
+        "竖直：F拉 cos37°=mg，所以F拉=0.20×10/0.80=2.5 N。",
+        "水平：F拉 sin37°=mω²r，所以ω²=2.5×0.60/(0.20×0.30)=25，ω=5 rad/s。"
+      ],
+      "check": "量纲：r为m，F拉为N，ω²为s⁻²；回代mω²r=0.20×25×0.30=1.5 N，等于F拉 sin37°=1.5 N。",
+      "variants": [
+        "变式：上题中只求向心力大小（答案：1.5 N）。",
+        "变式：绳长改为100 cm、夹角仍为37°，求半径（答案：0.60 m）。"
+      ],
+      "id": "example_sxp-physics-08f78aaa61f0_01"
+    },
+    {
+      "question": "另一圆锥摆的摆线与竖直方向夹角为37°，周期为3.14 s，取g=10 N/kg，π=3.14，tan37°=0.75，cos37°=0.80。求悬点到运动平面的高度、轨道半径和绳长。",
+      "answer": "h=2.5 m，r=1.875 m，L=3.125 m。",
+      "steps": [
+        "换算：P=3.14 s，ω=2π/P=6.28/3.14=2 rad/s。",
+        "受力相除：F拉 sinθ/(F拉 cosθ)=mω²r/(mg)，得tanθ=ω²r/g。",
+        "几何关系tanθ=r/h，因此h=g/ω²=10/2²=2.5 m。",
+        "r=h tan37°=2.5×0.75=1.875 m；L=h/cos37°=2.5/0.80=3.125 m。"
+      ],
+      "check": "回代tanθ=r/h=1.875/2.5=0.75；又ω²r/g=4×1.875/10=0.75；h、r、L的量纲均为m。",
+      "variants": [
+        "变式：若周期改为6.28 s、夹角仍为37°，求轨道半径（答案：7.5 m）。",
+        "变式：若已知悬点到运动平面高度2.5 m、tan37°=0.75，求半径（答案：1.875 m）。"
+      ],
+      "id": "example_sxp-physics-08f78aaa61f0_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据曲线运动与圆周运动、普通高中教科书·物理必修第二册·第六章 圆周运动",
+  "id": "sxp-physics-08f78aaa61f0",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "第五章 曲线运动 · 第五节 圆周运动的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:51:23",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第六章 圆周运动",
+        "section_id": "pep_physics_bx2:2.1",
+        "section_title": "第六章 圆周运动",
+        "pages": [
+          27,
+          47
+        ],
+        "score": 1.213,
+        "quote": "改变，因此，所受合力只改变速度的方向。应该强调的是，向心力并不是像重力、弹力、摩擦力那样作为具有某种性质的力来命名的。它是由某个力或者几个力的合力提供的，是根据力的作用效果命名的。例如，（p.32）8 力由横臂6的挡板对小球的压力提供。球对7 挡板的反作用力，通过横臂的杠杆作用使6 弹簧测力套筒7下降，从而露出标尺8。根据标尺8上露出的红白相间等分标记，可4 5以粗略计算出两个球所受向心力的比值。2 3用上面介绍的器材研究向心力大小与物体的质量、速度和轨道半径的关系（p.34）可以根据受力分析，求出向心力的大G小，…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：受力图只画重力和绳拉力，不另加向心力。",
+    "能在题目情境中运用：竖直方向无加速度，拉力竖直分力平衡重力。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一小球系在不可伸长轻绳下端做圆锥摆，绳长50 cm，绳与竖直方向夹角37°，质量0.20 kg，取g=10 N/kg，sin37°=0.60，cos37°=0.80。求轨道半径、绳拉力和角速度。",
+    "response_levels": {
+      "gap": "出现典型错误：直接把绳长当作轨道半径代入向心力公式。（原因：半径是圆周轨迹到圆心的水平距离，绳长是斜边。）",
+      "partial": "能复述部分结论（如：受力图只画重力和绳拉力，不另加向心力。），但步骤不完整或缺少依据与检查。",
+      "full": "r=0.30 m，F拉=2.5 N，ω=5 rad/s。；并能说明依据：换算：L=50 cm=0.50 m，m=0.20 kg。；检查：量纲：r为m，F拉为N，ω²为s⁻²；回代mω²r=0.20×25×0.30=1.5 N，等于F拉 sin37°=1.5 N。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-08f78aaa61f0_01",
+        "pattern": "直接把绳长当作轨道半径代入向心力公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：直接把绳长当作轨道半径代入向心力公式。",
+        "next_move": "先画直角三角形，用绳长、夹角和水平投影求半径。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-08f78aaa61f0_02",
+        "pattern": "在受力图上额外画一个向心力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在受力图上额外画一个向心力。",
+        "next_move": "只画重力和拉力，再说明水平合力提供向心力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-08f78aaa61f0_03",
+        "pattern": "认为绳的拉力等于小球重力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为绳的拉力等于小球重力。",
+        "next_move": "按竖直平衡和水平向心两个方向分别列方程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:2.1",
+      "page": 27,
+      "book_title": "普通高中教科书·物理必修第二册",
+      "chapter_title": "第六章 圆周运动",
+      "section_title": "第六章 圆周运动",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.213,
+      "review": "mapped"
+    }
+  ]
+}

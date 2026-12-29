@@ -1,0 +1,220 @@
+{
+  "title": "凸桥最高点与凹路最低点的压力：抓向心方向列合力方程",
+  "definition": "在桥路最高点或最低点，先按圆心方向确定合力，再用牛顿第二定律求支持力，并由相互作用关系得到车对路面的压力。",
+  "key_points": [
+    "研究对象取车：只画重力、支持力等真实力，压力属于车对路面的力。",
+    "凸桥最高点圆心向下：重力减支持力提供向心力，压力会变小。",
+    "凹路最低点圆心向上：支持力减重力提供向心力，压力会变大。",
+    "向心力不是新力，而是沿半径方向的合力效果。",
+    "支持力为零是凸桥离面的临界状态。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读图定模型",
+      "detail": "把最高点或最低点附近看成半径为R的圆弧运动，找到圆心位置，确定向心加速度指向圆心。",
+      "visual": "flow",
+      "id": "step_sxp-physics-60f11e2b72f5_01"
+    },
+    {
+      "step": "画真实受力",
+      "detail": "以车为研究对象，画重力mg向下和路面支持力N向上；不要在同一张图上再画车对路面的压力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-60f11e2b72f5_02"
+    },
+    {
+      "step": "选正方向",
+      "detail": "最高点取向下为正，最低点取向上为正；这样合力方向就是向心方向，式子符号更稳。",
+      "visual": "forces",
+      "id": "step_sxp-physics-60f11e2b72f5_03"
+    },
+    {
+      "step": "列最高点方程",
+      "detail": "凸桥最高点：mg-N=mv²/R，先求N，再用相互作用关系换成车对桥的压力。",
+      "visual": "formula",
+      "id": "step_sxp-physics-60f11e2b72f5_04"
+    },
+    {
+      "step": "列最低点方程",
+      "detail": "凹路最低点：N-mg=mv²/R，得到支持力后说明其大小等于车对路面的压力、方向相反。",
+      "visual": "formula",
+      "id": "step_sxp-physics-60f11e2b72f5_05"
+    },
+    {
+      "step": "检查与迁移",
+      "detail": "看N是否为正、压力是否大于重力；单位统一后用同一流程处理各种拱桥顶部、凹形路面底部问题。",
+      "visual": "flow",
+      "id": "step_sxp-physics-60f11e2b72f5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把车对桥的压力和桥对车的支持力画成同一个物体受到的力。",
+      "why": "二者作用对象不同，是一对相互作用力。",
+      "fix": "受力图只画车受到的N，求完后再说压力等大反向。",
+      "id": "mistake_sxp-physics-60f11e2b72f5_01"
+    },
+    {
+      "wrong": "凸桥最高点写成N-mg=mv²/R。",
+      "why": "最高点圆心在下方，合力应向下。",
+      "fix": "取向下为正，写mg-N=mv²/R，并检查N是否非负。",
+      "id": "mistake_sxp-physics-60f11e2b72f5_02"
+    },
+    {
+      "wrong": "把mv²/R当作除重力和支持力外的第三个力。",
+      "why": "向心力只是合力沿半径方向的效果。",
+      "fix": "先画真实力，再按向心方向列合力方程。",
+      "id": "mistake_sxp-physics-60f11e2b72f5_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找圆心：凸桥最高点的向心方向向下，凹路最低点的向心方向向上。",
+    "以车为对象画真实力；重力向下、支持力向上，向心力不要另画。",
+    "按刚才的向心方向列合力方程，再用相互作用关系把支持力换成压力。"
+  ],
+  "example_problems": [
+    {
+      "question": "一辆质量900 kg的小车以72 km/h通过半径50 m的凸形桥最高点，g=10N/kg。求桥对车的支持力和车对桥的压力，并判断车是否离开桥面。",
+      "answer": "桥对车的支持力为1800 N，车对桥的压力为1800 N，车未离开桥面。",
+      "steps": [
+        "先换算速度：72 km/h=72÷3.6=20 m/s。",
+        "最高点圆心向下，取向下为正；车受重力9000 N向下、支持力N向上。",
+        "列式mg-N=mv²/R，故N=mg-mv²/R。",
+        "代入N=900×10-900×20²/50=9000-7200=1800 N。",
+        "车对桥的压力与支持力等大反向，大小为1800 N；N>0，所以未离桥。"
+      ],
+      "check": "单位核对：kg·m/s²=N。量级核对：mv²/R=7200 N小于mg=9000 N，N为正；若N算成负数，说明车已离桥，不能再取桥的支持力。",
+      "variants": [
+        "若车速改为90 km/h，其余不变，压力是多少？（先换算为25 m/s；所需向心力大于重力，车已离桥，压力为0 N）",
+        "若半径改为100 m、车速仍为20 m/s，压力是多少？（5400 N）"
+      ],
+      "id": "example_sxp-physics-60f11e2b72f5_01"
+    },
+    {
+      "question": "一辆质量1200 kg的车以36 km/h通过半径40 m的凹形路面最低点，g=10N/kg。求路面对车的支持力和车对路面的压力。",
+      "answer": "路面对车的支持力为15000 N，车对路面的压力为15000 N，压力方向竖直向下作用于路面。",
+      "steps": [
+        "先换算速度：36 km/h=36÷3.6=10 m/s。",
+        "最低点圆心向上，取向上为正；车受支持力N向上、重力mg向下。",
+        "列式N-mg=mv²/R，故N=mg+mv²/R。",
+        "代入N=1200×10+1200×10²/40=12000+3000=15000 N。",
+        "压力与支持力等大反向，故车对路面的压力为15000 N。"
+      ],
+      "check": "单位核对：结果为kg·m/s²=N。趋势核对：凹底压力应大于重力12000 N，15000 N合理。",
+      "variants": [
+        "若车速改为18 km/h，其余不变，压力是多少？（v=5 m/s，压力为12750 N）",
+        "若半径改为80 m、车速仍为10 m/s，压力是多少？（13500 N）"
+      ],
+      "id": "example_sxp-physics-60f11e2b72f5_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula"
+  ],
+  "source": "自写讲义；依据圆周运动、普通高中教科书·物理必修第二册·第六章 圆周运动",
+  "id": "sxp-physics-60f11e2b72f5",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "第六章 圆周运动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:26:14",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第六章 圆周运动",
+        "section_id": "pep_physics_bx2:2.1",
+        "section_title": "第六章 圆周运动",
+        "pages": [
+          27,
+          47
+        ],
+        "score": 2.647,
+        "quote": "思考与讨论高速公路转弯处和场地自行车比赛的赛道，路面往往有一定的倾斜度。说说这样设计的原因。汽车过拱形桥FN 汽车过拱形桥时的运动也可以看作圆周运动。质量为v m的汽车在拱形桥上以速度v前进，设桥面的圆弧半径为r，我们来分析汽车通过桥的最高点时对桥的压力。（p.41）G图6.4-4 汽车通过拱形桥 选汽车为研究对象。分析汽车所受的力（图6.4-4），如果知道了桥对汽车的支持力FN，桥所受的压力也就知道了。汽车在竖直方向受到重力G和桥的支持力FN，它们的合力就是使汽车做圆周运动的向心力F。鉴于向心加速度的方向是竖直向…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：研究对象取车：只画重力、支持力等真实力，压力属于车对路面的力。",
+    "能在题目情境中运用：凸桥最高点圆心向下：重力减支持力提供向心力，压力会变小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一辆质量900 kg的小车以72 km/h通过半径50 m的凸形桥最高点，g=10N/kg。求桥对车的支持力和车对桥的压力，并判断车是否离开桥面。",
+    "response_levels": {
+      "gap": "出现典型错误：把车对桥的压力和桥对车的支持力画成同一个物体受到的力。（原因：二者作用对象不同，是一对相互作用力。）",
+      "partial": "能复述部分结论（如：研究对象取车：只画重力、支持力等真实力，压力属于车对路面的力。），但步骤不完整或缺少依据与检查。",
+      "full": "桥对车的支持力为1800 N，车对桥的压力为1800 N，车未离开桥面。；并能说明依据：先换算速度：72 km/h=72÷3.6=20 m/s。；检查：单位核对：kg·m/s²=N。量级核对：mv²/R=7200 N小于mg=9000 N，N为正；若N算成负数，说明车已离桥，不能再取桥的支持力。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-60f11e2b72f5_01",
+        "pattern": "把车对桥的压力和桥对车的支持力画成同一个物体受到的力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把车对桥的压力和桥对车的支持力画成同一个物体受到的力。",
+        "next_move": "受力图只画车受到的N，求完后再说压力等大反向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-60f11e2b72f5_02",
+        "pattern": "凸桥最高点写成N-mg=mv²/R。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：凸桥最高点写成N-mg=mv²/R。",
+        "next_move": "取向下为正，写mg-N=mv²/R，并检查N是否非负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-60f11e2b72f5_03",
+        "pattern": "把mv²/R当作除重力和支持力外的第三个力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把mv²/R当作除重力和支持力外的第三个力。",
+        "next_move": "先画真实力，再按向心方向列合力方程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:2.1",
+      "page": 27,
+      "book_title": "普通高中教科书·物理必修第二册",
+      "chapter_title": "第六章 圆周运动",
+      "section_title": "第六章 圆周运动",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.647,
+      "review": "mapped"
+    }
+  ]
+}

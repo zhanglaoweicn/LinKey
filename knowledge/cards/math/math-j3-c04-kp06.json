@@ -1,0 +1,197 @@
+{
+  "title": "升幂/降幂排列：按指定字母次数排序",
+  "definition": "升幂/降幂排列就是把多项式的各项按某个字母的次数从低到高或从高到低重新排序，排序时连同项的符号一起移动。",
+  "key_points": [
+    "先明确按哪个字母排列，再逐项数该字母的次数。",
+    "只数指定字母的指数，其他字母看作常数。",
+    "常数项中指定字母的次数是0，不能漏排。",
+    "降幂从高次到低次，升幂从低次到高次。",
+    "移动项时连同符号一起搬，项数不变。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定对象",
+      "detail": "先找出多项式的每一项，并明确题目要求按哪个字母排列；这个字母就是排序依据。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp06_01"
+    },
+    {
+      "step": "数次数",
+      "detail": "对每一项只数指定字母的指数：如 -x^2y 按 x 排列时次数为2；常数项中该字母次数记0。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp06_02"
+    },
+    {
+      "step": "定方向",
+      "detail": "降幂排列要求次数从大到小；升幂排列要求次数从小到大，方向先定好再动手。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp06_03"
+    },
+    {
+      "step": "搬整项",
+      "detail": "按次数顺序依次写项，每一项连同它前面的符号整体移动；同次数的项可保持原顺序。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp06_04"
+    },
+    {
+      "step": "做核对",
+      "detail": "检查项数是否不变、各项符号是否跟对、指定字母的次数是否按方向单调排列。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp06_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 -x^2 移到前面时写成 x^2，负号丢了。",
+      "why": "只搬了字母部分，没有把符号看成项的一部分。",
+      "fix": "把每一项连同前面的符号整体移动。",
+      "id": "mistake_math-j3-c04-kp06_01"
+    },
+    {
+      "wrong": "常数项不参与排序，随手放在最后。",
+      "why": "误以为常数项没有次数，不能比较。",
+      "fix": "常数项中指定字母的次数为0，按0次参与升/降幂排序。",
+      "id": "mistake_math-j3-c04-kp06_02"
+    },
+    {
+      "wrong": "按所有字母的总次数排序，而不是指定字母的次数。",
+      "why": "没有先明确按哪个字母排列。",
+      "fix": "先圈出指定字母，只数它的指数。",
+      "id": "mistake_math-j3-c04-kp06_03"
+    }
+  ],
+  "hints_ladder": [
+    "先问自己：题目要求按哪个字母排列？要升幂还是降幂？",
+    "把这个字母在每一项中的指数单独列出来，常数项写0。",
+    "按指数顺序把整项连符号搬过去，再核对项数和符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "把多项式 4x^3 - 2x + 7 - x^2 按 x 降幂排列。",
+      "answer": "4x^3 - x^2 - 2x + 7",
+      "steps": [
+        "写出各项：4x^3，-2x，7，-x^2；",
+        "数 x 的次数：4x^3 为3，-x^2 为2，-2x 为1，7 为0；",
+        "降幂要求次数从大到小：3→2→1→0；",
+        "按顺序写项并保留符号：4x^3 - x^2 - 2x + 7。"
+      ],
+      "check": "共4项，x 的次数依次为3,2,1,0，逐项递减；各项符号与原来一致。",
+      "variants": [
+        "把 5 - 3y^4 + y - 2y^2 按 y 升幂排列（5 + y - 2y^2 - 3y^4）",
+        "把 4x^3 - 2x + 7 - x^2 按 x 升幂排列（7 - 2x - x^2 + 4x^3）"
+      ],
+      "id": "example_math-j3-c04-kp06_01"
+    },
+    {
+      "question": "把多项式 2xy^2 - x^2y + 3x^3 - y 按 x 降幂排列。",
+      "answer": "3x^3 - x^2y + 2xy^2 - y",
+      "steps": [
+        "写出各项：2xy^2，-x^2y，3x^3，-y；",
+        "只看 x 的次数：2xy^2 为1，-x^2y 为2，3x^3 为3，-y 为0；",
+        "降幂排序：3→2→1→0；",
+        "依次写项并保留符号：3x^3 - x^2y + 2xy^2 - y。"
+      ],
+      "check": "共4项；x 的次数依次为3,2,1,0；y 不参与次数判断，符号未变。",
+      "variants": [
+        "把 2xy^2 - x^2y + 3x^3 - y 按 x 升幂排列（-y + 2xy^2 - x^2y + 3x^3）"
+      ],
+      "id": "example_math-j3-c04-kp06_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据整式及其加减课标条目、七年级上册整式的加减目录",
+  "id": "math-j3-c04-kp06",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "整式的加减",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 21:22",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先明确按哪个字母排列，再逐项数该字母的次数。",
+    "能在题目情境中运用：只数指定字母的指数，其他字母看作常数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把多项式 4x^3 - 2x + 7 - x^2 按 x 降幂排列。",
+    "response_levels": {
+      "gap": "出现典型错误：把 -x^2 移到前面时写成 x^2，负号丢了。（原因：只搬了字母部分，没有把符号看成项的一部分。）",
+      "partial": "能复述部分结论（如：先明确按哪个字母排列，再逐项数该字母的次数。），但步骤不完整或缺少依据与检查。",
+      "full": "4x^3 - x^2 - 2x + 7；并能说明依据：写出各项：4x^3，-2x，7，-x^2；；检查：共4项，x 的次数依次为3,2,1,0，逐项递减；各项符号与原来一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c04-kp06_01",
+        "pattern": "把 -x^2 移到前面时写成 x^2，负号丢了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 -x^2 移到前面时写成 x^2，负号丢了。",
+        "next_move": "把每一项连同前面的符号整体移动。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp06_02",
+        "pattern": "常数项不参与排序，随手放在最后。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：常数项不参与排序，随手放在最后。",
+        "next_move": "常数项中指定字母的次数为0，按0次参与升/降幂排序。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp06_03",
+        "pattern": "按所有字母的总次数排序，而不是指定字母的次数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：按所有字母的总次数排序，而不是指定字母的次数。",
+        "next_move": "先圈出指定字母，只数它的指数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:2.2",
+      "page": 69,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第二章 整式的加减",
+      "section_title": "２．２整式的加减",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.02,
+      "review": "mapped"
+    }
+  ]
+}

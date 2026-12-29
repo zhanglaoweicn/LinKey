@@ -1,0 +1,198 @@
+{
+  "title": "选定底边并画对应高：找准对边顶点，作垂线段",
+  "definition": "把三角形的一条边定为底边后，从这条底边所对的顶点向底边所在直线作垂线，顶点到垂足的线段就是这条底边对应的高。",
+  "key_points": [
+    "底边可由自己选定，高必须与所选底边对应。",
+    "找底边所对的顶点，垂线一定从这个顶点出发。",
+    "高与底边所在直线成直角，垂足可在边内或边外。",
+    "钝角三角形作高时，常需把底边延长后再作垂线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认准底边和对顶点",
+      "detail": "先圈出题目指定的边，把它叫作底边；再找不在这条边上的那个顶点，它就是这条底边对应的高要出发的点。",
+      "visual": "flow",
+      "id": "step_sxp-math-504c091d35c9_01"
+    },
+    {
+      "step": "贴住底边摆三角尺",
+      "detail": "把三角尺的一条直角边贴住底边，另一条直角边留在三角形一侧，为画垂线做准备。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-504c091d35c9_02"
+    },
+    {
+      "step": "平移到对顶点",
+      "detail": "沿底边平移三角尺，直到另一条直角边经过刚才找到的顶点；平移时不要转动三角尺。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-504c091d35c9_03"
+    },
+    {
+      "step": "画垂线找垂足",
+      "detail": "沿经过顶点的直角边画线段，直到与底边或底边延长线相交，这个交点先记作垂足。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-504c091d35c9_04"
+    },
+    {
+      "step": "标直角并命名高",
+      "detail": "在垂足处画小方角标记，表示高与底边垂直；再把顶点到垂足的线段标成对应的高。",
+      "visual": "labeled",
+      "id": "step_sxp-math-504c091d35c9_05"
+    },
+    {
+      "step": "换底边再比较",
+      "detail": "换一条边当底边时，重复找对顶点、贴直角边、平移、画线、标直角这五步，高会随之改变。",
+      "visual": "flow",
+      "id": "step_sxp-math-504c091d35c9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "从底边的一个端点向对边画一条线段，就把它当高。",
+      "why": "高必须从底边所对的顶点出发，并与底边成直角。",
+      "fix": "先圈出底边，再找不在底边上的那个顶点，从它作垂线。",
+      "id": "mistake_sxp-math-504c091d35c9_01"
+    },
+    {
+      "wrong": "换了底边后，还用原来那条高画线。",
+      "why": "底边变了，对应的顶点也变了，高要重新对应。",
+      "fix": "每换一次底边，都重新找对顶点并作垂线段。",
+      "id": "mistake_sxp-math-504c091d35c9_02"
+    },
+    {
+      "wrong": "垂足在延长线上时，把顶点连到原边端点当高。",
+      "why": "高要落在垂足处，不能为了落在边上而斜着连。",
+      "fix": "先用虚线延长底边，再从顶点作垂线到延长线。",
+      "id": "mistake_sxp-math-504c091d35c9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯着指定的底边，只找不在这条边上的那个顶点。",
+    "方法：用三角尺的一条直角边贴住底边，再平移到那个顶点附近。",
+    "关键步：画完后看交角是不是直角；若垂足在边外，先把底边延长。"
+  ],
+  "example_problems": [
+    {
+      "question": "在方格纸上，B、C在同一水平线上，C在B右边6格；A在B右边2格、上方3格。选BC作底边，画出对应高，并说出高长几格。",
+      "answer": "高是从A向BC作出的垂线段AD，D在B右边2格的BC上，高长3格。",
+      "steps": [
+        "底边定为BC，所对顶点是A。",
+        "BC水平，过A作与BC垂直的竖直线，交BC于D。",
+        "从A向下数到D共3格，所以AD长3格。"
+      ],
+      "check": "AD与BC相交成直角，D在BC上；高长3格与方格数一致。",
+      "variants": [
+        "若C在B右边8格，A仍在B右边2格、上方3格，高长几格？（3格）",
+        "若A改为B右边5格、上方4格，底边BC不变，高长几格？（4格）"
+      ],
+      "id": "example_sxp-math-504c091d35c9_01"
+    },
+    {
+      "question": "在方格纸上，B、C在同一水平线上，C在B右边5格；A在B左边2格、上方3格。选BC作底边，画出对应高，并说出垂足在BC上还是延长线上。",
+      "answer": "把BC向左延长，过A作竖垂线，垂足D在B左边2格的延长线上；高AD长3格。",
+      "steps": [
+        "底边BC水平，对顶点是A。",
+        "A在B左边，垂足会落在BC左端外侧，所以先把BC向左延长。",
+        "过A作竖线交延长线于D，从A到D数3格。"
+      ],
+      "check": "AD与BC所在直线成直角，D在延长线上；数格得3格，位置与A在B左侧2格一致。",
+      "variants": [
+        "若A在B左边1格、上方4格，高长几格？（4格）",
+        "若A在C右边3格、上方2格，垂足在BC的哪一侧？（C的右侧延长线上）"
+      ],
+      "id": "example_sxp-math-504c091d35c9_02"
+    },
+    {
+      "question": "三角形ABC中，AB水平，C在AB上方；先选AB作底边，高从哪个顶点出发？再选AC作底边，高从哪个顶点出发？",
+      "answer": "选AB时，高从C出发；选AC时，高从B出发。",
+      "steps": [
+        "选AB作底边，AB上的点是A、B，所对顶点是C。",
+        "选AC作底边，AC上的点是A、C，所对顶点是B。",
+        "所以高的出发点分别随底边改变。"
+      ],
+      "check": "每次只找不在底边上的那个顶点，并检查高要与所选底边垂直。",
+      "variants": [
+        "选BC作底边，高从哪个顶点出发？（A）",
+        "选AB作底边时，高能不能从A出发？（不能）"
+      ],
+      "id": "example_sxp-math-504c091d35c9_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何、四年级上册目录",
+  "id": "sxp-math-504c091d35c9",
+  "subject": "math",
+  "grade": "四年级上",
+  "chapter": "第五单元 无处不在的图形——多边形的认识 · 信息窗1 三角形构成、稳定性、作高与分类",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:23:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：底边可由自己选定，高必须与所选底边对应。",
+    "能在题目情境中运用：找底边所对的顶点，垂线一定从这个顶点出发。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在方格纸上，B、C在同一水平线上，C在B右边6格；A在B右边2格、上方3格。选BC作底边，画出对应高，并说出高长几格。",
+    "response_levels": {
+      "gap": "出现典型错误：从底边的一个端点向对边画一条线段，就把它当高。（原因：高必须从底边所对的顶点出发，并与底边成直角。）",
+      "partial": "能复述部分结论（如：底边可由自己选定，高必须与所选底边对应。），但步骤不完整或缺少依据与检查。",
+      "full": "高是从A向BC作出的垂线段AD，D在B右边2格的BC上，高长3格。；并能说明依据：底边定为BC，所对顶点是A。；检查：AD与BC相交成直角，D在BC上；高长3格与方格数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-504c091d35c9_01",
+        "pattern": "从底边的一个端点向对边画一条线段，就把它当高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：从底边的一个端点向对边画一条线段，就把它当高。",
+        "next_move": "先圈出底边，再找不在底边上的那个顶点，从它作垂线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-504c091d35c9_02",
+        "pattern": "换了底边后，还用原来那条高画线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：换了底边后，还用原来那条高画线。",
+        "next_move": "每换一次底边，都重新找对顶点并作垂线段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-504c091d35c9_03",
+        "pattern": "垂足在延长线上时，把顶点连到原边端点当高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：垂足在延长线上时，把顶点连到原边端点当高。",
+        "next_move": "先用虚线延长底边，再从顶点作垂线到延长线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

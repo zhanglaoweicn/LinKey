@@ -1,0 +1,211 @@
+{
+  "title": "乘除混合运算：先化除为乘，再定符号约分",
+  "definition": "乘除混合运算按从左到右的顺序进行，先把除法改写成乘以除数的倒数，再根据负因数个数确定符号并约分求值。",
+  "key_points": [
+    "乘除同级，没有括号时从左到右依次计算。",
+    "除以一个非零数，等于乘以它的倒数；除数不能为0。",
+    "先看负因数个数定符号：奇数个负为负，偶数个负为正。",
+    "带括号先算括号内；连乘时先约分再相乘，结果化为最简。"
+  ],
+  "prerequisites": [
+    "math-j3-c02-kp05"
+  ],
+  "teaching_steps": [
+    {
+      "step": "识别运算顺序",
+      "detail": "先观察式子中有无括号；没有括号时，乘除属于同一级运算，按从左到右的顺序进行，不能跳步先算后面的乘法。",
+      "visual": "flow",
+      "id": "step_math-j3-c02-kp09_01"
+    },
+    {
+      "step": "除法转乘法",
+      "detail": "除法改写成乘法：a÷b=a×1/b（b≠0）；把所有除法统一成连乘，便于约分和数负号。",
+      "visual": "formula",
+      "id": "step_math-j3-c02-kp09_02"
+    },
+    {
+      "step": "确定整体符号",
+      "detail": "统一成连乘后，数负因数个数：奇数个负因数结果为负，偶数个为正；同时注意除数不能为0。",
+      "visual": "number-line",
+      "id": "step_math-j3-c02-kp09_03"
+    },
+    {
+      "step": "约分计算",
+      "detail": "先约分再相乘：分子与分母中相同的因数先约去，最后把分子、分母分别相乘，结果化成最简分数。",
+      "visual": "formula",
+      "id": "step_math-j3-c02-kp09_04"
+    },
+    {
+      "step": "检验结果",
+      "detail": "用逆运算或估算检查：符号是否正确，结果大小是否合理，运算顺序是否按从左到右。",
+      "visual": "flow",
+      "id": "step_math-j3-c02-kp09_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "计算 (-8)÷2×(-3) 时先算 2×(-3)=-6，再算 (-8)÷(-6)。",
+      "why": "乘除同级，应先左后右；提前算后面的乘法改变顺序。",
+      "fix": "按从左到右：(-8)÷2=-4，再×(-3)=12。",
+      "id": "mistake_math-j3-c02-kp09_01"
+    },
+    {
+      "wrong": "把 (-12)÷(-3) 写成 (-12)×(-3)。",
+      "why": "除法没有转成乘倒数，直接把除号换成乘号并保留原数。",
+      "fix": "应写成 (-12)×(-1/3)=4。",
+      "id": "mistake_math-j3-c02-kp09_02"
+    },
+    {
+      "wrong": "符号判断只看最后一个负号，忽略中间负因数个数。",
+      "why": "乘除混合中负号个数决定整体符号。",
+      "fix": "先统一成连乘，数负因数个数，奇数负为负，偶数负为正。",
+      "id": "mistake_math-j3-c02-kp09_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找括号和乘除同级运算，明确计算顺序。",
+    "把每个除法都改写成乘以除数的倒数，变成连乘。",
+    "先数负因数定整体符号，再从前到后约分计算。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：(-3/4) ÷ (9/8) × (-2/3)。",
+      "answer": "4/9",
+      "steps": [
+        "除法转乘法：(-3/4)÷(9/8)=(-3/4)×(8/9)。",
+        "先算前两个：(-3/4)×(8/9)=-(3×8)/(4×9)=-2/3。",
+        "再乘(-2/3)：(-2/3)×(-2/3)=4/9。",
+        "负因数有2个，最终为正，与计算一致。"
+      ],
+      "check": "验算：4/9÷(-2/3)=4/9×(-3/2)=-2/3，与第一步结果相同；符号与大小均合理。",
+      "variants": [
+        "计算：(-5/6) ÷ (-10/9) × 3/4。（答案：9/16）",
+        "计算：(-2) ÷ 3 × (-9/4)。（答案：3/2）"
+      ],
+      "id": "example_math-j3-c02-kp09_01"
+    },
+    {
+      "question": "计算：(-12) ÷ [(-3) × 2] × (-1/4)。",
+      "answer": "-1/2",
+      "steps": [
+        "先算括号内：(-3)×2=-6。",
+        "原式=(-12)÷(-6)×(-1/4)。",
+        "除法转乘法或直接算：(-12)÷(-6)=2。",
+        "2×(-1/4)=-1/2。"
+      ],
+      "check": "验算：(-1/2)÷(-1/4)=2，而(-12)÷[(-3)×2]=2；结果一致。",
+      "variants": [
+        "计算：(-18) ÷ [(-2) × 3] × (-1/3)。（答案：-1）"
+      ],
+      "id": "example_math-j3-c02-kp09_02"
+    }
+  ],
+  "visual_needs": [
+    "number-line",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）有理数的运算、人教版七年级上册第一章有理数",
+  "id": "math-j3-c02-kp09",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "有理数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:20",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：乘除同级，没有括号时从左到右依次计算。",
+    "能在题目情境中运用：除以一个非零数，等于乘以它的倒数；除数不能为0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：(-3/4) ÷ (9/8) × (-2/3)。",
+    "response_levels": {
+      "gap": "出现典型错误：计算 (-8)÷2×(-3) 时先算 2×(-3)=-6，再算 (-8)÷(-6)。（原因：乘除同级，应先左后右；提前算后面的乘法改变顺序。）",
+      "partial": "能复述部分结论（如：乘除同级，没有括号时从左到右依次计算。），但步骤不完整或缺少依据与检查。",
+      "full": "4/9；并能说明依据：除法转乘法：(-3/4)÷(9/8)=(-3/4)×(8/9)。；检查：验算：4/9÷(-2/3)=4/9×(-3/2)=-2/3，与第一步结果相同；符号与大小均合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c02-kp09_01",
+        "pattern": "计算 (-8)÷2×(-3) 时先算 2×(-3)=-6，再算 (-8)÷(-6)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算 (-8)÷2×(-3) 时先算 2×(-3)=-6，再算 (-8)÷(-6)。",
+        "next_move": "按从左到右：(-8)÷2=-4，再×(-3)=12。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c02-kp09_02",
+        "pattern": "把 (-12)÷(-3) 写成 (-12)×(-3)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 (-12)÷(-3) 写成 (-12)×(-3)。",
+        "next_move": "应写成 (-12)×(-1/3)=4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c02-kp09_03",
+        "pattern": "符号判断只看最后一个负号，忽略中间负因数个数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：符号判断只看最后一个负号，忽略中间负因数个数。",
+        "next_move": "先统一成连乘，数负因数个数，奇数负为负，偶数负为正。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-j3-c02-kp05",
+      "strength": "hard",
+      "reason": "教研通过：化除为乘后按乘法法则定符号",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：化除为乘后按乘法法则定符号",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 50,
+      "quote": "２．同级运算，从左到右进行；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.308
+    }
+  ]
+}

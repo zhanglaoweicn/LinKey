@@ -1,0 +1,213 @@
+{
+  "title": "蛋白质工程的原理和应用：从结构功能到基因设计的反向流程",
+  "definition": "蛋白质工程以蛋白质结构与功能关系为出发点，先确定目标蛋白性能，再反向设计或合成对应基因，经表达、筛选和验证获得改良蛋白或新蛋白。",
+  "key_points": [
+    "核心思路是“先定蛋白性能，再反推基因序列”，方向与常规基因工程相反。",
+    "结构功能分析是设计起点，关键氨基酸与结构域决定改造位点。",
+    "实现路径为设计或合成基因、构建表达载体、导入宿主表达并筛选。",
+    "应用包括工业酶、医药蛋白和农业性状改良，须检测稳定性与安全性。"
+  ],
+  "prerequisites": [
+    "biology-060"
+  ],
+  "teaching_steps": [
+    {
+      "step": "锁定目标性能",
+      "detail": "从生产或医疗需求出发，明确目标蛋白要改善的指标，如耐热性、催化效率、稳定性，并写出可检测的对照指标。",
+      "visual": "labeled",
+      "id": "step_biology-s075_01"
+    },
+    {
+      "step": "分析结构功能",
+      "detail": "用序列比对和结构模型定位与目标性能相关的氨基酸、结构域或相互作用面，提出“改哪里、为何改”的假设，避免盲目替换。",
+      "visual": "labeled",
+      "id": "step_biology-s075_02"
+    },
+    {
+      "step": "梳理信息流",
+      "detail": "用谱系关系把基因—mRNA—蛋白质—性状连起来，明确改造蛋白性能最终要落到基因序列或表达调控上。",
+      "visual": "pedigree",
+      "id": "step_biology-s075_03"
+    },
+    {
+      "step": "反向设计基因",
+      "detail": "依据目标氨基酸序列查密码子表反推碱基序列，考虑密码子简并性、宿主偏好和表达载体元件，选择定点突变或合成基因。",
+      "visual": "flow",
+      "id": "step_biology-s075_04"
+    },
+    {
+      "step": "表达筛选验证",
+      "detail": "把设计基因接入表达载体并导入宿主，诱导表达后用活性、稳定性检测筛选转化子，同时设原蛋白对照。",
+      "visual": "flow",
+      "id": "step_biology-s075_05"
+    },
+    {
+      "step": "对照评估迭代",
+      "detail": "比较改造前后在相同条件下的性能与表达量；若未达标，回到结构假设调整设计，形成设计—表达—检测—再设计闭环。",
+      "visual": "table",
+      "id": "step_biology-s075_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "蛋白质工程就是直接对蛋白质分子进行定点突变，不需要改造基因。",
+      "why": "直接改造蛋白难以稳定遗传，且可操作的位点有限；工程化应用通常要落到基因上。",
+      "fix": "把“蛋白设计”与“基因操作”分开，明确最终通过改造或合成基因实现。",
+      "id": "mistake_biology-s075_01"
+    },
+    {
+      "wrong": "改一个氨基酸就一定能明显提高酶活性。",
+      "why": "酶性能还受空间结构、表达量、宿主环境和翻译后修饰影响，单一替换可能无效或产生副作用。",
+      "fix": "设计后必须做表达、活性和稳定性检测，并设原蛋白对照。",
+      "id": "mistake_biology-s075_02"
+    },
+    {
+      "wrong": "密码子简并性说明任何碱基改变都不改变氨基酸。",
+      "why": "简并性只覆盖部分同义密码子；碱基改变仍可能改变氨基酸，或影响表达效率。",
+      "fix": "按密码子表逐位核对，并同时检查启动、终止等表达元件。",
+      "id": "mistake_biology-s075_03"
+    }
+  ],
+  "hints_ladder": [
+    "先明确目标蛋白要改善的性能指标，再问哪个结构位点可能影响它。",
+    "从目标氨基酸序列查密码子表反推碱基序列，同时保留表达载体需要的元件。",
+    "改造设计只有进入宿主表达并做对照检测才算验证；结果不达标就回到结构假设调整。"
+  ],
+  "example_problems": [
+    {
+      "question": "某改造酶由两条肽链组成，一条含120个氨基酸，另一条含80个氨基酸。仅考虑编码区，且每条肽链mRNA末端各含1个终止密码子，则编码该蛋白的DNA编码区至少有多少碱基对？",
+      "answer": "606个碱基对（606 bp）。",
+      "steps": [
+        "两条肽链氨基酸总数=120+80=200个。",
+        "每个氨基酸由1个密码子编码，每个密码子3个碱基，200个氨基酸需200×3=600个碱基。",
+        "两条肽链各需1个终止密码子，共2×3=6个碱基。",
+        "mRNA编码区单链碱基数=600+6=606个；对应DNA双链编码区为606个碱基对。"
+      ],
+      "check": "606÷3=202个密码子，其中200个氨基酸密码子+2个终止密码子，量纲为碱基对，自洽。",
+      "variants": "若一条肽链含90个氨基酸、mRNA末端含1个终止密码子，仅考虑编码区，DNA编码区至少多少碱基对？（273 bp）",
+      "id": "example_biology-s075_01"
+    },
+    {
+      "question": "某酶第60位原为甘氨酸，原基因该位点密码子为GGC；拟改为脯氨酸。脯氨酸密码子有CCU、CCC、CCA、CCG。若只追求碱基替换数最少，应选哪个密码子？需替换几个碱基？",
+      "answer": "选CCC；需替换2个碱基。",
+      "steps": [
+        "原密码子为GGC，编码甘氨酸。",
+        "逐个比较四个脯氨酸密码子：GGC→CCU替换3个，GGC→CCC替换2个，GGC→CCA替换3个，GGC→CCG替换3个。",
+        "最少替换数为2，对应CCC。"
+      ],
+      "check": "GGC与CCC仅第1、2位不同，第3位均为C；替换后密码子CCC对应脯氨酸，符合目标。",
+      "variants": "若原密码子为GGA，改为脯氨酸且替换数最少，应选哪个密码子？（CCA，替换2个碱基）",
+      "id": "example_biology-s075_02"
+    }
+  ],
+  "visual_needs": [
+    "pedigree",
+    "flow",
+    "labeled",
+    "table"
+  ],
+  "source": "自写讲义；依据课标条目“基因工程”、教材选择性必修3《生物技术与工程》第3章目录",
+  "id": "biology-s075",
+  "subject": "biology",
+  "grade": "选择性必修3 生物技术与工程",
+  "chapter": "基因工程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心思路是“先定蛋白性能，再反推基因序列”，方向与常规基因工程相反。",
+    "能在题目情境中运用：结构功能分析是设计起点，关键氨基酸与结构域决定改造位点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某改造酶由两条肽链组成，一条含120个氨基酸，另一条含80个氨基酸。仅考虑编码区，且每条肽链mRNA末端各含1个终止密码子，则编码该蛋白的DNA编码区至少有多少碱基对？",
+    "response_levels": {
+      "gap": "出现典型错误：蛋白质工程就是直接对蛋白质分子进行定点突变，不需要改造基因。（原因：直接改造蛋白难以稳定遗传，且可操作的位点有限；工程化应用通常要落到基因上。）",
+      "partial": "能复述部分结论（如：核心思路是“先定蛋白性能，再反推基因序列”，方向与常规基因工程相反。），但步骤不完整或缺少依据与检查。",
+      "full": "606个碱基对（606 bp）。；并能说明依据：两条肽链氨基酸总数=120+80=200个。；检查：606÷3=202个密码子，其中200个氨基酸密码子+2个终止密码子，量纲为碱基对，自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_biology-s075_01",
+        "pattern": "蛋白质工程就是直接对蛋白质分子进行定点突变，不需要改造基因。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：蛋白质工程就是直接对蛋白质分子进行定点突变，不需要改造基因。",
+        "next_move": "把“蛋白设计”与“基因操作”分开，明确最终通过改造或合成基因实现。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_biology-s075_02",
+        "pattern": "改一个氨基酸就一定能明显提高酶活性。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：改一个氨基酸就一定能明显提高酶活性。",
+        "next_move": "设计后必须做表达、活性和稳定性检测，并设原蛋白对照。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_biology-s075_03",
+        "pattern": "密码子简并性说明任何碱基改变都不改变氨基酸。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：密码子简并性说明任何碱基改变都不改变氨基酸。",
+        "next_move": "按密码子表逐位核对，并同时检查启动、终止等表达元件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "biology-060",
+      "strength": "soft",
+      "reason": "教研通过：抗体蛋白质是应用实例背景",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：抗体蛋白质是应用实例背景",
+          "source_method": "ai_proposal_2026-12-20_bio",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_bio_xb3",
+      "section_id": "pep_bio_xb3:3.4",
+      "page": 102,
+      "book_title": "普通高中教科书·生物学选择性必修3 生物技术与工程",
+      "chapter_title": "第3章 基因工程",
+      "section_title": "第4节 蛋白质工程的原理和应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.905,
+      "review": "mapped"
+    }
+  ]
+}

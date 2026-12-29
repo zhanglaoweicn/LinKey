@@ -1,0 +1,202 @@
+{
+  "title": "两边成比例且夹角相等判定相似：锁角配对，顺写顶点",
+  "definition": "若两个三角形中两对对应边的长度比相同，且这两对边夹成的角相等，就可判定这两个三角形相似，顶点须按对应关系排列。",
+  "key_points": [
+    "先看相等角，再确认它是两组待比边的夹角。",
+    "比例式两端要同向：分子一组，分母另一组。",
+    "两对边的配对要围绕同一个角顶点展开。",
+    "写相似时，顶点顺序必须跟着配对走。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "找角",
+      "detail": "先在两个三角形中找一个明显相等或已给出的角，用同色弧线标出；再把夹这个角的两条边加粗，明确要比较的两组边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f6e50090f4fb_01"
+    },
+    {
+      "step": "定配对",
+      "detail": "把第一个三角形中夹角两边的端点，与第二个三角形中对应端点配成两对；配对一旦定下，后续比例与相似顺序都不能随意换。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f6e50090f4fb_02"
+    },
+    {
+      "step": "列比例",
+      "detail": "沿配对方向列长度比，如 AB/DE 与 AC/DF；要求两个比值相等。分子都来自第一个三角形，分母都来自第二个三角形，避免交叉混乱。",
+      "visual": "formula",
+      "id": "step_sxp-math-f6e50090f4fb_03"
+    },
+    {
+      "step": "走流程",
+      "detail": "判断顺序为：角相等？→两对边分别对应？→两组比相等？三项都满足，才用“两边成比例且夹角相等”推出相似。",
+      "visual": "flow",
+      "id": "step_sxp-math-f6e50090f4fb_04"
+    },
+    {
+      "step": "写结论",
+      "detail": "按先前配对写△ABC∽△DEF：A 对 D，B 对 E，C 对 F。顺序错会让后续对应角和对应边全错，因此书写前再核一次顶点。",
+      "visual": "formula",
+      "id": "step_sxp-math-f6e50090f4fb_05"
+    },
+    {
+      "step": "辨边界",
+      "detail": "若相等的角不是成比例两边的夹角，或比的分子分母混用，就不能使用本判定；此时只能寻找其他可证相等关系。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f6e50090f4fb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两组边成比例和一个角相等，就直接判相似。",
+      "why": "这个角若不是那两组边的夹角，条件不够，可能拼出不同形状。",
+      "fix": "先圈出成比例的两边，确认相等角由这两边夹成。",
+      "id": "mistake_sxp-math-f6e50090f4fb_01"
+    },
+    {
+      "wrong": "列成 AB/DF=AC/DE 后仍写△ABC∽△DEF。",
+      "why": "分母端点与分子端点没有按同一配对走，顶点顺序已经乱了。",
+      "fix": "统一配对：AB 对 DE、AC 对 DF，再写 A↔D、B↔E、C↔F。",
+      "id": "mistake_sxp-math-f6e50090f4fb_02"
+    },
+    {
+      "wrong": "只算出一个比值等于1，就说两个三角形相似。",
+      "why": "一边相等或一组比相等只能说明局部关系，不能推出整体形状相同。",
+      "fix": "必须同时验证两对边比相等，并且夹角相等。",
+      "id": "mistake_sxp-math-f6e50090f4fb_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看已知角是不是两组边共同夹出的角；若不是，先换角或换配对。",
+    "把角顶点配成一对，再把从该顶点出发的两条边分别配对，列出两个长度比。",
+    "核对两个比的分子是否同属一个三角形、分母是否同属另一个，再确认配对顺序。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC和△DEF中，AB=6，AC=9，DE=4，DF=6，∠A=∠D=70°。判断两三角形能否由本方法判定相似，并写出对应顺序。",
+      "answer": "△ABC∽△DEF，且对应关系为A↔D、B↔E、C↔F。",
+      "steps": [
+        "计算第一组边比：AB/DE=6/4=3/2。",
+        "计算第二组边比：AC/DF=9/6=3/2。",
+        "两比相等，且AB、AC夹成的角是∠A，DE、DF夹成的角是∠D。",
+        "又因为∠A=∠D，所以按配好的顶点顺序得到△ABC∽△DEF。"
+      ],
+      "check": "6:4与9:6都化为3:2，两个长度比均无单位；相等角确为两组边的夹角，顶点对应无冲突。",
+      "variants": [
+        "若DE=3、DF=4.5，其余不变，结论是（△ABC∽△DEF）",
+        "若把∠D改成65°，其余不变，能否用本方法判定（不能）"
+      ],
+      "id": "example_sxp-math-f6e50090f4fb_01"
+    },
+    {
+      "question": "在△ABC和△DEF中，AB=8，AC=12，DE=6，DF=9，∠B=∠E。能否用本方法判定两三角形相似？说明理由。",
+      "answer": "不能用本方法判定；条件不足，不能直接下相似结论。",
+      "steps": [
+        "计算AB/DE=8/6=4/3，AC/DF=12/9=4/3，两对边比相等。",
+        "与AB、AC对应的夹角应是∠A；与DE、DF对应的夹角应是∠D。",
+        "题给的是∠B=∠E，不是这两组边的夹角相等。",
+        "本方法要求“成比例的两边”和“相等角”位置对应，因此不能套用。"
+      ],
+      "check": "边长比条件成立，但角的位置核对失败；比值均为无量纲，不能弥补夹角不对应。",
+      "variants": [
+        "若把已知角改为∠A=∠D=50°，其余不变，能否用本方法判定（能，△ABC∽△DEF）",
+        "若只给AB/DE=AC/DF，不给角相等，能否用本方法判定（不能）"
+      ],
+      "id": "example_sxp-math-f6e50090f4fb_02"
+    },
+    {
+      "question": "已知∠A=∠D，AB=5，AC=8，DE=10，DF=x。若要用本方法判定△ABC∽△DEF，求x。",
+      "answer": "x=16。",
+      "steps": [
+        "按A↔D、B↔E、C↔F配对，需要满足AB/DE=AC/DF。",
+        "代入数据：5/10=8/x。",
+        "交叉相乘，得5x=80。",
+        "两边同除以5，得x=16。"
+      ],
+      "check": "代回得AB/DE=5/10=1/2，AC/DF=8/16=1/2；x表示边长且为正数，符合要求。",
+      "variants": [
+        "若AB=4、AC=7、DE=12，则DF应取（21）",
+        "若AC↔DE、AB↔DF，且AB=6、AC=9、DE=12，则DF应取（8）"
+      ],
+      "id": "example_sxp-math-f6e50090f4fb_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据相似三角形的判定、九年级上册第28章相似三角形目录",
+  "id": "sxp-math-f6e50090f4fb",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 28.2 相似三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:53:38",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看相等角，再确认它是两组待比边的夹角。",
+    "能在题目情境中运用：比例式两端要同向：分子一组，分母另一组。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC和△DEF中，AB=6，AC=9，DE=4，DF=6，∠A=∠D=70°。判断两三角形能否由本方法判定相似，并写出对应顺序。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两组边成比例和一个角相等，就直接判相似。（原因：这个角若不是那两组边的夹角，条件不够，可能拼出不同形状。）",
+      "partial": "能复述部分结论（如：先看相等角，再确认它是两组待比边的夹角。），但步骤不完整或缺少依据与检查。",
+      "full": "△ABC∽△DEF，且对应关系为A↔D、B↔E、C↔F。；并能说明依据：计算第一组边比：AB/DE=6/4=3/2。；检查：6:4与9:6都化为3:2，两个长度比均无单位；相等角确为两组边的夹角，顶点对应无冲突。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f6e50090f4fb_01",
+        "pattern": "看到两组边成比例和一个角相等，就直接判相似。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两组边成比例和一个角相等，就直接判相似。",
+        "next_move": "先圈出成比例的两边，确认相等角由这两边夹成。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f6e50090f4fb_02",
+        "pattern": "列成 AB/DF=AC/DE 后仍写△ABC∽△DEF。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列成 AB/DF=AC/DE 后仍写△ABC∽△DEF。",
+        "next_move": "统一配对：AB 对 DE、AC 对 DF，再写 A↔D、B↔E、C↔F。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f6e50090f4fb_03",
+        "pattern": "只算出一个比值等于1，就说两个三角形相似。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只算出一个比值等于1，就说两个三角形相似。",
+        "next_move": "必须同时验证两对边比相等，并且夹角相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

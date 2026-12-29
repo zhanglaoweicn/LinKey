@@ -1,0 +1,244 @@
+{
+  "title": "液体压强公式的应用：定液、定深、统一单位后代入",
+  "definition": "液体压强公式的应用，是在g取10N/kg时，把液体密度和液面到所求点的竖直深度换成国际单位后代入p=ρgh，求该处液体产生的压强。",
+  "key_points": [
+    "ρ取液体密度，单位kg/m³；不是容器或物体密度。",
+    "h是液面到所求点的竖直深度，单位m；与容器形状无关。",
+    "先换算单位：cm换成m，g/cm³换成kg/m³，再代入。",
+    "同种液体同一深度压强相等，各方向大小相同。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨对象",
+      "detail": "先读题找出液体种类、所求点和液面位置，把ρ锁定为该液体密度，避免把物体密度代入。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-6c69d874406e_01"
+    },
+    {
+      "step": "定深度",
+      "detail": "从液面竖直向下量到所求点，h不取容器高度，也不取点到容器底的距离。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-6c69d874406e_02"
+    },
+    {
+      "step": "换单位",
+      "detail": "把h换成m，把ρ换成kg/m³；如20cm=0.20m，0.8g/cm³=800kg/m³。",
+      "visual": "table",
+      "id": "step_sxp-physics-6c69d874406e_03"
+    },
+    {
+      "step": "列式代入",
+      "detail": "按g=10N/kg写p=ρgh，先算ρg，再乘h；代入时数值和单位一起带，便于发现错误。",
+      "visual": "formula",
+      "id": "step_sxp-physics-6c69d874406e_04"
+    },
+    {
+      "step": "查结果",
+      "detail": "计算后看单位是否化为Pa，再用生活量级粗判：水下每深约10cm，压强约增1000Pa。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6c69d874406e_05"
+    },
+    {
+      "step": "会比较",
+      "detail": "比较两个位置时，同种液体看深度大小，同深度看密度大小；两因素都变就分别代入算。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6c69d874406e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把h写成容器底部到液面的总高度，忽略所求点位置。",
+      "why": "h不是容器总高，而是液面到该点的竖直距离；总高只对应底部深度。",
+      "fix": "先在图中标出所求点，再从液面竖直向下量到该点。",
+      "id": "mistake_sxp-physics-6c69d874406e_01"
+    },
+    {
+      "wrong": "把ρ写成投入液体中的物体密度。",
+      "why": "公式中的ρ描述产生压强的液体，与浸入其中的物体无关。",
+      "fix": "审题圈出液体名称，如水、盐水、油，再取对应液体密度。",
+      "id": "mistake_sxp-physics-6c69d874406e_02"
+    },
+    {
+      "wrong": "h=20cm直接代入，ρ=0.8g/cm³直接代入。",
+      "why": "单位不统一时，算式混用cm、g/cm³，所得数值不会是Pa。",
+      "fix": "先化成20cm=0.20m、0.8g/cm³=800kg/m³，再计算。",
+      "id": "mistake_sxp-physics-6c69d874406e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找液面与所求点，判断题目是求压强还是比较压强。",
+    "方法：画出液面到所求点的竖直线段，确定h；圈出液体名称确定ρ。",
+    "关键步：统一单位，写p=ρgh后代入；算完用Pa和数量级检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "水池中水深2.0m，g取10N/kg。求水面下1.2m处由水产生的压强；水的密度ρ水=1.0×10³kg/m³。",
+      "answer": "1.2×10⁴Pa",
+      "steps": [
+        "液体是水，ρ=1.0×10³kg/m³。",
+        "h已用m表示：h=1.2m。",
+        "p=ρgh=1.0×10³kg/m³×10N/kg×1.2m=1.2×10⁴Pa。"
+      ],
+      "check": "kg/m³×N/kg×m=N/m²=Pa；水深2.0m大于1.2m，所求点在水内；1.2m对应约12个10cm，压强约12×1000Pa，合理。",
+      "variants": [
+        "池水深2.0m，g取10N/kg，求池底水产生的压强（2.0×10⁴Pa）",
+        "若所求点距水面0.50m，g取10N/kg，求该点水产生的压强（5.0×10³Pa）"
+      ],
+      "id": "example_sxp-physics-6c69d874406e_01"
+    },
+    {
+      "question": "某容器装油，油密度0.8g/cm³，g取10N/kg。求液面下30cm处由油产生的压强。",
+      "answer": "2.4×10³Pa",
+      "steps": [
+        "换算液体密度：ρ油=0.8g/cm³=800kg/m³。",
+        "换算深度：h=30cm=0.30m。",
+        "p=ρgh=800kg/m³×10N/kg×0.30m=2.4×10³Pa。"
+      ],
+      "check": "单位化为kg/m³、m后，积的单位为Pa；800×10×0.30=2400，若换算密度后仍把30cm当作30m代入，会放大100倍，说明换算必要。",
+      "variants": [
+        "把油换成酒精，密度0.8×10³kg/m³，g取10N/kg，液面下25cm处压强（2.0×10³Pa）",
+        "若深度改为45cm，g取10N/kg，油产生压强（3.6×10³Pa）"
+      ],
+      "id": "example_sxp-physics-6c69d874406e_02"
+    },
+    {
+      "question": "盐水的密度为1.2×10³kg/m³，g取10N/kg。某点由盐水产生的压强为4.8×10³Pa，求该点在液面下的深度。",
+      "answer": "0.40m",
+      "steps": [
+        "液体是盐水，ρ=1.2×10³kg/m³，p=4.8×10³Pa。",
+        "由p=ρgh变形得h=p/(ρg)。",
+        "h=4.8×10³Pa÷(1.2×10³kg/m³×10N/kg)=0.40m。"
+      ],
+      "check": "代回：1.2×10³×10×0.40=4.8×10³Pa；单位Pa÷(N/m³)=m，结果合理。",
+      "variants": [
+        "若盐水压强为6.0×10³Pa，g取10N/kg，深度为（0.50m）",
+        "若换成水，g取10N/kg，压强仍为4.8×10³Pa，深度约为（0.48m）"
+      ],
+      "id": "example_sxp-physics-6c69d874406e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据液体的压强、义务教育教科书·物理八年级下册·第九章 压强·第2节 液体的压强",
+  "id": "sxp-physics-6c69d874406e",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第八章 压强 · 探究：液体压强与哪些因素有关",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 05:40:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.2",
+        "section_title": "第2节 液体的压强",
+        "pages": [
+          37,
+          42
+        ],
+        "score": 1.912,
+        "quote": "液体压强的大小我们研究容器中液体内部的压强跟液体的深度、液体的密度之间的定量关系。要想得到液面下某处的压强，可以设想这里有一个水平放置的“平面”。（p.38）利用公式 $ p=\\rho gh $ 计算的时候，密度 $ \\rho $ 的单位一定要用 $ kg/m^{3} $ ，液体深度h的单位要用m，计算出的压强p的单位才是Pa。连通器上端开口、下端连通的容器叫做连通器，如图9.2-5。连通器里装的是相同的液体，当液体不流动时，连通器各部分中的液面高度总是相同的。（p.40）图9.2-8图9.2-93. 如图 9.2…"
+      },
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.4",
+        "section_title": "第4节 流体压强与流速的关系",
+        "pages": [
+          48,
+          52
+        ],
+        "score": 1.584,
+        "quote": "在硬币上方沿着与桌面平行的方向用力吹一口气，硬币就可能跳过木块。是什么力使得硬币向上“跳”起来了？图9.4-1 口吹硬币跳越木块流体压强与流速的关系实验中的硬币，上面只有空气与它接触。吹气时硬币向上“跳”，说明它上面空气向下的压力比较小，下面空气向上的压力比较大。（p.48）要减小压强则相反。2. 液体的压强在密度为 $\\rho$ 的液体内部深度为 $h$ 的地方，液体向各个方向压强 $p$ 的大小都为 $p = \\rho gh$。当连通器里的同种液体不流动时，连通器各部分中的液面高度总是相同的。3. 大气压大气压…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：ρ取液体密度，单位kg/m³；不是容器或物体密度。",
+    "能在题目情境中运用：h是液面到所求点的竖直深度，单位m；与容器形状无关。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "水池中水深2.0m，g取10N/kg。求水面下1.2m处由水产生的压强；水的密度ρ水=1.0×10³kg/m³。",
+    "response_levels": {
+      "gap": "出现典型错误：把h写成容器底部到液面的总高度，忽略所求点位置。（原因：h不是容器总高，而是液面到该点的竖直距离；总高只对应底部深度。）",
+      "partial": "能复述部分结论（如：ρ取液体密度，单位kg/m³；不是容器或物体密度。），但步骤不完整或缺少依据与检查。",
+      "full": "1.2×10⁴Pa；并能说明依据：液体是水，ρ=1.0×10³kg/m³。；检查：kg/m³×N/kg×m=N/m²=Pa；水深2.0m大于1.2m，所求点在水内；1.2m对应约12个10cm，压强约12×1000Pa，合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-6c69d874406e_01",
+        "pattern": "把h写成容器底部到液面的总高度，忽略所求点位置。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把h写成容器底部到液面的总高度，忽略所求点位置。",
+        "next_move": "先在图中标出所求点，再从液面竖直向下量到该点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6c69d874406e_02",
+        "pattern": "把ρ写成投入液体中的物体密度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把ρ写成投入液体中的物体密度。",
+        "next_move": "审题圈出液体名称，如水、盐水、油，再取对应液体密度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6c69d874406e_03",
+        "pattern": "h=20cm直接代入，ρ=0.8g/cm³直接代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：h=20cm直接代入，ρ=0.8g/cm³直接代入。",
+        "next_move": "先化成20cm=0.20m、0.8g/cm³=800kg/m³，再计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.2",
+      "page": 37,
+      "book_title": "义务教育教科书·物理八年级下册",
+      "chapter_title": "第九章 压强",
+      "section_title": "第2节 液体的压强",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.912,
+      "review": "mapped"
+    }
+  ]
+}

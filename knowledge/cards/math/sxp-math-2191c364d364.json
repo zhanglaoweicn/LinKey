@@ -1,0 +1,199 @@
+{
+  "title": "空间向量的线性坐标运算：分量逐步合成法",
+  "definition": "建立空间直角坐标系后，向量坐标由终点坐标减起点坐标得到，线性运算就是把各分量按相同系数逐项相加、相减或数乘。",
+  "key_points": [
+    "向量坐标等于终点坐标减起点坐标，顺序不能反。",
+    "加法、减法按对应分量逐项相加或相减。",
+    "数乘把标量乘到三个分量上，负号也要分配。",
+    "线性组合先数乘、再合并，几何上对应空间折线。",
+    "结果核对看分量个数、符号和坐标顺序。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "在空间图中选原点与三条互相垂直的坐标轴，确定点P(x,y,z)后，向量OP就是(x,y,z)；一般AB等于B坐标减A坐标。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-2191c364d364_01"
+    },
+    {
+      "step": 2,
+      "detail": "若a=(x1,y1,z1)，b=(x2,y2,z2)，则a±b=(x1±x2,y1±y2,z1±z2)，可理解为按三个方向分别合成。",
+      "visual": "formula",
+      "id": "step_sxp-math-2191c364d364_02"
+    },
+    {
+      "step": 3,
+      "detail": "λa=(λx1,λy1,λz1)，-a=(-x1,-y1,-z1)；λ<0时方向反向，长度按|λ|倍变化。",
+      "visual": "formula",
+      "id": "step_sxp-math-2191c364d364_03"
+    },
+    {
+      "step": 4,
+      "detail": "对m a+n b，先分别算m a与n b，再把对应分量相加；遇到起点终点坐标，先转成向量坐标。",
+      "visual": "flow",
+      "id": "step_sxp-math-2191c364d364_04"
+    },
+    {
+      "step": 5,
+      "detail": "在立体图中把a、b平移到同一起点，按平行四边形或折线合成；坐标分量记录三个方向上的累计位移。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-2191c364d364_05"
+    },
+    {
+      "step": 6,
+      "detail": "写完结果后检查三元组顺序、每个分量是否都参与运算、负号是否随系数进入；最后写明向量坐标。",
+      "visual": "formula",
+      "id": "step_sxp-math-2191c364d364_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把向量AB写成A点坐标加B点坐标。",
+      "why": "向量只表示从起点到终点的位移，不是两个位置简单相加。",
+      "fix": "用B的坐标减A的坐标，先标出起点和终点。",
+      "id": "mistake_sxp-math-2191c364d364_01"
+    },
+    {
+      "wrong": "算a-b时把第二、第三个分量仍相加。",
+      "why": "减法符号要作用于整个向量b。",
+      "fix": "把-b=(-x,-y,-z)写出，再逐项相加。",
+      "id": "mistake_sxp-math-2191c364d364_02"
+    },
+    {
+      "wrong": "数乘2a时只把第一个坐标乘2。",
+      "why": "标量放大的是三个方向上的位移。",
+      "fix": "每个分量都乘2，负数系数连同符号一起乘。",
+      "id": "mistake_sxp-math-2191c364d364_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找起点和终点，把几何向量转成三元组坐标。",
+    "方法：明确要求的是和、差还是线性组合，选对应分量公式。",
+    "关键步：先数乘并分配负号，再按分量合并，最后逐项核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知A(1,2,-1)，B(3,0,2)，向量a=AB，b=(2,-1,4)，求3a-2b。",
+      "answer": "(2,-4,1)",
+      "steps": [
+        "AB=(3-1,0-2,2-(-1))=(2,-2,3)，所以a=(2,-2,3)。",
+        "3a=(6,-6,9)，2b=(4,-2,8)。",
+        "3a-2b=(6-4,-6+2,9-8)=(2,-4,1)。"
+      ],
+      "check": "用分量回代：a=(2,-2,3)，b=(2,-1,4)，3a-2b的三个分量分别为6-4、-6+2、9-8，结果三元组合理。",
+      "variants": [
+        "若改为求2a+b。（答案：(6,-5,10)）",
+        "若B改为(5,0,2)，其余不变，求AB。（答案：(4,-2,3)）"
+      ],
+      "id": "example_sxp-math-2191c364d364_01"
+    },
+    {
+      "question": "已知p=(1,-2,3)，q=(-2,1,4)，r=(4,-5,2)，若x p+y q=r，求x、y。",
+      "answer": "x=2，y=-1",
+      "steps": [
+        "由坐标相等得x-2y=4，-2x+y=-5，3x+4y=2。",
+        "由x-2y=4移项得x=4+2y；代入-2x+y=-5，得-8-4y+y=-5。",
+        "合并同类项得-3y=3，化系数得y=-1。",
+        "回代x=4+2y=4-2=2；再代入第三式：3×2+4×(-1)=2，成立。"
+      ],
+      "check": "检验向量：2p-q=(2,-4,6)-(-2,1,4)=(4,-5,2)=r，三个分量完全吻合。",
+      "variants": [
+        "若p=(1,0,2)，q=(0,1,-1)，r=(3,4,2)，求x、y。（答案：x=3，y=4）"
+      ],
+      "id": "example_sxp-math-2191c364d364_02"
+    },
+    {
+      "question": "在空间中，A(0,0,0)，B(2,1,0)，C(0,3,2)，若向量AD=向量AB+向量AC，求D的坐标与向量AD的坐标。",
+      "answer": "D(2,4,2)，向量AD=(2,4,2)",
+      "steps": [
+        "AB=(2,1,0)-(0,0,0)=(2,1,0)，AC=(0,3,2)-(0,0,0)=(0,3,2)。",
+        "AD=AB+AC=(2+0,1+3,0+2)=(2,4,2)。",
+        "A是原点，因此D的坐标等于A+AD=(0,0,0)+(2,4,2)=(2,4,2)。"
+      ],
+      "check": "从A到D的三个方向位移为2、4、2，与AB和AC各分量之和一致；用D坐标减A坐标也得到(2,4,2)。",
+      "variants": [
+        "若B(1,2,0)，C(3,0,1)，A不变，求D。（答案：(4,2,1)）"
+      ],
+      "id": "example_sxp-math-2191c364d364_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "grid"
+  ],
+  "source": "自写讲义；依据空间向量与立体几何、选择性必修第二册第6章空间向量与立体几何目录",
+  "id": "sxp-math-2191c364d364",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第6章 空间向量与立体几何 · 6.2 空间向量的坐标表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:53:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：向量坐标等于终点坐标减起点坐标，顺序不能反。",
+    "能在题目情境中运用：加法、减法按对应分量逐项相加或相减。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知A(1,2,-1)，B(3,0,2)，向量a=AB，b=(2,-1,4)，求3a-2b。",
+    "response_levels": {
+      "gap": "出现典型错误：把向量AB写成A点坐标加B点坐标。（原因：向量只表示从起点到终点的位移，不是两个位置简单相加。）",
+      "partial": "能复述部分结论（如：向量坐标等于终点坐标减起点坐标，顺序不能反。），但步骤不完整或缺少依据与检查。",
+      "full": "(2,-4,1)；并能说明依据：AB=(3-1,0-2,2-(-1))=(2,-2,3)，所以a=(2,-2,3)。；检查：用分量回代：a=(2,-2,3)，b=(2,-1,4)，3a-2b的三个分量分别为6-4、-6+2、9-8，结果三元组合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2191c364d364_01",
+        "pattern": "把向量AB写成A点坐标加B点坐标。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把向量AB写成A点坐标加B点坐标。",
+        "next_move": "用B的坐标减A的坐标，先标出起点和终点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2191c364d364_02",
+        "pattern": "算a-b时把第二、第三个分量仍相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算a-b时把第二、第三个分量仍相加。",
+        "next_move": "把-b=(-x,-y,-z)写出，再逐项相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2191c364d364_03",
+        "pattern": "数乘2a时只把第一个坐标乘2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：数乘2a时只把第一个坐标乘2。",
+        "next_move": "每个分量都乘2，负数系数连同符号一起乘。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

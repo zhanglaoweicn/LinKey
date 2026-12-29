@@ -1,0 +1,231 @@
+{
+  "title": "圆的切点弦方程（探究）：设切点、用过外点、成弦线",
+  "definition": "圆 x²+y²=r² 外一点 P(x₁,y₁) 引两条切线，两个切点所在直线满足 x₁x+y₁y=r²；求法是把切点坐标设出，利用切线过 P 反推。",
+  "key_points": [
+    "圆 x²+y²=r² 上点 T(x₀,y₀) 的切线为 x₀x+y₀y=r²。",
+    "切线过外点 P(x₁,y₁)，得到 x₁x₀+y₁y₀=r²。",
+    "两个切点都满足同一线性方程，故该方程表示切点弦。",
+    "P 外点需 x₁²+y₁²>r²；圆上退化，圆内无实切线。",
+    "一般圆：(x₁-a)(x-a)+(y₁-b)(y-b)=R²。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立图形情境",
+      "detail": "先看图：圆心 O(0,0)，半径 r，外点 P(x₁,y₁)，从 P 作两条切线，切点记为 A、B；目标是求直线 AB 的方程。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e6c7b126dc8b_01"
+    },
+    {
+      "step": "写出单点切线",
+      "detail": "回忆圆上点切线：若 T(x₀,y₀) 在圆上，则 OT 与切线垂直，用点斜式可得 x₀x+y₀y=r²。",
+      "visual": "formula",
+      "id": "step_sxp-math-e6c7b126dc8b_02"
+    },
+    {
+      "step": "让切线经过外点",
+      "detail": "这条切线若来自外点 P，就把 P 的坐标代入切线方程，得到关于切点坐标的条件 x₁x₀+y₁y₀=r²。",
+      "visual": "formula",
+      "id": "step_sxp-math-e6c7b126dc8b_03"
+    },
+    {
+      "step": "反推出切点弦",
+      "detail": "两个切点 A、B 的坐标都满足同一个线性条件；两点确定一条直线，所以把切点坐标换成动点坐标即可。",
+      "visual": "flow",
+      "id": "step_sxp-math-e6c7b126dc8b_04"
+    },
+    {
+      "step": "推广到一般圆",
+      "detail": "圆心 C(a,b)，半径 R。设 X=x-a，Y=y-b；外点相对坐标为 X₁=x₁-a，Y₁=y₁-b，得 X₁X+Y₁Y=R²，再还原。",
+      "visual": "formula",
+      "id": "step_sxp-math-e6c7b126dc8b_05"
+    },
+    {
+      "step": "辨析适用条件",
+      "detail": "外点在圆外时有两条实切线和一条切点弦；点在圆上时切点弦退化为过该点的切线；点在圆内无实切线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e6c7b126dc8b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把切点弦写成过外点 P 的直线，如 x₁x+y₁y=x₁²+y₁²。",
+      "why": "把切点弦与过 P 的切线混了；切点弦连接两个切点，一般不经过 P。",
+      "fix": "设切点时让 P 代入切线，得到 x₀x₁+y₀y₁=r²，再把 (x₀,y₀) 换成 (x,y)。",
+      "id": "mistake_sxp-math-e6c7b126dc8b_01"
+    },
+    {
+      "wrong": "圆上点 T(x₀,y₀) 的切线写成 x₀x+y₀y=r。",
+      "why": "右边应是半径平方，这来自半径垂直切线的推导和 T 在圆上的条件。",
+      "fix": "用 x₀²+y₀²=r² 核对，切线方程右边应写成 r²。",
+      "id": "mistake_sxp-math-e6c7b126dc8b_02"
+    },
+    {
+      "wrong": "一般圆直接套 x₁x+y₁y=R²。",
+      "why": "没有先把圆心平移到原点，原式中的 x、y 不是相对圆心的坐标。",
+      "fix": "先设 X=x-a，Y=y-b，再还原为 (x₁-a)(x-a)+(y₁-b)(y-b)=R²。",
+      "id": "mistake_sxp-math-e6c7b126dc8b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着求两个切点坐标，观察两个切点会共同满足什么条件。",
+    "方法：设一个切点 T(x₀,y₀)，写出圆在 T 处的切线，再让这条切线经过外点 P。",
+    "关键步：把代入后得到的等式看成关于切点坐标的线性方程，判断它对应哪条直线。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知圆 C: x²+y²=25，点 P(5,10) 在圆外，求过 P 的两条切线的切点弦方程。",
+      "answer": "切点弦方程为 x+2y=5。",
+      "steps": [
+        "设任一切点为 T(x₀,y₀)。圆在 T 处的切线为 x₀x+y₀y=25。",
+        "该切线过 P(5,10)，代入得 5x₀+10y₀=25。",
+        "两边同除以 5，得 x₀+2y₀=5。",
+        "两个切点都满足同一线性关系，因此切点所在直线为 x+2y=5。"
+      ],
+      "check": "验算：由 x+2y=5 得 x=5-2y，代入圆方程得 (5-2y)²+y²=25，去括号得 25-20y+5y²=25；移项并合并得 5y²-20y=0，化系数得 y²-4y=0，提公因式得 y(y-4)=0，所以 y=0 或 y=4，对应切点 (5,0)、(-3,4)。两点处切线分别为 x=5、-3x+4y=25，均过 P。",
+      "variants": [
+        "圆 x²+y²=25，外点 P(10,5)，求切点弦方程。（2x+y=5）",
+        "圆 x²+y²=16，外点 P(4,6)，求切点弦方程。（2x+3y=8）"
+      ],
+      "id": "example_sxp-math-e6c7b126dc8b_01"
+    },
+    {
+      "question": "已知圆 C: (x-2)²+(y+1)²=9，点 P(6,5) 在圆外，求切点弦方程。",
+      "answer": "切点弦方程为 2x+3y=11/2。",
+      "steps": [
+        "圆心 C(2,-1)，半径 R=3；设相对坐标 X=x-2，Y=y+1，则外点相对坐标为 X₁=4，Y₁=6。",
+        "平移后圆为 X²+Y²=9，切点弦满足 X₁X+Y₁Y=9，即 4X+6Y=9。",
+        "还原得 4(x-2)+6(y+1)=9。",
+        "去括号得 4x-8+6y+6=9；移项并合并得 4x+6y=11；化系数得 2x+3y=11/2。"
+      ],
+      "check": "验算：外点到圆心距离为 √52，大于 3；圆心到直线 4x+6y=11 的距离为 |8-6-11|/√52=9/√52，小于 3，故该直线与圆有两个实交点；展开与化系数前后方程等价。",
+      "variants": [
+        "圆 (x-1)²+(y-2)²=4，外点 P(5,4)，求切点弦方程。（2x+y=6）",
+        "圆 (x+3)²+(y-1)²=16，外点 P(1,6)，求切点弦方程。（4x+5y=9）"
+      ],
+      "id": "example_sxp-math-e6c7b126dc8b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线与圆的位置关系、普通高中教科书数学选择性必修第一册第二章直线和圆的方程",
+  "id": "sxp-math-e6c7b126dc8b",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第2章 圆与方程 · 问题与探究：圆的切线与切点弦",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:30:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.4",
+        "section_title": "2.4 圆的方程",
+        "pages": [
+          87,
+          95
+        ],
+        "score": 1.86,
+        "quote": "图2.4-2探究点 $M_0(x_0, y_0)$ 在圆 $x^2 + y^2 = r^2$ 内的条件是什么？在圆 $x^2 + y^2 = r^2$ 外的条件又是什么？例 2  $ \\triangle ABC $  的三个顶点分别是 A(5, 1), B(7, -3), C(2, -8), 求  $ \\triangle ABC $  的外接圆的标准方程.（p.88）所以，形如(2)的方程不一定能通过恒等变形变为圆的标准方程。这表明，形如(2)的方程不一定是圆的方程。探究方程 $x^{2} + y^{2} + Dx…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.5",
+        "section_title": "2.5 直线与圆、圆与圆的位置关系",
+        "pages": [
+          96,
+          109
+        ],
+        "score": 1.211,
+        "quote": "分析：如图 2.5-2，容易知道，点  $ P(2,1) $  位于圆  $ O: x^{2} + y^{2} = 1 $  外，经过圆外一点有两条直线与这个圆相切。我们设切线方程为  $ y - 1 = k(x - 2) $ ，k 为斜率。（p.97）$(2) $ l:3x+4y+2=0, $ 圆 $ C:x^{2}+y^{2}-2x=0;$(3) $ l: x + y + 3 = 0, $ 圆 $ C: x^{2} + y^{2} + 2y = 0. $2. 已知直线  $ 4x + 3y - 35 = 0 $…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：圆 x²+y²=r² 上点 T(x₀,y₀) 的切线为 x₀x+y₀y=r²。",
+    "能在题目情境中运用：切线过外点 P(x₁,y₁)，得到 x₁x₀+y₁y₀=r²。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知圆 C: x²+y²=25，点 P(5,10) 在圆外，求过 P 的两条切线的切点弦方程。",
+    "response_levels": {
+      "gap": "出现典型错误：把切点弦写成过外点 P 的直线，如 x₁x+y₁y=x₁²+y₁²。（原因：把切点弦与过 P 的切线混了；切点弦连接两个切点，一般不经过 P。）",
+      "partial": "能复述部分结论（如：圆 x²+y²=r² 上点 T(x₀,y₀) 的切线为 x₀x+y₀y=r²。），但步骤不完整或缺少依据与检查。",
+      "full": "切点弦方程为 x+2y=5。；并能说明依据：设任一切点为 T(x₀,y₀)。圆在 T 处的切线为 x₀x+y₀y=25。；检查：验算：由 x+2y=5 得 x=5-2y，代入圆方程得 (5-2y)²+y²=25，去括号得 25-20y+5y²=25；移项并合并得 5y²-20y=0，化系数得 y²-4y=0，提公因式得 y(y-4)=0，所以 y=0 或 y=4，对应切点 (5,0)、(-3,4)。两点处切线分别为 x=5、-3x+4y=25，"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e6c7b126dc8b_01",
+        "pattern": "把切点弦写成过外点 P 的直线，如 x₁x+y₁y=x₁²+y₁²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把切点弦写成过外点 P 的直线，如 x₁x+y₁y=x₁²+y₁²。",
+        "next_move": "设切点时让 P 代入切线，得到 x₀x₁+y₀y₁=r²，再把 (x₀,y₀) 换成 (x,y)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e6c7b126dc8b_02",
+        "pattern": "圆上点 T(x₀,y₀) 的切线写成 x₀x+y₀y=r。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：圆上点 T(x₀,y₀) 的切线写成 x₀x+y₀y=r。",
+        "next_move": "用 x₀²+y₀²=r² 核对，切线方程右边应写成 r²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e6c7b126dc8b_03",
+        "pattern": "一般圆直接套 x₁x+y₁y=R²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：一般圆直接套 x₁x+y₁y=R²。",
+        "next_move": "先设 X=x-a，Y=y-b，再还原为 (x₁-a)(x-a)+(y₁-b)(y-b)=R²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.4",
+      "page": 87,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.4 圆的方程",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.86,
+      "review": "mapped"
+    }
+  ]
+}

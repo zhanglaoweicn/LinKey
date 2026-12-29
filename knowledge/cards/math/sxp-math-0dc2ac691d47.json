@@ -1,0 +1,184 @@
+{
+  "title": "用圆规比较并搬移线段长度：固定开口，对齐端点",
+  "definition": "把圆规两脚分别对准一条线段的两个端点，保持开口不变，就能把这段长度搬到新起点，也能和另一条线段比长短。",
+  "key_points": [
+    "取长时针尖落一个端点，笔尖调到另一个端点。",
+    "搬移时只握圆规顶部，两脚距离不能被碰变。",
+    "比较要从同一端、同一方向开始，落点才有意义。",
+    "落点在线段内说明取来的长度短，重合等长，在外则长。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确任务",
+      "detail": "先交代任务：不用读数也能把一条线段的长短带到别处。圆规负责夹住长度，直尺只用来画起始线或检查。",
+      "visual": "flow",
+      "id": "step_sxp-math-0dc2ac691d47_01"
+    },
+    {
+      "step": "夹取长度",
+      "detail": "以线段 AB 为例，针尖放在 A，笔尖慢慢调到 B。此时两脚之间的距离就是 AB 的长度，手只握圆规顶部。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0dc2ac691d47_02"
+    },
+    {
+      "step": "搬移到新起点",
+      "detail": "保持开口不变，把针尖移到新起点 O，笔尖在 O 右侧轻划，落点记为 C，就得到与 AB 等长的 OC。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0dc2ac691d47_03"
+    },
+    {
+      "step": "比较两条线段",
+      "detail": "比较 MN 和 PQ 时，仍先取 MN 的开口，再把针尖放在 P，沿 P 到 Q 的方向轻划，观察落点 R。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0dc2ac691d47_04"
+    },
+    {
+      "step": "判断长短",
+      "detail": "若 R 在 P 与 Q 之间，说明 MN 短于 PQ；若 R 与 Q 重合，说明等长；若 R 越过 Q，说明 MN 长于 PQ。",
+      "visual": "flow",
+      "id": "step_sxp-math-0dc2ac691d47_05"
+    },
+    {
+      "step": "规范检查",
+      "detail": "收尾检查：起点是否对准端点，方向是否一致，圆规两脚有没有被碰动；必要时用直尺复量一次。",
+      "visual": "labeled",
+      "id": "step_sxp-math-0dc2ac691d47_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "量完一条线段后，搬移时用手捏住圆规两脚调整方向。",
+      "why": "这样会改变两脚距离，后面画出的线段已经不是原来的长度。",
+      "fix": "只握圆规顶部，需要转向时转整只圆规，不让两脚开合。",
+      "id": "mistake_sxp-math-0dc2ac691d47_01"
+    },
+    {
+      "wrong": "比较两条线段时，针尖一会儿放左端，一会儿放右端。",
+      "why": "起点不统一，笔尖落点就不能直接和另一端比较。",
+      "fix": "两条线段都从同一端开始，并按同一方向搬移。",
+      "id": "mistake_sxp-math-0dc2ac691d47_02"
+    },
+    {
+      "wrong": "看到落点超过对方端点，就说被比较的那条线段短。",
+      "why": "把圆规取来的长度和被比较的对象混在一起了。",
+      "fix": "先看清圆规取的是哪条线，落点超过端点说明取来的那条更长。",
+      "id": "mistake_sxp-math-0dc2ac691d47_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目要的是比长短还是搬出等长线段，找准作为标准的那条线段。",
+    "把圆规两脚分别落在标准线段两端，记住移动时不能改变两脚距离。",
+    "把针尖放到新起点后，观察笔尖落点与指定端点的位置关系，再写出判断。"
+  ],
+  "example_problems": [
+    {
+      "question": "线段 MN 长3厘米，线段 PQ 长5厘米。小宁把圆规开口调到 MN 两端，再把针尖放在 P，沿 P 到 Q 的方向轻划，落点记作 R。R 会在哪里？MN 比 PQ 短多少？",
+      "answer": "R 落在 P 与 Q 之间，MN 比 PQ 短2厘米。",
+      "steps": [
+        "圆规取 MN 的长，得到一段与 MN 一样长的开口，长度是3厘米。",
+        "保持开口不变，针尖放在 P，笔尖轻划得到 R，所以 PR=MN=3厘米。",
+        "PQ=5厘米，3厘米小于5厘米，所以 R 在 P 与 Q 之间。",
+        "相差 5-3=2（厘米），所以 MN 比 PQ 短2厘米。"
+      ],
+      "check": "单位核对：PR 与 PQ 都用厘米；验算：PR+RQ=5厘米时，RQ=2厘米，与 5-3 的结果一致。",
+      "variants": [
+        "若 MN 长4厘米、PQ 长6厘米，R 仍落在 P 与 Q 之间，MN 比 PQ 短（2厘米）。",
+        "若 MN 长6厘米、PQ 长5厘米，R 会落在 Q 的外侧，MN 比 PQ（长）。"
+      ],
+      "id": "example_sxp-math-0dc2ac691d47_01"
+    },
+    {
+      "question": "线段 AB 长6厘米。请在点 O 右侧用圆规搬移出 OC，使 OC 与 AB 一样长。写出圆规开口取法，并求 OC 的长度。",
+      "answer": "开口取两脚分别对准 A、B 的位置；OC=6厘米。",
+      "steps": [
+        "先把圆规针尖放在 A，笔尖调到 B，这时两脚距离等于 AB，也就是6厘米。",
+        "从 O 向右画一条直的路线，保持两脚距离不变，把针尖放到 O。",
+        "笔尖轻划，落点记作 C。因为开口没有改变，OC 与 AB 一样长，即 OC=6厘米。"
+      ],
+      "check": "单位核对：AB、OC 都是厘米；用直尺量 O 到 C，应为6厘米，和 AB 相同。",
+      "variants": [
+        "若 FG=7厘米，从 H 点向右搬移同样长度，新线段 HK=（7厘米）。",
+        "若搬移时开口被碰大，新线段会比原线段（长）。"
+      ],
+      "id": "example_sxp-math-0dc2ac691d47_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何中线段与角的初步认识、三年级下册第二单元线与角目录",
+  "id": "sxp-math-0dc2ac691d47",
+  "subject": "math",
+  "grade": "三年级下",
+  "chapter": "第二单元 繁忙的工地——线与角 · 相关链接 用圆规比较和搬移线段长度",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 14:18:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：取长时针尖落一个端点，笔尖调到另一个端点。",
+    "能在题目情境中运用：搬移时只握圆规顶部，两脚距离不能被碰变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "线段 MN 长3厘米，线段 PQ 长5厘米。小宁把圆规开口调到 MN 两端，再把针尖放在 P，沿 P 到 Q 的方向轻划，落点记作 R。R 会在哪里？MN 比 PQ 短多少？",
+    "response_levels": {
+      "gap": "出现典型错误：量完一条线段后，搬移时用手捏住圆规两脚调整方向。（原因：这样会改变两脚距离，后面画出的线段已经不是原来的长度。）",
+      "partial": "能复述部分结论（如：取长时针尖落一个端点，笔尖调到另一个端点。），但步骤不完整或缺少依据与检查。",
+      "full": "R 落在 P 与 Q 之间，MN 比 PQ 短2厘米。；并能说明依据：圆规取 MN 的长，得到一段与 MN 一样长的开口，长度是3厘米。；检查：单位核对：PR 与 PQ 都用厘米；验算：PR+RQ=5厘米时，RQ=2厘米，与 5-3 的结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0dc2ac691d47_01",
+        "pattern": "量完一条线段后，搬移时用手捏住圆规两脚调整方向。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：量完一条线段后，搬移时用手捏住圆规两脚调整方向。",
+        "next_move": "只握圆规顶部，需要转向时转整只圆规，不让两脚开合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0dc2ac691d47_02",
+        "pattern": "比较两条线段时，针尖一会儿放左端，一会儿放右端。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较两条线段时，针尖一会儿放左端，一会儿放右端。",
+        "next_move": "两条线段都从同一端开始，并按同一方向搬移。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0dc2ac691d47_03",
+        "pattern": "看到落点超过对方端点，就说被比较的那条线段短。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到落点超过对方端点，就说被比较的那条线段短。",
+        "next_move": "先看清圆规取的是哪条线，落点超过端点说明取来的那条更长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

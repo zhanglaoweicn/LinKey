@@ -1,0 +1,210 @@
+{
+  "title": "空间向量基本定理：不共面基底唯一分解法",
+  "definition": "若三个向量不共面，则空间中任一向量都可唯一地表示为这三个向量的线性组合，这组不共面向量称为空间的一个基底。",
+  "key_points": [
+    "基底三向量必须不共面；零向量不能作基向量。",
+    "任一空间向量都可沿同一基底分解，且系数唯一。",
+    "分解的实质是设系数后比较基向量系数，解三元一次方程组。",
+    "三向量共面当且仅当其中一个可由另两个（或基底）线性表示。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立直观",
+      "detail": "借助平行六面体，把同一顶点出发的三条棱方向看作三个向量；若它们不共面，就能“张成”整个空间，为任意向量提供分解框架。",
+      "visual": "solid-3d",
+      "id": "step_math-s044_01"
+    },
+    {
+      "step": "给出定理",
+      "detail": "若a,b,c不共面，则对任意空间向量p，存在唯一的实数x,y,z使p=xa+yb+zc；a,b,c称为一个基底。",
+      "visual": "formula",
+      "id": "step_math-s044_02"
+    },
+    {
+      "step": "说明唯一性",
+      "detail": "假设两组系数都表示p，作差得xa+yb+zc=0；由不共面可知各系数只能为0，于是两组系数相等。",
+      "visual": "flow",
+      "id": "step_math-s044_03"
+    },
+    {
+      "step": "分解操作",
+      "detail": "先定基底顺序，设目标向量为xa+yb+zc；把题中所有向量都换成该基底，整理后比较系数列方程。",
+      "visual": "formula",
+      "id": "step_math-s044_04"
+    },
+    {
+      "step": "判别共面",
+      "detail": "在基底a,b,c下，向量p,q,r共面可转化为存在不全为零的α,β,γ使αp+βq+γr=0，再比较系数求解。",
+      "visual": "geometry-2d",
+      "id": "step_math-s044_05"
+    },
+    {
+      "step": "例题示范",
+      "detail": "平行六面体中点向量先沿棱分解，再用中点关系取一半；四面体中点同理，最后把结果整理成基底系数形式。",
+      "visual": "solid-3d",
+      "id": "step_math-s044_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要三个向量不平行就能作基底。",
+      "why": "不平行只保证两两不共线，仍可能三个向量共面，无法张成整个空间。",
+      "fix": "必须说明三个向量不共面，可用混合积、行列式或“不能全在同一平面内”来判断。",
+      "id": "mistake_math-s044_01"
+    },
+    {
+      "wrong": "分解式xa+yb+zc中系数可以随意交换，和向量顺序无关。",
+      "why": "基底顺序固定后，系数与基向量一一对应，交换系数会改变所表示的向量。",
+      "fix": "先定基底顺序，再按对应系数书写，比较系数时也按同一顺序核对。",
+      "id": "mistake_math-s044_02"
+    },
+    {
+      "wrong": "由xa+yb+zc=0且a,b,c非零，直接得x=y=z=0。",
+      "why": "非零向量仍可能共面，共面时存在非零系数的线性组合等于零。",
+      "fix": "强调不共面条件：只有a,b,c不共面时，零线性组合才推出各系数全为零。",
+      "id": "mistake_math-s044_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断三个向量是否不共面，再讨论它们能否作为基底；不要只看到两两不平行。",
+    "把目标向量和题中所有已知向量都设成同一组基底的线性组合，保持基底顺序固定。",
+    "比较等式两边同一基向量的系数，列方程组求解；注意唯一性依赖不共面条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "在平行六面体ABCD-A1B1C1D1中，设向量AB=a，向量AD=b，向量AA1=c。M为AC1的中点，求向量AM。",
+      "answer": "向量AM=(1/2)(a+b+c)",
+      "steps": [
+        "先沿棱分解：向量AC1=向量AB+向量AD+向量AA1=a+b+c。",
+        "M是AC1中点，所以向量AM=(1/2)向量AC1。",
+        "代入得向量AM=(1/2)(a+b+c)。"
+      ],
+      "check": "取a,b,c为单位正交基底，则AC1对应(1,1,1)，AM对应(1/2,1/2,1/2)，与答案系数一致。",
+      "variants": [
+        "N为BD1的中点，求向量AN（答案：(1/2)(a+b+c)）",
+        "E在AC1上且AE:EC1=1:2，求向量AE（答案：(1/3)(a+b+c)）"
+      ],
+      "id": "example_math-s044_01"
+    },
+    {
+      "question": "已知a,b,c不共面，p=2a-b+c，q=a+b-2c，r=3a-c。判断p,q,r是否共面；若共面，写出线性关系。",
+      "answer": "共面，且r=p+q。",
+      "steps": [
+        "计算p+q=(2a+a)+(-b+b)+(c-2c)=3a-c。",
+        "因为3a-c=r，所以r=p+q。",
+        "存在不全为零的系数使r-p-q=0，因此p,q,r共面。"
+      ],
+      "check": "逐项核对系数：a的系数3=2+1，b的系数0=-1+1，c的系数-1=1-2，等式成立。",
+      "variants": [
+        "若r=3a+2b-c，判断p,q,r是否共面（答案：不共面）",
+        "若r=5a-b，判断p,q,r是否共面（答案：共面，r=2p+q）"
+      ],
+      "id": "example_math-s044_02"
+    },
+    {
+      "question": "在四面体OABC中，设向量OA=a，向量OB=b，向量OC=c。P为BC中点，Q为OP中点，求向量AQ。",
+      "answer": "向量AQ=-a+(1/4)b+(1/4)c",
+      "steps": [
+        "向量OP=(1/2)(向量OB+向量OC)=(1/2)(b+c)。",
+        "Q为OP中点，所以向量OQ=(1/2)向量OP=(1/4)(b+c)。",
+        "向量AQ=向量OQ-向量OA=(1/4)(b+c)-a。"
+      ],
+      "check": "取O为原点，a=(1,0,0)，b=(0,1,0)，c=(0,0,1)，则Q=(0,1/4,1/4)，A=(1,0,0)，AQ=(-1,1/4,1/4)，与答案一致。",
+      "variants": [
+        "若Q满足向量OQ=2向量QP，求向量AQ（答案：-a+(1/3)b+(1/3)c）",
+        "若P为BC中点，Q为AP中点，求向量OQ（答案：(1/2)a+(1/4)b+(1/4)c）"
+      ],
+      "id": "example_math-s044_03"
+    }
+  ],
+  "visual_needs": [
+    "solid-3d",
+    "geometry-2d",
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据空间向量与立体几何（课标条目名）、选择性必修第一册空间向量与立体几何（教材册次目录）",
+  "id": "math-s044",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "空间向量与立体几何",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：基底三向量必须不共面；零向量不能作基向量。",
+    "能在题目情境中运用：任一空间向量都可沿同一基底分解，且系数唯一。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在平行六面体ABCD-A1B1C1D1中，设向量AB=a，向量AD=b，向量AA1=c。M为AC1的中点，求向量AM。",
+    "response_levels": {
+      "gap": "出现典型错误：只要三个向量不平行就能作基底。（原因：不平行只保证两两不共线，仍可能三个向量共面，无法张成整个空间。）",
+      "partial": "能复述部分结论（如：基底三向量必须不共面；零向量不能作基向量。），但步骤不完整或缺少依据与检查。",
+      "full": "向量AM=(1/2)(a+b+c)；并能说明依据：先沿棱分解：向量AC1=向量AB+向量AD+向量AA1=a+b+c。；检查：取a,b,c为单位正交基底，则AC1对应(1,1,1)，AM对应(1/2,1/2,1/2)，与答案系数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s044_01",
+        "pattern": "只要三个向量不平行就能作基底。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要三个向量不平行就能作基底。",
+        "next_move": "必须说明三个向量不共面，可用混合积、行列式或“不能全在同一平面内”来判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s044_02",
+        "pattern": "分解式xa+yb+zc中系数可以随意交换，和向量顺序无关。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：分解式xa+yb+zc中系数可以随意交换，和向量顺序无关。",
+        "next_move": "先定基底顺序，再按对应系数书写，比较系数时也按同一顺序核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s044_03",
+        "pattern": "由xa+yb+zc=0且a,b,c非零，直接得x=y=z=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由xa+yb+zc=0且a,b,c非零，直接得x=y=z=0。",
+        "next_move": "强调不共面条件：只有a,b,c不共面时，零线性组合才推出各系数全为零。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:1.2",
+      "page": 16,
+      "quote": "空间任意三个不共面的向量都可以构成空间的一个基底。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.381
+    }
+  ]
+}

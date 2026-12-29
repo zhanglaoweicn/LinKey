@@ -1,0 +1,189 @@
+{
+  "title": "质谱仪的加速与偏转：能量求速，磁力定半径",
+  "definition": "质谱仪让带电粒子先经电压加速获得动能，再在匀强磁场中受洛伦兹力作圆周运动，用轨道半径或落点位置反推比荷或质量。",
+  "key_points": [
+    "加速区用动能定理：|q|U=1/2mv²（粒子由静止加速）。",
+    "偏转区洛伦兹力始终垂直速度，只改方向不做功。",
+    "圆周条件：|q|vB=mv²/R，所以R=mv/(|q|B)。",
+    "联立得m/|q|=B²R²/(2U)，同电荷量时R越大质量越大。",
+    "探测屏读数常对应直径2R，读图先找圆心和入射方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 读装置流程",
+      "detail": "先按离子源、加速区、偏转区、探测区串起工作过程，明确电场负责改变速率，磁场负责改变方向，后续公式分区使用。",
+      "visual": "flow",
+      "id": "step_sxp-physics-9f5316e753bc_01"
+    },
+    {
+      "step": "2. 处理加速区",
+      "detail": "画出加速电压U和极板极性，确认电场对粒子做正功；由静止出发时用|q|U=1/2mv²求进入磁场的速度。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-9f5316e753bc_02"
+    },
+    {
+      "step": "3. 判定偏转方向",
+      "detail": "在入射点画速度方向和磁场方向，正离子用左手定则判洛伦兹力方向，负离子取反；受力指向圆心的一侧。",
+      "visual": "forces",
+      "id": "step_sxp-physics-9f5316e753bc_03"
+    },
+    {
+      "step": "4. 建立圆周方程",
+      "detail": "把进入磁场的速度作为已知量：洛伦兹力提供向心力，写出|q|vB=mv²/R，整理出R=mv/(|q|B)，强调此区速率不变。",
+      "visual": "formula",
+      "id": "step_sxp-physics-9f5316e753bc_04"
+    },
+    {
+      "step": "5. 联立消去速度",
+      "detail": "从静止加速时联立|q|U=1/2mv²与半径式，得到m/|q|=B²R²/(2U)；再按题图把落点距离换成R。",
+      "visual": "formula",
+      "id": "step_sxp-physics-9f5316e753bc_05"
+    },
+    {
+      "step": "6. 比较粒子质量",
+      "detail": "比较不同粒子时固定B、U和电荷量，半径越大质量越大；读图时先找圆心，再判断题中给的是R、2R还是落点差。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-9f5316e753bc_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把加速电压U直接当成进入磁场的速度。",
+      "why": "U的单位是伏特，表示电场做功与电荷量的关系，不是速度。",
+      "fix": "先用|q|U=1/2mv²求v，再代入R=mv/(|q|B)。",
+      "id": "mistake_sxp-physics-9f5316e753bc_01"
+    },
+    {
+      "wrong": "认为洛伦兹力让粒子越转越快。",
+      "why": "洛伦兹力始终垂直于速度，只改变运动方向，不做功。",
+      "fix": "偏转区保持速率不变，只写方向改变和向心力关系。",
+      "id": "mistake_sxp-physics-9f5316e753bc_02"
+    },
+    {
+      "wrong": "把探测屏上的入射点到落点距离一律当半径。",
+      "why": "半圆轨迹中这段距离通常是直径2R，直接当R会使质量差4倍。",
+      "fix": "先画轨迹和圆心，确认题目给的是R、2R还是两束落点差。",
+      "id": "mistake_sxp-physics-9f5316e753bc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清加速区和偏转区，前者由电场做功，后者由磁力转向。",
+    "方法：加速区列能量关系，偏转区列洛伦兹力充当向心力的关系。",
+    "关键步：统一单位后用落点几何求R，再消去v；最后按题意判断求质量还是比荷。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：某正离子电荷量q=3.2×10^-19 C，质量m=6.4×10^-26 kg，从静止经U=2.0 kV加速后，垂直进入B=0.20 T的匀强磁场，求进入磁场时速率、圆周半径；若粒子在磁场中运动半周后打到探测板，求落点与入射点距离。",
+      "answer": "v≈1.4×10^5 m/s，R≈0.14 m，落点与入射点距离约0.28 m。",
+      "steps": [
+        "换单位：U=2.0 kV=2.0×10^3 V，q、m、B已是国际单位制。",
+        "加速区：由qU=1/2mv²，v=√(2qU/m)=√(2×3.2×10^-19×2.0×10^3÷6.4×10^-26)=√(2.0×10^10)≈1.4×10^5 m/s。",
+        "偏转区：R=mv/(qB)=6.4×10^-26×1.4×10^5÷(3.2×10^-19×0.20)≈0.14 m。",
+        "半周轨迹回到边界，落点间距为直径d=2R≈0.28 m。"
+      ],
+      "check": "量纲核对：qU为J，2qU/m为m²/s²；代回qvB≈9.1×10^-15 N，mv²/R≈9.1×10^-15 N，数值一致。",
+      "variants": [
+        "若加速电压增为8.0 kV，其他不变，半径变为原来的多少倍？（2倍）",
+        "若只把磁感应强度减半，半径变为原来的多少倍？（2倍）",
+        "若入射点与落点距离为0.28 m，则半径为多少？（0.14 m）"
+      ],
+      "id": "example_sxp-physics-9f5316e753bc_01"
+    },
+    {
+      "question": "自编题：一种正离子从静止经5.0 kV加速，随后垂直进入0.40 T的匀强磁场。离子电荷量q=1.6×10^-19 C，探测板上入射点到落点距离为0.30 m，且轨迹为半圆，求该离子质量。",
+      "answer": "m≈5.8×10^-26 kg。",
+      "steps": [
+        "换单位：U=5.0 kV=5.0×10^3 V；半圆轨迹给出d=2R，所以R=0.30 m÷2=0.15 m。",
+        "由qU=1/2mv²和qvB=mv²/R消去v，得m=qB²R²/(2U)。",
+        "代入：m=1.6×10^-19×(0.40)²×(0.15)²÷[2×5.0×10^3]=5.76×10^-26 kg≈5.8×10^-26 kg。"
+      ],
+      "check": "量纲核对：qB²R²/U为kg；反代R²=2mU/(qB²)得0.0225 m²，开方R=0.15 m，直径为0.30 m。",
+      "variants": [
+        "若落点距离变为0.60 m，质量为原来的多少倍？（4倍）",
+        "若加速电压加倍而半径不变，质量变为原来的多少倍？（2倍）",
+        "若电荷量加倍而半径不变，质量变为原来的多少倍？（2倍）"
+      ],
+      "id": "example_sxp-physics-9f5316e753bc_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "forces",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据带电粒子在匀强磁场中的运动课标条目、选择性必修第二册第五章磁场目录",
+  "id": "sxp-physics-9f5316e753bc",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第五章 磁场 · 第三节 带电粒子在匀强磁场中的圆周运动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:10:58",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：加速区用动能定理：|q|U=1/2mv²（粒子由静止加速）。",
+    "能在题目情境中运用：偏转区洛伦兹力始终垂直速度，只改方向不做功。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：某正离子电荷量q=3.2×10^-19 C，质量m=6.4×10^-26 kg，从静止经U=2.0 kV加速后，垂直进入B=0.20 T的匀强磁场，求进入磁场时速率、圆周半径；若粒子在磁场中运动半周后打到探测板，求落点与入射点距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把加速电压U直接当成进入磁场的速度。（原因：U的单位是伏特，表示电场做功与电荷量的关系，不是速度。）",
+      "partial": "能复述部分结论（如：加速区用动能定理：|q|U=1/2mv²（粒子由静止加速）。），但步骤不完整或缺少依据与检查。",
+      "full": "v≈1.4×10^5 m/s，R≈0.14 m，落点与入射点距离约0.28 m。；并能说明依据：换单位：U=2.0 kV=2.0×10^3 V，q、m、B已是国际单位制。；检查：量纲核对：qU为J，2qU/m为m²/s²；代回qvB≈9.1×10^-15 N，mv²/R≈9.1×10^-15 N，数值一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-9f5316e753bc_01",
+        "pattern": "把加速电压U直接当成进入磁场的速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把加速电压U直接当成进入磁场的速度。",
+        "next_move": "先用|q|U=1/2mv²求v，再代入R=mv/(|q|B)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-9f5316e753bc_02",
+        "pattern": "认为洛伦兹力让粒子越转越快。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为洛伦兹力让粒子越转越快。",
+        "next_move": "偏转区保持速率不变，只写方向改变和向心力关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-9f5316e753bc_03",
+        "pattern": "把探测屏上的入射点到落点距离一律当半径。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把探测屏上的入射点到落点距离一律当半径。",
+        "next_move": "先画轨迹和圆心，确认题目给的是R、2R还是两束落点差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "title": "一元二次方程（定义、一般形式、一元二次方程的解）：识别、化式与验根",
+  "definition": "整理成整式等式后，若只含一个未知数且最高次幂为2，就能写成ax²+bx+c=0（a、b、c为常数且a≠0）；使等式成立的未知数值叫它的解。",
+  "key_points": [
+    "识别先看是否整式方程，再看未知数个数与最高次幂。",
+    "化为一般式要去括号、移项、合并同类项，按降幂排列。",
+    "ax²+bx+c=0中a≠0；a决定二次项，b、c可为0。",
+    "检验解：把数值代入原方程，左右相等才算成立。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察外形，先筛整式方程",
+      "detail": "给出若干等式，让学生先判断是否为整式方程，再数未知数、看最高次幂；先不被表面的x²位置干扰。",
+      "visual": "flow",
+      "id": "step_sxp-math-2e95fd42f9f6_01"
+    },
+    {
+      "step": "整理到一边",
+      "detail": "用去括号、移项、合并同类项，把方程化为“表达式=0”；强调整理过程不改变方程的解。",
+      "visual": "formula",
+      "id": "step_sxp-math-2e95fd42f9f6_02"
+    },
+    {
+      "step": "写出一般形式",
+      "detail": "按x²项、x项、常数项的顺序排列为ax²+bx+c=0，并明确a不能为0，b和c可以取0。",
+      "visual": "formula",
+      "id": "step_sxp-math-2e95fd42f9f6_03"
+    },
+    {
+      "step": "识别易混情况",
+      "detail": "缺一次项或缺常数项仍可能是二次；若二次项在合并后抵消，整理后就不是一元二次方程。",
+      "visual": "flow",
+      "id": "step_sxp-math-2e95fd42f9f6_04"
+    },
+    {
+      "step": "理解解的含义",
+      "detail": "方程的解就是能让等式成立的未知数取值；检验时优先代入原方程，也可代入化简后的等价方程。",
+      "visual": "flow",
+      "id": "step_sxp-math-2e95fd42f9f6_05"
+    },
+    {
+      "step": "形成判断闭环",
+      "detail": "按“是否整式—未知数个数—最高次幂—一般形式—代入验算”的顺序完成判断，减少漏检。",
+      "visual": "flow",
+      "id": "step_sxp-math-2e95fd42f9f6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到x²就判为一元二次方程，如x²+y=1也判为是。",
+      "why": "忽略未知数个数要求，把二元关系误判成一元关系。",
+      "fix": "先数未知数，只有整理后只含一个未知数才继续判断。",
+      "id": "mistake_sxp-math-2e95fd42f9f6_01"
+    },
+    {
+      "wrong": "把2x²+3x=2x²+1判为一元二次方程。",
+      "why": "没有移项合并，整理后二次项会抵消。",
+      "fix": "先移到一边并合并同类项，再看二次项系数是否为0。",
+      "id": "mistake_sxp-math-2e95fd42f9f6_02"
+    },
+    {
+      "wrong": "检验x=2时只代入二次项，看到部分相等就认为成立。",
+      "why": "代入不完整，漏掉一次项和常数项。",
+      "fix": "把2替换每一个x，算完两边再比较。",
+      "id": "mistake_sxp-math-2e95fd42f9f6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把每个式子整理成一边为0的形式，再判断类别。",
+    "方法：按去括号、移项、合并同类项、降幂排列的顺序处理。",
+    "关键步：盯住二次项系数整理后是否为0，验根时每个未知数位置都要替换。"
+  ],
+  "example_problems": [
+    {
+      "question": "把方程(x+3)(x-2)=4x+1化为一般形式，并指出a、b、c。",
+      "answer": "一般式为x²-3x-7=0；a=1，b=-3，c=-7。",
+      "steps": [
+        "展开左边：(x+3)(x-2)=x²+x-6。",
+        "移项：x²+x-6-4x-1=0。",
+        "合并同类项：x²-3x-7=0。",
+        "对照ax²+bx+c=0，得a=1，b=-3，c=-7。"
+      ],
+      "check": "验算：把x²-3x-7=0两边加4x+1，得x²+x-6=4x+1；左边正是(x+3)(x-2)的展开式，核对无误。",
+      "variants": [
+        "把2x(x-1)=x²+5化为一般式（答案：x²-2x-5=0）。"
+      ],
+      "id": "example_sxp-math-2e95fd42f9f6_01"
+    },
+    {
+      "question": "判断下列等式整理后是否属于一元二次方程，属于的写出一般式：①3x(x-1)=2x²+5；②4x²+2x=4x²-9；③(x-2)²+3x=10。",
+      "answer": "①是，x²-3x-5=0；②不是，整理后为2x+9=0；③是，x²-x-6=0。",
+      "steps": [
+        "①展开并移项：3x²-3x-2x²-5=0。",
+        "①合并：x²-3x-5=0，二次项系数为1，所以属于。",
+        "②移项合并：4x²+2x-4x²+9=0，即2x+9=0；二次项抵消，所以不属于。",
+        "③展开得x²-4x+4+3x=10，移项合并得x²-x-6=0，所以属于。"
+      ],
+      "check": "验算：①合并后最高次幂为2；②二次项抵消后只剩一次式；③展开与移项结果一致，均符合判断结论。",
+      "variants": [
+        "判断5x²+2=5x²-3x是否为一元二次方程（答案：不是，整理为3x+2=0）。"
+      ],
+      "id": "example_sxp-math-2e95fd42f9f6_02"
+    },
+    {
+      "question": "判断x=3是否为方程x²-2x=15的解。",
+      "answer": "x=3不是该方程的解。",
+      "steps": [
+        "把x=3代入左边：3²-2×3=9-6=3。",
+        "右边为15。",
+        "因为3≠15，所以x=3不满足原等式。"
+      ],
+      "check": "验算：化为一般式x²-2x-15=0；代x=3得9-6-15=-12≠0，与代入原式结论一致。",
+      "variants": [
+        "判断x=-2是否为x²+5x+6=0的解（答案：是）。"
+      ],
+      "id": "example_sxp-math-2e95fd42f9f6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据一元二次方程概念学习条目、八年级上册数学教材目录",
+  "id": "sxp-math-2e95fd42f9f6",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第21章 一元二次方程 · 21.1 一元二次方程的概念",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:31:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：识别先看是否整式方程，再看未知数个数与最高次幂。",
+    "能在题目情境中运用：化为一般式要去括号、移项、合并同类项，按降幂排列。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把方程(x+3)(x-2)=4x+1化为一般形式，并指出a、b、c。",
+    "response_levels": {
+      "gap": "出现典型错误：看到x²就判为一元二次方程，如x²+y=1也判为是。（原因：忽略未知数个数要求，把二元关系误判成一元关系。）",
+      "partial": "能复述部分结论（如：识别先看是否整式方程，再看未知数个数与最高次幂。），但步骤不完整或缺少依据与检查。",
+      "full": "一般式为x²-3x-7=0；a=1，b=-3，c=-7。；并能说明依据：展开左边：(x+3)(x-2)=x²+x-6。；检查：验算：把x²-3x-7=0两边加4x+1，得x²+x-6=4x+1；左边正是(x+3)(x-2)的展开式，核对无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2e95fd42f9f6_01",
+        "pattern": "看到x²就判为一元二次方程，如x²+y=1也判为是。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到x²就判为一元二次方程，如x²+y=1也判为是。",
+        "next_move": "先数未知数，只有整理后只含一个未知数才继续判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2e95fd42f9f6_02",
+        "pattern": "把2x²+3x=2x²+1判为一元二次方程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把2x²+3x=2x²+1判为一元二次方程。",
+        "next_move": "先移到一边并合并同类项，再看二次项系数是否为0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2e95fd42f9f6_03",
+        "pattern": "检验x=2时只代入二次项，看到部分相等就认为成立。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：检验x=2时只代入二次项，看到部分相等就认为成立。",
+        "next_move": "把2替换每一个x，算完两边再比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

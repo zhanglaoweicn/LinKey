@@ -1,0 +1,232 @@
+{
+  "title": "全等判据的选择与证明书写：先定对应，再选判据，最后规范落笔",
+  "definition": "全等判据的选择，就是先锁定两个三角形的对应顶点，再汇总已知与隐藏的边角相等，匹配边边边、边角边、角边角、角角边或斜边直角边，并用同序对应写出证明。",
+  "key_points": [
+    "先标对应关系，顶点顺序决定边、角的对应，结论中三角形名称要同序。",
+    "已知不足时补找公共边、对顶角、平行线角、垂直得到的直角等隐藏条件。",
+    "三边相等用边边边；两边及夹角相等用边角边；两角及夹边相等用角边角。",
+    "两角及其中一角的对边相等用角角边；直角三角形可用斜边、直角边。",
+    "证明格式：写出所在三角形，列齐三组条件，末尾注明判定依据。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读图并锁定对应关系",
+      "detail": "先给两个三角形按可能对应的顶点编号，观察公共边、公共角、相交线形成的对顶角，以及平行线或垂直带来的角相等；对应关系不清时，不急着写判据。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e6eb28981d89_01"
+    },
+    {
+      "step": "把条件整理成三组",
+      "detail": "把题目给出的相等量分成边和角两类，再补出可由图形性质推出的相等量；目标是在两个三角形中找到三组能支撑判定的条件。",
+      "visual": "table",
+      "id": "step_sxp-math-e6eb28981d89_02"
+    },
+    {
+      "step": "按流程选择判据",
+      "detail": "一般三角形先看三边是否对应相等；再看两边是否夹同一角；再看两角是否夹同一边或带一条对应边。直角三角形另看斜边和一条直角边。",
+      "visual": "flow",
+      "id": "step_sxp-math-e6eb28981d89_03"
+    },
+    {
+      "step": "排除不能判定的组合",
+      "detail": "三个角分别相等只能确定角的信息，不能确定边长；两边和其中一边的对角相等也不能作为本阶段判据。遇到这类组合要继续找边或角。",
+      "visual": "flow",
+      "id": "step_sxp-math-e6eb28981d89_04"
+    },
+    {
+      "step": "规范书写证明",
+      "detail": "按“在△ABC和△DEF中”起笔，用对齐方式列出三组相等条件，末尾写“∴ △ABC≌△DEF（依据）”；括号内的依据要与所列条件一致。",
+      "visual": "formula",
+      "id": "step_sxp-math-e6eb28981d89_05"
+    },
+    {
+      "step": "回查结论顺序",
+      "detail": "判定后回看结论：第一个三角形的顶点要和第二个三角形对应顶点同位；再由全等推出所需线段或角相等时，也按同一对应顺序取用。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e6eb28981d89_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两条边和一个角相等，就写边角边。",
+      "why": "这个角若不是两条已知边的夹角，条件就不是边角边，本阶段不能据此判定全等。",
+      "fix": "先找两条边的公共端点，确认角是否夹在两边之间；不是时继续找第三边或两组角。",
+      "id": "mistake_sxp-math-e6eb28981d89_01"
+    },
+    {
+      "wrong": "列完条件后仍把△ABC≌△DEF随意写成△ABC≌△DFE。",
+      "why": "第二个三角形的顶点顺序变了，原来对应的边和角也随之改变，结论会错位。",
+      "fix": "用相等角或相等边锁定A、B、C分别对应谁，再按对应顺序写结论。",
+      "id": "mistake_sxp-math-e6eb28981d89_02"
+    },
+    {
+      "wrong": "三个角分别相等，就写两个三角形全等。",
+      "why": "三个角相等不能确定边长，两个三角形大小可能不同。",
+      "fix": "全等证明必须包含边相等；改用角边角、角角边或其他含边的判据。",
+      "id": "mistake_sxp-math-e6eb28981d89_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着选判据，把两个三角形的对应顶点标清。",
+    "方法：把已知量分成边和角，再补找公共边、对顶角、平行线角或直角。",
+    "关键步：逐项排查三边、两边夹角、两角夹边、两角带一边，最后核对书写顺序。"
+  ],
+  "example_problems": [
+    {
+      "question": "如图，直线AB∥CD，线段AC与BD相交于点O，已知AO=CO。求证：△AOB≌△COD。",
+      "answer": "△AOB≌△COD，判定依据为角边角。",
+      "steps": [
+        "由AC与BD相交于O，得∠AOB=∠COD（对顶角相等）。",
+        "由AB∥CD，AC为截线，得∠BAO=∠DCO（内错角相等）。",
+        "又已知AO=CO，这三个条件分别是两角及其夹边对应相等。",
+        "在△AOB和△COD中列出上述三组条件，故△AOB≌△COD（角边角）。"
+      ],
+      "check": "核对：AO与CO是两组已知角之间的夹边，顶点顺序A↔C、O↔O、B↔D一致，角边角条件成立。",
+      "variants": [
+        "若把条件AO=CO改成BO=DO，仍可证全等吗？（可，利用对顶角和BD为截线所得内错角，按角边角证明）"
+      ],
+      "id": "example_sxp-math-e6eb28981d89_01"
+    },
+    {
+      "question": "已知△ABC和△DEF的对应边满足AB=2x+1，DE=9，AC=x+4，DF=8，BC=7，EF=7。当x为何值时两三角形全等？写出判定依据。",
+      "answer": "x=4，此时△ABC≌△DEF，判定依据为边边边。",
+      "steps": [
+        "要让三边对应相等，先由AB=DE列方程：2x+1=9。",
+        "移项、合并得2x=8，化系数得x=4。",
+        "把x=4代入AC=x+4，得AC=8，与DF=8相等。",
+        "又BC=7=EF，三边AB=DE、AC=DF、BC=EF均对应相等。",
+        "所以△ABC≌△DEF（边边边）。"
+      ],
+      "check": "核对：长度单位一致，且7+8>9；代回AB=2×4+1=9=DE，AC=4+4=8=DF，BC=EF=7，边边边条件成立。",
+      "variants": [
+        "若AB=3x-2、DE=10，其余条件不变，x应取多少？（4；由3x-2=10得x=4，其他两边仍对应相等）"
+      ],
+      "id": "example_sxp-math-e6eb28981d89_02"
+    },
+    {
+      "question": "在直角三角形ABC和直角三角形DEF中，∠C=∠F=90°，斜边AB=DE，直角边AC=DF。求证：△ABC≌△DEF。",
+      "answer": "△A B C≌△DEF，判定依据为斜边、直角边。",
+      "steps": [
+        "由∠C=90°知AB是直角三角形ABC的斜边；由∠F=90°知DE是直角三角形DEF的斜边。",
+        "已知AB=DE，即两直角三角形的斜边相等。",
+        "已知AC=DF，且AC、DF分别是直角边，即一组直角边相等。",
+        "两个直角三角形满足斜边和一条直角边对应相等，故△ABC≌△DEF（斜边、直角边）。"
+      ],
+      "check": "核对：直角所对的边确为斜边，AC与DF均与直角相邻；若把AC改成BC，也要与另一三角形的对应直角边匹配。",
+      "variants": [
+        "若条件改为AB=DE、BC=EF，结论是否仍成立？（成立，BC与EF同为直角边，仍满足斜边、直角边）"
+      ],
+      "id": "example_sxp-math-e6eb28981d89_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据三角形全等的判定、义务教育教科书·数学八年级上册·第十二章 全等三角形",
+  "id": "sxp-math-e6eb28981d89",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 4.3 全等三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:38:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十二章 全等三角形",
+        "section_id": "pep_math_8a:2.1",
+        "section_title": "第十二章 全等三角形",
+        "pages": [
+          37,
+          63
+        ],
+        "score": 1.999,
+        "quote": "在△犃犅犆和△犇犈犉中，烄∠犅＝∠犈，烅犅犆＝犈犉，烆∠犆＝∠犉，∴ △犃犅犆≌△犇犈犉（ＡＳＡ）．因此，我们可以得到下面的结论：两角分别相等且其中一组等角的对边相等的两个三角形全等（可以简写成“角角边”或“ＡＡＳ”）．也就是说，三角形的两个角的大小和其中一个角的对边的长度确定了，这（p.48）判定三角形全等的条件是“边边边”“边角边”“角边角”或“角角边”，而对于直角三角形的全等，还可以用“斜边、直角边”来判定．用全等三角形的定义判定三角形全等，需要六个条件．通过画图找规律、推理论证等方法，我们减少条件，找到了更…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先标对应关系，顶点顺序决定边、角的对应，结论中三角形名称要同序。",
+    "能在题目情境中运用：已知不足时补找公共边、对顶角、平行线角、垂直得到的直角等隐藏条件。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "如图，直线AB∥CD，线段AC与BD相交于点O，已知AO=CO。求证：△AOB≌△COD。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两条边和一个角相等，就写边角边。（原因：这个角若不是两条已知边的夹角，条件就不是边角边，本阶段不能据此判定全等。）",
+      "partial": "能复述部分结论（如：先标对应关系，顶点顺序决定边、角的对应，结论中三角形名称要同序。），但步骤不完整或缺少依据与检查。",
+      "full": "△AOB≌△COD，判定依据为角边角。；并能说明依据：由AC与BD相交于O，得∠AOB=∠COD（对顶角相等）。；检查：核对：AO与CO是两组已知角之间的夹边，顶点顺序A↔C、O↔O、B↔D一致，角边角条件成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e6eb28981d89_01",
+        "pattern": "看到两条边和一个角相等，就写边角边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两条边和一个角相等，就写边角边。",
+        "next_move": "先找两条边的公共端点，确认角是否夹在两边之间；不是时继续找第三边或两组角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e6eb28981d89_02",
+        "pattern": "列完条件后仍把△ABC≌△DEF随意写成△ABC≌△DFE。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列完条件后仍把△ABC≌△DEF随意写成△ABC≌△DFE。",
+        "next_move": "用相等角或相等边锁定A、B、C分别对应谁，再按对应顺序写结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e6eb28981d89_03",
+        "pattern": "三个角分别相等，就写两个三角形全等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：三个角分别相等，就写两个三角形全等。",
+        "next_move": "全等证明必须包含边相等；改用角边角、角角边或其他含边的判据。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:2.1",
+      "page": 37,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十二章 全等三角形",
+      "section_title": "第十二章 全等三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.999,
+      "review": "mapped"
+    }
+  ]
+}

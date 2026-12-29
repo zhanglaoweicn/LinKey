@@ -1,0 +1,189 @@
+{
+  "title": "弦长、半径与弦心距的计算：垂径定理搭直角三角形",
+  "definition": "圆心到弦的垂线平分弦，于是半弦长、弦心距和半径构成直角三角形，可用勾股定理求未知量。",
+  "key_points": [
+    "作圆心到弦的垂线，垂足平分这条弦。",
+    "设半径为R、弦长为a、弦心距为d，则半弦为a/2。",
+    "核心关系：R²=d²+(a/2)²，先画图再列式。",
+    "求弦长别漏乘2；求弦心距要先移项。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识图设量",
+      "detail": "在圆O中画弦AB，作OC⊥AB于C。设OA=R，AB=a，OC=d，先固定三个量在各线段上的位置。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0b6ed01bf4e0_01"
+    },
+    {
+      "step": "利用对称关系",
+      "detail": "由圆的对称关系，垂直于弦的直径平分弦，所以AC=CB=a/2，三角形OCA为直角三角形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0b6ed01bf4e0_02"
+    },
+    {
+      "step": "建立统一公式",
+      "detail": "由勾股定理OA²=OC²+AC²，移项整理得R²=d²+(a/2)²。这是三量互求的统一式。",
+      "visual": "formula",
+      "id": "step_sxp-math-0b6ed01bf4e0_03"
+    },
+    {
+      "step": "按未知量变形",
+      "detail": "求弦长：先由R²-d²求半弦，再乘2；求弦心距：由R²-(a/2)²求d；求半径：作平方和再开方。",
+      "visual": "flow",
+      "id": "step_sxp-math-0b6ed01bf4e0_04"
+    },
+    {
+      "step": "结果检验",
+      "detail": "检查时看三点：d不小于0，a不超过2R，且三边满足R²=d²+(a/2)²；否则代数过程可能有误。",
+      "visual": "formula",
+      "id": "step_sxp-math-0b6ed01bf4e0_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把弦心距当成弦的一半。",
+      "why": "弦心距是圆心到弦的垂直距离，不是弦上的线段。",
+      "fix": "先作垂足C，标出OC=d，再由垂足平分弦得AC=a/2。",
+      "id": "mistake_sxp-math-0b6ed01bf4e0_01"
+    },
+    {
+      "wrong": "求弦长时算出半弦后直接作答。",
+      "why": "勾股定理先求的是AC，整条弦AB还包括另一半。",
+      "fix": "最后补上AB=2AC。",
+      "id": "mistake_sxp-math-0b6ed01bf4e0_02"
+    },
+    {
+      "wrong": "已知半径和弦心距时写成半弦²=R²+d²。",
+      "why": "R是直角三角形斜边，平方关系应表现为两直角边平方和。",
+      "fix": "先画直角三角形确认斜边，再移项得半弦²=R²-d²。",
+      "id": "mistake_sxp-math-0b6ed01bf4e0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确定要求的是整条弦、半弦、半径还是弦心距。",
+    "方法：作圆心到弦的垂线，借垂足平分弦，把三量放进一个直角三角形。",
+    "关键步：设半弦为x，先写R²=d²+x²；按未知量移项，最后核对是否要乘2。"
+  ],
+  "example_problems": [
+    {
+      "question": "圆O的半径为10，弦AB到圆心的距离为6，求弦AB的长。",
+      "answer": "16",
+      "steps": [
+        "作OC⊥AB于C，设AC=x。OA=10，OC=6。",
+        "由R²=d²+x²，移项得x²=10²-6²=100-36=64。",
+        "x=√64=8，所以AB=2x=16。"
+      ],
+      "check": "6²+8²=36+64=100=10²，且16<20，符合弦长不超过直径。",
+      "variants": [
+        "半径为13，弦心距为5，求弦长。（答案：24）"
+      ],
+      "id": "example_sxp-math-0b6ed01bf4e0_01"
+    },
+    {
+      "question": "圆O半径为13，弦AB长10，求这条弦的弦心距。",
+      "answer": "12",
+      "steps": [
+        "作OC⊥AB于C，则AC=AB/2=10/2=5。",
+        "设OC=d。由R²=d²+AC²，移项得d²=13²-5²=169-25=144。",
+        "d=√144=12，距离取非负值。"
+      ],
+      "check": "12²+5²=144+25=169=13²，且12<13，结果合理。",
+      "variants": [
+        "半径为5，弦长为8，求弦心距。（答案：3）"
+      ],
+      "id": "example_sxp-math-0b6ed01bf4e0_02"
+    },
+    {
+      "question": "一条弦长为30，弦心距为8，求所在圆的半径。",
+      "answer": "17",
+      "steps": [
+        "作OC⊥AB于C，则AC=30/2=15，OC=8。",
+        "设半径OA=R。由直角三角形OCA，R²=8²+15²=64+225=289。",
+        "R=√289=17。"
+      ],
+      "check": "8²+15²=17²，且17>15、17>8，符合半径是斜边。",
+      "variants": [
+        "弦心距为12，弦长为32，求半径。（答案：20）"
+      ],
+      "id": "example_sxp-math-0b6ed01bf4e0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆的对称性条目、九年级上册数学教材目录",
+  "id": "sxp-math-0b6ed01bf4e0",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.3 圆的对称性",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:47:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：作圆心到弦的垂线，垂足平分这条弦。",
+    "能在题目情境中运用：设半径为R、弦长为a、弦心距为d，则半弦为a/2。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "圆O的半径为10，弦AB到圆心的距离为6，求弦AB的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把弦心距当成弦的一半。（原因：弦心距是圆心到弦的垂直距离，不是弦上的线段。）",
+      "partial": "能复述部分结论（如：作圆心到弦的垂线，垂足平分这条弦。），但步骤不完整或缺少依据与检查。",
+      "full": "16；并能说明依据：作OC⊥AB于C，设AC=x。OA=10，OC=6。；检查：6²+8²=36+64=100=10²，且16<20，符合弦长不超过直径。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0b6ed01bf4e0_01",
+        "pattern": "把弦心距当成弦的一半。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把弦心距当成弦的一半。",
+        "next_move": "先作垂足C，标出OC=d，再由垂足平分弦得AC=a/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0b6ed01bf4e0_02",
+        "pattern": "求弦长时算出半弦后直接作答。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求弦长时算出半弦后直接作答。",
+        "next_move": "最后补上AB=2AC。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0b6ed01bf4e0_03",
+        "pattern": "已知半径和弦心距时写成半弦²=R²+d²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知半径和弦心距时写成半弦²=R²+d²。",
+        "next_move": "先画直角三角形确认斜边，再移项得半弦²=R²-d²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "title": "扇形面积与弧长的关系：用半径搭桥",
+  "definition": "一个扇形的面积等于它的弧长与半径乘积的一半，即S=1/2×l×r，其中l是弧长、r是半径。",
+  "key_points": [
+    "弧长按圆周占比算：l=nπr/180，n为圆心角度数。",
+    "面积按圆面积占比算：S=nπr²/360。",
+    "两个公式含同一个n，消去n得到面积与弧长的关系。",
+    "同一扇形中，已知S、l、r三者之二，就可求剩下一个。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "先看图确定三条信息：半径r、圆心角n和它所对的弧长l，弧必须与扇形边界对应。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-5c0a9b790c47_01"
+    },
+    {
+      "step": "2",
+      "detail": "弧长占整个圆周的n/360，所以l=nπr/180；面积占整个圆的n/360，所以S=nπr²/360。",
+      "visual": "formula",
+      "id": "step_sxp-math-5c0a9b790c47_02"
+    },
+    {
+      "step": "3",
+      "detail": "两式都有n：由弧长式得n=180l/(πr)，再代入面积式整理，可得S=1/2×l×r。",
+      "visual": "flow",
+      "id": "step_sxp-math-5c0a9b790c47_03"
+    },
+    {
+      "step": "4",
+      "detail": "关系只用于同一扇形：l是该扇形弧长，r是半径；若给直径，先把直径除以2。",
+      "visual": "labeled",
+      "id": "step_sxp-math-5c0a9b790c47_04"
+    },
+    {
+      "step": "5",
+      "detail": "解题按顺序走：标出S、l、r；缺少哪个量就设未知；代入关系后化简求解；最后回代检查。",
+      "visual": "flow",
+      "id": "step_sxp-math-5c0a9b790c47_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把弧长l当成圆周长C代入S=1/2×l×r。",
+      "why": "圆周长对应整圆，不是扇形的那段弧。",
+      "fix": "先确认l是扇形所对弧长，整圆时才可用C。",
+      "id": "mistake_sxp-math-5c0a9b790c47_01"
+    },
+    {
+      "wrong": "看到圆心角n，就用nπr²/360去求弧长。",
+      "why": "弧长是一维长度，面积式含r²，两者单位不同。",
+      "fix": "弧长用nπr/180，面积用nπr²/360，再用S=1/2×l×r核对。",
+      "id": "mistake_sxp-math-5c0a9b790c47_02"
+    },
+    {
+      "wrong": "题目给直径12cm，仍把12当作r代入公式。",
+      "why": "公式中的r表示半径，直径不是半径。",
+      "fix": "先算r=12÷2=6cm，再代入公式。",
+      "id": "mistake_sxp-math-5c0a9b790c47_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找同一扇形的半径、圆心角和对应的弧长。",
+    "方法：分别看弧长占圆周的几分之几、面积占圆面积的几分之几。",
+    "关键步：用同一个圆心角把两个占比式联起来，保留弧长和半径，消去角度量。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个扇形的半径是6cm，弧长是5πcm，求这个扇形的面积。",
+      "answer": "15πcm²",
+      "steps": [
+        "已知r=6cm，l=5πcm，所求为扇形面积S。",
+        "用同一扇形的关系S=1/2×l×r。",
+        "代入得S=1/2×5π×6=15π，所以面积为15πcm²。"
+      ],
+      "check": "量纲核对：l×r的单位是cm×cm=cm²，结果15πcm²合理；再用占比核对：弧长占圆周5π÷12π=5/12，整圆面积36π，36π×5/12=15π。",
+      "variants": [
+        "一个扇形半径10cm、弧长3πcm，面积是多少？（15πcm²）",
+        "一个扇形半径4cm、弧长7πcm，面积是多少？（14πcm²）"
+      ],
+      "id": "example_sxp-math-5c0a9b790c47_01"
+    },
+    {
+      "question": "一个扇形的面积是24πcm²，半径是8cm，求它的弧长。",
+      "answer": "6πcm",
+      "steps": [
+        "设弧长为l cm，已知S=24πcm²，r=8cm。",
+        "由S=1/2×l×r，代入得24π=1/2×l×8。",
+        "合并右边系数：24π=4l。",
+        "两边同除以4，化系数为1，得l=6π，所以弧长为6πcm。"
+      ],
+      "check": "回代：1/2×6π×8=24π，与已知面积一致；弧长单位为cm。",
+      "variants": [
+        "一个扇形面积20πcm²、半径5cm，弧长是多少？（8πcm）",
+        "一个扇形面积18πcm²、半径6cm，弧长是多少？（6πcm）"
+      ],
+      "id": "example_sxp-math-5c0a9b790c47_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准第三学段图形与几何中圆的相关条目、九年级上册数学第3章圆目录",
+  "id": "sxp-math-5c0a9b790c47",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.7 扇形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:56:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：弧长按圆周占比算：l=nπr/180，n为圆心角度数。",
+    "能在题目情境中运用：面积按圆面积占比算：S=nπr²/360。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个扇形的半径是6cm，弧长是5πcm，求这个扇形的面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把弧长l当成圆周长C代入S=1/2×l×r。（原因：圆周长对应整圆，不是扇形的那段弧。）",
+      "partial": "能复述部分结论（如：弧长按圆周占比算：l=nπr/180，n为圆心角度数。），但步骤不完整或缺少依据与检查。",
+      "full": "15πcm²；并能说明依据：已知r=6cm，l=5πcm，所求为扇形面积S。；检查：量纲核对：l×r的单位是cm×cm=cm²，结果15πcm²合理；再用占比核对：弧长占圆周5π÷12π=5/12，整圆面积36π，36π×5/12=15π。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5c0a9b790c47_01",
+        "pattern": "把弧长l当成圆周长C代入S=1/2×l×r。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把弧长l当成圆周长C代入S=1/2×l×r。",
+        "next_move": "先确认l是扇形所对弧长，整圆时才可用C。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5c0a9b790c47_02",
+        "pattern": "看到圆心角n，就用nπr²/360去求弧长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到圆心角n，就用nπr²/360去求弧长。",
+        "next_move": "弧长用nπr/180，面积用nπr²/360，再用S=1/2×l×r核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5c0a9b790c47_03",
+        "pattern": "题目给直径12cm，仍把12当作r代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题目给直径12cm，仍把12当作r代入公式。",
+        "next_move": "先算r=12÷2=6cm，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

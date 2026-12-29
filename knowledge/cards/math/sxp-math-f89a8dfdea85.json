@@ -1,0 +1,200 @@
+{
+  "title": "中心对称的性质与作图：抓中点、连线延长作对称点",
+  "definition": "一个图形绕某点旋转180°后能与另一图形（或自身）重合，这种关系叫中心对称，这个固定点叫对称中心。",
+  "key_points": [
+    "对应点与中心共线，且中心是对应点连线的中点。",
+    "中心对称保持长度和角度，两图形形状、大小不变。",
+    "对应线段平行或共线，且长度相等。",
+    "作对称点时，连线过中心并延长同等长度。",
+    "找中心可取对应点连线中点，或两组连线交点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从旋转半圈引入",
+      "detail": "拿一张半透明纸片，把图钉当作固定点，旋转半圈后比较前后位置。让学生发现：这里不是翻折，而是绕同一点转过180°。",
+      "visual": "illustration",
+      "id": "step_sxp-math-f89a8dfdea85_01"
+    },
+    {
+      "step": "抓住对应点关系",
+      "detail": "取一对对应点A与A'，观察A、O、A'的位置关系。由转半圈可知三点共线，且OA=OA'，所以O是AA'的中点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f89a8dfdea85_02"
+    },
+    {
+      "step": "归纳边角性质",
+      "detail": "再看一条边AB及其对应边A'B'。旋转保持长短与角度，因此AB=A'B'、∠A=∠A'；两边方向相反时表现为平行或同一直线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f89a8dfdea85_03"
+    },
+    {
+      "step": "形成作图流程",
+      "detail": "把作图拆成流程：选一个顶点—连到中心—沿同一直线越过中心—截取相等长度—按原来的连接顺序连起所有对应点。",
+      "visual": "flow",
+      "id": "step_sxp-math-f89a8dfdea85_04"
+    },
+    {
+      "step": "确定对称中心",
+      "detail": "若题目给出两组对应点，可先连这两组点，它们的交点就是中心；若只给一组对应点，就取这条连线的中点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f89a8dfdea85_05"
+    },
+    {
+      "step": "安排结果检验",
+      "detail": "最后安排口头检验：每个顶点是否都过中心、两侧距离是否相等、对应边是否等长。三条都满足，作图才稳定。",
+      "visual": "flow",
+      "id": "step_sxp-math-f89a8dfdea85_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "作A'时，只保证OA'=OA，不管A、O、A'是否共线。",
+      "why": "只取等长会把对称点放到圆上任意位置，不能保证是绕中心转半圈得到的点。",
+      "fix": "先连接A与O，再从A向O方向过O延长，在延长线上截取OA'=OA。",
+      "id": "mistake_sxp-math-f89a8dfdea85_01"
+    },
+    {
+      "wrong": "看到图形转了半圈，就以为对应边会变短或角度会改变。",
+      "why": "中心对称本质是旋转，旋转只改变位置，不改变线段长度和角的大小。",
+      "fix": "作图后立刻核对对应边等长、对应角相等，避免凭视觉判断。",
+      "id": "mistake_sxp-math-f89a8dfdea85_02"
+    },
+    {
+      "wrong": "找中心时，只连一对对应点，却把连线外的一点当中心。",
+      "why": "中心必须在每对对应点连线上，并且平分这条连线。",
+      "fix": "一对点用中点；两对点用两条对应点连线的交点。",
+      "id": "mistake_sxp-math-f89a8dfdea85_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把中心对称看成绕固定点转半圈，盯住对应点和中心。",
+    "方法：每个顶点都单独处理，先连线确定方向，再用相等距离定位。",
+    "关键步：从顶点向中心连线，越过中心后截取同样长短，最后按原顺序连接。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知点O为对称中心，点A在O左侧4 cm处，点B在O上方2.5 cm处。作A、B关于O的对称点A'、B'，并求AA'、BB'的长度。",
+      "answer": "A'在O右侧4 cm处，B'在O下方2.5 cm处；AA'=8 cm，BB'=5 cm。",
+      "steps": [
+        "连接A与O，从A向O方向过O延长，在延长线上截取OA'=OA=4 cm，所以A'在O右侧4 cm处。",
+        "连接B与O，从B向O方向过O延长，在延长线上截取OB'=OB=2.5 cm，所以B'在O下方2.5 cm处。",
+        "O是AA'的中点，所以AA'=AO+OA'=4+4=8 cm。",
+        "O是BB'的中点，所以BB'=BO+OB'=2.5+2.5=5 cm。"
+      ],
+      "check": "验算：A、O、A'共线且OA=OA'=4 cm；B、O、B'共线且OB=OB'=2.5 cm；8 cm、5 cm均为长度单位。",
+      "variants": [
+        "若点A在O左侧3.2 cm处，求AA'。（6.4 cm）",
+        "若BB'=9 cm，求OB。（4.5 cm）"
+      ],
+      "id": "example_sxp-math-f89a8dfdea85_01"
+    },
+    {
+      "question": "三角形ABC与三角形A'B'C'关于点O中心对称，已知AB=6.4 cm，∠A=53°，AO=3 cm。求A'B'、∠A'和AA'。",
+      "answer": "A'B'=6.4 cm，∠A'=53°，AA'=6 cm。",
+      "steps": [
+        "中心对称是绕点O旋转180°，旋转不改变线段长度，所以A'B'=AB=6.4 cm。",
+        "旋转不改变角的大小，所以∠A'=∠A=53°。",
+        "A与A'是对应点，O是AA'的中点，因此OA'=OA=3 cm。",
+        "所以AA'=AO+OA'=3+3=6 cm。"
+      ],
+      "check": "验算：边长单位仍为cm，角度单位仍为°；3+3=6，与AA'=6 cm一致，对应边和对应角也满足中心对称性质。",
+      "variants": [
+        "若A'B'=8.1 cm，求AB。（8.1 cm）",
+        "若∠A'=37°，求∠A。（37°）"
+      ],
+      "id": "example_sxp-math-f89a8dfdea85_02"
+    },
+    {
+      "question": "线段MM'和NN'是一对中心对称图形的对应点连线，它们相交于点O。若MM'=10 cm，NN'=7 cm，求OM、ON，并说明点O是什么点。",
+      "answer": "OM=5 cm，ON=3.5 cm；点O是这组中心对称图形的对称中心。",
+      "steps": [
+        "对应点连线都经过对称中心，MM'与NN'的交点O就是对称中心。",
+        "对称中心平分对应点连线，所以OM=MM'÷2=10÷2=5 cm。",
+        "同理，ON=NN'÷2=7÷2=3.5 cm。"
+      ],
+      "check": "验算：2×OM=2×5=10 cm，2×ON=2×3.5=7 cm，分别等于MM'、NN'，说明中点关系成立。",
+      "variants": [
+        "若RR'=12 cm，求OR。（6 cm）",
+        "若OP=4.5 cm，求PP'。（9 cm）"
+      ],
+      "id": "example_sxp-math-f89a8dfdea85_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形的平移、旋转与中心对称主题、八年级上册第四章目录",
+  "id": "sxp-math-f89a8dfdea85",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第四章 图形的平移与旋转 · 2 图形的旋转",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:54:52",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：对应点与中心共线，且中心是对应点连线的中点。",
+    "能在题目情境中运用：中心对称保持长度和角度，两图形形状、大小不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知点O为对称中心，点A在O左侧4 cm处，点B在O上方2.5 cm处。作A、B关于O的对称点A'、B'，并求AA'、BB'的长度。",
+    "response_levels": {
+      "gap": "出现典型错误：作A'时，只保证OA'=OA，不管A、O、A'是否共线。（原因：只取等长会把对称点放到圆上任意位置，不能保证是绕中心转半圈得到的点。）",
+      "partial": "能复述部分结论（如：对应点与中心共线，且中心是对应点连线的中点。），但步骤不完整或缺少依据与检查。",
+      "full": "A'在O右侧4 cm处，B'在O下方2.5 cm处；AA'=8 cm，BB'=5 cm。；并能说明依据：连接A与O，从A向O方向过O延长，在延长线上截取OA'=OA=4 cm，所以A'在O右侧4 cm处。；检查：验算：A、O、A'共线且OA=OA'=4 cm；B、O、B'共线且OB=OB'=2.5 cm；8 cm、5 cm均为长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f89a8dfdea85_01",
+        "pattern": "作A'时，只保证OA'=OA，不管A、O、A'是否共线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作A'时，只保证OA'=OA，不管A、O、A'是否共线。",
+        "next_move": "先连接A与O，再从A向O方向过O延长，在延长线上截取OA'=OA。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f89a8dfdea85_02",
+        "pattern": "看到图形转了半圈，就以为对应边会变短或角度会改变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到图形转了半圈，就以为对应边会变短或角度会改变。",
+        "next_move": "作图后立刻核对对应边等长、对应角相等，避免凭视觉判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f89a8dfdea85_03",
+        "pattern": "找中心时，只连一对对应点，却把连线外的一点当中心。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：找中心时，只连一对对应点，却把连线外的一点当中心。",
+        "next_move": "一对点用中点；两对点用两条对应点连线的交点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

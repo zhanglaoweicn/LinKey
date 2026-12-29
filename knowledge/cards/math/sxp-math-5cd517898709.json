@@ -1,0 +1,236 @@
+{
+  "title": "函数的定义与同一性：抓定义域与对应关系两步判定",
+  "definition": "函数是两个数集间的确定对应：对定义域A中每个x，按法则f都有唯一的y∈B对应，记为f:A→B或y=f(x)，判同只看定义域和对应关系是否都相同。",
+  "key_points": [
+    "函数三要素：定义域、对应关系、值域；值域由前两者决定。",
+    "定义域内每个x必须有且只有一个y；允许多个x对应同一个y。",
+    "判同一函数：先比定义域，再比对应关系；两步都相同才判定同一。",
+    "式子外形不同未必不同；式子相同但定义域不同一定不同。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从对应现象入手",
+      "detail": "从学号到姓名、正方形边长到面积等例子入手，让学生圈出“每个输入是否有唯一输出”，感受确定对应。",
+      "visual": "flow",
+      "id": "step_sxp-math-5cd517898709_01"
+    },
+    {
+      "step": "抽象函数定义",
+      "detail": "抽象为f:A→B：A中每个x在B中都有唯一y对应，记为y=f(x)。强调A中元素不能有零个或两个输出。",
+      "visual": "formula",
+      "id": "step_sxp-math-5cd517898709_02"
+    },
+    {
+      "step": "明确三要素",
+      "detail": "指出三要素：定义域、对应关系、值域。定义域和对应关系定下后，值域随之确定。",
+      "visual": "table",
+      "id": "step_sxp-math-5cd517898709_03"
+    },
+    {
+      "step": "建立判定流程",
+      "detail": "板书判定流程：先列定义域，再看相同自变量得到的函数值是否一致，最后才写“同”或“不同”。",
+      "visual": "flow",
+      "id": "step_sxp-math-5cd517898709_04"
+    },
+    {
+      "step": "辨析易混情形",
+      "detail": "对比两类易混情形：式子形态不同但定义域和对应关系一致；式子相同但定义域被缩小或放大。",
+      "visual": "table",
+      "id": "step_sxp-math-5cd517898709_05"
+    },
+    {
+      "step": "应用流程判断",
+      "detail": "让学生用流程口述例题，教师追问“x=2能取吗”“换了字母会改变法则吗”，及时纠正跳步判断。",
+      "visual": "flow",
+      "id": "step_sxp-math-5cd517898709_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要解析式化简后一样，就是同一函数。",
+      "why": "忽略了原定义域；如x²/x在x=0处无意义。",
+      "fix": "先求定义域，再在定义域内比较对应关系。",
+      "id": "mistake_sxp-math-5cd517898709_01"
+    },
+    {
+      "wrong": "两个x对应同一个y，所以不是函数。",
+      "why": "函数允许多对一，只禁止一个x对应多个y。",
+      "fix": "固定每个x检查输出是否唯一。",
+      "id": "mistake_sxp-math-5cd517898709_02"
+    },
+    {
+      "wrong": "定义域相同就不用再看了，肯定是同一函数。",
+      "why": "定义域相同只过第一关，对应关系可能不一样。",
+      "fix": "再取代表值或化解析式比较相同x的输出。",
+      "id": "mistake_sxp-math-5cd517898709_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先放下式子外形，分别找两个函数允许的自变量范围。",
+    "方法：把定义域写成集合或区间，再把解析式在各自定义域内化成同类形式。",
+    "关键步：按流程比较定义域与相同自变量的输出；若有一处不一致，就回到该处核对依据。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断 f(x)=x+2（x∈R）与 g(x)=(x²-4)/(x-2) 是否为同一函数。",
+      "answer": "不是同一函数。",
+      "steps": [
+        "f未另限定义域，一次式对一切实数有意义，所以D_f=R。",
+        "g的分母x-2不能为0，解得x≠2，所以D_g=R∖{2}。",
+        "比较定义域：D_f=R，D_g=R∖{2}，两者不同。",
+        "按判定流程，定义域这一关已不同，结论为不是同一函数。"
+      ],
+      "check": "验算：取x=2，f(2)=4有意义，而g(2)分母为0无意义；定义域确实不同，结论成立。",
+      "variants": [
+        "变式1：判断 f(x)=x+2（x∈R）与 h(x)=x+2（x∈R）是否为同一函数。（是）",
+        "变式2：判断 f(x)=x+2（x∈R）与 p(x)=x+2（x>2）是否为同一函数。（不是）"
+      ],
+      "id": "example_sxp-math-5cd517898709_01"
+    },
+    {
+      "question": "判断 f(x)=2x+1（x∈R）与 g(t)=2t+1（t∈R）是否为同一函数。",
+      "answer": "是同一函数。",
+      "steps": [
+        "f的定义域是R，g的定义域也是R，第一关相同。",
+        "把自变量统一记作u：f对应u→2u+1，g对应u→2u+1。",
+        "x、t只是自变量符号，不改变定义域和对应法则。",
+        "两关都相同，结论为同一函数。"
+      ],
+      "check": "验算：取u=3，f(3)=2×3+1=7，g(3)=2×3+1=7；一般u也得到2u+1，结论一致。",
+      "variants": [
+        "变式1：判断 f(x)=x²（x∈R）与 g(a)=a²（a∈R）是否为同一函数。（是）",
+        "变式2：判断 f(x)=x²（x∈R）与 q(x)=x²（x≥0）是否为同一函数。（不是）"
+      ],
+      "id": "example_sxp-math-5cd517898709_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据函数的概念与性质、普通高中教科书·数学必修第一册·第三章 函数的概念与性质·3.1 函数的概念及其表示",
+  "id": "sxp-math-5cd517898709",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:49:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.1",
+        "section_title": "3.1 函数的概念及其表示",
+        "pages": [
+          67,
+          82
+        ],
+        "score": 3.201,
+        "quote": "由函数的定义可知，一个函数的构成要素为：定义域、对应关系和值域。因为值域是由定义域和对应关系决定的，所以，如果两个函数的定义域相同，并且对应关系完全一致，即相同的自变量对应的函数值也相同，那么这两个函数是同一个函数。两个函数如果仅有对应关系相同，但定义域不相同，那么它们不是同一个函数。（p.73）如果是，那么它的定义域、值域和对应关系各是什么？11. 函数  $ r=f(p) $  的图象如图所示，(1) 函数  $ r=f(p) $  的定义域、值域各是什么?(2) r 取何值时，只有唯一的 p 值与之对应？(第…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.4",
+        "section_title": "3.4 函数的应用（一）",
+        "pages": [
+          100,
+          110
+        ],
+        "score": 3.138,
+        "quote": "小结一、本章知识结构二、回顾与思考本章我们用集合的语言与对应关系进一步描述了函数概念。与初中的函数定义相比较，突出了函数概念的本质：两个数集之间的一种确定的对应关系；明确了函数的三个构成要素：定义域、对应关系和值域；引入了函数符号： $ y=f(x) $ 。（p.106）与初中基于变量关系的函数定义相比，本章基于两个实数集之间对应关系的函数定义，抽象层次显然提高了。在今后的学习中我们会逐渐体会到这种函数定义的必要性，例如，在这种定义下，不同的函数可以进行加、减、乘、除等运算，从而使函数研究的内容和应用的范围得到扩展…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：函数三要素：定义域、对应关系、值域；值域由前两者决定。",
+    "能在题目情境中运用：定义域内每个x必须有且只有一个y；允许多个x对应同一个y。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断 f(x)=x+2（x∈R）与 g(x)=(x²-4)/(x-2) 是否为同一函数。",
+    "response_levels": {
+      "gap": "出现典型错误：只要解析式化简后一样，就是同一函数。（原因：忽略了原定义域；如x²/x在x=0处无意义。）",
+      "partial": "能复述部分结论（如：函数三要素：定义域、对应关系、值域；值域由前两者决定。），但步骤不完整或缺少依据与检查。",
+      "full": "不是同一函数。；并能说明依据：f未另限定义域，一次式对一切实数有意义，所以D_f=R。；检查：验算：取x=2，f(2)=4有意义，而g(2)分母为0无意义；定义域确实不同，结论成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5cd517898709_01",
+        "pattern": "只要解析式化简后一样，就是同一函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要解析式化简后一样，就是同一函数。",
+        "next_move": "先求定义域，再在定义域内比较对应关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5cd517898709_02",
+        "pattern": "两个x对应同一个y，所以不是函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两个x对应同一个y，所以不是函数。",
+        "next_move": "固定每个x检查输出是否唯一。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5cd517898709_03",
+        "pattern": "定义域相同就不用再看了，肯定是同一函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：定义域相同就不用再看了，肯定是同一函数。",
+        "next_move": "再取代表值或化解析式比较相同x的输出。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.4",
+      "page": 100,
+      "quote": "明确了函数的三个构成要素：定义域、对应关系和值域；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.488
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.1",
+      "page": 67,
+      "quote": "两个函数如果仅有对应关系相同，但定义域不相同，那么它们不是同一个函数。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.308
+    }
+  ]
+}

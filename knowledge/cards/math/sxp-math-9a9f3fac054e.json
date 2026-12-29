@@ -1,0 +1,190 @@
+{
+  "title": "相似三角形的判定-AA相似：两角定相似的识别与书写",
+  "definition": "若一个三角形的两个角分别与另一个三角形的两个角相等，则第三个角也相等，两三角形相似，记作△ABC∽△DEF。",
+  "key_points": [
+    "找两角相等即可判定相似，不必先量边长。",
+    "对应顶点要按相等角配对，书写顺序不能乱。",
+    "常用角来源：已知角、对顶角、平行线角、内角和。",
+    "遇到公共角时，再找另一组等角即可套用AA。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察形状",
+      "detail": "出示大小不同但角形相同的两个三角形，让学生先判断“像不像”，再追问：最少需要确认哪些角相等，就能确定形状相同？",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9a9f3fac054e_01"
+    },
+    {
+      "step": "形成判定",
+      "detail": "若∠A=∠D，∠B=∠E，由三角形内角和可得∠C=∠F。三组角都能对应相等，因此两个三角形相似。",
+      "visual": "angle",
+      "id": "step_sxp-math-9a9f3fac054e_02"
+    },
+    {
+      "step": "寻找等角",
+      "detail": "引导学生从四类信息找角：题目给出的角、公共角、对顶角、平行线形成的角；必要时用内角和补出第三角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9a9f3fac054e_03"
+    },
+    {
+      "step": "规范书写",
+      "detail": "写相似式前先配对应点：相等角的顶点放在相同位置。若A对应D、B对应E、C对应F，就写△ABC∽△DEF。",
+      "visual": "labeled",
+      "id": "step_sxp-math-9a9f3fac054e_04"
+    },
+    {
+      "step": "建立流程",
+      "detail": "解题按“标角—找第二组等角—定对应点—写相似—用对应边或角求解”的顺序推进，减少跳步和错序。",
+      "visual": "flow",
+      "id": "step_sxp-math-9a9f3fac054e_05"
+    },
+    {
+      "step": "回扣易错",
+      "detail": "一组角相等不能直接判相似；只有一个边长比相等也不够。AA的关键是两组角分别对应相等。",
+      "visual": "formula",
+      "id": "step_sxp-math-9a9f3fac054e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到一组角相等就写△ABC∽△DEF。",
+      "why": "AA需要两组对应角相等，单角相等可能形状不同。",
+      "fix": "再找公共角、对顶角、平行线角，或用内角和补出第二组等角。",
+      "id": "mistake_sxp-math-9a9f3fac054e_01"
+    },
+    {
+      "wrong": "把∠A=∠E、∠B=∠D写成△ABC∽△DEF。",
+      "why": "顶点顺序与相等角不对应，后续比例会错位。",
+      "fix": "按相等角重排：A对应E、B对应D，再确定第三个对应点后书写。",
+      "id": "mistake_sxp-math-9a9f3fac054e_02"
+    },
+    {
+      "wrong": "认为两个三角形有公共角，所以一定相似。",
+      "why": "公共角只提供一组等角，还缺少另一组等角。",
+      "fix": "先标出公共角，再寻找第二组角相等；找不到就不用AA。",
+      "id": "mistake_sxp-math-9a9f3fac054e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先观察两个三角形是否共用一个角，或有没有明显平行的线段。",
+    "方法：把已知角、公共角、平行线角标出来，再按相等角确定对应顶点。",
+    "关键步：确认两组等角后，先写准相似式的顶点顺序，再按题目目标列角或边的关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，D在AB上，E在AC上，且DE∥BC，∠A=50°，∠B=65°。判断△ADE与△ABC是否相似，并求∠AED。",
+      "answer": "△ADE∽△ABC，∠AED=65°。",
+      "steps": [
+        "因为D在AB上，E在AC上，所以∠DAE与∠BAC是同一个角，∠DAE=∠BAC=50°。",
+        "因为DE∥BC，所以∠ADE=∠ABC。",
+        "在△ABC中，∠ACB=180°-50°-65°=65°。",
+        "又因为DE∥BC，所以∠AED=∠ACB=65°。",
+        "因此∠DAE=∠BAC，∠ADE=∠ABC，由AA可得△ADE∽△ABC。",
+        "由对应角相等，∠AED=65°。"
+      ],
+      "check": "验算：△ADE三个角为50°、65°、65°，内角和为180°；对应顺序A-A、D-B、E-C一致。",
+      "variants": [
+        "若∠A=48°、∠B=67°，其他条件不变，判断相似并求∠AED。（△ADE∽△ABC，∠AED=65°）",
+        "若DE不平行BC，只知∠ADE=∠ABC，还需补哪组角相等才能用AA？（需∠DAE=∠BAC，即A角共用）"
+      ],
+      "id": "example_sxp-math-9a9f3fac054e_01"
+    },
+    {
+      "question": "在△ABC中，D、E分别在AB、AC上，DE∥BC，AB=9cm，AC=12cm，AD=6cm，求AE的长。",
+      "answer": "AE=8cm。",
+      "steps": [
+        "因为D在AB上，E在AC上，所以∠DAE=∠BAC。",
+        "因为DE∥BC，所以∠ADE=∠ABC。",
+        "由AA可得△ADE∽△ABC，对应顺序为A-A、D-B、E-C。",
+        "由相似三角形对应边成比例，得AD/AB=AE/AC。",
+        "设AE=xcm，代入数据：6/9=x/12。",
+        "交叉相乘，得9x=72；两边除以9，得x=8。"
+      ],
+      "check": "验算：AD/AB=6/9=2/3，AE/AC=8/12=2/3，比例一致；结果单位为cm，符合长度量纲。",
+      "variants": [
+        "若AB=10cm，AC=15cm，AD=4cm，其他条件不变，求AE。（AE=6cm）",
+        "若AD=3cm，AB=8cm，AE=6cm，其他条件不变，求AC。（AC=16cm）"
+      ],
+      "id": "example_sxp-math-9a9f3fac054e_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形的相似、九年级上册数学相似三角形目录",
+  "id": "sxp-math-9a9f3fac054e",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 28.2 相似三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:18:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：找两角相等即可判定相似，不必先量边长。",
+    "能在题目情境中运用：对应顶点要按相等角配对，书写顺序不能乱。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，D在AB上，E在AC上，且DE∥BC，∠A=50°，∠B=65°。判断△ADE与△ABC是否相似，并求∠AED。",
+    "response_levels": {
+      "gap": "出现典型错误：看到一组角相等就写△ABC∽△DEF。（原因：AA需要两组对应角相等，单角相等可能形状不同。）",
+      "partial": "能复述部分结论（如：找两角相等即可判定相似，不必先量边长。），但步骤不完整或缺少依据与检查。",
+      "full": "△ADE∽△ABC，∠AED=65°。；并能说明依据：因为D在AB上，E在AC上，所以∠DAE与∠BAC是同一个角，∠DAE=∠BAC=50°。；检查：验算：△ADE三个角为50°、65°、65°，内角和为180°；对应顺序A-A、D-B、E-C一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9a9f3fac054e_01",
+        "pattern": "看到一组角相等就写△ABC∽△DEF。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到一组角相等就写△ABC∽△DEF。",
+        "next_move": "再找公共角、对顶角、平行线角，或用内角和补出第二组等角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9a9f3fac054e_02",
+        "pattern": "把∠A=∠E、∠B=∠D写成△ABC∽△DEF。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把∠A=∠E、∠B=∠D写成△ABC∽△DEF。",
+        "next_move": "按相等角重排：A对应E、B对应D，再确定第三个对应点后书写。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9a9f3fac054e_03",
+        "pattern": "认为两个三角形有公共角，所以一定相似。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为两个三角形有公共角，所以一定相似。",
+        "next_move": "先标出公共角，再寻找第二组角相等；找不到就不用AA。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

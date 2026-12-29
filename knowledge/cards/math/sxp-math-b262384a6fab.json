@@ -1,0 +1,246 @@
+{
+  "title": "分数加减混合运算和实际问题：先通分再按顺序，借整体量求剩余",
+  "definition": "分数加减混合运算是按运算顺序处理连加、连减和带括号的加减，并在异分母相加减时先通分统一分数单位，再用整体量减已知部分解决剩余问题。",
+  "key_points": [
+    "同级加减从左往右算；有括号先算括号里面。",
+    "异分母相加减先通分，分母相同后再加减分子。",
+    "结果能约分要约成最简分数；假分数按题意保留或化带分数。",
+    "实际问题先找单位“1”或总量，再列加减关系。"
+  ],
+  "prerequisites": [
+    "sxp-math-051e37c931ef"
+  ],
+  "teaching_steps": [
+    {
+      "step": "读题定关系",
+      "detail": "读题时圈出总量、已知部分和所求量；判断是求合并后的总数，还是从总量中求剩余。",
+      "visual": "flow",
+      "id": "step_sxp-math-b262384a6fab_01"
+    },
+    {
+      "step": "画图分段",
+      "detail": "画一条线段表示整个“1”或总量，按已知分数分段，标出未知部分的位置。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b262384a6fab_02"
+    },
+    {
+      "step": "列出算式",
+      "detail": "按数量关系列式：合并用加法；求剩余用总量减已知部分；带括号时把要先算的部分括起来。",
+      "visual": "formula",
+      "id": "step_sxp-math-b262384a6fab_03"
+    },
+    {
+      "step": "统一分母",
+      "detail": "观察分母：同分母直接加减分子；异分母用最小公倍数通分，分子按倍数变化，分母统一。",
+      "visual": "formula",
+      "id": "step_sxp-math-b262384a6fab_04"
+    },
+    {
+      "step": "按顺序计算",
+      "detail": "没有括号的同级运算从左到右；有括号先算括号。若从总量中去掉几个已知部分，可先把这些部分相加再减。",
+      "visual": "flow",
+      "id": "step_sxp-math-b262384a6fab_05"
+    },
+    {
+      "step": "化简并作答",
+      "detail": "算完约成最简分数；结果是假分数时按题意决定是否化带分数，最后写清单位名称。",
+      "visual": "formula",
+      "id": "step_sxp-math-b262384a6fab_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "1/3 + 1/4 = 2/7。",
+      "why": "把分子、分母分别相加了，两个分数单位没有统一。",
+      "fix": "先通分：1/3 = 4/12，1/4 = 3/12，所以和是7/12。",
+      "id": "mistake_sxp-math-b262384a6fab_01"
+    },
+    {
+      "wrong": "2/5 + 1/5 = 3/10。",
+      "why": "同分母相加时把分母也加了。",
+      "fix": "分母5不变，分子相加，得3/5。",
+      "id": "mistake_sxp-math-b262384a6fab_02"
+    },
+    {
+      "wrong": "1 - (1/4 + 3/8) = 1 - 1/4 + 3/8。",
+      "why": "括号前是减号时，不能只减第一项；先算括号内的和更稳妥。",
+      "fix": "先算1/4 + 3/8 = 5/8，再算1 - 5/8 = 3/8。",
+      "id": "mistake_sxp-math-b262384a6fab_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题中是把几部分合起来，还是从总量里去掉已知部分。",
+    "方法：画一条线段表示总量，标出已知部分，再写出数量关系。",
+    "关键步：列式后先统一分母；若求剩余，用总量减已知部分的和。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：5/6 - 1/4 + 1/3。",
+      "answer": "11/12",
+      "steps": [
+        "先算前两项：5/6 - 1/4 = 10/12 - 3/12 = 7/12。",
+        "再算剩余加法：7/12 + 1/3 = 7/12 + 4/12 = 11/12。"
+      ],
+      "check": "反推：11/12 - 1/3 + 1/4 = 11/12 - 4/12 + 3/12 = 10/12 = 5/6，与原式起点相符。",
+      "variants": [
+        "计算：7/8 - 1/6 + 1/4（答案：23/24）",
+        "计算：3/5 + 1/2 - 1/10（答案：1）"
+      ],
+      "id": "example_sxp-math-b262384a6fab_01"
+    },
+    {
+      "question": "一块长方形菜地，黄瓜占全部的3/8，番茄占全部的1/6，其余种青菜。青菜占这块菜地的几分之几？",
+      "answer": "11/24",
+      "steps": [
+        "把整块菜地看作1，青菜部分是总量去掉黄瓜和番茄后的剩余。",
+        "两块已知地合起来：3/8 + 1/6 = 9/24 + 4/24 = 13/24。",
+        "青菜部分：1 - 13/24 = 24/24 - 13/24 = 11/24。"
+      ],
+      "check": "核对：3/8 + 1/6 + 11/24 = 9/24 + 4/24 + 11/24 = 24/24 = 1，正好是整块菜地。",
+      "variants": [
+        "一本书第一天看了全书的2/5，第二天看了1/4，剩下几分之几没看？（答案：7/20）",
+        "一条路第一天修全长的1/3，第二天修1/5，还剩几分之几没修？（答案：7/15）"
+      ],
+      "id": "example_sxp-math-b262384a6fab_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "bars"
+  ],
+  "source": "自写讲义；依据数的运算、人教版义务教育教科书数学五年级下册“分数的意义和性质、分数的加法和减法”目录",
+  "id": "sxp-math-b262384a6fab",
+  "subject": "math",
+  "grade": "五年级下",
+  "chapter": "四 分数的意义和加减法 · 分数的意义和加减法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 08:46:33",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_5b",
+        "book_title": "义务教育教科书·数学五年级下册",
+        "chapter_title": "6 分数的加法和减法",
+        "section_id": "pep_math_5b:6.1",
+        "section_title": "6 分数的加法和减法",
+        "pages": [
+          94,
+          108
+        ],
+        "score": 2.217,
+        "quote": "2. 异分母分数加、减法某小区生活垃圾分类统计情况如右图。1有害垃圾 可回收物1 3（1）有害垃圾和其他垃圾在生活垃圾中 8 20 其他垃圾共占几分之几？厨余垃圾 119 41 1 40 + = 8 41 和 1 的分母不同，也就 我们可以把它们通（p.98）8 4 分，转化为同分母 是分数单位不同，不能直接相加。怎么办呢？分数再相加。分母不同的分数，要先通分才能相加。1 1 + + = 8 41 2 3 + = + = 8 8 8试一试： 1 3 + = 8 20做一做计算。5 1 1 3 3 1 1 1 + =…"
+      },
+      {
+        "book_id": "pep_math_5b",
+        "book_title": "义务教育教科书·数学五年级下册",
+        "chapter_title": "4 分数的意义和性质",
+        "section_id": "pep_math_5b:4.1",
+        "section_title": "4 分数的意义和性质",
+        "pages": [
+          50,
+          87
+        ],
+        "score": 2.103,
+        "quote": "2 把一个圆看作单位“1”。（1） 个 1 是几分之几？在右图中涂色表示。4 3（2）分别涂色表示下面各个分数，并比较每个分（ ）数中分子和分母的大小。（ ）3 7 113 4 5小？这些分数比1 大还是比1分子大于或等于分母的分数叫作假分数，假分数大于或等于1。（p.58）（用带分数表示。）5 在直线上面的 里填上适当的假分数，直线下面的 里填上适当的带分数。5 10 205 5 50 1 2 3 46 把一个图形看作单位“1”，用分数表示各图中的涂色部分。（ ） （ ）55（p.60）根据分数与除法的关系，以及…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同级加减从左往右算；有括号先算括号里面。",
+    "能在题目情境中运用：异分母相加减先通分，分母相同后再加减分子。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：5/6 - 1/4 + 1/3。",
+    "response_levels": {
+      "gap": "出现典型错误：1/3 + 1/4 = 2/7。（原因：把分子、分母分别相加了，两个分数单位没有统一。）",
+      "partial": "能复述部分结论（如：同级加减从左往右算；有括号先算括号里面。），但步骤不完整或缺少依据与检查。",
+      "full": "11/12；并能说明依据：先算前两项：5/6 - 1/4 = 10/12 - 3/12 = 7/12。；检查：反推：11/12 - 1/3 + 1/4 = 11/12 - 4/12 + 3/12 = 10/12 = 5/6，与原式起点相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b262384a6fab_01",
+        "pattern": "1/3 + 1/4 = 2/7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：1/3 + 1/4 = 2/7。",
+        "next_move": "先通分：1/3 = 4/12，1/4 = 3/12，所以和是7/12。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b262384a6fab_02",
+        "pattern": "2/5 + 1/5 = 3/10。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：2/5 + 1/5 = 3/10。",
+        "next_move": "分母5不变，分子相加，得3/5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b262384a6fab_03",
+        "pattern": "1 - (1/4 + 3/8) = 1 - 1/4 + 3/8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：1 - (1/4 + 3/8) = 1 - 1/4 + 3/8。",
+        "next_move": "先算1/4 + 3/8 = 5/8，再算1 - 5/8 = 3/8。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "sxp-math-051e37c931ef",
+      "strength": "soft",
+      "reason": "AI复核：约分与分数基本性质有助通分，属有帮助非硬门槛",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "约分与分数基本性质有助通分，属有帮助非硬门槛"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_5b",
+      "section_id": "pep_math_5b:6.1",
+      "page": 94,
+      "book_title": "义务教育教科书·数学五年级下册",
+      "chapter_title": "6 分数的加法和减法",
+      "section_title": "6 分数的加法和减法",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.217,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "title": "用元素条件或韦恩图验证集合分配律：条件展开与区域对照",
+  "definition": "集合分配律指交与并相互分配：对任意集合A、B、C，有A∩(B∪C)=(A∩B)∪(A∩C)，A∪(B∩C)=(A∪B)∩(A∪C)，可用元素条件或韦恩图验证。",
+  "key_points": [
+    "验证相等常用双向包含：任取元素，证明两边互相推出。",
+    "交集对应“且”，并集对应“或”，元素条件可直接改写。",
+    "韦恩图验证要看区域：同一区域是否在两边同时出现。",
+    "两条分配律别混：交并分配、并交分配，括号位置要看清。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确两条结构",
+      "detail": "先记住两条结构：交对并、并对交。读题时先圈出括号，确定括号里先做交还是并，再判断要展开哪一个运算。",
+      "visual": "formula",
+      "id": "step_sxp-math-eced398338a5_01"
+    },
+    {
+      "step": "元素条件展开",
+      "detail": "以A∩(B∪C)为例，任取x：x∈A∩(B∪C)表示x∈A且(x∈B或x∈C)，再展开为(x∈A且x∈B)或(x∈A且x∈C)。",
+      "visual": "flow",
+      "id": "step_sxp-math-eced398338a5_02"
+    },
+    {
+      "step": "确认等价方向",
+      "detail": "若用“互相包含”书写，先证左边元素必在右边；再证右边元素必在左边。若用“等价于”连接条件，要确认每一步可逆。",
+      "visual": "flow",
+      "id": "step_sxp-math-eced398338a5_03"
+    },
+    {
+      "step": "韦恩图区域对照",
+      "detail": "画三个相交圆，先涂B∪C，再只保留A内的部分；另画一图涂A∩B与A∩C的并。两图涂色区域应完全一致。",
+      "visual": "venn",
+      "id": "step_sxp-math-eced398338a5_04"
+    },
+    {
+      "step": "迁移到第二条",
+      "detail": "第二条同理：x∈A∪(B∩C)表示x∈A或(x∈B且x∈C)，可改写为(x∈A或x∈B)且(x∈A或x∈C)。",
+      "visual": "formula",
+      "id": "step_sxp-math-eced398338a5_05"
+    },
+    {
+      "step": "形成验证流程",
+      "detail": "操作流程：看括号→写“属于”条件→用“且、或”改写→回写成集合。图法则按括号内运算先涂区域，再对照。",
+      "visual": "flow",
+      "id": "step_sxp-math-eced398338a5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把A∩(B∪C)写成(A∩B)∪C。",
+      "why": "漏掉括号对C也要先与A相交，右边多算了A外的C元素。",
+      "fix": "先用元素条件：x∈A且(x∈B或x∈C)，展开后两项都含A。",
+      "id": "mistake_sxp-math-eced398338a5_01"
+    },
+    {
+      "wrong": "看到分配律就只记一条，以为A∪(B∩C)=(A∪B)∩C。",
+      "why": "把第二条右边第二个括号漏写成A∪C，交集对象错。",
+      "fix": "套公式时保留两个括号：(A∪B)∩(A∪C)，再用韦恩图查区域。",
+      "id": "mistake_sxp-math-eced398338a5_02"
+    },
+    {
+      "wrong": "用韦恩图时只涂最中间三集合重叠的一小块。",
+      "why": "把“且”理解成三个集合同时满足，没按括号层次涂区域。",
+      "fix": "先涂括号内B∪C或B∩C，再与A取交或并。",
+      "id": "mistake_sxp-math-eced398338a5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断要验证的是交对并，还是并对交的分配。",
+    "方法：任取元素x，把“属于交”写成“且”，把“属于并”写成“或”。",
+    "关键步：按括号先化简，再检查展开后的每一项是否保留了外层集合的限制。"
+  ],
+  "example_problems": [
+    {
+      "question": "用元素条件验证A∩(B∪C)=(A∩B)∪(A∩C)。",
+      "answer": "该等式成立。",
+      "steps": [
+        "任取x∈A∩(B∪C)，由交集含义得x∈A且x∈B∪C。",
+        "由并集含义，x∈B或x∈C。",
+        "于是(x∈A且x∈B)或(x∈A且x∈C)，即x∈(A∩B)∪(A∩C)。",
+        "反过来，任取x∈(A∩B)∪(A∩C)，则x∈A∩B或x∈A∩C。",
+        "两种情形都推出x∈A且x∈B∪C，即x∈A∩(B∪C)。",
+        "两边元素互相包含，所以等式成立。"
+      ],
+      "check": "把每一步反过来读也成立；用韦恩图看，左、右两边都对应A内且落在B或C中的区域。",
+      "variants": "用元素条件验证A∪(B∩C)=(A∪B)∩(A∪C)（答案：成立，展开“或”与“且”后两边条件一致）。",
+      "id": "example_sxp-math-eced398338a5_01"
+    },
+    {
+      "question": "设A={1,2,3,4}，B={2,4,6}，C={3,4,5}。先求A∩(B∪C)，再求(A∩B)∪(A∩C)。",
+      "answer": "两者都等于{2,3,4}，因此A∩(B∪C)=(A∩B)∪(A∩C)。",
+      "steps": [
+        "先算B∪C={2,3,4,5,6}。",
+        "再与A取交：A∩(B∪C)={1,2,3,4}∩{2,3,4,5,6}={2,3,4}。",
+        "分别算A∩B={2,4}，A∩C={3,4}。",
+        "合并：(A∩B)∪(A∩C)={2,4}∪{3,4}={2,3,4}。"
+      ],
+      "check": "B∪C中落在A里的元素正是2、3、4；右侧并集的元素也是2、3、4，无重复计入问题。",
+      "variants": "把C改为{4,5,6}，其余不变，求两个式子（答案：都为{2,4}）。",
+      "id": "example_sxp-math-eced398338a5_02"
+    },
+    {
+      "question": "设A={1,3,5}，B={2,3,5}，C={4,5,6}。求A∪(B∩C)与(A∪B)∩(A∪C)。",
+      "answer": "两者都等于{1,3,5}。",
+      "steps": [
+        "B∩C={5}。",
+        "A∪(B∩C)={1,3,5}∪{5}={1,3,5}。",
+        "A∪B={1,2,3,5}，A∪C={1,3,4,5,6}。",
+        "公共元素为1、3、5，所以(A∪B)∩(A∪C)={1,3,5}。"
+      ],
+      "check": "5虽同时属于B、C，但已在A中；2、4、6只在其中一个并集中，不能进入最后交集。",
+      "variants": "把B改为{2,5}，C改为{4,5,7}，其余不变（答案：两边仍为{1,3,5}）。",
+      "id": "example_sxp-math-eced398338a5_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "venn"
+  ],
+  "source": "自写讲义；依据集合的基本运算、必修第一册第1章集合",
+  "id": "sxp-math-eced398338a5",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合 · 问题与探究：集合运算的运算律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:11:39",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：验证相等常用双向包含：任取元素，证明两边互相推出。",
+    "能在题目情境中运用：交集对应“且”，并集对应“或”，元素条件可直接改写。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用元素条件验证A∩(B∪C)=(A∩B)∪(A∩C)。",
+    "response_levels": {
+      "gap": "出现典型错误：把A∩(B∪C)写成(A∩B)∪C。（原因：漏掉括号对C也要先与A相交，右边多算了A外的C元素。）",
+      "partial": "能复述部分结论（如：验证相等常用双向包含：任取元素，证明两边互相推出。），但步骤不完整或缺少依据与检查。",
+      "full": "该等式成立。；并能说明依据：任取x∈A∩(B∪C)，由交集含义得x∈A且x∈B∪C。；检查：把每一步反过来读也成立；用韦恩图看，左、右两边都对应A内且落在B或C中的区域。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-eced398338a5_01",
+        "pattern": "把A∩(B∪C)写成(A∩B)∪C。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把A∩(B∪C)写成(A∩B)∪C。",
+        "next_move": "先用元素条件：x∈A且(x∈B或x∈C)，展开后两项都含A。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-eced398338a5_02",
+        "pattern": "看到分配律就只记一条，以为A∪(B∩C)=(A∪B)∩C。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到分配律就只记一条，以为A∪(B∩C)=(A∪B)∩C。",
+        "next_move": "套公式时保留两个括号：(A∪B)∩(A∪C)，再用韦恩图查区域。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-eced398338a5_03",
+        "pattern": "用韦恩图时只涂最中间三集合重叠的一小块。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用韦恩图时只涂最中间三集合重叠的一小块。",
+        "next_move": "先涂括号内B∪C或B∩C，再与A取交或并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "title": "正弦与余弦求导：弧度制下的公式与四则运算",
+  "definition": "正弦与余弦求导就是在弧度制下求 sin x、cos x 及其简单组合的瞬时变化率，核心是正弦导数为余弦、余弦导数为负正弦。",
+  "key_points": [
+    "弧度制下，(sin x)'=cos x，(cos x)'=-sin x。",
+    "余弦求导多一个负号，可由 x=0 附近斜率为负来理解。",
+    "先辨认四则结构，再逐项求导，最后合并同类项。",
+    "角度制要先换成弧度制，不能直接套用基本公式。",
+    "导函数正负对应原函数升降，零点常对应水平切线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从图像斜率切入",
+      "detail": "观察 sin x 与 cos x 在 0、π/2、π 附近的升降和切线方向，把导数理解为图像瞬时斜率，为公式寻找规律。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-dfafb8d2e1b0_01"
+    },
+    {
+      "step": "先约定弧度制",
+      "detail": "强调基本公式中的 x 按弧度计；若题目给 60°、90°，先转成 π/3、π/2，再代入导函数求值。",
+      "visual": "formula",
+      "id": "step_sxp-math-dfafb8d2e1b0_02"
+    },
+    {
+      "step": "归纳基本公式",
+      "detail": "在单位圆与函数图像对照中确认：正弦在 0 附近向上、余弦在 0 附近向下，得到 (sin x)'=cos x 与 (cos x)'=-sin x。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-dfafb8d2e1b0_03"
+    },
+    {
+      "step": "套用四则法则",
+      "detail": "遇到和差、常数倍、乘积或商，不逐字凭感觉写导数；先画出结构流程，再按对应法则分层处理。",
+      "visual": "flow",
+      "id": "step_sxp-math-dfafb8d2e1b0_04"
+    },
+    {
+      "step": "示范化简",
+      "detail": "以 y=2sin x-3cos x 为例，先把负号留在 cos x 的导数中，再合并为 2cos x+3sin x。",
+      "visual": "formula",
+      "id": "step_sxp-math-dfafb8d2e1b0_05"
+    },
+    {
+      "step": "回看与纠错",
+      "detail": "求导后选取特殊点检查导函数正负和零点；若结果是角度数值，先确认已使用弧度，避免符号与单位双错。",
+      "visual": "flow",
+      "id": "step_sxp-math-dfafb8d2e1b0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 (cos x)' 写成 sin x。",
+      "why": "漏掉负号，没注意到 cos x 在 x=0 附近随 x 增大而减小。",
+      "fix": "记成“余弦求导先变负”，每次求导后代入 x=0 检查斜率。",
+      "id": "mistake_sxp-math-dfafb8d2e1b0_01"
+    },
+    {
+      "wrong": "求 sin x 在 60° 处的导数时，把 60° 当作 60 代入 f'(x)=cos x。",
+      "why": "混淆角度数值与弧度数值，基本公式默认自变量按弧度计。",
+      "fix": "把 60° 化为 π/3 后再代入导函数；本卡统一在弧度制下计算。",
+      "id": "mistake_sxp-math-dfafb8d2e1b0_02"
+    },
+    {
+      "wrong": "对 sin x·cos x 求导时写成 cos x·(-sin x)。",
+      "why": "把两个因子的导数相乘，漏掉乘积法则。",
+      "fix": "按 u'v+uv'，得到 cos x·cos x+sin x·(-sin x)。",
+      "id": "mistake_sxp-math-dfafb8d2e1b0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目只考基本三角求导，还是还要叠加四则法则。",
+    "方法：把 x 看成弧度变量，拆分函数结构，确定先求导还是先化简。",
+    "关键步：逐项求导并盯住余弦求导的负号，最后用特殊点核对导函数正负。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 f(x)=2sin x-3cos x，求 f'(x) 与 f'(π/2)。",
+      "answer": "f'(x)=2cos x+3sin x，f'(π/2)=3。",
+      "steps": [
+        "识别结构：2sin x 与 -3cos x 是常数倍和差。",
+        "分别求导：2sin x 的导数为 2cos x；-3cos x 的导数为 -3(-sin x)=3sin x。",
+        "合并得到 f'(x)=2cos x+3sin x。",
+        "代入 π/2：cos(π/2)=0，sin(π/2)=1，所以 f'(π/2)=2×0+3×1=3。"
+      ],
+      "check": "验算：在 x=π/2 处，2cos x 项为 0，导数只来自 3sin x 项，数值为 3；弧度代入一致。",
+      "variants": [
+        "求 y=3sin x+2cos x 的导数（答案：3cos x-2sin x）。",
+        "求 y=5cos x-4sin x 的导数（答案：-5sin x-4cos x）。"
+      ],
+      "id": "example_sxp-math-dfafb8d2e1b0_01"
+    },
+    {
+      "question": "求 g(x)=sin x cos x 的导数。",
+      "answer": "g'(x)=cos²x-sin²x。",
+      "steps": [
+        "识别结构：g(x) 是 sin x 与 cos x 的乘积，令 u=sin x，v=cos x。",
+        "分别求导：u'=cos x，v'=-sin x。",
+        "用乘积法则：g'=u'v+uv'=cos x·cos x+sin x·(-sin x)。",
+        "整理：g'=cos²x-sin²x。"
+      ],
+      "check": "验算：取 x=π/4，未化简式给 1/2-1/2=0，化简式也给 0；数值一致。",
+      "variants": [
+        "求 y=sin x(1+cos x) 的导数（答案：cos x(1+cos x)-sin²x）。",
+        "求 y=2sin x cos x 的导数（答案：2cos²x-2sin²x）。"
+      ],
+      "id": "example_sxp-math-dfafb8d2e1b0_02"
+    },
+    {
+      "question": "求 h(x)=sin x/(2+cos x) 的导数，并求 h'(0)。",
+      "answer": "h'(x)=(2cos x+1)/(2+cos x)²，h'(0)=1/3。",
+      "steps": [
+        "识别结构：h(x) 是商，令分子 u=sin x，分母 v=2+cos x。",
+        "分别求导：u'=cos x，v'=-sin x。",
+        "用商法则：h'=[u'v-uv']/v²=[cos x(2+cos x)-sin x(-sin x)]/(2+cos x)²。",
+        "整理分子：2cos x+cos²x+sin²x=2cos x+1，所以 h'=(2cos x+1)/(2+cos x)²。",
+        "代入 0：cos0=1，sin0=0，h'(0)=(2×1+1)/(2+1)²=3/9=1/3。"
+      ],
+      "check": "验算：把 x=0 直接代入未化简商法则得 [1×3-0×0]/3²=1/3，与答案一致。",
+      "variants": [
+        "求 y=sin x/(1+cos x) 的导数（答案：[cos x(1+cos x)+sin²x]/(1+cos x)²）。",
+        "求 y=(1+sin x)/(2+cos x) 的导数（答案：[cos x(2+cos x)+(1+sin x)sin x]/(2+cos x)²）。"
+      ],
+      "id": "example_sxp-math-dfafb8d2e1b0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据导数及其应用、选择性必修第一册第5章 导数及其应用·5.2 导数的运算",
+  "id": "sxp-math-dfafb8d2e1b0",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.2 导数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:12:15",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：弧度制下，(sin x)'=cos x，(cos x)'=-sin x。",
+    "能在题目情境中运用：余弦求导多一个负号，可由 x=0 附近斜率为负来理解。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 f(x)=2sin x-3cos x，求 f'(x) 与 f'(π/2)。",
+    "response_levels": {
+      "gap": "出现典型错误：把 (cos x)' 写成 sin x。（原因：漏掉负号，没注意到 cos x 在 x=0 附近随 x 增大而减小。）",
+      "partial": "能复述部分结论（如：弧度制下，(sin x)'=cos x，(cos x)'=-sin x。），但步骤不完整或缺少依据与检查。",
+      "full": "f'(x)=2cos x+3sin x，f'(π/2)=3。；并能说明依据：识别结构：2sin x 与 -3cos x 是常数倍和差。；检查：验算：在 x=π/2 处，2cos x 项为 0，导数只来自 3sin x 项，数值为 3；弧度代入一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dfafb8d2e1b0_01",
+        "pattern": "把 (cos x)' 写成 sin x。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 (cos x)' 写成 sin x。",
+        "next_move": "记成“余弦求导先变负”，每次求导后代入 x=0 检查斜率。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dfafb8d2e1b0_02",
+        "pattern": "求 sin x 在 60° 处的导数时，把 60° 当作 60 代入 f'(x)=cos x。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：求 sin x 在 60° 处的导数时，把 60° 当作 60 代入 f'(x)=cos x。",
+        "next_move": "把 60° 化为 π/3 后再代入导函数；本卡统一在弧度制下计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dfafb8d2e1b0_03",
+        "pattern": "对 sin x·cos x 求导时写成 cos x·(-sin x)。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：对 sin x·cos x 求导时写成 cos x·(-sin x)。",
+        "next_move": "按 u'v+uv'，得到 cos x·cos x+sin x·(-sin x)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "title": "物质波与德布罗意波长：用动量算波长",
+  "definition": "物质波是把运动实物粒子的波动特征用 λ=h/p 描述的观点，动量越大，对应波长越短。",
+  "key_points": [
+    "对象：电子、质子等运动实物粒子都可讨论德布罗意波长。",
+    "公式：λ=h/p；本卡计算的低速粒子用 p=mv。",
+    "单位：h 用 J·s，p 用 kg·m/s，算得 λ 的单位是 m。",
+    "验证：电子衍射、干涉条纹说明实物粒子具有波动性。",
+    "宏观物体 p 很大，λ 极小，通常难以观察波动效应。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "现象引入",
+      "detail": "展示电子通过晶体后出现条纹的现象，让学生判断这是纯粒子行为还是波动行为；引出“运动的微观粒子也可表现出波动特征”。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-60ac9677af5b_01"
+    },
+    {
+      "step": "建立关系",
+      "detail": "从光子已有认识出发，建立粒子能量、频率与动量、波长的对应关系；本卡只抓计算主线 λ=h/p，不扩展复杂量子理论。",
+      "visual": "formula",
+      "id": "step_sxp-physics-60ac9677af5b_02"
+    },
+    {
+      "step": "解题流程",
+      "detail": "规定解题流程：先统一 SI 单位，再判断已知量；若给速度且粒子低速运动，用 p=mv 求动量，最后代入 λ=h/p。",
+      "visual": "flow",
+      "id": "step_sxp-physics-60ac9677af5b_03"
+    },
+    {
+      "step": "图像理解",
+      "detail": "用反比例图表示 λ 与 p 的关系：p 增大，λ 减小。结合电子与石块对比，理解宏观物体波长小到难观测。",
+      "visual": "plot",
+      "id": "step_sxp-physics-60ac9677af5b_04"
+    },
+    {
+      "step": "动量变化",
+      "detail": "用“电场力改变电子动量”的示意图说明：改变运动状态会改变 p，进而改变 λ；本课计算只按题给速度或动量处理。",
+      "visual": "forces",
+      "id": "step_sxp-physics-60ac9677af5b_05"
+    },
+    {
+      "step": "辨析收束",
+      "detail": "安排辨析：把“有波长”说成“一定看到衍射”是不严谨的；只有当障碍物或缝隙尺度与波长相近时，波动现象才更明显。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-60ac9677af5b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 λ=h/p 写成 λ=hp。",
+      "why": "公式关系颠倒，会误判动量越大波长越大。",
+      "fix": "记成“普朗克常量除以动量”，并用单位核对：J·s 除以 kg·m/s 得到 m。",
+      "id": "mistake_sxp-physics-60ac9677af5b_01"
+    },
+    {
+      "wrong": "已知电子速度时，直接把速度代入 λ=h/v。",
+      "why": "公式分母是动量 p，不是速度 v。",
+      "fix": "低速情形先算 p=mv，再代入 λ=h/p。",
+      "id": "mistake_sxp-physics-60ac9677af5b_02"
+    },
+    {
+      "wrong": "认为宏观物体没有德布罗意波长。",
+      "why": "宏观物体也可按公式得到波长，只是通常极小，效应难观测。",
+      "fix": "先算出数量级，再与孔径、晶格等尺度比较后表述。",
+      "id": "mistake_sxp-physics-60ac9677af5b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目给的是速度还是动量，目标都是求 λ。",
+    "方法：统一 SI 单位；若给速度且粒子低速运动，先用 p=mv 求动量。",
+    "关键步：把 h=6.63×10^-34 J·s 和动量的 SI 数值代入 λ=h/p，再检查数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：电子以 2.0×10^6 m/s 的速度运动，求它的德布罗意波长。已知 h=6.63×10^-34 J·s，电子质量 m_e=9.1×10^-31 kg，结果保留两位有效数字。",
+      "answer": "3.6×10^-10 m（约0.36 nm）",
+      "steps": [
+        "题中速度已是 SI 单位，先求动量：p=m_ev=9.1×10^-31×2.0×10^6=1.82×10^-24 kg·m/s。",
+        "代入 λ=h/p：λ=6.63×10^-34÷1.82×10^-24≈3.6×10^-10 m。",
+        "换算为纳米：3.6×10^-10 m=0.36 nm。"
+      ],
+      "check": "量纲核对：(J·s)/(kg·m/s)=m；数量级核对：结果约0.3 nm，和原子尺度接近，符合微观粒子可显现波动效应的判断。",
+      "variants": [
+        "若电子速度变为4.0×10^6 m/s，波长约为1.8×10^-10 m（速度加倍，波长减半）。"
+      ],
+      "id": "example_sxp-physics-60ac9677af5b_01"
+    },
+    {
+      "question": "自编题：某质子的动量为 3.0×10^-23 kg·m/s，求其德布罗意波长；若它的动量变为原来的 3 倍，新波长是多少？已知 h=6.63×10^-34 J·s。",
+      "answer": "原波长约2.2×10^-11 m（22 pm）；动量变为3倍后约7.4×10^-12 m。",
+      "steps": [
+        "动量已是 SI 单位，直接代入 λ=h/p：λ=6.63×10^-34÷3.0×10^-23=2.21×10^-11 m。",
+        "保留两位有效数字：λ≈2.2×10^-11 m，即22 pm。",
+        "动量变为3p时，λ'=h/(3p)=λ/3≈7.4×10^-12 m。"
+      ],
+      "check": "量纲核对：h/p 的单位为 m；比例核对：λ 与 p 成反比，p 变3倍时 λ 应变原来的1/3，结果相符。",
+      "variants": [
+        "若质子动量减半为1.5×10^-23 kg·m/s，波长约为4.4×10^-11 m（动量减半，波长加倍）。"
+      ],
+      "id": "example_sxp-physics-60ac9677af5b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "plot",
+    "formula",
+    "particle"
+  ],
+  "source": "自写讲义；依据波粒二象性、普通高中教科书物理选择性必修第三册目录",
+  "id": "sxp-physics-60ac9677af5b",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "第十四章 微观粒子的波粒二象性 · 第二节 波粒二象性",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:18:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb3",
+        "book_title": "普通高中教科书·物理选择性必修第三册",
+        "chapter_title": "第四章 原子结构和波粒二象性",
+        "section_id": "pep_physics_xb3:4.1",
+        "section_title": "第四章 原子结构和波粒二象性",
+        "pages": [
+          71,
+          104
+        ],
+        "score": 1.278,
+        "quote": "的现象？”他提出假设：实物粒子也具有波动性，即每一个运动的粒子都与一个对应的波相联系。粒子的能量 ε 和动量p 跟它所对应的波的频率v和波长 λ 之间，遵从如下关系ε h v ＝ ， λ ＝h p这种与实物粒子相联系的波后来被称为德布罗意波（p.97）能是实验。我们知道，光的干涉和衍射现象是光具有波动性的有力证据。因此，如果电子、质子等实物粒子也真的具有波动性，那么，它们就应该像光波那样也能发生干涉和衍射。这是验证德布罗意波是否存在的一条途径。电子的德布罗意波长与X射线的波长具有相近的数量 G. P. 汤姆孙的父亲…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：对象：电子、质子等运动实物粒子都可讨论德布罗意波长。",
+    "能在题目情境中运用：公式：λ=h/p；本卡计算的低速粒子用 p=mv。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：电子以 2.0×10^6 m/s 的速度运动，求它的德布罗意波长。已知 h=6.63×10^-34 J·s，电子质量 m_e=9.1×10^-31 kg，结果保留两位有效数字。",
+    "response_levels": {
+      "gap": "出现典型错误：把 λ=h/p 写成 λ=hp。（原因：公式关系颠倒，会误判动量越大波长越大。）",
+      "partial": "能复述部分结论（如：对象：电子、质子等运动实物粒子都可讨论德布罗意波长。），但步骤不完整或缺少依据与检查。",
+      "full": "3.6×10^-10 m（约0.36 nm）；并能说明依据：题中速度已是 SI 单位，先求动量：p=m_ev=9.1×10^-31×2.0×10^6=1.82×10^-24 kg·m/s。；检查：量纲核对：(J·s)/(kg·m/s)=m；数量级核对：结果约0.3 nm，和原子尺度接近，符合微观粒子可显现波动效应的判断。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-60ac9677af5b_01",
+        "pattern": "把 λ=h/p 写成 λ=hp。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 λ=h/p 写成 λ=hp。",
+        "next_move": "记成“普朗克常量除以动量”，并用单位核对：J·s 除以 kg·m/s 得到 m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-60ac9677af5b_02",
+        "pattern": "已知电子速度时，直接把速度代入 λ=h/v。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知电子速度时，直接把速度代入 λ=h/v。",
+        "next_move": "低速情形先算 p=mv，再代入 λ=h/p。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-60ac9677af5b_03",
+        "pattern": "认为宏观物体没有德布罗意波长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为宏观物体没有德布罗意波长。",
+        "next_move": "先算出数量级，再与孔径、晶格等尺度比较后表述。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:4.1",
+      "page": 71,
+      "quote": "因此，如果电子、质子等实物粒子也真的具有波动性，那么，它们就应该像光波那样也能发生干涉和衍射。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.328
+    }
+  ]
+}

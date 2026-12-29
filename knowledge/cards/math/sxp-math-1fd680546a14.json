@@ -1,0 +1,186 @@
+{
+  "title": "使角的两边重合，判断折痕平分该角：用折叠找对称轴",
+  "definition": "把角纸片对折使两条边完全重合，所得折痕是该角的对称轴，它把原角分成两个相等的角。",
+  "key_points": [
+    "折前锁定角的两条边，折时让一条边贴准另一条边。",
+    "折痕经过角的顶点，并在角内形成一条新的射线。",
+    "折叠是轴对称，对应射线、对应角保持大小和位置关系。",
+    "展开后比较折痕两侧的两个角，相等即可判定它平分该角。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确折叠任务",
+      "detail": "在纸片上画∠AOB，标出顶点O和两条射线OA、OB。先说明目标：让OA和OB在折叠后完全压在一起。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1fd680546a14_01"
+    },
+    {
+      "step": "安排操作顺序",
+      "detail": "从顶点O开始调整纸片，观察射线OA是否逐段贴到OB上；只有整条边重合时，才沿重合方向压出折痕。",
+      "visual": "flow",
+      "id": "step_sxp-math-1fd680546a14_02"
+    },
+    {
+      "step": "展开并命名",
+      "detail": "展开纸片，把折痕记为OC，C取在角内。用同一颜色标出OA一侧与OB一侧的对应位置，避免把折痕外延伸线误当成角内射线。",
+      "visual": "labeled",
+      "id": "step_sxp-math-1fd680546a14_03"
+    },
+    {
+      "step": "建立对应关系",
+      "detail": "折叠时OA与OB重合，说明这两条射线关于OC互为镜像；OC上的点折后不动，因此∠AOC与∠COB是对应的两个角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1fd680546a14_04"
+    },
+    {
+      "step": "说明判定依据",
+      "detail": "轴对称不改变角的大小，所以∠AOC=∠COB。两个角共用OC，合起来正好是∠AOB，因此OC平分∠AOB。",
+      "visual": "formula",
+      "id": "step_sxp-math-1fd680546a14_05"
+    },
+    {
+      "step": "归纳操作口令",
+      "detail": "记住流程：定两边、重边折、压折痕、展开标、比角定论。若两边没有整条重合，就不能把所得直线判作角平分线。",
+      "visual": "flow",
+      "id": "step_sxp-math-1fd680546a14_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把纸片随便一折，只要出现折痕就说是角平分线。",
+      "why": "折痕两侧未必对应角的两条边，缺少使两边重合这个条件。",
+      "fix": "按“定两边—重边折—压痕”操作，再检查两边是否整条贴合。",
+      "id": "mistake_sxp-math-1fd680546a14_01"
+    },
+    {
+      "wrong": "只让两条边的一端靠近就压痕，未检查整条射线重合。",
+      "why": "一端靠近不能保证两条射线互为镜像，折痕方向可能偏斜。",
+      "fix": "从顶点到端部逐段对齐，展开后比较折痕分出的两个角。",
+      "id": "mistake_sxp-math-1fd680546a14_02"
+    },
+    {
+      "wrong": "认为折痕只要经过顶点就能平分角。",
+      "why": "经过顶点的直线有很多条，只有能使两边重合的那条是对称轴。",
+      "fix": "先用折叠验证两边重合，再用∠AOC=∠COB确认。",
+      "id": "mistake_sxp-math-1fd680546a14_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把折叠看成轴对称，关注哪两条射线被映到一起。",
+    "方法：让其中一条边贴准另一条边，压痕后展开，标出折痕和两侧小角。",
+    "关键步：利用折叠前后对应角相等，把折痕两侧的两个角列出相等关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "一张纸上有∠AOB=68°。折叠纸片，使射线OA与射线OB完全重合，展开后折痕记为OC，且C在角内。求∠AOC、∠COB的度数。",
+      "answer": "∠AOC=34°，∠COB=34°。",
+      "steps": [
+        "由折叠使OA与OB完全重合，得OA与OB关于OC轴对称。",
+        "OC是折叠中不动的线，点C在OC上，所以射线OC对应自身。",
+        "轴对称保持角的大小，故∠AOC=∠COB。",
+        "两个角拼成∠AOB=68°，所以∠AOC=∠COB=68°÷2=34°。"
+      ],
+      "check": "34°+34°=68°，两角相等且和为原角，度数单位正确。",
+      "variants": [
+        "若∠AOB=96°，按同样方法折叠，折痕为OC，求∠AOC。（答案：48°）",
+        "若折后得到的一个小角为27°，求原角∠AOB。（答案：54°）"
+      ],
+      "id": "example_sxp-math-1fd680546a14_01"
+    },
+    {
+      "question": "在∠MON的纸片上，折叠使OM与ON完全重合，折痕为OP。点A在射线OM上，OA=7 cm；折叠后A落到ON上的A′点。已知ON=11 cm，求A′N的长。",
+      "answer": "A′N=4 cm。",
+      "steps": [
+        "折叠使OM与ON重合，折痕OP是这组对应射线的对称轴。",
+        "点O在两条射线上且折后位置不变，A折到A′，所以OA与OA′是对应线段。",
+        "轴对称保持长度，故OA′=OA=7 cm。",
+        "A′落在ON上，且OA′=7 cm<ON=11 cm，所以A′在O、N之间。",
+        "A′N=ON−OA′=11 cm−7 cm=4 cm。"
+      ],
+      "check": "OA′+A′N=7 cm+4 cm=11 cm，与ON相符，单位为长度单位cm。",
+      "variants": [
+        "若OA=6 cm，ON=9 cm，其他条件不变，求A′N。（答案：3 cm）",
+        "若OA=8 cm，ON=8 cm，其他条件不变，求A′N。（答案：0 cm）"
+      ],
+      "id": "example_sxp-math-1fd680546a14_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形的轴对称与角平分线、九年级下册综合与实践·折纸与数学目录",
+  "id": "sxp-math-1fd680546a14",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "综合与实践 · 折纸与数学",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:26:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：折前锁定角的两条边，折时让一条边贴准另一条边。",
+    "能在题目情境中运用：折痕经过角的顶点，并在角内形成一条新的射线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一张纸上有∠AOB=68°。折叠纸片，使射线OA与射线OB完全重合，展开后折痕记为OC，且C在角内。求∠AOC、∠COB的度数。",
+    "response_levels": {
+      "gap": "出现典型错误：把纸片随便一折，只要出现折痕就说是角平分线。（原因：折痕两侧未必对应角的两条边，缺少使两边重合这个条件。）",
+      "partial": "能复述部分结论（如：折前锁定角的两条边，折时让一条边贴准另一条边。），但步骤不完整或缺少依据与检查。",
+      "full": "∠AOC=34°，∠COB=34°。；并能说明依据：由折叠使OA与OB完全重合，得OA与OB关于OC轴对称。；检查：34°+34°=68°，两角相等且和为原角，度数单位正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1fd680546a14_01",
+        "pattern": "把纸片随便一折，只要出现折痕就说是角平分线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把纸片随便一折，只要出现折痕就说是角平分线。",
+        "next_move": "按“定两边—重边折—压痕”操作，再检查两边是否整条贴合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1fd680546a14_02",
+        "pattern": "只让两条边的一端靠近就压痕，未检查整条射线重合。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只让两条边的一端靠近就压痕，未检查整条射线重合。",
+        "next_move": "从顶点到端部逐段对齐，展开后比较折痕分出的两个角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1fd680546a14_03",
+        "pattern": "认为折痕只要经过顶点就能平分角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为折痕只要经过顶点就能平分角。",
+        "next_move": "先用折叠验证两边重合，再用∠AOC=∠COB确认。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

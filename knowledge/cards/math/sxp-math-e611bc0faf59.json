@@ -1,0 +1,186 @@
+{
+  "title": "不等式与解集的表示：找界点、定方向、画点线",
+  "definition": "不等式是用不等号连接两个式子表示大小关系的式子；能使它成立的未知数值的全体叫解集，可用数轴上的点线表示。",
+  "key_points": [
+    "常见不等号有>、<、≥、≤，读准“大于、小于、不小于、不大于”。",
+    "使不等式成立的未知数值叫解；所有解组成解集。",
+    "数轴表示时，含等号画实心点，不含等号画空心点。",
+    "大于向右，小于向左；先找界点，再判断线的方向。",
+    "文字、不等式、解集、数轴四种说法要能互相转换。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "用“气温不超过5℃”“人数至少30人”等情境，让学生把句子写成t≤5、n≥30，感受不等式表示范围。",
+      "visual": "flow",
+      "id": "step_sxp-math-e611bc0faf59_01"
+    },
+    {
+      "step": "认识符号",
+      "detail": "认识四个符号：>、<表示严格大小；≥、≤还包含界点，对应“至少、不小于”“至多、不大于”等说法。",
+      "visual": "formula",
+      "id": "step_sxp-math-e611bc0faf59_02"
+    },
+    {
+      "step": "判断解",
+      "detail": "判断某个数是不是解，就把它代入未知数，分别算两边再比较；只在不等式成立时，这个数才是解。",
+      "visual": "flow",
+      "id": "step_sxp-math-e611bc0faf59_03"
+    },
+    {
+      "step": "形成解集",
+      "detail": "把全部满足条件的数合在一起，就得到解集；常用x>a、x≥a、x<a、x≤a这类式子简洁表示。",
+      "visual": "formula",
+      "id": "step_sxp-math-e611bc0faf59_04"
+    },
+    {
+      "step": "数轴作图",
+      "detail": "数轴作图分三步：标出界点a；含等号画实心点、不含等号画空心点；大于向右、小于向左画线。",
+      "visual": "number-line",
+      "id": "step_sxp-math-e611bc0faf59_05"
+    },
+    {
+      "step": "表达互化",
+      "detail": "互化练习按“文字→不等式→解集→数轴”或反向进行，每换一种表达都回读原句，防止方向颠倒。",
+      "visual": "flow",
+      "id": "step_sxp-math-e611bc0faf59_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到x≥3，在数轴上画空心点。",
+      "why": "≥包含3，空心点表示不取界点。",
+      "fix": "含等号用实心点，不含等号用空心点。",
+      "id": "mistake_sxp-math-e611bc0faf59_01"
+    },
+    {
+      "wrong": "把“a不大于8”写成a>8。",
+      "why": "“不大于”表示小于或等于，不是严格大于。",
+      "fix": "写成a≤8，并读作a小于或等于8。",
+      "id": "mistake_sxp-math-e611bc0faf59_02"
+    },
+    {
+      "wrong": "判断x=2是否为x<2的解时，认为2离界点很近，所以是解。",
+      "why": "严格小于不包含界点，接近不等于成立。",
+      "fix": "代入比较，2<2不成立，所以不是解。",
+      "id": "mistake_sxp-math-e611bc0faf59_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先读不等号和关键词，判断题目是在说严格大小，还是包含界点的范围。",
+    "方法：把界点先放到数轴上，再选界点附近的一个数帮助判断画线方向。",
+    "关键步：盯住界点是否取到和线的延伸方向，再用原题中的关键词核对表达。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：某数x与4的和至少是9。请写出不等式，求出x的解集，并说明数轴画法。",
+      "answer": "不等式为x+4≥9，解集为x≥5；数轴上在5处画实心点，向右画线。",
+      "steps": [
+        "由“至少是9”确定符号为≥，列式x+4≥9。",
+        "两边同时减去4：x≥9-4。",
+        "合并得x≥5，所以解集是所有不小于5的数。",
+        "数轴画法：5可取到，用实心点；不小于5的范围向右画线。"
+      ],
+      "check": "代回核对：x=5时和为9，符合至少9；x=6时和为10，也符合；x=4时和为8，不符合。",
+      "variants": [
+        "某数x与4的和大于9，列式并求解（x>5）",
+        "某数x与4的和不超过9，列式并求解（x≤5）"
+      ],
+      "id": "example_sxp-math-e611bc0faf59_01"
+    },
+    {
+      "question": "自编题：解不等式3x-2<x+6，并把解集表示在数轴上。",
+      "answer": "解集为x<4；数轴上在4处画空心点，向左画线。",
+      "steps": [
+        "移项：把含x的项移到左边，常数项移到右边，得3x-x<6+2。",
+        "合并同类项：2x<8。",
+        "两边同除以正数2：x<4。",
+        "数轴画法：4不属于解集，画空心点；小于4向左画线。"
+      ],
+      "check": "代入核对：x=3时左式7<右式9，成立；x=4时左式10、右式10，不成立，界点与方向正确。",
+      "variants": [
+        "解不等式3x-2≥x+6，并表示解集（x≥4）",
+        "解不等式3x-2<x+2，并表示解集（x<2）"
+      ],
+      "id": "example_sxp-math-e611bc0faf59_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据不等关系与不等式表示、八年级上册数学目录",
+  "id": "sxp-math-e611bc0faf59",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第3章 一元一次不等式 · 3.1 认识不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:52:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：常见不等号有>、<、≥、≤，读准“大于、小于、不小于、不大于”。",
+    "能在题目情境中运用：使不等式成立的未知数值叫解；所有解组成解集。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：某数x与4的和至少是9。请写出不等式，求出x的解集，并说明数轴画法。",
+    "response_levels": {
+      "gap": "出现典型错误：看到x≥3，在数轴上画空心点。（原因：≥包含3，空心点表示不取界点。）",
+      "partial": "能复述部分结论（如：常见不等号有>、<、≥、≤，读准“大于、小于、不小于、不大于”。），但步骤不完整或缺少依据与检查。",
+      "full": "不等式为x+4≥9，解集为x≥5；数轴上在5处画实心点，向右画线。；并能说明依据：由“至少是9”确定符号为≥，列式x+4≥9。；检查：代回核对：x=5时和为9，符合至少9；x=6时和为10，也符合；x=4时和为8，不符合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e611bc0faf59_01",
+        "pattern": "看到x≥3，在数轴上画空心点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到x≥3，在数轴上画空心点。",
+        "next_move": "含等号用实心点，不含等号用空心点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e611bc0faf59_02",
+        "pattern": "把“a不大于8”写成a>8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把“a不大于8”写成a>8。",
+        "next_move": "写成a≤8，并读作a小于或等于8。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e611bc0faf59_03",
+        "pattern": "判断x=2是否为x<2的解时，认为2离界点很近，所以是解。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断x=2是否为x<2的解时，认为2离界点很近，所以是解。",
+        "next_move": "代入比较，2<2不成立，所以不是解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

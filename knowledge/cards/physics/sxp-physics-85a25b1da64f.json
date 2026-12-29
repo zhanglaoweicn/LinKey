@@ -1,0 +1,187 @@
+{
+  "title": "在简易升降机设计中选择动滑轮省力：数清承重绳段再比较拉力",
+  "definition": "在简易升降机中，让动滑轮随载荷一起上升，可用两段绳子共同承担总重力，从而用较小拉力提升载荷，但绳端要拉过约为载荷上升高度两倍的绳长。",
+  "key_points": [
+    "动滑轮随物体一起运动，承重绳段通常为两段。",
+    "匀速时忽略摩擦：2F=G物+G动，故F=(G物+G动)/2。",
+    "定滑轮主要改变拉力方向，单独使用不能省力的大小。",
+    "省力伴随费距离：绳端约移动载荷上升高度的两倍。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确升降机模型",
+      "detail": "设定升降机模型：重物挂在动滑轮下方，绳一端固定，另一端由手或电机拉动；判断目标是省力还是改变方向。",
+      "visual": "flow",
+      "id": "step_sxp-physics-85a25b1da64f_01"
+    },
+    {
+      "step": "画整体受力图",
+      "detail": "把重物和动滑轮看作一起匀速上升的整体，在图上标出向下总重力和向上两段绳子的拉力，避免只画其中一个力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-85a25b1da64f_02"
+    },
+    {
+      "step": "建立平衡关系",
+      "detail": "同一根轻绳各处拉力近似相等，记为F；两段绳共同向上承重，匀速时受力平衡，所以2F等于物体与动滑轮重力之和。",
+      "visual": "formula",
+      "id": "step_sxp-physics-85a25b1da64f_03"
+    },
+    {
+      "step": "代入重力数据",
+      "detail": "按题干取g=10N/kg，先把质量换算为重力：G=mg；再代入G物与G动求单段绳拉力。题干若说忽略动滑轮重，才可用理想式F=G物/2。",
+      "visual": "formula",
+      "id": "step_sxp-physics-85a25b1da64f_04"
+    },
+    {
+      "step": "比较两种方案",
+      "detail": "把定滑轮方案F定=G物与动滑轮方案F动=(G物+G动)/2对比；若前者拉力更大，选动滑轮更符合省力目标。",
+      "visual": "table",
+      "id": "step_sxp-physics-85a25b1da64f_05"
+    },
+    {
+      "step": "核对条件与代价",
+      "detail": "核对是否匀速、摩擦是否忽略、动滑轮重是否计入；提醒绳端要拉约2h，安装点和绳长要留足，防止行程不足。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-85a25b1da64f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到动滑轮就写成F=G物/2，忘了动滑轮也有重力。",
+      "why": "把对象和条件看漏了，题目若计入动滑轮重，它同样随载荷升高。",
+      "fix": "先列总重力G物+G动，再数承重绳段，写平衡关系。",
+      "id": "mistake_sxp-physics-85a25b1da64f_01"
+    },
+    {
+      "wrong": "认为定滑轮也能省力，只是方便向下拉。",
+      "why": "定滑轮只改变力的方向，承重绳段数没有增加。",
+      "fix": "画两种方案受力图，比较绳端拉力而不是比较手的姿势。",
+      "id": "mistake_sxp-physics-85a25b1da64f_02"
+    },
+    {
+      "wrong": "认为省力后绳端移动距离也变小。",
+      "why": "两段绳同时缩短，物体升h时绳端约拉过2h。",
+      "fix": "用一根绳的长度变化来追踪，记录省力与费距离的对应关系。",
+      "id": "mistake_sxp-physics-85a25b1da64f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断谁随载荷上升，画整体受力，找向上承重的绳段。",
+    "方法：同一根轻绳拉力相等，数出承重绳段数n，再列出匀速平衡关系。",
+    "关键步：把质量换成重力，明确是否计入动滑轮重，再写nF与总重力的关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "取g=10N/kg。小明用动滑轮升降机匀速提升质量2kg的模型电梯厢，动滑轮重4N，忽略绳重和摩擦，求绳端拉力；若改用单独定滑轮只改变方向，拉力是多少？",
+      "answer": "动滑轮方案绳端拉力为12N；单独定滑轮方案拉力为20N。",
+      "steps": [
+        "m=2kg已是国际单位，G物=mg=2kg×10N/kg=20N。",
+        "动滑轮与电梯厢一起上升，向上承重绳段为2段，记绳端拉力为F。",
+        "匀速平衡：2F=G物+G动=20N+4N=24N，所以F=12N。",
+        "单独定滑轮不增加承重绳段，忽略摩擦时F定=G物=20N，它只改变施力方向。"
+      ],
+      "check": "量纲：N/kg×kg=N；2F=2×12N=24N，等于总重20N+4N=24N；12N小于20N，说明动滑轮省力，但计入动滑轮重后不是恰好省一半。",
+      "variants": [
+        "变式：取g=10N/kg，质量改为3kg、动滑轮重2N，忽略绳重和摩擦，匀速提升时绳端拉力是多少？（16N）",
+        "变式：取g=10N/kg，仍提升2kg物体，但动滑轮重改为0N，绳端拉力是多少？（10N）"
+      ],
+      "id": "example_sxp-physics-85a25b1da64f_01"
+    },
+    {
+      "question": "取g=10N/kg。小红要把质量500g的工具盒用动滑轮升降机匀速提升0.40m，动滑轮重3N，忽略绳重和摩擦。求工具盒重力、绳端拉力和绳端至少拉过的距离。",
+      "answer": "工具盒重力为5N，绳端拉力为4N，绳端至少拉过0.80m。",
+      "steps": [
+        "先换算质量：500g=0.500kg。",
+        "工具盒重力G物=mg=0.500kg×10N/kg=5N。",
+        "动滑轮随工具盒上升，总重力G总=5N+3N=8N，承重绳段为2段。",
+        "匀速平衡：2F=8N，所以F=4N。",
+        "绳端移动距离约为载荷上升高度的2倍：s=2h=2×0.40m=0.80m。"
+      ],
+      "check": "量纲：重力用N，距离用m；2×4N=8N，等于5N+3N；0.80m÷0.40m=2，符合动滑轮省力但费距离。",
+      "variants": [
+        "变式：取g=10N/kg，把1.5kg物品提升0.20m，动滑轮重3N，忽略绳重和摩擦，拉力和绳端移动距离分别是多少？（9N，0.40m）",
+        "变式：取g=10N/kg，把0.500kg物品提升0.80m，忽略绳重和摩擦，绳端移动距离是多少？（1.60m）"
+      ],
+      "id": "example_sxp-physics-85a25b1da64f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据简单机械的应用、八年级下册第九章机械和功目录",
+  "id": "sxp-physics-85a25b1da64f",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第九章 机械和功 · 第六节 制作简易升降机",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:45:19",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：动滑轮随物体一起运动，承重绳段通常为两段。",
+    "能在题目情境中运用：匀速时忽略摩擦：2F=G物+G动，故F=(G物+G动)/2。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "取g=10N/kg。小明用动滑轮升降机匀速提升质量2kg的模型电梯厢，动滑轮重4N，忽略绳重和摩擦，求绳端拉力；若改用单独定滑轮只改变方向，拉力是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：看到动滑轮就写成F=G物/2，忘了动滑轮也有重力。（原因：把对象和条件看漏了，题目若计入动滑轮重，它同样随载荷升高。）",
+      "partial": "能复述部分结论（如：动滑轮随物体一起运动，承重绳段通常为两段。），但步骤不完整或缺少依据与检查。",
+      "full": "动滑轮方案绳端拉力为12N；单独定滑轮方案拉力为20N。；并能说明依据：m=2kg已是国际单位，G物=mg=2kg×10N/kg=20N。；检查：量纲：N/kg×kg=N；2F=2×12N=24N，等于总重20N+4N=24N；12N小于20N，说明动滑轮省力，但计入动滑轮重后不是恰好省一半。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-85a25b1da64f_01",
+        "pattern": "看到动滑轮就写成F=G物/2，忘了动滑轮也有重力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到动滑轮就写成F=G物/2，忘了动滑轮也有重力。",
+        "next_move": "先列总重力G物+G动，再数承重绳段，写平衡关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-85a25b1da64f_02",
+        "pattern": "认为定滑轮也能省力，只是方便向下拉。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为定滑轮也能省力，只是方便向下拉。",
+        "next_move": "画两种方案受力图，比较绳端拉力而不是比较手的姿势。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-85a25b1da64f_03",
+        "pattern": "认为省力后绳端移动距离也变小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为省力后绳端移动距离也变小。",
+        "next_move": "用一根绳的长度变化来追踪，记录省力与费距离的对应关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

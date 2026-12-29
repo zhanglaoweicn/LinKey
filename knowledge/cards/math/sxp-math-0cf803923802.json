@@ -1,0 +1,176 @@
+{
+  "title": "平面内直线与两面交线：用交线转化线面平行",
+  "definition": "若直线a在平面α内，平面α与β交于直线l，且a∥β，则a∥l，关键是把线面平行放到含a的平面内看交线。",
+  "key_points": [
+    "三要素：a⊂α，α∩β=l，a∥β，缺一不可。",
+    "因为a、l都在α内，才可用同面直线判定。",
+    "若a碰l，则碰β；这与a∥β矛盾。",
+    "立体图只作辅助，结论靠共面和无公共点支撑。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别条件",
+      "detail": "读题时圈出三件事：直线a在哪个平面内，哪两个平面相交，a与另一个平面是否平行。先把已知写成清楚的关系式。",
+      "visual": "flow",
+      "id": "step_sxp-math-0cf803923802_01"
+    },
+    {
+      "step": "画出交线",
+      "detail": "把含a的平面α想成一张纸，在纸上画交线l；由于l⊂β，a若碰到l就等于碰到β，所以图中要让a避开l。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0cf803923802_02"
+    },
+    {
+      "step": "制造矛盾",
+      "detail": "证明时用反证：假设a与l相交于P，则P∈l且l⊂β，所以P∈β；又P∈a，推出a与β有公共点，矛盾。",
+      "visual": "flow",
+      "id": "step_sxp-math-0cf803923802_03"
+    },
+    {
+      "step": "回到同面",
+      "detail": "排除相交后，回到a、l同在α内这一点：同一平面内两条直线若没有公共点，只能平行。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0cf803923802_04"
+    },
+    {
+      "step": "归纳方法",
+      "detail": "归纳写法：a⊂α，α∩β=l，a∥β推出a∥l。解题顺序固定为找含线平面、找交线、排公共点。",
+      "visual": "flow",
+      "id": "step_sxp-math-0cf803923802_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到a∥β就立刻写a∥l，连a在哪个平面内都不看。",
+      "why": "缺少a⊂α时，a与l不一定共面，不能转成同面直线问题。",
+      "fix": "先写a⊂α、α∩β=l，再判断a与l共面。",
+      "id": "mistake_sxp-math-0cf803923802_01"
+    },
+    {
+      "wrong": "把a画成穿过l，还说a与β没有公共点。",
+      "why": "l在β内，穿过交点就已和β相交。",
+      "fix": "画图时让a在α内避开l，或用反证排除相交。",
+      "id": "mistake_sxp-math-0cf803923802_02"
+    },
+    {
+      "wrong": "认为a与l不相交就是异面。",
+      "why": "a与l都落在α内，同面直线不相交应判平行。",
+      "fix": "先判共面，再判相交或平行。",
+      "id": "mistake_sxp-math-0cf803923802_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出含直线的平面，再圈出两个平面的公共直线。",
+    "方法：把空间图形压到含直线的那个平面里，只比较这个平面内的两条线。",
+    "关键步：设想这条直线碰到公共直线，看看会与哪条已知条件冲突。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知平面α、β相交于直线l，直线a在平面α内，且a∥β。判断a与l的位置关系，并给出理由。",
+      "answer": "a∥l。",
+      "steps": [
+        "由α∩β=l，得l⊂α且l⊂β；又a⊂α，所以a与l同在α内。",
+        "若a与l有公共点P，则P∈l⊂β，同时P∈a，说明a与β有公共点。",
+        "这与a∥β矛盾，所以a与l没有公共点。",
+        "同一平面内两条直线没有公共点，故a∥l。"
+      ],
+      "check": "条件核对：用到了a⊂α、l⊂β、a∥β；没有额外度量条件，结论与条件一致。",
+      "variants": [
+        "若α∩β=m，b⊂α且b∥β，判断b与m的位置关系。（b∥m）"
+      ],
+      "id": "example_sxp-math-0cf803923802_01"
+    },
+    {
+      "question": "平面α与β交于直线l，直线a⊂α且a∥β。平面α内另有直线m，m与a相交成锐角65°。求m与l所成的锐角。",
+      "answer": "65°。",
+      "steps": [
+        "由α∩β=l得l⊂α、l⊂β；又a⊂α，若a与l相交，则a与β有公共点，与a∥β矛盾，所以在α内a∥l。",
+        "因为m与a相交，而a∥l，所以m在α内也会与l相交。",
+        "平行线与同一截线所成的对应锐角相等，所以m与l所成锐角等于m与a所成锐角。",
+        "因此所求锐角为65°。"
+      ],
+      "check": "数值核对：把a平移到l时夹角不变，仍为65°；结果在0°到90°之间，符合锐角要求。",
+      "variants": [
+        "若上题中m与a所成锐角改为42°，其他条件不变，求m与l所成锐角。（42°）"
+      ],
+      "id": "example_sxp-math-0cf803923802_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据立体几何初步基本图形位置关系条目、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-0cf803923802",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:09:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：三要素：a⊂α，α∩β=l，a∥β，缺一不可。",
+    "能在题目情境中运用：因为a、l都在α内，才可用同面直线判定。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知平面α、β相交于直线l，直线a在平面α内，且a∥β。判断a与l的位置关系，并给出理由。",
+    "response_levels": {
+      "gap": "出现典型错误：看到a∥β就立刻写a∥l，连a在哪个平面内都不看。（原因：缺少a⊂α时，a与l不一定共面，不能转成同面直线问题。）",
+      "partial": "能复述部分结论（如：三要素：a⊂α，α∩β=l，a∥β，缺一不可。），但步骤不完整或缺少依据与检查。",
+      "full": "a∥l。；并能说明依据：由α∩β=l，得l⊂α且l⊂β；又a⊂α，所以a与l同在α内。；检查：条件核对：用到了a⊂α、l⊂β、a∥β；没有额外度量条件，结论与条件一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0cf803923802_01",
+        "pattern": "看到a∥β就立刻写a∥l，连a在哪个平面内都不看。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到a∥β就立刻写a∥l，连a在哪个平面内都不看。",
+        "next_move": "先写a⊂α、α∩β=l，再判断a与l共面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0cf803923802_02",
+        "pattern": "把a画成穿过l，还说a与β没有公共点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a画成穿过l，还说a与β没有公共点。",
+        "next_move": "画图时让a在α内避开l，或用反证排除相交。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0cf803923802_03",
+        "pattern": "认为a与l不相交就是异面。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为a与l不相交就是异面。",
+        "next_move": "先判共面，再判相交或平行。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

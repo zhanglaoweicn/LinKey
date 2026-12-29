@@ -1,0 +1,192 @@
+{
+  "title": "以一一对应判断两个无限集是否等势：用配对规则看清“一样多”",
+  "definition": "若两个集合之间能建立一种规则，使每个元素恰好配到对方一个元素，且对方每个元素也恰好被配到，就称它们等势。",
+  "key_points": [
+    "等势不看元素名称，只看能否全部配成对。",
+    "配对规则要同时满足不重复、不遗漏。",
+    "正整数与正偶数可用n↦2n配对。",
+    "无限集可能和它的真子集等势。",
+    "只列前几项不够，必须给出通式并验证。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 从有限到无限",
+      "detail": "有限集比较多少可以数个数；无限集数不完，就改用配对思想：看两边能否一个对一个地全部配完。",
+      "visual": "flow",
+      "id": "step_sxp-math-6e623aade08c_01"
+    },
+    {
+      "step": "2. 明确一一对应",
+      "detail": "一一对应包含两层：左边每个元素有且只有一个伙伴；右边每个元素也有且只有一个来源，不能重、不能漏。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-6e623aade08c_02"
+    },
+    {
+      "step": "3. 建立配对规则",
+      "detail": "比较正整数集A与正偶数集B，可规定A中的n配到B中的2n。前几项是1↔2，2↔4，3↔6，规律很清楚。",
+      "visual": "table",
+      "id": "step_sxp-math-6e623aade08c_03"
+    },
+    {
+      "step": "4. 验证不重复",
+      "detail": "若A中n₁≠n₂，则2n₁≠2n₂，所以不同正整数不会配到同一个正偶数。",
+      "visual": "flow",
+      "id": "step_sxp-math-6e623aade08c_04"
+    },
+    {
+      "step": "5. 验证不遗漏",
+      "detail": "任取B中元素b，因b是正偶数，可写成b=2k，其中k是正整数；k正好配到b，所以B没有被漏掉的元素。",
+      "visual": "flow",
+      "id": "step_sxp-math-6e623aade08c_05"
+    },
+    {
+      "step": "6. 形成判断流程",
+      "detail": "判断流程：找规则→查左边各有唯一伙伴→查不同元素不撞伙伴→查右边都有来源→得出是否等势。",
+      "visual": "flow",
+      "id": "step_sxp-math-6e623aade08c_06"
+    },
+    {
+      "step": "7. 提醒易错点",
+      "detail": "只列举若干配对不能算证明；无限集要依靠通式和两条验证。真子集也可能与原集合等势。",
+      "visual": "flow",
+      "id": "step_sxp-math-6e623aade08c_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "正偶数只是正整数的一部分，所以不可能和正整数一样多。",
+      "why": "把有限集中整体总比部分多的经验直接搬到无限集。",
+      "fix": "用n↦2n配对，并验证每个正偶数都有来源。",
+      "id": "mistake_sxp-math-6e623aade08c_01"
+    },
+    {
+      "wrong": "写出1↔2，2↔4，3↔6就算证明完成。",
+      "why": "前几项正确不代表后面都正确，也没检查是否漏掉。",
+      "fix": "写出通式n↦2n，再查不重复、不遗漏。",
+      "id": "mistake_sxp-math-6e623aade08c_02"
+    },
+    {
+      "wrong": "只要不同元素配到不同对象，就能判定等势。",
+      "why": "只查了不重复，没有查右边是否被全部配上。",
+      "fix": "再任取右边元素，说明它来自左边某个元素。",
+      "id": "mistake_sxp-math-6e623aade08c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：不要急着数个数，先把问题换成能否把两边元素全部配成对。",
+    "方法：试着找一个由第n个元素决定伙伴的规则，并用前几项检验想法。",
+    "关键步：检查不同元素是否配到不同对象，再检查右边每个元素是否都有来源。"
+  ],
+  "example_problems": [
+    {
+      "question": "设A={1,2,3,...}，B={2,4,6,...}。判断A与B是否等势，并写出配对规则。",
+      "answer": "A与B等势；配对规则为n↦2n（n∈A）。",
+      "steps": [
+        "任取n∈A，则2n是正偶数，所以2n∈B。",
+        "若n₁≠n₂，则2n₁≠2n₂，说明配对不重复。",
+        "任取b∈B，b可写成2k，k∈A，且k↦2k=b，说明配对不遗漏。",
+        "规则覆盖两边且无重复、无遗漏，因此A与B等势。"
+      ],
+      "check": "反查：B的第k个元素是2k，它来自A的k；不同k给出不同2k，结论与步骤一致。",
+      "variants": [
+        "若B改为{3,6,9,...}，是否等势？（等势，规则n↦3n）",
+        "若B改为{2,4,6,8}，是否等势？（不等势，B有限而A无限）"
+      ],
+      "id": "example_sxp-math-6e623aade08c_01"
+    },
+    {
+      "question": "设P={1,2,3,...}，Q={10,12,14,16,...}。判断P与Q是否等势，并给出理由。",
+      "answer": "P与Q等势；配对规则为n↦2n+8。",
+      "steps": [
+        "把Q按从小到大排列：第1个是10，第2个是12，第3个是14。",
+        "观察第n个数为10+2(n-1)=2n+8，因此规定P中的n配到Q中的2n+8。",
+        "当n增大时，2n+8也增大，所以不同n不会配到同一个数。",
+        "任取q∈Q，q是从10开始的偶数，可写成q=10+2(k-1)=2k+8，k∈P，故q有来源。",
+        "不重复、不遗漏均成立，所以P与Q等势。"
+      ],
+      "check": "代入核对：n=1得10，n=2得12，n=3得14；Q中第k个元素2k+8来自P中的k。",
+      "variants": [
+        "若Q改为{10,11,12,13,...}，是否等势？（等势，规则n↦n+9）",
+        "若Q改为{10,12,14,...,100}，是否等势？（不等势，Q有限而P无限）"
+      ],
+      "id": "example_sxp-math-6e623aade08c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据集合的含义与表示、必修第一册第1章集合",
+  "id": "sxp-math-6e623aade08c",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合 · 阅读：有限集与无限集",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:30:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：等势不看元素名称，只看能否全部配成对。",
+    "能在题目情境中运用：配对规则要同时满足不重复、不遗漏。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设A={1,2,3,...}，B={2,4,6,...}。判断A与B是否等势，并写出配对规则。",
+    "response_levels": {
+      "gap": "出现典型错误：正偶数只是正整数的一部分，所以不可能和正整数一样多。（原因：把有限集中整体总比部分多的经验直接搬到无限集。）",
+      "partial": "能复述部分结论（如：等势不看元素名称，只看能否全部配成对。），但步骤不完整或缺少依据与检查。",
+      "full": "A与B等势；配对规则为n↦2n（n∈A）。；并能说明依据：任取n∈A，则2n是正偶数，所以2n∈B。；检查：反查：B的第k个元素是2k，它来自A的k；不同k给出不同2k，结论与步骤一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6e623aade08c_01",
+        "pattern": "正偶数只是正整数的一部分，所以不可能和正整数一样多。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：正偶数只是正整数的一部分，所以不可能和正整数一样多。",
+        "next_move": "用n↦2n配对，并验证每个正偶数都有来源。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6e623aade08c_02",
+        "pattern": "写出1↔2，2↔4，3↔6就算证明完成。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：写出1↔2，2↔4，3↔6就算证明完成。",
+        "next_move": "写出通式n↦2n，再查不重复、不遗漏。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6e623aade08c_03",
+        "pattern": "只要不同元素配到不同对象，就能判定等势。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要不同元素配到不同对象，就能判定等势。",
+        "next_move": "再任取右边元素，说明它来自左边某个元素。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "title": "测量小灯泡的电功率：伏安法测额定功率与实际功率",
+  "definition": "用电压表测小灯泡两端电压、电流表测通过它的电流，依据P=UI算出功率；调节滑动变阻器使电压达到额定值，即可读出额定功率，并比较不同电压下的实际功率。",
+  "key_points": [
+    "原理：P=UI，电压表并联测U，电流表串联测I。",
+    "连接：开关断开，滑动变阻器串联且滑片置最大阻值，两表注意量程与正负接线柱。",
+    "额定功率：只取电压等于额定电压那组数据算P额；其他电压下算的是实际功率。",
+    "数据：实际功率随电压改变，不能把不同电压下的功率求平均当额定功率。",
+    "图像：作U-I或P-U图像可看出功率随电压增大而增大；灯丝电阻随温度变化。"
+  ],
+  "prerequisites": [
+    "physics-056",
+    "physics-061",
+    "physics-062",
+    "physics-065"
+  ],
+  "teaching_steps": [
+    {
+      "step": "明确实验原理与待测量",
+      "detail": "要测小灯泡的电功率，依据P=UI：电压表测灯泡两端电压U，电流表测通过灯泡的电流I。先画出电路图，确定电源、开关、滑动变阻器、小灯泡及两表位置。",
+      "visual": "circuit",
+      "id": "step_physics-068_01"
+    },
+    {
+      "step": "选择与连接器材",
+      "detail": "断开开关，电流表串联、电压表并联在小灯泡两端，注意“+”接线柱电流流入；滑动变阻器“一上一下”串联接入，闭合开关前滑片置于阻值最大端。选量程先大后小，必要时试触。",
+      "visual": "labeled",
+      "id": "step_physics-068_02"
+    },
+    {
+      "step": "检查电路并试触",
+      "detail": "检查开关断开、滑动变阻器最大、两表正负接线柱和量程。闭合开关瞬间观察指针，若偏转过小换小量程，若反偏立即断开调换接线柱。",
+      "visual": "circuit",
+      "id": "step_physics-068_03"
+    },
+    {
+      "step": "测额定电压下的功率",
+      "detail": "移动滑片，使电压表示数等于小灯泡额定电压U额，待示数稳定后读电流表示数I额，记录U额、I额和灯泡亮度。由P额=U额I额算出额定功率。",
+      "visual": "table",
+      "id": "step_physics-068_04"
+    },
+    {
+      "step": "测不同电压下的实际功率",
+      "detail": "再调节滑片，使电压分别略低于、略高于额定电压，记录对应的U、I和亮度；移动滑片时注意两表示数变化，避免超过小灯泡允许电压。",
+      "visual": "motion-graph",
+      "id": "step_physics-068_05"
+    },
+    {
+      "step": "计算并比较功率",
+      "detail": "对每组数据用P=UI计算实际功率，比较不同电压下的功率与亮度。额定功率只取U=U额那一组，其他组是实际功率，不能求平均当作额定功率。",
+      "visual": "formula",
+      "id": "step_physics-068_06"
+    },
+    {
+      "step": "作图像分析规律",
+      "detail": "以U为横轴、I或P为纵轴描点连线，观察电压增大时功率增大；灯丝电阻随温度变化，不同电压下的电阻不能视为同一个定值。",
+      "visual": "plot",
+      "id": "step_physics-068_07"
+    },
+    {
+      "step": "归纳与交流",
+      "detail": "归纳：额定电压下测得的是额定功率，实际功率随实际电压改变；滑动变阻器用于改变灯泡两端电压并保护电路。整理数据，说明误差来源。",
+      "visual": "chart",
+      "id": "step_physics-068_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把三次不同电压下算出的电功率取平均值，作为小灯泡的额定功率。",
+      "why": "额定功率只对应额定电压；不同电压下的功率是实际功率，数值不同。",
+      "fix": "先确认额定电压，只取电压等于额定电压那组算额定功率；其余组分别算实际功率。",
+      "id": "mistake_physics-068_01"
+    },
+    {
+      "wrong": "连接电路时把电压表串联在小灯泡电路中，或把电流表并联在小灯泡两端。",
+      "why": "电压表内阻很大，串联会使电路近似断路；电流表内阻很小，并联会造成短路。",
+      "fix": "电压表并联在小灯泡两端，电流表串联在电路中，并注意正负接线柱和量程。",
+      "id": "mistake_physics-068_02"
+    },
+    {
+      "wrong": "闭合开关前没有把滑动变阻器滑片调到阻值最大处。",
+      "why": "刚闭合开关时电流可能过大，损坏小灯泡或电表。",
+      "fix": "连接时断开开关，闭合前将滑片置于阻值最大端，检查后再闭合。",
+      "id": "mistake_physics-068_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先明确要测的是额定电压下的功率还是任意电压下的实际功率。",
+    "方法：用P=UI，电压表并联测灯泡电压，电流表串联测电流，滑动变阻器用来改变灯泡两端电压。",
+    "关键步：调节滑片使电压表示数达到额定值，记录此时电流并代入公式；其他电压下的数据只用于比较实际功率。"
+  ],
+  "example_problems": [
+    {
+      "question": "小灯泡额定电压为2.5 V。实验中调节滑动变阻器，使电压表示数为2.5 V时，电流表示数为0.30 A；再使电压表示数为2.0 V时，电流表示数为0.24 A。求小灯泡的额定功率和2.0 V时的实际功率，并判断哪次更亮。",
+      "answer": "额定功率P额=0.75 W；2.0 V时实际功率P实=0.48 W；额定电压下更亮。",
+      "steps": [
+        "由P=UI，额定功率P额=2.5 V×0.30 A=0.75 W。",
+        "实际功率P实=2.0 V×0.24 A=0.48 W。",
+        "灯泡亮度由实际功率决定，0.75 W>0.48 W，所以额定电压下更亮。"
+      ],
+      "check": "量纲核对：V×A=W；2.5×0.30=0.75，2.0×0.24=0.48，且0.75>0.48。",
+      "variants": [
+        "若小灯泡额定电压为3.8 V，额定电压下电流为0.30 A，额定功率为多少？（1.14 W）",
+        "若某次电压为2.0 V，电流为0.25 A，实际功率为多少？（0.50 W）"
+      ],
+      "id": "example_physics-068_01"
+    },
+    {
+      "question": "某小组测量小灯泡（额定电压2.5 V）的电功率，记录三组数据：1.5 V、0.20 A；2.5 V、0.30 A；3.0 V、0.34 A。请计算三组功率，指出额定功率，并求三组对应的电阻（保留两位小数），说明电阻变化趋势。",
+      "answer": "三组功率分别为0.30 W、0.75 W、1.02 W；额定功率为0.75 W；电阻分别约7.5 Ω、8.33 Ω、8.82 Ω，随电压升高而增大。",
+      "steps": [
+        "P1=1.5×0.20=0.30 W；P2=2.5×0.30=0.75 W；P3=3.0×0.34=1.02 W。",
+        "额定电压为2.5 V，故额定功率是P2=0.75 W。",
+        "R1=1.5/0.20=7.5 Ω；R2=2.5/0.30≈8.33 Ω；R3=3.0/0.34≈8.82 Ω。",
+        "三组电阻依次增大，说明灯丝电阻随温度（随电压）升高而变大。"
+      ],
+      "check": "量纲核对：V×A=W，V/A=Ω；2.5×0.30=0.75，8.33×0.30≈2.50。",
+      "variants": [
+        "若另一组数据为2.0 V、0.40 A，功率为多少？（0.80 W）",
+        "若另一组数据为2.0 V、0.26 A，功率为多少？（0.52 W）"
+      ],
+      "id": "example_physics-068_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "circuit",
+    "table",
+    "plot",
+    "formula",
+    "labeled",
+    "chart"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准（2022年版）“能量”主题中电功率与测量相关条目、人教版九年级全一册第十八章《电功率》目录",
+  "id": "physics-068",
+  "subject": "physics",
+  "grade": "九年级上",
+  "chapter": "电功率",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:25",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：原理：P=UI，电压表并联测U，电流表串联测I。",
+    "能在题目情境中运用：连接：开关断开，滑动变阻器串联且滑片置最大阻值，两表注意量程与正负接线柱。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小灯泡额定电压为2.5 V。实验中调节滑动变阻器，使电压表示数为2.5 V时，电流表示数为0.30 A；再使电压表示数为2.0 V时，电流表示数为0.24 A。求小灯泡的额定功率和2.0 V时的实际功率，并判断哪次更亮。",
+    "response_levels": {
+      "gap": "出现典型错误：把三次不同电压下算出的电功率取平均值，作为小灯泡的额定功率。（原因：额定功率只对应额定电压；不同电压下的功率是实际功率，数值不同。）",
+      "partial": "能复述部分结论（如：原理：P=UI，电压表并联测U，电流表串联测I。），但步骤不完整或缺少依据与检查。",
+      "full": "额定功率P额=0.75 W；2.0 V时实际功率P实=0.48 W；额定电压下更亮。；并能说明依据：由P=UI，额定功率P额=2.5 V×0.30 A=0.75 W。；检查：量纲核对：V×A=W；2.5×0.30=0.75，2.0×0.24=0.48，且0.75>0.48。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-068_01",
+        "pattern": "把三次不同电压下算出的电功率取平均值，作为小灯泡的额定功率。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把三次不同电压下算出的电功率取平均值，作为小灯泡的额定功率。",
+        "next_move": "先确认额定电压，只取电压等于额定电压那组算额定功率；其余组分别算实际功率。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-068_02",
+        "pattern": "连接电路时把电压表串联在小灯泡电路中，或把电流表并联在小灯泡两端。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：连接电路时把电压表串联在小灯泡电路中，或把电流表并联在小灯泡两端。",
+        "next_move": "电压表并联在小灯泡两端，电流表串联在电路中，并注意正负接线柱和量程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-068_03",
+        "pattern": "闭合开关前没有把滑动变阻器滑片调到阻值最大处。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：闭合开关前没有把滑动变阻器滑片调到阻值最大处。",
+        "next_move": "连接时断开开关，闭合前将滑片置于阻值最大端，检查后再闭合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-056",
+      "strength": "hard",
+      "reason": "教研通过：电流表必需",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：电流表必需",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-061",
+      "strength": "hard",
+      "reason": "教研通过：实验调控必需",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：实验调控必需",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-062",
+      "strength": "soft",
+      "reason": "教研通过：控制变量实验思想",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：控制变量实验思想",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-065",
+      "strength": "soft",
+      "reason": "教研通过：实验电路分析",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：实验电路分析",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.3",
+      "page": 103,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第十八章 电功率",
+      "section_title": "第3节 测量小灯泡的电功率",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.7,
+      "review": "mapped"
+    }
+  ]
+}

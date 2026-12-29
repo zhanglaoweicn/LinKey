@@ -1,0 +1,220 @@
+{
+  "title": "过焦点且垂直对称轴的弦：先定位焦点，再联立求端点",
+  "definition": "过焦点且垂直对称轴的弦也叫通径；对 y²=2px(p>0)，它所在直线是 x=p/2，端点为(p/2,±p)，弦长为2p。",
+  "key_points": [
+    "先从标准方程读出 p、焦点坐标和对称轴方向。",
+    "弦所在直线过焦点且垂直对称轴，先写直线方程。",
+    "把直线代回抛物线，两个交点就是弦的端点。",
+    "两端点通常关于对称轴成对称，坐标符号相反。",
+    "开口方向变时方法相同；y²=2px 的弦长为2p。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先观察题目给的是哪种标准方程，标出开口方向、对称轴和焦点。目标是把“弦”转化为“过某点的一条直线与曲线交于两点”。",
+      "visual": "flow",
+      "id": "step_sxp-math-086eaa41a13b_01"
+    },
+    {
+      "step": 2,
+      "detail": "以 y²=2px(p>0) 为例，由 2p 等于一次项系数得到参数 p，焦点为(p/2,0)，对称轴为 x 轴。",
+      "visual": "formula",
+      "id": "step_sxp-math-086eaa41a13b_02"
+    },
+    {
+      "step": 3,
+      "detail": "在图中画出焦点 F，并过 F 作垂直 x 轴的直线 x=p/2；它与抛物线上下各交一次。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-086eaa41a13b_03"
+    },
+    {
+      "step": 4,
+      "detail": "把 x=p/2 代入 y²=2px，得 y²=p²；移项得 y²-p²=0，分解为(y-p)(y+p)=0，所以 y=p 或 y=-p，端点为(p/2,p)、(p/2,-p)。",
+      "visual": "formula",
+      "id": "step_sxp-math-086eaa41a13b_04"
+    },
+    {
+      "step": 5,
+      "detail": "两端点横坐标相同，弦长就是纵坐标差的绝对值：|p-(-p)|=2p；也可用两点距离公式核对。",
+      "visual": "formula",
+      "id": "step_sxp-math-086eaa41a13b_05"
+    },
+    {
+      "step": 6,
+      "detail": "遇到 x²=±2py 或 y²=-2px，先判定轴向，再照“焦点—垂线—代入—求距”流程迁移。",
+      "visual": "flow",
+      "id": "step_sxp-math-086eaa41a13b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y²=8x 的焦点直接写成(8,0)。",
+      "why": "没有先把方程对齐 y²=2px，误把一次项系数当成焦点横坐标。",
+      "fix": "先令2p=8得p=4，再取焦点(p/2,0)=(2,0)。",
+      "id": "mistake_sxp-math-086eaa41a13b_01"
+    },
+    {
+      "wrong": "看到 y²=8x 后把弦所在直线写成 y=0。",
+      "why": "把抛物线本身经过的轴当成所求弦，忽视“垂直对称轴”这一条件。",
+      "fix": "先判对称轴是 x 轴，再过焦点作竖直线 x=2。",
+      "id": "mistake_sxp-math-086eaa41a13b_02"
+    },
+    {
+      "wrong": "端点求出后把 2+4 或 2-4 当作弦长。",
+      "why": "混淆坐标值与两点距离，且两端点横坐标相同无需相加。",
+      "fix": "用距离公式或纵坐标差绝对值，得到 |4-(-4)|=8。",
+      "id": "mistake_sxp-math-086eaa41a13b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先根据标准方程判断开口方向、对称轴和焦点在哪条轴上。",
+    "方法：写出过焦点的垂线方程，再把它代入抛物线方程找两个端点。",
+    "关键步：联立后先整理成关于一个变量的二次方程，再用两根求端点间距离。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知抛物线 C：y²=8x，求过焦点且垂直对称轴的弦所在直线、端点坐标和弦长。",
+      "answer": "所在直线为 x=2；端点为(2,4)、(2,-4)；弦长为8。",
+      "steps": [
+        "与 y²=2px 对齐，得 2p=8，两边除以2得 p=4。",
+        "焦点为(p/2,0)=(2,0)，对称轴为 x 轴。",
+        "过焦点且垂直 x 轴的直线为 x=2。",
+        "把 x=2 代入 y²=8x，得 y²=16；移项得 y²-16=0，分解为(y-4)(y+4)=0，所以 y=4 或 y=-4。",
+        "端点为(2,4)、(2,-4)。两点横坐标相同，弦长为|4-(-4)|=8。"
+      ],
+      "check": "将端点代回：4²=16，8×2=16；(-4)²=16，8×2=16。距离公式也给 √[(2-2)²+(4+4)²]=8。",
+      "variants": [
+        "若 C：y²=10x，求这条弦长（答案：10）。",
+        "若 C：y²=-6x，求这条弦所在直线（答案：x=-3/2）。"
+      ],
+      "id": "example_sxp-math-086eaa41a13b_01"
+    },
+    {
+      "question": "已知抛物线 C：x²=-12y，求过焦点且垂直对称轴的弦所在直线、端点坐标和弦长。",
+      "answer": "所在直线为 y=-3；端点为(-6,-3)、(6,-3)；弦长为12。",
+      "steps": [
+        "与 x²=-2py(p>0) 对齐，得 2p=12，两边除以2得 p=6。",
+        "开口向下，焦点为(0,-p/2)=(0,-3)，对称轴为 y 轴。",
+        "过焦点且垂直 y 轴的直线为 y=-3。",
+        "把 y=-3 代入 x²=-12y，得 x²=36；移项得 x²-36=0，分解为(x-6)(x+6)=0，所以 x=6 或 x=-6。",
+        "端点为(-6,-3)、(6,-3)。两点纵坐标相同，弦长为|6-(-6)|=12。"
+      ],
+      "check": "将端点代回：6²=36，-12×(-3)=36；(-6)²=36，-12×(-3)=36。距离公式也给 √[(6+6)²+(-3+3)²]=12。",
+      "variants": [
+        "若 C：x²=4y，求弦长（答案：4）。",
+        "若 C：x²=-2y，求弦所在直线（答案：y=-1/2）。"
+      ],
+      "id": "example_sxp-math-086eaa41a13b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<抛物线的标准方程与几何性质>、<普通高中教科书·数学选择性必修第一册·第三章 圆锥曲线的方程·3.3 抛物线>",
+  "id": "sxp-math-086eaa41a13b",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.3 抛物线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:45:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.3",
+        "section_title": "3.3 抛物线",
+        "pages": [
+          135,
+          154
+        ],
+        "score": 2.554,
+        "quote": "分析：由抛物线的方程可以得到它的焦点坐标，又直线 l 的斜率为 1，所以可以求出直线 l 的方程；与抛物线的方程联立，可以求出 A，B 两点的坐标；利用两点间的距离公式可以求出  $ \\left|AB\\right| $  。这种方法思路直接，具有一般性。（p.140）练习1. 求适合下列条件的抛物线的标准方程：(1) 关于 x 轴对称，并且经过点  $ M(5, -4) $ ;(2) 关于 y 轴对称，准线经过点  $ E(5, -5) $ ;(3) 准线在 y 轴的右侧，顶点到准线的距离是 4；(4) 焦点 F…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先从标准方程读出 p、焦点坐标和对称轴方向。",
+    "能在题目情境中运用：弦所在直线过焦点且垂直对称轴，先写直线方程。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知抛物线 C：y²=8x，求过焦点且垂直对称轴的弦所在直线、端点坐标和弦长。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y²=8x 的焦点直接写成(8,0)。（原因：没有先把方程对齐 y²=2px，误把一次项系数当成焦点横坐标。）",
+      "partial": "能复述部分结论（如：先从标准方程读出 p、焦点坐标和对称轴方向。），但步骤不完整或缺少依据与检查。",
+      "full": "所在直线为 x=2；端点为(2,4)、(2,-4)；弦长为8。；并能说明依据：与 y²=2px 对齐，得 2p=8，两边除以2得 p=4。；检查：将端点代回：4²=16，8×2=16；(-4)²=16，8×2=16。距离公式也给 √[(2-2)²+(4+4)²]=8。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-086eaa41a13b_01",
+        "pattern": "把 y²=8x 的焦点直接写成(8,0)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y²=8x 的焦点直接写成(8,0)。",
+        "next_move": "先令2p=8得p=4，再取焦点(p/2,0)=(2,0)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-086eaa41a13b_02",
+        "pattern": "看到 y²=8x 后把弦所在直线写成 y=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 y²=8x 后把弦所在直线写成 y=0。",
+        "next_move": "先判对称轴是 x 轴，再过焦点作竖直线 x=2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-086eaa41a13b_03",
+        "pattern": "端点求出后把 2+4 或 2-4 当作弦长。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：端点求出后把 2+4 或 2-4 当作弦长。",
+        "next_move": "用距离公式或纵坐标差绝对值，得到 |4-(-4)|=8。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.3",
+      "page": 135,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.3 抛物线",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.554,
+      "review": "mapped"
+    }
+  ]
+}

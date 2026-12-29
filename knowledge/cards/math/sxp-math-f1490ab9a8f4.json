@@ -1,0 +1,248 @@
+{
+  "title": "分式不等式的等价转化与求解：化商为积、分区判号的拓展专题",
+  "definition": "分式不等式是分母含未知数的不等式；先保证分母不为0，再把一边化为0，利用商与积的符号关系转化为整式不等式求解。",
+  "key_points": [
+    "先写出使各分母不为0的限制，解集必须删去这些点。",
+    "把一边移到另一边并通分，化成 f(x)/g(x) 与0比较。",
+    "f/g>0 等价于 fg>0；f/g<0 等价于 fg<0，且 g≠0。",
+    "f/g≥0 等价于 fg≥0 且 g≠0；f/g≤0 等价于 fg≤0 且 g≠0。",
+    "因式分解后标零点和分母零点，用数轴分区判号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步｜明确定义域",
+      "detail": "先找所有使分母为0的 x，写成限制条件；这些点不属于定义域，后面即使像零点也不能并入解集。",
+      "visual": "flow",
+      "id": "step_sxp-math-f1490ab9a8f4_01"
+    },
+    {
+      "step": "第2步｜一边化0并通分",
+      "detail": "把不等式两边移到同一边并通分，整理成 f(x)/g(x)>0、<0、≥0 或≤0 的形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-f1490ab9a8f4_02"
+    },
+    {
+      "step": "第3步｜商积符号转化",
+      "detail": "在 g(x)≠0 的前提下，f/g>0 等价于 fg>0，f/g<0 等价于 fg<0；≥、≤同理但保留定义域。",
+      "visual": "formula",
+      "id": "step_sxp-math-f1490ab9a8f4_03"
+    },
+    {
+      "step": "第4步｜找关键零点",
+      "detail": "把整式因式分解，列出分子零点和分母零点；分子零点看不等号，分母零点只作禁点。",
+      "visual": "number-line",
+      "id": "step_sxp-math-f1490ab9a8f4_04"
+    },
+    {
+      "step": "第5步｜分区判号",
+      "detail": "按零点从小到大分段，在每段取一个测试点代回乘积判断正负；不要只凭“左负右正”机械套用。",
+      "visual": "number-line",
+      "id": "step_sxp-math-f1490ab9a8f4_05"
+    },
+    {
+      "step": "第6步｜写解集并查端点",
+      "detail": "把符合符号的区间写成区间形式，逐一检查端点：能取到的分子零点闭，分母零点开。",
+      "visual": "flow",
+      "id": "step_sxp-math-f1490ab9a8f4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "解 (x-3)/(x+1)>0 时，直接去分母得 x-3>0。",
+      "why": "分母 x+1 可能为负；商为正还包括分子、分母同为负的情况。",
+      "fix": "先写 x≠-1，再化为 (x-3)(x+1)>0 分区判号。",
+      "id": "mistake_sxp-math-f1490ab9a8f4_01"
+    },
+    {
+      "wrong": "解 (2x+1)/(x-2)≤0 时，把答案写成 [-1/2,2]。",
+      "why": "x=2 使分母为0，原式无意义，不能作为解集端点。",
+      "fix": "通分积不等式后始终保留 x≠2，最终写成 [-1/2,2)。",
+      "id": "mistake_sxp-math-f1490ab9a8f4_02"
+    },
+    {
+      "wrong": "两边同乘 x-1，不讨论 x-1 是正还是负。",
+      "why": "乘以负数时不等号要变向；分母正负未知，直接乘会漏解或增解。",
+      "fix": "改为一边化0后通分，或乘分母平方后再判号。",
+      "id": "mistake_sxp-math-f1490ab9a8f4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着去分母，先看分母什么时候为0，并把不等式整理成一边是0。",
+    "方法：通分后写成 f(x)/g(x) 与0比较，再用商积符号关系转成整式不等式。",
+    "关键步：分解因式后把分子零点、分母零点都标在数轴上；分子零点按不等号取，分母零点永远删去。"
+  ],
+  "example_problems": [
+    {
+      "question": "解不等式 (x-3)/(x+1)>0。",
+      "answer": "(-∞,-1)∪(3,+∞)",
+      "steps": [
+        "分母不为0：x+1≠0，得 x≠-1。",
+        "商为正等价于分子分母同号，且分母不为0；可转化为 (x-3)(x+1)>0。",
+        "零点为 x=-1、x=3，在数轴上分区：(-∞,-1)、(-1,3)、(3,+∞)。",
+        "取测试点 -2、0、4：乘积分别为正、负、正，所以取两端区间。",
+        "端点 -1 使分母为0，3 使左边等于0，均不取。"
+      ],
+      "check": "无单位；代 x=-2 得 (-5)/(-1)=5>0，代 x=4 得 1/5>0，代 x=0 得 -3<0，符号分区与答案一致。",
+      "variants": [
+        "解不等式 (x-3)/(x+1)<0。（答案：(-1,3)）"
+      ],
+      "id": "example_sxp-math-f1490ab9a8f4_01"
+    },
+    {
+      "question": "解不等式 (2x+1)/(x-2)≤0。",
+      "answer": "[-1/2,2)",
+      "steps": [
+        "分母不为0：x-2≠0，得 x≠2。",
+        "商为非正且分母不为0，转化为 (2x+1)(x-2)≤0，且 x≠2。",
+        "分子零点：2x+1=0，2x=-1，x=-1/2；分母零点为 2。",
+        "数轴分区：(-∞,-1/2)、(-1/2,2)、(2,+∞)；端点另判。",
+        "取测试点 -1、0、3，乘积符号依次为 +、-、+，所以取 [-1/2,2)；2 删除，-1/2 可取。"
+      ],
+      "check": "无单位；代 x=0 得 1/(-2)=-1/2≤0，代 x=-1/2 得0≤0，代 x=2 无意义，端点处理正确。",
+      "variants": [
+        "解不等式 (2x+1)/(x-2)>0。（答案：(-∞,-1/2)∪(2,+∞)）"
+      ],
+      "id": "example_sxp-math-f1490ab9a8f4_02"
+    },
+    {
+      "question": "解不等式 x/(x-1)-2≥0。",
+      "answer": "(1,2]",
+      "steps": [
+        "分母不为0：x-1≠0，得 x≠1。",
+        "移项并通分：x/(x-1)-2=[x-2(x-1)]/(x-1)=(2-x)/(x-1)。",
+        "原不等式化为 (2-x)/(x-1)≥0，且 x≠1。",
+        "商为非负且分母不为0，转化为 (2-x)(x-1)≥0，且 x≠1。",
+        "零点为 1、2；测试 x=0 乘积为负，x=3/2 为正，x=3 为负，所以取 (1,2]。"
+      ],
+      "check": "无单位；代 x=3/2 得 3-2=1≥0，代 x=2 得0，代 x=1 无意义，代 x=0 得 -2<0，符合答案。",
+      "variants": [
+        "解不等式 x/(x-1)-2<0。（答案：(-∞,1)∪(2,+∞)）"
+      ],
+      "id": "example_sxp-math-f1490ab9a8f4_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据不等式性质、普通高中教科书·数学必修第一册第二章目录",
+  "id": "sxp-math-f1490ab9a8f4",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 等式与不等式 · 2.2 不等式的求解",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:06:52",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 12:06",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 1.99,
+        "quote": "基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式. 能否直接利用不等式的性质推导出基本不等式呢？下面我们来分析一下.要证$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {①}（p.51）只要把上述过程倒过来，就能直接推出基本不等式了.探究在图 2.2-1 中，AB 是圆的直径，点 C 是 AB 上一点，AC=a，BC=b。过点 C 作垂直于 AB 的弦 DE，连接 A…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 1.592,
+        "quote": "为此，我们需要先研究不等式的性质。实际上，在初中我们已经通过具体实例归纳出了一些不等式的性质。那么，这些性质为什么是正确的？还有其他不等式的性质吗？回答这些问题要用到关于两个实数大小关系的基本事实。由于数轴上的点与实数一一对应，所以可以利用数轴上点的位置关系来规定实数的大小关系：如图2.1-2，设 $a, b$ 是两个实数，它们在数轴上所对应的点分别是 $A, B$。（p.45）$$这表明，不等式中任何一项可以改变符号后移到不等号的另一边.性质 4 如果 a > b, c > 0，那么 ac > bc；如果 a >…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先写出使各分母不为0的限制，解集必须删去这些点。",
+    "能在题目情境中运用：把一边移到另一边并通分，化成 f(x)/g(x) 与0比较。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解不等式 (x-3)/(x+1)>0。",
+    "response_levels": {
+      "gap": "出现典型错误：解 (x-3)/(x+1)>0 时，直接去分母得 x-3>0。（原因：分母 x+1 可能为负；商为正还包括分子、分母同为负的情况。）",
+      "partial": "能复述部分结论（如：先写出使各分母不为0的限制，解集必须删去这些点。），但步骤不完整或缺少依据与检查。",
+      "full": "(-∞,-1)∪(3,+∞)；并能说明依据：分母不为0：x+1≠0，得 x≠-1。；检查：无单位；代 x=-2 得 (-5)/(-1)=5>0，代 x=4 得 1/5>0，代 x=0 得 -3<0，符号分区与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f1490ab9a8f4_01",
+        "pattern": "解 (x-3)/(x+1)>0 时，直接去分母得 x-3>0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 (x-3)/(x+1)>0 时，直接去分母得 x-3>0。",
+        "next_move": "先写 x≠-1，再化为 (x-3)(x+1)>0 分区判号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f1490ab9a8f4_02",
+        "pattern": "解 (2x+1)/(x-2)≤0 时，把答案写成 [-1/2,2]。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 (2x+1)/(x-2)≤0 时，把答案写成 [-1/2,2]。",
+        "next_move": "通分积不等式后始终保留 x≠2，最终写成 [-1/2,2)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f1490ab9a8f4_03",
+        "pattern": "两边同乘 x-1，不讨论 x-1 是正还是负。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两边同乘 x-1，不讨论 x-1 是正还是负。",
+        "next_move": "改为一边化0后通分，或乘分母平方后再判号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.2",
+      "page": 51,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.2 基本不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.99,
+      "review": "mapped"
+    }
+  ]
+}

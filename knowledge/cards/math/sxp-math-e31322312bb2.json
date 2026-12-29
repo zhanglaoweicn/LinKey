@@ -1,0 +1,182 @@
+{
+  "title": "复数除法：共轭实数化流程",
+  "definition": "复数除法是把商写成分式后，用分母的共轭复数同乘分子、分母，使分母变为正实数，再化成 a+bi 的形式。",
+  "key_points": [
+    "先确认除数不为零，再按分式写出待化简的商。",
+    "分子分母同乘除数的共轭复数，不能只乘分子。",
+    "分母用平方和，分子按 i²=-1 展开并合并。",
+    "结果整理为 a+bi；实部、虚部分别对应横纵坐标。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别除法结构",
+      "detail": "把 (a+bi)/(c+di) 看成普通分式，同时确认 c+di≠0；若除数为零，商没有意义。",
+      "visual": "formula",
+      "id": "step_sxp-math-e31322312bb2_01"
+    },
+    {
+      "step": "寻找共轭复数",
+      "detail": "除数 c+di 的共轭是 c-di。为保持商不变，分子和分母必须同时乘 c-di。",
+      "visual": "flow",
+      "id": "step_sxp-math-e31322312bb2_02"
+    },
+    {
+      "step": "化简分母",
+      "detail": "先算分母：(c+di)(c-di)=c²+d²。交叉项抵消，且 i²=-1，所以分母成为非零正实数。",
+      "visual": "formula",
+      "id": "step_sxp-math-e31322312bb2_03"
+    },
+    {
+      "step": "展开分子",
+      "detail": "再算分子：(a+bi)(c-di)=ac+bd+(bc-ad)i。关键是含 i² 的项要用 i²=-1 转成实数。",
+      "visual": "formula",
+      "id": "step_sxp-math-e31322312bb2_04"
+    },
+    {
+      "step": "整理标准形式",
+      "detail": "把实部和虚部分别除以 c²+d²，写成 实部+虚部系数乘 i 的形式，避免漏写分母。",
+      "visual": "formula",
+      "id": "step_sxp-math-e31322312bb2_05"
+    },
+    {
+      "step": "回看检查",
+      "detail": "检查三件事：除数非零、分子分母同乘同一数、结果为 a+bi；若虚部系数为0，结果就是实数。",
+      "visual": "flow",
+      "id": "step_sxp-math-e31322312bb2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只把分子乘共轭复数，分母仍写 c+di。",
+      "why": "这样改变了原分式的值，分子分母没有同时乘同一个非零数。",
+      "fix": "把共轭复数同时乘到分子和分母上，用乘 1 的形式保持等价。",
+      "id": "mistake_sxp-math-e31322312bb2_01"
+    },
+    {
+      "wrong": "把 (c+di)(c-di) 算成 c²-d²。",
+      "why": "忽略了 -d²i² 中 i²=-1，导致虚数单位没有正确转化。",
+      "fix": "完整展开四项，合并交叉项后再代入 i²=-1，得到 c²+d²。",
+      "id": "mistake_sxp-math-e31322312bb2_02"
+    },
+    {
+      "wrong": "展开分子时把虚部符号写反。",
+      "why": "共轭中的负号与 i²=-1 叠加，容易漏掉 -ad i 或 bd 的符号。",
+      "fix": "按实部项、含 i 项分组，先写 ac-ad i+bc i-bd i²，再合并。",
+      "id": "mistake_sxp-math-e31322312bb2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把复数除法改写成普通分式，盯住分母里的虚部。",
+    "方法：想让分母没有 i，可以找一个与除数相乘后只剩实数的式子。",
+    "关键步：分子分母同乘这个式子，展开时分母用平方和，分子记得 i²=-1。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算 (3+2i)/(1-i)，并写成 a+bi 的形式。",
+      "answer": "1/2+5/2 i",
+      "steps": [
+        "除数是 1-i，共轭为 1+i；原式同乘 (1+i)/(1+i)。",
+        "分母：(1-i)(1+i)=1-i²=2。",
+        "分子：(3+2i)(1+i)=3+3i+2i+2i²=1+5i。",
+        "所以原式=(1+5i)/2=1/2+5/2 i。"
+      ],
+      "check": "把答案乘除数：(1/2+5/2 i)(1-i)=1/2-1/2 i+5/2 i-5/2 i²=3+2i，与原分子一致。",
+      "variants": [
+        "计算 (4+i)/(2-i)（答案：7/5+6/5 i）"
+      ],
+      "id": "example_sxp-math-e31322312bb2_01"
+    },
+    {
+      "question": "计算 (2-3i)/(2i)，并写成 a+bi 的形式。",
+      "answer": "-3/2-i",
+      "steps": [
+        "除数 2i 的共轭是 -2i；原式同乘 (-2i)/(-2i)。",
+        "分母：(2i)(-2i)=-4i²=4。",
+        "分子：(2-3i)(-2i)=-4i+6i²=-6-4i。",
+        "所以原式=(-6-4i)/4=-3/2-i。"
+      ],
+      "check": "反乘验证：(-3/2-i)(2i)=-3i-2i²=2-3i，回到原分子。",
+      "variants": [
+        "计算 (5+2i)/(-i)（答案：-2+5i）"
+      ],
+      "id": "example_sxp-math-e31322312bb2_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据复数的四则运算、必修第二册第12章复数目录",
+  "id": "sxp-math-e31322312bb2",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第12章 复数 · 12.2 复数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:46:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认除数不为零，再按分式写出待化简的商。",
+    "能在题目情境中运用：分子分母同乘除数的共轭复数，不能只乘分子。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算 (3+2i)/(1-i)，并写成 a+bi 的形式。",
+    "response_levels": {
+      "gap": "出现典型错误：只把分子乘共轭复数，分母仍写 c+di。（原因：这样改变了原分式的值，分子分母没有同时乘同一个非零数。）",
+      "partial": "能复述部分结论（如：先确认除数不为零，再按分式写出待化简的商。），但步骤不完整或缺少依据与检查。",
+      "full": "1/2+5/2 i；并能说明依据：除数是 1-i，共轭为 1+i；原式同乘 (1+i)/(1+i)。；检查：把答案乘除数：(1/2+5/2 i)(1-i)=1/2-1/2 i+5/2 i-5/2 i²=3+2i，与原分子一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e31322312bb2_01",
+        "pattern": "只把分子乘共轭复数，分母仍写 c+di。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只把分子乘共轭复数，分母仍写 c+di。",
+        "next_move": "把共轭复数同时乘到分子和分母上，用乘 1 的形式保持等价。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e31322312bb2_02",
+        "pattern": "把 (c+di)(c-di) 算成 c²-d²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 (c+di)(c-di) 算成 c²-d²。",
+        "next_move": "完整展开四项，合并交叉项后再代入 i²=-1，得到 c²+d²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e31322312bb2_03",
+        "pattern": "展开分子时把虚部符号写反。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：展开分子时把虚部符号写反。",
+        "next_move": "按实部项、含 i 项分组，先写 ac-ad i+bc i-bd i²，再合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

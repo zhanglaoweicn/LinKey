@@ -1,0 +1,198 @@
+{
+  "title": "多重符号化简：数负号定符号，正号可略去",
+  "definition": "多重符号化简是去掉一个数前面连续多个正、负号：正号不改变符号，负号表示取相反数；结果只由负号个数的奇偶决定，绝对值保持不变。",
+  "key_points": [
+    "一个数前的正号可全部略去，数的符号和大小都不变。",
+    "每个负号表示取一次相反数，两个负号连续作用会回到原数。",
+    "数清负号总个数：奇数个得负，偶数个得正。",
+    "符号只由负号个数决定，绝对值照抄原数，不能把负号当减号。",
+    "有括号时先化最内层符号串，再按顺序向外脱括号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "分离符号串",
+      "detail": "把数前面连续的正、负号看作一个整体，与后面的数字分开；先不改变数字，只处理符号串。例如看到“- - + 5”先圈出“- - +”，数字5暂不动。",
+      "visual": "flow",
+      "id": "step_math-j3-c01-kp10_01"
+    },
+    {
+      "step": "划去正号",
+      "detail": "正号不改变数的符号，可以把符号串中的“+”全部划掉，只保留负号；若没有负号，结果就是原数。",
+      "visual": "flow",
+      "id": "step_math-j3-c01-kp10_02"
+    },
+    {
+      "step": "负号成对抵消",
+      "detail": "每两个负号表示连续取两次相反数，会回到原数，因此成对的负号可以先抵消；剩下负号个数决定结果符号。",
+      "visual": "flow",
+      "id": "step_math-j3-c01-kp10_03"
+    },
+    {
+      "step": "判奇偶定符号",
+      "detail": "数剩余负号个数：奇数取负，偶数取正；绝对值等于原数字的绝对值，不要改变数字大小。",
+      "visual": "flow",
+      "id": "step_math-j3-c01-kp10_04"
+    },
+    {
+      "step": "由内向外脱括号",
+      "detail": "若符号分散在括号内外，先化简最内层，再向外逐层取相反数；最后用数轴或相反数关系验算结果。",
+      "visual": "number-line",
+      "id": "step_math-j3-c01-kp10_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "-(-3) = -3",
+      "why": "只看到负号就判负，没有数负号总数，忽略两个负号连续取相反数。",
+      "fix": "先数负号：两个负号为偶数，结果取正，应为3。",
+      "id": "mistake_math-j3-c01-kp10_01"
+    },
+    {
+      "wrong": "有负号就写成负数",
+      "why": "把“有负号”和“负号个数为奇数”混为一谈。",
+      "fix": "先数负号个数，奇数才为负，偶数则为正。",
+      "id": "mistake_math-j3-c01-kp10_02"
+    },
+    {
+      "wrong": "- - 5 化简为 -5",
+      "why": "把两个负号当成一个负号，没有成对抵消。",
+      "fix": "两个负号成对抵消，结果取正，保留绝对值5。",
+      "id": "mistake_math-j3-c01-kp10_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住数前面的符号串，不要急着算数字。",
+    "方法：把正号全部去掉，只数负号一共有几个。",
+    "关键步：判断负号个数是奇数还是偶数，它决定最后取正还是取负；绝对值照抄。"
+  ],
+  "example_problems": [
+    {
+      "question": "化简：-(-(+4))",
+      "answer": "4",
+      "steps": [
+        "符号串为“-、-、+”，正号不影响结果，划去“+”。",
+        "剩下两个负号；两个负号成对抵消，相当于取两次相反数。",
+        "负号个数为偶数，结果取正。",
+        "原数字的绝对值为4，所以化简结果为4。"
+      ],
+      "check": "分步验算：先 (+4)=4，再 -(+4)=-4，最后 -(-4)=4；也可在数轴上对4连续关于原点对称两次，回到4。",
+      "variants": [
+        "化简：-(+(-7))（答案：7）",
+        "化简：-(-(-5))（答案：-5）"
+      ],
+      "id": "example_math-j3-c01-kp10_01"
+    },
+    {
+      "question": "化简：-[-(-6)]",
+      "answer": "-6",
+      "steps": [
+        "先看最内层：-6 的相反数是6。",
+        "再看方括号内：-(-6) 表示对 -6 取相反数，得6。",
+        "外层还有负号：-(6) 表示对6取相反数，得-6。",
+        "也可数负号总数：外层、方括号内、最内层共3个负号，奇数取负，绝对值6，结果-6。"
+      ],
+      "check": "分步验算：-(-6)=6，-(6)=-6；负号总数为3，奇数，结果应为负，与逐步计算一致。",
+      "variants": [
+        "化简：-[+(-8)]（答案：8）",
+        "化简：-(-(+3))（答案：3）"
+      ],
+      "id": "example_math-j3-c01-kp10_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "number-line",
+    "formula"
+  ],
+  "source": "自写讲义；依据《义务教育数学课程标准（2022年版）》“数与代数”领域有理数主题、人教版七年级上册第一章“有理数”目录",
+  "id": "math-j3-c01-kp10",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "有理数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 21:10",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：一个数前的正号可全部略去，数的符号和大小都不变。",
+    "能在题目情境中运用：每个负号表示取一次相反数，两个负号连续作用会回到原数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "化简：-(-(+4))",
+    "response_levels": {
+      "gap": "出现典型错误：-(-3) = -3（原因：只看到负号就判负，没有数负号总数，忽略两个负号连续取相反数。）",
+      "partial": "能复述部分结论（如：一个数前的正号可全部略去，数的符号和大小都不变。），但步骤不完整或缺少依据与检查。",
+      "full": "4；并能说明依据：符号串为“-、-、+”，正号不影响结果，划去“+”。；检查：分步验算：先 (+4)=4，再 -(+4)=-4，最后 -(-4)=4；也可在数轴上对4连续关于原点对称两次，回到4。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c01-kp10_01",
+        "pattern": "-(-3) = -3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：-(-3) = -3",
+        "next_move": "先数负号：两个负号为偶数，结果取正，应为3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c01-kp10_02",
+        "pattern": "有负号就写成负数",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：有负号就写成负数",
+        "next_move": "先数负号个数，奇数才为负，偶数则为正。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c01-kp10_03",
+        "pattern": "- - 5 化简为 -5",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：- - 5 化简为 -5",
+        "next_move": "两个负号成对抵消，结果取正，保留绝对值5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.3",
+      "page": 23,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第一章 有理数",
+      "section_title": "１．３有理数的加减法",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.626,
+      "review": "mapped"
+    }
+  ]
+}

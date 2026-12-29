@@ -1,0 +1,232 @@
+{
+  "title": "切线长定理的探索与证明（教材选学）：用全等三角形抓住等长与平分",
+  "definition": "从圆外一点向圆作两条切线时，该点到两个切点的线段相等，且该点与圆心的连线平分两条切线的夹角。",
+  "key_points": [
+    "切线长指圆外点到切点的线段长，不是整条切线的长度。",
+    "证明时连接圆心、切点与圆外点，构造两个直角三角形。",
+    "半径垂直切线，斜边公共且两半径相等，可用斜边直角边判全等。",
+    "全等对应边给出切线长相等，对应角给出连线平分夹角。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "画出基本图形",
+      "detail": "在纸上画⊙O，取圆外一点P，从P向圆作两条切线，切点记为A、B；观察PA、PB的位置关系与长度关系。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-314ae61a5b9c_01"
+    },
+    {
+      "step": "明确研究对象",
+      "detail": "说明PA、PB才是从P到圆的切线长，直线向两端无限延伸不能计长；提出要证明的两个结论。",
+      "visual": "labeled",
+      "id": "step_sxp-math-314ae61a5b9c_02"
+    },
+    {
+      "step": "添加辅助线",
+      "detail": "连接OA、OB、OP。由半径垂直切线，得OA⊥PA、OB⊥PB，于是△OAP、△OBP都是直角三角形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-314ae61a5b9c_03"
+    },
+    {
+      "step": "寻找全等条件",
+      "detail": "OA、OB同属半径，所以OA=OB；OP是公共斜边。两个直角三角形满足斜边和一条直角边对应相等，可判全等。",
+      "visual": "flow",
+      "id": "step_sxp-math-314ae61a5b9c_04"
+    },
+    {
+      "step": "读取对应关系",
+      "detail": "按对应顶点O↔O、A↔B、P↔P读出结果：对应边PA、PB相等；对应角∠APO、∠BPO相等。",
+      "visual": "formula",
+      "id": "step_sxp-math-314ae61a5b9c_05"
+    },
+    {
+      "step": "翻译成几何结论",
+      "detail": "把∠APO=∠BPO翻译成几何语言：OP平分两条切线形成的夹角∠APB，而不是只停留在符号等式。",
+      "visual": "labeled",
+      "id": "step_sxp-math-314ae61a5b9c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把切线上任意一段都当作切线长。",
+      "why": "切线所在直线无限延伸，定理比较的是圆外点到切点之间的有限线段。",
+      "fix": "只把PA、PB这类端点为圆外点和切点的线段叫切线长。",
+      "id": "mistake_sxp-math-314ae61a5b9c_01"
+    },
+    {
+      "wrong": "证明时写OA=OB、OP=OP后直接说△OAP≌△OBP。",
+      "why": "少写直角条件与斜边直角边的对应依据，判全等理由不完整。",
+      "fix": "先由半径垂直切线得两个直角，再用斜边OP公共、直角边OA=OB判全等。",
+      "id": "mistake_sxp-math-314ae61a5b9c_02"
+    },
+    {
+      "wrong": "把∠AOP=∠BOP写成OP平分两条切线夹角。",
+      "why": "两条切线夹角顶点是P，平分它应以P为顶点的两个角相等。",
+      "fix": "写∠APO=∠BPO，或直接说OP平分∠APB。",
+      "id": "mistake_sxp-math-314ae61a5b9c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找准圆外点、两个切点和圆心，区分切线本身与切线长。",
+    "方法：连接圆心与切点、圆心与圆外点，利用半径垂直切线找直角三角形。",
+    "关键步：比较两个直角三角形的公共斜边和相等半径，全等后逐一对齐对应边、对应角。"
+  ],
+  "example_problems": [
+    {
+      "question": "如图，P在⊙O外，PA、PB分别切⊙O于A、B。若PA=7 cm，AB=6 cm，求PB和△PAB的周长。",
+      "answer": "PB=7 cm，△PAB的周长为20 cm。",
+      "steps": [
+        "由切线长定理，圆外一点P引出的两条切线长相等，所以PA=PB。",
+        "代入PA=7 cm，得PB=7 cm。",
+        "△PAB的周长=PA+PB+AB=7+7+6=20（cm）。"
+      ],
+      "check": "两条切线长均为7 cm，与定理相符；三边相加7+7+6=20，单位仍是cm。",
+      "variants": [
+        "若PA=9 cm，AB=4 cm，求PB和△PAB的周长（PB=9 cm，周长22 cm）。"
+      ],
+      "id": "example_sxp-math-314ae61a5b9c_01"
+    },
+    {
+      "question": "点P到圆心O的距离为13 cm，⊙O半径为5 cm，从P作两条切线PA、PB，切点为A、B，求切线长PA、PB。",
+      "answer": "PA=PB=12 cm。",
+      "steps": [
+        "连接OA。半径垂直切线，所以OA⊥PA，△OAP为直角三角形。",
+        "在Rt△OAP中，PA²+OA²=OP²；移项得PA²=OP²−OA²。",
+        "代入OP=13 cm、OA=5 cm，PA²=13²−5²=169−25=144。",
+        "开方取正值得PA=12 cm；由切线长定理，PB=PA=12 cm。"
+      ],
+      "check": "5²+12²=25+144=169=13²，直角三角形边长自洽；OP大于半径，点P确在圆外。",
+      "variants": [
+        "若OP=10 cm、半径为6 cm，求一条切线长（8 cm）。",
+        "若半径为9 cm、切线长为12 cm，求OP（15 cm）。"
+      ],
+      "id": "example_sxp-math-314ae61a5b9c_02"
+    },
+    {
+      "question": "已知PA、PB是⊙O的两条切线，切点为A、B。说明为什么OP平分∠APB。",
+      "answer": "连接OA、OB、OP后，可证△OAP≌△OBP，故∠APO=∠BPO，即OP平分∠APB。",
+      "steps": [
+        "连接OA、OB、OP。",
+        "由切点处半径垂直切线，得∠OAP=∠OBP=90°。",
+        "OA=OB，OP为公共斜边，所以两个直角三角形满足斜边和一条直角边对应相等。",
+        "因此△OAP≌△OBP，对应角∠APO=∠BPO。",
+        "∠APO与∠BPO以P为顶点且分别在OP两侧，故OP平分∠APB。"
+      ],
+      "check": "全等对应顺序为O↔O、A↔B、P↔P，所用角顶点为P，符合角平分的含义。",
+      "variants": [
+        "若题目改为证明PA=PB，仍可由同一组全等三角形得到对应边相等（PA=PB）。"
+      ],
+      "id": "example_sxp-math-314ae61a5b9c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据直线与圆的位置关系、义务教育教科书·数学九年级上册·第二十四章 圆",
+  "id": "sxp-math-314ae61a5b9c",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.5 点与圆、直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:40:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十四章 圆",
+        "section_id": "pep_math_9a:4.1",
+        "section_title": "第二十四章 圆",
+        "pages": [
+          85,
+          132
+        ],
+        "score": 1.454,
+        "quote": "下面研究经过圆外一点所作的两条切线之间 A的关系．如图２４．２１３，过圆外一点犘有两条直P线犘犃，犘犅分别与⊙犗相切．经过圆外一点的圆 O的切线上，这点和切点之间线段的长，叫做这点B到圆的切线长．图２４．２１３ቂ如图２４．２１３，犘犃，犘犅是⊙犗的两条切线，切点分别为犃，犅．在（p.106）∴ 犘犃＝犘犅，∠犃犘犗＝∠犅犘犗． 图２４．２１４由此得到切线长定理：从圆外一点可以引圆的两条切线，它们的切线长相等，这一点和圆心的连线平分两条切线的夹角．ᏥA 图２４．２１５是一块三角形的铁皮，如何在它上面截下一…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：切线长指圆外点到切点的线段长，不是整条切线的长度。",
+    "能在题目情境中运用：证明时连接圆心、切点与圆外点，构造两个直角三角形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "如图，P在⊙O外，PA、PB分别切⊙O于A、B。若PA=7 cm，AB=6 cm，求PB和△PAB的周长。",
+    "response_levels": {
+      "gap": "出现典型错误：把切线上任意一段都当作切线长。（原因：切线所在直线无限延伸，定理比较的是圆外点到切点之间的有限线段。）",
+      "partial": "能复述部分结论（如：切线长指圆外点到切点的线段长，不是整条切线的长度。），但步骤不完整或缺少依据与检查。",
+      "full": "PB=7 cm，△PAB的周长为20 cm。；并能说明依据：由切线长定理，圆外一点P引出的两条切线长相等，所以PA=PB。；检查：两条切线长均为7 cm，与定理相符；三边相加7+7+6=20，单位仍是cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-314ae61a5b9c_01",
+        "pattern": "把切线上任意一段都当作切线长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把切线上任意一段都当作切线长。",
+        "next_move": "只把PA、PB这类端点为圆外点和切点的线段叫切线长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-314ae61a5b9c_02",
+        "pattern": "证明时写OA=OB、OP=OP后直接说△OAP≌△OBP。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明时写OA=OB、OP=OP后直接说△OAP≌△OBP。",
+        "next_move": "先由半径垂直切线得两个直角，再用斜边OP公共、直角边OA=OB判全等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-314ae61a5b9c_03",
+        "pattern": "把∠AOP=∠BOP写成OP平分两条切线夹角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把∠AOP=∠BOP写成OP平分两条切线夹角。",
+        "next_move": "写∠APO=∠BPO，或直接说OP平分∠APB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:4.1",
+      "page": 85,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十四章 圆",
+      "section_title": "第二十四章 圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.454,
+      "review": "mapped"
+    }
+  ]
+}

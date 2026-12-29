@@ -1,0 +1,193 @@
+{
+  "title": "体积单位为什么相差1000：用摆方块看清进率",
+  "definition": "相邻体积单位相差1000，是因为长度单位相邻进率是10，而体积要沿长、宽、高三个方向都扩大到10倍，10×10×10=1000。",
+  "key_points": [
+    "长度相邻进率为10：1 m=10 dm，1 dm=10 cm。",
+    "看体积要先看一层：10×10=100个小方格。",
+    "再看高也排10层：100×10=1000个小方块。",
+    "大单位化小单位乘1000，小单位化大单位除1000。",
+    "1 L=1 dm³，1 mL=1 cm³，所以1 L=1000 mL。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "提出比较问题",
+      "detail": "提出问题：棱长1 dm的大正方体，和棱长1 cm的小正方体比，大正方体的棱里能排几个小正方体？先盯住一条棱。",
+      "visual": "flow",
+      "id": "step_sxp-math-b95fb7ce3a6c_01"
+    },
+    {
+      "step": "从一条棱到一层",
+      "detail": "因为1 dm=10 cm，所以沿着长能排10个，沿着宽也能排10个。把长和宽想成方格纸，一层就是10×10=100个。",
+      "visual": "grid",
+      "id": "step_sxp-math-b95fb7ce3a6c_02"
+    },
+    {
+      "step": "从一层到整个正方体",
+      "detail": "体积不是铺一张纸，还要向上堆。高度同样是1 dm，也能放10层，所以总数是100×10=1000个小正方体。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-b95fb7ce3a6c_03"
+    },
+    {
+      "step": "串起进率形成过程",
+      "detail": "把刚才的过程连成线：长度10倍→每层100倍→体积1000倍。相邻体积单位的进率，就这样从三维摆放中产生。",
+      "visual": "flow",
+      "id": "step_sxp-math-b95fb7ce3a6c_04"
+    },
+    {
+      "step": "写出体积单位换算",
+      "detail": "由1 dm=10 cm得到1 dm³=1000 cm³；由1 m=10 dm得到1 m³=1000 dm³。换算时先判断谁大谁小。",
+      "visual": "formula",
+      "id": "step_sxp-math-b95fb7ce3a6c_05"
+    },
+    {
+      "step": "联系容积单位",
+      "detail": "容积与体积相连：1 L就是1 dm³，1 mL就是1 cm³，所以升和毫升也按相邻体积单位进率换算。",
+      "visual": "flow",
+      "id": "step_sxp-math-b95fb7ce3a6c_06"
+    },
+    {
+      "step": "归纳换算方向",
+      "detail": "换算规则：大单位变小单位，数变大，乘1000；小单位变大单位，数变小，除1000。最后写回原单位名称。",
+      "visual": "number-line",
+      "id": "step_sxp-math-b95fb7ce3a6c_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "1 dm³=10 cm³。",
+      "why": "只比较了一条棱的长度，把三维体积当成一维长度。",
+      "fix": "按长10个、宽10个、高10层想，列10×10×10。",
+      "id": "mistake_sxp-math-b95fb7ce3a6c_01"
+    },
+    {
+      "wrong": "2 dm³=200 cm³。",
+      "why": "把相邻体积进率误记成100，像面积换算那样处理。",
+      "fix": "体积有长宽高三个方向，相邻体积单位进率用10×10×10。",
+      "id": "mistake_sxp-math-b95fb7ce3a6c_02"
+    },
+    {
+      "wrong": "5000 cm³=5000×1000 dm³。",
+      "why": "没有先判断单位大小，方向选反了。",
+      "fix": "cm³是较小单位，换成较大dm³要除1000。",
+      "id": "mistake_sxp-math-b95fb7ce3a6c_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找长度关系：1 dm和1 cm之间是多少倍，不要直接背体积进率。",
+    "把大正方体拆成小方块：先数一层有多少个，再数一共几层。",
+    "沿长、宽、高各排几个？把这三个方向的数量连续相乘。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个正方体盒子的棱长是1 dm。若用棱长1 cm的小正方体把它摆满，需要多少个小正方体？这些小正方体合起来是多少立方厘米？",
+      "answer": "需要1000个，合起来是1000 cm³。",
+      "steps": [
+        "1 dm=10 cm，所以每条棱上能排10个棱长1 cm的小正方体。",
+        "一层摆成10行、每行10个：10×10=100（个）。",
+        "高度也能排10层：100×10=1000（个）。",
+        "每个小正方体体积是1 cm³，1000个合起来是1000 cm³。"
+      ],
+      "check": "用棱长计算核对：大正方体按厘米看是10 cm×10 cm×10 cm=1000 cm³；个数与立方厘米总数一致。",
+      "variants": [
+        "棱长2 dm的正方体盒子，用棱长1 cm的小正方体摆满，需要多少个？（8000个）",
+        "棱长1 m的正方体盒子，用棱长1 dm的小正方体摆满，需要多少个？（1000个）"
+      ],
+      "id": "example_sxp-math-b95fb7ce3a6c_01"
+    },
+    {
+      "question": "填空：3 dm³等于多少立方厘米？5000 cm³等于多少立方分米？2 L等于多少毫升？",
+      "answer": "3000 cm³，5 dm³，2000 mL。",
+      "steps": [
+        "相邻体积单位：大单位化小单位乘1000，小单位化大单位除1000。",
+        "3 dm³化成立方厘米：3×1000=3000（cm³）。",
+        "5000 cm³化成立方分米：5000÷1000=5（dm³）。",
+        "1 L=1 dm³，1 mL=1 cm³，升化毫升也是大单位化小单位：2×1000=2000（mL）。"
+      ],
+      "check": "3000 cm³÷1000=3 dm³，5 dm³×1000=5000 cm³，2000 mL÷1000=2 L；三次都能回到原数，单位名称也对应正确。",
+      "variants": [
+        "6 dm³等于多少立方厘米？（6000 cm³）",
+        "7000 mL等于多少升？（7 L）"
+      ],
+      "id": "example_sxp-math-b95fb7ce3a6c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "grid",
+    "solid-3d",
+    "formula"
+  ],
+  "source": "自写讲义；依据体积与容积单位换算、五年级上册数学教材目录",
+  "id": "sxp-math-b95fb7ce3a6c",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "第二单元 包装盒——长方体和正方体 · 信息窗3 体积、容积及单位换算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 08:15:18",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：长度相邻进率为10：1 m=10 dm，1 dm=10 cm。",
+    "能在题目情境中运用：看体积要先看一层：10×10=100个小方格。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个正方体盒子的棱长是1 dm。若用棱长1 cm的小正方体把它摆满，需要多少个小正方体？这些小正方体合起来是多少立方厘米？",
+    "response_levels": {
+      "gap": "出现典型错误：1 dm³=10 cm³。（原因：只比较了一条棱的长度，把三维体积当成一维长度。）",
+      "partial": "能复述部分结论（如：长度相邻进率为10：1 m=10 dm，1 dm=10 cm。），但步骤不完整或缺少依据与检查。",
+      "full": "需要1000个，合起来是1000 cm³。；并能说明依据：1 dm=10 cm，所以每条棱上能排10个棱长1 cm的小正方体。；检查：用棱长计算核对：大正方体按厘米看是10 cm×10 cm×10 cm=1000 cm³；个数与立方厘米总数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b95fb7ce3a6c_01",
+        "pattern": "1 dm³=10 cm³。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：1 dm³=10 cm³。",
+        "next_move": "按长10个、宽10个、高10层想，列10×10×10。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b95fb7ce3a6c_02",
+        "pattern": "2 dm³=200 cm³。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：2 dm³=200 cm³。",
+        "next_move": "体积有长宽高三个方向，相邻体积单位进率用10×10×10。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b95fb7ce3a6c_03",
+        "pattern": "5000 cm³=5000×1000 dm³。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：5000 cm³=5000×1000 dm³。",
+        "next_move": "cm³是较小单位，换成较大dm³要除1000。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

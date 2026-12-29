@@ -1,0 +1,213 @@
+{
+  "title": "两点斜率与有向变化率：用坐标差刻画倾斜方向",
+  "definition": "设A(x1,y1)、B(x2,y2)且x1≠x2，斜率是用同一顺序取得的纵变化量y2-y1与横变化量x2-x1之比，记为k=(y2-y1)/(x2-x1)，反映直线向右走时升降的快慢。",
+  "key_points": [
+    "先定两点顺序，Δy与Δx必须按同一点顺序相减。",
+    "横坐标不等时，k=Δy/Δx；交换两点顺序，k不变。",
+    "Δx=0时直线竖直，斜率不存在，不能代入公式。",
+    "k>0表示向右上升，k<0表示向右下降，k=0表示水平。",
+    "倾斜角α≠90°时，k=tanα；α=90°对应竖直线无斜率。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察问题",
+      "detail": "先在坐标系中画出两点A、B，让学生观察：同样向右移动，直线可能因上升量不同而倾斜不同，引出用坐标变化量比较。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9d53165e4bc4_01"
+    },
+    {
+      "step": "规定方向",
+      "detail": "固定从A到B，记横向变化Δx=x2-x1，纵向变化Δy=y2-y1；强调两个数必须来自同一行进方向。",
+      "visual": "flow",
+      "id": "step_sxp-math-9d53165e4bc4_02"
+    },
+    {
+      "step": "形成公式",
+      "detail": "当x1≠x2时，定义k=Δy/Δx。若改从B到A，分子分母同时变号，商不变，因此斜率只由直线本身决定。",
+      "visual": "formula",
+      "id": "step_sxp-math-9d53165e4bc4_03"
+    },
+    {
+      "step": "读图解释",
+      "detail": "结合图形读符号：k>0时向右上升，k<0时向右下降，k=0时水平；斜率存在时，|k|越大越陡。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9d53165e4bc4_04"
+    },
+    {
+      "step": "归纳流程",
+      "detail": "解题流程：先看横坐标是否相等；相等则斜率不存在；不等再按同一顺序作差、列比、化简并检查符号。",
+      "visual": "flow",
+      "id": "step_sxp-math-9d53165e4bc4_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把k写成(x2-x1)/(y2-y1)。",
+      "why": "混淆横纵变化量的角色，斜率看纵向变化相对横向变化。",
+      "fix": "固定从A到B，写Δy在上、Δx在下。",
+      "id": "mistake_sxp-math-9d53165e4bc4_01"
+    },
+    {
+      "wrong": "用y2-y1除以x1-x2。",
+      "why": "两个差的方向相反，符号会整体翻转。",
+      "fix": "分子分母都按同一点顺序，或先固定A→B。",
+      "id": "mistake_sxp-math-9d53165e4bc4_02"
+    },
+    {
+      "wrong": "遇到x1=x2仍硬算斜率。",
+      "why": "分母为0无意义，竖直线没有斜率。",
+      "fix": "先比较横坐标，若相等直接判斜率不存在。",
+      "id": "mistake_sxp-math-9d53165e4bc4_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目要的是直线的倾斜程度、升降方向，还是与坐标变化有关。",
+    "选定一个点作为起点，另一个为终点，分别写出横向变化和纵向变化。",
+    "计算前先看横坐标差是否为0；不为0再按同一顺序作比并化简。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知A(2,-1)、B(6,7)，求直线AB的斜率，并说明从左向右看直线的升降情况。",
+      "answer": "k=2；直线从左向右上升。",
+      "steps": [
+        "取A→B为同一顺序：Δx=6-2=4，Δy=7-(-1)=8。",
+        "横坐标差4≠0，代入k=Δy/Δx=8/4=2。",
+        "因为k>0，从左向右看直线上升。"
+      ],
+      "check": "交换顺序核对：Δx=2-6=-4，Δy=-1-7=-8，k=(-8)/(-4)=2；横移4对应纵升8，正号与上升一致。",
+      "variants": [
+        "C(-3,1)、D(0,7)两点确定直线的斜率是多少？（答案：2）",
+        "E(5,4)、F(5,-2)两点确定直线的斜率是多少？（答案：不存在）"
+      ],
+      "id": "example_sxp-math-9d53165e4bc4_01"
+    },
+    {
+      "question": "已知P(3,2)、Q(a,-4)，直线PQ的斜率为2，求a。",
+      "answer": "a=0。",
+      "steps": [
+        "按P→Q写变化量：Δx=a-3，Δy=-4-2=-6。",
+        "由斜率为2得(-6)/(a-3)=2，且a-3≠0。",
+        "两边同乘a-3：-6=2(a-3)。",
+        "展开右边：-6=2a-6。",
+        "移项并合并：-6+6=2a，得0=2a。",
+        "化系数为1：a=0。"
+      ],
+      "check": "a=0时，a-3=-3≠0；代回k=(-6)/(-3)=2，与题设一致。",
+      "variants": [
+        "R(1,m)、S(4,5)两点确定直线的斜率为-2，求m。（答案：11）",
+        "T(b,0)、U(2,6)两点确定直线的斜率为3，求b。（答案：0）"
+      ],
+      "id": "example_sxp-math-9d53165e4bc4_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线的倾斜角与斜率、普通高中教科书·数学选择性必修第一册·第二章 直线和圆的方程·2.1 直线的倾斜角与斜率",
+  "id": "sxp-math-9d53165e4bc4",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第1章 直线与方程 · 1.1 直线的斜率与倾斜角",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:05:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.1",
+        "section_title": "2.1 直线的倾斜角与斜率",
+        "pages": [
+          56,
+          63
+        ],
+        "score": 1.96,
+        "quote": "为了在平面直角坐标系中用代数方法表示直线，我们从确定直线位置的几何要素出发，引入直线的倾斜角，再利用倾斜角与直线上点的坐标关系引入直线的斜率，从数的角度刻画了直线相对于 $x$ 轴的倾斜程度，并导出了用直线上任意两点的坐标计算斜率的公式，从而把几何问题转化为代数问题。（p.60）2. 试确定 m 的值，使过  $ A(m, 1) $ ， $ B(-1, m) $  两点的直线与过  $ P(1, 2) $ ， $ Q(-5, 0) $  两点的直线：(1) 平行；(2) 垂直.习题2.1复习巩固1. 已知直线斜率的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定两点顺序，Δy与Δx必须按同一点顺序相减。",
+    "能在题目情境中运用：横坐标不等时，k=Δy/Δx；交换两点顺序，k不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知A(2,-1)、B(6,7)，求直线AB的斜率，并说明从左向右看直线的升降情况。",
+    "response_levels": {
+      "gap": "出现典型错误：把k写成(x2-x1)/(y2-y1)。（原因：混淆横纵变化量的角色，斜率看纵向变化相对横向变化。）",
+      "partial": "能复述部分结论（如：先定两点顺序，Δy与Δx必须按同一点顺序相减。），但步骤不完整或缺少依据与检查。",
+      "full": "k=2；直线从左向右上升。；并能说明依据：取A→B为同一顺序：Δx=6-2=4，Δy=7-(-1)=8。；检查：交换顺序核对：Δx=2-6=-4，Δy=-1-7=-8，k=(-8)/(-4)=2；横移4对应纵升8，正号与上升一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9d53165e4bc4_01",
+        "pattern": "把k写成(x2-x1)/(y2-y1)。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把k写成(x2-x1)/(y2-y1)。",
+        "next_move": "固定从A到B，写Δy在上、Δx在下。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9d53165e4bc4_02",
+        "pattern": "用y2-y1除以x1-x2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用y2-y1除以x1-x2。",
+        "next_move": "分子分母都按同一点顺序，或先固定A→B。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9d53165e4bc4_03",
+        "pattern": "遇到x1=x2仍硬算斜率。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：遇到x1=x2仍硬算斜率。",
+        "next_move": "先比较横坐标，若相等直接判斜率不存在。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.1",
+      "page": 56,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.1 直线的倾斜角与斜率",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.96,
+      "review": "mapped"
+    }
+  ]
+}

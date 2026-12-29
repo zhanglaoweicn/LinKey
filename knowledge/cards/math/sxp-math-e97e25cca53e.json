@@ -1,0 +1,230 @@
+{
+  "title": "一次方程与方程组的求解：移项合并与消元求解",
+  "definition": "一次方程与方程组的求解，就是利用等式性质分离未知数与常数，通过移项、合并、化系数或消元，求出未知数的值并检验。",
+  "key_points": [
+    "一元一次方程：移项、合并同类项、系数化1；a≠0时解唯一。",
+    "移项要变号；括号先按分配律展开，避免漏乘。",
+    "二元一次方程组：用代入或加减消元，先化为一个未知数。",
+    "解出后代回原方程检验，分数题要逐项核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认对象",
+      "detail": "先看未知数个数与次数：一个未知数直接化简；两个未知数先考虑消元，把问题转成一元一次方程。",
+      "visual": "flow",
+      "id": "step_sxp-math-e97e25cca53e_01"
+    },
+    {
+      "step": "写出通用流程",
+      "detail": "一元一次方程按去括号、移项、合并同类项、系数化1、检验的顺序处理，每一步都保持等式两边相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-e97e25cca53e_02"
+    },
+    {
+      "step": "记住核心模型",
+      "detail": "整理成 ax=b 后，若 a≠0，就两边同除以 a，得到 x=b/a；a=0 时不属于一次方程情形。",
+      "visual": "formula",
+      "id": "step_sxp-math-e97e25cca53e_03"
+    },
+    {
+      "step": "代入消元",
+      "detail": "从较简单的方程解出一个未知数，再代入另一个方程；代入后先去括号、移项、合并，再求另一个未知数。",
+      "visual": "flow",
+      "id": "step_sxp-math-e97e25cca53e_04"
+    },
+    {
+      "step": "加减消元",
+      "detail": "观察同一未知数的系数，配成相同或相反后相加或相减，使其消去，得到只含一个未知数的方程。",
+      "visual": "formula",
+      "id": "step_sxp-math-e97e25cca53e_05"
+    },
+    {
+      "step": "回代与检验",
+      "detail": "把求得的值代回原来的每个方程；左右两边相等才说明解正确，应用题还要检查是否符合实际意义。",
+      "visual": "flow",
+      "id": "step_sxp-math-e97e25cca53e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "解 3x+5=2x-1 时，移项写成 3x+2x=-1-5。",
+      "why": "把 2x 从右边移到左边时没有变号。",
+      "fix": "移项本质是等式两边同减 2x、同减 5，正确整理为 3x-2x=-1-5，解得 x=-6。",
+      "id": "mistake_sxp-math-e97e25cca53e_01"
+    },
+    {
+      "wrong": "解 2(x-3)=x+4 时写成 2x-3=x+4。",
+      "why": "去括号时括号外的 2 没有乘到 -3。",
+      "fix": "先用分配律得到 2x-6=x+4，再移项、合并同类项。",
+      "id": "mistake_sxp-math-e97e25cca53e_02"
+    },
+    {
+      "wrong": "解方程组时，把由第一个方程得到的 y=2x-1 代回第一个方程求 x。",
+      "why": "代回原方程通常会得到恒等式，不能实现消元。",
+      "fix": "应把 y=2x-1 代入另一个方程，或直接改用加减消元。",
+      "id": "mistake_sxp-math-e97e25cca53e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断是一个未知数还是两个未知数，再决定直接化简还是先消元。",
+    "方法：一元方程按去括号、移项、合并、系数化1处理；方程组选择更简单的消元路径。",
+    "关键步：每次移项都写清变号，消元后把所得值代回另一个原方程核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：6(x-1)-5=3x+10。",
+      "answer": "x=7",
+      "steps": [
+        "去括号：6(x-1)-5=3x+10 化为 6x-6-5=3x+10。",
+        "合并同类项：6x-11=3x+10。",
+        "移项：6x-3x=10+11。",
+        "合并同类项：3x=21。",
+        "系数化1：x=7。"
+      ],
+      "check": "把 x=7 代入原方程：左边 6(7-1)-5=36-5=31，右边 3×7+10=31，左右相等，解正确。",
+      "variants": [
+        "解方程 7(x-2)-5=4x-4（x=5）",
+        "解方程 5(x+1)-7=2x+10（x=4）"
+      ],
+      "id": "example_sxp-math-e97e25cca53e_01"
+    },
+    {
+      "question": "解方程组：2x+y=11，x-y=4。",
+      "answer": "x=5，y=1",
+      "steps": [
+        "观察 y 的系数：一个为 1，一个为 -1，适合加减消元。",
+        "两式相加：(2x+y)+(x-y)=11+4，得到 3x=15。",
+        "系数化1：x=5。",
+        "把 x=5 代入 x-y=4，得 5-y=4。",
+        "移项并合并：-y=-1；系数化1：y=1。"
+      ],
+      "check": "代入 2x+y=11，得 2×5+1=11；代入 x-y=4，得 5-1=4。两个方程都成立，解正确。",
+      "variants": [
+        "解方程组 3x+y=14，x-y=2（x=4，y=2）"
+      ],
+      "id": "example_sxp-math-e97e25cca53e_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<等式的基本性质与一次方程求解>、<普通高中教科书数学必修第一册第二章一元二次函数、方程和不等式>",
+  "id": "sxp-math-e97e25cca53e",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:26:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 2.799,
+        "quote": "$$a x ^ {2} + b x + c > 0 \\text {或} a x ^ {2} + b x + c <   0,$$其中 a, b, c 均为常数， $ a \\neq 0 $ .思考在初中，我们学习了从一次函数的观点看一元一次方程、一元一次不等式的思想方法。（p.57）因为一元二次方程的根是相应一元二次函数的零点，所以先求出一元二次方程的根，再根据二次函数图象与 $x$ 轴的相关位置确定一元二次不等式的解集。我们知道，对于一元二次方程 $ax^2 + bx + c = 0 (a > 0)$，设 $\\De…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 2.085,
+        "quote": "基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式. 能否直接利用不等式的性质推导出基本不等式呢？下面我们来分析一下.要证$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {①}（p.51）观察 $x + \\frac{1}{x}$，发现 $x \\cdot \\frac{1}{x} = 1$。联系基本不等式，可以利用正数 $x$ 和 $\\frac{1}{x}$ 的算术平均数与…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：一元一次方程：移项、合并同类项、系数化1；a≠0时解唯一。",
+    "能在题目情境中运用：移项要变号；括号先按分配律展开，避免漏乘。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：4(x-2)-3=2x+9。",
+    "response_levels": {
+      "gap": "出现典型错误：解 3x+5=2x-1 时，移项写成 3x+2x=-1-5。（原因：把 2x 从右边移到左边时没有变号。）",
+      "partial": "能复述部分结论（如：一元一次方程：移项、合并同类项、系数化1；a≠0时解唯一。），但步骤不完整或缺少依据与检查。",
+      "full": "x=10；并能说明依据：去括号：4(x-2)-3=2x+9 化为 4x-8-3=2x+9。；检查：把 x=10 代入原方程：左边 4(10-2)-3=29，右边 2×10+9=29，左右相等，解正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e97e25cca53e_01",
+        "pattern": "解 3x+5=2x-1 时，移项写成 3x+2x=-1-5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 3x+5=2x-1 时，移项写成 3x+2x=-1-5。",
+        "next_move": "移项本质是等式两边同减 2x、同减 5，正确整理为 3x-2x=-1-5，解得 x=-6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e97e25cca53e_02",
+        "pattern": "解 2(x-3)=x+4 时写成 2x-3=x+4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 2(x-3)=x+4 时写成 2x-3=x+4。",
+        "next_move": "先用分配律得到 2x-6=x+4，再移项、合并同类项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e97e25cca53e_03",
+        "pattern": "解方程组时，把由第一个方程得到的 y=2x-1 代回第一个方程求 x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解方程组时，把由第一个方程得到的 y=2x-1 代回第一个方程求 x。",
+        "next_move": "应把 y=2x-1 代入另一个方程，或直接改用加减消元。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.3",
+      "page": 57,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.3 二次函数与一元二次方程、不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.799,
+      "review": "mapped"
+    }
+  ]
+}

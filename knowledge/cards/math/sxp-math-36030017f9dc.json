@@ -1,0 +1,231 @@
+{
+  "title": "借助折痕检验四边形纸片是否为正方形：折痕验三线，判定两步走",
+  "definition": "把四边形纸片的两条对角线折出并检验它们互相平分、等长且垂直，满足这些条件时它既是矩形又是菱形，所以可判定为正方形。",
+  "key_points": [
+    "折出 AC、BD 交于 O，先用重合折痕检查 O 是否同时是中点。",
+    "两条对角线互相平分时，先得到平行四边形。",
+    "在平行四边形中，对角线等长按矩形判定，对角线垂直按菱形判定。",
+    "两类判定同时成立，纸片就是正方形；缺任一条件都不能下结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "标出顶点并折出对角线",
+      "detail": "给四个顶点依次标 A、B、C、D。把纸片分别沿 A、C 与 B、D 轻微对折后展开，得到两条对角线折痕，交点记为 O。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-36030017f9dc_01"
+    },
+    {
+      "step": "检验两条对角线是否互相平分",
+      "detail": "折使 A 与 C 完全重合；若折痕经过 O，则 O 是 AC 中点。再折使 B 与 D 完全重合；若折痕也经过 O，则 O 是 BD 中点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-36030017f9dc_02"
+    },
+    {
+      "step": "先判定基础四边形",
+      "detail": "若 O 同时平分两条对角线，就按平行四边形判定处理；若没有平分，先排除正方形或重新折叠核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-36030017f9dc_03"
+    },
+    {
+      "step": "用折叠检查垂直关系",
+      "detail": "沿 BD 折纸，观察 A 与 C 是否完全重合；若重合，则 BD 垂直平分 AC，在已判平行四边形的基础上可写上 AC⊥BD。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-36030017f9dc_04"
+    },
+    {
+      "step": "用折叠检查对角线等长",
+      "detail": "折使相邻顶点 A 与 B 重合；若折痕经过 O，则 OA=OB。结合 AO=CO、BO=DO，可得 AC=BD。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-36030017f9dc_05"
+    },
+    {
+      "step": "合并判定",
+      "detail": "在平行四边形中，AC=BD 可按矩形判定；AC⊥BD 可按菱形判定。两条判定都成立，得到正方形。",
+      "visual": "flow",
+      "id": "step_sxp-math-36030017f9dc_06"
+    },
+    {
+      "step": "形成检验流程",
+      "detail": "整理流程：互相平分→平行四边形；再查等长与垂直→矩形、菱形合并；任意一步没有证据就暂停下结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-36030017f9dc_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两条对角线折痕相交，就说交点是中点，接着判平行四边形。",
+      "why": "折痕相交只说明有交点，不能推出 AO=CO、BO=DO；中点要用顶点重合的折痕验证。",
+      "fix": "分别折 A 与 C、B 与 D 重合，只有对应折痕都过 O 才记互相平分。",
+      "id": "mistake_sxp-math-36030017f9dc_01"
+    },
+    {
+      "wrong": "沿 BD 折后 A、C 只是差不多对齐，就写 AC⊥BD。",
+      "why": "折纸判断要求顶点完全重合；近似对齐可能来自视觉误差或折痕偏移。",
+      "fix": "压平纸片，核对 A、C 两点完全重合，再写垂直平分关系。",
+      "id": "mistake_sxp-math-36030017f9dc_02"
+    },
+    {
+      "wrong": "只验出对角线垂直，就断定纸片是最终图形。",
+      "why": "缺少互相平分和等长信息，菱形也可能有垂直对角线。",
+      "fix": "按流程先判平行四边形，再补等长与垂直两个证据。",
+      "id": "mistake_sxp-math-36030017f9dc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：从对角线入手，不要只看边是否整齐；先找两条对角线的交点。",
+    "方法：用相对顶点重合的折痕找中点，用相邻顶点重合的折痕比较交点到相邻顶点的距离。",
+    "关键步：逐项记录互相平分、沿一条对角线折叠后的重合情况、交点两侧长度关系，没核实的条件先空着。"
+  ],
+  "example_problems": [
+    {
+      "question": "一张四边形纸片 ABCD，折出 AC、BD 交于 O。折 A 与 C 重合时折痕过 O，折 B 与 D 重合时折痕也过 O；沿 BD 折时 A 与 C 正好重合。量得 AO=6 cm，折 A 与 B 重合的折痕过 O。求 AC、BD，并判断纸片类型。",
+      "answer": "AC=12 cm，BD=12 cm；该纸片是正方形。",
+      "steps": [
+        "A、C 重合折痕过 O，且 O 在 AC 上，所以 AO=CO=6 cm。",
+        "B、D 重合折痕过 O，所以 BO=DO。",
+        "A、B 重合折痕过 O，所以 OA=OB=6 cm，故 BO=DO=6 cm。",
+        "AC=AO+CO=6+6=12 cm，BD=BO+DO=6+6=12 cm。",
+        "O 平分两条对角线，四边形先为平行四边形；又 AC⊥BD 且 AC=BD，故同时满足菱形、矩形判定，得到正方形。"
+      ],
+      "check": "长度核对：6+6=12（cm），两条对角线单位均为 cm；折痕条件分别对应互相平分、垂直、等长，条件完整。",
+      "variants": [
+        "若 AO=4.5 cm，其余折痕条件不变，AC、BD 各是多少？（AC=BD=9 cm，是正方形）",
+        "若只完成互相平分与垂直检验，缺少 A、B 重合折痕过 O 的条件，能否下最终结论？（不能，只能先判为菱形）"
+      ],
+      "id": "example_sxp-math-36030017f9dc_01"
+    },
+    {
+      "question": "另一张四边形纸片折得 O 分别为 AC、BD 中点，量得 AO=7 cm，折 A 与 B 重合的折痕过 O，但沿 BD 折时 A、C 不能完全重合。求 AC、BD，并说明能否判为正方形。",
+      "answer": "AC=14 cm，BD=14 cm；不能判为正方形，按现有证据可判为矩形。",
+      "steps": [
+        "O 是 AC 中点，所以 AO=CO=7 cm，AC=7+7=14 cm。",
+        "A、B 重合折痕过 O，所以 OA=OB=7 cm。",
+        "O 也是 BD 中点，所以 BO=DO=7 cm，BD=7+7=14 cm。",
+        "两条对角线互相平分，先判定为平行四边形；又 AC=BD，可判定为矩形。",
+        "沿 BD 折时 A、C 不能完全重合，说明缺少对角线垂直的证据，不能判为正方形。"
+      ],
+      "check": "量纲核对：7 cm+7 cm=14 cm，AC 与 BD 单位一致；条件只满足等长，不满足垂直。",
+      "variants": [
+        "若 O 仍分别为 AC、BD 中点，AO=5 cm，折 A 与 B 重合的折痕过 O，沿 BD 折时 A、C 不能完全重合，结论怎样？（AC=BD=10 cm，是矩形但不是正方形）",
+        "若仍先折得 O 为 AC、BD 中点，AO=9 cm，A 与 B 重合折痕过 O，且沿 BD 折 A、C 重合，AC、BD 为多少？（AC=BD=18 cm，是正方形）"
+      ],
+      "id": "example_sxp-math-36030017f9dc_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据特殊平行四边形的性质与判定、人教版义务教育教科书数学八年级下册第十八章 平行四边形 18.2 特殊的平行四边形",
+  "id": "sxp-math-36030017f9dc",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "综合与实践 · 折纸与数学",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:30:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十八章 平行四边形",
+        "section_id": "pep_math_8b:3.2",
+        "section_title": "18.2 特殊的平行四边形",
+        "pages": [
+          58,
+          76
+        ],
+        "score": 1.366,
+        "quote": "由矩形的定义可知，有一个角是直角的平行四边形是矩形。除此之外，还有没有其他判定方法呢？与研究平行四边形的判定方法类似，我们研究矩形的性质定理的逆命题，看看它们是否成立.思考我们知道，矩形的对角线相等。反过来，对角线相等的平行四边形是矩形吗？（p.60）由菱形的定义可知，有一组邻边相等的平行四边形是菱形。除此之外，还有没有其他判定方法呢？与研究平行四边形、矩形的判定方法类似，我们研究菱形的性质定理的逆命题，看看它们是否成立.思考我们知道，菱形的对角线互相垂直。反过来，对角线互相垂直的平行四边形是菱形吗？（p.63）3…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：折出 AC、BD 交于 O，先用重合折痕检查 O 是否同时是中点。",
+    "能在题目情境中运用：两条对角线互相平分时，先得到平行四边形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一张四边形纸片 ABCD，折出 AC、BD 交于 O。折 A 与 C 重合时折痕过 O，折 B 与 D 重合时折痕也过 O；沿 BD 折时 A 与 C 正好重合。量得 AO=6 cm，折 A 与 B 重合的折痕过 O。求 AC、BD，并判断纸片类型。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两条对角线折痕相交，就说交点是中点，接着判平行四边形。（原因：折痕相交只说明有交点，不能推出 AO=CO、BO=DO；中点要用顶点重合的折痕验证。）",
+      "partial": "能复述部分结论（如：折出 AC、BD 交于 O，先用重合折痕检查 O 是否同时是中点。），但步骤不完整或缺少依据与检查。",
+      "full": "AC=12 cm，BD=12 cm；该纸片是正方形。；并能说明依据：A、C 重合折痕过 O，且 O 在 AC 上，所以 AO=CO=6 cm。；检查：长度核对：6+6=12（cm），两条对角线单位均为 cm；折痕条件分别对应互相平分、垂直、等长，条件完整。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-36030017f9dc_01",
+        "pattern": "看到两条对角线折痕相交，就说交点是中点，接着判平行四边形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两条对角线折痕相交，就说交点是中点，接着判平行四边形。",
+        "next_move": "分别折 A 与 C、B 与 D 重合，只有对应折痕都过 O 才记互相平分。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-36030017f9dc_02",
+        "pattern": "沿 BD 折后 A、C 只是差不多对齐，就写 AC⊥BD。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：沿 BD 折后 A、C 只是差不多对齐，就写 AC⊥BD。",
+        "next_move": "压平纸片，核对 A、C 两点完全重合，再写垂直平分关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-36030017f9dc_03",
+        "pattern": "只验出对角线垂直，就断定纸片是最终图形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只验出对角线垂直，就断定纸片是最终图形。",
+        "next_move": "按流程先判平行四边形，再补等长与垂直两个证据。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.2",
+      "page": 58,
+      "quote": "(1) 对角线互相垂直且相等的平行四边形；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.485
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.2",
+      "page": 58,
+      "quote": "反过来，对角线互相垂直的平行四边形是菱形吗？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.39
+    }
+  ]
+}

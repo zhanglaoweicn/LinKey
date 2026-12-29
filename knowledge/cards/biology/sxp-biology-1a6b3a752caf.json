@@ -1,0 +1,194 @@
+{
+  "title": "指数增长模型与λ的含义：用固定倍数推演种群数量",
+  "definition": "指数增长模型用N(t)=N(0)λ^t描述阻力很小时种群按固定倍数逐期变化，N(0)为初始数量，λ为相邻两期数量之比。",
+  "key_points": [
+    "λ=N(t+1)/N(t)，表示相邻两期数量的倍数，须配套时间单位。",
+    "λ>1数量上升，λ=1数量不变，0<λ<1数量下降。",
+    "N(t)=N(0)λ^t中，t是经过的期数，不是具体个体数。",
+    "λ固定时，增长量会随基数变大，图像呈J形上升。",
+    "模型适合资源空间充足、天敌和疾病影响很小的近似情境。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确对象与四要素",
+      "detail": "先确定四要素：研究对象是同一种群；起点数量记为N(0)，经过期数记为t，期末数量记为N(t)，相邻两期固定倍数记为λ；再检查资源、空间、天敌、疾病等条件是否接近理想。",
+      "visual": "flow",
+      "id": "step_sxp-biology-1a6b3a752caf_01"
+    },
+    {
+      "step": "由逐期倍数推出关系",
+      "detail": "若每期都变为上一期的λ倍，则N(1)=N(0)λ，N(2)=N(1)λ=N(0)λ^2；连续相乘说明λ是倍数，不是每期增加的个体数。",
+      "visual": "formula",
+      "id": "step_sxp-biology-1a6b3a752caf_02"
+    },
+    {
+      "step": "建立通式并统一单位",
+      "detail": "把连续相乘整理为N(t)=N(0)λ^t。计算时先让t与λ的单位一致，如“每年代”配“年数”，再先算λ^t，最后乘N(0)。",
+      "visual": "formula",
+      "id": "step_sxp-biology-1a6b3a752caf_03"
+    },
+    {
+      "step": "设置对照理解条件",
+      "detail": "设置对照：选择适合直接计数的实验种群，甲、乙初始数量相同，甲持续补充资源，乙资源有限；其余条件相同，定期计数。若甲各期比值接近固定值而乙比值下降，就能看出理想条件是模型成立的关键。",
+      "visual": "table",
+      "id": "step_sxp-biology-1a6b3a752caf_04"
+    },
+    {
+      "step": "描点读图",
+      "detail": "取N(0)=10、λ=1.5，依次算0至4期数量并描点；横轴为时间，纵轴为数量。曲线向上弯曲，反映同样倍数作用在越来越大的基数上。",
+      "visual": "plot",
+      "id": "step_sxp-biology-1a6b3a752caf_05"
+    },
+    {
+      "step": "用比值判断是否可套模型",
+      "detail": "给出一组连续数据，先逐期相除求比值；若比值接近同一λ，可套用单一指数模型；若波动明显，要检查条件变化和计数误差，不能硬套模型。",
+      "visual": "flow",
+      "id": "step_sxp-biology-1a6b3a752caf_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把λ=2说成每期增加2只。",
+      "why": "λ表示本期数量是上一期的倍数，增加量还要看本期基数。",
+      "fix": "先算比值λ=N(t+1)/N(t)，再算增加量N(t+1)-N(t)。",
+      "id": "mistake_sxp-biology-1a6b3a752caf_01"
+    },
+    {
+      "wrong": "看到种群数量变大，就认定一定符合N(t)=N(0)λ^t。",
+      "why": "数量上升只说明λ>1或短期增加，不保证各期倍数稳定。",
+      "fix": "连续求相邻期比值，并检查资源空间等条件是否接近理想。",
+      "id": "mistake_sxp-biology-1a6b3a752caf_02"
+    },
+    {
+      "wrong": "把25×3^4算成(25×3)^4。",
+      "why": "乘方只作用于倍数λ，初始数量不重复参与乘方。",
+      "fix": "按先乘方后乘法计算，并用逐期递推核对结果。",
+      "id": "mistake_sxp-biology-1a6b3a752caf_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目给的是固定倍数λ，还是每期增加的具体个体数。",
+    "方法：用相邻两期数量相除求λ，再把N(0)、t和λ代入N(t)=N(0)λ^t。",
+    "关键步：确认t与λ的时间单位一致，先算λ^t，再用逐期递推或比值核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "某实验种群初始25只，在阻力很小条件下每代数量都是上一代的3倍。连续经过4代后，按指数增长模型估算种群数量。",
+      "answer": "N(4)=2025只。",
+      "steps": [
+        "提取N(0)=25只，λ=3，t=4代。",
+        "代入N(t)=N(0)λ^t，得N(4)=25×3^4。",
+        "先算3^4=81，再算25×81=2025。"
+      ],
+      "check": "逐期递推：25→75→225→675→2025，每期都是前一期3倍，单位和“只”一致。",
+      "variants": "若初始40只、每代2倍、经过5代，种群数量为多少？（1280只）",
+      "id": "example_sxp-biology-1a6b3a752caf_01"
+    },
+    {
+      "question": "适合计数的实验种群连续5期数量为80、120、180、270、405只。求λ，并计算第4期数量是初始数量的多少倍。",
+      "answer": "λ=1.5；第4期是初始数量的5.0625倍。",
+      "steps": [
+        "逐期求比值：120/80=1.5，180/120=1.5，270/180=1.5，405/270=1.5。",
+        "各期比值相同，所以λ=1.5。",
+        "从第0期到第4期共4个时间段，倍数为λ^4=1.5^4=5.0625。"
+      ],
+      "check": "用初始数量核算：80×5.0625=405只，与第4期数据一致；λ无单位，倍数也无单位。",
+      "variants": "若各期数量为64、96、144、216只，λ和第3期相对初始的倍数是多少？（1.5；3.375倍）",
+      "id": "example_sxp-biology-1a6b3a752caf_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "plot"
+  ],
+  "source": "自写讲义；依据<种群数量变化的数学模型>、<选择性必修2生物与环境第1章种群和群落第2节用数学方法描述种群数量的变动规律>",
+  "id": "sxp-biology-1a6b3a752caf",
+  "subject": "biology",
+  "grade": "选择性必修2生物与环境",
+  "chapter": "第1章 种群和群落 · 第2节 用数学方法描述种群数量的变动规律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-16 21:40:41",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：λ=N(t+1)/N(t)，表示相邻两期数量的倍数，须配套时间单位。",
+    "能在题目情境中运用：λ>1数量上升，λ=1数量不变，0<λ<1数量下降。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某实验种群初始25只，在阻力很小条件下每代数量都是上一代的3倍。连续经过4代后，按指数增长模型估算种群数量。",
+    "response_levels": {
+      "gap": "出现典型错误：把λ=2说成每期增加2只。（原因：λ表示本期数量是上一期的倍数，增加量还要看本期基数。）",
+      "partial": "能复述部分结论（如：λ=N(t+1)/N(t)，表示相邻两期数量的倍数，须配套时间单位。），但步骤不完整或缺少依据与检查。",
+      "full": "N(4)=2025只。；并能说明依据：提取N(0)=25只，λ=3，t=4代。；检查：逐期递推：25→75→225→675→2025，每期都是前一期3倍，单位和“只”一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-biology-1a6b3a752caf_01",
+        "pattern": "把λ=2说成每期增加2只。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把λ=2说成每期增加2只。",
+        "next_move": "先算比值λ=N(t+1)/N(t)，再算增加量N(t+1)-N(t)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-1a6b3a752caf_02",
+        "pattern": "看到种群数量变大，就认定一定符合N(t)=N(0)λ^t。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到种群数量变大，就认定一定符合N(t)=N(0)λ^t。",
+        "next_move": "连续求相邻期比值，并检查资源空间等条件是否接近理想。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-1a6b3a752caf_03",
+        "pattern": "把25×3^4算成(25×3)^4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把25×3^4算成(25×3)^4。",
+        "next_move": "按先乘方后乘法计算，并用逐期递推核对结果。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_bio_xb2",
+      "section_id": "pep_bio_xb2:1.2",
+      "page": 16,
+      "quote": "建立模型：t年后种群数量为Nt = N0 λ t模型中各参数的意义：N0为该种群的起始数量，t为时查一查历年来世界和我国人间，Nt表示t年后该种群的数量，λ表示该种群数量是前一 口增长的数据，分析人口…",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.203,
+      "review": "ai_reviewed",
+      "review_model": "deepseek-v4.1-flash",
+      "review_batch": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "title": "三角形全等的判定：边角对应与判定方法选择",
+  "definition": "依据边、角及位置关系寻找能唯一确定两个三角形形状和大小的条件，从而证明它们全等；关键在于对应关系正确且至少有一组对应边相等。",
+  "key_points": [
+    "SSS：三组边对应相等；SAS：两组边及其夹角对应相等。",
+    "ASA：两组角及其夹边对应相等；AAS：两组角及一对应边相等。",
+    "HL仅用于直角三角形：斜边和一条直角边对应相等。",
+    "AAA只保证形状相似，SSA不能唯一确定三角形，均不能判全等。",
+    "书写时按对应顶点顺序排列，条件、依据、结论要完整。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "先确认对应关系",
+      "detail": "拿到两个三角形，先按对应顶点排好顺序，如△ABC与△DEF中A↔D、B↔E、C↔F；全等要求形状和大小都相同，不能只看像。",
+      "visual": "labeled",
+      "id": "step_math-037_01"
+    },
+    {
+      "step": "列出五种判定",
+      "detail": "常用判定有SSS、SAS、ASA、AAS，直角三角形另有HL；每种都要求条件位置正确，尤其SAS的角必须是两边的夹角。",
+      "visual": "table",
+      "id": "step_math-037_02"
+    },
+    {
+      "step": "从已知图中找条件",
+      "detail": "把相等的边、角标在图上，优先寻找夹边和夹角；若出现两边及非夹角，先停下，不要误用SAS。",
+      "visual": "angle",
+      "id": "step_math-037_03"
+    },
+    {
+      "step": "用反例排除错误判定",
+      "detail": "AAA只能说明角对应相等，边长可成比例变化；SSA画图可能出现两个不同三角形，因此都不能作为全等依据。",
+      "visual": "geometry-2d",
+      "id": "step_math-037_04"
+    },
+    {
+      "step": "规范书写证明",
+      "detail": "按“在△ABC和△DEF中，列三组条件，依据某判定，所以△ABC≌△DEF”书写；对应顶点顺序不能乱。",
+      "visual": "flow",
+      "id": "step_math-037_05"
+    },
+    {
+      "step": "回头核对",
+      "detail": "最后检查三组条件是否都指向同一对对应元素，直角三角形是否已注明直角，斜边是否找对。",
+      "visual": "geometry-2d",
+      "id": "step_math-037_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两边和其中一边的对角相等，就直接用SAS判定全等。",
+      "why": "SAS要求角是两边的夹角，而SSA不能唯一确定三角形。",
+      "fix": "先标出相等边所夹的角，确认角在两边之间再用SAS。",
+      "id": "mistake_math-037_01"
+    },
+    {
+      "wrong": "把AAA（三个角对应相等）当作全等判定。",
+      "why": "角相等只能说明形状相似，边长可放大或缩小。",
+      "fix": "至少找一组对应边相等，再选择合适判定。",
+      "id": "mistake_math-037_02"
+    },
+    {
+      "wrong": "HL判定中不写直角条件，或把任意边当作斜边。",
+      "why": "HL只适用于直角三角形，且必须是斜边与一条直角边对应相等。",
+      "fix": "先注明两个直角，再分别指出斜边和一条直角边。",
+      "id": "mistake_math-037_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先整理对应顶点和已知等量，判断还缺边还是角。",
+    "方法：在SSS、SAS、ASA、AAS、HL中逐项比对，优先抓夹角和夹边。",
+    "关键步：确认角是否夹在两边之间、边是否为对应边，再决定依据。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC和△DEF中，已知AB=DE=5，BC=EF=7，∠B=∠E=60°。判断△ABC与△DEF是否全等，并说明依据。",
+      "answer": "△ABC≌△DEF，依据SAS。",
+      "steps": [
+        "已知AB=DE=5，BC=EF=7。",
+        "已知∠B=∠E=60°；∠B夹在AB与BC之间，∠E夹在DE与EF之间。",
+        "两组边及其夹角对应相等，符合SAS。",
+        "所以△ABC≌△DEF。"
+      ],
+      "check": "按对应顶点A↔D、B↔E、C↔F核对；∠B与∠E确为各自两边的夹角，条件位置正确。",
+      "variants": "若改为AB=DE=5，BC=EF=7，∠A=∠D=60°，能否判定△ABC≌△DEF？（不能；∠A不是AB与BC的夹角，条件属SSA，不能作为全等判定）",
+      "id": "example_math-037_01"
+    },
+    {
+      "question": "已知Rt△ABC和Rt△DEF中，∠C=∠F=90°，AB=DE=13，AC=DF=5。判断△ABC与△DEF是否全等，并说明依据。",
+      "answer": "Rt△ABC≌Rt△DEF，依据HL。",
+      "steps": [
+        "由∠C=∠F=90°知AB、DE是斜边，AC、DF是直角边。",
+        "已知AB=DE=13，AC=DF=5，即斜边和一条直角边对应相等。",
+        "在直角三角形中可用HL判定。",
+        "所以Rt△ABC≌Rt△DEF。"
+      ],
+      "check": "用勾股定理算BC=√(13²−5²)=√144=12，EF也为12；三边对应相等，与HL结论一致。",
+      "variants": "若Rt△ABC与Rt△DEF中∠C=∠F=90°，AC=DF=5，BC=EF=12，判定依据是什么？（SAS：两直角边AC、BC及夹角∠C分别对应DF、EF及∠F相等）",
+      "id": "example_math-037_02"
+    },
+    {
+      "question": "已知△ABC和△DEF中，∠B=∠E=50°，∠C=∠F=70°，BC=EF=6 cm。判断△ABC与△DEF是否全等，并说明依据。",
+      "answer": "△ABC≌△DEF，依据ASA。",
+      "steps": [
+        "已知∠B=∠E=50°，∠C=∠F=70°。",
+        "BC夹在∠B与∠C之间，EF夹在∠E与∠F之间，且BC=EF=6 cm。",
+        "两角及其夹边对应相等，符合ASA。",
+        "所以△ABC≌△DEF。"
+      ],
+      "check": "由三角形内角和得∠A=180°−50°−70°=60°，∠D=60°；角与6 cm夹边均对应，条件完整。",
+      "variants": "若已知∠A=∠D=60°，∠B=∠E=50°，BC=EF=6 cm，判定依据是什么？（AAS：BC、EF分别是∠A、∠D的对边，两组角及一对应边相等）",
+      "id": "example_math-037_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）图形的性质与证明相关条目、人教版八年级上册第十二章全等三角形目录",
+  "id": "math-037",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "全等三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：SSS：三组边对应相等；SAS：两组边及其夹角对应相等。",
+    "能在题目情境中运用：ASA：两组角及其夹边对应相等；AAS：两组角及一对应边相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC和△DEF中，已知AB=DE=5，BC=EF=7，∠B=∠E=60°。判断△ABC与△DEF是否全等，并说明依据。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两边和其中一边的对角相等，就直接用SAS判定全等。（原因：SAS要求角是两边的夹角，而SSA不能唯一确定三角形。）",
+      "partial": "能复述部分结论（如：SSS：三组边对应相等；SAS：两组边及其夹角对应相等。），但步骤不完整或缺少依据与检查。",
+      "full": "△ABC≌△DEF，依据SAS。；并能说明依据：已知AB=DE=5，BC=EF=7。；检查：按对应顶点A↔D、B↔E、C↔F核对；∠B与∠E确为各自两边的夹角，条件位置正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-037_01",
+        "pattern": "看到两边和其中一边的对角相等，就直接用SAS判定全等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两边和其中一边的对角相等，就直接用SAS判定全等。",
+        "next_move": "先标出相等边所夹的角，确认角在两边之间再用SAS。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-037_02",
+        "pattern": "把AAA（三个角对应相等）当作全等判定。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把AAA（三个角对应相等）当作全等判定。",
+        "next_move": "至少找一组对应边相等，再选择合适判定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-037_03",
+        "pattern": "HL判定中不写直角条件，或把任意边当作斜边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：HL判定中不写直角条件，或把任意边当作斜边。",
+        "next_move": "先注明两个直角，再分别指出斜边和一条直角边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:2.1",
+      "page": 37,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十二章 全等三角形",
+      "section_title": "第十二章 全等三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.614,
+      "review": "mapped"
+    }
+  ]
+}

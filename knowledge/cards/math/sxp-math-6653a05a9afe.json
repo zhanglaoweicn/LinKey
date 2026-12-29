@@ -1,0 +1,179 @@
+{
+  "title": "理想跑道长度差与起跑线：抓住弯道圆周差",
+  "definition": "理想跑道中，相邻两道的直道等长，长度差只由两个半圆合成的整圆产生，所以相邻差为2π×道宽，外道起跑线按累计差前移。",
+  "key_points": [
+    "把一圈拆成两段直道和两个半圆，直道部分各道等长。",
+    "两个半圆合成一个整圆，相邻道半径差等于道宽d。",
+    "相邻一圈长度差为2π(R+d)-2πR=2πd。",
+    "相邻差每往外一道累加一次：第三道相对第二道多一次、相对第一道两次。",
+    "外道起跑线沿跑进方向前移累计差，单位用米。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察跑道结构",
+      "detail": "画相邻两条跑道：都有两段直道和两个半圆弯道。观察可见，直道长度相同，差别只可能在弯道。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6653a05a9afe_01"
+    },
+    {
+      "step": "抓住弯道变化",
+      "detail": "把两个半圆弯道合并成一个整圆。内侧半径记为R，外侧半径比它多一个道宽d。",
+      "visual": "flow",
+      "id": "step_sxp-math-6653a05a9afe_02"
+    },
+    {
+      "step": "推导相邻差",
+      "detail": "比较整圆周长：内侧为2πR，外侧为2π(R+d)。相减后得到相邻一圈的长度差。",
+      "visual": "formula",
+      "id": "step_sxp-math-6653a05a9afe_03"
+    },
+    {
+      "step": "确定起跑线前移",
+      "detail": "外道起跑线要沿跑进方向前移累计差。每跨过一道就加一个相邻差，第三道相对第一道跨两次。",
+      "visual": "flow",
+      "id": "step_sxp-math-6653a05a9afe_04"
+    },
+    {
+      "step": "计算并核对",
+      "detail": "代入π=3.14计算，并用“差÷(2×3.14)=道宽”反查；最后检查单位是否都是米。",
+      "visual": "formula",
+      "id": "step_sxp-math-6653a05a9afe_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把直道也按外道更长来算。",
+      "why": "直道两端线平行且长度相同，变化只在弯道半径。",
+      "fix": "先排除直道差，只比较两个半圆合成的整圆。",
+      "id": "mistake_sxp-math-6653a05a9afe_01"
+    },
+    {
+      "wrong": "第三道相对第一道只加一个相邻差。",
+      "why": "从第一道到第三道要跨两次相邻道宽。",
+      "fix": "按跨过的道数累加，第三道用2个相邻差。",
+      "id": "mistake_sxp-math-6653a05a9afe_02"
+    },
+    {
+      "wrong": "把道宽当成半径加两次。",
+      "why": "两个半圆合成一个整圆，半径只相差一个道宽。",
+      "fix": "按半径R和R+d列式，圆周差由两半径之差决定。",
+      "id": "mistake_sxp-math-6653a05a9afe_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断外道多出的长度来自直道还是弯道。",
+    "方法：设内侧弯道半径为R、道宽为d，把两个半圆看成一个整圆。",
+    "关键步：先确认跨越了几次相邻道宽，再把同一份差按次数累计，不能只按终点道号算一次。"
+  ],
+  "example_problems": [
+    {
+      "question": "某理想跑道每条分道宽1.2米，取π=3.14。相邻两道跑一圈相差多少米？第三道起跑线相对第一道应前移多少米？",
+      "answer": "相邻两道相差7.536米；第三道相对第一道前移15.072米。",
+      "steps": [
+        "直道部分同长，先只看两个半圆合成的一个整圆。",
+        "相邻弯道半径差就是道宽1.2米。",
+        "相邻一圈差=2×3.14×1.2=7.536（米）。",
+        "第一道到第三道跨两次相邻差，前移=2×7.536=15.072（米）。"
+      ],
+      "check": "15.072÷2=7.536，7.536÷(2×3.14)=1.2，与道宽相同；结果单位为米。",
+      "variants": [
+        "若道宽为0.9米，相邻两道一圈差是多少？（5.652米）",
+        "若道宽为1.25米，相邻两道一圈差是多少？（7.85米）"
+      ],
+      "id": "example_sxp-math-6653a05a9afe_01"
+    },
+    {
+      "question": "相邻两道一圈长度差为6.28米，取π=3.14，求道宽d。",
+      "answer": "道宽d=1米。",
+      "steps": [
+        "设道宽为d米。由相邻差关系列式：2×3.14×d=6.28。",
+        "合并系数：6.28d=6.28。",
+        "化系数为1：d=6.28÷6.28=1。"
+      ],
+      "check": "代回：2×3.14×1=6.28（米），与已知差相等；d的单位为米。",
+      "variants": [
+        "若相邻两道一圈长度差为9.42米，求道宽d。（1.5米）"
+      ],
+      "id": "example_sxp-math-6653a05a9afe_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据综合与实践、七年级下册教材目录",
+  "id": "sxp-math-6653a05a9afe",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "综合与实践 · 田径比赛中的数学",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:18:15",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 03:18",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：把一圈拆成两段直道和两个半圆，直道部分各道等长。",
+    "能在题目情境中运用：两个半圆合成一个整圆，相邻道半径差等于道宽d。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某理想跑道每条分道宽1.2米，取π=3.14。相邻两道跑一圈相差多少米？第三道起跑线相对第一道应前移多少米？",
+    "response_levels": {
+      "gap": "出现典型错误：把直道也按外道更长来算。（原因：直道两端线平行且长度相同，变化只在弯道半径。）",
+      "partial": "能复述部分结论（如：把一圈拆成两段直道和两个半圆，直道部分各道等长。），但步骤不完整或缺少依据与检查。",
+      "full": "相邻两道相差7.536米；第三道相对第一道前移15.072米。；并能说明依据：直道部分同长，先只看两个半圆合成的一个整圆。；检查：15.072÷2=7.536，7.536÷(2×3.14)=1.2，与道宽相同；结果单位为米。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6653a05a9afe_01",
+        "pattern": "把直道也按外道更长来算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把直道也按外道更长来算。",
+        "next_move": "先排除直道差，只比较两个半圆合成的整圆。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6653a05a9afe_02",
+        "pattern": "第三道相对第一道只加一个相邻差。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：第三道相对第一道只加一个相邻差。",
+        "next_move": "按跨过的道数累加，第三道用2个相邻差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6653a05a9afe_03",
+        "pattern": "把道宽当成半径加两次。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把道宽当成半径加两次。",
+        "next_move": "按半径R和R+d列式，圆周差由两半径之差决定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

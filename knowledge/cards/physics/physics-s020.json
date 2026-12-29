@@ -1,0 +1,240 @@
+{
+  "title": "曲线运动：速度方向与轨迹弯曲的判读方法",
+  "definition": "质点运动轨迹为曲线时，瞬时速度方向沿轨迹切线，速度方向不断改变，因此曲线运动是变速运动；物体做曲线运动的条件是合外力方向与速度方向不在同一直线上。",
+  "key_points": [
+    "曲线运动的速度方向沿轨迹切线，指向质点运动的方向。",
+    "速度方向时刻改变，曲线运动一定是变速运动，必有加速度。",
+    "物体做曲线运动的条件：合外力方向与速度方向不共线。",
+    "轨迹向合外力所指的一侧弯曲，合外力指向轨迹凹侧。"
+  ],
+  "prerequisites": [
+    "physics-027"
+  ],
+  "teaching_steps": [
+    {
+      "step": "情境观察",
+      "detail": "展示弯道行车、投掷物体等运动轨迹，引导学生发现运动方向不断改变，初步认识曲线运动。",
+      "visual": "illustration",
+      "id": "step_physics-s020_01"
+    },
+    {
+      "step": "速度方向",
+      "detail": "在轨迹上取一点，画出该点的切线；用极短时间内的位移方向逼近切线，得出瞬时速度方向沿轨迹切线。",
+      "visual": "motion-graph",
+      "id": "step_physics-s020_02"
+    },
+    {
+      "step": "变速判断",
+      "detail": "速度是矢量，方向变化即速度变化；因此曲线运动一定是变速运动，不能只看速度大小是否变化。",
+      "visual": "formula",
+      "id": "step_physics-s020_03"
+    },
+    {
+      "step": "运动条件",
+      "detail": "比较合外力方向与速度方向：共线时做直线运动，不共线时做曲线运动；合力方向指向轨迹凹侧。",
+      "visual": "forces",
+      "id": "step_physics-s020_04"
+    },
+    {
+      "step": "分解方法",
+      "detail": "把曲线运动看成两个分运动的叠加：先建立坐标，分解初速度与合力，再分别分析两个方向的直线运动。",
+      "visual": "geometry-2d",
+      "id": "step_physics-s020_05"
+    },
+    {
+      "step": "例题示范",
+      "detail": "按“找切线定速度方向—求合力方向—判断是否共线—必要时分解”的流程完成判断与计算。",
+      "visual": "table",
+      "id": "step_physics-s020_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "曲线运动的速度方向沿轨迹割线或指向圆心。",
+      "why": "把平均速度方向或匀速圆周运动的向心方向误当成瞬时速度方向。",
+      "fix": "取极限，速度方向沿该点切线。",
+      "id": "mistake_physics-s020_01"
+    },
+    {
+      "wrong": "速度大小不变的运动不是变速运动。",
+      "why": "忽略速度的矢量性，不知道方向改变也会使速度改变。",
+      "fix": "看速度方向是否变化；方向变就是变速运动。",
+      "id": "mistake_physics-s020_02"
+    },
+    {
+      "wrong": "做曲线运动的物体所受合外力一定与速度垂直。",
+      "why": "把匀速圆周运动的特例当成所有曲线运动的普遍规律。",
+      "fix": "一般曲线运动只要求合力与速度不共线；垂直只是匀速圆周运动的特例。",
+      "id": "mistake_physics-s020_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先在轨迹上找到该点，画切线，明确瞬时速度的方向。",
+    "方法提示：再确定合外力方向，比较合力与速度是否在同一直线上。",
+    "关键步：若不共线，轨迹向合力所指的一侧弯曲；需要求速度时，把速度沿两个方向分解再合成。"
+  ],
+  "example_problems": [
+    {
+      "question": "一质点沿曲线从 A 运动到 B，途中速度大小始终保持 5 m/s。判断该质点是否做变速运动，并说明某点瞬时速度方向的确定方法。",
+      "answer": "是变速运动，因为速度方向不断改变；瞬时速度方向沿该点轨迹的切线方向。",
+      "steps": [
+        "速度是矢量，既有大小又有方向；",
+        "题中速度大小虽不变，但沿曲线运动时方向时刻改变；",
+        "速度方向改变即速度改变，所以是变速运动；",
+        "在轨迹上取该点，画切线，切线方向即瞬时速度方向。"
+      ],
+      "check": "速度是矢量，方向变化即 Δv≠0；切线方向由轨迹几何确定，与速度大小无关。",
+      "variants": "变式：若质点沿直线以 5 m/s 匀速运动，是否做变速运动？（不是，速度方向不变，是匀速直线运动。）",
+      "id": "example_physics-s020_01"
+    },
+    {
+      "question": "g 取 10 N/kg。质量 m=2 kg 的物体在光滑水平面上运动，某时刻速度 v0=6 m/s 向东，同时受到向北的恒力 F=4 N。求加速度大小和方向；判断物体做什么运动；求 2 s 末速度大小和方向（可用近似值）。",
+      "answer": "a=2 m/s²，方向向北；物体做匀变速曲线运动；2 s 末速度大小约 7.2 m/s，方向东偏北约 33.7°。",
+      "steps": [
+        "水平方向合力为零，竖直方向重力与支持力平衡，合外力为向北的 F=4 N；",
+        "由牛顿第二定律 a=F/m=4/2=2 m/s²，方向向北；",
+        "a 与 v0 不共线，故物体做曲线运动，且合力恒定，为匀变速曲线运动；",
+        "2 s 末分速度：vx=6 m/s，vy=at=2×2=4 m/s；",
+        "合速度 v=√(6²+4²)=√52≈7.2 m/s，tanθ=4/6，θ≈33.7°，方向东偏北。"
+      ],
+      "check": "量纲：F/m 的单位为 N/kg = m/s²；vx、vy 均为 m/s，合成用勾股定理；t=2 s 代入 at 得 4 m/s，数值自洽。",
+      "variants": "变式：若恒力改为向东 4 N，其他条件不变，2 s 末速度多大？（10 m/s，方向向东。）",
+      "id": "example_physics-s020_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "forces",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据课标“曲线运动”、教材必修第二册第五章“抛体运动”目录",
+  "id": "physics-s020",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "抛体运动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：曲线运动的速度方向沿轨迹切线，指向质点运动的方向。",
+    "能在题目情境中运用：速度方向时刻改变，曲线运动一定是变速运动，必有加速度。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一质点沿曲线从 A 运动到 B，途中速度大小始终保持 5 m/s。判断该质点是否做变速运动，并说明某点瞬时速度方向的确定方法。",
+    "response_levels": {
+      "gap": "出现典型错误：曲线运动的速度方向沿轨迹割线或指向圆心。（原因：把平均速度方向或匀速圆周运动的向心方向误当成瞬时速度方向。）",
+      "partial": "能复述部分结论（如：曲线运动的速度方向沿轨迹切线，指向质点运动的方向。），但步骤不完整或缺少依据与检查。",
+      "full": "是变速运动，因为速度方向不断改变；瞬时速度方向沿该点轨迹的切线方向。；并能说明依据：速度是矢量，既有大小又有方向；；检查：速度是矢量，方向变化即 Δv≠0；切线方向由轨迹几何确定，与速度大小无关。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s020_01",
+        "pattern": "曲线运动的速度方向沿轨迹割线或指向圆心。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：曲线运动的速度方向沿轨迹割线或指向圆心。",
+        "next_move": "取极限，速度方向沿该点切线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s020_02",
+        "pattern": "速度大小不变的运动不是变速运动。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：速度大小不变的运动不是变速运动。",
+        "next_move": "看速度方向是否变化；方向变就是变速运动。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s020_03",
+        "pattern": "做曲线运动的物体所受合外力一定与速度垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：做曲线运动的物体所受合外力一定与速度垂直。",
+        "next_move": "一般曲线运动只要求合力与速度不共线；垂直只是匀速圆周运动的特例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-027",
+      "strength": "soft",
+      "reason": "教研通过：力改运动状态的概念",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：力改运动状态的概念",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:1.1",
+      "page": 2,
+      "quote": "大量事实表明：当物体所受合力的方向与它的速度方向不在同一直线上时，物体做曲线运动。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.391
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:2.1",
+      "page": 27,
+      "quote": "第一步，根据曲线运动的速度方向沿着切线方向，…",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.541
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:1.1",
+      "page": 2,
+      "quote": "由于曲线运动中速度的方向是变化的，所以曲线运动是变速运动。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.381
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:1.1",
+      "page": 2,
+      "quote": "大量事实表明：当物体所受合力的方向与它的速度方向不在同一直线上时，物体做曲线运动。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.393
+    }
+  ]
+}

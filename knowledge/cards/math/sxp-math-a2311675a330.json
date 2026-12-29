@@ -1,0 +1,191 @@
+{
+  "title": "用方程计算线段长度：找等量关系并列简易方程",
+  "definition": "把线段分成几段后，先根据图中的和差或倍数关系找等量关系，再用字母表示未知长度，列、解方程求出线段长度。",
+  "key_points": [
+    "先按点的顺序标清已知长度、未知线段和目标量。",
+    "把整段与分段之间的和差关系写成等式。",
+    "设短段或所求段为x，倍数关系用含x的式子表示。",
+    "解方程时先移项，再合并含x的项，最后化系数。",
+    "求出x后代回关系，检查相加相减是否符合图意。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读图定关系",
+      "detail": "按点的顺序观察线段，圈出已知长度、要求长度和各小段，先判断整段能否写成几段之和。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a2311675a330_01"
+    },
+    {
+      "step": "设未知数",
+      "detail": "把要求的线段或较短的一段设为x；若有“几倍”“多几厘米”，就把相关段写成含x的式子。",
+      "visual": "labeled",
+      "id": "step_sxp-math-a2311675a330_02"
+    },
+    {
+      "step": "列方程",
+      "detail": "根据图中的和差关系列等式，例如“整段=左段+右段”或“长段-短段=差”，再代入含x式子。",
+      "visual": "flow",
+      "id": "step_sxp-math-a2311675a330_03"
+    },
+    {
+      "step": "解方程",
+      "detail": "解方程时，把含x的项移到一边，常数移到另一边；先合并含x的项，再把x前的数化为1。",
+      "visual": "formula",
+      "id": "step_sxp-math-a2311675a330_04"
+    },
+    {
+      "step": "回头求量",
+      "detail": "若题目问的不是x，要把x代回所设关系求目标线段，答案后写清楚单位。",
+      "visual": "formula",
+      "id": "step_sxp-math-a2311675a330_05"
+    },
+    {
+      "step": "验算表达",
+      "detail": "把结果放回图中验算：各小段相加应等于整段，长段减短段应等于已知差，长度不能为负。",
+      "visual": "number-line",
+      "id": "step_sxp-math-a2311675a330_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到“比另一段长6厘米”，就列成x-6=另一段，却没有先确认谁是较长段。",
+      "why": "差的关系方向看反，方程与图意不符。",
+      "fix": "先在图上标出长段、短段，再写成“长段-短段=差”。",
+      "id": "mistake_sxp-math-a2311675a330_01"
+    },
+    {
+      "wrong": "解出x=4后，题目问的是3x那段，仍把4当最终答案。",
+      "why": "未知数表示的不是题目所求线段。",
+      "fix": "设完x后注明x代表哪段；求出x再按倍数或和差关系求目标量。",
+      "id": "mistake_sxp-math-a2311675a330_02"
+    },
+    {
+      "wrong": "列成2x+3=15+4后直接写x=8。",
+      "why": "常数没有先移到同一边，移项和合并顺序混乱。",
+      "fix": "先把常数移到一边，合并含x项，再化系数，并用代入验算。",
+      "id": "mistake_sxp-math-a2311675a330_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在图上找整段、分段、差长之间哪一个数量关系最清楚。",
+    "方法：设短段或所求段为x，把与它有倍数关系的段写成含x的式子。",
+    "关键步：列等式后先移项，再合并含x的项，最后化系数；若问的不是x，继续代回求值。"
+  ],
+  "example_problems": [
+    {
+      "question": "线段AB长30厘米，点C在线段AB上，且AC比CB长6厘米。求AC和CB的长度。",
+      "answer": "CB=12厘米，AC=18厘米。",
+      "steps": [
+        "设CB=x厘米，则AC=(x+6)厘米。",
+        "由AB=AC+CB，列方程：x+(x+6)=30。",
+        "整理：2x+6=30。",
+        "移项：2x=30-6。",
+        "合并：2x=24；化系数：x=12。",
+        "所以CB=12厘米，AC=12+6=18厘米。"
+      ],
+      "check": "验算：12+18=30（厘米），18-12=6（厘米）；各长度都是正数，单位仍是厘米。",
+      "variants": [
+        "若AB长34厘米，AC比CB长8厘米，求AC、CB（CB=13厘米，AC=21厘米）",
+        "若CB长9厘米，AC比CB长5厘米，求AB（AB=23厘米）"
+      ],
+      "id": "example_sxp-math-a2311675a330_01"
+    },
+    {
+      "question": "线段MN长52厘米，点P在线段MN上，MP比PN的2倍多4厘米。求MP和PN的长度。",
+      "answer": "PN=16厘米，MP=36厘米。",
+      "steps": [
+        "设PN=x厘米，则MP=(2x+4)厘米。",
+        "由MN=MP+PN，列方程：x+(2x+4)=52。",
+        "整理：3x+4=52。",
+        "移项：3x=52-4。",
+        "合并：3x=48；化系数：x=16。",
+        "所以PN=16厘米，MP=2×16+4=36厘米。"
+      ],
+      "check": "验算：36+16=52（厘米），2×16+4=36（厘米）；长度均为正，单位一致。",
+      "variants": [
+        "若MN长46厘米，MP比PN的2倍多4厘米，求MP、PN（PN=14厘米，MP=32厘米）",
+        "若PN=9厘米，MP比PN的2倍多4厘米，求MN（MN=31厘米）"
+      ],
+      "id": "example_sxp-math-a2311675a330_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据线段长度关系与等量关系应用、六年级上册数学目录",
+  "id": "sxp-math-a2311675a330",
+  "subject": "math",
+  "grade": "六年级上",
+  "chapter": "第4章 线段与角 · 4.1 线段",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:37:26",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先按点的顺序标清已知长度、未知线段和目标量。",
+    "能在题目情境中运用：把整段与分段之间的和差关系写成等式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "线段AB长30厘米，点C在线段AB上，且AC比CB长6厘米。求AC和CB的长度。",
+    "response_levels": {
+      "gap": "出现典型错误：看到“比另一段长6厘米”，就列成x-6=另一段，却没有先确认谁是较长段。（原因：差的关系方向看反，方程与图意不符。）",
+      "partial": "能复述部分结论（如：先按点的顺序标清已知长度、未知线段和目标量。），但步骤不完整或缺少依据与检查。",
+      "full": "CB=12厘米，AC=18厘米。；并能说明依据：设CB=x厘米，则AC=(x+6)厘米。；检查：验算：12+18=30（厘米），18-12=6（厘米）；各长度都是正数，单位仍是厘米。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a2311675a330_01",
+        "pattern": "看到“比另一段长6厘米”，就列成x-6=另一段，却没有先确认谁是较长段。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“比另一段长6厘米”，就列成x-6=另一段，却没有先确认谁是较长段。",
+        "next_move": "先在图上标出长段、短段，再写成“长段-短段=差”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a2311675a330_02",
+        "pattern": "解出x=4后，题目问的是3x那段，仍把4当最终答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出x=4后，题目问的是3x那段，仍把4当最终答案。",
+        "next_move": "设完x后注明x代表哪段；求出x再按倍数或和差关系求目标量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a2311675a330_03",
+        "pattern": "列成2x+3=15+4后直接写x=8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列成2x+3=15+4后直接写x=8。",
+        "next_move": "先把常数移到一边，合并含x项，再化系数，并用代入验算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

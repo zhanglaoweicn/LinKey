@@ -1,0 +1,193 @@
+{
+  "title": "圆环形古玉的比例判别与尺规检验：用环宽孔径比与中垂线定心",
+  "definition": "把圆环古玉抽象为同心圆夹出的平面图形，先用尺规确定圆心，再用环宽与孔径的最简整数比判别器型。",
+  "key_points": [
+    "圆环模型由同心圆组成：外半径 R、内半径 r，环宽 w=R-r，孔径 d=2r。",
+    "比较对象必须同类：用环宽比孔径，别把环宽与半径、孔径与半径混用。",
+    "找圆心可用两条非平行弦的中垂线，交点就是该圆的圆心。",
+    "内外圆心重合才按同心圆模型算比；不重合时先记录偏心问题。",
+    "把比值约成最简整数比，再对照课堂约定，减少测量误差带来的误判。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读图建模",
+      "detail": "先观察拓片或实物轮廓，把玉片抽象成外圆和内孔两个圆；统一记号：外圆直径 D、内孔直径 d、外半径 R、内半径 r。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e1dcbd89c0d9_01"
+    },
+    {
+      "step": "尺规定心",
+      "detail": "在外圆上取两条不平行弦，分别作中垂线，交点为 O；在内圆上同样操作，交点为 O′。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e1dcbd89c0d9_02"
+    },
+    {
+      "step": "检验同心",
+      "detail": "比较 O 与 O′：若重合，按同心圆处理；若不重合，说明轮廓偏心或作图误差大，不宜直接套用半径差公式。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e1dcbd89c0d9_03"
+    },
+    {
+      "step": "求半径和环宽",
+      "detail": "由 D、d 求 R=D÷2、r=d÷2，再算环宽 w=R-r，孔径就是 d。",
+      "visual": "formula",
+      "id": "step_sxp-math-e1dcbd89c0d9_04"
+    },
+    {
+      "step": "化简比例",
+      "detail": "列比例 w:d。代入半径后可化为 (D-d)÷2:d，也就是 (D-d):2d，再约成最简整数比。",
+      "visual": "formula",
+      "id": "step_sxp-math-e1dcbd89c0d9_05"
+    },
+    {
+      "step": "对照判别",
+      "detail": "按本课约定对照：2:1 记璧型，1:1 记环型，1:2 记瑗型；若有测量误差，说明“接近某型”。",
+      "visual": "table",
+      "id": "step_sxp-math-e1dcbd89c0d9_06"
+    },
+    {
+      "step": "流程复盘",
+      "detail": "用流程复盘：抽象图形→尺规定心→求半径差→化简比→对照标准→写结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-e1dcbd89c0d9_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把环宽直接当成内圆半径来代公式。",
+      "why": "环宽是外半径与内半径之差，只有在特殊比例下才等于内半径。",
+      "fix": "先写 w=R-r，并由直径先除以2求半径。",
+      "id": "mistake_sxp-math-e1dcbd89c0d9_01"
+    },
+    {
+      "wrong": "用外圆直径 D 和内圆半径 r 直接组成比例。",
+      "why": "直径和半径不是同类量，比例意义会改变。",
+      "fix": "统一成 D、d 或 R、r，再化简。",
+      "id": "mistake_sxp-math-e1dcbd89c0d9_02"
+    },
+    {
+      "wrong": "两条弦中垂线相交后，认为内圆圆心一定也在该点。",
+      "why": "内外圆是否同心需要分别作图检验。",
+      "fix": "内圆另取两弦作中垂线，再比较两点是否重合。",
+      "id": "mistake_sxp-math-e1dcbd89c0d9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断它能否看成同心圆，再明确要比较的是环宽和孔径。",
+    "方法：用两条不平行弦的中垂线定位圆心，半径由对应直径除以2得到。",
+    "关键步：把环宽写成外半径减内半径，再将比值约简后对照约定。"
+  ],
+  "example_problems": [
+    {
+      "question": "一件圆环形玉片测得外圆直径20 cm、内孔直径4 cm，且内外圆可尺规检验为同心。按本课约定 w:d=2:1 为璧型，1:1 为环型，1:2 为瑗型，它属哪型？",
+      "answer": "璧型。",
+      "steps": [
+        "由外圆直径20 cm得 R=20÷2=10 cm。",
+        "由内孔直径4 cm得 r=4÷2=2 cm。",
+        "环宽 w=R-r=10-2=8 cm，孔径 d=4 cm。",
+        "所以 w:d=8:4=2:1，符合璧型约定。"
+      ],
+      "check": "量纲均为 cm；反代检验：w=2d=8 cm，且 R=r+w=2+8=10 cm，与外半径一致。",
+      "variants": [
+        "外圆直径18 cm、内孔直径6 cm，按同样约定判型。（环型；w=(18-6)÷2=6 cm，孔径6 cm，比为1:1）",
+        "外圆直径16 cm、内孔直径8 cm，按同样约定判型。（瑗型；w=4 cm，孔径8 cm，比为1:2）"
+      ],
+      "id": "example_sxp-math-e1dcbd89c0d9_01"
+    },
+    {
+      "question": "拓片上的圆环外圆已找到圆心 O；小明在内圆上取弦 AB，作 AB 的垂直平分线经过 O。能据此断定内外圆同心吗？若还知内圆直径6 cm、外圆直径18 cm，按本课约定判为何型？",
+      "answer": "一条内圆弦的中垂线过 O 还不能单独断定同心；还需再取另一条不平行内圆弦检验。按比例判为环型。",
+      "steps": [
+        "一条弦的中垂线只给出圆心所在的一条直线，不能唯一确定内圆圆心。",
+        "再取与 AB 不平行的弦 CD 作中垂线；若它也过 O，则内圆圆心也是 O。",
+        "确定同心后，R=18÷2=9 cm，r=6÷2=3 cm。",
+        "w=R-r=9-3=6 cm，孔径 d=6 cm。",
+        "w:d=6:6=1:1，按约定为环型。"
+      ],
+      "check": "交点唯一性与尺寸核对：两条不平行中垂线确定一个圆心；r+w=3+6=9 cm，回到外半径。",
+      "variants": [
+        "若外圆两条弦的中垂线交于 O，而内圆只作一条弦的中垂线也过 O，还缺什么检验？（再取一条不平行内圆弦，作中垂线看是否也过 O）"
+      ],
+      "id": "example_sxp-math-e1dcbd89c0d9_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据圆的性质及尺规作图要求、九年级上册数学目录",
+  "id": "sxp-math-e1dcbd89c0d9",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 综合与实践 璧形器中的几何",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:57:42",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：圆环模型由同心圆组成：外半径 R、内半径 r，环宽 w=R-r，孔径 d=2r。",
+    "能在题目情境中运用：比较对象必须同类：用环宽比孔径，别把环宽与半径、孔径与半径混用。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一件圆环形玉片测得外圆直径20 cm、内孔直径4 cm，且内外圆可尺规检验为同心。按本课约定 w:d=2:1 为璧型，1:1 为环型，1:2 为瑗型，它属哪型？",
+    "response_levels": {
+      "gap": "出现典型错误：把环宽直接当成内圆半径来代公式。（原因：环宽是外半径与内半径之差，只有在特殊比例下才等于内半径。）",
+      "partial": "能复述部分结论（如：圆环模型由同心圆组成：外半径 R、内半径 r，环宽 w=R-r，孔径 d=2r。），但步骤不完整或缺少依据与检查。",
+      "full": "璧型。；并能说明依据：由外圆直径20 cm得 R=20÷2=10 cm。；检查：量纲均为 cm；反代检验：w=2d=8 cm，且 R=r+w=2+8=10 cm，与外半径一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e1dcbd89c0d9_01",
+        "pattern": "把环宽直接当成内圆半径来代公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把环宽直接当成内圆半径来代公式。",
+        "next_move": "先写 w=R-r，并由直径先除以2求半径。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e1dcbd89c0d9_02",
+        "pattern": "用外圆直径 D 和内圆半径 r 直接组成比例。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用外圆直径 D 和内圆半径 r 直接组成比例。",
+        "next_move": "统一成 D、d 或 R、r，再化简。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e1dcbd89c0d9_03",
+        "pattern": "两条弦中垂线相交后，认为内圆圆心一定也在该点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两条弦中垂线相交后，认为内圆圆心一定也在该点。",
+        "next_move": "内圆另取两弦作中垂线，再比较两点是否重合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

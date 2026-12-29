@@ -1,0 +1,246 @@
+{
+  "title": "椭圆的定义与退化边界：先比较距离和与焦距",
+  "definition": "在平面内，若动点到两个定点的距离和恒为M，且M大于两定点间距，则轨迹是椭圆；两定点叫焦点，其间距叫焦距，其间距的一半叫半焦距；M等于焦距时退化为两焦点间线段，M小于焦距时无点满足。",
+  "key_points": [
+    "判断关键先看S与d的大小，S为距离和，d为焦距。",
+    "S>d时形成椭圆，焦点固定，距离和保持不变。",
+    "S=d时退化为两焦点间的线段，不是两个孤立点。",
+    "S<d时没有动点能满足，因为距离和至少为d。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "把两根固定点看作F1、F2，笔尖看作动点P；绳长不变说明PF1+PF2为固定值。先让学生指出变量与不变量。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-dd445744edc2_01"
+    },
+    {
+      "step": "2",
+      "detail": "记固定和为S，两定点间距为d。由于任意点P都满足PF1+PF2≥d，判断轨迹前必须先比较S与d。",
+      "visual": "flow",
+      "id": "step_sxp-math-dd445744edc2_02"
+    },
+    {
+      "step": "3",
+      "detail": "当S>d时，P到两点的距离和大于最短可能值，能连成闭合曲线；这条曲线就是椭圆，F1、F2称焦点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-dd445744edc2_03"
+    },
+    {
+      "step": "4",
+      "detail": "当S=d时，三角不等式取等号，P只能在F1F2这条线段上；线段上的点距离和都等于d，所以轨迹退化成线段。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-dd445744edc2_04"
+    },
+    {
+      "step": "5",
+      "detail": "当S<d时，距离和比两点间最短距离还小，与PF1+PF2≥d矛盾，因此没有点满足，不画成曲线。",
+      "visual": "flow",
+      "id": "step_sxp-math-dd445744edc2_05"
+    },
+    {
+      "step": "6",
+      "detail": "收束流程：确定两定点→求d→读S→比较S与d→选椭圆、线段或无点满足；强调先看边界再画图。",
+      "visual": "flow",
+      "id": "step_sxp-math-dd445744edc2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要距离和是常数，轨迹就是椭圆。",
+      "why": "漏掉常数要大于两定点间距这一前提。",
+      "fix": "先求d与S，只有S>d时才判为椭圆。",
+      "id": "mistake_sxp-math-dd445744edc2_01"
+    },
+    {
+      "wrong": "S等于d时，轨迹只含F1和F2两个点。",
+      "why": "把等号情形想窄了，线段内部点也满足距离和等于d。",
+      "fix": "用三角不等式等号条件，轨迹为线段F1F2。",
+      "id": "mistake_sxp-math-dd445744edc2_02"
+    },
+    {
+      "wrong": "S小于d时还能画一条很扁的椭圆。",
+      "why": "没有检查距离和的最小值，忽略三角不等式。",
+      "fix": "由PF1+PF2≥d知无解，直接判为无点满足。",
+      "id": "mistake_sxp-math-dd445744edc2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着画曲线，先盯住两个定点间距和距离和常数。",
+    "方法：设焦点为F1、F2，焦距为d，距离和为S，用三角不等式比较S与d。",
+    "关键步：分别讨论S>d、S=d、S<d，并说明每种情况下动点能否存在、在哪里。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知F1(-3,0)、F2(3,0)，动点P满足PF1+PF2=10。判断P的轨迹类型，并写出焦距和半焦距。",
+      "answer": "轨迹是椭圆；焦距为6，半焦距为3。",
+      "steps": [
+        "由坐标得d=F1F2=|3-(-3)|=6。",
+        "题中距离和S=10。",
+        "比较得10>6，即S>d，满足椭圆定义的边界条件。",
+        "焦距d=6，所以半焦距为6÷2=3。"
+      ],
+      "check": "距离和的最小可能值是6，10大于6，条件成立；6与3都由两焦点坐标算出，数值一致。",
+      "variants": [
+        "若PF1+PF2=6，轨迹是什么？（线段F1F2，即x轴上-3到3的线段）",
+        "若PF1+PF2=4，轨迹是什么？（无点满足）"
+      ],
+      "id": "example_sxp-math-dd445744edc2_01"
+    },
+    {
+      "question": "已知F1(0,-2)、F2(0,2)，动点P满足PF1+PF2=4。判断轨迹，并举一个满足条件的点。",
+      "answer": "轨迹退化为线段F1F2，即y轴上从-2到2的闭线段；例如P(0,1)满足。",
+      "steps": [
+        "由坐标得d=|2-(-2)|=4。",
+        "固定距离和S=4，所以S=d。",
+        "三角不等式取等号时，P位于F1、F2之间；线段上任一点到两端距离和都是4。",
+        "取P(0,1)，PF1=3，PF2=1，和为4，符合。"
+      ],
+      "check": "取线段外点P(0,3)，距离为5和1，和为6≠4，说明不是整条y轴，而是两焦点间的线段。",
+      "variants": [
+        "若PF1+PF2=5，轨迹是什么？（以F1、F2为焦点的椭圆）",
+        "若PF1+PF2=3，轨迹是什么？（无点满足）"
+      ],
+      "id": "example_sxp-math-dd445744edc2_02"
+    },
+    {
+      "question": "已知m>0，两焦点间距为20，动点到两焦点的距离和为3m+5。分别求轨迹为椭圆、退化线段、无点满足时m的取值。",
+      "answer": "椭圆：m>5；退化线段：m=5；无点满足：0<m<5。",
+      "steps": [
+        "记S=3m+5，d=20。",
+        "椭圆条件：3m+5>20；移项得3m>15；化系数得m>5。",
+        "退化条件：3m+5=20；移项得3m=15；化系数得m=5。",
+        "无点条件：3m+5<20；移项得3m<15；化系数得m<5；结合m>0，得0<m<5。"
+      ],
+      "check": "代回m=5，S=3×5+5=20等于d；m=6时S=23大于d；m=4时S=17小于d且为正，三种判断一致。",
+      "variants": [
+        "若m>0且S=2m+4，焦距仍为20，退化时m是多少？（m=8）",
+        "若m>0且S=2m+4，焦距仍为20，椭圆时m范围是什么？（m>8）"
+      ],
+      "id": "example_sxp-math-dd445744edc2_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "number-line"
+  ],
+  "source": "自写讲义；依据椭圆定义与标准方程、普通高中教科书·数学选择性必修第一册·第三章 圆锥曲线的方程·3.1 椭圆",
+  "id": "sxp-math-dd445744edc2",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.1 椭圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:08:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 3.233,
+        "quote": "在这一过程中，移动的笔尖（动点）满足的几何条件是什么？图3.1-1把细绳的两端拉开一段距离，笔尖移动的过程中，细绳的长度保持不变，即笔尖到两个定点的距离的和等于常数.我们把平面内与两个定点 $F_{1}$，$F_{2}$ 的距离的和等于常数（大于 $\\left|F_{1}F_{2}\\right|$）的点的轨迹叫做椭圆（ellipse）。（p.110）这两个定点叫做椭圆的焦点（focus），两焦点间的距离叫做椭圆的焦距（focus distance），焦距的一半称为半焦距。由椭圆的定义可知，上述移动的笔尖（动点）画出…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.2",
+        "section_title": "3.2 双曲线",
+        "pages": [
+          123,
+          134
+        ],
+        "score": 1.455,
+        "quote": "我们知道，平面内与两个定点 $F_{1}$，$F_{2}$ 的距离的和等于常数（大于 $\\left|F_{1}F_{2}\\right|$）的点的轨迹是椭圆。一个自然的问题是：平面内与两个定点的距离的差等于常数的点的轨迹是什么？下面我们先用信息技术探究一下。（p.123）总之，点M与两个定点 $ F_{1} $ ， $ F_{2} $ 距离的差的绝对值 $ |AB| $ 是一个常数 $ (|AB|<|F_{1}F_{2}|) $ 。这时，两圆交点的轨迹是不同于椭圆的曲线，它分左右两支。（p.123）一般地, 我们把平…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判断关键先看S与d的大小，S为距离和，d为焦距。",
+    "能在题目情境中运用：S>d时形成椭圆，焦点固定，距离和保持不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知F1(-3,0)、F2(3,0)，动点P满足PF1+PF2=10。判断P的轨迹类型，并写出焦距和半焦距。",
+    "response_levels": {
+      "gap": "出现典型错误：只要距离和是常数，轨迹就是椭圆。（原因：漏掉常数要大于两定点间距这一前提。）",
+      "partial": "能复述部分结论（如：判断关键先看S与d的大小，S为距离和，d为焦距。），但步骤不完整或缺少依据与检查。",
+      "full": "轨迹是椭圆；焦距为6，半焦距为3。；并能说明依据：由坐标得d=F1F2=|3-(-3)|=6。；检查：距离和的最小可能值是6，10大于6，条件成立；6与3都由两焦点坐标算出，数值一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dd445744edc2_01",
+        "pattern": "只要距离和是常数，轨迹就是椭圆。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：只要距离和是常数，轨迹就是椭圆。",
+        "next_move": "先求d与S，只有S>d时才判为椭圆。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dd445744edc2_02",
+        "pattern": "S等于d时，轨迹只含F1和F2两个点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：S等于d时，轨迹只含F1和F2两个点。",
+        "next_move": "用三角不等式等号条件，轨迹为线段F1F2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dd445744edc2_03",
+        "pattern": "S小于d时还能画一条很扁的椭圆。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：S小于d时还能画一条很扁的椭圆。",
+        "next_move": "由PF1+PF2≥d知无解，直接判为无点满足。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.1",
+      "page": 110,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.1 椭圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.233,
+      "review": "mapped"
+    }
+  ]
+}

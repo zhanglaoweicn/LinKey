@@ -1,0 +1,198 @@
+{
+  "title": "同类项：先认字母指数，再合并系数",
+  "definition": "所含字母相同、且相同字母的指数也分别相同的项叫同类项，所有常数项都可看作同类项。",
+  "key_points": [
+    "判断同类项只看字母和对应指数，与系数大小、项的位置无关。",
+    "同类项可以合并：系数相加减，字母和字母指数保持不变。",
+    "不是同类项不能合并；常数项彼此是同类项。",
+    "合并时按“找—圈—并—查”顺序，能减少漏项和错并。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看清每一项",
+      "detail": "把多项式按项拆开，注意每项连同前面的符号；先不急着计算。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp07_01"
+    },
+    {
+      "step": "锁定字母与指数",
+      "detail": "比较各项所含字母和对应指数是否完全相同；系数大小、字母排列顺序不影响判断。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp07_02"
+    },
+    {
+      "step": "圈出同类项",
+      "detail": "把同类项分组，常数项单独成组；用不同标记圈画，避免重复或遗漏。",
+      "visual": "labeled",
+      "id": "step_math-j3-c04-kp07_03"
+    },
+    {
+      "step": "合并系数",
+      "detail": "同一组内系数相加或相减，字母部分原样保留；例如 4+2-1 得系数 5。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp07_04"
+    },
+    {
+      "step": "按顺序写出结果",
+      "detail": "先写合并后的高次项，再写低次项；检查是否还有可合并的同类项。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp07_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 3x²y 和 3xy² 当成同类项合并。",
+      "why": "只看到字母相同，忽略相同字母的指数不同：x 的指数分别为2和1，y 的指数分别为1和2。",
+      "fix": "逐字母核对指数，指数完全对应才可合并。",
+      "id": "mistake_math-j3-c04-kp07_01"
+    },
+    {
+      "wrong": "合并 2a+3a 时写成 5a²。",
+      "why": "把系数相加误当成指数相加；合并同类项只改变系数，字母和指数不变。",
+      "fix": "系数相加得5，字母部分仍写a，结果为5a。",
+      "id": "mistake_math-j3-c04-kp07_02"
+    },
+    {
+      "wrong": "化简时漏掉单独项或常数项。",
+      "why": "分组时只关注成对的项，没有把不能合并的项和常数项保留下来。",
+      "fix": "合并后逐项对照原式，单独项照写，常数项单独合并。",
+      "id": "mistake_math-j3-c04-kp07_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别算，先判断每个项由哪些字母和指数组成。",
+    "把字母相同且对应指数相同的项归到一组，常数项放一起。",
+    "组内只把系数相加减，字母和指数照抄；写完后回看原式有没有漏项。"
+  ],
+  "example_problems": [
+    {
+      "question": "合并下列多项式中的同类项：4x²y - 3xy + 2x²y + 5xy - x²y。",
+      "answer": "5x²y + 2xy",
+      "steps": [
+        "拆项：4x²y，-3xy，2x²y，5xy，-x²y。",
+        "找同类项：x²y 组为 4x²y、2x²y、-x²y；xy 组为 -3xy、5xy。",
+        "合并 x²y 组：系数 4+2-1=5，得 5x²y。",
+        "合并 xy 组：系数 -3+5=2，得 2xy。",
+        "按项写出结果：5x²y + 2xy。"
+      ],
+      "check": "取 x=1，y=2 代入：原式=8-6+4+10-2=14；结果=10+4=14，一致。",
+      "variants": [
+        "合并 3a²b - 2ab + a²b + 4ab - 5a²b（-a²b+2ab）"
+      ],
+      "id": "example_math-j3-c04-kp07_01"
+    },
+    {
+      "question": "先合并同类项，再求值：当 a=-1，b=2 时，求 3a²b - 2ab² + a²b + 4ab² 的值。",
+      "answer": "0",
+      "steps": [
+        "拆项并分组：a²b 组为 3a²b、a²b；ab² 组为 -2ab²、4ab²。",
+        "合并 a²b 组：3+1=4，得 4a²b。",
+        "合并 ab² 组：-2+4=2，得 2ab²。",
+        "化简为 4a²b+2ab²；代入 a=-1，b=2：4×(-1)²×2+2×(-1)×2²。",
+        "计算：4×1×2=8，2×(-1)×4=-8，和为0。"
+      ],
+      "check": "直接代入原式：3×1×2-2×(-1)×4+1×1×2+4×(-1)×4=6+8+2-16=0，一致。",
+      "variants": [
+        "先合并再求值：当 x=2，y=-1 时，求 2x²y - 3xy² + x²y + 5xy²（-8）"
+      ],
+      "id": "example_math-j3-c04-kp07_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准第三学段“数与代数”整式的加减、人教版七年级上册第二章整式的加减。",
+  "id": "math-j3-c04-kp07",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "整式的加减",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:33",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判断同类项只看字母和对应指数，与系数大小、项的位置无关。",
+    "能在题目情境中运用：同类项可以合并：系数相加减，字母和字母指数保持不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "合并下列多项式中的同类项：4x²y - 3xy + 2x²y + 5xy - x²y。",
+    "response_levels": {
+      "gap": "出现典型错误：把 3x²y 和 3xy² 当成同类项合并。（原因：只看到字母相同，忽略相同字母的指数不同：x 的指数分别为2和1，y 的指数分别为1和2。）",
+      "partial": "能复述部分结论（如：判断同类项只看字母和对应指数，与系数大小、项的位置无关。），但步骤不完整或缺少依据与检查。",
+      "full": "5x²y + 2xy；并能说明依据：拆项：4x²y，-3xy，2x²y，5xy，-x²y。；检查：取 x=1，y=2 代入：原式=8-6+4+10-2=14；结果=10+4=14，一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c04-kp07_01",
+        "pattern": "把 3x²y 和 3xy² 当成同类项合并。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 3x²y 和 3xy² 当成同类项合并。",
+        "next_move": "逐字母核对指数，指数完全对应才可合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp07_02",
+        "pattern": "合并 2a+3a 时写成 5a²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：合并 2a+3a 时写成 5a²。",
+        "next_move": "系数相加得5，字母部分仍写a，结果为5a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp07_03",
+        "pattern": "化简时漏掉单独项或常数项。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：化简时漏掉单独项或常数项。",
+        "next_move": "合并后逐项对照原式，单独项照写，常数项单独合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:2.2",
+      "page": 69,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第二章 整式的加减",
+      "section_title": "２．２整式的加减",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.383,
+      "review": "mapped"
+    }
+  ]
+}

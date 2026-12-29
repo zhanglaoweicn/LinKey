@@ -1,0 +1,213 @@
+{
+  "title": "分式混合运算与化简求值：先定序后约分，化简再代值",
+  "definition": "分式混合运算与化简求值是按括号、乘方、乘除、加减的顺序处理分式，先因式分解和通分再约分，最后在原式允许的取值内代入求值的计算过程。",
+  "key_points": [
+    "先圈分母写限制，再按括号、乘方、乘除、加减定顺序。",
+    "除法先改乘倒数，分子分母尽量分解后再约分。",
+    "加减先通分，和式不能拆项约分，结果要化为最简分式。",
+    "化简求值先化简，再避开原式禁值代入数值。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清限制与顺序",
+      "detail": "先圈出所有分母和除式，记下不能取的值；再把题目按括号、乘方、乘除、加减标出先后顺序，形成流程图。",
+      "visual": "flow",
+      "id": "step_sxp-math-5a124d0c7f27_01"
+    },
+    {
+      "step": "处理乘方和除法",
+      "detail": "乘方时系数、分子、分母分别乘方；遇到除法，先把除式倒过来改成乘法，避免直接分子除分子、分母除分母。",
+      "visual": "formula",
+      "id": "step_sxp-math-5a124d0c7f27_02"
+    },
+    {
+      "step": "分解再约分",
+      "detail": "乘法前尽量把多项式分解成乘积因式，只约去相同因式；遇到和的形式，先通分或分解，不能拆着约。",
+      "visual": "formula",
+      "id": "step_sxp-math-5a124d0c7f27_03"
+    },
+    {
+      "step": "完成乘除化简",
+      "detail": "所有除法改成乘法后，按分子乘分子、分母乘分母整理；每约一次都检查是否仍是乘积因式。",
+      "visual": "flow",
+      "id": "step_sxp-math-5a124d0c7f27_04"
+    },
+    {
+      "step": "处理加减运算",
+      "detail": "出现加减时先确定最简公分母，合并分子后再分解约分；不要把乘除与加减混在同一乱序中处理。",
+      "visual": "formula",
+      "id": "step_sxp-math-5a124d0c7f27_05"
+    },
+    {
+      "step": "化简后代入",
+      "detail": "求值时先看原式取值范围，排除使分母为0或除式为0的数；把允许的数代入最简式，算完再核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-5a124d0c7f27_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 a/b÷c/d 直接写成 (a÷c)/(b÷d)。",
+      "why": "没有先改乘倒数，破坏了分式除法规则，也容易漏掉除式不能为0的限制。",
+      "fix": "先写成 a/b·d/c，再分解、约分，并保留原除式不为0的条件。",
+      "id": "mistake_sxp-math-5a124d0c7f27_01"
+    },
+    {
+      "wrong": "把 (x+2)/(x+3) 的 x 约掉，写成 2/3。",
+      "why": "x+2 和 x+3 是和式，不是乘积因式，不能逐项约分。",
+      "fix": "先尝试分解；分解后只约共同因式，和式保留整体。",
+      "id": "mistake_sxp-math-5a124d0c7f27_02"
+    },
+    {
+      "wrong": "化简后得到 x+1，就把原式中使分母为0的数也代入。",
+      "why": "约分可能改变了式子的外观，但原式定义时的取值限制没有消失。",
+      "fix": "动笔先列禁值，求值时从允许的数中选，最后核对原式。",
+      "id": "mistake_sxp-math-5a124d0c7f27_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先定运算顺序和取值限制，分清哪一段先算、哪些数不能代入。",
+    "方法：除法改乘倒数，乘法前分解约分，加减时通分后合并分子。",
+    "关键步：每步确认约掉的是整个乘积因式，代值前回到原式查禁值。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：[(2a^2b)/(3c)]^2 ÷ [4ab^3/(9c^2)] · [3c/a]。",
+      "answer": "3a^2c/b（a、b、c均不为0）",
+      "steps": [
+        "原式有意义需 a≠0，b≠0，c≠0。先算乘方：[(2a^2b)/(3c)]^2=(4a^4b^2)/(9c^2)。",
+        "把除法改为乘倒数：原式=(4a^4b^2)/(9c^2)·(9c^2)/(4ab^3)·(3c)/a。",
+        "整理乘积：系数为(4·9·3)/(9·4)=3，字母部分为 a^4b^2c^3/(a^2b^3c^2)=a^2c/b，所以原式=3a^2c/b。"
+      ],
+      "check": "取 a=1，b=2，c=3，原式=(4/9)^2÷(32/81)×9=16/81×81/32×9=9/2；化简式=3×1^2×3/2=9/2，吻合。",
+      "variants": [
+        "计算：[(3xy^2)/(2z)]^2 ÷ [9x^2y/(4z^2)] · [2z/y]。（答案：2y^2z）"
+      ],
+      "id": "example_sxp-math-5a124d0c7f27_01"
+    },
+    {
+      "question": "先化简，再求值：[(x+1)/(x-2)-(x-1)/(x+2)] ÷ [4x/(x^2-4)]，其中 x=3。",
+      "answer": "3/2（x≠-2、0、2）",
+      "steps": [
+        "原式要求 x≠2、-2，且除式不为0，即 4x≠0，所以 x≠0；x=3 可取。",
+        "括号内通分，公分母为 (x-2)(x+2)=x^2-4，分子为 (x+1)(x+2)-(x-1)(x-2)=6x。",
+        "括号内化为 6x/(x^2-4)。除以 4x/(x^2-4) 改为乘倒数，得 6x/(x^2-4)·(x^2-4)/(4x)=3/2。",
+        "所以原式在允许取值内等于 3/2，代入 x=3 后仍是 3/2。"
+      ],
+      "check": "把 x=3 直接回代：[(4/1)-(2/5)]÷(12/5)=(18/5)×(5/12)=3/2，与化简结果一致。",
+      "variants": [
+        "先化简再求值：[(x+2)/(x-3)-(x-2)/(x+3)] ÷ [5x/(x^2-9)]，其中 x=4。（答案：2）"
+      ],
+      "id": "example_sxp-math-5a124d0c7f27_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据分式的乘法和除法、义务教育教科书·数学八年级上册·第十五章 分式",
+  "id": "sxp-math-5a124d0c7f27",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第2章 分式 · 2.3 分式的乘法和除法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:49:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十五章 分式",
+        "section_id": "pep_math_8a:5.1",
+        "section_title": "第十五章 分式",
+        "pages": [
+          133,
+          170
+        ],
+        "score": 1.422,
+        "quote": "例５ 计算：（１）（－２犪２犫３犮）２；（２）（犪２犫－犮犱３）３÷２犪犱３·（犮２犪）２．解：（１）（－２犪２犫３犮）２＝（－２犪２犫）２（３犮）２＝４犪４犫２９犮２；（２） （犪２犫－犮犱３）３÷２犪犱３·（犮２犪）２＝犪６犫３－犮３犱９÷２犪犱３·犮２４犪２ 混合运算顺序：先乘 式与数有相同的 方，再乘除．（p.146）解： （２犪犫）２·犪－犫－犪犫÷犫４１式与数有相同的 ＝４犪２ 混合运算顺序：先乘 犫２·犪－犫－犪犫·４犫１ 方，再乘除，然后加减． ＝４犪２犫２（犪－犫）－４犪犫２＝４犪２犫２（犪－犫）…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先圈分母写限制，再按括号、乘方、乘除、加减定顺序。",
+    "能在题目情境中运用：除法先改乘倒数，分子分母尽量分解后再约分。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：[(2a^2b)/(3c)]^2 ÷ [4ab^3/(9c^2)] · [3c/a]。",
+    "response_levels": {
+      "gap": "出现典型错误：把 a/b÷c/d 直接写成 (a÷c)/(b÷d)。（原因：没有先改乘倒数，破坏了分式除法规则，也容易漏掉除式不能为0的限制。）",
+      "partial": "能复述部分结论（如：先圈分母写限制，再按括号、乘方、乘除、加减定顺序。），但步骤不完整或缺少依据与检查。",
+      "full": "3a^2c/b（a、b、c均不为0）；并能说明依据：原式有意义需 a≠0，b≠0，c≠0。先算乘方：[(2a^2b)/(3c)]^2=(4a^4b^2)/(9c^2)。；检查：取 a=1，b=2，c=3，原式=(4/9)^2÷(32/81)×9=16/81×81/32×9=9/2；化简式=3×1^2×3/2=9/2，吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5a124d0c7f27_01",
+        "pattern": "把 a/b÷c/d 直接写成 (a÷c)/(b÷d)。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 a/b÷c/d 直接写成 (a÷c)/(b÷d)。",
+        "next_move": "先写成 a/b·d/c，再分解、约分，并保留原除式不为0的条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5a124d0c7f27_02",
+        "pattern": "把 (x+2)/(x+3) 的 x 约掉，写成 2/3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 (x+2)/(x+3) 的 x 约掉，写成 2/3。",
+        "next_move": "先尝试分解；分解后只约共同因式，和式保留整体。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5a124d0c7f27_03",
+        "pattern": "化简后得到 x+1，就把原式中使分母为0的数也代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：化简后得到 x+1，就把原式中使分母为0的数也代入。",
+        "next_move": "动笔先列禁值，求值时从允许的数中选，最后核对原式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:5.1",
+      "page": 133,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十五章 分式",
+      "section_title": "第十五章 分式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.422,
+      "review": "mapped"
+    }
+  ]
+}

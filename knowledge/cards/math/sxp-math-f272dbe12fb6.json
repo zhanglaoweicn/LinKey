@@ -1,0 +1,202 @@
+{
+  "title": "垂径定理：用半径、半弦与弦心距搭建直角三角形",
+  "definition": "当直径所在直线与弦成直角时，圆心到弦的垂足就是弦的中点，同时该直径把这条弦所对的两条弧各分成相等两段。",
+  "key_points": [
+    "垂直对象是弦，直径所在直线必须经过圆心。",
+    "结论含三层：平分弦、平分劣弧、平分优弧。",
+    "计算常作 OM⊥AB，得到 AM=BM 与 R²=OM²+AM²。",
+    "逆用要小心：平分弦的直径垂直于弦时，弦不能是直径。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "观察折圆：把圆心与弦的中点连成一条线，再让这条线转向弦并成直角，记录弦两侧长度和弧的变化。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f272dbe12fb6_01"
+    },
+    {
+      "step": 2,
+      "detail": "把图形记为⊙O，直径CD⊥弦AB于M。条件抓两点：直径所在直线、与弦垂直；结论抓三点：平分弦、平分劣弧、平分优弧。",
+      "visual": "flow",
+      "id": "step_sxp-math-f272dbe12fb6_02"
+    },
+    {
+      "step": 3,
+      "detail": "设直径交弦于M，交同侧弧于C。连接OA、OB，△OAB等腰，OM⊥AB推出OM既中线也角平分线，AM=BM且∠AOC=∠COB；另一侧同理得弧相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f272dbe12fb6_03"
+    },
+    {
+      "step": 4,
+      "detail": "计算时抓住直角三角形OMA：OA是半径R，OM是弦心距d，AM是半弦a，因此a²+d²=R²；弦长要用2a。",
+      "visual": "formula",
+      "id": "step_sxp-math-f272dbe12fb6_04"
+    },
+    {
+      "step": 5,
+      "detail": "解题流程：先标垂直与圆心，再用垂径定理取中点，接着把R、d、a放进勾股关系，最后按问题求弦长、距离或半径。",
+      "visual": "flow",
+      "id": "step_sxp-math-f272dbe12fb6_05"
+    },
+    {
+      "step": 6,
+      "detail": "逆用放在最后：若直径平分一条非直径弦，可推出它垂直于弦；若被平分的弦本身是直径，不能直接套用垂直结论。",
+      "visual": "labeled",
+      "id": "step_sxp-math-f272dbe12fb6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到直径平分弦，就直接说它垂直弦，忽略弦本身是否也是直径。",
+      "why": "逆命题要求被平分的弦不是直径；两条直径互相平分却不一定垂直。",
+      "fix": "先核验“弦非直径”，再用平分弦的直径垂直于弦。",
+      "id": "mistake_sxp-math-f272dbe12fb6_01"
+    },
+    {
+      "wrong": "把弦长AB当作直角三角形的一条直角边代入勾股。",
+      "why": "圆心向弦作垂线会把弦平分，直角边应是半弦AM或BM。",
+      "fix": "先写AM=BM=AB÷2，再用AM²+OM²=OA²。",
+      "id": "mistake_sxp-math-f272dbe12fb6_02"
+    },
+    {
+      "wrong": "认为垂径定理只平分弦，不平分弧。",
+      "why": "定理同时给出弧的中点信息，常用于证明两段弧相等。",
+      "fix": "标出直径两端点，分别写出其所在弧被分成的相等两段。",
+      "id": "mistake_sxp-math-f272dbe12fb6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看图中是“直径垂直弦”，还是只知道弦的中点。",
+    "方法：已有垂直就直接用垂径定理；只有中点时，先判断能否逆用。",
+    "关键步：设半弦为a、弦心距为d、半径为R，写出a²+d²=R²后再代入。"
+  ],
+  "example_problems": [
+    {
+      "question": "在⊙O中，直径所在直线OD垂直弦AB于M，半径OA=13，OM=5，求弦AB的长。",
+      "answer": "24",
+      "steps": [
+        "由垂径定理，OM⊥AB且O为圆心，所以AM=BM。",
+        "在Rt△OMA中，OA²=OM²+AM²。",
+        "代入得13²=5²+AM²，所以AM²=169-25=144。",
+        "AM=12，故AB=2AM=24。"
+      ],
+      "check": "验算：5²+12²=169=13²，半弦12与弦长24相符，单位为长度单位。",
+      "variants": [
+        "若OA=10，OM=6，求AB。（16）",
+        "若AB=16，OM=6，求半径。（10）"
+      ],
+      "id": "example_sxp-math-f272dbe12fb6_01"
+    },
+    {
+      "question": "一条弦AB长8，弦的中点M到同侧弧中点的距离（弓高）为2，求圆的半径。",
+      "answer": "5",
+      "steps": [
+        "设半径为R，因弓高为2，圆心到弦的距离OM=R-2。",
+        "垂径定理给出AM=AB÷2=4，且OM⊥AB。",
+        "在Rt△OMA中列式：R²=(R-2)²+4²。",
+        "展开得R²=R²-4R+4+16，即R²=R²-4R+20。",
+        "两边减去R²，得0=-4R+20；移项得4R=20；化系数得R=5。"
+      ],
+      "check": "验算：圆心到弦距离5-2=3，3²+4²=25=5²；弓高5-3=2，符合条件。",
+      "variants": [
+        "若弦长6、弓高1，求半径。（5）",
+        "若弦长8、弓高2，求圆心到弦的距离。（3）"
+      ],
+      "id": "example_sxp-math-f272dbe12fb6_02"
+    },
+    {
+      "question": "直径CD⊥弦AB于E，若AE=7，求BE，并判断弧AC与弧BC的关系。",
+      "answer": "BE=7，弧AC与弧BC相等。",
+      "steps": [
+        "直径CD经过圆心，又垂直弦AB，符合垂径定理条件。",
+        "垂径定理给出E为AB中点，所以BE=AE=7。",
+        "该直径所在直线还平分弦AB所对的弧，C所在一侧的两段弧相等，即弧AC=弧BC。"
+      ],
+      "check": "核对：AE=BE说明AB=14；直径垂直弦后，C为它所在那段弧的中点，弧相等与定理一致。",
+      "variants": [
+        "若AE=9，求AB。（18）",
+        "若直径CD经过弧AB的中点C，交弦AB于E，写出AE与BE的关系。（AE=BE）"
+      ],
+      "id": "example_sxp-math-f272dbe12fb6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据圆的基本性质、九年级下册第五章圆",
+  "id": "sxp-math-f272dbe12fb6",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第五章 圆 · 3 垂径定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:08:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：垂直对象是弦，直径所在直线必须经过圆心。",
+    "能在题目情境中运用：结论含三层：平分弦、平分劣弧、平分优弧。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在⊙O中，直径所在直线OD垂直弦AB于M，半径OA=13，OM=5，求弦AB的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到直径平分弦，就直接说它垂直弦，忽略弦本身是否也是直径。（原因：逆命题要求被平分的弦不是直径；两条直径互相平分却不一定垂直。）",
+      "partial": "能复述部分结论（如：垂直对象是弦，直径所在直线必须经过圆心。），但步骤不完整或缺少依据与检查。",
+      "full": "24；并能说明依据：由垂径定理，OM⊥AB且O为圆心，所以AM=BM。；检查：验算：5²+12²=169=13²，半弦12与弦长24相符，单位为长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f272dbe12fb6_01",
+        "pattern": "看到直径平分弦，就直接说它垂直弦，忽略弦本身是否也是直径。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到直径平分弦，就直接说它垂直弦，忽略弦本身是否也是直径。",
+        "next_move": "先核验“弦非直径”，再用平分弦的直径垂直于弦。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f272dbe12fb6_02",
+        "pattern": "把弦长AB当作直角三角形的一条直角边代入勾股。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把弦长AB当作直角三角形的一条直角边代入勾股。",
+        "next_move": "先写AM=BM=AB÷2，再用AM²+OM²=OA²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f272dbe12fb6_03",
+        "pattern": "认为垂径定理只平分弦，不平分弧。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为垂径定理只平分弦，不平分弧。",
+        "next_move": "标出直径两端点，分别写出其所在弧被分成的相等两段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

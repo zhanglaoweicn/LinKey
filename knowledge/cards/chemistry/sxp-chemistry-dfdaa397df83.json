@@ -1,0 +1,221 @@
+{
+  "title": "化学平衡移动、浓度商与条件改变：用 Q 与 K 判定移动方向",
+  "definition": "平衡移动是可逆反应在条件改变后，由新条件下的 Q 与 K 大小关系决定净反应方向，使组成调整到 Q 再次等于 K 的过程。",
+  "key_points": [
+    "先固定温度写 Q 表达式，条件改变后用新浓度重算 Q。",
+    "温度不变时 K 不变：Q<K 正向，Q>K 逆向，Q=K 平衡。",
+    "增减浓度按“削弱扰动”判断；压强只看气体物质的量差。",
+    "升温向吸热方向且 K 改变；降温向放热方向且 K 改变。",
+    "催化剂不改 Q、K 和组成；固体、纯液体不写入表达式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "以密闭容器中的 N₂O₄(g) ⇌ 2NO₂(g) 为情境：正反应吸热，NO₂ 呈红棕色。改变体积或温度后颜色会变，追问“颜色变化对应哪一侧增多”。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-dfdaa397df83_01"
+    },
+    {
+      "step": 2,
+      "detail": "抽象为 mA(g)+nB(g) ⇌ pC(g)+qD(g)，写 Qc=[C]^p[D]^q/([A]^m[B]^n)。固体、纯液体浓度视为定值，不写进 Qc 与 Kc。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-dfdaa397df83_02"
+    },
+    {
+      "step": 3,
+      "detail": "在同温度下把新 Qc 与 Kc 比较：Qc<Kc 说明产物相对不足，反应正向；Qc>Kc 说明产物相对过量，反应逆向；相等则已达平衡。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-dfdaa397df83_03"
+    },
+    {
+      "step": 4,
+      "detail": "浓度扰动先看被改物质在 Qc 的哪一侧：增大反应物或减小生成物常使 Qc 变小，体系正向调整；增大生成物则相反。",
+      "visual": "bars",
+      "id": "step_sxp-chemistry-dfdaa397df83_04"
+    },
+    {
+      "step": 5,
+      "detail": "压强扰动适用于气体反应：压缩使各气体浓度增大，平衡向气体物质的量少的一侧移动；膨胀则向多的一侧；两侧气体物质的量相等时不移动。",
+      "visual": "chart",
+      "id": "step_sxp-chemistry-dfdaa397df83_05"
+    },
+    {
+      "step": 6,
+      "detail": "温度改变要换用新 Kc：升温使吸热方向占优，降温使放热方向占优。催化剂同时影响正逆速率，只缩短达平衡时间，不改变 Kc 和平衡组成。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-dfdaa397df83_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把催化剂也列为使平衡移动的条件。",
+      "why": "催化剂同时加快正、逆反应，不能改变浓度商与平衡常数的相等关系。",
+      "fix": "只把它写在“速率改变”栏；平衡组成栏写“不变”。",
+      "id": "mistake_sxp-chemistry-dfdaa397df83_01"
+    },
+    {
+      "wrong": "压缩容器时，只凭反应物浓度增大就判正向移动。",
+      "why": "压缩会让所有气体浓度同时变化，必须比较 Qc 的变化或数气体物质的量。",
+      "fix": "先设原平衡浓度，再代入新浓度算 Qc；或数两侧气体系数和。",
+      "id": "mistake_sxp-chemistry-dfdaa397df83_02"
+    },
+    {
+      "wrong": "温度改变后仍拿原来的 Kc 与新的 Qc 比较。",
+      "why": "Kc 是温度的函数，温度变了 Kc 也变，旧数值不能作判据。",
+      "fix": "题目给升温或降温时，先判断新 Kc 相对旧 Kc 如何变化。",
+      "id": "mistake_sxp-chemistry-dfdaa397df83_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目扰动的是浓度、压强、温度还是催化剂，别急着套“向哪边移”口诀。",
+    "温度不变时先写 Qc 表达式，把扰动后的瞬时浓度代入，再与同一个 Kc 比较。",
+    "若温度也变了，不要沿用旧 Kc；先确认新 Kc 相对旧 Kc 如何变，再决定比较时使用的数值。"
+  ],
+  "example_problems": [
+    {
+      "question": "某温度下，H₂(g)+I₂(g) ⇌ 2HI(g) 的 Kc=50。测得某时刻 [H₂]=0.20 mol·L⁻¹、[I₂]=0.10 mol·L⁻¹、[HI]=0.80 mol·L⁻¹，判断此刻是否平衡及反应趋势。",
+      "answer": "此刻未达平衡，Qc=32<Kc=50，反应将向正反应方向进行，HI 的量增加。",
+      "steps": [
+        "写出浓度商：Qc=[HI]²/([H₂][I₂])。",
+        "代入数据：Qc=(0.80)²/(0.20×0.10)=0.64/0.020=32。",
+        "同温度下 Kc=50，因为 Qc<Kc，说明产物相对不足。",
+        "所以净反应正向进行，直到 Qc 增大到等于 Kc。"
+      ],
+      "check": "代入计算得 0.80×0.80=0.64，0.20×0.10=0.020，Qc=32；反应前后气体系数和相等，浓度单位相消，可与 Kc 比较。配平核对：2 g H₂ 与 254 g I₂ 对应 256 g HI，质量守恒。",
+      "variants": [
+        "若 [HI]=1.00 mol·L⁻¹、其余不变，是否移动？（Qc=50=Kc，不移动）",
+        "若 [I₂]=0.050 mol·L⁻¹、其余不变，是否移动？（Qc=64>Kc，逆向进行）"
+      ],
+      "id": "example_sxp-chemistry-dfdaa397df83_01"
+    },
+    {
+      "question": "在温度不变时，N₂O₄(g) ⇌ 2NO₂(g) 已达平衡。把容器体积压缩为原来的一半，判断平衡移动方向。",
+      "answer": "压缩后瞬间 Qc′=2Kc>Kc，平衡逆向移动，即向生成 N₂O₄ 的一侧移动。",
+      "steps": [
+        "设原平衡时 [NO₂]=a、[N₂O₄]=b，则 Kc=a²/b。",
+        "体积减半的瞬间，两种气体浓度都变为原来的 2 倍。",
+        "新浓度商 Qc′=(2a)²/(2b)=4a²/(2b)=2a²/b=2Kc。",
+        "因为 Qc′>Kc，产物 NO₂ 相对过量，平衡逆向移动。"
+      ],
+      "check": "N₂O₄(g) ⇌ 2NO₂(g) 左侧 1 mol 气体、右侧 2 mol 气体，压缩应向气体物质的量少的一侧移动，与 Qc′>Kc 一致。配平核对：92 g N₂O₄ 对应 2×46 g NO₂，质量守恒。",
+      "variants": [
+        "恒容充入不参与反应的气体，平衡是否移动？（不移动，反应组分浓度不变）",
+        "温度不变时向体系加入 N₂O₄(g)，初始反应方向怎样？（正向进行）"
+      ],
+      "id": "example_sxp-chemistry-dfdaa397df83_02"
+    },
+    {
+      "question": "对平衡 N₂O₄(g) ⇌ 2NO₂(g)（正反应吸热）分别操作：①升高温度；②温度不变时加入催化剂。判断两种情况下平衡组成是否改变。",
+      "answer": "①升高温度，平衡正向移动，NO₂ 比例增大，Kc 增大；②加入催化剂，平衡组成不变，Kc 不变。",
+      "steps": [
+        "升温瞬间组成尚未改变，Qc 仍等于原温度下的 Kc。",
+        "正反应吸热，升温后新 Kc 大于原 Kc，因此 Qc<新 Kc。",
+        "按 Qc<Kc 判据，体系正向移动，NO₂ 比例增大。",
+        "催化剂同时改变正、逆反应速率，不改变 Qc 与 Kc，因此组成不变。"
+      ],
+      "check": "升温使吸热方向占优，与 Qc 判断一致；催化剂前后温度相同，Kc 不变。配平核对：92 g N₂O₄ 对应 2×46 g NO₂，质量守恒。",
+      "variants": [
+        "若降低温度，平衡组成怎样变？（逆向移动，N₂O₄ 比例增大，Kc 减小）",
+        "若升温同时加入催化剂，移动方向由哪个因素决定？（由升温决定，正向；催化剂不改变限度）"
+      ],
+      "id": "example_sxp-chemistry-dfdaa397df83_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "bars",
+    "chart",
+    "table"
+  ],
+  "source": "自写讲义；依据<化学反应的方向、限度和速率>、<选择性必修1 化学反应原理·第二章 化学反应的方向、限度与速率>",
+  "id": "sxp-chemistry-dfdaa397df83",
+  "subject": "chemistry",
+  "grade": "选择性必修1化学反应原理",
+  "chapter": "第二章 化学反应的方向、限度与速率 · 2.2 化学反应的限度",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 15:59:18",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先固定温度写 Q 表达式，条件改变后用新浓度重算 Q。",
+    "能在题目情境中运用：温度不变时 K 不变：Q<K 正向，Q>K 逆向，Q=K 平衡。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某温度下，H₂(g)+I₂(g) ⇌ 2HI(g) 的 Kc=50。测得某时刻 [H₂]=0.20 mol·L⁻¹、[I₂]=0.10 mol·L⁻¹、[HI]=0.80 mol·L⁻¹，判断此刻是否平衡及反应趋势。",
+    "response_levels": {
+      "gap": "出现典型错误：把催化剂也列为使平衡移动的条件。（原因：催化剂同时加快正、逆反应，不能改变浓度商与平衡常数的相等关系。）",
+      "partial": "能复述部分结论（如：先固定温度写 Q 表达式，条件改变后用新浓度重算 Q。），但步骤不完整或缺少依据与检查。",
+      "full": "此刻未达平衡，Qc=32<Kc=50，反应将向正反应方向进行，HI 的量增加。；并能说明依据：写出浓度商：Qc=[HI]²/([H₂][I₂])。；检查：代入计算得 0.80×0.80=0.64，0.20×0.10=0.020，Qc=32；反应前后气体系数和相等，浓度单位相消，可与 Kc 比较。配平核对：2 g H₂ 与 254 g I₂ 对应 256 g HI，质量守恒。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-dfdaa397df83_01",
+        "pattern": "把催化剂也列为使平衡移动的条件。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把催化剂也列为使平衡移动的条件。",
+        "next_move": "只把它写在“速率改变”栏；平衡组成栏写“不变”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-dfdaa397df83_02",
+        "pattern": "压缩容器时，只凭反应物浓度增大就判正向移动。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：压缩容器时，只凭反应物浓度增大就判正向移动。",
+        "next_move": "先设原平衡浓度，再代入新浓度算 Qc；或数两侧气体系数和。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-dfdaa397df83_03",
+        "pattern": "温度改变后仍拿原来的 Kc 与新的 Qc 比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：温度改变后仍拿原来的 Kc 与新的 Qc 比较。",
+        "next_move": "题目给升温或降温时，先判断新 Kc 相对旧 Kc 如何变化。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:3.2",
+      "page": 38,
+      "book_title": "普通高中教科书·化学选择性必修第一册",
+      "chapter_title": "第二章 化学反应速率与化学平衡",
+      "section_title": "第二节 化学平衡",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.896,
+      "review": "mapped"
+    }
+  ]
+}

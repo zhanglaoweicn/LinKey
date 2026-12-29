@@ -1,0 +1,230 @@
+{
+  "title": "乘法公式：辨结构、套公式、会逆用",
+  "definition": "乘法公式是用特殊结构把两个多项式的乘积直接写成平方差或完全平方结果，既可简化展开，也可反向用于因式分解。",
+  "key_points": [
+    "平方差公式：(相同项)²−(相反项)²，先找相同与相反。",
+    "完全平方公式：首尾平方，中间项为两项乘积的2倍，符号随括号内和差。",
+    "套公式前先辨结构，不能把(a+b)²写成a²+b²。",
+    "公式逆用可完成部分因式分解，如a²−b²与a²±2ab+b²。",
+    "系数和字母都要平方，中间项的两倍积不要漏。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察结构",
+      "detail": "先看两个括号：哪些项完全相同，哪些项只差符号；若是两个二项式相乘，优先判断能否用平方差。",
+      "visual": "formula",
+      "id": "step_math-044_01"
+    },
+    {
+      "step": "写出公式",
+      "detail": "平方差公式写成(a+b)(a−b)=a²−b²；完全平方写成(a±b)²=a²±2ab+b²，先记结构再代换。",
+      "visual": "formula",
+      "id": "step_math-044_02"
+    },
+    {
+      "step": "平方差代换",
+      "detail": "把相同项看作a，相反项看作b，分别平方后作差；系数也要连同字母一起平方，如(3x)²=9x²。",
+      "visual": "formula",
+      "id": "step_math-044_03"
+    },
+    {
+      "step": "完全平方展开",
+      "detail": "按“首平方、尾平方、中间两倍积”展开，括号内是减号时中间项取负，最后合并同类项。",
+      "visual": "formula",
+      "id": "step_math-044_04"
+    },
+    {
+      "step": "几何验证",
+      "detail": "用边长为a+b的正方形和边长a、b的小正方形、长方形面积分割，可验证完全平方公式，避免只记符号。",
+      "visual": "geometry-2d",
+      "id": "step_math-044_05"
+    },
+    {
+      "step": "逆用识别",
+      "detail": "看到a²−b²想平方差，看到a²±2ab+b²想完全平方；逆用前先检查是否符合公式结构。",
+      "visual": "flow",
+      "id": "step_math-044_06"
+    },
+    {
+      "step": "化简求值",
+      "detail": "含公式的混合运算先展开或逆用，再去括号、合并同类项，最后代入数值，代入负数要加括号。",
+      "visual": "table",
+      "id": "step_math-044_07"
+    },
+    {
+      "step": "检验结果",
+      "detail": "用特殊值代入原式与化简结果对比，或检查中间项符号、系数平方，发现不一致就回查结构。",
+      "visual": "table",
+      "id": "step_math-044_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "(a+b)²=a²+b²",
+      "why": "只平方首尾，漏掉中间项2ab；公式来自多项式乘法，两个交叉项不能丢。",
+      "fix": "先写a²+2ab+b²，再把2ab补上并检查符号。",
+      "id": "mistake_math-044_01"
+    },
+    {
+      "wrong": "(2x−3)²=4x²−9",
+      "why": "把系数2和3只平方了首尾，仍漏中间项，且(2x)(−3)的两倍积为−12x。",
+      "fix": "把2x看作首项整体平方得4x²，中间写2·2x·(−3)=−12x，末项9。",
+      "id": "mistake_math-044_02"
+    },
+    {
+      "wrong": "a²−b²=(a−b)²",
+      "why": "混淆平方差与完全平方：前者是两平方作差，后者含中间项。",
+      "fix": "展开(a−b)²=a²−2ab+b²，与a²−b²比较，缺中间项，不能等同。",
+      "id": "mistake_math-044_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着展开：圈出两个括号中相同的项和互为相反数的项。",
+    "相同项平方减相反项平方用平方差；若是同一个二项式自乘，想完全平方的三项结构。",
+    "写完全平方时先列首平方、尾平方，再补两倍积并确认中间项符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：(3x+2)(3x−2)−(x−1)²。",
+      "answer": "8x²+2x−5",
+      "steps": [
+        "用平方差：(3x+2)(3x−2)=(3x)²−2²=9x²−4。",
+        "用完全平方：(x−1)²=x²−2x+1。",
+        "去括号：9x²−4−x²+2x−1。",
+        "合并同类项：(9−1)x²+2x+(−4−1)=8x²+2x−5。"
+      ],
+      "check": "取x=1：原式=(5)(1)−0=5；结果=8+2−5=5，一致。",
+      "variants": [
+        "计算：(2a+5)(2a−5)−(a+3)²。（答案：3a²−6a−34）",
+        "计算：(4m−1)(4m+1)−(2m−3)²。（答案：12m²+12m−10）"
+      ],
+      "id": "example_math-044_01"
+    },
+    {
+      "question": "先化简，再求值：(2x−1)²−(x+3)(x−3)，其中x=−2。",
+      "answer": "30",
+      "steps": [
+        "展开完全平方：(2x−1)²=4x²−4x+1。",
+        "用平方差：(x+3)(x−3)=x²−9。",
+        "去括号：4x²−4x+1−x²+9=3x²−4x+10。",
+        "代入x=−2：3×4−4×(−2)+10=12+8+10=30。"
+      ],
+      "check": "取x=0：原式=1−(−9)=10；化简式=0−0+10=10，结构一致。",
+      "variants": [
+        "先化简再求值：(3m+1)²−(m−2)(m+2)，其中m=1。（答案：19）",
+        "先化简再求值：(a−2)²−(a+1)(a−1)，其中a=−1。（答案：9）"
+      ],
+      "id": "example_math-044_02"
+    },
+    {
+      "question": "把下列多项式写成平方形式（因式分解）：①x²−10x+25；②9a²−16b²。",
+      "answer": "①(x−5)²；②(3a+4b)(3a−4b)",
+      "steps": [
+        "①检查x²−10x+25：首平方x²，尾平方5²，中间−10x=−2·x·5，符合完全平方。",
+        "写成(x−5)²。",
+        "②9a²−16b²=(3a)²−(4b)²，符合平方差。",
+        "写成(3a+4b)(3a−4b)。"
+      ],
+      "check": "展开①得x²−10x+25；展开②得9a²−16b²，均还原。",
+      "variants": [
+        "分解：x²−6x+9。（答案：(x−3)²）",
+        "分解：25m²−4n²。（答案：(5m+2n)(5m−2n)）"
+      ],
+      "id": "example_math-044_03"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "geometry-2d",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）数与代数领域整式运算与因式分解条目、人教版数学八年级上册第十四章目录",
+  "id": "math-044",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "整式的乘法与因式分解",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平方差公式：(相同项)²−(相反项)²，先找相同与相反。",
+    "能在题目情境中运用：完全平方公式：首尾平方，中间项为两项乘积的2倍，符号随括号内和差。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：(3x+2)(3x−2)−(x−1)²。",
+    "response_levels": {
+      "gap": "出现典型错误：(a+b)²=a²+b²（原因：只平方首尾，漏掉中间项2ab；公式来自多项式乘法，两个交叉项不能丢。）",
+      "partial": "能复述部分结论（如：平方差公式：(相同项)²−(相反项)²，先找相同与相反。），但步骤不完整或缺少依据与检查。",
+      "full": "8x²+2x−5；并能说明依据：用平方差：(3x+2)(3x−2)=(3x)²−2²=9x²−4。；检查：取x=1：原式=(5)(1)−0=5；结果=8+2−5=5，一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-044_01",
+        "pattern": "(a+b)²=a²+b²",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：(a+b)²=a²+b²",
+        "next_move": "先写a²+2ab+b²，再把2ab补上并检查符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-044_02",
+        "pattern": "(2x−3)²=4x²−9",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(2x−3)²=4x²−9",
+        "next_move": "把2x看作首项整体平方得4x²，中间写2·2x·(−3)=−12x，末项9。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-044_03",
+        "pattern": "a²−b²=(a−b)²",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：a²−b²=(a−b)²",
+        "next_move": "展开(a−b)²=a²−2ab+b²，与a²−b²比较，缺中间项，不能等同。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:4.1",
+      "page": 101,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十四章 整式的乘法与因式分解",
+      "section_title": "第十四章 整式的乘法与因式分解",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.674,
+      "review": "mapped"
+    }
+  ]
+}

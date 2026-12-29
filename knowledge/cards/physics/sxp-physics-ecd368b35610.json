@@ -1,0 +1,230 @@
+{
+  "title": "无线电信号的发射、选台与还原：调制发射—电谐振选台—解调还原",
+  "definition": "把低频信息加载到适合辐射的高频振荡上发射，接收端用电谐振筛出目标频率，再取出低频信息并放大重现。",
+  "key_points": [
+    "发射端把声音或图像变成电信号，再加载到高频载波上。",
+    "调制后的高频电流送天线，形成开放电路以提高辐射能力。",
+    "接收天线会同时感应多种频率信号，调谐回路负责筛选。",
+    "调谐核心是让 LC 回路固有频率等于目标电台载波频率。",
+    "解调取出低频信息，调幅波常称检波；再放大并输出。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立全流程问题",
+      "detail": "先抛出疑问：声音信号频率低、直接辐射弱，怎样让它传远？让学生把通信任务拆成发射、传播、接收三段。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ecd368b35610_01"
+    },
+    {
+      "step": "发射端的信号处理",
+      "detail": "按顺序画出信息→电信号→调制→高频放大→天线的链路，强调调制只是把低频信息“搭载”到高频载波上。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ecd368b35610_02"
+    },
+    {
+      "step": "看懂波形变化",
+      "detail": "用波形图比较低频信息、等幅高频载波和已调波；调幅看振幅随信息变化，调频看频率随信息变化。",
+      "visual": "plot",
+      "id": "step_sxp-physics-ecd368b35610_03"
+    },
+    {
+      "step": "接收端选台",
+      "detail": "画天线与 LC 调谐回路：改变电容使回路固有频率等于目标台频率，同频信号响应最强，其他频率相对很弱。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-ecd368b35610_04"
+    },
+    {
+      "step": "还原信息",
+      "detail": "接收得到的是已调高频信号，先解调取出低频变化，再放大输出；提醒放大不能替代解调。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ecd368b35610_05"
+    },
+    {
+      "step": "计算与建模",
+      "detail": "解题先统一单位：kHz、MHz 化 Hz，μH 化 H，pF 化 F；再用 c=λf 和 LC 频率关系判断匹配。",
+      "visual": "formula",
+      "id": "step_sxp-physics-ecd368b35610_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把声音电信号直接接天线，认为不必调制。",
+      "why": "低频信号辐射效率低，也不利于从众多信号中区分目标。",
+      "fix": "先说清低频信息要加载到高频载波，再经放大送入天线。",
+      "id": "mistake_sxp-physics-ecd368b35610_01"
+    },
+    {
+      "wrong": "以为调谐就是天线只接收到目标电台的波。",
+      "why": "天线会感应许多频率的波，选择性来自 LC 回路的响应差异。",
+      "fix": "把目标台频率与回路固有频率相等作为判断条件。",
+      "id": "mistake_sxp-physics-ecd368b35610_02"
+    },
+    {
+      "wrong": "把解调理解成把高频信号再放大一次。",
+      "why": "放大只增大幅度，不能取出原来的低频信息。",
+      "fix": "先检波或解调，再放大输出，顺序不能颠倒。",
+      "id": "mistake_sxp-physics-ecd368b35610_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先画发射、传播、接收三段流程，并标出每段信号形态。",
+    "方法：在接收端画出 LC 回路，比较回路固有频率与各电台载波频率。",
+    "关键步：计算前统一单位，选台看频率匹配，还原看是否已从高频信号取出低频信息。"
+  ],
+  "example_problems": [
+    {
+      "question": "某中波电台的载波频率为 1000 kHz，取真空中电磁波速度为 3.0×10^8 m/s，求其波长。",
+      "answer": "300 m。",
+      "steps": [
+        "把频率换成国际单位：1000 kHz=1.0×10^6 Hz。",
+        "用 λ=c/f=3.0×10^8÷1.0×10^6=3.0×10^2 m。",
+        "所以该电台发射波在空气中的波长约为 300 m。"
+      ],
+      "check": "量纲核对：(m/s)÷Hz=(m/s)÷(1/s)=m；数值核对：1000 kHz 对应几百米波长，合理。",
+      "variants": [
+        "若载波频率为 60 MHz，波长是多少？（答案：5.0 m）"
+      ],
+      "id": "example_sxp-physics-ecd368b35610_01"
+    },
+    {
+      "question": "收音机 LC 调谐电路电感 L=250 μH，要调到 f=1.0 MHz 的电台，电容应调为多少？结果保留两位有效数字。",
+      "answer": "约 1.0×10^-10 F，即约 1.0×10^2 pF。",
+      "steps": [
+        "统一单位：L=250 μH=2.50×10^-4 H，f=1.0 MHz=1.0×10^6 Hz。",
+        "由 f=1/(2π√LC) 得 C=1/[(2πf)^2L]。",
+        "代入 C=1/[(2π×1.0×10^6)^2×2.50×10^-4]≈1.0×10^-10 F。",
+        "换成 pF：1.0×10^-10 F=1.0×10^2 pF。"
+      ],
+      "check": "回代 LC 频率关系：2π√(LC)≈1.0×10^-6 s，所以 f≈1.0×10^6 Hz；单位 H×F=s^2。",
+      "variants": [
+        "若 L 不变而想接收 2.0 MHz，电容应调到多少？（答案：约 2.5×10^-11 F，即 25 pF）"
+      ],
+      "id": "example_sxp-physics-ecd368b35610_02"
+    },
+    {
+      "question": "把下列环节按实际过程排序：①检波 ②调制 ③天线发射 ④调谐 ⑤放大输出。并说出接收端为什么先调谐后检波。",
+      "answer": "发射：②调制→③天线发射；接收：④调谐→①检波→⑤放大输出。先调谐是为了从多频信号中选出目标台，再对其已调信号还原。",
+      "steps": [
+        "按信息流向分两段：发射端让低频信息搭载高频载波并送出。",
+        "接收端先从天线感应的多种频率中筛选目标频率，对应调谐。",
+        "筛出后仍是高频已调信号，需检波取低频，再放大输出。"
+      ],
+      "check": "逻辑核对：信号形态为低频→高频已调→低频，调谐与检波的先后关系不颠倒。",
+      "variants": [
+        "若只给出“检波、调谐、放大”三个接收环节，正确顺序是什么？（答案：调谐→检波→放大）"
+      ],
+      "id": "example_sxp-physics-ecd368b35610_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "plot",
+    "formula"
+  ],
+  "source": "自写讲义；依据电磁振荡与电磁波、普通高中教科书·物理选择性必修第二册·第四章 电磁振荡与电磁波",
+  "id": "sxp-physics-ecd368b35610",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第八章 电磁振荡与电磁波 · 第二节 电磁波的产生与发射",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:40:33",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第四章 电磁振荡与电磁波",
+        "section_id": "pep_physics_xb2:4.1",
+        "section_title": "第四章 电磁振荡与电磁波",
+        "pages": [
+          75,
+          94
+        ],
+        "score": 1.564,
+        "quote": "调节可调电容器的电容改变电路的固有频率，使它跟要接收的电磁波的频率相同，这个电磁波在调谐电路中激起较强的感应电流，于是就选出了这个电台。由调谐电路接收到的感应电流，是经过调制的高频电流，还不是我们需要的声音或图像信号，因此还要把声音或图像信号从高（p.87）频电流中还原出来。这个过程是调制的逆过程，所以叫作解调（demodulation）。调幅波的解调也叫检波。解调之后我们得到原来的信号，经过放大就可以在扬声器或显示器中重现了。电视广播的发射和接收电视广播信号也是一种无线电信号。在现代电视发射系（p.87）统中，首…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：发射端把声音或图像变成电信号，再加载到高频载波上。",
+    "能在题目情境中运用：调制后的高频电流送天线，形成开放电路以提高辐射能力。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某中波电台的载波频率为 1000 kHz，取真空中电磁波速度为 3.0×10^8 m/s，求其波长。",
+    "response_levels": {
+      "gap": "出现典型错误：把声音电信号直接接天线，认为不必调制。（原因：低频信号辐射效率低，也不利于从众多信号中区分目标。）",
+      "partial": "能复述部分结论（如：发射端把声音或图像变成电信号，再加载到高频载波上。），但步骤不完整或缺少依据与检查。",
+      "full": "300 m。；并能说明依据：把频率换成国际单位：1000 kHz=1.0×10^6 Hz。；检查：量纲核对：(m/s)÷Hz=(m/s)÷(1/s)=m；数值核对：1000 kHz 对应几百米波长，合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-ecd368b35610_01",
+        "pattern": "把声音电信号直接接天线，认为不必调制。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把声音电信号直接接天线，认为不必调制。",
+        "next_move": "先说清低频信息要加载到高频载波，再经放大送入天线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ecd368b35610_02",
+        "pattern": "以为调谐就是天线只接收到目标电台的波。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：以为调谐就是天线只接收到目标电台的波。",
+        "next_move": "把目标台频率与回路固有频率相等作为判断条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ecd368b35610_03",
+        "pattern": "把解调理解成把高频信号再放大一次。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把解调理解成把高频信号再放大一次。",
+        "next_move": "先检波或解调，再放大输出，顺序不能颠倒。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:4.1",
+      "page": 75,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第四章 电磁振荡与电磁波",
+      "section_title": "第四章 电磁振荡与电磁波",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.564,
+      "review": "mapped"
+    }
+  ]
+}

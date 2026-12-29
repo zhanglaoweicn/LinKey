@@ -1,0 +1,233 @@
+{
+  "title": "速度单位的换算：拆单位、判方向、先统一再计算",
+  "definition": "速度单位换算就是把路程单位和时间单位分别换成目标单位再相除；米每秒与千米每小时互化时，前者到后者乘3.6，反向除以3.6。",
+  "key_points": [
+    "速度单位由路程单位和时间单位共同组成，不能只改一个。",
+    "m/s 换 km/h 乘3.6；km/h 换 m/s 除以3.6。",
+    "计算类题先把 km、min、km/h 统一成 m、s、m/s。",
+    "验算既看数值互逆，也看单位是否约成路程除以时间。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识速度单位的结构",
+      "detail": "先提醒学生：速度是路程与时间的比，所以单位也写成路程单位除以时间单位。看到 m/s、km/h 时，要能说出它们分别由哪些长度单位和时间单位拼成。",
+      "visual": "formula",
+      "id": "step_sxp-physics-230dadcf17f8_01"
+    },
+    {
+      "step": "沿流程拆开再合并",
+      "detail": "沿流程拆单位：1 m/s 可看成 1 m÷1 s；把米换成千米、把秒换成小时后重新相除，就得到以 km/h 表示的同一速度。",
+      "visual": "flow",
+      "id": "step_sxp-physics-230dadcf17f8_02"
+    },
+    {
+      "step": "用双向箭头判乘除",
+      "detail": "画双向箭头：从 m/s 指向 km/h 的方向数值变大，反向数值变小。让学生先判方向，再决定乘或除，避免死记硬背。",
+      "visual": "forces",
+      "id": "step_sxp-physics-230dadcf17f8_03"
+    },
+    {
+      "step": "计算题先统一国际单位",
+      "detail": "遇到求路程、时间的问题，先换成国际单位：km 改 m，min 改 s，km/h 改 m/s；再用已学的 v=s/t、s=vt、t=s/v。",
+      "visual": "table",
+      "id": "step_sxp-physics-230dadcf17f8_04"
+    },
+    {
+      "step": "做单位与大小双检查",
+      "detail": "最后做两项检查：单位是否得到长度除以时间；速度大小是否符合生活经验，例如汽车速度换成 m/s 后数值通常变小。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-230dadcf17f8_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把18 km/h直接写成18 m/s。",
+      "why": "只改了数字没换单位，千米和米、小时和秒的进率都被忽略。",
+      "fix": "先写成18000 m÷3600 s，或用 km/h÷3.6 得到 m/s。",
+      "id": "mistake_sxp-physics-230dadcf17f8_01"
+    },
+    {
+      "wrong": "把10 m/s换成km/h时除以3.6。",
+      "why": "方向判断反了；从 m/s 变成 km/h 时，同一速度的数值应变大。",
+      "fix": "先判方向：m/s 到 km/h 乘3.6，km/h 到 m/s 除以3.6。",
+      "id": "mistake_sxp-physics-230dadcf17f8_02"
+    },
+    {
+      "wrong": "用v=s/t前只把路程换成米，时间仍用分钟。",
+      "why": "公式中的单位要配套，混用分钟和秒会使结果放大或缩小。",
+      "fix": "把分钟先换成秒，所有量统一到 m、s、m/s 后再代入。",
+      "id": "mistake_sxp-physics-230dadcf17f8_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出原单位和目标单位，判断是从米每秒出发，还是从千米每小时出发。",
+    "方法：把复合单位拆成路程单位和时间单位，分别按进率改写后再合成。",
+    "关键步：写成原数值×长度换算×时间换算，检查时间单位在分母中的位置。"
+  ],
+  "example_problems": [
+    {
+      "question": "一辆模型车的速度是18 km/h，把18 km/h换成m/s；把12 m/s换成km/h。",
+      "answer": "18 km/h=5 m/s；12 m/s=43.2 km/h。",
+      "steps": [
+        "1 km=1000 m，1 h=3600 s。",
+        "18 km/h=18×1000 m÷3600 s=5 m/s。",
+        "12 m/s换成km/h时数值乘3.6，得12×3.6=43.2 km/h。"
+      ],
+      "check": "反算：5 m/s×3.6=18 km/h，43.2 km/h÷3.6=12 m/s；两个结果都与原速度对应，单位也匹配。",
+      "variants": [
+        "45 km/h 合多少 m/s（12.5 m/s）",
+        "7 m/s 合多少 km/h（25.2 km/h）"
+      ],
+      "id": "example_sxp-physics-230dadcf17f8_01"
+    },
+    {
+      "question": "小宇骑车速度是36 km/h，保持这个速度骑行5 min，求他通过的路程是多少米。",
+      "answer": "3000 m。",
+      "steps": [
+        "先统一国际单位：36 km/h=36÷3.6=10 m/s。",
+        "5 min=5×60 s=300 s。",
+        "用 s=vt，s=10 m/s×300 s=3000 m。"
+      ],
+      "check": "单位相乘 m/s×s=m；反算3000 m÷300 s=10 m/s，再换回36 km/h，与已知一致。",
+      "variants": [
+        "20 m/s 骑行0.5 min，路程是多少米（600 m）",
+        "54 km/h 骑行10 s，路程是多少米（150 m）"
+      ],
+      "id": "example_sxp-physics-230dadcf17f8_02"
+    },
+    {
+      "question": "甲车速度54 km/h，乙车速度14 m/s，不计算路程，只比较谁更快。",
+      "answer": "甲车更快；54 km/h=15 m/s，大于14 m/s。",
+      "steps": [
+        "比较快慢要统一速度单位。",
+        "54 km/h换成m/s：54÷3.6=15 m/s。",
+        "15 m/s>14 m/s，所以甲车更快。"
+      ],
+      "check": "把乙车换回km/h：14×3.6=50.4 km/h，小于54 km/h，结论一致。",
+      "variants": [
+        "72 km/h 与19 m/s 谁更快（72 km/h 更快，72 km/h=20 m/s）",
+        "30 m/s 与108 km/h 谁更快（一样快，108 km/h=30 m/s）"
+      ],
+      "id": "example_sxp-physics-230dadcf17f8_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "number-line"
+  ],
+  "source": "自写讲义；依据比较物体运动的快慢、义务教育教科书·物理八年级上册·第一章 机械运动·第3节 运动的快慢、第4节 测量平均速度",
+  "id": "sxp-physics-230dadcf17f8",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第一章 机械运动 · 3 运动的快慢",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 07:50:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.4",
+        "section_title": "第4节 测量平均速度",
+        "pages": [
+          28,
+          31
+        ],
+        "score": 2.217,
+        "quote": "扩展性实验物体运动的情况还可以通过另外一种办法即时测定、显现出来。如图1.4-2所示， BA为可在斜面上自由移动的小车，B为固A定在斜面一端的位置传感器。位置传感器B利用超声波可以测出不同时刻小车A与它的距离，这样计算机就可以算出运动的小车在不同位置时的速度。（p.29）动手动脑学物理1. 在测量平均速度的实验中，应该用 测量小车通过的路程s，用 测量小车运动的时间t，通过公式 求出平均速度v。2. 在用图1.4-1的方法测量平均速度的实验中，小车两次运动的平均速度v1、v2不一样，你认为可能的原因是什么？（p.3…"
+      },
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.3",
+        "section_title": "第3节 运动的快慢",
+        "pages": [
+          24,
+          27
+        ],
+        "score": 1.89,
+        "quote": "物体的快慢时，可以保证时间相同。在物理学中，把路程与时间之比叫做速度（velocity）。通常用字母v表示速度，s表示路程，t表示时间，那么有s v = t速度是表示物体运动快慢的物理量，在数值上等于物体在单位时间内通过的路程，这个数值越大，表明物体运动得越快。（p.25）速度的单位由长度单位和时间单位组合而成。在国际单位制中，速度的基本单位是米每秒，符号是m/s 或m · s-1，这种单位叫做组合单位。在交通运输中速度的单位也常用千米每小时，符号是km/h或km · h-1。这两个单位的关系是1 m/s = 3.…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：速度单位由路程单位和时间单位共同组成，不能只改一个。",
+    "能在题目情境中运用：m/s 换 km/h 乘3.6；km/h 换 m/s 除以3.6。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一辆模型车的速度是18 km/h，把18 km/h换成m/s；把12 m/s换成km/h。",
+    "response_levels": {
+      "gap": "出现典型错误：把18 km/h直接写成18 m/s。（原因：只改了数字没换单位，千米和米、小时和秒的进率都被忽略。）",
+      "partial": "能复述部分结论（如：速度单位由路程单位和时间单位共同组成，不能只改一个。），但步骤不完整或缺少依据与检查。",
+      "full": "18 km/h=5 m/s；12 m/s=43.2 km/h。；并能说明依据：1 km=1000 m，1 h=3600 s。；检查：反算：5 m/s×3.6=18 km/h，43.2 km/h÷3.6=12 m/s；两个结果都与原速度对应，单位也匹配。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-230dadcf17f8_01",
+        "pattern": "把18 km/h直接写成18 m/s。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把18 km/h直接写成18 m/s。",
+        "next_move": "先写成18000 m÷3600 s，或用 km/h÷3.6 得到 m/s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-230dadcf17f8_02",
+        "pattern": "把10 m/s换成km/h时除以3.6。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把10 m/s换成km/h时除以3.6。",
+        "next_move": "先判方向：m/s 到 km/h 乘3.6，km/h 到 m/s 除以3.6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-230dadcf17f8_03",
+        "pattern": "用v=s/t前只把路程换成米，时间仍用分钟。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用v=s/t前只把路程换成米，时间仍用分钟。",
+        "next_move": "把分钟先换成秒，所有量统一到 m、s、m/s 后再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:1.3",
+      "page": 25,
+      "quote": "速度的单位由长度单位和时间单位组合而成。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.432
+    }
+  ]
+}

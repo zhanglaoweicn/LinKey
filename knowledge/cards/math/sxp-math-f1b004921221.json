@@ -1,0 +1,228 @@
+{
+  "title": "二次根式的乘法与积的开方：先判非负，再合并开方",
+  "definition": "当a、b为非负数时，√a·√b=√ab；反过来，√(ab)=√a·√b，用于把积合并开方或拆出平方因数。",
+  "key_points": [
+    "公式成立的前提：a≥0，b≥0，负数不能直接套用。",
+    "乘法：√a·√b=√(ab)，根号外系数相乘，根号内因数相乘。",
+    "积的开方：√(ab)=√a·√b，常用于拆出完全平方因数。",
+    "结果要化成最简二次根式：被开方数不含能开得尽方的因数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "把一个长为√2、宽为√3的矩形交给学生估算面积：面积既是√2×√3，也可看成边长平方为6的正方形边长，引出能否把两个根号合并。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f1b004921221_01"
+    },
+    {
+      "step": 2,
+      "detail": "对非负数a、b，因为√a·√b非负，且(√a·√b)²=ab，所以√a·√b=√ab；反向使用就得到积的开方。",
+      "visual": "formula",
+      "id": "step_sxp-math-f1b004921221_02"
+    },
+    {
+      "step": 3,
+      "detail": "固定流程：先看根号内是否非负，再计算根号外乘积与根号内乘积，最后把根号内的完全平方因数开出来。",
+      "visual": "flow",
+      "id": "step_sxp-math-f1b004921221_03"
+    },
+    {
+      "step": 4,
+      "detail": "示范2√3×3√12：根号外得6，根号内得36，写成6√36；再把√36化成6，得到36。强调每一步都能写出依据。",
+      "visual": "formula",
+      "id": "step_sxp-math-f1b004921221_04"
+    },
+    {
+      "step": 5,
+      "detail": "用√(4×9)对比√(4+9)：前者是积，可拆成√4×√9；后者是和，不能拆。让学生说出判断理由。",
+      "visual": "table",
+      "id": "step_sxp-math-f1b004921221_05"
+    },
+    {
+      "step": 6,
+      "detail": "收束成口诀：乘法先合并，开方先拆平方；拆出平方因数后移到根号外，同类根式再合并系数。",
+      "visual": "flow",
+      "id": "step_sxp-math-f1b004921221_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "√2×√8=√16=8",
+      "why": "把√16当成16，漏掉开方结果。",
+      "fix": "先合并为√16，再算成4。",
+      "id": "mistake_sxp-math-f1b004921221_01"
+    },
+    {
+      "wrong": "√(4×9)=2×9=18",
+      "why": "只把4开方，9没有开方。",
+      "fix": "两个因数都要开方：√4×√9=2×3=6。",
+      "id": "mistake_sxp-math-f1b004921221_02"
+    },
+    {
+      "wrong": "√(-3)×√(-12)=√36=6",
+      "why": "两个被开方数都是负数，在实数范围不能作为二次根式直接相乘。",
+      "fix": "先判断非负；不满足条件时不套用公式。",
+      "id": "mistake_sxp-math-f1b004921221_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看根号内是不是非负数，再决定能否使用乘法公式。",
+    "方法：把根号外的数放一组，根号内的数放一组，分别相乘。",
+    "关键步：乘完后找被开方数里的完全平方因数，及时开出来并合并同类项。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：2√3·3√12。",
+      "answer": "36",
+      "steps": [
+        "根号外系数相乘：2×3=6。",
+        "根号内被开方数相乘：3×12=36，所以原式=6√36。",
+        "开方：√36=6，故6×6=36。"
+      ],
+      "check": "用近似值核对：2√3≈3.464，3√12≈10.392，两者乘积≈36；结果为非负数，符合算术平方根特点。",
+      "variants": [
+        "计算：4√2·5√2（答案：40）"
+      ],
+      "id": "example_sxp-math-f1b004921221_01"
+    },
+    {
+      "question": "化简：√(18×8)。",
+      "answer": "12",
+      "steps": [
+        "先把积放进一个根号：√(18×8)=√144。",
+        "因为12²=144，且12≥0，所以√144=12。",
+        "也可拆成√(9×2×4×2)=√9×√4×√2×√2=3×2×2=12。"
+      ],
+      "check": "被开方数18×8=144；12²=144，且结果取非负值，核对通过。",
+      "variants": [
+        "化简：√(12×27)（答案：18）"
+      ],
+      "id": "example_sxp-math-f1b004921221_02"
+    },
+    {
+      "question": "计算：(√5+√2)(√5-√2)。",
+      "answer": "3",
+      "steps": [
+        "识别为平方差形式：(a+b)(a-b)=a²-b²，其中a=√5，b=√2。",
+        "代入得(√5)²-(√2)²。",
+        "利用(√m)²=m（m≥0），得5-2=3。"
+      ],
+      "check": "展开时交叉项√5·√2与-√2·√5相互抵消，剩余5-2=3；结果非负。",
+      "variants": [
+        "计算：(√7+√3)(√7-√3)（答案：4）"
+      ],
+      "id": "example_sxp-math-f1b004921221_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据二次根式的乘法和除法、义务教育教科书·数学八年级上册目录",
+  "id": "sxp-math-f1b004921221",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第3章 二次根式 · 3.2 二次根式的乘法和除法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 22:11:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十四章 整式的乘法与因式分解",
+        "section_id": "pep_math_8a:4.1",
+        "section_title": "第十四章 整式的乘法与因式分解",
+        "pages": [
+          101,
+          132
+        ],
+        "score": 2.317,
+        "quote": "（犪＋犫）（犪－犫）＝犪２－犫２． 式乘法（犪＋犫）（狆＋狇）中狆＝犪，狇＝－犫的特也就是说，两个数的和与这两个数的差的积，等 殊情形．于这两个数的平方差．这个公式叫做（乘法的）平方差公式（ｆｏｒｍｕｌａｆｏｒｔｈｅｄｉｆｆｅｒｅｎｃｅｏｆｓｑｕａｒｅｓ）．（p.114）即两个数的平方差，等于这两个数的和与这两个数的差的积．例３ 分解因式：（１）４狓２－９；（２）（狓＋狆）２－（狓＋狇）２．分析：在（１）中，４狓２＝（２狓）２，９＝３２，４狓２－９＝（２狓）２－３２，即可用平方差公式分解因式；在（２）中，把狓＋狆…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：公式成立的前提：a≥0，b≥0，负数不能直接套用。",
+    "能在题目情境中运用：乘法：√a·√b=√(ab)，根号外系数相乘，根号内因数相乘。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：2√3·3√12。",
+    "response_levels": {
+      "gap": "出现典型错误：√2×√8=√16=8（原因：把√16当成16，漏掉开方结果。）",
+      "partial": "能复述部分结论（如：公式成立的前提：a≥0，b≥0，负数不能直接套用。），但步骤不完整或缺少依据与检查。",
+      "full": "36；并能说明依据：根号外系数相乘：2×3=6。；检查：用近似值核对：2√3≈3.464，3√12≈10.392，两者乘积≈36；结果为非负数，符合算术平方根特点。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f1b004921221_01",
+        "pattern": "√2×√8=√16=8",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：√2×√8=√16=8",
+        "next_move": "先合并为√16，再算成4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f1b004921221_02",
+        "pattern": "√(4×9)=2×9=18",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√(4×9)=2×9=18",
+        "next_move": "两个因数都要开方：√4×√9=2×3=6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f1b004921221_03",
+        "pattern": "√(-3)×√(-12)=√36=6",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√(-3)×√(-12)=√36=6",
+        "next_move": "先判断非负；不满足条件时不套用公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:4.1",
+      "page": 101,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十四章 整式的乘法与因式分解",
+      "section_title": "第十四章 整式的乘法与因式分解",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.317,
+      "review": "mapped"
+    }
+  ]
+}

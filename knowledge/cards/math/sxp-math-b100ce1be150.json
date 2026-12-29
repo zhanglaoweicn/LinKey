@@ -1,0 +1,182 @@
+{
+  "title": "一次函数与坐标轴交点：代零求点法",
+  "definition": "一次函数 y=kx+b（k≠0）与坐标轴的交点，是把另一个坐标取0后解一元一次方程得到的点：与x轴交于(-b/k,0)，与y轴交于(0,b)。",
+  "key_points": [
+    "与x轴相交时，交点纵坐标为0，令y=0解x。",
+    "与y轴相交时，交点横坐标为0，令x=0得y=b。",
+    "交点写成有序数对：横轴点为(x,0)，纵轴点为(0,y)。",
+    "k≠0保证一次函数图象不是水平线，横轴交点可求。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认坐标轴特征",
+      "detail": "在坐标平面画一条一次函数直线，让学生观察：横轴上点的纵坐标都是0，纵轴上点的横坐标都是0；交点还必须在直线上。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b100ce1be150_01"
+    },
+    {
+      "step": "求纵轴交点",
+      "detail": "把x=0代入y=kx+b，得y=k×0+b=b，所以与y轴交于(0,b)。强调先算乘法，再写有序数对。",
+      "visual": "formula",
+      "id": "step_sxp-math-b100ce1be150_02"
+    },
+    {
+      "step": "求横轴交点",
+      "detail": "把y=0代入y=kx+b，得kx+b=0。按移项得kx=-b、化系数得x=-b/k的顺序求解，所以与x轴交于(-b/k,0)。",
+      "visual": "formula",
+      "id": "step_sxp-math-b100ce1be150_03"
+    },
+    {
+      "step": "整理解题流程",
+      "detail": "遇到具体式子先定向：求横轴交点就令y=0，求纵轴交点就令x=0；接着解方程或代入计算；最后写成有序数对并回代核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-b100ce1be150_04"
+    },
+    {
+      "step": "防写反坐标",
+      "detail": "强调顺序：求横轴点时，最终点形如(x,0)，不能只写一个x；求纵轴点时，最终点形如(0,y)。写错时回到坐标轴特征重新判断。",
+      "visual": "labeled",
+      "id": "step_sxp-math-b100ce1be150_05"
+    },
+    {
+      "step": "小练标图",
+      "detail": "用y=3x-9小练：令x=0，得y=-9；令y=0，3x-9=0，移项得3x=9，化系数得x=3，最后标出(0,-9)、(3,0)。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b100ce1be150_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把y=kx+b与x轴交点写成(0,b)。",
+      "why": "只记住代入x=0的结果，却没有看横轴上纵坐标应为0。",
+      "fix": "求x轴交点先令y=0解x，写成(x,0)；求y轴交点才令x=0。",
+      "id": "mistake_sxp-math-b100ce1be150_01"
+    },
+    {
+      "wrong": "由kx+b=0直接写出x=b/k。",
+      "why": "移项时漏掉变号，符号与通式不一致。",
+      "fix": "先移项得kx=-b，再化系数得x=-b/k。",
+      "id": "mistake_sxp-math-b100ce1be150_02"
+    },
+    {
+      "wrong": "把x轴交点只写成3，不写(3,0)。",
+      "why": "交点是点，必须用有序数对表示。",
+      "fix": "把求出的横坐标放前面，再补纵坐标0，写成(3,0)并回代。",
+      "id": "mistake_sxp-math-b100ce1be150_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目要找哪条轴上的交点，横轴点纵坐标固定为0，纵轴点横坐标固定为0。",
+    "求横轴交点就把y=0代入函数式；求纵轴交点就把x=0代入函数式。",
+    "若代入后得到kx+b=0，先移项使含x项单独在一边，再合并、化系数，最后补上纵坐标为0。"
+  ],
+  "example_problems": [
+    {
+      "question": "求一次函数 y=2x-6 与两坐标轴的交点。",
+      "answer": "与x轴交于(3,0)，与y轴交于(0,-6)。",
+      "steps": [
+        "求与y轴交点：令x=0，得y=2×0-6；先算乘法得y=0-6；合并得y=-6，所以交点为(0,-6)。",
+        "求与x轴交点：令y=0，得2x-6=0；移项得2x=6；化系数得x=3，所以交点为(3,0)。"
+      ],
+      "check": "把(3,0)代入原式，右边=2×3-6=0，与y相同且纵坐标为0；把(0,-6)代入，右边=2×0-6=-6，与y相同且横坐标为0。",
+      "variants": [
+        "求 y=2x+8 与坐标轴的交点（与x轴交于(-4,0)，与y轴交于(0,8)）。",
+        "求 y=-3x+6 与坐标轴的交点（与x轴交于(2,0)，与y轴交于(0,6)）。"
+      ],
+      "id": "example_sxp-math-b100ce1be150_01"
+    },
+    {
+      "question": "已知一次函数 y=kx+4 与x轴交于(-2,0)，求k的值。",
+      "answer": "k=2。",
+      "steps": [
+        "交点(-2,0)在x轴上，把x=-2、y=0代入y=kx+4，得0=-2k+4。",
+        "把-2k移到左边，得2k=4。",
+        "化系数，两边同除以2，得k=2。"
+      ],
+      "check": "当k=2时，函数为y=2x+4；取x=-2，y=2×(-2)+4=-4+4=0，点与给定交点一致。",
+      "variants": [
+        "若 y=kx-9 与x轴交于(3,0)，求k（k=3）。",
+        "若 y=-2x+b 与x轴交于(5,0)，求b（b=10）。"
+      ],
+      "id": "example_sxp-math-b100ce1be150_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据一次函数图象、七年级上第六章《一次函数》目录",
+  "id": "sxp-math-b100ce1be150",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第六章 一次函数 · 3 一次函数的图象",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:32:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：与x轴相交时，交点纵坐标为0，令y=0解x。",
+    "能在题目情境中运用：与y轴相交时，交点横坐标为0，令x=0得y=b。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求一次函数 y=2x-6 与两坐标轴的交点。",
+    "response_levels": {
+      "gap": "出现典型错误：把y=kx+b与x轴交点写成(0,b)。（原因：只记住代入x=0的结果，却没有看横轴上纵坐标应为0。）",
+      "partial": "能复述部分结论（如：与x轴相交时，交点纵坐标为0，令y=0解x。），但步骤不完整或缺少依据与检查。",
+      "full": "与x轴交于(3,0)，与y轴交于(0,-6)。；并能说明依据：求与y轴交点：令x=0，得y=2×0-6；先算乘法得y=0-6；合并得y=-6，所以交点为(0,-6)。；检查：把(3,0)代入原式，右边=2×3-6=0，与y相同且纵坐标为0；把(0,-6)代入，右边=2×0-6=-6，与y相同且横坐标为0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b100ce1be150_01",
+        "pattern": "把y=kx+b与x轴交点写成(0,b)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把y=kx+b与x轴交点写成(0,b)。",
+        "next_move": "求x轴交点先令y=0解x，写成(x,0)；求y轴交点才令x=0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b100ce1be150_02",
+        "pattern": "由kx+b=0直接写出x=b/k。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：由kx+b=0直接写出x=b/k。",
+        "next_move": "先移项得kx=-b，再化系数得x=-b/k。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b100ce1be150_03",
+        "pattern": "把x轴交点只写成3，不写(3,0)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把x轴交点只写成3，不写(3,0)。",
+        "next_move": "把求出的横坐标放前面，再补纵坐标0，写成(3,0)并回代。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

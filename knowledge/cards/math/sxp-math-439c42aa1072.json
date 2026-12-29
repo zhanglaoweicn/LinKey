@@ -1,0 +1,212 @@
+{
+  "title": "整十数除两、三位数：想乘定商，余数要比除数小",
+  "definition": "整十数除两、三位数，就是把除数看成几个十，借乘法口诀想“几个十乘几最接近被除数”，逐位定商，并让余数小于除数。",
+  "key_points": [
+    "先把整十数看作几个十，用表内乘法找接近的积。",
+    "从高位想起，除到哪一位，商就写到哪一位。",
+    "乘积不能大于当前想分的数，余数必须小于除数。",
+    "验算用除数×商＋余数＝被除数，别漏余数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清对象",
+      "detail": "先圈出被除数和整十数除数，判断是两位数还是三位数；把整十数想成几个十，明确要看它能在被除数里分几次。",
+      "visual": "flow",
+      "id": "step_sxp-math-439c42aa1072_01"
+    },
+    {
+      "step": "想乘定商",
+      "detail": "用表内乘法想乘定商：找“除数的十数×几”最接近“被除数里的十数”，并且乘积不能超过它，再把几写在商上。",
+      "visual": "table",
+      "id": "step_sxp-math-439c42aa1072_02"
+    },
+    {
+      "step": "确定商位",
+      "detail": "从高位开始处理。两位数通常先看几个十；三位数先取前两位表示的十数去比，不够分再把个位并进来想。",
+      "visual": "flow",
+      "id": "step_sxp-math-439c42aa1072_03"
+    },
+    {
+      "step": "检查余数",
+      "detail": "算出当前乘积后，用被除数减去它得到余数；若余数等于或大于除数，说明还能再分一份，商要调大。",
+      "visual": "number-line",
+      "id": "step_sxp-math-439c42aa1072_04"
+    },
+    {
+      "step": "规范验算",
+      "detail": "最后按除数×商＋余数＝被除数验算，同时检查余数小于除数；两步都通过，结果才可靠。",
+      "visual": "flow",
+      "id": "step_sxp-math-439c42aa1072_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "80÷20算成40，因为8÷2=4后又添了一个0。",
+      "why": "把整十数都化成十数后，得到的4就是原式的商，不需再补0；补0会把结果扩大10倍。",
+      "fix": "用20×4=80核对，商写4。",
+      "id": "mistake_sxp-math-439c42aa1072_01"
+    },
+    {
+      "wrong": "170÷40写成商3余50。",
+      "why": "50里还能再分出一个40，余数比除数大，说明商小了。",
+      "fix": "把商调成4，算40×4=160，余10。",
+      "id": "mistake_sxp-math-439c42aa1072_02"
+    },
+    {
+      "wrong": "240÷60写成商3余60。",
+      "why": "余数等于除数时还可以再分一份，结果不能停在这里。",
+      "fix": "想60×4=240，余数应为0。",
+      "id": "mistake_sxp-math-439c42aa1072_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住除数，把整十数看成几个十，再去看被除数里有几个这样的“十数”。",
+    "方法：用乘法口诀找最接近且不超过的数，先得到一个可能的商。",
+    "关键步：用被除数减去除数与商的乘积，再看剩下的数是否比除数小。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：80÷20",
+      "answer": "4",
+      "steps": [
+        "20是2个十，80是8个十，问题就是看8个十里面有几个2个十。",
+        "想乘法：2×4=8，所以20×4=80。",
+        "正好分完，没有剩余，商是4。"
+      ],
+      "check": "20×4+0=80，与被除数相同，且余数0小于除数20。",
+      "variants": [
+        "60÷20=（3）",
+        "90÷30=（3）",
+        "120÷40=（3）"
+      ],
+      "id": "example_sxp-math-439c42aa1072_01"
+    },
+    {
+      "question": "计算：170÷40",
+      "answer": "4余10",
+      "steps": [
+        "40是4个十，170可以看作17个十，先看17个十里面最多有几个4个十。",
+        "想乘法：4×4=16，4×5=20太大，所以商定为4。",
+        "算乘积：40×4=160。",
+        "求剩余：170-160=10，10小于40，不能再分出一个40。"
+      ],
+      "check": "40×4+10=170，且余数10小于除数40，结果正确。",
+      "variants": [
+        "150÷40=（3余30）",
+        "230÷50=（4余30）",
+        "310÷60=（5余10）"
+      ],
+      "id": "example_sxp-math-439c42aa1072_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据数与运算、义务教育教科书·数学三年级下册·4 两位数乘两位数",
+  "id": "sxp-math-439c42aa1072",
+  "subject": "math",
+  "grade": "三年级下",
+  "chapter": "二 用两位数乘除 · 整十数除两、三位数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:50:44",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_3b",
+        "book_title": "义务教育教科书·数学三年级下册",
+        "chapter_title": "4 两位数乘两位数",
+        "section_id": "pep_math_3b:4.1",
+        "section_title": "4 两位数乘两位数",
+        "pages": [
+          43,
+          58
+        ],
+        "score": 1.501,
+        "quote": "小组讨论：乘数是两位数的乘法怎样计算？1. 先用一个乘数个位上的数去乘另一个乘数，得数的末位与乘数的 位对齐。2. 再用这个乘数十位上的数去乘另一个乘数，得数的末位与乘数的 位对齐。3. 然后把两次乘得的数加起来。做一做2 3 5 4 4 7 7 8 × × × × 3 4 2 9 6 2 8 2（p.48）（2） 参赛队员来自6个年级，每个年级有3个班。平均每班参赛的有多少人？我会计算两位数乘两位数了。我的收获是：本单元结束了，你有什么收获？成长小档案53（p.58）"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先把整十数看作几个十，用表内乘法找接近的积。",
+    "能在题目情境中运用：从高位想起，除到哪一位，商就写到哪一位。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：80÷20",
+    "response_levels": {
+      "gap": "出现典型错误：80÷20算成40，因为8÷2=4后又添了一个0。（原因：把整十数都化成十数后，得到的4就是原式的商，不需再补0；补0会把结果扩大10倍。）",
+      "partial": "能复述部分结论（如：先把整十数看作几个十，用表内乘法找接近的积。），但步骤不完整或缺少依据与检查。",
+      "full": "4；并能说明依据：20是2个十，80是8个十，问题就是看8个十里面有几个2个十。；检查：20×4+0=80，与被除数相同，且余数0小于除数20。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-439c42aa1072_01",
+        "pattern": "80÷20算成40，因为8÷2=4后又添了一个0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：80÷20算成40，因为8÷2=4后又添了一个0。",
+        "next_move": "用20×4=80核对，商写4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-439c42aa1072_02",
+        "pattern": "170÷40写成商3余50。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：170÷40写成商3余50。",
+        "next_move": "把商调成4，算40×4=160，余10。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-439c42aa1072_03",
+        "pattern": "240÷60写成商3余60。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：240÷60写成商3余60。",
+        "next_move": "想60×4=240，余数应为0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_3b",
+      "section_id": "pep_math_3b:4.1",
+      "page": 43,
+      "book_title": "义务教育教科书·数学三年级下册",
+      "chapter_title": "4 两位数乘两位数",
+      "section_title": "4 两位数乘两位数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.501,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "title": "电磁波的海洋：用 c=λf 拆解波速、波长与频率",
+  "definition": "电磁波是变化的电场和磁场交替产生并由近及远传播的能量形式，不需要介质，真空中以光速传播，且满足 c=λf。",
+  "key_points": [
+    "电磁波由变化的电流（振荡电路）激发，传播不需要介质，真空中的速度约为3×10^8 m/s。",
+    "波速、波长、频率的关系为 c=λf；计算前先把 MHz、GHz、nm 等换算成国际单位。",
+    "电磁波谱按频率由低到高包括无线电波、微波、红外线、可见光、紫外线、X射线、γ射线。",
+    "广播、电视、手机等利用电磁波携带信息；不同波段传播特性和用途不同。",
+    "过强电磁辐射可能影响健康；金属外壳或金属网可屏蔽电磁波，合理使用可降低风险。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境导入",
+      "detail": "展示手机来电时附近收音机出现杂音，提问：声音靠空气传播，手机信号又靠什么穿越空间？引出电磁波。",
+      "visual": "illustration",
+      "id": "step_physics-079_01"
+    },
+    {
+      "step": "认识产生",
+      "detail": "用振荡电路模型说明：电流周期性变化→磁场变化→电场变化，交替向远处传播，形成电磁波。",
+      "visual": "circuit",
+      "id": "step_physics-079_02"
+    },
+    {
+      "step": "验证传播",
+      "detail": "把响铃手机放入可抽气的玻璃罩，抽气后仍能接通，说明电磁波不需要介质，真空也能传播。",
+      "visual": "illustration",
+      "id": "step_physics-079_03"
+    },
+    {
+      "step": "建立关系",
+      "detail": "在波形图上标出相邻波峰距离为波长λ、1 s内振动次数为频率f，结合波速定义推出 c=λf。",
+      "visual": "formula",
+      "id": "step_physics-079_04"
+    },
+    {
+      "step": "单位与计算",
+      "detail": "示范：100 MHz=1×10^8 Hz，λ=c/f=3×10^8/(1×10^8)=3 m；强调先换算再代入。",
+      "visual": "formula",
+      "id": "step_physics-079_05"
+    },
+    {
+      "step": "谱系与应用",
+      "detail": "按频率从低到高排列电磁波谱，连线到广播、微波炉、遥感、消毒、透视等应用，讨论屏蔽与防护。",
+      "visual": "chart",
+      "id": "step_physics-079_06"
+    },
+    {
+      "step": "信息传递流程",
+      "detail": "用“信息→调制→天线发射→空间传播→接收解调”流程解释手机通信，指出金属屏蔽会阻断信号。",
+      "visual": "flow",
+      "id": "step_physics-079_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "真空不能传播电磁波，所以宇航员在太空只能靠声波交流。",
+      "why": "把声波需要介质的特点套到电磁波上。",
+      "fix": "对比真空罩实验：抽气后铃声减弱但手机信号仍通，说明电磁波不需要介质。",
+      "id": "mistake_physics-079_01"
+    },
+    {
+      "wrong": "频率是 100 MHz 的电磁波，直接代入 c=λf 得 λ=3×10^8/100=3×10^6 m。",
+      "why": "没有把 MHz 换算成 Hz，单位不统一。",
+      "fix": "先写 100 MHz=1×10^8 Hz，再代入公式，注意量纲。",
+      "id": "mistake_physics-079_02"
+    },
+    {
+      "wrong": "电磁波的波长越长，频率就越高。",
+      "why": "误以为波长和频率同向变化，忽略波速不变。",
+      "fix": "由 c=λf 且 c 一定，λ 与 f 成反比，波长越长频率越低。",
+      "id": "mistake_physics-079_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目给的是频率还是波长，明确要求的是另一个量。",
+    "方法：把 MHz、GHz、nm 等单位先换算成 Hz、m，再写出 c=λf。",
+    "关键步：由 c=λf 解出未知量，代入 c=3×10^8 m/s，最后检查单位与数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "某广播电台发射频率为 100 MHz 的电磁波，求它的波长（c 取 3×10^8 m/s）。",
+      "answer": "3 m",
+      "steps": [
+        "100 MHz=100×10^6 Hz=1×10^8 Hz。",
+        "由 c=λf 得 λ=c/f。",
+        "λ=(3×10^8 m/s)/(1×10^8 Hz)=3 m。"
+      ],
+      "check": "量纲：m/s÷Hz=m；验算 λf=3 m×1×10^8 Hz=3×10^8 m/s=c。",
+      "variants": [
+        "若频率改为 50 MHz，波长是多少？（6 m）",
+        "若波长改为 1.5 m，频率是多少？（2×10^8 Hz）"
+      ],
+      "id": "example_physics-079_01"
+    },
+    {
+      "question": "某手机使用的电磁波频率为 2.4 GHz，求其波长（c 取 3×10^8 m/s）。",
+      "answer": "0.125 m",
+      "steps": [
+        "2.4 GHz=2.4×10^9 Hz。",
+        "由 c=λf 得 λ=c/f。",
+        "λ=(3×10^8 m/s)/(2.4×10^9 Hz)=0.125 m。"
+      ],
+      "check": "量纲：m/s÷Hz=m；验算 λf=0.125 m×2.4×10^9 Hz=3×10^8 m/s=c。",
+      "variants": [
+        "若频率为 5 GHz，波长是多少？（0.06 m）",
+        "若波长为 0.1 m，频率是多少？（3×10^9 Hz）"
+      ],
+      "id": "example_physics-079_02"
+    },
+    {
+      "question": "可见光的波长约为 600 nm，求其频率（c 取 3×10^8 m/s）。",
+      "answer": "5×10^14 Hz",
+      "steps": [
+        "600 nm=600×10^-9 m=6×10^-7 m。",
+        "由 c=λf 得 f=c/λ。",
+        "f=(3×10^8 m/s)/(6×10^-7 m)=5×10^14 Hz。"
+      ],
+      "check": "量纲：m/s÷m=1/s=Hz；验算 λf=6×10^-7 m×5×10^14 Hz=3×10^8 m/s=c。",
+      "variants": [
+        "若波长为 400 nm，频率是多少？（7.5×10^14 Hz）",
+        "若频率为 6×10^14 Hz，波长是多少？（5×10^-7 m，即500 nm）"
+      ],
+      "id": "example_physics-079_03"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "illustration",
+    "formula",
+    "chart",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准“电磁波”条目、人教版九年级物理全一册“信息的传递”章目录",
+  "id": "physics-079",
+  "subject": "physics",
+  "grade": "九年级下",
+  "chapter": "信息的传递",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电磁波由变化的电流（振荡电路）激发，传播不需要介质，真空中的速度约为3×10^8 m/s。",
+    "能在题目情境中运用：波速、波长、频率的关系为 c=λf；计算前先把 MHz、GHz、nm 等换算成国际单位。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某广播电台发射频率为 100 MHz 的电磁波，求它的波长（c 取 3×10^8 m/s）。",
+    "response_levels": {
+      "gap": "出现典型错误：真空不能传播电磁波，所以宇航员在太空只能靠声波交流。（原因：把声波需要介质的特点套到电磁波上。）",
+      "partial": "能复述部分结论（如：电磁波由变化的电流（振荡电路）激发，传播不需要介质，真空中的速度约为3×10^8 m/s。），但步骤不完整或缺少依据与检查。",
+      "full": "3 m；并能说明依据：100 MHz=100×10^6 Hz=1×10^8 Hz。；检查：量纲：m/s÷Hz=m；验算 λf=3 m×1×10^8 Hz=3×10^8 m/s=c。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-079_01",
+        "pattern": "真空不能传播电磁波，所以宇航员在太空只能靠声波交流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：真空不能传播电磁波，所以宇航员在太空只能靠声波交流。",
+        "next_move": "对比真空罩实验：抽气后铃声减弱但手机信号仍通，说明电磁波不需要介质。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-079_02",
+        "pattern": "频率是 100 MHz 的电磁波，直接代入 c=λf 得 λ=3×10^8/100=3×10^6 m。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：频率是 100 MHz 的电磁波，直接代入 c=λf 得 λ=3×10^8/100=3×10^6 m。",
+        "next_move": "先写 100 MHz=1×10^8 Hz，再代入公式，注意量纲。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-079_03",
+        "pattern": "电磁波的波长越长，频率就越高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电磁波的波长越长，频率就越高。",
+        "next_move": "由 c=λf 且 c 一定，λ 与 f 成反比，波长越长频率越低。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:9.4",
+      "page": 170,
+      "quote": "电磁波在真空中的传播速度是c =2.997 924 58×108 m/s ≈3×105 km/s",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.333
+    }
+  ]
+}

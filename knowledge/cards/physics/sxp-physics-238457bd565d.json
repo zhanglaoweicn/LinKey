@@ -1,0 +1,184 @@
+{
+  "title": "轮船承载与排水量：漂浮平衡与排液质量法",
+  "definition": "轮船承载与排水量是利用船静止漂浮时浮力等于船和货物总重、又等于排开水重力，把排开水质量换算成可载货质量的方法。",
+  "key_points": [
+    "排水量通常指满载时排开水的质量，常用吨表示。",
+    "漂浮平衡：F浮=G船+G货；阿基米德：F浮=G排。",
+    "两式联立得m排=m船+m货，可载货质量等于排水量减空船质量。",
+    "换液体时船总重不变，液体密度变大则排开体积变小。",
+    "代入前把吨换成千克，ρ液取水的密度而非轮船密度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "用资料卡展示我国造船与航海成就，按“查资料—记数据—辨含义—作解释”的流程，引出排水量为什么能反映承载能力。",
+      "visual": "flow",
+      "id": "step_sxp-physics-238457bd565d_01"
+    },
+    {
+      "step": "受力建模",
+      "detail": "把轮船和货物合成一个整体，画竖直向下的总重和竖直向上的浮力；静止漂浮时二力平衡。",
+      "visual": "forces",
+      "id": "step_sxp-physics-238457bd565d_02"
+    },
+    {
+      "step": "建立关系",
+      "detail": "写F浮=G总，再用阿基米德原理写F浮=G排=m排g；同一浮力相等，比较两式得到质量关系。",
+      "visual": "formula",
+      "id": "step_sxp-physics-238457bd565d_03"
+    },
+    {
+      "step": "规范计算",
+      "detail": "示范吨到千克的换算，强调先统一国际单位再代入；浮力公式中的ρ液只取所在液体的密度。",
+      "visual": "table",
+      "id": "step_sxp-physics-238457bd565d_04"
+    },
+    {
+      "step": "迁移比较",
+      "detail": "比较淡水与海水：总质量不变时浮力不变，ρ液增大则V排减小，可用吃水深浅作定性解释。",
+      "visual": "bars",
+      "id": "step_sxp-physics-238457bd565d_05"
+    },
+    {
+      "step": "实践输出",
+      "detail": "小组完成实践卡：选一项我国造船或航海成果，记录船型、用途、排水量和资料来源，并用流程图说明物理联系。",
+      "visual": "flow",
+      "id": "step_sxp-physics-238457bd565d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把排水量8000 t当成轮船能装8000 t货物。",
+      "why": "排水量是排开水质量，漂浮时等于船和货物总质量，不是单指货物。",
+      "fix": "先写m排=m船+m货，再用m货=m排-m船。",
+      "id": "mistake_sxp-physics-238457bd565d_01"
+    },
+    {
+      "wrong": "把阿基米德原理中的ρ写成轮船或货物的密度。",
+      "why": "ρ液只由周围液体决定，浮力的排液项与船体材料密度无直接代入关系。",
+      "fix": "圈出“在哪种水中”，把ρ水或ρ海水代入。",
+      "id": "mistake_sxp-physics-238457bd565d_02"
+    },
+    {
+      "wrong": "未换算单位就用8000×10计算浮力。",
+      "why": "吨不是国际单位，力和质量公式中质量要用千克。",
+      "fix": "先算8000t=8.0×10^6kg，再代入G=mg。",
+      "id": "mistake_sxp-physics-238457bd565d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把船和货物看成一个整体，只看静止漂浮时的竖直受力。",
+    "方法：把漂浮平衡式与阿基米德原理联立，比较两边的重力表达式。",
+    "关键步：先把吨化成千克，再由m排=m船+m货求货物质量，最后按需求浮力。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：一艘轮船满载时漂浮，排水量为8000 t，空船质量为2.0×10^6 kg。已知g=10N/kg，求满载时可装货物的质量和此时受到的浮力。",
+      "answer": "可装货物质量为6.0×10^6 kg（6000t），浮力为8.0×10^7N。",
+      "steps": [
+        "单位换算：8000t=8.0×10^6kg。",
+        "满载漂浮：F浮=G总=(m船+m货)g；阿基米德原理：F浮=G排=m排g。",
+        "两式相等且g相同，得m排=m船+m货。",
+        "m货=8.0×10^6kg-2.0×10^6kg=6.0×10^6kg=6000t。",
+        "F浮=m排g=8.0×10^6kg×10N/kg=8.0×10^7N。"
+      ],
+      "check": "用G总核对：(2.0×10^6+6.0×10^6)kg×10N/kg=8.0×10^7N；kg×N/kg=N，量纲为力。",
+      "variants": "变式：空船质量2.5×10^6kg、排水量7000t，满载可装货物质量为（4500t）。",
+      "id": "example_sxp-physics-238457bd565d_01"
+    },
+    {
+      "question": "自编题：一艘轮船总质量为3.0×10^6kg，先在淡水（ρ=1.0×10^3kg/m^3）中漂浮，后驶入海水（ρ=1.03×10^3kg/m^3）仍漂浮。已知g=10N/kg，求淡水中排开水的体积，并判断驶入海水后排开体积怎样变化。",
+      "answer": "淡水中V排=3.0×10^3m^3；驶入海水后V排约2.91×10^3m^3，变小。",
+      "steps": [
+        "单位已为国际单位：m=3.0×10^6kg，ρ淡=1.0×10^3kg/m^3，ρ海=1.03×10^3kg/m^3。",
+        "船总重不变且漂浮，F浮=G总=mg=3.0×10^7N。",
+        "由F浮=ρ液gV排，注意ρ液是淡水或海水的密度，不是船的密度。",
+        "V淡=3.0×10^7N÷(1.0×10^3kg/m^3×10N/kg)=3.0×10^3m^3。",
+        "V海=3.0×10^7N÷(1.03×10^3kg/m^3×10N/kg)≈2.91×10^3m^3，故变小。"
+      ],
+      "check": "代回：ρ淡gV淡=1.0×10^3×10×3.0×10^3=3.0×10^7N；ρ海gV海≈3.0×10^7N，均等于G总；单位(kg/m^3)(N/kg)m^3=N。",
+      "variants": "变式：总质量4.0×10^6kg的船在淡水中漂浮，排开水体积为（4.0×10^3m^3）。",
+      "id": "example_sxp-physics-238457bd565d_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table",
+    "bars"
+  ],
+  "source": "自写讲义；依据浮力应用主题、八年级全一册第九章目录",
+  "id": "sxp-physics-238457bd565d",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第九章 浮力 · 实践活动：调研我国造船与航海方面的成就",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 07:37:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：排水量通常指满载时排开水的质量，常用吨表示。",
+    "能在题目情境中运用：漂浮平衡：F浮=G船+G货；阿基米德：F浮=G排。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：一艘轮船满载时漂浮，排水量为8000 t，空船质量为2.0×10^6 kg。已知g=10N/kg，求满载时可装货物的质量和此时受到的浮力。",
+    "response_levels": {
+      "gap": "出现典型错误：把排水量8000 t当成轮船能装8000 t货物。（原因：排水量是排开水质量，漂浮时等于船和货物总质量，不是单指货物。）",
+      "partial": "能复述部分结论（如：排水量通常指满载时排开水的质量，常用吨表示。），但步骤不完整或缺少依据与检查。",
+      "full": "可装货物质量为6.0×10^6 kg（6000t），浮力为8.0×10^7N。；并能说明依据：单位换算：8000t=8.0×10^6kg。；检查：用G总核对：(2.0×10^6+6.0×10^6)kg×10N/kg=8.0×10^7N；kg×N/kg=N，量纲为力。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-238457bd565d_01",
+        "pattern": "把排水量8000 t当成轮船能装8000 t货物。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把排水量8000 t当成轮船能装8000 t货物。",
+        "next_move": "先写m排=m船+m货，再用m货=m排-m船。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-238457bd565d_02",
+        "pattern": "把阿基米德原理中的ρ写成轮船或货物的密度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把阿基米德原理中的ρ写成轮船或货物的密度。",
+        "next_move": "圈出“在哪种水中”，把ρ水或ρ海水代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-238457bd565d_03",
+        "pattern": "未换算单位就用8000×10计算浮力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：未换算单位就用8000×10计算浮力。",
+        "next_move": "先算8000t=8.0×10^6kg，再代入G=mg。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "title": "液体压强随深度与密度变化：控制变量与 p=ρgh 计算",
+  "definition": "液体静止时，某点压强由液体密度和到液面的竖直深度决定，各方向大小相同，计算式为 p=ρgh。",
+  "key_points": [
+    "h 是液面到研究点的竖直距离，不是该点到容器底的距离。",
+    "同一液体同一深度，向各个方向的压强相等。",
+    "同种液体中，深度越大压强越大；深度加倍，压强也加倍。",
+    "同一深度处，ρ 越大压强越大；ρ 必须取液体密度。",
+    "计算前把长度换成 m、密度换成 kg/m³，结果单位为 Pa。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "用手压带橡皮膜的探头或观察侧壁小孔喷水，让学生确认液体内部也会产生压强；把“是否有压强”与“压强大小”分开。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-3ed81761c5be_01"
+    },
+    {
+      "step": "2",
+      "detail": "把线索整理为方向、深度 h、液体密度 ρ：转探头方向只检验同深度各向相等；比较深度或密度时一次只改一个因素。",
+      "visual": "flow",
+      "id": "step_sxp-physics-3ed81761c5be_02"
+    },
+    {
+      "step": "3",
+      "detail": "在水中保持探头方向不变，逐次加深探头，观察压强计液面高度差增大；用深度变化解释高度差变化，归纳深度影响。",
+      "visual": "plot",
+      "id": "step_sxp-physics-3ed81761c5be_03"
+    },
+    {
+      "step": "4",
+      "detail": "在相同深度、相同方向下换用不同液体，比较压强计液面高度差；密度大的一侧高度差更大，说明密度参与决定压强。",
+      "visual": "bars",
+      "id": "step_sxp-physics-3ed81761c5be_04"
+    },
+    {
+      "step": "5",
+      "detail": "建立计算模型 p=ρgh：h 从液面竖直量到研究点，ρ 是该点所在液体的密度；先换成 m、kg/m³，再代入求 Pa。",
+      "visual": "formula",
+      "id": "step_sxp-physics-3ed81761c5be_05"
+    },
+    {
+      "step": "6",
+      "detail": "按“找液体—定深度—看方向—比变量—代公式—核单位”复述解题流程，把实验结论和计算题连起来。",
+      "visual": "flow",
+      "id": "step_sxp-physics-3ed81761c5be_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把探头到容器底的距离当作深度 h。",
+      "why": "深度必须从液面竖直向下量，容器底位置不参与公式。",
+      "fix": "画图先标液面，再从液面竖直量到研究点。",
+      "id": "mistake_sxp-physics-3ed81761c5be_01"
+    },
+    {
+      "wrong": "换盐水后仍用水的密度代入 p=ρgh。",
+      "why": "ρ 指研究点所在液体密度，不是物体密度，也不是原来液体密度。",
+      "fix": "读题圈出液体种类和 ρ，换算成 kg/m³ 后代入。",
+      "id": "mistake_sxp-physics-3ed81761c5be_02"
+    },
+    {
+      "wrong": "同一深度换探头方向，认为向下压强最大。",
+      "why": "静止液体同一深度向各方向压强相等，方向改变不比较大小。",
+      "fix": "只比较深度和密度，探头方向只用于验证各向相等。",
+      "id": "mistake_sxp-physics-3ed81761c5be_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看研究点在哪种液体中，再找它到液面的竖直深度。",
+    "比较大小时一次只改一个因素，深度或密度不能同时变。",
+    "把 cm、g/cm³ 等先换成 m、kg/m³，再代入压强关系式并核对单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "在水中距液面 30 cm 处取一点，水的密度取 1.0×10³ kg/m³，取 g=10N/kg。不计大气压，求该点水产生的压强；若把探头方向由向上改为向下，读数是否改变？",
+      "answer": "3.0×10³ Pa；改变探头方向后读数不变。",
+      "steps": [
+        "30 cm=0.30 m，ρ水=1.0×10³ kg/m³，g=10N/kg。",
+        "p=ρgh=1.0×10³×10×0.30=3.0×10³ Pa。",
+        "同一深度处液体向各方向压强相等，所以探头转向后读数不变。"
+      ],
+      "check": "kg/m³×N/kg×m=N/m²=Pa，深度已用 m，结果与水中几十厘米深处压强相符。",
+      "variants": [
+        "在水中距液面 0.50 m 处，水的密度取 1.0×10³ kg/m³，取 g=10N/kg，求水产生的压强（答案：5.0×10³ Pa）。"
+      ],
+      "id": "example_sxp-physics-3ed81761c5be_01"
+    },
+    {
+      "question": "同一容器中装有水，A 点距液面 20 cm，B 点距液面 50 cm，水的密度取 1.0×10³ kg/m³，取 g=10N/kg。求 A、B 两点水产生的压强比和 B 点压强。",
+      "answer": "pA:pB=2:5；B 点压强为 5.0×10³ Pa。",
+      "steps": [
+        "20 cm=0.20 m，50 cm=0.50 m。",
+        "同为水，p 与 h 成正比，所以 pA:pB=0.20:0.50=2:5。",
+        "pB=1.0×10³×10×0.50=5.0×10³ Pa。"
+      ],
+      "check": "pA=2.0×10³ Pa，pB=5.0×10³ Pa，二者之比确为 2:5；单位为 Pa。",
+      "variants": [
+        "两处都在水中，深度分别为 0.10 m 和 0.30 m，取 g=10N/kg，求压强比（答案：1:3）。"
+      ],
+      "id": "example_sxp-physics-3ed81761c5be_02"
+    },
+    {
+      "question": "水和某油中各有一点，距液面均为 0.10 m，水的密度为 1.0×10³ kg/m³，油的密度为 0.8×10³ kg/m³，取 g=10N/kg。求油中该点压强，以及水中压强比油中大多少。",
+      "answer": "油中压强为 8.0×10² Pa；水比油大 2.0×10² Pa。",
+      "steps": [
+        "h=0.10 m，ρ油=0.8×10³ kg/m³，ρ水=1.0×10³ kg/m³，g=10N/kg。",
+        "p油=0.8×10³×10×0.10=8.0×10² Pa。",
+        "p水=1.0×10³×10×0.10=1.0×10³ Pa，差值=1.0×10³-8.0×10²=2.0×10² Pa。"
+      ],
+      "check": "同深度下 ρ水>ρ油，所以 p水>p油；单位 kg/m³×N/kg×m=N/m²=Pa。",
+      "variants": [
+        "同一深度 0.20 m 处，盐水密度 1.2×10³ kg/m³，取 g=10N/kg，求盐水产生的压强（答案：2.4×10³ Pa）。"
+      ],
+      "id": "example_sxp-physics-3ed81761c5be_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "bars",
+    "formula",
+    "illustration"
+  ],
+  "source": "自写讲义；依据液体压强影响因素探究、义务教育教科书·物理八年级下册目录",
+  "id": "sxp-physics-3ed81761c5be",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第八章 压强 · 探究：液体压强与哪些因素有关",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 05:40:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.2",
+        "section_title": "第2节 液体的压强",
+        "pages": [
+          37,
+          42
+        ],
+        "score": 1.905,
+        "quote": "液体内部对侧面、对上方有压强吗？液体压强的特点如图9.2-1，液体能从容器侧壁的孔中喷出，说明液体对侧面有压强；喷泉中的水柱能向上喷出，说明液体内部向上也有压强。由于液体具有流动性，液体内向各个方向都有压强。液体内部压强的大小有什么特点呢？（p.37）演示研究液体内部的压强1. 如图9.2-2，把探头放进盛水的容器中，看看液体内部是否存在压强。保持探头在水中的深度不变，改变探头的方向，看看液体内部同一深度各方向的压强是否相等。图9.2-2 同一深度液体向各个方向的压强是否相等？2. 增大探头在水中的深度，看看液体内…"
+      },
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.4",
+        "section_title": "第4节 流体压强与流速的关系",
+        "pages": [
+          48,
+          52
+        ],
+        "score": 1.602,
+        "quote": "在硬币上方沿着与桌面平行的方向用力吹一口气，硬币就可能跳过木块。是什么力使得硬币向上“跳”起来了？图9.4-1 口吹硬币跳越木块流体压强与流速的关系实验中的硬币，上面只有空气与它接触。吹气时硬币向上“跳”，说明它上面空气向下的压力比较小，下面空气向上的压力比较大。（p.48）要减小压强则相反。2. 液体的压强在密度为 $\\rho$ 的液体内部深度为 $h$ 的地方，液体向各个方向压强 $p$ 的大小都为 $p = \\rho gh$。当连通器里的同种液体不流动时，连通器各部分中的液面高度总是相同的。3. 大气压大气压…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.2",
+      "page": 37,
+      "quote": "图9.2-2 同一深度液体向各个方向的压强是否相等？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.649
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.2",
+      "page": 37,
+      "quote": "深度越深，压强越大。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.417
+    },
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.2",
+      "page": 37,
+      "quote": "深度越深，压强越大。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.32
+    }
+  ],
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：h 是液面到研究点的竖直距离，不是该点到容器底的距离。",
+    "能在题目情境中运用：同一液体同一深度，向各个方向的压强相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在水中距液面 30 cm 处取一点，水的密度取 1.0×10³ kg/m³，取 g=10N/kg。不计大气压，求该点水产生的压强；若把探头方向由向上改为向下，读数是否改变？",
+    "response_levels": {
+      "gap": "出现典型错误：把探头到容器底的距离当作深度 h。（原因：深度必须从液面竖直向下量，容器底位置不参与公式。）",
+      "partial": "能复述部分结论（如：h 是液面到研究点的竖直距离，不是该点到容器底的距离。），但步骤不完整或缺少依据与检查。",
+      "full": "3.0×10³ Pa；改变探头方向后读数不变。；并能说明依据：30 cm=0.30 m，ρ水=1.0×10³ kg/m³，g=10N/kg。；检查：kg/m³×N/kg×m=N/m²=Pa，深度已用 m，结果与水中几十厘米深处压强相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-3ed81761c5be_01",
+        "pattern": "把探头到容器底的距离当作深度 h。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把探头到容器底的距离当作深度 h。",
+        "next_move": "画图先标液面，再从液面竖直量到研究点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-3ed81761c5be_02",
+        "pattern": "换盐水后仍用水的密度代入 p=ρgh。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：换盐水后仍用水的密度代入 p=ρgh。",
+        "next_move": "读题圈出液体种类和 ρ，换算成 kg/m³ 后代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-3ed81761c5be_03",
+        "pattern": "同一深度换探头方向，认为向下压强最大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：同一深度换探头方向，认为向下压强最大。",
+        "next_move": "只比较深度和密度，探头方向只用于验证各向相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_sxp-physics-3ed81761c5be_01",
+      "claim": "支撑 key_points[1]",
+      "source": "pep_physics_8b pep_physics_8b:3.2",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.2",
+      "page": 37,
+      "quote": "图9.2-2 同一深度液体向各个方向的压强是否相等？",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

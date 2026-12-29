@@ -1,0 +1,208 @@
+{
+  "title": "函数：抓住唯一对应判断函数关系",
+  "definition": "在某个变化过程中有两个变量x和y，如果对于x的每一个确定值，y都有唯一确定的值与它对应，那么称y是x的函数，x叫自变量。",
+  "key_points": [
+    "函数概念的关键是“唯一对应”：同一个x不能对应两个不同的y。",
+    "自变量取值要使解析式有意义，实际问题还要符合实际背景。",
+    "求函数值就是把自变量的值代入对应关系，先定x再算y。",
+    "图像判断可用垂线法：过x轴上一点作垂线，与图像最多一个交点。",
+    "两个变量有关系不等于函数关系，必须检查x到y是否唯一。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "以购买单价3元的笔记本为情境，设购买x本、总价y元，列对应表：x=1,2,3,4时y=3,6,9,12，观察一个x对应几个y。",
+      "visual": "table",
+      "id": "step_math-056_01"
+    },
+    {
+      "step": "2",
+      "detail": "把表格抽象成关系式y=3x：每给定一个x，按3倍计算都得到唯一y；不同x可得到不同y。",
+      "visual": "flow",
+      "id": "step_math-056_02"
+    },
+    {
+      "step": "3",
+      "detail": "给出函数定义：在变化过程中有两个变量x,y，若对x的每一个确定值，y都有唯一确定的值对应，则y是x的函数，x是自变量。",
+      "visual": "formula",
+      "id": "step_math-056_03"
+    },
+    {
+      "step": "4",
+      "detail": "设计辨析表：x=0对应y=1和y=2的反例；x=1,2分别对应y=5,5的正例，让学生用“同一个x看y是否唯一”判断。",
+      "visual": "table",
+      "id": "step_math-056_04"
+    },
+    {
+      "step": "5",
+      "detail": "介绍图像检验：在坐标系中作垂直于x轴的直线，若与图像交点超过一个，则存在一个x对应多个y，不是函数。",
+      "visual": "plot",
+      "id": "step_math-056_05"
+    },
+    {
+      "step": "6",
+      "detail": "讨论自变量范围：分式函数分母不为0，二次根式被开方数非负；实际问题中x取正整数等，先保证有意义。",
+      "visual": "number-line",
+      "id": "step_math-056_06"
+    },
+    {
+      "step": "7",
+      "detail": "示范求函数值：已知x=4代入y=3x得y=12；若已知y=21，则列3x=21，移项合并后化系数得x=7，再回代检验。",
+      "visual": "formula",
+      "id": "step_math-056_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "不同x对应同一个y，所以y不是x的函数。",
+      "why": "把x到y的唯一对应误解为y到x也必须唯一。",
+      "fix": "只需检查每个x对应的y是否唯一，允许多个x对应同一个y。",
+      "id": "mistake_math-056_01"
+    },
+    {
+      "wrong": "两个变量会一起变化，就一定是函数关系。",
+      "why": "忽略唯一确定，可能一个x对应多个y。",
+      "fix": "固定一个x，算出所有y，若出现两个不同y就不是函数。",
+      "id": "mistake_math-056_02"
+    },
+    {
+      "wrong": "求函数值时把已知的y当成x代入解析式。",
+      "why": "没有先分清题目给的是自变量还是函数值。",
+      "fix": "先标注已知x求y，还是已知y求x；前者直接代入，后者列方程解。",
+      "id": "mistake_math-056_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出题目中的两个变量，再问自己“给定一个x，y会不会唯一？”",
+    "方法：判断函数用固定x查y的个数；求函数值先分清已知x还是已知y。",
+    "关键步：把关系写成表格或解析式，逐列检查同一个x对应几个y，再代入或列方程计算。"
+  ],
+  "example_problems": [
+    {
+      "question": "某文具店笔记本每本3元。购买x本（x为正整数）需付y元，关系式为y=3x。①y是x的函数吗？②当x=4时，函数值是多少？",
+      "answer": "①是函数；②y=12元。",
+      "steps": [
+        "由题意总价等于单价乘数量，得y=3x。",
+        "对每一个正整数x，3x都有唯一确定的值，因此y是x的函数。",
+        "把x=4代入y=3x，得y=3×4=12。"
+      ],
+      "check": "用数量关系核对：4本×3元/本=12元，且x=4只对应y=12这一个值。",
+      "variants": "变式1：若每本2.5元，x=6时总价是多少？（15元）；变式2：若总价y=21元，每本3元，购买多少本？（7本）",
+      "id": "example_math-056_01"
+    },
+    {
+      "question": "下表记录了变量x与y的对应值：x=1,2,3,4；y=5,6,7,8。判断y是否为x的函数，并求x=3时的函数值。",
+      "answer": "是函数；x=3时y=7。",
+      "steps": [
+        "检查表中每个x值：1对应5，2对应6，3对应7，4对应8，均只有一个y值。",
+        "因为对x的每一个确定值，y都有唯一确定的值，所以y是x的函数。",
+        "在表中x=3对应y=7，故函数值为7。"
+      ],
+      "check": "逐列核对没有同一个x对应两个不同y；x=3只出现一次，对应y=7。",
+      "variants": "变式：若表中x=2对应y=6和9两个值，y还是x的函数吗？（不是，因为x=2对应两个y值）",
+      "id": "example_math-056_02"
+    },
+    {
+      "question": "某图像是一个开口向右的“横U形”，点(1,1)和(1,-1)都在图像上。判断y是否为x的函数。",
+      "answer": "不是函数。",
+      "steps": [
+        "取x=1，在图像上找到(1,1)与(1,-1)两个点。",
+        "同一个x值1对应了y=1和y=-1两个不同值。",
+        "不满足“x每一个确定值对应唯一y”，所以y不是x的函数。"
+      ],
+      "check": "用垂线x=1检验，垂线与图像有两个交点，说明不是函数。",
+      "variants": "变式：若图像换成直线y=2x，y是x的函数吗？（是，因为每个x只对应唯一的y=2x）",
+      "id": "example_math-056_03"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "table",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据函数的概念、人教版八年级下册第十九章一次函数目录",
+  "id": "math-056",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "一次函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：函数概念的关键是“唯一对应”：同一个x不能对应两个不同的y。",
+    "能在题目情境中运用：自变量取值要使解析式有意义，实际问题还要符合实际背景。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某文具店笔记本每本3元。购买x本（x为正整数）需付y元，关系式为y=3x。①y是x的函数吗？②当x=4时，函数值是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：不同x对应同一个y，所以y不是x的函数。（原因：把x到y的唯一对应误解为y到x也必须唯一。）",
+      "partial": "能复述部分结论（如：函数概念的关键是“唯一对应”：同一个x不能对应两个不同的y。），但步骤不完整或缺少依据与检查。",
+      "full": "①是函数；②y=12元。；并能说明依据：由题意总价等于单价乘数量，得y=3x。；检查：用数量关系核对：4本×3元/本=12元，且x=4只对应y=12这一个值。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-056_01",
+        "pattern": "不同x对应同一个y，所以y不是x的函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不同x对应同一个y，所以y不是x的函数。",
+        "next_move": "只需检查每个x对应的y是否唯一，允许多个x对应同一个y。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-056_02",
+        "pattern": "两个变量会一起变化，就一定是函数关系。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两个变量会一起变化，就一定是函数关系。",
+        "next_move": "固定一个x，算出所有y，若出现两个不同y就不是函数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-056_03",
+        "pattern": "求函数值时把已知的y当成x代入解析式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求函数值时把已知的y当成x代入解析式。",
+        "next_move": "先标注已知x求y，还是已知y求x；前者直接代入，后者列方程解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:4.1",
+      "page": 79,
+      "quote": "图19.1-2一般地，在一个变化过程中，如果有两个变量 $x$ 与 $y$ ，并且对于 $x$ 的每一个确定的值，$y$ 都有唯一确定的值与其对应，那么我们就说 $x$ 是自变量（independent variable），$y$ 是 $x$ 的函数（function）。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.406
+    }
+  ]
+}

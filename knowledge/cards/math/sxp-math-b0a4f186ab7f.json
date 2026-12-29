@@ -1,0 +1,186 @@
+{
+  "title": "圆锥的形成与表面积：旋转成形与展开求积",
+  "definition": "圆锥是直角三角形绕一条直角边旋转一周形成的立体，轴边为高，另一条直角边扫出底面圆，斜边扫出侧面，表面积由底圆与侧面扇形面积相加得到。",
+  "key_points": [
+    "形成：直角三角形绕一条直角边旋转，轴边为高。",
+    "底面半径r、高h、母线l构成直角三角形，l²=h²+r²。",
+    "侧面沿母线剪开成扇形，弧长等于底面周长2πr。",
+    "侧面积πrl，表面积πr²+πrl=πr(r+l)。",
+    "无底圆锥只求侧面积，有底圆锥才加底圆面积。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "沿“直角三角形—绕直角边旋转—得到圆锥”的顺序观察，明确旋转轴固定不动，另一条直角边形成圆面，斜边形成曲面。",
+      "visual": "flow",
+      "id": "step_sxp-math-b0a4f186ab7f_01"
+    },
+    {
+      "step": 2,
+      "detail": "在立体图上标出高h、底面半径r、母线l：高在旋转轴上，半径从轴垂直到底边，母线是顶点到底圆边缘的斜线。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-b0a4f186ab7f_02"
+    },
+    {
+      "step": 3,
+      "detail": "看轴截面，顶点、圆心、底圆边缘点组成直角三角形，两条直角边是h和r，斜边就是l，因此l²=h²+r²，可求缺量。",
+      "visual": "formula",
+      "id": "step_sxp-math-b0a4f186ab7f_03"
+    },
+    {
+      "step": 4,
+      "detail": "想象沿一条母线剪开侧面并摊平，得到一个扇形；扇形半径是母线l，弧长刚好绕成底面圆周，即2πr。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b0a4f186ab7f_04"
+    },
+    {
+      "step": 5,
+      "detail": "扇形面积可用“弧长×半径的一半”计算，把弧长2πr、半径l代入，得到S侧=1/2×2πr×l=πrl；不能把高h当作扇形半径。",
+      "visual": "formula",
+      "id": "step_sxp-math-b0a4f186ab7f_05"
+    },
+    {
+      "step": 6,
+      "detail": "完整圆锥还要加底面圆面积πr²，所以S表=πr²+πrl=πr(r+l)；若题目说明无底或只求侧面积，则停在侧面积。",
+      "visual": "formula",
+      "id": "step_sxp-math-b0a4f186ab7f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把圆锥侧面积写成πrh。",
+      "why": "h是高，不是展开扇形的半径；扇形半径应为母线l。",
+      "fix": "先由l²=h²+r²求母线，再用S侧=πrl。",
+      "id": "mistake_sxp-math-b0a4f186ab7f_01"
+    },
+    {
+      "wrong": "把表面积写成πrl，漏加底面积。",
+      "why": "题目若求完整圆锥表面积，底面圆也属于外表面。",
+      "fix": "读清“表面积”与“侧面积”，有底时加πr²。",
+      "id": "mistake_sxp-math-b0a4f186ab7f_02"
+    },
+    {
+      "wrong": "把侧面展开扇形的弧长当成πr。",
+      "why": "扇形弧长围成底面整圆，应等于底面周长2πr。",
+      "fix": "用弧长2πr配扇形半径l计算面积。",
+      "id": "mistake_sxp-math-b0a4f186ab7f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先辨别题目要完整表面积还是仅侧面积，再圈出底面半径、高、母线。",
+    "方法：缺母线时看轴截面直角三角形，用两条已知边确定第三条边。",
+    "关键步：把侧面展开后，只利用弧长和半径求扇形面积，再按题意决定是否补上底圆面积。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个完整圆锥的底面半径为3 cm，高为4 cm。求它的母线长和表面积。",
+      "answer": "母线长5 cm，表面积24π cm²。",
+      "steps": [
+        "轴截面是直角三角形，两直角边为r=3、h=4，斜边为母线l。",
+        "l²=3²+4²=9+16=25，所以l=5 cm。",
+        "侧面积=1/2×底面周长×母线=1/2×(2π×3)×5=15π cm²。",
+        "底面积=π×3²=9π cm²。",
+        "表面积=15π+9π=24π cm²。"
+      ],
+      "check": "量纲核对：母线是长度cm，面积是cm²；3、4、5满足勾股关系，15π+9π=24π，数值自洽。",
+      "variants": [
+        "若底面半径为5 cm、高为12 cm，求完整圆锥的母线长和表面积（母线13 cm，表面积90π cm²）。"
+      ],
+      "id": "example_sxp-math-b0a4f186ab7f_01"
+    },
+    {
+      "question": "一个无底圆锥形灯罩的底面半径为2 dm，母线为5 dm。求制作侧面所需材料面积；若每平方分米材料3元，求材料费。",
+      "answer": "所需材料面积为10π dm²，材料费为30π元。",
+      "steps": [
+        "无底圆锥只计算侧面积。",
+        "侧面积=πrl=π×2×5=10π dm²。",
+        "材料费=10π×3=30π元。"
+      ],
+      "check": "用扇形法核对：底面周长为4π dm，1/2×4π×5=10π dm²；面积单位与费用单位对应，结果自洽。",
+      "variants": [
+        "若灯罩底面半径改为3 dm、母线仍为5 dm，每平方分米材料3元，求材料面积和费用（15π dm²，45π元）。"
+      ],
+      "id": "example_sxp-math-b0a4f186ab7f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据<空间图形的表面积和体积学习条目>、<必修第二册第13章立体几何初步·13.3空间图形的表面积和体积目录>",
+  "id": "sxp-math-b0a4f186ab7f",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.3 空间图形的表面积和体积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:34:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：形成：直角三角形绕一条直角边旋转，轴边为高。",
+    "能在题目情境中运用：底面半径r、高h、母线l构成直角三角形，l²=h²+r²。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个完整圆锥的底面半径为3 cm，高为4 cm。求它的母线长和表面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把圆锥侧面积写成πrh。（原因：h是高，不是展开扇形的半径；扇形半径应为母线l。）",
+      "partial": "能复述部分结论（如：形成：直角三角形绕一条直角边旋转，轴边为高。），但步骤不完整或缺少依据与检查。",
+      "full": "母线长5 cm，表面积24π cm²。；并能说明依据：轴截面是直角三角形，两直角边为r=3、h=4，斜边为母线l。；检查：量纲核对：母线是长度cm，面积是cm²；3、4、5满足勾股关系，15π+9π=24π，数值自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b0a4f186ab7f_01",
+        "pattern": "把圆锥侧面积写成πrh。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆锥侧面积写成πrh。",
+        "next_move": "先由l²=h²+r²求母线，再用S侧=πrl。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b0a4f186ab7f_02",
+        "pattern": "把表面积写成πrl，漏加底面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把表面积写成πrl，漏加底面积。",
+        "next_move": "读清“表面积”与“侧面积”，有底时加πr²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b0a4f186ab7f_03",
+        "pattern": "把侧面展开扇形的弧长当成πr。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把侧面展开扇形的弧长当成πr。",
+        "next_move": "用弧长2πr配扇形半径l计算面积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

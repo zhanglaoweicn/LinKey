@@ -1,0 +1,202 @@
+{
+  "title": "实验：用纸带研究自由落体加速度：用逐差法从纸带求加速度",
+  "definition": "用打点计时器记录重物下落的纸带，量取相等时间间隔内的位移，再用匀变速运动规律求自由落体加速度并近似得到 g。",
+  "key_points": [
+    "装置竖直固定，纸带穿计时器，下端系重物，先通电后松手。",
+    "相邻计数点间隔由打点频率和取点方式确定，并统一换成秒。",
+    "量出各相邻计数点位移s1～s6，长度先换算成米再代入。",
+    "逐差法：a=[(s4+s5+s6)-(s1+s2+s3)]/(9T²)。",
+    "换质量重复，比较a是否接近g，判断质量影响。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确任务与流程",
+      "detail": "先明确要测的是重物下落加速度：固定计时器、穿纸带、通电、松手、取带、测量、计算，形成实验流程。",
+      "visual": "flow",
+      "id": "step_sxp-physics-7d8e339d4757_01"
+    },
+    {
+      "step": "安装装置并看受力",
+      "detail": "计时器竖直固定，纸带一端系重物，另一端穿过计时器；释放后重物主要受重力，摩擦和空气阻力应尽量小。",
+      "visual": "forces",
+      "id": "step_sxp-physics-7d8e339d4757_02"
+    },
+    {
+      "step": "确定计数点时间",
+      "detail": "50 Hz打点计时器每隔0.020 s打一点；若相邻计数点间含5个打点间隔，则T=5×0.020 s=0.10 s。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-7d8e339d4757_03"
+    },
+    {
+      "step": "测量纸带位移",
+      "detail": "选取连续6段相邻计数点位移s1至s6，用毫米刻度尺测量；读数以米记录，避免把厘米直接代入公式。",
+      "visual": "table",
+      "id": "step_sxp-physics-7d8e339d4757_04"
+    },
+    {
+      "step": "用逐差法求a",
+      "detail": "把前三段和后三段配对：s4-s1、s5-s2、s6-s3都对应3aT²，取平均可减小读数偶然误差。",
+      "visual": "formula",
+      "id": "step_sxp-physics-7d8e339d4757_05"
+    },
+    {
+      "step": "比较与误差分析",
+      "detail": "改变重物质量重复实验，比较a与题设g=10N/kg的等价值；若a偏小，常查纸带摩擦、空气阻力或释放方式。",
+      "visual": "chart",
+      "id": "step_sxp-physics-7d8e339d4757_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "先松手后接通电源，认为只要有点迹就能算。",
+      "why": "释放后前段下落没有被记录，起始点可能缺失，数据不可靠。",
+      "fix": "先通电，待打点稳定后再松手，必要时重做纸带。",
+      "id": "mistake_sxp-physics-7d8e339d4757_01"
+    },
+    {
+      "wrong": "把打点周期0.02s直接当成计数点间隔T。",
+      "why": "取计数点后相邻点跨越多个打点间隔，直接用会使T偏小。",
+      "fix": "按实际间隔数乘0.02s，例如5个打点间隔时T=0.10s。",
+      "id": "mistake_sxp-physics-7d8e339d4757_02"
+    },
+    {
+      "wrong": "把s=15.0cm直接代入公式求加速度。",
+      "why": "长度单位未换成国际单位制，结果会放大100倍。",
+      "fix": "先把厘米除以100换成米，再代入计算并写m/s²。",
+      "id": "mistake_sxp-physics-7d8e339d4757_03"
+    }
+  ],
+  "hints_ladder": [
+    "本实验最终要找的是下落过程中的加速度，不是下落总时间或某点瞬时速度。",
+    "把纸带分成相等时间段，利用匀变速运动相邻位移差的关系处理多段数据。",
+    "先由打点频率算出T，再把各段位移化为米，最后按逐差法整理差值。"
+  ],
+  "example_problems": [
+    {
+      "question": "某同学用50 Hz打点计时器研究自由落体，相邻计数点间有5个打点间隔。本卡取g=10N/kg（等价10m/s²）。量得连续6段相邻计数点位移为s1=5.0 cm、s2=15.0 cm、s3=25.0 cm、s4=35.0 cm、s5=45.0 cm、s6=55.0 cm。求重物下落的加速度，并判断是否符合题设取值。",
+      "answer": "a=10m/s²，与题设g=10N/kg的等价值一致。",
+      "steps": [
+        "换算单位：s1=0.050m，s2=0.150m，s3=0.250m，s4=0.350m，s5=0.450m，s6=0.550m；50Hz打点周期为0.020s，相邻计数点间5个间隔，T=5×0.020s=0.10s。",
+        "逐差配对：s4-s1=s5-s2=s6-s3=0.300m，均等于3aT²。",
+        "计算：a=[(s4+s5+s6)-(s1+s2+s3)]/(9T²)=(0.350+0.450+0.550-0.050-0.150-0.250)/(9×0.10²)=0.900/0.090=10m/s²。"
+      ],
+      "check": "量纲为m/s²；反代3aT²=3×10×0.10²=0.300m，与各组逐差结果一致；结果与题设g=10N/kg的等价值相同。",
+      "variants": [
+        "若相邻计数点间有4个打点间隔，连续6段位移为3.2、9.6、16.0、22.4、28.8、35.2cm，求a。（10m/s²）",
+        "若另一条纸带算得a=9.7m/s²，小于题设10m/s²，写出一个可能原因。（纸带摩擦或空气阻力使下落受阻）"
+      ],
+      "id": "example_sxp-physics-7d8e339d4757_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据<探究自由落体运动规律>、<普通高中教科书·物理必修第一册·第二章 匀变速直线运动的研究>",
+  "id": "sxp-physics-7d8e339d4757",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第二章 匀变速直线运动的研究",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:04:02",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第二章 匀变速直线运动的研究",
+        "section_id": "pep_physics_bx1:2.1",
+        "section_title": "第二章 匀变速直线运动的研究",
+        "pages": [
+          40,
+          60
+        ],
+        "score": 2.962,
+        "quote": "以忽略，物体的下落可以近似看作自由落体运动。由上面的实验我们可以看到，自由落体运动是加速运动。那么，它的加速度在下落过程中是否变化呢？实 验研究自由落体运动的规律如图2.4-2，固定打点计时器，纸带一端系着重物，另一端穿过计时器。用手捏住纸带上端，启动打点计时器，（p.53）松手后重物自由下落，计时器在纸带上留下一串小点。仿照前面对小车运动的研究，测量重物下落的加速度。图2.4-2 自由落体运改变重物的质量，重复上面的实验。动的实验装置48 高中物理必修第一册（p.53）方的数字为相邻两个计数点间的距离。打点计（2…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：装置竖直固定，纸带穿计时器，下端系重物，先通电后松手。",
+    "能在题目情境中运用：相邻计数点间隔由打点频率和取点方式确定，并统一换成秒。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某同学用50 Hz打点计时器研究自由落体，相邻计数点间有5个打点间隔。本卡取g=10N/kg（等价10m/s²）。量得连续6段相邻计数点位移为s1=5.0 cm、s2=15.0 cm、s3=25.0 cm、s4=35.0 cm、s5=45.0 cm、s6=55.0 cm。求重物下落的加速度，并判断是否符合题设取值。",
+    "response_levels": {
+      "gap": "出现典型错误：先松手后接通电源，认为只要有点迹就能算。（原因：释放后前段下落没有被记录，起始点可能缺失，数据不可靠。）",
+      "partial": "能复述部分结论（如：装置竖直固定，纸带穿计时器，下端系重物，先通电后松手。），但步骤不完整或缺少依据与检查。",
+      "full": "a=10m/s²，与题设g=10N/kg的等价值一致。；并能说明依据：换算单位：s1=0.050m，s2=0.150m，s3=0.250m，s4=0.350m，s5=0.450m，s6=0.550m；50Hz打点周期为0.020s，相邻计数点间5个间隔，T=5×0.020s=0.10s。；检查：量纲为m/s²；反代3aT²=3×10×0.10²=0.300m，与各组逐差结果一致；结果与题设g=10N/kg的等价值相同。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-7d8e339d4757_01",
+        "pattern": "先松手后接通电源，认为只要有点迹就能算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：先松手后接通电源，认为只要有点迹就能算。",
+        "next_move": "先通电，待打点稳定后再松手，必要时重做纸带。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-7d8e339d4757_02",
+        "pattern": "把打点周期0.02s直接当成计数点间隔T。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把打点周期0.02s直接当成计数点间隔T。",
+        "next_move": "按实际间隔数乘0.02s，例如5个打点间隔时T=0.10s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-7d8e339d4757_03",
+        "pattern": "把s=15.0cm直接代入公式求加速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把s=15.0cm直接代入公式求加速度。",
+        "next_move": "先把厘米除以100换成米，再代入计算并写m/s²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:2.1",
+      "page": 40,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第二章 匀变速直线运动的研究",
+      "section_title": "第二章 匀变速直线运动的研究",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.962,
+      "review": "mapped"
+    }
+  ]
+}

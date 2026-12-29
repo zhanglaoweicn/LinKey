@@ -1,0 +1,187 @@
+{
+  "title": "用轮轴方案解释简易升降机的省力关系：用连续杠杆看半径比",
+  "definition": "把简易升降机的轮和轴看成同轴转动的杠杆，手在半径R的轮上施力、吊绳在半径r的轴上产生阻力，忽略摩擦时FR=Tr，所以轮的转动半径越大越省力。",
+  "key_points": [
+    "轮轴是同轴转动的杠杆：轮半径R是动力臂，轴半径r是阻力臂。",
+    "忽略摩擦和绳重，匀速提升时满足FR=Tr，故F=T×r/R。",
+    "R越大或r越小，所需手力越小，但手移动距离会相应增大。",
+    "先确定吊挂部分单段绳拉力T，再代入轮轴关系求手力。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看流程",
+      "detail": "先让学生在图上标出手摇处、轮、轴、绕绳、平台和重物，用箭头串成手转轮→轴卷绳→绳变短→平台上升。强调真正被手转动的是大轮，真正牵绳的是小轴。",
+      "visual": "flow",
+      "id": "step_sxp-physics-d93b574074cf_01"
+    },
+    {
+      "step": "画受力",
+      "detail": "把轮轴中心看作支点，手在轮边缘沿切线施力F，绳在轴边缘沿切线拉轴，阻力记为T。轮半径R是动力臂，轴半径r是阻力臂。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-d93b574074cf_02"
+    },
+    {
+      "step": "建关系",
+      "detail": "匀速或刚好转动时，按杠杆平衡条件写FR=Tr，得到F=T×r/R。R和r必须用同一长度单位，不能把直径直接当半径。",
+      "visual": "formula",
+      "id": "step_sxp-physics-d93b574074cf_03"
+    },
+    {
+      "step": "接升降机",
+      "detail": "分析吊挂部分：若绳直接吊住总重G并匀速，T=G；若两段绳共同承重，则每段约为G/2。再把算出的T代入轮轴关系。",
+      "visual": "forces",
+      "id": "step_sxp-physics-d93b574074cf_04"
+    },
+    {
+      "step": "判省力",
+      "detail": "用半径比判断省力倍数：R是r的4倍，手力约为轴上绳拉力的四分之一。同时提醒，手移动的距离会相应增大，机械不省功。",
+      "visual": "bars",
+      "id": "step_sxp-physics-d93b574074cf_05"
+    },
+    {
+      "step": "会迁移",
+      "detail": "让学生按流程复述：先定承重绳拉力T，再找R、r，最后代入关系；检查单位、方向和大小是否合理，避免套公式出错。",
+      "visual": "flow",
+      "id": "step_sxp-physics-d93b574074cf_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把轮轴公式写成F=G×R/r，认为轮越大越费力。",
+      "why": "把动力臂和阻力臂调反了，手施力在轮上不是轴上。",
+      "fix": "先标F作用点和T作用点，再写F×R=T×r。",
+      "id": "mistake_sxp-physics-d93b574074cf_01"
+    },
+    {
+      "wrong": "把题目给的轮直径20 cm直接当R代入。",
+      "why": "公式中的R、r是半径，单位还要统一成米或同一单位。",
+      "fix": "半径=直径÷2，先换成同一单位再代入。",
+      "id": "mistake_sxp-physics-d93b574074cf_02"
+    },
+    {
+      "wrong": "看到升降机有两段绳，仍把轴上绳拉力当成G。",
+      "why": "多段绳分担总重，单段绳拉力会变小。",
+      "fix": "先画吊挂部分受力，按承重绳段确定T，再求手力。",
+      "id": "mistake_sxp-physics-d93b574074cf_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着算手力，先找谁在转、谁在阻碍转动。",
+    "画出轮轴中心、轮边缘手力、轴边缘绳拉力，并标出两个半径。",
+    "把两个力的作用点到中心的距离分别对应起来，检查半径是否用对、单位是否统一。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明做一个轮轴升降装置，轮半径20 cm，轴半径5 cm，用绳直接匀速提升质量4 kg的物块，忽略摩擦和绳重。取g=10N/kg，手沿轮边缘切线需多大力？",
+      "answer": "10 N",
+      "steps": [
+        "把半径换成国际单位：R=20 cm=0.20 m，r=5 cm=0.05 m。",
+        "物块重力：G=mg=4 kg×10 N/kg=40 N。",
+        "绳直接吊物且匀速，轴上绳拉力T=G=40 N。",
+        "按轮轴平衡关系：F×R=T×r，所以F=T×r/R=40 N×0.05 m÷0.20 m=10 N。"
+      ],
+      "check": "量纲核对：N×m=N×m；反代：10 N×0.20 m=40 N×0.05 m=2 N·m，成立。R/r=4，手力约为重力的四分之一，大小合理。",
+      "variants": [
+        "若轮半径改为40 cm，轴半径和物重不变，手力多大？（5 N）",
+        "若物块质量改为8 kg，仍取g=10N/kg，原轮轴尺寸不变，手力多大？（20 N）"
+      ],
+      "id": "example_sxp-physics-d93b574074cf_01"
+    },
+    {
+      "question": "小红的升降平台由两段绳共同承担平台和物品总质量3 kg，绳的一端绕在半径4 cm的轴上，手摇半径24 cm的轮。匀速上升，忽略摩擦和绳重。取g=10N/kg，手力多大？",
+      "answer": "2.5 N",
+      "steps": [
+        "把半径换成国际单位：R=24 cm=0.24 m，r=4 cm=0.04 m。",
+        "总重：G=mg=3 kg×10 N/kg=30 N。",
+        "两段绳共同承重，单段绳拉力T=G÷2=30 N÷2=15 N。",
+        "按轮轴平衡关系：F×R=T×r，所以F=T×r/R=15 N×0.04 m÷0.24 m=2.5 N。"
+      ],
+      "check": "反代：2.5 N×0.24 m=15 N×0.04 m=0.60 N·m；两段绳向上合力2×15 N=30 N，等于总重，量纲和数值均自洽。",
+      "variants": [
+        "若改为三段绳承担同样总重，轴和轮尺寸不变，手力约多大？（约1.7 N）",
+        "若轮半径变为12 cm，其他条件不变，手力多大？（5 N）"
+      ],
+      "id": "example_sxp-physics-d93b574074cf_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "labeled",
+    "bars"
+  ],
+  "source": "自写讲义；依据<简单机械与功>、<八年级下册第九章机械和功目录>",
+  "id": "sxp-physics-d93b574074cf",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第九章 机械和功 · 第六节 制作简易升降机",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:29:03",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：轮轴是同轴转动的杠杆：轮半径R是动力臂，轴半径r是阻力臂。",
+    "能在题目情境中运用：忽略摩擦和绳重，匀速提升时满足FR=Tr，故F=T×r/R。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明做一个轮轴升降装置，轮半径20 cm，轴半径5 cm，用绳直接匀速提升质量4 kg的物块，忽略摩擦和绳重。取g=10N/kg，手沿轮边缘切线需多大力？",
+    "response_levels": {
+      "gap": "出现典型错误：把轮轴公式写成F=G×R/r，认为轮越大越费力。（原因：把动力臂和阻力臂调反了，手施力在轮上不是轴上。）",
+      "partial": "能复述部分结论（如：轮轴是同轴转动的杠杆：轮半径R是动力臂，轴半径r是阻力臂。），但步骤不完整或缺少依据与检查。",
+      "full": "10 N；并能说明依据：把半径换成国际单位：R=20 cm=0.20 m，r=5 cm=0.05 m。；检查：量纲核对：N×m=N×m；反代：10 N×0.20 m=40 N×0.05 m=2 N·m，成立。R/r=4，手力约为重力的四分之一，大小合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-d93b574074cf_01",
+        "pattern": "把轮轴公式写成F=G×R/r，认为轮越大越费力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把轮轴公式写成F=G×R/r，认为轮越大越费力。",
+        "next_move": "先标F作用点和T作用点，再写F×R=T×r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-d93b574074cf_02",
+        "pattern": "把题目给的轮直径20 cm直接当R代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把题目给的轮直径20 cm直接当R代入。",
+        "next_move": "半径=直径÷2，先换成同一单位再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-d93b574074cf_03",
+        "pattern": "看到升降机有两段绳，仍把轴上绳拉力当成G。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到升降机有两段绳，仍把轴上绳拉力当成G。",
+        "next_move": "先画吊挂部分受力，按承重绳段确定T，再求手力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

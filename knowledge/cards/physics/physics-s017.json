@@ -1,0 +1,196 @@
+{
+  "title": "力学单位制：先统一国际单位再代入计算",
+  "definition": "力学单位制是选定长度、质量、时间等基本单位，再由物理公式导出其他单位，并要求计算前统一换算、用单位核对结果是否合理的单位体系。",
+  "key_points": [
+    "力学基本量取长度、质量、时间，国际单位分别为 m、kg、s。",
+    "导出单位由物理公式组合基本单位得到，如 N=kg·m/s²。",
+    "计算前先把各量换成国际单位制，避免 g 与 kg、km/h 与 m/s 混用。",
+    "单位可随数值一起运算，用等式两边单位是否一致来核对结果。",
+    "结果单位异常时，优先回查公式、换算和漏算的力。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境对比，发现单位不统一的问题",
+      "detail": "呈现同一运动的两种记录：速度分别写作 36 km/h 与 10 m/s，质量分别写作 500 g 与 0.5 kg；让学生发现不统一单位直接相加会出错。",
+      "visual": "table",
+      "id": "step_physics-s017_01"
+    },
+    {
+      "step": "建立基本单位与导出单位",
+      "detail": "归纳：力学基本单位选 m、kg、s；由 F=ma 组合出力的单位 N=kg·m/s²，其他力学导出单位也由公式得到。",
+      "visual": "formula",
+      "id": "step_physics-s017_02"
+    },
+    {
+      "step": "示范单位换算与代入顺序",
+      "detail": "示范换算：36 km/h=10 m/s，500 g=0.5 kg，2 cm=0.02 m；规定先全部换成国际单位，再列式计算。",
+      "visual": "number-line",
+      "id": "step_physics-s017_03"
+    },
+    {
+      "step": "在受力情境中统一单位求加速度",
+      "detail": "在水平受力情境中画出拉力、摩擦力，先求合力，再把质量换成 kg，由 a=F合/m 求加速度并标注单位。",
+      "visual": "forces",
+      "id": "step_physics-s017_04"
+    },
+    {
+      "step": "用运动图像核对单位",
+      "detail": "看 v-t 图像：斜率表示加速度，斜率单位 m/s² 与 a 的单位一致；用单位核对判断图像读数与公式结果是否匹配。",
+      "visual": "motion-graph",
+      "id": "step_physics-s017_05"
+    },
+    {
+      "step": "归纳规范解题流程",
+      "detail": "总结流程：画受力或运动图→统一国际单位→列公式→单位核对；单位不符时回查换算、公式和漏算的力。",
+      "visual": "flow",
+      "id": "step_physics-s017_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "质量 500 g 直接写成 500 代入 F=ma，当 a=2 m/s² 时算出力为 1000 N。",
+      "why": "g 未换成 kg，质量数值放大 1000 倍，结果也放大 1000 倍。",
+      "fix": "先把 500 g 换算为 0.5 kg，再代入公式。",
+      "id": "mistake_physics-s017_01"
+    },
+    {
+      "wrong": "认为牛顿（N）是基本单位，因为力是基本物理量。",
+      "why": "力由质量、长度、时间导出，N=kg·m/s²，不是基本单位。",
+      "fix": "记住力学基本单位是 m、kg、s，N 是导出单位。",
+      "id": "mistake_physics-s017_02"
+    },
+    {
+      "wrong": "单位核对时只看数值算得对不对，把结果单位随意写成 N·m。",
+      "why": "单位也要按公式运算，N·m 是功的单位，不是力的单位。",
+      "fix": "把单位代入公式逐项约简，检查结果单位是否为目标物理量单位。",
+      "id": "mistake_physics-s017_03"
+    }
+  ],
+  "hints_ladder": [
+    "先扫一遍题目中的单位，标出 g、km/h、cm 等需要换算的量。",
+    "把所有量换成 m、kg、s 后再代入牛顿第二定律，不要边算边换。",
+    "列式后把单位一起写进等式，约简后看结果单位是否等于所求物理量的单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "取 g=10 N/kg。质量 m=600 g 的滑块在水平面上受到水平拉力 F=3.0 N 和摩擦力 f=0.6 N，求滑块的加速度。",
+      "answer": "4.0 m/s²",
+      "steps": [
+        "统一单位：m=600 g=0.6 kg。",
+        "求水平合力：F合=F-f=3.0 N-0.6 N=2.4 N。",
+        "由牛顿第二定律 a=F合/m=2.4 N/0.6 kg=4.0 m/s²。"
+      ],
+      "check": "单位核对：N/kg=(kg·m/s²)/kg=m/s²；数值回代 0.6 kg×4.0 m/s²=2.4 N=F合。",
+      "variants": "变式：若 m 改为 1.2 kg，F、f 不变，求加速度。（答案：2.0 m/s²）",
+      "id": "example_physics-s017_01"
+    },
+    {
+      "question": "取 g=10 N/kg。质量 m=2 kg 的小车在水平面上由静止开始运动，受到水平拉力 F=5 N 和阻力 f=1 N，运动 2 s。求 2 s 末速度。",
+      "answer": "4 m/s",
+      "steps": [
+        "统一单位：m=2 kg，F=5 N，f=1 N，t=2 s 均为国际单位。",
+        "求水平合力：F合=F-f=5 N-1 N=4 N。",
+        "由 a=F合/m=4 N/2 kg=2 m/s²。",
+        "由 v=at=2 m/s²×2 s=4 m/s。"
+      ],
+      "check": "单位核对：N/kg=m/s²，m/s²×s=m/s；数值回代 a=2 m/s²，2 s 内速度增加 4 m/s。",
+      "variants": "变式：其他条件不变，运动时间改为 3 s，求末速度。（答案：6 m/s）",
+      "id": "example_physics-s017_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "motion-graph",
+    "table",
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据“运动和力的关系”课标条目、普通高中物理必修第一册“运动和力的关系”章目录",
+  "id": "physics-s017",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "运动和力的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：力学基本量取长度、质量、时间，国际单位分别为 m、kg、s。",
+    "能在题目情境中运用：导出单位由物理公式组合基本单位得到，如 N=kg·m/s²。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "取 g=10 N/kg。质量 m=600 g 的滑块在水平面上受到水平拉力 F=3.0 N 和摩擦力 f=0.6 N，求滑块的加速度。",
+    "response_levels": {
+      "gap": "出现典型错误：质量 500 g 直接写成 500 代入 F=ma，当 a=2 m/s² 时算出力为 1000 N。（原因：g 未换成 kg，质量数值放大 1000 倍，结果也放大 1000 倍。）",
+      "partial": "能复述部分结论（如：力学基本量取长度、质量、时间，国际单位分别为 m、kg、s。），但步骤不完整或缺少依据与检查。",
+      "full": "4.0 m/s²；并能说明依据：统一单位：m=600 g=0.6 kg。；检查：单位核对：N/kg=(kg·m/s²)/kg=m/s²；数值回代 0.6 kg×4.0 m/s²=2.4 N=F合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s017_01",
+        "pattern": "质量 500 g 直接写成 500 代入 F=ma，当 a=2 m/s² 时算出力为 1000 N。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：质量 500 g 直接写成 500 代入 F=ma，当 a=2 m/s² 时算出力为 1000 N。",
+        "next_move": "先把 500 g 换算为 0.5 kg，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s017_02",
+        "pattern": "认为牛顿（N）是基本单位，因为力是基本物理量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为牛顿（N）是基本单位，因为力是基本物理量。",
+        "next_move": "记住力学基本单位是 m、kg、s，N 是导出单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s017_03",
+        "pattern": "单位核对时只看数值算得对不对，把结果单位随意写成 N·m。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：单位核对时只看数值算得对不对，把结果单位随意写成 N·m。",
+        "next_move": "把单位代入公式逐项约简，检查结果单位是否为目标物理量单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:4.1",
+      "page": 87,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第四章 运动和力的关系",
+      "section_title": "第四章 运动和力的关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.398,
+      "review": "mapped"
+    }
+  ]
+}

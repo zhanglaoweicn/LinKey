@@ -1,0 +1,199 @@
+{
+  "title": "多项式除以单项式：逐项相除再相加",
+  "definition": "多项式除以单项式，就是在除数不为0时，把被除式每一项分别除以它，再把各商相加。",
+  "key_points": [
+    "依据分配律拆分：每一项都必须参与除法，不能只除首项。",
+    "系数相除，同底数字母的指数相减。",
+    "只在被除式出现的字母照抄；能约去的同底数字母要约去。",
+    "用“商×除数=被除式”验算，尤其核对符号和项数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别结构",
+      "detail": "先看清除数是哪个单项式，并把被除式按加号或减号分成若干项，给每一项编号，避免漏项。",
+      "visual": "flow",
+      "id": "step_sxp-math-40c30ef05ef5_01"
+    },
+    {
+      "step": "拆成分式",
+      "detail": "利用分配律，把原式拆成“第一项÷除数＋第二项÷除数＋……”的形式，符号跟着项一起走。",
+      "visual": "formula",
+      "id": "step_sxp-math-40c30ef05ef5_02"
+    },
+    {
+      "step": "逐项计算",
+      "detail": "每做一项除法：系数相除；同底数字母底数不变、指数相减；不同字母保留。",
+      "visual": "formula",
+      "id": "step_sxp-math-40c30ef05ef5_03"
+    },
+    {
+      "step": "处理符号",
+      "detail": "遇到负除数时，先确定商的符号：同号得正，异号得负；再把指数逐项算清楚。",
+      "visual": "flow",
+      "id": "step_sxp-math-40c30ef05ef5_04"
+    },
+    {
+      "step": "写出结果",
+      "detail": "把各项商按原来的顺序相加，能写成整式的写成整式；本卡例题均可整除。",
+      "visual": "flow",
+      "id": "step_sxp-math-40c30ef05ef5_05"
+    },
+    {
+      "step": "乘回验算",
+      "detail": "验算时把所得商乘回除数，展开后应与被除式完全一致；不一致立刻查漏项和符号。",
+      "visual": "formula",
+      "id": "step_sxp-math-40c30ef05ef5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "(6a^3+9a^2)÷3a=2a^2+9a^2",
+      "why": "只把首项除以3a，第二项没有参与运算。",
+      "fix": "拆成6a^3÷3a和9a^2÷3a，两项都要除。",
+      "id": "mistake_sxp-math-40c30ef05ef5_01"
+    },
+    {
+      "wrong": "12x^5÷3x^2=4x^7",
+      "why": "把同底数幂相除误做成指数相加。",
+      "fix": "系数12÷3=4，指数5-2=3，商为4x^3。",
+      "id": "mistake_sxp-math-40c30ef05ef5_02"
+    },
+    {
+      "wrong": "(8m^3n-4mn^2)÷(-2mn)=-4m^2n+2n",
+      "why": "除式里的n没有与被除式中的n约去，首项多保留了n。",
+      "fix": "n÷n=1，首项应只留下m^2并配好符号。",
+      "id": "mistake_sxp-math-40c30ef05ef5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出除数，把被除式按加减号拆成一项一项。",
+    "方法：用分配律把每一项分别除以除数，符号随项保留。",
+    "关键步：逐项算“系数相除、同底数幂指数相减、独有字母照抄”，最后再验算。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：(12x^4-18x^3+6x)÷3x。",
+      "answer": "4x^3-6x^2+2",
+      "steps": [
+        "被除式有三项：12x^4、-18x^3、6x，除数是3x。",
+        "12x^4÷3x=(12÷3)x^(4-1)=4x^3。",
+        "(-18x^3)÷3x=(-18÷3)x^(3-1)=-6x^2。",
+        "6x÷3x=(6÷3)·(x÷x)=2。",
+        "把三项商相加，得到4x^3-6x^2+2。"
+      ],
+      "check": "3x(4x^3-6x^2+2)=12x^4-18x^3+6x，与被除式一致。",
+      "variants": [
+        "计算：(20a^5-10a^3+5a)÷5a。（4a^4-2a^2+1）"
+      ],
+      "id": "example_sxp-math-40c30ef05ef5_01"
+    },
+    {
+      "question": "计算：(15m^3n^2-25m^2n^3)÷(-5mn^2)。",
+      "answer": "-3m^2+5mn",
+      "steps": [
+        "被除式两项是15m^3n^2和-25m^2n^3，除数是-5mn^2。",
+        "15m^3n^2÷(-5mn^2)=(15÷-5)·m^(3-1)·(n^2÷n^2)=-3m^2。",
+        "(-25m^2n^3)÷(-5mn^2)=(-25÷-5)·m^(2-1)·n^(3-2)=5mn。",
+        "把两项商相加，得到-3m^2+5mn。"
+      ],
+      "check": "(-5mn^2)(-3m^2+5mn)=15m^3n^2-25m^2n^3，符号和各项都对应。",
+      "variants": [
+        "计算：(-16p^4q+8p^2q^3)÷(-4p^2q)。（4p^2-2q^2）"
+      ],
+      "id": "example_sxp-math-40c30ef05ef5_02"
+    },
+    {
+      "question": "计算：(4a^3b-8ab^2+2ab)÷2ab。",
+      "answer": "2a^2-4b+1",
+      "steps": [
+        "把被除式分成4a^3b、-8ab^2、2ab三项，除数为2ab。",
+        "4a^3b÷2ab=(4÷2)·a^(3-1)·(b÷b)=2a^2。",
+        "(-8ab^2)÷2ab=(-8÷2)·(a÷a)·b^(2-1)=-4b。",
+        "2ab÷2ab=(2÷2)·(a÷a)·(b÷b)=1。",
+        "三项商相加为2a^2-4b+1。"
+      ],
+      "check": "2ab(2a^2-4b+1)=4a^3b-8ab^2+2ab，展开后完全一致。",
+      "variants": [
+        "计算：(9x^2y-6xy^2+3xy)÷3xy。（3x-2y+1）"
+      ],
+      "id": "example_sxp-math-40c30ef05ef5_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据整式的运算、七年级上册第11章 整式的乘除",
+  "id": "sxp-math-40c30ef05ef5",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第11章 整式的乘除 · 11.3 整式的除法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:17:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：依据分配律拆分：每一项都必须参与除法，不能只除首项。",
+    "能在题目情境中运用：系数相除，同底数字母的指数相减。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：(12x^4-18x^3+6x)÷3x。",
+    "response_levels": {
+      "gap": "出现典型错误：(6a^3+9a^2)÷3a=2a^2+9a^2（原因：只把首项除以3a，第二项没有参与运算。）",
+      "partial": "能复述部分结论（如：依据分配律拆分：每一项都必须参与除法，不能只除首项。），但步骤不完整或缺少依据与检查。",
+      "full": "4x^3-6x^2+2；并能说明依据：被除式有三项：12x^4、-18x^3、6x，除数是3x。；检查：3x(4x^3-6x^2+2)=12x^4-18x^3+6x，与被除式一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-40c30ef05ef5_01",
+        "pattern": "(6a^3+9a^2)÷3a=2a^2+9a^2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(6a^3+9a^2)÷3a=2a^2+9a^2",
+        "next_move": "拆成6a^3÷3a和9a^2÷3a，两项都要除。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-40c30ef05ef5_02",
+        "pattern": "12x^5÷3x^2=4x^7",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：12x^5÷3x^2=4x^7",
+        "next_move": "系数12÷3=4，指数5-2=3，商为4x^3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-40c30ef05ef5_03",
+        "pattern": "(8m^3n-4mn^2)÷(-2mn)=-4m^2n+2n",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(8m^3n-4mn^2)÷(-2mn)=-4m^2n+2n",
+        "next_move": "n÷n=1，首项应只留下m^2并配好符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

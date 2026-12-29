@@ -1,0 +1,199 @@
+{
+  "title": "等差数列的定义与判定：用相邻差锁定公差",
+  "definition": "若一个数列从第2项起，相邻两项的后项减前项总等于同一个固定数，这个数列就称为等差数列，这个固定数叫公差，记作d。",
+  "key_points": [
+    "判定核心是看a_{n+1}-a_n是否与序号n无关。",
+    "公差d可正、可负、也可为0；d=0时是常数列。",
+    "常用写法：a_{n+1}-a_n=d，或a_n-a_{n-1}=d。",
+    "只验前几项差相等不够，必须证明任意相邻差相同。",
+    "由通项判定：先写出后一项，再作差、化简、判断。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从固定增量情境出发",
+      "detail": "先列一组每月固定多存同样钱数的存款数列，让学生算相邻两项的差，发现“固定增量”可用差值刻画。",
+      "visual": "flow",
+      "id": "step_sxp-math-01470c5f4f8d_01"
+    },
+    {
+      "step": "抽象定义与公差",
+      "detail": "把情境中的共同差值抽象为后项减前项的固定数d，给出等差数列与公差的数学表达，强调d属于同一个数列整体。",
+      "visual": "formula",
+      "id": "step_sxp-math-01470c5f4f8d_02"
+    },
+    {
+      "step": "建立判定流程",
+      "detail": "判定流程：写出a_{n+1}，计算a_{n+1}-a_n，化简后看是否不含n；若对所有正整数n都相同，才可判定。",
+      "visual": "flow",
+      "id": "step_sxp-math-01470c5f4f8d_03"
+    },
+    {
+      "step": "理解公差符号",
+      "detail": "观察d的符号：d>0时项递增，d<0时项递减，d=0时各项相等；三种情况都符合定义。",
+      "visual": "number-line",
+      "id": "step_sxp-math-01470c5f4f8d_04"
+    },
+    {
+      "step": "辨析前几项巧合",
+      "detail": "反例辨析：前两项差为5、后两项差也为5，不代表中间所有相邻差都为5；判定要落在任意n上。",
+      "visual": "flow",
+      "id": "step_sxp-math-01470c5f4f8d_05"
+    },
+    {
+      "step": "课堂小结",
+      "detail": "定义看相邻差，判定靠作差化简，结论要说明是否为等差数列并写出公差或理由。",
+      "visual": "formula",
+      "id": "step_sxp-math-01470c5f4f8d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只看前三项的差相等，就断定整个数列是等差数列。",
+      "why": "前几项可能有巧合，不能代替任意相邻两项的关系。",
+      "fix": "把通项代入a_{n+1}-a_n，证明结果不含n。",
+      "id": "mistake_sxp-math-01470c5f4f8d_01"
+    },
+    {
+      "wrong": "把a_n-a_{n+1}的结果当作公差。",
+      "why": "后项减前项才是这里采用的差值方向，反号会导致符号错。",
+      "fix": "统一计算a_{n+1}-a_n或a_n-a_{n-1}。",
+      "id": "mistake_sxp-math-01470c5f4f8d_02"
+    },
+    {
+      "wrong": "认为公差为0时数列不是等差数列。",
+      "why": "各项相同也满足相邻差恒为固定数。",
+      "fix": "保留d=0，并说明它是常数列。",
+      "id": "mistake_sxp-math-01470c5f4f8d_03"
+    }
+  ],
+  "hints_ladder": [
+    "先不要急着求某一项的数值，把注意力放在相邻两项怎样变化。",
+    "若题中给出通项，先写出后一项，再统一作后项减前项并化简。",
+    "把化简结果和序号n比较，检查它是否对所有允许的正整数都保持不变。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：已知数列a_n=3n-5（n为正整数），判断它是否为等差数列；若是，求公差d。",
+      "answer": "是等差数列，d=3。",
+      "steps": [
+        "由通项写出后一项：a_{n+1}=3(n+1)-5=3n-2。",
+        "作相邻差：a_{n+1}-a_n=(3n-2)-(3n-5)=3。",
+        "结果3不含n，对所有正整数n都相同，所以是等差数列，公差d=3。"
+      ],
+      "check": "取前三项a_1=-2，a_2=1，a_3=4，有a_2-a_1=3，a_3-a_2=3，与d=3一致。",
+      "variants": [
+        "若p_n=5-2n，判断并求公差（是，d=-2）",
+        "若q_n=4n+7，判断并求公差（是，d=4）"
+      ],
+      "id": "example_sxp-math-01470c5f4f8d_01"
+    },
+    {
+      "question": "自编题：已知数列b_n=2n^2+n（n为正整数），判断它是否为等差数列，并说明理由。",
+      "answer": "不是等差数列。",
+      "steps": [
+        "写出后一项：b_{n+1}=2(n+1)^2+(n+1)=2n^2+5n+3。",
+        "作相邻差：b_{n+1}-b_n=(2n^2+5n+3)-(2n^2+n)=4n+3。",
+        "4n+3随n改变，不是固定常数，因此不是等差数列。"
+      ],
+      "check": "取b_1=3，b_2=10，b_3=21，相邻差分别为7和11，不相等，验证不是等差数列。",
+      "variants": [
+        "若r_n=n^2+1，判断（不是，相邻差为2n+1）",
+        "若s_n=6，判断并求公差（是，d=0）"
+      ],
+      "id": "example_sxp-math-01470c5f4f8d_02"
+    },
+    {
+      "question": "自编题：已知数列c_n=kn+4（n为正整数），其中k为常数。求它的公差，并说明k=0时是否仍为等差数列。",
+      "answer": "公差d=k；k=0时仍是等差数列，且为常数列。",
+      "steps": [
+        "写出后一项：c_{n+1}=k(n+1)+4=kn+k+4。",
+        "作相邻差：c_{n+1}-c_n=(kn+k+4)-(kn+4)=k。",
+        "差值k不含n，故公差d=k；当k=0时相邻差恒为0，仍符合定义。"
+      ],
+      "check": "取c_1=k+4，c_2=2k+4，差为(2k+4)-(k+4)=k；当k=0时各项均为4，差为0，与结论一致。",
+      "variants": [
+        "若c_n=-3n+4，求公差（d=-3）",
+        "若c_n=8，求公差（d=0）"
+      ],
+      "id": "example_sxp-math-01470c5f4f8d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据数列及其应用、选择性必修第一册第4章数列目录",
+  "id": "sxp-math-01470c5f4f8d",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.2 等差数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:03:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判定核心是看a_{n+1}-a_n是否与序号n无关。",
+    "能在题目情境中运用：公差d可正、可负、也可为0；d=0时是常数列。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：已知数列a_n=3n-5（n为正整数），判断它是否为等差数列；若是，求公差d。",
+    "response_levels": {
+      "gap": "出现典型错误：只看前三项的差相等，就断定整个数列是等差数列。（原因：前几项可能有巧合，不能代替任意相邻两项的关系。）",
+      "partial": "能复述部分结论（如：判定核心是看a_{n+1}-a_n是否与序号n无关。），但步骤不完整或缺少依据与检查。",
+      "full": "是等差数列，d=3。；并能说明依据：由通项写出后一项：a_{n+1}=3(n+1)-5=3n-2。；检查：取前三项a_1=-2，a_2=1，a_3=4，有a_2-a_1=3，a_3-a_2=3，与d=3一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-01470c5f4f8d_01",
+        "pattern": "只看前三项的差相等，就断定整个数列是等差数列。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看前三项的差相等，就断定整个数列是等差数列。",
+        "next_move": "把通项代入a_{n+1}-a_n，证明结果不含n。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-01470c5f4f8d_02",
+        "pattern": "把a_n-a_{n+1}的结果当作公差。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把a_n-a_{n+1}的结果当作公差。",
+        "next_move": "统一计算a_{n+1}-a_n或a_n-a_{n-1}。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-01470c5f4f8d_03",
+        "pattern": "认为公差为0时数列不是等差数列。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为公差为0时数列不是等差数列。",
+        "next_move": "保留d=0，并说明它是常数列。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "schema_version": 3,
+  "id": "chemistry-014",
+  "subject": "chemistry",
+  "grade": "九年级上",
+  "chapter": "化学方程式",
+  "title": "质量守恒定律",
+  "definition": "参加化学反应的各物质质量总和，等于反应后生成的各物质质量总和。微观本质：反应前后原子的种类、数目、质量都不变。",
+  "key_points": [
+    "守恒的是'总质量'，不是每种物质的质量都不变",
+    "'参加'二字是关键：没参加反应（过量剩余）的物质不计入",
+    "微观三不变：原子种类不变、原子数目不变、原子质量不变",
+    "只适用于化学变化，物理变化（如冰熔化）不谈质量守恒定律"
+  ],
+  "prerequisites": [
+    "chemistry-007",
+    "chemistry-008"
+  ],
+  "teaching_steps": [
+    {
+      "step": "从实验引入：称一称反应前后",
+      "detail": "密闭容器中红磷燃烧前后总质量不变。先制造认知冲突：蜡烛燃烧变轻了，是不是不守恒？——生成物跑掉了。",
+      "visual": "illustration",
+      "id": "step_chemistry-014_01"
+    },
+    {
+      "step": "建立定律表述",
+      "detail": "参加反应的各物质质量总和 = 生成物各物质质量总和。强调两个限定词：'参加'和'总和'。",
+      "visual": "formula",
+      "id": "step_chemistry-014_02"
+    },
+    {
+      "step": "微观解释：原子是'账本'",
+      "detail": "化学反应只是原子重新组合：原子种类、数目、质量都不变，所以总质量必然不变。用分子拆成原子再重组的动画演示。",
+      "visual": "particle",
+      "id": "step_chemistry-014_03"
+    },
+    {
+      "step": "解释'变轻''变重'的假象",
+      "detail": "蜡烛变轻：CO₂ 和水蒸气逸散到空气；铁丝燃烧变重：氧气参加反应进了固体。只要把所有参加物和所有生成物都算上，总量永远守恒。",
+      "visual": "flow",
+      "id": "step_chemistry-014_04"
+    },
+    {
+      "step": "用守恒做计算",
+      "detail": "已知部分物质质量即可求未知：4g 氢气与氧气完全反应生成 36g 水，则参加反应的氧气 = 36 - 4 = 32g。",
+      "visual": "chem-eq",
+      "id": "step_chemistry-014_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为'质量守恒就是反应前后每种物质的质量都不变'",
+      "why": "把'总和守恒'误读成'各自不变'，忽略物质种类一定改变",
+      "fix": "抓住'总和'两个字：种类变、总量不变",
+      "id": "mistake_chemistry-014_01"
+    },
+    {
+      "wrong": "蜡烛燃烧变轻，认为不守恒",
+      "why": "没把逸散到空气中的 CO₂ 和水蒸气计入生成物",
+      "fix": "盘点生成物时要'一个不漏'，跑掉的也要算",
+      "id": "mistake_chemistry-014_02"
+    },
+    {
+      "wrong": "把没参加反应的剩余物也算进'参加反应的质量'",
+      "why": "忽略'参加'二字的限定",
+      "fix": "先判断哪部分真正发生了反应，过量的剩余物不属于反应物质量",
+      "id": "mistake_chemistry-014_03"
+    }
+  ],
+  "hints_ladder": [
+    "想想反应前后什么变了、什么一定没变",
+    "从原子层面找答案：原子的种类、数目、质量变了吗",
+    "原子三不变，所以总质量必相等——差额就是没算进来的那部分物质"
+  ],
+  "example_problems": [
+    {
+      "question": "4g 氢气在氧气中完全燃烧，生成 36g 水。参加反应的氧气质量是多少？",
+      "answer": "32 g",
+      "steps": [
+        "质量守恒：m(氢气) + m(氧气) = m(水)",
+        "代入：4 + m(氧气) = 36",
+        "解得 m(氧气) = 32 g"
+      ],
+      "check": "核对方程式 2H₂ + O₂ → 2H₂O 的质量比 4:32:36，吻合",
+      "variants": [
+        "3g 碳在 10g 氧气中充分燃烧生成 11g 二氧化碳，剩余多少氧气？（2g）"
+      ],
+      "id": "example_chemistry-014_01"
+    },
+    {
+      "question": "a 克铁丝在氧气中完全燃烧，生成 b 克四氧化三铁。参加反应的氧气质量是多少？",
+      "answer": "(b - a) g",
+      "steps": [
+        "反应物：铁 + 氧气；生成物：四氧化三铁",
+        "质量守恒：a + m(氧气) = b",
+        "解得 m(氧气) = b - a（这正是'燃烧后变重'的原因）"
+      ],
+      "check": "b > a，说明固体增重部分恰为参加反应的氧气质量",
+      "variants": [
+        "镁条燃烧增重同理，固体质量增加 = 参加反应的氧气质量"
+      ],
+      "id": "example_chemistry-014_02"
+    }
+  ],
+  "visual_needs": [
+    "chem-eq",
+    "illustration",
+    "formula",
+    "particle",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育化学课程标准'化学反应的质量关系'内容要求、人教版九年级上第五单元目录",
+  "review": "seed",
+  "meta": {
+    "generated_by": "manual",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_chem_9a",
+      "section_id": "pep_chem_9a:5.4",
+      "page": 97,
+      "quote": "大量实验证明，参加化学反应的各物质的质量总和，等于反应后生成的各物质的质量总和。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.585
+    }
+  ],
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：守恒的是'总质量'，不是每种物质的质量都不变",
+    "能在题目情境中运用：'参加'二字是关键：没参加反应（过量剩余）的物质不计入",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "4g 氢气在氧气中完全燃烧，生成 36g 水。参加反应的氧气质量是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：认为'质量守恒就是反应前后每种物质的质量都不变'（原因：把'总和守恒'误读成'各自不变'，忽略物质种类一定改变）",
+      "partial": "能复述部分结论（如：守恒的是'总质量'，不是每种物质的质量都不变），但步骤不完整或缺少依据与检查。",
+      "full": "32 g；并能说明依据：质量守恒：m(氢气) + m(氧气) = m(水)；检查：核对方程式 2H₂ + O₂ → 2H₂O 的质量比 4:32:36，吻合"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_chemistry-014_01",
+        "pattern": "认为'质量守恒就是反应前后每种物质的质量都不变'",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为'质量守恒就是反应前后每种物质的质量都不变'",
+        "next_move": "抓住'总和'两个字：种类变、总量不变",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-014_02",
+        "pattern": "蜡烛燃烧变轻，认为不守恒",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：蜡烛燃烧变轻，认为不守恒",
+        "next_move": "盘点生成物时要'一个不漏'，跑掉的也要算",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-014_03",
+        "pattern": "把没参加反应的剩余物也算进'参加反应的质量'",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把没参加反应的剩余物也算进'参加反应的质量'",
+        "next_move": "先判断哪部分真正发生了反应，过量的剩余物不属于反应物质量",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "chemistry-007",
+      "strength": "hard",
+      "reason": "教研通过：微观解释直接用分子原子重组",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：微观解释直接用分子原子重组",
+          "source_method": "ai_proposal_2026-12-20_chem",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-008",
+      "strength": "hard",
+      "reason": "教研通过：原子种类数目不变是守恒本质",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：原子种类数目不变是守恒本质",
+          "source_method": "ai_proposal_2026-12-20_chem",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ev_chemistry-014_01",
+      "claim": "支撑 definition",
+      "source": "pep_chem_9a pep_chem_9a:5.4",
+      "book_id": "pep_chem_9a",
+      "section_id": "pep_chem_9a:5.4",
+      "page": 97,
+      "quote": "大量实验证明，参加化学反应的各物质的质量总和，等于反应后生成的各物质的质量总和。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

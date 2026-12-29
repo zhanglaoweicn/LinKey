@@ -1,0 +1,192 @@
+{
+  "title": "用勾股定理计算边长：先定斜边再选公式",
+  "definition": "在直角三角形中，若两直角边为a、b，斜边为c，则a²+b²=c²；已知任意两边时，先认准斜边，再代入求出第三边。",
+  "key_points": [
+    "斜边是直角对边，也是最长边，先把它标出来。",
+    "求斜边：c=√(a²+b²)。",
+    "求直角边：a=√(c²-b²)，让斜边平方作被减数。",
+    "算完核对长度正负、单位与斜边最长这三点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "出示自画直角三角形，让学生找出直角，并把直角对边圈为c；另外两边记作a、b，强调c必须是最长边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f881aacbf1a8_01"
+    },
+    {
+      "step": 2,
+      "detail": "在图上写出a²+b²=c²，说明它只适用于直角三角形；已知两边时，未知边可由平方关系求出。",
+      "visual": "formula",
+      "id": "step_sxp-math-f881aacbf1a8_02"
+    },
+    {
+      "step": 3,
+      "detail": "用房型流程判断：要求的边是斜边吗？若是，用平方和开方；若不是，用斜边平方减已知直角边平方后开方。",
+      "visual": "flow",
+      "id": "step_sxp-math-f881aacbf1a8_03"
+    },
+    {
+      "step": 4,
+      "detail": "按“代入—平方—加减—开方”计算；平方根只取正值，因为线段长度不能为负；能化成整数就写成整数。",
+      "visual": "formula",
+      "id": "step_sxp-math-f881aacbf1a8_04"
+    },
+    {
+      "step": 5,
+      "detail": "把求出的边代回a²+b²=c²核对，并检查最长边是c、单位一致；若出现根号内为负，先回头查斜边是否认错。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f881aacbf1a8_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "求直角边时写成x=√(5²-13²)。",
+      "why": "没有让斜边平方作被减数，根号内会出现负数。",
+      "fix": "先圈出斜边c，再写成x²=c²-已知直角边²。",
+      "id": "mistake_sxp-math-f881aacbf1a8_01"
+    },
+    {
+      "wrong": "已知斜边13、直角边5，仍列成x²=13²+5²。",
+      "why": "把求直角边误当成求斜边，混淆了两类公式。",
+      "fix": "看到要求的是直角边，就用x²=13²-5²。",
+      "id": "mistake_sxp-math-f881aacbf1a8_02"
+    },
+    {
+      "wrong": "把√(9+16)算成√9+√16=7。",
+      "why": "误以为根号可以分配到加法上，运算顺序错了。",
+      "fix": "先算根号内的9+16=25，再开方得到边长。",
+      "id": "mistake_sxp-math-f881aacbf1a8_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在图中标出直角和直角对边，判断要求的边是斜边还是直角边。",
+    "方法：斜边用两直角边平方和开方；直角边用斜边平方减已知直角边平方再开方。",
+    "关键步：代入前先核对c是不是最长边，算完把结果代回平方关系检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个直角三角形的两条直角边分别是9 cm和12 cm，求斜边长。",
+      "answer": "15 cm",
+      "steps": [
+        "设斜边为c，两直角边为9 cm和12 cm。",
+        "由勾股定理得c²=9²+12²=81+144=225。",
+        "长度取正值，所以c=√225=15。"
+      ],
+      "check": "验算：9²+12²=81+144=225=15²；单位为cm，且15大于12，符合斜边最长。",
+      "variants": [
+        "变式：两直角边分别是5 cm和12 cm，求斜边长（13 cm）。"
+      ],
+      "id": "example_sxp-math-f881aacbf1a8_01"
+    },
+    {
+      "question": "直角三角形斜边为13 cm，一条直角边为5 cm，求另一条直角边。",
+      "answer": "12 cm",
+      "steps": [
+        "设未知直角边为x cm，斜边c=13 cm，已知直角边为5 cm。",
+        "由勾股定理得x²+5²=13²。",
+        "移项得x²=13²-5²=169-25=144。",
+        "长度取正值，所以x=√144=12。"
+      ],
+      "check": "验算：5²+12²=25+144=169=13²；单位为cm，12小于13，符合直角边短于斜边。",
+      "variants": [
+        "变式：斜边10 cm，一条直角边6 cm，求另一条直角边（8 cm）。"
+      ],
+      "id": "example_sxp-math-f881aacbf1a8_02"
+    },
+    {
+      "question": "一根木杆斜靠在墙上，木杆长17 dm，底端离墙8 dm，求顶端离地面的高度。",
+      "answer": "15 dm",
+      "steps": [
+        "墙、地面和木杆围成直角三角形，木杆长17 dm是斜边，底端离墙8 dm是一条直角边。",
+        "设顶端离地面的高度为h dm，则h²+8²=17²。",
+        "移项得h²=17²-8²=289-64=225。",
+        "长度取正值，所以h=√225=15。"
+      ],
+      "check": "验算：8²+15²=64+225=289=17²；单位为dm，高度15小于木杆17，结果合理。",
+      "variants": [
+        "变式：木杆长25 dm，底端离墙7 dm，求高度（24 dm）。"
+      ],
+      "id": "example_sxp-math-f881aacbf1a8_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据勾股定理应用条目、八年级上册数学目录",
+  "id": "sxp-math-f881aacbf1a8",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第5章 直角三角形 · 5.2 勾股定理及其逆定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:24:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：斜边是直角对边，也是最长边，先把它标出来。",
+    "能在题目情境中运用：求斜边：c=√(a²+b²)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个直角三角形的两条直角边分别是9 cm和12 cm，求斜边长。",
+    "response_levels": {
+      "gap": "出现典型错误：求直角边时写成x=√(5²-13²)。（原因：没有让斜边平方作被减数，根号内会出现负数。）",
+      "partial": "能复述部分结论（如：斜边是直角对边，也是最长边，先把它标出来。），但步骤不完整或缺少依据与检查。",
+      "full": "15 cm；并能说明依据：设斜边为c，两直角边为9 cm和12 cm。；检查：验算：9²+12²=81+144=225=15²；单位为cm，且15大于12，符合斜边最长。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f881aacbf1a8_01",
+        "pattern": "求直角边时写成x=√(5²-13²)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求直角边时写成x=√(5²-13²)。",
+        "next_move": "先圈出斜边c，再写成x²=c²-已知直角边²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f881aacbf1a8_02",
+        "pattern": "已知斜边13、直角边5，仍列成x²=13²+5²。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：已知斜边13、直角边5，仍列成x²=13²+5²。",
+        "next_move": "看到要求的是直角边，就用x²=13²-5²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f881aacbf1a8_03",
+        "pattern": "把√(9+16)算成√9+√16=7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把√(9+16)算成√9+√16=7。",
+        "next_move": "先算根号内的9+16=25，再开方得到边长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

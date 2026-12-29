@@ -1,0 +1,183 @@
+{
+  "title": "反比例函数k的几何意义：用坐标矩形读面积",
+  "definition": "若点P(x,y)在y=k/x上，过P作两坐标轴的垂线，围成矩形的面积为|xy|=|k|，k的符号决定图象所在象限。",
+  "key_points": [
+    "设点P(x,y)，则xy=k，矩形边长可取|x|、|y|。",
+    "面积S=|x|·|y|=|xy|=|k|，与点P位置无关。",
+    "k>0时图象在一、三象限，k<0时图象在二、四象限。",
+    "已知面积先求|k|，再结合图象所在象限定k符号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察图形结构",
+      "detail": "在坐标系中取曲线上一点P，分别从P向x轴、y轴作垂线，与两轴围出矩形；先确认矩形边长对应点P坐标的绝对值。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-670652c23a70_01"
+    },
+    {
+      "step": "建立乘积关系",
+      "detail": "因为P(x,y)在y=k/x上，两边同乘x得xy=k。这里x不为0，乘积xy就是比例系数k。",
+      "visual": "formula",
+      "id": "step_sxp-math-670652c23a70_02"
+    },
+    {
+      "step": "推导面积公式",
+      "detail": "矩形两边长是|x|和|y|，所以S=|x|·|y|=|xy|=|k|。同一条反比例曲线上不同点围出的矩形面积相同。",
+      "visual": "formula",
+      "id": "step_sxp-math-670652c23a70_03"
+    },
+    {
+      "step": "辨析符号位置",
+      "detail": "观察符号：k>0时x、y同号，点在第一或第三象限；k<0时x、y异号，点在第二或第四象限。面积始终为非负数。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-670652c23a70_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按流程走：先找曲线上点或所在象限，再写xy=k，最后根据求面积或求k选用S=|k|和符号判断。",
+      "visual": "flow",
+      "id": "step_sxp-math-670652c23a70_05"
+    },
+    {
+      "step": "强调易错环节",
+      "detail": "若题目给面积，只能先得到|k|；要确定k，必须再看图象在哪两个象限，不能凭面积直接写正负。",
+      "visual": "formula",
+      "id": "step_sxp-math-670652c23a70_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把矩形面积直接写成S=k。",
+      "why": "忽略k可能为负，面积不能为负。",
+      "fix": "先写xy=k，再取S=|xy|=|k|。",
+      "id": "mistake_sxp-math-670652c23a70_01"
+    },
+    {
+      "wrong": "看到面积是6，就断定k=6。",
+      "why": "面积只能确定|k|，符号还要看图象所在象限。",
+      "fix": "先得|k|=6，再由所在象限确定k=6或k=-6。",
+      "id": "mistake_sxp-math-670652c23a70_02"
+    },
+    {
+      "wrong": "把点在第三象限时的边长写成x、y。",
+      "why": "第三象限x、y均为负，线段长度要取绝对值。",
+      "fix": "长宽写为|x|、|y|，再计算面积。",
+      "id": "mistake_sxp-math-670652c23a70_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把反比例函数关系改写成乘积关系，再看图形面积。",
+    "方法：设曲线上点为P(x,y)，过P作两轴垂线，矩形边长用|x|和|y|表示。",
+    "关键步：利用xy与k的关系替换面积式；若需确定k的正负，再回看图象所在象限。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知反比例函数y=k/x的图象经过点A(-3,4)。过A向x轴、y轴作垂线，垂足分别为B、C，求矩形ABOC的面积，并写出k的值。",
+      "answer": "k=-12，矩形ABOC面积为12。",
+      "steps": [
+        "点A(-3,4)在y=k/x上，所以(-3)×4=k，即k=-12。",
+        "矩形两边长分别为|-3|=3和|4|=4。",
+        "面积S=3×4=12；也可由S=|k|=|-12|=12。"
+      ],
+      "check": "代回：当x=-3时，y=-12÷(-3)=4，与点A一致；面积12为正，单位为平方单位。",
+      "variants": [
+        "若点A(2,-6)在y=k/x上，求k与过A作两轴垂线围成的矩形面积。（k=-12，面积为12）"
+      ],
+      "id": "example_sxp-math-670652c23a70_01"
+    },
+    {
+      "question": "反比例函数图象在第二象限的一支上有一点P。过P作两坐标轴垂线围成的矩形面积为15，求k，并判断点Q(-5,3)是否在该图象上。",
+      "answer": "k=-15；点Q在图象上。",
+      "steps": [
+        "过P作两轴垂线所得矩形面积为S=|k|，题给S=15，所以|k|=15。",
+        "图象在第二象限分支，第二象限内xy<0，因此k<0。",
+        "由|k|=15且k<0，得k=-15，函数为y=-15/x。",
+        "检验Q(-5,3)：(-5)×3=-15，与k相等，所以Q在图象上。"
+      ],
+      "check": "代回面积：|-15|=15，与题给面积一致；Q横纵坐标乘积为-15，且横坐标负、纵坐标正，符合第二象限分支。",
+      "variants": [
+        "若矩形面积为8且图象在第四象限，求k。（k=-8）",
+        "若矩形面积为7且图象在第一象限，求k。（k=7）"
+      ],
+      "id": "example_sxp-math-670652c23a70_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据反比例函数的图象与性质、九年级上册数学目录",
+  "id": "sxp-math-670652c23a70",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第三章 反比例函数 · 2 反比例函数的图象与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:33:34",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：设点P(x,y)，则xy=k，矩形边长可取|x|、|y|。",
+    "能在题目情境中运用：面积S=|x|·|y|=|xy|=|k|，与点P位置无关。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知反比例函数y=k/x的图象经过点A(-3,4)。过A向x轴、y轴作垂线，垂足分别为B、C，求矩形ABOC的面积，并写出k的值。",
+    "response_levels": {
+      "gap": "出现典型错误：把矩形面积直接写成S=k。（原因：忽略k可能为负，面积不能为负。）",
+      "partial": "能复述部分结论（如：设点P(x,y)，则xy=k，矩形边长可取|x|、|y|。），但步骤不完整或缺少依据与检查。",
+      "full": "k=-12，矩形ABOC面积为12。；并能说明依据：点A(-3,4)在y=k/x上，所以(-3)×4=k，即k=-12。；检查：代回：当x=-3时，y=-12÷(-3)=4，与点A一致；面积12为正，单位为平方单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-670652c23a70_01",
+        "pattern": "把矩形面积直接写成S=k。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把矩形面积直接写成S=k。",
+        "next_move": "先写xy=k，再取S=|xy|=|k|。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-670652c23a70_02",
+        "pattern": "看到面积是6，就断定k=6。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到面积是6，就断定k=6。",
+        "next_move": "先得|k|=6，再由所在象限确定k=6或k=-6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-670652c23a70_03",
+        "pattern": "把点在第三象限时的边长写成x、y。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把点在第三象限时的边长写成x、y。",
+        "next_move": "长宽写为|x|、|y|，再计算面积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

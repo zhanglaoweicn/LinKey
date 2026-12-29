@@ -1,0 +1,190 @@
+{
+  "id": "math-gap-006",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "平面向量及其应用",
+  "title": "解三角形的实际应用：画图定边角，选定理算到底",
+  "definition": "测量距离、高度、角度等实际问题中，先把已知量、未知量放进三角形示意图，再选择正弦定理或余弦定理求解并检验实际意义。",
+  "key_points": [
+    "常见模型：仰角俯角、方位角、两船/两山距离、测量底部不可到达的高度。",
+    "已知两角及一边用正弦定理；已知两边及夹角或三边用余弦定理。",
+    "画图时标清观测点、水平线、仰角俯角定义和方位角基准。",
+    "结果要检查单位、有效数字和实际合理性（距离为正、角度在合理范围）。"
+  ],
+  "prerequisites": [
+    "sxp-math-7c1908cccd53",
+    "sxp-math-0824bd8f852b"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_math-gap-006_01",
+      "step": "画示意图",
+      "detail": "把观测点、目标点、水平线标在图上，标出已知角和距离，明确所求量。",
+      "visual": "geometry-2d"
+    },
+    {
+      "id": "step_math-gap-006_02",
+      "step": "转化为三角形",
+      "detail": "把实际情境抽象成一个或两个三角形，标出已知边角与未知边角。",
+      "visual": "flow"
+    },
+    {
+      "id": "step_math-gap-006_03",
+      "step": "选择定理求解",
+      "detail": "根据已知条件选正弦定理或余弦定理，必要时先求中间边角再转三角形。",
+      "visual": "formula"
+    },
+    {
+      "id": "step_math-gap-006_04",
+      "step": "回到实际检验",
+      "detail": "计算结果取合理精度和单位，检查是否符合仰角、距离、方位的实际含义。",
+      "visual": "flow"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_math-gap-006_01",
+      "wrong": "把仰角/俯角看成与竖直方向的夹角。",
+      "why": "混淆仰角俯角与视线和水平线的夹角。",
+      "fix": "先画水平线，仰角是视线在水平线上方与水平线的夹角。"
+    },
+    {
+      "id": "mistake_math-gap-006_02",
+      "wrong": "解出三角形后忘记检验是否符合实际，如出现负距离。",
+      "why": "只做代数计算，不核对实际意义。",
+      "fix": "说明距离为正、角度范围合理，并取有效数字。"
+    }
+  ],
+  "hints_ladder": [
+    "先把实际情境画成三角形，已知量标在哪？",
+    "已知两角一边还是两边夹角？选正弦还是余弦定理？",
+    "算出的长度或角度在实际情况中合理吗？"
+  ],
+  "example_problems": [
+    {
+      "id": "example_math-gap-006_01",
+      "question": "在河岸一侧的 A 点测得对岸塔顶 P 的仰角为 30°，向塔方向前进 60 m 到 B 点，测得塔顶仰角为 45°（A、B、塔底在同一竖直平面内）。求塔高（取 √3≈1.73）。",
+      "answer": "塔高约为 81.96 m（60/(√3−1)≈30(√3+1)≈81.9 m）。",
+      "steps": [
+        "设塔高 h，塔底为 C；在直角三角形中 BC=h（仰角45°），AC=h/tan30°=√3h。",
+        "由 AC−BC=AB=60，得 √3h−h=60，h=60/(√3−1)=30(√3+1)≈81.9 m。",
+        "检查：h>60，且塔底到 B 距离约 81.9 m，符合先测30°再前进60 m测45°的情境。"
+      ],
+      "check": "代入 h≈81.9：AC≈141.9，BC≈81.9，差 60；tan30°=81.9/141.9≈0.577，tan45°=1。",
+      "variants": [
+        "若前进 30 m 就测得仰角 45°，塔高约为多少？（约 41 m）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据人教A版普通高中数学必修第二册“平面向量及其应用”解三角形应用；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能把测量情境画成三角形并标出已知边角",
+    "能根据条件选择正弦定理或余弦定理解三角形",
+    "能检验结果的实际意义与精度"
+  ],
+  "diagnostic": {
+    "prompt": "在河岸一侧的 A 点测得对岸塔顶 P 的仰角为 30°，向塔方向前进 60 m 到 B 点，测得塔顶仰角为 45°（A、B、塔底在同一竖直平面内）。求塔高（取 √3≈1.73）。",
+    "response_levels": {
+      "gap": "出现典型错误：把仰角/俯角看成与竖直方向的夹角。（原因：混淆仰角俯角与视线和水平线的夹角。）",
+      "partial": "能复述部分结论（如：常见模型：仰角俯角、方位角、两船/两山距离、测量底部不可到达的高度。），但步骤不完整或缺少依据与检查。",
+      "full": "塔高约为 81.96 m（60/(√3−1)≈30(√3+1)≈81.9 m）。；并能说明依据：设塔高 h，塔底为 C；在直角三角形中 BC=h（仰角45°），AC=h/tan30°=√3h。；检查：代入 h≈81.9：AC≈141.9，BC≈81.9，差 60；tan30°=81.9/141.9≈0.577，tan45°=1。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-gap-006_01",
+        "pattern": "把仰角/俯角看成与竖直方向的夹角。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把仰角/俯角看成与竖直方向的夹角。",
+        "next_move": "先画水平线，仰角是视线在水平线上方与水平线的夹角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-gap-006_02",
+        "pattern": "解出三角形后忘记检验是否符合实际，如出现负距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出三角形后忘记检验是否符合实际，如出现负距离。",
+        "next_move": "说明距离为正、角度范围合理，并取有效数字。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "sxp-math-7c1908cccd53",
+      "strength": "hard",
+      "reason": "解三角形需熟练掌握正弦定理的边角互化。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "解三角形需熟练掌握正弦定理的边角互化。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "sxp-math-0824bd8f852b",
+      "strength": "hard",
+      "reason": "已知两边及其夹角等问题需要余弦定理求边或角。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "已知两边及其夹角等问题需要余弦定理求边或角。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "解三角形",
+    "正弦定理",
+    "余弦定理",
+    "仰角",
+    "俯角",
+    "方位角",
+    "测量高度",
+    "测量距离",
+    "实际应用"
+  ]
+}

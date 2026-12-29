@@ -1,0 +1,243 @@
+{
+  "title": "二次方程的根与系数关系：从因式分解到根和根积",
+  "definition": "若 ax²+bx+c=0（a≠0）有两个实数根 x₁、x₂（可相等），把左边写成 a(x-x₁)(x-x₂) 后比较系数，就得 x₁+x₂=-b/a，x₁x₂=c/a。",
+  "key_points": [
+    "先确认 a≠0，并且有实数根；重根按两个相等根处理。",
+    "先化成一般式 ax²+bx+c=0，再读出 a、b、c 的符号。",
+    "根和等于 -b/a，根积等于 c/a；符号来自逐项比较系数。",
+    "常用于求两根和、两根积、简单代数式值或由根反推系数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "整理一般式",
+      "detail": "把方程整理为 ax²+bx+c=0（a≠0）。若有括号、分母或移项，先展开、通分、合并，把 a、b、c 读准。",
+      "visual": "formula",
+      "id": "step_sxp-math-2e3bac25400f_01"
+    },
+    {
+      "step": "判断根的情况",
+      "detail": "结合二次函数图象，根对应与 x 轴交点横坐标；Δ>0 有两个不等实根，Δ=0 有重根；本卡只在有实根时使用。",
+      "visual": "flow",
+      "id": "step_sxp-math-2e3bac25400f_02"
+    },
+    {
+      "step": "设根并因式分解",
+      "detail": "设两根为 x₁、x₂。由因式分解思路，二次式可写成 a(x-x₁)(x-x₂)，展开得 ax²-a(x₁+x₂)x+ax₁x₂。",
+      "visual": "formula",
+      "id": "step_sxp-math-2e3bac25400f_03"
+    },
+    {
+      "step": "比较系数得公式",
+      "detail": "把展开式与 ax²+bx+c 逐项比较：-a(x₁+x₂)=b，ax₁x₂=c，因此得到 x₁+x₂=-b/a，x₁x₂=c/a。",
+      "visual": "formula",
+      "id": "step_sxp-math-2e3bac25400f_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题流程：一般式→验 Δ→写根和、根积→代入目标式→回代检查。目标式若含平方，先化成根和、根积的组合。",
+      "visual": "flow",
+      "id": "step_sxp-math-2e3bac25400f_05"
+    },
+    {
+      "step": "反向构造方程",
+      "detail": "若两根为 r、s，取任意非零 a，方程可写为 a[x²-(r+s)x+rs]=0；同一组根对应相差非零倍数的方程。",
+      "visual": "formula",
+      "id": "step_sxp-math-2e3bac25400f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 2x²-5x+3=0，就写两根和为 5、两根积为 3。",
+      "why": "没有先把二次项系数 a=2 除掉，公式中的 -b/a 和 c/a 都受 a 影响。",
+      "fix": "先标出 a=2，b=-5，c=3，再算得根和为 5/2、根积为 3/2。",
+      "id": "mistake_sxp-math-2e3bac25400f_01"
+    },
+    {
+      "wrong": "看到 x²-5x-6=0，就写两根积为 6。",
+      "why": "只看了常数数字，漏掉 c=-6 的负号。",
+      "fix": "把常数项连同符号读作 c=-6，所以两根积 c/a=-6。",
+      "id": "mistake_sxp-math-2e3bac25400f_02"
+    },
+    {
+      "wrong": "Δ<0 时仍设实根 x₁、x₂ 去套根和公式。",
+      "why": "此时方程没有实数根，实数范围内的根与系数关系不能启动。",
+      "fix": "先判别；Δ≥0 才设实根，Δ<0 时本题不进入本方法。",
+      "id": "mistake_sxp-math-2e3bac25400f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先整理成一般式，盯住 a、b、c，不要急着写结论。",
+    "方法：检查是否有实数根，再把所求式子改写成根和、根积的组合。",
+    "关键步：比较 a(x-x₁)(x-x₂) 的展开系数，尤其检查 x 项符号和除以 a。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：方程 2x²-7x+3=0 的两根为 x₁、x₂，求 x₁+x₂ 与 x₁x₂。",
+      "answer": "x₁+x₂=7/2，x₁x₂=3/2。",
+      "steps": [
+        "整理：方程已是一般式，a=2，b=-7，c=3。",
+        "判别：Δ=(-7)²-4×2×3=49-24=25>0，有两个不等实根。",
+        "根和：x₁+x₂=-b/a=-(-7)/2=7/2。",
+        "根积：x₁x₂=c/a=3/2。"
+      ],
+      "check": "验算：2x²-7x+3=(2x-1)(x-3)，两根为 1/2 与 3，和为 7/2、积为 3/2，与答案一致。",
+      "variants": [
+        "方程 3x²+5x-2=0 的两根为 p、q，求 p+q 与 pq（答案：p+q=-5/3，pq=-2/3）。"
+      ],
+      "id": "example_sxp-math-2e3bac25400f_01"
+    },
+    {
+      "question": "自编题：方程 x²-4x-1=0 的两根为 m、n，求 m²+n²。",
+      "answer": "18。",
+      "steps": [
+        "整理：a=1，b=-4，c=-1，方程为一般式。",
+        "判别：Δ=(-4)²-4×1×(-1)=16+4=20>0，有实根。",
+        "由根与系数关系：m+n=-b/a=4，mn=c/a=-1。",
+        "变形：m²+n²=(m+n)²-2mn=4²-2×(-1)=16+2=18。"
+      ],
+      "check": "验算：两根可写为 2+√5、2-√5，平方和为 (2+√5)²+(2-√5)²=18，与推导一致。",
+      "variants": [
+        "方程 x²+6x-2=0 的两根为 u、v，求 u²+v²（答案：40）。"
+      ],
+      "id": "example_sxp-math-2e3bac25400f_02"
+    },
+    {
+      "question": "自编题：某二次方程的两根为 -1 和 4，二次项系数为 3，求这个方程。",
+      "answer": "3x²-9x-12=0。",
+      "steps": [
+        "设方程为 3x²+bx+c=0，其中 a=3。",
+        "两根和 r+s=-1+4=3，根积 rs=(-1)×4=-4。",
+        "由根和公式 -b/3=3，两边乘 3 得 -b=9，故 b=-9。",
+        "由根积公式 c/3=-4，两边乘 3 得 c=-12。",
+        "代回得方程 3x²-9x-12=0。"
+      ],
+      "check": "验算：3(x+1)(x-4)=3x²-9x-12，展开与原方程一致；根确为 -1、4。",
+      "variants": [
+        "两根为 1 和 -6、二次项系数为 2，求方程（答案：2x²+10x-12=0）。"
+      ],
+      "id": "example_sxp-math-2e3bac25400f_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据一元二次方程根与系数的关系、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式",
+  "id": "sxp-math-2e3bac25400f",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:20:33",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 3.164,
+        "quote": "因为一元二次方程的根是相应一元二次函数的零点，所以先求出一元二次方程的根，再根据二次函数图象与 $x$ 轴的相关位置确定一元二次不等式的解集。我们知道，对于一元二次方程 $ax^2 + bx + c = 0 (a > 0)$，设 $\\Delta = b^2 - 4ac$，它的根按照 $\\Delta > 0$，$\\Delta = 0$，$\\Delta < 0$ 可分为三种情况。（p.58）接着，利用不等式的性质研究了基本不等式，并用基本不等式解决了一些最值问题；最后，学习了一元二次不等式，并利用它与二次函数、一元二次…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 2.245,
+        "quote": "为此，我们需要先研究不等式的性质。实际上，在初中我们已经通过具体实例归纳出了一些不等式的性质。那么，这些性质为什么是正确的？还有其他不等式的性质吗？回答这些问题要用到关于两个实数大小关系的基本事实。由于数轴上的点与实数一一对应，所以可以利用数轴上点的位置关系来规定实数的大小关系：如图2.1-2，设 $a, b$ 是两个实数，它们在数轴上所对应的点分别是 $A, B$。（p.45）$$从上述基本事实可知，要比较两个实数的大小，可以转化为比较它们的差与0的大小.例 1 比较 $ (x+2)(x+3) $ 和 $ (x+…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认 a≠0，并且有实数根；重根按两个相等根处理。",
+    "能在题目情境中运用：先化成一般式 ax²+bx+c=0，再读出 a、b、c 的符号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：方程 2x²-7x+3=0 的两根为 x₁、x₂，求 x₁+x₂ 与 x₁x₂。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 2x²-5x+3=0，就写两根和为 5、两根积为 3。（原因：没有先把二次项系数 a=2 除掉，公式中的 -b/a 和 c/a 都受 a 影响。）",
+      "partial": "能复述部分结论（如：先确认 a≠0，并且有实数根；重根按两个相等根处理。），但步骤不完整或缺少依据与检查。",
+      "full": "x₁+x₂=7/2，x₁x₂=3/2。；并能说明依据：整理：方程已是一般式，a=2，b=-7，c=3。；检查：验算：2x²-7x+3=(2x-1)(x-3)，两根为 1/2 与 3，和为 7/2、积为 3/2，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2e3bac25400f_01",
+        "pattern": "看到 2x²-5x+3=0，就写两根和为 5、两根积为 3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 2x²-5x+3=0，就写两根和为 5、两根积为 3。",
+        "next_move": "先标出 a=2，b=-5，c=3，再算得根和为 5/2、根积为 3/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2e3bac25400f_02",
+        "pattern": "看到 x²-5x-6=0，就写两根积为 6。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到 x²-5x-6=0，就写两根积为 6。",
+        "next_move": "把常数项连同符号读作 c=-6，所以两根积 c/a=-6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2e3bac25400f_03",
+        "pattern": "Δ<0 时仍设实根 x₁、x₂ 去套根和公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：Δ<0 时仍设实根 x₁、x₂ 去套根和公式。",
+        "next_move": "先判别；Δ≥0 才设实根，Δ<0 时本题不进入本方法。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.3",
+      "page": 57,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.3 二次函数与一元二次方程、不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.164,
+      "review": "mapped"
+    }
+  ]
+}

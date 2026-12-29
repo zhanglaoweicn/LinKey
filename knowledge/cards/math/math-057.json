@@ -1,0 +1,208 @@
+{
+  "title": "一次函数：由两点求解析式与看图判性质",
+  "definition": "形如 y=kx+b（k、b 为常数，k≠0）的函数叫一次函数，其图象是一条直线，k 决定倾斜方向与增减性，b 是纵截距。",
+  "key_points": [
+    "标准形式为 y=kx+b，且 k≠0；当 b=0 时，它是正比例函数。",
+    "k>0 时，y 随 x 增大而增大；k<0 时，y 随 x 增大而减小。",
+    "图象与 y 轴交于 (0,b)，与 x 轴交于 (-b/k,0)（k≠0）。",
+    "求解析式常用待定系数法：设 y=kx+b，代入已知点，解方程组求 k、b。",
+    "判断点是否在图象上：把点的横、纵坐标代入解析式，看左右是否相等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从数量关系抽象出一次函数式",
+      "detail": "用“每增加 1 个单位，结果增加 2，再另加 1”的关系写成 y=2x+1；列表取 x=-1,0,1,2，对应 y=-1,1,3,5，感受 y 随 x 均匀变化。",
+      "visual": "table",
+      "id": "step_math-057_01"
+    },
+    {
+      "step": "辨析一次函数的标准形式",
+      "detail": "对照 y=2x+1、y=-3x、y=5，明确一次函数需满足 y=kx+b 且 k≠0；y=5 中 k=0，不是一次函数；y=x²、y=2/x 也不符合标准形式。",
+      "visual": "formula",
+      "id": "step_math-057_02"
+    },
+    {
+      "step": "列表描点画一次函数图象",
+      "detail": "以 y=2x+1 为例，取 x=-1,0,1，算得 y=-1,1,3；描点 (-1,-1),(0,1),(1,3) 并连线，得到一条直线，且与 y 轴交于 (0,1)。",
+      "visual": "plot",
+      "id": "step_math-057_03"
+    },
+    {
+      "step": "由图象归纳 k、b 的作用",
+      "detail": "比较 y=2x+1 与 y=-2x+1：前者 k=2>0，直线从左下到右上；后者 k=-2<0，直线从左上到右下；两个函数的 b 都为 1，故都过 (0,1)。",
+      "visual": "plot",
+      "id": "step_math-057_04"
+    },
+    {
+      "step": "用待定系数法求解析式",
+      "detail": "设 y=kx+b，代入 A(1,5) 得 5=k+b，代入 B(3,11) 得 11=3k+b；两式相减消去 b，得 6=2k，化系数得 k=3；回代 5=3+b，移项得 b=2，所以 y=3x+2。",
+      "visual": "formula",
+      "id": "step_math-057_05"
+    },
+    {
+      "step": "代点检验并规范作答",
+      "detail": "检验 C(4,14)：把 x=4 代入 y=3x+2，得 y=14，与 C 的纵坐标相等，所以 C 在图象上；再取 A、B 复算，均满足解析式。",
+      "visual": "table",
+      "id": "step_math-057_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y=b（如 y=5）也当作一次函数。",
+      "why": "只看形式像 y=kx+b，却忽略了一次函数要求 k≠0。",
+      "fix": "先找出 x 的系数 k，确认 k≠0 后再判断。",
+      "id": "mistake_math-057_01"
+    },
+    {
+      "wrong": "看到图象上升就说 b 为正，看到图象下降就说 b 为负。",
+      "why": "把 k 的正负与 b 的正负混在一起，b 只决定与 y 轴的交点位置。",
+      "fix": "增减性只看 k 的正负，截距只看直线与 y 轴交点的纵坐标。",
+      "id": "mistake_math-057_02"
+    },
+    {
+      "wrong": "代入两点求 k、b 时，把点的横坐标代成 y、纵坐标代成 x。",
+      "why": "没有分清点 (a,b) 中 a 是 x，b 是 y。",
+      "fix": "代入前在点旁标“x=…，y=…”，再按 y=kx+b 代入。",
+      "id": "mistake_math-057_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目给的是图象、两个点还是一次函数式，明确要用哪条性质。",
+    "若要求解析式，先设 y=kx+b，把已知点的横坐标代 x、纵坐标代 y。",
+    "联立两条方程后作差消去 b，先求出 k，再回代求 b，最后用另一点检验。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知一次函数的图象经过 A(1,5)、B(3,11)，求这个一次函数的解析式，并判断 C(4,14) 是否在图象上。",
+      "answer": "y=3x+2；点 C(4,14) 在图象上。",
+      "steps": [
+        "设一次函数解析式为 y=kx+b。",
+        "代入 A(1,5)，得 5=k+b。",
+        "代入 B(3,11)，得 11=3k+b。",
+        "两式相减消去 b：11-5=3k-k，合并得 6=2k，化系数得 k=3。",
+        "回代 5=3+b，移项得 b=2，所以解析式为 y=3x+2。",
+        "把 x=4 代入 y=3x+2，得 y=3×4+2=14，与 C 的纵坐标 14 相等，所以 C 在图象上。"
+      ],
+      "check": "用 A：3×1+2=5；用 B：3×3+2=11，均与已知纵坐标一致，解析式正确。",
+      "variants": "若一次函数图象过 (2,7) 和 (4,13)，求解析式并判断 (5,16) 是否在图象上。（y=3x+1；在）",
+      "id": "example_math-057_01"
+    },
+    {
+      "question": "已知一次函数 y=kx+b，当 x=2 时 y=1；当 x=-1 时 y=7。求 k、b 的值及解析式。",
+      "answer": "k=-2，b=5，解析式为 y=-2x+5。",
+      "steps": [
+        "由 x=2，y=1 得 1=2k+b。",
+        "由 x=-1，y=7 得 7=-k+b。",
+        "两式相减：1-7=2k-(-k)，合并得 -6=3k，化系数得 k=-2。",
+        "回代 1=2×(-2)+b，得 1=-4+b，移项得 b=5。",
+        "所以解析式为 y=-2x+5。"
+      ],
+      "check": "x=2 时 y=-2×2+5=1；x=-1 时 y=-2×(-1)+5=7，均符合题意。",
+      "variants": "已知一次函数 y=kx+b，当 x=1 时 y=4；当 x=3 时 y=0，求解析式。（y=-2x+6）",
+      "id": "example_math-057_02"
+    },
+    {
+      "question": "一次函数的图象与 y 轴交于点 (0,-3)，且经过点 (2,1)，求它的解析式。",
+      "answer": "y=2x-3。",
+      "steps": [
+        "图象与 y 轴交于 (0,-3)，所以 b=-3。",
+        "设解析式为 y=kx-3。",
+        "代入点 (2,1)，得 1=2k-3。",
+        "移项得 2k=4，化系数得 k=2。",
+        "所以解析式为 y=2x-3。"
+      ],
+      "check": "x=0 时 y=-3，过 (0,-3)；x=2 时 y=2×2-3=1，过 (2,1)。",
+      "variants": "一次函数图象与 y 轴交于 (0,2)，且经过点 (3,8)，求解析式。（y=2x+2）",
+      "id": "example_math-057_03"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）函数主题、人教版数学八年级下册第十九章一次函数目录",
+  "id": "math-057",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "一次函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：标准形式为 y=kx+b，且 k≠0；当 b=0 时，它是正比例函数。",
+    "能在题目情境中运用：k>0 时，y 随 x 增大而增大；k<0 时，y 随 x 增大而减小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知一次函数的图象经过 A(1,5)、B(3,11)，求这个一次函数的解析式，并判断 C(4,14) 是否在图象上。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y=b（如 y=5）也当作一次函数。（原因：只看形式像 y=kx+b，却忽略了一次函数要求 k≠0。）",
+      "partial": "能复述部分结论（如：标准形式为 y=kx+b，且 k≠0；当 b=0 时，它是正比例函数。），但步骤不完整或缺少依据与检查。",
+      "full": "y=3x+2；点 C(4,14) 在图象上。；并能说明依据：设一次函数解析式为 y=kx+b。；检查：用 A：3×1+2=5；用 B：3×3+2=11，均与已知纵坐标一致，解析式正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-057_01",
+        "pattern": "把 y=b（如 y=5）也当作一次函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y=b（如 y=5）也当作一次函数。",
+        "next_move": "先找出 x 的系数 k，确认 k≠0 后再判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-057_02",
+        "pattern": "看到图象上升就说 b 为正，看到图象下降就说 b 为负。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到图象上升就说 b 为正，看到图象下降就说 b 为负。",
+        "next_move": "增减性只看 k 的正负，截距只看直线与 y 轴交点的纵坐标。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-057_03",
+        "pattern": "代入两点求 k、b 时，把点的横坐标代成 y、纵坐标代成 x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：代入两点求 k、b 时，把点的横坐标代成 y、纵坐标代成 x。",
+        "next_move": "代入前在点旁标“x=…，y=…”，再按 y=kx+b 代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:4.2",
+      "page": 92,
+      "quote": "一次函数 $ y=kx+b $ （ $ k\\neq0 $ ）的图象也是一条直线，我们称它为直线 $ y=kx+b $ 。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.321
+    }
+  ]
+}

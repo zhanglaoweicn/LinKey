@@ -1,0 +1,237 @@
+{
+  "title": "根据内外水银面的高度差理解大气压的测量：从液面高度差到大气压数值",
+  "definition": "托里拆利实验中，管内水银柱上方近似真空，管外水银面受大气压，静止时大气压等于管内外水银面高度差所对应的水银柱压强。",
+  "key_points": [
+    "高度差要看两液面的竖直距离，不是管内水银柱全长。",
+    "管上端近似真空，外界大气压托住管内水银柱。",
+    "静止平衡时，p大气=ρ水银gh，ρ指水银密度。",
+    "玻璃管倾斜时液柱变长，但竖直高度差基本不变。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "经历实验流程",
+      "detail": "按“灌满—堵口—倒插—放手—待稳定”走一遍实验流程，先让学生看到管内水银面下降后又停住的现象。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ae4e4a094ade_01"
+    },
+    {
+      "step": "辨认压强来源",
+      "detail": "稳定后，管上端近似真空，下方水银槽液面接触空气；外界大气压从槽面一侧托住管内水银柱。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-ae4e4a094ade_02"
+    },
+    {
+      "step": "找准高度差",
+      "detail": "在管内液面和槽内液面处画水平参考线，只量两条水平线的竖直间距h，避免把斜着的水银柱长度当作h。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-ae4e4a094ade_03"
+    },
+    {
+      "step": "建立平衡关系",
+      "detail": "比较管内液面与槽内液面：槽内液面压强为大气压，管内同高处压强由上方水银柱产生，由此建立对应关系。",
+      "visual": "forces",
+      "id": "step_sxp-physics-ae4e4a094ade_04"
+    },
+    {
+      "step": "规范代入计算",
+      "detail": "先换算h=760mm=0.760m，再用ρ水银和g计算；ρ是水银密度，不是玻璃密度，也不是物体密度。",
+      "visual": "formula",
+      "id": "step_sxp-physics-ae4e4a094ade_05"
+    },
+    {
+      "step": "辨析实验变化",
+      "detail": "条件允许时，改变管子的倾斜程度或粗细，竖直高度差基本不变；外界气压改变，高度差才会随之改变。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ae4e4a094ade_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把管内水银柱的长度当成h代入p=ρgh。",
+      "why": "玻璃管倾斜后液柱长度会变，公式中的h是两液面的竖直高度差。",
+      "fix": "先在图上画两条水平参考线，只读竖直距离。",
+      "id": "mistake_sxp-physics-ae4e4a094ade_01"
+    },
+    {
+      "wrong": "把ρ写成水的密度或玻璃的密度。",
+      "why": "水银柱压强由水银这种液体决定，ρ应取液体密度。",
+      "fix": "代入前写清ρ水银=13.6×10^3kg/m³，并统一用国际单位制。",
+      "id": "mistake_sxp-physics-ae4e4a094ade_02"
+    },
+    {
+      "wrong": "认为管上端有空气，还要再加一段空气压强。",
+      "why": "管上端近似真空，其压强在本实验中可忽略。",
+      "fix": "先判断管上端状态，再写液面处的压强对应关系。",
+      "id": "mistake_sxp-physics-ae4e4a094ade_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清外界空气、槽内水银和管内水银柱分别起什么作用。",
+    "方法：在管内液面和槽内液面处画水平线，找出真正的竖直高度差。",
+    "关键步：把毫米换成米后，抓住水银密度和液体压强公式，先求液柱压强。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明自制的托里拆利装置稳定后，管内外水银面的竖直高度差为750mm，管内上端近似真空。已知水银密度ρ水银=13.6×10^3kg/m³，g=10N/kg，求此时测得的大气压强。",
+      "answer": "1.02×10^5Pa。",
+      "steps": [
+        "1. 换算单位：h=750mm=0.750m。",
+        "2. 管上端近似真空，所以测得的大气压强等于这段水银柱产生的压强。",
+        "3. ρ取液体水银的密度：ρ水银=13.6×10^3kg/m³。",
+        "4. p=ρ水银gh=13.6×10^3×10×0.750=1.02×10^5Pa。"
+      ],
+      "check": "量纲核对：kg/m³×N/kg×m=N/m²=Pa；数值核对：13600×10×0.750=102000，与答案一致。",
+      "variants": [
+        "若高度差改为735mm，其他条件不变，大气压强约为多少？（9.996×10^4Pa，约1.00×10^5Pa）",
+        "若把750mm不换算就直接代入p=ρgh，得到的数还能表示帕吗？（不能，单位未统一）"
+      ],
+      "id": "example_sxp-physics-ae4e4a094ade_01"
+    },
+    {
+      "question": "小华把玻璃管稍微倾斜，稳定后管内水银柱沿管长度变长，但两水银面的竖直高度差仍为760mm；管内上端近似真空。已知ρ水银=13.6×10^3kg/m³，g=10N/kg，求外界大气压强，并说明为什么不能用沿管长度代替h。",
+      "answer": "外界大气压强约1.03×10^5Pa；h应取竖直高度差0.760m。",
+      "steps": [
+        "1. 换算单位：h=760mm=0.760m。",
+        "2. 倾斜会使沿管长度变长，但液体压强公式中的h是竖直高度差。",
+        "3. 代入液体水银的密度和g：ρ水银=13.6×10^3kg/m³，g=10N/kg。",
+        "4. p=ρ水银gh=13.6×10^3×10×0.760=1.0336×10^5Pa≈1.03×10^5Pa。"
+      ],
+      "check": "量纲核对：ρgh的单位为N/m²，即Pa；数量级核对：0.760m水银柱对应约十万帕，结果合理。",
+      "variants": [
+        "若换成更粗但足够长的玻璃管，高度差仍为760mm，测得大气压强是否改变？（不变）",
+        "若外界气压降低，稳定后的竖直高度差如何变化？（变小）"
+      ],
+      "id": "example_sxp-physics-ae4e4a094ade_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "labeled",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据大气压强、义务教育教科书·物理八年级下册·第九章 压强·第3节 大气压强",
+  "id": "sxp-physics-ae4e4a094ade",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第九章 压强和浮力 · 气体的压强",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 05:11:53",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.3",
+        "section_title": "第3节 大气压强",
+        "pages": [
+          43,
+          47
+        ],
+        "score": 2.545,
+        "quote": "图9.3-2 大气压把铁桶压扁了演示（录像）大气压的测量如图9.3-3，在长约 $1\\mathrm{m}$ 、一端封闭的玻璃管里灌满水银，用手指将管口堵住，然后倒插在水银槽中。放开手指，管内水银面下降到一定高度时就不再下降，这时管内外水银面高度差约 $760~\\mathrm{mm}$ 。（p.44）把玻璃管倾斜，竖直高度差不发生变化。图9.3-3 托里拆利实验实验中玻璃管内水银面的上方是真空，管外水银面的上方是空气，因此，是大气压支持管内这段水银柱不会落下，大气压的数值等于这段水银柱产生的压强。这个实验最早是由意大…"
+      },
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.4",
+        "section_title": "第4节 流体压强与流速的关系",
+        "pages": [
+          48,
+          52
+        ],
+        "score": 1.497,
+        "quote": "物理学中把具有流动性的液体和气体统称为流体。前面我们已经学过液体内部的压强和大气压，它们都是流体静止时的压强。当液体和气体处于流动状态时其压强又会怎样？想想做做如图9.4-1，在离桌边20~30 cm的地方放一枚铝质硬币，在硬币前10 cm左右放置一个高度约2 cm的木块，在硬币后放置一本与硬币厚度相当的笔记本。（p.48）要减小压强则相反。2. 液体的压强在密度为 $\\rho$ 的液体内部深度为 $h$ 的地方，液体向各个方向压强 $p$ 的大小都为 $p = \\rho gh$。当连通器里的同种液体不流动时，连通…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：高度差要看两液面的竖直距离，不是管内水银柱全长。",
+    "能在题目情境中运用：管上端近似真空，外界大气压托住管内水银柱。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明自制的托里拆利装置稳定后，管内外水银面的竖直高度差为750mm，管内上端近似真空。已知水银密度ρ水银=13.6×10^3kg/m³，g=10N/kg，求此时测得的大气压强。",
+    "response_levels": {
+      "gap": "出现典型错误：把管内水银柱的长度当成h代入p=ρgh。（原因：玻璃管倾斜后液柱长度会变，公式中的h是两液面的竖直高度差。）",
+      "partial": "能复述部分结论（如：高度差要看两液面的竖直距离，不是管内水银柱全长。），但步骤不完整或缺少依据与检查。",
+      "full": "1.02×10^5Pa。；并能说明依据：1. 换算单位：h=750mm=0.750m。；检查：量纲核对：kg/m³×N/kg×m=N/m²=Pa；数值核对：13600×10×0.750=102000，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-ae4e4a094ade_01",
+        "pattern": "把管内水银柱的长度当成h代入p=ρgh。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把管内水银柱的长度当成h代入p=ρgh。",
+        "next_move": "先在图上画两条水平参考线，只读竖直距离。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ae4e4a094ade_02",
+        "pattern": "把ρ写成水的密度或玻璃的密度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把ρ写成水的密度或玻璃的密度。",
+        "next_move": "代入前写清ρ水银=13.6×10^3kg/m³，并统一用国际单位制。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ae4e4a094ade_03",
+        "pattern": "认为管上端有空气，还要再加一段空气压强。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为管上端有空气，还要再加一段空气压强。",
+        "next_move": "先判断管上端状态，再写液面处的压强对应关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.3",
+      "page": 43,
+      "quote": "图9.3-3 托里拆利实验实验中玻璃管内水银面的上方是真空，管外水银面的上方是空气，因此，是大气压支持管内这段水银柱不会落下，大气压的数值等于这段水银柱产生的压强。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.396
+    },
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.3",
+      "page": 44,
+      "quote": "把玻璃管倾斜，竖直高度差不发生变化。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.471
+    }
+  ]
+}

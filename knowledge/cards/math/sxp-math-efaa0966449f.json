@@ -1,0 +1,193 @@
+{
+  "title": "解一元二次方程-直接开平方法：化平方整体，分正负求解",
+  "definition": "直接开平方法是把方程整理成平方整体等于常数的形式，先判常数符号，再用平方根定义开方并求未知数的方法。",
+  "key_points": [
+    "核心形式：X²=a；a≥0时有实数解，a<0时无实数解。",
+    "先移项、合并、化系数，整理出一个平方整体。",
+    "开平方要写 X=±√a，正负两种情况都不能漏。",
+    "平方整体含一次式时，开方后再解一次方程。",
+    "先判 a 的符号再动笔，可避免无解题硬开方。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 观察结构",
+      "detail": "观察方程能否整理成“一个平方整体=常数”；若能，就进入直接开平方法，若不能，先做等价变形。",
+      "visual": "formula",
+      "id": "step_sxp-math-efaa0966449f_01"
+    },
+    {
+      "step": "2. 规范变形",
+      "detail": "按先移项、再合并、后化系数的顺序处理，使平方项前的系数变为1，写成(px+q)²=r。",
+      "visual": "flow",
+      "id": "step_sxp-math-efaa0966449f_02"
+    },
+    {
+      "step": "3. 判断符号",
+      "detail": "先看r的符号：r大于0得到两个实数解，r等于0只得到一个实数解，r小于0则没有实数解。",
+      "visual": "table",
+      "id": "step_sxp-math-efaa0966449f_03"
+    },
+    {
+      "step": "4. 两边开平方",
+      "detail": "当r≥0时，对两边开平方，写成px+q=±√r；这里正负号表示两条求解路线，不能只取一个。",
+      "visual": "formula",
+      "id": "step_sxp-math-efaa0966449f_04"
+    },
+    {
+      "step": "5. 求解并验算",
+      "detail": "分别解px+q=√r和px+q=-√r，最后把求得的x代回原方程，检查两边是否相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-efaa0966449f_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "由(x-3)²=16得x-3=4，所以x=7。",
+      "why": "只取了正平方根，漏掉负平方根，少了一个解。",
+      "fix": "写成x-3=±4，再分别解出两个未知数值。",
+      "id": "mistake_sxp-math-efaa0966449f_01"
+    },
+    {
+      "wrong": "由2(x+1)²=8得x+1=4，所以x=3。",
+      "why": "没有先把平方整体单独留下，也没有按平方根定义开方。",
+      "fix": "先除以2得(x+1)²=4，再写x+1=±2后求解。",
+      "id": "mistake_sxp-math-efaa0966449f_02"
+    },
+    {
+      "wrong": "由(x+2)²=-9得x+2=±3。",
+      "why": "负数在实数范围内没有平方根，不能硬开方。",
+      "fix": "先判断右边为负，直接说明方程无实数解。",
+      "id": "mistake_sxp-math-efaa0966449f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把未知数所在的平方部分单独留在等号一边，另一边化为常数。",
+    "方法：当常数非负时对两边开平方，把原方程拆成正负两条一次方程。",
+    "关键步：分正负求解后逐个回代，尤其检查常数为零或为负时的处理。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：(x-4)²=25。",
+      "answer": "x=9或x=-1。",
+      "steps": [
+        "方程已是平方整体等于正数，无需移项。",
+        "两边开平方：x-4=±5。",
+        "分两种情况：x-4=5得x=9；x-4=-5得x=-1。"
+      ],
+      "check": "代回：9-4=5，5²=25；-1-4=-5，(-5)²=25，均满足原方程。",
+      "variants": [
+        "(x+3)²=49（答案：x=4或x=-10）",
+        "(2x-1)²=9（答案：x=2或x=-1）"
+      ],
+      "id": "example_sxp-math-efaa0966449f_01"
+    },
+    {
+      "question": "解方程：3(x+2)²-12=0。",
+      "answer": "x=0或x=-4。",
+      "steps": [
+        "移项得3(x+2)²=12。",
+        "两边除以3，化系数为1：(x+2)²=4。",
+        "开平方得x+2=±2。",
+        "分别求解：x+2=2得x=0；x+2=-2得x=-4。"
+      ],
+      "check": "代回：x=0时3·2²-12=0；x=-4时3·(-2)²-12=0，均成立。",
+      "variants": [
+        "5(x-1)²=20（答案：x=3或x=-1）",
+        "4(x+6)²=0（答案：x=-6）"
+      ],
+      "id": "example_sxp-math-efaa0966449f_02"
+    },
+    {
+      "question": "解方程：2(x-5)²+6=0。",
+      "answer": "无实数解。",
+      "steps": [
+        "移项得2(x-5)²=-6。",
+        "两边除以2，化系数为1：(x-5)²=-3。",
+        "实数平方不可能为负数，所以原方程无实数解。"
+      ],
+      "check": "对任意实数x都有(x-5)²≥0，因此2(x-5)²+6≥6，不可能等于0。",
+      "variants": [
+        "(x+4)²+5=1（答案：无实数解）",
+        "7(x-2)²+2=2（答案：x=2）"
+      ],
+      "id": "example_sxp-math-efaa0966449f_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据一元二次方程的解法、八年级上册第21章一元二次方程·21.2一元二次方程的解法",
+  "id": "sxp-math-efaa0966449f",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第21章 一元二次方程 · 21.2 一元二次方程的解法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:13:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心形式：X²=a；a≥0时有实数解，a<0时无实数解。",
+    "能在题目情境中运用：先移项、合并、化系数，整理出一个平方整体。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：(x-4)²=25。",
+    "response_levels": {
+      "gap": "出现典型错误：由(x-3)²=16得x-3=4，所以x=7。（原因：只取了正平方根，漏掉负平方根，少了一个解。）",
+      "partial": "能复述部分结论（如：核心形式：X²=a；a≥0时有实数解，a<0时无实数解。），但步骤不完整或缺少依据与检查。",
+      "full": "x=9或x=-1。；并能说明依据：方程已是平方整体等于正数，无需移项。；检查：代回：9-4=5，5²=25；-1-4=-5，(-5)²=25，均满足原方程。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-efaa0966449f_01",
+        "pattern": "由(x-3)²=16得x-3=4，所以x=7。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：由(x-3)²=16得x-3=4，所以x=7。",
+        "next_move": "写成x-3=±4，再分别解出两个未知数值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-efaa0966449f_02",
+        "pattern": "由2(x+1)²=8得x+1=4，所以x=3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由2(x+1)²=8得x+1=4，所以x=3。",
+        "next_move": "先除以2得(x+1)²=4，再写x+1=±2后求解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-efaa0966449f_03",
+        "pattern": "由(x+2)²=-9得x+2=±3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由(x+2)²=-9得x+2=±3。",
+        "next_move": "先判断右边为负，直接说明方程无实数解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

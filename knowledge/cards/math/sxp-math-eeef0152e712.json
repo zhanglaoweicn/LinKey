@@ -1,0 +1,233 @@
+{
+  "title": "角的比较与图形中的和差：叠合比较、度分秒与角和差",
+  "definition": "角的比较是判断两个角张开程度大小的方法，常用量角器读数或叠合一条边观察另一边；图形中的和差则借助内部射线把大角拆成小角相加减。",
+  "key_points": [
+    "度量法：量出度数后比较，单位不统一时先换成度、分、秒。",
+    "叠合法：顶点和一边对齐，另一边在同侧比较张开程度。",
+    "和差关系：内部射线把大角分成两个小角，大角等于两小角之和。",
+    "计算规则：度、分、秒满60进1，不够减时借1度作60分。",
+    "解题路径：先找公共顶点与内部射线，再列角和或角差式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "从扇面、钟表指针等图中识别角，提醒自己：角的大小看两边张开的程度，不看边画得长短。",
+      "visual": "illustration",
+      "id": "step_sxp-math-eeef0152e712_01"
+    },
+    {
+      "step": "2",
+      "detail": "给出两条路线：要精确比较就量角读数；要直观比较就把顶点和一边对齐，观察另一边位置。",
+      "visual": "flow",
+      "id": "step_sxp-math-eeef0152e712_02"
+    },
+    {
+      "step": "3",
+      "detail": "叠合时让两角顶点重合、起始边重合，另一边放在同侧；若待比较角的另一边落在已知角内部，则待比较角较小，重合相等，落在外侧则较大。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-eeef0152e712_03"
+    },
+    {
+      "step": "4",
+      "detail": "读度数时先对准顶点和0刻度线，区分内外圈；计算角差时按度、分、秒逐位进行，满60进1，借1作60。",
+      "visual": "formula",
+      "id": "step_sxp-math-eeef0152e712_04"
+    },
+    {
+      "step": "5",
+      "detail": "在∠AOB内画射线OC，得到∠AOB=∠AOC+∠COB，也可变形为∠AOC=∠AOB−∠COB。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-eeef0152e712_05"
+    },
+    {
+      "step": "6",
+      "detail": "完成时按“标角—找包含关系—列式—计算—写单位”的顺序检查，避免把图形位置当成数值大小。",
+      "visual": "flow",
+      "id": "step_sxp-math-eeef0152e712_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "边画得越长，角就越大。",
+      "why": "角的大小只看张开程度，边的长短不改变度数。",
+      "fix": "用叠合法看另一边位置，或用量角器读度数。",
+      "id": "mistake_sxp-math-eeef0152e712_01"
+    },
+    {
+      "wrong": "量角器上有60和120，随手选一个当答案。",
+      "why": "内外圈刻度不同，起始边对应哪个0刻度就应沿那一圈读。",
+      "fix": "先确定起始边的0刻度，再看终边落在这圈的哪个数。",
+      "id": "mistake_sxp-math-eeef0152e712_02"
+    },
+    {
+      "wrong": "算35°40′−12°55′时写成23°−15′。",
+      "why": "分位不够减却直接相减，出现了负分，度分表示错误。",
+      "fix": "借1°作60′：34°100′−12°55′=22°45′。",
+      "id": "mistake_sxp-math-eeef0152e712_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清任务是用度数或叠合法比较大小，还是在图形里求和差。",
+    "方法：比较时统一始边和顶点；和差时找内部射线，写出大角等于两小角之和。",
+    "关键步：逐位算度、分、秒，进位借位都以60为界；最后核对角名和单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "点O处三条射线OA、OC、OB依次排列，OC在∠AOB内部。已知∠AOC=38°25′，∠COB=47°40′，求∠AOB，并比较∠AOC与∠COB的大小。",
+      "answer": "∠AOB=86°05′；∠AOC<∠COB。",
+      "steps": [
+        "因为OC在∠AOB内部，所以∠AOB=∠AOC+∠COB。",
+        "代入数值：38°25′+47°40′=(38+47)°+(25+40)′=85°65′。",
+        "65′=60′+5′=1°5′，所以85°65′=86°05′。",
+        "比较两角：38°25′和47°40′的度数部分为38与47，38<47，所以∠AOC<∠COB。"
+      ],
+      "check": "反向验算：86°05′−47°40′=85°65′−47°40′=38°25′，与已知吻合；分位结果小于60，单位写法正确。",
+      "variants": [
+        "若∠AOC=41°20′，∠COB=33°55′，求∠AOB并比较大小。（答案：∠AOB=75°15′，∠AOC>∠COB）"
+      ],
+      "id": "example_sxp-math-eeef0152e712_01"
+    },
+    {
+      "question": "把∠PQR与∠XYZ叠合，使Q与Y重合、射线QP与YX重合，两条另一边在重合边的同侧。若QR落在∠XYZ内部，且∠XYZ=52°，∠PQR=47°，判断两角大小并求它们的差。",
+      "answer": "∠PQR<∠XYZ，两角相差5°。",
+      "steps": [
+        "叠合时顶点和起始边对齐，且另一边在同侧，可以直接看张开程度。",
+        "QR落在∠XYZ内部，说明∠PQR的张开程度较小，所以∠PQR<∠XYZ。",
+        "用度数计算差：52°−47°=5°。"
+      ],
+      "check": "度数比较与叠合结论一致：47°小于52°，差值5°为非负且单位为度。",
+      "variants": [
+        "若待比较角的另一边落在固定角外侧，怎样比较两角？（答案：待比较角较大）"
+      ],
+      "id": "example_sxp-math-eeef0152e712_02"
+    },
+    {
+      "question": "点O处OC在∠AOB内部，∠AOB=72°，∠COB比∠AOC大18°。求∠AOC和∠COB的度数。",
+      "answer": "∠AOC=27°，∠COB=45°。",
+      "steps": [
+        "设∠AOC的度数为x，则∠COB的度数为x+18。",
+        "由内部射线分角可得x+(x+18)=72。",
+        "合并同类项，得2x+18=72。",
+        "移项，得2x=72−18=54。",
+        "化系数，两边同除以2，得x=27。",
+        "所以∠AOC=27°，∠COB=27°+18°=45°。"
+      ],
+      "check": "和：27°+45°=72°，差：45°−27°=18°，同时满足已知条件。",
+      "variants": [
+        "若∠AOB=84°，∠COB仍比∠AOC大18°，求两角。（答案：∠AOC=33°，∠COB=51°）"
+      ],
+      "id": "example_sxp-math-eeef0152e712_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "ray"
+  ],
+  "source": "自写讲义；依据<角的比较与运算>、<义务教育教科书·数学七年级上册·第四章 几何图形初步·4.3 角>",
+  "id": "sxp-math-eeef0152e712",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第4章 图形的认识 · 4.3 角",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:12:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第四章 几何图形初步",
+        "section_id": "pep_math_7a_2024:4.3",
+        "section_title": "４．３角",
+        "pages": [
+          139,
+          148
+        ],
+        "score": 2.714,
+        "quote": "你已经知道了比较两条线段长短的方法，怎样比较两个角的大小呢？与线段长短的比较类似，我们可以用量角器量出角的度数，然后比较它们的大小；也可以把它们的一条边叠合在一起，通过观察另一条边的位置来比较两个角的大小（图４．３６）．BĄ BB(BĄ)（p.141）解：３６０°÷７＝５１°＋３°÷７＝５１°＋１８０′÷７ 注意度、分、秒是 ≈５１°２６′． ６０进制的，要把剩余答：每份是５１°２６′的角． 的度数化成分．１．估计图中∠１与∠２的大小关系，并用适当的方法检验．2211（第１题）２．如图，把一个蛋糕等分成８份，每份…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：度量法：量出度数后比较，单位不统一时先换成度、分、秒。",
+    "能在题目情境中运用：叠合法：顶点和一边对齐，另一边在同侧比较张开程度。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "点O处三条射线OA、OC、OB依次排列，OC在∠AOB内部。已知∠AOC=38°25′，∠COB=47°40′，求∠AOB，并比较∠AOC与∠COB的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：边画得越长，角就越大。（原因：角的大小只看张开程度，边的长短不改变度数。）",
+      "partial": "能复述部分结论（如：度量法：量出度数后比较，单位不统一时先换成度、分、秒。），但步骤不完整或缺少依据与检查。",
+      "full": "∠AOB=86°05′；∠AOC<∠COB。；并能说明依据：因为OC在∠AOB内部，所以∠AOB=∠AOC+∠COB。；检查：反向验算：86°05′−47°40′=85°65′−47°40′=38°25′，与已知吻合；分位结果小于60，单位写法正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-eeef0152e712_01",
+        "pattern": "边画得越长，角就越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：边画得越长，角就越大。",
+        "next_move": "用叠合法看另一边位置，或用量角器读度数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-eeef0152e712_02",
+        "pattern": "量角器上有60和120，随手选一个当答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：量角器上有60和120，随手选一个当答案。",
+        "next_move": "先确定起始边的0刻度，再看终边落在这圈的哪个数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-eeef0152e712_03",
+        "pattern": "算35°40′−12°55′时写成23°−15′。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算35°40′−12°55′时写成23°−15′。",
+        "next_move": "借1°作60′：34°100′−12°55′=22°45′。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.3",
+      "page": 139,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第四章 几何图形初步",
+      "section_title": "４．３角",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.714,
+      "review": "mapped"
+    }
+  ]
+}

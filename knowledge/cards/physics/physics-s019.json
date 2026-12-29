@@ -1,0 +1,203 @@
+{
+  "title": "超重和失重：用加速度方向判断视重变化",
+  "definition": "超重和失重指物体对支持物的压力或对悬挂物的拉力大于或小于自身重力；重力不变，判断关键看竖直加速度方向。",
+  "key_points": [
+    "超重、失重比较的是视重与重力，物体重力本身不变。",
+    "加速度向上时超重：加速上升或减速下降均可能。",
+    "加速度向下时失重：加速下降或减速上升均可能。",
+    "完全失重时a=g且方向向下，支持力或拉力为零。",
+    "判断只看加速度方向，不能只看速度方向或升降。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立视重概念",
+      "detail": "体重计读数等于支持力大小，悬挂测力计读数等于拉力大小；把支持力或拉力称为视重，与物体所受重力mg比较。",
+      "visual": "forces",
+      "id": "step_physics-s019_01"
+    },
+    {
+      "step": "受力分析与列式",
+      "detail": "取竖直向上为正方向，物体受重力mg向下、支持力N向上；由牛顿第二定律得N-mg=ma，解出N=m(g+a)。",
+      "visual": "forces",
+      "id": "step_physics-s019_02"
+    },
+    {
+      "step": "用运动图像判断a方向",
+      "detail": "在v-t图中，斜率表示加速度；斜率为正且向上对应超重，斜率为负且向下对应失重，斜率为零对应正常。",
+      "visual": "motion-graph",
+      "id": "step_physics-s019_03"
+    },
+    {
+      "step": "完全失重条件",
+      "detail": "当竖直向下加速度a=g时，N=m(g-g)=0；人仍受重力，只是对支持物无压力，处于完全失重。",
+      "visual": "formula",
+      "id": "step_physics-s019_04"
+    },
+    {
+      "step": "例题示范与规范",
+      "detail": "先画受力图，再定正方向，列N-mg=ma；代入前统一为kg、m/s²、N，最后比较N与mg说明超重或失重。",
+      "visual": "table",
+      "id": "step_physics-s019_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "电梯上升就超重，下降就失重。",
+      "why": "把速度方向当成加速度方向；超失重由加速度方向决定。",
+      "fix": "先由运动情况判断加速度方向，再判断视重与重力大小。",
+      "id": "mistake_physics-s019_01"
+    },
+    {
+      "wrong": "超重时物体重力变大了。",
+      "why": "把体重计示数当成重力；示数反映支持力，重力mg不变。",
+      "fix": "比较N与mg，明确重力不变。",
+      "id": "mistake_physics-s019_02"
+    },
+    {
+      "wrong": "完全失重时人不受重力。",
+      "why": "把视重为零误认为重力为零；失重时重力仍存在。",
+      "fix": "画受力图，重力mg仍在，只是N=0。",
+      "id": "mistake_physics-s019_03"
+    }
+  ],
+  "hints_ladder": [
+    "先确定竖直正方向，画出重力mg和支持力N，标出加速度a的方向。",
+    "若已知运动状态，先用v-t图斜率或速度变化求a；再用牛顿第二定律列竖直方向方程。",
+    "把a的正负号代入N-mg=ma，比较N与mg的大小来判断超重或失重。"
+  ],
+  "example_problems": [
+    {
+      "question": "某同学质量60 kg，站在竖直升降电梯内的体重计上。电梯以1 m/s²的加速度匀加速上升。取g=10 N/kg。求体重计对该同学的支持力，以及体重计按质量标度显示的等效示数。",
+      "answer": "支持力N=660 N；等效示数为66 kg。",
+      "steps": [
+        "取竖直向上为正方向。人受重力mg=60×10=600 N向下，支持力N向上。",
+        "由牛顿第二定律：N-mg=ma。",
+        "代入：N=mg+ma=60×10+60×1=660 N。",
+        "体重计示数等效质量m'=N/g=660/10=66 kg。"
+      ],
+      "check": "量纲：kg×m/s²=N；a向上，N>mg，符合超重。数值600+60=660合理。",
+      "variants": [
+        "若电梯以1 m/s²匀减速上升，其他条件不变，支持力为多少？（540 N）",
+        "若电梯以1 m/s²匀加速下降，其他条件不变，支持力为多少？（540 N）",
+        "若电梯自由下落，其他条件不变，支持力为多少？（0 N）"
+      ],
+      "id": "example_physics-s019_01"
+    },
+    {
+      "question": "某电梯竖直上升，其v-t图像可描述为：0~2 s速度由0均匀增至4 m/s；2~4 s保持4 m/s；4~6 s均匀减至0。取g=10 N/kg。判断这三个阶段电梯的加速度方向，并说明乘客处于超重、失重还是正常状态。",
+      "answer": "0~2 s：a=2 m/s²向上，超重；2~4 s：a=0，正常；4~6 s：a=2 m/s²向下，失重。",
+      "steps": [
+        "取竖直向上为正方向。v-t图斜率a=Δv/Δt。",
+        "0~2 s：a=(4-0)/2=2 m/s²>0，向上，故超重。",
+        "2~4 s：a=(4-4)/2=0，正常。",
+        "4~6 s：a=(0-4)/2=-2 m/s²，方向向下，故失重。"
+      ],
+      "check": "单位m/s除以s得m/s²；斜率正负对应a方向；三段时间间隔均为2 s，计算无误。",
+      "variants": [
+        "若0~2 s速度由0增至6 m/s，加速度大小和方向如何？（3 m/s²，向上）",
+        "若4~6 s速度由4 m/s减至0用时1 s，加速度大小和方向如何？（4 m/s²，向下）"
+      ],
+      "id": "example_physics-s019_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "motion-graph",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“运动和力的关系”条目、人教版普通高中教科书物理必修第一册第四章“运动和力的关系”",
+  "id": "physics-s019",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "运动和力的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：超重、失重比较的是视重与重力，物体重力本身不变。",
+    "能在题目情境中运用：加速度向上时超重：加速上升或减速下降均可能。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某同学质量60 kg，站在竖直升降电梯内的体重计上。电梯以1 m/s²的加速度匀加速上升。取g=10 N/kg。求体重计对该同学的支持力，以及体重计按质量标度显示的等效示数。",
+    "response_levels": {
+      "gap": "出现典型错误：电梯上升就超重，下降就失重。（原因：把速度方向当成加速度方向；超失重由加速度方向决定。）",
+      "partial": "能复述部分结论（如：超重、失重比较的是视重与重力，物体重力本身不变。），但步骤不完整或缺少依据与检查。",
+      "full": "支持力N=660 N；等效示数为66 kg。；并能说明依据：取竖直向上为正方向。人受重力mg=60×10=600 N向下，支持力N向上。；检查：量纲：kg×m/s²=N；a向上，N>mg，符合超重。数值600+60=660合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s019_01",
+        "pattern": "电梯上升就超重，下降就失重。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电梯上升就超重，下降就失重。",
+        "next_move": "先由运动情况判断加速度方向，再判断视重与重力大小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s019_02",
+        "pattern": "超重时物体重力变大了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：超重时物体重力变大了。",
+        "next_move": "比较N与mg，明确重力不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s019_03",
+        "pattern": "完全失重时人不受重力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：完全失重时人不受重力。",
+        "next_move": "画受力图，重力mg仍在，只是N=0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:4.1",
+      "page": 115,
+      "quote": "物体对支持物的压力（或对悬挂物的拉力）小于物体物体对支持物的压力（或对悬挂物的拉力）大于物体所受重力的现象，叫作超重（overweight）现象。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.455
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:4.1",
+      "page": 87,
+      "quote": "同理，如果电梯加速下降（或减速上升），FN < G，人对电梯的压力小于人的重力，出现失重现象。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.333
+    }
+  ]
+}

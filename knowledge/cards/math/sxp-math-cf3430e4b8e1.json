@@ -1,0 +1,193 @@
+{
+  "title": "坡度与坡角：用正切连接坡比和角度",
+  "definition": "坡度是坡面的铅直高度h与水平宽度l的比，若坡角α是坡面与水平面的夹角，则i=h/l=tanα。",
+  "key_points": [
+    "坡度i=铅直高度h÷水平宽度l，不除以斜边。",
+    "坡角α是坡面与水平面的锐角，i=tanα。",
+    "坡比1:m表示高:水平宽=1:m，可同时设为k、mk。",
+    "求斜坡长用勾股定理或sinα=高÷斜边。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 观察坡面",
+      "detail": "先呈现一段上坡路，标出坡面、水平线、铅直线、斜坡长和坡角α，让学生说出哪些线段互相垂直。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cf3430e4b8e1_01"
+    },
+    {
+      "step": "2. 建直角三角形",
+      "detail": "把坡面放入直角三角形：铅直高度、水平宽度是直角边，坡面是斜边，坡角位于水平线与坡面的夹角处。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cf3430e4b8e1_02"
+    },
+    {
+      "step": "3. 建立公式",
+      "detail": "给出坡度i=h/l，并连接锐角三角函数：在直角三角形中tanα=对边÷邻边=h/l，所以i=tanα。",
+      "visual": "formula",
+      "id": "step_sxp-math-cf3430e4b8e1_03"
+    },
+    {
+      "step": "4. 明确流程",
+      "detail": "解题按流程走：读条件→定h、l、斜边或坡比→设未知→列tanα或勾股关系→求结果→核对单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-cf3430e4b8e1_04"
+    },
+    {
+      "step": "5. 比较陡缓",
+      "detail": "比较坡度大小时看h/l或tanα的大小；坡角越大，tanα越大，坡越陡，不能只看斜边长短。",
+      "visual": "table",
+      "id": "step_sxp-math-cf3430e4b8e1_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把坡度写成铅直高度÷斜坡长。",
+      "why": "把斜边当成了水平宽度，混淆了路线长度和水平投影。",
+      "fix": "先画出水平宽度，坡度分母只用水平前进的距离。",
+      "id": "mistake_sxp-math-cf3430e4b8e1_01"
+    },
+    {
+      "wrong": "看到坡比1:5就认为坡角是1/5°。",
+      "why": "把高度与水平宽的比误当成了角度的度数。",
+      "fix": "把1:5转化为tanα=1/5，再由正切值确定坡角。",
+      "id": "mistake_sxp-math-cf3430e4b8e1_02"
+    },
+    {
+      "wrong": "认为坡越陡，坡比1:m中的m越大。",
+      "why": "没有分清同高时水平宽越大越平缓。",
+      "fix": "比较h/l的大小；m越大，1:m表示的坡度越小。",
+      "id": "mistake_sxp-math-cf3430e4b8e1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把文字中的坡面、水平线、铅直线画成直角三角形。",
+    "方法：标出高h、水平宽l和坡角α，判断题目给的是高、水平宽、斜边还是坡比。",
+    "关键步：用i=h/l=tanα建立关系；若给1:m，就设高为k、水平宽为mk后再求。"
+  ],
+  "example_problems": [
+    {
+      "question": "一段上坡路的铅直高度为6米，水平宽度为18米。求它的坡度（写成1:m，并给百分数）和坡角α（精确到0.1°）。",
+      "answer": "坡度为1:3，约33.3%；坡角α约18.4°。",
+      "steps": [
+        "取h=6米，l=18米，坡角α满足tanα=h/l。",
+        "i=6÷18=1/3，所以坡度写成1:3。",
+        "换成百分数：1/3×100%≈33.3%。",
+        "tanα=1/3，用计算器由正切值求锐角，α≈18.4°。"
+      ],
+      "check": "tan18.4°≈0.333，6÷18≈0.333；百分数与比值对应，长度单位在比值中相消。",
+      "variants": [
+        "若水平宽度改为24米、铅直高度仍为6米，求坡度和坡比（答案：0.25；1:4）。"
+      ],
+      "id": "example_sxp-math-cf3430e4b8e1_01"
+    },
+    {
+      "question": "某坡道的坡比为1:2.4，测得水平宽度为12米。求坡顶高度和斜坡长。",
+      "answer": "坡顶高度5米，斜坡长13米。",
+      "steps": [
+        "坡比1:2.4表示h:l=1:2.4，设h=k米，l=2.4k米。",
+        "已知l=12米，得2.4k=12，两边同除以2.4，化系数得k=5。",
+        "所以h=5米。",
+        "斜坡长s=√(5²+12²)=√169=13米。"
+      ],
+      "check": "5:12=1:2.4；5²+12²=25+144=169=13²，结果单位为米。",
+      "variants": [
+        "若坡比为1:2.4、水平宽度为18米，求高度和斜坡长（答案：7.5米；19.5米）。"
+      ],
+      "id": "example_sxp-math-cf3430e4b8e1_02"
+    },
+    {
+      "question": "一段斜坡长25米，坡角α满足sinα=3/5。求铅直高度、水平宽度和坡度。",
+      "answer": "铅直高度15米，水平宽度20米，坡度为3:4（0.75）。",
+      "steps": [
+        "斜坡长s=25米，sinα=h/s=3/5。",
+        "h=25×3/5=15米。",
+        "由h²+l²=s²，l=√(25²-15²)=√400=20米。",
+        "坡度i=h/l=15/20=3/4，即3:4或0.75。"
+      ],
+      "check": "15²+20²=225+400=625=25²；15÷20=0.75，与算出的坡度一致，长度单位为米。",
+      "variants": [
+        "若斜坡长50米且sinα=3/5，求高度、水平宽和坡度（答案：30米；40米；3:4）。"
+      ],
+      "id": "example_sxp-math-cf3430e4b8e1_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据锐角三角函数实际应用、九年级上册数学目录",
+  "id": "sxp-math-cf3430e4b8e1",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第29章 三角初步 · 29.2 解直角三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:07:53",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：坡度i=铅直高度h÷水平宽度l，不除以斜边。",
+    "能在题目情境中运用：坡角α是坡面与水平面的锐角，i=tanα。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一段上坡路的铅直高度为6米，水平宽度为18米。求它的坡度（写成1:m，并给百分数）和坡角α（精确到0.1°）。",
+    "response_levels": {
+      "gap": "出现典型错误：把坡度写成铅直高度÷斜坡长。（原因：把斜边当成了水平宽度，混淆了路线长度和水平投影。）",
+      "partial": "能复述部分结论（如：坡度i=铅直高度h÷水平宽度l，不除以斜边。），但步骤不完整或缺少依据与检查。",
+      "full": "坡度为1:3，约33.3%；坡角α约18.4°。；并能说明依据：取h=6米，l=18米，坡角α满足tanα=h/l。；检查：tan18.4°≈0.333，6÷18≈0.333；百分数与比值对应，长度单位在比值中相消。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cf3430e4b8e1_01",
+        "pattern": "把坡度写成铅直高度÷斜坡长。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把坡度写成铅直高度÷斜坡长。",
+        "next_move": "先画出水平宽度，坡度分母只用水平前进的距离。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cf3430e4b8e1_02",
+        "pattern": "看到坡比1:5就认为坡角是1/5°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到坡比1:5就认为坡角是1/5°。",
+        "next_move": "把1:5转化为tanα=1/5，再由正切值确定坡角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cf3430e4b8e1_03",
+        "pattern": "认为坡越陡，坡比1:m中的m越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为坡越陡，坡比1:m中的m越大。",
+        "next_move": "比较h/l的大小；m越大，1:m表示的坡度越小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

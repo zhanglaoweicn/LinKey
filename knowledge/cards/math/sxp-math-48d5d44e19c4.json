@@ -1,0 +1,186 @@
+{
+  "title": "用轴对称把折线路径转化为线段：翻折换长、连线取短",
+  "definition": "把折线一端点关于折返所依托的对称轴作对称点，利用轴上点到对称点等距，把折线长度换成连接两定点的线段长度。",
+  "key_points": [
+    "对称轴要选准：它是折线发生折返所依托的那条直线。",
+    "轴上任一点到一对对称点距离相等，这是替换长度的依据。",
+    "翻折后，折线路径变成经过轴上同一点的另一条折线。",
+    "连接翻折后的端点与目标点，共线时取最短，因为两点之间线段最短。",
+    "最短路长度等于翻折后端点连成的线段长度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别折返路径",
+      "detail": "出示情境：从点A出发，必须先碰到直线l上的一点P，再到点B。让学生估计路径，发现折点位置变化会影响总长。",
+      "visual": "illustration",
+      "id": "step_sxp-math-48d5d44e19c4_01"
+    },
+    {
+      "step": "作出对称点",
+      "detail": "作点A关于直线l的对称点A'。强调l垂直平分AA'，所以对l上任意点P，都有PA=PA'。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-48d5d44e19c4_02"
+    },
+    {
+      "step": "用等量替换长度",
+      "detail": "把原路AP+PB换成A'P+PB。用流程记录：定轴、作对称点、换长度、连直线、回代。",
+      "visual": "flow",
+      "id": "step_sxp-math-48d5d44e19c4_03"
+    },
+    {
+      "step": "连线确定折点",
+      "detail": "连接A'B，与l交于P0。因为A'、P0、B在同一直线上，A'P0+P0B就是线段A'B的长度。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-48d5d44e19c4_04"
+    },
+    {
+      "step": "实物模型辅助理解",
+      "detail": "在桌面上放一根直尺当直线l，用纸片翻折显示A到A'，再把折线在模型上拉直，避免只靠眼测。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-48d5d44e19c4_05"
+    },
+    {
+      "step": "规范答题表达",
+      "detail": "规范书写：作A'，连A'B交l于P；任取轴上点Q，A'Q+QB不小于A'B；最后写回原路径。",
+      "visual": "labeled",
+      "id": "step_sxp-math-48d5d44e19c4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把折点取在A、B到直线l的两个垂足的中点。",
+      "why": "垂足中点只凭直观，不能保证翻折后两段在同一条直线上。",
+      "fix": "先作对称点，再连A'B，其与l的交点才是应取的折点。",
+      "id": "mistake_sxp-math-48d5d44e19c4_01"
+    },
+    {
+      "wrong": "作对称点时把A'画在A的同侧。",
+      "why": "同侧两点不可能关于该直线互为对称点，PA=PA'也不能成立。",
+      "fix": "检查l是否垂直平分AA'，A'应在l另一侧且到l距离与A相等。",
+      "id": "mistake_sxp-math-48d5d44e19c4_02"
+    },
+    {
+      "wrong": "用尺子多量几个点，选看起来最短的位置就结束。",
+      "why": "测量有误差，也不能说明所有位置都比较过。",
+      "fix": "用PA=PA'替换，再引用两点之间线段最短说明理由。",
+      "id": "mistake_sxp-math-48d5d44e19c4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把“必须经过直线l一次”看成一次折返，先想哪一段能翻到另一侧。",
+    "方法：作起点A关于l的对称点A'，用l上点到A、A'等距来替换长度。",
+    "关键步：连接A'与目标点B，让交点确定折点，并比较折线与这条线段的长度。"
+  ],
+  "example_problems": [
+    {
+      "question": "直线l表示一段笔直河岸，点A、B在l的同侧。要从A先到l上一点P再到B。把A关于l对称到A'，图中标出A'B=12米。求这条路的最短路程。",
+      "answer": "12米",
+      "steps": [
+        "在l上任取一点P。由对称性质，PA=PA'。",
+        "于是AP+PB=A'P+PB。",
+        "连接A'B交l于P0，此时A'、P0、B共线，A'P0+P0B=A'B。",
+        "其他折线A'PB不小于线段A'B，所以最短总路程=A'B=12米。"
+      ],
+      "check": "长度单位是米；最短值来自题中标出的A'B=12米，且任意折线不会短于对应线段。",
+      "variants": [
+        "若图中标出A'B=7.5米，最短路程是多少？（7.5米）"
+      ],
+      "id": "example_sxp-math-48d5d44e19c4_01"
+    },
+    {
+      "question": "在图中，A'是A关于直线l的对称点，P在l上。已知A'P=5厘米、PB=6厘米，且A'B=9厘米。求从A经P到B的路程，并求它比最短路程多多少。",
+      "answer": "11厘米；多2厘米",
+      "steps": [
+        "由轴对称性质，AP=A'P=5厘米。",
+        "所以经P的路程AP+PB=5+6=11厘米。",
+        "最短路程等于A'B=9厘米。",
+        "相差11-9=2厘米。"
+      ],
+      "check": "单位均为厘米；11大于9，说明经P路线比最短路线长，结果合理。",
+      "variants": [
+        "若A'P=6厘米、PB=3厘米、A'B=8厘米，经P路线是多少？比最短多多少？（9厘米；多1厘米）"
+      ],
+      "id": "example_sxp-math-48d5d44e19c4_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "geometry-2d",
+    "illustration",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形的轴对称、七年级上册第二章目录",
+  "id": "sxp-math-48d5d44e19c4",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第二章 轴对称 · 问题解决策略：转化",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:00:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：对称轴要选准：它是折线发生折返所依托的那条直线。",
+    "能在题目情境中运用：轴上任一点到一对对称点距离相等，这是替换长度的依据。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "直线l表示一段笔直河岸，点A、B在l的同侧。要从A先到l上一点P再到B。把A关于l对称到A'，图中标出A'B=12米。求这条路的最短路程。",
+    "response_levels": {
+      "gap": "出现典型错误：把折点取在A、B到直线l的两个垂足的中点。（原因：垂足中点只凭直观，不能保证翻折后两段在同一条直线上。）",
+      "partial": "能复述部分结论（如：对称轴要选准：它是折线发生折返所依托的那条直线。），但步骤不完整或缺少依据与检查。",
+      "full": "12米；并能说明依据：在l上任取一点P。由对称性质，PA=PA'。；检查：长度单位是米；最短值来自题中标出的A'B=12米，且任意折线不会短于对应线段。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-48d5d44e19c4_01",
+        "pattern": "把折点取在A、B到直线l的两个垂足的中点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把折点取在A、B到直线l的两个垂足的中点。",
+        "next_move": "先作对称点，再连A'B，其与l的交点才是应取的折点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-48d5d44e19c4_02",
+        "pattern": "作对称点时把A'画在A的同侧。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作对称点时把A'画在A的同侧。",
+        "next_move": "检查l是否垂直平分AA'，A'应在l另一侧且到l距离与A相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-48d5d44e19c4_03",
+        "pattern": "用尺子多量几个点，选看起来最短的位置就结束。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用尺子多量几个点，选看起来最短的位置就结束。",
+        "next_move": "用PA=PA'替换，再引用两点之间线段最短说明理由。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

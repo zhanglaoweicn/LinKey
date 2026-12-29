@@ -1,0 +1,164 @@
+{
+  "title": "按相同比例与位置叠加图层进行选址：同底图同尺度下的叠加判读",
+  "definition": "把同一地区、相同比例尺且位置对齐的不同专题图层叠合，按选址目标筛选自然和人文条件，找出同时满足条件的位置。",
+  "key_points": [
+    "先核对底图范围、比例尺、方向、图例，确保图层能逐格对应。",
+    "把选址要求拆成自然条件与人文条件，分别形成筛选图层。",
+    "按统一网格读值或分级，叠加时保留共同满足的公共区域。",
+    "结果需结合道路、市场等空间联系复核，避免只看图下结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确选址任务与底图",
+      "detail": "先说明要建什么、服务谁、研究区在哪里；读底图时先看比例尺、方向和图例，确认各图层边界一致。",
+      "visual": "flow",
+      "id": "step_sxp-geography-8c19a35758ce_01"
+    },
+    {
+      "step": "拆分并说明条件",
+      "detail": "把要求分为自然限制和人文需求：地形、水患属自然要素；道路、集镇、用地约束属人文要素。区分必须满足与尽量满足。",
+      "visual": "tree",
+      "id": "step_sxp-geography-8c19a35758ce_02"
+    },
+    {
+      "step": "统一图层格式",
+      "detail": "把同一地区的专题图调到相同比例、相同方向、相同图幅；按同一网格编码，如P、N、R等符号要先由图例确认含义。",
+      "visual": "grid",
+      "id": "step_sxp-geography-8c19a35758ce_03"
+    },
+    {
+      "step": "逐格叠加筛选",
+      "detail": "按网格位置逐格比较各层：先用硬条件排除不合格格，再对留下的格子读取分级或得分，得到满足条件的位置。",
+      "visual": "flow",
+      "id": "step_sxp-geography-8c19a35758ce_04"
+    },
+    {
+      "step": "读图解释与复核",
+      "detail": "圈出候选格后，说明它为何同时满足条件，并检查与道路、居民点、市场方向的空间联系，最后给出简洁选址建议。",
+      "visual": "labeled",
+      "id": "step_sxp-geography-8c19a35758ce_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把不同比例尺的图直接叠在一起看。",
+      "why": "同一地点在不同图上的相对位置会错位，叠加结果失去空间对应关系。",
+      "fix": "先统一比例尺、方向和图框范围，再核对图例与格位。",
+      "id": "mistake_sxp-geography-8c19a35758ce_01"
+    },
+    {
+      "wrong": "只看交通图，认为靠近道路就一定是最佳选址。",
+      "why": "产业选址还受地形、水患、市场、土地等条件共同制约，单因素容易误判。",
+      "fix": "按目标列全条件，区分自然与人文，叠加共同满足区。",
+      "id": "mistake_sxp-geography-8c19a35758ce_02"
+    },
+    {
+      "wrong": "把图层里的深色都当作有利，不看图例。",
+      "why": "颜色深浅含义由制图者设定，可能表示风险、限制或等级，并非固定代表优势。",
+      "fix": "读数先看图例，统一赋值方向，再参与叠加。",
+      "id": "mistake_sxp-geography-8c19a35758ce_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先明确选址对象和服务范围，再判断哪些条件是底线、哪些条件用于比较。",
+    "方法：把每个条件整理成同范围、同比例、同方向的专题层，读图先核图例。",
+    "关键步：逐格叠加时先剔除不满足底线的格子，再比较剩余格子的分级结果。"
+  ],
+  "example_problems": [
+    {
+      "question": "青溪镇拟建一个农产品集散点，研究区被分成A1—D4共16格，四张图层比例、边界和方向相同。图例：地形层P=平缓、S=陡坡；水患层N=不易涝、F=易涝；交通层R=靠近主路、L=远离主路；市场层M1=距集镇近计2分，M2=较近计1分，M3=远计0分。规则：地形为S、水患为F或交通为L的格子先排除；余格按市场层得分最高者入选。\n地形层：1行A P、B P、C S、D P；2行A P、B P、C P、D S；3行A S、B P、C P、D P；4行A P、B P、C P、D P。\n水患层：1行A N、B F、C N、D N；2行A N、B N、C F、D N；3行A N、B N、C N、D F；4行A F、B N、C N、D N。\n交通层：1行A L、B R、C R、D L；2行A R、B R、C L、D R；3行A L、B R、C R、D L；4行A R、B L、C R、D R。\n市场层：1行A M3、B M2、C M1、D M2；2行A M2、B M2、C M2、D M3；3行A M3、B M2、C M1、D M2；4行A M2、B M3、C M2、D M2。请找出候选格。",
+      "answer": "候选格为C3。",
+      "steps": [
+        "核对四层均为A-D列、1-4行，符号含义按题给图例读取。",
+        "先排硬条件：S、F、L均不合格，余下A2、B2、B3、C3、C4、D4。",
+        "读市场层：A2、B2、B3、C3、C4、D4分别为1、1、1、2、1、1分。",
+        "最高分为2分，对应C3，因此C3为候选格。"
+      ],
+      "check": "验算：C3是P、N、R、M1，满足硬条件且市场得分最高；其余合格格都只有1分。量纲核对：四层格位一一对应，评分单位统一为分，未把地形类别、水患状态与距离等级直接相加。",
+      "variants": [
+        "若把C3的地形由P改成S，其他不变，候选格怎样变？（答案：C3先被硬条件排除；合格格得分并列，需再用其他现实条件复核。）",
+        "若只保留市场层M2格、排除M1和M3，且硬条件不变，哪些格合格？（答案：A2、B2、B3、C4、D4。）"
+      ],
+      "id": "example_sxp-geography-8c19a35758ce_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "grid",
+    "table",
+    "labeled"
+  ],
+  "source": "自写讲义；依据高中地理课程标准地理信息技术应用条目、必修第二册第三单元产业区位选择目录",
+  "id": "sxp-geography-8c19a35758ce",
+  "subject": "geography",
+  "grade": "必修第二册",
+  "chapter": "第三单元 产业区位选择 · 单元活动 学用图层叠加分析法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 19:18:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先核对底图范围、比例尺、方向、图例，确保图层能逐格对应。",
+    "能在题目情境中运用：把选址要求拆成自然条件与人文条件，分别形成筛选图层。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "青溪镇拟建一个农产品集散点，研究区被分成A1—D4共16格，四张图层比例、边界和方向相同。图例：地形层P=平缓、S=陡坡；水患层N=不易涝、F=易涝；交通层R=靠近主路、L=远离主路；市场层M1=距集镇近计2分，M2=较近计1分，M3=远计0分。规则：地形为S、水患为F或交通为L的格子先排除；余格按市场层得分最高者入选。 地形层：1行A P、B P、C S、D P；2行A P、B P、C P、D S；3行A S、B P、C P、D P；4行A P、B P、C P、D P。 水患层：1行A N、B F、C N、D N；2行A N、B N、C F、D N；3行A N、B N、C N、D F；4行A F、B N、C N、D N。 交通层：1行A L、B R、C R、D L；2行A R、B R、C L、D R；3行A L、B R、C R、D L；4行A R、B L、C R、D R。 市场层：1行A M3、B M2、C M1、D M2；2行A M2、B M2、C M2、D M3；3行A M3、B M2、C M1、D M2；4行A M2、B M3、C M2、D M2。请找出候选格。",
+    "response_levels": {
+      "gap": "出现典型错误：把不同比例尺的图直接叠在一起看。（原因：同一地点在不同图上的相对位置会错位，叠加结果失去空间对应关系。）",
+      "partial": "能复述部分结论（如：先核对底图范围、比例尺、方向、图例，确保图层能逐格对应。），但步骤不完整或缺少依据与检查。",
+      "full": "候选格为C3。；并能说明依据：核对四层均为A-D列、1-4行，符号含义按题给图例读取。；检查：验算：C3是P、N、R、M1，满足硬条件且市场得分最高；其余合格格都只有1分。量纲核对：四层格位一一对应，评分单位统一为分，未把地形类别、水患状态与距离等级直接相加。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-geography-8c19a35758ce_01",
+        "pattern": "把不同比例尺的图直接叠在一起看。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把不同比例尺的图直接叠在一起看。",
+        "next_move": "先统一比例尺、方向和图框范围，再核对图例与格位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-geography-8c19a35758ce_02",
+        "pattern": "只看交通图，认为靠近道路就一定是最佳选址。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看交通图，认为靠近道路就一定是最佳选址。",
+        "next_move": "按目标列全条件，区分自然与人文，叠加共同满足区。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-geography-8c19a35758ce_03",
+        "pattern": "把图层里的深色都当作有利，不看图例。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把图层里的深色都当作有利，不看图例。",
+        "next_move": "读数先看图例，统一赋值方向，再参与叠加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

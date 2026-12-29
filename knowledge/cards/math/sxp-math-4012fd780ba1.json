@@ -1,0 +1,187 @@
+{
+  "title": "用勾股定理解决梯子等长度问题：把情境转成直角三角形",
+  "definition": "把梯子、墙面和地面抽象成直角三角形：梯身作斜边，墙高与离墙距离作直角边，用两直角边平方和等于斜边平方求未知量。",
+  "key_points": [
+    "先画示意图，标出梯长、离墙距离、墙高三个量。",
+    "梯身连接墙地两端，通常作为直角三角形的斜边。",
+    "求斜边用平方和；求直角边用平方差。",
+    "先统一单位，算出平方值后取正平方根，再写答句。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定位",
+      "detail": "圈出梯长、墙高、离墙距离，先统一长度单位，明确要求的量。",
+      "visual": "flow",
+      "id": "step_sxp-math-4012fd780ba1_01"
+    },
+    {
+      "step": "建立图形",
+      "detail": "画墙面、地面和梯身；墙地交点处是直角，梯身连接墙上端和地面端。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4012fd780ba1_02"
+    },
+    {
+      "step": "确定斜边",
+      "detail": "判断梯身是斜边，墙高和离墙距离是直角边；把三个量标在图上。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4012fd780ba1_03"
+    },
+    {
+      "step": "写出关系",
+      "detail": "若梯长未知，写斜边平方等于两直角边平方和；若某条直角边未知，写平方差。",
+      "visual": "formula",
+      "id": "step_sxp-math-4012fd780ba1_04"
+    },
+    {
+      "step": "代入求解",
+      "detail": "代入数值算平方；未知边在方程中时先移项或合并，再取正平方根。",
+      "visual": "formula",
+      "id": "step_sxp-math-4012fd780ba1_05"
+    },
+    {
+      "step": "检验作答",
+      "detail": "把结果代回平方关系核对，检查单位一致，最后用完整句子回答问题。",
+      "visual": "flow",
+      "id": "step_sxp-math-4012fd780ba1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把梯子当作一条直角边，把墙高当作斜边。",
+      "why": "直角边要在墙地交点成直角；梯身斜跨两端，才是斜边。",
+      "fix": "先标直角，再看哪条边正对直角，正对的就是斜边。",
+      "id": "mistake_sxp-math-4012fd780ba1_01"
+    },
+    {
+      "wrong": "求墙高时用 13²+5²，把已知两边都平方后相加。",
+      "why": "墙高是直角边，梯长才是斜边；求直角边应从斜边平方中减去另一边平方。",
+      "fix": "先分类：求斜边用加，求直角边用减。",
+      "id": "mistake_sxp-math-4012fd780ba1_02"
+    },
+    {
+      "wrong": "算出 h²=144 后直接答 144 m。",
+      "why": "144 是 h² 的值，不是长度 h 的值。",
+      "fix": "对 h²=144 取正平方根，写成 h=12 m。",
+      "id": "mistake_sxp-math-4012fd780ba1_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着算，把梯子、墙面、地面画成直角三角形。",
+    "判断要求的量是斜边还是直角边，再选平方和或平方差。",
+    "代入时先写未知量的平方，移项求出平方值，再取正平方根并带单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "一架 13 m 长的梯子斜靠在墙上，底端离墙 5 m，顶端正好到达窗台。窗台离地多高？",
+      "answer": "12 m",
+      "steps": [
+        "设窗台离地高为 h m，梯身、墙面、地面构成直角三角形。",
+        "梯长 13 m 是斜边，离墙 5 m 和高 h m 是直角边。",
+        "由平方关系得 h²+5²=13²。",
+        "移项：h²=13²-5²。",
+        "计算：h²=169-25=144。",
+        "长度取正数，h=12，所以窗台离地 12 m。"
+      ],
+      "check": "回代：12²+5²=144+25=169=13²；各量单位都是 m，符合长度关系。",
+      "variants": [
+        "梯子长 10 m，底端离墙 6 m，求顶端离地高度。（8 m）",
+        "梯子长 15 m，顶端离地 12 m，求底端离墙距离。（9 m）"
+      ],
+      "id": "example_sxp-math-4012fd780ba1_01"
+    },
+    {
+      "question": "一架梯子的底端离墙 12 m，顶端离地 5 m，梯子有多长？",
+      "answer": "13 m",
+      "steps": [
+        "设梯长为 c m，离墙距离和离地高度分别是两条直角边。",
+        "由平方关系得 c²=12²+5²。",
+        "合并计算：c²=144+25=169。",
+        "长度取正数，c=13，所以梯长为 13 m。"
+      ],
+      "check": "回代：13²=169，12²+5²=144+25=169；长度单位为 m，结果相符。",
+      "variants": [
+        "底端离墙 8 m，顶端离地 6 m，求梯长。（10 m）",
+        "梯长 17 m，底端离墙 8 m，求顶端离地高度。（15 m）"
+      ],
+      "id": "example_sxp-math-4012fd780ba1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据勾股定理及其逆定理、八年级上册第5章直角三角形·5.2 勾股定理及其逆定理",
+  "id": "sxp-math-4012fd780ba1",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第5章 直角三角形 · 5.2 勾股定理及其逆定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:23:36",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先画示意图，标出梯长、离墙距离、墙高三个量。",
+    "能在题目情境中运用：梯身连接墙地两端，通常作为直角三角形的斜边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一架 13 m 长的梯子斜靠在墙上，底端离墙 5 m，顶端正好到达窗台。窗台离地多高？",
+    "response_levels": {
+      "gap": "出现典型错误：把梯子当作一条直角边，把墙高当作斜边。（原因：直角边要在墙地交点成直角；梯身斜跨两端，才是斜边。）",
+      "partial": "能复述部分结论（如：先画示意图，标出梯长、离墙距离、墙高三个量。），但步骤不完整或缺少依据与检查。",
+      "full": "12 m；并能说明依据：设窗台离地高为 h m，梯身、墙面、地面构成直角三角形。；检查：回代：12²+5²=144+25=169=13²；各量单位都是 m，符合长度关系。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4012fd780ba1_01",
+        "pattern": "把梯子当作一条直角边，把墙高当作斜边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把梯子当作一条直角边，把墙高当作斜边。",
+        "next_move": "先标直角，再看哪条边正对直角，正对的就是斜边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4012fd780ba1_02",
+        "pattern": "求墙高时用 13²+5²，把已知两边都平方后相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求墙高时用 13²+5²，把已知两边都平方后相加。",
+        "next_move": "先分类：求斜边用加，求直角边用减。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4012fd780ba1_03",
+        "pattern": "算出 h²=144 后直接答 144 m。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出 h²=144 后直接答 144 m。",
+        "next_move": "对 h²=144 取正平方根，写成 h=12 m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

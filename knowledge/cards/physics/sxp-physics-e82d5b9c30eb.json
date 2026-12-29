@@ -1,0 +1,241 @@
+{
+  "title": "依据平衡状态求未知力：先判平衡再画受力图",
+  "definition": "物体静止或匀速直线运动时受力平衡；同一物体某一方向上若只有两个力，它们等大、反向、共线，可由已知力求未知力。",
+  "key_points": [
+    "先由静止或匀速直线运动判定受力平衡。",
+    "只画作用在研究对象上的力，不画它施加给别人物体的力。",
+    "同一物体上两个力平衡时，等大、反向、作用线相同。",
+    "涉及重力时先统一单位，再用 G=mg 计算。",
+    "最后核对方向、单位与题设运动状态是否一致。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "① 看状态",
+      "detail": "题干出现静止、匀速直线运动，就判为受力平衡；若加速、减速或转弯，不能直接套用二力平衡。",
+      "visual": "flow",
+      "id": "step_sxp-physics-e82d5b9c30eb_01"
+    },
+    {
+      "step": "② 圈对象",
+      "detail": "先确定要求谁受的力，再按重力、接触力、拉力顺序画箭头；只画别的物体对它的作用。",
+      "visual": "forces",
+      "id": "step_sxp-physics-e82d5b9c30eb_02"
+    },
+    {
+      "step": "③ 数力配对",
+      "detail": "若研究对象只受两个力，检查它们是否作用在同一物体、同一直线上，并方向相反。",
+      "visual": "forces",
+      "id": "step_sxp-physics-e82d5b9c30eb_03"
+    },
+    {
+      "step": "④ 列大小关系",
+      "detail": "平衡时未知力与已知力等大；含质量时先化成 kg，取 g=10N/kg，再算 G=mg。",
+      "visual": "formula",
+      "id": "step_sxp-physics-e82d5b9c30eb_04"
+    },
+    {
+      "step": "⑤ 回代检查",
+      "detail": "把求出的力放回受力图，看方向能否抵消已知力，单位是否为 N，结论是否符合原状态。",
+      "visual": "table",
+      "id": "step_sxp-physics-e82d5b9c30eb_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把物体对桌面的压力也画进物体自己的受力图。",
+      "why": "压力作用在桌面上，不是桌面作用在物体上的力。",
+      "fix": "先圈研究对象，只画其他物体对它的作用。",
+      "id": "mistake_sxp-physics-e82d5b9c30eb_01"
+    },
+    {
+      "wrong": "看到静止就把所有力都判成相等。",
+      "why": "三个或更多力平衡时，任意两个力未必相等。",
+      "fix": "先数力，只有两力平衡或某一方向两力平衡时才列等大关系。",
+      "id": "mistake_sxp-physics-e82d5b9c30eb_02"
+    },
+    {
+      "wrong": "把 2 kg 直接写成重力 2 N。",
+      "why": "质量与重力不同，重力还要乘 g。",
+      "fix": "先用国际单位表示质量，再用 G=mg，取 g=10N/kg。",
+      "id": "mistake_sxp-physics-e82d5b9c30eb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住静止或匀速直线运动，它说明物体是否处于平衡状态。",
+    "方法：圈出研究对象，画受力图，只保留作用在该物体上的力。",
+    "关键步：数清是不是两个力；若重力和拉力平衡，沿竖直方向列大小关系，再代入统一单位后的数据。"
+  ],
+  "example_problems": [
+    {
+      "question": "把质量为 500 g 的小挂件挂在弹簧测力计下，静止不动。取 g=10N/kg，求弹簧测力计对小挂件的拉力大小。",
+      "answer": "5 N。",
+      "steps": [
+        "500 g=0.500 kg，先换成国际单位。",
+        "小挂件受竖直向下的重力和竖直向上的拉力，静止时二者平衡。",
+        "G=mg=0.500 kg×10 N/kg=5 N。",
+        "拉力与重力大小相等，所以拉力为 5 N。"
+      ],
+      "check": "重力的量纲为 kg×N/kg=N，结果为 N；两力大小相等、方向相反，能使挂件保持静止。",
+      "variants": [
+        "若质量改为 300 g，仍静止悬挂，取 g=10N/kg，求拉力（答案：3 N）",
+        "若测力计示数为 7 N 且挂件静止，求挂件重力（答案：7 N）"
+      ],
+      "id": "example_sxp-physics-e82d5b9c30eb_01"
+    },
+    {
+      "question": "一个质量为 2.0 kg 的模型底座平放在水平托板上保持静止。取 g=10N/kg，求托板对底座的支持力大小。",
+      "answer": "20 N。",
+      "steps": [
+        "质量已是国际单位：m=2.0 kg。",
+        "底座受竖直向下重力和竖直向上支持力，静止时二力平衡。",
+        "G=mg=2.0 kg×10 N/kg=20 N。",
+        "支持力与重力等大，所以支持力为 20 N。"
+      ],
+      "check": "N 是力的单位；支持力向上、重力向下，大小相同，符合静止状态。",
+      "variants": [
+        "若底座质量改为 1.2 kg，取 g=10N/kg，求支持力（答案：12 N）",
+        "若托板支持力为 15 N，底座静止，求重力（答案：15 N）"
+      ],
+      "id": "example_sxp-physics-e82d5b9c30eb_02"
+    },
+    {
+      "question": "用弹簧测力计沿水平方向拉木块，木块在水平桌面上做匀速直线运动，测力计示数为 4.2 N。求木块受到的滑动摩擦力大小和方向。",
+      "answer": "4.2 N，方向与拉力相反。",
+      "steps": [
+        "木块做匀速直线运动，水平方向受力平衡。",
+        "水平方向只有拉力和滑动摩擦力，二者等大、反向。",
+        "测力计示数给出水平拉力大小为 4.2 N。",
+        "滑动摩擦力大小为 4.2 N，方向与拉力相反。"
+      ],
+      "check": "力的单位均为 N；两力等大反向，水平方向作用效果相互抵消，符合匀速直线运动。",
+      "variants": [
+        "若测力计示数为 2.8 N，仍匀速直线拉动，求摩擦力（答案：2.8 N，方向与拉力相反）",
+        "若木块向左匀速运动且拉力向左，求摩擦力方向（答案：向右）"
+      ],
+      "id": "example_sxp-physics-e82d5b9c30eb_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula"
+  ],
+  "source": "自写讲义；依据力的平衡、义务教育教科书·物理八年级下册·第八章 运动和力·第2节 二力平衡与第七章 力·第2节 弹力",
+  "id": "sxp-physics-e82d5b9c30eb",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第七章 力与运动 · 二力平衡",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:41:33",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第八章 运动和力",
+        "section_id": "pep_physics_8b:2.2",
+        "section_title": "第2节 二力平衡",
+        "pages": [
+          24,
+          26
+        ],
+        "score": 2.492,
+        "quote": "与其他同学交流讨论实验结果，总结二力平衡需要的条件。作用在同一物体上的两个力，如果大小相等、方向相反，并且在同一条直线上，这两个力就彼此平衡。二力平衡条件的应用我们在用弹簧测力计测量物体所受的重力时，就曾利用二力平衡条件。这时物体所受的重力与弹簧测力计对它的拉力大小相等，方向相反，作用在同一条直线上。（p.25）在图8.2-1中，放在桌面上的花瓶，受到竖直向下的重力和桌面对它竖直向上的支持力，二力平衡。如果已知花瓶所受的重力，就能知道支持力。悬挂着的吊灯，受到竖直向下的重力和吊线对它竖直向上的拉力，二力平衡。在水平…"
+      },
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第七章 力",
+        "section_id": "pep_physics_8b:1.2",
+        "section_title": "第2节 弹力",
+        "pages": [
+          10,
+          12
+        ],
+        "score": 1.178,
+        "quote": "3. 用手拉弹簧测力计的挂钩，分别使指针指到 1 N、3 N、5 N 的位置，感受 1 N、3 N、5 N 的力。4. 测量身边小物体对弹簧测力计的拉力。（1）把文具袋悬挂在弹簧测力计的挂钩上，文具袋对弹簧测力计的拉力 $ F_{1}= $ ____。（p.11）（2）用弹簧测力计沿水平方向拖动桌面上的文具袋，测量文具袋对弹簧测力计的拉力 $ F_{2}= $ ____。5. 总结使用弹簧测力计时应该注意的几点操作要求。除了图7.2-2所示的几种弹簧测力计，人们还制造了其他形式的测力计（图7.2-3）。（p.11）…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先由静止或匀速直线运动判定受力平衡。",
+    "能在题目情境中运用：只画作用在研究对象上的力，不画它施加给别人物体的力。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把质量为 500 g 的小挂件挂在弹簧测力计下，静止不动。取 g=10N/kg，求弹簧测力计对小挂件的拉力大小。",
+    "response_levels": {
+      "gap": "出现典型错误：把物体对桌面的压力也画进物体自己的受力图。（原因：压力作用在桌面上，不是桌面作用在物体上的力。）",
+      "partial": "能复述部分结论（如：先由静止或匀速直线运动判定受力平衡。），但步骤不完整或缺少依据与检查。",
+      "full": "5 N。；并能说明依据：500 g=0.500 kg，先换成国际单位。；检查：重力的量纲为 kg×N/kg=N，结果为 N；两力大小相等、方向相反，能使挂件保持静止。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-e82d5b9c30eb_01",
+        "pattern": "把物体对桌面的压力也画进物体自己的受力图。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把物体对桌面的压力也画进物体自己的受力图。",
+        "next_move": "先圈研究对象，只画其他物体对它的作用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-e82d5b9c30eb_02",
+        "pattern": "看到静止就把所有力都判成相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到静止就把所有力都判成相等。",
+        "next_move": "先数力，只有两力平衡或某一方向两力平衡时才列等大关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-e82d5b9c30eb_03",
+        "pattern": "把 2 kg 直接写成重力 2 N。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 2 kg 直接写成重力 2 N。",
+        "next_move": "先用国际单位表示质量，再用 G=mg，取 g=10N/kg。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:2.2",
+      "page": 24,
+      "book_title": "义务教育教科书·物理八年级下册",
+      "chapter_title": "第八章 运动和力",
+      "section_title": "第2节 二力平衡",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.492,
+      "review": "mapped"
+    }
+  ]
+}

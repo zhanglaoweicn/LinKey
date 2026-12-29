@@ -1,0 +1,200 @@
+{
+  "title": "由前n项和还原通项：作差、检验、统一表达",
+  "definition": "已知前n项和S_n时，用a_1=S_1、a_n=S_n-S_{n-1}(n≥2)还原通项，并把n=1代回检验能否统一。",
+  "key_points": [
+    "先算首项：a_1=S_1，不能把n=1直接纳入作差式。",
+    "n≥2时作差：a_n=S_n-S_{n-1}，本质是相邻累计和相减。",
+    "写S_{n-1}时整体替换并加括号，展开后再合并同类项。",
+    "最后检验n=1；吻合写统一式，不吻合写分段式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "读题确认给出的量是前n项和S_n，而不是通项a_n；在草稿上排出“首项→作差→检验→统一或分段”的流程。",
+      "visual": "flow",
+      "id": "step_sxp-math-8aa9b0fe99f0_01"
+    },
+    {
+      "step": "2",
+      "detail": "令n=1，先求a_1=S_1。作差式a_n=S_n-S_{n-1}来自相邻两项累计和相减，使用时先限定n≥2。",
+      "visual": "formula",
+      "id": "step_sxp-math-8aa9b0fe99f0_02"
+    },
+    {
+      "step": "3",
+      "detail": "把S_n写成关于n的表达式，再把每个n替换为n-1得到S_{n-1}；替换时加括号，随后展开、合并同类项。",
+      "visual": "flow",
+      "id": "step_sxp-math-8aa9b0fe99f0_03"
+    },
+    {
+      "step": "4",
+      "detail": "对n≥2计算S_n-S_{n-1}，得到a_n的候选式。若题设说明为等差数列，候选式应能写成一次式。",
+      "visual": "formula",
+      "id": "step_sxp-math-8aa9b0fe99f0_04"
+    },
+    {
+      "step": "5",
+      "detail": "把n=1代入候选式，与a_1比较：相同就写统一通项；不同就写n=1与n≥2两段，避免丢掉特殊项。",
+      "visual": "flow",
+      "id": "step_sxp-math-8aa9b0fe99f0_05"
+    },
+    {
+      "step": "6",
+      "detail": "回代核对：任选前几项求和，看是否等于给定S_n；或检验S_n-S_{n-1}是否回到所得a_n。",
+      "visual": "table",
+      "id": "step_sxp-math-8aa9b0fe99f0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "直接写a_n=S_n-S_{n-1}，并把n=1也代入。",
+      "why": "作差式只保证n≥2；n=1时题给公式未必覆盖S_0，容易漏掉首项检验。",
+      "fix": "先算a_1=S_1，再对n≥2作差，最后检验能否统一。",
+      "id": "mistake_sxp-math-8aa9b0fe99f0_01"
+    },
+    {
+      "wrong": "把S_n中的n换成n-1时漏括号，如3(n-1)写成3n-1。",
+      "why": "整体替换后应乘遍括号，漏括号会让一次项系数和常数项出错。",
+      "fix": "先写成S_{n-1}=原式(n-1)，展开后再合并同类项。",
+      "id": "mistake_sxp-math-8aa9b0fe99f0_02"
+    },
+    {
+      "wrong": "只算出候选式，不检查首项是否符合同一表达式。",
+      "why": "当前n项和含非零常数项时，首项常会与n≥2的式子不一致。",
+      "fix": "把n=1代入候选式，与S_1比较，再决定统一式或分段式。",
+      "id": "mistake_sxp-math-8aa9b0fe99f0_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目给的是累计和还是某一项；把首项和后面项分开处理。",
+    "首项用S_1；从第二项起，把相邻两个累计和相减。",
+    "展开S_{n-1}时保留括号，合并后别忘了把n=1代回候选式检验。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知数列{a_n}的前n项和S_n=2n^2+3n，求a_n，并判断它是否为等差数列。",
+      "answer": "a_n=4n+1，是等差数列。",
+      "steps": [
+        "先求首项：a_1=S_1=2×1^2+3×1=5。",
+        "当n≥2时，S_{n-1}=2(n-1)^2+3(n-1)=2n^2-n-1。",
+        "a_n=S_n-S_{n-1}=(2n^2+3n)-(2n^2-n-1)=4n+1。",
+        "把n=1代入4n+1得5，与a_1相同，所以a_n=4n+1；相邻两项差为4，故为等差数列。"
+      ],
+      "check": "验算：a_1=5，a_2=9，a_3=13，前3项和为27；S_3=2×9+3×3=27，吻合。",
+      "variants": [
+        "已知前n项和S_n=3n^2+n，求a_n。（a_n=6n-2）"
+      ],
+      "id": "example_sxp-math-8aa9b0fe99f0_01"
+    },
+    {
+      "question": "某数列{b_n}的前n项和T_n=n^2-5n+2，求b_n。",
+      "answer": "b_1=-2；当n≥2时，b_n=2n-6。",
+      "steps": [
+        "首项：b_1=T_1=1-5+2=-2。",
+        "当n≥2时，T_{n-1}=(n-1)^2-5(n-1)+2=n^2-7n+8。",
+        "b_n=T_n-T_{n-1}=(n^2-5n+2)-(n^2-7n+8)=2n-6。",
+        "把n=1代入2n-6得-4，与b_1=-2不同，因此不能统一，需分段写。"
+      ],
+      "check": "验算：b_1+b_2=-2+(-2)=-4，T_2=4-10+2=-4；b_3=0，前3项和仍为-4，T_3=9-15+2=-4，吻合。",
+      "variants": [
+        "已知前n项和T_n=n^2-3n+4，求b_n。（b_1=2，n≥2时b_n=2n-4）"
+      ],
+      "id": "example_sxp-math-8aa9b0fe99f0_02"
+    },
+    {
+      "question": "等差数列{c_n}的前n项和R_n=pn^2+qn，且R_3=21，R_5=45，求c_n。",
+      "answer": "p=1，q=4，所以c_n=2n+3。",
+      "steps": [
+        "由R_3=21得9p+3q=21，两边同除以3，得3p+q=7。",
+        "由R_5=45得25p+5q=45，两边同除以5，得5p+q=9。",
+        "用第二式减第一式：5p+q-(3p+q)=9-7，合并同类项得2p=2，化系数得p=1。",
+        "把p=1代入3p+q=7，得3+q=7，移项得q=7-3=4。",
+        "所以R_n=n^2+4n。首项c_1=R_1=5；当n≥2，R_{n-1}=(n-1)^2+4(n-1)=n^2+2n-3，c_n=R_n-R_{n-1}=2n+3。",
+        "把n=1代入2n+3得5，与c_1一致，故c_n=2n+3。"
+      ],
+      "check": "验算：R_3=9+12=21，R_5=25+20=45；c_1=5，c_2=7，c_3=9，前3项和为21，吻合。",
+      "variants": [
+        "若R_3=12，R_5=30，其余条件不变，求c_n。（c_n=2n）"
+      ],
+      "id": "example_sxp-math-8aa9b0fe99f0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据数列、选择性必修第一册第4章数列目录",
+  "id": "sxp-math-8aa9b0fe99f0",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.2 等差数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:28:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先算首项：a_1=S_1，不能把n=1直接纳入作差式。",
+    "能在题目情境中运用：n≥2时作差：a_n=S_n-S_{n-1}，本质是相邻累计和相减。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知数列{a_n}的前n项和S_n=2n^2+3n，求a_n，并判断它是否为等差数列。",
+    "response_levels": {
+      "gap": "出现典型错误：直接写a_n=S_n-S_{n-1}，并把n=1也代入。（原因：作差式只保证n≥2；n=1时题给公式未必覆盖S_0，容易漏掉首项检验。）",
+      "partial": "能复述部分结论（如：先算首项：a_1=S_1，不能把n=1直接纳入作差式。），但步骤不完整或缺少依据与检查。",
+      "full": "a_n=4n+1，是等差数列。；并能说明依据：先求首项：a_1=S_1=2×1^2+3×1=5。；检查：验算：a_1=5，a_2=9，a_3=13，前3项和为27；S_3=2×9+3×3=27，吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8aa9b0fe99f0_01",
+        "pattern": "直接写a_n=S_n-S_{n-1}，并把n=1也代入。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：直接写a_n=S_n-S_{n-1}，并把n=1也代入。",
+        "next_move": "先算a_1=S_1，再对n≥2作差，最后检验能否统一。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8aa9b0fe99f0_02",
+        "pattern": "把S_n中的n换成n-1时漏括号，如3(n-1)写成3n-1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把S_n中的n换成n-1时漏括号，如3(n-1)写成3n-1。",
+        "next_move": "先写成S_{n-1}=原式(n-1)，展开后再合并同类项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8aa9b0fe99f0_03",
+        "pattern": "只算出候选式，不检查首项是否符合同一表达式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只算出候选式，不检查首项是否符合同一表达式。",
+        "next_move": "把n=1代入候选式，与S_1比较，再决定统一式或分段式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

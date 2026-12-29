@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="zh">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>LinKey · 点亮知识宇宙</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      img, h1, article { opacity: 0; animation: reveal 0s 4s forwards; }
+    }
+    @keyframes reveal {to {opacity:1}}
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #050921;
+      color: #f4fbff;
+      font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    }
+    canvas,
+    main {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    main {
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-size: min(1vh, 1.4vw);
+    }
+    section {
+      position: absolute;
+      top: 30%;
+      width: 100%;
+    }
+    img {
+      width: 15em;
+      border-radius: 3.8em;
+      box-shadow:
+        0 0 0 1px #87caff66,
+        0 0 2em #079aff66,
+        0 0 9em #007bff88;
+    }
+    h1 {
+      font:
+        bold 7.3em/1.1 "Segoe UI",
+        sans-serif;
+      letter-spacing: -0.045em;
+      margin: 0.27em 0 0.35em;
+    }
+    article {
+      font-size: 2.65em;
+      letter-spacing: 0.16em;
+      font-weight: 600;
+    }
+    b {
+      display: inline-block;
+      color: #ffa370;
+      position: relative;
+    }
+    svg {
+      position: absolute;
+      width: 106%;
+      left: -5%;
+      top: 98%;
+      fill: none;
+      stroke: #ff905f;
+      stroke-width: 3;
+      stroke-linecap: round;
+    }
+    footer {
+      position: absolute;
+      bottom: 10%;
+      font-size: max(13px, 1.85em);
+      color: #b4d3e8;
+      letter-spacing: 0.13em;
+    }
+    aside {
+      height: 3px;
+      width: 14em;
+      background: #91caff24;
+      margin: auto auto 1.2em;
+      border-radius: 5px;
+    }
+    i {
+      display: block;
+      height: 100%;
+      background: linear-gradient(90deg, #138cff, #66f4e0);
+      box-shadow: 0 0 12px #36e7ee;
+      border-radius: 5px;
+    }
+
+    @keyframes slide {
+      from {
+        transform: translateX(-100%);
+      }
+      to {
+        transform: translateX(300%);
+      }
+    }
+    aside {
+      overflow: hidden;
+      max-width: 80vw;
+    }
+    i {
+      width: 34%;
+      animation: slide 1.6s ease-in-out infinite;
+    }
+    footer {
+      width: min(90vw, 760px);
+      overflow-wrap: anywhere;
+    }
+    pre {
+      white-space: pre-wrap;
+      text-align: left;
+      color: #ffc1b1;
+      max-height: 30vh;
+      overflow: auto;
+      background: #03051a;
+      padding: 1em;
+    }
+    .failed aside,
+    .failed section {
+      display: none;
+    }
+    .failed footer {
+      bottom: auto;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      i {
+        animation: none;
+        width: 100%;
+      }
+    }
+  </style>
+  <canvas></canvas>
+  <main>
+    <section>
+      <img src="logo.png" alt="" />
+      <h1>LinKey</h1>
+      <article>
+        <span>解锁思路，</span
+        ><b
+          >点亮未来<svg
+            style="height: 0.48em"
+            preserveAspectRatio="none"
+            viewBox="0 0 110 18"
+          >
+            <path
+              pathLength="1"
+              stroke-dasharray="1"
+              d="M4 11 Q42 1 105 5 Q48 8 29 15"
+            /></svg
+        ></b>
+      </article>
+    </section>
+    <footer>
+      <aside><i></i></aside>
+      <div role="status" id="status">正在唤醒学习助手…</div>
+      <pre hidden></pre>
+    </footer>
+  </main>
+  <script>
+    const statusEl = document.getElementById("status");
+    let stopped = false;
+    function fail(log) {
+      stopped = true;
+      document.body.classList.add("failed");
+      if (log) {
+        const el = document.querySelector("pre");
+        el.textContent = log;
+        el.hidden = false;
+      }
+    }
+    function listenEvent(name, cb) {
+      const internals = window.__TAURI_INTERNALS__;
+      if (
+        internals &&
+        typeof internals.invoke === "function" &&
+        typeof internals.transformCallback === "function"
+      ) {
+        const handler = internals.transformCallback(cb);
+        return internals.invoke("plugin:event|listen", {
+          event: name,
+          target: { kind: "Any" },
+          handler,
+        });
+      }
+      const tauri = window.__TAURI__;
+      if (tauri && tauri.event && typeof tauri.event.listen === "function") {
+        return tauri.event.listen(name, cb);
+      }
+      return Promise.reject(new Error("Tauri IPC unavailable"));
+    }
+
+    (async () => {
+      try {
+        await listenEvent("runtime-status", (e) => {
+          const p = e.payload || {};
+          if (p.phase === "ready" && p.url) {
+            statusEl.textContent = "启动完成，正在进入…";
+            window.location.replace(p.url);
+            return;
+          }
+          if (p.phase === "failed") {
+            statusEl.textContent = p.message || "启动失败";
+            fail(p.log);
+            return;
+          }
+          statusEl.textContent = p.message || "…";
+        });
+        // Replay errors raised before the listener was installed.
+        const ipc = window.__TAURI_INTERNALS__;
+        if (ipc && !stopped) {
+          const message = await ipc.invoke("startup_error").catch(() => null);
+          if (message && !stopped) {
+            statusEl.textContent = message;
+            fail();
+          }
+        }
+      } catch {
+        fail();
+        statusEl.textContent = "Tauri IPC 不可用，请重启应用";
+      }
+    })();
+  </script>
+  <script>
+    const elements = new Map();
+    const $ = (s) => {
+        if (!elements.has(s)) elements.set(s, document.querySelector(s));
+        return elements.get(s);
+      },
+      c = $("canvas"),
+      g = c.getContext("2d"),
+      tau = Math.PI * 2,
+      cl = (x) => Math.max(0, Math.min(1, x)),
+      ease = (x) => 1 - (1 - cl(x)) ** 3;
+    let start = performance.now(),
+      w,
+      h,
+      u,
+      bg;
+    function resize() {
+      let d = Math.min(
+        devicePixelRatio,
+        1,
+        1440 / innerWidth,
+        960 / innerHeight,
+      );
+      w = innerWidth;
+      h = innerHeight;
+      c.width = w * d;
+      c.height = h * d;
+      g.scale(d, d);
+      u = Math.min(h / 800, w / 1150);
+      bg = g.createRadialGradient(
+        w * 0.51,
+        h * 0.41,
+        0,
+        w * 0.5,
+        h * 0.5,
+        Math.max(w * 0.65, h * 0.8),
+      );
+      bg.addColorStop(0, "#103771");
+      bg.addColorStop(0.47, "#091a42");
+      bg.addColorStop(1, "#03051a");
+    }
+    onresize = () => {
+      resize();
+      if (reduced.matches) requestAnimationFrame(frame);
+    };
+    resize();
+    const stars = Array.from({ length: 180 }, () => [
+        Math.random(),
+        Math.random(),
+        Math.random(),
+      ]),
+      mint = "#62efdd",
+      orange = "#ff9966",
+      blue = "#6fbfff";
+    function dot(x, y, r, col) {
+      g.fillStyle = col;
+      g.beginPath();
+      g.arc(x, y, r, 0, tau);
+      g.fill();
+    }
+    function light(x, y, r, col) {
+      let a = g.createRadialGradient(x, y, 0, x, y, r * 7);
+      a.addColorStop(0, col + "aa");
+      a.addColorStop(1, col + "00");
+      dot(x, y, r * 7, a);
+      dot(x, y, r, col);
+      dot(x, y, r * 0.52, "white");
+    }
+    const sketches = [
+      [
+        -388,
+        -162,
+        -0.18,
+        mint,
+        "M-40 28L9 -39L45 26Z M9 -39L9 26H17V18H9 M-26 27Q-26 18 -32 16",
+        "",
+      ],
+      [
+        363,
+        110,
+        0.13,
+        orange,
+        "M-53 0H52L45 -5M0 38V-42L-5 -35M-39 -36Q0 95 40 -36",
+        "",
+      ],
+      [282, -228, 0.12, blue, "M-53 18Q0 14 44 18", "E = mc²"],
+      [-323, 202, -0.17, blue, "M-44 0L-25 18L-11 -22L47 -22", "   x+y"],
+      [490, -65, -0.1, mint, "M-32 15L0 -10L32 15", ""],
+      [
+        -505,
+        61,
+        0.16,
+        orange,
+        "M-24 -15Q-16 -23 26 -18M-9 -17Q-10 8 -19 20M12 -18Q3 28 22 16",
+        "",
+      ],
+    ];
+
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+    let last = -Infinity;
+    function frame(now) {
+      if (stopped || document.hidden) return;
+      if (!reduced.matches) requestAnimationFrame(frame);
+      if (now - last < 40) return;
+      last = now;
+
+      let t = reduced.matches ? 5 : (now - start) / 1000,
+        p = ease((t - 1.45) / 0.95),
+        fade = 1;
+      g.globalAlpha = 1;
+      g.fillStyle = bg;
+      g.fillRect(0, 0, w, h);
+      for (let [a, b, r] of stars) {
+        g.globalAlpha = 0.45 + 0.35 * Math.sin(t * 2 + a * 70);
+        dot(
+          a * w,
+          b * h + 4 * Math.sin(t + b * 12),
+          0.35 + r ** 5 * 1.6,
+          "#cfecff",
+        );
+      }
+      g.save();
+      g.translate(w / 2, h / 2);
+      g.scale(u, u);
+      for (let j = 0; j < 3; j++) {
+        g.save();
+        g.rotate([-0.29, 0.34, -0.44][j] + 0.045 * Math.sin(t + j));
+        let rx = [562, 492, 680][j],
+          ry = [205, 234, 291][j],
+          col = [mint, orange, blue][j];
+        g.globalAlpha = 0.24 * fade;
+        g.strokeStyle = col;
+        g.lineWidth = 1;
+        g.beginPath();
+        g.ellipse(0, 0, rx, ry, 0, 0, tau);
+        g.stroke();
+        for (let k = 0; k < 4; k++) {
+          let angle =
+            t * (0.38 + j * 0.09) + (k * tau) / 4 + j + ease(t / 2) * 3;
+          for (let m = 35; m >= 0; m--) {
+            let a = angle - m * 0.009;
+            g.globalAlpha = fade * (1 - m / 36) ** 2 * (k ? 0.48 : 1);
+            let x = rx * Math.cos(a),
+              y = ry * Math.sin(a);
+            if (m) dot(x, y, 1.4, col);
+            else light(x, y, k ? 2.7 : 5, col);
+          }
+        }
+        g.restore();
+      }
+      sketches.forEach(([x, y, r, col, path, str], j) => {
+        let q = ease((t - 0.15 - j * 0.09) / 1.25);
+        g.save();
+        g.translate(x * (1.6 - 0.6 * q), y + 9 * Math.sin(t * 1.4 + j));
+        g.rotate(r + 0.06 * Math.sin(t + j));
+        g.globalAlpha = q * 0.86 * fade;
+        g.lineWidth = 2.6;
+        g.lineJoin = "round";
+        g.lineCap = "round";
+        g.strokeStyle = g.fillStyle = col;
+        g.setLineDash([450 * q, 500]);
+        g.stroke(new Path2D(path));
+        g.font = "italic 29px Georgia";
+        g.fillText(str, -49, 7);
+        if (j === 4)
+          for (let i = -1; i <= 1; i++)
+            light(i * 32, i ? 15 : -10, i ? 6 : 10, col);
+        g.restore();
+      });
+      if (t < 2.5)
+        for (let j = 0; j < 48; j++) {
+          let a = j * 2.4 + t * 0.37,
+            r = (160 + j * 10) * (1 - ease((t - 0.55 - (j % 7) * 0.09) / 1.25));
+          g.globalAlpha = fade * cl(r / 120) * cl(t * 3);
+          light(
+            r * Math.cos(a),
+            r * 0.76 * Math.sin(a) - 95,
+            2,
+            [mint, orange, blue][j % 3],
+          );
+        }
+      g.globalAlpha = fade * (1 - p);
+      if (p < 1) light(0, -95, 2 + 34 * p, "#69ceff");
+      g.restore();
+      if (t > 4.2 && settled) return;
+      settled = t > 4.2;
+      $("img").style.opacity = p;
+      $("img").style.transform =
+        "scale(" + (0.32 + 0.68 * p + 0.09 * Math.sin(p * Math.PI)) + ")";
+      for (let [s, n] of [
+        ["h1", 1.85],
+        ["article", 2.35],
+        ["b", 2.8],
+      ]) {
+        let q = ease((t - n) / 0.8);
+        $(s).style.opacity = q;
+        $(s).style.translate = "0 " + (1 - q) * 15 + "px";
+      }
+      $("path").style.strokeDashoffset = 1 - ease((t - 3.1) / 0.8);
+    }
+    let settled = false;
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) requestAnimationFrame(frame);
+    });
+    requestAnimationFrame(frame);
+  </script>
+</html>

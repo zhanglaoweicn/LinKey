@@ -1,0 +1,215 @@
+{
+  "title": "椭圆：定义法与标准方程的建系推导",
+  "definition": "椭圆是平面内到两个定点F1、F2的距离之和等于常数2a（且2a>|F1F2|）的点的集合；建系化简后标准方程为x²/a²+y²/b²=1（a>b>0，b²=a²-c²）。",
+  "key_points": [
+    "定义核心：|PF1|+|PF2|=2a，且必须满足2a>|F1F2|。",
+    "标准方程：焦点在x轴为x²/a²+y²/b²=1；焦点在y轴则交换分母。",
+    "关系式：a²=b²+c²，a最大；离心率e=c/a且0<e<1。",
+    "判定焦点方向：标准方程中分母较大者所在轴即长轴和焦点所在轴。"
+  ],
+  "prerequisites": [
+    "math-083"
+  ],
+  "teaching_steps": [
+    {
+      "step": "情境感知",
+      "detail": "用绳演示：固定两定点F1、F2，绳长固定，笔尖P移动，观察到|PF1|+|PF2|保持不变。",
+      "visual": "geometry-2d",
+      "id": "step_math-s052_01"
+    },
+    {
+      "step": "给出定义",
+      "detail": "平面内到F1、F2距离之和等于常数2a的点的集合叫椭圆；必须2a>|F1F2|=2c，否则不存在或退化为线段。",
+      "visual": "labeled",
+      "id": "step_math-s052_02"
+    },
+    {
+      "step": "建立坐标系",
+      "detail": "取F1F2中点为原点，F1F2所在直线为x轴，设F1(-c,0)、F2(c,0)、P(x,y)。",
+      "visual": "geometry-2d",
+      "id": "step_math-s052_03"
+    },
+    {
+      "step": "列距离方程",
+      "detail": "由两点间距离公式，得√[(x+c)²+y²]+√[(x-c)²+y²]=2a。",
+      "visual": "formula",
+      "id": "step_math-s052_04"
+    },
+    {
+      "step": "化简得标准方程",
+      "detail": "移项后两次平方，合并得(a²-c²)x²+a²y²=a²(a²-c²)；令b²=a²-c²，得x²/a²+y²/b²=1（a>b>0）。",
+      "visual": "formula",
+      "id": "step_math-s052_05"
+    },
+    {
+      "step": "读图与参数关系",
+      "detail": "焦点在x轴时用x²/a²+y²/b²=1；焦点在y轴时交换分母；离心率e=c/a，且a²=b²+c²。",
+      "visual": "plot",
+      "id": "step_math-s052_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要动点到两定点距离之和为常数，就判为椭圆，不检查该常数是否大于两定点距离。",
+      "why": "当距离之和小于两定点距离时轨迹不存在；等于时退化为线段。",
+      "fix": "先验证2a>|F1F2|，再按定义判定椭圆。",
+      "id": "mistake_math-s052_01"
+    },
+    {
+      "wrong": "未先化成标准方程，看到方程中x²项系数较大，就直接判断焦点在x轴。",
+      "why": "标准方程中要看分母较大者所在轴；未化标准形式时，系数大小不等同于分母大小。",
+      "fix": "先整理为x²/A+y²/B=1（A,B>0），再比较A与B，较大分母对应长轴和焦点所在轴。",
+      "id": "mistake_math-s052_02"
+    },
+    {
+      "wrong": "求离心率时写成e=a/c，得到大于1的值。",
+      "why": "椭圆离心率定义为e=c/a，且c<a，所以0<e<1。",
+      "fix": "先由c²=a²-b²求c，再按e=c/a计算。",
+      "id": "mistake_math-s052_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把方程化成标准形式，确认分母大小与焦点所在轴。",
+    "方法：由a²=b²+c²求c，再用e=c/a。",
+    "关键步：较大分母开方得a，较小分母开方得b，计算c²=a²-b²；注意焦点坐标的符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知椭圆方程为y²/25+x²/16=1，求焦点坐标和离心率。",
+      "answer": "焦点为(0,±3)，离心率e=3/5。",
+      "steps": [
+        "化为标准形式：y²/5²+x²/4²=1，分母25>16，长轴在y轴，故a=5，b=4。",
+        "由a²=b²+c²得c²=25-16=9，所以c=3。",
+        "焦点在y轴上，焦点坐标为(0,±3)。",
+        "离心率e=c/a=3/5。"
+      ],
+      "check": "验算：c²=a²-b²=9，c=3<5=a，e=3/5<1；长轴端点(0,5)到两焦点距离和=2+8=10=2a，符合定义。",
+      "variants": "变式：椭圆x²/9+y²/25=1的焦点坐标与离心率？（焦点(0,±4)，e=4/5）",
+      "id": "example_math-s052_01"
+    },
+    {
+      "question": "已知椭圆x²/25+y²/9=1，求焦点坐标、离心率，并指出长轴端点。",
+      "answer": "焦点(±4,0)，e=4/5，长轴端点(±5,0)。",
+      "steps": [
+        "标准形式x²/5²+y²/3²=1，分母25>9，长轴在x轴，a=5，b=3。",
+        "c²=a²-b²=25-9=16，c=4。",
+        "焦点在x轴，焦点坐标为(±4,0)。",
+        "e=c/a=4/5；长轴端点为(±a,0)=(±5,0)。"
+      ],
+      "check": "验算：a²=b²+c²=9+16=25，c=4<5，e=4/5<1；长轴端点(5,0)到两焦点距离和=(5+4)+(5-4)=10=2a。",
+      "variants": "变式：椭圆x²/16+y²/7=1的焦点坐标与离心率？（焦点(±3,0)，e=3/4）",
+      "id": "example_math-s052_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "formula",
+    "plot",
+    "labeled"
+  ],
+  "source": "自写讲义；依据《普通高中数学课程标准（2017年版2020年修订）》“平面解析几何”主题、人教版《选择性必修第一册》第三章“圆锥曲线的方程”目录",
+  "id": "math-s052",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "圆锥曲线的方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:57",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：定义核心：|PF1|+|PF2|=2a，且必须满足2a>|F1F2|。",
+    "能在题目情境中运用：标准方程：焦点在x轴为x²/a²+y²/b²=1；焦点在y轴则交换分母。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知椭圆方程为y²/25+x²/16=1，求焦点坐标和离心率。",
+    "response_levels": {
+      "gap": "出现典型错误：只要动点到两定点距离之和为常数，就判为椭圆，不检查该常数是否大于两定点距离。（原因：当距离之和小于两定点距离时轨迹不存在；等于时退化为线段。）",
+      "partial": "能复述部分结论（如：定义核心：|PF1|+|PF2|=2a，且必须满足2a>|F1F2|。），但步骤不完整或缺少依据与检查。",
+      "full": "焦点为(0,±3)，离心率e=3/5。；并能说明依据：化为标准形式：y²/5²+x²/4²=1，分母25>16，长轴在y轴，故a=5，b=4。；检查：验算：c²=a²-b²=9，c=3<5=a，e=3/5<1；长轴端点(0,5)到两焦点距离和=2+8=10=2a，符合定义。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s052_01",
+        "pattern": "只要动点到两定点距离之和为常数，就判为椭圆，不检查该常数是否大于两定点距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要动点到两定点距离之和为常数，就判为椭圆，不检查该常数是否大于两定点距离。",
+        "next_move": "先验证2a>|F1F2|，再按定义判定椭圆。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s052_02",
+        "pattern": "未先化成标准方程，看到方程中x²项系数较大，就直接判断焦点在x轴。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：未先化成标准方程，看到方程中x²项系数较大，就直接判断焦点在x轴。",
+        "next_move": "先整理为x²/A+y²/B=1（A,B>0），再比较A与B，较大分母对应长轴和焦点所在轴。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s052_03",
+        "pattern": "求离心率时写成e=a/c，得到大于1的值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求离心率时写成e=a/c，得到大于1的值。",
+        "next_move": "先由c²=a²-b²求c，再按e=c/a计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-083",
+      "strength": "soft",
+      "reason": "教研通过：焦点三角形问题辅助",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：焦点三角形问题辅助",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.1",
+      "page": 110,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.1 椭圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.747,
+      "review": "mapped"
+    }
+  ]
+}

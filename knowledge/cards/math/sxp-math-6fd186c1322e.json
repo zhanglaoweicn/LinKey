@@ -1,0 +1,227 @@
+{
+  "title": "三角形外角性质与角度计算：用“远内角和”快速求角",
+  "definition": "在外侧由某边延长线与该边邻边夹成的角叫三角形外角，它等于另两个内角之和，并大于其中任一内角。",
+  "key_points": [
+    "外角在三角形顶点外侧，与相邻内角合成平角。",
+    "外角等于两个不相邻内角之和，可跨顶点求角。",
+    "同一顶点的两个外角互为对顶角，度数相等。",
+    "遇倍数或比例，先设元表示相关角，再列一次方程。",
+    "求出角度后要回代，检查内角为正且和为180°。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认外角",
+      "detail": "画△ABC，把BC延长到D，标出∠ACD。让学生找它的顶点、两条边，以及和它同顶点、共边且另一边反向的∠ACB。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6fd186c1322e_01"
+    },
+    {
+      "step": "建立互补关系",
+      "detail": "因为CB与CD在同一直线上，∠ACB和∠ACD组成平角，所以∠ACB+∠ACD=180°。先强调这是相邻关系。",
+      "visual": "formula",
+      "id": "step_sxp-math-6fd186c1322e_02"
+    },
+    {
+      "step": "推出外角性质",
+      "detail": "由三角形内角和，∠A+∠B+∠ACB=180°。把两式中的180°等量代换，可得∠ACD=∠A+∠B。",
+      "visual": "formula",
+      "id": "step_sxp-math-6fd186c1322e_03"
+    },
+    {
+      "step": "形成计算流程",
+      "detail": "计算时按“看目标—定关系—列式—回代”走：目标在外侧优先想远内角和；目标在内侧可用内角和或平角关系。",
+      "visual": "flow",
+      "id": "step_sxp-math-6fd186c1322e_04"
+    },
+    {
+      "step": "处理设元题",
+      "detail": "若题中出现倍数、差、比，设一个未知数，把相关角写成代数式，先合并同类项、移项、化系数，最后求目标角。",
+      "visual": "formula",
+      "id": "step_sxp-math-6fd186c1322e_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把外角当成与它相邻内角的对顶角，直接令二者相等。",
+      "why": "外角和相邻内角构成邻补角，不是对顶角。",
+      "fix": "先找公共边和反向延长线，列和为180°，再求外角。",
+      "id": "mistake_sxp-math-6fd186c1322e_01"
+    },
+    {
+      "wrong": "求外角时把相邻内角也加进去。",
+      "why": "外角只等于不相邻的两个内角之和。",
+      "fix": "在图上遮住相邻内角，只找另外两个顶点处的内角。",
+      "id": "mistake_sxp-math-6fd186c1322e_02"
+    },
+    {
+      "wrong": "设元后把倍数关系列反，解出后不回代。",
+      "why": "角的对应关系未固定，结果可能求到别的角。",
+      "fix": "在图上标清每个角，解出后回代并检验角的合理性。",
+      "id": "mistake_sxp-math-6fd186c1322e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清所求角在三角形内侧还是外侧，外侧先找外角对应的顶点。",
+    "方法：把外角和两个不相邻内角配成一组；若条件不足，再用平角或内角和补关系。",
+    "关键步：在图上标清每个角的代数式，列出角与角的等式后化简求解，不要只求x就停。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，∠A=48°，∠B=57°，延长BC到D，求外角∠ACD的度数。",
+      "answer": "105°",
+      "steps": [
+        "∠ACD是顶点C处的外角，两个不相邻内角是∠A、∠B。",
+        "根据外角性质，∠ACD=∠A+∠B=48°+57°。",
+        "计算得∠ACD=105°。"
+      ],
+      "check": "先求∠ACB=180°-48°-57°=75°，再用平角核对：105°+75°=180°，结果合理。",
+      "variants": [
+        "若∠A=52°，∠B=61°，求∠ACD（113°）。",
+        "若∠ACD=118°，∠A=45°，求∠B（73°）。"
+      ],
+      "id": "example_sxp-math-6fd186c1322e_01"
+    },
+    {
+      "question": "在△ABC中，延长BC到D，外角∠ACD=(5x+12)°；与它不相邻的两个内角分别为(2x+10)°、(x+26)°。求x和∠ACD。",
+      "answer": "x=12，∠ACD=72°",
+      "steps": [
+        "由外角性质：(5x+12)°=[(2x+10)+(x+26)]°。",
+        "合并右边同类项：5x+12=3x+36。",
+        "移项：5x-3x=36-12。",
+        "合并：2x=24。",
+        "化系数为1：x=12。",
+        "回代：∠ACD=5×12+12=72°。"
+      ],
+      "check": "两个不相邻内角为2×12+10=34°、12+26=38°，34°+38°=72°；相邻内角为180°-34°-38°=108°，与72°互补。",
+      "variants": [
+        "若外角为(4x+8)°，两个不相邻内角为(2x+3)°、(x+17)°，求x和外角（x=12，外角56°）。",
+        "若外角为(6x-5)°，两个不相邻内角为(3x+1)°、(2x+8)°，求x和外角（x=14，外角79°）。"
+      ],
+      "id": "example_sxp-math-6fd186c1322e_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据三角形内角和与外角关系、义务教育教科书·数学八年级上册·第十一章 三角形",
+  "id": "sxp-math-6fd186c1322e",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 4.1 认识三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:46:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十一章 三角形",
+        "section_id": "pep_math_8a:1.1",
+        "section_title": "第十一章 三角形",
+        "pages": [
+          5,
+          36
+        ],
+        "score": 2.298,
+        "quote": "为什么？ACD1E2 A D B C B（第１题） （第２题）２．如图，∠犆＝９０°，∠１＝∠２，△犃犇犈是直角三角形吗？为什么？１１．２．２ 三角形的外角 A如图１１．２７，把△犃犅犆的一边犅犆延长，得到B C D∠犃犆犇．像这样，三角形的一边与另一边的延长线组（p.21）多边形相邻两边组成的角叫做它的内角．图１１．３３中的∠犃，∠犅，∠犆，∠犇，∠犈是五边形犃犅犆犇犈的５个内角．多边形的边与它的邻边的延长线组成的角叫做多边形的外角．图１１．３４中的∠１是五边形犃犅犆犇犈的一个外角．A A1B BE EC…"
+      },
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十二章 全等三角形",
+        "section_id": "pep_math_8a:2.1",
+        "section_title": "第十二章 全等三角形",
+        "pages": [
+          37,
+          63
+        ],
+        "score": 1.807,
+        "quote": "在我们的周围，经常可以看到形状、大小完全相同的图形，这样的图形叫做全等形．研究全等形的性质和判定两个图形全等的方法，是几何学的一个重要内容．本章将以三角形为例，对这些问题进行研究．上一章我们通过推理论证得到了三角形内角和定理等重要结论．本章中，推理论证将发挥更大（p.37）图１２．２８给出了画△犃′犅′犆′的方法．你是这样画的吗？探究４的结果反映了什么规律？由探究４可以得到以下基本事实，用它可以判定两个三角形全等：两角和它们的夹边分别相等的两个三角形全等（可以简写成“角边角”或“ＡＳＡ”）．也就是说，三角形的两个…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：外角在三角形顶点外侧，与相邻内角合成平角。",
+    "能在题目情境中运用：外角等于两个不相邻内角之和，可跨顶点求角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，∠A=48°，∠B=57°，延长BC到D，求外角∠ACD的度数。",
+    "response_levels": {
+      "gap": "出现典型错误：把外角当成与它相邻内角的对顶角，直接令二者相等。（原因：外角和相邻内角构成邻补角，不是对顶角。）",
+      "partial": "能复述部分结论（如：外角在三角形顶点外侧，与相邻内角合成平角。），但步骤不完整或缺少依据与检查。",
+      "full": "105°；并能说明依据：∠ACD是顶点C处的外角，两个不相邻内角是∠A、∠B。；检查：先求∠ACB=180°-48°-57°=75°，再用平角核对：105°+75°=180°，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6fd186c1322e_01",
+        "pattern": "把外角当成与它相邻内角的对顶角，直接令二者相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把外角当成与它相邻内角的对顶角，直接令二者相等。",
+        "next_move": "先找公共边和反向延长线，列和为180°，再求外角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6fd186c1322e_02",
+        "pattern": "求外角时把相邻内角也加进去。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求外角时把相邻内角也加进去。",
+        "next_move": "在图上遮住相邻内角，只找另外两个顶点处的内角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6fd186c1322e_03",
+        "pattern": "设元后把倍数关系列反，解出后不回代。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设元后把倍数关系列反，解出后不回代。",
+        "next_move": "在图上标清每个角，解出后回代并检验角的合理性。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十一章 三角形",
+      "section_title": "第十一章 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.298,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "title": "水的电离、离子积与pH：用c(H⁺)—Kw—pH三步链解题",
+  "definition": "水分子少量自偶电离产生H₃O⁺和OH⁻，二者浓度乘积在定温下为定值Kw，pH用作H⁺浓度的负对数来标度溶液酸碱性。",
+  "key_points": [
+    "两水分子电离：2H₂O ⇌ H₃O⁺+OH⁻；常用简式H₂O ⇌ H⁺+OH⁻。",
+    "25 ℃时Kw=c(H⁺)·c(OH⁻)=1.0×10⁻¹⁴，升温Kw增大。",
+    "pH=-lg c(H⁺)；25 ℃时pH+pOH=14，酸性<7、碱性>7。",
+    "判断中性看c(H⁺)=c(OH⁻)，不能只机械看pH=7。",
+    "强酸强碱先算过量H⁺或OH⁻，再用Kw换算另一离子。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立微观点",
+      "detail": "从纯水也能微弱导电切入：水分子间偶尔转移质子，形成少量H₃O⁺和OH⁻；写出可逆电离式，强调离子浓度很小且正逆反应并存。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-f1a64c8a3246_01"
+    },
+    {
+      "step": "引出离子积",
+      "detail": "把电离式改写为浓度关系。定温时，c(H₃O⁺)与c(OH⁻)的乘积不变；高中常把H₃O⁺记作H⁺，得到Kw表达式，25 ℃取1.0×10⁻¹⁴。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-f1a64c8a3246_02"
+    },
+    {
+      "step": "建立pH标度",
+      "detail": "引入pH=-lg c(H⁺)，用10的整数幂快速换算：c(H⁺)=10⁻ⁿ时pH=n；c(H⁺)越小，pH越大，酸性越弱。",
+      "visual": "number-line",
+      "id": "step_sxp-chemistry-f1a64c8a3246_03"
+    },
+    {
+      "step": "形成判断流程",
+      "detail": "用流程图判断酸碱性：先求c(H⁺)、c(OH⁻)，再比较大小；若只给25 ℃的pH，可借助pH+pOH=14换算后判断。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-f1a64c8a3246_04"
+    },
+    {
+      "step": "套用计算模板",
+      "detail": "强酸强碱题按模板：先根据化学式和浓度算主要离子；酸碱混合先按“H⁺+OH⁻→H₂O”算过量；最后用Kw求另一离子与pH。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-f1a64c8a3246_05"
+    },
+    {
+      "step": "辨析温度陷阱",
+      "detail": "设置温度陷阱：升温使Kw变大，纯水中c(H⁺)、c(OH⁻)同步增大；此时中性点可能小于7，但c(H⁺)=c(OH⁻)不变。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-f1a64c8a3246_06"
+    },
+    {
+      "step": "课堂收束",
+      "detail": "收束为本卡解题链：识别温度与给定量→写电离或中和关系→算主要离子→用Kw补另一离子→转pH并做数量级检查。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-f1a64c8a3246_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到pH=7就判定任何温度下都中性。",
+      "why": "中性取决于c(H⁺)=c(OH⁻)，温度改变时Kw改变，中性对应的pH也会移动。",
+      "fix": "先比较c(H⁺)与c(OH⁻)；只有25 ℃时才可把pH=7作为中性判据。",
+      "id": "mistake_sxp-chemistry-f1a64c8a3246_01"
+    },
+    {
+      "wrong": "算0.010 mol·L⁻¹盐酸的pH时，把水电离出的H⁺也加上。",
+      "why": "强酸提供的H⁺远大于水电离贡献，且加酸会抑制水的电离，重复计入会使结果偏大。",
+      "fix": "强酸溶液先取c(H⁺)=c(HCl)，再用Kw求c(OH⁻)。",
+      "id": "mistake_sxp-chemistry-f1a64c8a3246_02"
+    },
+    {
+      "wrong": "把pH=2盐酸和pH=10氢氧化钠等体积混合，直接写pH=6。",
+      "why": "pH是对数标度，不能直接取平均；酸碱混合要先比较H⁺和OH⁻的物质的量。",
+      "fix": "先算c(H⁺)、c(OH⁻)及物质的量，按1∶1中和后求剩余离子，再转pH。",
+      "id": "mistake_sxp-chemistry-f1a64c8a3246_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目给的是H⁺、OH⁻还是pH，再确认是否处于25 ℃。",
+    "方法：强酸强碱题先列主要离子浓度；若只给pH，先用对数关系反推离子浓度。",
+    "关键步：按“主要离子→另一离子→pH或酸碱性”核验，温度改变时先确认题给Kw和中性条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "25 ℃时，求0.010 mol·L⁻¹盐酸中c(OH⁻)和pH。",
+      "answer": "c(OH⁻)=1.0×10⁻¹² mol·L⁻¹，pH=2.00。",
+      "steps": [
+        "盐酸按一元强酸处理，c(H⁺)=c(HCl)=0.010 mol·L⁻¹=1.0×10⁻² mol·L⁻¹。",
+        "pH=-lg(1.0×10⁻²)=2.00。",
+        "25 ℃时Kw=1.0×10⁻¹⁴，c(OH⁻)=Kw/c(H⁺)=1.0×10⁻¹⁴/(1.0×10⁻²)=1.0×10⁻¹² mol·L⁻¹。"
+      ],
+      "check": "回代：c(H⁺)·c(OH⁻)=1.0×10⁻²×1.0×10⁻¹²=1.0×10⁻¹⁴；pH无单位，浓度单位为mol·L⁻¹，且酸中c(OH⁻)远小于c(H⁺)。",
+      "variants": [
+        "改为0.010 mol·L⁻¹ NaOH溶液（答案：pH=12.00，c(H⁺)=1.0×10⁻¹² mol·L⁻¹）。",
+        "改为0.0010 mol·L⁻¹盐酸（答案：pH=3.00，c(OH⁻)=1.0×10⁻¹¹ mol·L⁻¹）。"
+      ],
+      "id": "example_sxp-chemistry-f1a64c8a3246_01"
+    },
+    {
+      "question": "某温度T下Kw=4.0×10⁻¹⁴，求该温度纯水的pH并判断酸碱性。（lg2=0.30）",
+      "answer": "pH=6.70；仍为中性。",
+      "steps": [
+        "纯水每电离出1个H₃O⁺就同时生成1个OH⁻，按简写设c(H⁺)=c(OH⁻)=x。",
+        "Kw=x²=4.0×10⁻¹⁴，所以x=2.0×10⁻⁷ mol·L⁻¹。",
+        "pH=-lg(2.0×10⁻⁷)=7-lg2=6.70。"
+      ],
+      "check": "设c(H⁺)=c(OH⁻)=2.0×10⁻⁷ mol·L⁻¹，回代乘积为4.0×10⁻¹⁴；pH无单位，浓度单位为mol·L⁻¹，c(H⁺)=c(OH⁻)所以中性。",
+      "variants": [
+        "若T下Kw=1.0×10⁻¹²，求纯水pH并判断酸碱性（答案：pH=6.00，中性）。"
+      ],
+      "id": "example_sxp-chemistry-f1a64c8a3246_02"
+    },
+    {
+      "question": "25 ℃时，将30 mL pH=2的盐酸与10 mL pH=12的NaOH溶液混合，忽略体积变化，求混合后pH。（lg5=0.70）",
+      "answer": "pH=2.30。",
+      "steps": [
+        "盐酸中c(H⁺)=10⁻² mol·L⁻¹；NaOH中pH=12，pOH=2，c(OH⁻)=10⁻² mol·L⁻¹。",
+        "n(H⁺)=1.0×10⁻²×0.030=3.0×10⁻⁴ mol；n(OH⁻)=1.0×10⁻²×0.010=1.0×10⁻⁴ mol。",
+        "净离子反应H⁺+OH⁻→H₂O按1∶1进行，H⁺过量2.0×10⁻⁴ mol；总体积0.040 L，c(H⁺)=5.0×10⁻³ mol·L⁻¹。",
+        "pH=-lg(5.0×10⁻³)=3-lg5=2.30。"
+      ],
+      "check": "回代Kw：c(OH⁻)=1.0×10⁻¹⁴/(5.0×10⁻³)=2.0×10⁻¹² mol·L⁻¹，乘积为Kw；方程式两边H、O原子数和电荷均守恒，1∶1计量关系与物质的量差相符。",
+      "variants": [
+        "改为10 mL该盐酸与30 mL该NaOH溶液混合（答案：pH=11.70）。",
+        "改为20 mL该盐酸与20 mL该NaOH溶液混合（答案：pH=7.00）。"
+      ],
+      "id": "example_sxp-chemistry-f1a64c8a3246_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "formula",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据<主题3 水溶液中的离子反应与平衡>、<选择性必修1《化学反应原理》第三章 水溶液中的离子反应与平衡>",
+  "id": "sxp-chemistry-f1a64c8a3246",
+  "subject": "chemistry",
+  "grade": "选择性必修1化学反应原理",
+  "chapter": "第三章 水溶液中的离子反应与平衡 · 3.1 水的电离和溶液的酸碱性",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 18:56:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：两水分子电离：2H₂O ⇌ H₃O⁺+OH⁻；常用简式H₂O ⇌ H⁺+OH⁻。",
+    "能在题目情境中运用：25 ℃时Kw=c(H⁺)·c(OH⁻)=1.0×10⁻¹⁴，升温Kw增大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "25 ℃时，求0.010 mol·L⁻¹盐酸中c(OH⁻)和pH。",
+    "response_levels": {
+      "gap": "出现典型错误：看到pH=7就判定任何温度下都中性。（原因：中性取决于c(H⁺)=c(OH⁻)，温度改变时Kw改变，中性对应的pH也会移动。）",
+      "partial": "能复述部分结论（如：两水分子电离：2H₂O ⇌ H₃O⁺+OH⁻；常用简式H₂O ⇌ H⁺+OH⁻。），但步骤不完整或缺少依据与检查。",
+      "full": "c(OH⁻)=1.0×10⁻¹² mol·L⁻¹，pH=2.00。；并能说明依据：盐酸按一元强酸处理，c(H⁺)=c(HCl)=0.010 mol·L⁻¹=1.0×10⁻² mol·L⁻¹。；检查：回代：c(H⁺)·c(OH⁻)=1.0×10⁻²×1.0×10⁻¹²=1.0×10⁻¹⁴；pH无单位，浓度单位为mol·L⁻¹，且酸中c(OH⁻)远小于c(H⁺)。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-f1a64c8a3246_01",
+        "pattern": "看到pH=7就判定任何温度下都中性。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到pH=7就判定任何温度下都中性。",
+        "next_move": "先比较c(H⁺)与c(OH⁻)；只有25 ℃时才可把pH=7作为中性判据。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-f1a64c8a3246_02",
+        "pattern": "算0.010 mol·L⁻¹盐酸的pH时，把水电离出的H⁺也加上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算0.010 mol·L⁻¹盐酸的pH时，把水电离出的H⁺也加上。",
+        "next_move": "强酸溶液先取c(H⁺)=c(HCl)，再用Kw求c(OH⁻)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-f1a64c8a3246_03",
+        "pattern": "把pH=2盐酸和pH=10氢氧化钠等体积混合，直接写pH=6。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把pH=2盐酸和pH=10氢氧化钠等体积混合，直接写pH=6。",
+        "next_move": "先算c(H⁺)、c(OH⁻)及物质的量，按1∶1中和后求剩余离子，再转pH。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:4.2",
+      "page": 68,
+      "book_title": "普通高中教科书·化学选择性必修第一册",
+      "chapter_title": "第三章 水溶液中的离子反应与平衡",
+      "section_title": "第二节 水的电离和溶液的pH",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.709,
+      "review": "mapped"
+    }
+  ]
+}

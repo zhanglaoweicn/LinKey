@@ -1,0 +1,208 @@
+{
+  "title": "性别决定中的随机概率：用配子组合图判断生男生女机会",
+  "definition": "人的性别由受精卵的性染色体组成决定：卵细胞含X，精子可含X或Y，两类精子与卵细胞随机结合，使XX与XY形成机会各约占一半。",
+  "key_points": [
+    "四要素之一：卵细胞含X，精子分为含X精子和含Y精子两类。",
+    "四要素之二：两类精子形成机会相近，与卵细胞结合靠随机相遇。",
+    "四要素之三：含X精子与卵细胞结合成XX，通常发育为女性。",
+    "四要素之四：含Y精子与卵细胞结合成XY，通常发育为男性；两类机会接近相等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：辨清配子",
+      "detail": "在细胞图上分别画出含X的卵细胞、含X的精子和含Y的精子，标出每种细胞只带的一条性染色体；明确要比较的是受精卵的性染色体组成。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-biology-dbfc4ffe2bfa_01"
+    },
+    {
+      "step": "步骤2：固定变量",
+      "detail": "把母亲提供的X固定不变，把父亲提供的X或Y看作变量；顺着“哪条精子进入卵细胞”追问受精卵会怎样组成。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-biology-dbfc4ffe2bfa_02"
+    },
+    {
+      "step": "步骤3：建立流程",
+      "detail": "画流程图：精子类型→与含X卵细胞结合→受精卵组成→发育方向。箭头表示受精时发生的组合，不表示精子有选择意识。",
+      "visual": "flow",
+      "id": "step_sxp-biology-dbfc4ffe2bfa_03"
+    },
+    {
+      "step": "步骤4：模拟随机结合",
+      "detail": "用等量两种卡片代表含X精子和含Y精子，固定X卡片代表卵细胞；抽一张后配对，再放回摇匀，保证每次两类精子机会相同。",
+      "visual": "particle",
+      "id": "step_sxp-biology-dbfc4ffe2bfa_04"
+    },
+    {
+      "step": "步骤5：记录并比较",
+      "detail": "重复抽取并把结果记入XX或XY两栏，统计两栏次数和比例；比较多次结果，观察次数增多后比例怎样变化。",
+      "visual": "table",
+      "id": "step_sxp-biology-dbfc4ffe2bfa_05"
+    },
+    {
+      "step": "步骤6：回到人体判断",
+      "detail": "回到人体受精过程：含X或Y的精子与含X的卵细胞随机结合，形成XX或XY；每次受精都重新组合，前面结果不改变后面机会。",
+      "visual": "flow",
+      "id": "step_sxp-biology-dbfc4ffe2bfa_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为生男生女由母亲决定，因为孩子都在母体内发育。",
+      "why": "把胚胎发育场所和受精卵性染色体来源混为一谈；卵细胞只含X，父方精子可为X或Y。",
+      "fix": "先看受精卵组成：X卵细胞+X精子为XX，X卵细胞+Y精子为XY。",
+      "id": "mistake_sxp-biology-dbfc4ffe2bfa_01"
+    },
+    {
+      "wrong": "认为第一胎是男孩后，第二胎是女孩的机会就会变大。",
+      "why": "把多次生育结果看成会互相补偿；每次受精都是新的随机结合。",
+      "fix": "按当次配子组合重新判断，两类精子结合机会仍各约一半。",
+      "id": "mistake_sxp-biology-dbfc4ffe2bfa_02"
+    },
+    {
+      "wrong": "把含Y精子看成一定比含X精子更容易让卵细胞受精。",
+      "why": "在八年级学习模型中，两类精子与卵细胞结合机会按随机处理。",
+      "fix": "模拟时设两类精子数量相同、抽后放回，统计XX和XY是否接近1∶1。",
+      "id": "mistake_sxp-biology-dbfc4ffe2bfa_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住受精卵的性染色体组成，不要只凭父母某一方的外貌猜测。",
+    "方法：画细胞图和连线图，固定卵细胞的X，再分别连接含X精子、含Y精子。",
+    "关键步：把连线结果按XX和XY分类，逐类追问这条性染色体由哪个配子提供。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编模拟活动中，抽取200张精子卡片，含X精子卡被抽到104次，含Y精子卡被抽到96次。求两类卡片所占百分比，并说明这是否支持“两类精子结合机会接近相等”的判断。",
+      "answer": "含X精子卡占52%，含Y精子卡占48%；两者合计100%，比例接近相等，支持该判断。",
+      "steps": [
+        "总次数为200次。",
+        "含X比例=104÷200=0.52=52%。",
+        "含Y比例=96÷200=0.48=48%。",
+        "52%与48%差距较小，且52%+48%=100%，所以模拟结果接近机会相等。"
+      ],
+      "check": "核对：104+96=200；52%+48%=100%，分子分母对应同一批抽取记录，没有漏记或重复记。",
+      "variants": "变式：若抽取100次，含X精子卡53次，含Y精子卡多少次？（47次）",
+      "id": "example_sxp-biology-dbfc4ffe2bfa_01"
+    },
+    {
+      "question": "一个受精卵的两条性染色体分别是X和Y。请判断它的性染色体组成、通常由哪类精子提供Y染色体，以及发育方向。",
+      "answer": "组成是XY；Y染色体由含Y精子提供；通常发育为男性。",
+      "steps": [
+        "卵细胞含X，不可能提供Y。",
+        "受精卵中另一条是Y，因此Y来自精子。",
+        "提供Y的精子是含Y精子，组合写成XY。",
+        "按本年级学习模型，XY通常发育为男性。"
+      ],
+      "check": "核对：XY含一条X和一条Y；其中X可由卵细胞提供，Y只能由精子提供，组成与来源能对上。",
+      "variants": "变式：若受精卵两条性染色体都是X，提供第二条X的是哪类精子？（含X精子）",
+      "id": "example_sxp-biology-dbfc4ffe2bfa_02"
+    },
+    {
+      "question": "某家庭已有两个孩子都是女孩，第三个孩子是男孩的机会会不会比前两次更大？请说明理由。",
+      "answer": "不会；每次受精都重新发生含X精子或含Y精子与卵细胞的随机结合，第三个孩子为XY的机会仍约1/2。",
+      "steps": [
+        "前两次结果属于过去的受精，不改变这一次进入卵细胞的精子类型。",
+        "卵细胞仍含X。",
+        "参与受精的精子可能含X或含Y，两类结合机会相近。",
+        "形成XY才表现为男性，所以本次机会仍约1/2。"
+      ],
+      "check": "核对：本次只有形成XX或XY两类主要结果，机会相加为1；前面的女孩结果没有参与本次配子组合。",
+      "variants": "变式：若第一胎是男孩，第二胎为女孩的机会会增大吗？（不会，仍约1/2）",
+      "id": "example_sxp-biology-dbfc4ffe2bfa_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "cell-diagram",
+    "table",
+    "bars"
+  ],
+  "source": "自写讲义；依据生物的遗传和变异、生物学八年级下册",
+  "id": "sxp-biology-dbfc4ffe2bfa",
+  "subject": "biology",
+  "grade": "八年级下",
+  "chapter": "第20章 遗传信息控制生物的性状 · 第3节 人的性别遗传",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-16 13:12:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：四要素之一：卵细胞含X，精子分为含X精子和含Y精子两类。",
+    "能在题目情境中运用：四要素之二：两类精子形成机会相近，与卵细胞结合靠随机相遇。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编模拟活动中，抽取200张精子卡片，含X精子卡被抽到104次，含Y精子卡被抽到96次。求两类卡片所占百分比，并说明这是否支持“两类精子结合机会接近相等”的判断。",
+    "response_levels": {
+      "gap": "出现典型错误：认为生男生女由母亲决定，因为孩子都在母体内发育。（原因：把胚胎发育场所和受精卵性染色体来源混为一谈；卵细胞只含X，父方精子可为X或Y。）",
+      "partial": "能复述部分结论（如：四要素之一：卵细胞含X，精子分为含X精子和含Y精子两类。），但步骤不完整或缺少依据与检查。",
+      "full": "含X精子卡占52%，含Y精子卡占48%；两者合计100%，比例接近相等，支持该判断。；并能说明依据：总次数为200次。；检查：核对：104+96=200；52%+48%=100%，分子分母对应同一批抽取记录，没有漏记或重复记。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-biology-dbfc4ffe2bfa_01",
+        "pattern": "认为生男生女由母亲决定，因为孩子都在母体内发育。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为生男生女由母亲决定，因为孩子都在母体内发育。",
+        "next_move": "先看受精卵组成：X卵细胞+X精子为XX，X卵细胞+Y精子为XY。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-dbfc4ffe2bfa_02",
+        "pattern": "认为第一胎是男孩后，第二胎是女孩的机会就会变大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为第一胎是男孩后，第二胎是女孩的机会就会变大。",
+        "next_move": "按当次配子组合重新判断，两类精子结合机会仍各约一半。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-dbfc4ffe2bfa_03",
+        "pattern": "把含Y精子看成一定比含X精子更容易让卵细胞受精。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把含Y精子看成一定比含X精子更容易让卵细胞受精。",
+        "next_move": "模拟时设两类精子数量相同、抽后放回，统计XX和XY是否接近1∶1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_bio_8b",
+      "section_id": "pep_bio_8b:2.4",
+      "page": 43,
+      "quote": "如果母亲的卵细胞与父亲的含有Y染色体的精子结合，受精卵的性染色体组成就是XY，那么，此受精卵发育成的孩子就是男孩。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.292,
+      "review": "ai_reviewed",
+      "review_model": "deepseek-flash",
+      "review_batch": "2026-12-23"
+    }
+  ]
+}

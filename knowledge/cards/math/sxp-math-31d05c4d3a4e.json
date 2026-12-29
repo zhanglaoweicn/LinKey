@@ -1,0 +1,248 @@
+{
+  "title": "椭圆焦点距离与焦点三角形：定义建模与面积周长",
+  "definition": "椭圆上任一点到两焦点的距离和为定值2a，焦点与该点组成的三角形中，两边是焦半径、底边为2c，周长和面积可由定义与坐标求出。",
+  "key_points": [
+    "焦半径和为2a：|PF1|+|PF2|=2a。",
+    "焦距为2c，且c²=a²-b²，焦点在长轴上。",
+    "焦点三角形周长=2a+2c，与点P位置无关。",
+    "焦点在x轴时面积=c|yP|；焦点在y轴时面积=c|xP|。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立图形模型",
+      "detail": "从一个动点P出发，连接PF1、PF2，把“到两焦点距离之和固定”转化成可观察的几何关系，形成焦点三角形。",
+      "visual": "flow",
+      "id": "step_sxp-math-31d05c4d3a4e_01"
+    },
+    {
+      "step": "认准a与c",
+      "detail": "焦点在x轴：x²/a²+y²/b²=1；焦点在y轴：x²/b²+y²/a²=1。先由分母大小认准a²，再用c²=a²-b²。",
+      "visual": "formula",
+      "id": "step_sxp-math-31d05c4d3a4e_02"
+    },
+    {
+      "step": "处理焦半径",
+      "detail": "设r1=|PF1|，r2=|PF2|，由椭圆距离关系得r1+r2=2a。若已知一个焦半径，另一个用2a减去它。",
+      "visual": "formula",
+      "id": "step_sxp-math-31d05c4d3a4e_03"
+    },
+    {
+      "step": "求周长",
+      "detail": "焦点三角形三边为r1、r2、2c，所以周长为r1+r2+2c=2a+2c。只要确定a和c即可。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-31d05c4d3a4e_04"
+    },
+    {
+      "step": "求面积",
+      "detail": "以F1F2为底，底长为2c。焦点在x轴时高为|yP|，焦点在y轴时高为|xP|，再用三角形面积公式。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-31d05c4d3a4e_05"
+    },
+    {
+      "step": "整理解题流程",
+      "detail": "先判焦点所在轴，再求a、c；接着看题目求半径、周长还是面积；最后代入并检查结果为正、点可存在。",
+      "visual": "flow",
+      "id": "step_sxp-math-31d05c4d3a4e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把焦距写成c。",
+      "why": "c表示中心到单个焦点的距离，两个焦点之间的距离应是2c。",
+      "fix": "画图时先标出F1F2，把底边统一写成2c。",
+      "id": "mistake_sxp-math-31d05c4d3a4e_01"
+    },
+    {
+      "wrong": "把焦半径和写成2a+2c。",
+      "why": "2a是点P到两焦点的距离和，2c是两焦点之间的距离，二者不是同一组线段。",
+      "fix": "分清三边：|PF1|+|PF2|=2a，|F1F2|=2c。",
+      "id": "mistake_sxp-math-31d05c4d3a4e_02"
+    },
+    {
+      "wrong": "面积写成c·yP，忘记取绝对值。",
+      "why": "三角形的高是点到直线F1F2的距离，不能为负数。",
+      "fix": "焦点在x轴时写S=c|yP|，并先判断P在上半部还是下半部。",
+      "id": "mistake_sxp-math-31d05c4d3a4e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把题目中的“距离和”与“两焦点间距”分开，别混成同一个量。",
+    "方法：画出焦点三角形，标出PF1、PF2、F1F2，再由椭圆距离关系找等量关系。",
+    "关键步：认出a和c后，把所求量写成只含已知数的式子，并检查点是否在合理范围内。"
+  ],
+  "example_problems": [
+    {
+      "question": "椭圆x²/25+y²/9=1的两个焦点为F1、F2，点P在椭圆上，且|PF1|=7。求|PF2|和焦点三角形F1PF2的周长。",
+      "answer": "|PF2|=3，焦点三角形周长为18。",
+      "steps": [
+        "由x²/25+y²/9=1可知a²=25，b²=9，所以a=5。",
+        "计算c²=a²-b²=25-9=16，所以c=4，焦距|F1F2|=2c=8。",
+        "设r2=|PF2|。由焦半径和r1+r2=2a得7+r2=10，移项得r2=3。",
+        "焦点三角形周长为r1+r2+|F1F2|=7+3+8=18。"
+      ],
+      "check": "验算：r1+r2=7+3=10=2a；|F1F2|=8；7+3>8，三角形不退化。长度单位一致，结果仍为长度。",
+      "variants": [
+        "同椭圆中，若|PF2|=6，求|PF1|和焦点三角形周长（答案：4，18）。",
+        "同椭圆中，若点P在椭圆上，直接求焦点三角形周长（答案：18）。"
+      ],
+      "id": "example_sxp-math-31d05c4d3a4e_01"
+    },
+    {
+      "question": "椭圆x²/16+y²/25=1的焦点为F1(0,3)、F2(0,-3)，点P(12/5,4)在椭圆上。求焦点三角形F1PF2的面积和周长。",
+      "answer": "面积为36/5，周长为16。",
+      "steps": [
+        "由方程可知长轴在y轴，a²=25，b²=16，所以a=5。",
+        "c²=a²-b²=25-16=9，所以c=3，焦距|F1F2|=2c=6。",
+        "以F1F2为底，底边在y轴上，点P到y轴的距离为|12/5|=12/5。",
+        "面积S=1/2×6×12/5=36/5。",
+        "由焦半径和得|PF1|+|PF2|=2a=10，所以周长为10+6=16。"
+      ],
+      "check": "验算：P代入方程得(12/5)²/16+4²/25=9/25+16/25=1。面积单位为平方长度，周长单位为长度。",
+      "variants": [
+        "若P=(-12/5,4)，求面积和周长（答案：36/5，16）。",
+        "若P=(12/5,-4)，求面积和周长（答案：36/5，16）。"
+      ],
+      "id": "example_sxp-math-31d05c4d3a4e_02"
+    },
+    {
+      "question": "椭圆x²/49+y²/24=1的焦点为F1、F2，点P在椭圆上且焦点三角形F1PF2的面积为15。求点P的纵坐标和焦半径和。",
+      "answer": "点P的纵坐标为±3，焦半径和为14。",
+      "steps": [
+        "由方程可知a²=49，b²=24，所以a=7。",
+        "计算c²=a²-b²=49-24=25，所以c=5，焦距|F1F2|=2c=10。",
+        "焦点在x轴上，面积S=1/2×10×|yP|=5|yP|。",
+        "由5|yP|=15，化系数得|yP|=3，所以yP=±3。",
+        "由焦半径和得|PF1|+|PF2|=2a=14。"
+      ],
+      "check": "验算：5×3=15，面积条件成立；把y=±3代回椭圆可得x²=245/8>0，点存在。面积单位为平方长度，焦半径和单位为长度。",
+      "variants": [
+        "若焦点三角形面积为10，求点P的纵坐标和焦半径和（答案：y=±2，焦半径和=14）。",
+        "若只给出面积为15，求焦距（答案：10）。"
+      ],
+      "id": "example_sxp-math-31d05c4d3a4e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据椭圆的定义与标准方程、普通高中教科书·数学选择性必修第一册·第三章 圆锥曲线的方程·3.1 椭圆",
+  "id": "sxp-math-31d05c4d3a4e",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.1 椭圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:07:42",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 3.026,
+        "quote": "根据椭圆的定义，设点 $M$ 与焦点 $F_{1}, F_{2}$ 的距离的和等于 $2a$。图3.1-2由椭圆的定义可知，椭圆可看作点集$$P = \\{M \\mid | M F _ {1} | + | M F _ {2} | = 2 a \\}.（p.111）反之，以方程⑥的解为坐标的点 $ (x, y) $ 与椭圆的两个焦点 $ (c, 0) $，$ (-c, 0) $ 的距离之和为2a，即以方程⑥的解为坐标的点都在椭圆上。我们称方程⑥是椭圆的方程，这个方程叫做椭圆的标准方程。它表示焦点在x轴上，两个焦点分别是…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.2",
+        "section_title": "3.2 双曲线",
+        "pages": [
+          123,
+          134
+        ],
+        "score": 1.185,
+        "quote": "$$从上述过程可以看到，双曲线上任意一点的坐标 $(x, y)$ 都是方程②的解；以方程②的解为坐标的点 $(x, y)$ 与双曲线的两个焦点 $F_{1}(-c, 0)$，$F_{2}(c, 0)$ 的距离之差的绝对值都为 $2a$，即以方程②的解为坐标的点都在双曲线上。（p.124）习题3.2复习巩固1. 双曲线  $ 4x^{2}-y^{2}+64=0 $  上一点 P 与它的一个焦点的距离等于 1，那么点 P 与另一个焦点的距离等于 ____.2. 求适合下列条件的双曲线的标准方程：(1) 焦点在 x 轴上…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：焦半径和为2a：|PF1|+|PF2|=2a。",
+    "能在题目情境中运用：焦距为2c，且c²=a²-b²，焦点在长轴上。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "椭圆x²/25+y²/9=1的两个焦点为F1、F2，点P在椭圆上，且|PF1|=7。求|PF2|和焦点三角形F1PF2的周长。",
+    "response_levels": {
+      "gap": "出现典型错误：把焦距写成c。（原因：c表示中心到单个焦点的距离，两个焦点之间的距离应是2c。）",
+      "partial": "能复述部分结论（如：焦半径和为2a：|PF1|+|PF2|=2a。），但步骤不完整或缺少依据与检查。",
+      "full": "|PF2|=3，焦点三角形周长为18。；并能说明依据：由x²/25+y²/9=1可知a²=25，b²=9，所以a=5。；检查：验算：r1+r2=7+3=10=2a；|F1F2|=8；7+3>8，三角形不退化。长度单位一致，结果仍为长度。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-31d05c4d3a4e_01",
+        "pattern": "把焦距写成c。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把焦距写成c。",
+        "next_move": "画图时先标出F1F2，把底边统一写成2c。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-31d05c4d3a4e_02",
+        "pattern": "把焦半径和写成2a+2c。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把焦半径和写成2a+2c。",
+        "next_move": "分清三边：|PF1|+|PF2|=2a，|F1F2|=2c。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-31d05c4d3a4e_03",
+        "pattern": "面积写成c·yP，忘记取绝对值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：面积写成c·yP，忘记取绝对值。",
+        "next_move": "焦点在x轴时写S=c|yP|，并先判断P在上半部还是下半部。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.1",
+      "page": 110,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.1 椭圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.026,
+      "review": "mapped"
+    }
+  ]
+}

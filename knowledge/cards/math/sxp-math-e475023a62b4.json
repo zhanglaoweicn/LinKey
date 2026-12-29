@@ -1,0 +1,200 @@
+{
+  "title": "直线与圆的位置关系：用圆心距与半径判定",
+  "definition": "直线与圆的位置关系由圆心到直线的距离d与半径r的大小决定：d>r时相离，d=r时相切，d<r时相交。",
+  "key_points": [
+    "比较圆心到直线的距离d和半径r，可分相离、相切、相交三种情况。",
+    "相切时公共点唯一，切点与圆心连线垂直于这条切线。",
+    "经过半径外端且垂直于该半径的直线，可判定为圆的切线。",
+    "证明切线常连圆心与待证点，再证垂直或证唯一公共点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察公共点",
+      "detail": "让学生想象一条直线逐渐靠近圆：无公共点、一个公共点、两个公共点，分别命名为相离、相切、相交。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e475023a62b4_01"
+    },
+    {
+      "step": "建立距离模型",
+      "detail": "从圆心O向直线l作垂线，垂足为H，OH就是圆心到直线的距离d。把直线位置比较转化为比较d与半径r。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e475023a62b4_02"
+    },
+    {
+      "step": "得到判定",
+      "detail": "若d>r，直线在圆外；若d=r，只有一个接触点；若d<r，穿过圆内产生两个交点。",
+      "visual": "flow",
+      "id": "step_sxp-math-e475023a62b4_03"
+    },
+    {
+      "step": "认识切线性质",
+      "detail": "当d=r时，垂足H在圆上且为切点，OH垂直切线。强调切线和圆只有一个公共点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e475023a62b4_04"
+    },
+    {
+      "step": "学习切线判定",
+      "detail": "若直线经过圆上一点，并垂直于该点所在半径，则圆心到这条直线的距离等于半径，即d=r，所以它是切线。",
+      "visual": "formula",
+      "id": "step_sxp-math-e475023a62b4_05"
+    },
+    {
+      "step": "归纳解题流程",
+      "detail": "遇到判断位置：先找圆心和半径，再求圆心到直线距离，最后比较d与r；遇到证明切线：连半径，证垂直。",
+      "visual": "flow",
+      "id": "step_sxp-math-e475023a62b4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把圆心到直线上某一点的距离当成圆心到直线的距离。",
+      "why": "点到直线距离应是垂线段长度，斜线段通常更长。",
+      "fix": "先作圆心到直线的垂线，垂足与圆心间的线段才是d。",
+      "id": "mistake_sxp-math-e475023a62b4_01"
+    },
+    {
+      "wrong": "只要直线和圆看起来贴得很近，就判定为相切。",
+      "why": "相切要求唯一公共点，等价于d=r，不能凭图形感觉。",
+      "fix": "比较d与r：d=r才相切，d<r为相交，d>r为相离。",
+      "id": "mistake_sxp-math-e475023a62b4_02"
+    },
+    {
+      "wrong": "证明切线时只证明直线经过圆上一点。",
+      "why": "经过圆上一点的直线未必是切线，也可能割圆。",
+      "fix": "再证该直线垂直过该点的半径，或证只有一个公共点。",
+      "id": "mistake_sxp-math-e475023a62b4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目是判断位置关系，还是证明某条直线为切线。",
+    "方法：判断位置找d和r；证明切线连圆心与圆上点，优先构造垂直。",
+    "关键步：作出圆心到直线的垂线段，用已知条件或勾股求出它，再与半径比较。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知⊙O的半径为5 cm，圆心O到直线l的垂线段OH长3 cm，判断l与⊙O的位置关系，并写出公共点个数。",
+      "answer": "相交，有2个公共点。",
+      "steps": [
+        "半径r=5 cm，圆心到直线的距离d=OH=3 cm。",
+        "因为3<5，所以d<r。",
+        "直线穿过圆内，与圆有两个公共点。"
+      ],
+      "check": "两者单位同为cm，可直接比较；3 cm小于5 cm，和相交情形一致。",
+      "variants": [
+        "若OH=5 cm（相切，1个公共点）。",
+        "若OH=7 cm（相离，0个公共点）。"
+      ],
+      "id": "example_sxp-math-e475023a62b4_01"
+    },
+    {
+      "question": "⊙O半径为13，点P在直线l上，OH⊥l于H，OP=15，PH=9。判断l与⊙O的位置关系。",
+      "answer": "相交，不是切线。",
+      "steps": [
+        "在Rt△OHP中，OP为斜边。",
+        "OH²=OP²-PH²=15²-9²=225-81=144，所以OH=12。",
+        "圆心到直线l的距离d=12，半径r=13。",
+        "因为12<13，所以d<r，直线与圆相交。"
+      ],
+      "check": "9²+12²=15²，直角三角形计算成立；长度单位一致；d<r对应两个公共点。",
+      "variants": [
+        "若半径改为12（相切，1个公共点）。",
+        "若半径改为10（相离，0个公共点）。"
+      ],
+      "id": "example_sxp-math-e475023a62b4_02"
+    },
+    {
+      "question": "已知A在⊙O上，OA=10，点P、A满足OP=26，AP=24，判断AP是否为⊙O的切线，并说明理由。",
+      "answer": "是⊙O的切线。",
+      "steps": [
+        "OA=10，AP=24，OP=26。",
+        "OA²+AP²=10²+24²=100+576=676，OP²=26²=676。",
+        "所以OA²+AP²=OP²，由勾股逆定理得△OAP在A处为直角。",
+        "因此OA⊥AP。A在圆上，AP经过半径OA的外端A且垂直OA，所以AP是⊙O的切线。"
+      ],
+      "check": "10+24>26，三角形可成立；平方和相等说明垂直关系成立；符合切线判定。",
+      "variants": [
+        "若OA=7、AP=24、OP=25，则AP是切线。",
+        "若OA=10、AP=24、OP=27，则不能据此判为切线。"
+      ],
+      "id": "example_sxp-math-e475023a62b4_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线与圆的位置关系条目、九年级下册数学教材目录",
+  "id": "sxp-math-e475023a62b4",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第二十七章 圆与正多边形 · 27.4 直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:14:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：比较圆心到直线的距离d和半径r，可分相离、相切、相交三种情况。",
+    "能在题目情境中运用：相切时公共点唯一，切点与圆心连线垂直于这条切线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知⊙O的半径为5 cm，圆心O到直线l的垂线段OH长3 cm，判断l与⊙O的位置关系，并写出公共点个数。",
+    "response_levels": {
+      "gap": "出现典型错误：把圆心到直线上某一点的距离当成圆心到直线的距离。（原因：点到直线距离应是垂线段长度，斜线段通常更长。）",
+      "partial": "能复述部分结论（如：比较圆心到直线的距离d和半径r，可分相离、相切、相交三种情况。），但步骤不完整或缺少依据与检查。",
+      "full": "相交，有2个公共点。；并能说明依据：半径r=5 cm，圆心到直线的距离d=OH=3 cm。；检查：两者单位同为cm，可直接比较；3 cm小于5 cm，和相交情形一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e475023a62b4_01",
+        "pattern": "把圆心到直线上某一点的距离当成圆心到直线的距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆心到直线上某一点的距离当成圆心到直线的距离。",
+        "next_move": "先作圆心到直线的垂线，垂足与圆心间的线段才是d。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e475023a62b4_02",
+        "pattern": "只要直线和圆看起来贴得很近，就判定为相切。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要直线和圆看起来贴得很近，就判定为相切。",
+        "next_move": "比较d与r：d=r才相切，d<r为相交，d>r为相离。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e475023a62b4_03",
+        "pattern": "证明切线时只证明直线经过圆上一点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明切线时只证明直线经过圆上一点。",
+        "next_move": "再证该直线垂直过该点的半径，或证只有一个公共点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "title": "电势能和电势：做功判能变，比值定电势",
+  "definition": "电荷在电场中因位置而具有的能量叫电势能；电势是电势能与电荷量的比值，用来描述电场中某点的能的性质。",
+  "key_points": [
+    "静电力做功与路径无关；做正功电势能减小，做负功电势能增大。",
+    "电势能具有相对性，必须先选零势能参考点；同一位置不同电荷的电势能一般不同。",
+    "电势 φ=Ep/q 是标量，由电场本身决定，与试探电荷的电荷量及符号无关。",
+    "沿电场线方向电势降低；等势面与电场线垂直，同一等势面上电势相等。",
+    "电势差 U_AB=φ_A−φ_B=W_AB/q，计算时把 q、W、U 的符号一并代入。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立电势能概念",
+      "detail": "比较重力做功与静电力做功：两者都与路径无关，可引入与位置对应的势能。明确研究对象是电荷与电场组成的系统。",
+      "visual": "forces",
+      "id": "step_physics-s042_01"
+    },
+    {
+      "step": "用功判断电势能增减",
+      "detail": "取电荷从 A 到 B，若静电力做正功 W_AB>0，则电势能减少；若做负功，则电势能增加。关系写成 W_AB=EpA−EpB，注意初减末。",
+      "visual": "formula",
+      "id": "step_physics-s042_02"
+    },
+    {
+      "step": "选择零势能点并作图像",
+      "detail": "先规定某点电势能为零，再算其他点。以沿电场线方向的距离 x 为横轴，画 Ep-x 图像，观察斜率与静电力方向和电荷符号的关系。",
+      "visual": "plot",
+      "id": "step_physics-s042_03"
+    },
+    {
+      "step": "定义电势并理解比值",
+      "detail": "把同一点的电势能 Ep 除以试探电荷量 q，得 φ=Ep/q。换用不同 q 时 Ep 与 q 同比例变化，φ 不变，故 φ 由场决定。",
+      "visual": "table",
+      "id": "step_physics-s042_04"
+    },
+    {
+      "step": "电场线与等势面",
+      "detail": "沿电场线方向移动正电荷时静电力做正功，电势能降低，因此电势沿电场线降低；等势面与电场线垂直，移动电荷时静电力不做功。",
+      "visual": "labeled",
+      "id": "step_physics-s042_05"
+    },
+    {
+      "step": "计算电势差",
+      "detail": "由 W_AB=qU_AB 得 U_AB=W_AB/q=φ_A−φ_B。先统一国际单位，再把 q 的符号和 W 的正负代入，最后用 W=qU 验算。",
+      "visual": "formula",
+      "id": "step_physics-s042_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "电场力做正功，电势能一定增加。",
+      "why": "把功与能的变化方向记反，忽略了静电力做正功时电势能转化为其他形式的能。",
+      "fix": "静电力做正功电势能减小，做负功电势能增大；用 W_AB=EpA−EpB 判断。",
+      "id": "mistake_physics-s042_01"
+    },
+    {
+      "wrong": "电势高，电荷在该点的电势能一定大。",
+      "why": "只比较电势而忽略电荷的正负，负电荷在电势高处电势能反而较小。",
+      "fix": "由 Ep=qφ 计算，先代入电荷量的符号再比较电势能大小。",
+      "id": "mistake_physics-s042_02"
+    },
+    {
+      "wrong": "电势是矢量，方向沿电场线。",
+      "why": "把电势与电场强度混淆，电场强度是矢量，而电势描述的是能的性质。",
+      "fix": "电势是标量，只有大小和正负；沿电场线方向电势逐渐降低。",
+      "id": "mistake_physics-s042_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清题目问“电势能变化”还是“某点电势”，并画出静电力方向与位移方向。",
+    "用静电力做功的正负判断电势能增减；涉及场的性质时，改用比值 φ=Ep/q 或 U_AB=W_AB/q。",
+    "代入前统一单位并选零势点，重点检查电荷量 q 的正负号是否已带入公式。"
+  ],
+  "example_problems": [
+    {
+      "question": "在电场中，电荷 q=−2.0×10⁻⁶ C 从 A 点移到 B 点，静电力做功 W_AB=4.0×10⁻⁵ J。求 A、B 两点间的电势差 U_AB；若取 B 点电势为零，求 A 点电势 φ_A。",
+      "answer": "U_AB=−20 V；φ_A=−20 V。",
+      "steps": [
+        "写关系式：W_AB=qU_AB。",
+        "代入国际单位：U_AB=W_AB/q=(4.0×10⁻⁵ J)/(−2.0×10⁻⁶ C)=−20 V。",
+        "由 U_AB=φ_A−φ_B，取 φ_B=0，得 φ_A=U_AB+φ_B=−20 V。"
+      ],
+      "check": "验算：qU_AB=(−2.0×10⁻⁶ C)(−20 V)=4.0×10⁻⁵ J，与题给功相同；单位 V=J/C 一致。",
+      "variants": "若 W_AB=−4.0×10⁻⁵ J，其余不变，U_AB为多少？（答：20 V）",
+      "id": "example_physics-s042_01"
+    },
+    {
+      "question": "某点电荷电场中 P 点电势 φ_P=30 V。将 q=+5.0×10⁻⁷ C 的试探电荷放在 P 点，求它的电势能 Ep；若换成 q′=−5.0×10⁻⁷ C，求 q′ 的电势能。",
+      "answer": "Ep=1.5×10⁻⁵ J；q′ 的电势能 Ep′=−1.5×10⁻⁵ J。",
+      "steps": [
+        "由 φ=Ep/q 得 Ep=qφ。",
+        "对正电荷：Ep=(5.0×10⁻⁷ C)(30 V)=1.5×10⁻⁵ J。",
+        "对负电荷：Ep′=(−5.0×10⁻⁷ C)(30 V)=−1.5×10⁻⁵ J。"
+      ],
+      "check": "验算：Ep/q=1.5×10⁻⁵/5.0×10⁻⁷=30 V，Ep′/q′=(−1.5×10⁻⁵)/(−5.0×10⁻⁷)=30 V；单位 J/C=V。",
+      "variants": "若 φ_P=−30 V，正电荷 q 的电势能为多少？（答：−1.5×10⁻⁵ J）",
+      "id": "example_physics-s042_02"
+    },
+    {
+      "question": "在电场中把 q=+2.0×10⁻⁶ C 的电荷从 A 点移到 B 点，已知 φ_A=100 V，φ_B=40 V。求 U_AB、静电力做的功 W_AB 以及电势能变化量 ΔEp。",
+      "answer": "U_AB=60 V；W_AB=1.2×10⁻⁴ J；ΔEp=−1.2×10⁻⁴ J。",
+      "steps": [
+        "U_AB=φ_A−φ_B=100 V−40 V=60 V。",
+        "W_AB=qU_AB=(2.0×10⁻⁶ C)(60 V)=1.2×10⁻⁴ J。",
+        "电势能变化 ΔEp=EpB−EpA=−W_AB=−1.2×10⁻⁴ J。"
+      ],
+      "check": "验算：qU_AB=(2.0×10⁻⁶)(60)=1.2×10⁻⁴ J；ΔEp 与 W 等值异号，符合静电力做正功电势能减少。",
+      "variants": "若 q=−2.0×10⁻⁶ C，其余不变，W_AB为多少？（答：−1.2×10⁻⁴ J）",
+      "id": "example_physics-s042_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "plot",
+    "formula",
+    "table",
+    "labeled"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“静电场中的能量”、人教版高中物理必修第三册第十章“静电场中的能量”目录",
+  "id": "physics-s042",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "静电场中的能量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：静电力做功与路径无关；做正功电势能减小，做负功电势能增大。",
+    "能在题目情境中运用：电势能具有相对性，必须先选零势能参考点；同一位置不同电荷的电势能一般不同。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在电场中，电荷 q=−2.0×10⁻⁶ C 从 A 点移到 B 点，静电力做功 W_AB=4.0×10⁻⁵ J。求 A、B 两点间的电势差 U_AB；若取 B 点电势为零，求 A 点电势 φ_A。",
+    "response_levels": {
+      "gap": "出现典型错误：电场力做正功，电势能一定增加。（原因：把功与能的变化方向记反，忽略了静电力做正功时电势能转化为其他形式的能。）",
+      "partial": "能复述部分结论（如：静电力做功与路径无关；做正功电势能减小，做负功电势能增大。），但步骤不完整或缺少依据与检查。",
+      "full": "U_AB=−20 V；φ_A=−20 V。；并能说明依据：写关系式：W_AB=qU_AB。；检查：验算：qU_AB=(−2.0×10⁻⁶ C)(−20 V)=4.0×10⁻⁵ J，与题给功相同；单位 V=J/C 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s042_01",
+        "pattern": "电场力做正功，电势能一定增加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电场力做正功，电势能一定增加。",
+        "next_move": "静电力做正功电势能减小，做负功电势能增大；用 W_AB=EpA−EpB 判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s042_02",
+        "pattern": "电势高，电荷在该点的电势能一定大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电势高，电荷在该点的电势能一定大。",
+        "next_move": "由 Ep=qφ 计算，先代入电荷量的符号再比较电势能大小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s042_03",
+        "pattern": "电势是矢量，方向沿电场线。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：电势是矢量，方向沿电场线。",
+        "next_move": "电势是标量，只有大小和正负；沿电场线方向电势逐渐降低。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 30,
+      "quote": "当WAB 为负值时，EpA < EpB，表明静电力做负功，电势能增加。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.375
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 30,
+      "quote": "它是由电场中该点的性质决定的，与试探电荷本身无关。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.353
+    }
+  ]
+}

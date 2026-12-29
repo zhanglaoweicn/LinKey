@@ -1,0 +1,202 @@
+{
+  "title": "勾股定理：三边正方形的面积关系：用面积测量发现a²+b²=c²",
+  "definition": "在直角三角形中，以两条直角边为边作的正方形面积之和，等于以斜边为边作的正方形面积，若直角边为a、b，斜边为c，则a²+b²=c²。",
+  "key_points": [
+    "辨认斜边：直角所对的边最长，记作c。",
+    "面积关系：两直角边正方形面积相加得斜边正方形面积。",
+    "公式形式：a²+b²=c²；求边时先判断求直角边还是斜边。",
+    "计算机探究：拖动顶点后记录三边平方，观察等式是否保持。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立图形模型",
+      "detail": "画直角三角形ABC，令∠C=90°；在AB、AC、BC外侧各画一个正方形，标出直角边a=BC、b=AC、斜边c=AB。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4419cd7a1085_01"
+    },
+    {
+      "step": "采集面积数据",
+      "detail": "用计算机测量或网格计数三块正方形面积，保持∠C为直角，改变a、b的长度，记录S_AC、S_BC、S_AB。",
+      "visual": "flow",
+      "id": "step_sxp-math-4419cd7a1085_02"
+    },
+    {
+      "step": "观察面积规律",
+      "detail": "比较记录的数据：两条直角边上的正方形面积相加，恰好等于斜边上的正方形面积，写成S_AC+S_BC=S_AB。",
+      "visual": "formula",
+      "id": "step_sxp-math-4419cd7a1085_03"
+    },
+    {
+      "step": "抽象为公式",
+      "detail": "正方形面积等于边长平方，所以S_AC=b²、S_BC=a²、S_AB=c²，进而得到a²+b²=c²；c只代表斜边。",
+      "visual": "formula",
+      "id": "step_sxp-math-4419cd7a1085_04"
+    },
+    {
+      "step": "求斜边",
+      "detail": "求斜边时，把已知直角边平方相加：c²=a²+b²；算完右边后，再取正平方根得到长度。",
+      "visual": "formula",
+      "id": "step_sxp-math-4419cd7a1085_05"
+    },
+    {
+      "step": "求直角边",
+      "detail": "求直角边时，先由a²+b²=c²移项得b²=c²-a²；算出差后再开方，边长为正。",
+      "visual": "formula",
+      "id": "step_sxp-math-4419cd7a1085_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到三条边就随便把最大数代成a或b。",
+      "why": "公式中的c专指斜边，直角所对的边才用c。",
+      "fix": "先找直角，标出对边为c，再套a²+b²=c²。",
+      "id": "mistake_sxp-math-4419cd7a1085_01"
+    },
+    {
+      "wrong": "求直角边时写成b=c²+a²。",
+      "why": "直角边平方应由斜边平方减去另一条直角边平方。",
+      "fix": "由a²+b²=c²移项得b²=c²-a²，再算平方根。",
+      "id": "mistake_sxp-math-4419cd7a1085_02"
+    },
+    {
+      "wrong": "算出c²=100后答c=±10。",
+      "why": "边长表示长度，不能取负数。",
+      "fix": "几何长度取正值，写c=√100=10。",
+      "id": "mistake_sxp-math-4419cd7a1085_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把直角三角形中的斜边找出来，再把三条边与三个正方形对应起来。",
+    "方法：把正方形面积写成边长平方，比较两小一大三块面积的数据关系。",
+    "关键步：求未知边时先写a²+b²=c²；若求直角边，要移项成未知边²=另一边平方之差。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个直角三角形的两条直角边分别为9 cm和12 cm。以三边分别作正方形，求斜边上正方形的面积和斜边长。",
+      "answer": "斜边上正方形面积为225 cm²，斜边长为15 cm。",
+      "steps": [
+        "设斜边为c，则c²=9²+12²。",
+        "计算平方并合并：c²=81+144=225。",
+        "斜边上正方形面积为c²=225 cm²。",
+        "长度取正数：c=√225=15 cm。"
+      ],
+      "check": "验算：9²+12²=81+144=225，且15²=225；面积单位为cm²，长度单位为cm。",
+      "variants": [
+        "两直角边为5和12，斜边正方形面积是多少？（169）",
+        "两直角边为8和15，斜边长是多少？（17）"
+      ],
+      "id": "example_sxp-math-4419cd7a1085_01"
+    },
+    {
+      "question": "一个直角三角形的斜边为25 cm，一条直角边为7 cm。求另一条直角边的长，以及该直角边上正方形的面积。",
+      "answer": "另一条直角边为24 cm，该边上正方形面积为576 cm²。",
+      "steps": [
+        "设未知直角边为b，斜边c=25，已知直角边a=7。",
+        "由a²+b²=c²，移项得b²=c²-a²。",
+        "代入并计算：b²=25²-7²=625-49=576。",
+        "长度取正数：b=√576=24 cm；该边正方形面积为b²=576 cm²。"
+      ],
+      "check": "验算：7²+24²=49+576=625=25²；面积576应带平方单位cm²。",
+      "variants": [
+        "斜边为10、一直角边为6，求另一直角边。（8）",
+        "斜边为17、一直角边为8，求另一直角边上的正方形面积。（225）"
+      ],
+      "id": "example_sxp-math-4419cd7a1085_02"
+    },
+    {
+      "question": "计算机测量某直角三角形三边上的正方形，两条直角边上的正方形面积分别为36和64。求斜边上的正方形面积和斜边长。",
+      "answer": "斜边上正方形面积为100，斜边长为10。",
+      "steps": [
+        "根据面积关系，斜边正方形面积等于两条直角边正方形面积之和。",
+        "计算：S斜=36+64=100。",
+        "设斜边为c，则c²=100。",
+        "长度取正数：c=√100=10。"
+      ],
+      "check": "验算：6²=36，8²=64，10²=100，且36+64=100；面积与边长平方对应。",
+      "variants": [
+        "两直角边正方形面积为81和144，斜边正方形面积是多少？（225）",
+        "斜边正方形面积为169，一条直角边正方形面积为25，另一条直角边正方形面积是多少？（144）"
+      ],
+      "id": "example_sxp-math-4419cd7a1085_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据勾股定理及其应用、八年级上册第5章直角三角形目录",
+  "id": "sxp-math-4419cd7a1085",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第5章 直角三角形 · 现代技术应用：用计算机探究勾股定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:26:31",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：辨认斜边：直角所对的边最长，记作c。",
+    "能在题目情境中运用：面积关系：两直角边正方形面积相加得斜边正方形面积。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个直角三角形的两条直角边分别为9 cm和12 cm。以三边分别作正方形，求斜边上正方形的面积和斜边长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到三条边就随便把最大数代成a或b。（原因：公式中的c专指斜边，直角所对的边才用c。）",
+      "partial": "能复述部分结论（如：辨认斜边：直角所对的边最长，记作c。），但步骤不完整或缺少依据与检查。",
+      "full": "斜边上正方形面积为225 cm²，斜边长为15 cm。；并能说明依据：设斜边为c，则c²=9²+12²。；检查：验算：9²+12²=81+144=225，且15²=225；面积单位为cm²，长度单位为cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4419cd7a1085_01",
+        "pattern": "看到三条边就随便把最大数代成a或b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到三条边就随便把最大数代成a或b。",
+        "next_move": "先找直角，标出对边为c，再套a²+b²=c²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4419cd7a1085_02",
+        "pattern": "求直角边时写成b=c²+a²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求直角边时写成b=c²+a²。",
+        "next_move": "由a²+b²=c²移项得b²=c²-a²，再算平方根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4419cd7a1085_03",
+        "pattern": "算出c²=100后答c=±10。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出c²=100后答c=±10。",
+        "next_move": "几何长度取正值，写c=√100=10。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

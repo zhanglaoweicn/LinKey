@@ -1,0 +1,171 @@
+{
+  "id": "math-gap-007",
+  "subject": "math",
+  "grade": "选择性必修第三册",
+  "chapter": "成对数据的统计分析",
+  "title": "残差分析与决定系数：用 R² 判断回归拟合好坏",
+  "definition": "残差是观测值与回归预测值之差；决定系数 R²=1−SSE/SST 衡量回归模型解释数据变异的比例，越接近 1 拟合越好。",
+  "key_points": [
+    "残差 e_i=y_i−ŷ_i，残差图以预测值或自变量为横轴、残差为纵轴。",
+    "残差应随机分布在 0 附近，不能有明显趋势或喇叭形。",
+    "R²=1−SSE/SST，其中 SSE=Σ(y_i−ŷ_i)²，SST=Σ(y_i−ȳ)²。",
+    "R² 越接近 1 说明拟合效果越好；R² 小说明模型解释力弱。"
+  ],
+  "prerequisites": [
+    "math-s071"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_math-gap-007_01",
+      "step": "求预测值与残差",
+      "detail": "由回归方程求每个 x 对应的 ŷ，再算 e=y−ŷ。",
+      "visual": "table"
+    },
+    {
+      "id": "step_math-gap-007_02",
+      "step": "画残差图判断",
+      "detail": "以 x 或 ŷ 为横轴、e 为纵轴画散点，观察是否围绕 0 随机分布。",
+      "visual": "plot"
+    },
+    {
+      "id": "step_math-gap-007_03",
+      "step": "计算 R²",
+      "detail": "算 SSE、SST，代入 R²=1−SSE/SST。",
+      "visual": "formula"
+    },
+    {
+      "id": "step_math-gap-007_04",
+      "step": "比较与结论",
+      "detail": "结合残差图和 R² 判断模型是否合适；有明显趋势则考虑改进模型。",
+      "visual": "flow"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_math-gap-007_01",
+      "wrong": "认为 R² 越大模型一定越能用于预测新数据。",
+      "why": "忽略过拟合、样本范围和异常值影响。",
+      "fix": "结合残差图、样本范围与实际意义判断，不能只看 R²。"
+    },
+    {
+      "id": "mistake_math-gap-007_02",
+      "wrong": "把 SST 与 SSE 混用。",
+      "why": "没有区分总变异与残差平方和。",
+      "fix": "SST=Σ(y−ȳ)²，SSE=Σ(y−ŷ)²，R²=1−SSE/SST。"
+    }
+  ],
+  "hints_ladder": [
+    "残差等于实际值减什么？",
+    "残差图理想状态应该是什么形状？",
+    "R² 公式中 SSE 和 SST 分别表示什么？"
+  ],
+  "example_problems": [
+    {
+      "id": "example_math-gap-007_01",
+      "question": "某组数据 y=(1,2,3)，回归模型预测值 ŷ=(1.1,1.9,3.0)。求残差、SSE、SST 和 R²，并判断拟合效果。",
+      "answer": "残差为 (−0.1,0.1,0)；SSE=0.02，SST=2，R²=0.99，拟合很好。",
+      "steps": [
+        "残差 e=y−ŷ=(-0.1,0.1,0)，平方和 SSE=0.01+0.01+0=0.02。",
+        "均值 ȳ=2，SST=(1−2)²+(2−2)²+(3−2)²=2。",
+        "R²=1−0.02/2=0.99，接近 1，说明模型解释了 99% 的变异。"
+      ],
+      "check": "残差都在 0 附近且很小；R²=0.99∈[0,1]，与残差结论一致。",
+      "variants": [
+        "若 SSE 变为 0.4，R² 为多少？（0.8，拟合变差但仍有解释力）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "table",
+    "plot",
+    "formula"
+  ],
+  "source": "自写讲义；依据人教A版普通高中数学选择性必修第三册“成对数据的统计分析”；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能计算残差并画出残差图",
+    "能用 SSE、SST 计算 R²",
+    "能结合残差图和 R² 评价回归模型"
+  ],
+  "diagnostic": {
+    "prompt": "某组数据 y=(1,2,3)，回归模型预测值 ŷ=(1.1,1.9,3.0)。求残差、SSE、SST 和 R²，并判断拟合效果。",
+    "response_levels": {
+      "gap": "出现典型错误：认为 R² 越大模型一定越能用于预测新数据。（原因：忽略过拟合、样本范围和异常值影响。）",
+      "partial": "能复述部分结论（如：残差 e_i=y_i−ŷ_i，残差图以预测值或自变量为横轴、残差为纵轴。），但步骤不完整或缺少依据与检查。",
+      "full": "残差为 (−0.1,0.1,0)；SSE=0.02，SST=2，R²=0.99，拟合很好。；并能说明依据：残差 e=y−ŷ=(-0.1,0.1,0)，平方和 SSE=0.01+0.01+0=0.02。；检查：残差都在 0 附近且很小；R²=0.99∈[0,1]，与残差结论一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-gap-007_01",
+        "pattern": "认为 R² 越大模型一定越能用于预测新数据。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 R² 越大模型一定越能用于预测新数据。",
+        "next_move": "结合残差图、样本范围与实际意义判断，不能只看 R²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-gap-007_02",
+        "pattern": "把 SST 与 SSE 混用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 SST 与 SSE 混用。",
+        "next_move": "SST=Σ(y−ȳ)²，SSE=Σ(y−ŷ)²，R²=1−SSE/SST。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-s071",
+      "strength": "hard",
+      "reason": "残差和 R² 是在一元线性回归模型与最小二乘估计之后的拟合评价指标。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "残差和 R² 是在一元线性回归模型与最小二乘估计之后的拟合评价指标。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "残差",
+    "残差分析",
+    "残差图",
+    "决定系数",
+    "R²",
+    "R2",
+    "拟合效果",
+    "回归分析"
+  ]
+}

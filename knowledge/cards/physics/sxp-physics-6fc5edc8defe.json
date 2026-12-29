@@ -1,0 +1,245 @@
+{
+  "title": "欧姆定律及同一性：同一段电路、同一时刻再代入",
+  "definition": "欧姆定律说明：在同一导体或同一段电路、同一时刻，电流等于该段两端电压与电阻之比，公式 I=U/R，单位用 A、V、Ω。",
+  "key_points": [
+    "I、U、R必须对应同一导体或同一段电路，不能跨元件混用。",
+    "I、U、R还要取同一时刻；滑片移动前后数据不能交叉代入。",
+    "先把 mA 换成 A、kΩ 换成 Ω，再代入 I=U/R 计算。",
+    "变形式 U=IR、R=U/I 是计算式，不表示电压或电阻由电流决定。",
+    "串联先求总电阻，并联先看各支路电压，再找对应量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境定向",
+      "detail": "从恒温杯的温控流程入手：温度偏离设定值后，控制部分改变加热电路的电流，使加热强弱变化。只讨论九年级已学的电流、电压、电阻和欧姆定律。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6fc5edc8defe_01"
+    },
+    {
+      "step": "建立公式对象",
+      "detail": "把要研究的那一小段电路圈出来，在这段电路上同时标出 U、I、R。公式 I=U/R 中的三个量必须来自这个圈定对象。",
+      "visual": "formula",
+      "id": "step_sxp-physics-6fc5edc8defe_02"
+    },
+    {
+      "step": "三问判同一",
+      "detail": "每次代入前问三句：算谁的电流？电压加在哪一段？这是哪一时刻的数据？三问答不齐，就先补足电路关系，不急着计算。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6fc5edc8defe_03"
+    },
+    {
+      "step": "串联电路示范",
+      "detail": "画电源、开关、电热丝和限流电阻串联的电路。总电压配总电阻求总电流；某电阻两端电压要用该电阻和串联电流计算。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-6fc5edc8defe_04"
+    },
+    {
+      "step": "单位换算与代入",
+      "detail": "把电压换成 V、电流换成 A、电阻换成 Ω，再按“选对象—定时刻—代公式—写单位”的顺序计算，最后用 U=IR 反查。",
+      "visual": "formula",
+      "id": "step_sxp-physics-6fc5edc8defe_05"
+    },
+    {
+      "step": "滑片前后辨析",
+      "detail": "滑片移动会改变接入电阻和电路状态。移动前、后的数据分栏记录；求新状态电流时，只取新状态的电压、电阻和电流。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-6fc5edc8defe_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电源电压直接除以某个用电器的电阻，求串联电路中另一个用电器的电流。",
+      "why": "电压和电阻不属于同一段电路，违反同一性。",
+      "fix": "先找所求电流所在那段；串联可先求总电阻，再用总电压求电流。",
+      "id": "mistake_sxp-physics-6fc5edc8defe_01"
+    },
+    {
+      "wrong": "滑片移动前记下的电压，配移动后的电阻算电流。",
+      "why": "两个量不是同一时刻，电路状态已经改变。",
+      "fix": "重画当前电路，只取同一状态下的数据，再代入公式。",
+      "id": "mistake_sxp-physics-6fc5edc8defe_02"
+    },
+    {
+      "wrong": "把 150 mA 直接代入 I=U/R，与 V、Ω 混用。",
+      "why": "单位未统一，结果会相差 1000 倍。",
+      "fix": "先把 150 mA 换成 0.150 A，再代入并写单位。",
+      "id": "mistake_sxp-physics-6fc5edc8defe_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着代数，先圈定题目问的是哪一段电路的电流、电压或电阻。",
+    "把同一时刻的电路单独画出，给这段电路标上 U、I、R，其余量先放着。",
+    "检查单位与对象：三个量是否同名、同段、同状态，不符合就先用串并联规律换算。"
+  ],
+  "example_problems": [
+    {
+      "question": "某恒温杯的指示灯支路可看成一个定值电阻，阻值为 20 Ω。闭合开关后，测得它两端电压为 3.0 V，求通过指示灯支路的电流。",
+      "answer": "0.15 A",
+      "steps": [
+        "研究对象是指示灯支路，U=3.0 V、R=20 Ω 属于同一段电路、同一时刻。",
+        "单位已是国际单位：V、Ω，直接代入 I=U/R。",
+        "I=3.0 V÷20 Ω=0.15 A。"
+      ],
+      "check": "量纲 V/Ω=A；反算 U=IR=0.15 A×20 Ω=3.0 V，与题给一致。",
+      "variants": [
+        "若该支路电压变为 2.4 V，电阻不变，电流是多少？（0.12 A）",
+        "若电流为 0.10 A、电阻仍为 20 Ω，支路电压是多少？（2.0 V）"
+      ],
+      "id": "example_sxp-physics-6fc5edc8defe_01"
+    },
+    {
+      "question": "恒温杯模拟电路中，电源电压为 12 V，电热丝 R1=30 Ω 与限流电阻 R2=10 Ω 串联。闭合开关后，求电热丝中的电流和限流电阻两端电压。忽略电源和导线电阻。",
+      "answer": "电热丝中的电流为 0.30 A，限流电阻两端电压为 3.0 V。",
+      "steps": [
+        "这是串联电路，电流只有一条路径，I1=I2=I总。",
+        "总电阻 R总=R1+R2=30 Ω+10 Ω=40 Ω。",
+        "对整段串联电路用同一时刻的 U总=12 V、R总=40 Ω，I总=12 V÷40 Ω=0.30 A。",
+        "限流电阻是另一段电路，用它自己的 R2 求电压：U2=I2R2=0.30 A×10 Ω=3.0 V。"
+      ],
+      "check": "电热丝电压 U1=0.30 A×30 Ω=9.0 V；U1+U2=9.0 V+3.0 V=12 V，与电源电压一致。",
+      "variants": [
+        "若限流电阻改为 20 Ω，总电流是多少？（0.24 A）",
+        "若限流电阻改为 20 Ω，它两端电压是多少？（4.8 V）"
+      ],
+      "id": "example_sxp-physics-6fc5edc8defe_02"
+    },
+    {
+      "question": "本题把电热丝看作定值电阻。滑片在某位置时，电热丝两端电压为 6 V，电流为 0.30 A；滑片移到新位置后，电热丝两端电压变为 4 V。求电热丝阻值和新位置下的电流。",
+      "answer": "电热丝阻值为 20 Ω，新位置下的电流为 0.20 A。",
+      "steps": [
+        "先只用第一次同一时刻的数据求阻值：R=U1/I1=6 V÷0.30 A=20 Ω。",
+        "题目说明电热丝视为定值电阻，所以第二次仍用 R=20 Ω。",
+        "第二次取它自己的电压 U2=4 V，I2=U2/R=4 V÷20 Ω=0.20 A。"
+      ],
+      "check": "第一次 0.30 A×20 Ω=6 V；第二次 0.20 A×20 Ω=4 V，两次数据都与各自时刻对应。",
+      "variants": [
+        "若第二次电压为 3 V，电流是多少？（0.15 A）",
+        "若把第一次 6 V 与第二次电流 0.20 A 相除得到 30 Ω，错在哪里？（混用了不同时刻的数据）"
+      ],
+      "id": "example_sxp-physics-6fc5edc8defe_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula"
+  ],
+  "source": "自写讲义；依据欧姆定律、义务教育教科书·物理九年级全一册·第十七章 欧姆定律",
+  "id": "sxp-physics-6fc5edc8defe",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十二章 欧姆定律 · 第六节 设计恒温电热杯",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 05:16:33",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.2",
+        "section_title": "第2节 欧姆定律",
+        "pages": [
+          85,
+          86
+        ],
+        "score": 3.414,
+        "quote": "通过上节课的探究可以发现，通过导体的电流跟导体两端的电压成正比，跟导体的电阻成反比。这是不是普遍规律呢？早在19世纪20年代，德国物理学家欧姆就对电流跟电阻和电压之间的关系进行了大量实验研究，发现对大多数导体而言，上面的规律是成立的，并进一步归纳得出了下面的欧姆定律（Ohm’s law）。（p.85）导体中的电流，跟导体两端的电压成正比，跟导体的电阻成反比。如果用U表示导体两端的电压，R表示导体的电阻，I表示导体中的电流，那么用公式表示就是UI = 欧姆（Georg Simon Ohm, 1787— R 1854）…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.3",
+        "section_title": "第3节 电阻的测量",
+        "pages": [
+          87,
+          93
+        ],
+        "score": 1.974,
+        "quote": "的规律，通过电阻R2的电流和通过电阻R1的电流相等，都等于I。电阻R1 两端的电压U1=I R1，R2两端的电压U2=I R2。根据串联电路电压的规律U = U1 + U2，有U = I R1 + I R2= I（R1 + R2）可求得U 6 V I = = = 0.1 A（p.90）（2）当滑动变阻器接入电路的电阻R3为20 Ω时，通过电阻R1的电 S流I1′和电路的总电流I′。图17.4-2解 （1）根据并联电路电压的特点，电阻R1和R2两端的电压均等于电源两端电压U = 12 V由欧姆定律得U 12 V I1…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：I、U、R必须对应同一导体或同一段电路，不能跨元件混用。",
+    "能在题目情境中运用：I、U、R还要取同一时刻；滑片移动前后数据不能交叉代入。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某恒温杯的指示灯支路可看成一个定值电阻，阻值为 20 Ω。闭合开关后，测得它两端电压为 3.0 V，求通过指示灯支路的电流。",
+    "response_levels": {
+      "gap": "出现典型错误：把电源电压直接除以某个用电器的电阻，求串联电路中另一个用电器的电流。（原因：电压和电阻不属于同一段电路，违反同一性。）",
+      "partial": "能复述部分结论（如：I、U、R必须对应同一导体或同一段电路，不能跨元件混用。），但步骤不完整或缺少依据与检查。",
+      "full": "0.15 A；并能说明依据：研究对象是指示灯支路，U=3.0 V、R=20 Ω 属于同一段电路、同一时刻。；检查：量纲 V/Ω=A；反算 U=IR=0.15 A×20 Ω=3.0 V，与题给一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-6fc5edc8defe_01",
+        "pattern": "把电源电压直接除以某个用电器的电阻，求串联电路中另一个用电器的电流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电源电压直接除以某个用电器的电阻，求串联电路中另一个用电器的电流。",
+        "next_move": "先找所求电流所在那段；串联可先求总电阻，再用总电压求电流。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6fc5edc8defe_02",
+        "pattern": "滑片移动前记下的电压，配移动后的电阻算电流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：滑片移动前记下的电压，配移动后的电阻算电流。",
+        "next_move": "重画当前电路，只取同一状态下的数据，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6fc5edc8defe_03",
+        "pattern": "把 150 mA 直接代入 I=U/R，与 V、Ω 混用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 150 mA 直接代入 I=U/R，与 V、Ω 混用。",
+        "next_move": "先把 150 mA 换成 0.150 A，再代入并写单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:5.2",
+      "page": 85,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第十七章 欧姆定律",
+      "section_title": "第2节 欧姆定律",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.414,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "title": "根据化学式求元素质量比：数原子、乘相对原子质量、再约简",
+  "definition": "根据化学式求元素质量比，就是把各元素的原子个数分别乘其相对原子质量，再把所得数值化成最简整数比。",
+  "key_points": [
+    "先读化学式：确定涉及元素及各原子的总数。",
+    "某元素质量贡献＝相对原子质量×该元素原子总数。",
+    "括号外角标要乘进括号内每种原子，如(OH)₂中O、H各2个。",
+    "把各元素质量贡献同除以共同因数，化成最简整数比。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读式识元素",
+      "detail": "先让学生只读式子：出示H₂O、CO₂、Ca(OH)₂，圈出元素，写出各元素原子个数；遇到括号先保留，不急着算比值。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-ac2b60c8fb40_01"
+    },
+    {
+      "step": "数清原子数",
+      "detail": "用H₂O、CO₂的球棍模型数原子；遇到Ca(OH)₂时把括号看作整体重复，括号外2使O、H都为2个。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-ac2b60c8fb40_02"
+    },
+    {
+      "step": "写出质量贡献",
+      "detail": "列出质量贡献式：某元素数值＝该元素相对原子质量×原子个数。Ca(OH)₂中Ca、O、H分别为40×1、16×2、1×2。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-ac2b60c8fb40_03"
+    },
+    {
+      "step": "按顺序写比并约简",
+      "detail": "按题目指定的元素顺序写比，如Ca:O:H，不要自行调换；再把各项同除以共同因数，得到最简整数比。",
+      "visual": "bars",
+      "id": "step_sxp-chemistry-ac2b60c8fb40_04"
+    },
+    {
+      "step": "流程回顾",
+      "detail": "回看流程：读化学式→数原子→乘相对原子质量→按顺序写比→约简。自查是否漏括号、是否最简。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-ac2b60c8fb40_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把H₂O中氢、氧元素质量比写成2:1。",
+      "why": "把原子个数比当成质量比，没有乘相对原子质量。",
+      "fix": "先算1×2:16×1=2:16，再约成1:8。",
+      "id": "mistake_sxp-chemistry-ac2b60c8fb40_01"
+    },
+    {
+      "wrong": "算Ca(OH)₂时把O算作1个、H算作2个。",
+      "why": "漏看括号外角标对括号内每种原子都起作用。",
+      "fix": "把(OH)₂展开为O₂H₂，O和H均为2个。",
+      "id": "mistake_sxp-chemistry-ac2b60c8fb40_02"
+    },
+    {
+      "wrong": "把12:32直接写成6:16后停住。",
+      "why": "约分不彻底，结果还不是最简整数比。",
+      "fix": "6和16还能同除以2，最终写为3:8。",
+      "id": "mistake_sxp-chemistry-ac2b60c8fb40_03"
+    }
+  ],
+  "hints_ladder": [
+    "先确定题目要求比较的元素顺序，顺序不能随意调换。",
+    "数出各元素原子总数，括号外角标要分配给括号内每一种原子。",
+    "用相对原子质量分别乘原子个数，得到整数后再同除以共同因数；先别写最终比值。"
+  ],
+  "example_problems": [
+    {
+      "question": "求水中氢元素与氧元素的质量比。",
+      "answer": "H:O=1:8",
+      "steps": [
+        "H₂O中H原子数为2，O原子数为1。",
+        "取Ar(H)=1，Ar(O)=16。",
+        "质量贡献：H为1×2=2，O为16×1=16。",
+        "2:16同除以2，得1:8。"
+      ],
+      "check": "反算：1×2=2，16×1=16，2:16与1:8成同倍数关系；相对原子质量只参与比值计算，量纲核对无误。",
+      "variants": [
+        "求过氧化氢H₂O₂中氢、氧元素质量比（1:16）。"
+      ],
+      "id": "example_sxp-chemistry-ac2b60c8fb40_01"
+    },
+    {
+      "question": "求二氧化碳中碳元素与氧元素的质量比。",
+      "answer": "C:O=3:8",
+      "steps": [
+        "CO₂中C原子数为1，O原子数为2。",
+        "取Ar(C)=12，Ar(O)=16。",
+        "质量贡献：C为12×1=12，O为16×2=32。",
+        "12:32同除以4，得3:8。"
+      ],
+      "check": "反算：12:32=3:8；元素顺序按题目C:O书写，没有写成O:C，量纲为质量比。",
+      "variants": [
+        "求一氧化碳CO中碳、氧元素质量比（3:4）。"
+      ],
+      "id": "example_sxp-chemistry-ac2b60c8fb40_02"
+    },
+    {
+      "question": "求氢氧化钙Ca(OH)₂中钙、氧、氢元素的质量比。",
+      "answer": "Ca:O:H=20:16:1",
+      "steps": [
+        "展开(OH)₂：O原子2个，H原子2个，Ca原子1个。",
+        "取Ar(Ca)=40，Ar(O)=16，Ar(H)=1。",
+        "质量贡献：Ca为40×1=40，O为16×2=32，H为1×2=2。",
+        "40:32:2同除以2，得20:16:1。"
+      ],
+      "check": "反算：40:32:2=20:16:1；三种元素顺序与题目一致，括号外角标已计入。",
+      "variants": [
+        "求Mg(OH)₂中镁、氧、氢元素质量比（12:16:1，取Ar(Mg)=24）。"
+      ],
+      "id": "example_sxp-chemistry-ac2b60c8fb40_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据物质的组成与表示、八年级全一册化学目录",
+  "id": "sxp-chemistry-ac2b60c8fb40",
+  "subject": "chemistry",
+  "grade": "八年级全一册",
+  "chapter": "第四单元 自然界的水 · 课题3 物质组成的表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 04:36:05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-17 04:36",
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先读化学式：确定涉及元素及各原子的总数。",
+    "能在题目情境中运用：某元素质量贡献＝相对原子质量×该元素原子总数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求水中氢元素与氧元素的质量比。",
+    "response_levels": {
+      "gap": "出现典型错误：把H₂O中氢、氧元素质量比写成2:1。（原因：把原子个数比当成质量比，没有乘相对原子质量。）",
+      "partial": "能复述部分结论（如：先读化学式：确定涉及元素及各原子的总数。），但步骤不完整或缺少依据与检查。",
+      "full": "H:O=1:8；并能说明依据：H₂O中H原子数为2，O原子数为1。；检查：反算：1×2=2，16×1=16，2:16与1:8成同倍数关系；相对原子质量只参与比值计算，量纲核对无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-ac2b60c8fb40_01",
+        "pattern": "把H₂O中氢、氧元素质量比写成2:1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把H₂O中氢、氧元素质量比写成2:1。",
+        "next_move": "先算1×2:16×1=2:16，再约成1:8。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-ac2b60c8fb40_02",
+        "pattern": "算Ca(OH)₂时把O算作1个、H算作2个。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算Ca(OH)₂时把O算作1个、H算作2个。",
+        "next_move": "把(OH)₂展开为O₂H₂，O和H均为2个。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-ac2b60c8fb40_03",
+        "pattern": "把12:32直接写成6:16后停住。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把12:32直接写成6:16后停住。",
+        "next_move": "6和16还能同除以2，最终写为3:8。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

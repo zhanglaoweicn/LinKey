@@ -1,0 +1,191 @@
+{
+  "title": "二次根式的数值性质：先判非负，再用性质",
+  "definition": "二次根式的数值性质指：√a要求a≥0且自身非负，常用(√a)²=a（a≥0）与√(a²)=|a|来求值化简。",
+  "key_points": [
+    "有意义先看被开方数：根号内必须非负。",
+    "√a 的值非负，不能随意取负号。",
+    "a≥0 时，(√a)²=a；先确认根式有意义。",
+    "√(a²)=|a|，化简先判 a 的正负。",
+    "比较根式大小可先平方，但两边都要非负。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "确认有意义",
+      "detail": "看见根号先停一步：确认根号内是否非负。若根号内是负数，实数范围内这个二次根式没有意义，不能继续套性质。",
+      "visual": "flow",
+      "id": "step_sxp-math-dca149f43365_01"
+    },
+    {
+      "step": "抓住非负性",
+      "detail": "确认有意义后，记住√a代表a的算术平方根，所以它本身≥0。题目若出现√a=-2，先判断符号矛盾。",
+      "visual": "flow",
+      "id": "step_sxp-math-dca149f43365_02"
+    },
+    {
+      "step": "区分平方位置",
+      "detail": "处理平方在根号外时，用(√a)²=a，并把a≥0写在旁边；条件没确认，就不要急着得结论。",
+      "visual": "formula",
+      "id": "step_sxp-math-dca149f43365_03"
+    },
+    {
+      "step": "化简根号内平方",
+      "detail": "处理平方在根号内时，用√(a²)=|a|。接着分两路：a≥0得a，a<0得-a，避免直接去根号出错。",
+      "visual": "flow",
+      "id": "step_sxp-math-dca149f43365_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "把题型连成流程：判有意义→定符号→选性质→化简或求值→回代检查，比较大小也按这个顺序。",
+      "visual": "flow",
+      "id": "step_sxp-math-dca149f43365_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把√9写成±3。",
+      "why": "√9表示9的算术平方根，只取非负值。",
+      "fix": "先写√9=3；只有方程x²=9的解才是±3。",
+      "id": "mistake_sxp-math-dca149f43365_01"
+    },
+    {
+      "wrong": "化简√((x-5)²)时直接写成x-5。",
+      "why": "平方根结果必须非负，x-5可能为负。",
+      "fix": "写成|x-5|，再根据x≥5或x<5去绝对值。",
+      "id": "mistake_sxp-math-dca149f43365_02"
+    },
+    {
+      "wrong": "认为(√a)²=a对任意a都成立。",
+      "why": "a<0时√a在实数范围无意义。",
+      "fix": "先确认a≥0，再用(√a)²=a。",
+      "id": "mistake_sxp-math-dca149f43365_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着算，先找根号里的数和字母要满足什么条件。",
+    "方法：把√(a²)、(√a)²分开看：前者先化绝对值，后者先看a是否非负。",
+    "关键步：先判根号内非负和绝对值内部符号，再代入相应性质，最后检查结果不小于0。"
+  ],
+  "example_problems": [
+    {
+      "question": "求√((-7)²)的值。",
+      "answer": "7",
+      "steps": [
+        "先算根号内：(-7)²=49。",
+        "√49表示49的算术平方根，7²=49且7≥0。",
+        "所以√((-7)²)=7。"
+      ],
+      "check": "7≥0，且7²=49，与被开方数一致，验算通过。",
+      "variants": [
+        "求√((-12)²)的值。（12）",
+        "求√(6²)的值。（6）"
+      ],
+      "id": "example_sxp-math-dca149f43365_01"
+    },
+    {
+      "question": "已知x<4，化简√((x-4)²)。",
+      "answer": "4-x",
+      "steps": [
+        "先用平方在根号内的性质：√((x-4)²)=|x-4|。",
+        "由x<4得x-4<0。",
+        "所以|x-4|=-(x-4)=4-x。"
+      ],
+      "check": "因为x<4，所以4-x>0，符合算术平方根非负；且(4-x)²=(x-4)²，验算通过。",
+      "variants": [
+        "已知x≥4，化简√((x-4)²)。（x-4）",
+        "已知x>3，化简√((3-x)²)。（x-3）"
+      ],
+      "id": "example_sxp-math-dca149f43365_02"
+    },
+    {
+      "question": "已知a≥0，求(√(a+5))²-a的值。",
+      "answer": "5",
+      "steps": [
+        "由a≥0得a+5≥0，根式有意义。",
+        "取m=a+5，由(√m)²=m（m≥0），得(√(a+5))²=a+5。",
+        "原式=(a+5)-a=5。"
+      ],
+      "check": "取a=4，原式为(√9)²-4=9-4=5；结果不再含根号，验算通过。",
+      "variants": [
+        "已知x≥2，求(√(x-2))²-x+2的值。（0）",
+        "已知b≥1，求(√(3b+1))²-3b的值。（1）"
+      ],
+      "id": "example_sxp-math-dca149f43365_03"
+    }
+  ],
+  "visual_needs": [
+    "flow"
+  ],
+  "source": "自写讲义；依据<二次根式的概念与性质>、<八年级上册第3章 二次根式>",
+  "id": "sxp-math-dca149f43365",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第3章 二次根式 · 3.1 二次根式的概念及性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:08:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：有意义先看被开方数：根号内必须非负。",
+    "能在题目情境中运用：√a 的值非负，不能随意取负号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求√((-7)²)的值。",
+    "response_levels": {
+      "gap": "出现典型错误：把√9写成±3。（原因：√9表示9的算术平方根，只取非负值。）",
+      "partial": "能复述部分结论（如：有意义先看被开方数：根号内必须非负。），但步骤不完整或缺少依据与检查。",
+      "full": "7；并能说明依据：先算根号内：(-7)²=49。；检查：7≥0，且7²=49，与被开方数一致，验算通过。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dca149f43365_01",
+        "pattern": "把√9写成±3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把√9写成±3。",
+        "next_move": "先写√9=3；只有方程x²=9的解才是±3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dca149f43365_02",
+        "pattern": "化简√((x-5)²)时直接写成x-5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：化简√((x-5)²)时直接写成x-5。",
+        "next_move": "写成|x-5|，再根据x≥5或x<5去绝对值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dca149f43365_03",
+        "pattern": "认为(√a)²=a对任意a都成立。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为(√a)²=a对任意a都成立。",
+        "next_move": "先确认a≥0，再用(√a)²=a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

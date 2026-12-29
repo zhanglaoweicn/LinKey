@@ -1,0 +1,198 @@
+{
+  "title": "单项式：辨系数与次数，按乘法结构判断",
+  "definition": "单项式是数字与字母只用乘法连接成的式子，单独的数字或字母也算；数字因数叫系数，各字母指数之和叫次数。",
+  "key_points": [
+    "判断看结构：式子中只出现乘法，没有加减，字母不在分母。",
+    "系数要带符号，1和-1可省略；π是数字因数。",
+    "次数等于所有字母指数相加；常数单项式的次数为0。",
+    "单独一个字母的次数是1，不是0。",
+    "书写时数字在前、字母在后，乘号常省略。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认结构",
+      "detail": "先扫描式子中的运算：只有乘法连接数与字母的，才可能是单项式；出现加减号或字母在分母，就先排除。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp01_01"
+    },
+    {
+      "step": "分离数字与字母",
+      "detail": "把式子看成“数字因数×字母部分”。数字因数连同前面的符号一起作为系数；字母部分只保留字母及指数。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp01_02"
+    },
+    {
+      "step": "确定次数",
+      "detail": "逐个字母看右上角指数；没写指数就是1。把所有字母指数相加，得到单项式次数。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp01_03"
+    },
+    {
+      "step": "处理三类特例",
+      "detail": "单独一个数：系数是它本身，次数为0；单独一个字母：系数1，次数1；-x：系数-1，次数1。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp01_04"
+    },
+    {
+      "step": "按流程核对",
+      "detail": "写答案前回看：系数是否含符号、次数是否漏加、字母是否在分母。三项都过关再落笔。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp01_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 -3a²b 的系数写成3",
+      "why": "只看到数字3，漏掉前面的负号",
+      "fix": "先把负号与数字一起圈成-3，再写系数",
+      "id": "mistake_math-j3-c04-kp01_01"
+    },
+    {
+      "wrong": "把 2πr 的次数写成2",
+      "why": "把π误当字母参与指数相加",
+      "fix": "π是确定的数，应归入数字因数，字母只有r，次数为1",
+      "id": "mistake_math-j3-c04-kp01_02"
+    },
+    {
+      "wrong": "认为 1/x 是单项式",
+      "why": "只看到数字1和字母x，忽略x在分母",
+      "fix": "单项式要求字母只在分子中做乘法；字母在分母时先排除",
+      "id": "mistake_math-j3-c04-kp01_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断式子的结构：它是不是只用乘法把数和字母连起来？",
+    "若有数字因数和字母部分，就把数字连同符号单独圈出来。",
+    "再给每个字母标指数，没写的补1，最后相加得到次数。"
+  ],
+  "example_problems": [
+    {
+      "question": "指出下列各式中单项式有哪些，并写出其系数和次数：① -3a²b；② x+y；③ 5；④ 2/x；⑤ mn/3；⑥ -t。",
+      "answer": "单项式为①③⑤⑥；①系数-3、次数3；③系数5、次数0；⑤系数1/3、次数2；⑥系数-1、次数1。",
+      "steps": [
+        "逐项扫描运算：①只有乘法；②含加号，排除；③是单独的数；④字母x在分母，排除；⑤可写成(1/3)mn，只有乘法；⑥是-1与t的积。",
+        "对留下的①③⑤⑥分别找数字因数：①-3；③5；⑤1/3；⑥-1。",
+        "对留下的单项式求字母指数和：①a指数2、b指数1，和为3；③没有字母，和为0；⑤m、n各指数1，和为2；⑥t指数1，和为1。",
+        "汇总：单项式为①③⑤⑥；系数与次数分别为①-3、3，③5、0，⑤1/3、2，⑥-1、1。"
+      ],
+      "check": "回代定义核对：②有加法，④字母在分母，均不符合；①③⑤⑥均只由乘法连接，次数计算无误。",
+      "variants": [
+        "判断 -2x²y 是否为单项式，并写系数与次数。（是；系数-2，次数3）",
+        "判断 (a+b)/2 是否为单项式，并说明理由。（不是；含加法，是两个项的和）"
+      ],
+      "id": "example_math-j3-c04-kp01_01"
+    },
+    {
+      "question": "一个长方形长为 3a，宽为 2b，用单项式表示它的面积，并指出系数和次数。",
+      "answer": "面积为6ab；系数6，次数2。",
+      "steps": [
+        "长方形面积等于长乘宽，列式为 3a·2b。",
+        "数字因数相乘：3×2=6；字母因数相乘：a·b=ab，所以面积为6ab。",
+        "数字因数是6，所以系数为6。",
+        "字母a、b各指数1，指数和为1+1=2，所以次数为2。"
+      ],
+      "check": "取a=2、b=3核对：长6、宽6，面积36；6ab=6×2×3=36，一致。",
+      "variants": [
+        "若长方形长为4m、宽为3n，用单项式表示面积并写系数和次数。（12mn；系数12，次数2）",
+        "若正方形边长为2x，用单项式表示面积并写系数和次数。（4x²；系数4，次数2）"
+      ],
+      "id": "example_math-j3-c04-kp01_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据“代数式”课标条目、人教版七年级上册第二章“整式的加减”目录",
+  "id": "math-j3-c04-kp01",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "整式的加减",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:29",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判断看结构：式子中只出现乘法，没有加减，字母不在分母。",
+    "能在题目情境中运用：系数要带符号，1和-1可省略；π是数字因数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "指出下列各式中单项式有哪些，并写出其系数和次数：① -3a²b；② x+y；③ 5；④ 2/x；⑤ mn/3；⑥ -t。",
+    "response_levels": {
+      "gap": "出现典型错误：把 -3a²b 的系数写成3（原因：只看到数字3，漏掉前面的负号）",
+      "partial": "能复述部分结论（如：判断看结构：式子中只出现乘法，没有加减，字母不在分母。），但步骤不完整或缺少依据与检查。",
+      "full": "单项式为①③⑤⑥；①系数-3、次数3；③系数5、次数0；⑤系数1/3、次数2；⑥系数-1、次数1。；并能说明依据：逐项扫描运算：①只有乘法；②含加号，排除；③是单独的数；④字母x在分母，排除；⑤可写成(1/3)mn，只有乘法；⑥是-1与t的积。；检查：回代定义核对：②有加法，④字母在分母，均不符合；①③⑤⑥均只由乘法连接，次数计算无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c04-kp01_01",
+        "pattern": "把 -3a²b 的系数写成3",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 -3a²b 的系数写成3",
+        "next_move": "先把负号与数字一起圈成-3，再写系数",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp01_02",
+        "pattern": "把 2πr 的次数写成2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 2πr 的次数写成2",
+        "next_move": "π是确定的数，应归入数字因数，字母只有r，次数为1",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp01_03",
+        "pattern": "认为 1/x 是单项式",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 1/x 是单项式",
+        "next_move": "单项式要求字母只在分子中做乘法；字母在分母时先排除",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:2.1",
+      "page": 61,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第二章 整式的加减",
+      "section_title": "２．１整式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.167,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "title": "认识平行四边形的特征：看两组对边，再验平行与相等",
+  "definition": "有两组相对边各自保持平行的四边形称为平行四边形，它的相对边长度也两两相等，换姿势摆放不改变关系。",
+  "key_points": [
+    "判断时先找两组对边：每组都要分别平行。",
+    "两组相对边还分别相等，长边对长边，短边对短边。",
+    "正放、斜放或旋转后，平行和相等关系都不变。",
+    "从一边上一点向对边作垂线，可确定一组底和高。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从生活图形中抽象",
+      "detail": "从推拉门、栅栏或地砖拼缝中找出像“斜框”的图形，只保留四条直边围成的图形，给四个顶点按顺序标号。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1b9d017616f6_01"
+    },
+    {
+      "step": "配出两组相对边",
+      "detail": "把相对的边配成两对，用直尺或三角尺沿边比较方向，看看每一对边是不是始终同方向、不相交。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1b9d017616f6_02"
+    },
+    {
+      "step": "记录边的两类特征",
+      "detail": "再用重合或刻度比较长度：会发现两对相对边各自一样长。把“平行”和“相等”两类发现分开记录。",
+      "visual": "flow",
+      "id": "step_sxp-math-1b9d017616f6_03"
+    },
+    {
+      "step": "变换位置再观察",
+      "detail": "把同一个框正放、斜放、旋转，再检查一次。位置变了，但相对边的平行和长度关系没有变。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1b9d017616f6_04"
+    },
+    {
+      "step": "辨析条件是否齐全",
+      "detail": "只给出一组对边平行时，先别急着判定；继续看另一组对边，条件不齐就不能归入平行四边形。",
+      "visual": "flow",
+      "id": "step_sxp-math-1b9d017616f6_05"
+    },
+    {
+      "step": "认识底和高",
+      "detail": "从一边上选一点，向它的对边画垂线，垂线段就是这条底上的高；换另一组对边，也能得到另一组底和高。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1b9d017616f6_06"
+    },
+    {
+      "step": "用关系式整理结论",
+      "detail": "用关系式记结论：AB∥CD，AD∥BC；AB=CD，AD=BC。符号只是帮我们快速整理，判断仍要看图形条件。",
+      "visual": "formula",
+      "id": "step_sxp-math-1b9d017616f6_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要图形看起来斜，就是平行四边形。",
+      "why": "斜放只是位置变化，关键看两组对边是否分别平行。",
+      "fix": "先找两组对边，再用直尺和三角尺检查平行。",
+      "id": "mistake_sxp-math-1b9d017616f6_01"
+    },
+    {
+      "wrong": "一组对边平行就够了。",
+      "why": "只有一组对边平行的四边形可能是梯形，不符合两组对边都要平行的要求。",
+      "fix": "必须两组对边都分别平行，少一组都不能判定。",
+      "id": "mistake_sxp-math-1b9d017616f6_02"
+    },
+    {
+      "wrong": "把任意一条连接两条对边的线都叫高。",
+      "why": "高必须与底垂直，斜着连到的线段不是高。",
+      "fix": "用三角尺画垂线，标出直角，再说是哪条底上的高。",
+      "id": "mistake_sxp-math-1b9d017616f6_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看边的相对位置，不要只看图形是正放还是斜放。",
+    "给四个顶点标号，把相对的边配成两组，再检查每组是否始终不相交。",
+    "对每组对边都做一次同样的检查；若只查了一组，再回头补查另一组。"
+  ],
+  "example_problems": [
+    {
+      "question": "四边形 ABCD 中，AB 与 CD 平行，AD 与 BC 平行；AB=6厘米，CD=6厘米，AD=4厘米，BC=4厘米。它是平行四边形吗？",
+      "answer": "是；两组对边分别平行，并且两组对边分别相等。",
+      "steps": [
+        "先找相对边：AB 与 CD 是一组，AD 与 BC 是另一组。",
+        "检查平行条件：AB∥CD，AD∥BC，两组都满足。",
+        "检查长度条件：AB=CD=6厘米，AD=BC=4厘米。",
+        "平行和相等两组特征都齐全，所以判断它是平行四边形。"
+      ],
+      "check": "长度对应一致：6厘米对6厘米、4厘米对4厘米；平行条件也两组齐全，没有只查一组。",
+      "variants": [
+        "四边形 MNOP 中，MN∥OP，NO∥MP，它是平行四边形吗？（是）",
+        "四边形 QRST 中，QR∥ST，但 RS 与 TQ 不平行，它是平行四边形吗？（不是）"
+      ],
+      "id": "example_sxp-math-1b9d017616f6_01"
+    },
+    {
+      "question": "一个平行四边形相邻两边长分别是8厘米和5厘米，与8厘米边相对的边长多少？与5厘米边相对的边长多少？",
+      "answer": "分别是8厘米和5厘米。",
+      "steps": [
+        "把相邻两边记作 AB=8厘米，AD=5厘米。",
+        "平行四边形的相对边分别相等，所以 CD=AB=8厘米。",
+        "同理，BC=AD=5厘米。",
+        "因此与8厘米相对的边是8厘米，与5厘米相对的边是5厘米。"
+      ],
+      "check": "两组对边成对比对：8=8，5=5；单位都是厘米。",
+      "variants": [
+        "相邻两边是9厘米和6厘米，与9厘米相对的边是多少？（9厘米）",
+        "一条边长12厘米，它的对边长多少？（12厘米）"
+      ],
+      "id": "example_sxp-math-1b9d017616f6_02"
+    },
+    {
+      "question": "在平行四边形 ABCD 中，AB 与 CD 是一组对边。从 AB 上一点 P 向 CD 作垂线，垂足为 H。PH 是哪种线段？哪条边可以作底？",
+      "answer": "PH 是以 CD 为底的高，CD 这条边可以作底。",
+      "steps": [
+        "点 H 在 CD 上，PH 与 CD 相交成直角。",
+        "高要从一边上的点向对边作垂线，图中 P 在 AB 上，CD 是它的对边。",
+        "垂足 H 所在的边 CD 就是对应的底，PH 是这条底上的高。"
+      ],
+      "check": "检查直角标记：PH⊥CD；检查位置：P 在一组对边的一条边上，H 在另一条边上。",
+      "variants": [
+        "从 CD 上一点向 AB 作垂线，能得到以 AB 为底的高。（是）",
+        "斜着连接 AB 和 CD 的线段一定是高。（不是）"
+      ],
+      "id": "example_sxp-math-1b9d017616f6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形的认识与测量、人教版小学数学四年级上册第五单元《平行四边形和梯形》目录",
+  "id": "sxp-math-1b9d017616f6",
+  "subject": "math",
+  "grade": "四年级上",
+  "chapter": "第五单元 无处不在的图形——多边形的认识 · 信息窗3 平行四边形、梯形及四边形关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 16:34:14",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4a",
+        "book_title": "义务教育教科书·数学四年级上册",
+        "chapter_title": "5 平行四边形和梯形",
+        "section_id": "pep_math_4a:5.1",
+        "section_title": "5 平行四边形和梯形",
+        "pages": [
+          61,
+          75
+        ],
+        "score": 3.486,
+        "quote": "平行四边形和梯形5 我们认识过平行四边形，你能说出在哪些地方见过平行四边形吗？上面各图中都有平行四边形。研究一下，平行四边形的边有什么特点。平行四边形的 对边也相等。对边互相平行。两组对边分别平行的四边形，叫作平行四边形。从平行四边形一条边上的一点向（p.69）对边引一条垂线，这个点和垂足之间 高的线段叫作平行四边形的高，垂足所在的边叫作平行四边形的底。底做一做下面哪些图形是平行四边形？画出每个平行四边形的高。6464（p.69）用四根吸管串成一个长方形，然后用两手捏住长方形的两个6对角，向相反方向拉。两组对边有什…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判断时先找两组对边：每组都要分别平行。",
+    "能在题目情境中运用：两组相对边还分别相等，长边对长边，短边对短边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "四边形 ABCD 中，AB 与 CD 平行，AD 与 BC 平行；AB=6厘米，CD=6厘米，AD=4厘米，BC=4厘米。它是平行四边形吗？",
+    "response_levels": {
+      "gap": "出现典型错误：只要图形看起来斜，就是平行四边形。（原因：斜放只是位置变化，关键看两组对边是否分别平行。）",
+      "partial": "能复述部分结论（如：判断时先找两组对边：每组都要分别平行。），但步骤不完整或缺少依据与检查。",
+      "full": "是；两组对边分别平行，并且两组对边分别相等。；并能说明依据：先找相对边：AB 与 CD 是一组，AD 与 BC 是另一组。；检查：长度对应一致：6厘米对6厘米、4厘米对4厘米；平行条件也两组齐全，没有只查一组。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1b9d017616f6_01",
+        "pattern": "只要图形看起来斜，就是平行四边形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要图形看起来斜，就是平行四边形。",
+        "next_move": "先找两组对边，再用直尺和三角尺检查平行。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1b9d017616f6_02",
+        "pattern": "一组对边平行就够了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：一组对边平行就够了。",
+        "next_move": "必须两组对边都分别平行，少一组都不能判定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1b9d017616f6_03",
+        "pattern": "把任意一条连接两条对边的线都叫高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把任意一条连接两条对边的线都叫高。",
+        "next_move": "用三角尺画垂线，标出直角，再说是哪条底上的高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_4a",
+      "section_id": "pep_math_4a:5.1",
+      "page": 61,
+      "quote": "两组对边分别平行的四边形，叫作平行四边形。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.387
+    }
+  ]
+}

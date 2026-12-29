@@ -1,0 +1,228 @@
+{
+  "title": "螺旋测微器的原理与读数：固定刻度加可动刻度读数法",
+  "definition": "螺旋测微器利用0.5 mm螺距和50等分可动刻度，把旋转量转成直线位移，读数等于固定刻度读数加可动刻度格数乘0.01 mm。",
+  "key_points": [
+    "螺杆转一周，测微螺杆前进或后退0.5 mm。",
+    "可动刻度均分50格，每格对应0.01 mm。",
+    "分度值为0.01 mm；毫米记录常写三位小数。",
+    "读数等于固定刻度读数加可动刻度换算值。",
+    "先看半毫米线，再找基准线对齐的可动格。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立测量需求",
+      "detail": "测金属丝直径时，普通毫米尺分辨不够。用流程看：旋转旋钮→螺杆直线推进→接触金属丝→从两套刻度取数。",
+      "visual": "flow",
+      "id": "step_sxp-physics-c3be02319f26_01"
+    },
+    {
+      "step": "理解放大原理",
+      "detail": "螺杆转一周推进0.5 mm，可动刻度均分50格，所以每格是0.5÷50=0.01 mm，这就是最小分度。",
+      "visual": "formula",
+      "id": "step_sxp-physics-c3be02319f26_02"
+    },
+    {
+      "step": "掌握读数顺序",
+      "detail": "先读固定套筒：整毫米线和半毫米线露出多少算多少；再找基准线对准的可动格数，估读一位后乘0.01 mm。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-c3be02319f26_03"
+    },
+    {
+      "step": "合成并处理单位",
+      "detail": "两部分相加得到直径。结果为毫米时通常保留三位小数；若代入电阻率公式，先把直径和长度换成米。",
+      "visual": "formula",
+      "id": "step_sxp-physics-c3be02319f26_04"
+    },
+    {
+      "step": "规范操作与复核",
+      "detail": "夹持时先粗调，快接触时换微调，轻夹即停；读数前确认基准线清晰，避免把半毫米线漏看。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-c3be02319f26_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只读可动刻度，把对齐格数换算值当作最终直径。",
+      "why": "漏掉固定套筒上已经露出的整毫米和半毫米读数。",
+      "fix": "先读固定套筒，再读可动刻度，最后把两部分相加。",
+      "id": "mistake_sxp-physics-c3be02319f26_01"
+    },
+    {
+      "wrong": "看到可动刻度第35格，就把它写成35 mm。",
+      "why": "可动刻度给的是格数，不是毫米数，必须乘分度值。",
+      "fix": "写成35.0×0.01 mm=0.350 mm，再与固定读数相加。",
+      "id": "mistake_sxp-physics-c3be02319f26_02"
+    },
+    {
+      "wrong": "快接触金属丝时还用粗调旋钮用力拧紧。",
+      "why": "压力不稳定，可能压扁金属丝或损伤测微螺杆。",
+      "fix": "临近接触时改用微调旋钮，听到咔嗒声后停止。",
+      "id": "mistake_sxp-physics-c3be02319f26_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目要求的是直径读数，还是后续计算用的国际单位。",
+    "方法：读数分两段，固定套筒给整毫米和半毫米，可动刻度给不足半毫米的部分。",
+    "关键步：核对半毫米线是否露出，再把基准线对应的可动格数按分度值换算后相加。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编读数题：固定套筒露出3 mm刻线，3.5 mm半刻线未露出；可动刻度第27.0格与基准线对齐。金属丝直径为多少？",
+      "answer": "3.270 mm",
+      "steps": [
+        "固定套筒读数：3.000 mm。",
+        "半毫米线未露出，不再加0.5 mm。",
+        "可动刻度读数：27.0×0.01 mm=0.270 mm。",
+        "总读数：3.000 mm+0.270 mm=3.270 mm。"
+      ],
+      "check": "结果应在3.000 mm与3.500 mm之间；且以毫米记录有三位小数，末位为估读，符合螺旋测微器读数习惯。",
+      "variants": [
+        "固定套筒露出5.5 mm，可动第8.0格对齐（5.580 mm）",
+        "固定套筒露出0 mm且半毫米线未露，可动第46.0格对齐（0.460 mm）"
+      ],
+      "id": "example_sxp-physics-c3be02319f26_01"
+    },
+    {
+      "question": "自编换算题：某次螺旋测微器固定套筒露出2.5 mm，可动刻度第12.0格与基准线对齐。若后续代入电阻率公式，直径应换算成多少米？",
+      "answer": "d=2.620 mm=2.620×10^-3 m",
+      "steps": [
+        "固定套筒读数：2.500 mm。",
+        "可动刻度读数：12.0×0.01 mm=0.120 mm。",
+        "直径读数：2.500 mm+0.120 mm=2.620 mm。",
+        "毫米换米：2.620 mm÷1000=2.620×10^-3 m。"
+      ],
+      "check": "1 mm=10^-3 m，所以数量级为10^-3 m；换算前后有效数字保持一致。",
+      "variants": [
+        "读数为0.980 mm，换成米（9.80×10^-4 m）",
+        "读数为4.135 mm，换成米（4.135×10^-3 m）"
+      ],
+      "id": "example_sxp-physics-c3be02319f26_02"
+    },
+    {
+      "question": "自编纠错题：固定套筒露出4.5 mm，可动刻度第38.0格与基准线对齐。某同学写成4.538 mm，指出错因并给出正确读数。",
+      "answer": "错因是把第38.0格误算成0.038 mm；正确读数为4.880 mm。",
+      "steps": [
+        "固定套筒读数：4.500 mm。",
+        "可动刻度读数应为38.0×0.01 mm=0.380 mm。",
+        "正确总读数：4.500 mm+0.380 mm=4.880 mm。",
+        "原答案4.538 mm比固定读数只多0.038 mm，相当于3.8格。"
+      ],
+      "check": "可动第38.0格约增加0.380 mm，读数应接近4.880 mm；4.538 mm与格数不符。",
+      "variants": [
+        "固定2.0 mm、可动45.0格，若写成2.045 mm，正确读数是多少（2.450 mm）",
+        "固定7.5 mm、可动6.0格，若写成7.506 mm，正确读数是多少（7.560 mm）"
+      ],
+      "id": "example_sxp-physics-c3be02319f26_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "labeled",
+    "formula"
+  ],
+  "source": "自写讲义；依据测量金属丝的电阻率、普通高中教科书·物理必修第三册·第十一章 电路及其应用",
+  "id": "sxp-physics-c3be02319f26",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十章 电路及其应用 · 第三节 测量金属丝的电阻率",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:05:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 1.458,
+        "quote": "0.5 mm＝0.01 mm50 30显然，用螺旋测微器测量可准确到0.01 mm。25读数 读数时，先读固定刻度B上的刻度，如图11. 3-5， 20 0 5观察到B 上的半毫米刻度线已露出，故B 上的读数为 15B E 6.5 mm ；（p.69）用螺旋测微器测量时，当接近电阻丝时，须转动微调旋钮。图11.3-9 用游标卡尺测电阻丝的直径 图11.3-10 用螺旋测微器测电阻丝的直径66 高中物理必修第三册（p.71）11.3-11所示，该导体的长度是多少？某同学用螺旋测微器测量一个圆柱导体的直径，测得读数如图…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：螺杆转一周，测微螺杆前进或后退0.5 mm。",
+    "能在题目情境中运用：可动刻度均分50格，每格对应0.01 mm。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编读数题：固定套筒露出3 mm刻线，3.5 mm半刻线未露出；可动刻度第27.0格与基准线对齐。金属丝直径为多少？",
+    "response_levels": {
+      "gap": "出现典型错误：只读可动刻度，把对齐格数换算值当作最终直径。（原因：漏掉固定套筒上已经露出的整毫米和半毫米读数。）",
+      "partial": "能复述部分结论（如：螺杆转一周，测微螺杆前进或后退0.5 mm。），但步骤不完整或缺少依据与检查。",
+      "full": "3.270 mm；并能说明依据：固定套筒读数：3.000 mm。；检查：结果应在3.000 mm与3.500 mm之间；且以毫米记录有三位小数，末位为估读，符合螺旋测微器读数习惯。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-c3be02319f26_01",
+        "pattern": "只读可动刻度，把对齐格数换算值当作最终直径。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：只读可动刻度，把对齐格数换算值当作最终直径。",
+        "next_move": "先读固定套筒，再读可动刻度，最后把两部分相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-c3be02319f26_02",
+        "pattern": "看到可动刻度第35格，就把它写成35 mm。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到可动刻度第35格，就把它写成35 mm。",
+        "next_move": "写成35.0×0.01 mm=0.350 mm，再与固定读数相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-c3be02319f26_03",
+        "pattern": "快接触金属丝时还用粗调旋钮用力拧紧。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：快接触金属丝时还用粗调旋钮用力拧紧。",
+        "next_move": "临近接触时改用微调旋钮，听到咔嗒声后停止。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十一章 电路及其应用",
+      "section_title": "第十一章 电路及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.458,
+      "review": "mapped"
+    }
+  ]
+}

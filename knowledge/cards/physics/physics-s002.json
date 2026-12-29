@@ -1,0 +1,205 @@
+{
+  "title": "时间 位移：用坐标差求位移，用路径长度求路程",
+  "definition": "时刻是时间轴上的一个点，时间间隔是两点间的一段；位移由初、末位置决定，Δx=x2−x1，有方向，路程是轨迹实际长度，无方向。",
+  "key_points": [
+    "时刻对应时间轴上的点，时间间隔对应一段，单位均为秒(s)，计算时间间隔用Δt=t2−t1。",
+    "位移描述位置变化，Δx=x2−x1，结果的正负表示方向，大小取绝对值，单位米(m)。",
+    "路程是运动轨迹的实际长度，只有大小没有方向；折返运动要分段累加。",
+    "一维运动先规定正方向，位移负号不能丢；单向直线运动中位移大小才等于路程。",
+    "在x-t图中，横轴读时间、纵轴读位置；两点纵坐标差为位移，水平差为时间间隔。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建一维坐标轴",
+      "detail": "先规定正方向和原点，把物体位置用坐标x表示；把各时刻标在时间轴上，时间间隔用Δt=t2−t1计算，单位统一为秒。",
+      "visual": "number-line",
+      "id": "step_physics-s002_01"
+    },
+    {
+      "step": "区分时刻与时间间隔",
+      "detail": "例如“第3 s末”是时刻，“第3 s内”是1 s的时间间隔；读题时圈出初、末时刻，避免把点与段混用。",
+      "visual": "table",
+      "id": "step_physics-s002_02"
+    },
+    {
+      "step": "位移的计算",
+      "detail": "确定初位置x1和末位置x2，位移Δx=x2−x1；正负号表示沿正方向或负方向，回答位移大小要取绝对值并说明方向。",
+      "visual": "formula",
+      "id": "step_physics-s002_03"
+    },
+    {
+      "step": "路程的计算",
+      "detail": "沿实际路径分段量长度后相加；遇到折返必须分段，每段取长度正值，不能直接用末位置减初位置代替路程。",
+      "visual": "flow",
+      "id": "step_physics-s002_04"
+    },
+    {
+      "step": "x-t图像读位移",
+      "detail": "在x-t图中，图线上一点的横坐标是时刻、纵坐标是位置；取初末两点，纵坐标差就是位移，横坐标差是时间间隔。",
+      "visual": "motion-graph",
+      "id": "step_physics-s002_05"
+    },
+    {
+      "step": "综合检查",
+      "detail": "先统一单位，再分别写位移和路程；最后检查位移大小不超过路程，折返题用总位移等于各段位移的代数和核对。",
+      "visual": "chart",
+      "id": "step_physics-s002_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "位移就是物体运动轨迹的长度，路程和位移是一回事。",
+      "why": "位移只看初、末位置，路程看实际路径；折返时路程更长。",
+      "fix": "画坐标轴标出初末位置，位移用Δx=x2−x1；路程分段相加。",
+      "id": "mistake_physics-s002_01"
+    },
+    {
+      "wrong": "位移算出−4 m，就说位移是4 m，方向不用写。",
+      "why": "一维位移的正负表示方向，丢掉负号会丢失方向信息。",
+      "fix": "先规定正方向，保留Δx的符号；回答“大小4 m，方向沿−x”。",
+      "id": "mistake_physics-s002_02"
+    },
+    {
+      "wrong": "把“第3 s末”和“第3 s内”当成同一个时间。",
+      "why": "时刻是时间轴上的点，时间间隔是两点间的一段。",
+      "fix": "在时间轴上标点，遇到“内”用Δt=t2−t1算间隔。",
+      "id": "mistake_physics-s002_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找物体开始和结束的位置，并检查是否规定了正方向。",
+    "位移用末位置减初位置；路程把实际走过的各段长度相加，折返要分段。",
+    "把每一段的初、末坐标逐段写清，注意后一段起点等于前一段终点；最后用位移大小不超过路程自查。"
+  ],
+  "example_problems": [
+    {
+      "question": "一维运动中，规定+x方向为正。物体从x1=−2 m运动到x2=6 m，再从x2=6 m返回到x3=2 m。求第一段、第二段的位移和路程，以及全过程的位移和路程。",
+      "answer": "第一段位移8 m，方向沿+x，路程8 m；第二段位移4 m，方向沿−x，路程4 m；全过程位移4 m，方向沿+x，总路程12 m。",
+      "steps": [
+        "建轴：规定+x为正，标出x1=−2 m、x2=6 m、x3=2 m。",
+        "第一段：Δx1=x2−x1=6−(−2)=8 m，方向沿+x；单向直线运动，路程s1=8 m。",
+        "第二段：初位置取x2=6 m，末位置取x3=2 m，Δx2=x3−x2=2−6=−4 m，负号表示沿−x，大小4 m；路程s2=|2−6|=4 m。",
+        "全过程：Δx总=x3−x1=2−(−2)=4 m，方向沿+x；总路程s总=s1+s2=8+4=12 m。"
+      ],
+      "check": "第二段位移大小4 m≤该段路程4 m；全过程位移大小4 m≤总路程12 m；另用Δx1+Δx2=8+(−4)=4 m核对全过程位移。",
+      "variants": [
+        "物体从x=2 m到x=8 m，再返回到x=5 m，求全过程位移和路程。（全过程位移3 m，方向沿+x；路程9 m）",
+        "物体从x=−3 m到x=1 m，再返回到x=−1 m，求全过程位移和路程。（全过程位移2 m，方向沿+x；路程6 m）"
+      ],
+      "id": "example_physics-s002_01"
+    },
+    {
+      "question": "某物体沿x轴运动，其位置随时间变化如下：t=0时x=0，t=2 s时x=4 m，2~4 s内位置保持x=4 m，t=6 s时x=0。求0~6 s内的位移和路程，并指出哪段时间物体静止。",
+      "answer": "0~6 s位移为0；路程为8 m；2~4 s内静止。",
+      "steps": [
+        "读表/读图：t=0时x1=0，t=6 s时x2=0。",
+        "位移：Δx=x2−x1=0−0=0。",
+        "分段算路程：0~2 s从0到4 m，走4 m；2~4 s位置不变，走0 m；4~6 s从4 m回到0，走4 m。",
+        "总路程s=4+0+4=8 m；2~4 s内x不变，物体静止。"
+      ],
+      "check": "位移大小0≤路程8 m；总路程分段相加，且2~4 s段长度为0，与“静止”一致。",
+      "variants": [
+        "若t=0时x=1 m，t=2 s时x=5 m，2~4 s保持x=5 m，t=6 s时x=1 m，求0~6 s位移和路程。（位移0；路程8 m）",
+        "若t=0时x=0，t=3 s时x=6 m，3~5 s保持x=6 m，t=8 s时x=2 m，求0~8 s位移和路程。（位移2 m，方向沿+x；路程10 m）"
+      ],
+      "id": "example_physics-s002_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "number-line",
+    "formula",
+    "table",
+    "flow",
+    "chart"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“运动的描述”条目、人教版必修第一册第一章“运动的描述”目录",
+  "id": "physics-s002",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "运动的描述",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:25",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：时刻对应时间轴上的点，时间间隔对应一段，单位均为秒(s)，计算时间间隔用Δt=t2−t1。",
+    "能在题目情境中运用：位移描述位置变化，Δx=x2−x1，结果的正负表示方向，大小取绝对值，单位米(m)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一维运动中，规定+x方向为正。物体从x1=−2 m运动到x2=6 m，再从x2=6 m返回到x3=2 m。求第一段、第二段的位移和路程，以及全过程的位移和路程。",
+    "response_levels": {
+      "gap": "出现典型错误：位移就是物体运动轨迹的长度，路程和位移是一回事。（原因：位移只看初、末位置，路程看实际路径；折返时路程更长。）",
+      "partial": "能复述部分结论（如：时刻对应时间轴上的点，时间间隔对应一段，单位均为秒(s)，计算时间间隔用Δt=t2−t1。），但步骤不完整或缺少依据与检查。",
+      "full": "第一段位移8 m，方向沿+x，路程8 m；第二段位移4 m，方向沿−x，路程4 m；全过程位移4 m，方向沿+x，总路程12 m。；并能说明依据：建轴：规定+x为正，标出x1=−2 m、x2=6 m、x3=2 m。；检查：第二段位移大小4 m≤该段路程4 m；全过程位移大小4 m≤总路程12 m；另用Δx1+Δx2=8+(−4)=4 m核对全过程位移。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s002_01",
+        "pattern": "位移就是物体运动轨迹的长度，路程和位移是一回事。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：位移就是物体运动轨迹的长度，路程和位移是一回事。",
+        "next_move": "画坐标轴标出初末位置，位移用Δx=x2−x1；路程分段相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s002_02",
+        "pattern": "位移算出−4 m，就说位移是4 m，方向不用写。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：位移算出−4 m，就说位移是4 m，方向不用写。",
+        "next_move": "先规定正方向，保留Δx的符号；回答“大小4 m，方向沿−x”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s002_03",
+        "pattern": "把“第3 s末”和“第3 s内”当成同一个时间。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把“第3 s末”和“第3 s内”当成同一个时间。",
+        "next_move": "在时间轴上标点，遇到“内”用Δt=t2−t1算间隔。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:1.1",
+      "page": 15,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第一章 运动的描述",
+      "section_title": "第一章 运动的描述",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.908,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "title": "切线的性质与半径构造：见切线先连半径，遇证明先找垂足",
+  "definition": "圆的切线在切点处与过切点的半径互相垂直；解题时把圆心与切点相连，就能把切线条件转成直角关系。",
+  "key_points": [
+    "切线与圆只有一个公共点，这个点叫切点。",
+    "过切点的半径垂直切线，这是“切线→直角”的核心。",
+    "见切线先连圆心与切点，构造半径和直角三角形。",
+    "反向判定：直线过圆上一点且垂直该点半径，就是切线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别切线",
+      "detail": "先看图辨认公共点个数：0个相离，1个相切，2个相交；把唯一公共点标为切点T。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1f78c678c325_01"
+    },
+    {
+      "step": "构造半径",
+      "detail": "在切点T处连接圆心O与T，观察半径OT和切线PT的夹角，归纳出OT⊥PT。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1f78c678c325_02"
+    },
+    {
+      "step": "固化流程",
+      "detail": "把解题动作整理成流程：见切线→找切点→连半径→标直角→选直角三角形或垂线关系。",
+      "visual": "flow",
+      "id": "step_sxp-math-1f78c678c325_03"
+    },
+    {
+      "step": "形成算式",
+      "detail": "若P是切线上一点，T为切点，则三角形OTP是直角三角形，∠OTP=90°；可写OP²=OT²+PT²。",
+      "visual": "formula",
+      "id": "step_sxp-math-1f78c678c325_04"
+    },
+    {
+      "step": "学习判定",
+      "detail": "反过来，若直线经过圆上一点T，且垂直半径OT，则圆心到该直线距离等于半径，因此直线是切线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1f78c678c325_05"
+    },
+    {
+      "step": "易错辨析",
+      "detail": "垂直的对象必须是“过切点的半径”；若把圆心连到切线上的非切点，不能得到切线性质。",
+      "visual": "labeled",
+      "id": "step_sxp-math-1f78c678c325_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到切线就把圆心连到切线上的任意一点，并说这条线垂直切线。",
+      "why": "垂足应是切点；连到非切点没有切线性质支撑。",
+      "fix": "先标切点T，只连OT，并写OT⊥切线。",
+      "id": "mistake_sxp-math-1f78c678c325_01"
+    },
+    {
+      "wrong": "只要一条直线垂直某条半径，就判定它是切线。",
+      "why": "缺少直线经过该半径在圆上的端点这个条件。",
+      "fix": "检查垂足是否为圆上一点，再用判定条件。",
+      "id": "mistake_sxp-math-1f78c678c325_02"
+    },
+    {
+      "wrong": "在直角三角形OTP中把OT当斜边求切线长。",
+      "why": "直角在T，斜边只能是OP。",
+      "fix": "先标∠OTP=90°，再按OP²=OT²+PT²选边列式。",
+      "id": "mistake_sxp-math-1f78c678c325_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题干给的是切线性质，还是需要证明某线是切线；把切点找出来。",
+    "方法：连接圆心与切点，让“切线”转化为垂直关系，再观察是否形成直角三角形。",
+    "关键步：先标出直角和斜边，确定已知量与未知量，再用合适的边长关系推求并检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "圆O的半径为5，点P在圆外，OP=13，PT是圆O的切线，T为切点。求PT的长。",
+      "answer": "12",
+      "steps": [
+        "连接OT。因为PT是切线，T为切点，所以OT⊥PT。",
+        "在直角三角形OTP中，OP是斜边，OT=5，OP=13。",
+        "由勾股关系得PT²=OP²-OT²=13²-5²=169-25=144。",
+        "PT为正数，所以PT=12。"
+      ],
+      "check": "验算：5²+12²=25+144=169=13²；且12<13，符合切线长小于圆心到外点距离的直观。",
+      "variants": [
+        "若半径为7、OP=25，求切线长。（24）",
+        "若切线长为15、半径为8，求OP。（17）"
+      ],
+      "id": "example_sxp-math-1f78c678c325_01"
+    },
+    {
+      "question": "已知圆O的半径为6，直线l经过圆上一点T，且OT⊥l。判断l与圆O的位置关系，并说明理由。",
+      "answer": "l是圆O的切线，与圆O相切。",
+      "steps": [
+        "T在圆O上，所以OT是过T的半径，且OT=6。",
+        "直线l经过T，并且垂直半径OT。",
+        "根据切线判定，经过圆上一点且垂直该点半径的直线是圆的切线。"
+      ],
+      "check": "圆心O到l的垂线段就是OT，长度为6，等于半径，所以l与圆只有一个公共点T。",
+      "variants": [
+        "若OT⊥l但OT=5、半径=6，判断l与圆的位置关系。（相交）",
+        "若圆心到直线l的垂足在圆上且距离圆心10，半径也为10，判断位置关系。（相切）"
+      ],
+      "id": "example_sxp-math-1f78c678c325_02"
+    },
+    {
+      "question": "从圆O外一点P引两条切线PA、PB，切点分别为A、B。已知OA=9，OP=15，求四边形OAPB的面积。",
+      "answer": "108",
+      "steps": [
+        "连接OA、OB。由切线性质，OA⊥PA，OB⊥PB。",
+        "在直角三角形OAP中，OP为斜边，OA=9，OP=15。",
+        "由勾股关系得PA²=OP²-OA²=15²-9²=225-81=144，所以PA=12。",
+        "同理可得PB=12。四边形OAPB由两个直角三角形OAP、OBP组成。",
+        "面积=1/2×OA×PA+1/2×OB×PB=1/2×9×12+1/2×9×12=108。"
+      ],
+      "check": "验算：9-12-15为勾股数，PA=12<OP=15；两个直角三角形面积相加为108，单位是平方单位。",
+      "variants": [
+        "若半径为12、OP=20，则四边形面积为（192）。",
+        "若半径为6、OP=10，则每条切线长为（8），四边形面积为（48）。"
+      ],
+      "id": "example_sxp-math-1f78c678c325_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆的有关性质与位置关系、九年级上册第3章 圆",
+  "id": "sxp-math-1f78c678c325",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.5 点与圆、直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:00:05",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：切线与圆只有一个公共点，这个点叫切点。",
+    "能在题目情境中运用：过切点的半径垂直切线，这是“切线→直角”的核心。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "圆O的半径为5，点P在圆外，OP=13，PT是圆O的切线，T为切点。求PT的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到切线就把圆心连到切线上的任意一点，并说这条线垂直切线。（原因：垂足应是切点；连到非切点没有切线性质支撑。）",
+      "partial": "能复述部分结论（如：切线与圆只有一个公共点，这个点叫切点。），但步骤不完整或缺少依据与检查。",
+      "full": "12；并能说明依据：连接OT。因为PT是切线，T为切点，所以OT⊥PT。；检查：验算：5²+12²=25+144=169=13²；且12<13，符合切线长小于圆心到外点距离的直观。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1f78c678c325_01",
+        "pattern": "看到切线就把圆心连到切线上的任意一点，并说这条线垂直切线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到切线就把圆心连到切线上的任意一点，并说这条线垂直切线。",
+        "next_move": "先标切点T，只连OT，并写OT⊥切线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1f78c678c325_02",
+        "pattern": "只要一条直线垂直某条半径，就判定它是切线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要一条直线垂直某条半径，就判定它是切线。",
+        "next_move": "检查垂足是否为圆上一点，再用判定条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1f78c678c325_03",
+        "pattern": "在直角三角形OTP中把OT当斜边求切线长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在直角三角形OTP中把OT当斜边求切线长。",
+        "next_move": "先标∠OTP=90°，再按OP²=OT²+PT²选边列式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

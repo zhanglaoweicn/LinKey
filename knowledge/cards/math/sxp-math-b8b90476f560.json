@@ -1,0 +1,236 @@
+{
+  "title": "由单调性确定参数：用区间比较锁定参数",
+  "definition": "由单调性定参数，就是把指定区间内任意两点的函数值差按增减方向定号，再整理成含参数的不等式并求范围，最后验端点。",
+  "key_points": [
+    "先圈定题目给定的单调区间，不用只看整体图象。",
+    "固定 x₁<x₂，增函数比较 f(x₂)-f(x₁)>0。",
+    "作差分解后，把任意两点条件转成恒成立问题。",
+    "求范围时核对定义域、端点能否取到和等号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "锁定区间与方向",
+      "detail": "读题时圈出函数在哪个区间递增或递减，以及是严格增还是严格减。单调性只在指定区间内讨论，不能把别处的图象趋势套过来。",
+      "visual": "flow",
+      "id": "step_sxp-math-b8b90476f560_01"
+    },
+    {
+      "step": "写出定义式",
+      "detail": "在指定区间任取 x₁<x₂。若递增，就要求 f(x₂)-f(x₁)>0；若递减，就要求 f(x₂)-f(x₁)<0。先把比较方向定牢。",
+      "visual": "formula",
+      "id": "step_sxp-math-b8b90476f560_02"
+    },
+    {
+      "step": "作差并整理",
+      "detail": "把 f(x₂)-f(x₁) 展开、因式分解，尽量写成“已知正因子×含参数因子”的形式，如 (x₂-x₁)(x₁+x₂-2a)。",
+      "visual": "formula",
+      "id": "step_sxp-math-b8b90476f560_03"
+    },
+    {
+      "step": "转化恒成立",
+      "detail": "由 x₂-x₁>0，只需判断另一因子的符号。把 x₁、x₂ 的取值范围代入，寻找使不等式最难满足的位置。",
+      "visual": "flow",
+      "id": "step_sxp-math-b8b90476f560_04"
+    },
+    {
+      "step": "解参数不等式",
+      "detail": "按不等式步骤移项、合并同类项、化系数为1求参数范围。若边界使严格不等式仍成立，可保留等号。",
+      "visual": "number-line",
+      "id": "step_sxp-math-b8b90476f560_05"
+    },
+    {
+      "step": "回代验算",
+      "detail": "取边界值和区间内一组点检查差的正负，再取一个范围外的参数找反例，确认范围既不多也不少。",
+      "visual": "table",
+      "id": "step_sxp-math-b8b90476f560_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到函数图象整体上升，就判定它在任意给定区间都递增。",
+      "why": "单调性是针对某个区间说的，局部下降趋势会影响结论。",
+      "fix": "先圈出题目区间，只在该区间内取两点比较。",
+      "id": "mistake_sxp-math-b8b90476f560_01"
+    },
+    {
+      "wrong": "设 x₁<x₂ 后，把增函数写成 f(x₁)-f(x₂)>0。",
+      "why": "差值方向搞反，后面的参数符号会整体出错。",
+      "fix": "固定 x₁<x₂，用 f(x₂)-f(x₁)>0 表示递增。",
+      "id": "mistake_sxp-math-b8b90476f560_02"
+    },
+    {
+      "wrong": "二次函数题一律写成 a<2，不考虑区间端点能否取等。",
+      "why": "严格递增要求差大于0，端点取不到时边界参数可能仍成立。",
+      "fix": "检查端点是否属于区间，并用定义式验证边界。",
+      "id": "mistake_sxp-math-b8b90476f560_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先读清楚题目指定的区间和增减要求，把“整个函数”改成“这个区间内的任意两点”。",
+    "方法：设 x₁<x₂，按增减方向写 f(x₂)-f(x₁) 的符号，再作差整理。",
+    "关键步：把任意两点转成区间上的恒成立条件，最后单独检查边界参数是否可取。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：一次函数 f(x)=(2a-3)x+1 在 R 上单调递增，求 a 的取值范围。",
+      "answer": "a>3/2",
+      "steps": [
+        "任取 x₁<x₂，计算 f(x₂)-f(x₁)=[(2a-3)x₂+1]-[(2a-3)x₁+1]=(2a-3)(x₂-x₁)。",
+        "因为 x₂-x₁>0，要使 f(x₂)-f(x₁)>0，必须 2a-3>0。",
+        "移项得 2a>3，化系数为1得 a>3/2。"
+      ],
+      "check": "把 a=2 代入，斜率为1>0，函数递增；把 a=1 代入，斜率为-1<0，不满足，范围方向正确。",
+      "variants": "变式：若 f(x)=(2a-3)x+1 在 R 上单调递减，求 a。（答案：a<3/2）",
+      "id": "example_sxp-math-b8b90476f560_01"
+    },
+    {
+      "question": "自编题：二次函数 f(x)=x²-2ax+3 在 [2,+∞) 上单调递增，求 a 的取值范围。",
+      "answer": "a≤2",
+      "steps": [
+        "任取 2≤x₁<x₂，作差：f(x₂)-f(x₁)=(x₂²-x₁²)-2a(x₂-x₁)=(x₂-x₁)(x₁+x₂-2a)。",
+        "因 x₂-x₁>0，递增要求 x₁+x₂-2a>0 对任意 2≤x₁<x₂ 成立。",
+        "在给定区间内，x₁+x₂ 可以无限接近但不能小于4；要保证差恒为正，需 2a≤4。",
+        "化系数为1得 a≤2。"
+      ],
+      "check": "a=2 时，差=(x₂-x₁)(x₁+x₂-4)>0，成立；a=3 时取 x₁=2，x₂=2.5，差=0.5×(-1.5)=-0.75<0，不成立。",
+      "variants": "变式：若 f(x)=x²-2ax+3 在 [1,+∞) 上单调递增，求 a。（答案：a≤1）",
+      "id": "example_sxp-math-b8b90476f560_02"
+    },
+    {
+      "question": "自编题：分段函数 f(x)=｛(a+1)x-1，x<1；3x-a，x≥1｝ 在 R 上单调递增，求 a 的取值范围。",
+      "answer": "-1<a≤3/2",
+      "steps": [
+        "左段 x<1 要递增，斜率为 a+1，需 a+1>0，移项得 a>-1；右段斜率为3，天然递增。",
+        "再看跨段：任取 x₁<1≤x₂，左段值小于 (a+1)·1-1=a，右段最小值为 f(1)=3-a。",
+        "要使所有左段值都小于右段值，需 a≤3-a；移项得 2a≤3，化系数为1得 a≤3/2。"
+      ],
+      "check": "取 a=3/2，左段逼近1.5但小于1.5，右段最小为1.5，跨段仍严格增；取 a=-1，左段斜率为0，不是严格递增，故排除。",
+      "variants": "变式：若右段改为 4x-a，其他条件不变，求 a。（答案：-1<a≤2）",
+      "id": "example_sxp-math-b8b90476f560_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据函数的基本性质、普通高中教科书·数学必修第一册·第三章 函数的概念与性质·3.2 函数的基本性质",
+  "id": "sxp-math-b8b90476f560",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:29:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.2",
+        "section_title": "3.2 函数的基本性质",
+        "pages": [
+          83,
+          95
+        ],
+        "score": 2.076,
+        "quote": "你能举例说明吗？(2) 函数的单调性是对定义域内某个区间而言的, 你能举出在整个定义域内是单调递增的函数例子吗?你能举出在定义域内的某些区间上单调递增但在另一些区间上单调递减的函数例子吗?（p.84）1. 根据下图说出函数的单调区间及在每一单调区间上的单调性.(第1题)（p.92）证明：(1) 函数  $ y=f(x) $  在区间 I 上单调递增的充要条件是： $ \\forall x_{1}, x_{2}\\in I, x_{1}\\neq x_{2} $ ，都有  $ \\frac{\\Delta y}{\\Delta…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.4",
+        "section_title": "3.4 函数的应用（一）",
+        "pages": [
+          100,
+          110
+        ],
+        "score": 1.964,
+        "quote": "我们学习过的一次函数、二次函数、幂函数等都与现实世界有紧密联系。下面通过一些实例感受它们的广泛应用，体会利用函数模型解决实际问题的过程与方法。例 1 设小王的专项扣除比例、专项附加扣除金额、依法确定的其他扣除金额与 3.1.2 例 8 相同，全年综合所得收入额为 x（单位：元），应缴纳综合所得个税税额为 y（单位：元）.（p.100）在研究这些基本性质时，一般是先从几何直观（观察图象）入手，然后运用自然语言描述函数的图象特征，最后抽象到用数学符号刻画相应的数量特征。研究某个函数的性质，则要利用单调性、奇偶性等定义，…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先圈定题目给定的单调区间，不用只看整体图象。",
+    "能在题目情境中运用：固定 x₁<x₂，增函数比较 f(x₂)-f(x₁)>0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：一次函数 f(x)=(2a-3)x+1 在 R 上单调递增，求 a 的取值范围。",
+    "response_levels": {
+      "gap": "出现典型错误：看到函数图象整体上升，就判定它在任意给定区间都递增。（原因：单调性是针对某个区间说的，局部下降趋势会影响结论。）",
+      "partial": "能复述部分结论（如：先圈定题目给定的单调区间，不用只看整体图象。），但步骤不完整或缺少依据与检查。",
+      "full": "a>3/2；并能说明依据：任取 x₁<x₂，计算 f(x₂)-f(x₁)=[(2a-3)x₂+1]-[(2a-3)x₁+1]=(2a-3)(x₂-x₁)。；检查：把 a=2 代入，斜率为1>0，函数递增；把 a=1 代入，斜率为-1<0，不满足，范围方向正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b8b90476f560_01",
+        "pattern": "看到函数图象整体上升，就判定它在任意给定区间都递增。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到函数图象整体上升，就判定它在任意给定区间都递增。",
+        "next_move": "先圈出题目区间，只在该区间内取两点比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b8b90476f560_02",
+        "pattern": "设 x₁<x₂ 后，把增函数写成 f(x₁)-f(x₂)>0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设 x₁<x₂ 后，把增函数写成 f(x₁)-f(x₂)>0。",
+        "next_move": "固定 x₁<x₂，用 f(x₂)-f(x₁)>0 表示递增。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b8b90476f560_03",
+        "pattern": "二次函数题一律写成 a<2，不考虑区间端点能否取等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：二次函数题一律写成 a<2，不考虑区间端点能否取等。",
+        "next_move": "检查端点是否属于区间，并用定义式验证边界。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.2",
+      "page": 83,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.2 函数的基本性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.076,
+      "review": "mapped"
+    }
+  ]
+}

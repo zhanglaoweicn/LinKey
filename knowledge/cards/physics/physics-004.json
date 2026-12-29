@@ -1,0 +1,188 @@
+{
+  "title": "测量平均速度：用总路程与总时间求平均快慢",
+  "definition": "测量平均速度就是先测出物体通过某段路程的总路程和对应总时间，再用总路程除以总时间，得到这段路程上的平均快慢。",
+  "key_points": [
+    "平均速度描述整段路程的平均快慢，不等于各段速度的算术平均值。",
+    "测路程用刻度尺，测时间用停表；代入公式前把厘米换算成米、秒统一。",
+    "公式 v=s/t 中，s 必须是与 t 对应的总路程，t 是总时间。",
+    "斜面小车实验中起点和终点位置固定，释放小车与开始计时同步。",
+    "同一段路程多次测量取平均，可减小偶然误差。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确要测哪一段",
+      "detail": "先确定小车的起点和终点，明确平均速度对应的是这段总路程，而不是某一瞬间或某一段的速度。",
+      "visual": "labeled",
+      "id": "step_physics-004_01"
+    },
+    {
+      "step": "选器材并设计记录表",
+      "detail": "用刻度尺测路程，用停表测时间；设计表格记录路程s、时间t和平均速度v，并注明单位。",
+      "visual": "table",
+      "id": "step_physics-004_02"
+    },
+    {
+      "step": "规范操作",
+      "detail": "固定斜面，标记起点终点；小车从起点由静止释放，同时开始计时，到终点立即停止计时；重复三次。",
+      "visual": "illustration",
+      "id": "step_physics-004_03"
+    },
+    {
+      "step": "先换算再计算",
+      "detail": "把路程由厘米换算为米，时间用秒；按v=s/t代入总路程和总时间，计算并保留合适有效数字。",
+      "visual": "formula",
+      "id": "step_physics-004_04"
+    },
+    {
+      "step": "看s-t图像",
+      "detail": "在s-t图像中，平均速度对应起点到终点连线的斜率；斜率越大，整段平均速度越大。",
+      "visual": "motion-graph",
+      "id": "step_physics-004_05"
+    },
+    {
+      "step": "分析数据与误差",
+      "detail": "把三次测量结果画成散点或条形图，比较波动；若时间偏小则平均速度偏大，需检查计时起止。",
+      "visual": "plot",
+      "id": "step_physics-004_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把各段速度相加再除以段数当作平均速度。",
+      "why": "平均速度由总路程和总时间决定，不是速度的算术平均。",
+      "fix": "先求总路程和总时间，再用v=s总/t总。",
+      "id": "mistake_physics-004_01"
+    },
+    {
+      "wrong": "路程80 cm、时间4 s，直接写成v=80/4=20 m/s。",
+      "why": "单位未统一，厘米没有换算成米。",
+      "fix": "先换算80 cm=0.80 m，再算v=0.80/4.0=0.20 m/s。",
+      "id": "mistake_physics-004_02"
+    },
+    {
+      "wrong": "计时从小车运动一段时间后才开始，停止计时也滞后。",
+      "why": "测得的t不是全程时间，平均速度会偏大或偏小。",
+      "fix": "释放与开始计时同步，到终点立即停表，重复测量。",
+      "id": "mistake_physics-004_03"
+    }
+  ],
+  "hints_ladder": [
+    "先想清楚：你要测的是哪一段路程上的平均速度？这段路程的起点和终点在哪里？",
+    "再想方法：用什么测路程、什么测时间？记录时先统一成米和秒，避免代入前混单位。",
+    "最后抓关键：用这段总路程除以对应总时间；不要拿各段速度求平均，也不要用某一段路程配全程时间。"
+  ],
+  "example_problems": [
+    {
+      "question": "小车从斜面顶端由静止滑下，用刻度尺测得起点到终点路程为80.0 cm，停表测得全程时间为4.0 s。求小车在这段路程上的平均速度。",
+      "answer": "0.200 m/s（或0.20 m/s）",
+      "steps": [
+        "统一单位：s=80.0 cm=0.800 m，t=4.0 s。",
+        "选公式：平均速度 v=s/t。",
+        "代入计算：v=0.800 m÷4.0 s=0.200 m/s。",
+        "作答：小车在这段路程上的平均速度约为0.200 m/s。"
+      ],
+      "check": "量纲核对：m÷s=m/s；数值核对：0.200 m/s×4.0 s=0.800 m，与路程一致。",
+      "variants": [
+        "变式1：若路程为1.20 m，全程用时6.0 s，平均速度是多少？（0.200 m/s）",
+        "变式2：若前半程0.400 m用2.4 s，后半程0.400 m用1.6 s，全程平均速度是多少？（0.200 m/s）"
+      ],
+      "id": "example_physics-004_01"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "table",
+    "plot",
+    "formula",
+    "labeled",
+    "illustration"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准“机械运动”条目、人教版八年级上册第一章《机械运动》目录",
+  "id": "physics-004",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "机械运动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平均速度描述整段路程的平均快慢，不等于各段速度的算术平均值。",
+    "能在题目情境中运用：测路程用刻度尺，测时间用停表；代入公式前把厘米换算成米、秒统一。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小车从斜面顶端由静止滑下，用刻度尺测得起点到终点路程为80.0 cm，停表测得全程时间为4.0 s。求小车在这段路程上的平均速度。",
+    "response_levels": {
+      "gap": "出现典型错误：把各段速度相加再除以段数当作平均速度。（原因：平均速度由总路程和总时间决定，不是速度的算术平均。）",
+      "partial": "能复述部分结论（如：平均速度描述整段路程的平均快慢，不等于各段速度的算术平均值。），但步骤不完整或缺少依据与检查。",
+      "full": "0.200 m/s（或0.20 m/s）；并能说明依据：统一单位：s=80.0 cm=0.800 m，t=4.0 s。；检查：量纲核对：m÷s=m/s；数值核对：0.200 m/s×4.0 s=0.800 m，与路程一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-004_01",
+        "pattern": "把各段速度相加再除以段数当作平均速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把各段速度相加再除以段数当作平均速度。",
+        "next_move": "先求总路程和总时间，再用v=s总/t总。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-004_02",
+        "pattern": "路程80 cm、时间4 s，直接写成v=80/4=20 m/s。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：路程80 cm、时间4 s，直接写成v=80/4=20 m/s。",
+        "next_move": "先换算80 cm=0.80 m，再算v=0.80/4.0=0.20 m/s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-004_03",
+        "pattern": "计时从小车运动一段时间后才开始，停止计时也滞后。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计时从小车运动一段时间后才开始，停止计时也滞后。",
+        "next_move": "释放与开始计时同步，到终点立即停表，重复测量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:1.4",
+      "page": 28,
+      "book_title": "义务教育教科书·物理八年级上册",
+      "chapter_title": "第一章 机械运动",
+      "section_title": "第4节 测量平均速度",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.563,
+      "review": "mapped"
+    }
+  ]
+}

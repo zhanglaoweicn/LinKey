@@ -1,0 +1,218 @@
+{
+  "title": "牛顿第二定律：受力分析与F合=ma的定量求解",
+  "definition": "物体所受合外力不为零时，其加速度与合外力成正比、与质量成反比，方向与合外力相同，定量关系为F合=ma。",
+  "key_points": [
+    "矢量性：加速度方向与合外力方向相同，不一定与速度方向相同。",
+    "同体性：F合、m、a必须对应同一研究对象，不能张冠李戴。",
+    "瞬时性：合外力改变时，加速度同时改变，二者无时间滞后。",
+    "单位制：列式前把力、质量、加速度统一为N、kg、m/s²。",
+    "解题链：选对象→画受力图→定正方向→求F合→列F合=ma。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确研究对象与运动状态",
+      "detail": "先圈定研究对象，标出速度方向与加速度方向；若加速度方向未知，可先设正方向，再由合力符号判断实际方向。",
+      "visual": "forces",
+      "id": "step_physics-s016_01"
+    },
+    {
+      "step": "用控制变量法建立定量关系",
+      "detail": "保持质量不变改变合力，观察加速度变化；保持合力不变改变质量，观察加速度变化，归纳a与F合成正比、与m成反比。",
+      "visual": "chart",
+      "id": "step_physics-s016_02"
+    },
+    {
+      "step": "写出并理解F合=ma",
+      "detail": "牛顿第二定律把合力、质量、加速度连成等式；计算前把各量换算为国际单位，F合是各力沿正方向的代数和。",
+      "visual": "formula",
+      "id": "step_physics-s016_03"
+    },
+    {
+      "step": "规范受力分析求合力",
+      "detail": "按重力、弹力、摩擦力等逐力画出；沿加速度方向列式，垂直加速度方向合力为零时不必写入方程。",
+      "visual": "forces",
+      "id": "step_physics-s016_04"
+    },
+    {
+      "step": "利用运动图像求加速度再求合力",
+      "detail": "v-t图像斜率表示加速度；先由斜率求a，再用F合=ma求合力，注意斜率正负对应加速度方向。",
+      "visual": "motion-graph",
+      "id": "step_physics-s016_05"
+    },
+    {
+      "step": "规范作答与结果检验",
+      "detail": "写清研究对象、正方向、受力图和方程；解出后检查单位与数量级，并用合力方向核对加速度方向。",
+      "visual": "labeled",
+      "id": "step_physics-s016_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把物体受到的某一个力直接代入F=ma，忽略其他力。",
+      "why": "牛顿第二定律中的F是合外力，不是某个分力。",
+      "fix": "先画受力图，按正方向求各力代数和，再代入F合=ma。",
+      "id": "mistake_physics-s016_01"
+    },
+    {
+      "wrong": "认为加速度方向总与速度方向相同。",
+      "why": "加速度由合外力决定，可与速度同向、反向或成角度。",
+      "fix": "先由合力方向确定加速度方向，再判断物体加速还是减速。",
+      "id": "mistake_physics-s016_02"
+    },
+    {
+      "wrong": "质量用N、力用kg代入公式，或cm/s²未换算成m/s²。",
+      "why": "公式要求F用N、m用kg、a用m/s²。",
+      "fix": "列式前统一国际单位，并在结果中写单位核对。",
+      "id": "mistake_physics-s016_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确定研究对象和正方向，弄清题目要求的是加速度还是合力。",
+    "方法：画受力图，把所有力沿正方向合成，再用F合=ma建立方程。",
+    "关键步：把已知量统一成国际单位，代入前先写F合表达式，解后核对方向与单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "质量2kg的物体放在水平面上，受水平向右拉力10N，同时受水平向左摩擦力2N，g取10N/kg。求物体的加速度。",
+      "answer": "4m/s²，方向水平向右",
+      "steps": [
+        "取物体为研究对象，设水平向右为正方向。",
+        "竖直方向重力20N与支持力20N平衡，合力为零。",
+        "水平方向F合=10N-2N=8N，方向向右。",
+        "由F合=ma得a=F合/m=8N/2kg=4m/s²，方向向右。"
+      ],
+      "check": "8N/2kg=4m/s²，且N/kg=m/s²；竖直方向合力为0，结果合理。",
+      "variants": [
+        "若拉力改为14N、摩擦力仍为2N，其他不变，求加速度。（6m/s²，方向向右）",
+        "若质量改为4kg，拉力10N、摩擦力2N，求加速度。（2m/s²，方向向右）"
+      ],
+      "id": "example_physics-s016_01"
+    },
+    {
+      "question": "质量5kg的物体在竖直方向上受到60N的向上拉力，g取10N/kg。求物体加速度的大小和方向。",
+      "answer": "2m/s²，方向竖直向上",
+      "steps": [
+        "取物体为研究对象，设竖直向上为正方向。",
+        "重力G=mg=5kg×10N/kg=50N，方向竖直向下。",
+        "竖直方向F合=60N-50N=10N，方向向上。",
+        "由F合=ma得a=F合/m=10N/5kg=2m/s²，方向竖直向上。"
+      ],
+      "check": "10N/5kg=2m/s²；重力50N小于拉力60N，合力向上，加速度方向与合力方向一致。",
+      "variants": [
+        "若竖直向上拉力改为55N，其他不变，求加速度。（1m/s²，方向竖直向上）",
+        "若要使物体匀速上升，竖直向上拉力应为多大？（50N）"
+      ],
+      "id": "example_physics-s016_02"
+    },
+    {
+      "question": "质量4kg的物体沿直线运动，其0~2s内的v-t图像为过原点的倾斜直线，速度由0均匀增至8m/s。求0~2s内物体的加速度和所受合外力。",
+      "answer": "a=4m/s²，F合=16N，方向与速度方向相同",
+      "steps": [
+        "v-t图像的斜率表示加速度。",
+        "a=(8m/s-0)/(2s-0)=4m/s²。",
+        "由F合=ma得F合=4kg×4m/s²=16N。",
+        "速度沿正方向增大，加速度与速度同向，故合力也与速度同向。"
+      ],
+      "check": "斜率单位(m/s)/s=m/s²；4kg×4m/s²=16N，量纲为N，结果合理。",
+      "variants": [
+        "若2~4s内速度保持8m/s不变，质量仍为4kg，求合外力。（0N）",
+        "若0~2s内速度由2m/s均匀增至10m/s，质量4kg，求合外力。（16N，方向与速度同向）"
+      ],
+      "id": "example_physics-s016_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "motion-graph",
+    "formula",
+    "chart"
+  ],
+  "source": "自写讲义；依据课程标准“牛顿第二定律”、人教版普通高中教科书物理必修第一册第四章“运动和力的关系”目录",
+  "id": "physics-s016",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "运动和力的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：矢量性：加速度方向与合外力方向相同，不一定与速度方向相同。",
+    "能在题目情境中运用：同体性：F合、m、a必须对应同一研究对象，不能张冠李戴。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "质量2kg的物体放在水平面上，受水平向右拉力10N，同时受水平向左摩擦力2N，g取10N/kg。求物体的加速度。",
+    "response_levels": {
+      "gap": "出现典型错误：把物体受到的某一个力直接代入F=ma，忽略其他力。（原因：牛顿第二定律中的F是合外力，不是某个分力。）",
+      "partial": "能复述部分结论（如：矢量性：加速度方向与合外力方向相同，不一定与速度方向相同。），但步骤不完整或缺少依据与检查。",
+      "full": "4m/s²，方向水平向右；并能说明依据：取物体为研究对象，设水平向右为正方向。；检查：8N/2kg=4m/s²，且N/kg=m/s²；竖直方向合力为0，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s016_01",
+        "pattern": "把物体受到的某一个力直接代入F=ma，忽略其他力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把物体受到的某一个力直接代入F=ma，忽略其他力。",
+        "next_move": "先画受力图，按正方向求各力代数和，再代入F合=ma。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s016_02",
+        "pattern": "认为加速度方向总与速度方向相同。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为加速度方向总与速度方向相同。",
+        "next_move": "先由合力方向确定加速度方向，再判断物体加速还是减速。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s016_03",
+        "pattern": "质量用N、力用kg代入公式，或cm/s²未换算成m/s²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：质量用N、力用kg代入公式，或cm/s²未换算成m/s²。",
+        "next_move": "列式前统一国际单位，并在结果中写单位核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:4.1",
+      "page": 87,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第四章 运动和力的关系",
+      "section_title": "第四章 运动和力的关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.288,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "title": "一般二次式的成圆条件：配方判别三步法",
+  "definition": "一般二次式先化为x²+y²+Dx+Ey+F=0，再配方成平方和；右端为正才表示圆，并可同时读出圆心和半径。",
+  "key_points": [
+    "先查x²、y²系数相同且无xy项，必要时同除系数。",
+    "配方核心：一次项系数取一半后平方，左右同步补。",
+    "标准形右端为正才是圆；为零是点，为负无实点。",
+    "成圆时圆心为(-D/2,-E/2)，半径为√(D²+E²-4F)/2。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先识别二次项：x²、y²系数应相同且没有xy项。若系数同为a且a≠0，先两边同除以a，化成x²+y²+Dx+Ey+F=0。",
+      "visual": "formula",
+      "id": "step_sxp-math-bd3398c6c22b_01"
+    },
+    {
+      "step": 2,
+      "detail": "把一次项按x、y分组，常数移到等号右边。这样左边只留下两个“变量+一次项”的小组，便于分别补成完全平方。",
+      "visual": "flow",
+      "id": "step_sxp-math-bd3398c6c22b_02"
+    },
+    {
+      "step": 3,
+      "detail": "对x²+Dx补(D/2)²，对y²+Ey补(E/2)²；左加了什么，右边也要加什么，等式才不变。",
+      "visual": "formula",
+      "id": "step_sxp-math-bd3398c6c22b_03"
+    },
+    {
+      "step": 4,
+      "detail": "恒等变形后可写成(x+D/2)²+(y+E/2)²=(D²+E²-4F)/4。以后判断图形和读数都看这个式子。",
+      "visual": "formula",
+      "id": "step_sxp-math-bd3398c6c22b_04"
+    },
+    {
+      "step": 5,
+      "detail": "右边表示半径平方：正值时两平方和等于正数，图形是圆；零时只剩一个点；负值时没有实点满足。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bd3398c6c22b_05"
+    },
+    {
+      "step": 6,
+      "detail": "确认成圆后，圆心是(-D/2,-E/2)，半径是右边正数的算术平方根。画图时先标圆心，再用半径定位圆。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bd3398c6c22b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到x²+y²项就直接判定为圆，不配完方。",
+      "why": "有些方程配方后右端为零或负数，对应点或无实点图形，并不是圆。",
+      "fix": "先化为标准形，比较右端与0，再下结论。",
+      "id": "mistake_sxp-math-bd3398c6c22b_01"
+    },
+    {
+      "wrong": "把x²-6x直接配成(x-6)²。",
+      "why": "完全平方取的是一次项系数的一半，不是一次项系数本身。",
+      "fix": "先写成x²-6x+9=(x-3)²，并在右边同步加9。",
+      "id": "mistake_sxp-math-bd3398c6c22b_02"
+    },
+    {
+      "wrong": "遇到2x²+2y²-8x+12y+k=0，直接把-8、12当作D、E套公式。",
+      "why": "二次项系数没有化为1，直接套用会使圆心半径出错。",
+      "fix": "先把方程两边同除以2，再识别D、E、F。",
+      "id": "mistake_sxp-math-bd3398c6c22b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：目标不是直接找圆心，而是把方程改写成两个平方和等于一个数的形式。",
+    "方法：x项和y项分开处理，移项后分别补上一次项系数一半的平方，右边同步变化。",
+    "关键步：观察配方后右边剩下的数属于正、零、负哪一类，再决定是否继续求圆心半径。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断方程x²+y²-6x+4y-12=0是否表示圆；若是，求圆心和半径。",
+      "answer": "表示圆，圆心(3,-2)，半径5。",
+      "steps": [
+        "先移项分组：x²-6x+y²+4y=12。",
+        "两边同时补方：x²-6x+9+y²+4y+4=12+9+4。",
+        "化为标准形：(x-3)²+(y+2)²=25。",
+        "右端25>0，所以表示圆；圆心为(3,-2)，半径为√25=5。"
+      ],
+      "check": "展开(x-3)²+(y+2)²=25得x²-6x+9+y²+4y+4=25，合并常数得到原方程，数值一致。",
+      "variants": [
+        "变式1：x²+y²+8x-2y+17=0（表示点，圆心(-4,1)，半径为0）",
+        "变式2：x²+y²-2x+6y+11=0（不表示圆；配方后右端为-1）"
+      ],
+      "id": "example_sxp-math-bd3398c6c22b_01"
+    },
+    {
+      "question": "已知x²+y²-4x+2y+m=0表示圆，求m的取值范围，并写出圆心与半径。",
+      "answer": "m<5；圆心(2,-1)，半径√(5-m)。",
+      "steps": [
+        "先移项分组：x²-4x+y²+2y=-m。",
+        "补方：x²-4x+4+y²+2y+1=-m+4+1。",
+        "化简：(x-2)²+(y+1)²=5-m。",
+        "要表示圆，右端必须为正，即5-m>0；移项得-m>-5，乘以-1改变不等号方向，得m<5。"
+      ],
+      "check": "取D=-4,E=2,F=m，D²+E²-4F=16+4-4m=20-4m>0，化简为m<5；半径平方(20-4m)/4=5-m，与配方一致。",
+      "variants": [
+        "变式1：m=5时（图形为点(2,-1)，不是圆）",
+        "变式2：m=6时（右端为-1，无实点图形）"
+      ],
+      "id": "example_sxp-math-bd3398c6c22b_02"
+    },
+    {
+      "question": "方程2x²+2y²-8x+12y+k=0表示圆，求k的取值范围，并求圆心和半径。",
+      "answer": "k<26；圆心(2,-3)，半径√(13-k/2)。",
+      "steps": [
+        "先化系数：两边同除以2，得x²+y²-4x+6y+k/2=0。",
+        "移项分组：x²-4x+y²+6y=-k/2。",
+        "补方：x²-4x+4+y²+6y+9=-k/2+13。",
+        "化为(x-2)²+(y+3)²=13-k/2。",
+        "要表示圆，13-k/2>0；移项得-k/2>-13，乘以-2改变不等号方向，得k<26。"
+      ],
+      "check": "化系数后D=-4,E=6,F=k/2，D²+E²-4F=16+36-2k=52-2k；k<26时它为正，半径平方(52-2k)/4=13-k/2。",
+      "variants": [
+        "变式1：k=20时（圆心(2,-3)，半径√3）",
+        "变式2：k=26时（图形为点(2,-3)，不是圆）",
+        "变式3：若方程为2x²+y²-8x+12y=0（不能直接套圆方程判别，因为x²与y²系数不同）"
+      ],
+      "id": "example_sxp-math-bd3398c6c22b_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆与方程的学习要求、普通高中教科书数学选择性必修第一册第二章直线和圆的方程",
+  "id": "sxp-math-bd3398c6c22b",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第2章 圆与方程 · 2.1 圆的方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:50:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.4",
+        "section_title": "2.4 圆的方程",
+        "pages": [
+          87,
+          95
+        ],
+        "score": 1.631,
+        "quote": "例 1 求圆心为 A(2, -3)，半径为 5 的圆的标准方程，并判断点  $ M_{1}(5, -7) $ ， $ M_{2}(-2, -1) $  是否在这个圆上.分析：根据点的坐标与圆的方程的关系，只要判断一个点的坐标是否满足圆的方程，就可以得到这个点是否在圆上.（p.88）所以，形如(2)的方程不一定能通过恒等变形变为圆的标准方程。这表明，形如(2)的方程不一定是圆的方程。探究方程 $x^{2} + y^{2} + Dx + Ey + F = 0$ 中的 $D, E, F$ 满足什么条件时，这个方程表示圆？…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先查x²、y²系数相同且无xy项，必要时同除系数。",
+    "能在题目情境中运用：配方核心：一次项系数取一半后平方，左右同步补。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断方程x²+y²-6x+4y-12=0是否表示圆；若是，求圆心和半径。",
+    "response_levels": {
+      "gap": "出现典型错误：看到x²+y²项就直接判定为圆，不配完方。（原因：有些方程配方后右端为零或负数，对应点或无实点图形，并不是圆。）",
+      "partial": "能复述部分结论（如：先查x²、y²系数相同且无xy项，必要时同除系数。），但步骤不完整或缺少依据与检查。",
+      "full": "表示圆，圆心(3,-2)，半径5。；并能说明依据：先移项分组：x²-6x+y²+4y=12。；检查：展开(x-3)²+(y+2)²=25得x²-6x+9+y²+4y+4=25，合并常数得到原方程，数值一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bd3398c6c22b_01",
+        "pattern": "看到x²+y²项就直接判定为圆，不配完方。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到x²+y²项就直接判定为圆，不配完方。",
+        "next_move": "先化为标准形，比较右端与0，再下结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bd3398c6c22b_02",
+        "pattern": "把x²-6x直接配成(x-6)²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把x²-6x直接配成(x-6)²。",
+        "next_move": "先写成x²-6x+9=(x-3)²，并在右边同步加9。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bd3398c6c22b_03",
+        "pattern": "遇到2x²+2y²-8x+12y+k=0，直接把-8、12当作D、E套公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：遇到2x²+2y²-8x+12y+k=0，直接把-8、12当作D、E套公式。",
+        "next_move": "先把方程两边同除以2，再识别D、E、F。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.4",
+      "page": 87,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.4 圆的方程",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.631,
+      "review": "mapped"
+    }
+  ]
+}

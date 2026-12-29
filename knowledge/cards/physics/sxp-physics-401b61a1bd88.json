@@ -1,0 +1,183 @@
+{
+  "title": "说明利用密度间接测量质量或体积的依据：已知密度时的双向换算",
+  "definition": "同种均匀物质在状态不变时密度确定，利用ρ=m/V可变形为m=ρV或V=m/ρ，从而不必直接称量或量取也能间接求质量或体积。",
+  "key_points": [
+    "依据ρ=m/V，密度把质量与体积联系起来。",
+    "已知密度和体积，用m=ρV间接求质量。",
+    "已知密度和质量，用V=m/ρ间接求体积。",
+    "状态不变、物质均匀时，密度才能作为换算依据。",
+    "单位成套使用：kg、m³、kg/m³或g、cm³、g/cm³。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定位",
+      "detail": "先读题圈出要求的量和已知量，判断研究对象是否为同种均匀物质、状态是否改变。",
+      "visual": "flow",
+      "id": "step_sxp-physics-401b61a1bd88_01"
+    },
+    {
+      "step": "追根溯源",
+      "detail": "由ρ=m/V出发：求质量时把V乘到另一侧，求体积时把ρ除过去，形成两条换算路线。",
+      "visual": "formula",
+      "id": "step_sxp-physics-401b61a1bd88_02"
+    },
+    {
+      "step": "选择路线",
+      "detail": "若给密度和体积，走求质量路线；若给密度和质量，走求体积路线，先写在纸上再算。",
+      "visual": "flow",
+      "id": "step_sxp-physics-401b61a1bd88_03"
+    },
+    {
+      "step": "统一单位",
+      "detail": "按国际单位制整理：质量用kg、体积用m³、密度用kg/m³；厘米制数据先换算再代入。",
+      "visual": "table",
+      "id": "step_sxp-physics-401b61a1bd88_04"
+    },
+    {
+      "step": "规范代入",
+      "detail": "代入时公式、数值、单位一起写，计算结果保留题目要求的合理位数。",
+      "visual": "formula",
+      "id": "step_sxp-physics-401b61a1bd88_05"
+    },
+    {
+      "step": "结果反查",
+      "detail": "最后用原式反查：ρV应回到质量，m/ρ应回到体积；若数量级明显异常，立即重查单位。",
+      "visual": "flow",
+      "id": "step_sxp-physics-401b61a1bd88_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把ρ=m/V记成m=ρ/V，求质量时去除以密度。",
+      "why": "等式变形时没有保持两边同乘V，乘除关系颠倒。",
+      "fix": "从ρ=m/V出发两边同乘V，得到求质量关系；算完用ρV反查。",
+      "id": "mistake_sxp-physics-401b61a1bd88_01"
+    },
+    {
+      "wrong": "密度用kg/m³，体积却直接把cm³的数代入。",
+      "why": "单位没有统一，cm³到m³差10^6，结果会严重偏差。",
+      "fix": "先换成kg、m³、kg/m³这一套国际单位，再代入计算。",
+      "id": "mistake_sxp-physics-401b61a1bd88_02"
+    },
+    {
+      "wrong": "认为不规则物体不能直接量体积，所以也不能用密度求体积。",
+      "why": "混淆直接测量和间接推算；本知识点的条件不是形状规则。",
+      "fix": "只要同种均匀物质密度已知且质量可测，就能用密度关系求体积。",
+      "id": "mistake_sxp-physics-401b61a1bd88_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清要补出的量是质量还是体积，并圈出已有的密度数据。",
+    "方法：回到密度关系式，按未知量做一次等式变形，列出计算式后再代数。",
+    "关键步：代入前把质量和体积统一到国际单位制，算完检查单位是否与被求量一致。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：一块实心铝质模型，密度为2.7×10^3 kg/m³，体积为400 cm³。求它的质量。",
+      "answer": "1.08 kg",
+      "steps": [
+        "把体积换成国际单位制：400 cm³=400×10^-6 m³=4.0×10^-4 m³。",
+        "已知ρ和V，求质量：m=ρV=2.7×10^3 kg/m³×4.0×10^-4 m³=1.08 kg。"
+      ],
+      "check": "量纲：(kg/m³)×m³=kg；数量级：4.0×10^-4 m³乘约10^3 kg/m³，结果约1 kg，合理。",
+      "variants": [
+        "一块同种材料的体积为250 cm³，密度仍为2.7×10^3 kg/m³，求质量（0.675 kg）",
+        "某实心物体密度为0.8×10^3 kg/m³，体积为2.0×10^-3 m³，求质量（1.6 kg）"
+      ],
+      "id": "example_sxp-physics-401b61a1bd88_01"
+    },
+    {
+      "question": "自编题：一只实心陶瓷小摆件质量为0.54 kg，密度为1.8×10^3 kg/m³。求它的体积。",
+      "answer": "3.0×10^-4 m³，合300 cm³",
+      "steps": [
+        "质量已是kg，密度已是kg/m³，符合国际单位制，无需换算。",
+        "已知ρ和m，求体积：V=m/ρ=0.54 kg÷(1.8×10^3 kg/m³)=3.0×10^-4 m³。",
+        "换算为常用体积单位：3.0×10^-4 m³=300 cm³。"
+      ],
+      "check": "量纲：kg÷(kg/m³)=m³；反代：1.8×10^3×3.0×10^-4=0.54 kg，与已知质量一致。",
+      "variants": [
+        "某实心蜡块质量0.18 kg，密度0.9×10^3 kg/m³，求体积（2.0×10^-4 m³）",
+        "某实心石块质量1.2 kg，密度2.4×10^3 kg/m³，求体积（5.0×10^-4 m³）"
+      ],
+      "id": "example_sxp-physics-401b61a1bd88_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据会应用密度公式解决简单问题、八年级物理下册第六章物质的物理属性",
+  "id": "sxp-physics-401b61a1bd88",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第六章 物质的物理属性 · 密度知识的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 07:29:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：依据ρ=m/V，密度把质量与体积联系起来。",
+    "能在题目情境中运用：已知密度和体积，用m=ρV间接求质量。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：一块实心铝质模型，密度为2.7×10^3 kg/m³，体积为400 cm³。求它的质量。",
+    "response_levels": {
+      "gap": "出现典型错误：把ρ=m/V记成m=ρ/V，求质量时去除以密度。（原因：等式变形时没有保持两边同乘V，乘除关系颠倒。）",
+      "partial": "能复述部分结论（如：依据ρ=m/V，密度把质量与体积联系起来。），但步骤不完整或缺少依据与检查。",
+      "full": "1.08 kg；并能说明依据：把体积换成国际单位制：400 cm³=400×10^-6 m³=4.0×10^-4 m³。；检查：量纲：(kg/m³)×m³=kg；数量级：4.0×10^-4 m³乘约10^3 kg/m³，结果约1 kg，合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-401b61a1bd88_01",
+        "pattern": "把ρ=m/V记成m=ρ/V，求质量时去除以密度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把ρ=m/V记成m=ρ/V，求质量时去除以密度。",
+        "next_move": "从ρ=m/V出发两边同乘V，得到求质量关系；算完用ρV反查。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-401b61a1bd88_02",
+        "pattern": "密度用kg/m³，体积却直接把cm³的数代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：密度用kg/m³，体积却直接把cm³的数代入。",
+        "next_move": "先换成kg、m³、kg/m³这一套国际单位，再代入计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-401b61a1bd88_03",
+        "pattern": "认为不规则物体不能直接量体积，所以也不能用密度求体积。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：认为不规则物体不能直接量体积，所以也不能用密度求体积。",
+        "next_move": "只要同种均匀物质密度已知且质量可测，就能用密度关系求体积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

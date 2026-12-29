@@ -1,0 +1,193 @@
+{
+  "title": "点到坐标轴的距离与由距离求坐标：抓绝对值、定符号",
+  "definition": "点P(x,y)到x轴的距离是|y|，到y轴的距离是|x|；反过来，已知到某轴的距离只能先确定对应坐标的绝对值，再结合位置定符号。",
+  "key_points": [
+    "到x轴看纵坐标：距离d=|y|，所以y=±d。",
+    "到y轴看横坐标：距离d=|x|，所以x=±d。",
+    "只给一条距离，另一坐标没有限制，点通常不唯一。",
+    "给象限、坐标轴或符号条件，才能把±改成具体符号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "先看图定位",
+      "detail": "先画出点P(-4,3)，分别向x轴、y轴作垂线。让学生观察：垂线长度就是离开坐标轴的格数；横着离开的是y轴，竖着离开的是x轴。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-27a2ff38c0b1_01"
+    },
+    {
+      "step": "归纳两条公式",
+      "detail": "把点写成P(x,y)。到x轴只比较纵向位置，距离是|y|；到y轴只比较横向位置，距离是|x|。绝对值去掉正负号，保留长度。",
+      "visual": "formula",
+      "id": "step_sxp-math-27a2ff38c0b1_02"
+    },
+    {
+      "step": "把距离转成候选坐标",
+      "detail": "已知到x轴距离为d：先写|y|=d，再得y=±d；已知到y轴距离为d：先写|x|=d，再得x=±d。d为非负长度，d=0时两数同为0。",
+      "visual": "flow",
+      "id": "step_sxp-math-27a2ff38c0b1_03"
+    },
+    {
+      "step": "用位置条件筛符号",
+      "detail": "若题目给出象限或所在轴，就把符号条件补上：第二象限横负纵正，第三象限横负纵负，y轴上横坐标为0。用这些条件筛去不符合的候选点。",
+      "visual": "labeled",
+      "id": "step_sxp-math-27a2ff38c0b1_04"
+    },
+    {
+      "step": "回代检查",
+      "detail": "把候选坐标代回两条公式，检查到指定轴的距离是否相等，再看象限或符号条件是否满足；两项都通过才能确定答案。",
+      "visual": "grid",
+      "id": "step_sxp-math-27a2ff38c0b1_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到“到x轴距离为4”，就写成x=4或x=-4。",
+      "why": "把到x轴的竖直距离误当成横坐标。",
+      "fix": "到x轴看纵坐标，应写|y|=4，再结合条件定y。",
+      "id": "mistake_sxp-math-27a2ff38c0b1_01"
+    },
+    {
+      "wrong": "算出|y|=3后，只写y=3。",
+      "why": "把绝对值当成直接去符号，漏掉相反数。",
+      "fix": "距离对应两个数：y=3或y=-3，有象限条件再筛选。",
+      "id": "mistake_sxp-math-27a2ff38c0b1_02"
+    },
+    {
+      "wrong": "已知到y轴距离为2、纵坐标为-5且点在第三象限，写成(2,-5)。",
+      "why": "漏用第三象限横坐标为负的条件。",
+      "fix": "由|x|=2得x=±2，第三象限取x=-2，答案应为(-2,-5)。",
+      "id": "mistake_sxp-math-27a2ff38c0b1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清问的是到哪条轴，画一条从点垂直落到该轴的线段。",
+    "方法：到x轴用纵坐标的绝对值，到y轴用横坐标的绝对值，把距离转成绝对值式。",
+    "关键步：先由距离写出对应坐标的绝对值式，再得到一正一负两种候选，最后用象限或所在轴筛掉不合条件的点。"
+  ],
+  "example_problems": [
+    {
+      "question": "在平面直角坐标系中，点A(-4,3)到x轴、y轴的距离分别是多少？",
+      "answer": "到x轴的距离为3，到y轴的距离为4。",
+      "steps": [
+        "点A(-4,3)的横坐标是-4，纵坐标是3。",
+        "到x轴的距离看纵坐标，得|3|=3。",
+        "到y轴的距离看横坐标，得|-4|=4。"
+      ],
+      "check": "点A向下作垂线到x轴要走3格，向左作垂线到y轴要走4格；距离均为非负，结果合理。",
+      "variants": [
+        "点C(7,-5)到x轴的距离是多少？（答案：5）",
+        "点D(-2,-6)到y轴的距离是多少？（答案：2）"
+      ],
+      "id": "example_sxp-math-27a2ff38c0b1_01"
+    },
+    {
+      "question": "点P到x轴的距离是5，到y轴的距离是2，且点P在第二象限，求点P的坐标。",
+      "answer": "P(-2,5)。",
+      "steps": [
+        "到x轴距离为5，说明|y|=5，所以y=5或y=-5。",
+        "到y轴距离为2，说明|x|=2，所以x=2或x=-2。",
+        "第二象限内横坐标为负、纵坐标为正，因此取x=-2，y=5。",
+        "所以点P的坐标是(-2,5)。"
+      ],
+      "check": "代回：|y|=|5|=5，|x|=|-2|=2；点(-2,5)横负纵正，确在第二象限。",
+      "variants": [
+        "点Q到x轴的距离是4，到y轴的距离是3，且Q在第三象限，求Q坐标。（答案：(-3,-4)）",
+        "点R到y轴的距离是6，纵坐标为-1，且R在第四象限，求R坐标。（答案：(6,-1)）"
+      ],
+      "id": "example_sxp-math-27a2ff38c0b1_02"
+    },
+    {
+      "question": "点N到y轴的距离是3，纵坐标是-4，求点N可能的坐标。",
+      "answer": "(3,-4)或(-3,-4)。",
+      "steps": [
+        "到y轴的距离看横坐标，因此|x|=3。",
+        "由|x|=3，得x=3或x=-3。",
+        "纵坐标已知为-4，所以两个可能点为(3,-4)和(-3,-4)。"
+      ],
+      "check": "代回：|3|=3、|-3|=3，两个候选到y轴距离都为3；纵坐标都为-4，且题中没有限制横坐标符号，所以两解都保留。",
+      "variants": [
+        "点S到x轴的距离是2，横坐标为7，求S可能的坐标。（答案：(7,2)或(7,-2)）"
+      ],
+      "id": "example_sxp-math-27a2ff38c0b1_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据图形与坐标、七年级上册第五章位置与坐标",
+  "id": "sxp-math-27a2ff38c0b1",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第五章 位置与坐标 · 2 平面直角坐标系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:14:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：到x轴看纵坐标：距离d=|y|，所以y=±d。",
+    "能在题目情境中运用：到y轴看横坐标：距离d=|x|，所以x=±d。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在平面直角坐标系中，点A(-4,3)到x轴、y轴的距离分别是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：看到“到x轴距离为4”，就写成x=4或x=-4。（原因：把到x轴的竖直距离误当成横坐标。）",
+      "partial": "能复述部分结论（如：到x轴看纵坐标：距离d=|y|，所以y=±d。），但步骤不完整或缺少依据与检查。",
+      "full": "到x轴的距离为3，到y轴的距离为4。；并能说明依据：点A(-4,3)的横坐标是-4，纵坐标是3。；检查：点A向下作垂线到x轴要走3格，向左作垂线到y轴要走4格；距离均为非负，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-27a2ff38c0b1_01",
+        "pattern": "看到“到x轴距离为4”，就写成x=4或x=-4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“到x轴距离为4”，就写成x=4或x=-4。",
+        "next_move": "到x轴看纵坐标，应写|y|=4，再结合条件定y。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-27a2ff38c0b1_02",
+        "pattern": "算出|y|=3后，只写y=3。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：算出|y|=3后，只写y=3。",
+        "next_move": "距离对应两个数：y=3或y=-3，有象限条件再筛选。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-27a2ff38c0b1_03",
+        "pattern": "已知到y轴距离为2、纵坐标为-5且点在第三象限，写成(2,-5)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知到y轴距离为2、纵坐标为-5且点在第三象限，写成(2,-5)。",
+        "next_move": "由|x|=2得x=±2，第三象限取x=-2，答案应为(-2,-5)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

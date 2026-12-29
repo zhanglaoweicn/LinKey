@@ -1,0 +1,185 @@
+{
+  "title": "事件包含与相等：按样本点逐项判定关系",
+  "definition": "事件包含是样本点归属关系：若A中每个结果都在B中，则A发生必使B发生，记A⊆B；若A⊆B且B⊆A，则A=B。",
+  "key_points": [
+    "把事件看成样本空间的子集，先写出样本点。",
+    "A⊆B等价于：A发生一定能推出B发生。",
+    "验证包含要逐点检查，不能只凭文字直觉。",
+    "A=B需同时验证A⊆B与B⊆A两个方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "确定样本空间",
+      "detail": "先看一次试验所有可能结果，写成Ω。后面判断事件关系时，所有样本点都从这个Ω中取，避免凭空增加结果。",
+      "visual": "flow",
+      "id": "step_sxp-math-c99458a3e59c_01"
+    },
+    {
+      "step": "把文字事件写成点集",
+      "detail": "把每个事件翻译成样本点组成的集合。例如“出现偶数点”要写成具体点数集合，别只停留在文字描述。",
+      "visual": "table",
+      "id": "step_sxp-math-c99458a3e59c_02"
+    },
+    {
+      "step": "判断包含关系",
+      "detail": "判断A⊆B时，把A中的每个样本点逐一拿到B中检查；全部属于B才算A包含于B，只要有一个不属于，就不能写A⊆B。",
+      "visual": "flow",
+      "id": "step_sxp-math-c99458a3e59c_03"
+    },
+    {
+      "step": "翻译“必然导致”",
+      "detail": "若A发生一定能推出B发生，就是A⊆B；若只是两事件可能同时发生，不能说明包含，两者含义不同。",
+      "visual": "flow",
+      "id": "step_sxp-math-c99458a3e59c_04"
+    },
+    {
+      "step": "判断相等关系",
+      "detail": "判断A=B要走两个方向：先查A⊆B，再查B⊆A。只有两边都成立，才说明两个事件包含的样本点完全相同。",
+      "visual": "flow",
+      "id": "step_sxp-math-c99458a3e59c_05"
+    },
+    {
+      "step": "用图形巩固",
+      "detail": "用圆表示事件：小圆完全在大圆内表示包含；两个圆完全重合表示相等；部分重叠不等于包含，更不等于相等。",
+      "visual": "venn",
+      "id": "step_sxp-math-c99458a3e59c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到A和B有共同样本点，就写A⊆B。",
+      "why": "有共同样本点只说明两事件能同时发生，不保证A的每个样本点都在B中。",
+      "fix": "逐个检查A中的样本点是否全属于B，只要有一个例外就不包含。",
+      "id": "mistake_sxp-math-c99458a3e59c_01"
+    },
+    {
+      "wrong": "验证A⊆B后就说A=B。",
+      "why": "单向包含只说明A不超过B，B中可能还有A没有的样本点。",
+      "fix": "再验证B⊆A，两个方向都成立才写A=B。",
+      "id": "mistake_sxp-math-c99458a3e59c_02"
+    },
+    {
+      "wrong": "把“A不发生”当成“A包含于B”。",
+      "why": "这句话描述的是另一个事件，不是A与B之间的样本点归属关系。",
+      "fix": "先确定描述的是哪个事件，再按样本点逐一判断包含。",
+      "id": "mistake_sxp-math-c99458a3e59c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把试验的所有可能结果列成样本空间，再事件写成样本点集合。",
+    "方法：判断A⊆B时，从A中任取一个样本点，检查它是否也属于B。",
+    "关键步：判断相等时别只看一边，要把A到B、B到A两个方向分别走一遍。"
+  ],
+  "example_problems": [
+    {
+      "question": "掷一枚六面骰一次，约定点数1至6。A={出现偶数点}，B={出现2点、4点或6点}，C={出现大于3的点数}。判断A与B、A与C的关系。",
+      "answer": "A=B；A与C互不包含。",
+      "steps": [
+        "样本空间Ω={1,2,3,4,5,6}。",
+        "A={2,4,6}，B={2,4,6}，C={4,5,6}。",
+        "A中2、4、6都在B中，B中2、4、6都在A中，所以A=B。",
+        "对A与C：2∈A但2∉C，所以A⊄C；5∈C但5∉A，所以C⊄A。"
+      ],
+      "check": "核对文字意义：偶数点恰好是2、4、6；大于3的点数还有5且不含2，所以A与C互不包含。",
+      "variants": [
+        "若D={出现小于4的点数}，判断A与D（A⊄D且D⊄A）。",
+        "若E={出现不小于2的偶数点}，判断A与E（A=E）。"
+      ],
+      "id": "example_sxp-math-c99458a3e59c_01"
+    },
+    {
+      "question": "从编号1至8的卡片中任抽一张。A={抽到3的倍数}，B={抽到偶数}，D={抽到6}。判断A与B、D与A的关系。",
+      "answer": "A⊄B；D⊆A。",
+      "steps": [
+        "样本空间Ω={1,2,3,4,5,6,7,8}。",
+        "A中元素是3的倍数，所以A={3,6}；B={2,4,6,8}；D={6}。",
+        "查A⊆B：3∈A但3∉B，所以A⊄B。",
+        "查D⊆A：D只有6，且6∈A，所以D⊆A。"
+      ],
+      "check": "核对：抽到3满足A但不满足B，故A不包含于B；抽到6必然满足A，故D包含于A。",
+      "variants": [
+        "若F={抽到3或6}，判断A与F（A=F）。",
+        "若G={抽到6或8}，判断G与B（G⊆B）。"
+      ],
+      "id": "example_sxp-math-c99458a3e59c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "venn",
+    "table"
+  ],
+  "source": "自写讲义；依据<概率>、<必修第二册 第15章 概率>",
+  "id": "sxp-math-c99458a3e59c",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第15章 概率 · 15.1 样本空间和随机事件",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:13:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：把事件看成样本空间的子集，先写出样本点。",
+    "能在题目情境中运用：A⊆B等价于：A发生一定能推出B发生。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "掷一枚六面骰一次，约定点数1至6。A={出现偶数点}，B={出现2点、4点或6点}，C={出现大于3的点数}。判断A与B、A与C的关系。",
+    "response_levels": {
+      "gap": "出现典型错误：看到A和B有共同样本点，就写A⊆B。（原因：有共同样本点只说明两事件能同时发生，不保证A的每个样本点都在B中。）",
+      "partial": "能复述部分结论（如：把事件看成样本空间的子集，先写出样本点。），但步骤不完整或缺少依据与检查。",
+      "full": "A=B；A与C互不包含。；并能说明依据：样本空间Ω={1,2,3,4,5,6}。；检查：核对文字意义：偶数点恰好是2、4、6；大于3的点数还有5且不含2，所以A与C互不包含。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c99458a3e59c_01",
+        "pattern": "看到A和B有共同样本点，就写A⊆B。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到A和B有共同样本点，就写A⊆B。",
+        "next_move": "逐个检查A中的样本点是否全属于B，只要有一个例外就不包含。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c99458a3e59c_02",
+        "pattern": "验证A⊆B后就说A=B。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：验证A⊆B后就说A=B。",
+        "next_move": "再验证B⊆A，两个方向都成立才写A=B。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c99458a3e59c_03",
+        "pattern": "把“A不发生”当成“A包含于B”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把“A不发生”当成“A包含于B”。",
+        "next_move": "先确定描述的是哪个事件，再按样本点逐一判断包含。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

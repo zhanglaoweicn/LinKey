@@ -1,0 +1,197 @@
+{
+  "title": "电解池原理与电子守恒计算：判电极、写半反应、算电子",
+  "definition": "电解池是在外电源强迫下使非自发氧化还原发生，阳极接正极失电子被氧化、阴极接负极得电子被还原，且两极电子转移数始终相等。",
+  "key_points": [
+    "电源正极连阳极、负极连阴极；电子由阳极回正极，再由负极入阴极。",
+    "阳极发生氧化，阴极发生还原；先判放电顺序，再配半反应。",
+    "同一串联电路中通过各池的电量相等，核心是n(e⁻)相等。",
+    "计算常用n(e⁻)=|Δ化合价|×n(微粒)，再换算质量或气体体积。",
+    "电子只走外电路，溶液靠离子迁移导电，不能写成电子穿过溶液。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别装置与能量转化",
+      "detail": "从外电源出发判断：电源正极接阳极、负极接阴极；电解池把电能转化为化学能，推动非自发氧化还原发生。",
+      "visual": "circuit",
+      "id": "step_sxp-chemistry-ec58cc00ca22_01"
+    },
+    {
+      "step": "画出粒子运动路径",
+      "detail": "在外电路标电子：阳极失电子回到正极，电源负极送电子到阴极；在溶液中标阳离子向阴极、阴离子向阳极，电子不穿过溶液。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-ec58cc00ca22_02"
+    },
+    {
+      "step": "判定两极反应",
+      "detail": "惰性电极时可先按放电倾向判断：阴极看易得电子的阳离子，阳极看易失电子的阴离子或水；写出并配平两个半反应。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-ec58cc00ca22_03"
+    },
+    {
+      "step": "建立电子守恒式",
+      "detail": "串联电解池像同一条电子通道，通过各池的电量相同；把每极物质的量变化都折合为n(e⁻)，用相等关系连接已知量与未知量。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-ec58cc00ca22_04"
+    },
+    {
+      "step": "完成计量与核对",
+      "detail": "按“已知量→电子量→目标量”计算；检查单位、半反应得失电子数、气体状况与质量守恒，避免把电极系数用反。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-ec58cc00ca22_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电解池阳极当成负极，认为阳极得电子。",
+      "why": "把原电池正负极与电解池阴阳极混用，忽略外电源对电子流向的控制。",
+      "fix": "先找电源正极：正接阳极、负接阴极；阳极氧化、阴极还原。",
+      "id": "mistake_sxp-chemistry-ec58cc00ca22_01"
+    },
+    {
+      "wrong": "写氯化铜溶液阴极反应为2Cl⁻→Cl₂↑+2e⁻。",
+      "why": "把阳极氧化反应写到阴极，混淆了离子迁移方向和得电子对象。",
+      "fix": "阴极只排能得电子的阳离子，Cu²⁺ + 2e⁻ → Cu；氯离子反应在阳极。",
+      "id": "mistake_sxp-chemistry-ec58cc00ca22_02"
+    },
+    {
+      "wrong": "串联电解池中按溶液浓度分配电子数。",
+      "why": "误以为电解质浓度决定通过电量，忽略串联电路中同一电量依次通过各池。",
+      "fix": "串联先设各池n(e⁻)相同，再用半反应系数换算产物量。",
+      "id": "mistake_sxp-chemistry-ec58cc00ca22_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先认外接电源的正负极，再把电解池的阴阳极与反应类型对应。",
+    "方法提示：分别写阴、阳极半反应，标出得电子或失电子数，并画出离子迁移方向。",
+    "关键步提示：把已知量换成n(e⁻)，串联池取同一电子量，再按目标半反应系数回算。"
+  ],
+  "example_problems": [
+    {
+      "question": "用惰性电极电解足量氯化铜溶液，阴极析出6.4 g Cu。求转移电子的物质的量和阳极产生Cl₂在标准状况下的体积。相对原子质量：Cu-64，Cl-35.5；标准状况气体摩尔体积为22.4 L·mol⁻¹。",
+      "answer": "转移电子0.200 mol；阳极产生Cl₂为2.24 L（标准状况）。",
+      "steps": [
+        "n(Cu)=6.4 g ÷ 64 g·mol⁻¹=0.100 mol。",
+        "阴极半反应：Cu²⁺ + 2e⁻ → Cu，所以n(e⁻)=2×0.100 mol=0.200 mol。",
+        "阳极半反应：2Cl⁻ → Cl₂↑ + 2e⁻，所以n(Cl₂)=0.200 mol÷2=0.100 mol。",
+        "V(Cl₂)=0.100 mol×22.4 L·mol⁻¹=2.24 L。"
+      ],
+      "check": "量纲核对：g÷(g·mol⁻¹)=mol，mol×(L·mol⁻¹)=L。按Cu²⁺ + 2Cl⁻ → Cu + Cl₂↑，0.100 mol Cu对应0.100 mol Cl₂；质量核对为6.4 g Cu + 7.1 g Cl₂=13.5 g CuCl₂，与方程式质量比一致。",
+      "variants": [
+        "若阴极析出12.8 g Cu，阳极标准状况Cl₂体积为多少？（4.48 L）",
+        "若阳极收集到1.12 L Cl₂（标准状况），阴极析出Cu质量为多少？（3.2 g）"
+      ],
+      "id": "example_sxp-chemistry-ec58cc00ca22_01"
+    },
+    {
+      "question": "A、B两个电解池串联，A池为足量CuSO₄溶液，B池为足量AgNO₃溶液，均用惰性电极。通电后A池阴极析出3.2 g Cu，求B池阴极析出Ag的质量和A池阳极产生O₂在标准状况下的体积。相对原子质量：H-1，O-16，S-32，Cu-64，Ag-108；标准状况气体摩尔体积为22.4 L·mol⁻¹。",
+      "answer": "B池析出Ag 10.8 g；A池阳极产生O₂ 0.560 L（标准状况）。",
+      "steps": [
+        "串联同电量，先由A池阴极求电子量：n(Cu)=3.2 g÷64 g·mol⁻¹=0.0500 mol；Cu²⁺ + 2e⁻ → Cu，故n(e⁻)=2×0.0500 mol=0.100 mol。",
+        "B池阴极：Ag⁺ + e⁻ → Ag，故n(Ag)=n(e⁻)=0.100 mol，m(Ag)=0.100 mol×108 g·mol⁻¹=10.8 g。",
+        "A池阳极：2H₂O → O₂↑ + 4H⁺ + 4e⁻，故n(O₂)=0.100 mol÷4=0.0250 mol，V(O₂)=0.0250 mol×22.4 L·mol⁻¹=0.560 L。"
+      ],
+      "check": "量纲核对正确；串联电子量核对为A池消耗0.100 mol e⁻，B池消耗0.100 mol e⁻。A池总反应为2CuSO₄ + 2H₂O → 2Cu + O₂↑ + 2H₂SO₄（通电、惰性电极），本题n(Cu):n(O₂)=0.0500:0.0250=2:1；按方程式缩放后反应物质量0.0500×160+0.0500×18=8.90 g，生成物质量3.20+0.800+0.0500×98=8.90 g，质量守恒。",
+      "variants": [
+        "若B池阴极析出21.6 g Ag，A池阴极析出Cu多少？（6.4 g）",
+        "若A池阳极收集1.12 L O₂（标准状况），B池阴极析出Ag多少？（21.6 g）"
+      ],
+      "id": "example_sxp-chemistry-ec58cc00ca22_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "cell-diagram",
+    "circuit",
+    "formula"
+  ],
+  "source": "自写讲义；依据电化学基础、选择性必修1化学反应原理第四章氧化还原反应和电化学目录",
+  "id": "sxp-chemistry-ec58cc00ca22",
+  "subject": "chemistry",
+  "grade": "选择性必修1化学反应原理",
+  "chapter": "第四章 氧化还原反应和电化学 · 4.3 电解池",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 19:54:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电源正极连阳极、负极连阴极；电子由阳极回正极，再由负极入阴极。",
+    "能在题目情境中运用：阳极发生氧化，阴极发生还原；先判放电顺序，再配半反应。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用惰性电极电解足量氯化铜溶液，阴极析出6.4 g Cu。求转移电子的物质的量和阳极产生Cl₂在标准状况下的体积。相对原子质量：Cu-64，Cl-35.5；标准状况气体摩尔体积为22.4 L·mol⁻¹。",
+    "response_levels": {
+      "gap": "出现典型错误：把电解池阳极当成负极，认为阳极得电子。（原因：把原电池正负极与电解池阴阳极混用，忽略外电源对电子流向的控制。）",
+      "partial": "能复述部分结论（如：电源正极连阳极、负极连阴极；电子由阳极回正极，再由负极入阴极。），但步骤不完整或缺少依据与检查。",
+      "full": "转移电子0.200 mol；阳极产生Cl₂为2.24 L（标准状况）。；并能说明依据：n(Cu)=6.4 g ÷ 64 g·mol⁻¹=0.100 mol。；检查：量纲核对：g÷(g·mol⁻¹)=mol，mol×(L·mol⁻¹)=L。按Cu²⁺ + 2Cl⁻ → Cu + Cl₂↑，0.100 mol Cu对应0.100 mol Cl₂；质量核对为6.4 g Cu + 7.1 g Cl₂=13.5 g CuCl₂，与方程式质量比一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-ec58cc00ca22_01",
+        "pattern": "把电解池阳极当成负极，认为阳极得电子。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电解池阳极当成负极，认为阳极得电子。",
+        "next_move": "先找电源正极：正接阳极、负接阴极；阳极氧化、阴极还原。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-ec58cc00ca22_02",
+        "pattern": "写氯化铜溶液阴极反应为2Cl⁻→Cl₂↑+2e⁻。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：写氯化铜溶液阴极反应为2Cl⁻→Cl₂↑+2e⁻。",
+        "next_move": "阴极只排能得电子的阳离子，Cu²⁺ + 2e⁻ → Cu；氯离子反应在阳极。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-ec58cc00ca22_03",
+        "pattern": "串联电解池中按溶液浓度分配电子数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：串联电解池中按溶液浓度分配电子数。",
+        "next_move": "串联先设各池n(e⁻)相同，再用半反应系数换算产物量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:1.2",
+      "page": 5,
+      "book_title": "普通高中教科书·化学选择性必修第一册",
+      "chapter_title": "第四章 化学反应与电能",
+      "section_title": "第二节 电解池",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.074,
+      "review": "mapped"
+    }
+  ]
+}

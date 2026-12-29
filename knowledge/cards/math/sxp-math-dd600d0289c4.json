@@ -1,0 +1,197 @@
+{
+  "title": "等差前n项和的倒序推导：正倒两式相加，配对成公式",
+  "definition": "把等差数列前n项和正写、倒写后相加，利用首尾等距配对和相等，把求和转化为“项数×首末项和÷2”的方法。",
+  "key_points": [
+    "正写S_n，倒写S_n，项的顺序相反但和不变。",
+    "同一列是a_k与a_{n+1-k}，下标和为n+1。",
+    "等差数列中，下标和相同，对应两项和相同。",
+    "两式相加后先算n个相同配对，再除以2。",
+    "得到首末项式后，可代入通项写成含d的形式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察配对",
+      "detail": "先提出问题：逐项相加项数多，能否把首尾绑成一组？让学生观察a_1+a_n、a_2+a_{n-1}的关系。",
+      "visual": "flow",
+      "id": "step_sxp-math-dd600d0289c4_01"
+    },
+    {
+      "step": "正写与倒写",
+      "detail": "设S_n=a_1+a_2+…+a_n；把同一和式倒写成S_n=a_n+a_{n-1}+…+a_1，强调两式左端相等。",
+      "visual": "formula",
+      "id": "step_sxp-math-dd600d0289c4_02"
+    },
+    {
+      "step": "上下对齐",
+      "detail": "把两式上下对齐相加。第1列是a_1+a_n，第2列是a_2+a_{n-1}，每一列都对应一个首尾配对。",
+      "visual": "table",
+      "id": "step_sxp-math-dd600d0289c4_03"
+    },
+    {
+      "step": "说明配对相等",
+      "detail": "由等差通项可算：a_k+a_{n+1-k}=2a_1+(n-1)d，所以各列和相同，都等于a_1+a_n。",
+      "visual": "formula",
+      "id": "step_sxp-math-dd600d0289c4_04"
+    },
+    {
+      "step": "整理求和式",
+      "detail": "共有n列相同配对，两式相加得2S_n=n(a_1+a_n)；最后再把系数2处理掉，得到首末项求和式。",
+      "visual": "formula",
+      "id": "step_sxp-math-dd600d0289c4_05"
+    },
+    {
+      "step": "换用公差表达",
+      "detail": "若题目给公差，可把a_n换成a_1+(n-1)d，整理为S_n=na_1+n(n-1)d/2，便于直接代入计算。",
+      "visual": "formula",
+      "id": "step_sxp-math-dd600d0289c4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "倒写后把右端当成新的和T_n，认为S_n+T_n=2S_n不成立。",
+      "why": "同一个和式倒序排列，左端都表示前n项和，数值相同。",
+      "fix": "统一记为S_n，再把正写、倒写两式相加。",
+      "id": "mistake_sxp-math-dd600d0289c4_01"
+    },
+    {
+      "wrong": "配对时写成a_i+a_i，认为每项都和自己相加。",
+      "why": "上下对齐时，第i列是正序第i项与倒序第i项，下标之和为n+1。",
+      "fix": "先标下标，核对a_k配a_{n+1-k}。",
+      "id": "mistake_sxp-math-dd600d0289c4_02"
+    },
+    {
+      "wrong": "得到2S_n=n(a_1+a_n)后忘记除以2。",
+      "why": "左边是两倍的前n项和，不是S_n本身。",
+      "fix": "最后一步两边同除以2，并检查项数是否合理。",
+      "id": "mistake_sxp-math-dd600d0289c4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先别急着逐项算，看看首尾配对、次首尾配对有没有共同结果。",
+    "方法提示：把S_n正着写一遍，再把同一串项倒着写一遍，上下对齐。",
+    "关键提示：数清对齐后的列数，并说明每一列为什么相等，再处理左边的系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "等差数列{a_n}中，a_1=5，a_12=38，求S_12。",
+      "answer": "258",
+      "steps": [
+        "正写S_12=5+a_2+…+38，倒写S_12=38+a_{11}+…+a_2+5。",
+        "上下相加，下标和均为13，故每列和都是5+38=43，共12列，所以2S_12=12×43=516。",
+        "两边同除以2，得S_12=258。"
+      ],
+      "check": "用首末平均核对：12项的平均数为(5+38)÷2=21.5，21.5×12=258；结果为正且与12项规模相符。",
+      "variants": [
+        "若把a_12改为41，其余不变，则S_12=276。（276）"
+      ],
+      "id": "example_sxp-math-dd600d0289c4_01"
+    },
+    {
+      "question": "等差数列前10项和为125，首项为7，求第10项a_10。",
+      "answer": "18",
+      "steps": [
+        "由倒序相加关系，2S_10=10(a_1+a_10)。",
+        "代入S_10=125、a_1=7，得250=10(7+a_10)。",
+        "展开得250=70+10a_10；移项得250-70=10a_10。",
+        "合并得180=10a_10；两边同除以10，得a_10=18。"
+      ],
+      "check": "回代：S_10=10(7+18)÷2=125，和题设一致；项为整数，符合数列项要求。",
+      "variants": [
+        "若前10项和为145，首项为7，则a_10=22。（22）"
+      ],
+      "id": "example_sxp-math-dd600d0289c4_02"
+    },
+    {
+      "question": "等差数列{a_n}中，a_6=17，a_13=38，求S_18。",
+      "answer": "495",
+      "steps": [
+        "下标配对：6+13=19，1+18=19；等差数列中下标和相同的两项和相同。",
+        "所以a_1+a_18=a_6+a_13=17+38=55。",
+        "由倒序相加关系，S_18=18(a_1+a_18)÷2=18×55÷2=495。"
+      ],
+      "check": "若设首项为a_1、公差为d，则a_6+a_13=2a_1+17d=55；前18项和按首末配对为9×55=495，一致。",
+      "variants": [
+        "若a_6=15，a_13=40，仍求S_18，则结果为495。（495）"
+      ],
+      "id": "example_sxp-math-dd600d0289c4_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据等差数列前n项和、选择性必修第一册第4章数列目录",
+  "id": "sxp-math-dd600d0289c4",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.2 等差数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:59:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：正写S_n，倒写S_n，项的顺序相反但和不变。",
+    "能在题目情境中运用：同一列是a_k与a_{n+1-k}，下标和为n+1。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "等差数列{a_n}中，a_1=5，a_12=38，求S_12。",
+    "response_levels": {
+      "gap": "出现典型错误：倒写后把右端当成新的和T_n，认为S_n+T_n=2S_n不成立。（原因：同一个和式倒序排列，左端都表示前n项和，数值相同。）",
+      "partial": "能复述部分结论（如：正写S_n，倒写S_n，项的顺序相反但和不变。），但步骤不完整或缺少依据与检查。",
+      "full": "258；并能说明依据：正写S_12=5+a_2+…+38，倒写S_12=38+a_{11}+…+a_2+5。；检查：用首末平均核对：12项的平均数为(5+38)÷2=21.5，21.5×12=258；结果为正且与12项规模相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dd600d0289c4_01",
+        "pattern": "倒写后把右端当成新的和T_n，认为S_n+T_n=2S_n不成立。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：倒写后把右端当成新的和T_n，认为S_n+T_n=2S_n不成立。",
+        "next_move": "统一记为S_n，再把正写、倒写两式相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dd600d0289c4_02",
+        "pattern": "配对时写成a_i+a_i，认为每项都和自己相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：配对时写成a_i+a_i，认为每项都和自己相加。",
+        "next_move": "先标下标，核对a_k配a_{n+1-k}。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dd600d0289c4_03",
+        "pattern": "得到2S_n=n(a_1+a_n)后忘记除以2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：得到2S_n=n(a_1+a_n)后忘记除以2。",
+        "next_move": "最后一步两边同除以2，并检查项数是否合理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

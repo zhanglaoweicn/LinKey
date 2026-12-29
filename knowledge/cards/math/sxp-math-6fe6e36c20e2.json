@@ -1,0 +1,185 @@
+{
+  "title": "角平分线的判定：内部等垂距：用双垂线锁定角平分线",
+  "definition": "若一点在角的内部，并且到这个角两边所在直线的垂线段长度相等，那么这点在这个角的角平分线上。",
+  "key_points": [
+    "先确认点在角的内部，外部情形不能直接套用。",
+    "到两边的距离指垂线段长度，斜着连到边上的线段不算。",
+    "核心是两条垂线段相等，不是两条普通连线相等。",
+    "判定后可推出顶点与该点的连线平分原角。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：认清判定对象",
+      "detail": "先看题目给出的点是否在角的内部，再找它到角的两边分别作出的垂线段；这是能否套用判定的第一关。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6fe6e36c20e2_01"
+    },
+    {
+      "step": "第2步：补出两条垂线",
+      "detail": "过点P向OA、OB所在直线作垂线，垂足记为C、D，于是PC、PD分别表示P到两边所在直线的距离。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6fe6e36c20e2_02"
+    },
+    {
+      "step": "第3步：整理判定条件",
+      "detail": "把条件写成简短形式：P在角内部，PC⊥OA，PD⊥OB，且PC=PD。此时两条垂线段等长，形成等垂距。",
+      "visual": "formula",
+      "id": "step_sxp-math-6fe6e36c20e2_03"
+    },
+    {
+      "step": "第4步：连接顶点与内部点",
+      "detail": "连接OP。在直角三角形△OPC和△OPD中，OP是公共斜边，PC=PD，可用斜边和直角边分别相等判定两三角形全等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6fe6e36c20e2_04"
+    },
+    {
+      "step": "第5步：由全等转向角相等",
+      "detail": "由两个直角三角形全等得到∠COP=∠POD，也就是OP把∠AOB分成两个相等的角，完成判定。",
+      "visual": "flow",
+      "id": "step_sxp-math-6fe6e36c20e2_05"
+    },
+    {
+      "step": "第6步：回查易漏条件",
+      "detail": "最后核对：点是否在角内、是否两边都作垂线、比较的是否为垂线段；少一项都不能直接下结论。",
+      "visual": "labeled",
+      "id": "step_sxp-math-6fe6e36c20e2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到PA=PB，就说点P在∠AOB的角平分线上。",
+      "why": "PA、PB未必垂直于角的两边，等的是普通连线，不是到两边的垂线段。",
+      "fix": "先过P分别向两边所在直线作垂线，再比较两条垂线段长度。",
+      "id": "mistake_sxp-math-6fe6e36c20e2_01"
+    },
+    {
+      "wrong": "点P在角的外部，PC=PD，就直接说OP是原角的角平分线。",
+      "why": "判定要求点在角的内部；外部等距不能保证得到原角内部的平分线。",
+      "fix": "先判断P的位置，只有在角内部时才能使用本判定。",
+      "id": "mistake_sxp-math-6fe6e36c20e2_02"
+    },
+    {
+      "wrong": "只作一条垂线，量出一段长度后就下判定结论。",
+      "why": "等垂距需要与角的两边都比较，只量一边缺少关键条件。",
+      "fix": "两边各作一条垂线，确认两条垂线段长度相等后再判定。",
+      "id": "mistake_sxp-math-6fe6e36c20e2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住“到两边的距离”，它只能理解为垂线段的长度。",
+    "方法：从所给点向角的两边所在直线分别作垂线，并把两条垂线段标出来。",
+    "关键步：连接点与角的顶点，比较两个直角三角形的斜边和已知相等的直角边。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知点P在∠AOB内部，PC⊥OA于C，PD⊥OB于D，且PC=PD=3 cm。若∠AOP=28°，求∠AOB。",
+      "answer": "56°",
+      "steps": [
+        "1. P在∠AOB内部，PC、PD分别是它到两边所在直线的垂线段。",
+        "2. 又因为PC=PD=3 cm，所以P满足内部等垂距的判定条件。",
+        "3. 由判定可知OP平分∠AOB，因此∠POB=∠AOP=28°。",
+        "4. ∠AOB=∠AOP+∠POB=28°+28°=56°。"
+      ],
+      "check": "两条垂线段同为3 cm，单位一致；角度加法28°+28°=56°，与判定得到的两个相等小角一致。",
+      "variants": [
+        "若∠AOP=36°，其余条件不变，求∠AOB。（72°）",
+        "若∠AOB=84°，其余条件不变，求∠AOP。（42°）"
+      ],
+      "id": "example_sxp-math-6fe6e36c20e2_01"
+    },
+    {
+      "question": "小明想证明OP平分∠AOB。他只写出PM⊥OA、PN⊥OB、PM=PN，就下结论。请指出缺少的条件，并补全判断。",
+      "answer": "缺少“点P在∠AOB内部”；补上后，可由内部等垂距判定OP平分∠AOB。",
+      "steps": [
+        "1. PM⊥OA、PN⊥OB、PM=PN只能说明P到两条边所在直线的垂线段相等。",
+        "2. 本判定还要求P在被判定的角内部，否则不能保证得到原角的平分线。",
+        "3. 补上P在∠AOB内部后，PM、PN就是P到角两边的等垂距线段。",
+        "4. 因此OP平分∠AOB。"
+      ],
+      "check": "补全后的条件依次对应内部、垂直、垂线段相等，与判定条件逐项吻合；原写法少了“内部”这一项。",
+      "variants": [
+        "若P在角外，且PM⊥OA、PN⊥OB、PM=PN，能直接判定OP平分∠AOB吗？（不能）",
+        "若P在角内、PM=PN，但PM、PN不是垂线段，能判定OP平分∠AOB吗？（不能）"
+      ],
+      "id": "example_sxp-math-6fe6e36c20e2_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据角平分线的判定、八年级上册数学第5章 直角三角形·5.4 角平分线的性质",
+  "id": "sxp-math-6fe6e36c20e2",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第5章 直角三角形 · 5.4 角平分线的性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:08:03",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认点在角的内部，外部情形不能直接套用。",
+    "能在题目情境中运用：到两边的距离指垂线段长度，斜着连到边上的线段不算。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知点P在∠AOB内部，PC⊥OA于C，PD⊥OB于D，且PC=PD=3 cm。若∠AOP=28°，求∠AOB。",
+    "response_levels": {
+      "gap": "出现典型错误：看到PA=PB，就说点P在∠AOB的角平分线上。（原因：PA、PB未必垂直于角的两边，等的是普通连线，不是到两边的垂线段。）",
+      "partial": "能复述部分结论（如：先确认点在角的内部，外部情形不能直接套用。），但步骤不完整或缺少依据与检查。",
+      "full": "56°；并能说明依据：1. P在∠AOB内部，PC、PD分别是它到两边所在直线的垂线段。；检查：两条垂线段同为3 cm，单位一致；角度加法28°+28°=56°，与判定得到的两个相等小角一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6fe6e36c20e2_01",
+        "pattern": "看到PA=PB，就说点P在∠AOB的角平分线上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到PA=PB，就说点P在∠AOB的角平分线上。",
+        "next_move": "先过P分别向两边所在直线作垂线，再比较两条垂线段长度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6fe6e36c20e2_02",
+        "pattern": "点P在角的外部，PC=PD，就直接说OP是原角的角平分线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：点P在角的外部，PC=PD，就直接说OP是原角的角平分线。",
+        "next_move": "先判断P的位置，只有在角内部时才能使用本判定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6fe6e36c20e2_03",
+        "pattern": "只作一条垂线，量出一段长度后就下判定结论。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只作一条垂线，量出一段长度后就下判定结论。",
+        "next_move": "两边各作一条垂线，确认两条垂线段长度相等后再判定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

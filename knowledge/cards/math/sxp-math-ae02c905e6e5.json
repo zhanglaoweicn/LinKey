@@ -1,0 +1,171 @@
+{
+  "title": "三角形三条高所在直线交于一点的证明：补成大三角形法",
+  "definition": "任意三角形三条高所在直线交于一点，这个点叫垂心；证明时可补成大三角形，把高转化为大三角形三边的垂直平分线。",
+  "key_points": [
+    "高所在直线需延长对边；钝角三角形的垂心在三角形外。",
+    "过三顶点作对边平行线，围成以原顶点为边中点的大三角形。",
+    "原三角形每条高垂直于对边，也垂直于大三角形对应边。",
+    "每条高还经过大三角形对应边中点，因此是垂直平分线。",
+    "垂直平分线共点给出高线共点，位置按锐、直、钝分类判断。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先说明讨论的是高所在直线：从顶点向对边或对边延长线作垂线。两条高相交于H，第三条待证也过H；钝角图先延长相关边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ae02c905e6e5_01"
+    },
+    {
+      "step": 2,
+      "detail": "过A作l_A∥BC，过B作l_B∥CA，过C作l_C∥AB。记X=l_B∩l_C，Y=l_C∩l_A，Z=l_A∩l_B，得到外围大三角形XYZ。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ae02c905e6e5_02"
+    },
+    {
+      "step": 3,
+      "detail": "因AY∥BC、CY∥AB，四边形ABCY为平行四边形，AY=BC；因AZ∥CB、BZ∥AC，四边形ACBZ为平行四边形，AZ=BC。故AY=AZ。",
+      "visual": "formula",
+      "id": "step_sxp-math-ae02c905e6e5_03"
+    },
+    {
+      "step": 4,
+      "detail": "同理，四边形ABXC给出BX=AC、CX=AB；结合上一步的BZ=AC、CY=AB，得BZ=BX、CY=CX，所以B、C也分别是ZX、XY的中点。",
+      "visual": "formula",
+      "id": "step_sxp-math-ae02c905e6e5_04"
+    },
+    {
+      "step": 5,
+      "detail": "设A、B、C三条高分别垂直BC、CA、AB。由于YZ∥BC、ZX∥CA、XY∥AB，三条高分别垂直YZ、ZX、XY；又经过对应中点，成为三边垂直平分线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ae02c905e6e5_05"
+    },
+    {
+      "step": 6,
+      "detail": "回到垂直平分线共点性质：大三角形XYZ三边的垂直平分线交于同一点，而它们正是原三角形三条高所在直线，故三条高所在直线共点。",
+      "visual": "flow",
+      "id": "step_sxp-math-ae02c905e6e5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把三角形的高画成一定在三角形内部的线段。",
+      "why": "钝角三角形从锐角顶点作的高落在对边延长线上，且这里讨论的是高所在直线。",
+      "fix": "先判断角的类型，用直角符号标出垂足，必要时延长对边。",
+      "id": "mistake_sxp-math-ae02c905e6e5_01"
+    },
+    {
+      "wrong": "只证明两条垂直平分线相交，就断言第三条也经过该点。",
+      "why": "两条直线总能相交，关键是要证明第三条也满足垂直平分线判定。",
+      "fix": "分别证明三条高对应大三角形三边的垂直平分线，再用垂直平分线共点性质。",
+      "id": "mistake_sxp-math-ae02c905e6e5_02"
+    },
+    {
+      "wrong": "把大三角形边与原三角形对边当成同一条线，直接说高垂直它。",
+      "why": "大三角形边只与原三角形对边平行，并不是同一直线。",
+      "fix": "用平行线垂直传递：高⊥原对边，原对边∥大边，所以高⊥大边。",
+      "id": "mistake_sxp-math-ae02c905e6e5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别追着三条高硬证，观察两条高能否转化为某个辅助三角形的特殊线。",
+    "方法：过A、B、C分别作平行于对边的直线，围成更大的三角形，并标出三个交点。",
+    "关键步：利用两组平行边找平行四边形，比较同一条大边被原顶点分出的两段是否相等。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：在△ABC中，过A、B、C分别作BC、CA、AB的平行线，围成△XYZ，其中A在YZ上，B在ZX上，C在XY上。已知AB=4 cm，AC=5 cm，BC=6 cm，求YZ、ZX、XY的长。",
+      "answer": "YZ=12 cm，ZX=10 cm，XY=8 cm。",
+      "steps": [
+        "由A在YZ上、C在XY上，且YZ∥BC、CY∥AB，得四边形ABCY是平行四边形，所以AY=BC=6 cm，CY=AB=4 cm。",
+        "由A在YZ上、B在ZX上，且AZ∥CB、BZ∥AC，得四边形ACBZ是平行四边形，所以AZ=BC=6 cm，BZ=AC=5 cm。",
+        "由B在ZX上、C在XY上，且BX∥AC、CX∥AB，得四边形ABXC是平行四边形，所以BX=AC=5 cm，CX=AB=4 cm。",
+        "Y、A、Z共线，YZ=YA+AZ=6+6=12 cm；Z、B、X共线，ZX=ZB+BX=5+5=10 cm；X、C、Y共线，XY=XC+CY=4+4=8 cm。"
+      ],
+      "check": "核对：YZ/2=6=BC，ZX/2=5=AC，XY/2=4=AB，单位均为 cm，数值由平行四边形对边相等与线段相加得到。",
+      "variants": [
+        "若AB=3 cm，AC=7 cm，BC=5 cm，求YZ、ZX、XY。（YZ=10 cm，ZX=14 cm，XY=6 cm）",
+        "若大三角形YZ=18 cm，ZX=12 cm，XY=10 cm，求原三角形的BC、CA、AB。（BC=9 cm，CA=6 cm，AB=5 cm）"
+      ],
+      "id": "example_sxp-math-ae02c905e6e5_01"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "flow",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何、九年级上册数学目录",
+  "id": "sxp-math-ae02c905e6e5",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 阅读：三角形的垂心",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:44:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：高所在直线需延长对边；钝角三角形的垂心在三角形外。",
+    "能在题目情境中运用：过三顶点作对边平行线，围成以原顶点为边中点的大三角形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：在△ABC中，过A、B、C分别作BC、CA、AB的平行线，围成△XYZ，其中A在YZ上，B在ZX上，C在XY上。已知AB=4 cm，AC=5 cm，BC=6 cm，求YZ、ZX、XY的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把三角形的高画成一定在三角形内部的线段。（原因：钝角三角形从锐角顶点作的高落在对边延长线上，且这里讨论的是高所在直线。）",
+      "partial": "能复述部分结论（如：高所在直线需延长对边；钝角三角形的垂心在三角形外。），但步骤不完整或缺少依据与检查。",
+      "full": "YZ=12 cm，ZX=10 cm，XY=8 cm。；并能说明依据：由A在YZ上、C在XY上，且YZ∥BC、CY∥AB，得四边形ABCY是平行四边形，所以AY=BC=6 cm，CY=AB=4 cm。；检查：核对：YZ/2=6=BC，ZX/2=5=AC，XY/2=4=AB，单位均为 cm，数值由平行四边形对边相等与线段相加得到。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ae02c905e6e5_01",
+        "pattern": "把三角形的高画成一定在三角形内部的线段。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把三角形的高画成一定在三角形内部的线段。",
+        "next_move": "先判断角的类型，用直角符号标出垂足，必要时延长对边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ae02c905e6e5_02",
+        "pattern": "只证明两条垂直平分线相交，就断言第三条也经过该点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只证明两条垂直平分线相交，就断言第三条也经过该点。",
+        "next_move": "分别证明三条高对应大三角形三边的垂直平分线，再用垂直平分线共点性质。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ae02c905e6e5_03",
+        "pattern": "把大三角形边与原三角形对边当成同一条线，直接说高垂直它。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把大三角形边与原三角形对边当成同一条线，直接说高垂直它。",
+        "next_move": "用平行线垂直传递：高⊥原对边，原对边∥大边，所以高⊥大边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

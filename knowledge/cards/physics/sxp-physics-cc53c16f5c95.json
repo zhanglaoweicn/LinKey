@@ -1,0 +1,217 @@
+{
+  "title": "实验：探究弹力与形变量的关系：图像法找正比关系",
+  "definition": "在弹性限度内，通过改变钩码重力并测量弹簧伸长量，作F-x图像可判断弹力与形变量是否成正比，图线斜率表示劲度系数。",
+  "key_points": [
+    "先测自然长度，再逐个加码，记录总长度与拉力。",
+    "形变量x=现长-原长，长度统一换成米。",
+    "静止时弹力等于钩码重力，按g=10N/kg计算。",
+    "以x为横轴、F为纵轴描点，直线斜率给劲度系数。",
+    "明显偏离直线的数据可能超出弹性限度，应舍去。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确探究变量",
+      "detail": "只研究弹簧弹力F与伸长量x的关系：一次只改变钩码个数，其他条件保持相同，先让学生说出可测量的两个量。",
+      "visual": "flow",
+      "id": "step_sxp-physics-cc53c16f5c95_01"
+    },
+    {
+      "step": "分析受力来源",
+      "detail": "画出钩码受力：向下重力、向上弹簧拉力；静止时二力平衡，所以弹簧弹力大小等于钩码重力，不把弹簧自重计入。",
+      "visual": "forces",
+      "id": "step_sxp-physics-cc53c16f5c95_02"
+    },
+    {
+      "step": "安装并测原长",
+      "detail": "把弹簧上端固定，刻度尺与弹簧平行放置，读出未挂钩码时长度l0；读数视线与刻度垂直，记录单位。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-cc53c16f5c95_03"
+    },
+    {
+      "step": "逐次加载取数据",
+      "detail": "逐个增加钩码，待钩码静止后读总长度l，算x=l-l0；每次把cm换成m，把钩码质量换成kg后求重力。",
+      "visual": "table",
+      "id": "step_sxp-physics-cc53c16f5c95_04"
+    },
+    {
+      "step": "描点作图观察",
+      "detail": "以x/m为横轴、F/N为纵轴建立坐标，描出各组数据点；观察点列分布，连线时不要机械折线连接。",
+      "visual": "plot",
+      "id": "step_sxp-physics-cc53c16f5c95_05"
+    },
+    {
+      "step": "归纳关系求斜率",
+      "detail": "在弹性限度内取直线部分求斜率k=F/x；若某点明显偏离，应回查读数或判断其已超出适用范围。",
+      "visual": "formula",
+      "id": "step_sxp-physics-cc53c16f5c95_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把弹簧总长度当作形变量x",
+      "why": "横轴应表示伸长量，若用总长度，图像会受原长影响，可能不过原点。",
+      "fix": "每次先算x=l-l0，并在代入前把cm换成m。",
+      "id": "mistake_sxp-physics-cc53c16f5c95_01"
+    },
+    {
+      "wrong": "把50g直接写成50N作弹力",
+      "why": "质量与力不是同一物理量，静止时弹力大小等于重力而不是质量。",
+      "fix": "先把50g化为0.050kg，再用g=10N/kg算G=mg。",
+      "id": "mistake_sxp-physics-cc53c16f5c95_02"
+    },
+    {
+      "wrong": "把偏离直线的数据也用于求斜率",
+      "why": "偏离通常说明弹簧已超出弹性限度，继续套用正比关系会失真。",
+      "fix": "只在点列近似共线且过原点的区段取两点计算。",
+      "id": "mistake_sxp-physics-cc53c16f5c95_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：关注弹簧长度改变了多少，而不是只看挂了几个钩码或弹簧总长。",
+    "方法：把每次静止时的钩码重力整理成F，把对应伸长量整理成x，形成数据表。",
+    "关键步：先统一单位，再在坐标纸上描点，检查点列是否落在穿过原点的直线附近。"
+  ],
+  "example_problems": [
+    {
+      "question": "某同学用同一弹簧做实验，弹簧未挂钩码时长4.0cm。依次挂1、2、3、4个50g钩码，静止后总长度分别为6.0cm、8.0cm、10.0cm、13.0cm。取g=10N/kg。求弹性限度内弹簧的劲度系数，并指出哪组数据不宜用于求k。",
+      "answer": "弹性限度内k=25N/m；第4组（4个钩码、总长13.0cm）不宜用于求k。",
+      "steps": [
+        "质量换算：50g=0.050kg，四次质量依次为0.050kg、0.100kg、0.150kg、0.200kg。",
+        "静止平衡：F=mg，四次弹力依次为0.50N、1.00N、1.50N、2.00N。",
+        "长度换算：x=l-l0，四次伸长量依次为0.020m、0.040m、0.060m、0.090m。",
+        "求比值：前3组F/x分别为0.50/0.020、1.00/0.040、1.50/0.060，均得25N/m；第4组约22N/m。"
+      ],
+      "check": "量纲核对：F/x的单位为N/m；代回第2组，F=kx=25×0.040=1.00N，与计算值一致；第4组代回不成立，说明应舍去。",
+      "variants": [
+        "若弹簧原长5.0cm，挂0.10kg钩码后长7.0cm（取g=10N/kg），则k=？（50N/m）"
+      ],
+      "id": "example_sxp-physics-cc53c16f5c95_01"
+    },
+    {
+      "question": "一弹簧在弹性限度内的劲度系数为40N/m，未挂钩码时长6.0cm。挂上质量120g的钩码并静止后，弹簧总长度是多少？取g=10N/kg。",
+      "answer": "总长度为9.0cm。",
+      "steps": [
+        "质量换算：120g=0.120kg。",
+        "受力平衡：F=mg=0.120×10=1.2N。",
+        "由F=kx得x=F/k=1.2/40=0.030m=3.0cm。",
+        "原长l0=6.0cm，故l=l0+x=6.0cm+3.0cm=9.0cm。"
+      ],
+      "check": "量纲核对：x用m代入得m，再换cm；验算F=kx=40×0.030=1.2N，与mg相等。",
+      "variants": [
+        "若同一弹簧改挂0.24kg钩码（取g=10N/kg），总长度是多少？（12.0cm）"
+      ],
+      "id": "example_sxp-physics-cc53c16f5c95_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "table",
+    "plot"
+  ],
+  "source": "自写讲义；依据<探究弹簧弹力与形变量的关系>、<普通高中教科书·物理必修第一册·第三章 相互作用——力>",
+  "id": "sxp-physics-cc53c16f5c95",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第三章 相互作用——力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:04:01",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第三章 相互作用——力",
+        "section_id": "pep_physics_bx1:3.1",
+        "section_title": "第三章 相互作用——力",
+        "pages": [
+          61,
+          86
+        ],
+        "score": 2.785,
+        "quote": "弹簧在形变时产生的弹力与弹簧的伸长量是有关系的。那么，弹簧在弹性限度内，弹力大小与其伸长量有什么关系呢？实 验探究弹簧弹力与形变量的关系实验思路探究弹簧弹力与形变量的关系，需要测量多组弹簧弹力和形变量的数据，如何测量？说出你的想法。进行实验（p.65）甲 实验装置 乙 作出F-x图像图3.1-8 弹簧弹力与形变量的关系60 高中物理必修第一册（p.65）数据处理为了找出弹簧弹力与形变量的关系，我们以弹簧的弹力F为纵轴、弹簧伸长的长度x为横轴建立直角坐标系。根据表格中的实验数据，在坐标纸上描点（图3.1-8乙），作出…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先测自然长度，再逐个加码，记录总长度与拉力。",
+    "能在题目情境中运用：形变量x=现长-原长，长度统一换成米。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某同学用同一弹簧做实验，弹簧未挂钩码时长4.0cm。依次挂1、2、3、4个50g钩码，静止后总长度分别为6.0cm、8.0cm、10.0cm、13.0cm。取g=10N/kg。求弹性限度内弹簧的劲度系数，并指出哪组数据不宜用于求k。",
+    "response_levels": {
+      "gap": "出现典型错误：把弹簧总长度当作形变量x（原因：横轴应表示伸长量，若用总长度，图像会受原长影响，可能不过原点。）",
+      "partial": "能复述部分结论（如：先测自然长度，再逐个加码，记录总长度与拉力。），但步骤不完整或缺少依据与检查。",
+      "full": "弹性限度内k=25N/m；第4组（4个钩码、总长13.0cm）不宜用于求k。；并能说明依据：质量换算：50g=0.050kg，四次质量依次为0.050kg、0.100kg、0.150kg、0.200kg。；检查：量纲核对：F/x的单位为N/m；代回第2组，F=kx=25×0.040=1.00N，与计算值一致；第4组代回不成立，说明应舍去。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-cc53c16f5c95_01",
+        "pattern": "把弹簧总长度当作形变量x",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把弹簧总长度当作形变量x",
+        "next_move": "每次先算x=l-l0，并在代入前把cm换成m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-cc53c16f5c95_02",
+        "pattern": "把50g直接写成50N作弹力",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把50g直接写成50N作弹力",
+        "next_move": "先把50g化为0.050kg，再用g=10N/kg算G=mg。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-cc53c16f5c95_03",
+        "pattern": "把偏离直线的数据也用于求斜率",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把偏离直线的数据也用于求斜率",
+        "next_move": "只在点列近似共线且过原点的区段取两点计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:3.1",
+      "page": 61,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第三章 相互作用——力",
+      "section_title": "第三章 相互作用——力",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.785,
+      "review": "mapped"
+    }
+  ]
+}

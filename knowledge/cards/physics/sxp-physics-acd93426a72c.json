@@ -1,0 +1,220 @@
+{
+  "title": "气敏传感器的检测原理：用电阻变化转电信号并标定浓度",
+  "definition": "气敏传感器利用敏感材料吸附待测气体后电阻等电学性质改变，经分压或测量电路把它变成可测电压、电流，再凭标定关系判断气体成分或浓度。",
+  "key_points": [
+    "敏感元件接触气体后电学性质改变，完成“感知”。",
+    "转换元件把这种改变变成电压或电流信号。",
+    "常用串联分压读取气敏电阻变化引起的输出变化。",
+    "检测浓度要靠已知气体标定，不能只看一次电压。",
+    "温度、湿度和交叉气体会带来误差，需校零与稳定。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立检测链条",
+      "detail": "从报警器情境出发：气体浓度是被测非电学量，传感器先感知，再输出电信号，后级电路或显示器据此判断状态。",
+      "visual": "flow",
+      "id": "step_sxp-physics-acd93426a72c_01"
+    },
+    {
+      "step": "认识敏感元件",
+      "detail": "气敏元件的敏感层接触待测气体后，表面状态改变，使电阻发生可测变化；本卡只把它看成随气体改变的电阻。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-acd93426a72c_02"
+    },
+    {
+      "step": "接入转换电路",
+      "detail": "把气敏电阻Rg与定值电阻R0串联接在电源两端，从R0两端取输出，用电压表测Uout。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-acd93426a72c_03"
+    },
+    {
+      "step": "写出分压关系",
+      "detail": "设电源电压U不变，输出取R0两端，则Uout=U·R0/(Rg+R0)。先判断Rg增大还是减小，再判断Uout变化。",
+      "visual": "formula",
+      "id": "step_sxp-physics-acd93426a72c_04"
+    },
+    {
+      "step": "完成浓度标定",
+      "detail": "用已知体积分数的样品测出一组Uout，画Uout—体积分数标定图；测未知气体时由输出电压反查浓度区间。",
+      "visual": "plot",
+      "id": "step_sxp-physics-acd93426a72c_05"
+    },
+    {
+      "step": "处理误差与读数",
+      "detail": "实际检测要等读数稳定，并关注温度、湿度和其他气体干扰；测量前校零，必要时用同一标定条件复测。",
+      "visual": "table",
+      "id": "step_sxp-physics-acd93426a72c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "以为气敏传感器能直接把浓度数值显示出来，不需要标定。",
+      "why": "实际输出先是电压或电流，浓度数值来自标定关系。",
+      "fix": "先读电信号，再用同条件下的标定曲线换算。",
+      "id": "mistake_sxp-physics-acd93426a72c_01"
+    },
+    {
+      "wrong": "看到Rg减小，就断定所有位置的电压都减小。",
+      "why": "串联分压中总电压不变，Rg与R0两端电压变化方向相反。",
+      "fix": "先写Uout所在支路的分压式，再代入判断。",
+      "id": "mistake_sxp-physics-acd93426a72c_02"
+    },
+    {
+      "wrong": "把电阻变化当作与浓度严格成正比。",
+      "why": "气敏材料响应常受温度、湿度和交叉气体影响，未必线性。",
+      "fix": "只在标定范围内查曲线或按题给关系计算。",
+      "id": "mistake_sxp-physics-acd93426a72c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清被测量、敏感元件、转换电路和读出环节。",
+    "方法：找清输出电压取在哪个电阻两端，再写串联分压关系。",
+    "关键步：先统一V、Ω和体积分数单位，再由题给标定关系定位未知量，暂不写结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "某报警器采用气敏电阻Rg与定值电阻R0串联的检测电路。电源电压为5.0 V，R0=10 kΩ，输出取R0两端。洁净空气中Rg=40 kΩ，接触待测气体后Rg=10 kΩ。求两种状态下Uout，并说明Uout怎样变化。",
+      "answer": "洁净空气Uout=1.0 V；接触待测气体后Uout=2.5 V，增大1.5 V。",
+      "steps": [
+        "统一单位：R0=10 kΩ=1.0×10^4 Ω；Rg1=40 kΩ=4.0×10^4 Ω；Rg2=10 kΩ=1.0×10^4 Ω；U=5.0 V。",
+        "输出取R0两端，串联分压：Uout=U·R0/(Rg+R0)。",
+        "洁净空气：Uout1=5.0×1.0×10^4/(4.0×10^4+1.0×10^4)=1.0 V。",
+        "待测气体：Uout2=5.0×1.0×10^4/(1.0×10^4+1.0×10^4)=2.5 V。",
+        "比较得Uout由1.0 V变为2.5 V，增大1.5 V。"
+      ],
+      "check": "量纲核对：V·Ω/Ω=V。两个结果均在0~5.0 V内；Rg减小时R0分得的电压增大，判断一致。",
+      "variants": [
+        "若输出改取Rg两端，其他条件不变，洁净空气和待测气体时的输出分别为多少？（4.0 V、2.5 V）",
+        "若R0改为20 kΩ且仍取R0两端，洁净空气时输出为多少？（约1.7 V）"
+      ],
+      "id": "example_sxp-physics-acd93426a72c_01"
+    },
+    {
+      "question": "在同一温度下，某气敏检测系统经标定后，在低浓度范围内可近似用Uout=0.50 V+2.5×10^3 V·x表示输出与气体体积分数x的关系。某次测得Uout=1.00 V，求x，并换算成ppm。",
+      "answer": "x=2.0×10^-4，即200 ppm。",
+      "steps": [
+        "单位准备：2.5×10^3 V·x中的x为体积分数，按国际单位制记作无量纲；1 ppm=1×10^-6。",
+        "由标定式移项：x=(Uout-0.50 V)/(2.5×10^3 V)。",
+        "代入：x=(1.00 V-0.50 V)/(2.5×10^3 V)=2.0×10^-4。",
+        "换成ppm：2.0×10^-4÷1×10^-6=200 ppm。"
+      ],
+      "check": "量纲核对：V/V得到无量纲；反代0.50+2.5×10^3×2.0×10^-4=1.00 V，与读数相符。",
+      "variants": [
+        "若测得Uout=0.75 V，x和ppm各是多少？（1.0×10^-4，100 ppm）",
+        "若标定式为Uout=0.40 V+2.0×10^3 V·x，测得1.00 V时x是多少？（3.0×10^-4）"
+      ],
+      "id": "example_sxp-physics-acd93426a72c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "plot",
+    "table"
+  ],
+  "source": "自写讲义；依据常见传感器的工作原理、普通高中教科书·物理选择性必修第二册·第五章 传感器",
+  "id": "sxp-physics-acd93426a72c",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第九章 传感器 · 第二节 常见传感器的工作原理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:57:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第五章 传感器",
+        "section_id": "pep_physics_xb2:5.1",
+        "section_title": "第五章 传感器",
+        "pages": [
+          95,
+          122
+        ],
+        "score": 2.286,
+        "quote": "传感器的种类传感器的种类很多（图5.1-5），作为一门知识密集型技术，它与许多学科有关：有的利用物质的物理特性或物理效应制作而成，如力传感器、磁传感器、声传感器等物理传感器；有的利用电化学反应原理，把无机或有机化学物质的成分、浓度等转换为电信号，如离子传感器、气体（p.98）别，但是，传感器的基本部分一般由敏感元件、转换元件组成。敏感元件是指能直接感受或响应外界被测非电学量的部分；转换元件是指能将敏感元件输出的信号直接转换成电信号的部分。它们分别完成检测和转换两个基本功能。应该指出的是，并不是所有传感器都能够明显地…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：敏感元件接触气体后电学性质改变，完成“感知”。",
+    "能在题目情境中运用：转换元件把这种改变变成电压或电流信号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某报警器采用气敏电阻Rg与定值电阻R0串联的检测电路。电源电压为5.0 V，R0=10 kΩ，输出取R0两端。洁净空气中Rg=40 kΩ，接触待测气体后Rg=10 kΩ。求两种状态下Uout，并说明Uout怎样变化。",
+    "response_levels": {
+      "gap": "出现典型错误：以为气敏传感器能直接把浓度数值显示出来，不需要标定。（原因：实际输出先是电压或电流，浓度数值来自标定关系。）",
+      "partial": "能复述部分结论（如：敏感元件接触气体后电学性质改变，完成“感知”。），但步骤不完整或缺少依据与检查。",
+      "full": "洁净空气Uout=1.0 V；接触待测气体后Uout=2.5 V，增大1.5 V。；并能说明依据：统一单位：R0=10 kΩ=1.0×10^4 Ω；Rg1=40 kΩ=4.0×10^4 Ω；Rg2=10 kΩ=1.0×10^4 Ω；U=5.0 V。；检查：量纲核对：V·Ω/Ω=V。两个结果均在0~5.0 V内；Rg减小时R0分得的电压增大，判断一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-acd93426a72c_01",
+        "pattern": "以为气敏传感器能直接把浓度数值显示出来，不需要标定。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：以为气敏传感器能直接把浓度数值显示出来，不需要标定。",
+        "next_move": "先读电信号，再用同条件下的标定曲线换算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-acd93426a72c_02",
+        "pattern": "看到Rg减小，就断定所有位置的电压都减小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到Rg减小，就断定所有位置的电压都减小。",
+        "next_move": "先写Uout所在支路的分压式，再代入判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-acd93426a72c_03",
+        "pattern": "把电阻变化当作与浓度严格成正比。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电阻变化当作与浓度严格成正比。",
+        "next_move": "只在标定范围内查曲线或按题给关系计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:5.1",
+      "page": 95,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第五章 传感器",
+      "section_title": "第五章 传感器",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.286,
+      "review": "mapped"
+    }
+  ]
+}

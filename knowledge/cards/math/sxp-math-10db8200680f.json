@@ -1,0 +1,198 @@
+{
+  "title": "一次函数的概念：抓住y=kx+b的判断法",
+  "definition": "若两个变量x、y的关系能整理成y=kx+b，且k、b为常数、k≠0，就称y是x的一次函数；此时b=0会得到y=kx这种特殊形式。",
+  "key_points": [
+    "标准形是y=kx+b，其中k、b为常数，且k≠0。",
+    "k看一次项系数；k若为0，y只剩常数，不是一次函数。",
+    "b可为任意常数；b=0时，式子变成y=kx。",
+    "判断时先把关系整理成整式形式，再看x是否只出现一次。",
+    "代入求值时，把给定的x或y放进同一关系式计算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从生活关系引入",
+      "detail": "用“每本6元，另付3元包装费”的总价y与本数x作例子，让学生说出y随x变化的规则，先建立“两个变量有联系”的感觉。",
+      "visual": "illustration",
+      "id": "step_sxp-math-10db8200680f_01"
+    },
+    {
+      "step": "抽象成统一样子",
+      "detail": "把总价写成y=6x+3，再遮去具体情境，观察左边的y由右边的x决定，右边是常数乘x再加常数，得到统一形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-10db8200680f_02"
+    },
+    {
+      "step": "明确三个条件",
+      "detail": "依次核对：能写成y=kx+b；k、b不随x变化；k≠0。强调x不能在分母里，也不能出现x乘x。",
+      "visual": "flow",
+      "id": "step_sxp-math-10db8200680f_03"
+    },
+    {
+      "step": "辨析易混例子",
+      "detail": "让学生把y=-2x、y=5、y=4/x、y=x²+1分组，并说出依据；只按结构判断，不凭式子长短下结论。",
+      "visual": "table",
+      "id": "step_sxp-math-10db8200680f_04"
+    },
+    {
+      "step": "代入与条件练习",
+      "detail": "给出y=2x-3，先用x=4求y，再由y=7反求x；反求时按移项、合并、化系数顺序写清。",
+      "visual": "formula",
+      "id": "step_sxp-math-10db8200680f_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把y=5也当作一次函数，因为式子里有y。",
+      "why": "k=0时没有含x的一次项，不能满足k≠0。",
+      "fix": "先找x前面的数，若为0就判不是。",
+      "id": "mistake_sxp-math-10db8200680f_01"
+    },
+    {
+      "wrong": "看到y=3/x+1中有x，就判为一次函数。",
+      "why": "x在分母里，不能写成kx+b的整式形式。",
+      "fix": "先整理结构，x只能在一次项中。",
+      "id": "mistake_sxp-math-10db8200680f_02"
+    },
+    {
+      "wrong": "认为b不能为0，所以看到y=-2x就说不是一次函数。",
+      "why": "b可以为0；只要求k≠0。",
+      "fix": "把y=-2x看成y=-2x+0再判断。",
+      "id": "mistake_sxp-math-10db8200680f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目描述的是不是两个变量之间的对应关系，再确定要把它整理成哪种统一形式。",
+    "方法：把关系写成y=...，找出随x变化的系数和固定加数，别被括号或分母外表干扰。",
+    "关键步：化简后核对系数是否为0、x是否只出现一次，再按题目要求进行代入或判断。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断下列关系能否表示y是x的一次函数：①y=4x-7；②y=-2x；③y=3/x+1；④y=x²+5；⑤y=0.5x。",
+      "answer": "①②⑤是，③④不是。",
+      "steps": [
+        "①已是y=kx+b，k=4，b=-7，k≠0。",
+        "②可看成y=-2x+0，k=-2，b=0，k≠0。",
+        "③中x在分母里，不能整理成kx+b的整式形式。",
+        "④出现x乘x，即x²，不是一次式。",
+        "⑤可看成y=0.5x+0，k=0.5，b=0，k≠0。"
+      ],
+      "check": "回看每项：能写成kx+b且k≠0的才入选；答案中三项的k分别为4、-2、0.5，均不为0。",
+      "variants": [
+        "变式1：y=-6x+3（是）",
+        "变式2：y=8/x（不是）",
+        "变式3：y=5（不是）"
+      ],
+      "id": "example_sxp-math-10db8200680f_01"
+    },
+    {
+      "question": "已知y=(m-2)x+6表示y是x的一次函数，m不能取哪个值？",
+      "answer": "m不能取2。",
+      "steps": [
+        "把式子与y=kx+b对照，得到k=m-2，b=6。",
+        "一次函数要求k≠0，所以m-2≠0。",
+        "若m=2，则m-2=0，原式变为y=6，不含x的一次项；因此m不能取2。"
+      ],
+      "check": "取m=3时，式子为y=x+6，符合形式；取m=2时，式子为y=6，不符合，检验通过。",
+      "variants": [
+        "变式1：y=(a+1)x-4，a不能取-1。",
+        "变式2：y=(3-b)x+2，b不能取3。"
+      ],
+      "id": "example_sxp-math-10db8200680f_02"
+    },
+    {
+      "question": "已知一次函数y=2x-3，求x=4时的y值；再求y=7时的x值。",
+      "answer": "x=4时y=5；y=7时x=5。",
+      "steps": [
+        "把x=4代入y=2x-3，得y=2×4-3=8-3=5。",
+        "把y=7代入，得7=2x-3。",
+        "移项，得7+3=2x，即10=2x。",
+        "化系数为1，得x=5。"
+      ],
+      "check": "把x=4代回，2×4-3=5；把x=5代回，2×5-3=7，均与条件一致。",
+      "variants": [
+        "变式1：y=-3x+2，x=-1时y=5。",
+        "变式2：y=-3x+2，y=-4时x=2。"
+      ],
+      "id": "example_sxp-math-10db8200680f_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "illustration"
+  ],
+  "source": "自写讲义；依据一次函数的概念、七年级上册第六章一次函数目录",
+  "id": "sxp-math-10db8200680f",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第六章 一次函数 · 2 认识一次函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:36:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：标准形是y=kx+b，其中k、b为常数，且k≠0。",
+    "能在题目情境中运用：k看一次项系数；k若为0，y只剩常数，不是一次函数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断下列关系能否表示y是x的一次函数：①y=4x-7；②y=-2x；③y=3/x+1；④y=x²+5；⑤y=0.5x。",
+    "response_levels": {
+      "gap": "出现典型错误：把y=5也当作一次函数，因为式子里有y。（原因：k=0时没有含x的一次项，不能满足k≠0。）",
+      "partial": "能复述部分结论（如：标准形是y=kx+b，其中k、b为常数，且k≠0。），但步骤不完整或缺少依据与检查。",
+      "full": "①②⑤是，③④不是。；并能说明依据：①已是y=kx+b，k=4，b=-7，k≠0。；检查：回看每项：能写成kx+b且k≠0的才入选；答案中三项的k分别为4、-2、0.5，均不为0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-10db8200680f_01",
+        "pattern": "把y=5也当作一次函数，因为式子里有y。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把y=5也当作一次函数，因为式子里有y。",
+        "next_move": "先找x前面的数，若为0就判不是。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-10db8200680f_02",
+        "pattern": "看到y=3/x+1中有x，就判为一次函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到y=3/x+1中有x，就判为一次函数。",
+        "next_move": "先整理结构，x只能在一次项中。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-10db8200680f_03",
+        "pattern": "认为b不能为0，所以看到y=-2x就说不是一次函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为b不能为0，所以看到y=-2x就说不是一次函数。",
+        "next_move": "把y=-2x看成y=-2x+0再判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

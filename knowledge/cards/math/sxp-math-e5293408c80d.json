@@ -1,0 +1,204 @@
+{
+  "title": "边角互化与形状判定：正余弦定理的选型与化简",
+  "definition": "边角互化是用正弦定理或余弦定理把三角形中的边与角相互替换，再通过等式化简判断三角形形状的方法。",
+  "key_points": [
+    "正弦定理适合边的一次式与正弦式互化。",
+    "余弦定理适合含平方、夹角或判最大角的题。",
+    "设公共比值 k，可把边写成 k sin 角，快速约去同因子。",
+    "判锐钝先看最大边，再比较它的平方与另两边平方和。",
+    "排除 A+B=π、C=0 等退化情形，避免结论过宽。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定位",
+      "detail": "圈出边、角及等式结构：一次式优先想正弦定理，平方式或夹角优先想余弦定理；先明确是求角、求边，还是判形状。",
+      "visual": "flow",
+      "id": "step_sxp-math-e5293408c80d_01"
+    },
+    {
+      "step": "建立互化式",
+      "detail": "设 a/sinA=b/sinB=c/sinC=k，则 a=k sinA，b=k sinB，c=k sinC；含平方或夹角时再用余弦定理把 cosC 写成边长式。",
+      "visual": "formula",
+      "id": "step_sxp-math-e5293408c80d_02"
+    },
+    {
+      "step": "边化角化简",
+      "detail": "把已知式中的边替换为对应的 k sin 角，约去公共正因子，结合 A+B+C=π 化简；得到角相等或互补时，要检查三角形内角范围。",
+      "visual": "flow",
+      "id": "step_sxp-math-e5293408c80d_03"
+    },
+    {
+      "step": "角化边化简",
+      "detail": "把正弦或余弦换成边长表达，按移项、合并、化系数的顺序整理；若出现 b²-c²=0，要结合边长为正才能写成 b=c。",
+      "visual": "formula",
+      "id": "step_sxp-math-e5293408c80d_04"
+    },
+    {
+      "step": "判定形状",
+      "detail": "等腰看两角或两边相等；直角看某边平方等于另两边平方和；锐钝先选最大边，再比较其平方与另两边平方和。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e5293408c80d_05"
+    },
+    {
+      "step": "回代检查",
+      "detail": "检查三角形存在、角是否在 0 到 π 之间，并把结论代回原条件；若只推出 A=30°或150°，不能强行唯一化。",
+      "visual": "flow",
+      "id": "step_sxp-math-e5293408c80d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 sinA=sinB 就立刻写 A=B，不再讨论 A+B=π。",
+      "why": "在三角形内角范围内正弦相等有等角或互补两种代数可能，漏讨论会显得依据不足。",
+      "fix": "先写 A=B 或 A+B=π；因 A+B=π 会使 C=0，不合题意，再得 A=B。",
+      "id": "mistake_sxp-math-e5293408c80d_01"
+    },
+    {
+      "wrong": "把 a²>b²+c² 判成锐角三角形。",
+      "why": "把最大角余弦符号与平方比较方向记反了。",
+      "fix": "先确认 a 是最大边；由余弦定理，a²>b²+c² 等价于 cosA<0，所以 A 为钝角。",
+      "id": "mistake_sxp-math-e5293408c80d_02"
+    },
+    {
+      "wrong": "设 a/sinA=k 后写成 a=sinA/k。",
+      "why": "公共比值的乘法方向写反，后续等式会全错。",
+      "fix": "由 a/sinA=k 两边乘 sinA，得 a=k sinA；同理 sinA=a/k。",
+      "id": "mistake_sxp-math-e5293408c80d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看已知式是边的一次式、平方式，还是正弦式，决定往角还是往边统一。",
+    "方法：一次正弦式用正弦定理设公共比值 k；平方或夹角用余弦定理写成边长式。",
+    "关键步：约去正因子后用内角和筛选角；判锐钝只比较最大边平方与另两边平方和。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，a:b:c=5:7:9，判断三角形的形状。",
+      "answer": "钝角三角形，最大角 C 为钝角。",
+      "steps": [
+        "由边长比可设 a=5t，b=7t，c=9t，其中 t>0；最大边是 c，所以最大角是 C。",
+        "只需判 C。由余弦定理，cos C=(a²+b²-c²)/(2ab)。",
+        "代入：cos C=((5t)²+(7t)²-(9t)²)/(2·5t·7t)=(25+49-81)t²/(70t²)=-7/70=-1/10。",
+        "cos C<0 且 0<C<π，所以 C>90°，最大角为钝角。"
+      ],
+      "check": "三边满足 5+7>9，三角形存在；平方量纲同为 t²，约去 t² 合理；最大边对应最大角，判 C 即可。",
+      "variants": [
+        "变式：a:b:c=7:8:9，判断形状。（锐角三角形）",
+        "变式：a:b:c=5:6:8，判断形状。（钝角三角形）"
+      ],
+      "id": "example_sxp-math-e5293408c80d_01"
+    },
+    {
+      "question": "在△ABC中，已知 a=2b cos C，判断三角形的形状。",
+      "answer": "等腰三角形，且 b=c。",
+      "steps": [
+        "用余弦定理把 cos C 化成边长式：cos C=(a²+b²-c²)/(2ab)。",
+        "代入原条件：a=2b·(a²+b²-c²)/(2ab)=(a²+b²-c²)/a。",
+        "两边乘正数 a：a²=a²+b²-c²。",
+        "移项并合并同类项：a²-a²+c²=b²，即 b²=c²；边长为正，所以 b=c。",
+        "两边相等，故△ABC 为等腰三角形。"
+      ],
+      "check": "若 b=c，则 cos C=a/(2b)，所以 2b cos C=a，与原条件一致；原三角形存在时还需 a<2b。",
+      "variants": [
+        "变式：b=2a cos C，判断形状。（a=c）",
+        "变式：a=2c cos B，判断形状。（b=c）"
+      ],
+      "id": "example_sxp-math-e5293408c80d_02"
+    },
+    {
+      "question": "在△ABC中，已知 a sin A=b sin B，判断三角形的形状。",
+      "answer": "等腰三角形，且 a=b。",
+      "steps": [
+        "设 a/sinA=b/sinB=c/sinC=k，其中 k>0，则 a=k sinA，b=k sinB。",
+        "代入 a sin A=b sin B：k sin²A=k sin²B。",
+        "约去正数 k：sin²A=sin²B；又 sinA、sinB 都为正，所以 sinA=sinB。",
+        "在三角形中，sinA=sinB 得 A=B 或 A+B=π；后者会使 C=0，不合题意，所以 A=B。",
+        "等角对等边，故 a=b，△ABC 为等腰三角形。"
+      ],
+      "check": "若 a=b，则由等边对等角得 A=B，原式两边均为 a sin A；且 A+B<π，没有出现退化情形。",
+      "variants": [
+        "变式：sin A=sin B，判断形状。（等腰三角形，a=b）",
+        "变式：a² sin B=b² sin A，判断形状。（等腰三角形，a=b）"
+      ],
+      "id": "example_sxp-math-e5293408c80d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据解三角形、必修第二册第11章解三角形目录",
+  "id": "sxp-math-e5293408c80d",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第11章 解三角形 · 11.3 余弦定理、正弦定理的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:44:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：正弦定理适合边的一次式与正弦式互化。",
+    "能在题目情境中运用：余弦定理适合含平方、夹角或判最大角的题。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，a:b:c=5:7:9，判断三角形的形状。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 sinA=sinB 就立刻写 A=B，不再讨论 A+B=π。（原因：在三角形内角范围内正弦相等有等角或互补两种代数可能，漏讨论会显得依据不足。）",
+      "partial": "能复述部分结论（如：正弦定理适合边的一次式与正弦式互化。），但步骤不完整或缺少依据与检查。",
+      "full": "钝角三角形，最大角 C 为钝角。；并能说明依据：由边长比可设 a=5t，b=7t，c=9t，其中 t>0；最大边是 c，所以最大角是 C。；检查：三边满足 5+7>9，三角形存在；平方量纲同为 t²，约去 t² 合理；最大边对应最大角，判 C 即可。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e5293408c80d_01",
+        "pattern": "看到 sinA=sinB 就立刻写 A=B，不再讨论 A+B=π。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 sinA=sinB 就立刻写 A=B，不再讨论 A+B=π。",
+        "next_move": "先写 A=B 或 A+B=π；因 A+B=π 会使 C=0，不合题意，再得 A=B。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e5293408c80d_02",
+        "pattern": "把 a²>b²+c² 判成锐角三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 a²>b²+c² 判成锐角三角形。",
+        "next_move": "先确认 a 是最大边；由余弦定理，a²>b²+c² 等价于 cosA<0，所以 A 为钝角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e5293408c80d_03",
+        "pattern": "设 a/sinA=k 后写成 a=sinA/k。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设 a/sinA=k 后写成 a=sinA/k。",
+        "next_move": "由 a/sinA=k 两边乘 sinA，得 a=k sinA；同理 sinA=a/k。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "title": "最短路径问题：用轴对称化折为直",
+  "definition": "在直线l上取动点P，使PA+PB最小：若A、B在l同侧，作A关于l的对称点A′，把PA转化为PA′；当A′、P、B共线时，由两点之间线段最短得最小值A′B。",
+  "key_points": [
+    "同侧两定点：作一个定点关于动点所在直线的对称点，折线各段长度不变。",
+    "最小依据是两点之间线段最短，需让对称点、动点、另一定点共线。",
+    "异侧两定点可直接连接两定点，与动点所在直线的交点即取等位置。",
+    "作对称后要检查交点是否落在题目限定的线段或射线上，否则取端点。",
+    "角内或两直线间可作一次或两次对称，把多段折线依次拉直。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "抽象为直线上的动点",
+      "detail": "给出直线l和l同侧两定点A、B，在l上取动点P，要求AP+PB最小；先把实际路线抽象成两条线段的和。",
+      "visual": "geometry-2d",
+      "id": "step_math-042_01"
+    },
+    {
+      "step": "作对称转化",
+      "detail": "作A关于l的对称点A′，由轴对称性质得AP=A′P，因此AP+PB=A′P+PB，原折线变成从A′经P到B的折线。",
+      "visual": "geometry-2d",
+      "id": "step_math-042_02"
+    },
+    {
+      "step": "找最短折线",
+      "detail": "A′、P、B三点共线时，A′P+PB取得最小，等于A′B；依据是两点之间线段最短，其他位置都大于A′B。",
+      "visual": "geometry-2d",
+      "id": "step_math-042_03"
+    },
+    {
+      "step": "确定动点位置",
+      "detail": "连接A′B，与l的交点记为P；对l上任意P′，A′P′+P′B≥A′B=A′P+PB，故P为所求。",
+      "visual": "geometry-2d",
+      "id": "step_math-042_04"
+    },
+    {
+      "step": "判断同侧异侧",
+      "detail": "若A、B在l异侧，不必作对称，直接连接AB，其与l的交点使AP+PB=AB最小；同侧才需翻折。",
+      "visual": "geometry-2d",
+      "id": "step_math-042_05"
+    },
+    {
+      "step": "检查约束与变式",
+      "detail": "若交点不在指定线段或射线上，最小值在端点取得；角内、两直线间可连续作对称，把多段折线拉直。",
+      "visual": "geometry-2d",
+      "id": "step_math-042_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "同侧两定点也直接连接AB，取AB与l的交点。",
+      "why": "A、B同侧时线段AB不穿过l，通常没有交点，且直接连不能体现AP+PB的折线。",
+      "fix": "先判断同异侧，同侧作一个定点关于l的对称点。",
+      "id": "mistake_math-042_01"
+    },
+    {
+      "wrong": "只作出对称点A′，就认为A′就是最小路径的动点P。",
+      "why": "对称点只把AP换成A′P，还未确定P的位置。",
+      "fix": "连接A′B，它与l的交点才是P。",
+      "id": "mistake_math-042_02"
+    },
+    {
+      "wrong": "连接A′B后，交点落在l的延长线上也直接当作答案。",
+      "why": "题目可能限定P在线段或射线上，延长线交点不满足约束。",
+      "fix": "检查交点是否在允许范围，否则比较端点值。",
+      "id": "mistake_math-042_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断两个定点在动点所在直线的同侧还是异侧，这决定是否需要翻折。",
+    "若同侧，用轴对称把一个定点翻到另一侧，折线各段长度保持不变。",
+    "让对称点、动点和另一定点尽量共线，再用两点之间线段最短；还要确认交点是否在允许范围内。"
+  ],
+  "example_problems": [
+    {
+      "question": "直线l同侧有A、B两点，A到l的距离AD=2，B到l的距离BE=7，D、E在l上且DE=12。在l上求一点P，使AP+PB最小，求最小值。",
+      "answer": "15",
+      "steps": [
+        "设D、E分别为A、B到l的垂足，则AD=2，BE=7，DE=12。",
+        "作A关于l的对称点A′，则A′D=AD=2，A′在l的另一侧，且AP=A′P。",
+        "A′与B在垂直于l方向上的距离为A′D+BE=2+7=9，水平距离为DE=12。",
+        "由勾股定理，A′B=√(12²+9²)=√225=15。",
+        "因为AP+PB=A′P+PB≥A′B=15，当A′、P、B共线时取等，所以最小值为15。"
+      ],
+      "check": "验算：直角边9和12对应斜边15，9²+12²=225=15²；取等时AP=10/3，PB=35/3，和为45/3=15，量纲均为长度单位。",
+      "variants": [
+        "变式1：若A、B在l异侧，AD=2，BE=3，DE=12，求AP+PB的最小值。（13）",
+        "变式2：条件同例题，求取得最小值时AP的长。（10/3）",
+        "变式3：若A、B在l同侧，AD=2，BE=3，DE=12，求AP+PB的最小值。（13）"
+      ],
+      "id": "example_math-042_01"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据课标条目“图形的变化——轴对称”、人教版八年级上册第十三章“轴对称”目录",
+  "id": "math-042",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "轴对称",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同侧两定点：作一个定点关于动点所在直线的对称点，折线各段长度不变。",
+    "能在题目情境中运用：最小依据是两点之间线段最短，需让对称点、动点、另一定点共线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "直线l同侧有A、B两点，A到l的距离AD=2，B到l的距离BE=7，D、E在l上且DE=12。在l上求一点P，使AP+PB最小，求最小值。",
+    "response_levels": {
+      "gap": "出现典型错误：同侧两定点也直接连接AB，取AB与l的交点。（原因：A、B同侧时线段AB不穿过l，通常没有交点，且直接连不能体现AP+PB的折线。）",
+      "partial": "能复述部分结论（如：同侧两定点：作一个定点关于动点所在直线的对称点，折线各段长度不变。），但步骤不完整或缺少依据与检查。",
+      "full": "15；并能说明依据：设D、E分别为A、B到l的垂足，则AD=2，BE=7，DE=12。；检查：验算：直角边9和12对应斜边15，9²+12²=225=15²；取等时AP=10/3，PB=35/3，和为45/3=15，量纲均为长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-042_01",
+        "pattern": "同侧两定点也直接连接AB，取AB与l的交点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：同侧两定点也直接连接AB，取AB与l的交点。",
+        "next_move": "先判断同异侧，同侧作一个定点关于l的对称点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-042_02",
+        "pattern": "只作出对称点A′，就认为A′就是最小路径的动点P。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只作出对称点A′，就认为A′就是最小路径的动点P。",
+        "next_move": "连接A′B，它与l的交点才是P。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-042_03",
+        "pattern": "连接A′B后，交点落在l的延长线上也直接当作答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：连接A′B后，交点落在l的延长线上也直接当作答案。",
+        "next_move": "检查交点是否在允许范围，否则比较端点值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:3.1",
+      "page": 64,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十三章 轴对称",
+      "section_title": "第十三章 轴对称",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.445,
+      "review": "mapped"
+    }
+  ]
+}

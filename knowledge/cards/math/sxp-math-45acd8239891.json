@@ -1,0 +1,201 @@
+{
+  "title": "互斥与补事件的独立性：用交集公式判定、用补集拆分证明",
+  "definition": "互斥看交集是否为空，独立看交集概率是否等于概率乘积；非零概率事件互斥时不独立，而独立关系在取补事件后仍保持。",
+  "key_points": [
+    "互斥：A∩B=∅，所以P(A∩B)=0；只表示不能同时发生。",
+    "独立：P(A∩B)=P(A)P(B)，表示一事件发生不改变另一事件的可能性。",
+    "若P(A)>0、P(B)>0且互斥，则不独立；别把互斥当成独立。",
+    "A、B独立时，A与B^c、A^c与B、A^c与B^c都独立。",
+    "互斥且概率都正时，任一边取补也不能得到独立。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "先分清三类关系",
+      "detail": "先分清三类关系：互斥说不能同发，对立说互斥且合起来覆盖全部，独立说概率乘积等于交集概率。",
+      "visual": "venn",
+      "id": "step_sxp-math-45acd8239891_01"
+    },
+    {
+      "step": "识别互斥结构",
+      "detail": "判定互斥只查A∩B是否为空；一旦互斥，就把A与B看成样本空间中的两块不重叠区域。",
+      "visual": "formula",
+      "id": "step_sxp-math-45acd8239891_02"
+    },
+    {
+      "step": "建立独立判定流程",
+      "detail": "判定独立按固定流程：算边缘概率、算交集概率、比较P(A∩B)与P(A)P(B)，相等才独立。",
+      "visual": "flow",
+      "id": "step_sxp-math-45acd8239891_03"
+    },
+    {
+      "step": "比较互斥与独立",
+      "detail": "互斥只给P(A∩B)=0。若P(A)、P(B)都正，乘积为正，0不等于乘积，故两事件不独立；取补后也不能直接判为独立。",
+      "visual": "chart",
+      "id": "step_sxp-math-45acd8239891_04"
+    },
+    {
+      "step": "证明补事件保持独立",
+      "detail": "若A、B独立，算P(A∩B^c)=P(A)-P(A∩B)=P(A)[1-P(B)]=P(A)P(B^c)，所以A与B^c独立；其余同理。",
+      "visual": "formula",
+      "id": "step_sxp-math-45acd8239891_05"
+    },
+    {
+      "step": "形成答题检查",
+      "detail": "解题收尾做两项检查：各块概率非负且和为1；互斥结论看交集，独立结论看乘积，不凭文字感觉。",
+      "visual": "chart",
+      "id": "step_sxp-math-45acd8239891_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "互斥事件就是独立事件，因为一个发生另一个就不发生。",
+      "why": "把不能同发当作概率互不影响；事实上非零概率互斥时P(A∩B)=0，而P(A)P(B)>0。",
+      "fix": "先算P(A∩B)与P(A)P(B)，相等才独立。",
+      "id": "mistake_sxp-math-45acd8239891_01"
+    },
+    {
+      "wrong": "A与B独立，所以A与B的对立事件一定不独立。",
+      "why": "取补后只把概率从P(B)换成1-P(B)，乘积关系仍成立。",
+      "fix": "用P(A∩B^c)=P(A)-P(A∩B)推导。",
+      "id": "mistake_sxp-math-45acd8239891_02"
+    },
+    {
+      "wrong": "对立事件一定互斥，所以也一定不独立。",
+      "why": "对立事件互斥正确；但若两者概率都非零，乘积为正而交集概率为零。",
+      "fix": "分清互斥结论与独立结论，分别检验。",
+      "id": "mistake_sxp-math-45acd8239891_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先问自己题目在查“不能同时发生”，还是在查“概率乘积等于交集概率”。",
+    "方法：把补事件写成“不发生”，把全集拆成互不相交的几块再列概率。",
+    "关键步：比较交集概率与乘积；取补时先写出补事件概率，再用差事件拆分，别凭直觉。"
+  ],
+  "example_problems": [
+    {
+      "question": "袋中有5个红球、3个蓝球，一次随机抽1球。设A为抽到红球，B为抽到蓝球。判断A、B以及A^c、B^c的互斥性与独立性。",
+      "answer": "A、B互斥但不独立；A^c、B^c也互斥但不独立。",
+      "steps": [
+        "一次只抽1球，P(A)=5/8，P(B)=3/8。",
+        "红球与蓝球不能同时出现，A∩B=∅，所以P(A∩B)=0。",
+        "若A、B独立，应有P(A∩B)=P(A)P(B)=5/8×3/8=15/64；0≠15/64，故不独立。",
+        "A^c表示蓝球，B^c表示红球，A^c∩B^c=∅，P(A^c∩B^c)=0；P(A^c)P(B^c)=3/8×5/8=15/64，故两补事件也不独立。"
+      ],
+      "check": "验算：红蓝两类覆盖全部且互斥，P(A)+P(B)=5/8+3/8=1；两事件概率均正，结论与互斥判定一致。",
+      "variants": [
+        "袋中改为6个红球、4个蓝球，一次抽1球，红球与蓝球事件以及各自补事件的独立性如何？（均互斥不独立）"
+      ],
+      "id": "example_sxp-math-45acd8239891_01"
+    },
+    {
+      "question": "同时掷一枚公平硬币和一颗公平六面骰。设A为硬币正面，B为骰子点数为偶数。判断A与B、A与B^c是否独立。",
+      "answer": "A与B独立，A与B^c也独立。",
+      "steps": [
+        "样本等可能结果共有2×6=12个。",
+        "硬币正面有6个，P(A)=6/12=1/2；偶数点有2、4、6三种，P(B)=6/12=1/2。",
+        "正面且偶数点有3个，P(A∩B)=3/12=1/4；P(A)P(B)=1/2×1/2=1/4，故A、B独立。",
+        "B^c为奇数点，正面且奇数点有3个，P(A∩B^c)=3/12=1/4；P(A)P(B^c)=1/2×1/2=1/4，故A、B^c独立。"
+      ],
+      "check": "验算：A∩B与A∩B^c在A内互不相交且合起来就是A，1/4+1/4=1/2=P(A)。",
+      "variants": [
+        "把骰子事件改为点数大于4，问硬币正面与点数大于4是否独立？（独立，交集概率为1/6）",
+        "把硬币事件改为反面，问反面与骰子奇数点是否独立？（独立）"
+      ],
+      "id": "example_sxp-math-45acd8239891_02"
+    },
+    {
+      "question": "随机抽一名学生，设P(C)=0.4，P(D)=0.5，且C与D独立。求P(C∩D^c)和P(C^c∩D^c)。",
+      "answer": "P(C∩D^c)=0.2，P(C^c∩D^c)=0.3。",
+      "steps": [
+        "由独立，P(C∩D)=P(C)P(D)=0.4×0.5=0.2。",
+        "C可分成互斥两块C∩D与C∩D^c，所以P(C∩D^c)=0.4-0.2=0.2。",
+        "P(C^c)=1-0.4=0.6，P(D^c)=1-0.5=0.5。",
+        "P(C∪D)=0.4+0.5-0.2=0.7；P(C^c∩D^c)=1-P(C∪D)=0.3。"
+      ],
+      "check": "验算：四块C∩D、C∩D^c、C^c∩D、C^c∩D^c概率分别为0.2、0.2、0.3、0.3，和为1；且0.3=0.6×0.5。",
+      "variants": [
+        "若P(C)=0.3，P(D)=0.6，且C与D独立，求P(C∩D^c)和P(C^c∩D^c)。（0.12，0.28）"
+      ],
+      "id": "example_sxp-math-45acd8239891_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chart",
+    "venn",
+    "formula"
+  ],
+  "source": "自写讲义；依据随机事件及其关系、必修第二册第15章概率目录",
+  "id": "sxp-math-45acd8239891",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第15章 概率 · 15.3 互斥事件和独立事件",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:27:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：互斥：A∩B=∅，所以P(A∩B)=0；只表示不能同时发生。",
+    "能在题目情境中运用：独立：P(A∩B)=P(A)P(B)，表示一事件发生不改变另一事件的可能性。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "袋中有5个红球、3个蓝球，一次随机抽1球。设A为抽到红球，B为抽到蓝球。判断A、B以及A^c、B^c的互斥性与独立性。",
+    "response_levels": {
+      "gap": "出现典型错误：互斥事件就是独立事件，因为一个发生另一个就不发生。（原因：把不能同发当作概率互不影响；事实上非零概率互斥时P(A∩B)=0，而P(A)P(B)>0。）",
+      "partial": "能复述部分结论（如：互斥：A∩B=∅，所以P(A∩B)=0；只表示不能同时发生。），但步骤不完整或缺少依据与检查。",
+      "full": "A、B互斥但不独立；A^c、B^c也互斥但不独立。；并能说明依据：一次只抽1球，P(A)=5/8，P(B)=3/8。；检查：验算：红蓝两类覆盖全部且互斥，P(A)+P(B)=5/8+3/8=1；两事件概率均正，结论与互斥判定一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-45acd8239891_01",
+        "pattern": "互斥事件就是独立事件，因为一个发生另一个就不发生。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：互斥事件就是独立事件，因为一个发生另一个就不发生。",
+        "next_move": "先算P(A∩B)与P(A)P(B)，相等才独立。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-45acd8239891_02",
+        "pattern": "A与B独立，所以A与B的对立事件一定不独立。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：A与B独立，所以A与B的对立事件一定不独立。",
+        "next_move": "用P(A∩B^c)=P(A)-P(A∩B)推导。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-45acd8239891_03",
+        "pattern": "对立事件一定互斥，所以也一定不独立。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：对立事件一定互斥，所以也一定不独立。",
+        "next_move": "分清互斥结论与独立结论，分别检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

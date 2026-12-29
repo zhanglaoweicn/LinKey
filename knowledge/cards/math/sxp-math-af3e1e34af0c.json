@@ -1,0 +1,194 @@
+{
+  "title": "平面直角坐标系与象限坐标特征：先定轴再看符号",
+  "definition": "平面直角坐标系由两条互相垂直且原点重合的数轴组成，用有序数对(x,y)确定点的位置，横轴正方向向右、纵轴正方向向上，坐标符号反映点所在区域。",
+  "key_points": [
+    "横轴叫x轴，纵轴叫y轴，交点为原点O。",
+    "点P(a,b)中a看左右，b看上下，顺序不能换。",
+    "第一至第四象限符号依次为(+,+)、(-,+)、(-,-)、(+,-)。",
+    "坐标轴上的点不属于任何象限：x轴b=0，y轴a=0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先画两条互相垂直的数轴，统一单位长度：水平向右为x轴正方向，竖直向上为y轴正方向，交点是原点O。两轴把平面分成四个区域。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-af3e1e34af0c_01"
+    },
+    {
+      "step": 2,
+      "detail": "找点时按固定流程：从原点沿x轴移动到横坐标，再沿竖直方向移动到纵坐标，最后写成(横坐标,纵坐标)。",
+      "visual": "flow",
+      "id": "step_sxp-math-af3e1e34af0c_02"
+    },
+    {
+      "step": 3,
+      "detail": "读已知点时，看点水平方向对准x轴上的哪个数、竖直方向对准y轴上的哪个数；先写横向数，再写纵向数，避免把顺序看反。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-af3e1e34af0c_03"
+    },
+    {
+      "step": 4,
+      "detail": "记象限从右上角开始逆时针数：右上为第一，左上为第二，左下为第三，右下为第四；可用符号配对记忆。",
+      "visual": "grid",
+      "id": "step_sxp-math-af3e1e34af0c_04"
+    },
+    {
+      "step": 5,
+      "detail": "遇到坐标里有0时先停下：纵坐标为0的点在x轴，横坐标为0的点在y轴；原点同时在两轴上，不算象限。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-af3e1e34af0c_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把点(2,-3)写成(-3,2)并画到第二象限。",
+      "why": "把横纵坐标顺序换了，并把负号跟错方向。",
+      "fix": "固定读作先横后纵；2表示向右2格，-3表示向下3格。",
+      "id": "mistake_sxp-math-af3e1e34af0c_01"
+    },
+    {
+      "wrong": "把(-2,0)判为第二象限。",
+      "why": "只看横坐标为负，忘了纵坐标为0时点在轴上。",
+      "fix": "先看是否有坐标为0；有一个坐标为0就不进象限。",
+      "id": "mistake_sxp-math-af3e1e34af0c_02"
+    },
+    {
+      "wrong": "看到横坐标为正就说在第一象限。",
+      "why": "只看了一个坐标，第四象限的横坐标也为正。",
+      "fix": "同时看两个符号：(+,+)第一，(+,-)第四。",
+      "id": "mistake_sxp-math-af3e1e34af0c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先认清题目要你找点、读坐标，还是判断象限。",
+    "方法：画小坐标系，标出原点和两轴正方向，再按先横后纵处理。",
+    "关键步：把两个坐标的正负分别圈出来；若有一个为0，先按坐标轴处理，再对照象限符号表。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断点A(-3,2)、B(4,-1)、C(0,5)、D(-2,0)分别在哪个象限或哪条坐标轴上。",
+      "answer": "A在第二象限，B在第四象限，C在y轴上，D在x轴上。",
+      "steps": [
+        "看A：横坐标-3<0，纵坐标2>0，符号是(-,+)，对应第二象限。",
+        "看B：横坐标4>0，纵坐标-1<0，符号是(+,-)，对应第四象限。",
+        "看C：横坐标为0，说明在y轴上；纵坐标5>0，可说在y轴正半轴。",
+        "看D：纵坐标为0，说明在x轴上；横坐标-2<0，可说在x轴负半轴。"
+      ],
+      "check": "验算：四个点都按先横后纵判断；含0的C、D没有归入象限，符合坐标轴判定规则。",
+      "variants": [
+        "点E(6,3)在第几象限？（第一象限）",
+        "点F(0,-4)在哪个位置？（y轴负半轴）",
+        "点G(-5,-2)在第几象限？（第三象限）"
+      ],
+      "id": "example_sxp-math-af3e1e34af0c_01"
+    },
+    {
+      "question": "在方格中描出P(3,-2)、Q(-1,-4)，并说明它们所在象限。",
+      "answer": "P从原点向右3格、向下2格，在第四象限；Q从原点向左1格、向下4格，在第三象限。",
+      "steps": [
+        "描P：横坐标3为正，沿x轴向右3格；纵坐标-2为负，再向下2格。",
+        "描Q：横坐标-1为负，沿x轴向左1格；纵坐标-4为负，再向下4格。",
+        "按符号复核：P是(+,-)，Q是(-,-)。"
+      ],
+      "check": "验算：P向右下、Q向左下，与坐标正负一致；两点坐标都不为0，均属于象限。",
+      "variants": [
+        "描R(-2,1)，它在哪里？（左2格、上1格，第二象限）",
+        "描S(4,0)，它在哪里？（右4格，x轴正半轴）"
+      ],
+      "id": "example_sxp-math-af3e1e34af0c_02"
+    },
+    {
+      "question": "点M(a,b)满足a>0、b<0，且|a|=2、|b|=3，求点M的坐标并判断象限。",
+      "answer": "M(2,-3)，在第四象限。",
+      "steps": [
+        "绝对值等于2的数有2和-2，因为a>0，所以a=2。",
+        "绝对值等于3的数有3和-3，因为b<0，所以b=-3。",
+        "按先横后纵写成M(2,-3)；符号为(+,-)，对应第四象限。"
+      ],
+      "check": "代回核对：|2|=2，|-3|=3，且2>0、-3<0，题目条件全部满足。",
+      "variants": [
+        "点N(a,b)满足a<0、b>0，|a|=5、|b|=1，求坐标？（N(-5,1)，第二象限）",
+        "点T(a,b)满足a=0、b=-6，求位置？（T在y轴负半轴）"
+      ],
+      "id": "example_sxp-math-af3e1e34af0c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据平面直角坐标系、七年级上册第五章位置与坐标",
+  "id": "sxp-math-af3e1e34af0c",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第五章 位置与坐标 · 2 平面直角坐标系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:45:39",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：横轴叫x轴，纵轴叫y轴，交点为原点O。",
+    "能在题目情境中运用：点P(a,b)中a看左右，b看上下，顺序不能换。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断点A(-3,2)、B(4,-1)、C(0,5)、D(-2,0)分别在哪个象限或哪条坐标轴上。",
+    "response_levels": {
+      "gap": "出现典型错误：把点(2,-3)写成(-3,2)并画到第二象限。（原因：把横纵坐标顺序换了，并把负号跟错方向。）",
+      "partial": "能复述部分结论（如：横轴叫x轴，纵轴叫y轴，交点为原点O。），但步骤不完整或缺少依据与检查。",
+      "full": "A在第二象限，B在第四象限，C在y轴上，D在x轴上。；并能说明依据：看A：横坐标-3<0，纵坐标2>0，符号是(-,+)，对应第二象限。；检查：验算：四个点都按先横后纵判断；含0的C、D没有归入象限，符合坐标轴判定规则。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-af3e1e34af0c_01",
+        "pattern": "把点(2,-3)写成(-3,2)并画到第二象限。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把点(2,-3)写成(-3,2)并画到第二象限。",
+        "next_move": "固定读作先横后纵；2表示向右2格，-3表示向下3格。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-af3e1e34af0c_02",
+        "pattern": "把(-2,0)判为第二象限。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把(-2,0)判为第二象限。",
+        "next_move": "先看是否有坐标为0；有一个坐标为0就不进象限。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-af3e1e34af0c_03",
+        "pattern": "看到横坐标为正就说在第一象限。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到横坐标为正就说在第一象限。",
+        "next_move": "同时看两个符号：(+,+)第一，(+,-)第四。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

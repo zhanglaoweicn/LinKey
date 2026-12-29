@@ -1,0 +1,205 @@
+{
+  "title": "动量定理：用合外力冲量求动量变化",
+  "definition": "物体所受合外力的冲量等于物体动量的变化量，即I合=Δp；它把力对时间的累积效果与速度变化联系起来。",
+  "key_points": [
+    "冲量是矢量，恒力冲量I=FΔt，方向与力同向；动量也是矢量。",
+    "动量变化Δp=mv末-mv初，计算前先规定正方向，反向速度取负。",
+    "动量定理：合外力的冲量等于动量变化，适用于恒力，也常用平均力处理变力。",
+    "合外力冲量是所有外力冲量的矢量和，不能漏掉重力、支持力等。",
+    "解题四步：选对象和过程、定正方向、求合冲量、列I合=Δp并统一单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "以推车、缓冲包装等情境提问：同样速度变化，作用时间不同，力是否相同？引导学生关注力与时间的累积。",
+      "visual": "forces",
+      "id": "step_physics-s062_01"
+    },
+    {
+      "step": "复习概念",
+      "detail": "复习动量p=mv和冲量I=FΔt，强调二者均为矢量；规定正方向后，反向速度取负值。",
+      "visual": "formula",
+      "id": "step_physics-s062_02"
+    },
+    {
+      "step": "推导定理",
+      "detail": "对恒力过程，由F合=ma和a=(v2-v1)/Δt消去a，得到F合Δt=mv2-mv1，即合冲量等于动量变化。",
+      "visual": "formula",
+      "id": "step_physics-s062_03"
+    },
+    {
+      "step": "理解应用",
+      "detail": "用定理解释缓冲：Δp一定时，延长作用时间可减小平均力；缩短时间则平均力增大。",
+      "visual": "forces",
+      "id": "step_physics-s062_04"
+    },
+    {
+      "step": "规范解题",
+      "detail": "示范解题规范：画受力图与速度方向，选正方向，写合冲量表达式，代入国际单位制数值。",
+      "visual": "forces",
+      "id": "step_physics-s062_05"
+    },
+    {
+      "step": "图象辅助",
+      "detail": "用v-t图辅助看速度变化：恒力下v-t为直线，Δv对应Δp，时间Δt对应冲量。",
+      "visual": "motion-graph",
+      "id": "step_physics-s062_06"
+    },
+    {
+      "step": "课堂变式",
+      "detail": "碰撞反弹问题中先取正方向，把末速度写成负值，再求平均力，注意结果符号的物理意义。",
+      "visual": "motion-graph",
+      "id": "step_physics-s062_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "作用时间越短，动量变化越大。",
+      "why": "把冲量与动量变化混淆；Δt变短时若冲量一定，平均力变大，Δp由初末速度决定。",
+      "fix": "先由初末速度求Δp，再由F=Δp/Δt讨论平均力。",
+      "id": "mistake_physics-s062_01"
+    },
+    {
+      "wrong": "冲量等于动量。",
+      "why": "冲量是过程量、动量是状态量，单位量纲相同但概念不同。",
+      "fix": "用I=FΔt和p=mv分别辨析，过程量不能直接等于状态量。",
+      "id": "mistake_physics-s062_02"
+    },
+    {
+      "wrong": "列式时速度正负随手写。",
+      "why": "动量和冲量是矢量，方向未统一导致正负号错误。",
+      "fix": "先在图上标正方向，所有速度和力按同一方向取正负。",
+      "id": "mistake_physics-s062_03"
+    }
+  ],
+  "hints_ladder": [
+    "先确定研究对象和研究过程，标出初、末速度方向以及这段时间内受哪些外力。",
+    "把各外力在所选正方向上的冲量求代数和，注意反向力的冲量取负。",
+    "用合外力冲量等于末动量减初动量列方程，代入前把质量、速度、时间都换成国际单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "取g=10N/kg。质量2kg的物块在光滑水平面上受水平恒力F作用，初速度3m/s，经2s速度变为7m/s，方向不变。求F的大小和方向。",
+      "answer": "4N，方向与初速度相同。",
+      "steps": [
+        "规定初速度方向为正方向。",
+        "Δp=mv2-mv1=2×(7-3)=8 kg·m/s。",
+        "合外力只有F，I=FΔt=Δp，故F=8/2=4N。",
+        "F为正，方向与初速度相同。"
+      ],
+      "check": "8 kg·m/s÷2s=4 kg·m/s²=4N，量纲一致；结果为正说明方向与正方向相同。",
+      "variants": [
+        "若2s后速度变为反向5m/s，其他条件不变，求F的大小和方向。（8N，方向与初速度相反）"
+      ],
+      "id": "example_physics-s062_01"
+    },
+    {
+      "question": "取g=10N/kg。质量0.5kg的小球以6m/s垂直撞向光滑竖直墙面，反弹速度为4m/s，球与墙接触时间0.1s。只研究水平方向，求墙对球的平均作用力大小和方向。",
+      "answer": "50N，方向与初速度相反。",
+      "steps": [
+        "取初速度方向为正方向，则v1=6m/s，v2=-4m/s。",
+        "Δp=mv2-mv1=0.5×(-4-6)=-5 kg·m/s。",
+        "水平方向合外力为墙对球的力F，I=FΔt=Δp，F=-5/0.1=-50N。",
+        "负号表示力方向与初速度相反，大小为50N。"
+      ],
+      "check": "5 kg·m/s÷0.1s=50 kg·m/s²=50N，量纲一致；负号与所设正方向相反。",
+      "variants": [
+        "若接触时间变为0.05s，其他条件不变，求墙对球的平均作用力大小。（100N）"
+      ],
+      "id": "example_physics-s062_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "motion-graph",
+    "formula"
+  ],
+  "source": "自写讲义；依据<动量守恒定律>、<选择性必修第一册 动量守恒定律章>",
+  "id": "physics-s062",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "动量守恒定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：冲量是矢量，恒力冲量I=FΔt，方向与力同向；动量也是矢量。",
+    "能在题目情境中运用：动量变化Δp=mv末-mv初，计算前先规定正方向，反向速度取负。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "取g=10N/kg。质量2kg的物块在光滑水平面上受水平恒力F作用，初速度3m/s，经2s速度变为7m/s，方向不变。求F的大小和方向。",
+    "response_levels": {
+      "gap": "出现典型错误：作用时间越短，动量变化越大。（原因：把冲量与动量变化混淆；Δt变短时若冲量一定，平均力变大，Δp由初末速度决定。）",
+      "partial": "能复述部分结论（如：冲量是矢量，恒力冲量I=FΔt，方向与力同向；动量也是矢量。），但步骤不完整或缺少依据与检查。",
+      "full": "4N，方向与初速度相同。；并能说明依据：规定初速度方向为正方向。；检查：8 kg·m/s÷2s=4 kg·m/s²=4N，量纲一致；结果为正说明方向与正方向相同。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s062_01",
+        "pattern": "作用时间越短，动量变化越大。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：作用时间越短，动量变化越大。",
+        "next_move": "先由初末速度求Δp，再由F=Δp/Δt讨论平均力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s062_02",
+        "pattern": "冲量等于动量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：冲量等于动量。",
+        "next_move": "用I=FΔt和p=mv分别辨析，过程量不能直接等于状态量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s062_03",
+        "pattern": "列式时速度正负随手写。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列式时速度正负随手写。",
+        "next_move": "先在图上标正方向，所有速度和力按同一方向取正负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:2.1",
+      "page": 17,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第一章 动量守恒定律",
+      "section_title": "第一节中我们通过分析一辆运动的小车碰撞",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.376,
+      "review": "mapped"
+    }
+  ]
+}

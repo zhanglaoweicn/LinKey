@@ -1,0 +1,214 @@
+{
+  "title": "图形的相似：先找等角，再定相似比",
+  "definition": "若两个图形的对应角相等、对应边成比例，则它们相似，对应边的比叫相似比；研究相似图形就是抓住等角与成比例两条线索。",
+  "key_points": [
+    "相似多边形需同时满足对应角相等、对应边成比例，只有一角一边相同不够。",
+    "相似三角形常用判定：两角相等；两边成比例且夹角相等；三边成比例。",
+    "相似三角形对应边之比为相似比，对应高、中线、周长之比也等于相似比。",
+    "相似图形面积比等于相似比的平方，解题时先求相似比再平方。",
+    "找对应边时按相等角的位置配边，不能按图形摆放的左右或长短随意配对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境观察",
+      "detail": "出示两个形状相同、大小不同的三角形，让学生量角、量边，先猜测关系，再引出“对应”与“相似比”。",
+      "visual": "geometry-2d",
+      "id": "step_math-079_01"
+    },
+    {
+      "step": "拆解定义",
+      "detail": "定义拆成两条：所有对应角相等；所有对应边成比例。两条同时成立才叫相似，比例式要按对应顶点书写。",
+      "visual": "geometry-2d",
+      "id": "step_math-079_02"
+    },
+    {
+      "step": "归纳判定",
+      "detail": "归纳三角形判定：AA、SAS、SSS。注意SAS中的夹角必须是两组对应边所夹的角。",
+      "visual": "formula",
+      "id": "step_math-079_03"
+    },
+    {
+      "step": "推导性质",
+      "detail": "由相似比推出性质：对应线段成比例，周长比等于相似比，面积比等于相似比的平方。",
+      "visual": "geometry-2d",
+      "id": "step_math-079_04"
+    },
+    {
+      "step": "形成流程",
+      "detail": "解题流程：标等角→写对应关系→列比例式→代值求解→回代检验。平行线常提供等角。",
+      "visual": "flow",
+      "id": "step_math-079_05"
+    },
+    {
+      "step": "错例辨析",
+      "detail": "用错例辨析：两条边成比例就判相似、相似比当面积比、对应边配错，并让学生改错。",
+      "visual": "labeled",
+      "id": "step_math-079_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两个三角形有两组边成比例，就直接判定相似。",
+      "why": "遗漏了夹角相等这一条件，SAS判定必须是两边成比例且夹角相等。",
+      "fix": "先找夹角是否相等；若没有夹角相等，应改用AA或再检查第三边。",
+      "id": "mistake_math-079_01"
+    },
+    {
+      "wrong": "把相似比直接当作面积比使用。",
+      "why": "相似比描述长度关系，面积是二维量，面积比应为相似比的平方。",
+      "fix": "先写出相似比k，再计算面积比k²，最后代入面积求值。",
+      "id": "mistake_math-079_02"
+    },
+    {
+      "wrong": "列比例式时把相邻边、最长边随意配对。",
+      "why": "相似三角形的对应边由对应顶点决定，配错边会导致比例式错误。",
+      "fix": "先按等角写出对应顶点顺序，再按同一位置字母配边列比例。",
+      "id": "mistake_math-079_03"
+    }
+  ],
+  "hints_ladder": [
+    "先观察图中是否有平行线、公共角或对顶角，优先确定相等的角。",
+    "若能找到两组对应角相等，就用AA判定两个三角形相似。",
+    "按对应顶点写出比例式，设未知边，把已知长度代入后求解。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知△ABC∽△DEF，AB=6，BC=9，DE=4，△ABC的面积为27，求EF和△DEF的面积。",
+      "answer": "EF=6，△DEF的面积为12。",
+      "steps": [
+        "由△ABC∽△DEF，对应边AB与DE对应，相似比k=AB/DE=6/4=3/2。",
+        "BC与EF对应，所以BC/EF=3/2，即9/EF=3/2。",
+        "交叉相乘得2×9=3×EF，即18=3EF，解得EF=6。",
+        "面积比等于相似比的平方，所以S△ABC/S△DEF=(3/2)²=9/4。",
+        "代入27/S△DEF=9/4，得9S△DEF=108，解得S△DEF=12。"
+      ],
+      "check": "EF/BC=6/9=2/3，DE/AB=4/6=2/3，对应边比一致；面积12/27=4/9=(2/3)²，面积比核对正确。",
+      "variants": "若AB=8，DE=6，BC=12，求EF及△ABC与△DEF的面积比。（EF=9；面积比为16/9）",
+      "id": "example_math-079_01"
+    },
+    {
+      "question": "在△ABC中，D、E分别在AB、AC上，DE∥BC，AD=3，DB=2，AE=4.5，求EC。",
+      "answer": "EC=3。",
+      "steps": [
+        "因为DE∥BC，所以∠ADE=∠ABC，∠AED=∠ACB。",
+        "两组角对应相等，故△ADE∽△ABC。",
+        "由相似三角形对应边成比例，得AD/AB=AE/AC。",
+        "AB=AD+DB=3+2=5，设EC=x，则AC=AE+EC=4.5+x。",
+        "代入得3/5=4.5/(4.5+x)，交叉相乘得3(4.5+x)=22.5。",
+        "展开得13.5+3x=22.5，移项得3x=9，解得x=3。"
+      ],
+      "check": "AE/AC=4.5/(4.5+3)=4.5/7.5=3/5，与AD/AB=3/5相等，比例式成立。",
+      "variants": "若AD=4，DB=3，AE=6，求EC。（EC=4.5）",
+      "id": "example_math-079_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "labeled",
+    "flow"
+  ],
+  "source": "自写讲义；依据“图形的相似”课标条目、人教版九年级下册《相似》章目录",
+  "id": "math-079",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "相似",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：相似多边形需同时满足对应角相等、对应边成比例，只有一角一边相同不够。",
+    "能在题目情境中运用：相似三角形常用判定：两角相等；两边成比例且夹角相等；三边成比例。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知△ABC∽△DEF，AB=6，BC=9，DE=4，△ABC的面积为27，求EF和△DEF的面积。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两个三角形有两组边成比例，就直接判定相似。（原因：遗漏了夹角相等这一条件，SAS判定必须是两边成比例且夹角相等。）",
+      "partial": "能复述部分结论（如：相似多边形需同时满足对应角相等、对应边成比例，只有一角一边相同不够。），但步骤不完整或缺少依据与检查。",
+      "full": "EF=6，△DEF的面积为12。；并能说明依据：由△ABC∽△DEF，对应边AB与DE对应，相似比k=AB/DE=6/4=3/2。；检查：EF/BC=6/9=2/3，DE/AB=4/6=2/3，对应边比一致；面积12/27=4/9=(2/3)²，面积比核对正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-079_01",
+        "pattern": "看到两个三角形有两组边成比例，就直接判定相似。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个三角形有两组边成比例，就直接判定相似。",
+        "next_move": "先找夹角是否相等；若没有夹角相等，应改用AA或再检查第三边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-079_02",
+        "pattern": "把相似比直接当作面积比使用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把相似比直接当作面积比使用。",
+        "next_move": "先写出相似比k，再计算面积比k²，最后代入面积求值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-079_03",
+        "pattern": "列比例式时把相邻边、最长边随意配对。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列比例式时把相邻边、最长边随意配对。",
+        "next_move": "先按等角写出对应顶点顺序，再按同一位置字母配边列比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:2.2",
+      "page": 35,
+      "quote": "根据三角形相似的定义可知，相似三角形的对应角相等，对应边成比例。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.364
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:2.2",
+      "page": 35,
+      "quote": "根据三角形相似的定义可知，相似三角形的对应角相等，对应边成比例。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.377
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:2.2",
+      "page": 35,
+      "quote": "根据三角形相似的定义可知，相似三角形的对应角相等，对应边成比例。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.391
+    }
+  ]
+}

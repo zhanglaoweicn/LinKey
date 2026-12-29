@@ -1,0 +1,215 @@
+{
+  "title": "指数：指数幂运算与化简",
+  "definition": "指数是写在底数右上角的数，表示底数相乘的次数；正整数指数表示重复相乘，零指数（底数非零）为1，负指数表示取倒数，分数指数在底数为正时表示先乘方再开方。",
+  "key_points": [
+    "a^n（n为正整数）表示n个a相乘，a叫底数，n叫指数，a^n叫幂。",
+    "a^0=1（a≠0）；a^{-n}=1/a^n（a≠0，n为正整数）。",
+    "a^{m/n}=√[n]{a^m}（a>0，m,n为正整数且n>1），分母为根指数。",
+    "同底数幂相乘：a^m·a^n=a^{m+n}；幂的乘方：(a^m)^n=a^{mn}。",
+    "积的乘方：(ab)^n=a^n b^n；化简时先统一底数或指数，再算指数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 用折纸层数引出指数",
+      "detail": "一张纸对折1次厚2层，2次4层，3次8层，可记为2^1、2^2、2^3；指数反映重复相乘的次数。",
+      "visual": "table",
+      "id": "step_math-s013_01"
+    },
+    {
+      "step": "2. 明确底数、指数与幂",
+      "detail": "a^n中，a是底数，n是指数，结果叫幂；n为正整数时a^n=a·a·…·a（共n个a）。负号是否属于底数由括号决定。",
+      "visual": "formula",
+      "id": "step_math-s013_02"
+    },
+    {
+      "step": "3. 由除法扩充零指数与负指数",
+      "detail": "a^n÷a^n=1，对应a^{n-n}=a^0，故a^0=1（a≠0）；a^n÷a^{n+m}=a^{-m}=1/a^m。",
+      "visual": "formula",
+      "id": "step_math-s013_03"
+    },
+    {
+      "step": "4. 把根式写成分数指数",
+      "detail": "√[n]{a^m}=a^{m/n}（a>0）；根指数n写在分母，乘方次数m写在分子。这样根式与指数幂可统一运算。",
+      "visual": "formula",
+      "id": "step_math-s013_04"
+    },
+    {
+      "step": "5. 用图像观察指数变化",
+      "detail": "在同一坐标系画y=2^x与y=(1/2)^x，随x增大前者递增、后者递减；图像用于观察指数取值趋势，不替代定义。",
+      "visual": "plot",
+      "id": "step_math-s013_05"
+    },
+    {
+      "step": "6. 按法则化简指数式",
+      "detail": "先看底数是否相同：同底数幂相乘指数相加、相除指数相减、幂再乘方指数相乘；底数不同先化同底，分数指数化根式也可辅助。",
+      "visual": "flow",
+      "id": "step_math-s013_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为 -2^2=(-2)^2=4。",
+      "why": "没有先判断负号是否在底数括号内，把底数与运算符号混在一起。",
+      "fix": "先认底数：-2^2=-(2^2)=-4，而(-2)^2=4。",
+      "id": "mistake_math-s013_01"
+    },
+    {
+      "wrong": "把a^{m/n}写成√[m]{a^n}，把根指数与乘方次数写反。",
+      "why": "只记形式，没有对应“分母为根指数、分子为乘方次数”。",
+      "fix": "a^{m/n}=√[n]{a^m}，先看分母n作根指数，再看分子m作乘方次数。",
+      "id": "mistake_math-s013_02"
+    },
+    {
+      "wrong": "认为0^0=1也成立。",
+      "why": "忽略零指数幂定义中底数不能为零的限制。",
+      "fix": "零指数幂规定a^0=1（a≠0），0^0无意义。",
+      "id": "mistake_math-s013_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出底数、指数，并判断负号、括号是否属于底数。",
+    "把负指数改写为倒数、分数指数改写为根式，再统一成同底数幂。",
+    "化简时先处理系数与括号，再按同底数幂的加减指数法则逐步合并，最后检查底数范围。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：8^{2/3}-(1/2)^{-2}+(-3)^0。",
+      "answer": "1",
+      "steps": [
+        "8^{2/3}=(2^3)^{2/3}=2^{3×2/3}=2^2=4；",
+        "(1/2)^{-2}=1/(1/2)^2=1/(1/4)=4；",
+        "(-3)^0=1（底数-3≠0）；",
+        "原式=4-4+1=1。"
+      ],
+      "check": "用根式核对：8^{2/3}=√[3]{8^2}=√[3]{64}=4；(1/2)^{-2}=2^2=4；结果1。",
+      "variants": [
+        "计算 27^{2/3}+(1/3)^{-1}-(-2)^0。（答案：11）"
+      ],
+      "id": "example_math-s013_01"
+    },
+    {
+      "question": "化简：(a^{1/2}b^{-1/3})^6/(a^2b^{-1})，其中a>0，b>0。",
+      "answer": "a/b",
+      "steps": [
+        "分子用积的乘方与幂的乘方：(a^{1/2})^6=a^3，(b^{-1/3})^6=b^{-2}，所以分子=a^3b^{-2}；",
+        "原式=(a^3b^{-2})/(a^2b^{-1})；",
+        "同底数幂相除指数相减：a^{3-2}=a，b^{-2-(-1)}=b^{-1}；",
+        "故原式=a·b^{-1}=a/b。"
+      ],
+      "check": "取a=4,b=8：原式分子=(2·1/2)^6=1^6=1，分母=4^2·8^{-1}=16/8=2，原式=1/2；a/b=4/8=1/2，一致。",
+      "variants": [
+        "化简 (a^{1/3}b^{1/2})^6/(a^2b)，其中a>0，b>0。（答案：b^2）"
+      ],
+      "id": "example_math-s013_02"
+    },
+    {
+      "question": "解方程：4^x=8^{x-1}。",
+      "answer": "x=3",
+      "steps": [
+        "化同底：4=2^2，8=2^3，原方程化为(2^2)^x=(2^3)^{x-1}；",
+        "用幂的乘方：2^{2x}=2^{3x-3}；",
+        "底数2>0且不等于1，指数相等：2x=3x-3；",
+        "移项：2x-3x=-3，合并得-x=-3；",
+        "化系数为1，得x=3。"
+      ],
+      "check": "代回：左边4^3=64，右边8^{3-1}=8^2=64，相等。",
+      "variants": [
+        "解方程 9^x=27^{x-1}。（答案：x=3）"
+      ],
+      "id": "example_math-s013_03"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据实数指数幂与指数运算课标条目、高中数学必修第一册指数函数与对数函数目录",
+  "id": "math-s013",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：a^n（n为正整数）表示n个a相乘，a叫底数，n叫指数，a^n叫幂。",
+    "能在题目情境中运用：a^0=1（a≠0）；a^{-n}=1/a^n（a≠0，n为正整数）。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：8^{2/3}-(1/2)^{-2}+(-3)^0。",
+    "response_levels": {
+      "gap": "出现典型错误：认为 -2^2=(-2)^2=4。（原因：没有先判断负号是否在底数括号内，把底数与运算符号混在一起。）",
+      "partial": "能复述部分结论（如：a^n（n为正整数）表示n个a相乘，a叫底数，n叫指数，a^n叫幂。），但步骤不完整或缺少依据与检查。",
+      "full": "1；并能说明依据：8^{2/3}=(2^3)^{2/3}=2^{3×2/3}=2^2=4；；检查：用根式核对：8^{2/3}=√[3]{8^2}=√[3]{64}=4；(1/2)^{-2}=2^2=4；结果1。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s013_01",
+        "pattern": "认为 -2^2=(-2)^2=4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 -2^2=(-2)^2=4。",
+        "next_move": "先认底数：-2^2=-(2^2)=-4，而(-2)^2=4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s013_02",
+        "pattern": "把a^{m/n}写成√[m]{a^n}，把根指数与乘方次数写反。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a^{m/n}写成√[m]{a^n}，把根指数与乘方次数写反。",
+        "next_move": "a^{m/n}=√[n]{a^m}，先看分母n作根指数，再看分子m作乘方次数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s013_03",
+        "pattern": "认为0^0=1也成立。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为0^0=1也成立。",
+        "next_move": "零指数幂规定a^0=1（a≠0），0^0无意义。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.1",
+      "page": 111,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.1 指数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.692,
+      "review": "mapped"
+    }
+  ]
+}

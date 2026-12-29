@@ -1,0 +1,212 @@
+{
+  "title": "DNA的结构：双链互补与碱基比例推理",
+  "definition": "DNA通常由两条反向平行的脱氧核苷酸链盘绕成双螺旋，外侧是磷酸—脱氧核糖交替骨架，内侧碱基按A—T、G—C互补配对，氢键维持双链稳定。",
+  "key_points": [
+    "DNA由两条反向平行的脱氧核苷酸链构成，外侧为磷酸—脱氧核糖交替骨架。",
+    "内侧碱基按A—T、G—C配对，A—T间两个氢键，G—C间三个氢键。",
+    "双链整体A总数=T总数、G总数=C总数；该关系不能直接套到单链。",
+    "碱基计算先设每条链碱基数为N，整链总数2N，再按互补链求和。",
+    "稳定双螺旋与碱基序列多样，是DNA储存遗传信息的结构基础。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "任务驱动",
+      "detail": "从“细胞核中的DNA如何储存大量遗传信息”切入，提出本课任务：拆解双螺旋的组成、方向与碱基配对规则，并用模型解释稳定性。",
+      "visual": "cell-diagram",
+      "id": "step_biology-s026_01"
+    },
+    {
+      "step": "模型解构",
+      "detail": "观察DNA双螺旋模型，按四要素标注：磷酸、脱氧核糖、含氮碱基、氢键；辨认脱氧核苷酸如何连接成长链。",
+      "visual": "labeled",
+      "id": "step_biology-s026_02"
+    },
+    {
+      "step": "双链关系",
+      "detail": "对照模型说明两条链反向平行；外侧磷酸—脱氧核糖交替构成骨架，内侧碱基跨链配对，A—T两个氢键、G—C三个氢键。",
+      "visual": "molecule-3d",
+      "id": "step_biology-s026_03"
+    },
+    {
+      "step": "对照辨析",
+      "detail": "用表格对照“双链整体”与“单链内部”的碱基关系：整体A=T、G=C来自跨链求和；单链是否A=T、G=C不能由整体关系直接推出。",
+      "visual": "table",
+      "id": "step_biology-s026_04"
+    },
+    {
+      "step": "计算建模",
+      "detail": "建立碱基比例计算流程：先判断对象是双链还是单链；设单链碱基数为N，整链总数2N；把已知量换成整链总数，再按互补链求另一链。",
+      "visual": "flow",
+      "id": "step_biology-s026_05"
+    },
+    {
+      "step": "应用训练",
+      "detail": "完成两道自编例题：由双链某碱基比例求另一碱基比例；由整链比例和一条链比例求另一条链比例。要求先画互补链再列式。",
+      "visual": "chart",
+      "id": "step_biology-s026_06"
+    },
+    {
+      "step": "联系遗传",
+      "detail": "用简单系谱情境说明亲代DNA经配子传给子代，碱基序列随之传递；结构稳定使信息传递有基础，序列差异使子代间存在差异。",
+      "visual": "pedigree",
+      "id": "step_biology-s026_07"
+    },
+    {
+      "step": "小结评价",
+      "detail": "用四要素回顾：反向平行双链、糖磷酸骨架、碱基互补配对、氢键维持；让学生用一句话解释“结构如何保证稳定与多样”。",
+      "visual": "tree",
+      "id": "step_biology-s026_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "DNA两条链方向相同，像两条并排的平行线。",
+      "why": "把双螺旋的两条链当成同向排列，忽略反向平行这一结构特征。",
+      "fix": "画模型时用箭头标出两条链的5'→3'方向相反，再标注碱基配对。",
+      "id": "mistake_biology-s026_01"
+    },
+    {
+      "wrong": "DNA中A与U配对，G与C配对。",
+      "why": "把RNA中的尿嘧啶U混入DNA；DNA含氮碱基是A、T、G、C。",
+      "fix": "先列DNA四种碱基，再画配对：A—T、G—C；遇到U先判断是否为RNA。",
+      "id": "mistake_biology-s026_02"
+    },
+    {
+      "wrong": "由双链整体A=T、G=C，推出每条单链也一定A=T、G=C。",
+      "why": "双链整体关系来自两条互补链跨链配对求和，不能下放到单链内部；单链碱基比例由该链序列决定。",
+      "fix": "先画两条互补链，分别标A1/T1/G1/C1，再把“整体A=T”写成A1+T1=T1+A1；单链是否A=T需另给条件。",
+      "id": "mistake_biology-s026_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出题目问的是“整个DNA”还是“某一条链”，两者的碱基总数不同。",
+    "画两条互补链，把已知碱基标在一条链上，另一条链按A—T、G—C对应写出。",
+    "若已知整链某碱基比例，先换算成整链该碱基总数（乘2N），再减去已知链上的数量，最后除以单链碱基数N。"
+  ],
+  "example_problems": [
+    {
+      "question": "某双链DNA分子中，鸟嘌呤G占全部碱基的20%。求腺嘌呤A占全部碱基的百分比。",
+      "answer": "30%",
+      "steps": [
+        "双链DNA中G与C互补配对，G=C，故C也占20%。",
+        "G+C=20%+20%=40%。",
+        "A+T=100%-40%=60%。",
+        "A与T互补配对，A=T，故A=60%÷2=30%。"
+      ],
+      "check": "验算：A+T+G+C=30%+30%+20%+20%=100%，且A=T、G=C，比例自洽。",
+      "variants": [
+        "若某双链DNA中A占全部碱基的28%，则G占全部碱基的百分比为（22%）。"
+      ],
+      "id": "example_biology-s026_01"
+    },
+    {
+      "question": "某双链DNA分子中，A占全部碱基的30%；其中一条链上A占该链碱基总数的40%。求另一条链上A占该链碱基总数的百分比。",
+      "answer": "20%",
+      "steps": [
+        "设每条链的碱基数为N，则双链碱基总数为2N。",
+        "整链A总数为30%×2N=0.60N。",
+        "已知链上A数为40%×N=0.40N。",
+        "另一条链上A数为0.60N-0.40N=0.20N，占该链的0.20N÷N=20%。"
+      ],
+      "check": "验算：0.40N+0.20N=0.60N，等于整链A总数30%×2N；另一链占比20%在0~100%范围内。",
+      "variants": [
+        "若整链A仍占30%，一条链上A占该链的35%，则另一条链上A占该链的百分比为（25%）。"
+      ],
+      "id": "example_biology-s026_02"
+    }
+  ],
+  "visual_needs": [
+    "cell-diagram",
+    "labeled",
+    "pedigree",
+    "flow",
+    "molecule-3d",
+    "table",
+    "chart"
+  ],
+  "source": "自写讲义；依据“DNA分子的结构”、人教版高中生物学必修2《遗传与进化》第3章第2节",
+  "id": "biology-s026",
+  "subject": "biology",
+  "grade": "必修2 遗传与进化",
+  "chapter": "基因的本质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:13",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：DNA由两条反向平行的脱氧核苷酸链构成，外侧为磷酸—脱氧核糖交替骨架。",
+    "能在题目情境中运用：内侧碱基按A—T、G—C配对，A—T间两个氢键，G—C间三个氢键。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某双链DNA分子中，鸟嘌呤G占全部碱基的20%。求腺嘌呤A占全部碱基的百分比。",
+    "response_levels": {
+      "gap": "出现典型错误：DNA两条链方向相同，像两条并排的平行线。（原因：把双螺旋的两条链当成同向排列，忽略反向平行这一结构特征。）",
+      "partial": "能复述部分结论（如：DNA由两条反向平行的脱氧核苷酸链构成，外侧为磷酸—脱氧核糖交替骨架。），但步骤不完整或缺少依据与检查。",
+      "full": "30%；并能说明依据：双链DNA中G与C互补配对，G=C，故C也占20%。；检查：验算：A+T+G+C=30%+30%+20%+20%=100%，且A=T、G=C，比例自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_biology-s026_01",
+        "pattern": "DNA两条链方向相同，像两条并排的平行线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：DNA两条链方向相同，像两条并排的平行线。",
+        "next_move": "画模型时用箭头标出两条链的5'→3'方向相反，再标注碱基配对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_biology-s026_02",
+        "pattern": "DNA中A与U配对，G与C配对。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：DNA中A与U配对，G与C配对。",
+        "next_move": "先列DNA四种碱基，再画配对：A—T、G—C；遇到U先判断是否为RNA。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_biology-s026_03",
+        "pattern": "由双链整体A=T、G=C，推出每条单链也一定A=T、G=C。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由双链整体A=T、G=C，推出每条单链也一定A=T、G=C。",
+        "next_move": "先画两条互补链，分别标A1/T1/G1/C1，再把“整体A=T”写成A1+T1=T1+A1；单链是否A=T需另给条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_bio_bx2",
+      "section_id": "pep_bio_bx2:3.1",
+      "page": 66,
+      "quote": "DNA中的脱氧核糖和磷酸交替连接，排列在外侧，构成基本骨架，碱基排列在内侧；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.367
+    }
+  ]
+}

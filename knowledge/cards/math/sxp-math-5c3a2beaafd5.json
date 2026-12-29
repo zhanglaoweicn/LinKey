@@ -1,0 +1,240 @@
+{
+  "title": "二倍角正弦公式：把二倍角拆成同角和",
+  "definition": "把和角正弦公式中的两个角都取为 α，就得到 sin2α=2sinαcosα，它把二倍角正弦转成该角正弦与余弦的乘积。",
+  "key_points": [
+    "来源：由和角正弦公式令两角相等推出。",
+    "结构：sin2α 对应 2sinαcosα，角与乘积要对应。",
+    "用途：求值、化简、证明，常和平方关系联用。",
+    "易错：2 是角的两倍，不是正弦值的两倍。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别二倍角",
+      "detail": "把 sin2α 先看成 sin(α+α)，在图上标出 α、α 与合角 2α，明确角的位置关系。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-5c3a2beaafd5_01"
+    },
+    {
+      "step": "调用和角公式",
+      "detail": "写 sin(α+β)=sinαcosβ+cosαsinβ，再令 β=α；这里只换角，不随意改结构。",
+      "visual": "formula",
+      "id": "step_sxp-math-5c3a2beaafd5_02"
+    },
+    {
+      "step": "合并同类项",
+      "detail": "展开后得到 sinαcosα+cosαsinα，两项相同，合并得到 2sinαcosα。",
+      "visual": "flow",
+      "id": "step_sxp-math-5c3a2beaafd5_03"
+    },
+    {
+      "step": "形成使用流程",
+      "detail": "解题时先找二倍角，再代入乘积式；若缺正弦或余弦，就结合象限用平方关系补足。",
+      "visual": "flow",
+      "id": "step_sxp-math-5c3a2beaafd5_04"
+    },
+    {
+      "step": "做一次数值校验",
+      "detail": "取 α=30°，左边 sin60° 与右边 2sin30°cos30° 相等，帮助确认公式方向。",
+      "visual": "formula",
+      "id": "step_sxp-math-5c3a2beaafd5_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 sin2α 直接写成 2sinα。",
+      "why": "把角的两倍误当成正弦值整体乘 2，漏掉了余弦因子。",
+      "fix": "先写成 sin(α+α)，用和角公式展开后再合并。",
+      "id": "mistake_sxp-math-5c3a2beaafd5_01"
+    },
+    {
+      "wrong": "展开 sin(α+α) 后只保留 sinαcosα。",
+      "why": "和角展开应有两个乘积项，少写一项会丢失系数 2。",
+      "fix": "写出 sinαcosα+cosαsinα，再观察两项相同后合并。",
+      "id": "mistake_sxp-math-5c3a2beaafd5_02"
+    },
+    {
+      "wrong": "把 sin4x 写成 4sinxcosx。",
+      "why": "把两次二倍角误看成系数相乘，忽略中间角 2x 的余弦。",
+      "fix": "先令 t=2x，得到 sin4x=2sin2xcos2x，再按需展开。",
+      "id": "mistake_sxp-math-5c3a2beaafd5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把 2α 拆成 α+α，别把 2 当成正弦值的倍数。",
+    "方法：回忆两角和的正弦展开，把两个角取成相等角。",
+    "关键步：把展开后的两个乘积项合并，注意保留系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 sinθ=3/5，且 θ 为锐角，求 sin2θ。",
+      "answer": "24/25",
+      "steps": [
+        "θ 为锐角，所以 cosθ>0。",
+        "由 sin²θ+cos²θ=1，得 cosθ=√(1-9/25)=4/5。",
+        "由二倍角正弦公式，sin2θ=2sinθcosθ=2×3/5×4/5=24/25。"
+      ],
+      "check": "验算：9/25+16/25=1，且 24/25 在 [-1,1] 内；正弦值无单位，结果无单位。",
+      "variants": [
+        "已知 sinθ=5/13，θ 为锐角，求 sin2θ。（120/169）",
+        "已知 cosθ=12/13，θ 为锐角，求 sin2θ。（120/169）"
+      ],
+      "id": "example_sxp-math-5c3a2beaafd5_01"
+    },
+    {
+      "question": "化简 2sin t cos t - sin2t。",
+      "answer": "0",
+      "steps": [
+        "把 2sin t cos t 识别为二倍角正弦公式的右侧。",
+        "所以 2sin t cos t=sin2t。",
+        "原式=sin2t-sin2t=0。"
+      ],
+      "check": "取 t=30°：2×1/2×√3/2-√3/2=0；正弦差仍为无单位数。",
+      "variants": [
+        "化简 4sin u cos u。（2sin2u）",
+        "化简 sin2v-2sin v cos v。（0）"
+      ],
+      "id": "example_sxp-math-5c3a2beaafd5_02"
+    },
+    {
+      "question": "在区间 [0,2π) 内解方程 sin2x=sinx。",
+      "answer": "x=0，π/3，π，5π/3",
+      "steps": [
+        "用二倍角正弦公式展开：2sinxcosx=sinx。",
+        "移项并合并：2sinxcosx-sinx=0。",
+        "提取公因式：sinx(2cosx-1)=0。",
+        "于是 sinx=0 或 2cosx-1=0，即 cosx=1/2。",
+        "在 [0,2π) 内，sinx=0 得 x=0，π；cosx=1/2 得 x=π/3，5π/3。"
+      ],
+      "check": "代回：x=0、π 时两边均为0；x=π/3 时两边均为√3/2；x=5π/3 时两边均为-√3/2。区间端点 2π 未取。",
+      "variants": [
+        "在 [0,2π) 内解 sin2x=2sinx。（x=0，π）",
+        "在 [0,π] 内解 sin2x=0。（x=0，π/2，π）"
+      ],
+      "id": "example_sxp-math-5c3a2beaafd5_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据三角恒等变换、普通高中教科书·数学必修第一册·第五章 三角函数·5.5 三角恒等变换",
+  "id": "sxp-math-5c3a2beaafd5",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:16:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.3",
+        "section_title": "5.3 诱导公式",
+        "pages": [
+          195,
+          202
+        ],
+        "score": 2.35,
+        "quote": "$$(4) $\\tan (-2040^{\\circ}) = -\\tan 2040^{\\circ}$思考由例 1，你对公式一～公式四的作用有什么进一步的认识？你能自己归纳一下把任意角的三角函数转化为锐角三角函数的步骤吗？利用公式一～公式四，可以把任意角的三角函数转化为锐角三角函数，一般可按下面步骤进行：（p.197）数学史上，求三角函数值曾经是一个重要而困难的问题。数学家制作了锐角三角函数表，并通过公式一～公式四，按上述步骤解决了问题。现在，我们可以利用计算工具方便地求任意角的三角函数值，所以这些公式的“求值”作用已…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.5",
+        "section_title": "5.5 三角恒等变换",
+        "pages": [
+          222,
+          237
+        ],
+        "score": 1.736,
+        "quote": "$$此公式给出了任意角 $\\alpha$ ， $\\beta$ 的正弦、余弦与其差角 $\\alpha -\\beta$ 的余弦之间的关系，称为差角的余弦公式，简记作 $C_{(\\alpha -\\beta)}$例 1 利用公式  $ C_{(\\alpha-\\beta)} $  证明：（p.223）3. 二倍角的正弦、余弦、正切公式以公式  $ C_{(\\alpha-\\beta)} $  为基础，我们已经得到六个和（差）角公式，下面将以和（差）角公式为基础来推导倍角公式.探究你能利用  $ S_{(\\alpha\\pm\\be…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：来源：由和角正弦公式令两角相等推出。",
+    "能在题目情境中运用：结构：sin2α 对应 2sinαcosα，角与乘积要对应。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 sinθ=3/5，且 θ 为锐角，求 sin2θ。",
+    "response_levels": {
+      "gap": "出现典型错误：把 sin2α 直接写成 2sinα。（原因：把角的两倍误当成正弦值整体乘 2，漏掉了余弦因子。）",
+      "partial": "能复述部分结论（如：来源：由和角正弦公式令两角相等推出。），但步骤不完整或缺少依据与检查。",
+      "full": "24/25；并能说明依据：θ 为锐角，所以 cosθ>0。；检查：验算：9/25+16/25=1，且 24/25 在 [-1,1] 内；正弦值无单位，结果无单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5c3a2beaafd5_01",
+        "pattern": "把 sin2α 直接写成 2sinα。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 sin2α 直接写成 2sinα。",
+        "next_move": "先写成 sin(α+α)，用和角公式展开后再合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5c3a2beaafd5_02",
+        "pattern": "展开 sin(α+α) 后只保留 sinαcosα。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：展开 sin(α+α) 后只保留 sinαcosα。",
+        "next_move": "写出 sinαcosα+cosαsinα，再观察两项相同后合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5c3a2beaafd5_03",
+        "pattern": "把 sin4x 写成 4sinxcosx。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 sin4x 写成 4sinxcosx。",
+        "next_move": "先令 t=2x，得到 sin4x=2sin2xcos2x，再按需展开。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.3",
+      "page": 195,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.3 诱导公式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.35,
+      "review": "mapped"
+    }
+  ]
+}

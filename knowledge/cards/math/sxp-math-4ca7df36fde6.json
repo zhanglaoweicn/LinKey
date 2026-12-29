@@ -1,0 +1,191 @@
+{
+  "title": "带小括号的四则运算：先算括号，再按次序",
+  "definition": "带小括号的四则运算是：在加减乘除混合算式中，把小括号里的式子看作一个整体先算，再按先乘除后加减、同级从左到右的顺序算出结果。",
+  "key_points": [
+    "先按规则算完小括号里面，再把结果代入原式。",
+    "括号外有乘除时，先乘除，后加减。",
+    "同级运算连在一起，从左往右依次算。",
+    "每一步只写清一个变化，数和符号都要抄准。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识图定序",
+      "detail": "先用笔圈出小括号，把括号内看成一个待求的数；再看括号外有哪些运算，给运算顺序编号。",
+      "visual": "flow",
+      "id": "step_sxp-math-4ca7df36fde6_01"
+    },
+    {
+      "step": "算括号内",
+      "detail": "括号里若只有加减或只有乘除，从左往右；若有乘除和加减，先乘除后加减。算出括号值后写回原式。",
+      "visual": "formula",
+      "id": "step_sxp-math-4ca7df36fde6_02"
+    },
+    {
+      "step": "代回化简",
+      "detail": "把小括号算得的数替换括号整体，原式就变成没有括号的两步算式；注意每个符号和数据都抄准。",
+      "visual": "flow",
+      "id": "step_sxp-math-4ca7df36fde6_03"
+    },
+    {
+      "step": "算括号外",
+      "detail": "括号外按先乘除后加减、同级从左到右计算；每一步在等号后只写新的算式，便于检查。",
+      "visual": "formula",
+      "id": "step_sxp-math-4ca7df36fde6_04"
+    },
+    {
+      "step": "倒查验算",
+      "detail": "最后从第一步倒查：括号内是否先算、乘除加减顺序是否正确、结果是否接近口算估计；纯数题可用逆运算抽查。",
+      "visual": "table",
+      "id": "step_sxp-math-4ca7df36fde6_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "18÷(3+3)=18÷3+3=9",
+      "why": "把括号拆开，改变了除法和加法的运算对象。",
+      "fix": "先算3+3=6，再算18÷6=3。",
+      "id": "mistake_sxp-math-4ca7df36fde6_01"
+    },
+    {
+      "wrong": "(20+12)÷4=20+12÷4=23",
+      "why": "只看见除以4，忘了括号里的和要整体除以4。",
+      "fix": "先算20+12=32，再算32÷4=8。",
+      "id": "mistake_sxp-math-4ca7df36fde6_02"
+    },
+    {
+      "wrong": "(40-8)×2+3=40-8×2+3=27",
+      "why": "括号里的减法应先算，不能因为有乘法就先算括号外乘法。",
+      "fix": "先算40-8=32，再算32×2+3=67。",
+      "id": "mistake_sxp-math-4ca7df36fde6_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找小括号，它决定这道题最先算什么。",
+    "把括号里的算式当成一个数，按先乘除后加减、同级从左到右算。",
+    "算出括号值后，把它整体代回原式，再检查括号外运算顺序。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：(36-12)÷4",
+      "answer": "6",
+      "steps": [
+        "先算小括号：36-12=24。",
+        "再把24代回原式：24÷4=6。"
+      ],
+      "check": "把结果代回：6×4=24，24+12=36，与原数相符；纯数计算无单位要核对。",
+      "variants": [
+        "(45-9)÷6（答案：6）",
+        "(72-24)÷8（答案：6）"
+      ],
+      "id": "example_sxp-math-4ca7df36fde6_01"
+    },
+    {
+      "question": "计算：24+6×(10-7)",
+      "answer": "42",
+      "steps": [
+        "先算括号：10-7=3。",
+        "再算乘法：6×3=18。",
+        "最后算加法：24+18=42。"
+      ],
+      "check": "用逆运算：42-24=18，18÷6=3，3+7=10，与括号里的算式相符；纯数计算无单位要核对。",
+      "variants": [
+        "30+5×(9-6)（答案：45）",
+        "18+7×(12-9)（答案：39）"
+      ],
+      "id": "example_sxp-math-4ca7df36fde6_02"
+    },
+    {
+      "question": "计算：80÷(2×4)+15",
+      "answer": "25",
+      "steps": [
+        "先算小括号：2×4=8。",
+        "再算除法：80÷8=10。",
+        "最后算加法：10+15=25。"
+      ],
+      "check": "用逆运算：25-15=10，10×8=80，且2×4=8，与原题相符；纯数计算无单位要核对。",
+      "variants": [
+        "72÷(3×3)+11（答案：19）",
+        "60÷(2×5)+24（答案：30）"
+      ],
+      "id": "example_sxp-math-4ca7df36fde6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据数的运算、三年级下册第一单元目录",
+  "id": "sxp-math-4ca7df36fde6",
+  "subject": "math",
+  "grade": "三年级下",
+  "chapter": "一 复习与提高 · 带小括号的四则运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 11:07:07",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先按规则算完小括号里面，再把结果代入原式。",
+    "能在题目情境中运用：括号外有乘除时，先乘除，后加减。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：(36-12)÷4",
+    "response_levels": {
+      "gap": "出现典型错误：18÷(3+3)=18÷3+3=9（原因：把括号拆开，改变了除法和加法的运算对象。）",
+      "partial": "能复述部分结论（如：先按规则算完小括号里面，再把结果代入原式。），但步骤不完整或缺少依据与检查。",
+      "full": "6；并能说明依据：先算小括号：36-12=24。；检查：把结果代回：6×4=24，24+12=36，与原数相符；纯数计算无单位要核对。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4ca7df36fde6_01",
+        "pattern": "18÷(3+3)=18÷3+3=9",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：18÷(3+3)=18÷3+3=9",
+        "next_move": "先算3+3=6，再算18÷6=3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4ca7df36fde6_02",
+        "pattern": "(20+12)÷4=20+12÷4=23",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(20+12)÷4=20+12÷4=23",
+        "next_move": "先算20+12=32，再算32÷4=8。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4ca7df36fde6_03",
+        "pattern": "(40-8)×2+3=40-8×2+3=27",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(40-8)×2+3=40-8×2+3=27",
+        "next_move": "先算40-8=32，再算32×2+3=67。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

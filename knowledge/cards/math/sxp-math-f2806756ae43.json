@@ -1,0 +1,208 @@
+{
+  "title": "空间向量的共线与共面表示：用系数和判定共面",
+  "definition": "空间向量的共线表示是用一个向量乘实数刻画同向或反向；共面表示是用同一平面内三个不共线点的位置向量按系数和为1的加权和刻画该平面内的点。",
+  "key_points": [
+    "共线：非零向量a、b共线⇔存在实数k，使b=ka，k的正负定方向。",
+    "共面：A、B、C不共线且O不在面ABC内时，系数和1⇔P在面ABC内。",
+    "若x+y+z=1，则z=1-x-y，OP=xOA+yOB+zOC可化为AP=yAB+zAC。",
+    "操作流程：选基点、找方向、设系数、用系数和、解方程、回代核对。",
+    "三向量不共面时表示唯一；A、B、C共线时不能确定一个平面。"
+  ],
+  "prerequisites": [
+    "sxp-math-844c9cf0b3da"
+  ],
+  "teaching_steps": [
+    {
+      "step": "从平面过渡到空间",
+      "detail": "把平面结论搬到空间：先问两点是否定一条直线，再问三点是否定一个平面；用“先线后面”的顺序判断目标位置。",
+      "visual": "flow",
+      "id": "step_sxp-math-f2806756ae43_01"
+    },
+    {
+      "step": "建立共线表示",
+      "detail": "共线表示：若a、b为非零向量，b=ka说明二者平行且可同向或反向；点P在直线AB上可写成OP=(1-t)OA+tOB。",
+      "visual": "formula",
+      "id": "step_sxp-math-f2806756ae43_02"
+    },
+    {
+      "step": "建立共面模型",
+      "detail": "取A、B、C不共线，O不在面ABC内。P在面ABC内当且仅当OP=xOA+yOB+zOC且x+y+z=1。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-f2806756ae43_03"
+    },
+    {
+      "step": "纠正代数转换",
+      "detail": "设x+y+z=1，得x=1-y-z（也即z=1-x-y）。于是OP=xOA+yOB+zOC=OA+y(OB-OA)+z(OC-OA)，所以AP=yAB+zAC。",
+      "visual": "formula",
+      "id": "step_sxp-math-f2806756ae43_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "先由共线或共面条件写出系数和方程，再由题目给出的系数关系联立；解方程时先合并同类项，再化系数为1。",
+      "visual": "flow",
+      "id": "step_sxp-math-f2806756ae43_05"
+    },
+    {
+      "step": "回代与图形核对",
+      "detail": "系数为1保证点落在由A、B、C确定的平面内；AP=yAB+zAC可检查目标点是否真的落在直线AB或平面ABC内。",
+      "visual": "labeled",
+      "id": "step_sxp-math-f2806756ae43_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到OP=xOA+yOB+zOC就断定P在平面ABC内。",
+      "why": "忽略系数和；若和不为1，端点会随基点O偏离平面。",
+      "fix": "先验x+y+z=1，并确认A、B、C不共线、O不在面ABC内。",
+      "id": "mistake_sxp-math-f2806756ae43_01"
+    },
+    {
+      "wrong": "把OP=xOA+yOB+zOC化成AP=xAB+yAC。",
+      "why": "正确转换应吸收OA的系数，不能机械照搬平面两点形式。",
+      "fix": "由x+y+z=1得x=1-y-z，再化为AP=yAB+zAC。",
+      "id": "mistake_sxp-math-f2806756ae43_02"
+    },
+    {
+      "wrong": "认为k<0时不共线。",
+      "why": "负倍数表示反向，方向相反仍在同一条直线上。",
+      "fix": "只看是否存在实数k使b=ka，再看k的正负判方向。",
+      "id": "mistake_sxp-math-f2806756ae43_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目问的是点在线上、点在线段上，还是点在平面内；对象不同，条件不同。",
+    "把目标点写成以同一原点的位置向量，优先选题中已有向量作方向向量。",
+    "写完xOA+yOB+zOC后，立刻检查三个系数相加，再用AP=yAB+zAC核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：空间四点O、A、B、P中，A、B不重合，O不在直线AB上。设OP=(3t-1)OA+(t+2)OB，若P在直线AB上，求t，并用AB表示AP。",
+      "answer": "t=0，AP=2AB。",
+      "steps": [
+        "P在直线AB上，且O不在直线AB上，所以OA、OB前面的系数和应为1。",
+        "列方程：(3t-1)+(t+2)=1。",
+        "去括号并合并：3t+t-1+2=1，得4t+1=1。",
+        "移项：4t=1-1=0；化系数为1：t=0。",
+        "代入：OP=-OA+2OB。于是AP=OP-OA=-OA+2OB-OA=-2OA+2OB=2AB。"
+      ],
+      "check": "代回t=0得系数-1与2，-1+2=1；AP=2AB表示P在AB延长线上，与共线条件一致。",
+      "variants": [
+        "若OP=(s+3)OA+(2s-2)OB，O不在直线AB上，P在直线AB上，求s（s=0）。",
+        "若上题t=0时P是否在线段AB上？（不在，P在B点外侧）。"
+      ],
+      "id": "example_sxp-math-f2806756ae43_01"
+    },
+    {
+      "question": "自编题：在三棱锥O-ABC中，A、B、C不共线，O不在平面ABC内。设OP=xOA+yOB+zOC，P在平面ABC内，且x=2z+1，y=z-1，求x、y、z，并写出AP关于AB、AC的表示。",
+      "answer": "x=3/2，y=-3/4，z=1/4；AP=-3/4AB+1/4AC。",
+      "steps": [
+        "P在面ABC内，且A、B、C不共线、O不在面ABC内，所以x+y+z=1。",
+        "代入x=2z+1、y=z-1，得(2z+1)+(z-1)+z=1。",
+        "合并同类项：2z+z+z+1-1=1，得4z=1。",
+        "化系数为1：z=1/4；回代得x=2×1/4+1=3/2，y=1/4-1=-3/4。",
+        "由x+y+z=1得x=1-y-z，所以OP=OA+y(OB-OA)+z(OC-OA)，AP=yAB+zAC=-3/4AB+1/4AC。"
+      ],
+      "check": "系数和3/2-3/4+1/4=1；x=2z+1=3/2，y=z-1=-3/4，题设关系全部吻合。",
+      "variants": [
+        "在上题同样条件下，若x=z+2，y=-2z，P在面ABC内，求z（无解）。",
+        "在上题同样条件下，若x=z+2，y=-2z-1，P在面ABC内，求z（任意实数）。"
+      ],
+      "id": "example_sxp-math-f2806756ae43_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据平面向量及其应用、必修第二册第9章平面向量目录",
+  "id": "sxp-math-f2806756ae43",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 问题与探究：由平面向量到空间向量的推广",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:53:50",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 00:53",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：共线：非零向量a、b共线⇔存在实数k，使b=ka，k的正负定方向。",
+    "能在题目情境中运用：共面：A、B、C不共线且O不在面ABC内时，系数和1⇔P在面ABC内。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：空间四点O、A、B、P中，A、B不重合，O不在直线AB上。设OP=(3t-1)OA+(t+2)OB，若P在直线AB上，求t，并用AB表示AP。",
+    "response_levels": {
+      "gap": "出现典型错误：看到OP=xOA+yOB+zOC就断定P在平面ABC内。（原因：忽略系数和；若和不为1，端点会随基点O偏离平面。）",
+      "partial": "能复述部分结论（如：共线：非零向量a、b共线⇔存在实数k，使b=ka，k的正负定方向。），但步骤不完整或缺少依据与检查。",
+      "full": "t=0，AP=2AB。；并能说明依据：P在直线AB上，且O不在直线AB上，所以OA、OB前面的系数和应为1。；检查：代回t=0得系数-1与2，-1+2=1；AP=2AB表示P在AB延长线上，与共线条件一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f2806756ae43_01",
+        "pattern": "看到OP=xOA+yOB+zOC就断定P在平面ABC内。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到OP=xOA+yOB+zOC就断定P在平面ABC内。",
+        "next_move": "先验x+y+z=1，并确认A、B、C不共线、O不在面ABC内。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f2806756ae43_02",
+        "pattern": "把OP=xOA+yOB+zOC化成AP=xAB+yAC。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把OP=xOA+yOB+zOC化成AP=xAB+yAC。",
+        "next_move": "由x+y+z=1得x=1-y-z，再化为AP=yAB+zAC。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f2806756ae43_03",
+        "pattern": "认为k<0时不共线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为k<0时不共线。",
+        "next_move": "只看是否存在实数k使b=ka，再看k的正负判方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "sxp-math-844c9cf0b3da",
+      "strength": "hard",
+      "reason": "AI复核：共线共面表示依赖空间向量及线性运算基础",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "共线共面表示依赖空间向量及线性运算基础"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

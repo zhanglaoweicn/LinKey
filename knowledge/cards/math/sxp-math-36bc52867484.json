@@ -1,0 +1,216 @@
+{
+  "title": "给定三边，用直尺与圆规作三角形：先定底边，再交弧定位",
+  "definition": "已知三条边长时，先画一条边作底，再以底边两端为圆心、另两边长为半径画弧，交点连回两端就是所求三角形。",
+  "key_points": [
+    "先比较长短：较短两边合起来要大于最长边。",
+    "选定一条已知边作底边，两个端点要定准。",
+    "圆规开口保持对应边长，画弧时不随便变动。",
+    "两道弧线的交点是第三个顶点。",
+    "连好后用直尺量三边，与题目逐一核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "判断能否作出",
+      "detail": "把三条边长读清楚，先找最长边，再看另外两边合起来是否比它长；若不够长，弧线不会相交，不能作出三角形。",
+      "visual": "flow",
+      "id": "step_sxp-math-36bc52867484_01"
+    },
+    {
+      "step": "画出底边",
+      "detail": "在纸上画一条线段 AB，使 AB 等于选定的一条边长，例如 6 厘米；A、B 就是后来画弧的两个圆心。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-36bc52867484_02"
+    },
+    {
+      "step": "从一端画第一道弧",
+      "detail": "圆规量取另一条边长，比如 5 厘米，把针尖放在 A 点，画出一段弧；这段弧上的点到 A 点的远近都是 5 厘米。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-36bc52867484_03"
+    },
+    {
+      "step": "从另一端画第二道弧",
+      "detail": "圆规改量第三条边长，比如 4 厘米，把针尖放在 B 点画弧；取两弧在 AB 上方的交点，记作 C。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-36bc52867484_04"
+    },
+    {
+      "step": "连接得到三角形",
+      "detail": "用直尺连接 A 与 C、B 与 C，得到 △ABC；作图时保留弧线痕迹，便于看出 C 点怎样确定。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-36bc52867484_05"
+    },
+    {
+      "step": "核对作图结果",
+      "detail": "用直尺量 AB、AC、BC，看是否分别等于题给三边；再口算较短两边合起来是否大于最长边，确认图形合理。",
+      "visual": "flow",
+      "id": "step_sxp-math-36bc52867484_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把圆规开口从直尺上取下后随手变动，还把交点当顶点。",
+      "why": "第二、第三边长度会混在一起，连出的边不等于题目给出的长度。",
+      "fix": "每换一条边，都从直尺重新量取对应长度，画弧时手不碰开口。",
+      "id": "mistake_sxp-math-36bc52867484_01"
+    },
+    {
+      "wrong": "只画一道弧，凭眼睛找个点连起来。",
+      "why": "一个点只保证到某个端点的一条边长度，另一条边无法保证。",
+      "fix": "必须画两道弧，用两道弧的交点同时满足两条边长。",
+      "id": "mistake_sxp-math-36bc52867484_02"
+    },
+    {
+      "wrong": "较短两边合起来不够长，还硬画三角形。",
+      "why": "两道弧碰不到一起，连成的线也不能围成三角形。",
+      "fix": "先比较长短，发现不够长就判断不能作出。",
+      "id": "mistake_sxp-math-36bc52867484_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看最长边，再想另外两条边能不能接起来。",
+    "把一条边放在纸上作为底，底边两个端点就是量另外两边的起点。",
+    "圆规分别保持另外两条边的开口，找到两道弧碰到的那个位置，再连接。"
+  ],
+  "example_problems": [
+    {
+      "question": "用直尺和圆规作一个三角形，三边分别是 6 cm、5 cm、4 cm。写出作法。",
+      "answer": "可作出 △ABC，其中 AB=6 cm，AC=5 cm，BC=4 cm。",
+      "steps": [
+        "先比较：4+5=9，9>6，能围成三角形。",
+        "画线段 AB=6 cm。",
+        "圆规量 5 cm，针尖放在 A 点，画一道弧。",
+        "圆规量 4 cm，针尖放在 B 点，画一道弧，取两弧在 AB 上方的交点为 C。",
+        "连接 AC、BC，△ABC 即为所作。"
+      ],
+      "check": "用直尺量得 AB=6 cm、AC=5 cm、BC=4 cm；4+5=9>6，长度条件满足。",
+      "variants": [
+        "三边改成 5 cm、5 cm、3 cm，仍按两弧交点法作图（答案：可作出，底边取 3 cm 时两腰各 5 cm）。"
+      ],
+      "id": "example_sxp-math-36bc52867484_01"
+    },
+    {
+      "question": "三边分别是 2 cm、3 cm、6 cm，能否用直尺和圆规作出三角形？说明理由。",
+      "answer": "不能作出三角形。",
+      "steps": [
+        "比较三边：较短两边为 2 cm 和 3 cm。",
+        "计算 2+3=5，5<6，说明较短两边合起来不够长。",
+        "若画 AB=6 cm，再以 A 为圆心画半径 2 cm 的弧、以 B 为圆心画半径 3 cm 的弧，两弧不会相交，所以没有第三个顶点。"
+      ],
+      "check": "量纲核对：三边都用 cm；数值核对：2+3=5<6，不满足围成三角形所需条件。",
+      "variants": [
+        "三边改成 3 cm、3 cm、6 cm（答案：不能作出，因为 3+3=6，三边只能排成一条直线）。"
+      ],
+      "id": "example_sxp-math-36bc52867484_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形与几何、义务教育教科书·数学四年级下册·5 三角形·5 三角形",
+  "id": "sxp-math-36bc52867484",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "二 三角形和四边形 · 三角形和四边形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 15:52:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "5 三角形",
+        "section_id": "pep_math_4b:5.1",
+        "section_title": "5 三角形",
+        "pages": [
+          62,
+          73
+        ],
+        "score": 2.535,
+        "quote": "三角形的特性 你能找出图中的三角形吗？57（p.62）做一做举出生活中应用三角形稳定性的例子。59（p.64）等腰三角形 等边三角形63（p.68）"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先比较长短：较短两边合起来要大于最长边。",
+    "能在题目情境中运用：选定一条已知边作底边，两个端点要定准。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用直尺和圆规作一个三角形，三边分别是 6 cm、5 cm、4 cm。写出作法。",
+    "response_levels": {
+      "gap": "出现典型错误：把圆规开口从直尺上取下后随手变动，还把交点当顶点。（原因：第二、第三边长度会混在一起，连出的边不等于题目给出的长度。）",
+      "partial": "能复述部分结论（如：先比较长短：较短两边合起来要大于最长边。），但步骤不完整或缺少依据与检查。",
+      "full": "可作出 △ABC，其中 AB=6 cm，AC=5 cm，BC=4 cm。；并能说明依据：先比较：4+5=9，9>6，能围成三角形。；检查：用直尺量得 AB=6 cm、AC=5 cm、BC=4 cm；4+5=9>6，长度条件满足。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-36bc52867484_01",
+        "pattern": "把圆规开口从直尺上取下后随手变动，还把交点当顶点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆规开口从直尺上取下后随手变动，还把交点当顶点。",
+        "next_move": "每换一条边，都从直尺重新量取对应长度，画弧时手不碰开口。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-36bc52867484_02",
+        "pattern": "只画一道弧，凭眼睛找个点连起来。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只画一道弧，凭眼睛找个点连起来。",
+        "next_move": "必须画两道弧，用两道弧的交点同时满足两条边长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-36bc52867484_03",
+        "pattern": "较短两边合起来不够长，还硬画三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：较短两边合起来不够长，还硬画三角形。",
+        "next_move": "先比较长短，发现不够长就判断不能作出。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:5.1",
+      "page": 62,
+      "book_title": "义务教育教科书·数学四年级下册",
+      "chapter_title": "5 三角形",
+      "section_title": "5 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.535,
+      "review": "mapped"
+    }
+  ]
+}

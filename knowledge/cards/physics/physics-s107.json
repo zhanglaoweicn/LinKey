@@ -1,0 +1,197 @@
+{
+  "title": "气体的等压变化和等容变化：抓不变量，用热力学温度列比例",
+  "definition": "一定质量的理想气体，在压强不变时体积与热力学温度成正比；在体积不变时压强与热力学温度成正比。解题先锁定不变量，再用热力学温度列比例。",
+  "key_points": [
+    "等压变化：p不变，V与T成正比，V/T=常量。",
+    "等容变化：V不变，p与T成正比，p/T=常量。",
+    "T为热力学温度，T=t+273 K；摄氏温度不能直接代入比例式。",
+    "V-T图、p-T图在等压或等容过程中均为过原点直线。",
+    "适用前提：气体质量一定且为理想气体，对应不变量保持不变。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "微观对比",
+      "detail": "用粒子模型对比两种过程：等压时容器可伸缩，粒子数不变而温度升高使碰撞更剧烈，体积增大；等容时容器固定，温度升高使压强增大。",
+      "visual": "particle",
+      "id": "step_physics-s107_01"
+    },
+    {
+      "step": "等压图像",
+      "detail": "由实验数据作出V-T图：等压过程各点V/T相同，图线为过原点直线；强调横轴用热力学温度T。",
+      "visual": "plot",
+      "id": "step_physics-s107_02"
+    },
+    {
+      "step": "等容图像",
+      "detail": "作p-T图：等容过程各点p/T相同，图线为过原点直线；与等压V-T图对比，识别坐标和不变量的差异。",
+      "visual": "plot",
+      "id": "step_physics-s107_03"
+    },
+    {
+      "step": "归纳比例式",
+      "detail": "归纳比例式：等压V1/T1=V2/T2，等容p1/T1=p2/T2；先列不变量，再统一温度单位。",
+      "visual": "formula",
+      "id": "step_physics-s107_04"
+    },
+    {
+      "step": "示范计算",
+      "detail": "示范计算：27℃换算为300 K，等容初压1.0×10^5 Pa、末温400 K，按比例求末压并核对数量级。",
+      "visual": "formula",
+      "id": "step_physics-s107_05"
+    },
+    {
+      "step": "图像应用",
+      "detail": "给出V-T或p-V图，判断过程、读取状态点、用比例式求未知量，检查结果是否与图线趋势一致。",
+      "visual": "chart",
+      "id": "step_physics-s107_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "等容计算时把27℃直接代入p/T=常量。",
+      "why": "比例中的T必须是热力学温度，摄氏温度零点不在绝对零度。",
+      "fix": "先T=t+273 K，再代入p1/T1=p2/T2。",
+      "id": "mistake_physics-s107_01"
+    },
+    {
+      "wrong": "等压变化中认为V与摄氏温度t成正比。",
+      "why": "V与T成正比，T=t+273 K，V-t图并不过原点。",
+      "fix": "画V-T图并先换算温度。",
+      "id": "mistake_physics-s107_02"
+    },
+    {
+      "wrong": "把p-T图过原点的直线判为等压过程。",
+      "why": "p-T图中p/T不变，即V不变；等压应是p不变的水平线。",
+      "fix": "先看哪个坐标量保持不变，再判断过程。",
+      "id": "mistake_physics-s107_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断过程：题目说压强不变还是体积不变，锁定不变量。",
+    "对等压用V/T、对等容用p/T，温度统一换成热力学温度。",
+    "把摄氏温度加273后列比例式，求出未知量并用图像趋势或数量级核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "一定质量的理想气体封闭在固定容积容器中，初温27℃，初压1.0×10^5 Pa。温度升到127℃时压强多大？容器容积不变。",
+      "answer": "1.33×10^5 Pa（约1.3×10^5 Pa）",
+      "steps": [
+        "判断为等容变化，V不变。",
+        "换算温度：T1=27+273=300 K，T2=127+273=400 K。",
+        "用p1/T1=p2/T2，得p2=p1T2/T1=1.0×10^5×400/300 Pa。",
+        "计算得p2≈1.33×10^5 Pa。"
+      ],
+      "check": "量纲：Pa×K/K=Pa；温度比400/300>1，压强应增大，结果符合。",
+      "variants": [
+        "等容容器中初温300 K、初压1.5×10^5 Pa，末温400 K，求末压（2.0×10^5 Pa）。",
+        "等容容器中初温27℃、初压1.0×10^5 Pa，末压1.2×10^5 Pa，求末温（87℃）。"
+      ],
+      "id": "example_physics-s107_01"
+    },
+    {
+      "question": "一定质量理想气体在压强不变时，27℃时体积为2.0 L，加热到227℃时体积为多少升？",
+      "answer": "3.33 L（约3.3×10^-3 m³）",
+      "steps": [
+        "判断为等压变化，p不变。",
+        "T1=27+273=300 K，T2=227+273=500 K。",
+        "用V1/T1=V2/T2，得V2=V1T2/T1=2.0×500/300 L。",
+        "计算V2≈3.33 L。"
+      ],
+      "check": "温度比500/300>1，体积应增大；L×K/K=L，结果合理。",
+      "variants": [
+        "等压时300 K、2.0 L，末温450 K，求体积（3.0 L）。",
+        "等压时2.0 L、300 K，体积变为3.0 L，求末温（450 K）。"
+      ],
+      "id": "example_physics-s107_02"
+    }
+  ],
+  "visual_needs": [
+    "particle",
+    "plot",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“气体实验定律”条目、人教版选择性必修第三册“气体、固体和液体”目录",
+  "id": "physics-s107",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "气体、固体和液体",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：等压变化：p不变，V与T成正比，V/T=常量。",
+    "能在题目情境中运用：等容变化：V不变，p与T成正比，p/T=常量。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一定质量的理想气体封闭在固定容积容器中，初温27℃，初压1.0×10^5 Pa。温度升到127℃时压强多大？容器容积不变。",
+    "response_levels": {
+      "gap": "出现典型错误：等容计算时把27℃直接代入p/T=常量。（原因：比例中的T必须是热力学温度，摄氏温度零点不在绝对零度。）",
+      "partial": "能复述部分结论（如：等压变化：p不变，V与T成正比，V/T=常量。），但步骤不完整或缺少依据与检查。",
+      "full": "1.33×10^5 Pa（约1.3×10^5 Pa）；并能说明依据：判断为等容变化，V不变。；检查：量纲：Pa×K/K=Pa；温度比400/300>1，压强应增大，结果符合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s107_01",
+        "pattern": "等容计算时把27℃直接代入p/T=常量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：等容计算时把27℃直接代入p/T=常量。",
+        "next_move": "先T=t+273 K，再代入p1/T1=p2/T2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s107_02",
+        "pattern": "等压变化中认为V与摄氏温度t成正比。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：等压变化中认为V与摄氏温度t成正比。",
+        "next_move": "画V-T图并先换算温度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s107_03",
+        "pattern": "把p-T图过原点的直线判为等压过程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把p-T图过原点的直线判为等压过程。",
+        "next_move": "先看哪个坐标量保持不变，再判断过程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:2.1",
+      "page": 31,
+      "quote": "气体的等压变化V 一定质量的某种气体，在压强不变时，体积随温度变图2.3-1 压强不变时体积与温度的关系 不变的情况下，其体积V 与热力学温度T 成正比，即V ＝CT （1）其中C 是常量。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.385
+    }
+  ]
+}

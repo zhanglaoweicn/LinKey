@@ -1,0 +1,247 @@
+{
+  "title": "一般式及特殊位置直线：看系数定方向",
+  "definition": "直线的一般式是用 Ax+By+C=0（A、B不同时为0）统一刻画平面直线，借助 A、B、C 可快速判断特殊方向、斜率与坐标轴交点。",
+  "key_points": [
+    "一般式 Ax+By+C=0 中，A、B不同时为0；同乘非零数表示同一直线。",
+    "B=0 且 A≠0 时，Ax+C=0，整理得 x=-C/A，直线平行于 y 轴。",
+    "A=0 且 B≠0 时，By+C=0，整理得 y=-C/B，直线平行于 x 轴。",
+    "A、B 都非零时，斜率 k=-A/B；B≠0 时 y 截距为 -C/B。",
+    "C=0 时直线过原点；求截距可分别令另一坐标为0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "统一外形",
+      "detail": "从斜截式 y=kx+b 或点斜式整理出同一外形：把所有项移到一边，得到 Ax+By+C=0，引出一般式。",
+      "visual": "formula",
+      "id": "step_sxp-math-4213a7305221_01"
+    },
+    {
+      "step": "明确限制",
+      "detail": "规定 A、B 不能同时为0；若方程两边同乘同一个非零数，点的集合不变，所以一般式系数不唯一。",
+      "visual": "flow",
+      "id": "step_sxp-math-4213a7305221_02"
+    },
+    {
+      "step": "先判 B",
+      "detail": "B≠0 时解出 y，得到斜率 k=-A/B；B=0 时转为 x=-C/A，斜率不存在，别硬套公式。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4213a7305221_03"
+    },
+    {
+      "step": "再判 A",
+      "detail": "A=0 时方程只剩 By+C=0，整理成 y=常数，对应水平直线；A、B 都非零时走斜截式路线。",
+      "visual": "formula",
+      "id": "step_sxp-math-4213a7305221_04"
+    },
+    {
+      "step": "看截距",
+      "detail": "求截距用代入法：令 y=0 得 x 轴交点，令 x=0 得 y 轴交点；C=0 时原点必在直线上。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4213a7305221_05"
+    },
+    {
+      "step": "固化流程",
+      "detail": "解题流程固定为：识别系数→判 A、B 是否为0→移项、合并、化系数→写出位置或斜率截距→画草图核验。",
+      "visual": "flow",
+      "id": "step_sxp-math-4213a7305221_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 Ax+By+C=0 就直接用 k=-A/B，忘了 B 可能为0。",
+      "why": "B=0 时直线竖直，斜率不存在，继续套斜率公式会得出错误结论。",
+      "fix": "先判 B 是否为0；B=0 时解 x=-C/A，B≠0 时再求斜率。",
+      "id": "mistake_sxp-math-4213a7305221_01"
+    },
+    {
+      "wrong": "把 A=0 判成直线平行于 y 轴。",
+      "why": "A=0 时 x 项消失，只剩 By+C=0，y 固定，是横向直线。",
+      "fix": "看剩余变量：剩 x 则竖直线，剩 y 则水平线。",
+      "id": "mistake_sxp-math-4213a7305221_02"
+    },
+    {
+      "wrong": "把 2x+4y-6=0 与 x+2y-3=0 当成两条不同直线。",
+      "why": "两个方程相差非零倍数，满足它们的点完全相同。",
+      "fix": "比较系数是否成同一比例，必要时约去公因数。",
+      "id": "mistake_sxp-math-4213a7305221_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住 A、B 谁为0，不要急着求斜率。",
+    "方法：若某个系数为0，就先消去该项，再解剩下的一元一次方程。",
+    "关键步：把特殊式化成 x=常数或 y=常数，再判断它平行于哪条坐标轴。"
+  ],
+  "example_problems": [
+    {
+      "question": "把直线 6x-3y+9=0 化为斜截式，并求它的斜率和 y 截距。",
+      "answer": "y=2x+3，斜率为2，y 截距为3。",
+      "steps": [
+        "原方程为 6x-3y+9=0。",
+        "移项，把含 y 的项留在左边：-3y=-6x-9。",
+        "合并同类项：右边没有同类项可合并。",
+        "化系数，两边同除以 -3：y=2x+3。",
+        "由 y=kx+b 可知斜率 k=2，y 截距 b=3。"
+      ],
+      "check": "把 (0,3) 代入原方程：0-9+9=0；把 (1,5) 代入：6-15+9=0。且 y=2x+3 的斜率为2、截距为3，结果吻合。",
+      "variants": [
+        "把 8x+4y-2=0 化为斜截式。（答案：y=-2x+1/2）",
+        "把 5x-y+7=0 化为斜截式。（答案：y=5x+7）"
+      ],
+      "id": "example_sxp-math-4213a7305221_01"
+    },
+    {
+      "question": "判断直线 4x+8=0 的位置，并写出它与坐标轴的交点情况。",
+      "answer": "x=-2，直线平行于 y 轴；与 x 轴交于 (-2,0)，与 y 轴无交点。",
+      "steps": [
+        "识别 A=4，B=0，C=8，方程中不含 y。",
+        "移项：4x=-8。",
+        "合并同类项：左边没有可合并项。",
+        "化系数：两边同除以4，得 x=-2。",
+        "x 固定而 y 可任意取值，所以直线平行于 y 轴。",
+        "令 y=0，仍得 x=-2，故与 x 轴交于 (-2,0)；与 y 轴需 x=0，但 4·0+8≠0，故无交点。"
+      ],
+      "check": "代入 x=-2，4×(-2)+8=0；取点 (-2,0)、(-2,6) 都满足方程，说明整条线 x 恒为 -2。",
+      "variants": [
+        "直线 -3x+6=0 的位置如何？（答案：x=2，平行于 y 轴）",
+        "直线 2y-8=0 的位置如何？（答案：y=4，平行于 x 轴）"
+      ],
+      "id": "example_sxp-math-4213a7305221_02"
+    },
+    {
+      "question": "已知直线 (m-2)x+5y-10=0 平行于 x 轴，求 m 的值和直线方程。",
+      "answer": "m=2，直线方程为 y=2。",
+      "steps": [
+        "平行于 x 轴时，x 项应消失，所以 m-2=0，且 B=5≠0。",
+        "解 m-2=0：移项得 m=2。",
+        "代回原方程，得 5y-10=0。",
+        "移项：5y=10；合并同类项：无需合并；化系数：两边同除以5，得 y=2。",
+        "所以 m=2，直线方程为 y=2。"
+      ],
+      "check": "当 m=2 时，方程不含 x 且 B=5≠0；代入 y=2，5×2-10=0，所有点纵坐标相同，确为水平线。",
+      "variants": [
+        "若 (m+1)x-7y+21=0 平行于 x 轴，求 m 和方程。（答案：m=-1，y=3）",
+        "若 6x+(n-4)y-18=0 平行于 y 轴，求 n 和方程。（答案：n=4，x=3）"
+      ],
+      "id": "example_sxp-math-4213a7305221_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线的方程、普通高中教科书·数学选择性必修第一册·第二章 直线和圆的方程·2.2 直线的方程",
+  "id": "sxp-math-4213a7305221",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第1章 直线与方程 · 1.2 直线的方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:51:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.2",
+        "section_title": "2.2 直线的方程",
+        "pages": [
+          64,
+          74
+        ],
+        "score": 3.009,
+        "quote": "反之，对于任意一个二元一次方程$$A x + B y + C = 0 (A, B \\text { 不同时为 } 0),$$如果能把它化为直线方程的某种形式，那么我们就可以断定它表示一条直线.当 $B \\neq 0$ 时，方程 $Ax + By + C = 0$ 可变形为（p.70）$$(其中 A, B 不同时为 0) 叫做直线的一般式方程，简称一般式 (general form).探究在方程  $ Ax + By + C = 0 $  中，A, B, C 为何值时，方程表示的直线：①平行于 x 轴？②平行于 y 轴…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.5",
+        "section_title": "2.5 直线与圆、圆与圆的位置关系",
+        "pages": [
+          96,
+          109
+        ],
+        "score": 1.904,
+        "quote": "如图 2.5-1，由垂径定理，得  $ \\left|AB\\right|=2\\sqrt{r^{2}-d^{2}}=\\sqrt{10} $ .通过上述解法我们发现，在平面直角坐标系中，要判断直线 $l: Ax + By + C = 0$ 与圆 $C: (x - a)^2 + (y - b)^2 = r^2$ 的位置关系，可以联立它们的方程，通过判定方程组（p.97）$$\\left\\{ \\begin{array}{l} A x + B y + C = 0, \\\\ (x - a) ^ {2} + (y - b) ^ {2}…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：一般式 Ax+By+C=0 中，A、B不同时为0；同乘非零数表示同一直线。",
+    "能在题目情境中运用：B=0 且 A≠0 时，Ax+C=0，整理得 x=-C/A，直线平行于 y 轴。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把直线 6x-3y+9=0 化为斜截式，并求它的斜率和 y 截距。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 Ax+By+C=0 就直接用 k=-A/B，忘了 B 可能为0。（原因：B=0 时直线竖直，斜率不存在，继续套斜率公式会得出错误结论。）",
+      "partial": "能复述部分结论（如：一般式 Ax+By+C=0 中，A、B不同时为0；同乘非零数表示同一直线。），但步骤不完整或缺少依据与检查。",
+      "full": "y=2x+3，斜率为2，y 截距为3。；并能说明依据：原方程为 6x-3y+9=0。；检查：把 (0,3) 代入原方程：0-9+9=0；把 (1,5) 代入：6-15+9=0。且 y=2x+3 的斜率为2、截距为3，结果吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4213a7305221_01",
+        "pattern": "看到 Ax+By+C=0 就直接用 k=-A/B，忘了 B 可能为0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 Ax+By+C=0 就直接用 k=-A/B，忘了 B 可能为0。",
+        "next_move": "先判 B 是否为0；B=0 时解 x=-C/A，B≠0 时再求斜率。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4213a7305221_02",
+        "pattern": "把 A=0 判成直线平行于 y 轴。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 A=0 判成直线平行于 y 轴。",
+        "next_move": "看剩余变量：剩 x 则竖直线，剩 y 则水平线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4213a7305221_03",
+        "pattern": "把 2x+4y-6=0 与 x+2y-3=0 当成两条不同直线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 2x+4y-6=0 与 x+2y-3=0 当成两条不同直线。",
+        "next_move": "比较系数是否成同一比例，必要时约去公因数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.2",
+      "page": 70,
+      "quote": "(1) 边 BC 上的中线所在直线的方程:(2) 边 BC 上的高所在直线的方程:(3) 边 BC 的垂直平分线的方程.10. 求直线 $ Ax + By + C = 0 $ (A, B 不同时为 0) 的系数 A, B, C 分别满足什么关系时，这条直线有以下性质：",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.306
+    }
+  ]
+}

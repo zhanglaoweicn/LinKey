@@ -1,0 +1,231 @@
+{
+  "title": "二倍角正切公式：和角代入与条件检查",
+  "definition": "把角α与自身相加时，正切值可由单角正切表示为 tan(2α)=2tanα/(1−tan²α)，前提是单角和二倍角的正切都有意义。",
+  "key_points": [
+    "由两角和正切式令 β=α，分子相加、分母相乘后整理。",
+    "必须检查 tanα 有意义且 tan(2α) 有意义，即 cosα≠0、cos(2α)≠0。",
+    "分母 1−tan²α 不能为 0；tanα=±1 时公式不可用。",
+    "常用于化简、求值和解简单三角方程，先设 t=tanα 更清晰。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 找入口",
+      "detail": "把 2α 改写成 α+α，提示学生调用两角和正切式；此处不急着记结论，先看结构。",
+      "visual": "formula",
+      "id": "step_sxp-math-0e07e4798df6_01"
+    },
+    {
+      "step": "2. 作代入",
+      "detail": "把两个角都取为 α，得到 tan(α+α)=(tanα+tanα)/(1−tanα·tanα)，再把同类项合并。",
+      "visual": "flow",
+      "id": "step_sxp-math-0e07e4798df6_02"
+    },
+    {
+      "step": "3. 整理公式",
+      "detail": "从上一行继续整理：分子是 2tanα，分母是 1−tan²α，因此得到本课公式；板书时保留每一步。",
+      "visual": "formula",
+      "id": "step_sxp-math-0e07e4798df6_03"
+    },
+    {
+      "step": "4. 明确条件",
+      "detail": "追问适用条件：tanα 要有意义，tan(2α) 也要有意义；当 tanα=±1 时，分母为0，不能用该式求值。",
+      "visual": "formula",
+      "id": "step_sxp-math-0e07e4798df6_04"
+    },
+    {
+      "step": "5. 几何观察",
+      "detail": "用单位圆中的终边斜率观察：角从 α 到 2α，斜率变化不是简单翻倍，分母正好反映方向接近竖直时的限制。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0e07e4798df6_05"
+    },
+    {
+      "step": "6. 形成流程",
+      "detail": "形成解题流程：先设 t=tanα，再检查 t 是否存在且 t≠±1，最后代入公式并化简。",
+      "visual": "flow",
+      "id": "step_sxp-math-0e07e4798df6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我把 tan(2α) 写成 2tanα。",
+      "why": "正切不是按角倍数直接放大的函数，错误来自把符号中的 2 当成普通因数。",
+      "fix": "从 tan(α+α) 推一遍，保留分母 1−tan²α。",
+      "id": "mistake_sxp-math-0e07e4798df6_01"
+    },
+    {
+      "wrong": "已知 tanα=1，我直接代入公式算 tan(2α)。",
+      "why": "此时分母为0，2α 的正切不存在，代入会把无意义写成算式。",
+      "fix": "先算 1−tan²α；若为0，直接说明 tan(2α)不存在。",
+      "id": "mistake_sxp-math-0e07e4798df6_02"
+    },
+    {
+      "wrong": "设 t=tanα 后，我把 2t/(1−t²)=4/3 直接写成 2t=4/3。",
+      "why": "漏掉了分母，等式变形不等价，后续根也会出错。",
+      "fix": "先乘 3(1−t²)，确认分母不为0，再移项、合并、化系数。",
+      "id": "mistake_sxp-math-0e07e4798df6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：看到 2α，先把它拆成 α+α，联想两角和正切。",
+    "方法提示：在和角公式中让两个角相同，分子合并同类项，分母做乘法。",
+    "关键步提示：整理后先盯住分母，判断哪些 t 会让式子失去意义，再代入数值。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 tanα=3/4，且 tan(2α) 有意义，求 tan(2α) 的值。",
+      "answer": "tan(2α)=24/7",
+      "steps": [
+        "设 t=tanα=3/4。",
+        "t²=(3/4)²=9/16，1−t²=1−9/16=7/16。",
+        "2t=2×3/4=3/2。",
+        "tan(2α)=2t/(1−t²)=(3/2)÷(7/16)=24/7。"
+      ],
+      "check": "t²=9/16≠1，分母不为0；(3/2)×(16/7)=24/7，正切值无单位，结果自洽。",
+      "variants": [
+        "已知 tanα=5/12，求 tan(2α)（120/119）",
+        "已知 tanα=−2，求 tan(2α)（4/3）"
+      ],
+      "id": "example_sxp-math-0e07e4798df6_01"
+    },
+    {
+      "question": "已知 tanx 有意义，tan(2x) 有意义，且 tan(2x)=4/3，求 tanx 的所有可能值。",
+      "answer": "tanx=1/2 或 tanx=−2",
+      "steps": [
+        "设 t=tanx，则 t≠±1，且 2t/(1−t²)=4/3。",
+        "两边同乘 3(1−t²)，得 6t=4−4t²。",
+        "移项并合并：4t²+6t−4=0。",
+        "化系数为 2t²+3t−2=0。",
+        "因式分解：(2t−1)(t+2)=0，所以 t=1/2 或 t=−2。"
+      ],
+      "check": "t=1/2 时，2t/(1−t²)=1/(3/4)=4/3；t=−2 时，−4/(1−4)=4/3。两值都不等于±1，分母不为0。",
+      "variants": [
+        "若 tan(2x)=−4/3，求 tanx 的所有可能值（−1/2 或 2）",
+        "若 tan(2x)=3/4，求 tanx 的所有可能值（1/3 或 −3）"
+      ],
+      "id": "example_sxp-math-0e07e4798df6_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据三角恒等变换、普通高中教科书·数学必修第一册·第五章三角函数",
+  "id": "sxp-math-0e07e4798df6",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:15:34",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.3",
+        "section_title": "5.3 诱导公式",
+        "pages": [
+          195,
+          202
+        ],
+        "score": 2.296,
+        "quote": "公式二$$\\sin (\\pi + \\alpha) = - \\sin \\alpha ,$$$$\\cos (\\pi + \\alpha) = - \\cos \\alpha ,$$$$\\tan (\\pi + \\alpha) = \\tan \\alpha .（p.196）公式四$$\\sin (\\pi - \\alpha) = \\sin \\alpha ,$$$$\\cos (\\pi - \\alpha) = - \\cos \\alpha ,$$$$\\tan (\\pi - \\alpha) = - \\tan \\alpha .（p.196）(2…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.5",
+        "section_title": "5.5 三角恒等变换",
+        "pages": [
+          222,
+          237
+        ],
+        "score": 1.724,
+        "quote": "2. 两角和与差的正弦、余弦、正切公式思考由公式 $C_{(\\alpha - \\beta)}$ 出发，你能推导出两角和与差的三角函数的其他公式吗？下面以公式  $ C_{(\\alpha-\\beta)} $  为基础来推导其他公式.例如，比较  $ \\cos(\\alpha-\\beta) $  与  $ \\cos(\\alpha+\\beta) $ ，并注意到  $ \\alpha+\\beta $  与  $ \\alpha-\\beta $  之间的联系： $ \\alpha+\\beta=\\alpha-(-\\beta) $ ，则…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：由两角和正切式令 β=α，分子相加、分母相乘后整理。",
+    "能在题目情境中运用：必须检查 tanα 有意义且 tan(2α) 有意义，即 cosα≠0、cos(2α)≠0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 tanα=3/4，且 tan(2α) 有意义，求 tan(2α) 的值。",
+    "response_levels": {
+      "gap": "出现典型错误：我把 tan(2α) 写成 2tanα。（原因：正切不是按角倍数直接放大的函数，错误来自把符号中的 2 当成普通因数。）",
+      "partial": "能复述部分结论（如：由两角和正切式令 β=α，分子相加、分母相乘后整理。），但步骤不完整或缺少依据与检查。",
+      "full": "tan(2α)=24/7；并能说明依据：设 t=tanα=3/4。；检查：t²=9/16≠1，分母不为0；(3/2)×(16/7)=24/7，正切值无单位，结果自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0e07e4798df6_01",
+        "pattern": "我把 tan(2α) 写成 2tanα。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我把 tan(2α) 写成 2tanα。",
+        "next_move": "从 tan(α+α) 推一遍，保留分母 1−tan²α。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0e07e4798df6_02",
+        "pattern": "已知 tanα=1，我直接代入公式算 tan(2α)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知 tanα=1，我直接代入公式算 tan(2α)。",
+        "next_move": "先算 1−tan²α；若为0，直接说明 tan(2α)不存在。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0e07e4798df6_03",
+        "pattern": "设 t=tanα 后，我把 2t/(1−t²)=4/3 直接写成 2t=4/3。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：设 t=tanα 后，我把 2t/(1−t²)=4/3 直接写成 2t=4/3。",
+        "next_move": "先乘 3(1−t²)，确认分母不为0，再移项、合并、化系数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.3",
+      "page": 195,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.3 诱导公式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.296,
+      "review": "mapped"
+    }
+  ]
+}

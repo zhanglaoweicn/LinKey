@@ -1,0 +1,206 @@
+{
+  "title": "平行四边形的判定：对边、对角与对角线：三类条件的识别与证明流程",
+  "definition": "若一个四边形满足两组对边分别平行、两组对边分别相等、一组对边平行且相等、两组对角分别相等或对角线互相平分时，四边形就是平行四边形。",
+  "key_points": [
+    "判对边：两组对边分别平行或分别相等，是两条常用通路。",
+    "一组对边要同时平行且相等，才可单独作为判定条件。",
+    "判对角：两组对角分别相等，可配合内角和推出邻角互补。",
+    "判对角线：同一交点把两条对角线各分成相等两段，才叫互相平分。",
+    "一组对边相等、一组对角相等或对角线相等，都不能单独判定。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先让学生把题目中的已知量分栏：属于边、角，还是对角线。再看对象是否成对出现，形成“找条件—选判定—写结论”的解题路线。",
+      "visual": "flow",
+      "id": "step_sxp-math-b293432d7f77_01"
+    },
+    {
+      "step": 2,
+      "detail": "边类条件优先看三组信号：两组对边分别平行、两组对边分别相等、同一组对边平行且相等。画图时给对应边加相同标记，避免把相邻边看成对边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b293432d7f77_02"
+    },
+    {
+      "step": 3,
+      "detail": "角类条件不要只看一个角。若两组对角分别相等，可借四边形内角和推出一组邻角和为180°，再由同旁内角互补得到一组对边平行。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b293432d7f77_03"
+    },
+    {
+      "step": 4,
+      "detail": "对角线类要抓住交点：证明AO=OC且BO=OD，说明交点同时是两条对角线的中点，再选用对角线互相平分的判定。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b293432d7f77_04"
+    },
+    {
+      "step": 5,
+      "detail": "安排反例辨析：等腰梯形可能有一组对边相等，也可能对角线相等；这些单点信息不能直接推出平行四边形。",
+      "visual": "table",
+      "id": "step_sxp-math-b293432d7f77_05"
+    },
+    {
+      "step": 6,
+      "detail": "书写时按固定模板：在四边形ABCD中，由……得……，满足……判定条件，所以……。最后回查使用的是不是题目给出的同一组对象。",
+      "visual": "flow",
+      "id": "step_sxp-math-b293432d7f77_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到AB=CD，就写四边形ABCD是平行四边形。",
+      "why": "AB与CD只是一组对边，等腰梯形也能满足，条件不足。",
+      "fix": "补出AB∥CD，或再证AD=BC后再下结论。",
+      "id": "mistake_sxp-math-b293432d7f77_01"
+    },
+    {
+      "wrong": "量出AC=BD，就认为对角线条件成立。",
+      "why": "对角线相等与互相平分不是一回事；相等只比较长度。",
+      "fix": "设交点为O，证明AO=OC且BO=OD。",
+      "id": "mistake_sxp-math-b293432d7f77_02"
+    },
+    {
+      "wrong": "已知∠A=∠C，便直接判定为平行四边形。",
+      "why": "只相等一组对角，另一组对角可能不等。",
+      "fix": "再证∠B=∠D，或补一组对边平行且相等。",
+      "id": "mistake_sxp-math-b293432d7f77_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先把已知条件归入边、角、对角线三类，不要急着写结论。",
+    "方法提示：边类找两组分别关系或一组既平行又相等；角类盯两组对角；对角线类盯交点。",
+    "关键步：把条件改写成符号式，如AB∥CD且AB=CD，或AO=OC、BO=OD，再检查是否还缺一项。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：四边形ABCD的对角线AC、BD交于点O，AO=3x-2，OC=x+6，BO=2y+1，OD=y+7。当两条对角线互相平分时，求x、y，并判断四边形ABCD的类型。",
+      "answer": "x=4，y=6；四边形ABCD是平行四边形。",
+      "steps": [
+        "对角线互相平分要求同一条对角线两段相等，所以AO=OC，BO=OD。",
+        "由3x-2=x+6，移项得3x-x=6+2，合并得2x=8，化系数得x=4。",
+        "此时AO=3×4-2=10，OC=4+6=10。",
+        "由2y+1=y+7，移项得2y-y=7-1，合并得y=6。",
+        "此时BO=2×6+1=13，OD=6+7=13。",
+        "O同时是AC、BD的中点，即两条对角线互相平分，所以四边形ABCD是平行四边形。"
+      ],
+      "check": "验算：代回得AO=OC=10，BO=OD=13，四段长度均为正，且满足对角线互相平分的条件。",
+      "variants": [
+        "四边形ABCD的对角线交于O，AO=2t+1，OC=t+7，BO=4，OD=4；当t=（6）时，两条对角线互相平分。",
+        "若四边形ABCD的对角线交于O，AO=OC但BO≠OD，能否判定为平行四边形？（不能，缺少另一条对角线被平分。）"
+      ],
+      "id": "example_sxp-math-b293432d7f77_01"
+    },
+    {
+      "question": "自编题：四边形ABCD中，∠A=(2m+22)°，∠C=(3m+2)°，∠B=(n+66)°，∠D=(2n+14)°。若两组对角分别相等，求m、n，并判断四边形ABCD的类型。",
+      "answer": "m=20，n=52；四边形ABCD是平行四边形。",
+      "steps": [
+        "两组对角分别相等，所以∠A=∠C，∠B=∠D。",
+        "由2m+22=3m+2，移项得22-2=3m-2m，合并得20=m，故m=20。",
+        "此时∠A=2×20+22=62°，∠C=3×20+2=62°。",
+        "由n+66=2n+14，移项得66-14=2n-n，合并得52=n，故n=52。",
+        "此时∠B=52+66=118°，∠D=2×52+14=118°。",
+        "∠A=∠C且∠B=∠D，满足两组对角分别相等，所以四边形ABCD是平行四边形。"
+      ],
+      "check": "验算：62°+118°+62°+118°=360°，与四边形内角和一致；两组对角数值分别相等，判定无矛盾。",
+      "variants": [
+        "四边形ABCD中，∠A=58°，∠C=58°，∠B=122°，∠D=122°，能判定吗？（能，两组对角分别相等。）",
+        "四边形ABCD中，∠A=70°，∠B=110°，∠C=70°，求∠D并判断。（∠D=110°，能判定。）"
+      ],
+      "id": "example_sxp-math-b293432d7f77_02"
+    },
+    {
+      "question": "自编题：四边形ABCD中，AB∥CD，AB=3a-4，CD=a+10；当AB与CD相等时，求a，并判断四边形ABCD的类型。",
+      "answer": "a=7；AB=CD=17，四边形ABCD是平行四边形。",
+      "steps": [
+        "题目已给AB∥CD，还缺同一组对边相等，因此令AB=CD。",
+        "由3a-4=a+10，移项得3a-a=10+4，合并得2a=14，化系数得a=7。",
+        "代回AB=3×7-4=17，CD=7+10=17。",
+        "同一组对边AB、CD既平行又相等，所以四边形ABCD是平行四边形。"
+      ],
+      "check": "验算：代回后AB=CD=17，长度均为正，符合一组对边平行且相等的判定条件。",
+      "variants": [
+        "四边形ABCD中，AB∥CD，AB=5，CD=5，能判定吗？（能，同一组对边平行且相等。）",
+        "四边形ABCD中，AB=CD=8，但没有平行条件，能判定吗？（不能，只有一组对边相等。）"
+      ],
+      "id": "example_sxp-math-b293432d7f77_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据图形与几何中四边形判定条目、八年级上册数学目录",
+  "id": "sxp-math-b293432d7f77",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第五章 四边形 · 2 平行四边形的判定",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:42:05",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判对边：两组对边分别平行或分别相等，是两条常用通路。",
+    "能在题目情境中运用：一组对边要同时平行且相等，才可单独作为判定条件。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：四边形ABCD的对角线AC、BD交于点O，AO=3x-2，OC=x+6，BO=2y+1，OD=y+7。当两条对角线互相平分时，求x、y，并判断四边形ABCD的类型。",
+    "response_levels": {
+      "gap": "出现典型错误：看到AB=CD，就写四边形ABCD是平行四边形。（原因：AB与CD只是一组对边，等腰梯形也能满足，条件不足。）",
+      "partial": "能复述部分结论（如：判对边：两组对边分别平行或分别相等，是两条常用通路。），但步骤不完整或缺少依据与检查。",
+      "full": "x=4，y=6；四边形ABCD是平行四边形。；并能说明依据：对角线互相平分要求同一条对角线两段相等，所以AO=OC，BO=OD。；检查：验算：代回得AO=OC=10，BO=OD=13，四段长度均为正，且满足对角线互相平分的条件。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b293432d7f77_01",
+        "pattern": "看到AB=CD，就写四边形ABCD是平行四边形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到AB=CD，就写四边形ABCD是平行四边形。",
+        "next_move": "补出AB∥CD，或再证AD=BC后再下结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b293432d7f77_02",
+        "pattern": "量出AC=BD，就认为对角线条件成立。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：量出AC=BD，就认为对角线条件成立。",
+        "next_move": "设交点为O，证明AO=OC且BO=OD。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b293432d7f77_03",
+        "pattern": "已知∠A=∠C，便直接判定为平行四边形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知∠A=∠C，便直接判定为平行四边形。",
+        "next_move": "再证∠B=∠D，或补一组对边平行且相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

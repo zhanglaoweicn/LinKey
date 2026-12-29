@@ -1,0 +1,216 @@
+{
+  "title": "排队问题：分清第几和有几人",
+  "definition": "排队问题先弄清题目说的是“第几”还是“前后有几人”，再用图定位自己，判断是否漏算或重复算自己后列式。",
+  "key_points": [
+    "“前面有几人、后面有几人”时，总人数=前面人数+后面人数+1。",
+    "“从前数第几、从后数第几”时，总人数=两次数数相加-1。",
+    "先画一排圆点或方框，标出自己，再看前后各有多少。",
+    "算进位加法可先凑十：把小数拆一部分，让大数到10。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题辨类型",
+      "detail": "圈出“第几”或“有几人”。“第几”包含自己；“前面有几人、后面有几人”不包含自己。",
+      "visual": "flow",
+      "id": "step_sxp-math-8c24cbcffc07_01"
+    },
+    {
+      "step": "画图定位置",
+      "detail": "画一排小圆点当队伍，用一个特殊符号标出自己，再把前面和后面分成两段。",
+      "visual": "illustration",
+      "id": "step_sxp-math-8c24cbcffc07_02"
+    },
+    {
+      "step": "决定加1还是减1",
+      "detail": "若前后说的是人数，自己没被数到，要加1；若两个说法都是第几，自己被数两次，要减1。",
+      "visual": "flow",
+      "id": "step_sxp-math-8c24cbcffc07_03"
+    },
+    {
+      "step": "列式计算",
+      "detail": "按图意写出算式：人数型用前+后+1；第几型用前面的第几+后面的第几-1，再按20以内加法计算。",
+      "visual": "formula",
+      "id": "step_sxp-math-8c24cbcffc07_04"
+    },
+    {
+      "step": "凑十求快",
+      "detail": "如9加6，把6分成1和5，先算9+1=10，再算10+5=15；最后再按题意加1或减1。",
+      "visual": "formula",
+      "id": "step_sxp-math-8c24cbcffc07_05"
+    },
+    {
+      "step": "回看检查",
+      "detail": "把算得的人数放回图中数一遍：自己是否只出现一次，前后描述是否和题目一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-8c24cbcffc07_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到“前面9人、后面6人”，直接写9+6=15人。",
+      "why": "前面和后面都不含自己，少算了他本人。",
+      "fix": "补上自己，写成9+6+1。",
+      "id": "mistake_sxp-math-8c24cbcffc07_01"
+    },
+    {
+      "wrong": "看到“从前数第8、从后数第7”，写成8+7+1。",
+      "why": "两个“第几”都已经把自己算进去，再加1会多算。",
+      "fix": "改成8+7-1，去掉重复的一次。",
+      "id": "mistake_sxp-math-8c24cbcffc07_02"
+    },
+    {
+      "wrong": "算9+6时，把9凑成10后只写10。",
+      "why": "拆分出的另一部分没有加到10上。",
+      "fix": "把6拆成1和5，9+1=10后还要算10+5。",
+      "id": "mistake_sxp-math-8c24cbcffc07_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题中说的是“第几”还是“有几人”，不要急着列式。",
+    "方法：画一排圆点表示队伍，标出自己，再分清自己有没有被数到。",
+    "关键：人数型别漏自己；第几型别把重复的自己算两次。"
+  ],
+  "example_problems": [
+    {
+      "question": "小航站在队伍中。他前面有9名同学，后面有6名同学。这个队伍一共有多少人？",
+      "answer": "16人",
+      "steps": [
+        "前面9名和后面6名都没有把小航算进去。",
+        "总人数要补上小航1人，列式为9+6+1。",
+        "先算9+6：把6分成1和5，9+1=10，10+5=15。",
+        "再算15+1=16。"
+      ],
+      "check": "把队伍分成9人、小航1人、6人三段，9+1+6=16；小航只算一次，前后人数也符合题意。",
+      "variants": [
+        "小队里，宁宁前面有8人，后面有7人，共有多少人？（16人）",
+        "小队里，果果前面有7人，后面有5人，共有多少人？（13人）"
+      ],
+      "id": "example_sxp-math-8c24cbcffc07_01"
+    },
+    {
+      "question": "小朋友们排队领球。从队伍前面数，乐乐排第8；从队伍后面数，乐乐排第7。这队一共有多少人？",
+      "answer": "14人",
+      "steps": [
+        "从前面数第8，表示乐乐和前面同学一共8人。",
+        "从后面数第7，表示乐乐和后面同学一共7人。",
+        "乐乐在两个8和7里都被数到，合起来多算了1人，列式为8+7-1。",
+        "先算8+7：把7分成2和5，8+2=10，10+5=15；再算15-1=14。"
+      ],
+      "check": "乐乐前面有7人，后面有6人，7+1+6=14；从后数到乐乐是第7，不重不漏。",
+      "variants": [
+        "从前面数第6、从后面数第9，这队共有多少人？（14人）",
+        "从前面数第9、从后面数第8，这队共有多少人？（16人）"
+      ],
+      "id": "example_sxp-math-8c24cbcffc07_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据20以内的进位加法、一年级上册数学第八单元目录",
+  "id": "sxp-math-8c24cbcffc07",
+  "subject": "math",
+  "grade": "一年级上",
+  "chapter": "20以内的进位加法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 12:18:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_1a",
+        "book_title": "义务教育教科书·数学一年级上册",
+        "chapter_title": "8 20以内的进位加法",
+        "section_id": "pep_math_1a:8.1",
+        "section_title": "8 20以内的进位加法",
+        "pages": [
+          93,
+          108
+        ],
+        "score": 2.221,
+        "quote": "加几 9先放进1 盒凑成10， 1 9+4= 10加3得13。9 + 4 = 1310、11、12、13， 1 3 一共有13盒。10你是怎样算的？做一做1 摆一摆，算一算。9 + 5 = 9 + 7 =110 102 9+1+2= 9+1+5= 9+1+8=（p.94）= （条）我前面有9人，人。后面有5一共有多少人？100（p.105）9 7 + =16 9 + =12 + 3 =115 + =13 8 + =15 + 4 =14有时解决问题 用凑十的方法算 本单元结束了，可以从不同的 你想说些什么？9加几挺方…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：“前面有几人、后面有几人”时，总人数=前面人数+后面人数+1。",
+    "能在题目情境中运用：“从前数第几、从后数第几”时，总人数=两次数数相加-1。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小航站在队伍中。他前面有9名同学，后面有6名同学。这个队伍一共有多少人？",
+    "response_levels": {
+      "gap": "出现典型错误：看到“前面9人、后面6人”，直接写9+6=15人。（原因：前面和后面都不含自己，少算了他本人。）",
+      "partial": "能复述部分结论（如：“前面有几人、后面有几人”时，总人数=前面人数+后面人数+1。），但步骤不完整或缺少依据与检查。",
+      "full": "16人；并能说明依据：前面9名和后面6名都没有把小航算进去。；检查：把队伍分成9人、小航1人、6人三段，9+1+6=16；小航只算一次，前后人数也符合题意。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8c24cbcffc07_01",
+        "pattern": "看到“前面9人、后面6人”，直接写9+6=15人。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“前面9人、后面6人”，直接写9+6=15人。",
+        "next_move": "补上自己，写成9+6+1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8c24cbcffc07_02",
+        "pattern": "看到“从前数第8、从后数第7”，写成8+7+1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“从前数第8、从后数第7”，写成8+7+1。",
+        "next_move": "改成8+7-1，去掉重复的一次。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8c24cbcffc07_03",
+        "pattern": "算9+6时，把9凑成10后只写10。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算9+6时，把9凑成10后只写10。",
+        "next_move": "把6拆成1和5，9+1=10后还要算10+5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_1a",
+      "section_id": "pep_math_1a:8.1",
+      "page": 93,
+      "book_title": "义务教育教科书·数学一年级上册",
+      "chapter_title": "8 20以内的进位加法",
+      "section_title": "8 20以内的进位加法",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.221,
+      "review": "mapped"
+    }
+  ]
+}

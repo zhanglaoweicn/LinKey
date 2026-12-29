@@ -1,0 +1,199 @@
+{
+  "title": "圆：抓住圆心和半径判断位置",
+  "definition": "平面内，到定点O的距离等于定长r的点的全体叫圆，O叫圆心，r叫半径。",
+  "key_points": [
+    "圆心确定圆的位置，半径确定圆的大小。",
+    "同一圆中所有半径相等，直径等于半径的2倍。",
+    "记点到圆心的距离为d，半径为r。",
+    "点在圆上：d=r；点在圆内：d<r；点在圆外：d>r。",
+    "判断时先找圆心和半径，再求距离并比较。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "生活引入",
+      "detail": "用流程梳理固定点、保持距离、转动、成圆四步：先锁定不动的O，再让动点到O的距离始终为r，最后形成圆。",
+      "visual": "flow",
+      "id": "step_sxp-math-411fa745486b_01"
+    },
+    {
+      "step": "抽象定义",
+      "detail": "把实际轮廓看成点的位置：所有到O的距离等于r的点组成圆；O是圆心，r是半径，圆只指边界。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-411fa745486b_02"
+    },
+    {
+      "step": "画图操作",
+      "detail": "画圆时针尖固定在O，圆规开口保持r，笔尖绕一周。换O会平移圆，换r会改变圆的大小。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-411fa745486b_03"
+    },
+    {
+      "step": "建立判据",
+      "detail": "记点到圆心的距离为d。d<r时点在圆内，d=r时点在圆上，d>r时点在圆外，比较前先统一单位。",
+      "visual": "number-line",
+      "id": "step_sxp-math-411fa745486b_04"
+    },
+    {
+      "step": "求距离与判断",
+      "detail": "遇到直角路径，可用勾股定理求d；遇到含r的方程，先移项、合并、化系数，再回代判断位置。",
+      "visual": "formula",
+      "id": "step_sxp-math-411fa745486b_05"
+    },
+    {
+      "step": "小结迁移",
+      "detail": "按找圆心、定半径、求距离、作比较、说位置的流程解题，也能由位置关系反推d与r的大小。",
+      "visual": "flow",
+      "id": "step_sxp-math-411fa745486b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把圆理解成圆面，认为圆内所有点都属于圆。",
+      "why": "混淆边界与内部，定义要求点到圆心的距离等于半径。",
+      "fix": "画出一个圆，只把圆周上的点标为圆上的点，内部点单列为圆内。",
+      "id": "mistake_sxp-math-411fa745486b_01"
+    },
+    {
+      "wrong": "判断点时拿点到圆上某一点的距离和半径比较。",
+      "why": "半径的两端必须是圆心和圆上点，比较对象应是点到圆心的距离。",
+      "fix": "先连点到圆心，求d，再与半径r比较。",
+      "id": "mistake_sxp-math-411fa745486b_02"
+    },
+    {
+      "wrong": "解方程3r-4=11时直接写成r=7。",
+      "why": "没有先处理减4，却在等式两边直接除以3，运算顺序错误。",
+      "fix": "先移项得3r=15，再化系数得r=5，最后代回检验。",
+      "id": "mistake_sxp-math-411fa745486b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找固定的圆心O和定长半径r，别急着下结论。",
+    "方法：把点到圆心距离记作d；有直角路径就用勾股定理求d。",
+    "关键步：若需先求r或d，先移项、合并、化系数，再比较d与r的大小。"
+  ],
+  "example_problems": [
+    {
+      "question": "圆心为O，半径r=4 cm。已知OA=4 cm，OB=2.5 cm，OC=6 cm，判断A、B、C与圆的位置关系。",
+      "answer": "A在圆上，B在圆内，C在圆外。",
+      "steps": [
+        "半径r=4 cm，比较各点到圆心O的距离d与4 cm。",
+        "OA=4 cm，d=r，所以A在圆上。",
+        "OB=2.5 cm，d<r，所以B在圆内。",
+        "OC=6 cm，d>r，所以C在圆外。"
+      ],
+      "check": "三个距离单位均为cm，且2.5<4、4=4、6>4，比较合法。",
+      "variants": [
+        "若半径改为5 cm，其他距离不变，则A、B、C分别在哪里？（A、B在圆内，C在圆外）"
+      ],
+      "id": "example_sxp-math-411fa745486b_01"
+    },
+    {
+      "question": "以O为圆心作半径5 cm的圆。点P到过O的水平线的垂直距离为3 cm，到过O的竖直线的垂直距离为4 cm，判断P与圆的位置关系。",
+      "answer": "P在圆上。",
+      "steps": [
+        "两条垂线与OP构成直角三角形，两条直角边分别为3 cm、4 cm。",
+        "由勾股定理，OP^2=3^2+4^2=9+16=25。",
+        "OP=5 cm，与半径5 cm相等，所以P在圆上。"
+      ],
+      "check": "3^2+4^2=5^2，且长度单位为cm，OP=5 cm与半径同单位。",
+      "variants": [
+        "若垂直距离改为3 cm、3 cm，半径仍为5 cm，点在哪里？（在圆内）"
+      ],
+      "id": "example_sxp-math-411fa745486b_02"
+    },
+    {
+      "question": "以O为圆心作圆，点A到O的距离为7 cm，半径r满足3r-4=11（单位：cm）。判断A与圆的位置关系。",
+      "answer": "r=5 cm，A在圆外。",
+      "steps": [
+        "先解方程3r-4=11：移项，得3r=11+4。",
+        "合并同类项，得3r=15。",
+        "化系数为1，得r=5 cm。",
+        "OA=7 cm，比较d=7与r=5，因为7>5，所以A在圆外。"
+      ],
+      "check": "把r=5代回：3×5-4=11，方程成立；7 cm与5 cm同单位且7>5。",
+      "variants": [
+        "若方程改为2r+3=11，OA仍为7 cm，点在哪里？（r=4 cm，A在圆外）"
+      ],
+      "id": "example_sxp-math-411fa745486b_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "number-line",
+    "formula"
+  ],
+  "source": "自写讲义；依据圆的认识、九年级下册第五章 圆",
+  "id": "sxp-math-411fa745486b",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第五章 圆 · 1 圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:46:52",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：圆心确定圆的位置，半径确定圆的大小。",
+    "能在题目情境中运用：同一圆中所有半径相等，直径等于半径的2倍。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "圆心为O，半径r=4 cm。已知OA=4 cm，OB=2.5 cm，OC=6 cm，判断A、B、C与圆的位置关系。",
+    "response_levels": {
+      "gap": "出现典型错误：把圆理解成圆面，认为圆内所有点都属于圆。（原因：混淆边界与内部，定义要求点到圆心的距离等于半径。）",
+      "partial": "能复述部分结论（如：圆心确定圆的位置，半径确定圆的大小。），但步骤不完整或缺少依据与检查。",
+      "full": "A在圆上，B在圆内，C在圆外。；并能说明依据：半径r=4 cm，比较各点到圆心O的距离d与4 cm。；检查：三个距离单位均为cm，且2.5<4、4=4、6>4，比较合法。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-411fa745486b_01",
+        "pattern": "把圆理解成圆面，认为圆内所有点都属于圆。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把圆理解成圆面，认为圆内所有点都属于圆。",
+        "next_move": "画出一个圆，只把圆周上的点标为圆上的点，内部点单列为圆内。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-411fa745486b_02",
+        "pattern": "判断点时拿点到圆上某一点的距离和半径比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断点时拿点到圆上某一点的距离和半径比较。",
+        "next_move": "先连点到圆心，求d，再与半径r比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-411fa745486b_03",
+        "pattern": "解方程3r-4=11时直接写成r=7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解方程3r-4=11时直接写成r=7。",
+        "next_move": "先移项得3r=15，再化系数得r=5，最后代回检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

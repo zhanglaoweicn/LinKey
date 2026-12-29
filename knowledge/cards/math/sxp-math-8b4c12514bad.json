@@ -1,0 +1,227 @@
+{
+  "title": "Venn图表示集合包含关系：看内外区域判定关系",
+  "definition": "Venn图把集合画成封闭图形的内部区域；若甲的区域全落在乙的区域里，就表示甲包含于乙，区域完全重合表示相等。",
+  "key_points": [
+    "先画外框表示本次讨论的对象，再画封闭图形表示集合。",
+    "甲的图形区域全落在乙内，才可记为甲包含于乙。",
+    "两图形有重叠但都不是全落，不能推出包含关系。",
+    "两图形区域完全重合表示相等；只少一部分要区分真子集。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "确定讨论范围",
+      "detail": "画一个长方形作讨论范围，再把每个集合画成封闭图形；先把题目给出的元素按归属放好。",
+      "visual": "venn",
+      "id": "step_sxp-math-8b4c12514bad_01"
+    },
+    {
+      "step": "判断包含方向",
+      "detail": "看第一个集合的区域是否全在第二个集合内；若是，写成前者包含于后者，记作A⊆B，也可说B包含A。",
+      "visual": "venn",
+      "id": "step_sxp-math-8b4c12514bad_02"
+    },
+    {
+      "step": "核对反向与相等",
+      "detail": "再反向检查：第二个集合里若有元素落在第一个集合外，就是真包含；若两边都全落，则相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-8b4c12514bad_03"
+    },
+    {
+      "step": "用表查反例",
+      "detail": "用两列表逐个元素核对：是否属于前集合、是否属于后集合；重点找在前者不在后者的反例。",
+      "visual": "chart",
+      "id": "step_sxp-math-8b4c12514bad_04"
+    },
+    {
+      "step": "画出最终图示",
+      "detail": "把判断转成图：包含画成小圈在大圈内，互不包含画成交叉或分离，相等画成同一区域。",
+      "visual": "venn",
+      "id": "step_sxp-math-8b4c12514bad_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两个圈有重叠，就写A⊆B。",
+      "why": "重叠只说明存在共同元素，不能保证A中每个元素都在B中。",
+      "fix": "逐个检查A的元素；只要找到在A不在B的元素，就不能写A⊆B。",
+      "id": "mistake_sxp-math-8b4c12514bad_01"
+    },
+    {
+      "wrong": "把A⊆B画成A圈与B圈交叉，一部分在B外。",
+      "why": "包含要求A的所有区域都在B内，哪怕一个元素落在B外也不成立。",
+      "fix": "把A圈完整画进B圈，并让A中的元素只出现在B圈内部。",
+      "id": "mistake_sxp-math-8b4c12514bad_02"
+    },
+    {
+      "wrong": "写出A⊆B后，又在图上把B圈画进A圈。",
+      "why": "图中的内外关系与符号方向矛盾，前者包含于后者应对应前者在内。",
+      "fix": "先写小圈集合⊆大圈集合，再回头核对图形的内外位置。",
+      "id": "mistake_sxp-math-8b4c12514bad_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着写符号，先确定要判断的是谁在谁里面，把讨论范围画成外框。",
+    "方法：把每个集合画成封闭图形，再逐个元素核对它落在哪些区域，列出在甲不在乙的元素。",
+    "关键步：若找不到“在甲不在乙”的元素，再反向找一个乙中不在甲的元素，用两层信息决定关系类型。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：设A={1,2,3,4,6,12}，B={1,2,3,4,6,8,12,24}，C={2,4,8}。根据元素核对判断A与B、C与B、A与C的包含关系，并说明Venn图中怎样摆放。",
+      "answer": "A⊆B且A≠B；C⊆B且C≠B；A与C互不包含。Venn图中B作大圈，A、C作相交小圈并都放在B内；2、4在A与C重叠处，8在C内A外，1、3、6、12在A内C外，24在B内A、C外。",
+      "steps": [
+        "列出A的元素：1,2,3,4,6,12；B的元素：1,2,3,4,6,8,12,24；C的元素：2,4,8。",
+        "逐项看A：1,2,3,4,6,12都在B中；而B中的8、24不在A中，所以A⊆B且A≠B。",
+        "逐项看C：2,4,8都在B中；而B中的1不在C中，所以C⊆B且C≠B。",
+        "比较A与C：8在C中但不在A中，1在A中但不在C中，所以二者互不包含。",
+        "据此画图：B作大圈，A和C作两个相交小圈并都放在B内；按元素归属分别放入对应区域。"
+      ],
+      "check": "逐个复核：B比A多8、24，B比C多1、3、6、12、24；A与C各有对方缺少的元素，因此上述包含方向与图示一致。",
+      "variants": [
+        "若D={2,4,8}，E={1,2,4,8,16}，D⊆E吗？（是，且D≠E，因为16∈E但16∉D）",
+        "若M={3,6,9}，N={3,6,12}，M⊆N吗？（否，因为9∈M但9∉N）"
+      ],
+      "id": "example_sxp-math-8b4c12514bad_01"
+    },
+    {
+      "question": "自编：设讨论范围U={1,2,3,4,5,6,7,8}，P={1,2,3,4}，Q={1,2,3,4,5,6}。若外框写U，P圈放在Q圈内，请回答5、6、7、8分别应放在哪里，并判断P、Q关系。",
+      "answer": "5、6在Q圈内、P圈外；7、8在Q圈外但仍在U外框内；P⊆Q且P≠Q。",
+      "steps": [
+        "先按题设画外框U，里面画Q圈，再把P圈完整放入Q圈。",
+        "P的元素为1,2,3,4，所以它们都放在P圈内；由于P圈在Q内，它们也同时在Q内。",
+        "Q中剩余元素是5、6，它们不在P中，所以放在Q圈内、P圈外。",
+        "U中剩余元素是7、8，它们不在Q中，也就放不到P圈内，放在Q圈外但仍在U外框内。",
+        "由P的四个元素都在Q中，且Q中5、6不在P中，得到P⊆Q且P≠Q。"
+      ],
+      "check": "分区元素数为4+2+2=8，恰与U的8个元素相同；P区4个、Q区6个，与给出的集合一致。",
+      "variants": [
+        "若U={a,b,c,d,e}，P={a,b}，Q={a,b,c}，Q外U内的元素有哪些？（d、e）",
+        "若P={1,2,3}，Q={1,2,3}，Venn图应如何画？（用同一个圈表示两集合，P=Q）"
+      ],
+      "id": "example_sxp-math-8b4c12514bad_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chart",
+    "venn",
+    "labeled"
+  ],
+  "source": "自写讲义；依据集合间的基本关系、普通高中教科书数学必修第一册第一章集合与常用逻辑用语目录",
+  "id": "sxp-math-8b4c12514bad",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:45:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.2",
+        "section_title": "1.2 集合间的基本关系",
+        "pages": [
+          14,
+          16
+        ],
+        "score": 2.935,
+        "quote": "$$A \\subseteq B (\\text {或} B \\supseteq A),$$读作 “A 包含于 B”（或 “B 包含 A”）.在数学中，我们经常用平面上封闭曲线的内部代表集合，这种图称为 Venn 图。这样，上述集合 A 与集合 B 的包含关系，可以用图 1.2-1 表示。（p.14）一般地，如果集合 A 的任何一个元素都是集合 B 的元素，同时集合 B 的任何一个元素都是集合 A 的元素，那么集合 A 与集合 B 相等，记作 A = B。图1.2-1请你举出几个具有包含关系、相等关系的集合实例.（p.…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.3",
+        "section_title": "1.3 集合的基本运算",
+        "pages": [
+          17,
+          23
+        ],
+        "score": 2.424,
+        "quote": "$$可用 Venn 图（图 1.3-1）表示.这样，在问题（1）（2）中，集合 $A$ 与 $B$ 的并集是 $C$ ，即$$A \\bigcup B = C.$$例 1 设  $ A=\\{4, 5, 6, 8\\} $ ， $ B=\\{3, 5, 7, 8\\} $ ，求  $ A \\cup B $ .（p.17）$$A \\cap B = \\{x \\mid x \\in A, \\text {且} x \\in B \\},$$可用 Venn 图（图 1.3-3）表示.这样，在上述问题(1)(2)中， $ A \\cap B =…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先画外框表示本次讨论的对象，再画封闭图形表示集合。",
+    "能在题目情境中运用：甲的图形区域全落在乙内，才可记为甲包含于乙。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：设A={1,2,3,4,6,12}，B={1,2,3,4,6,8,12,24}，C={2,4,8}。根据元素核对判断A与B、C与B、A与C的包含关系，并说明Venn图中怎样摆放。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两个圈有重叠，就写A⊆B。（原因：重叠只说明存在共同元素，不能保证A中每个元素都在B中。）",
+      "partial": "能复述部分结论（如：先画外框表示本次讨论的对象，再画封闭图形表示集合。），但步骤不完整或缺少依据与检查。",
+      "full": "A⊆B且A≠B；C⊆B且C≠B；A与C互不包含。Venn图中B作大圈，A、C作相交小圈并都放在B内；2、4在A与C重叠处，8在C内A外，1、3、6、12在A内C外，24在B内A、C外。；并能说明依据：列出A的元素：1,2,3,4,6,12；B的元素：1,2,3,4,6,8,12,24；C的元素：2,4,8。；检查：逐个复核：B比A多8、24，B比C多1、3、6、12、24；A与C各有对方缺少的元素，因此上述包含方向与图示一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8b4c12514bad_01",
+        "pattern": "看到两个圈有重叠，就写A⊆B。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个圈有重叠，就写A⊆B。",
+        "next_move": "逐个检查A的元素；只要找到在A不在B的元素，就不能写A⊆B。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8b4c12514bad_02",
+        "pattern": "把A⊆B画成A圈与B圈交叉，一部分在B外。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把A⊆B画成A圈与B圈交叉，一部分在B外。",
+        "next_move": "把A圈完整画进B圈，并让A中的元素只出现在B圈内部。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8b4c12514bad_03",
+        "pattern": "写出A⊆B后，又在图上把B圈画进A圈。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：写出A⊆B后，又在图上把B圈画进A圈。",
+        "next_move": "先写小圈集合⊆大圈集合，再回头核对图形的内外位置。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.2",
+      "page": 14,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.2 集合间的基本关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.935,
+      "review": "mapped"
+    }
+  ]
+}

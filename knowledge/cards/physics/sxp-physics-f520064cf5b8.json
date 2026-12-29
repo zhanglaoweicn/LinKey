@@ -1,0 +1,213 @@
+{
+  "title": "有效值与用电器额定值：抓住热效应等效",
+  "definition": "把交变电流与恒定电流分别通入同一电阻，若一周期内放热相同，该恒定电流值或电压值就是交变电流的有效值，交流用电器额定值通常按有效值标注。",
+  "key_points": [
+    "有效值看热效应，不看瞬时值的简单平均。",
+    "正弦交流：U=Um/√2，I=Im/√2；峰值不能直接当额定值。",
+    "额定电压、额定电流和交流表读数通常指有效值。",
+    "额定功率看正常工作平均效果，不表示瞬时功率恒定。",
+    "纯电阻中用有效值算 P=UI=I²R=U²/R、Q=I²Rt。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从热效应切入",
+      "detail": "同一只电阻接交流，电流方向和大小不断变化；比较发热不能逐帧看瞬时值，要找一个在相同时间内放热相同的恒定电流。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f520064cf5b8_01"
+    },
+    {
+      "step": "建立有效值定义",
+      "detail": "让交流和一个恒定电流分别通过相同电阻，取交流的一个周期比较热量。恒定电流值或对应电压值就是交流的有效值，它服务于热效应等效。",
+      "visual": "formula",
+      "id": "step_sxp-physics-f520064cf5b8_02"
+    },
+    {
+      "step": "处理正弦交流",
+      "detail": "正弦式交流中，峰值是最大瞬时值，有效值是等效热效应值；计算时用 U=Um/√2、I=Im/√2，先化为有效值再比较铭牌。",
+      "visual": "formula",
+      "id": "step_sxp-physics-f520064cf5b8_03"
+    },
+    {
+      "step": "读铭牌和电路图",
+      "detail": "在交流电路中，电压表、电流表读数通常按有效值理解；用电器标注的额定电压、额定电流也按有效值理解，接线时不要拿峰值去比。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-f520064cf5b8_04"
+    },
+    {
+      "step": "套用功率和电热",
+      "detail": "对纯电阻用电器，算平均功率和热量用有效值：P=UI=I²R=U²/R，Q=I²Rt。时间若给分钟，先换成秒。",
+      "visual": "formula",
+      "id": "step_sxp-physics-f520064cf5b8_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "先判给定量类型，再判是否正弦；正弦用峰值化有效值，非正弦按一周期热量等效；最后统一单位代入功率或热量式。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f520064cf5b8_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 Um=311 V 直接代进 P=U²/R，认为家用电压是 311 V。",
+      "why": "311 V 是正弦峰值，铭牌和功率计算使用的是热效应等效的有效值。",
+      "fix": "先把峰值除以√2得到有效值，再代入额定比较或功率式。",
+      "id": "mistake_sxp-physics-f520064cf5b8_01"
+    },
+    {
+      "wrong": "把正负交替的电流求平均后当有效值，认为平均为零就没有发热。",
+      "why": "热效应与 I² 有关，方向相反的同一大小电流仍使电阻发热。",
+      "fix": "按一周期内 ΣI²Rt 相等列式，不用代数平均。",
+      "id": "mistake_sxp-physics-f520064cf5b8_02"
+    },
+    {
+      "wrong": "看到额定功率 1000 W，就认为任意时刻瞬时功率都等于 1000 W。",
+      "why": "额定功率描述正常工作时的平均效果，交流瞬时功率随时间变化。",
+      "fix": "比较额定值用有效值，求热量或平均功率也用有效值。",
+      "id": "mistake_sxp-physics-f520064cf5b8_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目给的是峰值、瞬时值还是有效值，再看问的是额定比较还是热效应等效。",
+    "方法：正弦交流用峰值除以√2得到有效值；分段电流按一个周期内 I²Rt 的总和列等式。",
+    "关键步：把时间换成秒、把给定量统一到有效值，再在同一电阻上列热量或功率关系收束。"
+  ],
+  "example_problems": [
+    {
+      "question": "一台自编电热水器铭牌标注 220 V、1000 W，接在正弦交流电源上，电压峰值 Um=311 V，电阻丝可视为纯电阻且阻值不随温度变化。求它此时的实际平均功率，并按有效值判断是否在额定电压下工作。常量：g=10N/kg（本题不用）。",
+      "answer": "实际平均功率约为 1.00×10³ W；电源有效值约 220 V，可认为在额定电压下工作。",
+      "steps": [
+        "220 V、1000 W、311 V 已是国际单位制。由铭牌求电热丝电阻：R=U额²/P额=(220 V)²/(1000 W)=48.4 Ω。",
+        "正弦电压有效值：U=Um/√2=311 V/√2≈220 V。",
+        "实际平均功率：P=U²/R≈(220 V)²/(48.4 Ω)≈1.00×10³ W。",
+        "与额定电压 220 V 比较：U≈U额，所以在额定电压下工作。"
+      ],
+      "check": "量纲：V²/Ω=W；反代 P额=U额²/R=1000 W，与求得功率一致，数值自洽。",
+      "variants": "若电源峰值改为 220 V，额定 220 V 的电热水器能否获得额定功率？（不能，有效值约 155.6 V，功率约 500 W）",
+      "id": "example_sxp-physics-f520064cf5b8_01"
+    },
+    {
+      "question": "某自编电热丝电阻为 20 Ω，接入一周期 T=0.02 s 的脉冲电流：前半周期电流为 3.0 A，后半周期为 0 A。求该电流的有效值和一个周期内的平均功率，并说明它与多大恒定电流的热效应相同。常量：g=10N/kg（本题不用）。",
+      "answer": "电流有效值约为 2.12 A；一个周期内平均功率为 90 W；热效应等同于 2.12 A 恒定电流通过同一电阻。",
+      "steps": [
+        "时间已是国际单位制：T=0.02 s，Δt=T/2=0.01 s。",
+        "一周期热量：Q=3.0²×20×0.01+0²×20×0.01=1.8 J。",
+        "令 I有效²RT=Q，则 I有效=√(1.8/(20×0.02))=√4.5≈2.12 A。",
+        "平均功率：P=Q/T=1.8/0.02=90 W，也等于 I有效²R。"
+      ],
+      "check": "量纲：A²·Ω·s=J，J/s=W；反代 I有效²RT=4.5×20×0.02=1.8 J，与分段热量一致。",
+      "variants": "若后半周期改为 -3.0 A，有效值会因方向相反变为 0 吗？（不会；此时两半周期 I² 相同，全程大小为 3.0 A，有效值为 3.0 A）",
+      "id": "example_sxp-physics-f520064cf5b8_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据交变电流、普通高中教科书·物理选择性必修第二册·第三章 交变电流",
+  "id": "sxp-physics-f520064cf5b8",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第七章 电磁感应定律的应用 · 第二节 交变电流",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:45:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第三章 交变电流",
+        "section_id": "pep_physics_xb2:3.1",
+        "section_title": "第三章 交变电流",
+        "pages": [
+          53,
+          74
+        ],
+        "score": 1.57,
+        "quote": "让交变电流与恒定电流分别通过大小相同的电阻，如果在交变电流的一个周期内它们产生的热量相等，而这个恒定电流的电流与电压分别为 I、U，我们就把 I、U 叫作这一交变电流的有效值（effective value）。计算可得，从有效值的定义看，图3.2-2所示的电流通过1 Ω的电阻时，在1 s内产生的热量（p.60）“有效”指的是电流热效为2.8 J，相当于一个电流为1.67 A的恒定电流通过这个电应的等效。阻时，在1 s内产生的热量。因此，图3.2-2所示的交变电流的有效值是1.67 A。理论计算表明，正弦式交变电流的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：有效值看热效应，不看瞬时值的简单平均。",
+    "能在题目情境中运用：正弦交流：U=Um/√2，I=Im/√2；峰值不能直接当额定值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一台自编电热水器铭牌标注 220 V、1000 W，接在正弦交流电源上，电压峰值 Um=311 V，电阻丝可视为纯电阻且阻值不随温度变化。求它此时的实际平均功率，并按有效值判断是否在额定电压下工作。常量：g=10N/kg（本题不用）。",
+    "response_levels": {
+      "gap": "出现典型错误：把 Um=311 V 直接代进 P=U²/R，认为家用电压是 311 V。（原因：311 V 是正弦峰值，铭牌和功率计算使用的是热效应等效的有效值。）",
+      "partial": "能复述部分结论（如：有效值看热效应，不看瞬时值的简单平均。），但步骤不完整或缺少依据与检查。",
+      "full": "实际平均功率约为 1.00×10³ W；电源有效值约 220 V，可认为在额定电压下工作。；并能说明依据：220 V、1000 W、311 V 已是国际单位制。由铭牌求电热丝电阻：R=U额²/P额=(220 V)²/(1000 W)=48.4 Ω。；检查：量纲：V²/Ω=W；反代 P额=U额²/R=1000 W，与求得功率一致，数值自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-f520064cf5b8_01",
+        "pattern": "把 Um=311 V 直接代进 P=U²/R，认为家用电压是 311 V。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 Um=311 V 直接代进 P=U²/R，认为家用电压是 311 V。",
+        "next_move": "先把峰值除以√2得到有效值，再代入额定比较或功率式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f520064cf5b8_02",
+        "pattern": "把正负交替的电流求平均后当有效值，认为平均为零就没有发热。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把正负交替的电流求平均后当有效值，认为平均为零就没有发热。",
+        "next_move": "按一周期内 ΣI²Rt 相等列式，不用代数平均。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f520064cf5b8_03",
+        "pattern": "看到额定功率 1000 W，就认为任意时刻瞬时功率都等于 1000 W。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到额定功率 1000 W，就认为任意时刻瞬时功率都等于 1000 W。",
+        "next_move": "比较额定值用有效值，求热量或平均功率也用有效值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:3.1",
+      "page": 53,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第三章 交变电流",
+      "section_title": "第三章 交变电流",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.57,
+      "review": "mapped"
+    }
+  ]
+}

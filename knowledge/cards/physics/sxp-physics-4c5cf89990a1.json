@@ -1,0 +1,216 @@
+{
+  "title": "时刻与时间间隔：用时间轴定位与求差",
+  "definition": "时刻是时间轴上的一个点，表示事件发生或状态改变的瞬间；时间间隔是两个时刻之间的一段长度，等于末时刻减初时刻。",
+  "key_points": [
+    "时刻对应时间轴上的一个点，回答“什么时候”。",
+    "时间间隔对应时间轴上的一段，回答“经过多久”。",
+    "求间隔先统一单位，再用末时刻减初时刻。",
+    "“第几秒末”是时刻，“第几秒内”是一段一秒。",
+    "时刻可标先后，间隔可加减、比较长短。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "生活情境引入",
+      "detail": "用生活事件引入：到站、发车、上课铃响像定位点；从到站到发车像持续段。让学生先说“点”和“段”，形成判断标准。",
+      "visual": "flow",
+      "id": "step_sxp-physics-4c5cf89990a1_01"
+    },
+    {
+      "step": "建立时间轴",
+      "detail": "把事件画到横向时间轴：先标计数起点0，再依次标初、末事件；点与点之间用箭头段连接，箭头方向表示时间推进。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-4c5cf89990a1_02"
+    },
+    {
+      "step": "辨析语言信号",
+      "detail": "归纳语言信号：“某时”“末”“开始”多指时刻；“经过”“持续”“用了”“第几秒内”多指时间间隔，但仍要结合句子判断。",
+      "visual": "table",
+      "id": "step_sxp-physics-4c5cf89990a1_03"
+    },
+    {
+      "step": "规范计算",
+      "detail": "计算训练：分钟先化为秒，秒已经符合国际单位制；用末时刻减初时刻，所得仍是时间单位，不能把钟面数直接相减成时刻。",
+      "visual": "flow",
+      "id": "step_sxp-physics-4c5cf89990a1_04"
+    },
+    {
+      "step": "易错点对比",
+      "detail": "比较“5秒末”与“5秒内”：前者是第5秒结束的点，后者是从4秒末到5秒末的一段。用点和线段分别表示，避免混淆。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-4c5cf89990a1_05"
+    },
+    {
+      "step": "流程小结",
+      "detail": "给出一段运动叙述，让学生按顺序完成“标时刻—画线段—写算式—报单位”四步，巩固从文字到时间轴的转化。",
+      "visual": "flow",
+      "id": "step_sxp-physics-4c5cf89990a1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把“第3秒末”理解成“第3秒内”。",
+      "why": "“末”锁定的是一个瞬间，“内”表示一段持续过程。",
+      "fix": "在时间轴上画点表示“末”，画线段表示“内”。",
+      "id": "mistake_sxp-physics-4c5cf89990a1_01"
+    },
+    {
+      "wrong": "把7时50分到8时05分说成55分钟。",
+      "why": "只看到50分到5分，忽略了跨过8时这一事实。",
+      "fix": "分段算：7:50到8:00为10 min，8:00到8:05为5 min，共15 min=900 s。",
+      "id": "mistake_sxp-physics-4c5cf89990a1_02"
+    },
+    {
+      "wrong": "计算间隔时用初时刻减末时刻。",
+      "why": "时间推进有先后，末时刻数值应在初时刻之后。",
+      "fix": "先画时间轴确定先后，再用末时刻减初时刻，并检查单位。",
+      "id": "mistake_sxp-physics-4c5cf89990a1_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目要找时间轴上的一个点，还是两个点之间的一段。",
+    "若是时间间隔，先画时间轴标出初、末时刻，并把非秒单位换成秒。",
+    "读清“末、初、内、经过、持续”等词，再按末时刻与初时刻的差列式，别忘了单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "校车7时50分到站，8时05分发车。分别指出这两个钟面读数表示什么，并求校车停留的时间；把停留时间换算成国际单位制中的秒。",
+      "answer": "7时50分和8时05分分别表示到站、发车的时刻；停留15 min，即900 s。",
+      "steps": [
+        "把7:50和8:05看作时间轴上的两个点，均表示时刻。",
+        "分段求间隔：7:50到8:00为10 min，8:00到8:05为5 min，合计15 min。",
+        "国际单位制中时间单位为秒，15 min=15×60 s=900 s。"
+      ],
+      "check": "900 s÷60=15 min，且7:50加15 min正好到8:05，数值与单位一致。",
+      "variants": [
+        "书店9:10开门，9:25迎来第一位顾客，从开门到迎客经过多久？（15 min=900 s）",
+        "广播在12:00响起，12:00表示时刻还是时间间隔？（时刻）"
+      ],
+      "id": "example_sxp-physics-4c5cf89990a1_01"
+    },
+    {
+      "question": "跑步机计时从0开始。小安在第4秒末开始加速，在第9秒末停止加速。开始和停止分别是什么？加速持续多久？",
+      "answer": "第4秒末、第9秒末都是时刻；加速持续5 s。",
+      "steps": [
+        "“第4秒末”和“第9秒末”都指时间轴上的点，所以是时刻。",
+        "初时刻为4 s，末时刻为9 s，单位已是秒。",
+        "持续时间为9 s-4 s=5 s。"
+      ],
+      "check": "从第4秒末到第9秒末跨过第5秒内、第6秒内、第7秒内、第8秒内、第9秒内五个1秒段，结果为5 s，量纲正确。",
+      "variants": [
+        "从第2秒末到第6秒末经过多久？（4 s）",
+        "“第6秒内”指哪一段时间？（第5秒末到第6秒末的1 s）"
+      ],
+      "id": "example_sxp-physics-4c5cf89990a1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据运动的描述、普通高中教科书物理必修第一册第一章 运动的描述",
+  "id": "sxp-physics-4c5cf89990a1",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第一章 运动的描述",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:40:38",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第一章 运动的描述",
+        "section_id": "pep_physics_bx1:1.1",
+        "section_title": "第一章 运动的描述",
+        "pages": [
+          15,
+          39
+        ],
+        "score": 2.522,
+        "quote": "2 时间 位移问题 ？̶要讨论物体位置随时间的变化，就要涉及位置、时间等概念。如果要准确地描述一辆行驶在北京长安街上的汽车所处的位置，你认为应该采用什么方法？你对时间是怎样认识的？时刻和时间间隔要描述物体位置随时间的变化，首先要清楚“时间”（p.20）一词的含义。说到时间，不能不说时刻和时间间隔。时刻䄪̶ 䄪̷ 䄪 䄪̷和时间间隔既有联系又有区别。上午8时上课、8时45分下课，这里的“ 8 时”“8 时45 分”是指这节课开始和结束的时刻，而这两个时刻之间 8 9 t/h45 min 45 min的45 min，则…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：时刻对应时间轴上的一个点，回答“什么时候”。",
+    "能在题目情境中运用：时间间隔对应时间轴上的一段，回答“经过多久”。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "校车7时50分到站，8时05分发车。分别指出这两个钟面读数表示什么，并求校车停留的时间；把停留时间换算成国际单位制中的秒。",
+    "response_levels": {
+      "gap": "出现典型错误：把“第3秒末”理解成“第3秒内”。（原因：“末”锁定的是一个瞬间，“内”表示一段持续过程。）",
+      "partial": "能复述部分结论（如：时刻对应时间轴上的一个点，回答“什么时候”。），但步骤不完整或缺少依据与检查。",
+      "full": "7时50分和8时05分分别表示到站、发车的时刻；停留15 min，即900 s。；并能说明依据：把7:50和8:05看作时间轴上的两个点，均表示时刻。；检查：900 s÷60=15 min，且7:50加15 min正好到8:05，数值与单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-4c5cf89990a1_01",
+        "pattern": "把“第3秒末”理解成“第3秒内”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把“第3秒末”理解成“第3秒内”。",
+        "next_move": "在时间轴上画点表示“末”，画线段表示“内”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-4c5cf89990a1_02",
+        "pattern": "把7时50分到8时05分说成55分钟。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把7时50分到8时05分说成55分钟。",
+        "next_move": "分段算：7:50到8:00为10 min，8:00到8:05为5 min，共15 min=900 s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-4c5cf89990a1_03",
+        "pattern": "计算间隔时用初时刻减末时刻。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算间隔时用初时刻减末时刻。",
+        "next_move": "先画时间轴确定先后，再用末时刻减初时刻，并检查单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:1.1",
+      "page": 15,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第一章 运动的描述",
+      "section_title": "第一章 运动的描述",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.522,
+      "review": "mapped"
+    }
+  ]
+}

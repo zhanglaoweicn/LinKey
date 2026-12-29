@@ -1,0 +1,196 @@
+{
+  "title": "位似的概念与作图：抓中心、定比例、连射线",
+  "definition": "若两个相似图形的对应点与同一点共线，且该点到每组对应点的距离比相同，则它们互为位似图形；此点叫位似中心，这个比叫位似比。",
+  "key_points": [
+    "位似必相似，但相似未必位似；关键是对应点连线共点。",
+    "位似中心可在图形外、边上或内部，作图先定中心。",
+    "同向取点得到同侧图形，反向延长取点得到中心另一侧图形。",
+    "对应边平行或在同一直线上，距离比等于位似比。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "生活引入",
+      "detail": "用照片缩放和手电投影引入：一个图形由同一点“放射”到另一个位置。让学生先说清三件事：中心在哪、方向怎样、放大还是缩小。",
+      "visual": "flow",
+      "id": "step_sxp-math-3438c8f59bf5_01"
+    },
+    {
+      "step": "形成概念",
+      "detail": "画两个对应三角形，连 AA′、BB′、CC′ 交于 O，量 OA′/OA、OB′/OB、OC′/OC。若相等，说明它们不仅相似，而且位置也由同一中心控制。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3438c8f59bf5_02"
+    },
+    {
+      "step": "归纳判断流程",
+      "detail": "判断时按流程走：先配对应点，再看对应点连线是否共点，最后比较中心到对应点的距离比。只相似但连线不共点，不能判为位似。",
+      "visual": "flow",
+      "id": "step_sxp-math-3438c8f59bf5_03"
+    },
+    {
+      "step": "同向作图",
+      "detail": "同向作图：从 O 向 A、B、C 作射线，按给定倍率在每条射线上取 A′、B′、C′，如 OA′=2OA；再顺次连线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3438c8f59bf5_04"
+    },
+    {
+      "step": "反向作图",
+      "detail": "反向作图：把 OA、OB、OC 过点 O 反向延长，在反向延长线上取同样倍率的像点。所得图形在中心另一侧，方向会颠倒。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3438c8f59bf5_05"
+    },
+    {
+      "step": "作图验查",
+      "detail": "完成后三查：每对对应点与 O 共线；所有 OA′/OA 相等；对应边平行或共线。若某一项不符，回到取点步骤修正。",
+      "visual": "table",
+      "id": "step_sxp-math-3438c8f59bf5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我把图形放大了，却没有让对应点连线经过同一个中心。",
+      "why": "位似比相似多了“对应点连线共点”这一位置条件，只看形状相同不够。",
+      "fix": "先连对应点找共同中心，再从中心出发按同一比例取点。",
+      "id": "mistake_sxp-math-3438c8f59bf5_01"
+    },
+    {
+      "wrong": "题目说 OA′=2OA，我误写成 AA′=2OA。",
+      "why": "位似比比较的是中心到原点、中心到像点的距离，不是原点与像点之间的距离。",
+      "fix": "列比值时用 OA′/OA，先标清中心 O 和对应点。",
+      "id": "mistake_sxp-math-3438c8f59bf5_02"
+    },
+    {
+      "wrong": "反向位似时，我把像点仍然取在原射线上。",
+      "why": "像点在中心另一侧时，应落在过 O 的反向延长线上。",
+      "fix": "先画原射线和反向延长线，再按题目方向取点。",
+      "id": "mistake_sxp-math-3438c8f59bf5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先读清是放大还是缩小，并在图上标出位似中心。",
+    "方法：把每个顶点分别与中心相连，沿指定方向按同一个比例确定像点。",
+    "关键步：核对每个对应比值时，用中心到像点的距离除以中心到原点的距离。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知三角形 ABC 和点 O，OA=3cm，OB=4cm，OC=5cm。以 O 为位似中心，按位似比 2 作同向位似图形 A′B′C′，求 OA′、OB′、OC′，并说明 A′B′ 与 AB 的关系。",
+      "answer": "OA′=6cm，OB′=8cm，OC′=10cm；A′B′∥AB，且 A′B′=2AB。",
+      "steps": [
+        "连接 OA、OB、OC，并沿 O 到各顶点的方向作射线。",
+        "同向位似表示像点在原射线上；按倍率 2 取点：OA′=2×3=6cm，OB′=2×4=8cm，OC′=2×5=10cm。",
+        "顺次连接 A′、B′、C′。位似保持形状，所以 A′B′∥AB，且 A′B′=2AB。"
+      ],
+      "check": "验算：6÷3=2，8÷4=2，10÷5=2，三组比值一致；长度单位均为 cm。",
+      "variants": [
+        "以同中心按位似比 3 作同向位似，OA=3cm、OB=4cm、OC=5cm，求 OA′、OB′、OC′。（答案：9cm，12cm，15cm）"
+      ],
+      "id": "example_sxp-math-3438c8f59bf5_01"
+    },
+    {
+      "question": "点 P 在点 O 右侧 2cm 处。以 O 为位似中心作位似图形，像点 P′ 在 O 左侧，且 OP′=3OP。求 OP′ 的长度和 P′ 的位置。",
+      "answer": "OP′=6cm，P′ 在 O 左侧 6cm 处。",
+      "steps": [
+        "把 OP=2cm 作为原距，题目说明像点在 O 左侧，故应走反向延长线。",
+        "反向只改变方向，不改变倍率；按 3 倍取 OP′=3×OP=3×2=6cm。",
+        "因此 P′ 位于 O 左侧 6cm 处。"
+      ],
+      "check": "验算：OP′÷OP=6÷2=3，符合给定倍率；P′ 与 P 分居 O 两侧，位置描述与题意一致。",
+      "variants": [
+        "若 P′ 在 O 右侧且 OP′=3OP，OP=2cm，求 P′ 位置。（答案：O 右侧 6cm）"
+      ],
+      "id": "example_sxp-math-3438c8f59bf5_02"
+    },
+    {
+      "question": "四边形 ABCD 与 A′B′C′D′ 中，直线 AA′、BB′、CC′、DD′ 都经过点 O，且所有对应点都在 O 的同侧。已知 OA=4，OA′=8；OB=6，OB′=12；OC=5，OC′=10；OD=7，OD′=14。判断它们是否位似，并写出位似中心和位似比。",
+      "answer": "两四边形位似，位似中心是 O，位似比为 2。",
+      "steps": [
+        "先按对应字母配对：A 对 A′，B 对 B′，C 对 C′，D 对 D′。",
+        "题目已给四条对应点连线都经过 O，满足共点条件。",
+        "同侧取点时比较比值：OA′/OA=8/4=2，OB′/OB=12/6=2，OC′/OC=10/5=2，OD′/OD=14/7=2。",
+        "各比值相等，所以两四边形位似，位似中心是 O，位似比为 2。"
+      ],
+      "check": "验算：8÷4=12÷6=10÷5=14÷7=2，所有对应比值一致；题中长度单位统一，比例无单位。",
+      "variants": [
+        "若 OA=4、OA′=12，且其余对应比也为 3，对应点同侧，判断位似比。（答案：3）"
+      ],
+      "id": "example_sxp-math-3438c8f59bf5_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据<图形的相似与位似>、<九年级数学上册第28章相似三角形目录>",
+  "id": "sxp-math-3438c8f59bf5",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 28.4 位似多边形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:22:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：位似必相似，但相似未必位似；关键是对应点连线共点。",
+    "能在题目情境中运用：位似中心可在图形外、边上或内部，作图先定中心。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知三角形 ABC 和点 O，OA=3cm，OB=4cm，OC=5cm。以 O 为位似中心，按位似比 2 作同向位似图形 A′B′C′，求 OA′、OB′、OC′，并说明 A′B′ 与 AB 的关系。",
+    "response_levels": {
+      "gap": "出现典型错误：我把图形放大了，却没有让对应点连线经过同一个中心。（原因：位似比相似多了“对应点连线共点”这一位置条件，只看形状相同不够。）",
+      "partial": "能复述部分结论（如：位似必相似，但相似未必位似；关键是对应点连线共点。），但步骤不完整或缺少依据与检查。",
+      "full": "OA′=6cm，OB′=8cm，OC′=10cm；A′B′∥AB，且 A′B′=2AB。；并能说明依据：连接 OA、OB、OC，并沿 O 到各顶点的方向作射线。；检查：验算：6÷3=2，8÷4=2，10÷5=2，三组比值一致；长度单位均为 cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3438c8f59bf5_01",
+        "pattern": "我把图形放大了，却没有让对应点连线经过同一个中心。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我把图形放大了，却没有让对应点连线经过同一个中心。",
+        "next_move": "先连对应点找共同中心，再从中心出发按同一比例取点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3438c8f59bf5_02",
+        "pattern": "题目说 OA′=2OA，我误写成 AA′=2OA。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题目说 OA′=2OA，我误写成 AA′=2OA。",
+        "next_move": "列比值时用 OA′/OA，先标清中心 O 和对应点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3438c8f59bf5_03",
+        "pattern": "反向位似时，我把像点仍然取在原射线上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：反向位似时，我把像点仍然取在原射线上。",
+        "next_move": "先画原射线和反向延长线，再按题目方向取点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

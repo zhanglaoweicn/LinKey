@@ -1,0 +1,246 @@
+{
+  "title": "条件关系的分类：用推出方向与解集包含判断",
+  "definition": "条件关系的分类，就是比较p⇒q与q⇒p是否成立，从而判定p对q属于充分不必要、必要不充分、充要或既不充分也不必要四类。",
+  "key_points": [
+    "先定方向：p⇒q看p成立时q是否必成立。",
+    "反向也要查：q⇒p决定是否互换充分、必要。",
+    "两向都真叫充要；两向都假是既不充分也不必要。",
+    "集合法：设解集P、Q，P⊆Q等价于p⇒q。",
+    "反例只需一个：找到满足前件却不满足后件的对象即可否定推出。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确判定对象",
+      "detail": "先把条件写成命题p、q，确认题目问的是“p是q的什么条件”，把箭头方向固定在p到q，避免看反。",
+      "visual": "flow",
+      "id": "step_sxp-math-96a215c86923_01"
+    },
+    {
+      "step": "判断正向推出",
+      "detail": "假设p成立，判断q是否一定成立；若怀疑不成立，就找一个满足p却不满足q的例子来否定p⇒q。",
+      "visual": "flow",
+      "id": "step_sxp-math-96a215c86923_02"
+    },
+    {
+      "step": "判断反向推出",
+      "detail": "假设q成立，同样判断p是否一定成立；正向和反向要分别记录真假，不能用一个方向代替另一个方向。",
+      "visual": "flow",
+      "id": "step_sxp-math-96a215c86923_03"
+    },
+    {
+      "step": "套用分类规则",
+      "detail": "p⇒q真、q⇒p假：充分不必要；真假互换：必要不充分；两真：充要；两假：既不充分也不必要。",
+      "visual": "table",
+      "id": "step_sxp-math-96a215c86923_04"
+    },
+    {
+      "step": "集合法辅助",
+      "detail": "若条件含变量，先求对应解集P、Q；P⊆Q说明p⇒q，Q⊆P说明q⇒p，再画Venn图或数轴核对包含关系。",
+      "visual": "venn",
+      "id": "step_sxp-math-96a215c86923_05"
+    },
+    {
+      "step": "规范写出结论",
+      "detail": "按“p是q的……”完整作答，并检查反例是否确实满足前件、违背后件，防止把包含方向写倒。",
+      "visual": "flow",
+      "id": "step_sxp-math-96a215c86923_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到p能推出q，就写q是p的充分条件。",
+      "why": "把推出方向和目标对象看反了。",
+      "fix": "记住p⇒q时，p充分、q必要；题问p对q，就写p是q的充分条件。",
+      "id": "mistake_sxp-math-96a215c86923_01"
+    },
+    {
+      "wrong": "只验证一个方向就下结论为充要条件。",
+      "why": "充要要求两向都成立，少查了反向。",
+      "fix": "分别验证p⇒q和q⇒p，列表记录真假后再分类。",
+      "id": "mistake_sxp-math-96a215c86923_02"
+    },
+    {
+      "wrong": "解集有交集就认为一个条件能推出另一个。",
+      "why": "推出要求前一个解集完全包含于后一个解集，不是有重叠。",
+      "fix": "画数轴或Venn图，检查P⊆Q或Q⊆P。",
+      "id": "mistake_sxp-math-96a215c86923_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出题目问的是“p是q的什么条件”，把箭头方向固定在p到q。",
+    "分别判断p⇒q和q⇒p；含变量时先求出对应的取值集合。",
+    "关键看两个集合谁包含谁；否定某个方向时，只举一个满足前件不满足后件的数。"
+  ],
+  "example_problems": [
+    {
+      "question": "设p：x>3，q：x>1，判断p是q的什么条件。",
+      "answer": "p是q的充分不必要条件。",
+      "steps": [
+        "设p对应P={x|x>3}，q对应Q={x|x>1}。",
+        "若x>3，则必有x>1，所以P⊆Q，p⇒q成立。",
+        "取x=2，有2>1但2>3不成立，所以Q⊆P不成立，q⇒p不成立。",
+        "正向成立、反向不成立，按分类得p是q的充分不必要条件。"
+      ],
+      "check": "数轴核对：区间(3,+∞)在(1,+∞)内；x=2落在后者却不落在前者，说明反向确实不成立。",
+      "variants": [
+        "把q改为x>5，问p：x>3是q的什么条件？（必要不充分）"
+      ],
+      "id": "example_sxp-math-96a215c86923_01"
+    },
+    {
+      "question": "设p：2x−6=0，q：x=3，判断p是q的什么条件。",
+      "answer": "p是q的充要条件。",
+      "steps": [
+        "设p：2x−6=0，q：x=3。",
+        "解p：移项得2x=6，化系数得x=3，所以P={3}。",
+        "q的解集为Q={3}，故P=Q。",
+        "由P⊆Q且Q⊆P，得p⇒q与q⇒p都成立，所以p是q的充要条件。"
+      ],
+      "check": "验算：x=3代入2x−6=0得6−6=0；两个条件的解集都为{3}，与充要结论一致。",
+      "variants": [
+        "若q改为2x−6=4，问p：x=3是q的什么条件？（既不充分也不必要）"
+      ],
+      "id": "example_sxp-math-96a215c86923_02"
+    },
+    {
+      "question": "设p：x²−16=0，q：x=4，判断p是q的什么条件。",
+      "answer": "p是q的必要不充分条件。",
+      "steps": [
+        "设p：x²−16=0，q：x=4。",
+        "解p：移项得x²=16，开方得x=4或x=−4，所以P={−4,4}。",
+        "q的解集Q={4}，显然Q⊆P。",
+        "取x=−4，满足p但不满足q，所以P⊆Q不成立，p⇒q不成立。",
+        "反向成立、正向不成立，故p是q的必要不充分条件。"
+      ],
+      "check": "验算：x=4时p、q都成立；x=−4时p成立而q不成立；q的解集确在p的解集内，结论一致。",
+      "variants": [
+        "若q改为x²=25，问p：x²−16=0是q的什么条件？（既不充分也不必要）"
+      ],
+      "id": "example_sxp-math-96a215c86923_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "venn",
+    "number-line"
+  ],
+  "source": "自写讲义；依据充分条件与必要条件、普通高中教科书·数学必修第一册·第一章 集合与常用逻辑用语",
+  "id": "sxp-math-96a215c86923",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:57:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.4",
+        "section_title": "1.4 充分条件与必要条件",
+        "pages": [
+          24,
+          32
+        ],
+        "score": 2.64,
+        "quote": "3. 证明：如图，梯形 ABCD 为等腰梯形的充要条件为 AC = BD.(第3题)习题1.4复习巩固1. 举例说明：(1) p 是 q 的充分不必要条件;(2) p 是 q 的必要不充分条件;(3) p 是 q 的充要条件.2. 在下列各题中，判断 $ p $ 是 $ q $ 的什么条件（请用“充分不必要条件”“必要不充分条件”“充要条件”“既不充分也不必要条件”回答）：（p.29）(2) 两个三角形的面积相等是这两个三角形全等的充分不必要条件;(3) $A \\cup B = A$ 是 $B \\subseteq…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.2",
+        "section_title": "1.2 集合间的基本关系",
+        "pages": [
+          14,
+          16
+        ],
+        "score": 2.573,
+        "quote": "这时我们说集合 $A$ 包含于集合 $B$ ，或集合 $B$ 包含集合 $A$ 。（2）中的集合 $C$ 与集合 $D$ 也有这种关系。一般地，对于两个集合 A, B，如果集合 A 中任意一个元素都是集合 B 中的元素，就称集合 A 为集合 B 的子集 (subset)，记作（p.14）$$A \\subseteq B (\\text {或} B \\supseteq A),$$读作 “A 包含于 B”（或 “B 包含 A”）.在数学中，我们经常用平面上封闭曲线的内部代表集合，这种图称为 Venn 图。这样，上述集合 A…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定方向：p⇒q看p成立时q是否必成立。",
+    "能在题目情境中运用：反向也要查：q⇒p决定是否互换充分、必要。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设p：x>3，q：x>1，判断p是q的什么条件。",
+    "response_levels": {
+      "gap": "出现典型错误：看到p能推出q，就写q是p的充分条件。（原因：把推出方向和目标对象看反了。）",
+      "partial": "能复述部分结论（如：先定方向：p⇒q看p成立时q是否必成立。），但步骤不完整或缺少依据与检查。",
+      "full": "p是q的充分不必要条件。；并能说明依据：设p对应P={x|x>3}，q对应Q={x|x>1}。；检查：数轴核对：区间(3,+∞)在(1,+∞)内；x=2落在后者却不落在前者，说明反向确实不成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-96a215c86923_01",
+        "pattern": "看到p能推出q，就写q是p的充分条件。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到p能推出q，就写q是p的充分条件。",
+        "next_move": "记住p⇒q时，p充分、q必要；题问p对q，就写p是q的充分条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-96a215c86923_02",
+        "pattern": "只验证一个方向就下结论为充要条件。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只验证一个方向就下结论为充要条件。",
+        "next_move": "分别验证p⇒q和q⇒p，列表记录真假后再分类。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-96a215c86923_03",
+        "pattern": "解集有交集就认为一个条件能推出另一个。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解集有交集就认为一个条件能推出另一个。",
+        "next_move": "画数轴或Venn图，检查P⊆Q或Q⊆P。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.4",
+      "page": 24,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.4 充分条件与必要条件",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.64,
+      "review": "mapped"
+    }
+  ]
+}

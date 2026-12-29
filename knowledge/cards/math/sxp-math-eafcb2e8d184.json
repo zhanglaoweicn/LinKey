@@ -1,0 +1,189 @@
+{
+  "title": "依次到两条边界的最短路径：两次反射化折为直",
+  "definition": "从起点按指定顺序分别触碰两条边界再到终点，可把终点依次关于后、前两条边界作对称，把折线化为直线求最短。",
+  "key_points": [
+    "顺序不能颠倒：后碰的边界先反射，先碰的边界后反射。",
+    "对称保持距离：边界上交点到原点与对称点距离相等。",
+    "任意路径反射后都不短于两定点线段，取等需三点共线。",
+    "交点须落在可用边界上，否则改查端点或重判顺序。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读清路径顺序",
+      "detail": "先读清路径顺序：从A出发，先到边界l1上的P，再到边界l2上的Q，最后到B；顺序写在图旁，防止作图时颠倒。",
+      "visual": "flow",
+      "id": "step_sxp-math-eafcb2e8d184_01"
+    },
+    {
+      "step": "建立平面模型",
+      "detail": "把两条边界想成竖直挡板围成的通道，光线实际在某一平面内行进；本卡只在平面图上讨论，三维情境用于帮助辨认边界。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-eafcb2e8d184_02"
+    },
+    {
+      "step": "处理后碰边界",
+      "detail": "从最后一段入手：把B关于后碰的边界l2作对称，得B1。因为Q在l2上，所以QB=QB1，末段可被替换。",
+      "visual": "ray",
+      "id": "step_sxp-math-eafcb2e8d184_03"
+    },
+    {
+      "step": "处理先碰边界",
+      "detail": "再处理前一段：把B1关于先碰的边界l1作对称，得B2。因为P在l1上，所以PB1=PB2，折线继续被拉直。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-eafcb2e8d184_04"
+    },
+    {
+      "step": "连线确定经过点",
+      "detail": "连结A、B2，与l1交于P；连结P、B1，与l2交于Q。若交点不在可用边界上，要改查端点或重新判断路径顺序。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-eafcb2e8d184_05"
+    },
+    {
+      "step": "证明最短",
+      "detail": "任取P、Q，有AP+PQ+QB=AP+PQ+QB1≥AP+PB1=AP+PB2≥AB2；上述作法让两处等号同时成立，所以最短。",
+      "visual": "formula",
+      "id": "step_sxp-math-eafcb2e8d184_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把B先关于先碰的边界l1对称，再关于l2对称。",
+      "why": "反射顺序反了，不能把第二段和第三段同时拉直。",
+      "fix": "从最后一段开始消折：先把B关于后边界l2对称，再把所得点关于前边界l1对称。",
+      "id": "mistake_sxp-math-eafcb2e8d184_01"
+    },
+    {
+      "wrong": "把B随便关于一条边界对称后，直接在边界上任取两点连线。",
+      "why": "这样没有保证交点落在指定边界，也没有满足共线取等条件。",
+      "fix": "按作法先确定像点，再用连线交点确定P、Q，并核对交点位置。",
+      "id": "mistake_sxp-math-eafcb2e8d184_02"
+    },
+    {
+      "wrong": "认为反射后线段真的变短，所以总路程少了一段。",
+      "why": "反射只改变点的位置，对应线段长度保持相等。",
+      "fix": "逐段写等量替换，再用两点之间线段最短判断。",
+      "id": "mistake_sxp-math-eafcb2e8d184_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别追着边界上的点试，想想怎样把折线拉成一条直线。",
+    "方法：从终点那一段开始，把终点关于后碰的边界作对称。",
+    "关键步：再把新点关于先碰的边界作对称；连接起点与最后像点，交点就是经过点。"
+  ],
+  "example_problems": [
+    {
+      "question": "在平面图中，A、B位于两条边界围成的同一区域内，要求从A出发，先碰l1上一点P，再碰l2上一点Q，最后到达B。把B关于l2对称得B1，再把B1关于l1对称得B2；连接AB2交l1于P，连接PB1交l2于Q，交点均在可用边界上。若量得AB2=12 cm，求最短总路程。",
+      "answer": "12 cm",
+      "steps": [
+        "设任意路径为A-P-Q-B。",
+        "因B与B1关于l2对称，且Q在l2上，所以QB=QB1。",
+        "因B1与B2关于l1对称，且P在l1上，所以PB1=PB2。",
+        "由两点之间线段最短，AP+PQ+QB1≥AP+PB1，故AP+PQ+QB≥AP+PB2≥AB2。",
+        "按题设作法取P、Q时，A、P、B2共线且P、Q、B1共线，两次不等式取等，所以最短总路程等于AB2=12 cm。"
+      ],
+      "check": "反射保持等长，长度单位仍为cm；构造路径满足两处共线取等，因此12 cm可达到。",
+      "variants": [
+        "若AB2量得9.5 cm，最短总路程是多少？（9.5 cm）",
+        "若要求先碰l2后碰l1，还能直接用原来的B2吗？（不能，要按相反顺序重新作对称点。）"
+      ],
+      "id": "example_sxp-math-eafcb2e8d184_01"
+    },
+    {
+      "question": "要求光线从A出发，先碰边界l1，再碰边界l2，最后到达B。某同学先把B关于l1对称得C，再把C关于l2对称得C′，然后连接AC′确定经过点。这种做法对吗？给出正确作法。",
+      "answer": "不对。正确作法是把B先关于后碰的l2对称得B1，再把B1关于先碰的l1对称得B2；连接AB2交l1于P，连接PB1交l2于Q。",
+      "steps": [
+        "最后一段在边界l2上结束，所以应先处理l2，而不是先处理l1。",
+        "设B关于l2的对称点为B1，则任意Q在l2上时，QB=QB1。",
+        "设B1关于l1的对称点为B2，则任意P在l1上时，PB1=PB2。",
+        "连接A、B2得到P，再连接P、B1得到Q，此时折线被拉直并取得最短。"
+      ],
+      "check": "核对两次等量替换：QB=QB1、PB1=PB2；再核对取等条件：P、Q、B1共线且A、P、B2共线。",
+      "variants": [
+        "若路径改为先碰l2后碰l1，正确反射顺序是什么？（B先关于l1对称，再关于l2对称。）",
+        "若连线交点落在边界延长线上而非边界线段上，应怎样处理？（该作图不适用，需检查端点或重判路径顺序。）"
+      ],
+      "id": "example_sxp-math-eafcb2e8d184_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "geometry-2d",
+    "ray",
+    "labeled",
+    "formula"
+  ],
+  "source": "自写讲义；依据轴对称的性质及两点间线段最短、八年级上册三角形与轴对称目录",
+  "id": "sxp-math-eafcb2e8d184",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第1章 三角形 · 综合与实践 光的传播与最短路径",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:36:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：顺序不能颠倒：后碰的边界先反射，先碰的边界后反射。",
+    "能在题目情境中运用：对称保持距离：边界上交点到原点与对称点距离相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在平面图中，A、B位于两条边界围成的同一区域内，要求从A出发，先碰l1上一点P，再碰l2上一点Q，最后到达B。把B关于l2对称得B1，再把B1关于l1对称得B2；连接AB2交l1于P，连接PB1交l2于Q，交点均在可用边界上。若量得AB2=12 cm，求最短总路程。",
+    "response_levels": {
+      "gap": "出现典型错误：把B先关于先碰的边界l1对称，再关于l2对称。（原因：反射顺序反了，不能把第二段和第三段同时拉直。）",
+      "partial": "能复述部分结论（如：顺序不能颠倒：后碰的边界先反射，先碰的边界后反射。），但步骤不完整或缺少依据与检查。",
+      "full": "12 cm；并能说明依据：设任意路径为A-P-Q-B。；检查：反射保持等长，长度单位仍为cm；构造路径满足两处共线取等，因此12 cm可达到。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-eafcb2e8d184_01",
+        "pattern": "把B先关于先碰的边界l1对称，再关于l2对称。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把B先关于先碰的边界l1对称，再关于l2对称。",
+        "next_move": "从最后一段开始消折：先把B关于后边界l2对称，再把所得点关于前边界l1对称。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-eafcb2e8d184_02",
+        "pattern": "把B随便关于一条边界对称后，直接在边界上任取两点连线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把B随便关于一条边界对称后，直接在边界上任取两点连线。",
+        "next_move": "按作法先确定像点，再用连线交点确定P、Q，并核对交点位置。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-eafcb2e8d184_03",
+        "pattern": "认为反射后线段真的变短，所以总路程少了一段。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为反射后线段真的变短，所以总路程少了一段。",
+        "next_move": "逐段写等量替换，再用两点之间线段最短判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

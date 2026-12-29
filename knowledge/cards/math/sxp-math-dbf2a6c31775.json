@@ -1,0 +1,248 @@
+{
+  "title": "含参数函数的零点个数：分类讨论与图象交点法",
+  "definition": "把零点个数转化为方程 f(x)=0 的实根个数；含参数时，先看定义域和值域，再用单调性、图象或临界值逐段计数。",
+  "key_points": [
+    "定义域先定：对数真数、指数值域都会限制参数。",
+    "零点个数等于 f(x)=0 实根个数，也等于图象与 x 轴交点数。",
+    "用单调性可判唯一；用端点异号可判存在。",
+    "临界值单独代入，避免漏掉无定义、根重合或假根。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确对象",
+      "detail": "先写出 f(x)=0，并标出定义域：对数真数大于0，指数函数值大于0；再把零点个数说成实根个数。",
+      "visual": "formula",
+      "id": "step_sxp-math-dbf2a6c31775_01"
+    },
+    {
+      "step": "画出转化链",
+      "detail": "按“定义域→参数范围→方程变形→根的个数”建立流程；每变形一次都记录是否等价。",
+      "visual": "flow",
+      "id": "step_sxp-math-dbf2a6c31775_02"
+    },
+    {
+      "step": "利用单调性",
+      "detail": "在区间连续且严格单调时，若两端函数值异号，则至少有一个零点；结合单调性可判唯一。",
+      "visual": "plot",
+      "id": "step_sxp-math-dbf2a6c31775_03"
+    },
+    {
+      "step": "处理参数",
+      "detail": "把参数当作未知常数；解出使根存在的不等式，再按分界点、等号点、根重合点分段。",
+      "visual": "formula",
+      "id": "step_sxp-math-dbf2a6c31775_04"
+    },
+    {
+      "step": "检验临界",
+      "detail": "把每个分界参数代回原函数，检查是否无定义、是否为零点、两个根是否重合，最后合并同类结果。",
+      "visual": "flow",
+      "id": "step_sxp-math-dbf2a6c31775_05"
+    },
+    {
+      "step": "表达答案",
+      "detail": "用分段形式写“参数范围—零点个数”；答案中说明每个范围对应几个零点，形成可核对的闭环。",
+      "visual": "formula",
+      "id": "step_sxp-math-dbf2a6c31775_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把对数真数为负的 x 也代入求零点。",
+      "why": "对数函数定义域要求真数为正，负数对应的结果不是函数图象上的点。",
+      "fix": "先列真数大于0，再把解代回定义域筛选。",
+      "id": "mistake_sxp-math-dbf2a6c31775_01"
+    },
+    {
+      "wrong": "只用端点异号就写有两个零点。",
+      "why": "端点异号只保证至少有一个零点，不能说明只有一个或有两个。",
+      "fix": "补充单调性、图象形状或分段讨论，再确定准确个数。",
+      "id": "mistake_sxp-math-dbf2a6c31775_02"
+    },
+    {
+      "wrong": "分类讨论漏掉参数取等号的情况。",
+      "why": "等号点常出现根重合、根为0或无解，直接决定零点个数。",
+      "fix": "先找分界值，再把分界值逐个代回原式检验。",
+      "id": "mistake_sxp-math-dbf2a6c31775_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定定义域和参数范围，明确要数的是方程实根还是图象交点。",
+    "方法：用换元、单调性、端点符号或图象交点，把零点个数转成参数条件。",
+    "关键步：把分界值和等号情形单独代回原式，逐段核对根是否有效。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 f(x)=2^x-a-1，a 为实数，求 f(x) 的零点个数。",
+      "answer": "当 a>-1 时，有 1 个零点；当 a≤-1 时，无零点。",
+      "steps": [
+        "令 f(x)=0，得 2^x-a-1=0；移项、合并常数，得 2^x=a+1。",
+        "指数函数 2^x 的定义域为全体实数，值域为 (0,+∞)，且单调递增。",
+        "若 a+1≤0，即 a≤-1，则 2^x=a+1 无实数解，零点数为0。",
+        "若 a+1>0，即 a>-1，则方程有且只有一个实数解 x=log_2(a+1)，零点数为1。"
+      ],
+      "check": "验算：当 a>-1 时，2^{log_2(a+1)}-a-1=(a+1)-a-1=0；当 a=-1 时，2^x>0 不可能等于0，值域核对一致。",
+      "variants": [
+        "若 f(x)=2^x+a-1，a 为实数，求零点个数。（答案：a<1 时 1 个；a≥1 时 0 个）",
+        "若 f(x)=3^x-a+2，a 为实数，求零点个数。（答案：a>2 时 1 个；a≤2 时 0 个）"
+      ],
+      "id": "example_sxp-math-dbf2a6c31775_01"
+    },
+    {
+      "question": "已知 f(x)=log_2(x^2-a)，a 为实数，求 f(x) 的零点个数。",
+      "answer": "当 a<-1 时，0 个；当 a=-1 时，1 个；当 a>-1 时，2 个。",
+      "steps": [
+        "令 f(x)=0，得 log_2(x^2-a)=0；由 log_2 1=0，化为 x^2-a=1；移项得 x^2=a+1。",
+        "定义域要求 x^2-a>0。若 x^2=a+1，则 x^2-a=1>0，所以求出的 x 自动在定义域内。",
+        "若 a+1<0，即 a<-1，平方数不能为负，无解。",
+        "若 a+1=0，即 a=-1，得 x=0，只有1个零点。",
+        "若 a+1>0，即 a>-1，得 x=√（a+1）或 x=-√（a+1），共有2个零点。"
+      ],
+      "check": "验算：代回可得 x^2-a=1，因此 log_2 1=0；当 a<-1 时 x^2=a+1<0 不可能成立，结果自洽。",
+      "variants": [
+        "若 f(x)=log_2(x^2-4)，求零点个数。（答案：2 个，x=±√5）",
+        "若 f(x)=log_2(x^2+2)，求零点个数。（答案：0 个）"
+      ],
+      "id": "example_sxp-math-dbf2a6c31775_02"
+    },
+    {
+      "question": "已知 f(x)=|2^x-1|-a，a 为实数，求 f(x) 的零点个数。",
+      "answer": "当 a<0 时，0 个；当 a=0 时，1 个；当 0<a<1 时，2 个；当 a≥1 时，1 个。",
+      "steps": [
+        "令 f(x)=0，得 |2^x-1|-a=0；移项，得 |2^x-1|=a。",
+        "设 t=2^x，则 t>0，且每个 t>0 对应唯一 x=log_2 t；问题转为 |t-1|=a 的正根个数。",
+        "若 a<0，绝对值不可能为负，无解；若 a=0，t-1=0，移项得 t=1，对应1个零点。",
+        "若 a>0，拆绝对值：t-1=a 或 t-1=-a；移项得 t=1+a 或 t=1-a。",
+        "t=1+a 恒为正；t=1-a 为正需 0<a<1。故 0<a<1 有2个零点，a≥1 只有1个零点。"
+      ],
+      "check": "验算：0<a<1 时 t=1±a 均为正，回代绝对值都等于 a；a=1 时 t=0 不是 2^x 的值，只剩 t=2。",
+      "variants": [
+        "若 f(x)=|2^x-1|-1，求零点个数。（答案：1 个）",
+        "若 f(x)=|3^x-1|-a，且 0<a<1，求零点个数。（答案：2 个）"
+      ],
+      "id": "example_sxp-math-dbf2a6c31775_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot"
+  ],
+  "source": "自写讲义；依据函数的应用（二）、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数",
+  "id": "sxp-math-dbf2a6c31775",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:15:40",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.4",
+        "section_title": "4.5 函数的应用（二）",
+        "pages": [
+          149,
+          174
+        ],
+        "score": 3.086,
+        "quote": "这样，函数 $ y = f(x) $ 的零点就是方程 $ f(x) = 0 $ 的实数解，也就是函数 $ y = f(x) $ 的图象与 $ x $ 轴的公共点的横坐标。所以方程 $f(x) = 0$ 有实数解函数 $ y = f(x) $ 有零点（p.149）例 1 求方程  $ \\ln x + 2x - 6 = 0 $  的实数解的个数.分析：可以先借助计算工具画出函数  $ y=\\ln x+2x-6 $  的图象或列出 x，y 的对应值表，为观察、判断零点所在区间提供帮助.解：设函数  $ f(x)=\\ln…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 3.012,
+        "quote": "$$\\log_ {0. 3} 1. 8 > \\log_ {0. 3} 2. 7.$$(3) $\\log_a 5.1$ 和 $\\log_a 5.9$ 可看作函数 $y = \\log_a x$ 的两个函数值。对数函数的单调性取决于底数 $a$ 是大于 1 还是小于 1，因此需要对底数 $a$ 进行讨论。（p.140）(2) 经过几年该地 GDP 能达到 3900 亿元人民币?探究与发现互为反函数的两个函数图象间的关系我们知道，指数函数  $ y=a^{x}(a>0 $ ，且  $ a\\neq1) $  与对数函数  $…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：定义域先定：对数真数、指数值域都会限制参数。",
+    "能在题目情境中运用：零点个数等于 f(x)=0 实根个数，也等于图象与 x 轴交点数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 f(x)=2^x-a-1，a 为实数，求 f(x) 的零点个数。",
+    "response_levels": {
+      "gap": "出现典型错误：把对数真数为负的 x 也代入求零点。（原因：对数函数定义域要求真数为正，负数对应的结果不是函数图象上的点。）",
+      "partial": "能复述部分结论（如：定义域先定：对数真数、指数值域都会限制参数。），但步骤不完整或缺少依据与检查。",
+      "full": "当 a>-1 时，有 1 个零点；当 a≤-1 时，无零点。；并能说明依据：令 f(x)=0，得 2^x-a-1=0；移项、合并常数，得 2^x=a+1。；检查：验算：当 a>-1 时，2^{log_2(a+1)}-a-1=(a+1)-a-1=0；当 a=-1 时，2^x>0 不可能等于0，值域核对一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dbf2a6c31775_01",
+        "pattern": "把对数真数为负的 x 也代入求零点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把对数真数为负的 x 也代入求零点。",
+        "next_move": "先列真数大于0，再把解代回定义域筛选。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dbf2a6c31775_02",
+        "pattern": "只用端点异号就写有两个零点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只用端点异号就写有两个零点。",
+        "next_move": "补充单调性、图象形状或分段讨论，再确定准确个数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dbf2a6c31775_03",
+        "pattern": "分类讨论漏掉参数取等号的情况。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：分类讨论漏掉参数取等号的情况。",
+        "next_move": "先找分界值，再把分界值逐个代回原式检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.4",
+      "page": 149,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.5 函数的应用（二）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.086,
+      "review": "mapped"
+    }
+  ]
+}

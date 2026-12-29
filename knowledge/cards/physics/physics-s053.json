@@ -1,0 +1,193 @@
+{
+  "title": "闭合电路的欧姆定律：用总电阻与电动势列式分析路端电压",
+  "definition": "闭合电路中的电流由电源电动势和内外电阻共同决定：I=E/(R+r)，路端电压U=E-Ir；外电阻变化时，电流与路端电压按此关系联动。",
+  "key_points": [
+    "闭合电路电流I=E/(R+r)，E为电动势，R为外电阻，r为电源内阻。",
+    "路端电压U=E-Ir=IR；内电压U内=Ir，满足E=U+U内。",
+    "外电阻增大时，总电阻增大，电流减小，路端电压增大。",
+    "短路时外电阻近零，理论短路电流I短=E/r，路端电压近零，不可实际短接电源。",
+    "分析时先明确内外电路串联，再抓总电阻与总电动势列式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别闭合电路",
+      "detail": "把电源、开关、导线和用电器连成闭合回路，标出外电阻R和电源内阻r，明确内、外电路在电流路径上串联。",
+      "visual": "circuit",
+      "id": "step_physics-s053_01"
+    },
+    {
+      "step": "建立电动势与内阻",
+      "detail": "电动势E表示电源把其他形式能转化为电能的本领；内阻r是电源内部电阻，电流通过内阻时产生内电压U内=Ir。",
+      "visual": "labeled",
+      "id": "step_physics-s053_02"
+    },
+    {
+      "step": "推导电流关系",
+      "detail": "把外电阻R与内阻r按串联处理，总电阻为R+r；结合电动势得I=E/(R+r)，强调分母是内外电阻之和。",
+      "visual": "formula",
+      "id": "step_physics-s053_03"
+    },
+    {
+      "step": "分析路端电压",
+      "detail": "路端电压是外电路两端电压，U=IR；又由E=U+Ir得U=E-Ir，因此外电阻越大，路端电压越大。",
+      "visual": "circuit",
+      "id": "step_physics-s053_04"
+    },
+    {
+      "step": "例题与变式",
+      "detail": "给定E、r、R，先求总电阻再求电流，最后用U=IR或U=E-Ir求路端电压；改变R观察电流与路端电压的联动变化。",
+      "visual": "formula",
+      "id": "step_physics-s053_05"
+    },
+    {
+      "step": "短路与安全",
+      "detail": "外电阻趋近零时，理论电流趋近E/r，路端电压趋近零；只作理论分析，不实际短接电源。",
+      "visual": "circuit",
+      "id": "step_physics-s053_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "路端电压总等于电源电动势。",
+      "why": "忽略内阻分压，未考虑电流通过内阻会产生U内=Ir。",
+      "fix": "用U=E-Ir判断；只有断路且I=0时，路端电压才等于电动势。",
+      "id": "mistake_physics-s053_01"
+    },
+    {
+      "wrong": "算电流时直接用I=E/R，把内阻漏掉。",
+      "why": "把闭合电路当成只有外电阻，实际上内、外电阻在电流路径上串联。",
+      "fix": "先求总电阻R总=R+r，再用I=E/(R+r)。",
+      "id": "mistake_physics-s053_02"
+    },
+    {
+      "wrong": "短路时认为路端电压仍为E，电流很大但有限。",
+      "why": "混淆路端电压与电动势，没有用短路条件R趋近0分析。",
+      "fix": "理论短路电流I短=E/r，路端电压约等于0；实际电源严禁短路。",
+      "id": "mistake_physics-s053_03"
+    }
+  ],
+  "hints_ladder": [
+    "先画闭合回路，标出电动势E、内阻r和外电阻R，判断内外电路怎样连接。",
+    "从总电阻入手：把R与r按串联处理，再用电动势除以总电阻求电流。",
+    "求路端电压时抓住E=U+U内，用U=IR或U=E-Ir，并比较外电阻变化后的结果。"
+  ],
+  "example_problems": [
+    {
+      "question": "电源电动势为6 V，内阻为0.5 Ω，外接一个2.5 Ω的定值电阻。求电路中的电流、路端电压和内电压。",
+      "answer": "I=2 A，U=5 V，U内=1 V。",
+      "steps": [
+        "总电阻R总=R+r=2.5 Ω+0.5 Ω=3 Ω。",
+        "电流I=E/R总=6 V/3 Ω=2 A。",
+        "路端电压U=IR=2 A×2.5 Ω=5 V，也可用U=E-Ir=6 V-2 A×0.5 Ω=5 V。",
+        "内电压U内=Ir=2 A×0.5 Ω=1 V，验证E=U+U内=5 V+1 V=6 V。"
+      ],
+      "check": "各量均用国际单位制；A×Ω=V；U+U内=6 V与电动势E一致，结果自洽。",
+      "variants": [
+        "若外电阻改为1.5 Ω，其他条件不变，求电流和路端电压。（3 A，4.5 V）",
+        "若外电路断开，求电流和路端电压。（0 A，6 V）",
+        "若外电阻趋近0作理论短路分析，求短路电流和路端电压。（12 A，0 V）"
+      ],
+      "id": "example_physics-s053_01"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "labeled",
+    "formula",
+    "chart"
+  ],
+  "source": "自写讲义；依据“闭合电路欧姆定律”课标条目、普通高中物理必修第三册“电能 能量守恒定律”目录",
+  "id": "physics-s053",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "电能 能量守恒定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：闭合电路电流I=E/(R+r)，E为电动势，R为外电阻，r为电源内阻。",
+    "能在题目情境中运用：路端电压U=E-Ir=IR；内电压U内=Ir，满足E=U+U内。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "电源电动势为6 V，内阻为0.5 Ω，外接一个2.5 Ω的定值电阻。求电路中的电流、路端电压和内电压。",
+    "response_levels": {
+      "gap": "出现典型错误：路端电压总等于电源电动势。（原因：忽略内阻分压，未考虑电流通过内阻会产生U内=Ir。）",
+      "partial": "能复述部分结论（如：闭合电路电流I=E/(R+r)，E为电动势，R为外电阻，r为电源内阻。），但步骤不完整或缺少依据与检查。",
+      "full": "I=2 A，U=5 V，U内=1 V。；并能说明依据：总电阻R总=R+r=2.5 Ω+0.5 Ω=3 Ω。；检查：各量均用国际单位制；A×Ω=V；U+U内=6 V与电动势E一致，结果自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s053_01",
+        "pattern": "路端电压总等于电源电动势。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：路端电压总等于电源电动势。",
+        "next_move": "用U=E-Ir判断；只有断路且I=0时，路端电压才等于电动势。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s053_02",
+        "pattern": "算电流时直接用I=E/R，把内阻漏掉。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：算电流时直接用I=E/R，把内阻漏掉。",
+        "next_move": "先求总电阻R总=R+r，再用I=E/(R+r)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s053_03",
+        "pattern": "短路时认为路端电压仍为E，电流很大但有限。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：短路时认为路端电压仍为E，电流很大但有限。",
+        "next_move": "理论短路电流I短=E/r，路端电压约等于0；实际电源严禁短路。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:4.1",
+      "page": 83,
+      "quote": "也就是I＝ E （1） R＋r上式表示：闭合电路的电流跟电源的电动势成正比，跟内、外电路的电阻之和成反比。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.341
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:4.1",
+      "page": 83,
+      "quote": "也就是I＝ E （1） R＋r上式表示：闭合电路的电流跟电源的电动势成正比，跟内、外电路的电阻之和成反比。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.406
+    }
+  ]
+}

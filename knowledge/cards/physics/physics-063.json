@@ -1,0 +1,201 @@
+{
+  "title": "欧姆定律：抓住同一导体的U/I比值",
+  "definition": "对同一段导体，在温度等条件不变时，通过它的电流与两端电压成正比、与自身电阻成反比，即 I=U/R；变形可得 U=IR、R=U/I，其中 R 由导体本身决定。",
+  "key_points": [
+    "同一导体、温度不变时，U/I 的比值保持不变，这个比值就是电阻。",
+    "I=U/R 中的 U、I、R 必须对应同一段电路、同一时刻，不能张冠李戴。",
+    "电阻是导体本身的性质，与外加电压和通过的电流无关。",
+    "串联电路电流处处相等，总电压等于各部分电压之和；并联各支路电压相等。",
+    "代入前先统一为 V、A、Ω；1 mA=10⁻³ A，1 kΩ=10³ Ω。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境导入",
+      "detail": "展示一个定值电阻接在可调电源上：电压增大时电流表示数增大。引导学生提出“U 与 I 是否有固定关系”的问题。",
+      "visual": "circuit",
+      "id": "step_physics-063_01"
+    },
+    {
+      "step": "设计与记录",
+      "detail": "保持电阻和温度不变，改变电源电压，测出多组 U、I；记录时先统一单位，避免把 mA、kΩ 直接代入。",
+      "visual": "table",
+      "id": "step_physics-063_02"
+    },
+    {
+      "step": "图像分析",
+      "detail": "以 I 为纵轴、U 为横轴描点，发现同一导体的点落在一条过原点的直线上，说明 I 与 U 成正比。",
+      "visual": "chart",
+      "id": "step_physics-063_03"
+    },
+    {
+      "step": "建立公式",
+      "detail": "由 U/I 为定值引入电阻 R=U/I，进而得到 I=U/R；强调 R 是导体属性，不是由某次测量“制造”出来的。",
+      "visual": "formula",
+      "id": "step_physics-063_04"
+    },
+    {
+      "step": "公式应用",
+      "detail": "面对求电流、电压、电阻的问题，先圈出同一段导体和已知量，再选公式变形，最后代入并检查单位。",
+      "visual": "circuit",
+      "id": "step_physics-063_05"
+    },
+    {
+      "step": "电路综合",
+      "detail": "把欧姆定律与串联电流相等、并联电压相等配合使用；先找“同一段”再算，不把不同元件的 U、I 混用。",
+      "visual": "circuit",
+      "id": "step_physics-063_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "电压越大，电阻越大，所以 R 随 U 增大而增大。",
+      "why": "把 R=U/I 的测量式误看成决定式，忽略同一导体 U/I 比值不变。",
+      "fix": "记住电阻由材料、长度、横截面积和温度决定；同一导体温度不变时 R 不变。",
+      "id": "mistake_physics-063_01"
+    },
+    {
+      "wrong": "由 R=U/I 得电阻与电压成正比、与电流成反比。",
+      "why": "只看数学形式，把比值定义误当因果规律。",
+      "fix": "用多组 U、I 算出的 U/I 相同，说明 R 不随 U、I 改变。",
+      "id": "mistake_physics-063_02"
+    },
+    {
+      "wrong": "把 200 mA 和 10 Ω 直接相乘，得到 2000 V。",
+      "why": "mA 未换算成 A，数值放大了 1000 倍。",
+      "fix": "200 mA=0.2 A，U=IR=0.2 A×10 Ω=2 V。",
+      "id": "mistake_physics-063_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找出题目中“同一段导体”的已知 U、I、R，并确认它们是否在同一时刻。",
+    "根据所求量选择 I=U/R、U=IR 或 R=U/I，不要三个量混用。",
+    "把 mA、kΩ 等先换成 A、Ω，再代入并用量纲和电路规律检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "一段定值电阻两端电压为 6 V 时，通过它的电流为 0.3 A，温度不变。求该电阻的阻值；若两端电压变为 4 V，通过它的电流为多少？",
+      "answer": "R=20 Ω；I=0.2 A",
+      "steps": [
+        "同一导体温度不变，用 R=U/I=6 V/0.3 A=20 Ω。",
+        "电压变为 4 V 时，电阻仍是 20 Ω，不能用新电压重新“造”电阻。",
+        "用 I=U/R=4 V/20 Ω=0.2 A。"
+      ],
+      "check": "验算：U=IR=0.2 A×20 Ω=4 V；量纲 V/A=Ω，V/Ω=A。",
+      "variants": [
+        "若电压变为 10 V，电流为多少？（0.5 A）",
+        "若通过电流为 0.15 A，两端电压为多少？（3 V）"
+      ],
+      "id": "example_physics-063_01"
+    },
+    {
+      "question": "串联电路中 R1=10 Ω、R2=20 Ω，通过 R1 的电流为 0.2 A。求 R1、R2 两端电压及电源电压。",
+      "answer": "U1=2 V，U2=4 V，U=6 V",
+      "steps": [
+        "串联电路中电流处处相等，所以 I2=I1=0.2 A。",
+        "对 R1 用 U1=I1R1=0.2 A×10 Ω=2 V。",
+        "对 R2 用 U2=I2R2=0.2 A×20 Ω=4 V。",
+        "电源电压等于串联各部分电压之和：U=U1+U2=2 V+4 V=6 V。"
+      ],
+      "check": "验算：I1=U1/R1=2 V/10 Ω=0.2 A；U1+U2=6 V，且各量单位均为 V、A、Ω。",
+      "variants": [
+        "若通过 R1 的电流为 0.3 A，R1 两端电压为多少？（3 V）",
+        "接上题，R2 两端电压和电源电压分别为多少？（6 V、9 V）"
+      ],
+      "id": "example_physics-063_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "table",
+    "chart",
+    "formula"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准“欧姆定律”、人教版九年级全一册第十七章《欧姆定律》目录",
+  "id": "physics-063",
+  "subject": "physics",
+  "grade": "九年级上",
+  "chapter": "欧姆定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同一导体、温度不变时，U/I 的比值保持不变，这个比值就是电阻。",
+    "能在题目情境中运用：I=U/R 中的 U、I、R 必须对应同一段电路、同一时刻，不能张冠李戴。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一段定值电阻两端电压为 6 V 时，通过它的电流为 0.3 A，温度不变。求该电阻的阻值；若两端电压变为 4 V，通过它的电流为多少？",
+    "response_levels": {
+      "gap": "出现典型错误：电压越大，电阻越大，所以 R 随 U 增大而增大。（原因：把 R=U/I 的测量式误看成决定式，忽略同一导体 U/I 比值不变。）",
+      "partial": "能复述部分结论（如：同一导体、温度不变时，U/I 的比值保持不变，这个比值就是电阻。），但步骤不完整或缺少依据与检查。",
+      "full": "R=20 Ω；I=0.2 A；并能说明依据：同一导体温度不变，用 R=U/I=6 V/0.3 A=20 Ω。；检查：验算：U=IR=0.2 A×20 Ω=4 V；量纲 V/A=Ω，V/Ω=A。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-063_01",
+        "pattern": "电压越大，电阻越大，所以 R 随 U 增大而增大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电压越大，电阻越大，所以 R 随 U 增大而增大。",
+        "next_move": "记住电阻由材料、长度、横截面积和温度决定；同一导体温度不变时 R 不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-063_02",
+        "pattern": "由 R=U/I 得电阻与电压成正比、与电流成反比。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 R=U/I 得电阻与电压成正比、与电流成反比。",
+        "next_move": "用多组 U、I 算出的 U/I 相同，说明 R 不随 U、I 改变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-063_03",
+        "pattern": "把 200 mA 和 10 Ω 直接相乘，得到 2000 V。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 200 mA 和 10 Ω 直接相乘，得到 2000 V。",
+        "next_move": "200 mA=0.2 A，U=IR=0.2 A×10 Ω=2 V。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:5.2",
+      "page": 85,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第十七章 欧姆定律",
+      "section_title": "第2节 欧姆定律",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.219,
+      "review": "mapped"
+    }
+  ]
+}

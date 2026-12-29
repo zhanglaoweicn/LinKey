@@ -1,0 +1,172 @@
+{
+  "title": "直观图中的度量辨析：先看标注，再按规则还原",
+  "definition": "直观图中的度量辨析，是把图上看到的形状与真实几何量分开，只用标注条件和作图规则判断长度、角度、面积等是否相等或成比例。",
+  "key_points": [
+    "图上大小不等于真实大小，先问“这是图上量还是真实量”。",
+    "垂直、相等、中点等要以标注或定义为准，不能凭眼感。",
+    "斜二测中，横向线段长度不变，斜向线段长度减半。",
+    "面积辨析先还原边长和夹角，再计算，别直接量图上面积。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "分清图上量与真实量",
+      "detail": "出示一个斜画长方体：图上某些棱看起来变短、角度变了。让学生列出“看到的现象”和“题目给出的条件”，明确前者不能直接当结论。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4654f871570b_01"
+    },
+    {
+      "step": "建立辨析流程",
+      "detail": "带领学生按流程辨析：圈标注→找平行关系→判断是哪类直观图→按规则换回真实量→比较或计算。强调跳过任一步都易误判。",
+      "visual": "flow",
+      "id": "step_sxp-math-4654f871570b_02"
+    },
+    {
+      "step": "明确斜二测规则",
+      "detail": "在平面图上演示斜二测：取横向为x方向、斜向为y方向，横向长度保持，斜向长度减半，原来的直角画成45°或135°。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4654f871570b_03"
+    },
+    {
+      "step": "回到立体图形判断",
+      "detail": "回到立体图形：棱长看标注；同一底面的对应边可按底面性质判断；侧棱长与高不是同一回事，高要看垂直关系。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-4654f871570b_04"
+    },
+    {
+      "step": "训练表达依据",
+      "detail": "用两道小题训练：一题从真实平面图画直观图，一题从直观图还原真实量。最后让学生说出每条结论的依据。",
+      "visual": "flow",
+      "id": "step_sxp-math-4654f871570b_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "图上两条线画成直角，所以它们一定垂直。",
+      "why": "直观图会改变角度，图上直角感不是空间垂直的证据。",
+      "fix": "查垂直符号、底面性质或高的定义，再下结论。",
+      "id": "mistake_sxp-math-4654f871570b_01"
+    },
+    {
+      "wrong": "斜二测里斜着的边画短了，原图这条边也短。",
+      "why": "斜二测对斜向长度有固定缩小规则，图上长度不是真实长度。",
+      "fix": "先判定线段方向，再按规则还原后比较。",
+      "id": "mistake_sxp-math-4654f871570b_02"
+    },
+    {
+      "wrong": "棱锥的侧棱看起来最长，就把它当高。",
+      "why": "高是顶点到底面的垂直距离，侧棱通常不垂直底面。",
+      "fix": "找垂足或垂直标记，没有依据就不把侧棱当高。",
+      "id": "mistake_sxp-math-4654f871570b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目问的是图上长度、角度，还是真实几何量。",
+    "方法：把已知标注圈出来，再看相关线段是否平行、是否保持长度或角度。",
+    "关键步：若是斜二测，先判定每条相关线段是横向还是斜向，再按规则还原，最后用还原后的量比较。"
+  ],
+  "example_problems": [
+    {
+      "question": "平面图形中，AB=6cm，AC=4cm，且AB⊥AC。按斜二测画直观图，规定AB在横向，AC在斜向，∠x'O'y'=45°。求直观图中A'B'、A'C'和∠B'A'C'。",
+      "answer": "A'B'=6cm，A'C'=2cm，∠B'A'C'=45°。",
+      "steps": [
+        "横向线段长度保持，所以A'B'=AB=6cm。",
+        "斜向线段长度减半，所以A'C'=AC÷2=4÷2=2cm。",
+        "直观图中横向与斜向夹角取45°，所以∠B'A'C'=45°。"
+      ],
+      "check": "验算：6cm由原长直接保留，2cm×2=4cm回到原长，角度符合45°画法，单位与原题一致。",
+      "variants": "变式：若AB=6cm、AC=8cm，其他条件不变，求A'B'、A'C'和∠B'A'C'。（A'B'=6cm，A'C'=4cm，∠B'A'C'=45°）",
+      "id": "example_sxp-math-4654f871570b_01"
+    },
+    {
+      "question": "某平行四边形的斜二测直观图A'B'C'D'中，A'B'∥x'轴，A'D'∥y'轴，A'B'=5cm，A'D'=2cm，∠D'A'B'=45°。还原原平面图形，求AB、AD、∠DAB和面积。",
+      "answer": "AB=5cm，AD=4cm，∠DAB=90°，面积为20cm²。",
+      "steps": [
+        "A'B'平行x'轴，还原时横向长度不变，AB=5cm。",
+        "A'D'平行y'轴，还原时斜向长度要加倍，AD=2×2=4cm。",
+        "原平面中x轴与y轴垂直，所以∠DAB=90°。",
+        "还原图形相邻边为5cm和4cm且夹角90°，面积=5×4=20cm²。"
+      ],
+      "check": "量纲核对：AB、AD为cm，面积为cm²；用还原后的直角边计算矩形面积，5×4=20cm²，与答案一致。",
+      "variants": "变式：若A'B'=8cm、A'D'=3cm，其他条件不变，求AB、AD和面积。（AB=8cm，AD=6cm，面积48cm²）",
+      "id": "example_sxp-math-4654f871570b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据立体几何初步、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-4654f871570b",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.1 基本立体图形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:17:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：图上大小不等于真实大小，先问“这是图上量还是真实量”。",
+    "能在题目情境中运用：垂直、相等、中点等要以标注或定义为准，不能凭眼感。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "平面图形中，AB=6cm，AC=4cm，且AB⊥AC。按斜二测画直观图，规定AB在横向，AC在斜向，∠x'O'y'=45°。求直观图中A'B'、A'C'和∠B'A'C'。",
+    "response_levels": {
+      "gap": "出现典型错误：图上两条线画成直角，所以它们一定垂直。（原因：直观图会改变角度，图上直角感不是空间垂直的证据。）",
+      "partial": "能复述部分结论（如：图上大小不等于真实大小，先问“这是图上量还是真实量”。），但步骤不完整或缺少依据与检查。",
+      "full": "A'B'=6cm，A'C'=2cm，∠B'A'C'=45°。；并能说明依据：横向线段长度保持，所以A'B'=AB=6cm。；检查：验算：6cm由原长直接保留，2cm×2=4cm回到原长，角度符合45°画法，单位与原题一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4654f871570b_01",
+        "pattern": "图上两条线画成直角，所以它们一定垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：图上两条线画成直角，所以它们一定垂直。",
+        "next_move": "查垂直符号、底面性质或高的定义，再下结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4654f871570b_02",
+        "pattern": "斜二测里斜着的边画短了，原图这条边也短。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：斜二测里斜着的边画短了，原图这条边也短。",
+        "next_move": "先判定线段方向，再按规则还原后比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4654f871570b_03",
+        "pattern": "棱锥的侧棱看起来最长，就把它当高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：棱锥的侧棱看起来最长，就把它当高。",
+        "next_move": "找垂足或垂直标记，没有依据就不把侧棱当高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

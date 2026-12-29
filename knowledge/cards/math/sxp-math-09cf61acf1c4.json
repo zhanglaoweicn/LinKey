@@ -1,0 +1,232 @@
+{
+  "title": "由几何条件求双曲线方程：定位轴、设标准式、解参数",
+  "definition": "把焦点位置、实轴或虚轴长度、离心率、渐近线等几何条件转成标准式里的 a、b、c 关系，联立求出参数后写出方程。",
+  "key_points": [
+    "先定中心和焦点轴：焦点在 x 轴正项是 x²/a²，在 y 轴正项是 y²/a²。",
+    "双曲线恒用 c²=a²+b²，实轴长 2a，虚轴长 2b，焦距 2c。",
+    "离心率 e=c/a，且 e>1；给出 e 时常与焦距先求 a。",
+    "渐近线看轴：x 轴焦点为 y=±(b/a)x，y 轴焦点为 y=±(a/b)x。",
+    "最后验算：方程正项、参数平方、焦距和渐近线要与条件一致。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 读题定位",
+      "detail": "圈出中心、对称轴、焦点所在轴或渐近线方向；先判断标准式属于 x 轴型还是 y 轴型。",
+      "visual": "flow",
+      "id": "step_sxp-math-09cf61acf1c4_01"
+    },
+    {
+      "step": "2. 设标准方程",
+      "detail": "中心在原点时，x 轴型设为 x²/a² - y²/b² = 1；y 轴型设为 y²/a² - x²/b² = 1，其中 a、b>0。",
+      "visual": "formula",
+      "id": "step_sxp-math-09cf61acf1c4_02"
+    },
+    {
+      "step": "3. 翻译条件",
+      "detail": "焦距写成 2c，实轴长写成 2a，虚轴长写成 2b；离心率写成 e=c/a；渐近线斜率按焦点轴对应 b/a 或 a/b。",
+      "visual": "formula",
+      "id": "step_sxp-math-09cf61acf1c4_03"
+    },
+    {
+      "step": "4. 联立求参",
+      "detail": "用 c²=a²+b² 连接三类参数。遇到分数先去分母或交叉相乘，再移项、合并、化系数，最后求 a²、b²。",
+      "visual": "formula",
+      "id": "step_sxp-math-09cf61acf1c4_04"
+    },
+    {
+      "step": "5. 代回写式",
+      "detail": "把求得的 a²、b² 放入第 2 步所设标准式；注意正项所在变量不能临时改变。",
+      "visual": "flow",
+      "id": "step_sxp-math-09cf61acf1c4_05"
+    },
+    {
+      "step": "6. 图像核验",
+      "detail": "在坐标系中画出焦点、实轴方向与渐近线，核对方程开口方向和条件是否一致，形成直观检查。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-09cf61acf1c4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "焦点在 y 轴，却写成 x²/a² - y²/b² = 1。",
+      "why": "正项决定实轴和焦点方向，焦点在 y 轴时正项应是 y²。",
+      "fix": "先按焦点轴设式：y 轴型为 y²/a² - x²/b² = 1。",
+      "id": "mistake_sxp-math-09cf61acf1c4_01"
+    },
+    {
+      "wrong": "把 c² 写成 a²-b²，按椭圆关系算焦距。",
+      "why": "椭圆才有 c²=a²-b²；双曲线中 c 比 a、b 都大。",
+      "fix": "固定使用 c²=a²+b²，再由 c²-a² 求 b²。",
+      "id": "mistake_sxp-math-09cf61acf1c4_02"
+    },
+    {
+      "wrong": "见渐近线 y=±2x 就直接认定 b=2a。",
+      "why": "x 轴型斜率是 b/a，y 轴型斜率是 a/b，不先定轴会反向。",
+      "fix": "先由焦点或实轴定型，再把斜率代入对应比值。",
+      "id": "mistake_sxp-math-09cf61acf1c4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找焦点轴、实轴或虚轴信息，确定标准式的正项和变量顺序。",
+    "方法：把焦距、离心率、渐近线分别写成 2c、c/a、b/a 或 a/b 的关系。",
+    "关键步：用 c²=a²+b² 联立；去分母后移项、合并、化系数，求出 a²、b² 再代回。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知双曲线中心在原点，焦点在 x 轴，焦距为 10，离心率为 5/4，求它的标准方程。",
+      "answer": "x²/16 - y²/9 = 1",
+      "steps": [
+        "焦点在 x 轴，设方程为 x²/a² - y²/b² = 1，且 c²=a²+b²。",
+        "焦距 2c=10，移项并化系数得 c=5。",
+        "由 e=c/a=5/4，代入 c=5，得 5/a=5/4；交叉相乘得 20=5a，化系数得 a=4。",
+        "把 c=5、a=4 代入 c²=a²+b²，得 25=16+b²；移项得 b²=9。",
+        "所以 a²=16，b²=9，方程为 x²/16 - y²/9 = 1。"
+      ],
+      "check": "验算：焦点为 (±5,0)，焦距 10；e=5/4；且 16+9=25，条件一致。",
+      "variants": [
+        "中心在原点、焦点在 x 轴，焦距为 12，离心率为 3/2。（x²/16 - y²/20 = 1）",
+        "中心在原点、焦点在 y 轴，焦距为 10，离心率为 5/3。（y²/9 - x²/16 = 1）"
+      ],
+      "id": "example_sxp-math-09cf61acf1c4_01"
+    },
+    {
+      "question": "已知双曲线中心在原点，焦点在 y 轴，渐近线为 y=±(4/3)x，虚轴长为 6，求它的标准方程。",
+      "answer": "y²/16 - x²/9 = 1",
+      "steps": [
+        "焦点在 y 轴，设方程为 y²/a² - x²/b² = 1；渐近线为 y=±(a/b)x。",
+        "虚轴长 2b=6，化系数得 b=3。",
+        "由渐近线斜率 a/b=4/3，代入 b=3，得 a/3=4/3；交叉相乘得 3a=12，化系数得 a=4。",
+        "于是 a²=16，b²=9，代入所设方程得 y²/16 - x²/9 = 1。"
+      ],
+      "check": "核对：虚轴长 2×3=6；渐近线 y=±(4/3)x；正项在 y²，焦点确在 y 轴。",
+      "variants": [
+        "中心在原点、焦点在 x 轴，渐近线为 y=±(3/4)x，虚轴长为 6。（x²/16 - y²/9 = 1）",
+        "中心在原点、焦点在 y 轴，渐近线为 y=±(5/2)x，虚轴长为 4。（y²/25 - x²/4 = 1）"
+      ],
+      "id": "example_sxp-math-09cf61acf1c4_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<圆锥曲线与方程>、<普通高中教科书数学选择性必修第一册第三章圆锥曲线的方程3.2双曲线>",
+  "id": "sxp-math-09cf61acf1c4",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.2 双曲线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:26:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.2",
+        "section_title": "3.2 双曲线",
+        "pages": [
+          123,
+          134
+        ],
+        "score": 3.895,
+        "quote": "双曲线的离心率刻画了双曲线的“张口”大小.例 3 求双曲线  $ 9y^{2}-16x^{2}=144 $  的实半轴长和虚半轴长、焦点坐标、离心率、渐近线方程.解：把双曲线的方程 $9y^{2} - 16x^{2} = 144$ 化为标准方程（p.129）(2) 焦点在 y 轴上，焦距是 16， $ e=\\frac{4}{3} $ .3. 对称轴都在坐标轴上的等轴双曲线的一个焦点是 $F_{1}(-6,0)$，求双曲线的标准方程和渐近线方程。4. 双曲线的渐近线方程是 $y = \\pm 2x$，虚轴长为 4，求双…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 1.521,
+        "quote": "与利用直线的方程、圆的方程研究它们的几何性质一样，我们利用椭圆的标准方程研究椭圆的几何性质，包括椭圆的范围、形状、大小、对称性和特殊点等.下面，我们用椭圆方程 $\\frac{x^2}{a^2} +\\frac{y^2}{b^2} = 1$ （ $a > b > 0$ ）来研究椭圆的几何性质.（p.114）$ e=\\frac{c}{a} $ 越小，椭圆越接近于圆吗？例 4 求椭圆  $ 16x^{2}+25y^{2}=400 $  的长轴和短轴的长、离心率、焦点和顶点的坐标.解：把原方程化成标准方程，得$$\\frac…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定中心和焦点轴：焦点在 x 轴正项是 x²/a²，在 y 轴正项是 y²/a²。",
+    "能在题目情境中运用：双曲线恒用 c²=a²+b²，实轴长 2a，虚轴长 2b，焦距 2c。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知双曲线中心在原点，焦点在 x 轴，焦距为 10，离心率为 5/4，求它的标准方程。",
+    "response_levels": {
+      "gap": "出现典型错误：焦点在 y 轴，却写成 x²/a² - y²/b² = 1。（原因：正项决定实轴和焦点方向，焦点在 y 轴时正项应是 y²。）",
+      "partial": "能复述部分结论（如：先定中心和焦点轴：焦点在 x 轴正项是 x²/a²，在 y 轴正项是 y²/a²。），但步骤不完整或缺少依据与检查。",
+      "full": "x²/16 - y²/9 = 1；并能说明依据：焦点在 x 轴，设方程为 x²/a² - y²/b² = 1，且 c²=a²+b²。；检查：验算：焦点为 (±5,0)，焦距 10；e=5/4；且 16+9=25，条件一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-09cf61acf1c4_01",
+        "pattern": "焦点在 y 轴，却写成 x²/a² - y²/b² = 1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：焦点在 y 轴，却写成 x²/a² - y²/b² = 1。",
+        "next_move": "先按焦点轴设式：y 轴型为 y²/a² - x²/b² = 1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-09cf61acf1c4_02",
+        "pattern": "把 c² 写成 a²-b²，按椭圆关系算焦距。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 c² 写成 a²-b²，按椭圆关系算焦距。",
+        "next_move": "固定使用 c²=a²+b²，再由 c²-a² 求 b²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-09cf61acf1c4_03",
+        "pattern": "见渐近线 y=±2x 就直接认定 b=2a。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：见渐近线 y=±2x 就直接认定 b=2a。",
+        "next_move": "先由焦点或实轴定型，再把斜率代入对应比值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.2",
+      "page": 123,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.2 双曲线",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.895,
+      "review": "mapped"
+    }
+  ]
+}

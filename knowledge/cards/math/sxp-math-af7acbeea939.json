@@ -1,0 +1,208 @@
+{
+  "title": "菱形的判定：边等与对角线垂直两条主线",
+  "definition": "判定菱形就是依据边、平行关系或对角线的特殊关系，确认四边形四边相等，或确认它先是平行四边形且邻边相等、对角线垂直。",
+  "key_points": [
+    "四边相等的四边形是菱形。",
+    "平行四边形有一组邻边相等，即可判为菱形。",
+    "平行四边形对角线互相垂直，即可判为菱形。",
+    "常用路线：先证平行，再补边等或线垂直。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察条件",
+      "detail": "先出示一个可拉动四边形模型，记录边长、平行关系和对角线夹角，让学生说出哪些变化会影响目标判定。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-af7acbeea939_01"
+    },
+    {
+      "step": "建立边路线",
+      "detail": "把四条边标成同一长度，连一条对角线，用全等关系感受角的对应，归纳四边相等这条边路线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-af7acbeea939_02"
+    },
+    {
+      "step": "建立平行四边形加邻边路线",
+      "detail": "画出证明流程图：两组对边分别平行先得到平行四边形，再找一组邻边相等，最后落到判定结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-af7acbeea939_03"
+    },
+    {
+      "step": "建立对角线路线",
+      "detail": "画出平行四边形及两条对角线，重点标出交点处的直角，说明垂直加平分结构能推出邻边相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-af7acbeea939_04"
+    },
+    {
+      "step": "条件分类",
+      "detail": "训练条件分类：题目给边长相等就走边路线；题目给对角线垂直就先找平行四边形身份。",
+      "visual": "flow",
+      "id": "step_sxp-math-af7acbeea939_05"
+    },
+    {
+      "step": "规范表达",
+      "detail": "规范书写模板：先写已知平行或边等，再写关键条件，最后写判定依据，避免只凭图形直观下结论。",
+      "visual": "formula",
+      "id": "step_sxp-math-af7acbeea939_06"
+    },
+    {
+      "step": "即时辨析",
+      "detail": "用判断题快速巩固：普通四边形对角线垂直、平行四边形邻边相等、四边相等，分别说出是否够用。",
+      "visual": "table",
+      "id": "step_sxp-math-af7acbeea939_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到一组邻边相等就判为菱形。",
+      "why": "普通四边形只有一组邻边相等，不能保证四边相等，也不能保证是平行四边形。",
+      "fix": "先补证两组对边分别平行，或继续证明四边都相等。",
+      "id": "mistake_sxp-math-af7acbeea939_01"
+    },
+    {
+      "wrong": "看到四边形对角线互相垂直就判为菱形。",
+      "why": "风筝形对角线也可垂直，但不满足四边相等，也不一定是平行四边形。",
+      "fix": "先证明它是平行四边形，再用对角线垂直这条判定。",
+      "id": "mistake_sxp-math-af7acbeea939_02"
+    },
+    {
+      "wrong": "把对角线相等当作菱形判定条件。",
+      "why": "对角线相等更接近矩形的特征，不能推出四边相等或邻边相等。",
+      "fix": "检查题目是垂直还是相等；判菱形时优先找垂直、平分或边相等。",
+      "id": "mistake_sxp-math-af7acbeea939_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先读题，圈出边相等、平行、对角线垂直这三类信息。",
+    "方法：条件都是边时走边路线；条件集中在对角线时走对角线路线。",
+    "关键步：若要走对角线路线，先把平行四边形身份写稳，再补垂直关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "四边形ABCD中，AB=BC=CD=DA，且∠ABC=100°，求∠ADC，并判断ABCD的形状。",
+      "answer": "∠ADC=100°；四边形ABCD是菱形。",
+      "steps": [
+        "由AB=BC=CD=DA可知，四边形ABCD四条边都相等。",
+        "根据四边相等的四边形是菱形，得到ABCD是菱形。",
+        "菱形对角相等，所以∠ADC=∠ABC=100°。"
+      ],
+      "check": "四边相等条件全部用上；100°在0°到180°之间，且与菱形对角相等一致。",
+      "variants": [
+        "变式：四边形MNOP中，MN=NO=OP=PM，则MNOP是（菱形）。",
+        "变式：若只知MN=NO，则还需补充（三组边相等或两组对边分别平行等条件）才能判定。"
+      ],
+      "id": "example_sxp-math-af7acbeea939_01"
+    },
+    {
+      "question": "平行四边形PQRS中，对角线PR与QS交于点O，PR⊥QS，PO=3x-2，OR=2x+3。求x，并判断PQRS的形状。",
+      "answer": "x=5；平行四边形PQRS是菱形。",
+      "steps": [
+        "平行四边形的对角线互相平分，所以PO=OR。",
+        "由PO=OR得3x-2=2x+3。",
+        "移项得3x-2x=3+2，合并得x=5。",
+        "平行四边形PQRS中，PR⊥QS，即对角线互相垂直。",
+        "根据对角线互相垂直的平行四边形是菱形，得到PQRS是菱形。"
+      ],
+      "check": "代入x=5，PO=13，OR=13，与对角线互相平分一致；判定条件为平行四边形加对角线垂直，条件充足。",
+      "variants": [
+        "变式：平行四边形ABCD中，AC⊥BD，则ABCD是（菱形）。",
+        "变式：一般四边形ABCD中只有AC⊥BD，能直接判定吗？（不能，需先有平行四边形结构）"
+      ],
+      "id": "example_sxp-math-af7acbeea939_02"
+    },
+    {
+      "question": "平行四边形EFGH中，EF=5a-3，FG=2a+6，且EF=FG。求a，并判断EFGH的形状。",
+      "answer": "a=3；平行四边形EFGH是菱形。",
+      "steps": [
+        "由EF=FG得5a-3=2a+6。",
+        "移项得5a-2a=6+3。",
+        "合并得3a=9，化系数得a=3。",
+        "代回得EF=5×3-3=12，FG=2×3+6=12，邻边相等。",
+        "平行四边形有一组邻边相等，所以EFGH是菱形。"
+      ],
+      "check": "代回后EF与FG均为正数且相等；已知图形为平行四边形，邻边相等条件足以完成判定。",
+      "variants": [
+        "变式：平行四边形WXYZ中，WX=XY，则WXYZ是（菱形）。",
+        "变式：若WX=4b+1，XY=2b+7且WX=XY，则b=（3）。"
+      ],
+      "id": "example_sxp-math-af7acbeea939_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据四边形的性质与判定、九年级上册第一章特殊平行四边形",
+  "id": "sxp-math-af7acbeea939",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第一章 特殊平行四边形 · 2 菱形的性质与判定",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:58:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：四边相等的四边形是菱形。",
+    "能在题目情境中运用：平行四边形有一组邻边相等，即可判为菱形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "四边形ABCD中，AB=BC=CD=DA，且∠ABC=100°，求∠ADC，并判断ABCD的形状。",
+    "response_levels": {
+      "gap": "出现典型错误：看到一组邻边相等就判为菱形。（原因：普通四边形只有一组邻边相等，不能保证四边相等，也不能保证是平行四边形。）",
+      "partial": "能复述部分结论（如：四边相等的四边形是菱形。），但步骤不完整或缺少依据与检查。",
+      "full": "∠ADC=100°；四边形ABCD是菱形。；并能说明依据：由AB=BC=CD=DA可知，四边形ABCD四条边都相等。；检查：四边相等条件全部用上；100°在0°到180°之间，且与菱形对角相等一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-af7acbeea939_01",
+        "pattern": "看到一组邻边相等就判为菱形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到一组邻边相等就判为菱形。",
+        "next_move": "先补证两组对边分别平行，或继续证明四边都相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-af7acbeea939_02",
+        "pattern": "看到四边形对角线互相垂直就判为菱形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到四边形对角线互相垂直就判为菱形。",
+        "next_move": "先证明它是平行四边形，再用对角线垂直这条判定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-af7acbeea939_03",
+        "pattern": "把对角线相等当作菱形判定条件。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把对角线相等当作菱形判定条件。",
+        "next_move": "检查题目是垂直还是相等；判菱形时优先找垂直、平分或边相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

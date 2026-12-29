@@ -1,0 +1,234 @@
+{
+  "title": "速度选择器的受力平衡：用电场力与洛伦兹力平衡筛速度",
+  "definition": "速度选择器让带电粒子在相互垂直的电场和磁场中运动，当电场力与洛伦兹力等大反向时，只有入射方向合适且 v=E/B 的粒子不偏转。",
+  "key_points": [
+    "正交电磁场中，设电荷量大小为 q，受力大小为 qE 和 qvB。",
+    "不偏转要求两力等大反向，大小为 qE=qvB。",
+    "约去 q 得 v=E/B，筛选速度与电荷量大小无关。",
+    "入射方向要使洛伦兹力与电场力反向，否则不能直线通过。",
+    "v 大于 E/B 时偏向洛伦兹力一侧，小于时偏向电场力一侧。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立装置情境",
+      "detail": "先描画装置：两板间有匀强电场，另有垂直纸面的匀强磁场，粒子沿合适方向射入；用流程抓住“入射—受力—偏折—筛选”。",
+      "visual": "flow",
+      "id": "step_sxp-physics-8f856124acb3_01"
+    },
+    {
+      "step": "画出粒子受力",
+      "detail": "以正电荷为例画受力：电场力沿电场方向，洛伦兹力用左手定则判定；若改负电荷，两力方向都取反，大小关系不变。",
+      "visual": "forces",
+      "id": "step_sxp-physics-8f856124acb3_02"
+    },
+    {
+      "step": "列出平衡条件",
+      "detail": "直线通过意味着合力为零，沿相反方向的两个力等大。写出 qE=qvB，再约去电荷量，得到筛选速度关系。",
+      "visual": "formula",
+      "id": "step_sxp-physics-8f856124acb3_03"
+    },
+    {
+      "step": "判断偏离方向",
+      "detail": "比较速度偏离：速度偏大时磁场力较大，偏向洛伦兹力一侧；速度偏小时电场力较大，偏向电场力一侧。",
+      "visual": "forces",
+      "id": "step_sxp-physics-8f856124acb3_04"
+    },
+    {
+      "step": "规范单位代入",
+      "detail": "计算前统一单位：E 用 N/C 或 V/m，B 用 T，v 用 m/s；mT、kV/m 先换算，再代入关系式。",
+      "visual": "flow",
+      "id": "step_sxp-physics-8f856124acb3_05"
+    },
+    {
+      "step": "归纳调控规律",
+      "detail": "归纳调控：只增大 E 会提高通过速度；只增大 B 会降低通过速度；E、B 同倍改变时通过速度不变。",
+      "visual": "table",
+      "id": "step_sxp-physics-8f856124acb3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把平衡式写成 qE=qvB/q，最后得到 v=BE。",
+      "why": "把洛伦兹力大小写错，代数变形也错。",
+      "fix": "从 qE=qvB 出发，确认洛伦兹力大小为 qvB，再约去 q。",
+      "id": "mistake_sxp-physics-8f856124acb3_01"
+    },
+    {
+      "wrong": "把负电荷的电场力反向，却忘了洛伦兹力也反向。",
+      "why": "换负电荷时，两个力的方向相对正电荷都反转。",
+      "fix": "先按正电荷判方向，再把两个箭头同时反向。",
+      "id": "mistake_sxp-physics-8f856124acb3_02"
+    },
+    {
+      "wrong": "认为速度越大越容易直线通过。",
+      "why": "磁场力随速度增大，只有两力等大时合力为零。",
+      "fix": "先比较 qE 与 qvB，偏离平衡值就向较大的力一侧偏。",
+      "id": "mistake_sxp-physics-8f856124acb3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先画出电场力，再用左手定则画出洛伦兹力；负电荷要把两个方向都反过来。",
+    "方法：直线通过说明合力为零，把相反方向的两个力写成大小相等的关系。",
+    "关键步：统一 E、B 的单位，把两力大小都写成含 v 的量，约去电荷量后整理；再检查单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "两平行板间电场强度为 3.0×10^4N/C，垂直电场方向加磁感应强度 0.20T 的匀强磁场。带正电粒子沿合适方向射入，重力忽略不计，取 g=10N/kg。求能沿直线通过的速度大小。",
+      "answer": "1.5×10^5m/s。",
+      "steps": [
+        "电场强度用 N/C、磁感应强度用 T，已是国际单位。",
+        "电场力大小 F电=qE，洛伦兹力大小 F洛=qvB。",
+        "直线通过时 F电=F洛，故 qE=qvB。",
+        "v=E/B=(3.0×10^4)/(0.20)=1.5×10^5m/s。"
+      ],
+      "check": "量纲核对：(N/C)/T=(N/C)/(N·s/(C·m))=m/s；回代 qvB=q×1.5×10^5×0.20=q×3.0×10^4=qE，平衡成立。",
+      "variants": [
+        "若 E 改为 6.0×10^4N/C、B 不变，通过速度为多少？（3.0×10^5m/s）",
+        "若 B 改为 0.40T、E 不变，通过速度为多少？（7.5×10^4m/s）"
+      ],
+      "id": "example_sxp-physics-8f856124acb3_01"
+    },
+    {
+      "question": "某速度选择器中 E=2.4×10^3V/m，B=50mT，粒子沿合适方向射入，重力忽略不计，取 g=10N/kg。求直线通过速度。",
+      "answer": "4.8×10^4m/s。",
+      "steps": [
+        "1V/m=1N/C，所以 E=2.4×10^3N/C；50mT=0.050T。",
+        "平衡时 qE=qvB。",
+        "v=E/B=(2.4×10^3)/(0.050)=4.8×10^4m/s。"
+      ],
+      "check": "回代 qvB=q×4.8×10^4×0.050=q×2.4×10^3=qE；E/B 的单位为 m/s。",
+      "variants": [
+        "若 B=0.10T、E 不变，通过速度为多少？（2.4×10^4m/s）",
+        "若 E=1.2×10^3V/m、B=50mT，通过速度为多少？（2.4×10^4m/s）"
+      ],
+      "id": "example_sxp-physics-8f856124acb3_02"
+    },
+    {
+      "question": "在正交场中，电场方向竖直向下，磁场垂直纸面向里。带正电粒子以水平向右的速度射入，重力忽略不计，取 g=10N/kg。已知 E=4.0×10^4N/C，B=0.80T。若粒子速度为 3.0×10^4m/s，判断它向哪一侧偏转。",
+      "answer": "选择速度为 5.0×10^4m/s；该粒子速度偏小，电场力大于洛伦兹力，向下偏转。",
+      "steps": [
+        "E、B 均为国际单位，无需换算。",
+        "先算平衡速度：v0=E/B=(4.0×10^4)/0.80=5.0×10^4m/s。",
+        "实际速度 3.0×10^4m/s 小于 v0，故 qvB<qE。",
+        "正电荷电场力向下，洛伦兹力向上；因电场力较大，粒子向下偏。"
+      ],
+      "check": "按单位电荷比较：E=4.0×10^4N/C，vB=3.0×10^4×0.80=2.4×10^4N/C，电场力确实较大；E/B 单位为 m/s。",
+      "variants": [
+        "若速度为 6.0×10^4m/s，粒子向哪侧偏？（向上偏，洛伦兹力较大）",
+        "若改为负电荷且速度等于 5.0×10^4m/s，能否直线通过？（能，两力同时反向且等大）"
+      ],
+      "id": "example_sxp-physics-8f856124acb3_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据洛伦兹力及其应用主题、普通高中教科书·物理选择性必修第二册·第一章 安培力与洛伦兹力",
+  "id": "sxp-physics-8f856124acb3",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第五章 磁场 · 第二节 洛伦兹力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:14:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第一章 安培力与洛伦兹力",
+        "section_id": "pep_physics_xb2:1.1",
+        "section_title": "第一章 安培力与洛伦兹力",
+        "pages": [
+          2,
+          27
+        ],
+        "score": 1.199,
+        "quote": "来，所以叫作速度选择器。试证明带电粒子具 用B ＝F 来定义磁感应强度。同样，运动方 Il时，才能沿着图示虚线路径通过有速度 v ＝E 向垂直于匀强磁场磁感线的带电粒子所受的洛 B这个速度选择器。伦兹力F＝qvB，由此也可以用洛伦兹力来定义磁感应强度，这样得到磁感应强度的定义式（p.17）由于粒子速度的大小B不变，粒子在匀强磁场中所受洛伦兹力的大小也不改变，洛伦兹力对粒子起到了向心力的作用。所以，沿着与磁场 图1.3-1 带电粒子在匀强磁场中做匀速圆周运动垂直的方向射入磁场的带电粒子，在匀强磁场中做匀速圆周运动（图…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：正交电磁场中，设电荷量大小为 q，受力大小为 qE 和 qvB。",
+    "能在题目情境中运用：不偏转要求两力等大反向，大小为 qE=qvB。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "两平行板间电场强度为 3.0×10^4N/C，垂直电场方向加磁感应强度 0.20T 的匀强磁场。带正电粒子沿合适方向射入，重力忽略不计，取 g=10N/kg。求能沿直线通过的速度大小。",
+    "response_levels": {
+      "gap": "出现典型错误：把平衡式写成 qE=qvB/q，最后得到 v=BE。（原因：把洛伦兹力大小写错，代数变形也错。）",
+      "partial": "能复述部分结论（如：正交电磁场中，设电荷量大小为 q，受力大小为 qE 和 qvB。），但步骤不完整或缺少依据与检查。",
+      "full": "1.5×10^5m/s。；并能说明依据：电场强度用 N/C、磁感应强度用 T，已是国际单位。；检查：量纲核对：(N/C)/T=(N/C)/(N·s/(C·m))=m/s；回代 qvB=q×1.5×10^5×0.20=q×3.0×10^4=qE，平衡成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-8f856124acb3_01",
+        "pattern": "把平衡式写成 qE=qvB/q，最后得到 v=BE。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把平衡式写成 qE=qvB/q，最后得到 v=BE。",
+        "next_move": "从 qE=qvB 出发，确认洛伦兹力大小为 qvB，再约去 q。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-8f856124acb3_02",
+        "pattern": "把负电荷的电场力反向，却忘了洛伦兹力也反向。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把负电荷的电场力反向，却忘了洛伦兹力也反向。",
+        "next_move": "先按正电荷判方向，再把两个箭头同时反向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-8f856124acb3_03",
+        "pattern": "认为速度越大越容易直线通过。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为速度越大越容易直线通过。",
+        "next_move": "先比较 qE 与 qvB，偏离平衡值就向较大的力一侧偏。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:1.1",
+      "page": 2,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第一章 安培力与洛伦兹力",
+      "section_title": "第一章 安培力与洛伦兹力",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.199,
+      "review": "mapped"
+    }
+  ]
+}

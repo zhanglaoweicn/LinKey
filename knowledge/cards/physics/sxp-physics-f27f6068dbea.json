@@ -1,0 +1,257 @@
+{
+  "title": "正弦交变电流的产生与描述：用磁通量变化锁定瞬时电动势",
+  "definition": "正弦交变电流是线圈绕线圈平面内且垂直磁场的轴在匀强磁场中匀速转动，使磁通量按余弦变化、电动势按正弦变化，并在纯电阻回路中形成的周期交变电流。",
+  "key_points": [
+    "中性面处Φ最大，感应电动势为0，电流方向将改变。",
+    "线圈平面与磁场平行时Φ=0，感应电动势达峰值。",
+    "每匝Φ=BS cosωt，e=NBSω sinωt，纯电阻中i=e/R。",
+    "峰值、周期、频率、有效值共同描述正弦交流电。",
+    "正弦量有效值等于峰值除以√2，非正弦不能套用。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 建模定起点",
+      "detail": "先画匀强磁场、矩形线圈和转轴，规定线圈平面垂直磁场的位置为中性面；再规定计时起点和电动势正方向。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-f27f6068dbea_01"
+    },
+    {
+      "step": "2. 看磁通量变化",
+      "detail": "设t=0在中性面，转角θ=ωt。把面积投影到垂直磁场方向，得到每匝磁通量随角度按余弦变化。",
+      "visual": "plot",
+      "id": "step_sxp-physics-f27f6068dbea_02"
+    },
+    {
+      "step": "3. 得电动势表达式",
+      "detail": "用匝数N修正磁链变化效果，得到峰值E_m=NBSω；从中性面起计时，电动势按正弦式出现。",
+      "visual": "formula",
+      "id": "step_sxp-physics-f27f6068dbea_03"
+    },
+    {
+      "step": "4. 判断方向反转",
+      "detail": "转过半周后切割方向相反，感应电动势方向反转；可用楞次定律或右手定则核对各半周方向。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f27f6068dbea_04"
+    },
+    {
+      "step": "5. 接入纯电阻回路",
+      "detail": "接入纯电阻负载时，电流与电动势同步变化，满足i=e/R；画回路图并标出峰值、方向和周期。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-f27f6068dbea_05"
+    },
+    {
+      "step": "6. 提炼描述量",
+      "detail": "整理描述量：E_m、I_m、T=2π/ω、f=ω/2π；正弦量有效值为峰值除以√2。",
+      "visual": "chart",
+      "id": "step_sxp-physics-f27f6068dbea_06"
+    },
+    {
+      "step": "7. 形成解题流程",
+      "detail": "解题按流程走：定起点、写磁通量、求电动势、接回路求电流、按问题选峰值或有效值。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f27f6068dbea_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "磁通量最大时，感应电动势也最大。",
+      "why": "把Φ的大小和Φ变化的快慢混为一谈。",
+      "fix": "看法拉第定律：中性面处Φ最大但变化最慢，电动势为0。",
+      "id": "mistake_sxp-physics-f27f6068dbea_01"
+    },
+    {
+      "wrong": "线圈平面与磁场平行时磁通量最大，电动势也因磁通量大而最大。",
+      "why": "投影面积判断反了。",
+      "fix": "线圈平面平行磁场时Φ=0、变化最快，电动势达到峰值。",
+      "id": "mistake_sxp-physics-f27f6068dbea_02"
+    },
+    {
+      "wrong": "任何交流电压的有效值都等于峰值除以√2。",
+      "why": "把正弦波结论扩大到所有波形。",
+      "fix": "先确认是正弦交流，再用峰值除以√2；非正弦不能套用。",
+      "id": "mistake_sxp-physics-f27f6068dbea_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定线圈在中性面还是与中性面垂直的位置，并约定正方向。",
+    "方法：把磁通量看成面积投影变化，再用电磁感应规律判断电动势大小。",
+    "关键步：先写磁通量随时间的表达式，再代入电磁感应规律，检查符号、匝数和起点。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：矩形线圈共100匝，面积S=200 cm²，置于B=0.50 T的匀强磁场中，绕线圈平面内且垂直磁场的轴匀速转动，角速度ω=20π rad/s。线圈电阻忽略，外接纯电阻R=10 Ω。t=0时线圈平面在中性面。求感应电动势峰值E_m、电流有效值I、周期T，并写出e(t)。",
+      "answer": "E_m=20π V（约62.8 V），I=√2π A（约4.44 A），T=0.10 s，e=20π sin(20πt) V。",
+      "steps": [
+        "单位换算：S=200 cm²=2.0×10^-2 m²；B=0.50 T、ω=20π rad/s、R=10 Ω已是国际单位制。",
+        "中性面起计时，磁通量按余弦变化，电动势从0开始按正弦变化。",
+        "峰值：E_m=NBSω=100×0.50×2.0×10^-2×20π=20π V。",
+        "纯电阻回路中，I_m=E_m/R=2π A；正弦电流有效值I=I_m/√2=√2π A≈4.44 A。",
+        "周期：T=2π/ω=2π/(20π)=0.10 s；电动势表达式为e=20π sin(20πt) V。"
+      ],
+      "check": "E_m量纲为T·m²·s^-1=Wb/s=V；I=E_m/(√2R)量纲为V/Ω=A；ω=20π rad/s对应T=0.10 s，数值自洽。",
+      "variants": [
+        "若面积改为100 cm²、其他不变，求峰值电动势和电流有效值（E_m=10π V，I=π/√2 A≈2.22 A）。",
+        "若从与中性面垂直的位置起计，写出电动势表达式（e=20π cos(20πt) V，符号随正方向约定）。"
+      ],
+      "id": "example_sxp-physics-f27f6068dbea_01"
+    },
+    {
+      "question": "自编：矩形线圈共50匝，面积S=80 cm²，B=0.20 T，ω=10π rad/s。线圈电阻忽略，外接R=5.0 Ω。t=0时线圈平面与磁场平行，求t=1/60 s时感应电动势大小和电流大小。",
+      "answer": "感应电动势大小为0.4√3π V（约2.18 V），电流大小为0.08√3π A（约0.435 A）。",
+      "steps": [
+        "单位换算：S=80 cm²=8.0×10^-3 m²；B=0.20 T、ω=10π rad/s、R=5.0 Ω已为国际单位制。",
+        "线圈平面与磁场平行时磁通量为0、电动势为峰值，取e=E_m cosωt。",
+        "峰值：E_m=NBSω=50×0.20×8.0×10^-3×10π=0.8π V。",
+        "相位：ωt=10π×1/60=π/6，所以e=0.8πcos(π/6)=0.4√3π V。",
+        "电流：i=e/R=(0.4√3π)/5.0=0.08√3π A。"
+      ],
+      "check": "ωt为无量纲，cos(π/6)<1，故瞬时电动势0.4√3π V小于峰值0.8π V；i=e/R的量纲为V/Ω=A，结果合理。",
+      "variants": [
+        "若求该时刻每匝磁通量大小（Φ=8.0×10^-4 Wb）。",
+        "若改为中性面起计，求t=1/60 s时电动势大小（e=0.4π V≈1.26 V）。"
+      ],
+      "id": "example_sxp-physics-f27f6068dbea_02"
+    },
+    {
+      "question": "自编：一台演示发电机输出电压u=120 sin(100πt) V，接在R=60 Ω的纯电阻上。求电压峰值、频率、电压有效值和电阻平均功率。",
+      "answer": "电压峰值U_m=120 V，频率f=50 Hz，电压有效值U=60√2 V（约84.9 V），平均功率P=120 W。",
+      "steps": [
+        "各量已是国际单位制；与标准式u=U_m sinωt比较，得U_m=120 V，ω=100π rad/s。",
+        "频率：f=ω/(2π)=100π/(2π)=50 Hz。",
+        "正弦电压有效值：U=U_m/√2=120/√2=60√2 V。",
+        "纯电阻平均功率：P=U²/R=(60√2)²/60=120 W。"
+      ],
+      "check": "U=84.9 V小于峰值120 V，符合正弦有效值特征；P=U²/R的量纲为V²/Ω=W，数值120 W由有效值推出。",
+      "variants": [
+        "若电阻换成30 Ω，平均功率为（240 W）。",
+        "若峰值改为170 V、其他不变，电压有效值约为（170/√2 V≈120 V）。"
+      ],
+      "id": "example_sxp-physics-f27f6068dbea_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "plot",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据交变电流、普通高中教科书·物理选择性必修第二册·第三章 交变电流",
+  "id": "sxp-physics-f27f6068dbea",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第七章 电磁感应定律的应用 · 第二节 交变电流",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:53:37",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第三章 交变电流",
+        "section_id": "pep_physics_xb2:3.1",
+        "section_title": "第三章 交变电流",
+        "pages": [
+          53,
+          74
+        ],
+        "score": 3.115,
+        "quote": "将机械能转化为电能，输送给外电路。的发电机转子练习与应用1. 有人说，在图3.1-3中，线圈平面转到中 形导线框，全部处于磁感应强度为B的水平方性面的瞬间，穿过线圈的磁通量最大，因而线 向的匀强磁场中，线框面积为S，MN边水平，圈中的感应电动势最大；（p.58）线圈平面跟中性面垂 线框绕某一竖直固定轴以角速度ω 匀速转动。直的瞬间，穿过线圈的磁通量为0，因而感应电 在MN边与磁场方向的夹角到达30°的时刻（图动势为0。这种说法对不对？为什么？示位置），导线框中产生的瞬时电动势e的大小2. 图3.1-3中，设磁感应强…"
+      },
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第二章 电磁感应",
+        "section_id": "pep_physics_xb2:2.1",
+        "section_title": "第二章 电磁感应",
+        "pages": [
+          28,
+          52
+        ],
+        "score": 1.335,
+        "quote": "线方向有一个夹角θ（图2.2-3），速度v可以分解为两个分量：垂直于磁感线的分量v1＝vsin θ和平行于磁感线的分量 v2 ＝vcos θ。后者不切割磁感线，不产生感应电动势。前者切割磁感线，产生的感应电动势为E＝Blv1考虑到v1＝ vsin θ ，因此（p.37）流量Q——单位时间内流过管道横截面的液体4. 如图2.2-6，矩形线圈在匀强磁场中绕OO′ 体积。已知管的直径为d，磁感应强度为B，轴匀速转动时，线圈中的感应电动势是否变化？试推出Q 与U 关系的表达式。假定管中各处液为什么？设线圈的两个边长分别是l…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：中性面处Φ最大，感应电动势为0，电流方向将改变。",
+    "能在题目情境中运用：线圈平面与磁场平行时Φ=0，感应电动势达峰值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：矩形线圈共100匝，面积S=200 cm²，置于B=0.50 T的匀强磁场中，绕线圈平面内且垂直磁场的轴匀速转动，角速度ω=20π rad/s。线圈电阻忽略，外接纯电阻R=10 Ω。t=0时线圈平面在中性面。求感应电动势峰值E_m、电流有效值I、周期T，并写出e(t)。",
+    "response_levels": {
+      "gap": "出现典型错误：磁通量最大时，感应电动势也最大。（原因：把Φ的大小和Φ变化的快慢混为一谈。）",
+      "partial": "能复述部分结论（如：中性面处Φ最大，感应电动势为0，电流方向将改变。），但步骤不完整或缺少依据与检查。",
+      "full": "E_m=20π V（约62.8 V），I=√2π A（约4.44 A），T=0.10 s，e=20π sin(20πt) V。；并能说明依据：单位换算：S=200 cm²=2.0×10^-2 m²；B=0.50 T、ω=20π rad/s、R=10 Ω已是国际单位制。；检查：E_m量纲为T·m²·s^-1=Wb/s=V；I=E_m/(√2R)量纲为V/Ω=A；ω=20π rad/s对应T=0.10 s，数值自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-f27f6068dbea_01",
+        "pattern": "磁通量最大时，感应电动势也最大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：磁通量最大时，感应电动势也最大。",
+        "next_move": "看法拉第定律：中性面处Φ最大但变化最慢，电动势为0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f27f6068dbea_02",
+        "pattern": "线圈平面与磁场平行时磁通量最大，电动势也因磁通量大而最大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：线圈平面与磁场平行时磁通量最大，电动势也因磁通量大而最大。",
+        "next_move": "线圈平面平行磁场时Φ=0、变化最快，电动势达到峰值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f27f6068dbea_03",
+        "pattern": "任何交流电压的有效值都等于峰值除以√2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：任何交流电压的有效值都等于峰值除以√2。",
+        "next_move": "先确认是正弦交流，再用峰值除以√2；非正弦不能套用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:3.1",
+      "page": 53,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第三章 交变电流",
+      "section_title": "第三章 交变电流",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.115,
+      "review": "mapped"
+    }
+  ]
+}

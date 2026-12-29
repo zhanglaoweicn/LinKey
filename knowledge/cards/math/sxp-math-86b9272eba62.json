@@ -1,0 +1,235 @@
+{
+  "title": "辨认梯形的底和腰，比较特殊梯形：先找平行边，再看腰和直角",
+  "definition": "梯形是只有一组对边平行的四边形，两条平行边是底、其余两边是腰，两腰相等的是等腰梯形，有一个角是直角的称直角梯形。",
+  "key_points": [
+    "先找平行边：平行的那组对边才是两条底。",
+    "不平行的那组对边是腰；底和腰不能混着认。",
+    "短的常称上底，长的常称下底；只看位置会误判。",
+    "两腰带等长标记或量得相等，可判等腰梯形。",
+    "出现直角标记，可判直角梯形；再看腰是否相等。"
+  ],
+  "prerequisites": [
+    "sxp-math-82af6632d81f"
+  ],
+  "teaching_steps": [
+    {
+      "step": "看整体",
+      "detail": "先确认图形是四边形，再数平行边：只有一组对边平行，才按梯形处理；若两组都平行，就先排除。",
+      "visual": "flow",
+      "id": "step_sxp-math-86b9272eba62_01"
+    },
+    {
+      "step": "定两底",
+      "detail": "把互相平行的两条边圈出，它们是梯形的两条底。较长的一条常作下底，较短的一条常作上底，但名称不改变平行关系。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-86b9272eba62_02"
+    },
+    {
+      "step": "认两腰",
+      "detail": "剩下两条不平行的边是腰。辨认时按边的端点点名，如AD、BC，不要按左右感觉随口说。",
+      "visual": "labeled",
+      "id": "step_sxp-math-86b9272eba62_03"
+    },
+    {
+      "step": "比特殊点",
+      "detail": "看两腰有没有等长标记或量得相等；有则属于等腰梯形。再看底与腰交界处有没有直角标记；有则属于直角梯形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-86b9272eba62_04"
+    },
+    {
+      "step": "做分类",
+      "detail": "先写依据再下结论：两腰相等说等腰，出现直角说直角；若两腰不等且有直角，只判直角梯形，不硬加等腰。",
+      "visual": "flow",
+      "id": "step_sxp-math-86b9272eba62_05"
+    },
+    {
+      "step": "复述检查",
+      "detail": "最后回查三件事：平行边是否正好一组、腰是否找对、特殊条件是否与图中标记一致，避免只凭外形判断。",
+      "visual": "flow",
+      "id": "step_sxp-math-86b9272eba62_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把不平行的两条边叫底，把平行的两条边叫腰。",
+      "why": "底和腰由是否平行决定，和边画在上下还是左右无关。",
+      "fix": "先圈平行边定底，再把其余两边定为腰。",
+      "id": "mistake_sxp-math-86b9272eba62_01"
+    },
+    {
+      "wrong": "看到梯形长得对称，就判为等腰梯形。",
+      "why": "对称感不能代替等长证据，眼力容易受图形摆放影响。",
+      "fix": "找两腰等长标记或用尺量两腰长度。",
+      "id": "mistake_sxp-math-86b9272eba62_02"
+    },
+    {
+      "wrong": "只要有一个直角，就认为是等腰梯形。",
+      "why": "直角只说明它是直角梯形；等腰还要两腰相等。",
+      "fix": "分别记录直角标记和等长标记，再给类型。",
+      "id": "mistake_sxp-math-86b9272eba62_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把四边形按“平行边”分组，别急着命名类型。",
+    "方法：圈出互相平行的两边作底，剩下两边作腰，再查标记。",
+    "关键步：比较两腰是否相等，并观察腰与底相交处是否有直角标记。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：四边形ABCD中，AB∥CD，AD与BC不平行，AB=5 cm，CD=9 cm，AD=BC=6 cm。请指出两条底、两条腰，并判断它属于哪种特殊梯形。",
+      "answer": "AB、CD是两条底；AD、BC是两条腰；按所给条件可判为等腰梯形。",
+      "steps": [
+        "AB∥CD，且AD、BC不平行，说明平行边只有一组；AB、CD就是两条底。",
+        "AB=5 cm较短，CD=9 cm较长；按常见画法可称AB为上底、CD为下底。",
+        "剩下两条不平行的边AD、BC就是腰。",
+        "AD=BC=6 cm，两腰长度相等，所以按“腰相等”这一特征判为等腰梯形。"
+      ],
+      "check": "5 cm与9 cm是两条不同长度的底，6 cm=6 cm符合两腰相等；所有长度单位都是cm，比较对象一致。",
+      "variants": [
+        "变式：若AD=6 cm、BC=5 cm，其余条件不变，还能判为等腰梯形吗？（不能，只能按已知条件认出两底和两腰）"
+      ],
+      "id": "example_sxp-math-86b9272eba62_01"
+    },
+    {
+      "question": "自编题：四边形EFGH按顺序连接，EF∥GH，EH与FG不平行，∠E=90°，EF=5 cm，GH=8 cm，EH=4 cm，FG=5 cm。指出两底和两腰，并判断它是不是等腰梯形、是不是直角梯形。",
+      "answer": "EF、GH是底；EH、FG是腰；它是直角梯形，不是等腰梯形。",
+      "steps": [
+        "EF与GH平行，且EH、FG不平行，所以EF、GH是两条底。",
+        "EH和FG是另外两边，所以它们是两条腰。",
+        "∠E=90°，它是底EF与腰EH形成的角；出现直角，所以具备直角梯形的特征。",
+        "EH=4 cm，FG=5 cm，两腰长度不同；因此按所给条件不能判为等腰梯形。"
+      ],
+      "check": "两底长5 cm和8 cm不同；两腰长4 cm和5 cm不同；∠E为直角，与直角梯形的判断一致，长度单位均为cm。",
+      "variants": [
+        "变式：若只给出EF∥GH、EH与FG不平行，不给直角和等长信息，能判为等腰或直角梯形吗？（不能，只能先认出底和腰）"
+      ],
+      "id": "example_sxp-math-86b9272eba62_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形的认识与测量、义务教育教科书·数学四年级下册·5 三角形（含四边形内角和）",
+  "id": "sxp-math-86b9272eba62",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "二 三角形和四边形 · 三角形和四边形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:23:14",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 23:23",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "5 三角形",
+        "section_id": "pep_math_4b:5.1",
+        "section_title": "5 三角形",
+        "pages": [
+          62,
+          73
+        ],
+        "score": 1.193,
+        "quote": "观察下面每个三角形的边，它们有什么共同特点？再量一量。两条边相等的三角形叫作等腰三角形。顶角在等腰三角形里，相等的两条边叫作腰，另 腰 腰一条边叫作底，两腰的夹角叫作顶角，底和腰的 底角 底角两个夹角叫作底角。底等腰三角形三条边都相等的三角形叫作等边三角形，又 边 边（p.67）叫作正三角形。等边三角形也是等腰三角形。边等边三角形分别量一量等腰三角形和等边三角形的各个角。你发现了什么？找一找：哪里有这两种特殊的三角形？做一做在下面的点子图上画三角形。62（p.67）7 四边形的内角和是多少度？阅读与理解我们学过哪些…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找平行边：平行的那组对边才是两条底。",
+    "能在题目情境中运用：不平行的那组对边是腰；底和腰不能混着认。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：四边形ABCD中，AB∥CD，AD与BC不平行，AB=5 cm，CD=9 cm，AD=BC=6 cm。请指出两条底、两条腰，并判断它属于哪种特殊梯形。",
+    "response_levels": {
+      "gap": "出现典型错误：把不平行的两条边叫底，把平行的两条边叫腰。（原因：底和腰由是否平行决定，和边画在上下还是左右无关。）",
+      "partial": "能复述部分结论（如：先找平行边：平行的那组对边才是两条底。），但步骤不完整或缺少依据与检查。",
+      "full": "AB、CD是两条底；AD、BC是两条腰；按所给条件可判为等腰梯形。；并能说明依据：AB∥CD，且AD、BC不平行，说明平行边只有一组；AB、CD就是两条底。；检查：5 cm与9 cm是两条不同长度的底，6 cm=6 cm符合两腰相等；所有长度单位都是cm，比较对象一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-86b9272eba62_01",
+        "pattern": "把不平行的两条边叫底，把平行的两条边叫腰。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把不平行的两条边叫底，把平行的两条边叫腰。",
+        "next_move": "先圈平行边定底，再把其余两边定为腰。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-86b9272eba62_02",
+        "pattern": "看到梯形长得对称，就判为等腰梯形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到梯形长得对称，就判为等腰梯形。",
+        "next_move": "找两腰等长标记或用尺量两腰长度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-86b9272eba62_03",
+        "pattern": "只要有一个直角，就认为是等腰梯形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要有一个直角，就认为是等腰梯形。",
+        "next_move": "分别记录直角标记和等长标记，再给类型。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "sxp-math-82af6632d81f",
+      "strength": "soft",
+      "reason": "AI复核：识别直角梯形需先认识直角与角",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "识别直角梯形需先认识直角与角"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:5.1",
+      "page": 62,
+      "book_title": "义务教育教科书·数学四年级下册",
+      "chapter_title": "5 三角形",
+      "section_title": "5 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.193,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "title": "集合间的基本关系：子集、真子集与相等的判定",
+  "definition": "集合间的基本关系刻画两个集合的元素归属：若A的每个元素都属于B，则A是B的子集；再按是否相等区分真子集与集合相等，并特别记住空集是任何集合的子集。",
+  "key_points": [
+    "子集：A中每个元素都在B中，记A⊆B；判定时逐元素检查。",
+    "真子集：A⊆B且B中至少有一个元素不属于A，记A⫋B。",
+    "集合相等：A⊆B且B⊆A，等价于两集合元素完全相同。",
+    "空集∅是任何集合的子集；对非空集合B，∅也是B的真子集。",
+    "含n个元素(n≥1)的有限集合有2^n个子集、2^n−1个真子集、2^n−2个非空真子集。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "复习元素与集合",
+      "detail": "先分清元素与集合：元素用属于∈，集合与集合比较用包含⊆。用列举法或描述法写出集合，为后面比较元素归属做准备。",
+      "visual": "illustration",
+      "id": "step_math-s002_01"
+    },
+    {
+      "step": "韦恩图看包含",
+      "detail": "画两个集合的圈：若A的圈完全落在B的圈内，就直观看到A的每个元素都在B中，即A⊆B；若两圈完全重合则可能相等。",
+      "visual": "venn",
+      "id": "step_math-s002_02"
+    },
+    {
+      "step": "子集判定",
+      "detail": "判定A⊆B时，逐元素检查A中每个元素是否都在B中；全部在则成立，只要有一个不在就不成立。注意方向：A⊆B说的是A被B包含。",
+      "visual": "flow",
+      "id": "step_math-s002_03"
+    },
+    {
+      "step": "真子集与相等",
+      "detail": "若A⊆B且B⊆A，则A=B；若A⊆B且B中至少有一个元素不在A，则A是B的真子集，记A⫋B。",
+      "visual": "venn",
+      "id": "step_math-s002_04"
+    },
+    {
+      "step": "空集特殊地位",
+      "detail": "空集∅没有元素，所以“∅的每个元素都属于B”自动成立，故∅⊆B；当B非空时，∅还是B的真子集。不要把∅⊆A与∅∈A混同。",
+      "visual": "illustration",
+      "id": "step_math-s002_05"
+    },
+    {
+      "step": "数子集个数",
+      "detail": "n个元素的集合中，每个元素都有“取”或“不取”两种选择，所以子集数为2^n；去掉集合自身得真子集2^n−1；再去掉空集得非空真子集2^n−2（n≥1）。",
+      "visual": "tree",
+      "id": "step_math-s002_06"
+    },
+    {
+      "step": "含参集合先分类",
+      "detail": "遇到B⊆A且B含参数，先讨论B=∅的情况，再讨论B≠∅并列出元素对应条件，最后把参数回代检验集合元素互异性。",
+      "visual": "table",
+      "id": "step_math-s002_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把∅⊆A写成∅∈A，认为空集是A的元素。",
+      "why": "混淆集合间的包含关系与元素对集合的属于关系。",
+      "fix": "记住∅是集合，∅⊆A恒成立；只有A本身含有空集这个元素时才写∅∈A。",
+      "id": "mistake_math-s002_01"
+    },
+    {
+      "wrong": "判断A⊆B时只检查A中的一个元素就下结论。",
+      "why": "子集要求A中每一个元素都属于B，不能抽样。",
+      "fix": "逐元素检查，必要时画韦恩图或列表核对。",
+      "id": "mistake_math-s002_02"
+    },
+    {
+      "wrong": "含参集合B⊆A时只讨论B非空，漏掉B=∅。",
+      "why": "空集是任何集合的子集，漏掉会少解。",
+      "fix": "先令B=∅求参数，再令B≠∅列条件，最后回代检验互异性。",
+      "id": "mistake_math-s002_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先明确要判断的是包含、相等还是真子集，写清谁包含谁。",
+    "方法：用“A中每个元素都在B中”逐元素检验；相等要双向检验。",
+    "关键步：遇到空集或含参集合，先讨论空集，再列条件并回代检验，不要直接写结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "设集合 A={1,2,3}，B={1,2}。判断A与B的包含关系，并求B的子集个数和真子集个数。",
+      "answer": "B⊆A，且B是A的真子集（B⫋A）；B的子集个数为4，真子集个数为3。",
+      "steps": [
+        "逐元素检查B：1∈A，2∈A，所以B⊆A；又3∈A但3∉B，说明B≠A，因此B是A的真子集，记B⫋A。",
+        "B有2个元素，每个元素有“取/不取”两种选择，子集个数为2^2=4。",
+        "真子集要去掉B自身，所以真子集个数为4−1=3。"
+      ],
+      "check": "枚举B的子集：∅、{1}、{2}、{1,2}，共4个；去掉{1,2}后为∅、{1}、{2}，共3个，与答案一致。",
+      "variants": "若C={1,2,3,4}，求C的子集个数与真子集个数。（答案：16，15）",
+      "id": "example_math-s002_01"
+    },
+    {
+      "question": "已知集合 P={x|x是小于5的正整数}，Q={1,2,3,4}。判断P与Q的关系，并求P的非空真子集个数。",
+      "answer": "P=Q；P的非空真子集个数为14。",
+      "steps": [
+        "小于5的正整数依次为1,2,3,4，所以P={1,2,3,4}。",
+        "Q={1,2,3,4}，与P的元素完全相同，所以P=Q；也可由P⊆Q且Q⊆P推出。",
+        "P有4个元素，子集个数为2^4=16；真子集个数为16−1=15；非空真子集再去掉空集，得15−1=14。"
+      ],
+      "check": "按“取/不取”计数：4个元素共16个子集；去掉自身{1,2,3,4}和空集∅，剩14个非空真子集，与答案一致。",
+      "variants": "若R={x|x是小于6的正整数}，求R的非空真子集个数。（答案：30）",
+      "id": "example_math-s002_02"
+    }
+  ],
+  "visual_needs": [
+    "illustration",
+    "venn",
+    "tree",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据集合与常用逻辑用语、高中数学必修第一册第一章目录",
+  "id": "math-s002",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：子集：A中每个元素都在B中，记A⊆B；判定时逐元素检查。",
+    "能在题目情境中运用：真子集：A⊆B且B中至少有一个元素不属于A，记A⫋B。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设集合 A={1,2,3}，B={1,2}。判断A与B的包含关系，并求B的子集个数和真子集个数。",
+    "response_levels": {
+      "gap": "出现典型错误：把∅⊆A写成∅∈A，认为空集是A的元素。（原因：混淆集合间的包含关系与元素对集合的属于关系。）",
+      "partial": "能复述部分结论（如：子集：A中每个元素都在B中，记A⊆B；判定时逐元素检查。），但步骤不完整或缺少依据与检查。",
+      "full": "B⊆A，且B是A的真子集（B⫋A）；B的子集个数为4，真子集个数为3。；并能说明依据：逐元素检查B：1∈A，2∈A，所以B⊆A；又3∈A但3∉B，说明B≠A，因此B是A的真子集，记B⫋A。；检查：枚举B的子集：∅、{1}、{2}、{1,2}，共4个；去掉{1,2}后为∅、{1}、{2}，共3个，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s002_01",
+        "pattern": "把∅⊆A写成∅∈A，认为空集是A的元素。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把∅⊆A写成∅∈A，认为空集是A的元素。",
+        "next_move": "记住∅是集合，∅⊆A恒成立；只有A本身含有空集这个元素时才写∅∈A。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s002_02",
+        "pattern": "判断A⊆B时只检查A中的一个元素就下结论。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断A⊆B时只检查A中的一个元素就下结论。",
+        "next_move": "逐元素检查，必要时画韦恩图或列表核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s002_03",
+        "pattern": "含参集合B⊆A时只讨论B非空，漏掉B=∅。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：含参集合B⊆A时只讨论B非空，漏掉B=∅。",
+        "next_move": "先令B=∅求参数，再令B≠∅列条件，最后回代检验互异性。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.2",
+      "page": 14,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.2 集合间的基本关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.49,
+      "review": "mapped"
+    }
+  ]
+}

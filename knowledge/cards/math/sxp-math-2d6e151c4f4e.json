@@ -1,0 +1,233 @@
+{
+  "title": "切线的判定：找点、连半径、证垂直",
+  "definition": "直线经过圆上一点，并与该点半径垂直时，它与圆只有这一个公共点，因此可判定为切线。",
+  "key_points": [
+    "判定前先锁定圆上点P，再连接OP得到半径。",
+    "两个条件缺一不可：目标线过P，且OP与目标线垂直。",
+    "证垂直常用等腰三角形、全等、角相等或勾股逆定理。",
+    "书写结论要对应圆心、圆上点和目标直线，避免对象错位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境抽象",
+      "detail": "从伞面甩出的水珠、车轮边缘飞出的石子中抽象出圆、圆上一点和经过该点的直线，提出怎样判断一条线只贴圆不穿圆。",
+      "visual": "illustration",
+      "id": "step_sxp-math-2d6e151c4f4e_01"
+    },
+    {
+      "step": "作图观察",
+      "detail": "在圆上取点P，连OP，让直线绕P转动；观察直线穿过圆内、只碰一点、离开圆的位置，记录垂直时的特殊现象。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2d6e151c4f4e_02"
+    },
+    {
+      "step": "归纳条件",
+      "detail": "整理判定式：直线经过圆上点P，并与OP成直角，就能判定它是⊙O的切线；强调“过P”和“垂直”同时满足。",
+      "visual": "formula",
+      "id": "step_sxp-math-2d6e151c4f4e_03"
+    },
+    {
+      "step": "理解理由",
+      "detail": "解释理由：若直线上另有一点Q也在圆上，则OP⊥PQ且OQ=OP；直角三角形中斜边OQ应大于直角边OP，矛盾。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2d6e151c4f4e_04"
+    },
+    {
+      "step": "形成流程",
+      "detail": "形成四步流程：标接触点P，连半径OP，证明OP垂直目标线，写出切线结论；每一步都要点名具体线段。",
+      "visual": "flow",
+      "id": "step_sxp-math-2d6e151c4f4e_05"
+    },
+    {
+      "step": "辨析巩固",
+      "detail": "安排辨析练习：只给垂直不给圆上点，或只过圆上点不给垂直，都不能判切线；让学生补出缺失条件。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2d6e151c4f4e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到直线和半径垂直，就判定它是切线。",
+      "why": "少了直线经过圆上点这一条件，垂足可能不在圆上。",
+      "fix": "先确认垂足就是圆上点，再使用判定条件。",
+      "id": "mistake_sxp-math-2d6e151c4f4e_01"
+    },
+    {
+      "wrong": "只要直线经过圆上一点，就说是切线。",
+      "why": "割线也经过圆上点，还会穿进圆内。",
+      "fix": "继续证明该直线与过该点的半径垂直。",
+      "id": "mistake_sxp-math-2d6e151c4f4e_02"
+    },
+    {
+      "wrong": "证明时把圆心连到直线上任意一点，而不是连到圆上点。",
+      "why": "半径端点选错，垂直对象就不是判定中的那条半径。",
+      "fix": "先标出圆上接触点P，连OP，再证OP垂直目标线。",
+      "id": "mistake_sxp-math-2d6e151c4f4e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定要判断的直线，并找出它与圆可能接触的那个点。",
+    "方法：连接圆心与这个点，把任务转化为证明目标直线和这条线段成直角。",
+    "关键步：从等腰、全等、直角条件中寻找90°；得到直角后，再核对这个点是否在圆上。"
+  ],
+  "example_problems": [
+    {
+      "question": "按题意作图：⊙O的半径为3 cm，点P在圆上，直线l经过P，且OP⊥l。判断l与⊙O的位置关系并说明理由。",
+      "answer": "l是⊙O的切线。",
+      "steps": [
+        "因为点P在⊙O上，所以OP是⊙O的一条半径，OP=3 cm。",
+        "因为直线l经过P，且OP⊥l，所以l经过了半径OP在圆上的端点。",
+        "满足切线判定条件，因此l是⊙O的切线。"
+      ],
+      "check": "半径单位与题设一致为cm；垂直对象是OP和l，接触点为P，条件无遗漏。",
+      "variants": [
+        "若半径改为4 cm且OP⊥l，结论是否改变？（不改变，仍是切线）",
+        "若l经过P但OP与l成60°，能否判切线？（不能）"
+      ],
+      "id": "example_sxp-math-2d6e151c4f4e_01"
+    },
+    {
+      "question": "⊙O半径为5 cm，圆心O到直线m的垂足为H，OH=5 cm。判断m是否为⊙O的切线。",
+      "answer": "m是⊙O的切线。",
+      "steps": [
+        "半径r=5 cm，且OH=5 cm，所以OH=r。",
+        "H是垂足，说明OH⊥m；又OH等于半径，故H在⊙O上。",
+        "直线m经过圆上点H，并垂直半径OH，符合切线判定条件。",
+        "所以m是⊙O的切线。"
+      ],
+      "check": "OH与半径单位均为cm且数值相等；垂足H既在m上又在圆上，没有把圆心到直线的距离和半径混淆。",
+      "variants": [
+        "若OH=4 cm，r=5 cm，m与圆的位置如何？（相交）",
+        "若OH=6 cm，r=5 cm，m与圆的位置如何？（相离）"
+      ],
+      "id": "example_sxp-math-2d6e151c4f4e_02"
+    },
+    {
+      "question": "A、P、B三点在同一直线上，AP=PB；点O不在该直线上，且OA=OB；P在⊙O上。求证：直线AB是⊙O的切线。",
+      "answer": "AB是⊙O的切线。",
+      "steps": [
+        "由A、P、B共线且AP=PB，可知P是线段AB的中点。",
+        "由OA=OB，可知O到A、B两端距离相等，所以O在线段AB的垂直平分线上。",
+        "线段AB的垂直平分线经过中点P；又O在这条垂直平分线上，所以OP⊥AB。",
+        "P在⊙O上，OP是半径；直线AB经过P且垂直OP，符合切线判定条件。",
+        "所以AB是⊙O的切线。"
+      ],
+      "check": "核对对象：垂直的是AB与OP，接触点是圆上点P；垂直平分线依据只用于得到直角。",
+      "variants": [
+        "若只保留AP=PB，去掉OA=OB，还能否证明？（不能，缺少OP⊥AB依据）",
+        "若OA=OB且OP⊥AB，但P不在圆上，能否判切线？（不能，目标线未经过圆上点）"
+      ],
+      "id": "example_sxp-math-2d6e151c4f4e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<直线与圆的位置关系及切线判定>、<义务教育教科书·数学九年级上册·第二十四章 圆>",
+  "id": "sxp-math-2d6e151c4f4e",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.5 点与圆、直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:59:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十四章 圆",
+        "section_id": "pep_math_9a:4.1",
+        "section_title": "第二十四章 圆",
+        "pages": [
+          85,
+          132
+        ],
+        "score": 1.448,
+        "quote": "们得到切线的判定定理： 上的一点，如何过这个点画出圆的切线？经过半径的外端并且垂直于这条半径的直线是圆的切线．在生活中，有许多直线和圆相切的实例．例如，下雨天当你快速转动雨伞时飞出的水珠，在砂轮上打磨工件时飞出的火星，都是沿着圆的切线方向飞出的（图２４．２１０）．（p.104）圆的切线垂直于过切点的半径．A 例１ 如图２４．２１１，△犃犅犆为等腰三角形，D犗是底边犅犆的中点，腰犃犅与⊙犗相切于点犇．求证：犃犆是⊙犗的切线． B C分析：根据切线的判定定理，要证明犃犆是 O⊙犗的切线，只要证明由点犗向犃犆所作的垂…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判定前先锁定圆上点P，再连接OP得到半径。",
+    "能在题目情境中运用：两个条件缺一不可：目标线过P，且OP与目标线垂直。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "按题意作图：⊙O的半径为3 cm，点P在圆上，直线l经过P，且OP⊥l。判断l与⊙O的位置关系并说明理由。",
+    "response_levels": {
+      "gap": "出现典型错误：看到直线和半径垂直，就判定它是切线。（原因：少了直线经过圆上点这一条件，垂足可能不在圆上。）",
+      "partial": "能复述部分结论（如：判定前先锁定圆上点P，再连接OP得到半径。），但步骤不完整或缺少依据与检查。",
+      "full": "l是⊙O的切线。；并能说明依据：因为点P在⊙O上，所以OP是⊙O的一条半径，OP=3 cm。；检查：半径单位与题设一致为cm；垂直对象是OP和l，接触点为P，条件无遗漏。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2d6e151c4f4e_01",
+        "pattern": "看到直线和半径垂直，就判定它是切线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到直线和半径垂直，就判定它是切线。",
+        "next_move": "先确认垂足就是圆上点，再使用判定条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2d6e151c4f4e_02",
+        "pattern": "只要直线经过圆上一点，就说是切线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要直线经过圆上一点，就说是切线。",
+        "next_move": "继续证明该直线与过该点的半径垂直。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2d6e151c4f4e_03",
+        "pattern": "证明时把圆心连到直线上任意一点，而不是连到圆上点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明时把圆心连到直线上任意一点，而不是连到圆上点。",
+        "next_move": "先标出圆上接触点P，连OP，再证OP垂直目标线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:4.1",
+      "page": 85,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十四章 圆",
+      "section_title": "第二十四章 圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.448,
+      "review": "mapped"
+    }
+  ]
+}

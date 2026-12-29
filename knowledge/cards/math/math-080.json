@@ -1,0 +1,201 @@
+{
+  "title": "相似三角形：判定与比例线段",
+  "definition": "两个三角形若对应角相等、对应边成比例，则它们相似，记作△ABC∽△DEF，相似比等于对应边之比。",
+  "key_points": [
+    "相似三角形对应角相等、对应边成比例，相似式字母顺序决定对应关系。",
+    "判定常用：两角相等；两边成比例且夹角相等；三边成比例。",
+    "相似比是对应边之比，周长比等于相似比，面积比等于相似比平方。",
+    "写相似式时字母必须按对应顶点排列，否则比例式会错位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "锁定对应关系",
+      "detail": "先观察两个三角形的顶点标注，按“A↔D、B↔E、C↔F”写出相似式；相似式一旦确定，对应角和对应边就随之确定，后续比例不会乱。",
+      "visual": "geometry-2d",
+      "id": "step_math-080_01"
+    },
+    {
+      "step": "用角判定相似",
+      "detail": "若两个三角形有两组对应角相等，则第三组角也相等，可判定相似；做题时先找公共角、对顶角或平行线产生的同位角。",
+      "visual": "angle",
+      "id": "step_math-080_02"
+    },
+    {
+      "step": "列比例线段",
+      "detail": "按相似式的位置列比例：第一组对应边之比等于第二组对应边之比；把已知边代入，未知边设为x，注意单位统一。",
+      "visual": "formula",
+      "id": "step_math-080_03"
+    },
+    {
+      "step": "解比例方程",
+      "detail": "先交叉相乘去分母，把含x的项集中；再合并同类项，最后化系数为1。解出后不要直接写答案，先回代原比例。",
+      "visual": "formula",
+      "id": "step_math-080_04"
+    },
+    {
+      "step": "检验与表述",
+      "detail": "将x代回两组比值，若相等则对应边成比例；若题目涉及角，再用对应角相等核对。最后按题目要求写单位或角度符号。",
+      "visual": "geometry-2d",
+      "id": "step_math-080_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把任意两边写成比例，如AB/DE=BC/DF。",
+      "why": "没有按相似式字母顺序确定对应边，导致对应关系错位。",
+      "fix": "先写出完整相似式，再按相同位置的字母列对应边比例。",
+      "id": "mistake_math-080_01"
+    },
+    {
+      "wrong": "认为两个三角形有两边成比例就一定相似。",
+      "why": "忽略了两边成比例时夹角必须相等这一条件。",
+      "fix": "检查成比例两边的夹角是否相等，再下相似结论。",
+      "id": "mistake_math-080_02"
+    },
+    {
+      "wrong": "把面积比直接写成相似比。",
+      "why": "混淆了周长比与面积比。",
+      "fix": "面积比等于相似比的平方，计算前先统一长度单位。",
+      "id": "mistake_math-080_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找对应角和对应边，确认相似关系或判定条件。",
+    "方法：按相似式字母位置列比例式，把未知边设为x。",
+    "关键步：交叉相乘后先合并同类项，再化系数为1，最后代回比例检验。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知△ABC∽△DEF，AB=6，DE=9，BC=8，求EF。",
+      "answer": "12",
+      "steps": [
+        "由△ABC∽△DEF，对应边为AB↔DE，BC↔EF。",
+        "列比例：AB/DE=BC/EF，即6/9=8/EF。",
+        "设EF=x，交叉相乘得6x=9×8=72。",
+        "化系数为1：x=72÷6=12，所以EF=12。"
+      ],
+      "check": "6/9=2/3，8/12=2/3，两组对应边比值相等，结果合理。",
+      "variants": [
+        "若AB=4，DE=6，BC=10，求EF。（答案：15）",
+        "若AB=5，DE=8，EF=16，求BC。（答案：10）"
+      ],
+      "id": "example_math-080_01"
+    },
+    {
+      "question": "已知△ABC∽△DEF，∠A=50°，∠B=60°，求∠F。",
+      "answer": "70°",
+      "steps": [
+        "由相似式△ABC∽△DEF可知A↔D，B↔E，C↔F。",
+        "在△ABC中，由三角形内角和得∠C=180°-∠A-∠B。",
+        "代入数据并合并：∠C=180°-50°-60°=70°。",
+        "相似三角形对应角相等，所以∠F=∠C=70°。"
+      ],
+      "check": "50°+60°+70°=180°，且∠F与∠C对应相等，结果合理。",
+      "variants": [
+        "若∠A=40°，∠B=75°，求∠F。（答案：65°）",
+        "若∠D=50°，∠E=60°，求∠C。（答案：70°）"
+      ],
+      "id": "example_math-080_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "formula"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准“图形的相似”、人教版九年级下册“相似”章目录",
+  "id": "math-080",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "相似",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：相似三角形对应角相等、对应边成比例，相似式字母顺序决定对应关系。",
+    "能在题目情境中运用：判定常用：两角相等；两边成比例且夹角相等；三边成比例。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知△ABC∽△DEF，AB=6，DE=9，BC=8，求EF。",
+    "response_levels": {
+      "gap": "出现典型错误：把任意两边写成比例，如AB/DE=BC/DF。（原因：没有按相似式字母顺序确定对应边，导致对应关系错位。）",
+      "partial": "能复述部分结论（如：相似三角形对应角相等、对应边成比例，相似式字母顺序决定对应关系。），但步骤不完整或缺少依据与检查。",
+      "full": "12；并能说明依据：由△ABC∽△DEF，对应边为AB↔DE，BC↔EF。；检查：6/9=2/3，8/12=2/3，两组对应边比值相等，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-080_01",
+        "pattern": "把任意两边写成比例，如AB/DE=BC/DF。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把任意两边写成比例，如AB/DE=BC/DF。",
+        "next_move": "先写出完整相似式，再按相同位置的字母列对应边比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-080_02",
+        "pattern": "认为两个三角形有两边成比例就一定相似。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为两个三角形有两边成比例就一定相似。",
+        "next_move": "检查成比例两边的夹角是否相等，再下相似结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-080_03",
+        "pattern": "把面积比直接写成相似比。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把面积比直接写成相似比。",
+        "next_move": "面积比等于相似比的平方，计算前先统一长度单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:2.2",
+      "page": 35,
+      "quote": "根据三角形相似的定义可知，相似三角形的对应角相等，对应边成比例。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.387
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:2.2",
+      "page": 35,
+      "quote": "根据三角形相似的定义可知，相似三角形的对应角相等，对应边成比例。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.531
+    }
+  ]
+}

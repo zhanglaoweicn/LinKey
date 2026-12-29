@@ -1,0 +1,188 @@
+{
+  "id": "physics-gap-010",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "电磁感应",
+  "title": "实验：探究感应电流方向的因素",
+  "definition": "用条形磁铁插入、拔出线圈，观察灵敏电流计指针偏转方向，探究感应电流方向与磁通量变化的关系，归纳出楞次定律。",
+  "key_points": [
+    "实验前先用已知方向的电流试触，确定电流方向与指针偏转方向的对应关系。",
+    "磁铁插入/拔出、N/S 极朝向不同，磁通量增大或减小，感应电流方向随之改变。",
+    "感应电流的磁场总要阻碍引起它的磁通量变化（增反减同）。",
+    "实验结论最后由楞次定律和右手螺旋定则共同表述。"
+  ],
+  "prerequisites": [
+    "physics-s058",
+    "physics-s086"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_physics-gap-010_01",
+      "step": "试触定标",
+      "detail": "用干电池串联保护电阻短暂试触，确认电流从哪个接线柱流入时指针向哪边偏。",
+      "visual": "circuit"
+    },
+    {
+      "id": "step_physics-gap-010_02",
+      "step": "插入磁铁",
+      "detail": "把 N 极或 S 极插入线圈，观察指针偏转方向，记录磁通量变化方向。",
+      "visual": "illustration"
+    },
+    {
+      "id": "step_physics-gap-010_03",
+      "step": "拔出/换极",
+      "detail": "改变插入/拔出或磁极方向，重复实验，记录不同情况下指针偏转方向。",
+      "visual": "table"
+    },
+    {
+      "id": "step_physics-gap-010_04",
+      "step": "归纳结论",
+      "detail": "用“增反减同”和右手螺旋定则判断感应电流磁场方向，归纳楞次定律。",
+      "visual": "flow"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_physics-gap-010_01",
+      "wrong": "不做试触就直接根据指针偏转判断电流方向。",
+      "why": "不知道电流计指针偏转方向与电流方向的对应关系。",
+      "fix": "实验前用已知方向电流试触确定对应关系并记录。"
+    },
+    {
+      "id": "mistake_physics-gap-010_02",
+      "wrong": "只看磁铁运动方向，不看原磁通量是增大还是减小。",
+      "why": "没有抓住“磁通量变化”这一本质。",
+      "fix": "先判断原磁场方向与磁通量增减，再用增反减同判断感应磁场方向。"
+    }
+  ],
+  "hints_ladder": [
+    "指针偏转方向一定等于电流方向吗？先怎么标定？",
+    "插入和拔出时，穿过线圈的磁通量分别怎么变？",
+    "感应电流的磁场要阻碍什么变化？"
+  ],
+  "example_problems": [
+    {
+      "id": "example_physics-gap-010_01",
+      "question": "把条形磁铁 N 极向下插入线圈，灵敏电流计指针向右偏；若把 N 极向下从线圈中拔出，指针大致向哪边偏？为什么？",
+      "answer": "向左偏。因为插入时磁通量增大、拔出时磁通量减小，感应电流方向相反。",
+      "steps": [
+        "N 极向下插入：穿过线圈向下的磁通量增大，感应电流磁场向上阻碍增大，指针向右偏。",
+        "N 极向下拔出：向下磁通量减小，感应电流磁场向下阻碍减小，感应电流方向与插入时相反。",
+        "电流方向相反，指针偏转方向相反，因此向左偏。"
+      ],
+      "check": "用楞次定律“增反减同”核对：插入→感应磁场向上；拔出→感应磁场向下，方向相反。",
+      "variants": [
+        "若改为 S 极向下插入线圈，指针偏转方向与 N 极插入时相同还是相反？（相反）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "illustration",
+    "flow"
+  ],
+  "source": "自写讲义；依据普通高中物理选择性必修第二册“电磁感应”探究实验；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能说明试触定标在实验中的作用",
+    "能记录并比较磁通量增大/减小时感应电流方向",
+    "能用楞次定律解释实验现象"
+  ],
+  "diagnostic": {
+    "prompt": "把条形磁铁 N 极向下插入线圈，灵敏电流计指针向右偏；若把 N 极向下从线圈中拔出，指针大致向哪边偏？为什么？",
+    "response_levels": {
+      "gap": "出现典型错误：不做试触就直接根据指针偏转判断电流方向。（原因：不知道电流计指针偏转方向与电流方向的对应关系。）",
+      "partial": "能复述部分结论（如：实验前先用已知方向的电流试触，确定电流方向与指针偏转方向的对应关系。），但步骤不完整或缺少依据与检查。",
+      "full": "向左偏。因为插入时磁通量增大、拔出时磁通量减小，感应电流方向相反。；并能说明依据：N 极向下插入：穿过线圈向下的磁通量增大，感应电流磁场向上阻碍增大，指针向右偏。；检查：用楞次定律“增反减同”核对：插入→感应磁场向上；拔出→感应磁场向下，方向相反。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-gap-010_01",
+        "pattern": "不做试触就直接根据指针偏转判断电流方向。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不做试触就直接根据指针偏转判断电流方向。",
+        "next_move": "实验前用已知方向电流试触确定对应关系并记录。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-gap-010_02",
+        "pattern": "只看磁铁运动方向，不看原磁通量是增大还是减小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看磁铁运动方向，不看原磁通量是增大还是减小。",
+        "next_move": "先判断原磁场方向与磁通量增减，再用增反减同判断感应磁场方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-s058",
+      "strength": "hard",
+      "reason": "实验探究的是电磁感应现象中感应电流方向与磁通量变化的关系。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "实验探究的是电磁感应现象中感应电流方向与磁通量变化的关系。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-s086",
+      "strength": "soft",
+      "reason": "实验结论用于归纳楞次定律，需与楞次定律表述对应。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "实验结论用于归纳楞次定律，需与楞次定律表述对应。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "感应电流方向",
+    "探究感应电流",
+    "磁铁插入",
+    "楞次定律",
+    "指针偏转",
+    "磁通量变化",
+    "增反减同"
+  ]
+}

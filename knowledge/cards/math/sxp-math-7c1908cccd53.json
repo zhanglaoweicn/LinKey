@@ -1,0 +1,187 @@
+{
+  "title": "正弦定理的求解：边角对应设比例求未知",
+  "definition": "在任意三角形中，边 a,b,c 分别对角 A,B,C，有 a/sinA=b/sinB=c/sinC，求解就是把已知边角与未知量放入同一比例链。",
+  "key_points": [
+    "先标边角对应：a对A，b对B，c对C，避免错配。",
+    "使用前提是已知一边及其对角，再配另一边或另一角。",
+    "求边时把比例化为“未知边=已知边×对应正弦比”。",
+    "求角时先算正弦值，再按内角和和大边对大角筛角。",
+    "比例链中同边对角必须在同一分母位置。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "标出对应关系",
+      "detail": "先画任意△ABC并标出a对A、b对B、c对C，圈出题目给出的边和角，确认是否有“一边及其对角”。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-7c1908cccd53_01"
+    },
+    {
+      "step": "写出比例链",
+      "detail": "把对应关系写成比例链a/sinA=b/sinB=c/sinC；只涉及两对边角时，取其中两项组成比例式。",
+      "visual": "formula",
+      "id": "step_sxp-math-7c1908cccd53_02"
+    },
+    {
+      "step": "确定保留哪两项",
+      "detail": "判断目标：求边就保留“已知边、已知角、未知边、未知角”；求角就保留含未知角的比例式。",
+      "visual": "flow",
+      "id": "step_sxp-math-7c1908cccd53_03"
+    },
+    {
+      "step": "求边代入计算",
+      "detail": "求边时由a/sinA=b/sinB交叉相乘并化系数，得b=a·sinB/sinA，再代入特殊角正弦值。",
+      "visual": "formula",
+      "id": "step_sxp-math-7c1908cccd53_04"
+    },
+    {
+      "step": "求角筛选可能值",
+      "detail": "求角时先算出sinX；在三角形内列出可能的角，再用内角和、大边对大角排除不合条件者。",
+      "visual": "flow",
+      "id": "step_sxp-math-7c1908cccd53_05"
+    },
+    {
+      "step": "回代检查",
+      "detail": "回代检验：各比值应相等，角度在0°到180°之间，内角和为180°，边长单位一致。",
+      "visual": "table",
+      "id": "step_sxp-math-7c1908cccd53_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把a/sinA=b/sinB错写成a/sinB=b/sinA。",
+      "why": "边和对角没有对应，正弦分母配错，后续结果会整体偏移。",
+      "fix": "先画图标a对A、b对B，再写a/sinA=b/sinB。",
+      "id": "mistake_sxp-math-7c1908cccd53_01"
+    },
+    {
+      "wrong": "求得sinB=1/2后直接写B=30°。",
+      "why": "在三角形内，正弦同值可能对应两个角，漏检会漏解或误判。",
+      "fix": "列出可能角，再用B<180°-A、内角和和大边对大角筛选。",
+      "id": "mistake_sxp-math-7c1908cccd53_02"
+    },
+    {
+      "wrong": "求b时从a/sinA=b/sinB直接写b=sinB/sinA。",
+      "why": "比值中的边长因子被漏掉，结果成了无量纲数。",
+      "fix": "先交叉相乘得a·sinB=b·sinA，再除以sinA，补齐a。",
+      "id": "mistake_sxp-math-7c1908cccd53_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确定已知的“边及其对角”是哪一对，再找未知量。",
+    "方法：把边角对应写进同一条正弦比例链，只保留含未知的一式。",
+    "关键步：求边先化出未知边，再代入；求角先算正弦值，最后用内角和与大边对大角筛角。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，A=30°，B=45°，a=8，求b（保留根号）。",
+      "answer": "b=8√2",
+      "steps": [
+        "标出边角对应：a对A，b对B，已知a=8、A=30°、B=45°。",
+        "写比例式a/sinA=b/sinB。两边乘sinB，得b=a·sinB/sinA。",
+        "代入：b=8×sin45°/sin30°=8×(√2/2)/(1/2)=8√2。"
+      ],
+      "check": "回代比例：a/sinA=8/(1/2)=16，b/sinB=8√2/(√2/2)=16；两者相等，边长单位一致。",
+      "variants": [
+        "在△ABC中，A=30°，B=60°，a=4，求b。（4√3）",
+        "在△ABC中，A=45°，B=30°，b=9，求a。（9√2）"
+      ],
+      "id": "example_sxp-math-7c1908cccd53_01"
+    },
+    {
+      "question": "在△ABC中，A=30°，a=5，b=5√3，求B和C。",
+      "answer": "B=60°，C=90°；或B=120°，C=30°。",
+      "steps": [
+        "标出对应：a对A，b对B；已知A=30°，a=5，b=5√3。",
+        "写比例式a/sinA=b/sinB。交叉相乘得a·sinB=b·sinA，两边除以a，得sinB=b·sinA/a。",
+        "代入：sinB=(5√3×sin30°)/5=(5√3×1/2)/5=√3/2。",
+        "三角形内B∈(0°,150°)，正弦为√3/2的角为60°或120°。",
+        "分别算C=180°-A-B：若B=60°，C=90°；若B=120°，C=30°。两种都满足A+B<180°且b>a对应B>A。"
+      ],
+      "check": "回代：5/sin30°=10；当B=60°，5√3/sin60°=10；当B=120°，5√3/sin120°=10。角均在(0°,180°)且内角和为180°。",
+      "variants": [
+        "在△ABC中，A=30°，a=6，b=6，求B和C。（B=30°，C=120°）",
+        "在△ABC中，A=45°，a=5，b=5，求B和C。（B=45°，C=90°）"
+      ],
+      "id": "example_sxp-math-7c1908cccd53_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据解三角形、必修第二册教材目录",
+  "id": "sxp-math-7c1908cccd53",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第11章 解三角形 · 11.2 正弦定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:11:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先标边角对应：a对A，b对B，c对C，避免错配。",
+    "能在题目情境中运用：使用前提是已知一边及其对角，再配另一边或另一角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，A=30°，B=45°，a=8，求b（保留根号）。",
+    "response_levels": {
+      "gap": "出现典型错误：把a/sinA=b/sinB错写成a/sinB=b/sinA。（原因：边和对角没有对应，正弦分母配错，后续结果会整体偏移。）",
+      "partial": "能复述部分结论（如：先标边角对应：a对A，b对B，c对C，避免错配。），但步骤不完整或缺少依据与检查。",
+      "full": "b=8√2；并能说明依据：标出边角对应：a对A，b对B，已知a=8、A=30°、B=45°。；检查：回代比例：a/sinA=8/(1/2)=16，b/sinB=8√2/(√2/2)=16；两者相等，边长单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7c1908cccd53_01",
+        "pattern": "把a/sinA=b/sinB错写成a/sinB=b/sinA。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a/sinA=b/sinB错写成a/sinB=b/sinA。",
+        "next_move": "先画图标a对A、b对B，再写a/sinA=b/sinB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7c1908cccd53_02",
+        "pattern": "求得sinB=1/2后直接写B=30°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求得sinB=1/2后直接写B=30°。",
+        "next_move": "列出可能角，再用B<180°-A、内角和和大边对大角筛选。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7c1908cccd53_03",
+        "pattern": "求b时从a/sinA=b/sinB直接写b=sinB/sinA。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：求b时从a/sinA=b/sinB直接写b=sinB/sinA。",
+        "next_move": "先交叉相乘得a·sinB=b·sinA，再除以sinA，补齐a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

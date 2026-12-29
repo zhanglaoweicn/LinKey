@@ -1,0 +1,184 @@
+{
+  "title": "用含字母的关系式描述并计算剩余水量：先找关系，再代入求值",
+  "definition": "把原有水量、每天用量和使用天数之间的关系写成含字母的式子，再把字母换成具体数求出剩余水量。",
+  "key_points": [
+    "先分清原有量、已经用量和剩余量。",
+    "每天用 b 升、用 c 天，共用 bc 升。",
+    "剩余量=原有量-已用量，有加入量再加回。",
+    "代入时要带单位，先乘除后加减。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "圈出已知量",
+      "detail": "读题时圈出原有水量、每天用量、使用天数，以及有没有倒出或加入。明确哪些量让水减少，哪些量让水增加。",
+      "visual": "labeled",
+      "id": "step_sxp-math-1d71c83f3df8_01"
+    },
+    {
+      "step": "画出水流过程",
+      "detail": "按“原有水量→减去一段时间用水量→加上补入水量→现在水量”画流程，数量变化会更清楚。",
+      "visual": "flow",
+      "id": "step_sxp-math-1d71c83f3df8_02"
+    },
+    {
+      "step": "写出关系式",
+      "detail": "若原有 a 升、每天用 b 升、用 c 天，则共用 b×c 升；没有补水时，剩余量写作 a-b×c 升。",
+      "visual": "formula",
+      "id": "step_sxp-math-1d71c83f3df8_03"
+    },
+    {
+      "step": "代入数值计算",
+      "detail": "把题目给的数代到字母位置，先算 b×c，再按从左到右处理加减，别把运算顺序打乱。",
+      "visual": "formula",
+      "id": "step_sxp-math-1d71c83f3df8_04"
+    },
+    {
+      "step": "写清答案单位",
+      "detail": "算出结果后补上“升”作单位，并读一遍答案，说明它表示现在桶里或水箱里的水量。",
+      "visual": "labeled",
+      "id": "step_sxp-math-1d71c83f3df8_05"
+    },
+    {
+      "step": "回代检查",
+      "detail": "无补水时，可用已用量+剩余量=原有量检查；有补水时，按题目顺序倒推一遍。",
+      "visual": "flow",
+      "id": "step_sxp-math-1d71c83f3df8_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 a-b×c 写成 a-b+c",
+      "why": "把表示天数的 c 当成要加的水量，符号理解错。",
+      "fix": "先算共用掉 b×c 升，再从原有量中减去。",
+      "id": "mistake_sxp-math-1d71c83f3df8_01"
+    },
+    {
+      "wrong": "算 80-5×6 时先算 80-5，得 450",
+      "why": "忽略乘减混合运算的顺序，把减法提前算了。",
+      "fix": "先算 5×6=30，再算 80-30=50。",
+      "id": "mistake_sxp-math-1d71c83f3df8_02"
+    },
+    {
+      "wrong": "求出 23 后只写 23，不写升",
+      "why": "水量结果需要单位，少单位会影响表达完整。",
+      "fix": "把答案写成 23 升，并在式子中标注单位。",
+      "id": "mistake_sxp-math-1d71c83f3df8_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找清楚题中哪个量是原有水量，哪些量会让水减少或增加。",
+    "方法：用字母表示每天用量和天数，先算一段时间内的用水总量，再合并到原有水量上。",
+    "关键步：把数值代进关系式后，先算乘法，再算加减，并检查剩余水量是否合理。"
+  ],
+  "example_problems": [
+    {
+      "question": "水箱里原有 a 升水，每天放出 b 升，连续放了 c 天。先用式子表示剩余水量，再求 a=65、b=7、c=6 时的剩余水量。",
+      "answer": "剩余水量为 a-b×c 升；当 a=65、b=7、c=6 时，剩余 23 升。",
+      "steps": [
+        "原有水量是 a 升，每天放 b 升，c 天共放 b×c 升。",
+        "剩余水量关系式为 a-b×c 升。",
+        "代入 a=65、b=7、c=6，先算 7×6=42。",
+        "再算 65-42=23，所以剩余 23 升。"
+      ],
+      "check": "7×6=42（升），42升+23升=65升；各步单位都是升，且剩余量没有超过原有水量。",
+      "variants": [
+        "水箱原有72升，每天放8升，放5天后剩多少升？（32升）",
+        "水箱原有90升，每天放6升，放7天后剩多少升？（48升）"
+      ],
+      "id": "example_sxp-math-1d71c83f3df8_01"
+    },
+    {
+      "question": "水桶里原有 m 升水，先倒出 n 升，后来又加入 p 升。先用式子表示现在的水量，再求 m=48、n=13、p=9 时现在有多少升水。",
+      "answer": "现在水量为 m-n+p 升；代入后现在有 44 升水。",
+      "steps": [
+        "倒出 n 升后，桶里有 m-n 升。",
+        "再加入 p 升，现在有 m-n+p 升。",
+        "代入 m=48、n=13、p=9，按从左到右算 48-13=35。",
+        "35+9=44，所以现在有 44 升水。"
+      ],
+      "check": "48升-13升=35升，35升+9升=44升；倒出后水量减少、加入后水量增加，数量和单位都合理。",
+      "variants": [
+        "桶中原有56升，倒出18升，又加入7升，现在有多少升？（45升）",
+        "桶中原有70升，倒出25升，又加入11升，现在有多少升？（56升）"
+      ],
+      "id": "example_sxp-math-1d71c83f3df8_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据数量关系的字母表示、六年级下册第三单元目录",
+  "id": "sxp-math-1d71c83f3df8",
+  "subject": "math",
+  "grade": "六年级下",
+  "chapter": "三 用字母表示数量关系（二） · 用字母表示数量关系（二）",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 14:14:46",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先分清原有量、已经用量和剩余量。",
+    "能在题目情境中运用：每天用 b 升、用 c 天，共用 bc 升。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "水箱里原有 a 升水，每天放出 b 升，连续放了 c 天。先用式子表示剩余水量，再求 a=65、b=7、c=6 时的剩余水量。",
+    "response_levels": {
+      "gap": "出现典型错误：把 a-b×c 写成 a-b+c（原因：把表示天数的 c 当成要加的水量，符号理解错。）",
+      "partial": "能复述部分结论（如：先分清原有量、已经用量和剩余量。），但步骤不完整或缺少依据与检查。",
+      "full": "剩余水量为 a-b×c 升；当 a=65、b=7、c=6 时，剩余 23 升。；并能说明依据：原有水量是 a 升，每天放 b 升，c 天共放 b×c 升。；检查：7×6=42（升），42升+23升=65升；各步单位都是升，且剩余量没有超过原有水量。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1d71c83f3df8_01",
+        "pattern": "把 a-b×c 写成 a-b+c",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 a-b×c 写成 a-b+c",
+        "next_move": "先算共用掉 b×c 升，再从原有量中减去。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1d71c83f3df8_02",
+        "pattern": "算 80-5×6 时先算 80-5，得 450",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算 80-5×6 时先算 80-5，得 450",
+        "next_move": "先算 5×6=30，再算 80-30=50。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1d71c83f3df8_03",
+        "pattern": "求出 23 后只写 23，不写升",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求出 23 后只写 23，不写升",
+        "next_move": "把答案写成 23 升，并在式子中标注单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

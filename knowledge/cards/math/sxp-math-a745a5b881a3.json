@@ -1,0 +1,202 @@
+{
+  "title": "复平面表示与模距离：用坐标看复数、用模算距离",
+  "definition": "复数 z=a+bi 可用复平面中的点 (a,b) 或向量 OZ 表示，模 |z| 是 O 到 Z 的距离，|z1-z2| 是对应两点间的距离。",
+  "key_points": [
+    "实部作横坐标，虚部作纵坐标，复数与点一一对应。",
+    "模 |a+bi|=√(a²+b²)，表示到原点的距离。",
+    "两点距离用 |z1-z2|，先分别减实部、虚部再平方开方。",
+    " |z-z0|=r 表示以 z0 对应点为圆心、半径 r 的圆。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立对应关系",
+      "detail": "把 z=a+bi 的 a 放在横轴、b 放在纵轴，得到点 Z(a,b)；同时可看成从原点指向 Z 的向量，建立代数与图形的对应。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a745a5b881a3_01"
+    },
+    {
+      "step": "梳理解题流程",
+      "detail": "按复数→实部与虚部→点或向量的顺序梳理信息，读题时先标出 a、b，再决定求点、模还是两点距离。",
+      "visual": "flow",
+      "id": "step_sxp-math-a745a5b881a3_02"
+    },
+    {
+      "step": "理解模公式",
+      "detail": "由点 Z(a,b) 到原点的距离用勾股定理得到 |z|=√(a²+b²)，所以模一定非负，计算时先平方再开方。",
+      "visual": "formula",
+      "id": "step_sxp-math-a745a5b881a3_03"
+    },
+    {
+      "step": "推出距离公式",
+      "detail": "若 z1=a1+b1i，z2=a2+b2i，则 z1-z2=(a1-a2)+(b1-b2)i，故两点距离为 |z1-z2|=√((a1-a2)²+(b1-b2)²)。",
+      "visual": "formula",
+      "id": "step_sxp-math-a745a5b881a3_04"
+    },
+    {
+      "step": "识别简单轨迹",
+      "detail": "式子 |z-z0|=r 中，z0 决定圆心，r 决定半径；先改写为 z-圆心复数，再按模公式转成圆的标准方程。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a745a5b881a3_05"
+    },
+    {
+      "step": "形成检查习惯",
+      "detail": "解题按四步走：写坐标、作差或取模、代数化简、回到几何语言表述；结尾检查符号、半径正负和开方是否遗漏。",
+      "visual": "flow",
+      "id": "step_sxp-math-a745a5b881a3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 z=3-2i 的对应点写成 (3,2)。",
+      "why": "忽略虚部前面的负号，把坐标写成虚部的绝对值。",
+      "fix": "点坐标是 (实部,虚部)，所以应写成 (3,-2)。",
+      "id": "mistake_sxp-math-a745a5b881a3_01"
+    },
+    {
+      "wrong": "算 |1+2i| 时写成 1+2=3。",
+      "why": "把模误解为实部与虚部直接相加。",
+      "fix": "用模公式：|1+2i|=√(1²+2²)=√5。",
+      "id": "mistake_sxp-math-a745a5b881a3_02"
+    },
+    {
+      "wrong": "求 |z1-z2| 时只让实部相减。",
+      "why": "漏掉虚部差，导致距离只剩横向变化。",
+      "fix": "先作复数差，再把实部差和虚部差一起平方求和。",
+      "id": "mistake_sxp-math-a745a5b881a3_03"
+    }
+  ],
+  "hints_ladder": [
+    "先把每个复数拆成实部和虚部，把代数问题转成复平面上的坐标问题。",
+    "求模就把实部、虚部分别平方后相加再开方；求两点距离先作复数差。",
+    "列差时务必按实部对实部、虚部对虚部，最后检查符号和开方是否被漏写。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 z1=2+3i，z2=-1-i，求它们对应的点坐标、|z1| 和 |z1-z2|。",
+      "answer": "Z1(2,3)，Z2(-1,-1)，|z1|=√13，|z1-z2|=5。",
+      "steps": [
+        "由实部、虚部读出坐标：z1 对应 Z1(2,3)，z2 对应 Z2(-1,-1)。",
+        "求模：|z1|=√(2²+3²)=√(4+9)=√13。",
+        "作差：z1-z2=(2+3i)-(-1-i)=(2+1)+(3+1)i=3+4i。",
+        "取模：|z1-z2|=√(3²+4²)=√(9+16)=√25=5。"
+      ],
+      "check": "验算：两点坐标差为 (3,4)，距离为 5；结果非负，且与复数差的模一致。",
+      "variants": [
+        "若 z=4-3i，则对应点为__，|z|=__。((4,-3)，5)",
+        "若 z1=1+2i，z2=4-2i，则 |z1-z2|=__。(5)"
+      ],
+      "id": "example_sxp-math-a745a5b881a3_01"
+    },
+    {
+      "question": "设复数 z=x+yi 满足 |z-(1-2i)|=3，说明它表示什么图形，并判断 z=4-2i 是否满足。",
+      "answer": "表示以 (1,-2) 为圆心、3 为半径的圆；z=4-2i 满足条件。",
+      "steps": [
+        "先把括号内看成差：z-(1-2i)=(x-1)+(y+2)i。",
+        "由模公式得 √((x-1)²+(y+2)²)=3。",
+        "两边平方得 (x-1)²+(y+2)²=9，所以圆心为 (1,-2)，半径为 3。",
+        "代入 z=4-2i：|(4-2i)-(1-2i)|=|3|=3，与半径相等。"
+      ],
+      "check": "验算：点 (4,-2) 到圆心 (1,-2) 的距离为 √((4-1)²+0²)=3，与半径 3 一致。",
+      "variants": [
+        "若 |z+2-i|=4，则圆心为__，半径为__。((-2,1)，4)",
+        "点 (1,0) 是否在例题的圆上？不在。"
+      ],
+      "id": "example_sxp-math-a745a5b881a3_02"
+    },
+    {
+      "question": "已知 z=x+3i，且 |z|=5，求实数 x。",
+      "answer": "x=4 或 x=-4。",
+      "steps": [
+        "由 z=x+3i 得 |z|=√(x²+3²)。",
+        "根据条件 |z|=5，列方程 √(x²+9)=5。",
+        "两边平方：x²+9=25。",
+        "移项：x²=25-9=16。",
+        "开方：x=±4。"
+      ],
+      "check": "代回：√(4²+3²)=5，√((-4)²+3²)=5，两个值都满足原条件。",
+      "variants": [
+        "若 z=x+4i 且 |z|=5，求 x。(x=±3)",
+        "若 z=-2+yi 且 |z|=√13，求 y。(y=±3)"
+      ],
+      "id": "example_sxp-math-a745a5b881a3_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据复数的几何意义、必修第二册教材目录",
+  "id": "sxp-math-a745a5b881a3",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第12章 复数 · 12.3 复数的几何意义",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:40:01",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：实部作横坐标，虚部作纵坐标，复数与点一一对应。",
+    "能在题目情境中运用：模 |a+bi|=√(a²+b²)，表示到原点的距离。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 z1=2+3i，z2=-1-i，求它们对应的点坐标、|z1| 和 |z1-z2|。",
+    "response_levels": {
+      "gap": "出现典型错误：把 z=3-2i 的对应点写成 (3,2)。（原因：忽略虚部前面的负号，把坐标写成虚部的绝对值。）",
+      "partial": "能复述部分结论（如：实部作横坐标，虚部作纵坐标，复数与点一一对应。），但步骤不完整或缺少依据与检查。",
+      "full": "Z1(2,3)，Z2(-1,-1)，|z1|=√13，|z1-z2|=5。；并能说明依据：由实部、虚部读出坐标：z1 对应 Z1(2,3)，z2 对应 Z2(-1,-1)。；检查：验算：两点坐标差为 (3,4)，距离为 5；结果非负，且与复数差的模一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a745a5b881a3_01",
+        "pattern": "把 z=3-2i 的对应点写成 (3,2)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 z=3-2i 的对应点写成 (3,2)。",
+        "next_move": "点坐标是 (实部,虚部)，所以应写成 (3,-2)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a745a5b881a3_02",
+        "pattern": "算 |1+2i| 时写成 1+2=3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算 |1+2i| 时写成 1+2=3。",
+        "next_move": "用模公式：|1+2i|=√(1²+2²)=√5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a745a5b881a3_03",
+        "pattern": "求 |z1-z2| 时只让实部相减。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：求 |z1-z2| 时只让实部相减。",
+        "next_move": "先作复数差，再把实部差和虚部差一起平方求和。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

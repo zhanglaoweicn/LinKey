@@ -1,0 +1,234 @@
+{
+  "title": "一周期内的正弦方程与不等式：换元定位与图象读数",
+  "definition": "在给定的一个正弦周期内，把含正弦的方程或不等式先化成 sin t 与常数的关系，再用单位圆或正弦曲线读出 t 的解并回代求 x。",
+  "key_points": [
+    "先定 x 的周期区间，如 0≤x<2π 或题目指定区间。",
+    "方程先移项、合并、化系数，化成 sin t=k。",
+    "同除负数时不等号反向，再写成 sin t 与 k 比较。",
+    "用单位圆或曲线读数，最后回代 t=ωx+φ 求 x。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定区间并换元",
+      "detail": "先圈出题目给定的一个周期区间，明确端点是否取到；设 t=ωx+φ，并把 x 的区间同步换成 t 的区间。",
+      "visual": "flow",
+      "id": "step_sxp-math-9244c0fe53e1_01"
+    },
+    {
+      "step": "整理代数式",
+      "detail": "对方程或不等式做代数整理：先移项，再合并同类项，最后化 sin 前的系数；若同除负数，不等号要反向。",
+      "visual": "formula",
+      "id": "step_sxp-math-9244c0fe53e1_02"
+    },
+    {
+      "step": "定位基准值",
+      "detail": "把 t 看成单位圆上点的纵坐标或正弦曲线上的高度，先标出 sin t=k 的基准角，再判断等高或高低区域。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-9244c0fe53e1_03"
+    },
+    {
+      "step": "方程取边界角",
+      "detail": "方程关注边界角：一周期内通常找两个对称位置；若区间端点取到，要检查端点是否也是解。",
+      "visual": "plot",
+      "id": "step_sxp-math-9244c0fe53e1_04"
+    },
+    {
+      "step": "不等式取弧段",
+      "detail": "不等式关注弧段或曲线在目标水平线上方、下方的位置，写成区间时用开闭括号对应等号是否成立。",
+      "visual": "number-line",
+      "id": "step_sxp-math-9244c0fe53e1_05"
+    },
+    {
+      "step": "回代并验算",
+      "detail": "把每个 t 解或 t 区间代回 t=ωx+φ，解出 x；最后代回原式，确认满足原区间和原不等号。",
+      "visual": "flow",
+      "id": "step_sxp-math-9244c0fe53e1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 sin x=1/2 就只写 x=π/6。",
+      "why": "一个周期内正弦同一正值常对应两个角，漏掉对称解。",
+      "fix": "先画单位圆或图象，检查同周期内另一解。",
+      "id": "mistake_sxp-math-9244c0fe53e1_01"
+    },
+    {
+      "wrong": "把 -2sin x≥-1 同除 -2 后仍写 sin x≥1/2。",
+      "why": "不等式两边同除负数时，不等号方向必须反向。",
+      "fix": "同除 -2 时改为 sin x≤1/2。",
+      "id": "mistake_sxp-math-9244c0fe53e1_02"
+    },
+    {
+      "wrong": "设 t=2x+π/6 后直接在 0≤t<2π 中求 t。",
+      "why": "题目给的是 x 的区间，换元后 t 的区间要同步变换。",
+      "fix": "先由 x 区间算出 t 区间，再在其中读数。",
+      "id": "mistake_sxp-math-9244c0fe53e1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清 x 的取值区间，别把所有周期的答案混进来。",
+    "方法：把 sin 后面的整体记为 t，先整理成 sin t 与常数比较。",
+    "关键步：先换算 t 的范围，再在单位圆或正弦曲线上找对应弧段。"
+  ],
+  "example_problems": [
+    {
+      "question": "在 0≤x<2π 上解方程 2sin(x+π/6)-1=0。",
+      "answer": "x=0 或 x=2π/3",
+      "steps": [
+        "原式为 2sin(x+π/6)-1=0。移项，得 2sin(x+π/6)=1。",
+        "两边同除 2，得 sin(x+π/6)=1/2。",
+        "设 t=x+π/6。由 0≤x<2π，得 π/6≤t<13π/6。",
+        "在单位圆或正弦曲线上，sin t=1/2 对应 t=π/6 或 t=5π/6；t=13π/6 不在范围内。",
+        "回代：x=t-π/6，所以 x=0 或 x=2π/3。"
+      ],
+      "check": "代回：x=0 时 2sin(π/6)-1=0；x=2π/3 时 2sin(5π/6)-1=0；两个 x 都在 [0,2π) 内。",
+      "variants": [
+        "变式：在 0≤x<2π 上解 2sin(x+π/6)+1=0（答案：x=π 或 x=5π/3）",
+        "变式：在 0≤x<2π 上解 2sin(x-π/4)-1=0（答案：x=5π/12 或 x=13π/12）"
+      ],
+      "id": "example_sxp-math-9244c0fe53e1_01"
+    },
+    {
+      "question": "在 0≤x<2π 上解不等式 -2sin x+1≥0。",
+      "answer": "x∈[0,π/6]∪[5π/6,2π)",
+      "steps": [
+        "原式为 -2sin x+1≥0。移项，得 -2sin x≥-1。",
+        "两边同除 -2，不等号反向，得 sin x≤1/2。",
+        "在 0≤x<2π 内，sin x=1/2 的分界点是 x=π/6 和 x=5π/6。",
+        "看正弦曲线：在 0≤x≤π/6 与 5π/6≤x<2π 时，曲线不高于 y=1/2。",
+        "所以解集为 [0,π/6]∪[5π/6,2π)。"
+      ],
+      "check": "取 x=0，左边为 1≥0；取 x=π/2，左边为 -1<0；x=π/6、5π/6 时等号成立，端点 2π 不取。",
+      "variants": [
+        "变式：在 0≤x<2π 上解 -2sin x+1<0（答案：x∈(π/6,5π/6)）",
+        "变式：在 0≤x<2π 上解 2sin x-1≥0（答案：x∈[π/6,5π/6]）"
+      ],
+      "id": "example_sxp-math-9244c0fe53e1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "number-line",
+    "plot"
+  ],
+  "source": "自写讲义；依据<三角函数的图象与性质>、<普通高中教科书·数学必修第一册·第五章 三角函数>",
+  "id": "sxp-math-9244c0fe53e1",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:47:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 1.781,
+        "quote": "前面给出了三角函数的定义，如何从定义出发研究这个函数呢？类比已有的研究方法，可以先画出函数图象，通过观察图象的特征，获得函数性质的一些结论。我们知道，单位圆上任意一点在圆周上旋转一周就回到原来的位置，这一现象可以用公式$$\\sin (x \\pm 2 \\pi) = \\sin x, \\cos (x \\pm 2 \\pi) = \\cos x（p.203）$$\\sin (- x) = - \\sin x, \\cos (- x) = \\cos x$$得到. 所以正弦函数是奇函数，余弦函数是偶函数.思考知道一个函数具有周期性和奇偶…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.6",
+        "section_title": "5.6 函数  $ y = A \\sin(\\omega x + \\varphi) $",
+        "pages": [
+          238,
+          248
+        ],
+        "score": 1.753,
+        "quote": "思考你能总结一下从正弦函数图象出发，通过图象变换得到 $ y = A\\sin (\\omega x + \\varphi) (A > 0, \\omega > 0) $ 图象的过程与方法吗？一般地，函数 $ y = A \\sin (\\omega x + \\varphi) (A > 0, \\omega > 0) $ 的图象，可以用下面的方法得到：先画出函数 $ y = \\sin x $ 的图象；（p.243）再把正弦曲线向左（或右）平移 $ |\\varphi| $ 个单位长度，得到函数 $ y = \\sin (x + \\v…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定 x 的周期区间，如 0≤x<2π 或题目指定区间。",
+    "能在题目情境中运用：方程先移项、合并、化系数，化成 sin t=k。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在 0≤x<2π 上解方程 2sin(x+π/6)-1=0。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 sin x=1/2 就只写 x=π/6。（原因：一个周期内正弦同一正值常对应两个角，漏掉对称解。）",
+      "partial": "能复述部分结论（如：先定 x 的周期区间，如 0≤x<2π 或题目指定区间。），但步骤不完整或缺少依据与检查。",
+      "full": "x=0 或 x=2π/3；并能说明依据：原式为 2sin(x+π/6)-1=0。移项，得 2sin(x+π/6)=1。；检查：代回：x=0 时 2sin(π/6)-1=0；x=2π/3 时 2sin(5π/6)-1=0；两个 x 都在 [0,2π) 内。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9244c0fe53e1_01",
+        "pattern": "看到 sin x=1/2 就只写 x=π/6。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到 sin x=1/2 就只写 x=π/6。",
+        "next_move": "先画单位圆或图象，检查同周期内另一解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9244c0fe53e1_02",
+        "pattern": "把 -2sin x≥-1 同除 -2 后仍写 sin x≥1/2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 -2sin x≥-1 同除 -2 后仍写 sin x≥1/2。",
+        "next_move": "同除 -2 时改为 sin x≤1/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9244c0fe53e1_03",
+        "pattern": "设 t=2x+π/6 后直接在 0≤t<2π 中求 t。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设 t=2x+π/6 后直接在 0≤t<2π 中求 t。",
+        "next_move": "先由 x 区间算出 t 区间，再在其中读数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.4",
+      "page": 203,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.4 三角函数的图象与性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.781,
+      "review": "mapped"
+    }
+  ]
+}

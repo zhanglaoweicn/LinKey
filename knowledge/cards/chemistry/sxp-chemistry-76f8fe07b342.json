@@ -1,0 +1,185 @@
+{
+  "title": "含杂质原料的冶炼计算：先化纯再套质量比",
+  "definition": "含杂质原料的冶炼计算，是先把原料质量按纯度折算为有效成分质量，再用炼铁方程式质量比求铁、还原剂或原料用量的方法。",
+  "key_points": [
+    "纯量=原料总量×有效成分质量分数；总量=纯量÷质量分数。",
+    "杂质若注明不反应，就不进入方程式质量比。",
+    "方程式质量比=系数×相对分子质量或相对原子质量之比。",
+    "本反应 Fe2O3 + 3CO —高温→ 2Fe + 3CO2 的质量比为160:84:112:132。",
+    "答案单位与题设一致，含铁结果的纯量关系要再核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别原料中的“纯”和“杂”",
+      "detail": "先读题圈出原料总质量、有效成分质量分数和杂质是否反应。计算只让有效成分进入反应，杂质质量不参与生成铁的质量比。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-76f8fe07b342_01"
+    },
+    {
+      "step": "写准炼铁反应与质量比",
+      "detail": "赤铁矿主要成分按 Fe2O3 处理：Fe2O3 + 3CO —高温→ 2Fe + 3CO2。相对质量依次为160、84、112、132，反应前后均为244。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-76f8fe07b342_02"
+    },
+    {
+      "step": "借图示理解还原过程",
+      "detail": "用 molecule-3d 查看 CO 分子，明确一个 CO 分子含1个碳原子和1个氧原子；在反应中 CO 夺取氧化铁中的氧，配平方程式已给出计量关系。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-76f8fe07b342_03"
+    },
+    {
+      "step": "建立四步计算路线",
+      "detail": "总量×质量分数→纯 Fe2O3 质量；纯 Fe2O3÷160得到“份数”；份数×目标物质对应质量即得纯量；若求原料总量，最后除以质量分数。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-76f8fe07b342_04"
+    },
+    {
+      "step": "示范正向求生成物",
+      "detail": "若样品200 g、Fe2O3 占72%，纯 Fe2O3 为144 g。由160份 Fe2O3 生成112份 Fe，可得 m(Fe)=144×112÷160=100.8 g。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-76f8fe07b342_05"
+    },
+    {
+      "step": "示范逆向求原料并检查",
+      "detail": "若已知铁的质量，先用112份 Fe 对应160份 Fe2O3 求纯量，再除以矿石中 Fe2O3 的质量分数。最后看总量是否大于纯量、单位是否统一。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-76f8fe07b342_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把矿石总质量直接当作 Fe2O3 质量代入比例",
+      "why": "题目给的是混合物，杂质注明不反应时不属于有效成分。",
+      "fix": "先算 m(Fe2O3)=m(矿石)×质量分数。",
+      "id": "mistake_sxp-chemistry-76f8fe07b342_01"
+    },
+    {
+      "wrong": "把 Fe2O3 与 Fe 的质量比写成160:56",
+      "why": "忽略了生成物 Fe 前的系数2，1个 Fe2O3 对应2个 Fe。",
+      "fix": "写成160:(2×56)=160:112。",
+      "id": "mistake_sxp-chemistry-76f8fe07b342_02"
+    },
+    {
+      "wrong": "已知纯 Fe2O3 质量后，再乘质量分数求矿石质量",
+      "why": "这是把纯量当成总量处理，结果会偏小。",
+      "fix": "由纯量求总量用除法：m(矿石)=m(Fe2O3)÷质量分数。",
+      "id": "mistake_sxp-chemistry-76f8fe07b342_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目给的是矿石总量、Fe2O3纯量，还是生成铁的质量；圈出质量分数。",
+    "凡是不反应的杂质先剔除，只把 Fe2O3 的质量代入炼铁方程式的比例。",
+    "写准 Fe2O3 + 3CO —高温→ 2Fe + 3CO2，抓住160份 Fe2O3 对应112份 Fe，再按所求对象乘或除质量分数。"
+  ],
+  "example_problems": [
+    {
+      "question": "某赤铁矿样品中 Fe2O3 的质量分数为80%，杂质不参加反应。若用足量 CO 还原，理论上得到112 t铁，需要这种样品多少吨？",
+      "answer": "200 t",
+      "steps": [
+        "Fe2O3 + 3CO —高温→ 2Fe + 3CO2；质量比 Fe2O3:Fe=160:112。",
+        "设需样品 x t，则纯 Fe2O3 的质量为0.80x t。",
+        "先求纯 Fe2O3：112 t×160/112=160 t；再求样品：160 t÷0.80=200 t。"
+      ],
+      "check": "200 t×80%=160 t Fe2O3；160 t×112/160=112 t Fe，单位仍为 t。",
+      "variants": [
+        "若样品中 Fe2O3 的质量分数为64%，要得到56 t铁，需样品多少吨？（125 t）",
+        "若该样品有250 t，理论上可得到铁多少吨？（140 t）"
+      ],
+      "id": "example_sxp-chemistry-76f8fe07b342_01"
+    },
+    {
+      "question": "取200 g某赤铁矿样品，测得 Fe2O3 质量分数为72%，杂质不反应。足量 CO 完全反应时，最多生成铁多少克？消耗 CO 多少克？",
+      "answer": "生成 Fe 100.8 g，消耗 CO 75.6 g",
+      "steps": [
+        "纯 Fe2O3 质量=200 g×72%=144 g。",
+        "方程式 Fe2O3 + 3CO —高温→ 2Fe + 3CO2 的质量比为160:84:112:132。",
+        "m(Fe)=144 g×112/160=100.8 g；m(CO)=144 g×84/160=75.6 g。"
+      ],
+      "check": "反应物质量=144 g+75.6 g=219.6 g；生成 CO2=144 g×132/160=118.8 g，产物质量=100.8 g+118.8 g=219.6 g，符合质量守恒。",
+      "variants": [
+        "若样品250 g、Fe2O3 质量分数80%，最多生成铁多少克？（140 g）",
+        "若生成铁56 g，参加反应的 Fe2O3 质量为多少克？（80 g）"
+      ],
+      "id": "example_sxp-chemistry-76f8fe07b342_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "table"
+  ],
+  "source": "自写讲义；依据物质的化学变化与金属资源利用、九年级上册化学目录",
+  "id": "sxp-chemistry-76f8fe07b342",
+  "subject": "chemistry",
+  "grade": "九年级上",
+  "chapter": "第6章 金属资源综合利用 · 第1节 金属矿物及铁的冶炼",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 03:40:27",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：纯量=原料总量×有效成分质量分数；总量=纯量÷质量分数。",
+    "能在题目情境中运用：杂质若注明不反应，就不进入方程式质量比。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某赤铁矿样品中 Fe2O3 的质量分数为80%，杂质不参加反应。若用足量 CO 还原，理论上得到112 t铁，需要这种样品多少吨？",
+    "response_levels": {
+      "gap": "出现典型错误：把矿石总质量直接当作 Fe2O3 质量代入比例（原因：题目给的是混合物，杂质注明不反应时不属于有效成分。）",
+      "partial": "能复述部分结论（如：纯量=原料总量×有效成分质量分数；总量=纯量÷质量分数。），但步骤不完整或缺少依据与检查。",
+      "full": "200 t；并能说明依据：Fe2O3 + 3CO —高温→ 2Fe + 3CO2；质量比 Fe2O3:Fe=160:112。；检查：200 t×80%=160 t Fe2O3；160 t×112/160=112 t Fe，单位仍为 t。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-76f8fe07b342_01",
+        "pattern": "把矿石总质量直接当作 Fe2O3 质量代入比例",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把矿石总质量直接当作 Fe2O3 质量代入比例",
+        "next_move": "先算 m(Fe2O3)=m(矿石)×质量分数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-76f8fe07b342_02",
+        "pattern": "把 Fe2O3 与 Fe 的质量比写成160:56",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 Fe2O3 与 Fe 的质量比写成160:56",
+        "next_move": "写成160:(2×56)=160:112。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-76f8fe07b342_03",
+        "pattern": "已知纯 Fe2O3 质量后，再乘质量分数求矿石质量",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知纯 Fe2O3 质量后，再乘质量分数求矿石质量",
+        "next_move": "由纯量求总量用除法：m(矿石)=m(Fe2O3)÷质量分数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "title": "零点存在与唯一性：端点异号判存在，单调性判唯一",
+  "definition": "若函数在闭区间上连续且两端函数值异号，则开区间内至少有一个零点；再配合该函数在此区间严格单调，就能判定零点唯一。",
+  "key_points": [
+    "先确认连续：多项式、指数函数、对数函数在定义域内图象不断开。",
+    "端点异号只保证至少一个零点，不能直接推出唯一。",
+    "唯一性常靠单调性：严格增或严格减时，同一函数值只出现一次。",
+    "选区间要让端点值易算且异号；必要时先列表试探。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "把方程g(x)=h(x)改写为F(x)=g(x)-h(x)。方程的根就是F的零点，研究横坐标即可。",
+      "visual": "formula",
+      "id": "step_sxp-math-ff5ab801108b_01"
+    },
+    {
+      "step": 2,
+      "detail": "在选定区间内先确认函数有定义，图象不断开。多项式处处可用；含对数时先看真数为正。",
+      "visual": "flow",
+      "id": "step_sxp-math-ff5ab801108b_02"
+    },
+    {
+      "step": 3,
+      "detail": "试取易算端点，算F(a)、F(b)。若一正一负，就把零点锁定在(a,b)，否则换端点或分区间。",
+      "visual": "table",
+      "id": "step_sxp-math-ff5ab801108b_03"
+    },
+    {
+      "step": 4,
+      "detail": "满足连续且端点异号时，可断定(a,b)内至少有一个零点。注意这里是“至少一个”，不是“只有一个”。",
+      "visual": "plot",
+      "id": "step_sxp-math-ff5ab801108b_04"
+    },
+    {
+      "step": 5,
+      "detail": "再看单调性：若F在(a,b)严格增或严格减，图象不会在同一高度出现两次，零点至多一个。",
+      "visual": "flow",
+      "id": "step_sxp-math-ff5ab801108b_05"
+    },
+    {
+      "step": 6,
+      "detail": "答题按顺序写：定义域与连续、F(a)F(b)<0、单调性、结论“在(a,b)内唯一零点”。",
+      "visual": "formula",
+      "id": "step_sxp-math-ff5ab801108b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到f(a)f(b)<0就写“只有一个零点”。",
+      "why": "异号只保证图象至少一次穿过x轴，但可能穿过多次，不能排除多个零点。",
+      "fix": "补证严格单调，或把区间分细后分别判断。",
+      "id": "mistake_sxp-math-ff5ab801108b_01"
+    },
+    {
+      "wrong": "不检查定义域，直接在含对数的区间两端代入。",
+      "why": "无定义的点不能作为端点，也不能谈整段连续。",
+      "fix": "先求定义域，端点与区间都必须落在定义域内。",
+      "id": "mistake_sxp-math-ff5ab801108b_02"
+    },
+    {
+      "wrong": "把f(a)>0、f(b)>0也说成异号，从而断定有零点。",
+      "why": "同号端点不满足异号判据，无法用该定理给出存在结论。",
+      "fix": "换端点；若已知单调且端点同号，也不能据此断定有零点。",
+      "id": "mistake_sxp-math-ff5ab801108b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把方程或实际量改写成F(x)=0，明确要找的是F的零点。",
+    "方法：在定义域内找连续区间，再试端点符号；唯一性从单调性入手。",
+    "关键步：写出F(a)F(b)<0后，只说“至少一个”；要补上严格单调才谈唯一。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：讨论函数f(x)=2^x+x-3的零点情况，指出零点个数与所在区间，并求出零点。",
+      "answer": "有且只有一个零点，零点为x=1，位于(0,2)内。",
+      "steps": [
+        "令f(x)=2^x+x-3；指数式与一次式在实数范围内都有定义且图象连续。",
+        "算端点：f(0)=1+0-3=-2<0，f(2)=4+2-3=3>0。",
+        "结合连续性，端点异号说明f在(0,2)内至少有一个零点。",
+        "因为2^x严格增，x也严格增，所以f严格增，零点至多一个。",
+        "再算f(1)=2+1-3=0，所以唯一零点就是x=1。"
+      ],
+      "check": "代入得2^1+1-3=0；f(0)<0、f(2)>0与1∈(0,2)一致；严格增排除第二个零点。",
+      "variants": [
+        "变式：若f(x)=2^x+x-2，判断零点个数与所在区间。（有且只有一个零点，在(0,1)内）"
+      ],
+      "id": "example_sxp-math-ff5ab801108b_01"
+    },
+    {
+      "question": "自编题：判断函数f(x)=log_2 x+x-4的零点个数，并指出它所在的整数端点区间。",
+      "answer": "在(2,3)内有且只有一个零点。",
+      "steps": [
+        "定义域为x>0；log_2 x与x在(0,+∞)上连续，所以f连续。",
+        "算左端点：f(2)=log_2 2+2-4=1+2-4=-1<0。",
+        "算右端点：f(3)=log_2 3+3-4=log_2 3-1>0，因为3>2且log_2 x递增。",
+        "端点异号，结合连续性可知f在(2,3)内至少有一个零点。",
+        "log_2 x严格增，x严格增，所以f严格增，零点至多一个，故零点唯一。"
+      ],
+      "check": "log_2 2=1，log_2 3>1；端点符号一负一正；严格增保证唯一。",
+      "variants": [
+        "变式：把常数4改为5，判断f(x)=log_2 x+x-5的零点所在整数端点区间。（在(2,4)内且唯一；f(2)=-2，f(4)=1）"
+      ],
+      "id": "example_sxp-math-ff5ab801108b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot",
+    "table"
+  ],
+  "source": "自写讲义；依据函数的应用（二）、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数·4.5 函数的应用（二）",
+  "id": "sxp-math-ff5ab801108b",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:03:23",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.4",
+        "section_title": "4.5 函数的应用（二）",
+        "pages": [
+          149,
+          174
+        ],
+        "score": 2.066,
+        "quote": "同样地，$f(-2)f(0) < 0$ ，函数 $f(x) = x^2 - 2x - 3$ 在 $(-2, 0)$ 内有零点 $x = -1$ ，它是方程 $x^2 - 2x - 3 = 0$ 的另一个根。一般地，我们有：函数零点存在定理 如果函数 $ y = f(x) $ 在区间 $[a, b]$ 上的图象是一条连续不断的曲线，且有 $ f(a)f(b) < 0 $，那么，函数 $ y = f(x) $ 在区间 $(a, b)$ 内至少有一个零点，即存在 $ c \\in (a, b) $，使得 $ f(c) =…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 1.848,
+        "quote": "根据指数与对数的关系，由 $ y = \\left(\\frac{1}{2}\\right)^{\\frac{x}{5730}} (x \\geqslant 0) $ 得到 $ x = \\log_{5\\frac{1}{739}\\frac{x}{\\sqrt{\\frac{1}{2}}}} y (0 < y \\leqslant 1) $. 如图4.4-1，过 $ y $ 轴正半轴上任意一点 $ (0, y_0) (0 < y_0 \\leqslant 1) $ 作 $ x $ 轴的平行线，与 $ y = \\left(\\frac{1}…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认连续：多项式、指数函数、对数函数在定义域内图象不断开。",
+    "能在题目情境中运用：端点异号只保证至少一个零点，不能直接推出唯一。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：讨论函数f(x)=2^x+x-3的零点情况，指出零点个数与所在区间，并求出零点。",
+    "response_levels": {
+      "gap": "出现典型错误：看到f(a)f(b)<0就写“只有一个零点”。（原因：异号只保证图象至少一次穿过x轴，但可能穿过多次，不能排除多个零点。）",
+      "partial": "能复述部分结论（如：先确认连续：多项式、指数函数、对数函数在定义域内图象不断开。），但步骤不完整或缺少依据与检查。",
+      "full": "有且只有一个零点，零点为x=1，位于(0,2)内。；并能说明依据：令f(x)=2^x+x-3；指数式与一次式在实数范围内都有定义且图象连续。；检查：代入得2^1+1-3=0；f(0)<0、f(2)>0与1∈(0,2)一致；严格增排除第二个零点。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ff5ab801108b_01",
+        "pattern": "看到f(a)f(b)<0就写“只有一个零点”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到f(a)f(b)<0就写“只有一个零点”。",
+        "next_move": "补证严格单调，或把区间分细后分别判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ff5ab801108b_02",
+        "pattern": "不检查定义域，直接在含对数的区间两端代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不检查定义域，直接在含对数的区间两端代入。",
+        "next_move": "先求定义域，端点与区间都必须落在定义域内。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ff5ab801108b_03",
+        "pattern": "把f(a)>0、f(b)>0也说成异号，从而断定有零点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把f(a)>0、f(b)>0也说成异号，从而断定有零点。",
+        "next_move": "换端点；若已知单调且端点同号，也不能据此断定有零点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.4",
+      "page": 149,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.5 函数的应用（二）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.066,
+      "review": "mapped"
+    }
+  ]
+}

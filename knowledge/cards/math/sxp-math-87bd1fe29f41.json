@@ -1,0 +1,220 @@
+{
+  "title": "梯形面积与缺边条件的应用：拼图推导与缺项求解",
+  "definition": "梯形面积与缺边条件的应用，是用两个相同梯形拼成平行四边形，先得到S=(a+b)h÷2，再把面积、上底、下底、高中的未知量设为x求出来。",
+  "key_points": [
+    "两个相同梯形拼成平行四边形：底是a+b，高是h。",
+    "S=(a+b)h÷2，其中a、b为上底和下底，h为高。",
+    "求缺边先写公式，代入已知量，把未知量设为x。",
+    "解等式先化简、移项或化系数，求出后回代验算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察拼图",
+      "detail": "把两个完全相同的梯形反向拼合，外框成为平行四边形；它的底等于梯形上底与下底之和，高与梯形高相同。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-87bd1fe29f41_01"
+    },
+    {
+      "step": "推出公式",
+      "detail": "平行四边形面积=(a+b)×h，代表两个梯形面积；因此一个梯形面积=(a+b)×h÷2，记作S=(a+b)h÷2。",
+      "visual": "formula",
+      "id": "step_sxp-math-87bd1fe29f41_02"
+    },
+    {
+      "step": "理清流程",
+      "detail": "读题后先圈出S、a、b、h四个量：已知三项就直接代入，缺一项就设为x，再按公式列等式并求解。",
+      "visual": "flow",
+      "id": "step_sxp-math-87bd1fe29f41_03"
+    },
+    {
+      "step": "处理缺高",
+      "detail": "若缺高，先由S=(a+b)h÷2化为2S=(a+b)h，再算h=2S÷(a+b)；算出后检查高的单位是长度单位。",
+      "visual": "formula",
+      "id": "step_sxp-math-87bd1fe29f41_04"
+    },
+    {
+      "step": "处理缺底",
+      "detail": "若缺上底或下底，先把(a+b)看作整体：a+b=2S÷h，再用和减去已知底，得到缺的那条底。",
+      "visual": "formula",
+      "id": "step_sxp-math-87bd1fe29f41_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把梯形面积写成S=(a+b)×h，忘记最后除以2。",
+      "why": "拼成的平行四边形面积包含两个相同梯形，直接写成它的一倍会多算一半。",
+      "fix": "先画拼图，写明平行四边形面积是两个梯形面积，再写÷2。",
+      "id": "mistake_sxp-math-87bd1fe29f41_01"
+    },
+    {
+      "wrong": "已知面积和上下底求高时，算成h=S÷(a+b)。",
+      "why": "从S=(a+b)h÷2看，面积里只含半个(a+b)h，漏乘2会偏小。",
+      "fix": "先写2S=(a+b)h，再用h=2S÷(a+b)。",
+      "id": "mistake_sxp-math-87bd1fe29f41_02"
+    },
+    {
+      "wrong": "求下底时直接算b=S÷h-a。",
+      "why": "这是把梯形当作平行四边形处理，没有考虑上底与下底先求和且面积除以2。",
+      "fix": "先由a+b=2S÷h求两底之和，再减去已知上底。",
+      "id": "mistake_sxp-math-87bd1fe29f41_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目给了S、上底、下底、高中的哪三项，明确缺的是哪一项。",
+    "把缺的项设为x，写出S=(a+b)h÷2，再把已知数代入等式。",
+    "先整理乘除和常数项，再求x；最后把x代回原公式核对面积是否相等。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个梯形花坛的上底是4米，下底是8米，面积是36平方米。它的高是多少米？",
+      "answer": "6米",
+      "steps": [
+        "设高为h米。代入公式：36=(4+8)×h÷2。",
+        "先合并括号：36=12h÷2，再化系数：36=6h。",
+        "等式两边同除以6，得h=6。"
+      ],
+      "check": "代回：(4+8)×6÷2=36平方米，面积相等；高的单位是米。",
+      "variants": [
+        "面积60平方米，上底5米，下底7米，求高。（10米）",
+        "面积48平方米，上底4米，下底8米，求高。（8米）"
+      ],
+      "id": "example_sxp-math-87bd1fe29f41_01"
+    },
+    {
+      "question": "一块梯形菜地的面积是50平方米，上底是6米，高是5米。下底是多少米？",
+      "answer": "14米",
+      "steps": [
+        "设下底为b米。代入公式：50=(6+b)×5÷2。",
+        "等式两边先乘2：100=(6+b)×5；再两边同除以5：20=6+b。",
+        "移项并合并，得b=20-6=14。"
+      ],
+      "check": "代回：(6+14)×5÷2=50平方米；结果14是长度，单位米。",
+      "variants": [
+        "面积84平方米，上底9米，高7米，求下底。（15米）",
+        "面积63平方米，上底5米，高6米，求下底。（16米）"
+      ],
+      "id": "example_sxp-math-87bd1fe29f41_02"
+    },
+    {
+      "question": "一个梯形展板的面积是72平方分米，下底是10分米，高是8分米。上底是多少分米？",
+      "answer": "8分米",
+      "steps": [
+        "设上底为a分米。代入公式：72=(a+10)×8÷2。",
+        "先化系数：72=(a+10)×4；等式两边同除以4，得18=a+10。",
+        "移项并合并，得a=18-10=8。"
+      ],
+      "check": "代回：(8+10)×8÷2=72平方分米；上底为长度，单位分米。",
+      "variants": [
+        "面积70平方分米，下底11分米，高7分米，求上底。（9分米）",
+        "面积45平方分米，下底14分米，高5分米，求上底。（4分米）"
+      ],
+      "id": "example_sxp-math-87bd1fe29f41_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形的面积、义务教育教科书·数学五年级上册·多边形的面积",
+  "id": "sxp-math-87bd1fe29f41",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "三 多边形的面积 · 用两块相同三角形或梯形拼图求面积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 13:18:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_5a",
+        "book_title": "义务教育教科书·数学五年级上册",
+        "chapter_title": "6 多边形的面积",
+        "section_id": "pep_math_5a:6.1",
+        "section_title": "6 多边形的面积",
+        "pages": [
+          89,
+          108
+        ],
+        "score": 1.671,
+        "quote": "平行四边形的高相当于三角形的（ ）。三角形的面积=如果用S表示三角形的面积，用a和h分别表示三角形的底和高，那么三角形的面积计算h公式可以写成：S=ah÷2 a89（p.94）梯形的面积车窗玻璃的形状是梯形，怎样计算它的面积？你能用学过的方法推导出梯形的面积计算公式吗？可以剪出一个平行四边形和一个三角形。两个一样的梯形可以拼成一个平行四边形。我把一个梯形剪成了两个三角形。观察拼成的平行四边形和原来的梯形，你发现了什么？（p.98）整理和复习1 回忆下面图形面积计算公式的推导过程，写出计算公式。haS= b haa…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：两个相同梯形拼成平行四边形：底是a+b，高是h。",
+    "能在题目情境中运用：S=(a+b)h÷2，其中a、b为上底和下底，h为高。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个梯形花坛的上底是4米，下底是8米，面积是36平方米。它的高是多少米？",
+    "response_levels": {
+      "gap": "出现典型错误：把梯形面积写成S=(a+b)×h，忘记最后除以2。（原因：拼成的平行四边形面积包含两个相同梯形，直接写成它的一倍会多算一半。）",
+      "partial": "能复述部分结论（如：两个相同梯形拼成平行四边形：底是a+b，高是h。），但步骤不完整或缺少依据与检查。",
+      "full": "6米；并能说明依据：设高为h米。代入公式：36=(4+8)×h÷2。；检查：代回：(4+8)×6÷2=36平方米，面积相等；高的单位是米。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-87bd1fe29f41_01",
+        "pattern": "把梯形面积写成S=(a+b)×h，忘记最后除以2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把梯形面积写成S=(a+b)×h，忘记最后除以2。",
+        "next_move": "先画拼图，写明平行四边形面积是两个梯形面积，再写÷2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-87bd1fe29f41_02",
+        "pattern": "已知面积和上下底求高时，算成h=S÷(a+b)。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：已知面积和上下底求高时，算成h=S÷(a+b)。",
+        "next_move": "先写2S=(a+b)h，再用h=2S÷(a+b)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-87bd1fe29f41_03",
+        "pattern": "求下底时直接算b=S÷h-a。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求下底时直接算b=S÷h-a。",
+        "next_move": "先由a+b=2S÷h求两底之和，再减去已知上底。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_5a",
+      "section_id": "pep_math_5a:6.1",
+      "page": 89,
+      "quote": "两个一样的梯形可以拼成一个平行四边形。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.378
+    }
+  ]
+}

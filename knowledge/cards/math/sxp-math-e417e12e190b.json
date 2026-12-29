@@ -1,0 +1,209 @@
+{
+  "title": "二次函数的概念：标准形、判定流程与系数辨认",
+  "definition": "若函数关系可整理为y=ax²+bx+c，且a、b、c为固定常数、a不为0，则它是以x为自变量的二次函数，a、b、c依次表示二次项系数、一次项系数、常数项。",
+  "key_points": [
+    "核心形式：y=ax²+bx+c，a、b、c为常数且a≠0。",
+    "判定前先去括号、合并同类项，化为标准形。",
+    "a决定二次项是否存在；a=0时会退化为一次或常数函数。",
+    "b或c可为0；缺项不等于不是二次函数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "从边长x与面积、周长等熟悉关系出发，让学生先写出一个量随另一个量变化的式子，体会“先有函数关系，再看次数”。",
+      "visual": "illustration",
+      "id": "step_sxp-math-e417e12e190b_01"
+    },
+    {
+      "step": "抽象标准形",
+      "detail": "把各式整理成统一样子：y=ax²+bx+c。其中a、b、c不随x变化，且a≠0；指出x是自变量，y随x确定。",
+      "visual": "formula",
+      "id": "step_sxp-math-e417e12e190b_02"
+    },
+    {
+      "step": "建立判定流程",
+      "detail": "按“是否函数关系→去括号并合并同类项→看最高次数→查a是否不为0”的顺序判断，避免只盯表面形态。",
+      "visual": "flow",
+      "id": "step_sxp-math-e417e12e190b_03"
+    },
+    {
+      "step": "辨认系数",
+      "detail": "读系数时先把缺项补成0，如y=3x²-5写成y=3x²+0x-5，得到a=3、b=0、c=-5。",
+      "visual": "formula",
+      "id": "step_sxp-math-e417e12e190b_04"
+    },
+    {
+      "step": "反例辨析",
+      "detail": "用反例辨析：x²项抵消、含分母中的x、含x³、a=0的关系都不能直接归入本节二次函数；实际情境还要看取值范围。",
+      "visual": "table",
+      "id": "step_sxp-math-e417e12e190b_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到式子里有x²，就直接说它是二次函数。",
+      "why": "有些式子化简后x²项会抵消，或原式不是所需的整式函数形式。",
+      "fix": "先去括号、合并同类项，再按a≠0判断。",
+      "id": "mistake_sxp-math-e417e12e190b_01"
+    },
+    {
+      "wrong": "把y=2x²-7中的b写成-7，c写成0。",
+      "why": "漏掉一次项时没有把缺项看作0，误把常数项当成一次项。",
+      "fix": "补写成y=2x²+0x-7，再读a、b、c。",
+      "id": "mistake_sxp-math-e417e12e190b_02"
+    },
+    {
+      "wrong": "认为y=(x+1)²不是二次函数，因为它长得不像y=ax²+bx+c。",
+      "why": "没有展开整理，等价变形后才能看清标准形。",
+      "fix": "先展开为y=x²+2x+1，再判断并读系数。",
+      "id": "mistake_sxp-math-e417e12e190b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确认题中的两个量能否形成函数关系，并找准自变量。",
+    "方法：对解析式去括号、合并同类项，按x的降幂整理。",
+    "关键步：检查二次项系数是否为非零常数，再读出三个系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知函数y=(m-2)x²+4x-1是二次函数，求m满足的条件；并求当m=4时a、b、c的值。",
+      "answer": "m≠2；当m=4时，a=2，b=4，c=-1。",
+      "steps": [
+        "式子已按x的降幂排列，二次项系数为m-2。",
+        "二次函数要求二次项系数不等于0，所以m-2≠0。",
+        "由m-2≠0两边加2，得m≠2。",
+        "当m=4时，代入原式：y=(4-2)x²+4x-1=2x²+4x-1，所以a=2，b=4，c=-1。"
+      ],
+      "check": "把m=2代回，二次项系数为0，式子变为y=4x-1，不是二次函数；把m=4代回，二次项系数2≠0，且系数读取与代入式一致。",
+      "variants": [
+        "若y=(5-k)x²+x+3是二次函数，则k满足（k≠5）。"
+      ],
+      "id": "example_sxp-math-e417e12e190b_01"
+    },
+    {
+      "question": "判断函数y=(x-3)(x+2)+5x是否为二次函数；若是，写出标准形及a、b、c。",
+      "answer": "是；y=x²+4x-6，a=1，b=4，c=-6。",
+      "steps": [
+        "先去括号：(x-3)(x+2)+5x=x²+2x-3x-6+5x。",
+        "合并同类项：2x-3x+5x=4x，所以y=x²+4x-6。",
+        "标准形中a=1，且1≠0，因此它是二次函数。",
+        "由y=1·x²+4x-6读出a=1，b=4，c=-6。"
+      ],
+      "check": "取x=0，原式为(-3)×2+0=-6，标准式为-6；取x=1，原式为(-2)×3+5=-1，标准式为1+4-6=-1，两种表达一致。",
+      "variants": [
+        "判断y=(x+2)²-x²是否为二次函数（不是，化简为4x+4）。"
+      ],
+      "id": "example_sxp-math-e417e12e190b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据二次函数的概念、义务教育教科书·数学九年级上册·第二十二章 二次函数",
+  "id": "sxp-math-e417e12e190b",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第27章 二次函数 · 27.1 二次函数的概念",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:01:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十二章 二次函数",
+        "section_id": "pep_math_9a:2.1",
+        "section_title": "第二十二章 二次函数",
+        "pages": [
+          34,
+          64
+        ],
+        "score": 3.026,
+        "quote": "２２．１二次函数的图象和性质２２．１．１ 二次函数我们看引言中正方体的表面积的问题．正方体的六个面是全等的正方形（图２２．１１），设正方体的棱长为狓，表面积为狔．显然，对于狓的每一个值，狔都有一个对应值，即狔是狓的函数，它们的具体关系可以表示为 图２２．１１（p.35）的函数，叫做二次函数（ｑｕａｄｒａｔｉｃｆｕｎｃｔｉｏｎ）．其中，狓是自变量，犪，犫，犮分别是函数解析式的二次项系数、一次项系数和常数项．１．一个圆柱的高等于底面半径，写出它的表面积犛mx 与底面半径狉之间的关系式．２．如图，矩形绿地的长、宽各增…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心形式：y=ax²+bx+c，a、b、c为常数且a≠0。",
+    "能在题目情境中运用：判定前先去括号、合并同类项，化为标准形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知函数y=(m-2)x²+4x-1是二次函数，求m满足的条件；并求当m=4时a、b、c的值。",
+    "response_levels": {
+      "gap": "出现典型错误：看到式子里有x²，就直接说它是二次函数。（原因：有些式子化简后x²项会抵消，或原式不是所需的整式函数形式。）",
+      "partial": "能复述部分结论（如：核心形式：y=ax²+bx+c，a、b、c为常数且a≠0。），但步骤不完整或缺少依据与检查。",
+      "full": "m≠2；当m=4时，a=2，b=4，c=-1。；并能说明依据：式子已按x的降幂排列，二次项系数为m-2。；检查：把m=2代回，二次项系数为0，式子变为y=4x-1，不是二次函数；把m=4代回，二次项系数2≠0，且系数读取与代入式一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e417e12e190b_01",
+        "pattern": "看到式子里有x²，就直接说它是二次函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到式子里有x²，就直接说它是二次函数。",
+        "next_move": "先去括号、合并同类项，再按a≠0判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e417e12e190b_02",
+        "pattern": "把y=2x²-7中的b写成-7，c写成0。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把y=2x²-7中的b写成-7，c写成0。",
+        "next_move": "补写成y=2x²+0x-7，再读a、b、c。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e417e12e190b_03",
+        "pattern": "认为y=(x+1)²不是二次函数，因为它长得不像y=ax²+bx+c。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为y=(x+1)²不是二次函数，因为它长得不像y=ax²+bx+c。",
+        "next_move": "先展开为y=x²+2x+1，再判断并读系数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:2.1",
+      "page": 34,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十二章 二次函数",
+      "section_title": "第二十二章 二次函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.026,
+      "review": "mapped"
+    }
+  ]
+}

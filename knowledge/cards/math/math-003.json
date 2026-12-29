@@ -1,0 +1,261 @@
+{
+  "title": "有理数的加减法：先定符号，再算绝对值，减法转加法",
+  "definition": "有理数加减法可统一为加法：同号相加取原符号并把绝对值相加，异号相加取绝对值较大者的符号并用大绝对值减小绝对值；减去一个数等于加上它的相反数。",
+  "key_points": [
+    "同号两数相加，符号不变，绝对值相加。",
+    "异号两数相加，取绝对值较大数的符号，再用大绝对值减小绝对值。",
+    "互为相反数的两数相加得0；任何数与0相加仍得原数。",
+    "减法转加法：a-b=a+(-b)，再按加法法则计算。",
+    "多个数相加可先凑整或抵消，再用交换律、结合律简算。"
+  ],
+  "prerequisites": [
+    "math-001",
+    "math-002"
+  ],
+  "teaching_steps": [
+    {
+      "step": "数轴看加法",
+      "detail": "把起点放在0，加正数向右走，加负数向左走，落点对应的数就是和；用数轴先建立“方向+长度”的直觉。",
+      "visual": "number-line",
+      "id": "step_math-003_01"
+    },
+    {
+      "step": "归纳加法符号法则",
+      "detail": "同号相加，结果取共同符号，绝对值相加；异号相加，结果取绝对值较大数的符号，绝对值相减。",
+      "visual": "formula",
+      "id": "step_math-003_02"
+    },
+    {
+      "step": "数轴验证异号加法",
+      "detail": "例如计算-7+3：从0向左7格到-7，再向右3格到-4；|-7|>|3|，所以取负号，7-3=4，结果-4。",
+      "visual": "number-line",
+      "id": "step_math-003_03"
+    },
+    {
+      "step": "减法转加法",
+      "detail": "遇到a-b，先改写成a+(-b)：减号变加号，减数变相反数；转化后统一按加法法则处理。",
+      "visual": "flow",
+      "id": "step_math-003_04"
+    },
+    {
+      "step": "多步混合运算",
+      "detail": "先全部转成加法，再圈出相反数或能凑整的数，分组计算；每一步只处理一组，避免符号混乱。",
+      "visual": "table",
+      "id": "step_math-003_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "计算(-5)+3时写成-8。",
+      "why": "看到两个数就习惯把绝对值相加，忽略了异号相加要先定符号。",
+      "fix": "先比较绝对值：5>3，结果取负号，再用5-3=2，得-2。",
+      "id": "mistake_math-003_01"
+    },
+    {
+      "wrong": "计算5-(-3)时写成2。",
+      "why": "只把减号改成加号，却没有把减数-3改成它的相反数3。",
+      "fix": "按a-b=a+(-b)：5-(-3)=5+3=8。",
+      "id": "mistake_math-003_02"
+    },
+    {
+      "wrong": "多个数相加时从左往右硬算，遇到减法直接跳步。",
+      "why": "混合运算中符号变化多，跳步容易把减数符号漏改。",
+      "fix": "先全部写成加法，再找相反数或凑整分组，逐步写出中间结果。",
+      "id": "mistake_math-003_03"
+    }
+  ],
+  "hints_ladder": [
+    "先扫一眼式子：里面有没有减法？能不能都改成加法？",
+    "改成加法后，按“同号取共同符号、异号取绝对值大者符号”的规则处理每一组。",
+    "把减法写成加相反数，再圈出能抵消或凑整的数，分组后逐步算出中间结果。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：(-7)+3-(-5)。",
+      "answer": "1",
+      "steps": [
+        "减法转加法：(-7)+3-(-5)=(-7)+3+5。",
+        "先算(-7)+3：异号，|-7|>|3|，取负号，7-3=4，得-4。",
+        "再算-4+5：异号，|5|>|-4|，取正号，5-4=1，得1。"
+      ],
+      "check": "用数轴：0向左7格到-7，向右3格到-4，再向右5格到1，与结果一致。",
+      "variants": [
+        "计算：(-6)+2-(-7)（答案3）",
+        "计算：4-(-3)+(-6)（答案1）"
+      ],
+      "id": "example_math-003_01"
+    },
+    {
+      "question": "计算：(-3/4)+1/2-(-1/4)。",
+      "answer": "0",
+      "steps": [
+        "减法转加法：(-3/4)+1/2-(-1/4)=(-3/4)+1/2+1/4。",
+        "先算(-3/4)+1/4：异号，|-3/4|>|1/4|，取负号，3/4-1/4=2/4=1/2，得-1/2。",
+        "再算-1/2+1/2：互为相反数，和为0。"
+      ],
+      "check": "按数轴验算：-3/4加1/4回到-1/2，再加1/2回到0，结果合理。",
+      "variants": [
+        "计算：(-5/6)+1/3-(-1/2)（答案0）",
+        "计算：(-1/2)+3/4-(-1/4)（答案1/2）"
+      ],
+      "id": "example_math-003_02"
+    },
+    {
+      "question": "计算：(-18)+12-(-8)+(-6)。",
+      "answer": "-4",
+      "steps": [
+        "减法转加法：(-18)+12-(-8)+(-6)=(-18)+12+8+(-6)。",
+        "先算(-18)+12：异号，|-18|>|12|，取负号，18-12=6，得-6。",
+        "再算-6+8：异号，|8|>|-6|，取正号，8-6=2，得2。",
+        "再算2+(-6)：异号，|-6|>|2|，取负号，6-2=4，得-4。"
+      ],
+      "check": "分组验算：正数12+8=20，负数-18-6=-24，20+(-24)=-4，与逐步计算一致。",
+      "variants": [
+        "计算：(-15)+9-(-5)+(-4)（答案-5）",
+        "计算：7-(-2)+(-6)-3（答案0）"
+      ],
+      "id": "example_math-003_03"
+    }
+  ],
+  "visual_needs": [
+    "number-line",
+    "formula",
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准“数与代数：有理数及其运算”、人教版七年级上册第一章“有理数”",
+  "id": "math-003",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "有理数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同号两数相加，符号不变，绝对值相加。",
+    "能在题目情境中运用：异号两数相加，取绝对值较大数的符号，再用大绝对值减小绝对值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：(-7)+3-(-5)。",
+    "response_levels": {
+      "gap": "出现典型错误：计算(-5)+3时写成-8。（原因：看到两个数就习惯把绝对值相加，忽略了异号相加要先定符号。）",
+      "partial": "能复述部分结论（如：同号两数相加，符号不变，绝对值相加。），但步骤不完整或缺少依据与检查。",
+      "full": "1；并能说明依据：减法转加法：(-7)+3-(-5)=(-7)+3+5。；检查：用数轴：0向左7格到-7，向右3格到-4，再向右5格到1，与结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-003_01",
+        "pattern": "计算(-5)+3时写成-8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算(-5)+3时写成-8。",
+        "next_move": "先比较绝对值：5>3，结果取负号，再用5-3=2，得-2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-003_02",
+        "pattern": "计算5-(-3)时写成2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算5-(-3)时写成2。",
+        "next_move": "按a-b=a+(-b)：5-(-3)=5+3=8。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-003_03",
+        "pattern": "多个数相加时从左往右硬算，遇到减法直接跳步。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：多个数相加时从左往右硬算，遇到减法直接跳步。",
+        "next_move": "先全部写成加法，再找相反数或凑整分组，逐步写出中间结果。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-001",
+      "strength": "hard",
+      "reason": "教研通过：符号判定直接依赖正负意义",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：符号判定直接依赖正负意义",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "math-002",
+      "strength": "hard",
+      "reason": "教研通过：数轴是加减法符号法则的根基",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：数轴是加减法符号法则的根基",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.3",
+      "page": 25,
+      "quote": "有理数加法法则：１．同号两数相加，取相同的符号，并把绝对值相加．２．绝对值不相等的异号两数相加，取绝对值较大的加数的符号，并用较大的绝对值减去较小的绝对值．互为相反数的两个数相加得０．３．一个数同０相加，仍得这个数．例１ 计算：（１）（－３）＋（－９）；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.406
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.3",
+      "page": 25,
+      "quote": "有理数加法法则：１．同号两数相加，取相同的符号，并把绝对值相加．２．绝对值不相等的异号两数相加，取绝对值较大的加数的符号，并用较大的绝对值减去较小的绝对值．互为相反数的两个数相加得０．３．一个数同０相加，仍得这个数．例１ 计算：（１）（－３）＋（－９）；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.306
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 48,
+      "quote": "（２）互为相反数的两个数的同一偶数次方相等；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.316
+    }
+  ]
+}

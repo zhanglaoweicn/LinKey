@@ -1,0 +1,221 @@
+{
+  "title": "把圆柱侧面最短路程化为平面直角三角形：展开侧面，连成线段，勾股求长",
+  "definition": "把圆柱沿一条母线剪开并铺平，侧面变成矩形；侧面上两点间的短线可化为矩形内的线段，再用勾股定理求长。",
+  "key_points": [
+    "沿不穿过目标点的母线剪开，避免把点拆到两边。",
+    "展开矩形的高对应圆柱高，宽对应底面圆周长。",
+    "平面内两点间线段最短，所以展开后优先连直线。",
+    "横向距离取底面圆周上的较短弧长，高差取竖直差。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认清点的位置",
+      "detail": "先认清两点位置：它们是否在下、上底面圆周，正下方点沿圆周相隔多少。立体图只帮助定位，不直接量长度。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-36f219e7f75c_01"
+    },
+    {
+      "step": "展开圆柱侧面",
+      "detail": "沿一条不穿过目标点的母线剪开并铺平。矩形高等于圆柱高，宽等于底面圆周长；把两点按圆周位置标到展开图上。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-36f219e7f75c_02"
+    },
+    {
+      "step": "把曲线化为直线",
+      "detail": "在展开图中连接两点。必要时把相邻矩形再画一个，比较不同直线段；平面内线段最短，最短者对应侧面短线。",
+      "visual": "flow",
+      "id": "step_sxp-math-36f219e7f75c_03"
+    },
+    {
+      "step": "找直角三角形的边",
+      "detail": "作水平、竖直辅助线，得到直角三角形。竖直边是两点高度差；水平边是底面圆周上对应的较短弧长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-36f219e7f75c_04"
+    },
+    {
+      "step": "确定横向距离",
+      "detail": "若底面周长已知，相隔半周就取周长的一半；相隔三分之一周且较长侧为三分之二时，也取周长的三分之一。",
+      "visual": "labeled",
+      "id": "step_sxp-math-36f219e7f75c_05"
+    },
+    {
+      "step": "勾股计算并反思",
+      "detail": "在直角三角形中用 s²=h²+d²，求出 s 后取正值。最后核对弧长是否取短、高度差是否对、单位是否统一。",
+      "visual": "formula",
+      "id": "step_sxp-math-36f219e7f75c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "直接用圆柱高加底面圆周长当答案。",
+      "why": "把斜着走的路拆成两条互不相干的边，忽略展开后应是直角三角形斜边。",
+      "fix": "展开侧面后连两点，求高度差和横向弧长，再用勾股定理。",
+      "id": "mistake_sxp-math-36f219e7f75c_01"
+    },
+    {
+      "wrong": "看到圆柱直径是10，就把展开矩形宽写成10。",
+      "why": "展开矩形的一周宽度对应圆周长，不是底面直径。",
+      "fix": "先用 C=2πr 或 C=πd 求一周长度，再按弧长占比取横向距离。",
+      "id": "mistake_sxp-math-36f219e7f75c_02"
+    },
+    {
+      "wrong": "两点相隔三分之二周时，仍把横向距离写成三分之二周长。",
+      "why": "绕另一方向只剩三分之一周，取较长弧会人为拉长路线。",
+      "fix": "比较两段圆周弧，水平距离取较短的那段；半周时两段等长。",
+      "id": "mistake_sxp-math-36f219e7f75c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在脑子里把圆柱侧面“放平”，不要盯着立体曲线寻找长度。",
+    "方法：沿母线剪开成矩形，分别找高度差和圆周上对应的弧长。",
+    "关键步：补出直角三角形并列勾股式；列式前先判断横向该取哪段弧，别急着算结果。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个圆柱高15 cm，底面周长16 cm。A在下底面圆周上，B在上底面圆周上，B的正下方点与A在底面圆周上相隔半周。小虫只沿圆柱侧面从A爬到B，最短路程是多少？",
+      "answer": "17 cm",
+      "steps": [
+        "完整展开侧面得到宽16 cm、高15 cm的矩形。",
+        "B的正下方点与A相隔半周，所以展开后水平距离 d=16÷2=8（cm）。",
+        "A、B分别在上下底圆周，竖直高度差 h=15 cm。",
+        "连成直线并补直角三角形：s²=8²+15²=64+225=289。",
+        "开平方得 s=17 cm，取正值。"
+      ],
+      "check": "验算：17²=289=8²+15²；水平、竖直、斜边单位均为 cm，结果合理。",
+      "variants": [
+        "底面周长16 cm、高6 cm，仍相隔半周，最短路程是多少？（10 cm）",
+        "底面周长12 cm、高8 cm，仍相隔半周，最短路程是多少？（10 cm）"
+      ],
+      "id": "example_sxp-math-36f219e7f75c_01"
+    },
+    {
+      "question": "一个圆柱高24 cm，底面周长30 cm。A在下底面圆周上，B在上底面圆周上；从A沿底面圆周走到B的正下方点，较长方向是三分之二周。求小虫沿侧面的最短路线长。",
+      "answer": "26 cm",
+      "steps": [
+        "展开侧面，矩形高为24 cm，宽为30 cm。",
+        "从A到B正下方点两段圆弧分别为30×2/3=20 cm和30×1/3=10 cm，取较短的水平距离 d=10 cm。",
+        "竖直高度差 h=24 cm。",
+        "直线段为直角三角形斜边：s²=24²+10²=576+100=676。",
+        "开平方得 s=26 cm，取正值。"
+      ],
+      "check": "验算：26²=676=24²+10²；10 cm小于半周15 cm，符合取较短弧的检查。",
+      "variants": [
+        "底面周长30 cm、高10 cm，仍按三分之二周定位，最短路程是多少？（10√2 cm）",
+        "底面周长20 cm、高12 cm，B的正下方点与A相隔四分之一周，最短路程是多少？（13 cm）"
+      ],
+      "id": "example_sxp-math-36f219e7f75c_02"
+    }
+  ],
+  "visual_needs": [
+    "solid-3d",
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据直角三角形及其边角关系、义务教育教科书·数学八年级上册·第十一章 三角形",
+  "id": "sxp-math-36f219e7f75c",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第一章 勾股定理 · 问题解决策略：反思",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:57:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十一章 三角形",
+        "section_id": "pep_math_8a:1.1",
+        "section_title": "第十一章 三角形",
+        "pages": [
+          5,
+          36
+        ],
+        "score": 1.218,
+        "quote": "下列图形中有稳定性的是（ ）．（Ａ）正方形 （Ｂ）长方形（Ｃ）直角三角形 （Ｄ）平行四边形፫Ջᤁၸ６．一个等腰三角形的一边长为６ｃｍ，周长为２０ｃｍ，求其他两边的长．７．（１）已知等腰三角形的一边长等于５，一边长等于６，求它的周长；（２）已知等腰三角形的一边长等于４，一边长等于９，求它的周长．（p.15）（３） （４）（第１题）２．（１）一个三角形最多有几个直角？为什么？A （２）一个三角形最多有几个钝角？为什么？1 （３）直角三角形的外角可以是锐角吗？为什么？３．△犃犅犆中，∠犅＝∠犃＋１０°，∠犆＝∠犅＋１０°…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：沿不穿过目标点的母线剪开，避免把点拆到两边。",
+    "能在题目情境中运用：展开矩形的高对应圆柱高，宽对应底面圆周长。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个圆柱高15 cm，底面周长16 cm。A在下底面圆周上，B在上底面圆周上，B的正下方点与A在底面圆周上相隔半周。小虫只沿圆柱侧面从A爬到B，最短路程是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：直接用圆柱高加底面圆周长当答案。（原因：把斜着走的路拆成两条互不相干的边，忽略展开后应是直角三角形斜边。）",
+      "partial": "能复述部分结论（如：沿不穿过目标点的母线剪开，避免把点拆到两边。），但步骤不完整或缺少依据与检查。",
+      "full": "17 cm；并能说明依据：完整展开侧面得到宽16 cm、高15 cm的矩形。；检查：验算：17²=289=8²+15²；水平、竖直、斜边单位均为 cm，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-36f219e7f75c_01",
+        "pattern": "直接用圆柱高加底面圆周长当答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：直接用圆柱高加底面圆周长当答案。",
+        "next_move": "展开侧面后连两点，求高度差和横向弧长，再用勾股定理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-36f219e7f75c_02",
+        "pattern": "看到圆柱直径是10，就把展开矩形宽写成10。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到圆柱直径是10，就把展开矩形宽写成10。",
+        "next_move": "先用 C=2πr 或 C=πd 求一周长度，再按弧长占比取横向距离。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-36f219e7f75c_03",
+        "pattern": "两点相隔三分之二周时，仍把横向距离写成三分之二周长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两点相隔三分之二周时，仍把横向距离写成三分之二周长。",
+        "next_move": "比较两段圆周弧，水平距离取较短的那段；半周时两段等长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十一章 三角形",
+      "section_title": "第十一章 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.218,
+      "review": "mapped"
+    }
+  ]
+}

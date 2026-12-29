@@ -1,0 +1,248 @@
+{
+  "title": "简单复合函数的链式法则：先拆内外层再乘导数",
+  "definition": "若 y=f(u)、u=g(x) 都可导，则 y=f(g(x)) 的导数等于外层导数乘以内层导数，即 y'=f'(g(x))g'(x)。",
+  "key_points": [
+    "先找内层 u=g(x)，再把外层写成 y=f(u)。",
+    "外层求导时保留内层，内层求导后再相乘。",
+    "链式公式：dy/dx=dy/du·du/dx。",
+    "多层复合由外到内逐层求导，最后把各层导数相乘。",
+    "结果通常要回代，把中间变量换成原自变量表达式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别内外层",
+      "detail": "把 y=(3x+2)^4 拆成 u=3x+2 与 y=u^4，并画箭头 x→u→y，明确最终是对 x 求导。",
+      "visual": "flow",
+      "id": "step_sxp-math-3410cb0d1842_01"
+    },
+    {
+      "step": "写出链式公式",
+      "detail": "若 y=f(u)、u=g(x)，可写 dy/dx=dy/du·du/dx，也可写 [f(g(x))]'=f'(g(x))g'(x)。",
+      "visual": "formula",
+      "id": "step_sxp-math-3410cb0d1842_02"
+    },
+    {
+      "step": "先求外层导数",
+      "detail": "对 y=u^n 先求外层 n u^(n-1)，这里暂把 u 当作中间变量，不能直接删去 u。",
+      "visual": "formula",
+      "id": "step_sxp-math-3410cb0d1842_03"
+    },
+    {
+      "step": "再求内层并相乘",
+      "detail": "对 u=g(x) 求内层导数；多项式逐项求导。最后两导相乘，并把 u 回代成 g(x)。",
+      "visual": "formula",
+      "id": "step_sxp-math-3410cb0d1842_04"
+    },
+    {
+      "step": "完整示例演示",
+      "detail": "以 y=(3x+2)^4 为例：外导 4u^3，内导 3，相乘得 4(3x+2)^3·3=12(3x+2)^3。",
+      "visual": "flow",
+      "id": "step_sxp-math-3410cb0d1842_05"
+    },
+    {
+      "step": "结果核对",
+      "detail": "核对三件事：外层是否降次、内层是否求导、结果是否回代；高次多项式导后最高次数降1。",
+      "visual": "table",
+      "id": "step_sxp-math-3410cb0d1842_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "求 y=(3x+2)^4 时写成 y'=4(3x+2)^3。",
+      "why": "只写了外层导数，没有乘 u=3x+2 对 x 的导数 3。",
+      "fix": "补乘内导，得 y'=4(3x+2)^3·3=12(3x+2)^3。",
+      "id": "mistake_sxp-math-3410cb0d1842_01"
+    },
+    {
+      "wrong": "求 y=(2x^2-1)^6 时写成 y'=6(2x^2-1)^5。",
+      "why": "外层降次正确，但内层 u=2x^2-1 的导数 4x 没有乘上。",
+      "fix": "补乘 u'=4x，得 y'=24x(2x^2-1)^5。",
+      "id": "mistake_sxp-math-3410cb0d1842_02"
+    },
+    {
+      "wrong": "求 y=(2x^2-1)^6 时写成 y'=24x(2x^2-1)^6。",
+      "why": "内层导数 4x 已乘对，但外层 u^6 求导后应为 6u^5，幂次没有降一。",
+      "fix": "先写外导 6u^5，再乘内导 4x，得 y'=24x(2x^2-1)^5。",
+      "id": "mistake_sxp-math-3410cb0d1842_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着展开括号，观察函数是不是“外层套内层”。",
+    "设内层 u=g(x)，把原式改写为 y=f(u)，再写 dy/dx=dy/du·du/dx。",
+    "外层求导时保留 u 并降次，内层单独求导；最后乘起来并把 u 换回 x 的式子。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 y=(3x+2)^4 的导数。",
+      "answer": "y'=12(3x+2)^3",
+      "steps": [
+        "设 u=3x+2，则 y=u^4。",
+        "外层：dy/du=4u^3。",
+        "内层：du/dx=3。",
+        "相乘并回代：y'=4u^3·3=12(3x+2)^3。"
+      ],
+      "check": "若展开，最高次项来自 (3x)^4=81x^4，导后为324x^3；结果 12(3x+2)^3 的最高次项为12·27x^3=324x^3，吻合。",
+      "variants": [
+        "求 y=(5x-1)^3 的导数。（y'=15(5x-1)^2）",
+        "求 y=(2x^2+1)^4 的导数。（y'=16x(2x^2+1)^3）"
+      ],
+      "id": "example_sxp-math-3410cb0d1842_01"
+    },
+    {
+      "question": "求函数 y=(x^2-4x+1)^3 在 x=2 处的导数。",
+      "answer": "y'(2)=0",
+      "steps": [
+        "设 u=x^2-4x+1，则 y=u^3。",
+        "外层 dy/du=3u^2，内层 du/dx=2x-4。",
+        "所以 y'=3u^2(2x-4)=3(x^2-4x+1)^2(2x-4)=6(x-2)(x^2-4x+1)^2。",
+        "代入 x=2：u(2)=4-8+1=-3，y'(2)=3·(-3)^2·0=0。"
+      ],
+      "check": "内层二次函数顶点在 x=2，此处 du/dx=0，因此导数为0；与代入结果一致。",
+      "variants": [
+        "求 y=(x^2+6x+5)^2 的导数。（y'=4(x+3)(x^2+6x+5)）",
+        "求 y=(x^2-4x+1)^3 在 x=0 处的导数。（y'(0)=-12）"
+      ],
+      "id": "example_sxp-math-3410cb0d1842_02"
+    },
+    {
+      "question": "求函数 y=[(2x+1)^2+3]^5 的导数。",
+      "answer": "y'=20(2x+1)[(2x+1)^2+3]^4",
+      "steps": [
+        "设 v=2x+1，u=v^2+3，则 y=u^5。",
+        "外层：dy/du=5u^4。",
+        "中层：du/dv=2v；内层：dv/dx=2。",
+        "相乘：y'=5u^4·2v·2=20v u^4。",
+        "回代：y'=20(2x+1)[(2x+1)^2+3]^4。"
+      ],
+      "check": "原函数最高次项来自 (2x)^10，即1024x^10；导后为10240x^9。结果最高次项为20·2x·(4x^2)^4=10240x^9，吻合。",
+      "variants": [
+        "求 y=[(x^2+1)^3+2]^4 的导数。（y'=24x(x^2+1)^2[(x^2+1)^3+2]^3）"
+      ],
+      "id": "example_sxp-math-3410cb0d1842_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据导数的运算、普通高中教科书·数学选择性必修第一册目录",
+  "id": "sxp-math-3410cb0d1842",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.2 导数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:23:57",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 12:23",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 1.689,
+        "quote": "探究在初中我们学了锐角三角函数，知道它们都是以锐角为自变量，以比值为函数值的函数。设 $x \\in \\left(0, \\frac{\\pi}{2}\\right)$，把按锐角三角函数定义求得的锐角 $x$ 的正弦记为 $z_1$，并把按本节三角函数定义求得的 $x$ 的正弦记为 $y_1$。（p.185）学习了三角函数的定义，接下来研究它们的一些性质.探究根据任意角的三角函数定义，先将正弦、余弦、正切函数在弧度制下的定义域填入表5.2-1，再将这三种函数的值在各象限的符号填入图5.2-6中的括号.表5.2-1<tabl…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 1.472,
+        "quote": "现实生活中存在大量具有周而复始、循环往复特点的周期运动变化现象，如果某种变化着的现象具有周期性，那么就可以考虑借助三角函数来描述。本节通过几个具体实例，说明三角函数模型的简单应用。问题 1 某个弹簧振子（简称振子）在完成一次全振动的过程中，时间 t（单位：s）与位移 y（单位：mm）之间的对应数据如表 5.7-1 所示。（p.249）2. 回顾三角函数的定义方法，说说它与幂函数、指数函数的定义方法的共性和差异性.3. 单位圆在三角函数的研究中有非常重要的作用。你能借助单位圆，自己归纳一下研究三角函数的图象与性质的过…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找内层 u=g(x)，再把外层写成 y=f(u)。",
+    "能在题目情境中运用：外层求导时保留内层，内层求导后再相乘。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 y=(3x+2)^4 的导数。",
+    "response_levels": {
+      "gap": "出现典型错误：求 y=(3x+2)^4 时写成 y'=4(3x+2)^3。（原因：只写了外层导数，没有乘 u=3x+2 对 x 的导数 3。）",
+      "partial": "能复述部分结论（如：先找内层 u=g(x)，再把外层写成 y=f(u)。），但步骤不完整或缺少依据与检查。",
+      "full": "y'=12(3x+2)^3；并能说明依据：设 u=3x+2，则 y=u^4。；检查：若展开，最高次项来自 (3x)^4=81x^4，导后为324x^3；结果 12(3x+2)^3 的最高次项为12·27x^3=324x^3，吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3410cb0d1842_01",
+        "pattern": "求 y=(3x+2)^4 时写成 y'=4(3x+2)^3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 y=(3x+2)^4 时写成 y'=4(3x+2)^3。",
+        "next_move": "补乘内导，得 y'=4(3x+2)^3·3=12(3x+2)^3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3410cb0d1842_02",
+        "pattern": "求 y=(2x^2-1)^6 时写成 y'=6(2x^2-1)^5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 y=(2x^2-1)^6 时写成 y'=6(2x^2-1)^5。",
+        "next_move": "补乘 u'=4x，得 y'=24x(2x^2-1)^5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3410cb0d1842_03",
+        "pattern": "求 y=(2x^2-1)^6 时写成 y'=24x(2x^2-1)^6。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 y=(2x^2-1)^6 时写成 y'=24x(2x^2-1)^6。",
+        "next_move": "先写外导 6u^5，再乘内导 4x，得 y'=24x(2x^2-1)^5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.2",
+      "page": 184,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.2 三角函数的概念",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.689,
+      "review": "mapped"
+    }
+  ]
+}

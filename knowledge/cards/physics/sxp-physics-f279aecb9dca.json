@@ -1,0 +1,218 @@
+{
+  "title": "连通器的液面关系：用同一水平面压强相等判断",
+  "definition": "连通器是上方开口、底部相连的容器，同种液体静止且液面气压相同时，各自由液面相平，本质是同一水平面处压强相等。",
+  "key_points": [
+    "判断前提：同种液体、静止、各液面上方气压相同。",
+    "核心依据：同种静止液体同一水平面压强相等，可用p=ρgh比较。",
+    "同种静止液体的自由液面相平，与容器粗细和形状无关。",
+    "液面不等高时，要查气压差、液体种类或是否仍在流动。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先看装置是否满足上方开口、底部相连；在图上标出各自由液面、连通处，并画一条经过连通处的水平参考线。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-f279aecb9dca_01"
+    },
+    {
+      "step": 2,
+      "detail": "静止的同种连通液体中，同一水平面各处压强相等。取参考线两侧点，写p左=p右，再用p=ρgh把压强与液面高度联系起来。",
+      "visual": "formula",
+      "id": "step_sxp-physics-f279aecb9dca_02"
+    },
+    {
+      "step": 3,
+      "detail": "按顺序走一遍：看同种液体→看是否静止→看液面气压是否相同→取同一水平面→写压强等式→比较高度。",
+      "visual": "flow",
+      "id": "step_sxp-physics-f279aecb9dca_03"
+    },
+    {
+      "step": 4,
+      "detail": "当液体相同、静止且液面气压相同时，密度相同，压强等式化为高度相等，所以自由液面在同一水平面上。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-f279aecb9dca_04"
+    },
+    {
+      "step": 5,
+      "detail": "若两侧气压不同，或装入不同且不相溶的液体，压强等式中的气压项或密度不同，液面就可能不等高。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-f279aecb9dca_05"
+    },
+    {
+      "step": 6,
+      "detail": "应用时先圈条件，再下结论。可解释茶壶壶嘴与壶身液面、锅炉水位计等；若条件不全，回到压强等式判断。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-f279aecb9dca_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要底部相通，两边液面就一定相平。",
+      "why": "忽略同种液体、静止、液面气压相同这些条件。",
+      "fix": "先查三条件，再用同一水平面压强相等判断。",
+      "id": "mistake_sxp-physics-f279aecb9dca_01"
+    },
+    {
+      "wrong": "细管一侧液面会比粗管高，因为细管里液体少。",
+      "why": "把液体体积或容器粗细当成决定因素。",
+      "fix": "同种静止液体中，自由液面高度不由管径粗细决定。",
+      "id": "mistake_sxp-physics-f279aecb9dca_02"
+    },
+    {
+      "wrong": "比较压强时把深度从容器底部量起。",
+      "why": "液体压强公式中的h是到自由液面的竖直深度。",
+      "fix": "先从各自由液面向下量到同一水平面，再写p=ρgh。",
+      "id": "mistake_sxp-physics-f279aecb9dca_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断装置是不是上方开口、底部相连，以及液体是否静止。",
+    "方法：在连通处附近取同一水平面，比较该处两侧液体压强。",
+    "关键步：写出同一水平面两侧压强等式，先约去相同的液面气压，再看密度和深度，别急着下结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "取g=10N/kg。一个两端开口、底部相连的连通器中装有同种水，静止后左管较粗、右管较细。两自由液面的高度关系是什么？",
+      "answer": "两自由液面在同一水平面上。",
+      "steps": [
+        "查条件：水为同种液体，静止，两端开口，液面上方气压相同。",
+        "取同一水平面A、B，写p_A=p0+ρgh_A，p_B=p0+ρgh_B。",
+        "静止同种连通液体同一水平面压强相等，且p0相同，所以ρgh_A=ρgh_B。",
+        "ρ相同，得到h_A=h_B；h是从自由液面到A、B所在水平面的竖直深度，所以两自由液面等高。"
+      ],
+      "check": "量纲核对：ρgh的单位为kg/m³×N/kg×m=N/m²=Pa；粗细未进入等式，不影响结论。",
+      "variants": [
+        "取g=10N/kg，若只在右管液面上方加压，液面还会等高吗？（不会，受压一侧液面降低）",
+        "取g=10N/kg，若把水换成静止盐水，两液面还会等高吗？（会）"
+      ],
+      "id": "example_sxp-physics-f279aecb9dca_01"
+    },
+    {
+      "question": "取g=10N/kg。一个两端开口的U形管中，水和油不相溶且静止，油在右管，水在左管。油柱从油面到油水界面的高度为20 cm，ρ油=0.8×10³kg/m³，ρ水=1.0×10³kg/m³。油面比水面高多少？",
+      "answer": "油面比水面高4 cm。",
+      "steps": [
+        "单位换算：20 cm=0.20 m。",
+        "取油水界面所在水平面，静止时界面两侧压强相等；两侧液面都与大气相通，液面上方气压相同。",
+        "油柱产生的压强为p油=ρ油gh油=0.8×10³×10×0.20=1600 Pa。",
+        "左侧同水平面到水面的高度h水=p油/(ρ水g)=1600/(1.0×10³×10)=0.16 m=16 cm。",
+        "油面高出油水界面20 cm，水面高出该水平面16 cm，所以油面比水面高20-16=4 cm。"
+      ],
+      "check": "量纲核对：ρgh的单位为(kg/m³)(N/kg)(m)=N/m²=Pa；1600 Pa除以1.0×10³×10 N/m³得0.16 m，再换成16 cm，数值自洽。",
+      "variants": [
+        "取g=10N/kg，若油柱高10 cm，油面比水面高多少？（2 cm）",
+        "取g=10N/kg，若油柱高20 cm、换成ρ=0.6×10³kg/m³的液体，高度差是多少？（8 cm）"
+      ],
+      "id": "example_sxp-physics-f279aecb9dca_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "labeled",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据液体压强与连通器、义务教育教科书·物理八年级下册·第九章 压强",
+  "id": "sxp-physics-f279aecb9dca",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第八章 压强 · 探究：液体压强与哪些因素有关",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 16:47:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第九章 压强",
+        "section_id": "pep_physics_8b:3.4",
+        "section_title": "第4节 流体压强与流速的关系",
+        "pages": [
+          48,
+          52
+        ],
+        "score": 1.189,
+        "quote": "物理学中把具有流动性的液体和气体统称为流体。前面我们已经学过液体内部的压强和大气压，它们都是流体静止时的压强。当液体和气体处于流动状态时其压强又会怎样？想想做做如图9.4-1，在离桌边20~30 cm的地方放一枚铝质硬币，在硬币前10 cm左右放置一个高度约2 cm的木块，在硬币后放置一本与硬币厚度相当的笔记本。（p.48）要减小压强则相反。2. 液体的压强在密度为 $\\rho$ 的液体内部深度为 $h$ 的地方，液体向各个方向压强 $p$ 的大小都为 $p = \\rho gh$。当连通器里的同种液体不流动时，连通…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判断前提：同种液体、静止、各液面上方气压相同。",
+    "能在题目情境中运用：核心依据：同种静止液体同一水平面压强相等，可用p=ρgh比较。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "取g=10N/kg。一个两端开口、底部相连的连通器中装有同种水，静止后左管较粗、右管较细。两自由液面的高度关系是什么？",
+    "response_levels": {
+      "gap": "出现典型错误：只要底部相通，两边液面就一定相平。（原因：忽略同种液体、静止、液面气压相同这些条件。）",
+      "partial": "能复述部分结论（如：判断前提：同种液体、静止、各液面上方气压相同。），但步骤不完整或缺少依据与检查。",
+      "full": "两自由液面在同一水平面上。；并能说明依据：查条件：水为同种液体，静止，两端开口，液面上方气压相同。；检查：量纲核对：ρgh的单位为kg/m³×N/kg×m=N/m²=Pa；粗细未进入等式，不影响结论。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-f279aecb9dca_01",
+        "pattern": "只要底部相通，两边液面就一定相平。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要底部相通，两边液面就一定相平。",
+        "next_move": "先查三条件，再用同一水平面压强相等判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f279aecb9dca_02",
+        "pattern": "细管一侧液面会比粗管高，因为细管里液体少。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：细管一侧液面会比粗管高，因为细管里液体少。",
+        "next_move": "同种静止液体中，自由液面高度不由管径粗细决定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-f279aecb9dca_03",
+        "pattern": "比较压强时把深度从容器底部量起。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较压强时把深度从容器底部量起。",
+        "next_move": "先从各自由液面向下量到同一水平面，再写p=ρgh。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.4",
+      "page": 48,
+      "book_title": "义务教育教科书·物理八年级下册",
+      "chapter_title": "第九章 压强",
+      "section_title": "第4节 流体压强与流速的关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.189,
+      "review": "mapped"
+    }
+  ]
+}

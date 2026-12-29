@@ -1,0 +1,235 @@
+{
+  "title": "玻尔模型、氢能级跃迁与电离：能级差定光子，阈值判电离",
+  "definition": "玻尔模型认为原子只能处在分立定态，定态不辐射；跃迁才按hν=|Em-En|吸放光子，氢能级En=-13.6/n² eV。",
+  "key_points": [
+    "定态轨道不辐射；跃迁时吸放光子，能量等于能级差。",
+    "氢原子 En=-13.6/n² eV；n 越大能量越高，越接近 0。",
+    "发射：高到低；吸收：低到高；光子能量 hν=|ΔE|。",
+    "电离阈值：从 n 到 ∞，最小能量 Eion=0-En=|En|。",
+    "大量原子从 n 层退激，谱线数最多 n(n-1)/2；单原子逐次最多 n-1 个。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 抓住冲突",
+      "detail": "先看两个事实：绕核电子若连续辐射会失能，原子却长期稳定；气体发光常呈分立谱线。玻尔模型用定态与跃迁解释这两点。",
+      "visual": "ray",
+      "id": "step_sxp-physics-9d60037d1440_01"
+    },
+    {
+      "step": "2. 建立三条假设",
+      "detail": "允许轨道和能量取分立值；电子在定态轨道不辐射；只有能级间跃迁才吸放光子，光子能量等于能级差。",
+      "visual": "flow",
+      "id": "step_sxp-physics-9d60037d1440_02"
+    },
+    {
+      "step": "3. 读出氢能级图",
+      "detail": "氢原子 En=-13.6/n² eV，n=1 最低，n 增大能量升高并趋近 0。能级图纵轴向上表示能量增大。",
+      "visual": "plot",
+      "id": "step_sxp-physics-9d60037d1440_03"
+    },
+    {
+      "step": "4. 计算跃迁光",
+      "detail": "先判定高、低能级：高到低发射，低到高吸收。再用 ΔE=|E高-E低|，把 eV 换成 J，接 hν=ΔE 与 c=λν。",
+      "visual": "formula",
+      "id": "step_sxp-physics-9d60037d1440_04"
+    },
+    {
+      "step": "5. 处理电离阈值",
+      "detail": "电离可看成电子从 n 能级到 n=∞，终态能量取 0。最小入射能量为 0-En；多出的能量转化为电子动能。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-9d60037d1440_05"
+    },
+    {
+      "step": "6. 区分谱线计数",
+      "detail": "一群原子可覆盖各种高低能级组合，谱线数用组合数；单个原子在一次退激路径中只按实际经过的跃迁计数。",
+      "visual": "table",
+      "id": "step_sxp-physics-9d60037d1440_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把定态理解成电子偶尔辐射、偶尔不辐射。",
+      "why": "定态假设说的是在定态轨道运动不辐射，辐射只发生在能级跃迁。",
+      "fix": "答题写清：定态不辐射；高到低放出光子，低到高吸收光子。",
+      "id": "mistake_sxp-physics-9d60037d1440_01"
+    },
+    {
+      "wrong": "直接用 eV 除以 h 求频率。",
+      "why": "h 的单位是 J·s，能量必须先换成 J，否则量纲不一致。",
+      "fix": "先乘 1 eV=1.60×10^-19 J，再代入 ν=ΔE/h。",
+      "id": "mistake_sxp-physics-9d60037d1440_02"
+    },
+    {
+      "wrong": "把 n=4 的电离能写成 13.6 eV 或把谱线数写成 4。",
+      "why": "13.6 eV 是基态电离能；大量原子从 n=4 退激需数所有能级对。",
+      "fix": "电离用 0-E4；谱线数用 C(n,2)，单原子最多 n-1 个光子。",
+      "id": "mistake_sxp-physics-9d60037d1440_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在能级图上标出初态和末态，判断是发射、吸收还是电离。",
+    "方法：跃迁看能级差，电离看初能级到无穷远；大量原子谱线数看能级配对。",
+    "关键步：先把 eV 换成 J，再代入 hν=ΔE 或 λ=c/ν；计数时区分一个原子和一群原子。"
+  ],
+  "example_problems": [
+    {
+      "question": "氢原子从 n=3 跃迁到 n=2，求发出光子的能量（用 eV 和 J 表示）及频率。取 h=6.63×10^-34 J·s，1 eV=1.60×10^-19 J。",
+      "answer": "Eγ=1.89 eV=3.02×10^-19 J；ν≈4.56×10^14 Hz。",
+      "steps": [
+        "由 En=-13.6/n² eV 得 E2=-3.40 eV，E3=-13.6/9≈-1.51 eV。",
+        "从高能级到低能级发光，ΔE=E3-E2≈-1.51-(-3.40)=1.89 eV。",
+        "换算成国际单位：Eγ=1.89×1.60×10^-19 J≈3.02×10^-19 J。",
+        "由 hν=Eγ，ν≈3.02×10^-19÷6.63×10^-34≈4.56×10^14 Hz。"
+      ],
+      "check": "能量差为正且小于 |E2|；J÷(J·s)=s^-1，频率量纲正确。",
+      "variants": [
+        "若氢原子从 n=2 跃迁到 n=3，至少需要吸收多少能量？（1.89 eV）"
+      ],
+      "id": "example_sxp-physics-9d60037d1440_01"
+    },
+    {
+      "question": "处于 n=4 能级的氢原子恰好电离，求至少吸收的能量、阈值频率和阈值波长。取 h=6.63×10^-34 J·s，c=3.00×10^8 m/s，1 eV=1.60×10^-19 J。",
+      "answer": "Eion=0.85 eV=1.36×10^-19 J；ν0≈2.05×10^14 Hz；λ0≈1.46×10^-6 m。",
+      "steps": [
+        "E4=-13.6/16=-0.85 eV。",
+        "电离终态取 E∞=0，所以最小能量 Eion=0-E4=0.85 eV。",
+        "换算成国际单位：Eion=0.85×1.60×10^-19 J=1.36×10^-19 J。",
+        "ν0=Eion/h≈1.36×10^-19÷6.63×10^-34≈2.05×10^14 Hz。",
+        "λ0=c/ν0≈3.00×10^8÷2.05×10^14≈1.46×10^-6 m。"
+      ],
+      "check": "从 n=4 电离所需能量小于基态 13.6 eV；m/s÷s^-1=m，波长量纲正确。",
+      "variants": [
+        "若基态氢原子恰好电离，阈值能量是多少？（13.6 eV）"
+      ],
+      "id": "example_sxp-physics-9d60037d1440_02"
+    },
+    {
+      "question": "一群氢原子都被激发到 n=4 能级，随后向低能级跃迁，最多能产生多少种不同频率的谱线？",
+      "answer": "最多 6 种。",
+      "steps": [
+        "一群原子可覆盖所有从高能级到低能级的可能跃迁。",
+        "在 4、3、2、1 四个能级中任取两个确定一种跃迁，数目为 C(4,2)=4×3÷2=6。",
+        "枚举为 4→3、4→2、4→1、3→2、3→1、2→1。"
+      ],
+      "check": "枚举得到 6 种，与组合数一致；这群原子可同时出现多条跃迁通道。",
+      "variants": [
+        "若只有一个原子从 n=4 最终回到基态，最多发出几个光子？（3个）"
+      ],
+      "id": "example_sxp-physics-9d60037d1440_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "ray",
+    "plot",
+    "formula",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据原子结构、人教版普通高中教科书·物理选择性必修第三册第十三章 原子结构·第三节 玻尔的原子模型",
+  "id": "sxp-physics-9d60037d1440",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "第十三章 原子结构 · 第三节 玻尔的原子模型",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 17:39:32",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 17:39",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十三章 电磁感应与电磁波初步",
+        "section_id": "pep_physics_bx3:5.1",
+        "section_title": "第十三章 电磁感应与电磁波初步",
+        "pages": [
+          108,
+          143
+        ],
+        "score": 1.203,
+        "quote": "也就是说，光本身就是由一个个不可分割的能量子组成的，频率为ν的光的能量子为hν，h为普朗克常量。这些能量子后来被叫作光子（photon）。能级微观世界中能量取分立值的观念也适用于原子系统，原子的能量是量子化的。这些量子化的能量值叫作能级（energy level）。（p.131）通常情况下，原子处于能量最低的状态，这是最稳定的。气体放电管中的原子受到高速运动的电子的撞击，有可能跃迁到较高的能量状态。这些状态的原子是不稳定的，会自发地向能量较低的能级跃迁，放出光子。原子从高能态向低能态跃迁时放出的光子的能量，等于前后…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：定态轨道不辐射；跃迁时吸放光子，能量等于能级差。",
+    "能在题目情境中运用：氢原子 En=-13.6/n² eV；n 越大能量越高，越接近 0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "氢原子从 n=3 跃迁到 n=2，求发出光子的能量（用 eV 和 J 表示）及频率。取 h=6.63×10^-34 J·s，1 eV=1.60×10^-19 J。",
+    "response_levels": {
+      "gap": "出现典型错误：把定态理解成电子偶尔辐射、偶尔不辐射。（原因：定态假设说的是在定态轨道运动不辐射，辐射只发生在能级跃迁。）",
+      "partial": "能复述部分结论（如：定态轨道不辐射；跃迁时吸放光子，能量等于能级差。），但步骤不完整或缺少依据与检查。",
+      "full": "Eγ=1.89 eV=3.02×10^-19 J；ν≈4.56×10^14 Hz。；并能说明依据：由 En=-13.6/n² eV 得 E2=-3.40 eV，E3=-13.6/9≈-1.51 eV。；检查：能量差为正且小于 |E2|；J÷(J·s)=s^-1，频率量纲正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-9d60037d1440_01",
+        "pattern": "把定态理解成电子偶尔辐射、偶尔不辐射。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把定态理解成电子偶尔辐射、偶尔不辐射。",
+        "next_move": "答题写清：定态不辐射；高到低放出光子，低到高吸收光子。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-9d60037d1440_02",
+        "pattern": "直接用 eV 除以 h 求频率。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：直接用 eV 除以 h 求频率。",
+        "next_move": "先乘 1 eV=1.60×10^-19 J，再代入 ν=ΔE/h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-9d60037d1440_03",
+        "pattern": "把 n=4 的电离能写成 13.6 eV 或把谱线数写成 4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 n=4 的电离能写成 13.6 eV 或把谱线数写成 4。",
+        "next_move": "电离用 0-E4；谱线数用 C(n,2)，单原子最多 n-1 个光子。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:5.1",
+      "page": 108,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十三章 电磁感应与电磁波初步",
+      "section_title": "第十三章 电磁感应与电磁波初步",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.203,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "title": "识别互相垂直的直线与垂足：找交点、认直角、定点名",
+  "definition": "两条直线相交成直角时互相垂直，其中一条叫另一条的垂线，交点叫垂足。",
+  "key_points": [
+    "判断垂直抓交点处的角：有一个直角即可。",
+    "互相垂直是两线关系，垂线是其中一条的称呼。",
+    "垂足是两线交点，是一个点，不是线段或角。",
+    "邻补角相等可推出各为90°，也能判定垂直。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察交点",
+      "detail": "先找两条直线是否相交，并把公共点标成O；只有交点处才谈垂直关系和垂足。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-148b11de767e_01"
+    },
+    {
+      "step": "锁定直角",
+      "detail": "看交点处的角：有直角符号，或量得某角为90°，就把这两条直线记为垂直。",
+      "visual": "angle",
+      "id": "step_sxp-math-148b11de767e_02"
+    },
+    {
+      "step": "规范表达",
+      "detail": "规范表达：直线AB与CD互相垂直，写作AB⊥CD；读作AB垂直于CD，交点O叫垂足。",
+      "visual": "labeled",
+      "id": "step_sxp-math-148b11de767e_03"
+    },
+    {
+      "step": "反向推理",
+      "detail": "若只知相邻两角相等，用邻补角和为180°求出各为90°，再按流程判定：找交点→求角→判直角→定垂足。",
+      "visual": "flow",
+      "id": "step_sxp-math-148b11de767e_04"
+    },
+    {
+      "step": "书写因果",
+      "detail": "书写因果：因为∠AOC=90°，所以AB⊥CD，垂足为O。注意垂足写点名，不写成线段。",
+      "visual": "formula",
+      "id": "step_sxp-math-148b11de767e_05"
+    },
+    {
+      "step": "辨析图形",
+      "detail": "辨析图形：斜交、折线、只画得很像直角都不能直接判定，必须回到直线与90°这两个条件。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-148b11de767e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "两条直线看起来像直角，就直接判定垂直。",
+      "why": "图形可能画得不准，眼睛判断会出错；判定要靠直角标记或角度数据。",
+      "fix": "找直角符号、量角器结果，或由邻补角相等推出90°。",
+      "id": "mistake_sxp-math-148b11de767e_01"
+    },
+    {
+      "wrong": "把垂足写成线段AB或∠AOB。",
+      "why": "垂足问的是两条直线相交的那个点，不是线，也不是角。",
+      "fix": "写成“垂足为O”，并在图上圈出两条线的公共点。",
+      "id": "mistake_sxp-math-148b11de767e_02"
+    },
+    {
+      "wrong": "说∠AOC与∠BOD互相垂直。",
+      "why": "垂直描述的是两条直线的关系，角只能说是直角或不是直角。",
+      "fix": "改说直线AB⊥CD，∠AOC=90°是理由。",
+      "id": "mistake_sxp-math-148b11de767e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看两条线有没有真正相交，并把交点标出来。",
+    "方法：再找交点处的角信息：直角符号、角度数，或邻补角相等。",
+    "关键步：把角度化成90°后，按哪两条线、哪个交点顺序说清。"
+  ],
+  "example_problems": [
+    {
+      "question": "直线AB与CD交于点O，点A、O、B在同一直线上，点C、O、D在同一直线上，量得∠AOC=90°。判断AB与CD的位置关系，并指出垂足。",
+      "answer": "AB⊥CD，垂足是O。",
+      "steps": [
+        "先找交点：AB与CD的公共点是O。",
+        "∠AOC由射线OA和射线OC组成，是交点处形成的角。",
+        "已知∠AOC=90°，交点处出现直角。",
+        "所以AB与CD互相垂直，公共点O就是垂足。"
+      ],
+      "check": "∠AOC是交点处直角，且O同时在AB、CD上，结论与图形关系一致。",
+      "variants": [
+        "直线m与n交于P，点M在m上、点N在n上，且∠MPN=90°（m⊥n，垂足是P）"
+      ],
+      "id": "example_sxp-math-148b11de767e_01"
+    },
+    {
+      "question": "直线l1与l2交于O，形成的一对邻补角∠1、∠2相等。判断l1与l2是否垂直，并说明垂足。",
+      "answer": "l1与l2垂直，垂足是O。",
+      "steps": [
+        "设∠1=∠2=x°。",
+        "邻补角和是180°，所以x+x=180°。",
+        "合并同类项得2x=180°，化系数得x=90°。",
+        "交点处出现直角，所以l1与l2垂直，交点O是垂足。"
+      ],
+      "check": "90°+90°=180°，符合邻补角和；90°也符合直角判定。",
+      "variants": [
+        "两直线相交形成的一对邻补角度数比为1∶1（两角各90°，所在直线垂直）"
+      ],
+      "id": "example_sxp-math-148b11de767e_02"
+    },
+    {
+      "question": "直线EF与GH交于P，点E、P、F共线，点G、P、H共线，量得∠EPG=88°。小明说图形像直角，所以P是垂足。你同意吗？说明理由。",
+      "answer": "不同意。88°≠90°，不能判定EF⊥GH；P只是交点，不能称为垂足。",
+      "steps": [
+        "先找交点：EF与GH的公共点是P。",
+        "取得交点处角∠EPG=88°。",
+        "88°不是90°，没有直角依据。",
+        "所以不能判定两线垂直，P只能叫交点。"
+      ],
+      "check": "角度核对：88°与直角90°相差2°，接近不等于；结论与判定条件一致。",
+      "variants": [
+        "交点处某角为91°（不能判定垂直，交点不是垂足）"
+      ],
+      "id": "example_sxp-math-148b11de767e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle",
+    "labeled"
+  ],
+  "source": "自写讲义；依据相交线与垂线条目、七年级下册数学目录",
+  "id": "sxp-math-148b11de767e",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第4章 平面内的两条直线 · 4.5 垂线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:27:28",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判断垂直抓交点处的角：有一个直角即可。",
+    "能在题目情境中运用：互相垂直是两线关系，垂线是其中一条的称呼。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "直线AB与CD交于点O，点A、O、B在同一直线上，点C、O、D在同一直线上，量得∠AOC=90°。判断AB与CD的位置关系，并指出垂足。",
+    "response_levels": {
+      "gap": "出现典型错误：两条直线看起来像直角，就直接判定垂直。（原因：图形可能画得不准，眼睛判断会出错；判定要靠直角标记或角度数据。）",
+      "partial": "能复述部分结论（如：判断垂直抓交点处的角：有一个直角即可。），但步骤不完整或缺少依据与检查。",
+      "full": "AB⊥CD，垂足是O。；并能说明依据：先找交点：AB与CD的公共点是O。；检查：∠AOC是交点处直角，且O同时在AB、CD上，结论与图形关系一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-148b11de767e_01",
+        "pattern": "两条直线看起来像直角，就直接判定垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两条直线看起来像直角，就直接判定垂直。",
+        "next_move": "找直角符号、量角器结果，或由邻补角相等推出90°。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-148b11de767e_02",
+        "pattern": "把垂足写成线段AB或∠AOB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把垂足写成线段AB或∠AOB。",
+        "next_move": "写成“垂足为O”，并在图上圈出两条线的公共点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-148b11de767e_03",
+        "pattern": "说∠AOC与∠BOD互相垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：说∠AOC与∠BOD互相垂直。",
+        "next_move": "改说直线AB⊥CD，∠AOC=90°是理由。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

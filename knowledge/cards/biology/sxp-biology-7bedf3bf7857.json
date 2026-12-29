@@ -1,0 +1,201 @@
+{
+  "title": "细胞大小与表面积体积模型：用对照实验与相对表面积解释运输效率",
+  "definition": "细胞大小与表面积体积模型是用几何模型比较不同大小细胞的相对表面积，并用扩散模拟实验说明细胞越大单位体积获得的交换面积越少、物质运输效率越低的方法。",
+  "key_points": [
+    "细胞通过表面交换物质，体积增大使内部需求同步增加。",
+    "相对表面积等于表面积与体积之比，常写作表面积/体积。",
+    "同种形状下，边长加倍时表面积增为4倍，体积增为8倍。",
+    "扩散模拟只需改变模型块大小，其他条件保持一致。",
+    "结论落地：细胞过大会交换不足、路径变长，分裂可缓解压力。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "提出可检验问题",
+      "detail": "观察同种细胞大小通常有限：若实体持续增大，内部获得物质会不会跟不上？把问题限定为大小改变时交换面积、内部需求和扩散距离怎样变化。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-biology-7bedf3bf7857_01"
+    },
+    {
+      "step": "建立几何模型",
+      "detail": "把细胞近似为同类规则小块，选取边长不同的立方体作模型；分别算表面积、体积和表面积/体积比，让“大小”成为清楚的比较变量。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-biology-7bedf3bf7857_02"
+    },
+    {
+      "step": "明确对照实验四要素",
+      "detail": "按对照实验四要素设计：自变量是模型块大小，因变量是显色扩散体积比例；控制扩散液浓度、处理时间、温度和擦拭方式，并设置重复组。",
+      "visual": "table",
+      "id": "step_sxp-biology-7bedf3bf7857_03"
+    },
+    {
+      "step": "实施扩散模拟",
+      "detail": "将材料相同的小块同时放入相同扩散条件，计时后取出擦干并切开；记录变色层厚度和未变色核心，形成“块大小—路径长短—交换范围”的观察链。",
+      "visual": "flow",
+      "id": "step_sxp-biology-7bedf3bf7857_04"
+    },
+    {
+      "step": "分析数据关系",
+      "detail": "用体积公式估算变色部分占总体积的比例，再与表面积/体积比对应；若小块显色比例更高，就说明单位体积可获得更多交换面积。",
+      "visual": "bars",
+      "id": "step_sxp-biology-7bedf3bf7857_05"
+    },
+    {
+      "step": "迁移解释细胞大小",
+      "detail": "回到真实细胞：体积增大后需求增长快于表面扩张，内部运输距离也变长；因此维持较小尺寸或通过分裂能保持较高物质运输效率。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-biology-7bedf3bf7857_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "细胞越大，表面积也越大，所以运输效率一定越高。",
+      "why": "只看总表面积，忽略体积增长更快和单位体积交换面积下降。",
+      "fix": "比较表面积/体积比，并用变色体积比例判断运输效率。",
+      "id": "mistake_sxp-biology-7bedf3bf7857_01"
+    },
+    {
+      "wrong": "实验中凝胶块大小不同，浸泡时间也可以随大小延长。",
+      "why": "时间改变会影响扩散程度，无法把结果归因于块大小。",
+      "fix": "除块大小外，浓度、时间、温度、取出和擦拭方式保持一致。",
+      "id": "mistake_sxp-biology-7bedf3bf7857_02"
+    },
+    {
+      "wrong": "看到外层变色就算整个凝胶块都完成了物质交换。",
+      "why": "显色只说明扩散到达的位置，未变色核心仍缺少交换。",
+      "fix": "切开观察核心，计算变色部分占比并比较不同大小组。",
+      "id": "mistake_sxp-biology-7bedf3bf7857_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把真实细胞换成规则小块，比较“交换面积”与“内部需求”谁增长得更快。",
+    "方法：算三种边长的表面积、体积和表面积/体积比，再设计只改变边长的扩散对照。",
+    "关键步：切开凝胶块后，记录变色层厚度和未变色核心，用变色体积占比与相对表面积作对应。"
+  ],
+  "example_problems": [
+    {
+      "question": "某小组用同种凝胶制作边长分别为1 cm、2 cm、4 cm的立方体小块，分别计算表面积、体积和表面积/体积比。请回答三块模型的相对表面积各是多少，并指出哪一块在相同扩散条件下单位体积交换更有优势。",
+      "answer": "边长1 cm、2 cm、4 cm模型的表面积/体积比分别为6 cm⁻¹、3 cm⁻¹、1.5 cm⁻¹；1 cm小块相对表面积最大，单位体积交换最有优势。",
+      "steps": [
+        "设边长为a，则立方体表面积S=6a²，体积V=a³，相对表面积=S/V=6/a。",
+        "a=1：S=6×1²=6 cm²，V=1³=1 cm³，S/V=6 cm⁻¹。",
+        "a=2：S=6×2²=24 cm²，V=2³=8 cm³，S/V=24/8=3 cm⁻¹。",
+        "a=4：S=6×4²=96 cm²，V=4³=64 cm³，S/V=96/64=1.5 cm⁻¹。",
+        "比较三个比值为6、3、1.5，随边长增大而减小，所以1 cm小块单位体积交换最有优势。"
+      ],
+      "check": "验算：边长从1 cm到2 cm、4 cm依次加倍，6/a依次减半，得6、3、1.5 cm⁻¹；单位由cm²/cm³化为cm⁻¹，数值与步骤一致。",
+      "variants": [
+        "若增加边长5 cm的同形小块，其表面积/体积比是多少？（1.2 cm⁻¹）",
+        "若把边长改为0.5 cm，表面积/体积比是多少？（12 cm⁻¹）"
+      ],
+      "id": "example_sxp-biology-7bedf3bf7857_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "cell-diagram",
+    "geometry-2d",
+    "bars",
+    "table"
+  ],
+  "source": "自写讲义；依据细胞生命历程中的模型建构、生物学必修1《分子与细胞》第6章 细胞的生命历程",
+  "id": "sxp-biology-7bedf3bf7857",
+  "subject": "biology",
+  "grade": "必修1分子与细胞",
+  "chapter": "第6章 细胞的生命历程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 00:07:36",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：细胞通过表面交换物质，体积增大使内部需求同步增加。",
+    "能在题目情境中运用：相对表面积等于表面积与体积之比，常写作表面积/体积。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某小组用同种凝胶制作边长分别为1 cm、2 cm、4 cm的立方体小块，分别计算表面积、体积和表面积/体积比。请回答三块模型的相对表面积各是多少，并指出哪一块在相同扩散条件下单位体积交换更有优势。",
+    "response_levels": {
+      "gap": "出现典型错误：细胞越大，表面积也越大，所以运输效率一定越高。（原因：只看总表面积，忽略体积增长更快和单位体积交换面积下降。）",
+      "partial": "能复述部分结论（如：细胞通过表面交换物质，体积增大使内部需求同步增加。），但步骤不完整或缺少依据与检查。",
+      "full": "边长1 cm、2 cm、4 cm模型的表面积/体积比分别为6 cm⁻¹、3 cm⁻¹、1.5 cm⁻¹；1 cm小块相对表面积最大，单位体积交换最有优势。；并能说明依据：设边长为a，则立方体表面积S=6a²，体积V=a³，相对表面积=S/V=6/a。；检查：验算：边长从1 cm到2 cm、4 cm依次加倍，6/a依次减半，得6、3、1.5 cm⁻¹；单位由cm²/cm³化为cm⁻¹，数值与步骤一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-biology-7bedf3bf7857_01",
+        "pattern": "细胞越大，表面积也越大，所以运输效率一定越高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：细胞越大，表面积也越大，所以运输效率一定越高。",
+        "next_move": "比较表面积/体积比，并用变色体积比例判断运输效率。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-7bedf3bf7857_02",
+        "pattern": "实验中凝胶块大小不同，浸泡时间也可以随大小延长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：实验中凝胶块大小不同，浸泡时间也可以随大小延长。",
+        "next_move": "除块大小外，浓度、时间、温度、取出和擦拭方式保持一致。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-7bedf3bf7857_03",
+        "pattern": "看到外层变色就算整个凝胶块都完成了物质交换。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到外层变色就算整个凝胶块都完成了物质交换。",
+        "next_move": "切开观察核心，计算变色部分占比并比较不同大小组。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_bio_bx1",
+      "section_id": "pep_bio_bx1:6.1",
+      "page": 120,
+      "quote": "计算1．现有3个大小不同的细胞模型，如 这3个“细胞”中物质扩散的体积与整个下图所示，计算每个“细胞”的表面积与 “细胞”体积的比值。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.187,
+      "review": "ai_reviewed",
+      "review_model": "deepseek-v4.1-flash",
+      "review_batch": "2026-12-23"
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_bio_bx1",
+      "section_id": "pep_bio_bx1:6.1",
+      "page": 120,
+      "quote": "计算1．现有3个大小不同的细胞模型，如 这3个“细胞”中物质扩散的体积与整个下图所示，计算每个“细胞”的表面积与 “细胞”体积的比值。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.127,
+      "review": "ai_reviewed",
+      "review_model": "deepseek-v4.1-flash",
+      "review_batch": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "title": "同角三角式化简：抓同角、用关系、先看条件",
+  "definition": "同角三角式化简，就是把含同一个角的正弦、余弦、正切式，借助平方关系和商数关系，在允许的定义域内等价变形为更简单的式子。",
+  "key_points": [
+    "先查分母：sin、cos、tan 出现在分母时，必须保证它们不为0。",
+    "认准同角：只有角相同的 sin、cos、tan 才可直接用同角关系。",
+    "平方关系：sin²x+cos²x=1，常把1换成平方和或反过来合并。",
+    "商数关系：tan x=sin x/cos x，遇 tan 与 sin、cos 混合时优先改写。",
+    "最后约分并看符号：条件求值需结合象限决定正负。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨对象",
+      "detail": "先圈出式中的角。只有同一角的 sin、cos、tan 才能用本卡关系；同时标出分母，如 cos x、sin x、tan x 不能为0。",
+      "visual": "flow",
+      "id": "step_sxp-math-b1ef3aa608d2_01"
+    },
+    {
+      "step": "建关系",
+      "detail": "写两条核心关系：sin²x+cos²x=1；tan x=sin x/cos x。前者负责合并平方，后者负责统一函数名。",
+      "visual": "formula",
+      "id": "step_sxp-math-b1ef3aa608d2_02"
+    },
+    {
+      "step": "选路线",
+      "detail": "若式中有 tan 与 sin、cos 混用，先全部改写为 sin、cos；若出现 1，可替换为 sin²+cos²，或把平方和合成 1。",
+      "visual": "flow",
+      "id": "step_sxp-math-b1ef3aa608d2_03"
+    },
+    {
+      "step": "做变形",
+      "detail": "按“通分—合并—因式分解—约分”的顺序推进。每一步只做一种目标明确的变形，避免跳步造成符号或分母遗漏。",
+      "visual": "formula",
+      "id": "step_sxp-math-b1ef3aa608d2_04"
+    },
+    {
+      "step": "看象限",
+      "detail": "条件求值题先用平方关系求绝对值，再由角所在象限定正负；第二象限正弦正、余弦负、正切负。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b1ef3aa608d2_05"
+    },
+    {
+      "step": "验结果",
+      "detail": "把结果代回一个有意义的特殊角或代回关系式检查；同时确认原式限制没有被化简过程悄悄删掉。",
+      "visual": "flow",
+      "id": "step_sxp-math-b1ef3aa608d2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 sin²x+cos²x=1 错写成 sin x+cos x=1。",
+      "why": "平方和与和不是同一回事，平方关系限制的是平方项。",
+      "fix": "先圈出平方，只有 sin² 与 cos² 同时出现时才用平方关系。",
+      "id": "mistake_sxp-math-b1ef3aa608d2_01"
+    },
+    {
+      "wrong": "不看条件，把 cos²x/cos x 约成 cos x，即使 cos x=0 也照算。",
+      "why": "分母为0时原式无意义，约分必须在允许定义域内进行。",
+      "fix": "化简前先写清分母不为0；约分时说明所用因子不为0。",
+      "id": "mistake_sxp-math-b1ef3aa608d2_02"
+    },
+    {
+      "wrong": "已知 sinα=3/5 就直接取 cosα=4/5。",
+      "why": "平方关系只能定绝对值，符号还要看象限。",
+      "fix": "先算 cos²，再结合象限判断正负。",
+      "id": "mistake_sxp-math-b1ef3aa608d2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把式子中所有角看一遍，确认是否都是同一个角，再检查分母是否为0。",
+    "方法：见到 tan 就优先换成 sin/cos；见到 1 与平方项相互转化，想到平方关系。",
+    "关键步：通分后把 sin²+cos² 合成 1，约分前补上分母不为0的理由；求值时再按象限定符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "化简：1-sin²x 除以 cos x，其中 cos x≠0。",
+      "answer": "cos x",
+      "steps": [
+        "由平方关系 sin²x+cos²x=1，移项得 1-sin²x=cos²x。",
+        "原式可写成 cos²x/cos x。",
+        "因为 cos x≠0，可以约去一个 cos x，得到 cos x。"
+      ],
+      "check": "取 x=0，原式为 1/1=1，结果为 cos0=1，吻合；三角比无单位，核对通过。",
+      "variants": [
+        "化简：1-cos²x 除以 sin x，其中 sin x≠0。（答案：sin x）",
+        "化简：sin²x+cos²x 除以 cos x，其中 cos x≠0。（答案：1/cos x）"
+      ],
+      "id": "example_sxp-math-b1ef3aa608d2_01"
+    },
+    {
+      "question": "化简：（tan x+1/tan x）·sin x·cos x，其中 sin x·cos x≠0。",
+      "answer": "1",
+      "steps": [
+        "由商数关系 tan x=sin x/cos x，且 tan x≠0，所以 1/tan x=cos x/sin x。",
+        "括号内通分：sin x/cos x+cos x/sin x=(sin²x+cos²x)/(sin x·cos x)。",
+        "由平方关系 sin²x+cos²x=1，括号内化为 1/(sin x·cos x)。",
+        "原式等于 1/(sin x·cos x)·sin x·cos x；由条件 sin x·cos x≠0，约分得 1。"
+      ],
+      "check": "取 x=π/4，tan x=1，sin x·cos x=1/2，原式为 2×1/2=1，与答案一致；式子无单位，核对通过。",
+      "variants": [
+        "化简：（tan x+1/tan x）·sin x，其中 sin x·cos x≠0。（答案：1/cos x）",
+        "化简：（tan x+1/tan x）·cos x，其中 sin x·cos x≠0。（答案：1/sin x）"
+      ],
+      "id": "example_sxp-math-b1ef3aa608d2_02"
+    },
+    {
+      "question": "已知 sinα=3/5，且 α 为第二象限角，求 cosα 与 tanα。",
+      "answer": "cosα=-4/5，tanα=-3/4",
+      "steps": [
+        "由 sin²α+cos²α=1，移项得 cos²α=1-sin²α=1-(3/5)²=16/25。",
+        "第二象限角的余弦为负，所以 cosα=-4/5。",
+        "由商数关系 tanα=sinα/cosα，得 tanα=(3/5)/(-4/5)=-3/4。"
+      ],
+      "check": "代回平方关系：(3/5)²+(-4/5)²=25/25=1；代回商数关系得 -3/4，符号也符合第二象限。",
+      "variants": [
+        "已知 sinα=3/5，且 α 为第一象限角，求 cosα 与 tanα。（答案：cosα=4/5，tanα=3/4）",
+        "已知 cosα=-4/5，且 α 为第二象限角，求 sinα 与 tanα。（答案：sinα=3/5，tanα=-3/4）"
+      ],
+      "id": "example_sxp-math-b1ef3aa608d2_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据三角函数、普通高中教科书·数学必修第一册·第五章 三角函数",
+  "id": "sxp-math-b1ef3aa608d2",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:07:45",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 2.39,
+        "quote": "学习了三角函数的定义，接下来研究它们的一些性质.探究根据任意角的三角函数定义，先将正弦、余弦、正切函数在弧度制下的定义域填入表5.2-1，再将这三种函数的值在各象限的符号填入图5.2-6中的括号.表5.2-1<table><tr><td>三角函数</td><td>定义域</td></tr><tr><td>sin α</td><td></td></tr><tr><td>cos α</td><td></td></tr><tr><td>tan α</td><td></td></tr></table>（p.187）图5.2…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.5",
+        "section_title": "5.5 三角恒等变换",
+        "pages": [
+          222,
+          237
+        ],
+        "score": 2.356,
+        "quote": "1. 两角差的余弦公式探究如果已知任意角 $\\alpha, \\beta$ 的正弦、余弦，能由此推出 $\\alpha + \\beta, \\alpha - \\beta$ 的正弦、余弦吗？下面，我们来探究  $ \\cos(\\alpha-\\beta) $  与角  $ \\alpha,\\beta $  的正弦、余弦之间的关系.（p.222）3. 二倍角的正弦、余弦、正切公式以公式  $ C_{(\\alpha-\\beta)} $  为基础，我们已经得到六个和（差）角公式，下面将以和（差）角公式为基础来推导倍角公式.探究你能利用…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先查分母：sin、cos、tan 出现在分母时，必须保证它们不为0。",
+    "能在题目情境中运用：认准同角：只有角相同的 sin、cos、tan 才可直接用同角关系。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "化简：1-sin²x 除以 cos x，其中 cos x≠0。",
+    "response_levels": {
+      "gap": "出现典型错误：把 sin²x+cos²x=1 错写成 sin x+cos x=1。（原因：平方和与和不是同一回事，平方关系限制的是平方项。）",
+      "partial": "能复述部分结论（如：先查分母：sin、cos、tan 出现在分母时，必须保证它们不为0。），但步骤不完整或缺少依据与检查。",
+      "full": "cos x；并能说明依据：由平方关系 sin²x+cos²x=1，移项得 1-sin²x=cos²x。；检查：取 x=0，原式为 1/1=1，结果为 cos0=1，吻合；三角比无单位，核对通过。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b1ef3aa608d2_01",
+        "pattern": "把 sin²x+cos²x=1 错写成 sin x+cos x=1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 sin²x+cos²x=1 错写成 sin x+cos x=1。",
+        "next_move": "先圈出平方，只有 sin² 与 cos² 同时出现时才用平方关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b1ef3aa608d2_02",
+        "pattern": "不看条件，把 cos²x/cos x 约成 cos x，即使 cos x=0 也照算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不看条件，把 cos²x/cos x 约成 cos x，即使 cos x=0 也照算。",
+        "next_move": "化简前先写清分母不为0；约分时说明所用因子不为0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b1ef3aa608d2_03",
+        "pattern": "已知 sinα=3/5 就直接取 cosα=4/5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知 sinα=3/5 就直接取 cosα=4/5。",
+        "next_move": "先算 cos²，再结合象限判断正负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.2",
+      "page": 184,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.2 三角函数的概念",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.39,
+      "review": "mapped"
+    }
+  ]
+}

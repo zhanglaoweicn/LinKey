@@ -1,0 +1,245 @@
+{
+  "title": "两角和差的正弦公式：拆角配对与符号辨析",
+  "definition": "两角和差的正弦公式把 sin(α±β) 化为 sinα、cosα 与 sinβ、cosβ 的乘积和差，便于把未知角拆成已知角后求值或化简。",
+  "key_points": [
+    "和角式：sin(α+β)=sinαcosβ+cosαsinβ，中间用加号。",
+    "差角式：sin(α−β)=sinαcosβ−cosαsinβ，中间用减号。",
+    "配对规律：正弦配另角余弦，余弦配另角正弦，两项相加减。",
+    "拆角原则：优先拆成 30°、45°、60°或 π/6、π/4、π/3 的和差。",
+    "符号检查：括号里是减号，右边第二项就带减号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别能否拆角",
+      "detail": "看到 sin75°、sin(π/12) 等非特殊角，先找两个已学特殊角的和或差，如 75°=45°+30°，π/12=π/4−π/6。",
+      "visual": "flow",
+      "id": "step_sxp-math-31cb54244670_01"
+    },
+    {
+      "step": "写出对应公式",
+      "detail": "和角用 sin(α+β)=sinαcosβ+cosαsinβ；差角把 β 换成 −β，得 sin(α−β)=sinαcosβ−cosαsinβ。",
+      "visual": "formula",
+      "id": "step_sxp-math-31cb54244670_02"
+    },
+    {
+      "step": "先看结构再计算",
+      "detail": "右边总是“一个正弦乘另一个余弦，再加或减另一个正弦乘余弦”；中间符号与括号内的加、减保持一致。",
+      "visual": "formula",
+      "id": "step_sxp-math-31cb54244670_03"
+    },
+    {
+      "step": "单位圆坐标验证",
+      "detail": "在单位圆中取角 α、β 的终边点，用旋转后的坐标关系和两点距离不变，可验证公式结构；重点看符号怎样随 β 改变。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-31cb54244670_04"
+    },
+    {
+      "step": "代入四步法",
+      "detail": "定 α、β→写公式→替换特殊角值→化简。若出现 π−θ、−θ，先用已学诱导关系化到熟悉角，再套公式。",
+      "visual": "flow",
+      "id": "step_sxp-math-31cb54244670_05"
+    },
+    {
+      "step": "课堂小练",
+      "detail": "让学生独立完成 sin105° 与 sin(π/12)，要求口述拆角和符号选择，教师只纠正步骤中的配对与正负。",
+      "visual": "table",
+      "id": "step_sxp-math-31cb54244670_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "sin(α+β)=sinα+sinβ",
+      "why": "把正弦当成线性运算，忽略乘积结构。",
+      "fix": "先写出完整公式，圈出 sinαcosβ 与 cosαsinβ 两个乘积项。",
+      "id": "mistake_sxp-math-31cb54244670_01"
+    },
+    {
+      "wrong": "sin(α−β)=sinαcosβ+cosαsinβ",
+      "why": "只记加法式，没有把减数角的正弦按负号处理。",
+      "fix": "把差角看成 α+(−β)，由 sin(−β)=−sinβ 推出减号。",
+      "id": "mistake_sxp-math-31cb54244670_02"
+    },
+    {
+      "wrong": "算 sin75° 时写成 sin75°=sin45°+sin30°",
+      "why": "拆角正确但公式用错；拆角只服务代入，不改变函数结构。",
+      "fix": "先完整写公式，再逐项代入特殊角值。",
+      "id": "mistake_sxp-math-31cb54244670_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把非特殊角写成两个特殊角的和或差。",
+    "方法：确定 α、β 后写出对应公式，逐项替换正弦、余弦值。",
+    "关键步：检查中间符号与角间符号是否一致，再合并同类项；不要把 sin 拆成相加。"
+  ],
+  "example_problems": [
+    {
+      "question": "不求近似值，计算 sin75°。",
+      "answer": "(√6+√2)/4",
+      "steps": [
+        "拆角：75°=45°+30°。",
+        "代入加法式：sin75°=sin45°cos30°+cos45°sin30°。",
+        "代入特殊角值：√2/2×√3/2＋√2/2×1/2=(√6+√2)/4。"
+      ],
+      "check": "用 75°=120°−45°复核：sin120°cos45°−cos120°sin45°=(√3/2)(√2/2)−(−1/2)(√2/2)=(√6+√2)/4；且结果为正，符合第一象限。",
+      "variants": [
+        "求 sin105°（(√6+√2)/4）",
+        "求 sin15°（(√6−√2)/4）"
+      ],
+      "id": "example_sxp-math-31cb54244670_01"
+    },
+    {
+      "question": "计算 sin(π/12)。",
+      "answer": "(√6−√2)/4",
+      "steps": [
+        "拆角：π/12=π/4−π/6。",
+        "代入差角式：sin(π/12)=sinπ/4cosπ/6−cosπ/4sinπ/6。",
+        "代入特殊角值：√2/2×√3/2−√2/2×1/2=(√6−√2)/4。"
+      ],
+      "check": "用 π/12=π/3−π/4 复核：sinπ/3cosπ/4−cosπ/3sinπ/4=(√6−√2)/4；结果为正，符合第一象限。",
+      "variants": [
+        "求 sin(5π/12)（(√6+√2)/4）",
+        "求 sin(−π/12)（(√2−√6)/4）"
+      ],
+      "id": "example_sxp-math-31cb54244670_02"
+    },
+    {
+      "question": "化简 sin(α+β)cosβ−cos(α+β)sinβ。",
+      "answer": "sinα",
+      "steps": [
+        "把 α+β 看作整体，令 A=α+β，B=β。",
+        "原式变为 sinAcosB−cosAsinB。",
+        "逆用差角式：sinAcosB−cosAsinB=sin(A−B)=sin[(α+β)−β]=sinα。"
+      ],
+      "check": "代回 A−B=(α+β)−β=α，括号消去 β，结构吻合；如 α=30°、β=20°，原式应为 sin30°=1/2，化简结果也为 1/2。",
+      "variants": [
+        "化简 sin(α−β)cosβ+cos(α−β)sinβ（sinα）",
+        "化简 sin(α+β)cosβ+cos(α+β)sinβ（sin(α+2β)）"
+      ],
+      "id": "example_sxp-math-31cb54244670_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据三角恒等变换、普通高中数学必修第一册·第五章 三角函数",
+  "id": "sxp-math-31cb54244670",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:09:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.3",
+        "section_title": "5.3 诱导公式",
+        "pages": [
+          195,
+          202
+        ],
+        "score": 2.348,
+        "quote": "公式四$$\\sin (\\pi - \\alpha) = \\sin \\alpha ,$$$$\\cos (\\pi - \\alpha) = - \\cos \\alpha ,$$$$\\tan (\\pi - \\alpha) = - \\tan \\alpha .（p.196）练习1. 用诱导公式求下列三角函数值（可用计算工具，第(3)(4)(6)题精确到0.0001）：(1) $\\cos \\frac{65}{6}\\pi;$(2) $\\sin\\left(-\\frac{31}{4}\\pi\\right)$;(3) $\\cos (-1\\ 1…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.1",
+        "section_title": "5.1 任意角和弧度制",
+        "pages": [
+          175,
+          183
+        ],
+        "score": 2.104,
+        "quote": "正常情况下，如果以零时为起始位置，那么钟表的时针或分针在旋转时所形成的角总是负角。(1)(2)图5.1-3这样，我们就把角的概念推广到了任意角，包括正角、负角和零角。设角 $\\alpha$ 由射线 $OA$ 绕端点 $O$ 旋转而成，角 $\\beta$ 由射线 $O'A'$ 绕端点 $O'$ 旋转而成。（p.176）例如，角  $ \\alpha=2 $  就表示  $ \\alpha $  是 2 rad 的角；$ \\sin\\frac{\\pi}{3} $  就表示  $ \\frac{\\pi}{3} $  rad 的角…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：和角式：sin(α+β)=sinαcosβ+cosαsinβ，中间用加号。",
+    "能在题目情境中运用：差角式：sin(α−β)=sinαcosβ−cosαsinβ，中间用减号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "不求近似值，计算 sin75°。",
+    "response_levels": {
+      "gap": "出现典型错误：sin(α+β)=sinα+sinβ（原因：把正弦当成线性运算，忽略乘积结构。）",
+      "partial": "能复述部分结论（如：和角式：sin(α+β)=sinαcosβ+cosαsinβ，中间用加号。），但步骤不完整或缺少依据与检查。",
+      "full": "(√6+√2)/4；并能说明依据：拆角：75°=45°+30°。；检查：用 75°=120°−45°复核：sin120°cos45°−cos120°sin45°=(√3/2)(√2/2)−(−1/2)(√2/2)=(√6+√2)/4；且结果为正，符合第一象限。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-31cb54244670_01",
+        "pattern": "sin(α+β)=sinα+sinβ",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：sin(α+β)=sinα+sinβ",
+        "next_move": "先写出完整公式，圈出 sinαcosβ 与 cosαsinβ 两个乘积项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-31cb54244670_02",
+        "pattern": "sin(α−β)=sinαcosβ+cosαsinβ",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：sin(α−β)=sinαcosβ+cosαsinβ",
+        "next_move": "把差角看成 α+(−β)，由 sin(−β)=−sinβ 推出减号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-31cb54244670_03",
+        "pattern": "算 sin75° 时写成 sin75°=sin45°+sin30°",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算 sin75° 时写成 sin75°=sin45°+sin30°",
+        "next_move": "先完整写公式，再逐项代入特殊角值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.3",
+      "page": 195,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.3 诱导公式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.348,
+      "review": "mapped"
+    }
+  ]
+}

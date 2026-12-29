@@ -1,0 +1,220 @@
+{
+  "title": "消元——解二元一次方程组：代入与加减两条主线",
+  "definition": "消元就是通过代入或加减，把两个未知数的方程组转化为一个一元一次方程，先求出一个未知数，再回代求出另一个未知数。",
+  "key_points": [
+    "消元的本质是减少未知数，把二元方程组化为一元一次方程。",
+    "代入法：从一个方程表示出一个未知数，整体代入另一个方程。",
+    "加减法：同一未知数系数相等则相减，系数互为相反数则相加。",
+    "系数不匹配时，先乘适当数化系数，方程每一项都要乘。",
+    "求出一个值后必须回代，写成有序数对并代入两个原方程检验。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确目标：消去一个未知数",
+      "detail": "方程组有两个未知数，先观察哪个未知数容易用另一个表示，或两个方程中哪个未知数的系数容易变成相等或相反。",
+      "visual": "formula",
+      "id": "step_math-026_01"
+    },
+    {
+      "step": "代入消元：先改写再整体代入",
+      "detail": "从系数简单的方程移项，把一个未知数写成含另一个未知数的式子，再整体替换到另一个方程，得到一元一次方程。",
+      "visual": "formula",
+      "id": "step_math-026_02"
+    },
+    {
+      "step": "加减消元：同系数相减，异号相加",
+      "detail": "若同一未知数系数相等，两式相减；系数互为相反数，两式相加。被消去的项要连同符号一起处理。",
+      "visual": "formula",
+      "id": "step_math-026_03"
+    },
+    {
+      "step": "化系数：先乘后加减",
+      "detail": "系数不相同也不相反时，取适当倍数分别乘两个方程，使目标未知数系数相等或相反，再按加减规则消元。",
+      "visual": "formula",
+      "id": "step_math-026_04"
+    },
+    {
+      "step": "回代求解并检验",
+      "detail": "解出一元一次方程后，把所得值代回较简单的原方程求另一未知数，最后同时代入两个原方程检验。",
+      "visual": "table",
+      "id": "step_math-026_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "加减消元时，两式相减只减第一个项，后面的项漏变号。",
+      "why": "减法要整体减去右边和每一项，学生括号意识不足。",
+      "fix": "把第二个方程整体加括号再相减，逐项检查符号。",
+      "id": "mistake_math-026_01"
+    },
+    {
+      "wrong": "代入时只把未知数换成式子，没有加括号。",
+      "why": "整体代入时式子前有系数或负号，漏括号导致符号错误。",
+      "fix": "代入的式子先加括号，再按分配律展开。",
+      "id": "mistake_math-026_02"
+    },
+    {
+      "wrong": "求出一个未知数就写答案，忘记回代求另一个。",
+      "why": "把消元后的结果误当成完整解。",
+      "fix": "解出一元后立刻回代，写成有序数对并检验。",
+      "id": "mistake_math-026_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看两个方程中同一个未知数的系数：有没有相等、相反，或只差一个倍数？",
+    "若某个未知数容易用另一个表示，就走代入；若系数能通过相加或相减消去，就走加减。",
+    "把消元后的一元一次方程先移项、合并同类项，再把系数化为1，求出第一个值后回代。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程组 {3x+2y=12, 5x-2y=4}。",
+      "answer": "(2,3)",
+      "steps": [
+        "观察y的系数2与-2互为相反数，两式相加。",
+        "相加得：(3x+5x)+(2y-2y)=12+4，合并得8x=16。",
+        "化系数：x=2。",
+        "把x=2代入3x+2y=12，得6+2y=12。",
+        "移项得2y=6，化系数得y=3。"
+      ],
+      "check": "代入第一个方程：3×2+2×3=12；代入第二个方程：5×2-2×3=4，均成立。",
+      "variants": "解方程组 {x+3y=10, x-y=2}（答案：(4,2)）",
+      "id": "example_math-026_01"
+    },
+    {
+      "question": "解方程组 {2x+3y=12, 3x+4y=17}。",
+      "answer": "(3,2)",
+      "steps": [
+        "目标消去x。第一个方程×3得6x+9y=36，第二个方程×2得6x+8y=34。",
+        "两式相减：(6x-6x)+(9y-8y)=36-34，合并得y=2。",
+        "把y=2代入2x+3y=12，得2x+6=12。",
+        "移项得2x=6，化系数得x=3。"
+      ],
+      "check": "代入第一个方程：2×3+3×2=12；代入第二个方程：3×3+4×2=17，均成立。",
+      "variants": "解方程组 {3x+2y=13, 2x+3y=12}（答案：(3,2)）",
+      "id": "example_math-026_02"
+    },
+    {
+      "question": "解方程组 {2x+y=7, x-y=2}。",
+      "answer": "(3,1)",
+      "steps": [
+        "由第二个方程移项得y=x-2。",
+        "把y=x-2整体代入第一个方程：2x+(x-2)=7。",
+        "去括号并合并：3x-2=7。",
+        "移项得3x=9，化系数得x=3。",
+        "回代得y=3-2=1。"
+      ],
+      "check": "代入第一个方程：2×3+1=7；代入第二个方程：3-1=2，均成立。",
+      "variants": "解方程组 {x+y=5, x-y=1}（答案：(3,2)）",
+      "id": "example_math-026_03"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）“方程与方程组”主题、人教版七年级下册第八章“二元一次方程组”目录",
+  "id": "math-026",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "二元一次方程组",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：消元的本质是减少未知数，把二元方程组化为一元一次方程。",
+    "能在题目情境中运用：代入法：从一个方程表示出一个未知数，整体代入另一个方程。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程组 {3x+2y=12, 5x-2y=4}。",
+    "response_levels": {
+      "gap": "出现典型错误：加减消元时，两式相减只减第一个项，后面的项漏变号。（原因：减法要整体减去右边和每一项，学生括号意识不足。）",
+      "partial": "能复述部分结论（如：消元的本质是减少未知数，把二元方程组化为一元一次方程。），但步骤不完整或缺少依据与检查。",
+      "full": "(2,3)；并能说明依据：观察y的系数2与-2互为相反数，两式相加。；检查：代入第一个方程：3×2+2×3=12；代入第二个方程：5×2-2×3=4，均成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-026_01",
+        "pattern": "加减消元时，两式相减只减第一个项，后面的项漏变号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：加减消元时，两式相减只减第一个项，后面的项漏变号。",
+        "next_move": "把第二个方程整体加括号再相减，逐项检查符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-026_02",
+        "pattern": "代入时只把未知数换成式子，没有加括号。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：代入时只把未知数换成式子，没有加括号。",
+        "next_move": "代入的式子先加括号，再按分配律展开。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-026_03",
+        "pattern": "求出一个未知数就写答案，忘记回代求另一个。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求出一个未知数就写答案，忘记回代求另一个。",
+        "next_move": "解出一元后立刻回代，写成有序数对并检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:4.2",
+      "page": 97,
+      "quote": "代入消元法和加减消元法是二元一次方程组的两种解法，它们都是通过消元使方程组转化为一元一次方程，只是消元的方法不同。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.386
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:4.2",
+      "page": 97,
+      "quote": "二元一次方程组中有两个未知数，如果消去其中一个未知数，那么就把二元一次方程组转化为我们熟悉的一元一次方程。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.373
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:4.2",
+      "page": 97,
+      "quote": "我们可以先求出一个未知数，然后再求另一个未知数。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.333
+    }
+  ]
+}

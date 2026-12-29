@@ -1,0 +1,185 @@
+{
+  "title": "环境监测与次生污染物：用流程追踪硫污染与次生风险",
+  "definition": "环境监测是用代表性取样和指标测定追踪SO₂等污染物来源、浓度与变化，并据此识别其在空气或水体中生成的次生污染物及治理效果的做法。",
+  "key_points": [
+    "先定监测对象与目的，空气、烟气、雨水、水体的取样方式不同。",
+    "SO₂数据要看点位、时段和峰值，单次低值不能代表总体安全。",
+    "次生污染物来自已排放物的氧化、溶于水等转化，危害可能滞后。",
+    "评价治理效果要比较治理前后数据，并防止污染从气体转到水体或固体。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确监测任务",
+      "detail": "先把问题拆成“排放源→环境迁移→监测点→指标测定→次生转化→治理反馈”，让学生明确每一步要回答什么。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-94af2cafd0a7_01"
+    },
+    {
+      "step": "设计代表性取样",
+      "detail": "空气或烟气按点位、时段采样；水体按点位和深度采样。若涉及生物调查，活动能力强弱会影响取样方法，不能统一套用一种办法。",
+      "visual": "labeled",
+      "id": "step_sxp-chemistry-94af2cafd0a7_02"
+    },
+    {
+      "step": "选取监测指标",
+      "detail": "记录SO₂浓度、雨水pH、风向、排放时段等。强调同一项目使用统一单位，气体与雨水样品要对应采集。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-94af2cafd0a7_03"
+    },
+    {
+      "step": "分析次生转化",
+      "detail": "分步分析：SO₂ + H₂O ⇌ H₂SO₃；2H₂SO₃ + O₂ = 2H₂SO₄。说明总式只表示氧化并溶于水的总结果。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-94af2cafd0a7_04"
+    },
+    {
+      "step": "核对质量关系",
+      "detail": "用质量比核对：2SO₂ + O₂ + 2H₂O = 2H₂SO₄中，SO₂与H₂SO₄质量比为128∶196=32∶49，防止把系数当质量。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-94af2cafd0a7_05"
+    },
+    {
+      "step": "形成治理闭环",
+      "detail": "回填流程图：源头减排降低SO₂排放，过程监测发现异常，末端治理后再测雨水和含硫产物，判断风险是否下降。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-94af2cafd0a7_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只在排放口测一次SO₂，浓度不高就判定周边没有污染。",
+      "why": "点位和时段太少，风向、排放波动和降雨都会改变结果。",
+      "fix": "设对照点、下风向点，多时段连续测，用均值与峰值共同判断。",
+      "id": "mistake_sxp-chemistry-94af2cafd0a7_01"
+    },
+    {
+      "wrong": "写酸雨形成时直接把SO₂溶于水写成H₂SO₄。",
+      "why": "这样漏掉氧化环节；SO₂先与水形成H₂SO₃，再被氧化可得H₂SO₄。",
+      "fix": "分步写方程，或写总式时注明“氧化后溶于水的总结果”。",
+      "id": "mistake_sxp-chemistry-94af2cafd0a7_02"
+    },
+    {
+      "wrong": "治理后SO₂下降，就认为次生污染风险马上消失。",
+      "why": "已进入环境的含硫物质还可能继续转化，且雨水数据有滞后性。",
+      "fix": "继续监测pH、硫酸根等指标，并保留治理前后对照。",
+      "id": "mistake_sxp-chemistry-94af2cafd0a7_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：按“源—路径—监测—转化—治理”的顺序梳理题目。",
+    "方法：先看取样是否有代表性和对照，再看数据是否随时间、位置改变。",
+    "关键步：用配平后的含硫转化式核对数量关系，再比较治理前后各指标是否同步改善。"
+  ],
+  "example_problems": [
+    {
+      "question": "某雨水样品中的SO₂按题设总式2SO₂ + O₂ + 2H₂O = 2H₂SO₄全部转化。若消耗SO₂ 6.4 g，理论生成H₂SO₄多少克？该产物属于哪类污染问题？",
+      "answer": "理论生成H₂SO₄ 9.8 g；它属于由SO₂转化形成的次生污染物，会使雨水酸性增强。",
+      "steps": [
+        "写出题设总式：2SO₂ + O₂ + 2H₂O = 2H₂SO₄。",
+        "取H=1、S=32、O=16，M(SO₂)=64，M(H₂SO₄)=98；按系数得m(SO₂)∶m(H₂SO₄)=128∶196=32∶49。",
+        "设生成H₂SO₄质量为x，则6.4∶x=32∶49，x=6.4×49÷32=9.8 g。"
+      ],
+      "check": "物质的量核对：n(SO₂)=6.4÷64=0.10 mol；总式中SO₂与H₂SO₄物质的量比为1∶1，所以m(H₂SO₄)=0.10×98=9.8 g；与比例法一致，单位为g。",
+      "variants": [
+        "若消耗SO₂ 3.2 g，理论生成H₂SO₄多少克？（4.9 g）",
+        "若生成H₂SO₄ 19.6 g，按该总式消耗SO₂多少克？（12.8 g）"
+      ],
+      "id": "example_sxp-chemistry-94af2cafd0a7_01"
+    },
+    {
+      "question": "某工业区雨天pH偏低，怀疑与燃煤排放SO₂及其次生污染有关。请设计一个简要监测方案，并写出判断依据。",
+      "answer": "在上风向设对照点、下风向和厂界附近设监测点，连续多时段测SO₂浓度并同步采雨水测pH和硫酸根；若下风向SO₂升高、雨水pH降低且硫酸根增多，并有排放时段对应关系，可形成判断证据链。",
+      "steps": [
+        "布点：厂界附近、下风向、上风向对照点和居民区，避免只测一个点。",
+        "定时：覆盖排放高峰、雨前、雨中、雨后，连续多日记录风向与降雨情况。",
+        "测指标：气体测SO₂浓度，雨水测pH和硫酸根；样品编号保持时间、地点一致。",
+        "比较：用对照点作基线，看下风向指标是否同步异常；再用后续复测确认是否存在滞后。"
+      ],
+      "check": "核对逻辑：有对照、有多时段、有样品对应关系；pH无单位，SO₂浓度用mg/m³，雨水中硫酸根用mg/L，单位不同的数据只比较变化趋势，不直接相加。",
+      "variants": [
+        "若只在烟囱口测一次SO₂，能否评价周边影响？（不能，缺少对照、扩散方向和连续数据）",
+        "若治理后SO₂下降而雨水pH仍偏低，应怎么办？（延长监测，检查已排放物的后续转化和其他酸性来源）"
+      ],
+      "id": "example_sxp-chemistry-94af2cafd0a7_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "chem-eq",
+    "formula"
+  ],
+  "source": "自写讲义；依据常见的无机物及其应用、必修第一册目录专题4硫与环境保护第三单元防治二氧化硫对环境的污染",
+  "id": "sxp-chemistry-94af2cafd0a7",
+  "subject": "chemistry",
+  "grade": "必修第一册",
+  "chapter": "专题4 硫与环境保护 · 第三单元 防治二氧化硫对环境的污染",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 19:40:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定监测对象与目的，空气、烟气、雨水、水体的取样方式不同。",
+    "能在题目情境中运用：SO₂数据要看点位、时段和峰值，单次低值不能代表总体安全。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某雨水样品中的SO₂按题设总式2SO₂ + O₂ + 2H₂O = 2H₂SO₄全部转化。若消耗SO₂ 6.4 g，理论生成H₂SO₄多少克？该产物属于哪类污染问题？",
+    "response_levels": {
+      "gap": "出现典型错误：只在排放口测一次SO₂，浓度不高就判定周边没有污染。（原因：点位和时段太少，风向、排放波动和降雨都会改变结果。）",
+      "partial": "能复述部分结论（如：先定监测对象与目的，空气、烟气、雨水、水体的取样方式不同。），但步骤不完整或缺少依据与检查。",
+      "full": "理论生成H₂SO₄ 9.8 g；它属于由SO₂转化形成的次生污染物，会使雨水酸性增强。；并能说明依据：写出题设总式：2SO₂ + O₂ + 2H₂O = 2H₂SO₄。；检查：物质的量核对：n(SO₂)=6.4÷64=0.10 mol；总式中SO₂与H₂SO₄物质的量比为1∶1，所以m(H₂SO₄)=0.10×98=9.8 g；与比例法一致，单位为g。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-94af2cafd0a7_01",
+        "pattern": "只在排放口测一次SO₂，浓度不高就判定周边没有污染。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只在排放口测一次SO₂，浓度不高就判定周边没有污染。",
+        "next_move": "设对照点、下风向点，多时段连续测，用均值与峰值共同判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-94af2cafd0a7_02",
+        "pattern": "写酸雨形成时直接把SO₂溶于水写成H₂SO₄。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：写酸雨形成时直接把SO₂溶于水写成H₂SO₄。",
+        "next_move": "分步写方程，或写总式时注明“氧化后溶于水的总结果”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-94af2cafd0a7_03",
+        "pattern": "治理后SO₂下降，就认为次生污染风险马上消失。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：治理后SO₂下降，就认为次生污染风险马上消失。",
+        "next_move": "继续监测pH、硫酸根等指标，并保留治理前后对照。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "title": "全等三角形的概念及其性质：用叠合识别与对应匹配",
+  "definition": "若把两个三角形平移、旋转或翻折后能严丝合缝地叠在一起，就称它们全等；叠合时落在同一位置的边、角叫对应边、对应角，且对应边、对应角分别相等。",
+  "key_points": [
+    "全等看叠放是否严丝合缝，形状与大小都要一致。",
+    "记△ABC≌△DEF时，A配D、B配E、C配F。",
+    "对应边相等，对应角相等，可用于求线段和角度。",
+    "找对应元素先看命名顺序，再看边的端点和角的顶点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察叠合",
+      "detail": "把两个同形同大的三角形想象剪下叠放，能被完全盖住时归入全等；若有尖角、边长露出，就不能判为全等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d772a34dea0b_01"
+    },
+    {
+      "step": "形成概念",
+      "detail": "把叠放后能严丝合缝重合的两个三角形称为全等三角形。重合时落在同一位置的顶点叫对应顶点，连成的边、夹出的角随之对应。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d772a34dea0b_02"
+    },
+    {
+      "step": "规范记法",
+      "detail": "写△ABC≌△DEF时，字母顺序不是随意排列：A与D、B与E、C与F分别对应，倒序或错位会改变对应关系。",
+      "visual": "labeled",
+      "id": "step_sxp-math-d772a34dea0b_03"
+    },
+    {
+      "step": "提取性质",
+      "detail": "沿对应顶点配对：AB与DE、BC与EF、AC与DF互相覆盖，所以对应边相等；∠A与∠D等对应角也相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d772a34dea0b_04"
+    },
+    {
+      "step": "解题流程",
+      "detail": "读全等式→按位置找对应顶点→列出对应边角相等→代入已知量计算→回代检查是否匹配原全等式。",
+      "visual": "flow",
+      "id": "step_sxp-math-d772a34dea0b_05"
+    },
+    {
+      "step": "易错提醒",
+      "detail": "图形摆放方向和全等无关；旋转、翻折后仍可全等。求值时只把同一位置的元素相等，不把相邻边随意配成对。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d772a34dea0b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到△ABC≌△DEF，就认为AB对应DF。",
+      "why": "未按全等式中的字母位置配对，把首尾字母误当成对应边。",
+      "fix": "按第1、第2、第3个字母依次配对，AB对应DE。",
+      "id": "mistake_sxp-math-d772a34dea0b_01"
+    },
+    {
+      "wrong": "两个三角形方向不同，就说它们不全等。",
+      "why": "把摆放方向当成形状大小本身，忽略旋转、翻折后仍能重合。",
+      "fix": "先想象移动、翻转或转动，再看能否严丝合缝地盖合。",
+      "id": "mistake_sxp-math-d772a34dea0b_02"
+    },
+    {
+      "wrong": "由全等推出∠A=∠E。",
+      "why": "把对应角认错了，A在全等式中应与第一个字母位置对应。",
+      "fix": "写成△ABC≌△DEF时，∠A对应∠D。",
+      "id": "mistake_sxp-math-d772a34dea0b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着算，观察题目给的全等式，确定两个三角形的顶点配对。",
+    "方法：把全等式中同一位置的字母连起来，列出对应的三组边或三组角。",
+    "关键步：把已知长度或角度放到对应相等关系里，先写等式再代入化简，检查所求量是否在同一组对应关系中。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知△ABC≌△DEF，AB=3x-2，DE=10，求x和AB的长。",
+      "answer": "x=4，AB=10",
+      "steps": [
+        "由△ABC≌△DEF可知，A对应D，B对应E，C对应F。",
+        "因此AB对应DE，所以AB=DE，即3x-2=10。",
+        "移项得3x=10+2。",
+        "合并得3x=12。",
+        "化系数得x=4。",
+        "代入AB=3x-2，得AB=3×4-2=10。"
+      ],
+      "check": "代回3×4-2=10，与DE=10一致；AB和DE都是长度，单位一致。",
+      "variants": [
+        "若△ABC≌△DEF，AB=2x+1，DE=9，求x（x=4）。"
+      ],
+      "id": "example_sxp-math-d772a34dea0b_01"
+    },
+    {
+      "question": "已知△PQR≌△STU，∠PQR=58°，∠PRQ=47°，求∠STU、∠SUT和∠TSU。",
+      "answer": "∠STU=58°，∠SUT=47°，∠TSU=75°",
+      "steps": [
+        "由△PQR≌△STU可知，P对应S，Q对应T，R对应U。",
+        "∠PQR的顶点是Q，对应△STU中顶点T的角，即∠STU，所以∠STU=58°。",
+        "∠PRQ的顶点是R，对应△STU中顶点U的角，即∠SUT，所以∠SUT=47°。",
+        "在△STU中，三个内角和为180°。",
+        "所以∠TSU=180°-58°-47°=75°。"
+      ],
+      "check": "58°+47°+75°=180°，符合三角形内角和；∠STU与∠PQR、∠SUT与∠PRQ分别处在对应位置。",
+      "variants": [
+        "若△PQR≌△STU，∠PQR=65°，∠PRQ=40°，求∠TSU（∠TSU=75°）。"
+      ],
+      "id": "example_sxp-math-d772a34dea0b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据全等三角形的概念与性质、义务教育教科书·数学八年级上册目录：第十二章全等三角形、第十一章三角形",
+  "id": "sxp-math-d772a34dea0b",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 4.3 全等三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:35:38",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十二章 全等三角形",
+        "section_id": "pep_math_8a:2.1",
+        "section_title": "第十二章 全等三角形",
+        "pages": [
+          37,
+          63
+        ],
+        "score": 3.612,
+        "quote": "从同一张底片冲洗出来的两张尺寸相同的照片上的图形，放在一起也能够完全重合吗？可以看到，形状、大小相同的图形放在一起能够完全重合．能够完全重合的两个图形叫做全等形（ｃｏｎｇｒｕｅｎｔｆｉｇｕｒｅｓ）．能够完全重合的两个三角形叫做全等三角形（ｃｏｎｇｒｕｅｎｔｔｒｉａｎｇｌｅｓ）．（p.38）对应角呢？全等三角形有这样的性质：全等三角形的对应边相等，全等三角形的对应角相等．C １．说出图１２．１２（２）、图１２．１２（３）中两个全等三角形 B的对应边、对应角．２．如图，△犗犆犃≌△犗犅犇，点犆和点犅，点犃和点犇 O…"
+      },
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十一章 三角形",
+        "section_id": "pep_math_8a:1.1",
+        "section_title": "第十一章 三角形",
+        "pages": [
+          5,
+          36
+        ],
+        "score": 2.082,
+        "quote": "我们知道：三边都相等的三角形叫做等边三角形（图１１．１２（１））；有两条边相等的三角形叫做等腰三角形（图１１．１２（２））．图１１．１２（３）中的三角形是三边都不相等的三角形．AA AB C B C B Cč1Ď č2Ď č3Ď图１１．１２（p.9）线犾上．想一想，直线犾与△犃犅犆的边犅犆有什么关系？由这个图你能想出证明“三角形的内角和等于１８０°”的方法吗？由上述拼合过程得到启发，过△犃犅犆的顶点犃作直线犾平行于△犃犅犆的边犅犆（图１１．２２），那么由平行线的性质与平角的定义就能证明“三角形的（p.18…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：全等看叠放是否严丝合缝，形状与大小都要一致。",
+    "能在题目情境中运用：记△ABC≌△DEF时，A配D、B配E、C配F。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知△ABC≌△DEF，AB=3x-2，DE=10，求x和AB的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到△ABC≌△DEF，就认为AB对应DF。（原因：未按全等式中的字母位置配对，把首尾字母误当成对应边。）",
+      "partial": "能复述部分结论（如：全等看叠放是否严丝合缝，形状与大小都要一致。），但步骤不完整或缺少依据与检查。",
+      "full": "x=4，AB=10；并能说明依据：由△ABC≌△DEF可知，A对应D，B对应E，C对应F。；检查：代回3×4-2=10，与DE=10一致；AB和DE都是长度，单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d772a34dea0b_01",
+        "pattern": "看到△ABC≌△DEF，就认为AB对应DF。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到△ABC≌△DEF，就认为AB对应DF。",
+        "next_move": "按第1、第2、第3个字母依次配对，AB对应DE。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d772a34dea0b_02",
+        "pattern": "两个三角形方向不同，就说它们不全等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两个三角形方向不同，就说它们不全等。",
+        "next_move": "先想象移动、翻转或转动，再看能否严丝合缝地盖合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d772a34dea0b_03",
+        "pattern": "由全等推出∠A=∠E。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由全等推出∠A=∠E。",
+        "next_move": "写成△ABC≌△DEF时，∠A对应∠D。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:2.1",
+      "page": 37,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十二章 全等三角形",
+      "section_title": "第十二章 全等三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.612,
+      "review": "mapped"
+    }
+  ]
+}

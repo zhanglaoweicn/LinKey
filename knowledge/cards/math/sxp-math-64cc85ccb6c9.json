@@ -1,0 +1,199 @@
+{
+  "title": "正多边形与圆：中心角拆分与面积公式",
+  "definition": "正多边形与圆研究顶点落在同一圆上或各边与同一圆相切时，圆心、中心角、半径、边心距和边长的对应关系。",
+  "key_points": [
+    "正 n 边形的中心角等于周角平均分成 n 份，α=360°/n。",
+    "连接圆心到各顶点，可分成 n 个全等的等腰三角形。",
+    "圆心到任一边的垂线段叫边心距，正多边形各边心距相等。",
+    "半边长、边心距、外接半径组成直角三角形，可用勾股求量。",
+    "面积按小三角形求和：S=n·(s·r/2)=周长·r/2。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立圆心分割模型",
+      "detail": "先画正 n 边形及圆心 O，连 O 到各顶点，再连 O 到各边中点 M；观察图形被分成 n 个相同的小三角形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-64cc85ccb6c9_01"
+    },
+    {
+      "step": "抓住中心角",
+      "detail": "相邻顶点 A、B 对应∠AOB，n 个这样的角刚好铺满一周，所以先用 360°÷n 求中心角。",
+      "visual": "angle",
+      "id": "step_sxp-math-64cc85ccb6c9_02"
+    },
+    {
+      "step": "构造直角三角形",
+      "detail": "取边 AB 的中点 M，OM 垂直 AB；设边长 s、边心距 r、外接半径 R，则 AM=s/2，且 R²=r²+(s/2)²。",
+      "visual": "formula",
+      "id": "step_sxp-math-64cc85ccb6c9_03"
+    },
+    {
+      "step": "拆分求面积",
+      "detail": "一个小三角形面积是 s·r/2，n 个相加得 S=n·s·r/2；又因周长 P=ns，所以 S=P·r/2。",
+      "visual": "flow",
+      "id": "step_sxp-math-64cc85ccb6c9_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按流程走：定 n 和已知量→求中心角→用勾股或特殊角补量→求周长或面积→检查单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-64cc85ccb6c9_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "正六边形中心角算成120°，因为觉得内角是120°。",
+      "why": "把顶点处内角和圆心处中心角混成同一个角。",
+      "fix": "画 OA、OB，只认∠AOB；再用周角除以边数求中心角。",
+      "id": "mistake_sxp-math-64cc85ccb6c9_01"
+    },
+    {
+      "wrong": "求面积时用边长×边心距，忘记乘边数或除以2。",
+      "why": "把一个小三角形的面积与整个正多边形面积混了。",
+      "fix": "先写单块面积 sr/2，再乘 n，并用 P=ns 整理。",
+      "id": "mistake_sxp-math-64cc85ccb6c9_02"
+    },
+    {
+      "wrong": "把圆心到顶点的线段当作边心距。",
+      "why": "半径和边心距端点不同，一个是顶点，一个是边的中点。",
+      "fix": "标出边中点 M，写 OM⊥AB，区分 OA=R 与 OM=r。",
+      "id": "mistake_sxp-math-64cc85ccb6c9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把正 n 边形看成从圆心发出的 n 个相同小三角形。",
+    "方法：标出外接半径 R、边心距 r、半边长 s/2，找直角三角形。",
+    "关键步：先由周角求中心角，再补出缺失长度，最后用面积拆分式整理。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个正六边形内接于半径为6 cm的圆，求它的边长、边心距和面积。",
+      "answer": "边长为6 cm，边心距为3√3 cm，面积为54√3 cm²。",
+      "steps": [
+        "中心角 α=360°÷6=60°。",
+        "OA=OB=6 cm，且∠AOB=60°，所以△AOB为等边三角形，边长 AB=6 cm。",
+        "设 M 为 AB 中点，则 AM=3 cm；在直角三角形 OMA 中，OM=√(OA²-AM²)=√(36-9)=3√3 cm。",
+        "周长 P=6×6=36 cm。",
+        "面积 S=P·OM/2=36×3√3÷2=54√3 cm²。"
+      ],
+      "check": "每个小三角形面积为6×3√3÷2=9√3 cm²，6个共54√3 cm²；面积单位为cm²。",
+      "variants": [
+        "外接圆半径为8 cm的内接正六边形，求边长、边心距和面积（8 cm，4√3 cm，96√3 cm²）。",
+        "边长为10 cm的内接正六边形，求外接圆半径和边心距（10 cm，5√3 cm）。"
+      ],
+      "id": "example_sxp-math-64cc85ccb6c9_01"
+    },
+    {
+      "question": "一个正方形内接于半径为5 dm的圆，求它的边长、周长和面积。",
+      "answer": "边长为5√2 dm，周长为20√2 dm，面积为50 dm²。",
+      "steps": [
+        "中心角 α=360°÷4=90°。",
+        "设 M 为边 AB 中点，则 OM⊥AB，且 OM 平分∠AOB，所以∠AOM=45°。",
+        "在直角三角形 OMA 中，∠AOM=45°，故 AM=OM；又 OA=5 dm，合并得 2AM²=25，化系数得 AM²=25/2，所以 AM=5√2/2 dm。",
+        "AB=2AM=5√2 dm。",
+        "周长 P=4AB=20√2 dm；边心距 r=OM=5√2/2 dm。",
+        "面积 S=P·r/2=(20√2)×(5√2/2)÷2=50 dm²。"
+      ],
+      "check": "边长平方为(5√2)²=50 dm²，与面积公式结果一致；长度为dm，面积为dm²。",
+      "variants": [
+        "外接圆半径为2 dm的内接正方形，求边长、周长和面积（2√2 dm，8√2 dm，8 dm²）。",
+        "内接正方形的周长为16 cm，求外接圆半径和面积（2√2 cm，16 cm²）。"
+      ],
+      "id": "example_sxp-math-64cc85ccb6c9_02"
+    },
+    {
+      "question": "一个正多边形相邻顶点所对的中心角为24°，求边数 n 和每个内角的度数。",
+      "answer": "n=15，每个内角为156°。",
+      "steps": [
+        "设边数为 n，则 360°/n=24°。",
+        "两边同乘 n，得 360°=24n；化系数得 n=360÷24=15。",
+        "每个内角与相邻外角互补，正多边形外角等于中心角24°，所以内角=180°-24°=156°。"
+      ],
+      "check": "代回中心角：360°÷15=24°；内角156°与外角24°相加为180°，关系吻合。",
+      "variants": [
+        "正多边形中心角为40°，求边数和每个内角（9，140°）。",
+        "正多边形每个内角为150°，求边数和中心角（12，30°）。"
+      ],
+      "id": "example_sxp-math-64cc85ccb6c9_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据图形与几何、九年级下册第二十七章 圆与正多边形",
+  "id": "sxp-math-64cc85ccb6c9",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第二十七章 圆与正多边形 · 27.6 正多边形与圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:55:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：正 n 边形的中心角等于周角平均分成 n 份，α=360°/n。",
+    "能在题目情境中运用：连接圆心到各顶点，可分成 n 个全等的等腰三角形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个正六边形内接于半径为6 cm的圆，求它的边长、边心距和面积。",
+    "response_levels": {
+      "gap": "出现典型错误：正六边形中心角算成120°，因为觉得内角是120°。（原因：把顶点处内角和圆心处中心角混成同一个角。）",
+      "partial": "能复述部分结论（如：正 n 边形的中心角等于周角平均分成 n 份，α=360°/n。），但步骤不完整或缺少依据与检查。",
+      "full": "边长为6 cm，边心距为3√3 cm，面积为54√3 cm²。；并能说明依据：中心角 α=360°÷6=60°。；检查：每个小三角形面积为6×3√3÷2=9√3 cm²，6个共54√3 cm²；面积单位为cm²。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-64cc85ccb6c9_01",
+        "pattern": "正六边形中心角算成120°，因为觉得内角是120°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：正六边形中心角算成120°，因为觉得内角是120°。",
+        "next_move": "画 OA、OB，只认∠AOB；再用周角除以边数求中心角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-64cc85ccb6c9_02",
+        "pattern": "求面积时用边长×边心距，忘记乘边数或除以2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求面积时用边长×边心距，忘记乘边数或除以2。",
+        "next_move": "先写单块面积 sr/2，再乘 n，并用 P=ns 整理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-64cc85ccb6c9_03",
+        "pattern": "把圆心到顶点的线段当作边心距。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆心到顶点的线段当作边心距。",
+        "next_move": "标出边中点 M，写 OM⊥AB，区分 OA=R 与 OM=r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

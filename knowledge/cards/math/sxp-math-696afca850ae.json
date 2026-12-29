@@ -1,0 +1,217 @@
+{
+  "title": "分式方程应用题-工程问题：用工作效率建模",
+  "definition": "把工程总量看作1，用“工作效率=工作量÷工作时间”表示各队速度，再按工作量之和等于完成总量列分式方程求未知量。",
+  "key_points": [
+    "总量常设为1，效率×时间=完成量。",
+    "设未知量可直接设效率，也可设独做时间。",
+    "合作时效率相加，分段时分别乘对应时间。",
+    "解分式方程后验根，再回到题意检验单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "圈出题中的总工程量、各主体、每段时间和已完成份额，先画出“单独做—合作—单独做”的时间线。",
+      "visual": "flow",
+      "id": "step_sxp-math-696afca850ae_01"
+    },
+    {
+      "step": "2",
+      "detail": "若题目没有给总量，通常把总量设为1；根据所求设某队独做时间为x，或设某队效率为x。",
+      "visual": "formula",
+      "id": "step_sxp-math-696afca850ae_02"
+    },
+    {
+      "step": "3",
+      "detail": "把每支队伍的效率写成工作量除以时间：独做a天效率为1/a，合作效率为各效率之和。",
+      "visual": "table",
+      "id": "step_sxp-math-696afca850ae_03"
+    },
+    {
+      "step": "4",
+      "detail": "按时间线列式：各段完成量相加等于1；若只完成一部分，则等于题中给出的分率。",
+      "visual": "flow",
+      "id": "step_sxp-math-696afca850ae_04"
+    },
+    {
+      "step": "5",
+      "detail": "整理时先合并、移项；再乘最简公分母化为整式方程，合并、化系数为1；最后检验分母不为0。",
+      "visual": "formula",
+      "id": "step_sxp-math-696afca850ae_05"
+    },
+    {
+      "step": "6",
+      "detail": "把求出的x代回工作效率或时间，核对工作量之和是否正确，并写清单位与答语。",
+      "visual": "flow",
+      "id": "step_sxp-math-696afca850ae_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把合作效率写成两个效率相乘。",
+      "why": "合作表示单位时间完成量相加，相乘没有实际意义，还会改变数量关系。",
+      "fix": "写成1/a+1/b，再乘合作时间得到合作完成量。",
+      "id": "mistake_sxp-math-696afca850ae_01"
+    },
+    {
+      "wrong": "设乙独做x天，却把乙的效率写成x。",
+      "why": "x表示时间，不是单位时间完成量；效率应是总量除以时间。",
+      "fix": "总量设为1时，乙效率写成1/x。",
+      "id": "mistake_sxp-math-696afca850ae_02"
+    },
+    {
+      "wrong": "解出未知数后直接写答案，不看分母是否为0。",
+      "why": "去分母可能把不适合原方程的数带进来。",
+      "fix": "把结果代入原分母检验，再代回题意验工作量。",
+      "id": "mistake_sxp-math-696afca850ae_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目中有哪些施工段：谁单独做、谁加入合作、各做了多久，目标量是什么。",
+    "方法：把总工程量记为1，把每队速度写成1除以独做时间；合作速度用加法合并。",
+    "关键步：按各段完成量之和列式后，去分母并移项、合并、化系数，最后检验分母和题意。"
+  ],
+  "example_problems": [
+    {
+      "question": "甲组单独整理一批图书需12小时，乙组单独整理需x小时。甲组先整理3小时，再由两组合作2小时，刚好整理完。求乙组单独整理需多少小时。",
+      "answer": "24/7小时",
+      "steps": [
+        "把总工作量设为1，则甲效率为1/12，乙效率为1/x。",
+        "甲先做3小时完成3×1/12=1/4；合作2小时完成2(1/12+1/x)。",
+        "列方程：3/12+2(1/12+1/x)=1，即1/4+1/6+2/x=1。",
+        "合并常数得5/12+2/x=1；移项得2/x=1-5/12=7/12。",
+        "因x>0，两边乘12x得24=7x，化系数得x=24/7。"
+      ],
+      "check": "验根：24/7≠0且为正数。代回：甲先完成1/4，合作中甲完成1/6，乙完成2×7/24=7/12，和为1；单位为小时。",
+      "variants": [
+        "甲组单独整理需10小时，乙组独做需x小时；甲组先做2小时后合作3小时完成，求乙组独做时间。（6小时）"
+      ],
+      "id": "example_sxp-math-696afca850ae_01"
+    },
+    {
+      "question": "甲队单独修剪一片绿篱需8天，乙队单独修剪需x天。两队合作3天后甲队离开，乙队又单独修剪3天，正好完成。求乙队单独修剪需多少天。",
+      "answer": "48/5天",
+      "steps": [
+        "把绿篱总量设为1，则甲效率为1/8，乙效率为1/x。",
+        "合作3天完成3(1/8+1/x)，乙再独做3天完成3/x。",
+        "列方程：3(1/8+1/x)+3/x=1，即3/8+6/x=1。",
+        "移项得6/x=1-3/8=5/8。",
+        "因x>0，两边乘8x得48=5x，化系数得x=48/5。"
+      ],
+      "check": "验根：48/5≠0且为正数。代回：合作时甲完成3/8，乙前后共完成6×5/48=5/8，两段工作量相加为1；单位为天。",
+      "variants": [
+        "甲队单独完成需4天，乙队单独完成需x天；合作2天后甲队离开，乙队再独做4天完成，求乙队独做天数。（12天）"
+      ],
+      "id": "example_sxp-math-696afca850ae_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据分式方程的实际应用、义务教育教科书·数学八年级上册·第十五章 分式",
+  "id": "sxp-math-696afca850ae",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第二章 分式与分式方程 · 4 分式方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:47:32",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十五章 分式",
+        "section_id": "pep_math_8a:5.1",
+        "section_title": "第十五章 分式",
+        "pages": [
+          133,
+          170
+        ],
+        "score": 1.498,
+        "quote": "解下列方程：（１）１２狓＝２狓＋３；（２）狓狓＋１＝２狓３狓＋３＋１；（３）２狓－１＝４狓２－１；（４）５狓２＋狓－１狓２－狓＝０．解决实际问题中，有时需要列、解分式方程．例３ 两个工程队共同参与一项筑路工程，甲队单独施工１个月完成总工程的１３，这时增加了乙队，两队又共同工作了半个月，总工程全部完成．哪个（p.159）队的施工速度快？分析：甲队１个月完成总工程的１３，设乙队 问题中的哪个等量关系可以用来单独施工１个月能完成总工程的１狓，那么甲队半 列方程？个月完成总工程的 ，乙队半个月完成总工程的 ，两队半个月完成…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：总量常设为1，效率×时间=完成量。",
+    "能在题目情境中运用：设未知量可直接设效率，也可设独做时间。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "甲组单独整理一批图书需12小时，乙组单独整理需x小时。甲组先整理3小时，再由两组合作2小时，刚好整理完。求乙组单独整理需多少小时。",
+    "response_levels": {
+      "gap": "出现典型错误：把合作效率写成两个效率相乘。（原因：合作表示单位时间完成量相加，相乘没有实际意义，还会改变数量关系。）",
+      "partial": "能复述部分结论（如：总量常设为1，效率×时间=完成量。），但步骤不完整或缺少依据与检查。",
+      "full": "24/7小时；并能说明依据：把总工作量设为1，则甲效率为1/12，乙效率为1/x。；检查：验根：24/7≠0且为正数。代回：甲先完成1/4，合作中甲完成1/6，乙完成2×7/24=7/12，和为1；单位为小时。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-696afca850ae_01",
+        "pattern": "把合作效率写成两个效率相乘。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把合作效率写成两个效率相乘。",
+        "next_move": "写成1/a+1/b，再乘合作时间得到合作完成量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-696afca850ae_02",
+        "pattern": "设乙独做x天，却把乙的效率写成x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设乙独做x天，却把乙的效率写成x。",
+        "next_move": "总量设为1时，乙效率写成1/x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-696afca850ae_03",
+        "pattern": "解出未知数后直接写答案，不看分母是否为0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出未知数后直接写答案，不看分母是否为0。",
+        "next_move": "把结果代入原分母检验，再代回题意验工作量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:5.1",
+      "page": 133,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十五章 分式",
+      "section_title": "第十五章 分式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.498,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "title": "恺撒密码的固定移位与逆向解密：编号取余与反向平移",
+  "definition": "恺撒密码是把26个英文字母按固定位数沿字母表循环平移来加密，解密时按相同位数反向平移，超过端点就从另一端接着数。",
+  "key_points": [
+    "统一编号：A=0，B=1，…，Z=25，避免端点混乱。",
+    "加密按固定位数向后移，解密按同一位数向前移。",
+    "越过Z或A就循环一圈，可用除以26的余数定位。",
+    "解密不够减时先借26，再减移位数并转回字母。",
+    "检验时抽验几个字母，看加密、解密能否往返还原。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1",
+      "detail": "把A到Z排成一条环形轨道，并约定A=0、B=1、…、Z=25。先让学生说出字母编号，建立“字母—数字”的一一对应。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-84cf80df7852_01"
+    },
+    {
+      "step": "步骤2",
+      "detail": "规定加密方向：从A到Z为向后。选固定移位k，明文每个字母都向后数k位；可用流程图表示为“明文→编号→加k→新编号→密文”。",
+      "visual": "flow",
+      "id": "step_sxp-math-84cf80df7852_02"
+    },
+    {
+      "step": "步骤3",
+      "detail": "处理越界：若编号加k后大于25，就用所得数除以26取余数。比如28除以26余2，定位到C，不必把字母表抄很多遍。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-84cf80df7852_03"
+    },
+    {
+      "step": "步骤4",
+      "detail": "解密时沿相反方向走：密文字母编号减k。若不够减，先加26再减k，所得结果再按0到25转回字母，这就是把加密过程倒着走。",
+      "visual": "flow",
+      "id": "step_sxp-math-84cf80df7852_04"
+    },
+    {
+      "step": "步骤5",
+      "detail": "让学生把同一单词先加密再解密，画出两条箭头：向后移k与向前移k。比较两次编号变化，明确两过程互为逆过程。",
+      "visual": "flow",
+      "id": "step_sxp-math-84cf80df7852_05"
+    },
+    {
+      "step": "步骤6",
+      "detail": "收尾检验：抽验首、中、末字母，检查移位量是否相同、结果编号是否在0到25之间，并确认密文解密后能还原原词。",
+      "visual": "table",
+      "id": "step_sxp-math-84cf80df7852_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把A=1，B=2，…，Z=26编号后仍直接按0到25规则取余。",
+      "why": "起点和取余规则混在一起，越过Z时会把字母错移一位。",
+      "fix": "统一采用A=0到Z=25；若坚持1到26，取到余数0时要改写成Z。",
+      "id": "mistake_sxp-math-84cf80df7852_01"
+    },
+    {
+      "wrong": "解密时仍把密文字母向后移同样位数。",
+      "why": "没分清加密与解密的方向，往返后不能回到原明文。",
+      "fix": "先标出加密箭头；解密时沿反方向移同样位数。",
+      "id": "mistake_sxp-math-84cf80df7852_02"
+    },
+    {
+      "wrong": "遇到C向前移3位时直接写成编号-1。",
+      "why": "编号不能为负，说明没有把字母表的首尾接起来。",
+      "fix": "不够减先借26：2+26=28，28-3=25，对应Z。",
+      "id": "mistake_sxp-math-84cf80df7852_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先读清题目是要把明文变成密文，还是要把密文还原成明文。",
+    "方法提示：把字母换成0到25的编号，再按固定移位量做加法或减法。",
+    "关键步：解密编号减移位量，不够减就先借一圈26，最后把编号转回字母。"
+  ],
+  "example_problems": [
+    {
+      "question": "明文FROG按固定向后移3位加密，求密文；约定A=0，B=1，…，Z=25。",
+      "answer": "IURJ",
+      "steps": [
+        "约定A=0，B=1，…，Z=25，向后移3位就是编号加3。",
+        "F=5，5+3=8，对应I。",
+        "R=17，17+3=20，对应U。",
+        "O=14，14+3=17，对应R。",
+        "G=6，6+3=9，对应J。",
+        "依次拼接得密文IURJ。"
+      ],
+      "check": "验算：I、U、R、J向前移3位分别回到F、R、O、G；编号8、20、17、9都在0到25内。",
+      "variants": [
+        "明文DOG向后移3位，密文是（GRJ）。",
+        "明文BOY向后移5位，密文是（GTD）。"
+      ],
+      "id": "example_sxp-math-84cf80df7852_01"
+    },
+    {
+      "question": "密文CRR是由某个明文按固定向后移3位得到的，求原明文；约定A=0，B=1，…，Z=25。",
+      "answer": "ZOO",
+      "steps": [
+        "加密是向后移3位，所以解密要向前移3位，即密文编号减3。",
+        "C=2，2-3不够减，先借26：2+26=28，28-3=25，对应Z。",
+        "R=17，17-3=14，对应O。",
+        "另一个R同样对应O。",
+        "依次拼接得明文ZOO。"
+      ],
+      "check": "验算：Z编号25，25+3=28，28除以26余2，对应C；O编号14，14+3=17，对应R，两个R均吻合。",
+      "variants": [
+        "密文MXPS由向后移3位加密得到，明文是（JUMP）。",
+        "密文DNWG由向后移2位加密得到，明文是（BLUE）。"
+      ],
+      "id": "example_sxp-math-84cf80df7852_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据综合与实践、八年级下册综合与实践目录",
+  "id": "sxp-math-84cf80df7852",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "综合与实践 · 神奇的密码",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:55:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：统一编号：A=0，B=1，…，Z=25，避免端点混乱。",
+    "能在题目情境中运用：加密按固定位数向后移，解密按同一位数向前移。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "明文FROG按固定向后移3位加密，求密文；约定A=0，B=1，…，Z=25。",
+    "response_levels": {
+      "gap": "出现典型错误：把A=1，B=2，…，Z=26编号后仍直接按0到25规则取余。（原因：起点和取余规则混在一起，越过Z时会把字母错移一位。）",
+      "partial": "能复述部分结论（如：统一编号：A=0，B=1，…，Z=25，避免端点混乱。），但步骤不完整或缺少依据与检查。",
+      "full": "IURJ；并能说明依据：约定A=0，B=1，…，Z=25，向后移3位就是编号加3。；检查：验算：I、U、R、J向前移3位分别回到F、R、O、G；编号8、20、17、9都在0到25内。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-84cf80df7852_01",
+        "pattern": "把A=1，B=2，…，Z=26编号后仍直接按0到25规则取余。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把A=1，B=2，…，Z=26编号后仍直接按0到25规则取余。",
+        "next_move": "统一采用A=0到Z=25；若坚持1到26，取到余数0时要改写成Z。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-84cf80df7852_02",
+        "pattern": "解密时仍把密文字母向后移同样位数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解密时仍把密文字母向后移同样位数。",
+        "next_move": "先标出加密箭头；解密时沿反方向移同样位数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-84cf80df7852_03",
+        "pattern": "遇到C向前移3位时直接写成编号-1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：遇到C向前移3位时直接写成编号-1。",
+        "next_move": "不够减先借26：2+26=28，28-3=25，对应Z。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

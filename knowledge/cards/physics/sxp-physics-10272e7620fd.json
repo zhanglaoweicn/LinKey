@@ -1,0 +1,260 @@
+{
+  "title": "总功率、过流与短路：用功率求和判断干路风险",
+  "definition": "家庭电路中总功率等于各用电器功率之和；电压一定时，总功率越大干路电流越大，短路会因电阻骤小而电流剧增，二者都可能造成过流危险。",
+  "key_points": [
+    "并联用电器同时工作，P总=P1+P2+…，I总=P总/U。",
+    "家庭电路两线电压为220 V，用电器越多、功率越大，干路电流越大。",
+    "过载是总功率过大导致电流超额定；短路是火线零线低阻连通。",
+    "保险装置能在异常电流时切断电路，但不能替代规范操作。",
+    "有焦味、冒烟、漏电时先断电，再请专业人员检修。"
+  ],
+  "prerequisites": [
+    "sxp-physics-738e96be4613",
+    "sxp-physics-dc29807c98cc"
+  ],
+  "teaching_steps": [
+    {
+      "step": "情境引入：为什么跳闸",
+      "detail": "从“一盏灯正常、多台大功率电器同时开时跳闸”的生活情境切入，让学生猜测量：跳闸前哪一物理量明显变大？",
+      "visual": "illustration",
+      "id": "step_sxp-physics-10272e7620fd_01"
+    },
+    {
+      "step": "建立计算链",
+      "detail": "家庭电路两线电压为220 V，先把kW换成W，再用P总=P1+P2+…和I=P总/U求干路电流。",
+      "visual": "formula",
+      "id": "step_sxp-physics-10272e7620fd_02"
+    },
+    {
+      "step": "画并联电路",
+      "detail": "在火线与零线之间画出各用电器支路，标出电能表、总开关、保险装置，观察支路增多后干路电流的变化。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-10272e7620fd_03"
+    },
+    {
+      "step": "辨析两类过流",
+      "detail": "用流程图比较：用电器过多属过载，火线零线被低阻连通属短路；最后都表现为电流异常增大。",
+      "visual": "flow",
+      "id": "step_sxp-physics-10272e7620fd_04"
+    },
+    {
+      "step": "联系热效应与安全处理",
+      "detail": "电流过大时导线和插线板容易发热，保险装置可切断电路，但故障原因未排除不能反复合闸。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-10272e7620fd_05"
+    },
+    {
+      "step": "方法小结",
+      "detail": "先求总功率，再算干路电流，接着判断是否超过允许值，最后按过载或短路提出断电和检修措施。",
+      "visual": "flow",
+      "id": "step_sxp-physics-10272e7620fd_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把多个大功率用电器插在同一个插线板上，认为插座没坏就没事。",
+      "why": "只看插座外观，忽略总功率增大使干路电流增大，导线可能过热。",
+      "fix": "使用前先估算P总和I总，大功率用电器尽量分路使用。",
+      "id": "mistake_sxp-physics-10272e7620fd_01"
+    },
+    {
+      "wrong": "跳闸后反复合闸，想试试还能不能继续用。",
+      "why": "过流原因未排除，反复通电会持续发热，可能扩大故障。",
+      "fix": "先关掉用电器并断电检查，必要时找专业人员处理。",
+      "id": "mistake_sxp-physics-10272e7620fd_02"
+    },
+    {
+      "wrong": "把短路说成“电器太多、功率太大”。",
+      "why": "短路的关键是火线和零线被低阻通路直接连通，不是正常负载功率相加。",
+      "fix": "先问电阻是否异常变小，再看总功率是否过大，分别归类。",
+      "id": "mistake_sxp-physics-10272e7620fd_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定题目要判断的是总功率、干路电流，还是过载与短路的原因。",
+    "方法：家庭电路计算取220 V，功率先化为W，用I=P总/U；故障题再查电阻是否异常变小。",
+    "关键步：把用电器功率逐个相加，与线路允许电流比较，同时观察是否存在火线零线直连。"
+  ],
+  "example_problems": [
+    {
+      "question": "某家庭一条插座支路允许通过的最大电流是20 A。同时接入空调1.5 kW、电热水器2.0 kW、电饭锅0.8 kW和照明0.2 kW，均正常工作，家庭电压为220 V。求总功率和干路电流，并判断这条支路是否安全。",
+      "answer": "总功率为4500 W（4.5 kW），干路电流约为20.5 A，超过20 A，不宜同时使用。",
+      "steps": [
+        "先换算单位：1.5 kW=1500 W，2.0 kW=2000 W，0.8 kW=800 W，0.2 kW=200 W。",
+        "求总功率：P总=1500 W+2000 W+800 W+200 W=4500 W。",
+        "求干路电流：I=P总/U=4500 W÷220 V≈20.5 A。",
+        "比较允许值：20.5 A>20 A，所以这条支路已超过允许电流。"
+      ],
+      "check": "量纲核对：W÷V=A；反算220 V×20 A=4400 W，小于4500 W，说明20 A线路确实不够。",
+      "variants": [
+        "若总功率改为4.0 kW，20 A支路能否承受？（I≈18.2 A，未超过20 A）",
+        "若允许最大电流为16 A，4.0 kW总功率是否安全？（I≈18.2 A，超过16 A，不安全）"
+      ],
+      "id": "example_sxp-physics-10272e7620fd_01"
+    },
+    {
+      "question": "某插座支路电压为220 V。正常时接一只1000 W电暖器；检修时误用一段电阻约0.5 Ω的导线直接连接插座两孔。求正常工作电流和短接时电流，并说明属于哪种过流原因。",
+      "answer": "正常工作电流约为4.5 A，短接时电流约为440 A，属于短路造成的过流。",
+      "steps": [
+        "正常工作时：I正常=P/U=1000 W÷220 V≈4.5 A。",
+        "短接时低阻导线直接连在火线与零线之间，近似I短=U/R=220 V÷0.5 Ω=440 A。",
+        "比较可知440 A远大于4.5 A，且原因是火线零线被低阻通路连通。"
+      ],
+      "check": "正常反算220 V×4.55 A≈1001 W，与1000 W近似一致；短接计算单位V/Ω=A，数量级合理。",
+      "variants": [
+        "若短接导线电阻为1.0 Ω，短接电流是多少？（220 A）",
+        "若不接低阻导线而同时接入两只1000 W电暖器，总电流约多少？（约9.1 A，属于总功率增大）"
+      ],
+      "id": "example_sxp-physics-10272e7620fd_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据安全用电、义务教育教科书·物理九年级全一册目录",
+  "id": "sxp-physics-10272e7620fd",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十三章 电功和电功率 · 第五节 安全用电科普行",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 04:29:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十九章 生活用电",
+        "section_id": "pep_physics_9:7.3",
+        "section_title": "第3节 安全用电",
+        "pages": [
+          120,
+          125
+        ],
+        "score": 1.751,
+        "quote": "安全用电原则家庭电路的电压值远远超过了安全值。为了防范触电事故，家庭电路都安装空气开关（或保险丝）、漏电保护器等保险装置。但是这些保险装置并不是绝对可靠的，也有出现故障和失灵的时候。因此，防范触电事故最重要的是要有安全用电的意识，遵守安全用电原则。（p.122）学到了什么1. 家庭电路的组成家庭电路由进户线、电能表、总开关、保险装置、插座、用电器、导线等组成。我国家庭电路的电压是220 V。家庭电路的两条输电线零线和火线可以用试电笔辨别。家庭电路安装漏电保护器、用电器使用三线插头都是防止漏电而采取的安全措施。（p.…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十八章 电功率",
+        "section_id": "pep_physics_9:6.2",
+        "section_title": "第2节 电功率",
+        "pages": [
+          98,
+          102
+        ],
+        "score": 1.737,
+        "quote": "观察电能表，常常可以发现，表上铝盘的转动，有时慢悠悠，有时急匆匆。这是为什么？如果留心就会发现，在只使用一只节能灯时，铝盘转得慢，而使用电热水器时，铝盘转得快。原来，铝盘转动的快慢跟接入电路中的用电器有关。电功率24 W在日常使用的节能灯上可以看到“220 V”和 图18.2-1 灯泡上的“24 W”（p.98）想想议议一种彩色灯泡的额定电压是36 V，要接在220 V 的电路中，要串联多少个这种灯泡才行？电功率的测量测量电功率可以使用专用的功率表，但是在非专业的实验中，常常通过电流和电压的测量来间接得知用电器的电…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：并联用电器同时工作，P总=P1+P2+…，I总=P总/U。",
+    "能在题目情境中运用：家庭电路两线电压为220 V，用电器越多、功率越大，干路电流越大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某家庭一条插座支路允许通过的最大电流是20 A。同时接入空调1.5 kW、电热水器2.0 kW、电饭锅0.8 kW和照明0.2 kW，均正常工作，家庭电压为220 V。求总功率和干路电流，并判断这条支路是否安全。",
+    "response_levels": {
+      "gap": "出现典型错误：把多个大功率用电器插在同一个插线板上，认为插座没坏就没事。（原因：只看插座外观，忽略总功率增大使干路电流增大，导线可能过热。）",
+      "partial": "能复述部分结论（如：并联用电器同时工作，P总=P1+P2+…，I总=P总/U。），但步骤不完整或缺少依据与检查。",
+      "full": "总功率为4500 W（4.5 kW），干路电流约为20.5 A，超过20 A，不宜同时使用。；并能说明依据：先换算单位：1.5 kW=1500 W，2.0 kW=2000 W，0.8 kW=800 W，0.2 kW=200 W。；检查：量纲核对：W÷V=A；反算220 V×20 A=4400 W，小于4500 W，说明20 A线路确实不够。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-10272e7620fd_01",
+        "pattern": "把多个大功率用电器插在同一个插线板上，认为插座没坏就没事。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把多个大功率用电器插在同一个插线板上，认为插座没坏就没事。",
+        "next_move": "使用前先估算P总和I总，大功率用电器尽量分路使用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-10272e7620fd_02",
+        "pattern": "跳闸后反复合闸，想试试还能不能继续用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：跳闸后反复合闸，想试试还能不能继续用。",
+        "next_move": "先关掉用电器并断电检查，必要时找专业人员处理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-10272e7620fd_03",
+        "pattern": "把短路说成“电器太多、功率太大”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把短路说成“电器太多、功率太大”。",
+        "next_move": "先问电阻是否异常变小，再看总功率是否过大，分别归类。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "sxp-physics-738e96be4613",
+      "strength": "soft",
+      "reason": "AI复核：理解实际功率有助于判断总功率与过流",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "理解实际功率有助于判断总功率与过流"
+        }
+      ]
+    },
+    {
+      "id": "sxp-physics-dc29807c98cc",
+      "strength": "soft",
+      "reason": "AI复核：导体绝缘体知识帮助理解短路导电机理",
+      "review": "ai_reviewed",
+      "evidence": [
+        {
+          "source": "ai_review",
+          "batch": "2026-12-23",
+          "model": "deepseek-v4.1-flash",
+          "rationale": "导体绝缘体知识帮助理解短路导电机理"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:7.3",
+      "page": 120,
+      "quote": "我国家庭电路的电压是220 V。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.359
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "title": "比较二项展开的同次项系数证明组合恒等式：锁定同次项，算两次",
+  "definition": "把同一个多项式的两种二项展开写成等式，再比较同一次数项的系数，把“同一系数两种算法”转成组合恒等式。",
+  "key_points": [
+    "先找目标：判断恒等式在数哪类选取方案。",
+    "构造等式：把两边写成同一个多项式的两种展开。",
+    "锁定次数：只关注目标次数 x^n 或 x^r。",
+    "比较系数：同次项系数相等，得到组合恒等式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定向",
+      "detail": "先读目标恒等式：找出每个组合数对应的选取个数和目标总数，判断要比较哪一项。",
+      "visual": "flow",
+      "id": "step_sxp-math-da4a0f4b0e72_01"
+    },
+    {
+      "step": "构造同一多项式",
+      "detail": "把两边写成同一个多项式的两种形式，如 (1+x)^n(1+x)^m=(1+x)^(n+m)。",
+      "visual": "formula",
+      "id": "step_sxp-math-da4a0f4b0e72_02"
+    },
+    {
+      "step": "分别二项展开",
+      "detail": "按二项式定理分别展开，保留能说明系数来源的通项，不必把所有项逐项抄完。",
+      "visual": "formula",
+      "id": "step_sxp-math-da4a0f4b0e72_03"
+    },
+    {
+      "step": "锁定目标次数",
+      "detail": "锁定目标次数 x^r，左边按 k 与 r-k 配对相乘，列出 x^r 的全部来源。",
+      "visual": "table",
+      "id": "step_sxp-math-da4a0f4b0e72_04"
+    },
+    {
+      "step": "比较同次项系数",
+      "detail": "同一多项式的同次项系数相等，把左边系数和与右边系数写成恒等式。",
+      "visual": "flow",
+      "id": "step_sxp-math-da4a0f4b0e72_05"
+    },
+    {
+      "step": "验算收束",
+      "detail": "最后用小数代入验算，检查上下标、次数和项数是否与题目一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-da4a0f4b0e72_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "证明平方和恒等式时，拿两边 x^k 的系数比较。",
+      "why": "左边 x^k 的系数不是平方和，平方和来自 x^n 的系数，且要用互补下标配对。",
+      "fix": "先把第二个 C(n,k) 改写成 C(n,n-k)，再比较 x^n 的系数。",
+      "id": "mistake_sxp-math-da4a0f4b0e72_01"
+    },
+    {
+      "wrong": "展开 (1+x)^n(1+x)^m 时漏掉 k=0 或 k=r 两项。",
+      "why": "端点项也是合法取法，漏掉会使系数和少算。",
+      "fix": "列系数和时从 k=0 写到 k=r，并检查每项下标是否合法。",
+      "id": "mistake_sxp-math-da4a0f4b0e72_02"
+    },
+    {
+      "wrong": "把目标次数 x^r 错看成 x^(r-1)，然后直接写结论。",
+      "why": "比较系数必须同一次数，次数错会导致组合数上下标整体错位。",
+      "fix": "先标出两个因子中相乘的幂次 k 与 r-k，确认指数和为 r。",
+      "id": "mistake_sxp-math-da4a0f4b0e72_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断恒等式左边是在按什么标准分类计数。",
+    "方法：把等式两边看成同一个多项式的两种展开形式。",
+    "关键步：只盯住目标次数 x^r，把两边 x^r 前的系数分别合并。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：证明 C(n,0)^2+C(n,1)^2+…+C(n,n)^2=C(2n,n)，其中 n 为非负整数。",
+      "answer": "恒等式成立：C(n,0)^2+C(n,1)^2+…+C(n,n)^2=C(2n,n)。",
+      "steps": [
+        "由乘法分配，得到 (1+x)^n(1+x)^n=(1+x)^(2n)。",
+        "左边展开后，x^n 的系数来自 C(n,k)x^k 与 C(n,n-k)x^(n-k) 相乘，系数和为 ∑C(n,k)C(n,n-k)。",
+        "因为 C(n,n-k)=C(n,k)，所以左边 x^n 的系数就是 C(n,0)^2+C(n,1)^2+…+C(n,n)^2。",
+        "右边 (1+x)^(2n) 中 x^n 的系数为 C(2n,n)。",
+        "同一多项式的同次项系数相等，因此平方和等于 C(2n,n)。"
+      ],
+      "check": "验算：取 n=4，左边为 1+16+36+16+1=70，右边 C(8,4)=70，结果一致。",
+      "variants": [
+        "变式：n=4 时，C(4,0)^2+C(4,1)^2+…+C(4,4)^2 的值是多少？（答案：70）"
+      ],
+      "id": "example_sxp-math-da4a0f4b0e72_01"
+    },
+    {
+      "question": "自编题：设 m,n 为正整数，且 0≤r≤min(m,n)，证明 C(n,0)C(m,r)+C(n,1)C(m,r-1)+…+C(n,r)C(m,0)=C(n+m,r)。",
+      "answer": "恒等式成立：∑C(n,k)C(m,r-k)=C(n+m,r)。",
+      "steps": [
+        "构造等式 (1+x)^n(1+x)^m=(1+x)^(n+m)。",
+        "左边展开后，x^r 的系数由 C(n,k)x^k 与 C(m,r-k)x^(r-k) 相乘得到，k 从 0 取到 r。",
+        "所以左边 x^r 的系数为 C(n,0)C(m,r)+C(n,1)C(m,r-1)+…+C(n,r)C(m,0)。",
+        "右边 (1+x)^(n+m) 中 x^r 的系数为 C(n+m,r)。",
+        "比较两边 x^r 的系数，得到题中恒等式。"
+      ],
+      "check": "次数核对：每个乘积中 x 的指数为 k+(r-k)=r；验算取 n=2,m=3,r=2，左边为 3+6+1=10，右边 C(5,2)=10。",
+      "variants": [
+        "变式：n=2,m=3,r=1 时，C(2,0)C(3,1)+C(2,1)C(3,0) 的值是多少？（答案：5）"
+      ],
+      "id": "example_sxp-math-da4a0f4b0e72_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<计数原理与二项式定理>、<选择性必修第二册第7章计数原理>",
+  "id": "sxp-math-da4a0f4b0e72",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第7章 计数原理 · 问题与探究：算两次",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:58:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找目标：判断恒等式在数哪类选取方案。",
+    "能在题目情境中运用：构造等式：把两边写成同一个多项式的两种展开。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：证明 C(n,0)^2+C(n,1)^2+…+C(n,n)^2=C(2n,n)，其中 n 为非负整数。",
+    "response_levels": {
+      "gap": "出现典型错误：证明平方和恒等式时，拿两边 x^k 的系数比较。（原因：左边 x^k 的系数不是平方和，平方和来自 x^n 的系数，且要用互补下标配对。）",
+      "partial": "能复述部分结论（如：先找目标：判断恒等式在数哪类选取方案。），但步骤不完整或缺少依据与检查。",
+      "full": "恒等式成立：C(n,0)^2+C(n,1)^2+…+C(n,n)^2=C(2n,n)。；并能说明依据：由乘法分配，得到 (1+x)^n(1+x)^n=(1+x)^(2n)。；检查：验算：取 n=4，左边为 1+16+36+16+1=70，右边 C(8,4)=70，结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-da4a0f4b0e72_01",
+        "pattern": "证明平方和恒等式时，拿两边 x^k 的系数比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明平方和恒等式时，拿两边 x^k 的系数比较。",
+        "next_move": "先把第二个 C(n,k) 改写成 C(n,n-k)，再比较 x^n 的系数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-da4a0f4b0e72_02",
+        "pattern": "展开 (1+x)^n(1+x)^m 时漏掉 k=0 或 k=r 两项。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：展开 (1+x)^n(1+x)^m 时漏掉 k=0 或 k=r 两项。",
+        "next_move": "列系数和时从 k=0 写到 k=r，并检查每项下标是否合法。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-da4a0f4b0e72_03",
+        "pattern": "把目标次数 x^r 错看成 x^(r-1)，然后直接写结论。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把目标次数 x^r 错看成 x^(r-1)，然后直接写结论。",
+        "next_move": "先标出两个因子中相乘的幂次 k 与 r-k，确认指数和为 r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

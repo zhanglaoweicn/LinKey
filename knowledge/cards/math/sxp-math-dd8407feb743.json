@@ -1,0 +1,199 @@
+{
+  "title": "复数代数形式与分类：先标准化，再按虚部判断",
+  "definition": "复数是形如 a+bi 的数，其中 a、b 都是实数，i²=-1，a 为实部、b 为虚部；按 b 是否为0及 a 是否为0可分为实数、虚数、纯虚数。",
+  "key_points": [
+    "标准写法是 a+bi，其中 a、b 都是实数，i²=-1。",
+    "实部是 a，虚部是 b；虚部只是 i 前面的系数。",
+    "b=0 为实数；b≠0 为虚数；a=0 且 b≠0 为纯虚数。",
+    "两复数相等，等价于实部相等且虚部分别相等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：从数系扩充引入",
+      "detail": "从计数需要出发，数系逐步扩充到实数；为了处理平方为负的数，引入新数 i，并规定 i²=-1，复数由此进入视野。",
+      "visual": "flow",
+      "id": "step_sxp-math-dd8407feb743_01"
+    },
+    {
+      "step": "第2步：认识代数形式",
+      "detail": "任一复数都可写成 a+bi，a、b 都是实数；a 是实部，b 是虚部。记住虚部是 i 前面的系数，不连同 i 一起写。",
+      "visual": "formula",
+      "id": "step_sxp-math-dd8407feb743_02"
+    },
+    {
+      "step": "第3步：建立分类流程",
+      "detail": "分类按流程走：先化成 a+bi；若 b=0，就是实数；若 b≠0，就是虚数；在虚数中再看 a，a=0 时为纯虚数。",
+      "visual": "flow",
+      "id": "step_sxp-math-dd8407feb743_03"
+    },
+    {
+      "step": "第4步：学习相等判定",
+      "detail": "两个复数比较前，先各自化成标准形式；若 a+bi=c+di，则需同时满足 a=c、b=d。只看一个位置会漏掉条件。",
+      "visual": "formula",
+      "id": "step_sxp-math-dd8407feb743_04"
+    },
+    {
+      "step": "第5步：处理参数条件",
+      "detail": "参数题先定位条件：实数看 b=0；纯虚数要同时满足 a=0、b≠0；相等题则把实部和虚部分别列式。",
+      "visual": "table",
+      "id": "step_sxp-math-dd8407feb743_05"
+    },
+    {
+      "step": "第6步：回代检查",
+      "detail": "解题收尾时把结果代回原数，检查是否回到 a+bi 的形式，并确认分类条件没有漏掉“虚部不为0”等限制。",
+      "visual": "flow",
+      "id": "step_sxp-math-dd8407feb743_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 3-2i 的虚部写成 -2i。",
+      "why": "虚部是 i 前面的实数系数，不包含 i。",
+      "fix": "先化成 a+bi，再取 i 前系数，3-2i 的虚部是 -2。",
+      "id": "mistake_sxp-math-dd8407feb743_01"
+    },
+    {
+      "wrong": "认为 0+0i 是纯虚数。",
+      "why": "纯虚数要求实部为0且虚部不为0，0+0i 实际就是实数0。",
+      "fix": "先判 b≠0，再判 a=0；b=0 时归为实数。",
+      "id": "mistake_sxp-math-dd8407feb743_02"
+    },
+    {
+      "wrong": "看到 a+bi=c+di 就只令 a=c，不管 b、d。",
+      "why": "复数相等要求实部和虚部同时对应相等。",
+      "fix": "先整理成标准形式，再列出 a=c 与 b=d 两个方程。",
+      "id": "mistake_sxp-math-dd8407feb743_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把给出的数都整理成 a+bi 的标准形式，再讨论分类或相等。",
+    "方法：分类先看虚部 b 是否为0；相等则把实部、虚部分别对齐列式。",
+    "关键步：移项、合并同类项后，让 i 前系数单独在一边，再分别比较实部与虚部。"
+  ],
+  "example_problems": [
+    {
+      "question": "把下列数写成 a+bi 的形式并分类：7i，3-5i，-2+0i，0。",
+      "answer": "7i=0+7i，纯虚数；3-5i 是虚数但非纯虚数；-2+0i 是实数；0=0+0i 是实数。",
+      "steps": [
+        "把每个数写成 a+bi：7i=0+7i，3-5i=3+(-5)i，-2+0i 已是标准形式，0=0+0i。",
+        "按 b 判断：7i 中 b=7≠0；3-5i 中 b=-5≠0；-2+0i 中 b=0；0 中 b=0。",
+        "对 b≠0 的再看 a：7i 中 a=0，所以是纯虚数；3-5i 中 a=3≠0，所以是虚数但非纯虚数。"
+      ],
+      "check": "检验：7i 的实部为0、虚部7≠0，符合纯虚数；3-5i 虚部不为0且实部不为0；-2+0i、0 的虚部均为0，归为实数。",
+      "variants": [
+        "判断 -6i（纯虚数）。",
+        "判断 5+0i（实数）。",
+        "判断 2+i（虚数但非纯虚数）。"
+      ],
+      "id": "example_sxp-math-dd8407feb743_01"
+    },
+    {
+      "question": "已知 a,b∈R，且 (a+2)+3i=5+(b-1)i，求 a、b。",
+      "answer": "a=3，b=4。",
+      "steps": [
+        "由复数相等条件，实部对应相等：a+2=5；虚部对应相等：3=b-1。",
+        "移项：a=5-2；3+1=b。",
+        "合并得 a=3，b=4。"
+      ],
+      "check": "代回：左边=(3+2)+3i=5+3i，右边=5+(4-1)i=5+3i，左右相同。",
+      "variants": [
+        "若 (x-1)+2i=4+2i，求 x（x=5）。",
+        "若 6+(y+3)i=6-i，求 y（y=-4）。"
+      ],
+      "id": "example_sxp-math-dd8407feb743_02"
+    },
+    {
+      "question": "已知 x∈R，z=(x-1)+(x+2)i。若 z 为纯虚数，求 x。",
+      "answer": "x=1。",
+      "steps": [
+        "z=(x-1)+(x+2)i 已是 a+bi 形式，所以 a=x-1，b=x+2。",
+        "纯虚数要求 a=0 且 b≠0。先解 x-1=0，移项得 x=1。",
+        "再查虚部：x+2=1+2=3≠0，条件满足。"
+      ],
+      "check": "代回 z=(1-1)+(1+2)i=0+3i，实部为0且虚部不为0，确为纯虚数。",
+      "variants": [
+        "若 z=(t+2)+(t-4)i 为纯虚数（t=-2）。",
+        "若 z=(t+2)+(t-4)i 为实数（t=4）。"
+      ],
+      "id": "example_sxp-math-dd8407feb743_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据复数的概念、必修第二册第12章复数·12.1复数的概念",
+  "id": "sxp-math-dd8407feb743",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第12章 复数 · 12.1 复数的概念",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:42:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：标准写法是 a+bi，其中 a、b 都是实数，i²=-1。",
+    "能在题目情境中运用：实部是 a，虚部是 b；虚部只是 i 前面的系数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把下列数写成 a+bi 的形式并分类：7i，3-5i，-2+0i，0。",
+    "response_levels": {
+      "gap": "出现典型错误：把 3-2i 的虚部写成 -2i。（原因：虚部是 i 前面的实数系数，不包含 i。）",
+      "partial": "能复述部分结论（如：标准写法是 a+bi，其中 a、b 都是实数，i²=-1。），但步骤不完整或缺少依据与检查。",
+      "full": "7i=0+7i，纯虚数；3-5i 是虚数但非纯虚数；-2+0i 是实数；0=0+0i 是实数。；并能说明依据：把每个数写成 a+bi：7i=0+7i，3-5i=3+(-5)i，-2+0i 已是标准形式，0=0+0i。；检查：检验：7i 的实部为0、虚部7≠0，符合纯虚数；3-5i 虚部不为0且实部不为0；-2+0i、0 的虚部均为0，归为实数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dd8407feb743_01",
+        "pattern": "把 3-2i 的虚部写成 -2i。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 3-2i 的虚部写成 -2i。",
+        "next_move": "先化成 a+bi，再取 i 前系数，3-2i 的虚部是 -2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dd8407feb743_02",
+        "pattern": "认为 0+0i 是纯虚数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 0+0i 是纯虚数。",
+        "next_move": "先判 b≠0，再判 a=0；b=0 时归为实数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dd8407feb743_03",
+        "pattern": "看到 a+bi=c+di 就只令 a=c，不管 b、d。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 a+bi=c+di 就只令 a=c，不管 b、d。",
+        "next_move": "先整理成标准形式，再列出 a=c 与 b=d 两个方程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

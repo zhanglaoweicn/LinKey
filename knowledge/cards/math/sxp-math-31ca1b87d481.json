@@ -1,0 +1,188 @@
+{
+  "title": "等体积法求高或距离：换底不换体积",
+  "definition": "把同一个空间图形按不同底面表示体积，利用体积不变列等式，已知其中若干量时可反求未知的高或点到平面的距离。",
+  "key_points": [
+    "先锁定同一个几何体，换底面后体积不能变。",
+    "体积式写作V=Sh/3或V=Sh，按锥体、柱体选准公式。",
+    "反求高时用h=3V/S或h=V/S，先核对底面面积。",
+    "求距离时把该距离看成某个棱锥的高，再用体积反推。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨目标",
+      "detail": "先判断题中要求的是几何体的高，还是点到平面的距离；再找一个能用已知量算出体积的空间图形。",
+      "visual": "flow",
+      "id": "step_sxp-math-31ca1b87d481_01"
+    },
+    {
+      "step": "算体积",
+      "detail": "选一个底面，使底面积容易求，并找出对应的高，先算出这个几何体的体积V。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-31ca1b87d481_02"
+    },
+    {
+      "step": "换底面",
+      "detail": "把同一个几何体换一个底面观察，让未知的高或点到平面的距离成为这个新底面对应的高。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-31ca1b87d481_03"
+    },
+    {
+      "step": "写公式",
+      "detail": "柱体用V=Sh，锥体用V=Sh/3；这里的S必须是所选底面面积，h必须是该底面对应的高。",
+      "visual": "formula",
+      "id": "step_sxp-math-31ca1b87d481_04"
+    },
+    {
+      "step": "列等式",
+      "detail": "由同一个体积列出等式，先化系数再求未知量；锥体体积中的三分之一系数不能漏掉。",
+      "visual": "formula",
+      "id": "step_sxp-math-31ca1b87d481_05"
+    },
+    {
+      "step": "做验算",
+      "detail": "把求得的高或距离代回另一种体积表达式，核对两个体积是否相等，并检查长度单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-31ca1b87d481_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到“距离”就直接用图中两点间连线长度。",
+      "why": "点到平面的距离应是垂线段长度，不一定是图中任意连线。",
+      "fix": "先说明哪条线段垂直于目标平面，再把它看作相应棱锥的高。",
+      "id": "mistake_sxp-math-31ca1b87d481_01"
+    },
+    {
+      "wrong": "换底面后仍把锥体体积写成V=Sh。",
+      "why": "锥体体积有三分之一系数，换底面不会改变这个系数。",
+      "fix": "先判断柱体还是锥体，再写V=Sh或V=Sh/3。",
+      "id": "mistake_sxp-math-31ca1b87d481_02"
+    },
+    {
+      "wrong": "求高时代入侧面面积作为底面积。",
+      "why": "高必须与所选底面垂直，底面面积也要与这个高配套。",
+      "fix": "在图上圈出底面和对应垂线，确保二者属于同一次体积表示。",
+      "id": "mistake_sxp-math-31ca1b87d481_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着找垂线，看看同一个立体能不能用两种方式算体积。",
+    "方法：选一个底面算体积，再换一个底面，把要求的量当作对应的高。",
+    "关键步：柱体用V=Sh，锥体用V=Sh/3；列等式后先化系数，再求未知量。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：三棱锥S-ABC中，SA垂直平面ABC，AB=6，AC=8，且AB垂直AC，SA=9。求点B到平面SAC的距离。",
+      "answer": "6",
+      "steps": [
+        "因SA垂直平面ABC，所以SA是以△ABC为底的高；△ABC面积=AB×AC÷2=6×8÷2=24。",
+        "三棱锥体积V=底面积×高÷3=24×9÷3=72。",
+        "把同一三棱锥改以△SAC为底，设点B到平面SAC的距离为d。",
+        "因SA垂直AC，△SAC面积=SA×AC÷2=9×8÷2=36。",
+        "体积又可写成V=36×d÷3=12d。由同一体积得72=12d，化系数为12d=72，两边同除以12，得d=6。"
+      ],
+      "check": "代回：36×6÷3=72，与24×9÷3=72一致；长度单位为所给长度单位。",
+      "variants": [
+        "若SA=12，其余不变，求点B到平面SAC的距离（6）。",
+        "若AC=10，AB=6，SA=9，其余关系不变，求点B到平面SAC的距离（6）。"
+      ],
+      "id": "example_sxp-math-31ca1b87d481_01"
+    },
+    {
+      "question": "自编：三棱锥S-ABC中，点O是AB中点，SO垂直平面ABC，AB=6，AC=8，AB垂直AC，SO=10。求点C到平面SAB的距离。",
+      "answer": "8",
+      "steps": [
+        "△ABC面积=AB×AC÷2=6×8÷2=24，SO=10是三棱锥以△ABC为底的高。",
+        "体积V=24×10÷3=80。",
+        "改以△SAB为底，设点C到平面SAB的距离为d。",
+        "O在AB上且SO垂直平面ABC，故SO垂直AB；△SAB以AB为底的高为SO，面积=6×10÷2=30。",
+        "体积V=30×d÷3=10d。由80=10d，化系数为10d=80，两边同除以10，得d=8。"
+      ],
+      "check": "代回：30×8÷3=80，与24×10÷3=80一致；长度单位为所给长度单位。",
+      "variants": [
+        "若SO=15，其他不变，求点C到平面SAB的距离（8）。",
+        "若AB=10，AO=5，SO=10，AC=8且AB垂直AC，求点C到平面SAB的距离（8）。"
+      ],
+      "id": "example_sxp-math-31ca1b87d481_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据空间图形的表面积和体积、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-31ca1b87d481",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.3 空间图形的表面积和体积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:59:07",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先锁定同一个几何体，换底面后体积不能变。",
+    "能在题目情境中运用：体积式写作V=Sh/3或V=Sh，按锥体、柱体选准公式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：三棱锥S-ABC中，SA垂直平面ABC，AB=6，AC=8，且AB垂直AC，SA=9。求点B到平面SAC的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：看到“距离”就直接用图中两点间连线长度。（原因：点到平面的距离应是垂线段长度，不一定是图中任意连线。）",
+      "partial": "能复述部分结论（如：先锁定同一个几何体，换底面后体积不能变。），但步骤不完整或缺少依据与检查。",
+      "full": "6；并能说明依据：因SA垂直平面ABC，所以SA是以△ABC为底的高；△ABC面积=AB×AC÷2=6×8÷2=24。；检查：代回：36×6÷3=72，与24×9÷3=72一致；长度单位为所给长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-31ca1b87d481_01",
+        "pattern": "看到“距离”就直接用图中两点间连线长度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“距离”就直接用图中两点间连线长度。",
+        "next_move": "先说明哪条线段垂直于目标平面，再把它看作相应棱锥的高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-31ca1b87d481_02",
+        "pattern": "换底面后仍把锥体体积写成V=Sh。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：换底面后仍把锥体体积写成V=Sh。",
+        "next_move": "先判断柱体还是锥体，再写V=Sh或V=Sh/3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-31ca1b87d481_03",
+        "pattern": "求高时代入侧面面积作为底面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求高时代入侧面面积作为底面积。",
+        "next_move": "在图上圈出底面和对应垂线，确保二者属于同一次体积表示。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

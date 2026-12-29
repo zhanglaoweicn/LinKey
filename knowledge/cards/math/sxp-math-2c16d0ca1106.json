@@ -1,0 +1,237 @@
+{
+  "title": "按平行边的组数整理四边形之间的关系：先数平行边，再看角和边",
+  "definition": "按两组对边中互相平行的组数，可把四边形分成没有平行边、只有一组平行边、两组分别平行三大类，再在两组平行边中看角和边继续细分。",
+  "key_points": [
+    "先找两组对边，再数平行组数，最后看角和边。",
+    "两组对边分别平行的四边形属于平行四边形家族。",
+    "长方形、正方形都有两组平行边，属于平行四边形家族。",
+    "只有一组对边平行的四边形归为梯形。",
+    "没有平行边的四边形单独归一类，不能漏掉。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察边",
+      "detail": "给四边形四条边按上、右、下、左编号，先看哪两条边方向相同、永不相交，确定是否有平行边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2c16d0ca1106_01"
+    },
+    {
+      "step": "确定标准",
+      "detail": "只数两组对边中的平行组数，不先看图形摆得正不正；组数只可能是0组、1组或2组。",
+      "visual": "chart",
+      "id": "step_sxp-math-2c16d0ca1106_02"
+    },
+    {
+      "step": "画分支图",
+      "detail": "用流程图从四边形出发，分出0组、1组、2组三条路，把每个图形放到对应分支。",
+      "visual": "flow",
+      "id": "step_sxp-math-2c16d0ca1106_03"
+    },
+    {
+      "step": "细分两组平行边",
+      "detail": "两组对边都平行的这一支叫平行四边形；四角是直角的是长方形，四边相等的长方形是正方形。",
+      "visual": "venn",
+      "id": "step_sxp-math-2c16d0ca1106_04"
+    },
+    {
+      "step": "处理其余分支",
+      "detail": "只有一组对边平行的归梯形；两组对边都不平行的放一般四边形，提醒别把它们混在一起。",
+      "visual": "table",
+      "id": "step_sxp-math-2c16d0ca1106_05"
+    },
+    {
+      "step": "回扣关系",
+      "detail": "用圈图表示包含关系：正方形在长方形内，长方形在平行四边形内，二者都在四边形内；梯形另放一支。",
+      "visual": "venn",
+      "id": "step_sxp-math-2c16d0ca1106_06"
+    },
+    {
+      "step": "归纳方法",
+      "detail": "口诀：先数平行组数，再看角边特征；判断时说清依据，不凭图形大小、方向和摆放。",
+      "visual": "flow",
+      "id": "step_sxp-math-2c16d0ca1106_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到有一组对边平行，就说它是平行四边形。",
+      "why": "只看了其中一组，漏查另一组对边是否也平行。",
+      "fix": "两组都查完再定组数；只有一组的放梯形分支。",
+      "id": "mistake_sxp-math-2c16d0ca1106_01"
+    },
+    {
+      "wrong": "以为正方形不是长方形，也不是平行四边形。",
+      "why": "把名称看成互不相干，没抓住平行边和直角、等边条件。",
+      "fix": "从内到外记为：正方形属于长方形，长方形属于平行四边形。",
+      "id": "mistake_sxp-math-2c16d0ca1106_02"
+    },
+    {
+      "wrong": "斜着摆的四边形就不按平行边分类。",
+      "why": "把图形摆放方向当成边的性质。",
+      "fix": "转动纸张或用三角板比对方向，只看边是否平行。",
+      "id": "mistake_sxp-math-2c16d0ca1106_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：不要先看像不像，把目光放在两组对边上。",
+    "方法：给对边编号，分别判断上边与下边、左边与右边是否平行。",
+    "关键步：把结果记成0组、1组、2组；走到2组后再检查角和边。"
+  ],
+  "example_problems": [
+    {
+      "question": "四边形ABCD中，AB∥CD，AD与BC不平行；∠A=70°，∠D=110°。按平行边组数判断类型，并求∠B+∠C。",
+      "answer": "只有一组平行边，所以是梯形；∠B+∠C=180°。",
+      "steps": [
+        "已知AB∥CD是一组平行对边；AD与BC不平行，说明另一组对边不平行。",
+        "按组数判断：只有1组平行边，归到梯形。",
+        "四边形内角和是360°，所以∠B+∠C=360°-70°-110°=180°。"
+      ],
+      "check": "把四个角相加：70°+110°+180°=360°，与四边形内角和一致；平行边组数为1组，类型核对无误。",
+      "variants": [
+        "若AB∥CD，AD与BC不平行，∠A=80°，∠D=100°，则∠B+∠C是多少，类型是什么？（180°；梯形）"
+      ],
+      "id": "example_sxp-math-2c16d0ca1106_01"
+    },
+    {
+      "question": "四边形EFGH中，EF∥GH，FG∥EH，四个角都是直角，EF=6厘米，FG=4厘米。按平行边组数归类，并求周长。",
+      "answer": "两组对边分别平行，且有直角，所以是长方形；周长为20厘米。",
+      "steps": [
+        "EF∥GH、FG∥EH，说明两组对边都平行，属于平行四边形这一支。",
+        "四个角都是直角，平行四边形中有直角时可按长方形认识。",
+        "长方形对边相等，周长=(6+4)×2=20厘米。"
+      ],
+      "check": "逐边相加为6+4+6+4=20厘米，和公式结果一致；单位是厘米，量纲正确。",
+      "variants": [
+        "若EF=9厘米，FG=5厘米，其他条件不变，周长是多少，属于哪类？（28厘米；长方形）"
+      ],
+      "id": "example_sxp-math-2c16d0ca1106_02"
+    },
+    {
+      "question": "四边形PQRS中，PQ∥RS，QR∥SP，四个角都是直角，PQ=QR=5厘米。按关系判断最具体的名称，并求周长。",
+      "answer": "最具体是正方形；周长20厘米。",
+      "steps": [
+        "PQ∥RS、QR∥SP，先判定有两组平行边。",
+        "四个角都是直角，所以它是长方形。",
+        "PQ=QR=5厘米，长方形相邻两边相等，说明四边相等，可按正方形认识。",
+        "周长=5×4=20厘米。"
+      ],
+      "check": "四边都是5厘米，相加5+5+5+5=20厘米；正方形也满足两组对边平行，关系核对无误。",
+      "variants": [
+        "若PQ=QR=8厘米，其他条件不变，最具体名称和周长是什么？（正方形；32厘米）"
+      ],
+      "id": "example_sxp-math-2c16d0ca1106_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chart",
+    "geometry-2d",
+    "venn",
+    "table"
+  ],
+  "source": "自写讲义；依据图形的认识与分类、义务教育教科书·数学四年级下册·5 三角形",
+  "id": "sxp-math-2c16d0ca1106",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "二 三角形和四边形 · 三角形和四边形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 11:55:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "5 三角形",
+        "section_id": "pep_math_4b:5.1",
+        "section_title": "5 三角形",
+        "pages": [
+          62,
+          73
+        ],
+        "score": 1.268,
+        "quote": "3 小明上学走哪条路最近？邮局小明家 学校商店两点间所有连线中线段最短，这条线段的长度叫作两点间的距离。想一想：三角形的三边之间有怎样的关系呢？三角形任意两边的和大于第三边。4 什么样的3条线段能围成三角形呢？我们来做个实验。剪出下面4组纸条（单位：cm）。（p.65）锐角三角形 直角三角形 钝角三角形把所有三角形作为一个整体，上面每种三角形作为这个整体的一部分，可以用右图来表示它们之间的关系。三角形61（p.66）7 四边形的内角和是多少度？阅读与理解我们学过哪些四边形？长方形、正方形、梯形……这些图形的内角和是…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找两组对边，再数平行组数，最后看角和边。",
+    "能在题目情境中运用：两组对边分别平行的四边形属于平行四边形家族。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "四边形ABCD中，AB∥CD，AD与BC不平行；∠A=70°，∠D=110°。按平行边组数判断类型，并求∠B+∠C。",
+    "response_levels": {
+      "gap": "出现典型错误：看到有一组对边平行，就说它是平行四边形。（原因：只看了其中一组，漏查另一组对边是否也平行。）",
+      "partial": "能复述部分结论（如：先找两组对边，再数平行组数，最后看角和边。），但步骤不完整或缺少依据与检查。",
+      "full": "只有一组平行边，所以是梯形；∠B+∠C=180°。；并能说明依据：已知AB∥CD是一组平行对边；AD与BC不平行，说明另一组对边不平行。；检查：把四个角相加：70°+110°+180°=360°，与四边形内角和一致；平行边组数为1组，类型核对无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2c16d0ca1106_01",
+        "pattern": "看到有一组对边平行，就说它是平行四边形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到有一组对边平行，就说它是平行四边形。",
+        "next_move": "两组都查完再定组数；只有一组的放梯形分支。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2c16d0ca1106_02",
+        "pattern": "以为正方形不是长方形，也不是平行四边形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：以为正方形不是长方形，也不是平行四边形。",
+        "next_move": "从内到外记为：正方形属于长方形，长方形属于平行四边形。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2c16d0ca1106_03",
+        "pattern": "斜着摆的四边形就不按平行边分类。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：斜着摆的四边形就不按平行边分类。",
+        "next_move": "转动纸张或用三角板比对方向，只看边是否平行。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:5.1",
+      "page": 62,
+      "book_title": "义务教育教科书·数学四年级下册",
+      "chapter_title": "5 三角形",
+      "section_title": "5 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.268,
+      "review": "mapped"
+    }
+  ]
+}

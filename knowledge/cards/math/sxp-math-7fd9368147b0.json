@@ -1,0 +1,183 @@
+{
+  "title": "向量共线的判定：数乘关系与坐标交叉相乘",
+  "definition": "向量共线指方向相同或相反；判定时，非零向量b作基准可用a=λb，坐标用x1y2-x2y1=0，零向量与任意向量共线。",
+  "key_points": [
+    "几何判定：同向或反向，可用平行或重合的线段表示。",
+    "数乘判定：若b≠0，则a与b共线等价于a=λb。",
+    "坐标判定：a=(x1,y1)、b=(x2,y2)，共线当且仅当x1y2-x2y1=0。",
+    "选择方法：给倍数关系用数乘，给坐标用交叉相乘。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察共线形象",
+      "detail": "画三组箭头：同向、反向、不同方向。让学生用“能否只改变长度和方向正负”描述前两组，形成共线的直观印象。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-7fd9368147b0_01"
+    },
+    {
+      "step": "建立数乘判定",
+      "detail": "把“同向或反向”翻译成数乘：对非零向量b，若a=λb，则λ>0同向，λ<0反向，λ=0时a为零向量。",
+      "visual": "formula",
+      "id": "step_sxp-math-7fd9368147b0_02"
+    },
+    {
+      "step": "推出坐标判定",
+      "detail": "设a=(x1,y1)、b=(x2,y2)。若a=λb，则x1=λx2、y1=λy2，故x1y2=x2y1；反过来分x2或y2非零可拼出λ。",
+      "visual": "formula",
+      "id": "step_sxp-math-7fd9368147b0_03"
+    },
+    {
+      "step": "整理判定流程",
+      "detail": "先查是否出现零向量；没有零向量时，若题目给坐标就走交叉相乘，若给倍数或图形就走数乘关系，最后回代核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-7fd9368147b0_04"
+    },
+    {
+      "step": "示范坐标判断",
+      "detail": "算a=(2,-3)与b=(4,-6)：2×(-6)-4×(-3)=0；算a与c=(1,2)：2×2-1×(-3)=7，因此前一组共线、后一组不共线。",
+      "visual": "formula",
+      "id": "step_sxp-math-7fd9368147b0_05"
+    },
+    {
+      "step": "纠偏与小结",
+      "detail": "回看两处易错：坐标不相等不代表不共线；含0坐标时避免直接作除法。统一用交叉相乘差为0更稳。",
+      "visual": "flow",
+      "id": "step_sxp-math-7fd9368147b0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两个向量坐标不完全相同，就判定它们不共线。",
+      "why": "共线只要求存在同一倍数，坐标可以整体放大、缩小或取相反数。",
+      "fix": "先算x1y2-x2y1，或检查是否有一个实数λ使一向量等于λ倍另一向量。",
+      "id": "mistake_sxp-math-7fd9368147b0_01"
+    },
+    {
+      "wrong": "一遇到0坐标，就写x1/x2=y1/y2来判定。",
+      "why": "分母为0时比值没有意义，容易漏掉或误判。",
+      "fix": "改用x1y2-x2y1=0，无需除法。",
+      "id": "mistake_sxp-math-7fd9368147b0_02"
+    },
+    {
+      "wrong": "认为零向量不能和任何向量共线。",
+      "why": "零向量方向不定，但约定它与任意向量共线；非零向量使用a=λb时才需底向量非零。",
+      "fix": "先识别零向量，再按约定处理。",
+      "id": "mistake_sxp-math-7fd9368147b0_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目给的是图形方向、倍数关系，还是坐标数据。",
+    "图形看同向或反向，倍数用a=λb，坐标用x1y2-x2y1=0。",
+    "代入坐标时先固定a、b的顺序，交叉项对齐后再合并符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知a=(2,-3)，b=(4,-6)，c=(1,2)。判断a与b、a与c是否共线。",
+      "answer": "a与b共线；a与c不共线。",
+      "steps": [
+        "计算a与b的交叉差：2×(-6)-4×(-3)=-12+12=0。",
+        "交叉差为0，所以a与b共线；也可由b=2a复核。",
+        "计算a与c的交叉差：2×2-1×(-3)=4+3=7。",
+        "7≠0，所以a与c不共线。"
+      ],
+      "check": "复核：b=2a说明两向量同向且长度成2倍；a与c找不到同一倍数，且交叉差不为0。",
+      "variants": [
+        "判断m=(3,-6)、n=(-1,2)是否共线（共线，m=-3n）。"
+      ],
+      "id": "example_sxp-math-7fd9368147b0_01"
+    },
+    {
+      "question": "设u=(t-1,3)，v=(2,6)，若u与v共线，求t。",
+      "answer": "t=2。",
+      "steps": [
+        "由共线坐标判定列式：(t-1)×6-2×3=0。",
+        "展开并合并：6t-6-6=0，即6t-12=0。",
+        "移项：6t=12。",
+        "化系数：t=2。"
+      ],
+      "check": "代回t=2，u=(1,3)，有1×6-2×3=0，且v=2u，满足共线条件。",
+      "variants": [
+        "若p=(5,k)、q=(10,-4)共线，求k（k=-2）。"
+      ],
+      "id": "example_sxp-math-7fd9368147b0_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据平面向量及其应用、必修第二册第9章 平面向量",
+  "id": "sxp-math-7fd9368147b0",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.2 向量运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:08:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：几何判定：同向或反向，可用平行或重合的线段表示。",
+    "能在题目情境中运用：数乘判定：若b≠0，则a与b共线等价于a=λb。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知a=(2,-3)，b=(4,-6)，c=(1,2)。判断a与b、a与c是否共线。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两个向量坐标不完全相同，就判定它们不共线。（原因：共线只要求存在同一倍数，坐标可以整体放大、缩小或取相反数。）",
+      "partial": "能复述部分结论（如：几何判定：同向或反向，可用平行或重合的线段表示。），但步骤不完整或缺少依据与检查。",
+      "full": "a与b共线；a与c不共线。；并能说明依据：计算a与b的交叉差：2×(-6)-4×(-3)=-12+12=0。；检查：复核：b=2a说明两向量同向且长度成2倍；a与c找不到同一倍数，且交叉差不为0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7fd9368147b0_01",
+        "pattern": "看到两个向量坐标不完全相同，就判定它们不共线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个向量坐标不完全相同，就判定它们不共线。",
+        "next_move": "先算x1y2-x2y1，或检查是否有一个实数λ使一向量等于λ倍另一向量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7fd9368147b0_02",
+        "pattern": "一遇到0坐标，就写x1/x2=y1/y2来判定。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：一遇到0坐标，就写x1/x2=y1/y2来判定。",
+        "next_move": "改用x1y2-x2y1=0，无需除法。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7fd9368147b0_03",
+        "pattern": "认为零向量不能和任何向量共线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为零向量不能和任何向量共线。",
+        "next_move": "先识别零向量，再按约定处理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "title": "多个因数相乘的符号规律：负因数奇偶定符号",
+  "definition": "多个非零有理数相乘，积的符号只由负因数的个数决定：负因数个数为奇数时积为负，为偶数时积为正；若因数中有0，则积为0。",
+  "key_points": [
+    "先看因数中有没有0，有0则积直接为0。",
+    "无0时，数负因数个数，奇数个负因数积为负。",
+    "偶数个负因数相乘，积为正。",
+    "符号确定后，把各因数绝对值相乘得积的绝对值。",
+    "多个因数连乘可按顺序进行，但符号仍按负因数总个数判断。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "查零",
+      "detail": "先扫描所有因数，只要有一个因数是0，积就是0，不必再判断符号。",
+      "visual": "flow",
+      "id": "step_math-j3-c02-kp07_01"
+    },
+    {
+      "step": "定符号",
+      "detail": "若没有0，逐个标记负因数，数出负因数的总个数，避免只数前几个而漏数。",
+      "visual": "flow",
+      "id": "step_math-j3-c02-kp07_02"
+    },
+    {
+      "step": "判奇偶",
+      "detail": "负因数个数为奇数，积取负号；负因数个数为偶数，积取正号。",
+      "visual": "flow",
+      "id": "step_math-j3-c02-kp07_03"
+    },
+    {
+      "step": "算绝对值",
+      "detail": "把各因数的绝对值相乘，得到积的绝对值，再按上一步确定的符号写出结果。",
+      "visual": "formula",
+      "id": "step_math-j3-c02-kp07_04"
+    },
+    {
+      "step": "复核",
+      "detail": "检查负因数个数是否数全，并验算绝对值乘积；有0时确认结果是否为0。",
+      "visual": "table",
+      "id": "step_math-j3-c02-kp07_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "(-2)×(-3)×(-4) 中前两个负号抵消，所以积为正。",
+      "why": "只处理了前两个负因数，漏数第三个负因数。",
+      "fix": "从左到右逐个标记负因数并数总数，3个负因数为奇数，积应为负。",
+      "id": "mistake_math-j3-c02-kp07_01"
+    },
+    {
+      "wrong": "(-2)×0×(-3) 有2个负因数，所以积为正。",
+      "why": "忽略因数0的特殊作用，符号规律只适用于非零因数相乘。",
+      "fix": "先查零；有0时积直接为0，不再按负因数奇偶定符号。",
+      "id": "mistake_math-j3-c02-kp07_02"
+    },
+    {
+      "wrong": "(-2)×3×(-5) 的符号是负，因为第一个因数是负的。",
+      "why": "把首个因数的符号当成积的符号，没有统计全部负因数。",
+      "fix": "数全部负因数个数，2个为偶数，积为正。",
+      "id": "mistake_math-j3-c02-kp07_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着乘，先扫一遍所有因数，看看有没有0。",
+    "没有0时，按顺序把负因数圈出来，数清负因数的总个数。",
+    "根据总个数的奇偶性定符号，再算绝对值相乘；有0则积为0。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：(-2)×3×(-5)×(-1)。",
+      "answer": "-30",
+      "steps": [
+        "先查零：因数中没有0。",
+        "数负因数：-2、-5、-1，共3个。",
+        "3是奇数，所以积的符号为负。",
+        "绝对值相乘：2×3×5×1=30。",
+        "所以原式=-30。"
+      ],
+      "check": "绝对值乘积为30，负因数3个为奇数，符号取负，结果-30；可用分组：(-2)×3=-6，(-5)×(-1)=5，(-6)×5=-30。",
+      "variants": [
+        "计算 (-2)×(-3)×4×(-1)。（答案：-24）"
+      ],
+      "id": "example_math-j3-c02-kp07_01"
+    },
+    {
+      "question": "计算：(-1)×(-2)×(-3)×(-4)×5。",
+      "answer": "120",
+      "steps": [
+        "先查零：因数中没有0。",
+        "数负因数：-1、-2、-3、-4，共4个。",
+        "4是偶数，所以积的符号为正。",
+        "绝对值相乘：1×2×3×4×5=120。",
+        "所以原式=120。"
+      ],
+      "check": "绝对值乘积120，负因数4个偶数，符号正，结果120；也可两两分组：(-1)×(-2)=2，(-3)×(-4)=12，2×12×5=120。",
+      "variants": [
+        "计算 (-1)×2×(-3)×(-4)。（答案：-24）"
+      ],
+      "id": "example_math-j3-c02-kp07_02"
+    },
+    {
+      "question": "计算：(-3)×0×(-5)×(-2)。",
+      "answer": "0",
+      "steps": [
+        "先查零：因数中有0。",
+        "只要有一个因数为0，积就是0。",
+        "所以原式=0，不需要再数负因数个数。"
+      ],
+      "check": "0乘以任何有理数仍为0，结果0；若误数负因数会得到错误符号，需先查零。",
+      "variants": [
+        "计算 (-4)×(-1)×0×7。（答案：0）"
+      ],
+      "id": "example_math-j3-c02-kp07_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）数与代数领域“有理数及其运算”相关要求、人教版七年级上册第二章“有理数的运算”目录",
+  "id": "math-j3-c02-kp07",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "有理数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 21:14",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看因数中有没有0，有0则积直接为0。",
+    "能在题目情境中运用：无0时，数负因数个数，奇数个负因数积为负。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：(-2)×3×(-5)×(-1)。",
+    "response_levels": {
+      "gap": "出现典型错误：(-2)×(-3)×(-4) 中前两个负号抵消，所以积为正。（原因：只处理了前两个负因数，漏数第三个负因数。）",
+      "partial": "能复述部分结论（如：先看因数中有没有0，有0则积直接为0。），但步骤不完整或缺少依据与检查。",
+      "full": "-30；并能说明依据：先查零：因数中没有0。；检查：绝对值乘积为30，负因数3个为奇数，符号取负，结果-30；可用分组：(-2)×3=-6，(-5)×(-1)=5，(-6)×5=-30。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c02-kp07_01",
+        "pattern": "(-2)×(-3)×(-4) 中前两个负号抵消，所以积为正。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(-2)×(-3)×(-4) 中前两个负号抵消，所以积为正。",
+        "next_move": "从左到右逐个标记负因数并数总数，3个负因数为奇数，积应为负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c02-kp07_02",
+        "pattern": "(-2)×0×(-3) 有2个负因数，所以积为正。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(-2)×0×(-3) 有2个负因数，所以积为正。",
+        "next_move": "先查零；有0时积直接为0，不再按负因数奇偶定符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c02-kp07_03",
+        "pattern": "(-2)×3×(-5) 的符号是负，因为第一个因数是负的。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(-2)×3×(-5) 的符号是负，因为第一个因数是负的。",
+        "next_move": "数全部负因数个数，2个为偶数，积为正。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.4",
+      "page": 38,
+      "quote": "ጩ几个不是０的数相乘，负因数的个数是偶数时，积是正数；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.303
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.4",
+      "page": 38,
+      "quote": "ጩ几个不是０的数相乘，负因数的个数是偶数时，积是正数；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.303
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "title": "数学归纳法：两步递推证明正整数命题",
+  "definition": "数学归纳法是证明与正整数 n 有关命题的方法：先验证起点 P(n0)，再假设 P(k) 成立并推出 P(k+1) 成立，从而覆盖全部 n≥n0。",
+  "key_points": [
+    "证明必须包含奠基与递推两步，缺一不可。",
+    "奠基要取使命题有意义的最小正整数起点。",
+    "递推中只假设 n=k 时成立，再推出 n=k+1 时成立。",
+    "从假设到结论要显式使用假设，不能循环论证。",
+    "结论需写明由数学归纳法知对一切 n≥n0 成立。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定命题与起点",
+      "detail": "先把待证命题写成 P(n)，再确定最小起点 n0；明确要验证的是 P(n0)，要递推的是 P(k) 到 P(k+1)。",
+      "visual": "formula",
+      "id": "step_math-s059_01"
+    },
+    {
+      "step": "完成奠基",
+      "detail": "把 n=n0 代入命题两边分别计算，左右相等才完成第一步；计算过程要写出关键数值，不能只写“显然成立”。",
+      "visual": "table",
+      "id": "step_math-s059_02"
+    },
+    {
+      "step": "搭递推框架",
+      "detail": "写出假设：设 n=k（k≥n0）时 P(k) 成立；再写出目标：证明 n=k+1 时 P(k+1) 成立。",
+      "visual": "flow",
+      "id": "step_math-s059_03"
+    },
+    {
+      "step": "连接 P(k) 与 P(k+1)",
+      "detail": "从 P(k+1) 的左边减去或加入第 k+1 项，把式子化成含 P(k) 左边的形式，再代入假设。",
+      "visual": "formula",
+      "id": "step_math-s059_04"
+    },
+    {
+      "step": "用传递图检查覆盖范围",
+      "detail": "用 plot 画出 n0→k→k+1 的传递链：起点成立，且每一步能推到下一步，才能覆盖所有 n≥n0。",
+      "visual": "plot",
+      "id": "step_math-s059_05"
+    },
+    {
+      "step": "变形到目标形式",
+      "detail": "对代入后的表达式通分、展开、因式分解或合并，整理成 P(k+1) 右边完全相同的形状，并说明每步等价。",
+      "visual": "formula",
+      "id": "step_math-s059_06"
+    },
+    {
+      "step": "收束证明格式",
+      "detail": "最后写“由奠基和递推可知，对任意 n≥n0，P(n)成立”；检查起点、假设范围和递推结论是否首尾一致。",
+      "visual": "table",
+      "id": "step_math-s059_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只验证 n=1 成立，就直接写“所以对任意正整数 n 成立”。",
+      "why": "缺少递推步骤，无法保证命题从起点传递到后续所有正整数。",
+      "fix": "补写“假设 n=k 时成立，证明 n=k+1 时成立”的完整递推段。",
+      "visual": "flow",
+      "id": "mistake_math-s059_01"
+    },
+    {
+      "wrong": "递推时把 n=k+1 直接代入待证结论，当作已知条件使用。",
+      "why": "这会把要证的结论提前当成条件，形成循环论证。",
+      "fix": "先写出 P(k) 的假设式，再通过加第 k+1 项或代入变形推出 P(k+1)。",
+      "visual": "formula",
+      "id": "mistake_math-s059_02"
+    },
+    {
+      "wrong": "忽略起点或 k 的取值范围，导致递推只对部分 n 有效。",
+      "why": "归纳法要求起点之后的每一步都能传递，范围不清会漏掉或错用情形。",
+      "fix": "在证明中明示 n0 与 k≥n0，并检查递推是否覆盖所有 n≥n0。",
+      "visual": "number-line",
+      "id": "mistake_math-s059_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出命题中的 n 和最小起点，想清楚“第一步验谁、第二步从哪推到哪”。",
+    "方法：把 P(k+1) 与 P(k) 作比较，寻找能代入假设的相同部分或新增的第 k+1 项。",
+    "关键步：在递推段显式写出“由假设 P(k) 得……”，再变形到 P(k+1) 的右边形式，最后检查起点与范围。"
+  ],
+  "example_problems": [
+    {
+      "question": "用数学归纳法证明：对任意正整数 n，1+4+7+…+(3n−2)=n(3n−1)/2。",
+      "answer": "命题对任意正整数 n 成立。",
+      "steps": [
+        "奠基：n=1 时，左边=1，右边=1×(3×1−1)/2=1，等式成立。",
+        "假设：设 n=k（k≥1）时等式成立，即 1+4+…+(3k−2)=k(3k−1)/2。",
+        "递推：n=k+1 时左边增加第 k+1 项 3(k+1)−2=3k+1，得 k(3k−1)/2+(3k+1)。",
+        "变形：k(3k−1)/2+(3k+1)=(3k^2−k+6k+2)/2=(3k^2+5k+2)/2=(k+1)(3k+2)/2。",
+        "对照：右边在 n=k+1 时为 (k+1)[3(k+1)−1]/2=(k+1)(3k+2)/2，与左边相等。",
+        "结论：由奠基和递推，命题对任意正整数 n 成立。"
+      ],
+      "check": "取 n=2 验算：左边=1+4=5，右边=2×(3×2−1)/2=5，吻合；递推中加项 3k+1 与目标因式分解一致。",
+      "variants": [
+        "变式：证明 1+5+9+…+(4n−3)=n(2n−1)（正整数 n）。（答案：成立；奠基 n=1，递推时加 4k+1。）"
+      ],
+      "id": "example_math-s059_01"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "formula"
+  ],
+  "source": "自写讲义；依据数学归纳法、选择性必修第二册数列目录",
+  "id": "math-s059",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：证明必须包含奠基与递推两步，缺一不可。",
+    "能在题目情境中运用：奠基要取使命题有意义的最小正整数起点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用数学归纳法证明：对任意正整数 n，1+4+7+…+(3n−2)=n(3n−1)/2。",
+    "response_levels": {
+      "gap": "出现典型错误：只验证 n=1 成立，就直接写“所以对任意正整数 n 成立”。（原因：缺少递推步骤，无法保证命题从起点传递到后续所有正整数。）",
+      "partial": "能复述部分结论（如：证明必须包含奠基与递推两步，缺一不可。），但步骤不完整或缺少依据与检查。",
+      "full": "命题对任意正整数 n 成立。；并能说明依据：奠基：n=1 时，左边=1，右边=1×(3×1−1)/2=1，等式成立。；检查：取 n=2 验算：左边=1+4=5，右边=2×(3×2−1)/2=5，吻合；递推中加项 3k+1 与目标因式分解一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s059_01",
+        "pattern": "只验证 n=1 成立，就直接写“所以对任意正整数 n 成立”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只验证 n=1 成立，就直接写“所以对任意正整数 n 成立”。",
+        "next_move": "补写“假设 n=k 时成立，证明 n=k+1 时成立”的完整递推段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s059_02",
+        "pattern": "递推时把 n=k+1 直接代入待证结论，当作已知条件使用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：递推时把 n=k+1 直接代入待证结论，当作已知条件使用。",
+        "next_move": "先写出 P(k) 的假设式，再通过加第 k+1 项或代入变形推出 P(k+1)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s059_03",
+        "pattern": "忽略起点或 k 的取值范围，导致递推只对部分 n 有效。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：忽略起点或 k 的取值范围，导致递推只对部分 n 有效。",
+        "next_move": "在证明中明示 n0 与 k≥n0，并检查递推是否覆盖所有 n≥n0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb2",
+      "section_id": "pep_math_xb2:1.3",
+      "page": 32,
+      "book_title": "普通高中教科书·数学选择性必修第二册",
+      "chapter_title": "第四章 数列",
+      "section_title": "4.3 等比数列",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.395,
+      "review": "mapped"
+    }
+  ]
+}

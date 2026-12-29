@@ -1,0 +1,237 @@
+{
+  "title": "正弦型函数对称性：相位定位法",
+  "definition": "正弦型函数 y=A sin(ωx+φ)+h（Aω≠0）的图象关于相位取峰值或谷值处对应的竖直线轴对称，关于相位取零值处对应的点中心对称，中心高度是 h。",
+  "key_points": [
+    "先认准相位 ωx+φ 与整体平移 h，A、ω、φ、h 要对应清楚。",
+    "轴对称看峰值、谷值相位：ωx+φ=π/2+kπ，再解 x。",
+    "中心对称看零值相位：ωx+φ=kπ，中心纵坐标为 h。",
+    "k∈ℤ；相邻轴距、相邻中心距为 π/|ω|，轴心距为其一半。",
+    "A 的正负只影响翻转，h 不改动相位条件，只抬高或降低图象。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读结构",
+      "detail": "给出 y=A sin(ωx+φ)+h（Aω≠0），先圈出括号中的相位 ωx+φ，再标出 A、ω、φ、h；后续所有对称位置都先写在相位上。",
+      "visual": "formula",
+      "id": "step_sxp-math-cdcfbd9e2ded_01"
+    },
+    {
+      "step": "回到母图",
+      "detail": "在 y=sin u 的图象上标出峰谷处和零点处：峰谷处可作竖直折线，零点处可作旋转中心；这一步只认识相位 u 的特殊位置。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cdcfbd9e2ded_02"
+    },
+    {
+      "step": "建立流程",
+      "detail": "解题顺序固定为：读参数→令相位取特殊值→解一次方程→写对称轴或中心→代入验算；不要先凭图象猜横坐标。",
+      "visual": "flow",
+      "id": "step_sxp-math-cdcfbd9e2ded_03"
+    },
+    {
+      "step": "求对称轴",
+      "detail": "需要轴对称时，令 ωx+φ=π/2+kπ。先移项得 ωx=π/2+kπ-φ，再除以 ω 得 x=(π/2+kπ-φ)/ω，并注明 k∈ℤ。",
+      "visual": "formula",
+      "id": "step_sxp-math-cdcfbd9e2ded_04"
+    },
+    {
+      "step": "求对称中心",
+      "detail": "需要中心对称时，令 ωx+φ=kπ。先移项得 ωx=kπ-φ，再除以 ω 得横坐标；函数值为 h，所以中心写成（横坐标，h）。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cdcfbd9e2ded_05"
+    },
+    {
+      "step": "检查与定位",
+      "detail": "用间距复查：周期 T=2π/|ω|，相邻轴距和相邻中心距都是 T/2；若 ω<0，k 可改名，但集合不变，逐项代入更安全。",
+      "visual": "number-line",
+      "id": "step_sxp-math-cdcfbd9e2ded_06"
+    },
+    {
+      "step": "归纳比较",
+      "detail": "用一正一负两个例题比较：A 变号不会改变对称位置，h 改变只换中心高度；决定横坐标的核心是相位方程。",
+      "visual": "table",
+      "id": "step_sxp-math-cdcfbd9e2ded_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把对称轴写成 ωx+φ=kπ。",
+      "why": "这是正弦母图的中心相位，轴应取峰值或谷值相位；两者混淆。",
+      "fix": "先判断求轴还是求中心，再选对应特殊相位，最后解关于 x 的方程。",
+      "id": "mistake_sxp-math-cdcfbd9e2ded_01"
+    },
+    {
+      "wrong": "求中心时写成 ((kπ-φ)/ω,0)。",
+      "why": "忽略整体上移 h，图象中心高度随 h 改变。",
+      "fix": "相位为 kπ 时函数值为 h，所以中心纵坐标填 h。",
+      "id": "mistake_sxp-math-cdcfbd9e2ded_02"
+    },
+    {
+      "wrong": "ω<0 时解出 x 后仍按原来顺序排相邻轴。",
+      "why": "除以负数会使 k 对应的点次序改变，直接照搬容易漏项或重排错误。",
+      "fix": "保留 k∈ℤ，或用 |ω| 表示间距，并代入具体 k 检查顺序。",
+      "id": "mistake_sxp-math-cdcfbd9e2ded_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把括号里的整体看成相位，不要急着展开图象。",
+    "方法：把正弦母图的轴对称、中心对称位置迁移到相位上。",
+    "关键步：把两类特殊相位分别代入原式，解一次方程；中心点别忘了加上整体平移的高度。"
+  ],
+  "example_problems": [
+    {
+      "question": "求 y=2 sin(3x-π/6)+1 的对称轴和对称中心。",
+      "answer": "对称轴 x=2π/9+kπ/3（k∈ℤ）；对称中心 (π/18+kπ/3,1)（k∈ℤ）。",
+      "steps": [
+        "读得相位 u=3x-π/6，h=1。",
+        "轴：令 3x-π/6=π/2+kπ；移项得 3x=π/2+π/6+kπ=2π/3+kπ；化系数为 x=2π/9+kπ/3。",
+        "中心：令 3x-π/6=kπ；移项得 3x=π/6+kπ；化系数为 x=π/18+kπ/3；此时 y=h=1。"
+      ],
+      "check": "代回轴：3(2π/9+kπ/3)-π/6=π/2+kπ；代回中心：3(π/18+kπ/3)-π/6=kπ，且函数值为 1，结论自洽。",
+      "variants": [
+        "变式：求 y=2 sin(3x+π/6)+1 的对称轴和对称中心（对称轴 x=π/9+kπ/3，中心 (-π/18+kπ/3,1)，k∈ℤ）。",
+        "变式：求 y=2 sin(3x-π/6)-1 的对称中心（中心 (π/18+kπ/3,-1)，k∈ℤ）。"
+      ],
+      "id": "example_sxp-math-cdcfbd9e2ded_01"
+    },
+    {
+      "question": "求 y=-3 sin(π-2πx)+5 的对称轴和对称中心。",
+      "answer": "对称轴 x=1/4+n/2（n∈ℤ）；对称中心 (n/2,5)（n∈ℤ）。",
+      "steps": [
+        "读得相位 u=π-2πx，h=5；A=-3 只改变上下翻转，不改变对称相位。",
+        "轴：令 π-2πx=π/2+kπ；移项得 -2πx=-π/2+kπ；化系数为 x=1/4-k/2。令 n=-k，得 x=1/4+n/2。",
+        "中心：令 π-2πx=kπ；移项得 -2πx=(k-1)π；化系数为 x=(1-k)/2。令 n=1-k，得 x=n/2；此时 y=h=5。"
+      ],
+      "check": "代回轴：π-2π(1/4+n/2)=π/2-nπ，属于 π/2+kπ；代回中心：π-2π(n/2)=(1-n)π，属于 kπ，函数值为 5。",
+      "variants": [
+        "变式：求 y=-3 sin(π+2πx)+5 的对称轴和对称中心（对称轴 x=-1/4+k/2，中心 (k/2,5)，k∈ℤ）。",
+        "变式：求 y=3 sin(π-2πx)-1 的对称中心（中心 (k/2,-1)，k∈ℤ）。"
+      ],
+      "id": "example_sxp-math-cdcfbd9e2ded_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书数学必修第一册第五章三角函数（5.2、5.7）",
+  "id": "sxp-math-cdcfbd9e2ded",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:19:01",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 2.413,
+        "quote": "根据数据可以确定 $ A, \\omega, \\varphi, h $ 的值。解：（1）以时间 x （单位：h）为横坐标，水深 y （单位：m）为纵坐标，在直角坐标系中画出散点图（图 5.7-4）。根据图象，可以考虑用函数  $ y = A \\sin(\\omega x + \\varphi) + h $  刻画水深与时间之间的对应关系。（p.253）除了奇偶性外，三角函数还有非常丰富的对称性，诱导公式就是三角函数对称性的体现。利用周期性、奇偶性和诱导公式等可以发现，x 轴上的点  $ (k\\pi, 0) (k \\in…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 2.266,
+        "quote": "(1) 把点 P 的纵坐标 y 叫做  $ \\alpha $  的正弦函数（sine function），记作  $ \\sin \\alpha $ ，即$$y = \\sin \\alpha ;$$(2) 把点 P 的横坐标 x 叫做  $ \\alpha $  的余弦函数（cosine function），记作  $ \\cos \\alpha $ ，即（p.185）我们将正弦函数、余弦函数和正切函数统称为三角函数（trigonometric function），通常将它们记为：正弦函数  $ y=\\sin x,\\quad…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先认准相位 ωx+φ 与整体平移 h，A、ω、φ、h 要对应清楚。",
+    "能在题目情境中运用：轴对称看峰值、谷值相位：ωx+φ=π/2+kπ，再解 x。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求 y=2 sin(3x-π/6)+1 的对称轴和对称中心。",
+    "response_levels": {
+      "gap": "出现典型错误：把对称轴写成 ωx+φ=kπ。（原因：这是正弦母图的中心相位，轴应取峰值或谷值相位；两者混淆。）",
+      "partial": "能复述部分结论（如：先认准相位 ωx+φ 与整体平移 h，A、ω、φ、h 要对应清楚。），但步骤不完整或缺少依据与检查。",
+      "full": "对称轴 x=2π/9+kπ/3（k∈ℤ）；对称中心 (π/18+kπ/3,1)（k∈ℤ）。；并能说明依据：读得相位 u=3x-π/6，h=1。；检查：代回轴：3(2π/9+kπ/3)-π/6=π/2+kπ；代回中心：3(π/18+kπ/3)-π/6=kπ，且函数值为 1，结论自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cdcfbd9e2ded_01",
+        "pattern": "把对称轴写成 ωx+φ=kπ。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把对称轴写成 ωx+φ=kπ。",
+        "next_move": "先判断求轴还是求中心，再选对应特殊相位，最后解关于 x 的方程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cdcfbd9e2ded_02",
+        "pattern": "求中心时写成 ((kπ-φ)/ω,0)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求中心时写成 ((kπ-φ)/ω,0)。",
+        "next_move": "相位为 kπ 时函数值为 h，所以中心纵坐标填 h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cdcfbd9e2ded_03",
+        "pattern": "ω<0 时解出 x 后仍按原来顺序排相邻轴。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：ω<0 时解出 x 后仍按原来顺序排相邻轴。",
+        "next_move": "保留 k∈ℤ，或用 |ω| 表示间距，并代入具体 k 检查顺序。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.7",
+      "page": 249,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.7 三角函数的应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.413,
+      "review": "mapped"
+    }
+  ]
+}

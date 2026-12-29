@@ -1,0 +1,245 @@
+{
+  "title": "n次方根与根式性质：先判奇偶，再定符号",
+  "definition": "在实数范围内，满足xⁿ=a的实数x叫a的n次方根；根式√[n]{a}表示约定值：偶次在a≥0时取非负根，奇次取唯一实根。",
+  "key_points": [
+    "奇次根：任意实数都有唯一实根，符号随被开方数。",
+    "偶次根：被开方数非负时才有实根，根式结果非负。",
+    "方程xⁿ=a：偶次a>0有±两根，a=0只有0；奇次唯一。",
+    "在根式有意义时，(√[n]{a})ⁿ=a，可用于验算。",
+    "√[n]{aⁿ}：n奇等于a，n偶等于|a|。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "反向引入",
+      "detail": "从“已知底数求幂”反过来问：已知幂和指数，怎样找底数？比较x³=8与x²=9，让学生先发现奇次解唯一、偶次解成对的差异。",
+      "visual": "flow",
+      "id": "step_sxp-math-6c3ceacdd5c0_01"
+    },
+    {
+      "step": "认识根式",
+      "detail": "给出根式√[n]{a}的读法与作用：n标明开几次根，a是被开方数。强调根号结果受根指数奇偶限制，不能只把符号倒过来写。",
+      "visual": "formula",
+      "id": "step_sxp-math-6c3ceacdd5c0_02"
+    },
+    {
+      "step": "奇偶分类",
+      "detail": "分类讨论：奇次时负数也有根且唯一；偶次时被开方数必须非负。配合x³=-8、x²=-4、x²=9三类例子判断是否有解。",
+      "visual": "table",
+      "id": "step_sxp-math-6c3ceacdd5c0_03"
+    },
+    {
+      "step": "提炼性质",
+      "detail": "推出两条常用关系：有意义时(√[n]{a})ⁿ=a；化简√[n]{aⁿ}时，n奇得a，n偶得|a|。第二条要联系平方、四次方结果非负。",
+      "visual": "formula",
+      "id": "step_sxp-math-6c3ceacdd5c0_04"
+    },
+    {
+      "step": "形成流程",
+      "detail": "固化流程：看根指数→查被开方数→判根式结果符号→套性质化简→回代验算。复杂的根式先算内部幂，再决定能否去根号。",
+      "visual": "flow",
+      "id": "step_sxp-math-6c3ceacdd5c0_05"
+    },
+    {
+      "step": "辨析巩固",
+      "detail": "安排口头辨析：√9等于几？方程x²=9的解是什么？√[4]{(-3)^4}能否写成-3？让学生用“偶次非负”逐项说理。",
+      "visual": "number-line",
+      "id": "step_sxp-math-6c3ceacdd5c0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "√9=±3",
+      "why": "把方程的两个根与根式符号的默认结果混在一起。",
+      "fix": "√9只表示非负根3；写x²=9的解时才写x=±3。",
+      "id": "mistake_sxp-math-6c3ceacdd5c0_01"
+    },
+    {
+      "wrong": "√[4]{(-2)^4}=-2",
+      "why": "只记住原底数是-2，忘了偶次根号结果不能为负。",
+      "fix": "先算(-2)^4=16，再取非负根，得到2。",
+      "id": "mistake_sxp-math-6c3ceacdd5c0_02"
+    },
+    {
+      "wrong": "√[3]{-8}无意义",
+      "why": "把偶次根的限制误套到奇次根上。",
+      "fix": "三次根允许负数，因(-2)³=-8，所以√[3]{-8}=-2。",
+      "id": "mistake_sxp-math-6c3ceacdd5c0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住根指数n，判断是奇次还是偶次，再考虑被开方数能否取。",
+    "方法：奇次根保留被开方数符号；偶次根先看被开方数非负，再取非负结果。",
+    "关键步：处理√[n]{aⁿ}时，先圈出n的奇偶；偶次添绝对值，奇次直接化回a。"
+  ],
+  "example_problems": [
+    {
+      "question": "化简：√36，-√49，√((-5)²)，√[3]{-27}。",
+      "answer": "6，-7，5，-3。",
+      "steps": [
+        "√36表示36的非负平方根，因6²=36，所以√36=6。",
+        "-√49表示先取49的非负平方根再加负号；因7²=49，所以-√49=-7。",
+        "√((-5)²)中先算(-5)²=25，偶次根取非负值，因5²=25，所以结果为5。",
+        "√[3]{-27}中因(-3)³=-27，奇次根保留负号，所以结果为-3。"
+      ],
+      "check": "逐项回代：6²=36，(-7)不是根式值而是前面带负号的结果，5²=25，(-3)³=-27，符号均符合奇偶规则。",
+      "variants": [
+        "化简√81和√[5]{-32}（答案：9，-2）"
+      ],
+      "id": "example_sxp-math-6c3ceacdd5c0_01"
+    },
+    {
+      "question": "化简：√[4]{(-3)^4}+√[3]{(-2)^3}-√16。",
+      "answer": "-3。",
+      "steps": [
+        "偶次根部分：(-3)^4=81，√[4]{81}=3，也可直接用√[4]{a^4}=|a|得3。",
+        "奇次根部分：(-2)^3=-8，√[3]{-8}=-2。",
+        "平方根部分：√16=4。",
+        "代入原式：3+(-2)-4=1-4=-3。"
+      ],
+      "check": "核对：3⁴=81，(-2)³=-8，4²=16；把三项合并后确为-3。",
+      "variants": [
+        "化简√[6]{(-4)^6}-√[3]{8}（答案：2）"
+      ],
+      "id": "example_sxp-math-6c3ceacdd5c0_02"
+    },
+    {
+      "question": "解方程：2√(x+5)-3=7。",
+      "answer": "x=20。",
+      "steps": [
+        "先移项，把常数-3移到右边：2√(x+5)=7+3=10。",
+        "再合并常数并化系数，两边同除以2：√(x+5)=5。",
+        "由根式有意义需x+5≥0；两边平方得x+5=25。",
+        "再移项：x=25-5=20。"
+      ],
+      "check": "代回：2√(20+5)-3=2√25-3=10-3=7，且20+5≥0，满足原方程。",
+      "variants": [
+        "解方程3√(x-1)+2=11（答案：x=10）"
+      ],
+      "id": "example_sxp-math-6c3ceacdd5c0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据指数幂的概念与运算、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数·4.1 指数",
+  "id": "sxp-math-6c3ceacdd5c0",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:46:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.4",
+        "section_title": "4.5 函数的应用（二）",
+        "pages": [
+          149,
+          174
+        ],
+        "score": 1.986,
+        "quote": "小结一、本章知识结构二、回顾与思考本章我们先将指数概念由整数指数逐步拓展到了实数指数，并给出了实数指数幂的运算法则；通过对指数增长方式的实例分析，引入指数函数的概念，并研究了它的图象和性质。从对数与指数的相互联系出发，引入对数的概念，研究了对数的运算法则；（p.165）通过问题“在 $a^x = N$ （$a > 0$，且 $a \\neq 1$）中，已知 $a$，$N$ 求 $x$”引入，按照“定义—表示—性质—运算（法则）—应用”的路径研究对数。这里要注意体会数学概念推广的基本思想。整体而言，对指数函数、对数函数…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.1",
+        "section_title": "4.1 指数",
+        "pages": [
+          111,
+          128
+        ],
+        "score": 1.98,
+        "quote": "下面从已知的平方根、立方根的意义入手展开研究.4.1.1 $n$ 次方根与分数指数幂我们知道：如果 $x^{2} = a$ ，那么 $x$ 叫做 $a$ 的平方根．例如， $\\pm 2$ 就是4的平方根.如果 $x^{3} = a$ ，那么 $x$ 叫做 $a$ 的立方根．例如，2就是8的立方根.（p.111）式子 $ \\sqrt[n]{a} $ 叫做根式（radical），这里 n 叫做根指数，a 叫做被开方数.根据 $n$ 次方根的意义，可得$$(\\sqrt [ n ]{a}) ^ {n} = a.$$例如，…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：奇次根：任意实数都有唯一实根，符号随被开方数。",
+    "能在题目情境中运用：偶次根：被开方数非负时才有实根，根式结果非负。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "化简：√36，-√49，√((-5)²)，√[3]{-27}。",
+    "response_levels": {
+      "gap": "出现典型错误：√9=±3（原因：把方程的两个根与根式符号的默认结果混在一起。）",
+      "partial": "能复述部分结论（如：奇次根：任意实数都有唯一实根，符号随被开方数。），但步骤不完整或缺少依据与检查。",
+      "full": "6，-7，5，-3。；并能说明依据：√36表示36的非负平方根，因6²=36，所以√36=6。；检查：逐项回代：6²=36，(-7)不是根式值而是前面带负号的结果，5²=25，(-3)³=-27，符号均符合奇偶规则。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6c3ceacdd5c0_01",
+        "pattern": "√9=±3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√9=±3",
+        "next_move": "√9只表示非负根3；写x²=9的解时才写x=±3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6c3ceacdd5c0_02",
+        "pattern": "√[4]{(-2)^4}=-2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√[4]{(-2)^4}=-2",
+        "next_move": "先算(-2)^4=16，再取非负根，得到2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6c3ceacdd5c0_03",
+        "pattern": "√[3]{-8}无意义",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√[3]{-8}无意义",
+        "next_move": "三次根允许负数，因(-2)³=-8，所以√[3]{-8}=-2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.4",
+      "page": 149,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.5 函数的应用（二）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.986,
+      "review": "mapped"
+    }
+  ]
+}

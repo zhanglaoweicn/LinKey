@@ -1,0 +1,218 @@
+{
+  "title": "展开图：沿棱剪开、按棱折回辨相对面",
+  "definition": "展开图是把立体图形沿若干条棱剪开后摊平得到的平面图形，折回时各面按公共棱重新合拢。",
+  "key_points": [
+    "展开与折叠互逆：沿棱剪开摊平，按公共棱折回还原。",
+    "正方体展开图找相对面：同行或同列隔一面，或看“Z”形两端。",
+    "展开图面数等于立体图形的面数，剪开棱变边界，未剪棱是折痕。",
+    "画展开图先定底面，再按相邻关系逐面展开，最后折回验证。",
+    "折回时公共棱长度相等，面不能重叠，也不能留缺口。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认面与棱",
+      "detail": "先看立体图形有几个面、几条棱；展开图只是把这些面摊到同一平面上，面的形状和数量不变。",
+      "visual": "solid-3d",
+      "id": "step_math-j3-c06-kp03_01"
+    },
+    {
+      "step": "沿棱剪开",
+      "detail": "想象沿选定的棱剪开，剪开的棱在展开图上变成外边界；没有剪开的棱仍作为折痕，折叠时两面绕它合拢。",
+      "visual": "flow",
+      "id": "step_math-j3-c06-kp03_02"
+    },
+    {
+      "step": "编号找相邻",
+      "detail": "给展开图每个面编号，沿公共棱判断谁与谁相邻；相邻面折起后共用一条棱。",
+      "visual": "labeled",
+      "id": "step_math-j3-c06-kp03_03"
+    },
+    {
+      "step": "找相对面",
+      "detail": "在正方体展开图中，同一行或同一列相隔一个面的两个面常是相对面；也可看“Z”形两端。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp03_04"
+    },
+    {
+      "step": "逆向折叠验证",
+      "detail": "选一个面当底面，按未剪棱把相邻面依次折起，检查能否围成封闭立体、面有无重叠或缺口。",
+      "visual": "flow",
+      "id": "step_math-j3-c06-kp03_05"
+    },
+    {
+      "step": "画展开图流程",
+      "detail": "定一个底面→画出与它相邻的面→按相邻关系补充其余面→标出折痕并折回检查。",
+      "visual": "flow",
+      "id": "step_math-j3-c06-kp03_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把剪开的棱也当成折痕。",
+      "why": "分不清剪开棱与未剪棱。",
+      "fix": "剪开棱成为展开图边界；未剪棱才是折痕。",
+      "id": "mistake_math-j3-c06-kp03_01"
+    },
+    {
+      "wrong": "看到正方体展开图中两个面隔一个面，就认为它们一定相对。",
+      "why": "没有限定在同一行或同一列，跨行乱判会错。",
+      "fix": "先找同一行或同一列隔一面，再用“Z”形两端判断。",
+      "id": "mistake_math-j3-c06-kp03_02"
+    },
+    {
+      "wrong": "认为只要六个正方形拼在一起就能折成正方体。",
+      "why": "只数了面数，忽略排列后可能重叠或缺棱。",
+      "fix": "六个面是必要条件，还要按公共棱折回验证。",
+      "id": "mistake_math-j3-c06-kp03_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先数面、认棱，想清楚展开图是从立体图形沿哪些棱剪开后摊平的。",
+    "方法：给每个面编号，找公共棱，判断相邻面和相对面。",
+    "关键步：选一个面作底面，沿未剪开的棱逐一折起，检查每个面是否正好合拢。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个正方体纸盒的展开图中，A、B、C三个正方形在同一横行依次排列。问A的对面是哪个面？",
+      "answer": "面C",
+      "steps": [
+        "展开图折回后，每个正方形成为一个面。",
+        "同一横行中，A与C中间隔着B，折起时A、C分别向两侧合拢。",
+        "在正方体中没有公共棱的两个面为相对面，A与C不共棱且位于B两侧。",
+        "所以A的对面是面C。"
+      ],
+      "check": "折回时B作中间侧面，A、C分别向两侧合拢，最后平行且不共棱，确为相对面。",
+      "variants": [
+        "同一竖列三个面自上而下为D、E、F，D的对面是（面F）",
+        "同一行四个面依次为甲、乙、丙、丁，甲与丙是否相对（是）"
+      ],
+      "id": "example_math-j3-c06-kp03_01"
+    },
+    {
+      "question": "一个正方体纸盒的展开图由6个相同的小正方形组成。若小正方形边长为2 cm，求这个正方体所有棱的长度总和。",
+      "answer": "24 cm",
+      "steps": [
+        "展开图中每个小正方形都是正方体的一个面，小正方形的边长就是正方体的棱长，所以棱长为2 cm。",
+        "正方体有12条棱。",
+        "所有棱长总和 = 2×12 = 24 cm。"
+      ],
+      "check": "量纲核对：棱长单位是cm，条数无量纲，乘积单位是cm；2×12=24。",
+      "variants": [
+        "若小正方形边长为5 cm，正方体所有棱长总和为（60 cm）",
+        "若小正方形边长为8 cm，正方体所有棱长总和为（96 cm）"
+      ],
+      "id": "example_math-j3-c06-kp03_02"
+    },
+    {
+      "question": "小明画了一个由6个相同正方形组成的展开图，认为“只要面数是6就一定能折成正方体”。请判断这种说法是否正确，并说明理由。",
+      "answer": "不正确",
+      "steps": [
+        "正方体有6个面，所以展开图必须有6个面。",
+        "但若正方形排列使某些面折回后重叠，或有面无法合拢，就不能折成正方体。",
+        "因此“6个面”只是必要条件，不是充分条件。"
+      ],
+      "check": "举反例：六个正方形排成一条直线，折回时侧面会重叠，无法围成正方体。",
+      "variants": [
+        "由5个正方形组成的展开图能否折成正方体（不能，面数不足）"
+      ],
+      "id": "example_math-j3-c06-kp03_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）图形与几何“图形的性质”条目、人教版七年级上册第六章几何图形初步目录",
+  "id": "math-j3-c06-kp03",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "几何图形初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 21:27",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：展开与折叠互逆：沿棱剪开摊平，按公共棱折回还原。",
+    "能在题目情境中运用：正方体展开图找相对面：同行或同列隔一面，或看“Z”形两端。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个正方体纸盒的展开图中，A、B、C三个正方形在同一横行依次排列。问A的对面是哪个面？",
+    "response_levels": {
+      "gap": "出现典型错误：把剪开的棱也当成折痕。（原因：分不清剪开棱与未剪棱。）",
+      "partial": "能复述部分结论（如：展开与折叠互逆：沿棱剪开摊平，按公共棱折回还原。），但步骤不完整或缺少依据与检查。",
+      "full": "面C；并能说明依据：展开图折回后，每个正方形成为一个面。；检查：折回时B作中间侧面，A、C分别向两侧合拢，最后平行且不共棱，确为相对面。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c06-kp03_01",
+        "pattern": "把剪开的棱也当成折痕。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把剪开的棱也当成折痕。",
+        "next_move": "剪开棱成为展开图边界；未剪棱才是折痕。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp03_02",
+        "pattern": "看到正方体展开图中两个面隔一个面，就认为它们一定相对。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到正方体展开图中两个面隔一个面，就认为它们一定相对。",
+        "next_move": "先找同一行或同一列隔一面，再用“Z”形两端判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp03_03",
+        "pattern": "认为只要六个正方形拼在一起就能折成正方体。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为只要六个正方形拼在一起就能折成正方体。",
+        "next_move": "六个面是必要条件，还要按公共棱折回验证。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.4",
+      "page": 149,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第四章 几何图形初步",
+      "section_title": "４．４课题学习",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.074,
+      "review": "mapped"
+    }
+  ]
+}

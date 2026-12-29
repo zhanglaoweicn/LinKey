@@ -1,0 +1,180 @@
+{
+  "title": "热值与燃料放热计算：先换单位再选公式",
+  "definition": "热值表示单位质量或单位体积燃料完全燃烧时放出的热量，用它乘以燃料的质量或体积就能求总放热，计算前必须先统一到国际单位。",
+  "key_points": [
+    "固体、液体燃料用Q放=mq，m取kg，q取J/kg。",
+    "气体燃料用Q放=Vq，V取m³，q取J/m³。",
+    "热值由燃料种类决定，不随燃烧质量或体积增减。",
+    "效率η是比例，Q有=ηQ放，η要先化成小数。",
+    "算完看单位：结果应为J或kJ；kJ需×10³换J。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "从同样质量的煤和木柴谁放热多入手，让学生发现比较燃料必须规定用量和完全燃烧条件，再引出热值这个物理量。",
+      "visual": "flow",
+      "id": "step_sxp-physics-823194bfd545_01"
+    },
+    {
+      "step": "建立公式",
+      "detail": "建立两条计算路线：固体、液体看质量m，用Q放=mq；气体看体积V，用Q放=Vq。q的单位决定公式。",
+      "visual": "formula",
+      "id": "step_sxp-physics-823194bfd545_02"
+    },
+    {
+      "step": "换算单位",
+      "detail": "出示换算链：g÷1000→kg，L÷1000→m³，MJ×10⁶→J，kJ×10³→J。先换单位，再代数值，避免数量级错误。",
+      "visual": "table",
+      "id": "step_sxp-physics-823194bfd545_03"
+    },
+    {
+      "step": "联系效率",
+      "detail": "把炉灶或汽车看作能量传递过程：燃料化学能经燃烧释放，一部分被利用，一部分随废气、散热等损失。",
+      "visual": "flow",
+      "id": "step_sxp-physics-823194bfd545_04"
+    },
+    {
+      "step": "归纳流程",
+      "detail": "按流程解题：判燃料类型→看给质量还是体积→统一单位→选公式算Q放→按效率算Q有→检查单位和大小。",
+      "visual": "flow",
+      "id": "step_sxp-physics-823194bfd545_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把500 g直接代入Q放=mq，当作500 kg计算。",
+      "why": "质量没有换成kg，结果会放大1000倍。",
+      "fix": "先写500 g=0.5 kg，再代入公式。",
+      "id": "mistake_sxp-physics-823194bfd545_01"
+    },
+    {
+      "wrong": "看到天然气就一律用Q放=mq。",
+      "why": "气体题常给体积和热值J/m³，公式由单位决定。",
+      "fix": "若q为J/m³，用Q放=Vq，并把L换成m³。",
+      "id": "mistake_sxp-physics-823194bfd545_02"
+    },
+    {
+      "wrong": "把效率30%直接写成30去乘Q放。",
+      "why": "百分数没有化成小数，会把有效热量放大100倍。",
+      "fix": "把30%写成0.30，再用Q有=ηQ放。",
+      "id": "mistake_sxp-physics-823194bfd545_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断燃料是固体、液体还是气体，并圈出给的是质量还是体积。",
+    "方法：看热值单位选公式，J/kg配kg，J/m³配m³，先完成国际单位换算。",
+    "关键步：列式后只代入数值和单位，若求有效利用热量，再乘效率；最后核对数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "某炉灶完全燃烧0.8 kg煤，煤的热值为3.0×10^7 J/kg，若只有25%的热量被水吸收，求水吸收的热量。",
+      "answer": "6.0×10^6 J",
+      "steps": [
+        "已知m=0.8 kg，q=3.0×10^7 J/kg，η=25%=0.25；质量已是国际单位kg。",
+        "煤属于固体燃料，且热值单位为J/kg，选公式Q放=mq。",
+        "代入Q放=0.8 kg×3.0×10^7 J/kg=2.4×10^7 J。",
+        "水吸收Q有=ηQ放=0.25×2.4×10^7 J=6.0×10^6 J。"
+      ],
+      "check": "量纲：kg×J/kg=J；效率为比例，结果小于Q放，6.0×10^6<2.4×10^7，合理。",
+      "variants": [
+        "完全燃烧1.2 kg同类煤且效率为20%，求水吸收的热量（7.2×10^6 J）。",
+        "若水吸收4.5×10^6 J，效率为30%，求需完全燃烧煤的质量（0.5 kg）。"
+      ],
+      "id": "example_sxp-physics-823194bfd545_01"
+    },
+    {
+      "question": "某燃气灶完全燃烧12 L天然气，天然气热值为3.6×10^7 J/m³，求放出的热量；若这些热量的40%被利用，求有效利用热量。",
+      "answer": "Q放=4.32×10^5 J，Q有效=1.728×10^5 J",
+      "steps": [
+        "把体积换成国际单位：12 L=12×10^-3 m³=0.012 m³。",
+        "热值单位是J/m³，选公式Q放=Vq。",
+        "代入Q放=0.012 m³×3.6×10^7 J/m³=4.32×10^5 J。",
+        "η=40%=0.40，Q有效=0.40×4.32×10^5 J=1.728×10^5 J。"
+      ],
+      "check": "量纲：m³×J/m³=J；0.012 m³乘千万级热值得到十万焦量级，有效热量小于总放热。",
+      "variants": [
+        "完全燃烧25 L该天然气，求放出的热量（9.0×10^5 J）。",
+        "若有效利用2.16×10^5 J，效率为50%，求燃烧天然气的体积（0.012 m³，即12 L）。"
+      ],
+      "id": "example_sxp-physics-823194bfd545_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据燃料热值与能量利用效率、九年级全一册第十章机械能、内能及其转化",
+  "id": "sxp-physics-823194bfd545",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十章 机械能、内能及其转化 · 第五节 调查燃料的利用及其对环境的影响",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 05:54:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：固体、液体燃料用Q放=mq，m取kg，q取J/kg。",
+    "能在题目情境中运用：气体燃料用Q放=Vq，V取m³，q取J/m³。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某炉灶完全燃烧0.8 kg煤，煤的热值为3.0×10^7 J/kg，若只有25%的热量被水吸收，求水吸收的热量。",
+    "response_levels": {
+      "gap": "出现典型错误：把500 g直接代入Q放=mq，当作500 kg计算。（原因：质量没有换成kg，结果会放大1000倍。）",
+      "partial": "能复述部分结论（如：固体、液体燃料用Q放=mq，m取kg，q取J/kg。），但步骤不完整或缺少依据与检查。",
+      "full": "6.0×10^6 J；并能说明依据：已知m=0.8 kg，q=3.0×10^7 J/kg，η=25%=0.25；质量已是国际单位kg。；检查：量纲：kg×J/kg=J；效率为比例，结果小于Q放，6.0×10^6<2.4×10^7，合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-823194bfd545_01",
+        "pattern": "把500 g直接代入Q放=mq，当作500 kg计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把500 g直接代入Q放=mq，当作500 kg计算。",
+        "next_move": "先写500 g=0.5 kg，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-823194bfd545_02",
+        "pattern": "看到天然气就一律用Q放=mq。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到天然气就一律用Q放=mq。",
+        "next_move": "若q为J/m³，用Q放=Vq，并把L换成m³。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-823194bfd545_03",
+        "pattern": "把效率30%直接写成30去乘Q放。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把效率30%直接写成30去乘Q放。",
+        "next_move": "把30%写成0.30，再用Q有=ηQ放。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

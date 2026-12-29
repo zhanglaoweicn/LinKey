@@ -1,0 +1,178 @@
+{
+  "title": "单项式除以单项式：系数相除，同底幂指数相减",
+  "definition": "单项式除以单项式，在商仍为单项式时，先把系数相除，再把同底数字母的指数相减，被除式独有的字母连同指数保留。",
+  "key_points": [
+    "先分清系数、字母和指数，勿把指数当系数相除。",
+    "系数相除要带符号，负号按有理数除法处理。",
+    "同底数字母相除时，底数不变，指数相减。",
+    "被除式独有的字母照写进商；本卡只处理商仍为单项式的情况。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别式子",
+      "detail": "看到单项式除以单项式，先把它看成“系数÷系数、字母幂÷字母幂”两部分，列出每个字母及其指数。",
+      "visual": "flow",
+      "id": "step_sxp-math-288b03179448_01"
+    },
+    {
+      "step": "先算系数",
+      "detail": "系数按有理数除法计算，符号一起带入；正数除以负数得负，负数除以负数得正。",
+      "visual": "formula",
+      "id": "step_sxp-math-288b03179448_02"
+    },
+    {
+      "step": "处理相同字母",
+      "detail": "相同字母的底数不变，指数相减；本卡只选被除式指数不小于除式指数的整除情形。",
+      "visual": "flow",
+      "id": "step_sxp-math-288b03179448_03"
+    },
+    {
+      "step": "保留独有字母",
+      "detail": "只在被除式中出现的字母，连同原指数写进商；本卡不处理除式独有字母导致的非整式商。",
+      "visual": "labeled",
+      "id": "step_sxp-math-288b03179448_04"
+    },
+    {
+      "step": "合并并验算",
+      "detail": "按“系数—同底字母—独有字母”写商；验算时用除式乘商，若回到被除式，结果正确。",
+      "visual": "flow",
+      "id": "step_sxp-math-288b03179448_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "12a^6 ÷ 3a^2 = 4a^3",
+      "why": "把指数相除或随便约成一半；同底数幂相除应让指数相减。",
+      "fix": "固定底数a，指数算6-2，系数算12÷3。",
+      "id": "mistake_sxp-math-288b03179448_01"
+    },
+    {
+      "wrong": "−18x^5 ÷ 6x^2 = 3x^3",
+      "why": "漏看负号，系数除法符号处理错误。",
+      "fix": "先定系数符号：负÷正得负，再算字母幂。",
+      "id": "mistake_sxp-math-288b03179448_02"
+    },
+    {
+      "wrong": "20a^3b^2 ÷ 5a^2 = 4b^2",
+      "why": "只处理了a，却把a的剩余次数丢了。",
+      "fix": "逐个字母排队：a留下a^(3-2)，b^2也照写。",
+      "id": "mistake_sxp-math-288b03179448_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把除法拆成系数和字母幂两条线，不要一眼写答案。",
+    "方法：系数按有理数除法；相同字母底数不变、指数相减；独占字母看清楚。",
+    "关键步：逐个字母检查剩余次数，并用除式乘商反查是否回到原被除式。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：(-12a^5b^3) ÷ (3a^2b)",
+      "answer": "-4a^3b^2",
+      "steps": [
+        "系数：-12÷3=-4。",
+        "同底数字母a：a^5÷a^2=a^(5-2)=a^3。",
+        "同底数字母b：b^3÷b^1=b^(3-1)=b^2。",
+        "合并各部分，商为-4a^3b^2。"
+      ],
+      "check": "验算：3a^2b×(-4a^3b^2)=-12a^5b^3，和原被除式一致。",
+      "variants": [
+        "计算：24x^6y^2 ÷ 6x^2y（答案：4x^4y）",
+        "计算：18p^5q^4 ÷ (-3p^2q)（答案：-6p^3q^3）"
+      ],
+      "id": "example_sxp-math-288b03179448_01"
+    },
+    {
+      "question": "计算：35x^4y^3 ÷ 5x^2",
+      "answer": "7x^2y^3",
+      "steps": [
+        "系数：35÷5=7。",
+        "同底数字母x：x^4÷x^2=x^(4-2)=x^2。",
+        "y只在被除式中出现，按原指数保留y^3。",
+        "合并各部分，商为7x^2y^3。"
+      ],
+      "check": "验算：5x^2×7x^2y^3=35x^4y^3，和原被除式一致。",
+      "variants": [
+        "计算：42m^6n^2 ÷ 7m^3（答案：6m^3n^2）",
+        "计算：-28r^5s^4 ÷ 4r^2（答案：-7r^3s^4）"
+      ],
+      "id": "example_sxp-math-288b03179448_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据数与式的基本运算条目、七年级上册数学目录",
+  "id": "sxp-math-288b03179448",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第11章 整式的乘除 · 11.3 整式的除法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:30:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先分清系数、字母和指数，勿把指数当系数相除。",
+    "能在题目情境中运用：系数相除要带符号，负号按有理数除法处理。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：(-12a^5b^3) ÷ (3a^2b)",
+    "response_levels": {
+      "gap": "出现典型错误：12a^6 ÷ 3a^2 = 4a^3（原因：把指数相除或随便约成一半；同底数幂相除应让指数相减。）",
+      "partial": "能复述部分结论（如：先分清系数、字母和指数，勿把指数当系数相除。），但步骤不完整或缺少依据与检查。",
+      "full": "-4a^3b^2；并能说明依据：系数：-12÷3=-4。；检查：验算：3a^2b×(-4a^3b^2)=-12a^5b^3，和原被除式一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-288b03179448_01",
+        "pattern": "12a^6 ÷ 3a^2 = 4a^3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：12a^6 ÷ 3a^2 = 4a^3",
+        "next_move": "固定底数a，指数算6-2，系数算12÷3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-288b03179448_02",
+        "pattern": "−18x^5 ÷ 6x^2 = 3x^3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：−18x^5 ÷ 6x^2 = 3x^3",
+        "next_move": "先定系数符号：负÷正得负，再算字母幂。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-288b03179448_03",
+        "pattern": "20a^3b^2 ÷ 5a^2 = 4b^2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：20a^3b^2 ÷ 5a^2 = 4b^2",
+        "next_move": "逐个字母排队：a留下a^(3-2)，b^2也照写。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

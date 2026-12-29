@@ -1,0 +1,226 @@
+{
+  "title": "价层电子对模型与分子、离子空间形状：数电子对、定构型",
+  "definition": "价层电子对模型把中心原子周围的成键电子对和孤电子对都视为排斥源，按电子对尽量远离的原则先定电子域构型，再隐去孤对得到分子或离子的空间形状。",
+  "key_points": [
+    "先算中心原子价层电子对数：成键电子域数加孤电子对数。",
+    "多重键只算一个成键电子域，孤对排斥通常强于成键对。",
+    "2、3、4、5、6域电子域构型依次为直线、平面三角、四面体、三角双锥、八面体。",
+    "分子形状只看原子核位置，电子域构型要隐去孤电子对。",
+    "离子计算时，阴离子加负电荷数，阳离子减正电荷数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "确定中心与电子域",
+      "detail": "先确定中心原子，数它周围的电子域；单键、双键、三键都各算一个成键电子域，不按键级拆开。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-018326426b92_01"
+    },
+    {
+      "step": "修正电荷求孤对",
+      "detail": "用价电子总数修正电荷：阴离子加电子数，阳离子减电子数；据成键方向求中心原子孤对数。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-018326426b92_02"
+    },
+    {
+      "step": "排列电子域构型",
+      "detail": "把2至6个电子域排到空间中，使排斥最小：直线、平面三角、四面体、三角双锥、八面体。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-018326426b92_03"
+    },
+    {
+      "step": "比较排斥强弱",
+      "detail": "孤对也占电子域但不显现在分子形状中；排斥强弱为孤对—孤对＞孤对—成键＞成键—成键。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-018326426b92_04"
+    },
+    {
+      "step": "隐去孤对读形状",
+      "detail": "隐去孤对，只看中心原子和配位原子的位置：可读出直线形、V形、三角锥形、正四面体形等。",
+      "visual": "labeled",
+      "id": "step_sxp-chemistry-018326426b92_05"
+    },
+    {
+      "step": "核对常见易错点",
+      "detail": "逐项核对：电子域数、孤对数、离子电荷、形状名称；尤其检查是否把电子域构型误写成分子形状。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-018326426b92_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把H₂O说成四面体形。",
+      "why": "混淆电子域构型和分子形状，氧周围有4个电子域但只有2个O—H键。",
+      "fix": "先定为四面体电子域，隐去2对孤对后读作V形。",
+      "id": "mistake_sxp-chemistry-018326426b92_01"
+    },
+    {
+      "wrong": "把CO₂中的两个C=O双键算成4个电子域。",
+      "why": "多重键中的电子处在同一个键轴方向，按一个电子域处理。",
+      "fix": "每个C=O只算1个电子域，CO₂中心碳共2域，分子形状为直线形。",
+      "id": "mistake_sxp-chemistry-018326426b92_02"
+    },
+    {
+      "wrong": "算NH₄⁺时仍保留一对孤对。",
+      "why": "正电荷使可用电子减少，且第四个N—H键占用了原来可形成孤对的电子。",
+      "fix": "先扣去正电荷，画出4个N—H键，N无孤对，离子形状为正四面体形。",
+      "id": "mistake_sxp-chemistry-018326426b92_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目要的是电子域构型，还是隐去孤对后的分子、离子形状。",
+    "方法：先定中心和配位原子，再数成键电子域；多重键不拆分，用价电子总数修正电荷求孤对。",
+    "关键步：把电子域排布搭好后，遮住孤对，只按配位原子位置命名，并复核电子域数是否守恒。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：判断CO₂中心C的电子域构型和分子形状，并说明C上孤对数。",
+      "answer": "C周围有2个成键电子域、0对孤对；电子域构型为直线形，分子形状为直线形。",
+      "steps": [
+        "画出O=C=O骨架，两个C=O双键各占一个成键电子域。",
+        "C的4个价电子都参与成键，中心C无孤电子对。",
+        "总电子域数=2+0=2，两域相距最远时夹角为180°。",
+        "隐去孤对后仍只看两个O的位置，分子形状为直线形。"
+      ],
+      "check": "核对：碳原子数1、氧原子数2不变；两个键方向对应2域，0孤对时分子形状应与电子域构型一致。",
+      "variants": [
+        "变式1：BF₃中B周围有3个成键电子域且无孤对，判断分子形状（平面三角形）。",
+        "变式2：CS₂中中心C的形状如何判断（2域、0孤对，直线形）。"
+      ],
+      "id": "example_sxp-chemistry-018326426b92_01"
+    },
+    {
+      "question": "自编题：比较NH₃与H₂O的中心原子电子域构型和分子形状。",
+      "answer": "NH₃：4域、1对孤对，电子域构型四面体，分子三角锥形；H₂O：4域、2对孤对，电子域构型四面体，分子V形。",
+      "steps": [
+        "NH₃中N形成3个N—H键，N剩1对孤对，共4域。",
+        "H₂O中O形成2个O—H键，O剩2对孤对，共4域。",
+        "两者4域先按四面体电子域排布。",
+        "隐去孤对：NH₃剩3个H的位置，H₂O剩2个H的位置，分别读形。"
+      ],
+      "check": "核对：NH₃的3键+1孤对=4域，H₂O的2键+2孤对=4域；孤对数增加不改变电子域总数，只改变实际形状。",
+      "variants": [
+        "变式1：PH₃中P有3个键和1对孤对，判断形状（三角锥形）。",
+        "变式2：H₂S中S有2个键和2对孤对，判断形状（V形）。"
+      ],
+      "id": "example_sxp-chemistry-018326426b92_02"
+    },
+    {
+      "question": "自编题：判断NH₄⁺中N的孤对数和离子空间形状。",
+      "answer": "N上0对孤对，4个N—H键均匀分布，离子空间形状为正四面体形。",
+      "steps": [
+        "总数按价电子修正：N为5个，4个H共4个，正电荷扣1个。",
+        "N周围可用价电子数为5+4−1=8，即4对电子。",
+        "4对电子全部用于4个N—H成键电子域，N上无孤对。",
+        "4域排斥最小呈四面体电子域；无孤对时离子形状与电子域构型一致。"
+      ],
+      "check": "核对：价电子总数8=4对，恰好对应4个N—H键；净电荷+1和4个配位H均已在计算中体现。",
+      "variants": [
+        "变式1：H₃O⁺中O有3个键和1对孤对，判断离子形状（三角锥形）。",
+        "变式2：BH₄⁻中B形成4个键且无孤对，判断离子形状（正四面体形）。"
+      ],
+      "id": "example_sxp-chemistry-018326426b92_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "labeled",
+    "table"
+  ],
+  "source": "自写讲义；依据选择性必修2“物质结构与性质”主题中分子空间结构条目、选择性必修2《物质结构与性质》专题4第一单元《分子的空间结构》目录",
+  "id": "sxp-chemistry-018326426b92",
+  "subject": "chemistry",
+  "grade": "选择性必修2物质结构与性质",
+  "chapter": "专题4 分子空间结构与物质性质 · 第一单元 分子的空间结构",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 15:12:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先算中心原子价层电子对数：成键电子域数加孤电子对数。",
+    "能在题目情境中运用：多重键只算一个成键电子域，孤对排斥通常强于成键对。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：判断CO₂中心C的电子域构型和分子形状，并说明C上孤对数。",
+    "response_levels": {
+      "gap": "出现典型错误：把H₂O说成四面体形。（原因：混淆电子域构型和分子形状，氧周围有4个电子域但只有2个O—H键。）",
+      "partial": "能复述部分结论（如：先算中心原子价层电子对数：成键电子域数加孤电子对数。），但步骤不完整或缺少依据与检查。",
+      "full": "C周围有2个成键电子域、0对孤对；电子域构型为直线形，分子形状为直线形。；并能说明依据：画出O=C=O骨架，两个C=O双键各占一个成键电子域。；检查：核对：碳原子数1、氧原子数2不变；两个键方向对应2域，0孤对时分子形状应与电子域构型一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-018326426b92_01",
+        "pattern": "把H₂O说成四面体形。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把H₂O说成四面体形。",
+        "next_move": "先定为四面体电子域，隐去2对孤对后读作V形。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-018326426b92_02",
+        "pattern": "把CO₂中的两个C=O双键算成4个电子域。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把CO₂中的两个C=O双键算成4个电子域。",
+        "next_move": "每个C=O只算1个电子域，CO₂中心碳共2域，分子形状为直线形。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-018326426b92_03",
+        "pattern": "算NH₄⁺时仍保留一对孤对。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算NH₄⁺时仍保留一对孤对。",
+        "next_move": "先扣去正电荷，画出4个N—H键，N无孤对，离子形状为正四面体形。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_chem_xb2",
+      "section_id": "pep_chem_xb2:2.2",
+      "page": 44,
+      "quote": "价层电子对互斥模型认为，分子的空间结构是中心原子周围的“价层电子对”相互排斥的结果。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.352
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_chem_xb2",
+      "section_id": "pep_chem_xb2:2.2",
+      "page": 47,
+      "quote": "在确定了σ键电子对数和中心原子上的孤电子对数后，把它们相加便可确定分子中的中心原子上的价层电子对数。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.37
+    }
+  ]
+}

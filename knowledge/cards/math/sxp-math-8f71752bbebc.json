@@ -1,0 +1,245 @@
+{
+  "title": "二次项系数与退化的基础判断：先看 a，再定类型",
+  "definition": "判断含 x 的式子属于二次、一次还是常数情形，关键是先看 x² 项系数：它不为 0 时按二次问题处理，它为 0 时式子会退化，需重新化简后再判断。",
+  "key_points": [
+    "先整理为 ax²+bx+c 的标准形，再读取 a、b、c。",
+    "a≠0 时是二次式，可用二次函数和判别式等工具。",
+    "a=0 时二次项消失，继续看 bx+c 中 b 是否为 0。",
+    "方程、不等式都要先判退化，不能默认 a 不为 0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "整理标准形",
+      "detail": "把式子化简并整理成 ax²+bx+c=0 或 ax²+bx+c 与 0 比较；合并同类项后，a 就是 x² 项前面的代数系数，不能把含参数式误看成普通数字。",
+      "visual": "formula",
+      "id": "step_sxp-math-8f71752bbebc_01"
+    },
+    {
+      "step": "判断二次项系数",
+      "detail": "若 a≠0，x² 项真正存在，问题属于一元二次；若 a=0，二次项消失，转入退化分支，后续不再使用二次方程或抛物线结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-8f71752bbebc_02"
+    },
+    {
+      "step": "处理退化分支",
+      "detail": "退化后看 b：b≠0 时是一次方程或一次不等式；b=0 时只剩常数 c，再根据 c 与 0 的关系判断恒成立、无解或解集为全体实数等。",
+      "visual": "flow",
+      "id": "step_sxp-math-8f71752bbebc_03"
+    },
+    {
+      "step": "方程求解顺序",
+      "detail": "解方程时按“整理→判 a→若 a≠0 再用因式分解、配方或求根公式；若 a=0 就按一次或常数方程”的顺序，避免直接套公式。",
+      "visual": "formula",
+      "id": "step_sxp-math-8f71752bbebc_04"
+    },
+    {
+      "step": "不等式求解顺序",
+      "detail": "解不等式时先保证二次项系数为正再结合图像或因式分解；若 a=0，按一次不等式处理；若退化为常数，逐个判断真假。",
+      "visual": "formula",
+      "id": "step_sxp-math-8f71752bbebc_05"
+    },
+    {
+      "step": "参数题分支意识",
+      "detail": "遇到含参数式子，不要默认参数是普通常数；先用条件圈定 a=0 与 a≠0 的范围，再分别求参数，最后合并时检查分支是否互斥。",
+      "visual": "flow",
+      "id": "step_sxp-math-8f71752bbebc_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到题中写有 x²，就判定它一定是二次式。",
+      "why": "若 x² 项系数含参数且可能为 0，化简后二次项会消失。",
+      "fix": "先整理标准形，单独讨论 a=0 与 a≠0。",
+      "id": "mistake_sxp-math-8f71752bbebc_01"
+    },
+    {
+      "wrong": "把 a=0 的情形直接代入求根公式。",
+      "why": "求根公式要求二次项系数不为 0，分母 2a 不能为 0。",
+      "fix": "先判 a；a=0 时改按一次或常数方程求解。",
+      "id": "mistake_sxp-math-8f71752bbebc_02"
+    },
+    {
+      "wrong": "解不等式时忘记乘除负数要改不等号方向。",
+      "why": "若把二次项系数化为正或两边同乘负数，不等号方向会改变。",
+      "fix": "变形前记录乘除数的正负，负数必改向，正数不改向。",
+      "id": "mistake_sxp-math-8f71752bbebc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着解，先判断式子的最高次项是否真的存在。",
+    "方法：整理成 ax²+bx+c 的样子，把 x² 前面的系数单独拿出来。",
+    "关键步：分 a≠0 与 a=0 两条路想；退化后再看一次项系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知关于 x 的方程 (m-1)x²+4x-5=0。当 m 取何值时它是一元二次方程？当 m=1 时，方程退化成什么？并求退化后的方程的解。",
+      "answer": "m≠1 时是一元二次方程；m=1 时退化为 4x-5=0，解为 x=5/4。",
+      "steps": [
+        "整理后二次项系数为 m-1，一次项系数为 4，常数项为 -5。",
+        "是一元二次方程需 m-1≠0，所以 m≠1。",
+        "当 m=1 时，m-1=0，二次项消失，方程变为 4x-5=0。",
+        "移项得 4x=5，化系数得 x=5/4。"
+      ],
+      "check": "把 x=5/4 代入退化方程：4×5/4-5=0，成立；且 m=1 时二次项系数确为 0。",
+      "variants": [
+        "若方程为 (m-3)x²+2x+1=0，m 为何值时是一元二次方程？（m≠3）",
+        "若上题中 m=3，方程退化为 2x+1=0，解为多少？（x=-1/2）"
+      ],
+      "id": "example_sxp-math-8f71752bbebc_01"
+    },
+    {
+      "question": "解不等式 -2x²+x+3≥0。",
+      "answer": "解集为 [-1, 3/2]。",
+      "steps": [
+        "二次项系数为 -2，不为 0，所以这是二次不等式。",
+        "两边同乘 -1，并改变不等号方向，得 2x²-x-3≤0。",
+        "因式分解：2x²-x-3=(2x-3)(x+1)，所以 (2x-3)(x+1)≤0。",
+        "零点为 x=-1 与 x=3/2；开口向上，小于等于 0 时取两根之间，得 -1≤x≤3/2。"
+      ],
+      "check": "取 x=0，原式左边为 3≥0，成立；取 x=2，原式左边为 -3<0，不成立；端点代入均等于 0。",
+      "variants": [
+        "解不等式 -3x²+2x+1≥0。（解集为 [-1/3, 1]）",
+        "解不等式 2x²-x-3≤0。（解集为 [-1, 3/2]）"
+      ],
+      "id": "example_sxp-math-8f71752bbebc_02"
+    },
+    {
+      "question": "已知方程 (a-2)x²+(a+1)x-6=0。求它退化为一元一次方程时 a 的值及对应解，并写出它是一元二次方程时 a 的条件。",
+      "answer": "a=2 时退化为一元一次方程，解为 x=2；a≠2 时是一元二次方程。",
+      "steps": [
+        "整理后二次项系数为 a-2，一次项系数为 a+1。",
+        "退化为一元一次方程需 a-2=0 且 a+1≠0，所以 a=2，此时 a+1=3。",
+        "代入得 3x-6=0，移项得 3x=6，化系数得 x=2。",
+        "是一元二次方程需 a-2≠0，所以 a≠2。"
+      ],
+      "check": "当 a=2 时，二次项系数为 0，且 3×2-6=0；当 a≠2 时，x² 项系数不为 0。",
+      "variants": [
+        "若方程为 (k-4)x²+(k+2)x-9=0，退化为一元一次方程时 k 为多少？（k=4）",
+        "上题退化后方程的解是多少？（x=3/2）"
+      ],
+      "id": "example_sxp-math-8f71752bbebc_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据一元二次函数、方程和不等式及不等式性质，普通高中教科书数学必修第一册第二章一元二次函数、方程和不等式",
+  "id": "sxp-math-8f71752bbebc",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:21:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 2.876,
+        "quote": "图2.3-2图2.3-3对于二次项系数是负数（即 $a < 0$）的不等式，可以先把二次项系数化成正数，再求解.（p.59）$(5) $ -2x^{2}+x\\leqslant-3;$(6) $x^{2} - 3x + 4 > 0.$2. 当自变量 x 在什么范围取值时，下列函数的值等于 0？大于 0？小于 0？(1)  $ y=3x^{2}-6x+2;$(2) $ y=25-x^{2} $;（p.60）接着，利用不等式的性质研究了基本不等式，并用基本不等式解决了一些最值问题；最后，学习了一元二次不等式，并利用它与二…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 2.201,
+        "quote": "$$0 是正数与负数的分界点，它为实数比较大小提供了“标杆”.（p.45）(第1（3）题)2. 比较 $ (x+3)(x+7) $ 和 $ (x+4)(x+6) $ 的大小.3. 已知 a > b，证明  $ a > \\frac{a + b}{2} > b $ .关于两个实数大小关系的基本事实为研究不等式的性质奠定了基础. 那么, 不等式到底有哪些性质呢?（p.47）4. 一个大于 50 且小于 60 的两位数，其个位数字比十位数字大 2. 试用不等式表示上述关系，并求出这个两位数（用 a 和 b 分别表示这个两位…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先整理为 ax²+bx+c 的标准形，再读取 a、b、c。",
+    "能在题目情境中运用：a≠0 时是二次式，可用二次函数和判别式等工具。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知关于 x 的方程 (m-1)x²+4x-5=0。当 m 取何值时它是一元二次方程？当 m=1 时，方程退化成什么？并求退化后的方程的解。",
+    "response_levels": {
+      "gap": "出现典型错误：看到题中写有 x²，就判定它一定是二次式。（原因：若 x² 项系数含参数且可能为 0，化简后二次项会消失。）",
+      "partial": "能复述部分结论（如：先整理为 ax²+bx+c 的标准形，再读取 a、b、c。），但步骤不完整或缺少依据与检查。",
+      "full": "m≠1 时是一元二次方程；m=1 时退化为 4x-5=0，解为 x=5/4。；并能说明依据：整理后二次项系数为 m-1，一次项系数为 4，常数项为 -5。；检查：把 x=5/4 代入退化方程：4×5/4-5=0，成立；且 m=1 时二次项系数确为 0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8f71752bbebc_01",
+        "pattern": "看到题中写有 x²，就判定它一定是二次式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到题中写有 x²，就判定它一定是二次式。",
+        "next_move": "先整理标准形，单独讨论 a=0 与 a≠0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8f71752bbebc_02",
+        "pattern": "把 a=0 的情形直接代入求根公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 a=0 的情形直接代入求根公式。",
+        "next_move": "先判 a；a=0 时改按一次或常数方程求解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8f71752bbebc_03",
+        "pattern": "解不等式时忘记乘除负数要改不等号方向。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解不等式时忘记乘除负数要改不等号方向。",
+        "next_move": "变形前记录乘除数的正负，负数必改向，正数不改向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.3",
+      "page": 57,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.3 二次函数与一元二次方程、不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.876,
+      "review": "mapped"
+    }
+  ]
+}

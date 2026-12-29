@@ -1,0 +1,186 @@
+{
+  "title": "位似：抓住位似中心与相似比",
+  "definition": "位似是相似的特殊情形：两个图形对应点连线都经过同一点（位似中心），对应边平行，且对应点到位似中心的距离之比等于相似比。",
+  "key_points": [
+    "位似中心是各组对应点连线的公共交点，可在图形内、外或边上。",
+    "位似比是对应点到位似中心距离之比，也等于图形的相似比。",
+    "位似图形对应边互相平行或共线，对应角相等，方向可能相同或相反。",
+    "坐标位似以原点为位似中心时，点(x,y)的对应点可写为(kx,ky)或(-kx,-ky)，按同侧或异侧定符号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨条件",
+      "detail": "先找两组对应点，检查对应点连线是否都经过同一点；再检查对应边是否平行，确认是否具备位似特征。",
+      "visual": "labeled",
+      "id": "step_math-081_01"
+    },
+    {
+      "step": "找中心",
+      "detail": "把各组对应点的连线画出，公共交点就是位似中心；若连线不共点，则不是位似图形。",
+      "visual": "geometry-2d",
+      "id": "step_math-081_02"
+    },
+    {
+      "step": "定比",
+      "detail": "量出对应点到位似中心的距离，用“对应点距离比”确定位似比；放大或缩小由该比值判断。",
+      "visual": "formula",
+      "id": "step_math-081_03"
+    },
+    {
+      "step": "作图",
+      "detail": "从位似中心出发作对应点所在射线，按位似比截取对应点；同侧得到同向图形，异侧得到反向图形。",
+      "visual": "geometry-2d",
+      "id": "step_math-081_04"
+    },
+    {
+      "step": "坐标法",
+      "detail": "若位似中心为原点，先把每个顶点横纵坐标乘以相似比k；再根据对应点在原点同侧或异侧决定取k或-k。",
+      "visual": "formula",
+      "id": "step_math-081_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把任意相似图形都直接叫作位似图形。",
+      "why": "只验证了相似，没有检查对应点连线是否共点、对应边是否平行。",
+      "fix": "先找对应点并画连线，再看是否交于同一点，最后确认对应边平行。",
+      "id": "mistake_math-081_01"
+    },
+    {
+      "wrong": "把位似比直接当成面积比。",
+      "why": "位似比是长度比，面积比应等于相似比的平方。",
+      "fix": "先求对应线段长度之比，再平方得到面积比。",
+      "id": "mistake_math-081_02"
+    },
+    {
+      "wrong": "坐标位似时忽略同侧、异侧，只乘正数k。",
+      "why": "对应点可能在位似中心异侧，坐标需要取相反倍数。",
+      "fix": "先判断对应点在中心同侧还是异侧，再决定写(kx,ky)还是(-kx,-ky)。",
+      "id": "mistake_math-081_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出对应点，观察这些点的连线是否都经过同一个点。",
+    "用对应点到中心的距离作比，判断图形是放大还是缩小。",
+    "若用坐标法，先确认位似中心是否为原点，再逐个乘相似比并检查同侧或异侧。"
+  ],
+  "example_problems": [
+    {
+      "question": "以原点O为位似中心，把△ABC放大为原来的2倍，对应点与原点同侧。已知A(1,2)，B(3,0)，C(2,4)，求A'、B'、C'的坐标及面积比。",
+      "answer": "A'(2,4)，B'(6,0)，C'(4,8)，面积比为4:1。",
+      "steps": [
+        "确认位似中心为O(0,0)，对应点与原点同侧，相似比k=2。",
+        "把各顶点横、纵坐标分别乘以2：A(1,2)→A'(2,4)，B(3,0)→B'(6,0)，C(2,4)→C'(4,8)。",
+        "面积比等于相似比的平方，即2²=4，所以面积比为4:1。"
+      ],
+      "check": "OA=√5，OA'=√20=2√5，长度比为2；面积比2²=4，与结论一致。",
+      "variants": "若改为在原点异侧放大2倍，A的对应点坐标是什么？（(-2,-4)）",
+      "id": "example_math-081_01"
+    },
+    {
+      "question": "△ABC与△A'B'C'位似，位似中心为O，OA:OA'=2:3，AB=6，求A'B'及两图形的面积比。",
+      "answer": "A'B'=9，面积比为9:4。",
+      "steps": [
+        "由OA:OA'=2:3可知，对应点到位似中心的距离比为2:3，故相似比为3:2。",
+        "对应边成比例：A'B'/AB=3/2，所以A'B'=6×3/2=9。",
+        "面积比等于相似比的平方，即(3/2)²=9/4。"
+      ],
+      "check": "AB/A'B'=6/9=2/3，OA/OA'=2/3，比值一致；面积比9/4，与结论一致。",
+      "variants": "若AB=8，仍满足OA:OA'=2:3，则A'B'为多少？（12）",
+      "id": "example_math-081_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "labeled",
+    "formula"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）中“图形的相似”条目、人教版九年级下册第二十七章“相似”目录",
+  "id": "math-081",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "相似",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：位似中心是各组对应点连线的公共交点，可在图形内、外或边上。",
+    "能在题目情境中运用：位似比是对应点到位似中心距离之比，也等于图形的相似比。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "以原点O为位似中心，把△ABC放大为原来的2倍，对应点与原点同侧。已知A(1,2)，B(3,0)，C(2,4)，求A'、B'、C'的坐标及面积比。",
+    "response_levels": {
+      "gap": "出现典型错误：把任意相似图形都直接叫作位似图形。（原因：只验证了相似，没有检查对应点连线是否共点、对应边是否平行。）",
+      "partial": "能复述部分结论（如：位似中心是各组对应点连线的公共交点，可在图形内、外或边上。），但步骤不完整或缺少依据与检查。",
+      "full": "A'(2,4)，B'(6,0)，C'(4,8)，面积比为4:1。；并能说明依据：确认位似中心为O(0,0)，对应点与原点同侧，相似比k=2。；检查：OA=√5，OA'=√20=2√5，长度比为2；面积比2²=4，与结论一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-081_01",
+        "pattern": "把任意相似图形都直接叫作位似图形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把任意相似图形都直接叫作位似图形。",
+        "next_move": "先找对应点并画连线，再看是否交于同一点，最后确认对应边平行。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-081_02",
+        "pattern": "把位似比直接当成面积比。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把位似比直接当成面积比。",
+        "next_move": "先求对应线段长度之比，再平方得到面积比。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-081_03",
+        "pattern": "坐标位似时忽略同侧、异侧，只乘正数k。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：坐标位似时忽略同侧、异侧，只乘正数k。",
+        "next_move": "先判断对应点在中心同侧还是异侧，再决定写(kx,ky)还是(-kx,-ky)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9b",
+      "section_id": "pep_math_9b:2.3",
+      "page": 53,
+      "book_title": "义务教育教科书·数学九年级下册",
+      "chapter_title": "第二十七章 相似",
+      "section_title": "27.3 位似",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.792,
+      "review": "mapped"
+    }
+  ]
+}

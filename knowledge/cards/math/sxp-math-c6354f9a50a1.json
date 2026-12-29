@@ -1,0 +1,186 @@
+{
+  "title": "两点距离与中点坐标：用坐标差求距离，用端点平均求中点",
+  "definition": "在平面直角坐标系中，两点距离由对应坐标差的平方和开方得到，中点坐标由两端点对应坐标的平均得到。",
+  "key_points": [
+    "先写向量：AB=(x2-x1,y2-y1)，顺序只影响符号。",
+    "距离取模：|AB|=√[(x2-x1)²+(y2-y1)²]。",
+    "中点取平均：M((x1+x2)/2,(y1+y2)/2)。",
+    "坐标含参数时，先代入再化简，注意平方非负。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "在坐标图中标出 A(x1,y1)、B(x2,y2)，确认横纵坐标分别对应哪个点，避免把两个点的坐标混用。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c6354f9a50a1_01"
+    },
+    {
+      "step": 2,
+      "detail": "从起点指向终点作向量：AB=(x2-x1,y2-y1)。若换成BA，两个分量都变为相反数。",
+      "visual": "formula",
+      "id": "step_sxp-math-c6354f9a50a1_02"
+    },
+    {
+      "step": 3,
+      "detail": "线段长度就是向量AB的模：把两个分量分别平方、相加、再开方，结果一定非负。",
+      "visual": "formula",
+      "id": "step_sxp-math-c6354f9a50a1_03"
+    },
+    {
+      "step": 4,
+      "detail": "中点位置可用 OM=OA+1/2 AB 理解，展开后每个坐标都是两端点对应坐标的平均。",
+      "visual": "flow",
+      "id": "step_sxp-math-c6354f9a50a1_04"
+    },
+    {
+      "step": 5,
+      "detail": "解题流程：标坐标、求坐标差、代距离公式或中点公式、化简结果；含参数时最后说明取值范围。",
+      "visual": "flow",
+      "id": "step_sxp-math-c6354f9a50a1_05"
+    },
+    {
+      "step": 6,
+      "detail": "画图核对：距离与线的倾斜方向无关，交换端点距离不变；中点应落在线段两端之间。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c6354f9a50a1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把AB写成(x1-x2,y1-y2)后，直接把负数当距离。",
+      "why": "向量坐标有方向，距离是向量的模，不能保留负号。",
+      "fix": "先写差向量，再把分量平方求和后开方；或取终点减起点后求模。",
+      "id": "mistake_sxp-math-c6354f9a50a1_01"
+    },
+    {
+      "wrong": "求中点时只把横坐标相加，纵坐标照抄其中一个点。",
+      "why": "中点是两个端点在两个方向上的平均位置，不是只平均一个坐标。",
+      "fix": "横坐标、纵坐标分别相加后除以2。",
+      "id": "mistake_sxp-math-c6354f9a50a1_02"
+    },
+    {
+      "wrong": "距离只算横向差，漏掉纵向差。",
+      "why": "线段斜放时，横向变化和纵向变化共同决定长度。",
+      "fix": "把两个坐标差都平方后相加，最后再开方。",
+      "id": "mistake_sxp-math-c6354f9a50a1_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断要求的是长度还是位置：长度看向量模，位置看端点平均。",
+    "把两点写成有序坐标，先求横、纵坐标变化量，再选择距离思路或中点思路。",
+    "距离题先平方求和再开方；中点题每个坐标都做和的一半，最后核对图形位置。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 A(-2,1)、B(4,-1)，求线段 AB 的长度及其中点 M 的坐标。",
+      "answer": "|AB|=2√10，M(1,0)",
+      "steps": [
+        "识别两点坐标：A(-2,1)，B(4,-1)。",
+        "求向量AB=(4-(-2),-1-1)=(6,-2)。",
+        "求距离：|AB|=√(6²+(-2)²)=√40=2√10。",
+        "求中点：M(((-2)+4)/2,(1+(-1))/2)=(1,0)。"
+      ],
+      "check": "验算：6²+(-2)²=40，且(2√10)²=40；中点横坐标为-2与4的平均数1，纵坐标为1与-1的平均数0，与图示位置一致。",
+      "variants": [
+        "变式1：A(1,2)、B(5,6)，求距离和中点。（4√2，(3,4)）",
+        "变式2：A(-4,3)、B(2,3)，求距离和中点。（6，(-1,3)）"
+      ],
+      "id": "example_sxp-math-c6354f9a50a1_01"
+    },
+    {
+      "question": "已知点 P(3,-2)，线段 PQ 的中点为 N(1,4)，求点 Q 的坐标。",
+      "answer": "Q(-1,10)",
+      "steps": [
+        "设 Q(x,y)。由中点坐标关系得(3+x)/2=1，(-2+y)/2=4。",
+        "横坐标：两边乘2得3+x=2；移项得x=2-3=-1。",
+        "纵坐标：两边乘2得-2+y=8；移项得y=8+2=10。",
+        "所以 Q(-1,10)。"
+      ],
+      "check": "验算：用P(3,-2)与Q(-1,10)重算中点，横坐标为(3+(-1))/2=1，纵坐标为(-2+10)/2=4，与已知N一致。",
+      "variants": [
+        "变式1：E(2,5)，线段EF中点为G(0,1)，求F。（(-2,-3)）",
+        "变式2：线段CD中点H(3,-1)，C(7,2)，求D。（(-1,-4)）"
+      ],
+      "id": "example_sxp-math-c6354f9a50a1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据平面向量基本定理及坐标表示、必修第二册平面向量目录",
+  "id": "sxp-math-c6354f9a50a1",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.3 向量基本定理及坐标表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:06:23",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先写向量：AB=(x2-x1,y2-y1)，顺序只影响符号。",
+    "能在题目情境中运用：距离取模：|AB|=√[(x2-x1)²+(y2-y1)²]。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 A(-2,1)、B(4,-1)，求线段 AB 的长度及其中点 M 的坐标。",
+    "response_levels": {
+      "gap": "出现典型错误：把AB写成(x1-x2,y1-y2)后，直接把负数当距离。（原因：向量坐标有方向，距离是向量的模，不能保留负号。）",
+      "partial": "能复述部分结论（如：先写向量：AB=(x2-x1,y2-y1)，顺序只影响符号。），但步骤不完整或缺少依据与检查。",
+      "full": "|AB|=2√10，M(1,0)；并能说明依据：识别两点坐标：A(-2,1)，B(4,-1)。；检查：验算：6²+(-2)²=40，且(2√10)²=40；中点横坐标为-2与4的平均数1，纵坐标为1与-1的平均数0，与图示位置一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c6354f9a50a1_01",
+        "pattern": "把AB写成(x1-x2,y1-y2)后，直接把负数当距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把AB写成(x1-x2,y1-y2)后，直接把负数当距离。",
+        "next_move": "先写差向量，再把分量平方求和后开方；或取终点减起点后求模。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c6354f9a50a1_02",
+        "pattern": "求中点时只把横坐标相加，纵坐标照抄其中一个点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求中点时只把横坐标相加，纵坐标照抄其中一个点。",
+        "next_move": "横坐标、纵坐标分别相加后除以2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c6354f9a50a1_03",
+        "pattern": "距离只算横向差，漏掉纵向差。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：距离只算横向差，漏掉纵向差。",
+        "next_move": "把两个坐标差都平方后相加，最后再开方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "title": "溶质质量分数的计算：三量关系与配制算法",
+  "definition": "溶质质量分数表示溶质质量占溶液总质量的百分比，计算时用溶质质量除以溶质与溶剂质量之和再乘百分百。",
+  "key_points": [
+    "核心式：w(溶质)=m(溶质)/m(溶液)×100%。",
+    "m(溶液)=m(溶质)+m(溶剂)，不要把水算作溶质。",
+    "变形：m(溶质)=m(溶液)×w；m(溶液)=m(溶质)/w。",
+    "质量分数是质量比，结果通常写成百分数，不带 g。",
+    "配制 NaCl 溶液：先算质量，再称量、量水、溶解。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先看烧杯中最终得到的是均一溶液，辨认 NaCl 为溶质、H₂O 为溶剂；微观示意只帮助理解分散关系，计算仍只看质量。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-df70a546291a_01"
+    },
+    {
+      "step": 2,
+      "detail": "写出 w(NaCl)=m(NaCl)/m(NaCl 溶液)×100%，强调分母是溶液总质量，不是水的质量。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-df70a546291a_02"
+    },
+    {
+      "step": 3,
+      "detail": "把公式看成三量关系：知溶质和溶液求百分数；知溶液和百分数求溶质；知溶质和百分数求溶液，再相减求水。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-df70a546291a_03"
+    },
+    {
+      "step": 4,
+      "detail": "固体配制按计算、称量 NaCl、量取 H₂O、溶解、装瓶贴标签的顺序完成；需要体积时按题目给的质量与体积关系换算。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-df70a546291a_04"
+    },
+    {
+      "step": 5,
+      "detail": "收尾用两道核对：各成分质量相加是否回到溶液质量；用溶质质量除以溶液质量是否回到目标百分数。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-df70a546291a_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 10 g NaCl 加到 90 g H₂O 中，写成 w=10/90×100%。",
+      "why": "分母应是溶液总质量，不是溶剂质量。",
+      "fix": "先算 m(溶液)=10 g+90 g=100 g，再用 10/100×100%。",
+      "id": "mistake_sxp-chemistry-df70a546291a_01"
+    },
+    {
+      "wrong": "计算 100 g 5% NaCl 溶液时，称取 5 g NaCl 和 100 g H₂O。",
+      "why": "5%表示100 g溶液中含5 g NaCl，水的质量不是100 g。",
+      "fix": "m(NaCl)=100 g×5%=5 g，m(H₂O)=100 g-5 g=95 g。",
+      "id": "mistake_sxp-chemistry-df70a546291a_02"
+    },
+    {
+      "wrong": "把 20%代入计算时直接用 20 去除或相乘。",
+      "why": "百分数作比值参与计算时要化为0.20或1/5，直接写20会放大100倍。",
+      "fix": "先化百分数为小数或分数，算完再按题意写成百分数。",
+      "id": "mistake_sxp-chemistry-df70a546291a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出溶质、溶剂、溶液三类质量，确认要求的是百分数还是某一种质量。",
+    "方法：将百分数化成小数或分数，代入 w=m(溶质)/m(溶液) 的关系式。",
+    "关键步：遇“溶质+水”先求溶液总质量；遇“溶液质量+目标百分数”先拆出溶质质量，再求水的质量。"
+  ],
+  "example_problems": [
+    {
+      "question": "要配制 100 g 质量分数为 6% 的 NaCl 溶液，需要 NaCl 和 H₂O 各多少克？若 ρ(H₂O)=1.0 g/mL，需量取多少毫升水？",
+      "answer": "需 NaCl 6.0 g、H₂O 94.0 g；需量取 94.0 mL 水。",
+      "steps": [
+        "m(NaCl)=m(溶液)×w=100 g×6%=6.0 g。",
+        "m(H₂O)=m(溶液)-m(NaCl)=100 g-6.0 g=94.0 g。",
+        "V(H₂O)=m/ρ=94.0 g÷(1.0 g/mL)=94.0 mL。"
+      ],
+      "check": "质量相加：6.0 g+94.0 g=100.0 g；质量分数回算：6.0 g÷100.0 g×100%=6.0%，质量单位为 g，体积单位为 mL。",
+      "variants": [
+        "配制 250 g 4% NaCl 溶液，需 NaCl 和 H₂O 各多少克？（NaCl 10.0 g，H₂O 240.0 g）",
+        "配制 50 g 8% NaCl 溶液，需 NaCl 和 H₂O 各多少克？（NaCl 4.0 g，H₂O 46.0 g）"
+      ],
+      "id": "example_sxp-chemistry-df70a546291a_01"
+    },
+    {
+      "question": "将 12 g NaCl 加入 68 g H₂O 中，完全溶解后，求所得 NaCl 溶液的溶质质量分数。",
+      "answer": "15%。",
+      "steps": [
+        "m(溶液)=m(NaCl)+m(H₂O)=12 g+68 g=80 g。",
+        "w(NaCl)=12 g÷80 g×100%=15%。"
+      ],
+      "check": "12 g 与 68 g 相加得到 80 g；12:80=3:20，所以 15% 与步骤一致，质量单位为 g。",
+      "variants": [
+        "18 g NaCl 与 82 g H₂O 完全混合，求溶质质量分数。（18%）",
+        "25 g NaCl 加入 100 g H₂O 完全溶解，求溶质质量分数。（20%）"
+      ],
+      "id": "example_sxp-chemistry-df70a546291a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "table"
+  ],
+  "source": "自写讲义；依据<溶质质量分数的简单计算>、<九年级上册 第九单元 溶液>",
+  "id": "sxp-chemistry-df70a546291a",
+  "subject": "chemistry",
+  "grade": "九年级上",
+  "chapter": "学生实验 · 一定溶质质量分数的氯化钠溶液的配制",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 05:27:58",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心式：w(溶质)=m(溶质)/m(溶液)×100%。",
+    "能在题目情境中运用：m(溶液)=m(溶质)+m(溶剂)，不要把水算作溶质。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "要配制 100 g 质量分数为 6% 的 NaCl 溶液，需要 NaCl 和 H₂O 各多少克？若 ρ(H₂O)=1.0 g/mL，需量取多少毫升水？",
+    "response_levels": {
+      "gap": "出现典型错误：把 10 g NaCl 加到 90 g H₂O 中，写成 w=10/90×100%。（原因：分母应是溶液总质量，不是溶剂质量。）",
+      "partial": "能复述部分结论（如：核心式：w(溶质)=m(溶质)/m(溶液)×100%。），但步骤不完整或缺少依据与检查。",
+      "full": "需 NaCl 6.0 g、H₂O 94.0 g；需量取 94.0 mL 水。；并能说明依据：m(NaCl)=m(溶液)×w=100 g×6%=6.0 g。；检查：质量相加：6.0 g+94.0 g=100.0 g；质量分数回算：6.0 g÷100.0 g×100%=6.0%，质量单位为 g，体积单位为 mL。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-df70a546291a_01",
+        "pattern": "把 10 g NaCl 加到 90 g H₂O 中，写成 w=10/90×100%。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 10 g NaCl 加到 90 g H₂O 中，写成 w=10/90×100%。",
+        "next_move": "先算 m(溶液)=10 g+90 g=100 g，再用 10/100×100%。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-df70a546291a_02",
+        "pattern": "计算 100 g 5% NaCl 溶液时，称取 5 g NaCl 和 100 g H₂O。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算 100 g 5% NaCl 溶液时，称取 5 g NaCl 和 100 g H₂O。",
+        "next_move": "m(NaCl)=100 g×5%=5 g，m(H₂O)=100 g-5 g=95 g。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-df70a546291a_03",
+        "pattern": "把 20%代入计算时直接用 20 去除或相乘。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 20%代入计算时直接用 20 去除或相乘。",
+        "next_move": "先化百分数为小数或分数，算完再按题意写成百分数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

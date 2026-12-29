@@ -1,0 +1,188 @@
+{
+  "title": "等差通项及下标关系：用公差串起项与项",
+  "definition": "等差数列是相邻两项的差恒为同一个常数 d 的数列，通项为 a_n=a_1+(n-1)d，下标关系本质上是“相距几步就相差几倍 d”。",
+  "key_points": [
+    "首项 a_1 和公差 d 确定后，整列数随之确定。",
+    "任意两项：a_n=a_m+(n-m)d，d=(a_n-a_m)/(n-m)。",
+    "下标和相等时，对应两项和相等：p+q=r+s 推出 a_p+a_q=a_r+a_s。",
+    "对称位置：a_{m-k}+a_{m+k}=2a_m，常用于两项和。",
+    "解方程先算差、再除以项数差，避免跳步。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别已知与所求",
+      "detail": "先圈出首项、公差或两项；若已知两项，就记录它们的下标差，作为后面求 d 的步数。",
+      "visual": "flow",
+      "id": "step_sxp-math-21e3f50a4f56_01"
+    },
+    {
+      "step": "建立通项模型",
+      "detail": "首项 a_1 与公差 d 确定数列，写 a_n=a_1+(n-1)d；第 n 项就是首项向后走 n-1 步。",
+      "visual": "formula",
+      "id": "step_sxp-math-21e3f50a4f56_02"
+    },
+    {
+      "step": "两项求公差",
+      "detail": "由 a_n=a_m+(n-m)d，先移项得 a_n-a_m=(n-m)d，再合并、除以 n-m，得到 d。",
+      "visual": "formula",
+      "id": "step_sxp-math-21e3f50a4f56_03"
+    },
+    {
+      "step": "回代求指定项",
+      "detail": "求出 d 后，用较近的已知项作起点写 a_k=a_m+(k-m)d，可减少计算量。",
+      "visual": "flow",
+      "id": "step_sxp-math-21e3f50a4f56_04"
+    },
+    {
+      "step": "利用下标和关系",
+      "detail": "比较下标：若 p+q=r+s，则 a_p+a_q=a_r+a_s；特别 a_{m-k}+a_{m+k}=2a_m。",
+      "visual": "number-line",
+      "id": "step_sxp-math-21e3f50a4f56_05"
+    },
+    {
+      "step": "检验与防错",
+      "detail": "回代检查相邻差是否恒为 d，并确认下标差不是下标和；方程结论要由移项、合并、化系数得到。",
+      "visual": "table",
+      "id": "step_sxp-math-21e3f50a4f56_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 a_8-a_3 误算成 5a_1，直接求首项。",
+      "why": "混淆项值差和首项，项数差只对应公差倍数。",
+      "fix": "先写 a_8-a_3=(8-3)d。",
+      "id": "mistake_sxp-math-21e3f50a4f56_01"
+    },
+    {
+      "wrong": "看到 a_4+a_10=28 就写成 a_4+a_10=2a_4。",
+      "why": "对称中心应是下标平均数 7，不是较小项。",
+      "fix": "先算 (4+10)/2=7，再写 a_4+a_10=2a_7。",
+      "id": "mistake_sxp-math-21e3f50a4f56_02"
+    },
+    {
+      "wrong": "求 d 时用 (a_n-a_m)/(n+m)。",
+      "why": "相距项数应为 n-m，分母不能写成下标和。",
+      "fix": "分母固定写两个下标的差。",
+      "id": "mistake_sxp-math-21e3f50a4f56_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目给的是首项、公差，还是两项。",
+    "方法：两项条件先求公差，再回代通项；下标和相等可用整体对称。",
+    "关键步：列式时写清项数差 n-m，移项合并后再除以系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：等差数列 {a_n} 中，a_3=7，a_8=22，求 d、a_1 和 a_15。",
+      "answer": "d=3，a_1=1，a_15=43。",
+      "steps": [
+        "由 a_8=a_3+(8-3)d，代入得 22=7+5d。",
+        "移项并合并：22-7=5d，15=5d，化系数得 d=3。",
+        "由 a_3=a_1+2d，代入得 7=a_1+2×3。",
+        "合并：7=a_1+6，移项得 a_1=1。",
+        "由 a_15=a_1+14d，得 a_15=1+14×3=43。"
+      ],
+      "check": "验算：a_8=a_3+5d=7+15=22；a_15=a_8+7d=22+21=43，结果一致。",
+      "variants": [
+        "变式1：等差数列 {a_n} 中，a_2=5，a_7=20，求 d。（答案：3）",
+        "变式2：等差数列 {a_n} 中，a_1=4，d=2，求 a_12。（答案：26）"
+      ],
+      "id": "example_sxp-math-21e3f50a4f56_01"
+    },
+    {
+      "question": "自编题：等差数列 {b_n} 中，b_4+b_10=28，b_2=4，求 b_7 和 b_11。",
+      "answer": "b_7=14，b_11=22。",
+      "steps": [
+        "因为 4+10=7+7，用下标和关系得 b_4+b_10=2b_7。",
+        "代入条件：28=2b_7，化系数得 b_7=14。",
+        "由 b_7=b_2+(7-2)d，代入得 14=4+5d。",
+        "移项并合并：14-4=5d，10=5d，化系数得 d=2。",
+        "由 b_11=b_2+(11-2)d，得 b_11=4+9×2=22。"
+      ],
+      "check": "验算：b_4=4+2×2=8，b_10=4+8×2=20，b_4+b_10=28；b_7=4+5×2=14，b_11=4+9×2=22。",
+      "variants": [
+        "变式1：等差数列 {b_n} 中，b_3+b_9=30，求 b_6。（答案：15）",
+        "变式2：等差数列 {b_n} 中，b_5=16，b_9=28，求 b_13。（答案：40）"
+      ],
+      "id": "example_sxp-math-21e3f50a4f56_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据等差数列及其通项、选择性必修第一册第4章 数列·4.2 等差数列",
+  "id": "sxp-math-21e3f50a4f56",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.2 等差数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:05:49",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 01:05",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：首项 a_1 和公差 d 确定后，整列数随之确定。",
+    "能在题目情境中运用：任意两项：a_n=a_m+(n-m)d，d=(a_n-a_m)/(n-m)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：等差数列 {a_n} 中，a_3=7，a_8=22，求 d、a_1 和 a_15。",
+    "response_levels": {
+      "gap": "出现典型错误：把 a_8-a_3 误算成 5a_1，直接求首项。（原因：混淆项值差和首项，项数差只对应公差倍数。）",
+      "partial": "能复述部分结论（如：首项 a_1 和公差 d 确定后，整列数随之确定。），但步骤不完整或缺少依据与检查。",
+      "full": "d=3，a_1=1，a_15=43。；并能说明依据：由 a_8=a_3+(8-3)d，代入得 22=7+5d。；检查：验算：a_8=a_3+5d=7+15=22；a_15=a_8+7d=22+21=43，结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-21e3f50a4f56_01",
+        "pattern": "把 a_8-a_3 误算成 5a_1，直接求首项。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把 a_8-a_3 误算成 5a_1，直接求首项。",
+        "next_move": "先写 a_8-a_3=(8-3)d。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-21e3f50a4f56_02",
+        "pattern": "看到 a_4+a_10=28 就写成 a_4+a_10=2a_4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 a_4+a_10=28 就写成 a_4+a_10=2a_4。",
+        "next_move": "先算 (4+10)/2=7，再写 a_4+a_10=2a_7。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-21e3f50a4f56_03",
+        "pattern": "求 d 时用 (a_n-a_m)/(n+m)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 d 时用 (a_n-a_m)/(n+m)。",
+        "next_move": "分母固定写两个下标的差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

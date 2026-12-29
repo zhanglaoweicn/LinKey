@@ -1,0 +1,223 @@
+{
+  "title": "小数计算与三角形分类：算准小数，辨清角边",
+  "definition": "本卡把小数加减的对位、进退位方法和三角形按角、按边判别合在一起，先算准数值，再依据角或边的关系确定类型。",
+  "key_points": [
+    "小数加减先对齐小数点，再按整数算法算。",
+    "末尾补0不改变小数大小，便于缺位相减。",
+    "按角看最大角：小于90°锐角，等于90°直角，大于90°钝角。",
+    "按边看相等边：两边相等等腰，三边相等等边。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题分流",
+      "detail": "先判断题型：有加减号和钱数、长度等小数，走计算流程；有三角形图或边长、角度信息，走图形判别流程。把关键数据和单位圈出来。",
+      "visual": "flow",
+      "id": "step_sxp-math-e3cb61fbce9c_01"
+    },
+    {
+      "step": "小数计算流程",
+      "detail": "小数点上下对齐，位数不够在末尾补0；从末位算起，加法满十进一，减法不够退一当十；最后把小数点落回原来对齐的位置。",
+      "visual": "formula",
+      "id": "step_sxp-math-e3cb61fbce9c_02"
+    },
+    {
+      "step": "按角判别",
+      "detail": "找最大角，再和直角比较：最大角小于90°，判锐角三角形；等于90°，判直角三角形；大于90°，判钝角三角形。判断时要写清依据。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e3cb61fbce9c_03"
+    },
+    {
+      "step": "按边判别",
+      "detail": "看边上的刻痕或长度数据，先统一小数位数再比较。两条边相等判等腰，三条边相等判等边；若都不相等，就判不等边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e3cb61fbce9c_04"
+    },
+    {
+      "step": "综合核对",
+      "detail": "计算题用估算或逆运算检查结果；图形题核对角度和是否为180°、单位是否一致、分类依据是否只对应一种结论，再写答句。",
+      "visual": "table",
+      "id": "step_sxp-math-e3cb61fbce9c_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "3.5＋2.16，把末位对齐算成2.51。",
+      "why": "把3.5当成了35个百分之一，实际上5在十分位，数位被改变了。",
+      "fix": "先补成3.50，再让小数点对齐，算得5.66。",
+      "id": "mistake_sxp-math-e3cb61fbce9c_01"
+    },
+    {
+      "wrong": "10－2.45算成8.45，直接照抄小数部分。",
+      "why": "整数减小数时没有把10写成10.00，也没有连续退位。",
+      "fix": "写成10.00－2.45，按百分位、十分位依次退位，得7.55。",
+      "id": "mistake_sxp-math-e3cb61fbce9c_02"
+    },
+    {
+      "wrong": "看到两条边差不多长，就判成等边三角形。",
+      "why": "只凭图上看，没用长度数据或刻痕比较。",
+      "fix": "先统一小数位数，再看相等边的条数；三边相等才判等边。",
+      "id": "mistake_sxp-math-e3cb61fbce9c_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清题目要计算还是要判断图形，把数字、单位、角度或边长标记圈出来。",
+    "计算题先对齐小数点；判断题先确定是按角分类，还是按边分类。",
+    "补0后再算，比较边长时先统一小数位数；分类只写能被数据证明的结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：6.4＋2.75－3.08。",
+      "answer": "6.07",
+      "steps": [
+        "把6.4写成6.40，小数点对齐，先算6.40＋2.75＝9.15。",
+        "再算9.15－3.08：百分位5－8不够，借1后15－8＝7；十分位借后为0，0－0＝0；个位9－3＝6。",
+        "所以原式结果是6.07。"
+      ],
+      "check": "逆算：6.07＋3.08＝9.15，9.15－2.75＝6.40，与原题数据相符；估算约为6，结果合理。",
+      "variants": [
+        "8.5＋1.26－4.03（5.73）",
+        "10－2.36＋1.4（9.04）"
+      ],
+      "id": "example_sxp-math-e3cb61fbce9c_01"
+    },
+    {
+      "question": "三角形ABC中，∠A＝35°，∠B＝50°，∠C＝95°，按角分类是什么三角形？",
+      "answer": "钝角三角形",
+      "steps": [
+        "比较三个角：35°和50°都小于90°，95°大于90°。",
+        "有一个角大于90°，所以按角分类为钝角三角形。"
+      ],
+      "check": "35°＋50°＋95°＝180°，角度和符合三角形要求；95°是钝角，分类核对无误。",
+      "variants": [
+        "三个角分别是40°、50°、90°（直角三角形）",
+        "三个角分别是62°、48°、70°（锐角三角形）"
+      ],
+      "id": "example_sxp-math-e3cb61fbce9c_02"
+    },
+    {
+      "question": "一个三角形的三条边分别是4.5 cm、4.50 cm、3.06 cm，按边分类是什么三角形？",
+      "answer": "等腰三角形",
+      "steps": [
+        "把4.5写成4.50，比较三条边：4.50＝4.50，3.06与它们不同。",
+        "有两条边相等，所以按边分类为等腰三角形。"
+      ],
+      "check": "单位都是cm，可以直接比较；4.50＋3.06＝7.56＞4.5，三边能围成三角形；相等边只有两条，结论合理。",
+      "variants": [
+        "边长2.7 cm、2.70 cm、2.7 cm（等边三角形）",
+        "边长6.30 cm、6.3 cm、4.05 cm（等腰三角形）"
+      ],
+      "id": "example_sxp-math-e3cb61fbce9c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据小数加减法和三角形的分类、义务教育教科书·数学四年级下册·5 三角形",
+  "id": "sxp-math-e3cb61fbce9c",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "整理与复习 · 小数计算与三角形分类",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 10:56:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "5 三角形",
+        "section_id": "pep_math_4b:5.1",
+        "section_title": "5 三角形",
+        "pages": [
+          62,
+          73
+        ],
+        "score": 2.335,
+        "quote": "画几条高？高B C底为了表达方便，用字母A、B、C分别表示三角形的3个顶点，上面的三角形可以表示成三角形ABC。做一做说出下面每个三角形各部分的名称，并画出指定底边上的高。底 底底58（p.63）三角形的分类5 三角形是多种多样的。按照三角形中角的不同把下面的三角形分一分。有的三角形3个 有的三角形有一个角都是锐角。钝角，两个……三个角都是锐角的三角形叫作锐角三角形；有一个角是直角的三角形叫作直角三角形；有一个角是钝角的三角形叫作钝角三角形。（p.66）2 6 2 6 5 68 猜一猜。我拿的三角形没有钝角。可能是…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：小数加减先对齐小数点，再按整数算法算。",
+    "能在题目情境中运用：末尾补0不改变小数大小，便于缺位相减。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：6.4＋2.75－3.08。",
+    "response_levels": {
+      "gap": "出现典型错误：3.5＋2.16，把末位对齐算成2.51。（原因：把3.5当成了35个百分之一，实际上5在十分位，数位被改变了。）",
+      "partial": "能复述部分结论（如：小数加减先对齐小数点，再按整数算法算。），但步骤不完整或缺少依据与检查。",
+      "full": "6.07；并能说明依据：把6.4写成6.40，小数点对齐，先算6.40＋2.75＝9.15。；检查：逆算：6.07＋3.08＝9.15，9.15－2.75＝6.40，与原题数据相符；估算约为6，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e3cb61fbce9c_01",
+        "pattern": "3.5＋2.16，把末位对齐算成2.51。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：3.5＋2.16，把末位对齐算成2.51。",
+        "next_move": "先补成3.50，再让小数点对齐，算得5.66。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e3cb61fbce9c_02",
+        "pattern": "10－2.45算成8.45，直接照抄小数部分。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：10－2.45算成8.45，直接照抄小数部分。",
+        "next_move": "写成10.00－2.45，按百分位、十分位依次退位，得7.55。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e3cb61fbce9c_03",
+        "pattern": "看到两条边差不多长，就判成等边三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两条边差不多长，就判成等边三角形。",
+        "next_move": "先统一小数位数，再看相等边的条数；三边相等才判等边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:5.1",
+      "page": 62,
+      "book_title": "义务教育教科书·数学四年级下册",
+      "chapter_title": "5 三角形",
+      "section_title": "5 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.335,
+      "review": "mapped"
+    }
+  ]
+}

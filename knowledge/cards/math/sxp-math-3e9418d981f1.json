@@ -1,0 +1,235 @@
+{
+  "title": "集合交并与条件表达：用“且/或”翻译集合运算",
+  "definition": "集合交并是用共同属于或至少属于其一来筛选元素，并把筛选结果写成满足“且”或“或”的条件表达。",
+  "key_points": [
+    "交集 A∩B 的元素同时满足 A 的条件和 B 的条件，关键词是“且”。",
+    "并集 A∪B 的元素满足 A 或 B 的条件，重复元素只写一次。",
+    "描述法 {x | 条件} 中，先写代表元素及范围，再写限制条件。",
+    "不等式解集求交并时，先解不等式，再取公共部分或合并范围。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从生活筛选进入",
+      "detail": "从“两项都参加”和“至少参加一项”两类名单出发，让学生感到同一个筛选动作会产生两种不同结果。",
+      "visual": "venn",
+      "id": "step_sxp-math-3e9418d981f1_01"
+    },
+    {
+      "step": "建立符号对应",
+      "detail": "把交集理解为“同时满足两边”，把并集理解为“满足一边即可”，同步写下符号形式 A∩B={x | x∈A且x∈B}、A∪B={x | x∈A或x∈B}，减少只背图形的误区。",
+      "visual": "formula",
+      "id": "step_sxp-math-3e9418d981f1_02"
+    },
+    {
+      "step": "规范描述法",
+      "detail": "描述法先定代表元素和所属范围，再写限制条件；集合语言中的“且”“或”分别承接交、并两种筛选。",
+      "visual": "formula",
+      "id": "step_sxp-math-3e9418d981f1_03"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "给出固定流程：读集合、化条件、解条件、画数轴或 Venn 图、写回集合，让学生按流程检查答案。",
+      "visual": "flow",
+      "id": "step_sxp-math-3e9418d981f1_04"
+    },
+    {
+      "step": "处理不等式集合",
+      "detail": "遇到一次不等式集合，先把各项移项、合并同类项、化系数求出范围；系数为正时不改变不等号方向。",
+      "visual": "number-line",
+      "id": "step_sxp-math-3e9418d981f1_05"
+    },
+    {
+      "step": "回写并核查",
+      "detail": "把数轴结果译成描述法：交集取重叠部分，并集取覆盖部分；最后检查端点是否包含、重复元素是否去掉。",
+      "visual": "formula",
+      "id": "step_sxp-math-3e9418d981f1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "求并集时把两个集合的元素直接接在一起，重复元素写成两次。",
+      "why": "集合元素具有互异性，并集只要求元素至少属于一个集合。",
+      "fix": "先列出全部出现过的元素，再删去重复项并统一排列。",
+      "id": "mistake_sxp-math-3e9418d981f1_01"
+    },
+    {
+      "wrong": "求交集时，看到元素在其中一个集合中出现就把它放进结果。",
+      "why": "交集要求元素同时属于两个集合，只属于一边不够。",
+      "fix": "逐个检查候选元素，只有同时满足两边条件才保留。",
+      "id": "mistake_sxp-math-3e9418d981f1_02"
+    },
+    {
+      "wrong": "解 x<5 与 x>2 的公共部分时，把条件写成 x<5 或 x>2。",
+      "why": "公共部分对应“且”，“或”会把两侧之外的大范围也放进来。",
+      "fix": "先分别解出范围，再在数轴上取重叠段，用“且”连接条件。",
+      "id": "mistake_sxp-math-3e9418d981f1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目要的是共同部分，还是至少属于一边的部分。",
+    "方法：把每个集合改写成同一变量满足的条件，交集配“且”，并集配“或”。",
+    "关键步：解完一次不等式后标出端点，再看重叠或覆盖；端点是否取到要回到原不等式。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：设 A={1,3,5,7,9}，B={3,4,7,8}，求 A∩B 和 A∪B。",
+      "answer": "A∩B={3,7}；A∪B={1,3,4,5,7,8,9}。",
+      "steps": [
+        "找交集：逐个比较，3 和 7 同时出现在 A、B 中，所以先得 A∩B={3,7}。",
+        "找并集：列出所有出现过的元素，得到 1,3,5,7,9,3,4,7,8。",
+        "按集合元素互异性删去重复的 3、7，并按从小到大排列，得 A∪B={1,3,4,5,7,8,9}。"
+      ],
+      "check": "验算：交集中每个数都在两个集合中；并集中包含 A、B 的全部元素，且没有重复数字。",
+      "variants": "设 C={2,4,6,8}，D={1,4,8,10}，求 C∩D 和 C∪D（C∩D={4,8}；C∪D={1,2,4,6,8,10}）。",
+      "id": "example_sxp-math-3e9418d981f1_01"
+    },
+    {
+      "question": "自编题：设 x 为实数，A={x | x-1<5}，B={x | 2x+1>5}，求 A∩B，并用描述法表示。",
+      "answer": "A∩B={x | 2<x<6}。",
+      "steps": [
+        "解 A 的条件：x-1<5，移项得 x<6，所以 A={x | x<6}。",
+        "解 B 的条件：2x+1>5，移项得 2x>4，再化系数为 x>2，所以 B={x | x>2}。",
+        "交集要同时满足两边：x<6 且 x>2，合起来是 2<x<6。"
+      ],
+      "check": "验算：取 x=4，可同时代入原不等式；取 x=2 或 x=6 会使命题不成立，端点不取。",
+      "variants": "设 x 为实数，求 {x | x+2≤7}∩{x | 3x>6}（{x | 2<x≤5}）。",
+      "id": "example_sxp-math-3e9418d981f1_02"
+    },
+    {
+      "question": "自编题：设 x 为实数，A={x | x≤1}，B={x | x>4}，求 A∪B，并说明条件如何写。",
+      "answer": "A∪B={x | x≤1 或 x>4}。",
+      "steps": [
+        "A 中的元素满足 x≤1，B 中的元素满足 x>4。",
+        "并集取至少满足一边条件的元素，因此连接词用“或”。",
+        "两个范围在数轴上不相连，不能硬写成一段连续范围，应保留两个分支。"
+      ],
+      "check": "验算：0 满足 A，5 满足 B，都在并集中；3 两方面都不满足，不在并集中。",
+      "variants": "设 x 为实数，求 {x | x<0}∪{x | x≥3}（{x | x<0 或 x≥3}）。",
+      "id": "example_sxp-math-3e9418d981f1_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "venn",
+    "number-line"
+  ],
+  "source": "自写讲义；依据集合的含义与表示及集合的基本运算、普通高中教科书数学必修第一册第一章集合与常用逻辑用语目录",
+  "id": "sxp-math-3e9418d981f1",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:00:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.1",
+        "section_title": "1.1 集合的概念",
+        "pages": [
+          9,
+          13
+        ],
+        "score": 2.513,
+        "quote": "例如，例 1（1）的集合还可以写成$$A = \\{9, 8, 7, 6, 5, 4, 3, 2, 1, 0 \\}$$等.思考(1) 你能用自然语言描述集合  $ \\{0, 3, 6, 9\\} $  吗?(2) 你能用列举法表示不等式 x-7<3 的解集吗?（p.10）描述法不等式 $x - 7 < 3$ 的解是 $x < 10$，因为满足 $x < 10$ 的实数有无数个，所以 $x - 7 < 3$ 的解集无法用列举法表示。但是，我们可以利用解集中元素的共同特征，即：$x$ 是实数，且 $x < 10$，把解集表…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.3",
+        "section_title": "1.3 集合的基本运算",
+        "pages": [
+          17,
+          23
+        ],
+        "score": 2.476,
+        "quote": "$$可用 Venn 图（图 1.3-1）表示.这样，在问题（1）（2）中，集合 $A$ 与 $B$ 的并集是 $C$ ，即$$A \\bigcup B = C.$$例 1 设  $ A=\\{4, 5, 6, 8\\} $ ， $ B=\\{3, 5, 7, 8\\} $ ，求  $ A \\cup B $ .（p.17）解： $ A \\cup B = \\{x \\mid -1 < x < 2\\} \\cup \\{x \\mid 1 < x < 3\\} $$$= \\{x \\mid - 1 <   x <   3 \\}.$$图1.3-…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：交集 A∩B 的元素同时满足 A 的条件和 B 的条件，关键词是“且”。",
+    "能在题目情境中运用：并集 A∪B 的元素满足 A 或 B 的条件，重复元素只写一次。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：设 A={1,3,5,7,9}，B={3,4,7,8}，求 A∩B 和 A∪B。",
+    "response_levels": {
+      "gap": "出现典型错误：求并集时把两个集合的元素直接接在一起，重复元素写成两次。（原因：集合元素具有互异性，并集只要求元素至少属于一个集合。）",
+      "partial": "能复述部分结论（如：交集 A∩B 的元素同时满足 A 的条件和 B 的条件，关键词是“且”。），但步骤不完整或缺少依据与检查。",
+      "full": "A∩B={3,7}；A∪B={1,3,4,5,7,8,9}。；并能说明依据：找交集：逐个比较，3 和 7 同时出现在 A、B 中，所以先得 A∩B={3,7}。；检查：验算：交集中每个数都在两个集合中；并集中包含 A、B 的全部元素，且没有重复数字。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3e9418d981f1_01",
+        "pattern": "求并集时把两个集合的元素直接接在一起，重复元素写成两次。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求并集时把两个集合的元素直接接在一起，重复元素写成两次。",
+        "next_move": "先列出全部出现过的元素，再删去重复项并统一排列。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3e9418d981f1_02",
+        "pattern": "求交集时，看到元素在其中一个集合中出现就把它放进结果。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求交集时，看到元素在其中一个集合中出现就把它放进结果。",
+        "next_move": "逐个检查候选元素，只有同时满足两边条件才保留。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3e9418d981f1_03",
+        "pattern": "解 x<5 与 x>2 的公共部分时，把条件写成 x<5 或 x>2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 x<5 与 x>2 的公共部分时，把条件写成 x<5 或 x>2。",
+        "next_move": "先分别解出范围，再在数轴上取重叠段，用“且”连接条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.1",
+      "page": 9,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.1 集合的概念",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.513,
+      "review": "mapped"
+    }
+  ]
+}

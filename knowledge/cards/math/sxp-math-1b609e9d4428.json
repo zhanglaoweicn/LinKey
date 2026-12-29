@@ -1,0 +1,206 @@
+{
+  "title": "由顶点或两个横轴交点确定二次函数：选对形式再求系数",
+  "definition": "已知顶点时用顶点式锁定对称轴和最低/最高点，已知两个横轴交点时用交点式锁定交点，再代入一个额外点求出系数。",
+  "key_points": [
+    "顶点(h,k)：设 y=a(x-h)^2+k，再代入另一点求 a。",
+    "横轴交点(x1,0),(x2,0)（x1≠x2）：设 y=a(x-x1)(x-x2)，再代入一点求 a。",
+    "a>0 开口向上，a<0 开口向下；|a|越大开口越窄。",
+    "只有两个横轴交点时，还缺确定开口宽窄的独立条件。",
+    "结果可保留所选形式，也可按题目要求化为一般式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨信息",
+      "detail": "先看题中给的是顶点、两个横轴交点，还是还附带第三点。顶点信息对应位置特征，两个交点对应因式结构，先选路再计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-1b609e9d4428_01"
+    },
+    {
+      "step": "设形式",
+      "detail": "给顶点(h,k)时设 y=a(x-h)^2+k；给横轴交点(x1,0),(x2,0)时设 y=a(x-x1)(x-x2)。a 不能为0。",
+      "visual": "formula",
+      "id": "step_sxp-math-1b609e9d4428_02"
+    },
+    {
+      "step": "求系数",
+      "detail": "把未用的已知点代入所设式，先算括号和乘方，再移项、合并、化系数，求出 a。过程要保留等号变形依据。",
+      "visual": "formula",
+      "id": "step_sxp-math-1b609e9d4428_03"
+    },
+    {
+      "step": "写表达式",
+      "detail": "把 a 写回所选形式；若题目要求一般式，再展开整理。展开时用分配律逐项乘，避免漏乘或符号错。",
+      "visual": "formula",
+      "id": "step_sxp-math-1b609e9d4428_04"
+    },
+    {
+      "step": "回查图象",
+      "detail": "用图象特征回查：顶点式要检查 x=h 时的函数值，交点式要检查 x=x1,x2 时 y=0，再看开口方向是否合理。",
+      "visual": "plot",
+      "id": "step_sxp-math-1b609e9d4428_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把顶点(2,-3)写成 y=a(x+2)^2-3。",
+      "why": "顶点式的括号应写成 x 减去顶点横坐标；加号会把对称轴错放到 x=-2。",
+      "fix": "先写 y=a(x-h)^2+k，再代入 h=2,k=-3，得到 y=a(x-2)^2-3。",
+      "id": "mistake_sxp-math-1b609e9d4428_01"
+    },
+    {
+      "wrong": "把横轴交点(1,0),(5,0)设成 y=a(x+1)(x+5)。",
+      "why": "横轴交点横坐标是使 y=0 的 x 值，代入 x=1 或5时相应因子应为0。",
+      "fix": "用 y=a(x-x1)(x-x2)，代入 x1=1,x2=5，写成 y=a(x-1)(x-5)。",
+      "id": "mistake_sxp-math-1b609e9d4428_02"
+    },
+    {
+      "wrong": "认为给出两个横轴交点就能唯一写出函数表达式。",
+      "why": "两个交点只固定了与横轴相交的位置，a 改变时开口宽窄会变，图象并不是同一条。",
+      "fix": "继续寻找第三点、某点函数值或其他能确定 a 的独立条件，再求 a。",
+      "id": "mistake_sxp-math-1b609e9d4428_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目给的是顶点还是两个横轴交点，别急着展开一般式。",
+    "顶点信息配 y=a(x-h)^2+k；两个横轴交点配 y=a(x-x1)(x-x2)。",
+    "把剩余那个已知点的坐标代入所设式，先算括号和乘方，再移项、合并、化系数求 a。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知抛物线顶点为(2,-3)，且经过点(4,5)，求它的表达式。",
+      "answer": "y=2(x-2)^2-3，即 y=2x^2-8x+5。",
+      "steps": [
+        "顶点为(2,-3)，设 y=a(x-2)^2-3，其中 a≠0。",
+        "代入点(4,5)：5=a(4-2)^2-3=4a-3。",
+        "移项得 5+3=4a，合并得 8=4a，化系数得 a=2。",
+        "回代：y=2(x-2)^2-3，展开得 y=2x^2-8x+5。"
+      ],
+      "check": "把(2,-3)代入，右边=-3；把(4,5)代入，右边=2×4-3=5；两点条件均满足。",
+      "variants": "顶点为(-1,4)，且过点(1,0)，求表达式（y=-(x+1)^2+4）",
+      "id": "example_sxp-math-1b609e9d4428_01"
+    },
+    {
+      "question": "已知抛物线与横轴交于(1,0),(5,0)，且经过点(3,-8)，求它的表达式。",
+      "answer": "y=2(x-1)(x-5)，即 y=2x^2-12x+10。",
+      "steps": [
+        "横轴交点的横坐标为1和5，设 y=a(x-1)(x-5)，a≠0。",
+        "代入(3,-8)：-8=a(3-1)(3-5)=a×2×(-2)=-4a。",
+        "合并后为 -8=-4a，两边同除以 -4，得 a=2。",
+        "回代并展开：y=2(x-1)(x-5)=2x^2-12x+10。"
+      ],
+      "check": "令 y=0，得 (x-1)(x-5)=0，横轴交点为1、5；x=3时 y=2×2×(-2)=-8。",
+      "variants": "横轴交点为(-2,0),(4,0)，且过点(0,-8)，求表达式（y=(x+2)(x-4)）",
+      "id": "example_sxp-math-1b609e9d4428_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot"
+  ],
+  "source": "自写讲义；依据二次函数表达式的确定、义务教育教科书·数学九年级上册·第二十二章 二次函数",
+  "id": "sxp-math-1b609e9d4428",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第27章 二次函数 · 27.3 确定二次函数的表达式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:10:02",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十二章 二次函数",
+        "section_id": "pep_math_9a:2.1",
+        "section_title": "第二十二章 二次函数",
+        "pages": [
+          34,
+          64
+        ],
+        "score": 2.238,
+        "quote": "分析：（１）确定一次函数，即写出这个一次函数的解析式狔＝犽狓＋犫，需求出犽，犫的值．用待定系数法，由两点（两点的连线不与坐标轴平行）的坐标，列出关于犽，犫的二元一次方程组就可以求出犽，犫的值．类似地，确定二次函数，即写出这个二次函数的解析式狔＝犪狓２＋犫狓＋犮，需求出犪，犫，犮的（p.47）１．举例说明，一些实际问题中变量之间的关系可以用二次函数表示，列出函数解析式并画出图象．２．结合二次函数的图象回顾二次函数的性质，例如根据抛物线的开口方向、顶点，说明二次函数在什么情况下取得最大（小）值．３．结合抛物线狔＝犪狓２…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：顶点(h,k)：设 y=a(x-h)^2+k，再代入另一点求 a。",
+    "能在题目情境中运用：横轴交点(x1,0),(x2,0)（x1≠x2）：设 y=a(x-x1)(x-x2)，再代入一点求 a。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知抛物线顶点为(2,-3)，且经过点(4,5)，求它的表达式。",
+    "response_levels": {
+      "gap": "出现典型错误：把顶点(2,-3)写成 y=a(x+2)^2-3。（原因：顶点式的括号应写成 x 减去顶点横坐标；加号会把对称轴错放到 x=-2。）",
+      "partial": "能复述部分结论（如：顶点(h,k)：设 y=a(x-h)^2+k，再代入另一点求 a。），但步骤不完整或缺少依据与检查。",
+      "full": "y=2(x-2)^2-3，即 y=2x^2-8x+5。；并能说明依据：顶点为(2,-3)，设 y=a(x-2)^2-3，其中 a≠0。；检查：把(2,-3)代入，右边=-3；把(4,5)代入，右边=2×4-3=5；两点条件均满足。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1b609e9d4428_01",
+        "pattern": "把顶点(2,-3)写成 y=a(x+2)^2-3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把顶点(2,-3)写成 y=a(x+2)^2-3。",
+        "next_move": "先写 y=a(x-h)^2+k，再代入 h=2,k=-3，得到 y=a(x-2)^2-3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1b609e9d4428_02",
+        "pattern": "把横轴交点(1,0),(5,0)设成 y=a(x+1)(x+5)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把横轴交点(1,0),(5,0)设成 y=a(x+1)(x+5)。",
+        "next_move": "用 y=a(x-x1)(x-x2)，代入 x1=1,x2=5，写成 y=a(x-1)(x-5)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1b609e9d4428_03",
+        "pattern": "认为给出两个横轴交点就能唯一写出函数表达式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为给出两个横轴交点就能唯一写出函数表达式。",
+        "next_move": "继续寻找第三点、某点函数值或其他能确定 a 的独立条件，再求 a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:2.1",
+      "page": 34,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十二章 二次函数",
+      "section_title": "第二十二章 二次函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.238,
+      "review": "mapped"
+    }
+  ]
+}

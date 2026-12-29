@@ -1,0 +1,231 @@
+{
+  "title": "向心力、向心加速度与变速圆周运动：沿半径与切向分解法",
+  "definition": "做圆周运动时，合力沿半径指向圆心的分量叫向心力，它产生指向圆心的向心加速度，只改变速度方向；变速圆周运动还需切向分量改变速度大小。",
+  "key_points": [
+    "向心力是按效果命名，由某个真实力或几个真实力的合力提供。",
+    "向心加速度 a向=v²/r=ω²r，方向始终指向圆心。",
+    "向心力 F向=mv²/r=mω²r，只负责改变速度方向。",
+    "匀速圆周合力全在径向；变速圆周合力还要分解出切向分力。",
+    "切向分力与速度同向增速，反向减速；径向分力不改速率。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "确定速度方向",
+      "detail": "先用轨迹切线确定速度方向：曲线上某点速度沿该点切线，圆周运动速度方向不断变化，所以即使速率不变，也需要合力改变方向。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-d3c77e43629c_01"
+    },
+    {
+      "step": "画真实受力图",
+      "detail": "画真实受力图，不先画“向心力”。把重力、弹力、摩擦力等按实际情况画出，再看谁提供指向圆心的径向合力。",
+      "visual": "forces",
+      "id": "step_sxp-physics-d3c77e43629c_02"
+    },
+    {
+      "step": "建立匀速圆周关系",
+      "detail": "匀速圆周中，合力全部指向圆心。用 a向=v²/r=ω²r 和 F向=ma向 建立半径、速度、角速度与所需向心力的关系。",
+      "visual": "formula",
+      "id": "step_sxp-physics-d3c77e43629c_03"
+    },
+    {
+      "step": "处理变速圆周",
+      "detail": "变速圆周把合力分成径向和切向：径向分量给向心加速度，切向分量改变速率；同向增速，反向减速。",
+      "visual": "forces",
+      "id": "step_sxp-physics-d3c77e43629c_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "按“定圆心—画轨迹和速度—画真实力—分解方向—列径向方程—判断切向变化”的流程图解题，代入前统一国际单位。",
+      "visual": "flow",
+      "id": "step_sxp-physics-d3c77e43629c_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把向心力当作额外的一种力画进受力图。",
+      "why": "向心力是按效果命名，实际由重力、弹力、摩擦力或它们的合力提供。",
+      "fix": "先画真实力，再沿半径求指向圆心的合力分量。",
+      "id": "mistake_sxp-physics-d3c77e43629c_01"
+    },
+    {
+      "wrong": "变速圆周运动直接写合力等于 mv²/r。",
+      "why": "变速时合力含切向分量，只有径向分量提供向心力。",
+      "fix": "把合力分解，径向列 F向=mv²/r，切向判断速度大小变化。",
+      "id": "mistake_sxp-physics-d3c77e43629c_02"
+    },
+    {
+      "wrong": "认为向心加速度越大，速度一定越大。",
+      "why": "a向=v²/r，还受半径影响；它反映速度方向变化快慢。",
+      "fix": "比较时固定半径或固定速度，再看另一个量的变化。",
+      "id": "mistake_sxp-physics-d3c77e43629c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看速度沿切线，找圆心和指向圆心的径向。",
+    "方法：只画真实力，再把合力分成径向与切向两部分。",
+    "关键步：径向写与v、r有关的方程，切向判断速率增减并统一单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "在光滑水平桌面上，质量0.50 kg的小球被细线系住，绕固定点做匀速圆周运动，半径40 cm，角速度5.0 rad/s。求小球受到的细线拉力和向心加速度。",
+      "answer": "向心加速度为10 m/s²，细线拉力为5.0 N。",
+      "steps": [
+        "统一单位：m=0.50 kg，r=40 cm=0.40 m，ω=5.0 rad/s。",
+        "竖直方向重力与支持力平衡，水平方向细线拉力提供向心力。",
+        "a向=ω²r=(5.0)²×0.40=10 m/s²。",
+        "F向=ma向=0.50×10=5.0 N，所以细线拉力T=5.0 N。"
+      ],
+      "check": "用 v=ωr=2.0 m/s 复核：v²/r=4.0/0.40=10 m/s²；单位 kg·m/s²=N，数值一致。",
+      "variants": [
+        "若半径改为90 cm、角速度改为2.0 rad/s，其他不变，求拉力和向心加速度（拉力1.8 N，向心加速度3.6 m/s²）。"
+      ],
+      "id": "example_sxp-physics-d3c77e43629c_01"
+    },
+    {
+      "question": "用长50 cm的轻绳拴住质量0.20 kg的小球，在竖直面内做圆周运动。取 g=10 N/kg。小球运动到绳水平、速度竖直向下且大小为4.0 m/s 的位置，求此刻向心加速度、绳的拉力和速度大小的变化趋势。",
+      "answer": "向心加速度为32 m/s²，绳的拉力为6.4 N；重力切向分力与速度同向，速度增大。",
+      "steps": [
+        "统一单位：m=0.20 kg，r=50 cm=0.50 m，v=4.0 m/s，g=10 N/kg。",
+        "此刻半径水平，绳的拉力沿半径指向圆心；重力竖直向下，与速度同向，属于切向力。",
+        "a向=v²/r=(4.0)²/0.50=32 m/s²。",
+        "径向只有绳拉力提供向心力：T=m a向=0.20×32=6.4 N。",
+        "切向重力 mg=0.20×10=2.0 N，与速度同向，故速度大小增大。"
+      ],
+      "check": "径向量纲：m·m²/s²÷m=kg·m/s²=N；重力切向分力2.0 N不进入径向方程。代入T=6.4 N，T/m=32 m/s²=v²/r，吻合。",
+      "variants": [
+        "若小球在该位置改为竖直向上运动且大小仍为4.0 m/s，向心加速度和拉力仍为32 m/s²、6.4 N，但重力切向分力与速度反向，速度减小（a向=32 m/s²，T=6.4 N，速度减小）。"
+      ],
+      "id": "example_sxp-physics-d3c77e43629c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据曲线运动和圆周运动、普通高中教科书·物理必修第二册·第五章 抛体运动与第六章 圆周运动",
+  "id": "sxp-physics-d3c77e43629c",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "第五章 曲线运动 · 第四节 向心力 向心加速度",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:48:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第六章 圆周运动",
+        "section_id": "pep_physics_bx2:2.1",
+        "section_title": "第六章 圆周运动",
+        "pages": [
+          27,
+          47
+        ],
+        "score": 2.355,
+        "quote": "改变，因此，所受合力只改变速度的方向。应该强调的是，向心力并不是像重力、弹力、摩擦力那样作为具有某种性质的力来命名的。它是由某个力或者几个力的合力提供的，是根据力的作用效果命名的。例如，（p.32）生的效果，可以把F分解为两个相互垂直的分力：跟圆周 所受的力相切的分力Ft和指向圆心的分力Fn。Ft与沙袋运动的速度同向，使沙袋的速度越来越大；Fn指向圆心，提供沙袋做圆周运动所需的向心力，改变沙袋速度的方向。思考与讨论当物体做圆周运动的线速度逐渐减小时，物体所受合力的方向与速度方向的夹角是（p.34）3 向心加速度问题…"
+      },
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第五章 抛体运动",
+        "section_id": "pep_physics_bx2:1.1",
+        "section_title": "第五章 抛体运动",
+        "pages": [
+          2,
+          26
+        ],
+        "score": 1.58,
+        "quote": "根据上面的分析，可以得到结论：质点在某一点的速度方向，沿曲线在这一点的切线方向。速度是矢量，既有大小，又有方向。由于曲线运动中速度的方向是变化的，所以曲线运动是变速运动。物体做曲线运动的条件思考与讨论物体如果不受力，将静止或做匀速直线运动。（p.8）那么，你认为物体在什么条件下做曲线运动呢？物体做曲线运动时，由于速度方向时刻改变，物体的加速度一定不为0，因此，物体所受的合力一定不为0。物体受什么样的力才会做曲线运动？下面我们通过实验来研究这个问题。（p.8）生活中也有大量类似的例子。例如，向斜上方抛出的石子，它所受…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：向心力是按效果命名，由某个真实力或几个真实力的合力提供。",
+    "能在题目情境中运用：向心加速度 a向=v²/r=ω²r，方向始终指向圆心。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在光滑水平桌面上，质量0.50 kg的小球被细线系住，绕固定点做匀速圆周运动，半径40 cm，角速度5.0 rad/s。求小球受到的细线拉力和向心加速度。",
+    "response_levels": {
+      "gap": "出现典型错误：把向心力当作额外的一种力画进受力图。（原因：向心力是按效果命名，实际由重力、弹力、摩擦力或它们的合力提供。）",
+      "partial": "能复述部分结论（如：向心力是按效果命名，由某个真实力或几个真实力的合力提供。），但步骤不完整或缺少依据与检查。",
+      "full": "向心加速度为10 m/s²，细线拉力为5.0 N。；并能说明依据：统一单位：m=0.50 kg，r=40 cm=0.40 m，ω=5.0 rad/s。；检查：用 v=ωr=2.0 m/s 复核：v²/r=4.0/0.40=10 m/s²；单位 kg·m/s²=N，数值一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-d3c77e43629c_01",
+        "pattern": "把向心力当作额外的一种力画进受力图。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把向心力当作额外的一种力画进受力图。",
+        "next_move": "先画真实力，再沿半径求指向圆心的合力分量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-d3c77e43629c_02",
+        "pattern": "变速圆周运动直接写合力等于 mv²/r。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：变速圆周运动直接写合力等于 mv²/r。",
+        "next_move": "把合力分解，径向列 F向=mv²/r，切向判断速度大小变化。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-d3c77e43629c_03",
+        "pattern": "认为向心加速度越大，速度一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为向心加速度越大，速度一定越大。",
+        "next_move": "比较时固定半径或固定速度，再看另一个量的变化。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:2.1",
+      "page": 27,
+      "quote": "Fn指向圆心，提供沙袋做圆周运动所需的向心力，改变沙袋速度的方向。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.356
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:2.1",
+      "page": 27,
+      "quote": "它是由某个力或者几个力的合力提供的，是根据力的作用效果命名的。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.5
+    }
+  ]
+}

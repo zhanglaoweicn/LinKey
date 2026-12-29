@@ -1,0 +1,216 @@
+{
+  "title": "焦耳定律：控制变量法与 Q=I²Rt 计算电流热效应",
+  "definition": "电流通过导体产生的热量与电流的二次方、导体电阻和通电时间成正比，即 Q=I²Rt；纯电阻电路中电能全部转化为内能，可用 Q=W 计算。",
+  "key_points": [
+    "焦耳定律 Q=I²Rt 中，I 用安（A）、R 用欧（Ω）、t 用秒（s），Q 用焦（J）。",
+    "热量与电流的二次方成正比：电流变为原来的2倍，同一电阻、同一时间内热量变为4倍。",
+    "探究时用控制变量法：分别改变电流、电阻、通电时间，保持另外两个量不变。",
+    "纯电阻用电器电能全部转化为内能，Q=W=UIt=Pt=U²t/R。",
+    "非纯电阻用电器（如电动机）只能用 Q=I²Rt 求发热，总电能不等于发热量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "从电饭锅、电热丝等用电器切入：电流通过导体发热，提出热量多少与哪些因素有关，并明确可用温度计示数变化间接反映热量。",
+      "visual": "circuit",
+      "id": "step_physics-069_01"
+    },
+    {
+      "step": "控制变量实验",
+      "detail": "设计控制变量实验：同一电阻改变电流；同一电流换不同电阻；同一电阻和电流改变通电时间，记录多组数据。",
+      "visual": "table",
+      "id": "step_physics-069_02"
+    },
+    {
+      "step": "归纳公式",
+      "detail": "分析数据归纳：热量与电流二次方成正比、与电阻成正比、与时间成正比，写成 Q=I²Rt。",
+      "visual": "formula",
+      "id": "step_physics-069_03"
+    },
+    {
+      "step": "单位与量纲",
+      "detail": "强调单位换算与量纲：先把 min 换成 s、mA 换成 A，再代入 Q=I²Rt；1Ω=1V/A，A²·Ω·s 对应 J，结果要写清单位。",
+      "visual": "formula",
+      "id": "step_physics-069_04"
+    },
+    {
+      "step": "纯电阻辨析",
+      "detail": "讨论纯电阻：电能全部转化为内能，故 Q=W=UIt=Pt=U²t/R；非纯电阻只能取 Q=I²Rt，不能把总电能全算成热。",
+      "visual": "flow",
+      "id": "step_physics-069_05"
+    },
+    {
+      "step": "图像表征",
+      "detail": "画 Q-t 图像：同一电阻、同一电流下 Q 随 t 线性增大，图线是过原点的直线；换用更大电流时，同样时间产生的热量更多，图线更陡。",
+      "visual": "motion-graph",
+      "id": "step_physics-069_06"
+    },
+    {
+      "step": "当堂练习",
+      "detail": "先判断电路类型，再统一单位，选公式代入，最后用 Q=W 或量纲核对结果。",
+      "visual": "chart",
+      "id": "step_physics-069_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "电流变为2倍，热量也变为2倍，直接按 Q∝I 计算。",
+      "why": "焦耳定律中热量与电流的二次方成正比，Q∝I²。",
+      "fix": "电流变为2倍时，其他条件不变，热量应变为4倍；先平方再代入。",
+      "id": "mistake_physics-069_01"
+    },
+    {
+      "wrong": "电动机问题中把 UIt 全部当作发热量。",
+      "why": "电动机不是纯电阻，电能同时转化为机械能和内能，UIt 是总电能。",
+      "fix": "求发热只用 Q=I²Rt；只有纯电阻才可 Q=W=UIt。",
+      "id": "mistake_physics-069_02"
+    },
+    {
+      "wrong": "时间用 5min 直接代入 Q=I²Rt，得到单位混乱的结果。",
+      "why": "公式要求 t 用国际单位秒，否则热量单位不是焦。",
+      "fix": "先做 t=5min=300s，再代入并检查单位。",
+      "id": "mistake_physics-069_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看用电器类型：电能是否全部转化为内能？",
+    "纯电阻可用 Q=I²Rt、Q=UIt、Q=U²t/R；非纯电阻求热只用 Q=I²Rt。",
+    "把电流、电阻、时间统一成 A、Ω、s 后代入，并用单位或 Q≤W 核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "某电热丝电阻 R=20Ω，通过的电流 I=2A，通电时间 t=5min，求它产生的热量。（取 g=10N/kg，本题不涉及重力）",
+      "answer": "2.4×10^4 J",
+      "steps": [
+        "t=5min=300s。",
+        "由焦耳定律 Q=I²Rt。",
+        "代入 Q=(2A)²×20Ω×300s=4×20×300 J=24000 J。",
+        "也可先求 U=IR=40V，再用 Q=UIt=40V×2A×300s=24000 J 验算。"
+      ],
+      "check": "量纲：A²·Ω·s=A·V·s=J；Q=24000J=2.4×10^4J，与纯电阻 Q=W 一致。",
+      "variants": [
+        "其他条件不变，电流改为1A，求热量（答案：6000 J）。",
+        "其他条件不变，通电10min，求热量（答案：4.8×10^4 J）。"
+      ],
+      "id": "example_physics-069_01"
+    },
+    {
+      "question": "一台小型电动机接在 U=6V 的电源上，正常工作时电流 I=0.5A，线圈电阻 R=2Ω，工作 t=10s。求线圈产生的热量和电动机消耗的电能。（取 g=10N/kg，本题不涉及重力）",
+      "answer": "Q=5J，W=30J",
+      "steps": [
+        "t=10s 已是国际单位。",
+        "线圈发热只能用焦耳定律：Q=I²Rt=(0.5A)²×2Ω×10s=0.25×2×10=5J。",
+        "消耗电能 W=UIt=6V×0.5A×10s=30J。",
+        "电能中转化为机械能的部分为 W-Q=25J（本题只要求前两问）。"
+      ],
+      "check": "Q=5J<W=30J，说明电动机不是纯电阻，不能把30J全算成热；量纲 A²·Ω·s=J，V·A·s=J。",
+      "variants": [
+        "若电动机被卡住不转，U=6V、R=2Ω，求10s内线圈发热（答案：180J）。",
+        "若正常工作时通电20s，求线圈发热（答案：10J）。"
+      ],
+      "id": "example_physics-069_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "circuit",
+    "formula",
+    "table",
+    "flow",
+    "chart"
+  ],
+  "source": "自写讲义；依据《义务教育物理课程标准（2022年版）》“电功和电功率”条目、人教版九年级全一册第十八章《电功率》目录",
+  "id": "physics-069",
+  "subject": "physics",
+  "grade": "九年级上",
+  "chapter": "电功率",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：焦耳定律 Q=I²Rt 中，I 用安（A）、R 用欧（Ω）、t 用秒（s），Q 用焦（J）。",
+    "能在题目情境中运用：热量与电流的二次方成正比：电流变为原来的2倍，同一电阻、同一时间内热量变为4倍。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某电热丝电阻 R=20Ω，通过的电流 I=2A，通电时间 t=5min，求它产生的热量。（取 g=10N/kg，本题不涉及重力）",
+    "response_levels": {
+      "gap": "出现典型错误：电流变为2倍，热量也变为2倍，直接按 Q∝I 计算。（原因：焦耳定律中热量与电流的二次方成正比，Q∝I²。）",
+      "partial": "能复述部分结论（如：焦耳定律 Q=I²Rt 中，I 用安（A）、R 用欧（Ω）、t 用秒（s），Q 用焦（J）。），但步骤不完整或缺少依据与检查。",
+      "full": "2.4×10^4 J；并能说明依据：t=5min=300s。；检查：量纲：A²·Ω·s=A·V·s=J；Q=24000J=2.4×10^4J，与纯电阻 Q=W 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-069_01",
+        "pattern": "电流变为2倍，热量也变为2倍，直接按 Q∝I 计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电流变为2倍，热量也变为2倍，直接按 Q∝I 计算。",
+        "next_move": "电流变为2倍时，其他条件不变，热量应变为4倍；先平方再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-069_02",
+        "pattern": "电动机问题中把 UIt 全部当作发热量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电动机问题中把 UIt 全部当作发热量。",
+        "next_move": "求发热只用 Q=I²Rt；只有纯电阻才可 Q=W=UIt。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-069_03",
+        "pattern": "时间用 5min 直接代入 Q=I²Rt，得到单位混乱的结果。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：时间用 5min 直接代入 Q=I²Rt，得到单位混乱的结果。",
+        "next_move": "先做 t=5min=300s，再代入并检查单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.4",
+      "page": 110,
+      "quote": "5. 焦耳定律电流通过导体产生的热量跟电流的二次方成正比，跟导体的电阻成正比，跟通电时",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.437
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.4",
+      "page": 110,
+      "quote": "5. 焦耳定律电流通过导体产生的热量跟电流的二次方成正比，跟导体的电阻成正比，跟通电时",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.312
+    }
+  ]
+}

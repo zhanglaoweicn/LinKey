@@ -1,0 +1,195 @@
+{
+  "title": "配制溶液的用量计算：三步锁定盐与水",
+  "definition": "配制一定溶质质量分数的溶液时，先用质量分数公式求溶质质量，再由总量扣出溶剂质量并按水密度换算成量取体积。",
+  "key_points": [
+    "质量分数关系：w=m溶质/m溶液×100%，变形m溶质=m溶液×w。",
+    "水质量=m溶液-m溶质；水密度近似1 g/mL时，体积数值约等于水克数。",
+    "题中有已称取或已有溶质时，先算目标溶质质量，再求需要补加的差值。",
+    "稀释只加水：m前×w前=m后×w后，加水质量=m后-m前。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定位",
+      "detail": "先圈出目标溶液质量和质量分数，再判断题型：由固体直接配制，还是把已有溶液加水稀释。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-846249f0d15d_01"
+    },
+    {
+      "step": "写准关系",
+      "detail": "写出w=m溶质/m溶液×100%，提醒分母是溶液总质量；NaCl是溶质，水是溶剂。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-846249f0d15d_02"
+    },
+    {
+      "step": "求盐量",
+      "detail": "直接配制时算m(NaCl)=m(溶液)×w；若已称取一部分，再用目标盐量减已有盐量。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-846249f0d15d_03"
+    },
+    {
+      "step": "求水量",
+      "detail": "用m(H₂O)=m(溶液)-m(NaCl)求水质量；水密度按1 g/mL计，换算成量筒量取体积。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-846249f0d15d_04"
+    },
+    {
+      "step": "回代核对",
+      "detail": "回代检查：盐量与水量的和应等于目标溶液质量，盐量除以溶液质量应等于目标质量分数。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-846249f0d15d_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把质量分数当成“盐占水”的比例，用水的质量乘质量分数求盐。",
+      "why": "质量分数的分母是溶液总质量，水只是溶剂质量。",
+      "fix": "先写w=m(NaCl)/m(溶液)×100%，再用m(溶液)作乘数。",
+      "id": "mistake_sxp-chemistry-846249f0d15d_01"
+    },
+    {
+      "wrong": "算出50 g 16%溶液需8 g盐后，仍量取50 mL水。",
+      "why": "50 g是溶液总质量，已经包含盐的质量，水不能仍按50 g算。",
+      "fix": "用m(水)=m(溶液)-m(NaCl)，再换成水的体积。",
+      "id": "mistake_sxp-chemistry-846249f0d15d_02"
+    },
+    {
+      "wrong": "稀释时认为溶质质量也随加水增加。",
+      "why": "加水只增加溶剂，原溶液中的NaCl质量不变。",
+      "fix": "用加水前NaCl质量等于加水后NaCl质量建立等量关系。",
+      "id": "mistake_sxp-chemistry-846249f0d15d_03"
+    }
+  ],
+  "hints_ladder": [
+    "先辨认题目给的是溶液总质量、溶质质量，还是加水前后的两套质量。",
+    "把溶质、溶剂、溶液排成一条关系链，质量分数只连接溶质与溶液。",
+    "直接配制按“先盐后水”推进；稀释题抓盐不变，最后用总量和分数双重核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "实验室要配制50 g溶质质量分数为16%的NaCl溶液，需称取NaCl多少克？需量取水约多少毫升？（水的密度按1 g/mL计）",
+      "answer": "称取NaCl 8 g；量取水42 mL。",
+      "steps": [
+        "目标溶液质量为50 g，质量分数为16%。",
+        "m(NaCl)=50 g×16%=8 g。",
+        "m(H₂O)=50 g-8 g=42 g。",
+        "ρ(H₂O)≈1 g/mL，所以V(H₂O)=42 g÷1 g/mL=42 mL。"
+      ],
+      "check": "8 g+42 g=50 g；8÷50×100%=16%；质量单位为g，水体积单位为mL。",
+      "variants": [
+        "配制50 g 12%的NaCl溶液，需NaCl多少克、水多少毫升？（6 g；44 mL）",
+        "配制75 g 8%的NaCl溶液，需NaCl多少克、水多少毫升？（6 g；69 mL）"
+      ],
+      "id": "example_sxp-chemistry-846249f0d15d_01"
+    },
+    {
+      "question": "要配制200 g溶质质量分数为10%的NaCl溶液，已称取NaCl 15 g，还需称取NaCl多少克？需量取水约多少毫升？",
+      "answer": "还需称取NaCl 5 g；量取水180 mL。",
+      "steps": [
+        "目标NaCl质量=200 g×10%=20 g。",
+        "已有NaCl 15 g，还需20 g-15 g=5 g。",
+        "水质量=200 g-20 g=180 g。",
+        "按水密度1 g/mL计，水体积=180 g÷1 g/mL=180 mL。"
+      ],
+      "check": "实际NaCl总量15 g+5 g=20 g；20÷200×100%=10%；20 g+180 g=200 g，量纲一致。",
+      "variants": [
+        "配制200 g 15%的NaCl溶液，已有NaCl 20 g，还需NaCl多少克、水多少毫升？（10 g；170 mL）",
+        "配制100 g 8%的NaCl溶液，已有NaCl 6 g，还需NaCl多少克、水多少毫升？（2 g；92 mL）"
+      ],
+      "id": "example_sxp-chemistry-846249f0d15d_02"
+    },
+    {
+      "question": "现有50 g溶质质量分数为20%的NaCl溶液，要加水配成100 g 10%的NaCl溶液，需加水多少克？约多少毫升？",
+      "answer": "需加水50 g，约50 mL。",
+      "steps": [
+        "加水前NaCl质量=50 g×20%=10 g。",
+        "稀释后应为100 g×10%=10 g，说明加水不改变NaCl质量。",
+        "需加水质量=100 g-50 g=50 g。",
+        "水的密度按1 g/mL计，体积=50 g÷1 g/mL=50 mL。"
+      ],
+      "check": "10÷100×100%=10%；50 g+50 g=100 g；质量增加来自水，单位核对无误。",
+      "variants": [
+        "把80 g 25%的NaCl溶液稀释成200 g 10%，需加水多少克？（120 g）",
+        "把40 g 15%的NaCl溶液稀释成60 g 10%，需加水多少克？（20 g）"
+      ],
+      "id": "example_sxp-chemistry-846249f0d15d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据溶质质量分数的简单计算、九年级上册溶液与溶液配制目录",
+  "id": "sxp-chemistry-846249f0d15d",
+  "subject": "chemistry",
+  "grade": "九年级上",
+  "chapter": "学生实验 · 一定溶质质量分数的氯化钠溶液的配制",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 13:40:14",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：质量分数关系：w=m溶质/m溶液×100%，变形m溶质=m溶液×w。",
+    "能在题目情境中运用：水质量=m溶液-m溶质；水密度近似1 g/mL时，体积数值约等于水克数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "实验室要配制50 g溶质质量分数为16%的NaCl溶液，需称取NaCl多少克？需量取水约多少毫升？（水的密度按1 g/mL计）",
+    "response_levels": {
+      "gap": "出现典型错误：把质量分数当成“盐占水”的比例，用水的质量乘质量分数求盐。（原因：质量分数的分母是溶液总质量，水只是溶剂质量。）",
+      "partial": "能复述部分结论（如：质量分数关系：w=m溶质/m溶液×100%，变形m溶质=m溶液×w。），但步骤不完整或缺少依据与检查。",
+      "full": "称取NaCl 8 g；量取水42 mL。；并能说明依据：目标溶液质量为50 g，质量分数为16%。；检查：8 g+42 g=50 g；8÷50×100%=16%；质量单位为g，水体积单位为mL。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-846249f0d15d_01",
+        "pattern": "把质量分数当成“盐占水”的比例，用水的质量乘质量分数求盐。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把质量分数当成“盐占水”的比例，用水的质量乘质量分数求盐。",
+        "next_move": "先写w=m(NaCl)/m(溶液)×100%，再用m(溶液)作乘数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-846249f0d15d_02",
+        "pattern": "算出50 g 16%溶液需8 g盐后，仍量取50 mL水。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出50 g 16%溶液需8 g盐后，仍量取50 mL水。",
+        "next_move": "用m(水)=m(溶液)-m(NaCl)，再换成水的体积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-846249f0d15d_03",
+        "pattern": "稀释时认为溶质质量也随加水增加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：稀释时认为溶质质量也随加水增加。",
+        "next_move": "用加水前NaCl质量等于加水后NaCl质量建立等量关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "title": "完全平方公式及其应用：识别结构、准确展开与整体求值",
+  "definition": "完全平方公式把同一个二项式与自身相乘，写成两项各自平方与它们乘积二倍的和或差，常用于展开、化简和求值。",
+  "key_points": [
+    "先找两个项 a、b，再判断括号中是和还是差。",
+    "展开时两个平方项为正，中间项是 2ab 或 -2ab。",
+    "反向识别要先看首末项能否作平方，再核对中间项。",
+    "整体代入时把已知和、差、积当作一个量使用。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：识别结构",
+      "detail": "先让学生圈出括号内的两项，把式子统一看成某个二项式乘自己，并记录中间符号是加还是减。",
+      "visual": "flow",
+      "id": "step_sxp-math-69236c9c4366_01"
+    },
+    {
+      "step": "步骤2：推导公式",
+      "detail": "用分配律展开 (a+b)(a+b)，得到 a²+ab+ab+b²，再合并同类项；把 b 换成 -b，可得到差的展开式。",
+      "visual": "formula",
+      "id": "step_sxp-math-69236c9c4366_02"
+    },
+    {
+      "step": "步骤3：对比记忆",
+      "detail": "把两条公式并排观察：两端是两项各自平方，中间是两项乘积的二倍；加号式子中间加，减号式子中间减。",
+      "visual": "table",
+      "id": "step_sxp-math-69236c9c4366_03"
+    },
+    {
+      "step": "步骤4：正向展开",
+      "detail": "展开 (3x-2y)² 这类题时，先整体确定 3x 与 2y，再算平方项和二倍积，避免漏乘系数或负号。",
+      "visual": "formula",
+      "id": "step_sxp-math-69236c9c4366_04"
+    },
+    {
+      "step": "步骤5：逆向求值",
+      "detail": "遇到已知 p+q、pq 求 p²+q²，先把目标式改写成和式与乘积的组合，再整体代入，最后回看符号与倍数。",
+      "visual": "flow",
+      "id": "step_sxp-math-69236c9c4366_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "(x+3)²=x²+9",
+      "why": "把平方直接分给两项，少了 x 与 3 相乘形成的两项。",
+      "fix": "先写成 (x+3)(x+3)，中间项按 2·x·3 计算。",
+      "id": "mistake_sxp-math-69236c9c4366_01"
+    },
+    {
+      "wrong": "(2a-b)²=4a²+b²-2ab",
+      "why": "中间项只算了一次首尾积，没有乘 2。",
+      "fix": "把 2a 作为一个整体，中间项为 -2·(2a)·b=-4ab。",
+      "id": "mistake_sxp-math-69236c9c4366_02"
+    },
+    {
+      "wrong": "(m-5)²=m²-10m-25",
+      "why": "把末项的符号写错，误认为减号会让末项为负。",
+      "fix": "末项为 (-5)²=25，正确展开为 m²-10m+25。",
+      "id": "mistake_sxp-math-69236c9c4366_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先判断题目是正向展开、简便计算，还是利用已知和差与乘积求值。",
+    "方法提示：把括号中两项分别记作 a、b，先列出 a²、b² 和 2ab 三个部分。",
+    "关键步提示：代入时要让 a、b 带着原来的系数和符号进入 2ab，最后只合并同类项。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算 (3x-2y)²。",
+      "answer": "9x²-12xy+4y²",
+      "steps": [
+        "把 3x 看作 a，把 2y 看作 b，括号中是差。",
+        "平方项：a²=(3x)²=9x²，b²=(2y)²=4y²。",
+        "交叉项：2ab=2·(3x)·(2y)=12xy，差公式取负。",
+        "合并得到 9x²-12xy+4y²。"
+      ],
+      "check": "用分配律复核：(3x-2y)(3x-2y)=9x²-6xy-6xy+4y²=9x²-12xy+4y²，与答案一致。",
+      "variants": "变式：(3x+2y)²（9x²+12xy+4y²）；(2x-3y)²（4x²-12xy+9y²）。",
+      "id": "example_sxp-math-69236c9c4366_01"
+    },
+    {
+      "question": "已知 p+q=7，pq=10，求 p²+q²。",
+      "answer": "29",
+      "steps": [
+        "和公式给出 (p+q)²=p²+2pq+q²。",
+        "把目标式改写：p²+q²=(p+q)²-2pq。",
+        "代入 p+q=7、pq=10，得 7²-2×10=49-20=29。"
+      ],
+      "check": "验算：取符合条件的一组值 2、5，2+5=7，2×5=10，且 2²+5²=4+25=29，与结果一致。",
+      "variants": "变式：若 p+q=9，pq=14，求 p²+q²（53）；若 p-q=4，pq=5，求 p²+q²（26）。",
+      "id": "example_sxp-math-69236c9c4366_02"
+    },
+    {
+      "question": "用完全平方公式计算 103²。",
+      "answer": "10609",
+      "steps": [
+        "把 103 拆成 100+3。",
+        "套用和公式：103²=(100+3)²=100²+2·100·3+3²。",
+        "逐项计算：10000+600+9=10609。"
+      ],
+      "check": "直接乘核对：103×103=103×100+103×3=10300+309=10609，与答案一致。",
+      "variants": "变式：97²（9409）；1002²（1004004）。",
+      "id": "example_sxp-math-69236c9c4366_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据<整式运算与乘法公式>、<七年级下册数学目录>",
+  "id": "sxp-math-69236c9c4366",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第1章 整式的乘法 · 1.2 乘法公式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:18:38",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找两个项 a、b，再判断括号中是和还是差。",
+    "能在题目情境中运用：展开时两个平方项为正，中间项是 2ab 或 -2ab。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算 (3x-2y)²。",
+    "response_levels": {
+      "gap": "出现典型错误：(x+3)²=x²+9（原因：把平方直接分给两项，少了 x 与 3 相乘形成的两项。）",
+      "partial": "能复述部分结论（如：先找两个项 a、b，再判断括号中是和还是差。），但步骤不完整或缺少依据与检查。",
+      "full": "9x²-12xy+4y²；并能说明依据：把 3x 看作 a，把 2y 看作 b，括号中是差。；检查：用分配律复核：(3x-2y)(3x-2y)=9x²-6xy-6xy+4y²=9x²-12xy+4y²，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-69236c9c4366_01",
+        "pattern": "(x+3)²=x²+9",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(x+3)²=x²+9",
+        "next_move": "先写成 (x+3)(x+3)，中间项按 2·x·3 计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-69236c9c4366_02",
+        "pattern": "(2a-b)²=4a²+b²-2ab",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(2a-b)²=4a²+b²-2ab",
+        "next_move": "把 2a 作为一个整体，中间项为 -2·(2a)·b=-4ab。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-69236c9c4366_03",
+        "pattern": "(m-5)²=m²-10m-25",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(m-5)²=m²-10m-25",
+        "next_move": "末项为 (-5)²=25，正确展开为 m²-10m+25。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

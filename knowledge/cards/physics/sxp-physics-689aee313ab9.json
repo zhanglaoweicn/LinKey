@@ -1,0 +1,191 @@
+{
+  "title": "斜面、螺旋的省力原理（拓展阅读）：用功相等看长路程换小力",
+  "definition": "斜面和螺旋都把较小的力作用在较长路程上，在忽略摩擦时输入功等于克服重力做的功，所以能省力但不省功。",
+  "key_points": [
+    "理想斜面满足Fs=Gh，所以F=Gh/s。",
+    "斜面越长越缓，所需力越小，但移动路程越长。",
+    "有摩擦时还要克服摩擦做功，输入功大于Gh。",
+    "螺旋可看成绕圆柱的斜面，一圈上升一个螺距。",
+    "螺距越小、施力半径越大，理想用力越小。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "同一箱重物要送到同一高度，直接提很费力；改用长斜面，感觉更省力。提出疑问：省下的力会不会把功也省掉？",
+      "visual": "illustration",
+      "id": "step_sxp-physics-689aee313ab9_01"
+    },
+    {
+      "step": "画受力图",
+      "detail": "在斜面上画重力、支持力、沿斜面的推力；若表面粗糙，再画摩擦力。先研究光滑且匀速上移的理想情况。",
+      "visual": "forces",
+      "id": "step_sxp-physics-689aee313ab9_02"
+    },
+    {
+      "step": "建立功关系",
+      "detail": "把物体从底端到顶端看作同一过程：推力沿斜面移动s，重物升高h。理想时推力做功只用来克服重力做功。",
+      "visual": "formula",
+      "id": "step_sxp-physics-689aee313ab9_03"
+    },
+    {
+      "step": "比较省力",
+      "detail": "由功的关系比较不同斜面：高度相同，斜面越长，s越大，分摊到每段路程上的力越小，但总功不变。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-689aee313ab9_04"
+    },
+    {
+      "step": "加入摩擦",
+      "detail": "加入摩擦后，推力还要克服摩擦做额外功，因此实际推力比理想值大；这说明省力并不等于省功。",
+      "visual": "forces",
+      "id": "step_sxp-physics-689aee313ab9_05"
+    },
+    {
+      "step": "迁移到螺旋",
+      "detail": "把一圈螺纹沿圆柱侧面展开，得到一条斜面：转一圈，手走约一周圆周，重物只上升一个螺距。",
+      "visual": "flow",
+      "id": "step_sxp-physics-689aee313ab9_06"
+    },
+    {
+      "step": "归纳方法",
+      "detail": "归纳解题顺序：先统一单位，再找升高h和沿力移动s，最后按是否忽略摩擦选择功相等或功更大。",
+      "visual": "table",
+      "id": "step_sxp-physics-689aee313ab9_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "斜面越长越省力，所以做的功也越少。",
+      "why": "把力的大小与功的多少混为一谈，忽略了路程同时变长。",
+      "fix": "用同一个上升过程核对：理想时Fs=Gh，s变大时F变小，乘积不变。",
+      "id": "mistake_sxp-physics-689aee313ab9_01"
+    },
+    {
+      "wrong": "物体在斜面上匀速，所以推力等于物重。",
+      "why": "把竖直提升的条件套到斜面，没有考虑斜面方向和高度差。",
+      "fix": "画受力图，只用竖直升高h算克服重力做功，再除以斜面长s。",
+      "id": "mistake_sxp-physics-689aee313ab9_02"
+    },
+    {
+      "wrong": "螺距越大越省力。",
+      "why": "只看转一圈升得高，没比较一圈手要走的路程相同这一条件。",
+      "fix": "一圈路程一定时，螺距越小，升高越少，理想用力越小。",
+      "id": "mistake_sxp-physics-689aee313ab9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找两个距离——物体升高多少，施力点沿力的方向移动多远。",
+    "方法：画受力图，判断是否有摩擦；没有额外功时，可比较输入功和克服重力做功。",
+    "关键步：把斜面长与高度配成同一过程；遇到螺旋，先把一圈螺纹展开成斜面再看。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明把质量20 kg的箱子沿长3.0 m、高0.60 m的光滑斜面匀速推到顶端，推力沿斜面方向，取g=10N/kg。求推力大小和推力做的功。",
+      "answer": "推力为40 N，推力做功为120 J。",
+      "steps": [
+        "统一单位：m=20 kg，s=3.0 m，h=0.60 m，g=10 N/kg；箱重G=mg=20×10=200 N。",
+        "光滑斜面且匀速，理想输入功只用于克服重力：克服重力做功=200×0.60=120 J。",
+        "推力做功W=Fs=120 J，所以F=120÷3.0=40 N。"
+      ],
+      "check": "核对：40 N×3.0 m=120 J，200 N×0.60 m=120 J；N·m=J，量纲正确。",
+      "variants": [
+        "若斜面长改为4.0 m、高仍为0.60 m，其他条件不变，推力为多少？（30 N）",
+        "若质量改为30 kg、斜面仍长3.0 m、高0.60 m，其他条件不变，推力为多少？（60 N）"
+      ],
+      "id": "example_sxp-physics-689aee313ab9_01"
+    },
+    {
+      "question": "用螺旋千斤顶提升质量100 kg的重物，手柄转动半径R=0.20 m，螺距p=0.50 cm，沿圆周方向施力。不计摩擦，取g=10N/kg，π取3.14。求转一圈所需的手的推力。",
+      "answer": "约4.0 N。",
+      "steps": [
+        "统一单位：m=100 kg，R=0.20 m，p=0.50 cm=0.0050 m，g=10 N/kg；G=mg=1000 N。",
+        "转一圈时，手沿圆周移动s=2πR=2×3.14×0.20=1.256 m，重物升高h=p=0.0050 m。",
+        "不计摩擦，Fs=Gh，所以F=1000×0.0050÷1.256≈3.98 N，约4.0 N。"
+      ],
+      "check": "核对：4.0 N×1.256 m≈5.0 J，1000 N×0.0050 m=5.0 J；cm已换成m，单位N·m=J。",
+      "variants": [
+        "若螺距改为1.0 cm，其他条件不变，沿圆周方向的推力约为多少？（约8.0 N）",
+        "若手柄转动半径改为0.40 m，其他条件不变，沿圆周方向的推力约为多少？（约2.0 N）"
+      ],
+      "id": "example_sxp-physics-689aee313ab9_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据<简单机械与功的应用>、<八年级下册第九章机械和功>",
+  "id": "sxp-physics-689aee313ab9",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第九章 机械和功 · 第五节 探究使用机械是否省功",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 04:57:31",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：理想斜面满足Fs=Gh，所以F=Gh/s。",
+    "能在题目情境中运用：斜面越长越缓，所需力越小，但移动路程越长。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明把质量20 kg的箱子沿长3.0 m、高0.60 m的光滑斜面匀速推到顶端，推力沿斜面方向，取g=10N/kg。求推力大小和推力做的功。",
+    "response_levels": {
+      "gap": "出现典型错误：斜面越长越省力，所以做的功也越少。（原因：把力的大小与功的多少混为一谈，忽略了路程同时变长。）",
+      "partial": "能复述部分结论（如：理想斜面满足Fs=Gh，所以F=Gh/s。），但步骤不完整或缺少依据与检查。",
+      "full": "推力为40 N，推力做功为120 J。；并能说明依据：统一单位：m=20 kg，s=3.0 m，h=0.60 m，g=10 N/kg；箱重G=mg=20×10=200 N。；检查：核对：40 N×3.0 m=120 J，200 N×0.60 m=120 J；N·m=J，量纲正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-689aee313ab9_01",
+        "pattern": "斜面越长越省力，所以做的功也越少。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：斜面越长越省力，所以做的功也越少。",
+        "next_move": "用同一个上升过程核对：理想时Fs=Gh，s变大时F变小，乘积不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-689aee313ab9_02",
+        "pattern": "物体在斜面上匀速，所以推力等于物重。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：物体在斜面上匀速，所以推力等于物重。",
+        "next_move": "画受力图，只用竖直升高h算克服重力做功，再除以斜面长s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-689aee313ab9_03",
+        "pattern": "螺距越大越省力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：螺距越大越省力。",
+        "next_move": "一圈路程一定时，螺距越小，升高越少，理想用力越小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

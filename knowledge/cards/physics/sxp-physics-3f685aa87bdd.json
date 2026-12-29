@@ -1,0 +1,216 @@
+{
+  "title": "地波、天波、空间波及电离层传播：按路径判传播、按频率选方式",
+  "definition": "电磁波离开发射端后，可沿地表绕射传播、经高空电离层折返传播，或在可视直线范围内空间传播；实际路径由频率、波长、地形和通信距离共同决定。",
+  "key_points": [
+    "地波沿地表传播，绕射较强，适合长波、中波近距离通信。",
+    "天波靠电离层反射或折返，可越过地平线实现远距离通信。",
+    "空间波近似直线传播，常用于超短波、微波和视距通信。",
+    "电离层对频率有选择：过高频不易折返，低频更易被吸收。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：建立路径分类",
+      "detail": "先问三件事：电磁波从哪条路走、途中遇到什么、能否到达接收端。把答案按“地波—天波—空间波”分支记录，后面判断就会稳定。",
+      "visual": "flow",
+      "id": "step_sxp-physics-3f685aa87bdd_01"
+    },
+    {
+      "step": "步骤2：认识地波",
+      "detail": "地波贴着地面绕射，长波、中波更容易绕过障碍；但地面会吸收能量，频率越高、地表条件越差，可传距离越短。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-3f685aa87bdd_02"
+    },
+    {
+      "step": "步骤3：认识天波与电离层",
+      "detail": "电离层由高空带电粒子组成，电子密度随高度变化。短波斜射入其中会逐渐弯回地面，这常被称为天波传播。",
+      "visual": "ray",
+      "id": "step_sxp-physics-3f685aa87bdd_03"
+    },
+    {
+      "step": "步骤4：认识空间波",
+      "detail": "空间波主要在发射、接收天线之间近似直线前进。遇到地球曲率或高楼遮挡时，需要架高天线或设置中继。",
+      "visual": "ray",
+      "id": "step_sxp-physics-3f685aa87bdd_04"
+    },
+    {
+      "step": "步骤5：用图像归纳频率规律",
+      "detail": "画频率—传播方式示意图：低频偏绕射，短波可借电离层，微波多走直线。注意这只是选择规律，实际还看地形、功率和接收条件。",
+      "visual": "plot",
+      "id": "step_sxp-physics-3f685aa87bdd_05"
+    },
+    {
+      "step": "步骤6：形成解题流程",
+      "detail": "做题按四步：换算频率或波长、确定波段、结合距离和遮挡判断路径、最后检查能量损耗与接收条件是否一致。",
+      "visual": "flow",
+      "id": "step_sxp-physics-3f685aa87bdd_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把天波理解成在云层上反射。",
+      "why": "电离层是高空带电粒子层，折返主要由电子密度变化造成，不是普通云层反射。",
+      "fix": "画地面—电离层—接收端的射线，标出折返区域。",
+      "id": "mistake_sxp-physics-3f685aa87bdd_01"
+    },
+    {
+      "wrong": "看到远距离通信就一律选天波。",
+      "why": "超短波、微波常走空间波，可借助架高天线或中继；路径要看频率和条件。",
+      "fix": "先按频率分波段，再判断是否超过视距、是否需要中继。",
+      "id": "mistake_sxp-physics-3f685aa87bdd_02"
+    },
+    {
+      "wrong": "把地波说成完全不衰减。",
+      "why": "地表会消耗电磁波能量，频率、地形、海陆差异都会影响传播距离。",
+      "fix": "表述为“沿地表绕射传播，同时受到地面吸收”。",
+      "id": "mistake_sxp-physics-3f685aa87bdd_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题目给的是频率、波长、距离，还是传播路径图，确定要判断的是路径还是接收条件。",
+    "方法：把频率转成波段，再联想绕射能力、电离层作用、视距限制这三条线索。",
+    "关键步：在图中标出地表、电离层和接收点，比较直线路径与折返路径谁更符合题意，再下结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "某广播发射机工作频率为 1.2 MHz。取真空中电磁波速度 c=3.0×10^8 m/s，求它对应的波长，并说明这种波在地面通信中常见的传播方式。",
+      "answer": "波长为 250 m；属中波范围，常见传播为沿地面的地波，也可在合适条件下由电离层折返形成天波。",
+      "steps": [
+        "统一单位：1.2 MHz=1.2×10^6 Hz；c=3.0×10^8 m/s。",
+        "用 c=λf：λ=c/f=3.0×10^8÷(1.2×10^6)=250 m。",
+        "250 m 落在中波范围，因此按中波特点判断传播路径。"
+      ],
+      "check": "反算 f=c/λ=3.0×10^8÷250=1.2×10^6 Hz=1.2 MHz；波长单位为 m，数值自洽。",
+      "variants": [
+        "若频率改为 0.6 MHz，波长是多少？（约 500 m）",
+        "若只覆盖附近城市并沿地表传播，优先选哪种方式？（地波）"
+      ],
+      "id": "example_sxp-physics-3f685aa87bdd_01"
+    },
+    {
+      "question": "某超短波对讲设备频率为 120 MHz，取 c=3.0×10^8 m/s。求它的波长；若两站相距较远且中间无中继、又不在视距内，说明它为何一般不能靠地波或天波可靠通信，应优先采用哪种传播思路？",
+      "answer": "波长为 2.5 m；超短波绕射能力弱，通常不靠电离层折返，远距离且无中继时接收不可靠，宜采用空间波并保证视距或设置中继。",
+      "steps": [
+        "统一单位：120 MHz=1.2×10^8 Hz；c=3.0×10^8 m/s。",
+        "用 c=λf：λ=c/f=3.0×10^8÷(1.2×10^8)=2.5 m。",
+        "波长较短，地波绕射能力弱；超短波通常不依赖电离层折返。",
+        "若地球曲率或障碍物遮挡使两站不在视距内，应架高天线或设置中继。"
+      ],
+      "check": "反算 f=c/λ=3.0×10^8÷2.5=1.2×10^8 Hz=120 MHz；Hz、m、m/s 使用一致。",
+      "variants": [
+        "若频率改为 60 MHz，波长是多少？（5 m）",
+        "若两站能彼此看见且无遮挡，主要传播思路是什么？（空间波视距传播）"
+      ],
+      "id": "example_sxp-physics-3f685aa87bdd_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "ray",
+    "plot"
+  ],
+  "source": "自写讲义；依据电磁波的传播和接收、普通高中教科书物理选择性必修第二册电磁振荡与电磁波",
+  "id": "sxp-physics-3f685aa87bdd",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第八章 电磁振荡与电磁波 · 第三节 电磁波的传播和接收",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:52:38",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第四章 电磁振荡与电磁波",
+        "section_id": "pep_physics_xb2:4.1",
+        "section_title": "第四章 电磁振荡与电磁波",
+        "pages": [
+          75,
+          94
+        ],
+        "score": 1.474,
+        "quote": "波段 波长/m 频率/MHz 传播方式 主要用途长波 30 000 ～3 000 0.01 ～0.1 地波广播、导航中波 3 000 ～200 0.1 ～1.5 地波和天波_______________________① 描述电磁波谱的不同区段时，可以用波长，也可以用频率。（p.88）对于无线电波，特别是微波以外的无线电波，习惯上用频率；对于其他电磁波，习惯上用波长。（p.88）目前已知的文明星球只有一个 —— 地球。生活星人的电报的内容在地球上的人们应该更加爱护自己的地球母亲。练习与应用1. 我们根据什么说电磁波…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：地波沿地表传播，绕射较强，适合长波、中波近距离通信。",
+    "能在题目情境中运用：天波靠电离层反射或折返，可越过地平线实现远距离通信。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某广播发射机工作频率为 1.2 MHz。取真空中电磁波速度 c=3.0×10^8 m/s，求它对应的波长，并说明这种波在地面通信中常见的传播方式。",
+    "response_levels": {
+      "gap": "出现典型错误：把天波理解成在云层上反射。（原因：电离层是高空带电粒子层，折返主要由电子密度变化造成，不是普通云层反射。）",
+      "partial": "能复述部分结论（如：地波沿地表传播，绕射较强，适合长波、中波近距离通信。），但步骤不完整或缺少依据与检查。",
+      "full": "波长为 250 m；属中波范围，常见传播为沿地面的地波，也可在合适条件下由电离层折返形成天波。；并能说明依据：统一单位：1.2 MHz=1.2×10^6 Hz；c=3.0×10^8 m/s。；检查：反算 f=c/λ=3.0×10^8÷250=1.2×10^6 Hz=1.2 MHz；波长单位为 m，数值自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-3f685aa87bdd_01",
+        "pattern": "把天波理解成在云层上反射。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把天波理解成在云层上反射。",
+        "next_move": "画地面—电离层—接收端的射线，标出折返区域。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-3f685aa87bdd_02",
+        "pattern": "看到远距离通信就一律选天波。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到远距离通信就一律选天波。",
+        "next_move": "先按频率分波段，再判断是否超过视距、是否需要中继。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-3f685aa87bdd_03",
+        "pattern": "把地波说成完全不衰减。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把地波说成完全不衰减。",
+        "next_move": "表述为“沿地表绕射传播，同时受到地面吸收”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:4.1",
+      "page": 75,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第四章 电磁振荡与电磁波",
+      "section_title": "第四章 电磁振荡与电磁波",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.474,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "title": "电容器的充放电与电容：用Q-U关系看充放电",
+  "definition": "电容器由两片绝缘相对的导体构成，充电时两板获得等量异号电荷，放电时经外电路电荷回流中和，C=Q/U表示单位电压下可蓄积的电荷量。",
+  "key_points": [
+    "充电接电源：两板带等量异号电荷，电压升高，电流逐渐减小。",
+    "充电稳定后：两端电压等于电源电压，回路中不再有持续电流。",
+    "放电需闭合外电路：电压、电流逐渐减小，储存在板间的能量释放给外电路。",
+    "电容定义C=Q/U，单位F；1 F=1 C/V，μF、pF先换为F。",
+    "同形电容器：正对面积越大、板距越小或插入介质，电容越大。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识电容器结构",
+      "detail": "把电容器画成两片相对的金属板，中间是绝缘层；强调两板彼此不导通，电源只负责把电荷分开。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-c8a9bcbdc322_01"
+    },
+    {
+      "step": "分析充电过程",
+      "detail": "接通电源后，一板缺电子带正电，另一板多电子带负电；电流表偏转逐渐变小，电压表示数逐渐增大。",
+      "visual": "flow",
+      "id": "step_sxp-physics-c8a9bcbdc322_02"
+    },
+    {
+      "step": "画出板间电场",
+      "detail": "在两板间画由正板指向负板的电场方向箭头，表示充电后板间存在电场；充好电时外电路无持续电流。",
+      "visual": "ray",
+      "id": "step_sxp-physics-c8a9bcbdc322_03"
+    },
+    {
+      "step": "分析放电过程",
+      "detail": "断开电源并接通外电路，多余电子经外电路回到正极板，正负电荷逐渐中和；电压降低，电流由大到小直到为零。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-c8a9bcbdc322_04"
+    },
+    {
+      "step": "建立电容概念",
+      "detail": "比较不同电容器时，用Q与U的比值描述蓄电本领；写成C=Q/U，单位换算到F后再代入，不能把C看成随Q、U任意改变的量。",
+      "visual": "formula",
+      "id": "step_sxp-physics-c8a9bcbdc322_05"
+    },
+    {
+      "step": "归纳解题路径",
+      "detail": "问电荷量用Q=CU，问电压用U=Q/C；先判断充电后U与电源相同，还是放电后Q、U减小，再统一单位代入。",
+      "visual": "table",
+      "id": "step_sxp-physics-c8a9bcbdc322_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "充电结束后，电路里还有和刚开始一样大的电流。",
+      "why": "电容器两极板间绝缘，稳定后外电路没有持续电荷定向移动。",
+      "fix": "画电流表：刚接通偏转较大，随后减小到零；此时电容器两端电压等于电源电压。",
+      "id": "mistake_sxp-physics-c8a9bcbdc322_01"
+    },
+    {
+      "wrong": "由C=Q/U可知，Q增大时C一定增大。",
+      "why": "同一电容器几何形状和介质不变时C不变；Q增大通常伴随U按比例增大。",
+      "fix": "把公式读成：给定U时Q由C决定，给定C时Q与U成正比。",
+      "id": "mistake_sxp-physics-c8a9bcbdc322_02"
+    },
+    {
+      "wrong": "放电时电荷穿过两极板之间的绝缘层中和。",
+      "why": "极板间绝缘，电荷主要经外电路回流复合。",
+      "fix": "用箭头标外电路：电子从负板流向正板，传统电流方向相反。",
+      "id": "mistake_sxp-physics-c8a9bcbdc322_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清题目说的是接电源充电，还是断开电源后经外电路放电。",
+    "画两幅简图：充电图看电源怎样分开电荷，放电图看电荷怎样经外电路回流。",
+    "列C=Q/U时先统一到F、C、V，再确认题目给的是电荷量、电压还是电容。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个20 μF的电容器接到12 V电源上，充满后每片极板所带电荷量的大小是多少？若在同样电压下换成5 μF的电容器，电荷量变为多少？",
+      "answer": "2.4×10^-4 C；6.0×10^-5 C",
+      "steps": [
+        "先换算单位：20 μF=20×10^-6 F=2.0×10^-5 F。",
+        "充电稳定后用Q=CU：Q=2.0×10^-5×12=2.4×10^-4 C。",
+        "换用的电容：5 μF=5.0×10^-6 F。",
+        "同样电压下：Q'=5.0×10^-6×12=6.0×10^-5 C。"
+      ],
+      "check": "量纲核对：F×V=(C/V)×V=C，结果单位为库仑；电压不变时，电容变为原来的四分之一，电荷量也变为四分之一。",
+      "variants": [
+        "变式1：10 μF电容器接6 V电源，充满后电荷量是多少？（答案：6.0×10^-5 C）",
+        "变式2：保持12 V电压，20 μF换成4 μF，电荷量变为多少？（答案：4.8×10^-5 C）"
+      ],
+      "id": "example_sxp-physics-c8a9bcbdc322_01"
+    },
+    {
+      "question": "某电容器两极板间电压为6.0 V时，每片极板所带电荷量为18 nC。求它的电容；若放电后电荷量减为4.5 nC，此时两极板间电压是多少？",
+      "answer": "3.0×10^-9 F；1.5 V",
+      "steps": [
+        "换算单位：18 nC=18×10^-9 C=1.8×10^-8 C。",
+        "由C=Q/U得：C=1.8×10^-8÷6.0=3.0×10^-9 F。",
+        "放电后电荷量：4.5 nC=4.5×10^-9 C。",
+        "由U=Q/C得：U'=4.5×10^-9÷3.0×10^-9=1.5 V。"
+      ],
+      "check": "量纲核对：C÷V=F，C÷F=V；同一电容器电荷量从18 nC变为4.5 nC，降为四分之一，电压也降为四分之一。",
+      "variants": [
+        "变式1：某电容器在4.0 V时带电12 nC，电容是多少？（答案：3.0×10^-9 F）",
+        "变式2：上述电容器电荷量变为6.0 nC，电压是多少？（答案：2.0 V）"
+      ],
+      "id": "example_sxp-physics-c8a9bcbdc322_02"
+    },
+    {
+      "question": "电容器先接电源充电，充满后断开电源，再接到带限流电阻的闭合回路中放电。描述充电和放电时电流、电压的变化。",
+      "answer": "充电时电流由较大逐渐减小到零，电容器电压由零逐渐增大到电源电压；放电时电流由较大逐渐减小到零，电压由初始值逐渐减小到零。",
+      "steps": [
+        "充电刚接通时，两极板间电压小，电源能继续分开电荷，回路电流较大。",
+        "随着电荷积累，两极板间电压增大，继续充电变难，电流逐渐减小。",
+        "充电稳定后，两极板间电压等于电源电压，外电路无持续电流。",
+        "放电时，电荷经外电路回流，正负电荷逐渐中和，所以电压和电流都减小到零。"
+      ],
+      "check": "本题无数值量纲；检查趋势：电荷量越多，两极板间电压越大；放电结束电荷量最小，电压和电流都为零，符合稳态判断。",
+      "variants": [
+        "变式：把放电回路中的限流电阻换成小灯泡，现象怎样？（答案：小灯泡短暂发光后熄灭）"
+      ],
+      "id": "example_sxp-physics-c8a9bcbdc322_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "ray",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据电容器充放电与电容定义、普通高中物理必修第三册第九章 静电场·第六节 电容 电容器",
+  "id": "sxp-physics-c8a9bcbdc322",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第九章 静电场 · 第六节 电容 电容器",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:36:36",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第九章 静电场及其应用",
+        "section_id": "pep_physics_bx3:1.1",
+        "section_title": "第九章 静电场及其应用",
+        "pages": [
+          6,
+          29
+        ],
+        "score": 1.278,
+        "quote": "荷量的国际单位，定义为 有时也可以用q来表示。在国际单位制中，它的单位是库1 A恒定电流在1 s时间间隔 仑（coulomb），简称库，符号是C。正电荷的电荷量为正内所传送的电荷量为1 C。值，负电荷的电荷量为负值。2 高中物理必修第三册（p.7）F 电场强度也是通过物 E＝ q理量之比定义的新物理量。按照上式，电场强度的单位应是牛每库，符号为 N/C。如果1 C的电荷在电场中的某点受到的静电力是1 N，那么该点的电场强度就是1 N/C，即1 N 1 N/C＝1 C电场强度是矢量。物理学中规定，电场中某点的电场（p…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：充电接电源：两板带等量异号电荷，电压升高，电流逐渐减小。",
+    "能在题目情境中运用：充电稳定后：两端电压等于电源电压，回路中不再有持续电流。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个20 μF的电容器接到12 V电源上，充满后每片极板所带电荷量的大小是多少？若在同样电压下换成5 μF的电容器，电荷量变为多少？",
+    "response_levels": {
+      "gap": "出现典型错误：充电结束后，电路里还有和刚开始一样大的电流。（原因：电容器两极板间绝缘，稳定后外电路没有持续电荷定向移动。）",
+      "partial": "能复述部分结论（如：充电接电源：两板带等量异号电荷，电压升高，电流逐渐减小。），但步骤不完整或缺少依据与检查。",
+      "full": "2.4×10^-4 C；6.0×10^-5 C；并能说明依据：先换算单位：20 μF=20×10^-6 F=2.0×10^-5 F。；检查：量纲核对：F×V=(C/V)×V=C，结果单位为库仑；电压不变时，电容变为原来的四分之一，电荷量也变为四分之一。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-c8a9bcbdc322_01",
+        "pattern": "充电结束后，电路里还有和刚开始一样大的电流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：充电结束后，电路里还有和刚开始一样大的电流。",
+        "next_move": "画电流表：刚接通偏转较大，随后减小到零；此时电容器两端电压等于电源电压。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-c8a9bcbdc322_02",
+        "pattern": "由C=Q/U可知，Q增大时C一定增大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由C=Q/U可知，Q增大时C一定增大。",
+        "next_move": "把公式读成：给定U时Q由C决定，给定C时Q与U成正比。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-c8a9bcbdc322_03",
+        "pattern": "放电时电荷穿过两极板之间的绝缘层中和。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：放电时电荷穿过两极板之间的绝缘层中和。",
+        "next_move": "用箭头标外电路：电子从负板流向正板，传统电流方向相反。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:1.1",
+      "page": 6,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第九章 静电场及其应用",
+      "section_title": "第九章 静电场及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.278,
+      "review": "mapped"
+    }
+  ]
+}

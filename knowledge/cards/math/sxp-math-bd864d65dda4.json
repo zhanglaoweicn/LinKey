@@ -1,0 +1,185 @@
+{
+  "title": "基本图形变形与埃舍尔镶嵌设计：用边变形做无缝图案",
+  "definition": "基本图形变形与埃舍尔镶嵌设计是把能铺满平面的基本图形，通过平移、旋转或轴对称改造边界，使全等副本沿对应边无缝拼成连续图案的方法。",
+  "key_points": [
+    "先看原形能否无缝铺满，再确定边界配对关系。",
+    "一条边变形后，对应边必须有相同轮廓。",
+    "公共顶点周围角度刚好合成一周，才不会留缝或重叠。",
+    "平移保持方向，旋转改变方向，轴对称得到镜像。",
+    "先做单块，再复制、检查、上色，流程不能颠倒。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "观察地砖或方格，找能首尾相接的基本形；把一个顶点周围的角度关系画出来，确认是否刚好合成一周。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bd864d65dda4_01"
+    },
+    {
+      "step": 2,
+      "detail": "选正方形、长方形、三角形或平行四边形作基形，标出将要改造的一条边和它的对应边，保持边长关系清楚。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bd864d65dda4_02"
+    },
+    {
+      "step": 3,
+      "detail": "在一条边上画一段简单折线或弧线，再把同一轮廓移到对应边：一边的凸出要由另一边的凹入来配对。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bd864d65dda4_03"
+    },
+    {
+      "step": 4,
+      "detail": "按“选基形、改边界、配对应、复制块、查缝隙、上颜色”的流程试画，每完成一步都回到整幅图中检查。",
+      "visual": "flow",
+      "id": "step_sxp-math-bd864d65dda4_04"
+    },
+    {
+      "step": 5,
+      "detail": "若想做埃舍尔式的动物轮廓，可围绕公共顶点安排一段旋转变形；同一块旋转后仍保持形状和大小。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bd864d65dda4_05"
+    },
+    {
+      "step": 6,
+      "detail": "最后只看三个条件：边界能否重合，顶点是否合一周，复制块是否全等；满足后再统一涂色。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-bd864d65dda4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只把一条边画成弧线，对应边却不改。",
+      "why": "复制后相邻两块的边界不同，会出现空隙或重叠。",
+      "fix": "把同一轮廓移到对应边，并标明凸凹配对。",
+      "id": "mistake_sxp-math-bd864d65dda4_01"
+    },
+    {
+      "wrong": "图案看着整齐，就不检查顶点角度。",
+      "why": "顶点处角度若不能合成一周，局部会留缝或压叠。",
+      "fix": "先选一个公共顶点，把所有相邻角相加核对。",
+      "id": "mistake_sxp-math-bd864d65dda4_02"
+    },
+    {
+      "wrong": "随手旋转单块，不保持旋转中心和角度一致。",
+      "why": "相邻边的顺序会乱，动物轮廓难以接上。",
+      "fix": "确定一个公共点后，按同一角度复制整块。",
+      "id": "mistake_sxp-math-bd864d65dda4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找一种本身能铺满的基形，不要一开始就画复杂图案。",
+    "方法：只改一对对应边，把凸出和凹入做成相同轮廓，再复制。",
+    "关键步：盯住一个公共顶点，逐块比对边界和方位，确认无缝无叠后再扩展。"
+  ],
+  "example_problems": [
+    {
+      "question": "一种基本形每个用于拼接的内角都是120°。若只用这种角在同一个顶点处拼接，且不许留缝或重叠，需要几块基本形围住该顶点？",
+      "answer": "3块。",
+      "steps": [
+        "一周角为360°。",
+        "每个相邻位置贡献120°，所以块数=360°÷120°=3。",
+        "因此该顶点周围排3块。"
+      ],
+      "check": "3×120°=360°，正好是一周角；比3少会留缝，比3多会重叠。",
+      "variants": [
+        "变式：若每个用于拼接的内角是90°，同一顶点需要几块？（4块）",
+        "变式：若每个用于拼接的内角是60°，同一顶点需要几块？（6块）"
+      ],
+      "id": "example_sxp-math-bd864d65dda4_01"
+    },
+    {
+      "question": "从边长4 cm的正方形上边剪下一块不规则小片，再把它平移到下边外侧贴牢，得到一块新的拼块。新拼块面积是多少平方厘米？",
+      "answer": "16平方厘米。",
+      "steps": [
+        "原正方形面积为4×4=16平方厘米。",
+        "剪下的小片只是平移到另一边，平移不改变形状和面积。",
+        "新拼块面积=原面积-小片面积+小片面积=16平方厘米。"
+      ],
+      "check": "面积单位为平方厘米；同一小片一减一加，数量抵消，符合剪贴不改变面积的核对。",
+      "variants": [
+        "变式：边长5 cm，同样剪贴，面积是多少？（25平方厘米）",
+        "变式：长6 cm、宽3 cm的长方形同样操作，面积是多少？（18平方厘米）"
+      ],
+      "id": "example_sxp-math-bd864d65dda4_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "grid",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形的变化、八年级下册数学综合与实践目录",
+  "id": "sxp-math-bd864d65dda4",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "综合与实践 · 设计美丽的镶嵌图案",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:13:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看原形能否无缝铺满，再确定边界配对关系。",
+    "能在题目情境中运用：一条边变形后，对应边必须有相同轮廓。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一种基本形每个用于拼接的内角都是120°。若只用这种角在同一个顶点处拼接，且不许留缝或重叠，需要几块基本形围住该顶点？",
+    "response_levels": {
+      "gap": "出现典型错误：只把一条边画成弧线，对应边却不改。（原因：复制后相邻两块的边界不同，会出现空隙或重叠。）",
+      "partial": "能复述部分结论（如：先看原形能否无缝铺满，再确定边界配对关系。），但步骤不完整或缺少依据与检查。",
+      "full": "3块。；并能说明依据：一周角为360°。；检查：3×120°=360°，正好是一周角；比3少会留缝，比3多会重叠。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bd864d65dda4_01",
+        "pattern": "只把一条边画成弧线，对应边却不改。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只把一条边画成弧线，对应边却不改。",
+        "next_move": "把同一轮廓移到对应边，并标明凸凹配对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bd864d65dda4_02",
+        "pattern": "图案看着整齐，就不检查顶点角度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：图案看着整齐，就不检查顶点角度。",
+        "next_move": "先选一个公共顶点，把所有相邻角相加核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bd864d65dda4_03",
+        "pattern": "随手旋转单块，不保持旋转中心和角度一致。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：随手旋转单块，不保持旋转中心和角度一致。",
+        "next_move": "确定一个公共点后，按同一角度复制整块。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

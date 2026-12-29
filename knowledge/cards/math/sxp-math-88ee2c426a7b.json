@@ -1,0 +1,187 @@
+{
+  "title": "设定出手条件，建立铅球飞行模型：用坐标分解与抛物线建模",
+  "definition": "把铅球看成质点，在出手点地面投影处建系，将初速度按水平和竖直方向分解，再用匀变速位移关系得到高度关于水平距离的二次函数模型。",
+  "key_points": [
+    "先约定原点、正方向、出手高度和重力加速度。",
+    "速度分解为 vx=v0cosθ、vy=v0sinθ。",
+    "参数式为 x=v0cosθ·t，y=h+v0sinθ·t-1/2gt²。",
+    "消元得 y=h+x tanθ-gx²/(2v0²cos²θ)，落地令 y=0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "设定情境与坐标系",
+      "detail": "把铅球看成质点，忽略空气阻力；以出手点地面投影为原点，水平向前为x轴，竖直向上为y轴，记出手高度h、初速v0、角θ。",
+      "visual": "flow",
+      "id": "step_sxp-math-88ee2c426a7b_01"
+    },
+    {
+      "step": "分解初速度",
+      "detail": "用锐角三角关系分解：水平速度vx=v0cosθ，竖直初速度vy=v0sinθ；水平方向匀速，竖直方向受重力作用。",
+      "visual": "formula",
+      "id": "step_sxp-math-88ee2c426a7b_02"
+    },
+    {
+      "step": "写出参数模型",
+      "detail": "经过t秒，水平位移x=v0cosθ·t；竖直高度y=h+v0sinθ·t-1/2gt²，先统一长度与时间单位。",
+      "visual": "formula",
+      "id": "step_sxp-math-88ee2c426a7b_03"
+    },
+    {
+      "step": "消去时间参数",
+      "detail": "由x=v0cosθ·t得t=x/(v0cosθ)，代入竖直式，得到y=h+x tanθ-gx²/(2v0²cos²θ)，这是开口向下的抛物线。",
+      "visual": "formula",
+      "id": "step_sxp-math-88ee2c426a7b_04"
+    },
+    {
+      "step": "解释落地点含义",
+      "detail": "在三维示意图中标出投掷方向、出手高度和落地点；在平面图中看轨迹。落地条件y=0，取符合实际的正根作水平距离。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-88ee2c426a7b_05"
+    },
+    {
+      "step": "求轨迹最高点",
+      "detail": "用配方法或顶点公式求抛物线顶点；也可令竖直速度为0得到到达顶点时间，再算高度，避免只凭图象猜。",
+      "visual": "plot",
+      "id": "step_sxp-math-88ee2c426a7b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把初速度v0全当作水平速度，写成x=v0t。",
+      "why": "这样忽略了投掷角，竖直初速度和飞行时间都会被算错。",
+      "fix": "先画分解图，写vx=v0cosθ、vy=v0sinθ，再分别代入两方向位移式。",
+      "id": "mistake_sxp-math-88ee2c426a7b_01"
+    },
+    {
+      "wrong": "落地时把方程的两个根都当作投掷距离。",
+      "why": "坐标系原点在出手点投影处，负根表示反向位置，不符合向前投掷情境。",
+      "fix": "求出所有根后结合x≥0与实际路径筛选，只保留正根。",
+      "id": "mistake_sxp-math-88ee2c426a7b_02"
+    },
+    {
+      "wrong": "把x²-10x-24=0分解成(x-12)(x+4)=0。",
+      "why": "展开右边得x²-8x-48，和原方程不等价。",
+      "fix": "用乘积为-24、两根之和为10确定12与-2，写成(x-12)(x+2)=0。",
+      "id": "mistake_sxp-math-88ee2c426a7b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先固定观察角度，把空间问题降到过投掷方向的竖直平面内。",
+    "方法：建系后把初速度分解，分别写水平匀速和竖直匀变速的位移式。",
+    "关键步：由水平位移式表示时间并代入竖直式；落地或求顶点时再选择对应的代数处理。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：在竖直平面内建系，铅球从离地2.4 m处出手，初速度10 m/s，与水平夹角45°，取g=10 m/s²。忽略阻力，求落地点到出手点地面投影的水平距离。",
+      "answer": "12 m。",
+      "steps": [
+        "cos45°=sin45°=√2/2，tan45°=1，所以vx=vy=5√2 m/s。",
+        "代入模型：y=2.4+x-gx²/(2v0²cos²θ)=2.4+x-10x²/(2×100×1/2)=2.4+x-x²/10。",
+        "落地时y=0，得2.4+x-x²/10=0；两边乘10：24+10x-x²=0；化为x²-10x-24=0。",
+        "分解为(x-12)(x+2)=0，展开核对为x²-10x-24；故x=12或x=-2。",
+        "x=-2表示向后位置，不合题意；保留x=12。"
+      ],
+      "check": "把x=12代回y=2.4+12-144/10=14.4-14.4=0；单位为m。飞行时间t=12/(5√2)=6√2/5 s，正值合理。",
+      "variants": [
+        "变式1：若出手高度改为0 m，其他条件不变，求非零落点水平距离。（10 m）",
+        "变式2：在原题中，求铅球到达落地点时的飞行时间。（6√2/5 s，约1.70 s）"
+      ],
+      "id": "example_sxp-math-88ee2c426a7b_01"
+    },
+    {
+      "question": "自编题：沿用上题出手条件，求铅球轨迹最高点对应的水平距离和离地高度。",
+      "answer": "最高点在出手点前方5 m处，离地4.9 m。",
+      "steps": [
+        "由模型y=2.4+x-x²/10。",
+        "配方：y=-(1/10)(x²-10x)+2.4=-(1/10)[(x-5)²-25]+2.4=-(x-5)²/10+4.9。",
+        "因为-(x-5)²/10≤0，所以当x=5时y最大，最大值为4.9。"
+      ],
+      "check": "将x=5代入2.4+5-25/10=7.4-2.5=4.9；顶点横坐标5在落点12之前，符合飞行过程；高度单位为m。",
+      "variants": [
+        "变式1：若出手高度为1.4 m，其他条件不变，最高点离地多高？（3.9 m）",
+        "变式2：若出手高度为3.4 m，其他条件不变，最高点离地多高？（5.9 m）"
+      ],
+      "id": "example_sxp-math-88ee2c426a7b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "plot"
+  ],
+  "source": "自写讲义；依据数学建模与函数应用、选择性必修第三册第2部分数学建模活动A",
+  "id": "sxp-math-88ee2c426a7b",
+  "subject": "math",
+  "grade": "选择性必修第三册",
+  "chapter": "第2部分 数学建模活动A · 5 铅球投掷",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:39:21",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 01:39",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先约定原点、正方向、出手高度和重力加速度。",
+    "能在题目情境中运用：速度分解为 vx=v0cosθ、vy=v0sinθ。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：在竖直平面内建系，铅球从离地2.4 m处出手，初速度10 m/s，与水平夹角45°，取g=10 m/s²。忽略阻力，求落地点到出手点地面投影的水平距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把初速度v0全当作水平速度，写成x=v0t。（原因：这样忽略了投掷角，竖直初速度和飞行时间都会被算错。）",
+      "partial": "能复述部分结论（如：先约定原点、正方向、出手高度和重力加速度。），但步骤不完整或缺少依据与检查。",
+      "full": "12 m。；并能说明依据：cos45°=sin45°=√2/2，tan45°=1，所以vx=vy=5√2 m/s。；检查：把x=12代回y=2.4+12-144/10=14.4-14.4=0；单位为m。飞行时间t=12/(5√2)=6√2/5 s，正值合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-88ee2c426a7b_01",
+        "pattern": "把初速度v0全当作水平速度，写成x=v0t。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把初速度v0全当作水平速度，写成x=v0t。",
+        "next_move": "先画分解图，写vx=v0cosθ、vy=v0sinθ，再分别代入两方向位移式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-88ee2c426a7b_02",
+        "pattern": "落地时把方程的两个根都当作投掷距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：落地时把方程的两个根都当作投掷距离。",
+        "next_move": "求出所有根后结合x≥0与实际路径筛选，只保留正根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-88ee2c426a7b_03",
+        "pattern": "把x²-10x-24=0分解成(x-12)(x+4)=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把x²-10x-24=0分解成(x-12)(x+4)=0。",
+        "next_move": "用乘积为-24、两根之和为10确定12与-2，写成(x-12)(x+2)=0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

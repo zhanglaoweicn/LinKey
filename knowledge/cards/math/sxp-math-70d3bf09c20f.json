@@ -1,0 +1,198 @@
+{
+  "title": "同底数幂的乘法：底数不变，指数相加",
+  "definition": "同底数幂相乘时，底数保持不变，把各幂的指数相加，即 a^m·a^n=a^(m+n)（底数可为数或式，m、n为正整数）。",
+  "key_points": [
+    "先判底数完全相同，括号和负号也要一起看。",
+    "底数照抄不动，只把各指数相加。",
+    "没有写指数的因式，按指数1参与相加。",
+    "系数单独相乘，千万别把指数也乘起来。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "从 2^3·2^4 入手，展开为(2×2×2)×(2×2×2×2)，让学生数一共有几个2，感受相乘会合并同类因数。",
+      "visual": "formula",
+      "id": "step_sxp-math-70d3bf09c20f_01"
+    },
+    {
+      "step": 2,
+      "detail": "把 a^m 看成 m 个 a 连乘，把 a^n 看成 n 个 a 连乘；两段连乘首尾相接，共有 m+n 个 a。",
+      "visual": "flow",
+      "id": "step_sxp-math-70d3bf09c20f_02"
+    },
+    {
+      "step": 3,
+      "detail": "由连乘结果得到 a^m·a^n=a^(m+n)。口头概括：底数不变，指数相加；这里只讨论正整数指数。",
+      "visual": "formula",
+      "id": "step_sxp-math-70d3bf09c20f_03"
+    },
+    {
+      "step": 4,
+      "detail": "识别底数时看完整括号：(-5)^2 的底数是 -5；-5^2 的底数是 5，前面的负号先不并入底数。",
+      "visual": "labeled",
+      "id": "step_sxp-math-70d3bf09c20f_04"
+    },
+    {
+      "step": 5,
+      "detail": "示范 (-3)^2·(-3)^4·(-3)：三个底数都是 -3，第三个指数是 1，先算 2+4+1=7，再判断符号与数值。",
+      "visual": "flow",
+      "id": "step_sxp-math-70d3bf09c20f_05"
+    },
+    {
+      "step": 6,
+      "detail": "示范 (2x^3)(4x^2)x：系数 2、4、1 相乘得 8；字母 x 的指数 3、2、1 相加得 6，结果写成 8x^6。",
+      "visual": "formula",
+      "id": "step_sxp-math-70d3bf09c20f_06"
+    },
+    {
+      "step": 7,
+      "detail": "收束成检查链：同底数？指数漏写1？系数和指数分清？结果还能按展开式核对吗？",
+      "visual": "flow",
+      "id": "step_sxp-math-70d3bf09c20f_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "a^3·a^4=a^12",
+      "why": "把指数相乘，忽略指数表示同底因数个数。",
+      "fix": "展开为3个a乘4个a，共7个a，所以写成a^7。",
+      "id": "mistake_sxp-math-70d3bf09c20f_01"
+    },
+    {
+      "wrong": "2x^2·3x^5=6x^10",
+      "why": "把系数相乘后，也把指数相乘了。",
+      "fix": "系数算2×3=6，指数算2+5=7，结果是6x^7。",
+      "id": "mistake_sxp-math-70d3bf09c20f_02"
+    },
+    {
+      "wrong": "m·m^4=m^4",
+      "why": "漏看单独因式m的指数，以为它没有指数。",
+      "fix": "单独因式m就是m^1，所以指数为1+4=5。",
+      "id": "mistake_sxp-math-70d3bf09c20f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看每个因式是不是同一个底数，括号和负号别拆开看。",
+    "方法：把幂展开成连乘，数清同底因数一共出现多少次。",
+    "关键步：单独因式按指数1算，系数与指数分两栏处理后再相加。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：5^2·5^3·5。",
+      "answer": "5^6=15625",
+      "steps": [
+        "把单独的5看成5^1。",
+        "底数都是5，指数相加：2+3+1=6。",
+        "所以原式=5^6。",
+        "再算数值：5^6=5×5×5×5×5×5=15625。"
+      ],
+      "check": "展开核对：5^2=25，5^3=125，25×125×5=15625，几种结果一致。",
+      "variants": "计算：7·7^4（答案：7^5=16807）",
+      "id": "example_sxp-math-70d3bf09c20f_01"
+    },
+    {
+      "question": "计算：(-3)^2·(-3)^4·(-3)。",
+      "answer": "-2187",
+      "steps": [
+        "三个因式的底数都是-3；单独的(-3)指数是1。",
+        "先加指数：2+4+1=7，原式=(-3)^7。",
+        "7个负因数相乘，结果为负。",
+        "算绝对值：3^7=3×3×3×3×3×3×3=2187，所以原式=-2187。"
+      ],
+      "check": "展开核对：(-3)^2=9，(-3)^4=81，9×81×(-3)=-2187；符号与大小均吻合。",
+      "variants": "计算：(-2)^3·(-2)^2（答案：-32）",
+      "id": "example_sxp-math-70d3bf09c20f_02"
+    },
+    {
+      "question": "计算：(2x^3)·(4x^2)·x。",
+      "answer": "8x^6",
+      "steps": [
+        "把单独的x看成x^1，字母因式底数都是x。",
+        "系数相乘：2×4×1=8。",
+        "指数相加：3+2+1=6。",
+        "因此原式=8x^6。"
+      ],
+      "check": "展开核对：2x^3·4x^2·x=2×4×x^3×x^2×x=8x^(3+2+1)=8x^6，系数和字母部分都处理正确。",
+      "variants": "计算：(3y^2)·(2y^5)（答案：6y^7）",
+      "id": "example_sxp-math-70d3bf09c20f_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据数与式中的整式运算、七年级下册第一章整式的乘法目录",
+  "id": "sxp-math-70d3bf09c20f",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第1章 整式的乘法 · 1.1 整式的乘法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:38:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先判底数完全相同，括号和负号也要一起看。",
+    "能在题目情境中运用：底数照抄不动，只把各指数相加。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：5^2·5^3·5。",
+    "response_levels": {
+      "gap": "出现典型错误：a^3·a^4=a^12（原因：把指数相乘，忽略指数表示同底因数个数。）",
+      "partial": "能复述部分结论（如：先判底数完全相同，括号和负号也要一起看。），但步骤不完整或缺少依据与检查。",
+      "full": "5^6=15625；并能说明依据：把单独的5看成5^1。；检查：展开核对：5^2=25，5^3=125，25×125×5=15625，几种结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-70d3bf09c20f_01",
+        "pattern": "a^3·a^4=a^12",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：a^3·a^4=a^12",
+        "next_move": "展开为3个a乘4个a，共7个a，所以写成a^7。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-70d3bf09c20f_02",
+        "pattern": "2x^2·3x^5=6x^10",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：2x^2·3x^5=6x^10",
+        "next_move": "系数算2×3=6，指数算2+5=7，结果是6x^7。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-70d3bf09c20f_03",
+        "pattern": "m·m^4=m^4",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：m·m^4=m^4",
+        "next_move": "单独因式m就是m^1，所以指数为1+4=5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

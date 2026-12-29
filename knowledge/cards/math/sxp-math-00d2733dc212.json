@@ -1,0 +1,235 @@
+{
+  "title": "两直线方向关系的判定：斜率先行，一般式兜底",
+  "definition": "两直线方向关系指平行、垂直或都不满足：斜截式用斜率和截距判断，一般式用系数关系判断，竖直线需单独处理。",
+  "key_points": [
+    "斜截式 y=kx+b 中，k 表示方向，b 表示与 y 轴交点位置。",
+    "非竖直线平行：k1=k2 且 b1≠b2；若 b 也相等则重合。",
+    "非竖直线垂直：k1k2=-1；竖直线只与水平线垂直。",
+    "一般式平行方向看 A1B2-A2B1=0；垂直看 A1A2+B1B2=0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察方向",
+      "detail": "展示两条直线图，让学生只看倾斜方向：同向、成直角、其他。先建立“方向由斜率控制”的直观。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-00d2733dc212_01"
+    },
+    {
+      "step": "整理方程",
+      "detail": "把斜截式或普通方程整理成 y=kx+b；整理时先移项，再合并同类项，最后化 y 的系数为1，读出 k、b。",
+      "visual": "formula",
+      "id": "step_sxp-math-00d2733dc212_02"
+    },
+    {
+      "step": "建立流程",
+      "detail": "画判定流程：先问是否有竖直线；若无，走斜率法；若有，只拿水平线或另一竖直线比较。",
+      "visual": "flow",
+      "id": "step_sxp-math-00d2733dc212_03"
+    },
+    {
+      "step": "判定平行",
+      "detail": "平行分支：比较 k1、k2 和 b1、b2。方向相同还不够，位置也要不同，否则两线重合。",
+      "visual": "formula",
+      "id": "step_sxp-math-00d2733dc212_04"
+    },
+    {
+      "step": "判定垂直",
+      "detail": "垂直分支：计算 k1k2 是否为 -1；遇到竖直线时停用乘积，改看另一条是否为水平线。",
+      "visual": "formula",
+      "id": "step_sxp-math-00d2733dc212_05"
+    },
+    {
+      "step": "一般式复核",
+      "detail": "回到一般式，用 A1B2-A2B1 与 A1A2+B1B2 复核；最后把结论代回原方程检查符号。",
+      "visual": "table",
+      "id": "step_sxp-math-00d2733dc212_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 k1=k2 就直接判为平行。",
+      "why": "斜率相等只说明方向相同，重合时截距也相等。",
+      "fix": "补查 b1≠b2；一般式再查常数项比例。",
+      "id": "mistake_sxp-math-00d2733dc212_01"
+    },
+    {
+      "wrong": "把 x=3 的斜率说成 3。",
+      "why": "竖直线横坐标恒定，斜率不存在，不能把常数当斜率。",
+      "fix": "竖直线单独判定：与水平线垂直，与竖直线平行。",
+      "id": "mistake_sxp-math-00d2733dc212_02"
+    },
+    {
+      "wrong": "垂直时写成 k1+k2=0。",
+      "why": "斜率相反只表示数值互为相反数，不一定成直角。",
+      "fix": "用 k1k2=-1，并检验乘积是否为负一。",
+      "id": "mistake_sxp-math-00d2733dc212_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分辨方程形态：能整理成 y=kx+b 就读 k、b；出现 x=a 就先标记为竖直线。",
+    "若两条线都能读出斜率，优先比较斜率；若方程都是一般式，可直接比较系数。",
+    "判断平行别漏位置差异，判断垂直别套错乘积；最后把结论代回原方程核对符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断 l1：y=2x-3 与 l2：4x-2y+6=0 的方向关系，并说明理由。",
+      "answer": "平行且不重合。",
+      "steps": [
+        "l1 已是斜截式，读出 k1=2，b1=-3。",
+        "l2：4x-2y+6=0，先移项得 -2y=-4x-6。",
+        "两边除以 -2，得 y=2x+3，所以 k2=2，b2=3。",
+        "k1=k2，且 b1≠b2，因此方向相同但位置不同，判定为平行且不重合。"
+      ],
+      "check": "把 y=2x+3 代回 4x-2y+6：4x-2(2x+3)+6=0，化简正确；截距 -3 与 3 不同，非重合。",
+      "variants": "若把 l2 改为 4x-2y-6=0，则方向关系为（重合）。",
+      "id": "example_sxp-math-00d2733dc212_01"
+    },
+    {
+      "question": "判断 l1：3x+2y-1=0 与 l2：2x-3y+4=0 是否垂直。",
+      "answer": "垂直。",
+      "steps": [
+        "读一般式系数：A1=3，B1=2；A2=2，B2=-3。",
+        "计算 A1A2+B1B2=3×2+2×(-3)=6-6=0。",
+        "一般式垂直条件成立，所以 l1 与 l2 垂直。"
+      ],
+      "check": "化为斜截式：l1 的 k1=-3/2，l2 的 k2=2/3；k1k2=-1，交叉核对一致。",
+      "variants": "若把 l2 改为 2x+3y+4=0，则方向关系为（既不平行也不垂直）。",
+      "id": "example_sxp-math-00d2733dc212_02"
+    },
+    {
+      "question": "判断 l1：x=-2 与 l2：y=5 的方向关系。",
+      "answer": "垂直。",
+      "steps": [
+        "x=-2 是竖直线，经过横坐标恒为 -2 的点，斜率不存在。",
+        "y=5 是水平线，经过纵坐标恒为 5 的点，斜率为0。",
+        "竖直线与水平线相交成直角，因此两线垂直。"
+      ],
+      "check": "交点为 (-2,5)；一条只上下延伸，一条只左右延伸，方向与直角判断一致。",
+      "variants": "若把 l2 改为 x=4，则方向关系为（平行且不重合）。",
+      "id": "example_sxp-math-00d2733dc212_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线与方程、普通高中教科书·数学选择性必修第一册·第二章 直线和圆的方程目录",
+  "id": "sxp-math-00d2733dc212",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第1章 直线与方程 · 1.3 两条直线的平行与垂直",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:07:40",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.5",
+        "section_title": "2.5 直线与圆、圆与圆的位置关系",
+        "pages": [
+          96,
+          109
+        ],
+        "score": 1.483,
+        "quote": "在平面几何中，我们研究过直线与圆这两类图形的位置关系。前面我们学习了直线的方程、圆的方程，以及用方程研究两条直线的位置关系。下面我们类比用方程研究两条直线位置关系的方法，利用直线和圆的方程，通过定量计算研究直线与圆、圆与圆的位置关系。（p.96）分析：如图 2.5-2，容易知道，点  $ P(2,1) $  位于圆  $ O: x^{2} + y^{2} = 1 $  外，经过圆外一点有两条直线与这个圆相切。我们设切线方程为  $ y - 1 = k(x - 2) $ ，k 为斜率。（p.97）小结一、本章知识结构…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.2",
+        "section_title": "2.2 直线的方程",
+        "pages": [
+          64,
+          74
+        ],
+        "score": 1.334,
+        "quote": "下面我们看点斜式的一种特殊情形：如果斜率为 $k$ 的直线 $l$ 过点 $P_{0}(0, b)$，这时 $P_{0}$ 是直线 $l$ 与 $y$ 轴的交点，代入直线的点斜式方程，得$$y - b = k (x - 0),$$即$$y = k x + b.（p.66）（2） $ l_{1}\\perp l_{2} $  的条件是什么？分析：回顾前面用斜率判断两条直线平行、垂直的结论，可以发现 $l_{1} / / l_{2}$ 或 $l_{1} \\perp l_{2}$ 时，$k_{1}, k_{2}$ 与 $b…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：斜截式 y=kx+b 中，k 表示方向，b 表示与 y 轴交点位置。",
+    "能在题目情境中运用：非竖直线平行：k1=k2 且 b1≠b2；若 b 也相等则重合。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断 l1：y=2x-3 与 l2：4x-2y+6=0 的方向关系，并说明理由。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 k1=k2 就直接判为平行。（原因：斜率相等只说明方向相同，重合时截距也相等。）",
+      "partial": "能复述部分结论（如：斜截式 y=kx+b 中，k 表示方向，b 表示与 y 轴交点位置。），但步骤不完整或缺少依据与检查。",
+      "full": "平行且不重合。；并能说明依据：l1 已是斜截式，读出 k1=2，b1=-3。；检查：把 y=2x+3 代回 4x-2y+6：4x-2(2x+3)+6=0，化简正确；截距 -3 与 3 不同，非重合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-00d2733dc212_01",
+        "pattern": "看到 k1=k2 就直接判为平行。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 k1=k2 就直接判为平行。",
+        "next_move": "补查 b1≠b2；一般式再查常数项比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-00d2733dc212_02",
+        "pattern": "把 x=3 的斜率说成 3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 x=3 的斜率说成 3。",
+        "next_move": "竖直线单独判定：与水平线垂直，与竖直线平行。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-00d2733dc212_03",
+        "pattern": "垂直时写成 k1+k2=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：垂直时写成 k1+k2=0。",
+        "next_move": "用 k1k2=-1，并检验乘积是否为负一。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.5",
+      "page": 96,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.5 直线与圆、圆与圆的位置关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.483,
+      "review": "mapped"
+    }
+  ]
+}

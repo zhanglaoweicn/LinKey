@@ -1,0 +1,197 @@
+{
+  "title": "三角函数的概念：借助单位圆用坐标比值定义任意角三角函数",
+  "definition": "在直角坐标系中作单位圆，任意角α的终边与单位圆交于点P(x,y)，规定sinα=y，cosα=x，tanα=y/x（x≠0），从而用坐标比值定义三角函数。",
+  "key_points": [
+    "任意角α的终边与单位圆交于P(x,y)，则sinα=y，cosα=x。",
+    "tanα=y/x，要求x≠0，即终边不在y轴上。",
+    "三角函数值由角决定，与终边上点的选取无关。",
+    "象限符号：一全正、二正弦正、三正切正、四余弦正。",
+    "终边相同的角三角函数值相同，正弦余弦周期2π，正切周期π。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "复习任意角与终边",
+      "detail": "角可看作射线绕端点旋转形成，旋转方向与圈数决定终边位置；同一个终边可对应无数个角。",
+      "visual": "angle",
+      "id": "step_math-s019_01"
+    },
+    {
+      "step": "引入单位圆",
+      "detail": "在直角坐标系中，以原点O为圆心、1为半径作单位圆，设角α的终边与单位圆交于点P(x,y)。",
+      "visual": "plot",
+      "id": "step_math-s019_02"
+    },
+    {
+      "step": "定义正弦与余弦",
+      "detail": "规定sinα=y，cosα=x，即交点P的纵坐标、横坐标分别对应正弦、余弦，把角与实数比值联系起来。",
+      "visual": "plot",
+      "id": "step_math-s019_03"
+    },
+    {
+      "step": "定义正切",
+      "detail": "规定tanα=y/x，但x≠0；当终边落在y轴上时，横坐标x=0，正切无意义。",
+      "visual": "formula",
+      "id": "step_math-s019_04"
+    },
+    {
+      "step": "说明定义的合理性",
+      "detail": "单位圆半径固定为1，比值只随角α变化，与终边上点的位置无关；若用任意点P(x,y)，需先除以r=√(x²+y²)。",
+      "visual": "illustration",
+      "id": "step_math-s019_05"
+    },
+    {
+      "step": "归纳象限符号",
+      "detail": "由单位圆交点坐标的正负可得：第一象限全正，第二象限正弦正，第三象限正切正，第四象限余弦正。",
+      "visual": "plot",
+      "id": "step_math-s019_06"
+    },
+    {
+      "step": "联系终边相同角",
+      "detail": "若两角终边相同，则它们与单位圆的交点相同，所以三角函数值相同，体现周期性。",
+      "visual": "angle",
+      "id": "step_math-s019_07"
+    },
+    {
+      "step": "示范求值流程",
+      "detail": "先求单位圆交点坐标，再按定义写出正弦、余弦、正切值；注意先判断角所在象限及正切是否存在。",
+      "visual": "formula",
+      "id": "step_math-s019_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "直接用终边上任一点P(x,y)的纵坐标y作为sinα。",
+      "why": "未把点化到单位圆上，忽略了半径r≠1时比值应为y/r。",
+      "fix": "先求r=√(x²+y²)，将坐标化为(x/r,y/r)，再按单位圆定义读值。",
+      "id": "mistake_math-s019_01"
+    },
+    {
+      "wrong": "认为任意角都有正切值，如tan(π/2)=0。",
+      "why": "终边在y轴上时x=0，y/x无意义，正切不存在。",
+      "fix": "先检查终边是否在y轴上，若是则正切不存在，不能随意赋值。",
+      "id": "mistake_math-s019_02"
+    },
+    {
+      "wrong": "第二象限角余弦取正值，如cos(2π/3)=1/2。",
+      "why": "记混象限符号规律，没有根据单位圆交点横坐标判断。",
+      "fix": "用单位圆交点横坐标负判断余弦为负，再结合象限符号规律。",
+      "id": "mistake_math-s019_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：判断给出的点是否在单位圆上；若不在，先转化为单位圆上的点。",
+    "方法：用r=√(x²+y²)去除坐标，得到单位圆交点坐标(x/r,y/r)。",
+    "关键步：单位圆交点的纵坐标是正弦，横坐标是余弦，纵坐标与横坐标之比是正切（横坐标不为0）。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知角α的终边经过点P(-3,4)，求sinα，cosα，tanα的值。",
+      "answer": "sinα=4/5，cosα=-3/5，tanα=-4/3。",
+      "steps": [
+        "计算点P到原点的距离：r=√((-3)^2+4^2)=5。",
+        "将点P化为单位圆上的对应点：x/r=-3/5，y/r=4/5。",
+        "由定义得sinα=4/5，cosα=-3/5。",
+        "计算tanα=sinα/cosα=(4/5)/(-3/5)=-4/3。"
+      ],
+      "check": "验证sin²α+cos²α=(16/25)+(9/25)=1，且tanα=sinα/cosα=-4/3，符号符合第二象限（正弦正、余弦负、正切负）。",
+      "variants": [
+        "变式1：角β终边过点(5,-12)，求sinβ，cosβ，tanβ。（答案：sinβ=-12/13，cosβ=5/13，tanβ=-12/5）",
+        "变式2：已知α为第二象限角且sinα=3/5，求cosα和tanα。（答案：cosα=-4/5，tanα=-3/4）"
+      ],
+      "id": "example_math-s019_01"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "angle",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中数学课程标准中'三角函数'内容要求、人教A版必修第一册第五章'三角函数'目录",
+  "id": "math-s019",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：任意角α的终边与单位圆交于P(x,y)，则sinα=y，cosα=x。",
+    "能在题目情境中运用：tanα=y/x，要求x≠0，即终边不在y轴上。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知角α的终边经过点P(-3,4)，求sinα，cosα，tanα的值。",
+    "response_levels": {
+      "gap": "出现典型错误：直接用终边上任一点P(x,y)的纵坐标y作为sinα。（原因：未把点化到单位圆上，忽略了半径r≠1时比值应为y/r。）",
+      "partial": "能复述部分结论（如：任意角α的终边与单位圆交于P(x,y)，则sinα=y，cosα=x。），但步骤不完整或缺少依据与检查。",
+      "full": "sinα=4/5，cosα=-3/5，tanα=-4/3。；并能说明依据：计算点P到原点的距离：r=√((-3)^2+4^2)=5。；检查：验证sin²α+cos²α=(16/25)+(9/25)=1，且tanα=sinα/cosα=-4/3，符号符合第二象限（正弦正、余弦负、正切负）。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s019_01",
+        "pattern": "直接用终边上任一点P(x,y)的纵坐标y作为sinα。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：直接用终边上任一点P(x,y)的纵坐标y作为sinα。",
+        "next_move": "先求r=√(x²+y²)，将坐标化为(x/r,y/r)，再按单位圆定义读值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s019_02",
+        "pattern": "认为任意角都有正切值，如tan(π/2)=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为任意角都有正切值，如tan(π/2)=0。",
+        "next_move": "先检查终边是否在y轴上，若是则正切不存在，不能随意赋值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s019_03",
+        "pattern": "第二象限角余弦取正值，如cos(2π/3)=1/2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：第二象限角余弦取正值，如cos(2π/3)=1/2。",
+        "next_move": "用单位圆交点横坐标负判断余弦为负，再结合象限符号规律。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.2",
+      "page": 184,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.2 三角函数的概念",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.787,
+      "review": "mapped"
+    }
+  ]
+}

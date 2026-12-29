@@ -1,0 +1,196 @@
+{
+  "title": "直线、射线、线段：抓住端点与延伸方向辨三线",
+  "definition": "直线没有端点、向两方无限延伸；在直线上取一点，另一方仍无限延伸的部分叫射线；取两点，两点之间的部分叫线段，线段长度确定、可以度量。",
+  "key_points": [
+    "直线无端点、两方无限延伸，不可度量；直线AB与直线BA是同一条直线。",
+    "射线只有一个端点、一方无限延伸，不可度量；命名时端点字母必须写在前面。",
+    "线段有两个端点、长度确定，可以度量、可以比较；两点之间线段最短。",
+    "直线上有n个点：线段共n(n-1)/2条，以这些点为端点的射线共2n条。",
+    "“延长线段AB到C”可以操作，而“延长直线”是错误的说法。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从“线怎么画”入手区分三线",
+      "detail": "先画一条两端出头的线，再在线上取一点、取两点，分别得到直线、射线、线段的形象。让学生用手指比划各自能延伸的方向，数出端点个数，并回答“能不能量出它的长度”，用三条直观标准建立初步印象。",
+      "visual": "geometry-2d",
+      "id": "step_math-013_01"
+    },
+    {
+      "step": "用对比表固化判别标准",
+      "detail": "列出四栏：端点个数、延伸方向、能否度量、表示方法，逐个填入。填表比背定义更有效，学生以后遇到判断题可以先查表再下结论，避免凭感觉判断。",
+      "visual": "table",
+      "id": "step_math-013_02"
+    },
+    {
+      "step": "规范三种表示法的书写",
+      "detail": "直线可用两个大写字母或一个小写字母表示；射线必须把端点字母写在前，如射线AB；线段两个字母可以交换位置。结合标注图逐一示范，并让学生改错“射线BA写成射线AB”这类书写问题。",
+      "visual": "labeled",
+      "id": "step_math-013_03"
+    },
+    {
+      "step": "把线段的和差与中点翻译成算式",
+      "detail": "先把图形画准、把已知长度标在图上，再根据点的位置决定用加法还是减法：点在其中一段上就相加，点在外侧延长线上就相减。中点则翻译成“两段相等”，先求整段再对半分。",
+      "visual": "number-line",
+      "id": "step_math-013_04"
+    },
+    {
+      "step": "计数模型：线段条数与射线数",
+      "detail": "沿同一方向按“左端点”分类枚举，依次得到3、2、1，相加后归纳出n(n-1)/2；射线则看每个点向左右各引一条，共2n条。强调有序枚举是防漏防重的关键。",
+      "visual": "formula",
+      "id": "step_math-013_05"
+    },
+    {
+      "step": "用“两点之间线段最短”解释生活现象",
+      "detail": "用一根绳先摆成折线、再拉直，比较两次的长度，说明把弯路“拉直”会变短。由此明确这条性质只适用于线段，直线与射线无法度量，谈不上“最短”。",
+      "visual": "geometry-2d",
+      "id": "step_math-013_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把“延长线段AB到C”写成“延长直线AB到C”，认为直线也能延长。",
+      "why": "混淆了三类线的延伸性：直线本身已向两方无限延伸，没有“再延长”的余地，只有线段和射线可以延长。",
+      "fix": "凡句子中出现“延长直线”，一律判错；改为“延长线段AB”或“反向延长射线AB”。",
+      "id": "mistake_math-013_01"
+    },
+    {
+      "wrong": "认为射线AB与射线BA是同一条射线。",
+      "why": "射线的端点决定它的起点和延伸方向，AB以A为端点向B方向延伸，BA以B为端点向A方向延伸，二者端点不同、方向相反。",
+      "fix": "命名时端点写在前面，并在图上把端点画成实心点再判断，端点不同就不是同一条射线。",
+      "id": "mistake_math-013_02"
+    },
+    {
+      "wrong": "数线段时把AB与BA算作两条，或在长链上漏数，得出条数偏大或偏小。",
+      "why": "线段由两个端点唯一确定，与字母先后的读法无关；不按顺序随意数，容易重复或遗漏。",
+      "fix": "固定方向按“左端点”分类枚举，再用n(n-1)/2核对总数。",
+      "id": "mistake_math-013_03"
+    }
+  ],
+  "hints_ladder": [
+    "先画图：把每个点的位置标在一条线上，看清要求的长度是哪几段拼成或去掉。",
+    "把文字条件翻译成关系式：中点就是两段相等，点在段内就用加法，点在外侧就用减法。",
+    "先求未知的那一整段，再取它的一半，最后把两段相加，别忘写单位cm。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知线段AB长12 cm，点C在线段AB上，且AC=5 cm，点M是BC的中点，求AM的长。",
+      "answer": "AM = 8.5 cm。",
+      "steps": [
+        "点C在线段AB上，所以BC = AB - AC = 12 - 5 = 7（cm）。",
+        "M是BC的中点，所以MC = 7 ÷ 2 = 3.5（cm）。",
+        "AM = AC + MC = 5 + 3.5 = 8.5（cm）。"
+      ],
+      "check": "AM + MB = 8.5 + 3.5 = 12 = AB；且MB = MC，中点条件与长度关系同时成立，单位均为cm。",
+      "variants": "若AC=7 cm、AB=12 cm，M仍为BC的中点，求AM的长。（答案：9.5 cm）",
+      "id": "example_math-013_01"
+    },
+    {
+      "question": "一条直线上依次有A、B、C、D四个点，以这些点为端点的线段共有多少条？以这些点为端点的射线共有多少条？",
+      "answer": "线段6条，射线8条。",
+      "steps": [
+        "按左端点分类枚举：以A为左端点的有AB、AC、AD共3条。",
+        "以B为左端点的有BC、BD共2条；以C为左端点的有CD共1条。",
+        "合计3+2+1=6条，与公式4×3÷2=6一致。",
+        "每个点向左、向右各引出一条射线，共4×2=8条。"
+      ],
+      "check": "枚举结果3+2+1=6与n(n-1)/2=4×3÷2=6吻合；射线2n=4×2=8与逐点数出的结果一致。",
+      "variants": "若一条直线上依次有6个点，线段与射线各有多少条？（答案：线段15条，射线12条）",
+      "id": "example_math-013_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "table",
+    "labeled",
+    "number-line",
+    "formula"
+  ],
+  "source": "自写讲义；依据课标“图形的性质”中关于图形认识的要求、人教版七年级上册第四章《几何图形初步》目录",
+  "id": "math-013",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "几何图形初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：直线无端点、两方无限延伸，不可度量；直线AB与直线BA是同一条直线。",
+    "能在题目情境中运用：射线只有一个端点、一方无限延伸，不可度量；命名时端点字母必须写在前面。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知线段AB长12 cm，点C在线段AB上，且AC=5 cm，点M是BC的中点，求AM的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把“延长线段AB到C”写成“延长直线AB到C”，认为直线也能延长。（原因：混淆了三类线的延伸性：直线本身已向两方无限延伸，没有“再延长”的余地，只有线段和射线可以延长。）",
+      "partial": "能复述部分结论（如：直线无端点、两方无限延伸，不可度量；直线AB与直线BA是同一条直线。），但步骤不完整或缺少依据与检查。",
+      "full": "AM = 8.5 cm。；并能说明依据：点C在线段AB上，所以BC = AB - AC = 12 - 5 = 7（cm）。；检查：AM + MB = 8.5 + 3.5 = 12 = AB；且MB = MC，中点条件与长度关系同时成立，单位均为cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-013_01",
+        "pattern": "把“延长线段AB到C”写成“延长直线AB到C”，认为直线也能延长。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把“延长线段AB到C”写成“延长直线AB到C”，认为直线也能延长。",
+        "next_move": "凡句子中出现“延长直线”，一律判错；改为“延长线段AB”或“反向延长射线AB”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-013_02",
+        "pattern": "认为射线AB与射线BA是同一条射线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为射线AB与射线BA是同一条射线。",
+        "next_move": "命名时端点写在前面，并在图上把端点画成实心点再判断，端点不同就不是同一条射线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-013_03",
+        "pattern": "数线段时把AB与BA算作两条，或在长链上漏数，得出条数偏大或偏小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：数线段时把AB与BA算作两条，或在长链上漏数，得出条数偏大或偏小。",
+        "next_move": "固定方向按“左端点”分类枚举，再用n(n-1)/2核对总数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.2",
+      "page": 132,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第四章 几何图形初步",
+      "section_title": "４．２直线、射线、线段",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.348,
+      "review": "mapped"
+    }
+  ]
+}

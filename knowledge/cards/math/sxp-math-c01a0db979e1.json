@@ -1,0 +1,233 @@
+{
+  "title": "有余数的除法各部分间的关系：用等式串起四个量",
+  "definition": "有余数的除法中，被除数等于除数乘商再加余数，余数必须小于除数，知道其中三个量就可借助乘、减、除的逆关系求另一个量。",
+  "key_points": [
+    "基本关系：被除数=除数×商+余数。",
+    "有余数时，余数大于0且小于除数。",
+    "求被除数：先用除数×商，再加余数。",
+    "求除数或商：先从被除数里减余数，再除以另一个已知量。",
+    "验算：乘回去加余数要等于被除数，并检查余数大小。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题找四量",
+      "detail": "用23颗糖每4颗装一袋的情境：总数是被除数，每袋4颗是除数，装满5袋是商，剩下3颗是余数。先给每个数找位置。",
+      "visual": "labeled",
+      "id": "step_sxp-math-c01a0db979e1_01"
+    },
+    {
+      "step": "画图分一分",
+      "detail": "画5个相同小框，每框放4个点，再在框外画3个点。图上总数由5框×4个和剩下3个组成，读出23=4×5+3。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c01a0db979e1_02"
+    },
+    {
+      "step": "整理运算顺序",
+      "detail": "从总数出发：先拿走余数，剩下的是除数×商；从乘积出发：先算除数×商，再加回余数。用箭头把正推和逆推连起来。",
+      "visual": "flow",
+      "id": "step_sxp-math-c01a0db979e1_03"
+    },
+    {
+      "step": "抽象关系式",
+      "detail": "把图意写成：被除数=除数×商+余数。再由这个式子倒推：除数=(被除数-余数)÷商，商=(被除数-余数)÷除数，余数=被除数-除数×商。",
+      "visual": "formula",
+      "id": "step_sxp-math-c01a0db979e1_04"
+    },
+    {
+      "step": "规范验算",
+      "detail": "算完后做两件事：一算除数×商+余数是否回到被除数；二看余数是否小于除数。两个数都符合，结果才可靠。",
+      "visual": "table",
+      "id": "step_sxp-math-c01a0db979e1_05"
+    },
+    {
+      "step": "辨析边界",
+      "detail": "若余数等于或超过除数，说明还能再分一组，商就小了。可用小框图把多出的余数再圈成一组，帮助调整商。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c01a0db979e1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "23÷4=5……3，所以23=23×5+4。",
+      "why": "把被除数、除数、商的位置混在一起，乘回时没有用除数×商。",
+      "fix": "按4×5+3验算，得到23，写作23=4×5+3。",
+      "id": "mistake_sxp-math-c01a0db979e1_01"
+    },
+    {
+      "wrong": "37÷6=5……7，认为余数7比商5大也可以。",
+      "why": "余数要比除数小；7里面还能再分出1个6，说明商小了。",
+      "fix": "把7再分出6，商加1余1，改成37÷6=6……1。",
+      "id": "mistake_sxp-math-c01a0db979e1_02"
+    },
+    {
+      "wrong": "求除数时直接用被除数÷商，如68÷9。",
+      "why": "有余数时，被除数里多出的5没有先去掉，得不到整份数。",
+      "fix": "先算68-5=63，再算63÷9=7。",
+      "id": "mistake_sxp-math-c01a0db979e1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目求的是被除数、除数、商还是余数，把四个量对应清楚。",
+    "方法：画分组图或在草稿上写成每份数×份数+剩下数=总数。",
+    "关键步：求除数或商先去掉余数，求被除数先乘再加；最后一定检查余数比除数小。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个数除以7，商是8，余数是5。这个数是多少？",
+      "answer": "61",
+      "steps": [
+        "这是求被除数，用被除数=除数×商+余数。",
+        "代入数据：被除数=7×8+5。",
+        "先算7×8=56，再算56+5=61。"
+      ],
+      "check": "61÷7=8余5，并且5<7，结果符合有余数除法的要求。",
+      "variants": [
+        "一个数除以6，商是9，余数是4（这个数是58）",
+        "每盒装8支铅笔，装了7盒还余3支（共有59支）"
+      ],
+      "id": "example_sxp-math-c01a0db979e1_01"
+    },
+    {
+      "question": "68除以一个数，商是9，余数是5。这个除数是多少？",
+      "answer": "7",
+      "steps": [
+        "这是求除数，用除数=(被除数-余数)÷商。",
+        "先从被除数中去掉余数：68-5=63。",
+        "再除以商：63÷9=7。",
+        "比较余数和除数：5<7，符合要求。"
+      ],
+      "check": "7×9+5=63+5=68，并且5<7，说明验算正确。",
+      "variants": [
+        "50除以一个数，商6余2（除数是8）",
+        "82除以一个数，商9余1（除数是9）"
+      ],
+      "id": "example_sxp-math-c01a0db979e1_02"
+    },
+    {
+      "question": "93个苹果每10个装一袋，可以装满几袋？还剩几个？",
+      "answer": "装满9袋，剩3个。",
+      "steps": [
+        "想10×9=90，10×10=100超过93，所以商是9。",
+        "算剩下多少个：93-10×9=93-90=3。",
+        "检查3<10，余数比除数小。"
+      ],
+      "check": "10×9+3=93，并且3<10，装满袋数和剩余个数都正确。",
+      "variants": [
+        "74个梨每8个装一袋（装满9袋，剩2个）",
+        "56颗糖每6颗装一包（装满9包，剩2颗）"
+      ],
+      "id": "example_sxp-math-c01a0db979e1_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "bars",
+    "table"
+  ],
+  "source": "自写讲义；依据数与运算、义务教育教科书·数学四年级下册·1 四则运算",
+  "id": "sxp-math-c01a0db979e1",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "四则运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 12:53:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "1 四则运算",
+        "section_id": "pep_math_4b:1.1",
+        "section_title": "1 四则运算",
+        "pages": [
+          5,
+          17
+        ],
+        "score": 2.628,
+        "quote": "1956-1142=814与第（1）题相比，第（2）、（3）题分别是已知什么？求什么？怎样算？已知两个数的和与其中一个加数，求另一个加数的运算，叫作减法。在减法中，已知的和减法是加法的叫作被减数……逆运算。一起总结加、减法各部分间的关系。加法各部分间的关系： 减法各部分间的关系：（p.8）一起总结乘、除法各部分间的关系。乘法各部分间的关系： 除法各部分间的关系：因数 除数 积=因数× 商=被除数÷另一个因数 商 因数=积÷ 除数=被除数÷除数 被除数=商×想一想：在有余数的除法里，被除数与商、除数和余数之间有什么关…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：基本关系：被除数=除数×商+余数。",
+    "能在题目情境中运用：有余数时，余数大于0且小于除数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个数除以7，商是8，余数是5。这个数是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：23÷4=5……3，所以23=23×5+4。（原因：把被除数、除数、商的位置混在一起，乘回时没有用除数×商。）",
+      "partial": "能复述部分结论（如：基本关系：被除数=除数×商+余数。），但步骤不完整或缺少依据与检查。",
+      "full": "61；并能说明依据：这是求被除数，用被除数=除数×商+余数。；检查：61÷7=8余5，并且5<7，结果符合有余数除法的要求。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c01a0db979e1_01",
+        "pattern": "23÷4=5……3，所以23=23×5+4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：23÷4=5……3，所以23=23×5+4。",
+        "next_move": "按4×5+3验算，得到23，写作23=4×5+3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c01a0db979e1_02",
+        "pattern": "37÷6=5……7，认为余数7比商5大也可以。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：37÷6=5……7，认为余数7比商5大也可以。",
+        "next_move": "把7再分出6，商加1余1，改成37÷6=6……1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c01a0db979e1_03",
+        "pattern": "求除数时直接用被除数÷商，如68÷9。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求除数时直接用被除数÷商，如68÷9。",
+        "next_move": "先算68-5=63，再算63÷9=7。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学四年级下册",
+      "chapter_title": "1 四则运算",
+      "section_title": "1 四则运算",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.628,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "title": "按包装的封闭或开放情况选面求表面积：先判开口再列面积和",
+  "definition": "求圆柱包装用料时，先按封闭、缺盖、缺底或两端开口确定要算哪些面，再把侧面积和所需底面积相加。",
+  "key_points": [
+    "封闭圆柱：侧面+两个底面，S=2πrh+2πr²。",
+    "无盖或无底：侧面+一个底面，S=2πrh+πr²。",
+    "两端开口：只算侧面，S=2πrh。",
+    "侧面展开成矩形，一边是底面周长，另一边是柱高。",
+    "给直径先化半径；面积结果写平方单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨包装",
+      "detail": "先读关键词：罐头盒、封闭箱表示两底都在；水桶、笔筒少一个底；通风管两端都空。",
+      "visual": "flow",
+      "id": "step_sxp-math-00906f4a5d7d_01"
+    },
+    {
+      "step": "圈选面",
+      "detail": "画圆柱草图，把侧面、上底、下底逐一打勾；没被包装纸覆盖的面不计入用料。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-00906f4a5d7d_02"
+    },
+    {
+      "step": "算侧面",
+      "detail": "侧面沿高展开可看成矩形，一边是底面圆周长，另一边是柱高，所以侧面积用2πrh。",
+      "visual": "formula",
+      "id": "step_sxp-math-00906f4a5d7d_03"
+    },
+    {
+      "step": "算底面",
+      "detail": "一个底面是半径r的圆，面积为πr²；需要几个底，就把πr²乘几。",
+      "visual": "formula",
+      "id": "step_sxp-math-00906f4a5d7d_04"
+    },
+    {
+      "step": "列总和",
+      "detail": "按打勾结果列式：两底加2πr²，一底加πr²，两端开口不加圆面。",
+      "visual": "formula",
+      "id": "step_sxp-math-00906f4a5d7d_05"
+    },
+    {
+      "step": "查单位",
+      "detail": "代入前统一单位；若给直径先除以2；算完写cm²、dm²等平方单位，并回看是否漏面。",
+      "visual": "flow",
+      "id": "step_sxp-math-00906f4a5d7d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到“圆柱”就列2πrh+2πr²，连无盖笔筒也算两个底。",
+      "why": "只记住完整圆柱表面积，没有根据包装开口筛选面。",
+      "fix": "先圈出开放处，数清要算的底面个数，再套对应式子。",
+      "id": "mistake_sxp-math-00906f4a5d7d_01"
+    },
+    {
+      "wrong": "把侧面积算成πrh，认为半径乘高就是侧面用料。",
+      "why": "把底面周长2πr漏掉一个2，也混淆了圆面积和圆周长。",
+      "fix": "侧面展开的一条边取底面周长2πr，另一条边取高h。",
+      "id": "mistake_sxp-math-00906f4a5d7d_02"
+    },
+    {
+      "wrong": "题给直径8 cm，直接把8当半径代入公式。",
+      "why": "半径、直径没有分清，结果会按错误比例放大。",
+      "fix": "先写r=d÷2，再代入；最后检查面积单位是否为平方单位。",
+      "id": "mistake_sxp-math-00906f4a5d7d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断这件包装是封闭、只缺一面，还是两端都空。",
+    "方法：画一个圆柱，把侧面、上底、下底按题意打勾或划掉。",
+    "关键步：侧面用底面圆周长乘柱高，底面按打勾个数逐个相加，再统一单位代入。"
+  ],
+  "example_problems": [
+    {
+      "question": "自做一个圆柱形铁皮礼盒，底面半径5 cm，高10 cm，上、下底和侧面都用铁皮，π取3.14，求至少需要多少平方厘米铁皮？",
+      "answer": "471 cm²",
+      "steps": [
+        "封闭礼盒要算侧面和两个底面。",
+        "侧面积=2×3.14×5×10=314（cm²）。",
+        "一个底面积=3.14×5²=78.5（cm²），两个底面积=157（cm²）。",
+        "总面积=314+157=471（cm²）。"
+      ],
+      "check": "半径用cm、高用cm，面积单位为cm²；314+157=471，侧面和两个底面都已计入。",
+      "variants": [
+        "若半径5 cm、高8 cm的封闭礼盒，π取3.14，需要多少铁皮？（408.2 cm²）",
+        "若半径5 cm、高10 cm的无盖盒，π取3.14，需要多少铁皮？（392.5 cm²）"
+      ],
+      "id": "example_sxp-math-00906f4a5d7d_01"
+    },
+    {
+      "question": "做一个无盖圆柱形笔筒，底面直径8 cm，高12 cm，π取3.14，需要多少平方厘米卡纸？",
+      "answer": "351.68 cm²",
+      "steps": [
+        "无盖笔筒要算侧面和一个底面。",
+        "直径是8 cm，所以半径r=8÷2=4（cm）。",
+        "侧面积=2×3.14×4×12=301.44（cm²）。",
+        "一个底面积=3.14×4²=50.24（cm²）。",
+        "总面积=301.44+50.24=351.68（cm²）。"
+      ],
+      "check": "直径已先化为半径；结果单位是cm²；351.68-301.44=50.24，正好为一个底面积。",
+      "variants": [
+        "无盖笔筒直径8 cm、高10 cm，π取3.14，需要多少卡纸？（301.44 cm²）",
+        "直径8 cm、高12 cm的封闭筒，π取3.14，需要多少卡纸？（401.92 cm²）"
+      ],
+      "id": "example_sxp-math-00906f4a5d7d_02"
+    },
+    {
+      "question": "做一节无底无盖圆柱形通风管，底面半径3 cm，高20 cm，π取3.14，需要多少平方厘米材料？",
+      "answer": "376.8 cm²",
+      "steps": [
+        "通风管两端开口，只算侧面。",
+        "侧面积=2×3.14×3×20=376.8（cm²）。",
+        "所以需要的材料面积是376.8 cm²。"
+      ],
+      "check": "无底无盖不加圆面；半径cm、高cm相乘得cm²；376.8÷(2×3.14×20)=3，半径核对正确。",
+      "variants": [
+        "半径3 cm、高25 cm的无底无盖通风管，π取3.14，需要多少材料？（471 cm²）",
+        "半径2 cm、高20 cm的无底无盖通风管，π取3.14，需要多少材料？（251.2 cm²）"
+      ],
+      "id": "example_sxp-math-00906f4a5d7d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据图形的认识与测量、义务教育教科书·数学六年级下册·3 圆柱与圆锥·3 圆柱与圆锥",
+  "id": "sxp-math-00906f4a5d7d",
+  "subject": "math",
+  "grade": "六年级下",
+  "chapter": "二 圆柱和圆锥 · 圆柱和圆锥",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 11:48:53",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_6b",
+        "book_title": "义务教育教科书·数学六年级下册",
+        "chapter_title": "3 圆柱与圆锥",
+        "section_id": "pep_math_6b:3.1",
+        "section_title": "3 圆柱与圆锥",
+        "pages": [
+          21,
+          40
+        ],
+        "score": 1.256,
+        "quote": "2 （1）圆柱的侧面展开后是什么形状？把罐头盒的商标纸如下图所示沿高剪开，再展开。把圆柱侧面展开后，得到一个长方形。（2）这个长方形的长、宽与圆柱有什么关系？把这个长方形重新包在圆柱上，你能发现什么？底面 底面底面的周长底面的周长 圆柱的高（p.23）圆柱的底面积呢？计算圆柱的侧面积，实际上就是求上图中长方形的面积。高 圆柱的侧面积= 底面周长×如果圆柱的底面半径是r，高是h，那么，可以得到下面的公式。圆柱的侧面积=2πrh其中一个底面的面积=πr2做一做一个圆柱形罐头的侧面贴着商标纸，圆柱底面半径是5 cm，高是…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：封闭圆柱：侧面+两个底面，S=2πrh+2πr²。",
+    "能在题目情境中运用：无盖或无底：侧面+一个底面，S=2πrh+πr²。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自做一个圆柱形铁皮礼盒，底面半径5 cm，高10 cm，上、下底和侧面都用铁皮，π取3.14，求至少需要多少平方厘米铁皮？",
+    "response_levels": {
+      "gap": "出现典型错误：看到“圆柱”就列2πrh+2πr²，连无盖笔筒也算两个底。（原因：只记住完整圆柱表面积，没有根据包装开口筛选面。）",
+      "partial": "能复述部分结论（如：封闭圆柱：侧面+两个底面，S=2πrh+2πr²。），但步骤不完整或缺少依据与检查。",
+      "full": "471 cm²；并能说明依据：封闭礼盒要算侧面和两个底面。；检查：半径用cm、高用cm，面积单位为cm²；314+157=471，侧面和两个底面都已计入。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-00906f4a5d7d_01",
+        "pattern": "看到“圆柱”就列2πrh+2πr²，连无盖笔筒也算两个底。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“圆柱”就列2πrh+2πr²，连无盖笔筒也算两个底。",
+        "next_move": "先圈出开放处，数清要算的底面个数，再套对应式子。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-00906f4a5d7d_02",
+        "pattern": "把侧面积算成πrh，认为半径乘高就是侧面用料。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把侧面积算成πrh，认为半径乘高就是侧面用料。",
+        "next_move": "侧面展开的一条边取底面周长2πr，另一条边取高h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-00906f4a5d7d_03",
+        "pattern": "题给直径8 cm，直接把8当半径代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题给直径8 cm，直接把8当半径代入公式。",
+        "next_move": "先写r=d÷2，再代入；最后检查面积单位是否为平方单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_6b",
+      "section_id": "pep_math_6b:3.1",
+      "page": 21,
+      "book_title": "义务教育教科书·数学六年级下册",
+      "chapter_title": "3 圆柱与圆锥",
+      "section_title": "3 圆柱与圆锥",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.256,
+      "review": "mapped"
+    }
+  ]
+}

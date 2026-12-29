@@ -1,0 +1,229 @@
+{
+  "title": "利用回波的往返时间估测峭壁间距：往返路程折半法",
+  "definition": "在声速已知或题给时，测出声音从发出到听见峭壁回声的总时间，先算往返路程，再折半得到单程距离。",
+  "key_points": [
+    "回声时间t含去程和回程，不是声音到峭壁的单程用时。",
+    "声速v取题给值，先用米每秒和秒统一单位再代入。",
+    "往返路程2d=vt，所以峭壁距离d=vt÷2。",
+    "两壁问题先分别求单程距离，再按题意相加或比较。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立回声路径模型",
+      "detail": "把人看作发声点，声音沿直线到峭壁再返回；回声和声速按题给条件或已学结论使用，本步只做长度估测建模。",
+      "visual": "ray",
+      "id": "step_sxp-physics-61cf3265085a_01"
+    },
+    {
+      "step": "辨认时间含义",
+      "detail": "计时从发声瞬间到听见回声瞬间，得到的是往返总时间t；若题目给毫秒，先记下待换算。",
+      "visual": "flow",
+      "id": "step_sxp-physics-61cf3265085a_02"
+    },
+    {
+      "step": "统一国际单位",
+      "detail": "统一成国际单位：毫秒化秒，厘米化米。速度仍用米每秒，时间用秒，避免把毫秒直接代入。",
+      "visual": "formula",
+      "id": "step_sxp-physics-61cf3265085a_03"
+    },
+    {
+      "step": "推导测距公式",
+      "detail": "画出去程d和回程d两段，总路程是2d；由速度公式得2d=vt，整理为d=vt÷2。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-61cf3265085a_04"
+    },
+    {
+      "step": "用图像看变化关系",
+      "detail": "把d与t的关系画成图像：d=(v÷2)t，过原点，斜率是声速的一半；时间越大，距离越大。",
+      "visual": "plot",
+      "id": "step_sxp-physics-61cf3265085a_05"
+    },
+    {
+      "step": "处理多壁与检查",
+      "detail": "遇到两座峭壁，分别用各自回声时间求距离；题问两壁间距时相加，题问距离差时相减，最后做量纲核对。",
+      "visual": "flow",
+      "id": "step_sxp-physics-61cf3265085a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把回声总时间直接当作单程时间，算成d=vt。",
+      "why": "总时间包含去程和回程，声音实际走了两倍距离。",
+      "fix": "先写2d=vt，再折半得d=vt÷2。",
+      "id": "mistake_sxp-physics-61cf3265085a_01"
+    },
+    {
+      "wrong": "把250 ms这样的时间不换算，直接代入v=340 m/s。",
+      "why": "毫秒与米每秒不匹配，单位不统一会使结果放大1000倍。",
+      "fix": "先把250 ms写成0.250 s，再代入公式。",
+      "id": "mistake_sxp-physics-61cf3265085a_02"
+    },
+    {
+      "wrong": "两座峭壁的问题只取较长的回声时间，直接用它算两壁间距。",
+      "why": "每个回声时间对应人与某一壁的往返，不是一个时间就能代表两壁总距。",
+      "fix": "分别求d1=vt1÷2、d2=vt2÷2；若人在两壁之间且题问两壁间距，再相加。",
+      "id": "mistake_sxp-physics-61cf3265085a_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出题目要的是单程距离、距离差，还是两壁之间的总距离。",
+    "画出声音去程和回程，用题给声速乘总时间求往返路程。",
+    "把时间化成秒后写2d=vt；两壁问题先分别折半，再按题意合成，并检查是否漏掉÷2。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明在山谷对着一面峭壁喊一声，题给声速340 m/s，1.20 s后听到回声。他与峭壁相距多少米？",
+      "answer": "204 m",
+      "steps": [
+        "时间已是秒：t=1.20 s，v=340 m/s。",
+        "往返路程s=vt=340 m/s×1.20 s=408 m。",
+        "人到峭壁距离d=s÷2=408 m÷2=204 m。"
+      ],
+      "check": "量纲：m/s×s=m；验算：以204 m为单程，往返408 m，按340 m/s需408÷340=1.20 s，吻合。",
+      "variants": [
+        "若回声时间为0.80 s，人与峭壁相距多少米？（136 m）"
+      ],
+      "id": "example_sxp-physics-61cf3265085a_01"
+    },
+    {
+      "question": "小红站在两座平行峭壁之间，题给声速340 m/s。她拍手后，0.40 s听到左壁回声，0.70 s听到右壁回声。两峭壁间距约多少米？",
+      "answer": "187 m",
+      "steps": [
+        "左壁单程距离d1=340×0.40÷2=68 m。",
+        "右壁单程距离d2=340×0.70÷2=119 m。",
+        "人位于两壁之间，两壁间距d=d1+d2=68 m+119 m=187 m。"
+      ],
+      "check": "量纲均为m；若把两次往返路程相加，340 m/s×(0.40 s+0.70 s)=374 m，折半后187 m，与分别求和一致。",
+      "variants": [
+        "若左右回声时间分别为0.30 s和0.60 s，两壁间距是多少？（153 m）",
+        "若只问右壁到人的距离，回声时间为0.50 s，距离是多少？（85 m）"
+      ],
+      "id": "example_sxp-physics-61cf3265085a_02"
+    },
+    {
+      "question": "测得峭壁回声往返时间为250 ms，题给声速340 m/s。估测人与峭壁的距离。",
+      "answer": "42.5 m",
+      "steps": [
+        "先换单位：250 ms=0.250 s。",
+        "单程距离d=vt÷2=340 m/s×0.250 s÷2=42.5 m。"
+      ],
+      "check": "量纲：m/s×s÷2=m；验算：单程42.5 m，往返85 m，按340 m/s用时85÷340=0.250 s，吻合。",
+      "variants": [
+        "若往返时间为120 ms，距离是多少？（20.4 m）"
+      ],
+      "id": "example_sxp-physics-61cf3265085a_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "ray",
+    "plot",
+    "formula"
+  ],
+  "source": "自写讲义；依据“长度和时间的测量”、“义务教育教科书·物理八年级上册·第一章 机械运动”",
+  "id": "sxp-physics-61cf3265085a",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第二章 机械运动 · 第二节 长度及其测量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 03:07:36",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 03:07",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.1",
+        "section_title": "第1节 长度和时间的测量",
+        "pages": [
+          15,
+          20
+        ],
+        "score": 1.57,
+        "quote": "CDA B生活中我们常通过眼睛直接判断物体的大小、长短。上面左图中的帽檐直径AB 与帽子高度CD 哪个较长？右图中，中心的两个圆哪个面积较大？先看看，再用尺量。我们的视觉总是可靠的吗？在生活、生产和科学研究中，经常要比较距离的远近、时间的长短、温度（p.15）小资料一些长度和距离链球菌半径 (3~5)×10-7 m 珠穆朗玛峰海拔高度 8 848.86 m人头发直径 约7×10-5 m 地球半径 6.4×106 m一张纸厚度 约10-4 m 太阳半径 7×108 m我国铁道标准轨距 1.435 m 银河系半径 7.…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：回声时间t含去程和回程，不是声音到峭壁的单程用时。",
+    "能在题目情境中运用：声速v取题给值，先用米每秒和秒统一单位再代入。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明在山谷对着一面峭壁喊一声，题给声速340 m/s，1.20 s后听到回声。他与峭壁相距多少米？",
+    "response_levels": {
+      "gap": "出现典型错误：把回声总时间直接当作单程时间，算成d=vt。（原因：总时间包含去程和回程，声音实际走了两倍距离。）",
+      "partial": "能复述部分结论（如：回声时间t含去程和回程，不是声音到峭壁的单程用时。），但步骤不完整或缺少依据与检查。",
+      "full": "204 m；并能说明依据：时间已是秒：t=1.20 s，v=340 m/s。；检查：量纲：m/s×s=m；验算：以204 m为单程，往返408 m，按340 m/s需408÷340=1.20 s，吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-61cf3265085a_01",
+        "pattern": "把回声总时间直接当作单程时间，算成d=vt。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把回声总时间直接当作单程时间，算成d=vt。",
+        "next_move": "先写2d=vt，再折半得d=vt÷2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-61cf3265085a_02",
+        "pattern": "把250 ms这样的时间不换算，直接代入v=340 m/s。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把250 ms这样的时间不换算，直接代入v=340 m/s。",
+        "next_move": "先把250 ms写成0.250 s，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-61cf3265085a_03",
+        "pattern": "两座峭壁的问题只取较长的回声时间，直接用它算两壁间距。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两座峭壁的问题只取较长的回声时间，直接用它算两壁间距。",
+        "next_move": "分别求d1=vt1÷2、d2=vt2÷2；若人在两壁之间且题问两壁间距，再相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:1.1",
+      "page": 15,
+      "book_title": "义务教育教科书·物理八年级上册",
+      "chapter_title": "第一章 机械运动",
+      "section_title": "第1节 长度和时间的测量",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.57,
+      "review": "mapped"
+    }
+  ]
+}

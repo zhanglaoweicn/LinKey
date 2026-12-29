@@ -1,0 +1,220 @@
+{
+  "title": "单项式的系数与次数：先定数字因数，再数字母指数",
+  "definition": "单项式中的数字因数（连同符号）叫它的系数；单项式中所有字母的指数之和叫它的次数。",
+  "key_points": [
+    "系数看数字因数，符号不能丢；1和-1也要写清楚。",
+    "次数是所有字母指数相加，不是某一个字母的指数。",
+    "字母右上角没写指数时，按1次计算。",
+    "π是常数不是字母，应归入数字因数，不参与次数计算。",
+    "判断顺序：找数字因数→列字母指数→求和。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识单项式结构",
+      "detail": "像4x^2y、-a、3/5mn这样的式子，整体是一个单项式；先把它看成“数字因数×字母部分”，为后续分别找系数和次数做准备。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp02_01"
+    },
+    {
+      "step": "确定系数",
+      "detail": "系数是单项式中的数字因数，连同正负号一起写；-a的系数是-1，a的系数是1，不能因为省略了1就判断成没有系数。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp02_02"
+    },
+    {
+      "step": "确定次数",
+      "detail": "次数是所有字母指数的总和；如x^2y中x的指数为2、y的指数为1，次数为2+1=3；单个字母的指数按1算。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp02_03"
+    },
+    {
+      "step": "流程化判断",
+      "detail": "按“找数字因数→看字母指数→求和”的顺序走，先定系数再定次数，避免把数字和指数混在一起。",
+      "visual": "flow",
+      "id": "step_math-j3-c04-kp02_04"
+    },
+    {
+      "step": "辨析π与常数",
+      "detail": "π是固定常数，应归入数字因数；2πr的系数是2π，次数只看字母r的指数1，不能把π当成字母。",
+      "visual": "formula",
+      "id": "step_math-j3-c04-kp02_05"
+    },
+    {
+      "step": "当堂仿练",
+      "detail": "完成-3/4x^2y、2πr、x^m y^2（已知次数）三类题，每做完一题都用“数字部分+字母指数和”回验。",
+      "visual": "table",
+      "id": "step_math-j3-c04-kp02_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把-3/4x^2y的系数写成3/4。",
+      "why": "只看数字绝对值，漏掉了负号；系数是数字因数连同符号。",
+      "fix": "先圈出整个数字因数，再看正负号，系数应写-3/4。",
+      "id": "mistake_math-j3-c04-kp02_01"
+    },
+    {
+      "wrong": "把2πr的次数算成2。",
+      "why": "把π当成字母，导致多算了一个指数；π是常数，不是变量。",
+      "fix": "先把π归入数字因数，次数只看字母r，指数为1。",
+      "id": "mistake_math-j3-c04-kp02_02"
+    },
+    {
+      "wrong": "把x^2y的次数算成2。",
+      "why": "只看了x的指数，忘记了y的指数1。",
+      "fix": "列出每个字母的指数：x为2，y为1，再相加得3。",
+      "id": "mistake_math-j3-c04-kp02_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清单项式里的数字因数和字母部分，符号要跟着数字走。",
+    "次数不是看某一个字母，而是把所有字母右上角的指数逐个列出再相加。",
+    "如果字母右上角没有写指数，就把它当作1；遇到π要归到数字因数里。"
+  ],
+  "example_problems": [
+    {
+      "question": "指出单项式-3/4x^2y的系数和次数。",
+      "answer": "系数是-3/4，次数是3。",
+      "steps": [
+        "把单项式拆成数字因数与字母部分：-3/4与x^2y。",
+        "数字因数连同负号是系数，所以系数为-3/4。",
+        "字母部分指数：x为2，y为1。",
+        "次数为2+1=3。"
+      ],
+      "check": "-3/4x^2y中数字部分确为-3/4；字母指数和2+1=3，符合。",
+      "variants": [
+        "5a^3b^2的系数是5，次数是5。",
+        "-m^2n的系数是-1，次数是3。"
+      ],
+      "id": "example_math-j3-c04-kp02_01"
+    },
+    {
+      "question": "已知单项式(2/3)x^m y^2的次数是5，求m的值，并写出这个单项式的系数。",
+      "answer": "m=3，系数是2/3。",
+      "steps": [
+        "次数等于各字母指数之和：m+2。",
+        "由题意列式：m+2=5。",
+        "移项得m=5-2。",
+        "合并得m=3；系数是数字因数2/3。"
+      ],
+      "check": "当m=3时，x^3y^2的次数为3+2=5，符合题意；系数仍为2/3。",
+      "variants": [
+        "若-4a^2b^n的次数是6，则n=4，系数是-4。",
+        "若(1/2)x^k y的次数是4，则k=3，系数是1/2。"
+      ],
+      "id": "example_math-j3-c04-kp02_02"
+    },
+    {
+      "question": "指出单项式2πr的系数和次数。",
+      "answer": "系数是2π，次数是1。",
+      "steps": [
+        "π是常数，不是字母，应归入数字因数。",
+        "数字因数为2π，所以系数是2π。",
+        "字母只有r，右上角没有写指数，按1次计算。",
+        "所以次数为1。"
+      ],
+      "check": "2πr=(2π)·r，字母部分只有r且指数为1；π作为常数不参与次数计算。",
+      "variants": [
+        "-πa^2b的系数是-π，次数是3。",
+        "-xy^2的系数是-1，次数是3。"
+      ],
+      "id": "example_math-j3-c04-kp02_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）“数与代数”领域、人教版七年级上册第二章整式的加减",
+  "id": "math-j3-c04-kp02",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "整式的加减",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:30",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：系数看数字因数，符号不能丢；1和-1也要写清楚。",
+    "能在题目情境中运用：次数是所有字母指数相加，不是某一个字母的指数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "指出单项式-3/4x^2y的系数和次数。",
+    "response_levels": {
+      "gap": "出现典型错误：把-3/4x^2y的系数写成3/4。（原因：只看数字绝对值，漏掉了负号；系数是数字因数连同符号。）",
+      "partial": "能复述部分结论（如：系数看数字因数，符号不能丢；1和-1也要写清楚。），但步骤不完整或缺少依据与检查。",
+      "full": "系数是-3/4，次数是3。；并能说明依据：把单项式拆成数字因数与字母部分：-3/4与x^2y。；检查：-3/4x^2y中数字部分确为-3/4；字母指数和2+1=3，符合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c04-kp02_01",
+        "pattern": "把-3/4x^2y的系数写成3/4。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把-3/4x^2y的系数写成3/4。",
+        "next_move": "先圈出整个数字因数，再看正负号，系数应写-3/4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp02_02",
+        "pattern": "把2πr的次数算成2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把2πr的次数算成2。",
+        "next_move": "先把π归入数字因数，次数只看字母r，指数为1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c04-kp02_03",
+        "pattern": "把x^2y的次数算成2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把x^2y的次数算成2。",
+        "next_move": "列出每个字母的指数：x为2，y为1，再相加得3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:2.2",
+      "page": 69,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第二章 整式的加减",
+      "section_title": "２．２整式的加减",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.41,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "title": "辨认三角形的中线、角平分线与高：三看标记法",
+  "definition": "在三角形中，从顶点连向对边或其延长线的线段，平分对边的是中线，平分顶角的是角平分线，垂直于对边所在直线的是高；辨认时抓中点、等角、直角。",
+  "key_points": [
+    "中线看边：顶点连对边中点，得到两段相等的边长。",
+    "角平分线看角：顶点出发，把顶角分成两个相等角。",
+    "高看垂直：顶点到对边所在直线的垂线段，带直角标记。",
+    "钝角三角形两条高在边外，先延长对边再作垂线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先找线段的起点：必须是三角形的一个顶点；若端点都不是顶点，就不按这三种线段判断。",
+      "visual": "flow",
+      "id": "step_sxp-math-40dd8e606076_01"
+    },
+    {
+      "step": 2,
+      "detail": "再看另一个端点落在哪里：在对边上时继续查条件；若在延长线上，重点考虑高的情形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-40dd8e606076_02"
+    },
+    {
+      "step": 3,
+      "detail": "查边上的刻痕或中点说明：若顶点连到对边中点，两边分段相等，这条线按中线识别。",
+      "visual": "labeled",
+      "id": "step_sxp-math-40dd8e606076_03"
+    },
+    {
+      "step": 4,
+      "detail": "查角内的小弧或等角条件：若顶角被分成相等两角，这条线按角平分线识别。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-40dd8e606076_04"
+    },
+    {
+      "step": 5,
+      "detail": "查直角符号：若从顶点到对边所在直线成九十度，这条线按高识别；钝角情形可看延长线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-40dd8e606076_05"
+    },
+    {
+      "step": 6,
+      "detail": "按“起点—落点—标记—名称”画流程图，最后用已知条件复核，不靠图形看起来像。",
+      "visual": "flow",
+      "id": "step_sxp-math-40dd8e606076_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "AD从A连到BC，所以AD一定是中线。",
+      "why": "只看了端点，没有确认D是不是BC中点，图上像平分不可靠。",
+      "fix": "查BD=DC或中点标记；没有就只说它是从A出发的一条线段。",
+      "id": "mistake_sxp-math-40dd8e606076_01"
+    },
+    {
+      "wrong": "看到等角，就说是中线；看到边相等，就说是角平分线。",
+      "why": "把平分角和平分边两类条件对调了。",
+      "fix": "角内等弧配角平分线，边上同等刻痕配中线。",
+      "id": "mistake_sxp-math-40dd8e606076_02"
+    },
+    {
+      "wrong": "钝角三角形的高都画在三角形里面。",
+      "why": "从钝角顶点以外的两个顶点作高时，垂足会落在对边延长线上。",
+      "fix": "把对边所在直线延长，再从顶点作垂线并标直角。",
+      "id": "mistake_sxp-math-40dd8e606076_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先定位线段的一个端点是不是顶点，再看另一端在对边还是延长线上。",
+    "方法：逐项找标记，边上看等长或中点，角内看等角，交点处看直角。",
+    "关键步：把找到的标记与对应判定路线配对；条件不够时，先补已知再判断。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，D在BC上。若只给出BD=DC，AD是哪类线段？若只给出∠BAD=∠DAC，AD是哪类线段？若只给出AD⊥BC，AD是哪类线段？",
+      "answer": "依次为中线、角平分线、高。",
+      "steps": [
+        "BD=DC说明D把BC分成相等两段，D是BC中点，AD从顶点A连到中点D。",
+        "∠BAD=∠DAC说明AD把∠A分成两个相等角，符合角平分线的识别条件。",
+        "AD⊥BC说明AD与对边BC成直角，垂足为D，符合高的识别条件。"
+      ],
+      "check": "三条条件分别落在边上等长、角内等角、垂直标记上，结论与所用条件一致。",
+      "variants": [
+        "若只知AD⊥BC且D在BC延长线上，AD是什么？（高）"
+      ],
+      "id": "example_sxp-math-40dd8e606076_01"
+    },
+    {
+      "question": "在△ABC中，AD是∠A的角平分线，D在BC上。若∠B=52°，∠C=46°，求∠BAD的度数。",
+      "answer": "41°",
+      "steps": [
+        "由三角形内角和，∠A=180°-52°-46°=82°。",
+        "AD平分∠A，所以∠BAD=∠DAC。",
+        "因此∠BAD=82°÷2=41°。"
+      ],
+      "check": "52°+46°+41°+41°=180°，且两个角都是41°，与角平分线一致。",
+      "variants": [
+        "若∠B=58°，∠C=50°，AD平分∠A，求∠CAD。（36°）"
+      ],
+      "id": "example_sxp-math-40dd8e606076_02"
+    },
+    {
+      "question": "在△ABC中，M为BC中点，AM是中线。若BM=3x+2，MC=2x+7，求x和BC的长。",
+      "answer": "x=5，BC=34",
+      "steps": [
+        "M是BC中点，所以BM=MC，得方程3x+2=2x+7。",
+        "移项，得3x-2x=7-2。",
+        "合并同类项，得1·x=5；化系数为1后，x=5。",
+        "代回：BM=3×5+2=17，MC=2×5+7=17，BC=17+17=34。"
+      ],
+      "check": "3×5+2=17，2×5+7=17，两段相等；17+17=34，长度为正且与中点条件相符。",
+      "variants": [
+        "若BM=4x-1，MC=2x+9，求x和BC。（x=5，BC=38）"
+      ],
+      "id": "example_sxp-math-40dd8e606076_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据三角形的高、中线与角平分线的概念、人教版义务教育教科书数学八年级上册第十一章三角形目录",
+  "id": "sxp-math-40dd8e606076",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 4.1 认识三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:40:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十一章 三角形",
+        "section_id": "pep_math_8a:1.1",
+        "section_title": "第十一章 三角形",
+        "pages": [
+          5,
+          36
+        ],
+        "score": 2.155,
+        "quote": "DA １．图中有几个三角形？用符号表示这些三角形．２．（口答）下列长度的三条线段能否组成三角形？为 E什么？（１）３，４，８；（２）５，６，１１；（３）５，６，１０． B C （第１题）１１．１．２ 三角形的高、中线与角平分线与三角形有关的线段，除了三条边，还有我们已（p.11）A AFE 取一块质地均匀的 O三角形木板，顶住三条B D C B D C 中线的交点，木板会保Ḹ1ḹ Ḹ ḹ 持平衡，这个平衡点就 图１１．１４ 是这块三角形木板的 如图１１．１４（２），三角形的三条中线相交于 重心．一点．三角形三条…"
+      },
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十二章 全等三角形",
+        "section_id": "pep_math_8a:2.1",
+        "section_title": "第十二章 全等三角形",
+        "pages": [
+          37,
+          63
+        ],
+        "score": 1.714,
+        "quote": "的作用．我们将通过证明三角形全等来证明线段或角相等，利用全等三角形证明角的平分线的性质．通过本章学习，你对三角形的认识会更加深入，推理论证能力会进一步提高．（p.37）犅犕上， 想一想，点犘∴ 犘犇＝犘犈． 在∠犃的平分线上 吗？这说明三角形 同理 犘犈＝犘犉． 的三条角平分线有∴ 犘犇＝犘犈＝犘犉． 什么关系？即点犘到三边犃犅，犅犆，犆犃的距离相等．１．如图，在直线犕犖上求作一点犘，使点犘到射线犗犃和犗犅的距离相等．（p.57）（第１１题） （第１２题）ጉ１２．如图，在△犃犅犆中，犃犇是它的角平分线．求证：犛△犃…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：中线看边：顶点连对边中点，得到两段相等的边长。",
+    "能在题目情境中运用：角平分线看角：顶点出发，把顶角分成两个相等角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，D在BC上。若只给出BD=DC，AD是哪类线段？若只给出∠BAD=∠DAC，AD是哪类线段？若只给出AD⊥BC，AD是哪类线段？",
+    "response_levels": {
+      "gap": "出现典型错误：AD从A连到BC，所以AD一定是中线。（原因：只看了端点，没有确认D是不是BC中点，图上像平分不可靠。）",
+      "partial": "能复述部分结论（如：中线看边：顶点连对边中点，得到两段相等的边长。），但步骤不完整或缺少依据与检查。",
+      "full": "依次为中线、角平分线、高。；并能说明依据：BD=DC说明D把BC分成相等两段，D是BC中点，AD从顶点A连到中点D。；检查：三条条件分别落在边上等长、角内等角、垂直标记上，结论与所用条件一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-40dd8e606076_01",
+        "pattern": "AD从A连到BC，所以AD一定是中线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：AD从A连到BC，所以AD一定是中线。",
+        "next_move": "查BD=DC或中点标记；没有就只说它是从A出发的一条线段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-40dd8e606076_02",
+        "pattern": "看到等角，就说是中线；看到边相等，就说是角平分线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到等角，就说是中线；看到边相等，就说是角平分线。",
+        "next_move": "角内等弧配角平分线，边上同等刻痕配中线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-40dd8e606076_03",
+        "pattern": "钝角三角形的高都画在三角形里面。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：钝角三角形的高都画在三角形里面。",
+        "next_move": "把对边所在直线延长，再从顶点作垂线并标直角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十一章 三角形",
+      "section_title": "第十一章 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.155,
+      "review": "mapped"
+    }
+  ]
+}

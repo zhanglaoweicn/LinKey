@@ -1,0 +1,232 @@
+{
+  "title": "半角平方关系：由二倍角余弦式降角",
+  "definition": "半角平方关系把半角三角函数平方与原角余弦相连，核心是 sin²(α/2)=(1−cosα)/2、cos²(α/2)=(1+cosα)/2 与分母有意义时 tan²(α/2)=(1−cosα)/(1+cosα)。",
+  "key_points": [
+    "从 cos2t=1−2sin²t 移项化简，得 sin²t=(1−cos2t)/2。",
+    "从 cos2t=2cos²t−1 移项化简，得 cos²t=(1+cos2t)/2。",
+    "两式相除可得 tan²t=(1−cos2t)/(1+cos2t)，先要求分母不为0。",
+    "平方结果不决定符号；求 sin t、cos t 时还要看 t 所在象限。",
+    "常用流程：设 t=α/2，选式代入，先化简，再回代。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "把半角记作 t，原角就是 2t",
+      "detail": "把半角记作 t，则原角为 2t。先写出二倍角余弦式的两种形式：cos2t=1−2sin²t 与 cos2t=2cos²t−1。",
+      "visual": "formula",
+      "id": "step_sxp-math-ea667f509e88_01"
+    },
+    {
+      "step": "推出正弦平方形式",
+      "detail": "目标含 sin²t。由 cos2t=1−2sin²t，先移项得 2sin²t=1−cos2t，再化系数为 sin²t=(1−cos2t)/2，最后令 t=α/2。",
+      "visual": "flow",
+      "id": "step_sxp-math-ea667f509e88_02"
+    },
+    {
+      "step": "推出余弦平方形式",
+      "detail": "目标含 cos²t。由 cos2t=2cos²t−1，先移项得 2cos²t=1+cos2t，再化系数为 cos²t=(1+cos2t)/2，最后回代 t=α/2。",
+      "visual": "formula",
+      "id": "step_sxp-math-ea667f509e88_03"
+    },
+    {
+      "step": "得到正切平方形式",
+      "detail": "当 1+cos2t≠0 时，用 sin²t 除以 cos²t，得到 tan²t=(1−cos2t)/(1+cos2t)；若分母为0，该式不能使用。",
+      "visual": "flow",
+      "id": "step_sxp-math-ea667f509e88_04"
+    },
+    {
+      "step": "用单位圆看两个 1±cos 的来源",
+      "detail": "画单位圆：取角 t 与角 2t 的终边，标出横坐标 cos2t。它到 1、−1 的水平距离分别对应 2sin²t、2cos²t。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ea667f509e88_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题时先辨目标：求平方可直接套变形式；求正负要补象限判断；解方程要先代换、去括号、合并同类项，再求角。",
+      "visual": "flow",
+      "id": "step_sxp-math-ea667f509e88_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 sin²(α/2) 写成 (1+cosα)/2。",
+      "why": "与 cos² 的公式记反，没有从二倍角余弦式亲自移项验证。",
+      "fix": "先写 cos2t=1−2sin²t，再移项化系数；记住正弦平方对应 1−cos，余弦平方对应 1+cos。",
+      "id": "mistake_sxp-math-ea667f509e88_01"
+    },
+    {
+      "wrong": "不求象限就直接写 sin(α/2)=√((1−cosα)/2)。",
+      "why": "平方关系只确定平方，开方后出现正负两种可能。",
+      "fix": "只求平方时保留平方形式；若求 sin(α/2) 或 cos(α/2)，先判断半角所在象限再定符号。",
+      "id": "mistake_sxp-math-ea667f509e88_02"
+    },
+    {
+      "wrong": "tan²(α/2)=(1−cosα)/(1+cosα) 对 α=π 也直接套用。",
+      "why": "此时 1+cosπ=0，分式无意义，且 tan(π/2) 不存在。",
+      "fix": "使用正切平方形式前先检查 1+cosα≠0，不满足时停止使用该式。",
+      "id": "mistake_sxp-math-ea667f509e88_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把 α/2 看成 t，原角就是 2t，目标统一成关于 t 的平方。",
+    "方法：从二倍角余弦式的两种写法出发，分别解出 sin²t 和 cos²t。",
+    "关键步：等式先移项、再合并同类项，最后化系数为1；做除法前检查分母。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 cosθ=7/25，且 θ/2 为锐角，求 sin(θ/2)、cos(θ/2)、tan(θ/2)。",
+      "answer": "sin(θ/2)=3/5，cos(θ/2)=4/5，tan(θ/2)=3/4。",
+      "steps": [
+        "由半角平方关系，sin²(θ/2)=(1−cosθ)/2=(1−7/25)/2=9/25。",
+        "同理由 cos²(θ/2)=(1+cosθ)/2=(1+7/25)/2=16/25。",
+        "因 θ/2 为锐角，正弦、余弦都为正，所以 sin(θ/2)=3/5，cos(θ/2)=4/5。",
+        "tan(θ/2)=sin(θ/2)/cos(θ/2)=(3/5)/(4/5)=3/4。"
+      ],
+      "check": "cosθ=cos²(θ/2)−sin²(θ/2)=16/25−9/25=7/25；且 sin²(θ/2)+cos²(θ/2)=1，结果一致。",
+      "variants": [
+        "已知 cosθ=−3/5，且 θ/2 为第二象限角，求 sin²(θ/2)、cos²(θ/2)（答案：4/5，1/5）",
+        "已知 cosθ=1/2，求 sin²(θ/2)、cos²(θ/2)（答案：1/4，3/4）"
+      ],
+      "id": "example_sxp-math-ea667f509e88_01"
+    },
+    {
+      "question": "在 0<x<π 内解方程 3sin²(x/2)+cosx=5/4。",
+      "answer": "x=π/3。",
+      "steps": [
+        "设 c=cosx，并用 sin²(x/2)=(1−c)/2 代入原方程。",
+        "得到 3(1−c)/2+c=5/4。先去分母：6(1−c)+4c=5。",
+        "展开并合并同类项：6−6c+4c=5，即 6−2c=5。",
+        "移项得 −2c=5−6=−1，化系数得 c=1/2。",
+        "在 0<x<π 内，cosx=1/2 对应 x=π/3。"
+      ],
+      "check": "代回：sin²(π/6)=1/4，3×1/4+cos(π/3)=3/4+1/2=5/4，满足原方程。",
+      "variants": [
+        "在 0<x<π 内解方程 4sin²(x/2)+cosx=3/2（答案：x=π/3）",
+        "在 0<x<π 内解方程 2sin²(x/2)+2cosx=3/2（答案：x=π/3）"
+      ],
+      "id": "example_sxp-math-ea667f509e88_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<三角恒等变换>、<普通高中教科书数学必修第一册第五章三角函数>",
+  "id": "sxp-math-ea667f509e88",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:01:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.5",
+        "section_title": "5.5 三角恒等变换",
+        "pages": [
+          222,
+          237
+        ],
+        "score": 1.746,
+        "quote": "$$此公式给出了任意角 $\\alpha$ ， $\\beta$ 的正弦、余弦与其差角 $\\alpha -\\beta$ 的余弦之间的关系，称为差角的余弦公式，简记作 $C_{(\\alpha -\\beta)}$例 1 利用公式  $ C_{(\\alpha-\\beta)} $  证明：（p.223）3. 二倍角的正弦、余弦、正切公式以公式  $ C_{(\\alpha-\\beta)} $  为基础，我们已经得到六个和（差）角公式，下面将以和（差）角公式为基础来推导倍角公式.探究你能利用  $ S_{(\\alpha\\pm\\be…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 1.65,
+        "quote": "探究公式一表明终边相同的角的同一三角函数值相等，那么，终边相同的角的三个三角函数值之间是否也有某种关系呢？因为三个三角函数值都是由角的终边与单位圆交点所唯一确定的，所以终边相同的角的三个三角函数值一定有内在联系。由公式一可知，我们不妨讨论同一个角的三个三角函数值之间的关系。（p.189）图5.2-7这就是说，同一个角 $\\alpha$ 的正弦、余弦的平方和等于1，商等于角 $\\alpha$ 的正切.例6 已知 $\\sin \\alpha = -\\frac{3}{5}$，求 $\\cos \\alpha, \\tan \\al…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：从 cos2t=1−2sin²t 移项化简，得 sin²t=(1−cos2t)/2。",
+    "能在题目情境中运用：从 cos2t=2cos²t−1 移项化简，得 cos²t=(1+cos2t)/2。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 cosθ=7/25，且 θ/2 为锐角，求 sin(θ/2)、cos(θ/2)、tan(θ/2)。",
+    "response_levels": {
+      "gap": "出现典型错误：把 sin²(α/2) 写成 (1+cosα)/2。（原因：与 cos² 的公式记反，没有从二倍角余弦式亲自移项验证。）",
+      "partial": "能复述部分结论（如：从 cos2t=1−2sin²t 移项化简，得 sin²t=(1−cos2t)/2。），但步骤不完整或缺少依据与检查。",
+      "full": "sin(θ/2)=3/5，cos(θ/2)=4/5，tan(θ/2)=3/4。；并能说明依据：由半角平方关系，sin²(θ/2)=(1−cosθ)/2=(1−7/25)/2=9/25。；检查：cosθ=cos²(θ/2)−sin²(θ/2)=16/25−9/25=7/25；且 sin²(θ/2)+cos²(θ/2)=1，结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ea667f509e88_01",
+        "pattern": "把 sin²(α/2) 写成 (1+cosα)/2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 sin²(α/2) 写成 (1+cosα)/2。",
+        "next_move": "先写 cos2t=1−2sin²t，再移项化系数；记住正弦平方对应 1−cos，余弦平方对应 1+cos。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ea667f509e88_02",
+        "pattern": "不求象限就直接写 sin(α/2)=√((1−cosα)/2)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不求象限就直接写 sin(α/2)=√((1−cosα)/2)。",
+        "next_move": "只求平方时保留平方形式；若求 sin(α/2) 或 cos(α/2)，先判断半角所在象限再定符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ea667f509e88_03",
+        "pattern": "tan²(α/2)=(1−cosα)/(1+cosα) 对 α=π 也直接套用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：tan²(α/2)=(1−cosα)/(1+cosα) 对 α=π 也直接套用。",
+        "next_move": "使用正切平方形式前先检查 1+cosα≠0，不满足时停止使用该式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.5",
+      "page": 222,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.5 三角恒等变换",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.746,
+      "review": "mapped"
+    }
+  ]
+}

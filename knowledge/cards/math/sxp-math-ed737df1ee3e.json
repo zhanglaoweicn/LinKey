@@ -1,0 +1,185 @@
+{
+  "title": "推导同一锐角三角比的平方关系和商关系：从边长比到公式",
+  "definition": "同一锐角的正弦、余弦、正切都来自同一直角三角形的边长比，平方关系由勾股定理同除斜边平方得到，商关系由正弦除以余弦得到。",
+  "key_points": [
+    "平方关系：同一锐角的正弦平方与余弦平方之和等于1。",
+    "商关系：同一锐角的正切等于正弦与余弦的商。",
+    "推导关键：勾股定理两边同除以斜边平方。",
+    "锐角条件下余弦为正，商关系可直接作比。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立图形",
+      "detail": "画Rt△ABC，令∠C=90°，考察锐角A。把AB标为斜边，把AC标为∠A的邻边，把BC标为∠A的对边，为统一边长比作准备。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ed737df1ee3e_01"
+    },
+    {
+      "step": "写出定义",
+      "detail": "按定义写出sinA=BC/AB，cosA=AC/AB，tanA=BC/AC。提醒三个比都围绕同一个锐角A，不能混用角的标注。",
+      "visual": "labeled",
+      "id": "step_sxp-math-ed737df1ee3e_02"
+    },
+    {
+      "step": "推导平方关系",
+      "detail": "由勾股定理得BC²+AC²=AB²。等式两边同时除以AB²，合并成分式形式，得到(BC/AB)²+(AC/AB)²=1。",
+      "visual": "formula",
+      "id": "step_sxp-math-ed737df1ee3e_03"
+    },
+    {
+      "step": "替换成三角比",
+      "detail": "把BC/AB替换为sinA，把AC/AB替换为cosA，得到平方关系；强调“同一锐角”是使用公式的前提。",
+      "visual": "flow",
+      "id": "step_sxp-math-ed737df1ee3e_04"
+    },
+    {
+      "step": "推导商关系",
+      "detail": "计算sinA÷cosA=(BC/AB)÷(AC/AB)=BC/AC。由于锐角的邻边和斜边都为正，cosA不为0，商可化简为tanA。",
+      "visual": "flow",
+      "id": "step_sxp-math-ed737df1ee3e_05"
+    },
+    {
+      "step": "归纳方法",
+      "detail": "用一句话归纳：平方关系来自勾股定理，商关系来自定义相除；做题先画直角三角形，再核对对边、邻边、斜边。",
+      "visual": "table",
+      "id": "step_sxp-math-ed737df1ee3e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把sin²A理解成sin(A²)。",
+      "why": "平方表示三角比整体再平方，不是角度平方。",
+      "fix": "把它读作“sin A 的整体平方”，书写为(sinA)²，简写为sin²A。",
+      "id": "mistake_sxp-math-ed737df1ee3e_01"
+    },
+    {
+      "wrong": "认为tanA=cosA/sinA。",
+      "why": "相除时把对边、邻边倒置，导致正切颠倒。",
+      "fix": "用定义相除：sinA/cosA=(对边/斜边)/(邻边/斜边)=对边/邻边=tanA。",
+      "id": "mistake_sxp-math-ed737df1ee3e_02"
+    },
+    {
+      "wrong": "把sin²A+cos²B=1当成恒等式。",
+      "why": "两个角不是同一个，边长比不能对应同一组直角边。",
+      "fix": "使用前检查角标，写成sin²A+cos²A=1或sin²B+cos²B=1。",
+      "id": "mistake_sxp-math-ed737df1ee3e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把三个三角比都化成同一个直角三角形的边长比。",
+    "方法：对勾股定理得到的边长等式两边同除以斜边平方，再观察两个比值。",
+    "关键步：把商关系写成（对边/斜边）÷（邻边/斜边），约去相同分母后再看剩下哪两条边。"
+  ],
+  "example_problems": [
+    {
+      "question": "在直角三角形中，锐角A满足sinA=3/5，求cosA和tanA。",
+      "answer": "cosA=4/5，tanA=3/4。",
+      "steps": [
+        "由同一锐角的平方关系，sin²A+cos²A=1。",
+        "代入sinA=3/5，得(3/5)²+cos²A=1，即9/25+cos²A=1。",
+        "移项得cos²A=1-9/25=16/25。",
+        "A为锐角，cosA>0，所以cosA=4/5。",
+        "再由商关系tanA=sinA/cosA，得tanA=(3/5)/(4/5)=3/4。"
+      ],
+      "check": "代回：9/25+16/25=25/25=1；(3/5)÷(4/5)=3/4。结果都是边长比，不带长度单位。",
+      "variants": [
+        "若锐角B满足sinB=5/13，求cosB和tanB（cosB=12/13，tanB=5/12）"
+      ],
+      "id": "example_sxp-math-ed737df1ee3e_01"
+    },
+    {
+      "question": "在Rt△ABC中，∠C=90°，AC=8，BC=15，求∠A的sinA、cosA、tanA。",
+      "answer": "sinA=15/17，cosA=8/17，tanA=15/8。",
+      "steps": [
+        "由勾股定理，AB²=AC²+BC²=8²+15²=64+225=289，所以AB=17。",
+        "对∠A来说，对边BC=15，邻边AC=8，斜边AB=17。",
+        "按定义，sinA=BC/AB=15/17，cosA=AC/AB=8/17，tanA=BC/AC=15/8。",
+        "用关系核对：(15/17)²+(8/17)²=(225+64)/289=1，(15/17)÷(8/17)=15/8。"
+      ],
+      "check": "15<17且8<17，正弦、余弦均在0与1之间；对边大于邻边，所以tanA>1，与15/8一致。三者均为比值，不带长度单位。",
+      "variants": [
+        "若AC=7，BC=24，求∠A的三个三角比（sinA=24/25，cosA=7/25，tanA=24/7）"
+      ],
+      "id": "example_sxp-math-ed737df1ee3e_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据锐角三角函数关系教学要点、九年级上册数学第29章三角初步目录",
+  "id": "sxp-math-ed737df1ee3e",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第29章 三角初步 · 阅读：直角三角形中锐角的正弦、余弦与正切之间的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:09:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平方关系：同一锐角的正弦平方与余弦平方之和等于1。",
+    "能在题目情境中运用：商关系：同一锐角的正切等于正弦与余弦的商。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在直角三角形中，锐角A满足sinA=3/5，求cosA和tanA。",
+    "response_levels": {
+      "gap": "出现典型错误：把sin²A理解成sin(A²)。（原因：平方表示三角比整体再平方，不是角度平方。）",
+      "partial": "能复述部分结论（如：平方关系：同一锐角的正弦平方与余弦平方之和等于1。），但步骤不完整或缺少依据与检查。",
+      "full": "cosA=4/5，tanA=3/4。；并能说明依据：由同一锐角的平方关系，sin²A+cos²A=1。；检查：代回：9/25+16/25=25/25=1；(3/5)÷(4/5)=3/4。结果都是边长比，不带长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ed737df1ee3e_01",
+        "pattern": "把sin²A理解成sin(A²)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把sin²A理解成sin(A²)。",
+        "next_move": "把它读作“sin A 的整体平方”，书写为(sinA)²，简写为sin²A。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ed737df1ee3e_02",
+        "pattern": "认为tanA=cosA/sinA。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为tanA=cosA/sinA。",
+        "next_move": "用定义相除：sinA/cosA=(对边/斜边)/(邻边/斜边)=对边/邻边=tanA。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ed737df1ee3e_03",
+        "pattern": "把sin²A+cos²B=1当成恒等式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把sin²A+cos²B=1当成恒等式。",
+        "next_move": "使用前检查角标，写成sin²A+cos²A=1或sin²B+cos²B=1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "title": "解一元二次方程-因式分解法：化方程为乘积为零",
+  "definition": "把一元二次方程先整理成一边为0，再把另一边分成两个一次因式，利用乘积为0时至少一个因式为0，转成两个一次方程求解。",
+  "key_points": [
+    "先移项、合并，把方程整理成“乘积=0”的形式。",
+    "分解顺序：公因式、平方差、完全平方，再看普通三项式。",
+    "首项系数为1时，找两数乘积为常数项、和为一次项系数。",
+    "两个因式分别归零，得到两个一次方程，不能只写一个根。",
+    "求出后代回原方程验算，尤其检查是否漏掉0根。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "归零整理",
+      "detail": "把所有项移到等号左边并合并同类项，使右边为0；这是使用“乘积为0”的前提。",
+      "visual": "formula",
+      "id": "step_sxp-math-1103e5d86f50_01"
+    },
+    {
+      "step": "观察结构",
+      "detail": "按结构选择分解：先提公因式；遇两项平方差可用(a-b)(a+b)；三项先看完全平方，再试普通拆项。",
+      "visual": "flow",
+      "id": "step_sxp-math-1103e5d86f50_02"
+    },
+    {
+      "step": "尝试分解",
+      "detail": "普通二次三项式如x²+5x+6，找2与3，因为2×3=6且2+3=5，所以分为(x+2)(x+3)。",
+      "visual": "formula",
+      "id": "step_sxp-math-1103e5d86f50_03"
+    },
+    {
+      "step": "转化分支",
+      "detail": "若已写成A·B=0，根据乘积为0的性质，得到A=0或B=0；这里的“或”表示分支求解。",
+      "visual": "formula",
+      "id": "step_sxp-math-1103e5d86f50_04"
+    },
+    {
+      "step": "解一次方程",
+      "detail": "分别解一次方程：移项、合并同类项、系数化为1，得到每个分支对应的未知数值。",
+      "visual": "flow",
+      "id": "step_sxp-math-1103e5d86f50_05"
+    },
+    {
+      "step": "代回验算",
+      "detail": "把所得值代回原方程，比较左右两边；若不等，回看移项、分解或分支是否出错。",
+      "visual": "flow",
+      "id": "step_sxp-math-1103e5d86f50_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "由x(x-5)=0直接写x=5。",
+      "why": "漏掉因式x=0对应的根，乘积为0时每个因式都可能为0。",
+      "fix": "分成x=0和x-5=0两支路，再分别求解。",
+      "id": "mistake_sxp-math-1103e5d86f50_01"
+    },
+    {
+      "wrong": "4x²=20x时，两边同除以4x，得x=5。",
+      "why": "4x可能为0，直接除以含未知数的因式会丢掉x=0。",
+      "fix": "先移项成4x²-20x=0，再提4x，用乘积为0求解。",
+      "id": "mistake_sxp-math-1103e5d86f50_02"
+    },
+    {
+      "wrong": "由(x+2)(x+3)=0写成x+2=x+3=0。",
+      "why": "两个因式不必同时为0，只要其中一个因式为0即可。",
+      "fix": "写为x+2=0或x+3=0，分别解出两个结果。",
+      "id": "mistake_sxp-math-1103e5d86f50_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把所有项集中到等号一侧，让另一侧变成0。",
+    "方法：看左边能否提公因式、配成平方差或完全平方，普通三项式再找数拆项。",
+    "关键步：写成两个因式相乘等于0后，分别让每个因式为0，解得后再验算。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：4x²=20x。",
+      "answer": "x=0或x=5",
+      "steps": [
+        "移项：4x²-20x=0。",
+        "合并并提公因式：4x(x-5)=0。",
+        "由乘积为0：4x=0或x-5=0。",
+        "化系数：x=0或x=5。"
+      ],
+      "check": "代回：x=0时0=0；x=5时4×25=20×5=100，成立。",
+      "variants": [
+        "2x²=8x（答案：x=0或x=4）"
+      ],
+      "id": "example_sxp-math-1103e5d86f50_01"
+    },
+    {
+      "question": "解方程：(3x+2)²=16。",
+      "answer": "x=2/3或x=-2",
+      "steps": [
+        "移项：(3x+2)²-16=0。",
+        "平方差分解：[(3x+2)-4][(3x+2)+4]=0。",
+        "化简因式：(3x-2)(3x+6)=0。",
+        "分支求解：3x-2=0或3x+6=0。",
+        "化系数：x=2/3或x=-2。"
+      ],
+      "check": "代回：x=2/3时(3×2/3+2)²=4²=16；x=-2时(3×(-2)+2)²=(-4)²=16，成立。",
+      "variants": [
+        "(2x+3)²=25（答案：x=1或x=-4）",
+        "(4x-1)²=9（答案：x=1或x=-1/2）"
+      ],
+      "id": "example_sxp-math-1103e5d86f50_02"
+    },
+    {
+      "question": "解方程：x²+4x+4=1。",
+      "answer": "x=-1或x=-3",
+      "steps": [
+        "移项：x²+4x+4-1=0。",
+        "合并同类项：x²+4x+3=0。",
+        "拆项分解：1×3=3且1+3=4，所以(x+1)(x+3)=0。",
+        "分支求解：x+1=0或x+3=0。",
+        "化系数：x=-1或x=-3。"
+      ],
+      "check": "代回：x=-1时1-4+4=1；x=-3时9-12+4=1，成立。",
+      "variants": [
+        "x²-2x+1=4（答案：x=3或x=-1）"
+      ],
+      "id": "example_sxp-math-1103e5d86f50_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据整式的乘法与因式分解、义务教育教科书·数学八年级上册·第十四章 整式的乘法与因式分解",
+  "id": "sxp-math-1103e5d86f50",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第21章 一元二次方程 · 21.2 一元二次方程的解法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:36:16",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 11:36",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十四章 整式的乘法与因式分解",
+        "section_id": "pep_math_8a:4.1",
+        "section_title": "第十四章 整式的乘法与因式分解",
+        "pages": [
+          101,
+          132
+        ],
+        "score": 1.324,
+        "quote": "因式分解为了扩大绿地面积，要把街心花园的一块长狆ｍ，宽犫ｍ的长方形绿地，向两边分别加宽犪ｍ和犮ｍ，你能用几种方法表示扩大后的绿地面积？不同的表示方法之间有什么关系？如何从数学的角度认识不同的表示方法之间的关系？回答上面的问题，要用到整式的乘法与因式（p.101）狓２＋狓＝狓（狓＋１），狓２－１＝（狓＋１）（狓－１）．上面我们把一个多项式化成了几个整式的积的形式，像这样的式子变形叫做这个多项式的因式分解（ｆａｃｔｏｒｉｚａｔｉｏｎ），也叫做把这个多项式分解因式．可以看出，因式分解与整式乘法是方向相反的变形，即（p.1…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先移项、合并，把方程整理成“乘积=0”的形式。",
+    "能在题目情境中运用：分解顺序：公因式、平方差、完全平方，再看普通三项式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：4x²=20x。",
+    "response_levels": {
+      "gap": "出现典型错误：由x(x-5)=0直接写x=5。（原因：漏掉因式x=0对应的根，乘积为0时每个因式都可能为0。）",
+      "partial": "能复述部分结论（如：先移项、合并，把方程整理成“乘积=0”的形式。），但步骤不完整或缺少依据与检查。",
+      "full": "x=0或x=5；并能说明依据：移项：4x²-20x=0。；检查：代回：x=0时0=0；x=5时4×25=20×5=100，成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1103e5d86f50_01",
+        "pattern": "由x(x-5)=0直接写x=5。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：由x(x-5)=0直接写x=5。",
+        "next_move": "分成x=0和x-5=0两支路，再分别求解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1103e5d86f50_02",
+        "pattern": "4x²=20x时，两边同除以4x，得x=5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：4x²=20x时，两边同除以4x，得x=5。",
+        "next_move": "先移项成4x²-20x=0，再提4x，用乘积为0求解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1103e5d86f50_03",
+        "pattern": "由(x+2)(x+3)=0写成x+2=x+3=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由(x+2)(x+3)=0写成x+2=x+3=0。",
+        "next_move": "写为x+2=0或x+3=0，分别解出两个结果。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:4.1",
+      "page": 101,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十四章 整式的乘法与因式分解",
+      "section_title": "第十四章 整式的乘法与因式分解",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.324,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "title": "串、并联电路中电压的规律：先判连接，再比电压",
+  "definition": "串联电路两端总电压等于各用电器两端电压之和；并联电路各支路两端电压相等，且都等于电源两端电压。",
+  "key_points": [
+    "串联电路总电压等于各部分电压之和，即U总=U1+U2+…，部分电压不一定相等。",
+    "并联电路各支路两端电压相等，且等于电源两端电压，即U1=U2=…=U电源。",
+    "测电压时电压表与被测部分并联，先确认测量对象，再选量程并注意正负接线柱。",
+    "解题先判串并联：一条电流路径为串联，有分支汇合为并联，再选用对应电压规律。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别电路连接方式",
+      "detail": "从电源正极沿电流路径走到负极：只有一条路径的是串联，出现分支后汇合的是并联。在电路图中用不同颜色标出各电压表所接的两点，明确它测的是哪一部分电压。",
+      "visual": "circuit",
+      "id": "step_physics-059_01"
+    },
+    {
+      "step": "探究串联电路电压关系",
+      "detail": "按电路图用电压表分别测L1两端、L2两端和串联总电压，记录U1、U2、U总。换用不同规格的小灯泡重复测量，避免只凭一组数据下结论。",
+      "visual": "table",
+      "id": "step_physics-059_02"
+    },
+    {
+      "step": "归纳串联电压规律",
+      "detail": "比较多组记录数据，发现U总与U1+U2的关系总成立，归纳为串联总电压等于各部分电压之和。部分电压可以不同，总电压大于任一部分电压。",
+      "visual": "formula",
+      "id": "step_physics-059_03"
+    },
+    {
+      "step": "探究并联电路电压关系",
+      "detail": "用电压表分别测电源两端、L1两端和L2两端电压，记录数据并比较。可更换支路灯泡或改变电源电压重复实验，观察各支路电压是否始终相同。",
+      "visual": "circuit",
+      "id": "step_physics-059_04"
+    },
+    {
+      "step": "归纳并联电压规律",
+      "detail": "分析并联测量数据，归纳为各支路两端电压相等，且等于电源两端电压。注意并联电路中电压不能相加，各支路电压相同。",
+      "visual": "formula",
+      "id": "step_physics-059_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "先判断串联还是并联，再确认电压表测量对象，最后选用对应规律列式。串联用“总电压等于各部分之和”，并联用“各支路电压相等”，不混用两条规律。",
+      "visual": "flow",
+      "id": "step_physics-059_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "串联电路中各用电器两端的电压一定相等。",
+      "why": "串联电流相同，但不同规格用电器分压不同，电压不一定相等；只有规格相同才可能相等。",
+      "fix": "用U总=U1+U2和实测数据比较，先看总电压与各部分电压之和是否相符。",
+      "id": "mistake_physics-059_01"
+    },
+    {
+      "wrong": "并联电路的总电压等于各支路电压之和。",
+      "why": "并联各支路两端接在相同两点间，电压相等而不是相加。",
+      "fix": "在图中标出并联节点，比较电源电压与各支路两端电压，确认它们相等。",
+      "id": "mistake_physics-059_02"
+    },
+    {
+      "wrong": "把电压表串联在电路中测某个灯泡两端的电压。",
+      "why": "电压表应并联在被测部分两端，串联接入会改变电路连接，读数不能反映该部分电压。",
+      "fix": "先找被测部分的两端，再将电压表并接在这两点上，并注意正负接线柱。",
+      "id": "mistake_physics-059_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看电流从电源正极到负极有几条路径，判断电路是串联还是并联。",
+    "方法：在图中圈出电压表两接线柱所接的两点，确认它测的是哪一部分电压。",
+    "关键步：串联把各部分电压相加与总电压比较；并联比较各支路两端电压是否相等。"
+  ],
+  "example_problems": [
+    {
+      "question": "电源电压为6V，两个小灯泡L1、L2串联。用电压表测得L1两端电压为2.5V，求L2两端电压。",
+      "answer": "3.5V",
+      "steps": [
+        "识别电路：L1、L2只有一条电流路径，属于串联。",
+        "选用规律：串联电路总电压等于各部分电压之和，即U总=U1+U2。",
+        "代入数据：6V=2.5V+U2，得U2=6V-2.5V=3.5V。"
+      ],
+      "check": "验算：U1+U2=2.5V+3.5V=6V，与电源电压一致；各量单位均为V。",
+      "variants": "若L1两端电压为1.8V，电源电压仍为6V，则L2两端电压为（4.2V）。",
+      "id": "example_physics-059_01"
+    },
+    {
+      "question": "电源电压为4.5V，小灯泡L1和L2并联。电压表接在L1两端，读数应为多少？",
+      "answer": "4.5V",
+      "steps": [
+        "识别电路：L1和L2各自形成支路后汇合，属于并联。",
+        "选用规律：并联电路各支路两端电压相等，且等于电源两端电压。",
+        "代入数据：U1=U电源=4.5V，所以电压表读数为4.5V。"
+      ],
+      "check": "验算：并联时L1、L2两端电压相同，L2两端也应为4.5V；单位均为V。",
+      "variants": "若电源电压改为3V，L1和L2仍并联，则L1两端电压为（3V）。",
+      "id": "example_physics-059_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "table",
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准“电磁能”相关条目、人教版九年级物理上册第十六章《电压 电阻》目录",
+  "id": "physics-059",
+  "subject": "physics",
+  "grade": "九年级上",
+  "chapter": "电压 电阻",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：串联电路总电压等于各部分电压之和，即U总=U1+U2+…，部分电压不一定相等。",
+    "能在题目情境中运用：并联电路各支路两端电压相等，且等于电源两端电压，即U1=U2=…=U电源。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "电源电压为6V，两个小灯泡L1、L2串联。用电压表测得L1两端电压为2.5V，求L2两端电压。",
+    "response_levels": {
+      "gap": "出现典型错误：串联电路中各用电器两端的电压一定相等。（原因：串联电流相同，但不同规格用电器分压不同，电压不一定相等；只有规格相同才可能相等。）",
+      "partial": "能复述部分结论（如：串联电路总电压等于各部分电压之和，即U总=U1+U2+…，部分电压不一定相等。），但步骤不完整或缺少依据与检查。",
+      "full": "3.5V；并能说明依据：识别电路：L1、L2只有一条电流路径，属于串联。；检查：验算：U1+U2=2.5V+3.5V=6V，与电源电压一致；各量单位均为V。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-059_01",
+        "pattern": "串联电路中各用电器两端的电压一定相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：串联电路中各用电器两端的电压一定相等。",
+        "next_move": "用U总=U1+U2和实测数据比较，先看总电压与各部分电压之和是否相符。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-059_02",
+        "pattern": "并联电路的总电压等于各支路电压之和。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：并联电路的总电压等于各支路电压之和。",
+        "next_move": "在图中标出并联节点，比较电源电压与各支路两端电压，确认它们相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-059_03",
+        "pattern": "把电压表串联在电路中测某个灯泡两端的电压。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电压表串联在电路中测某个灯泡两端的电压。",
+        "next_move": "先找被测部分的两端，再将电压表并接在这两点上，并注意正负接线柱。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:4.2",
+      "page": 67,
+      "quote": "并联电路的电压规律如果两个或两个以上的用电器并联，那么各支路用电器两端的电压与电源两端电压的关系如何？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.366
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:4.4",
+      "page": 75,
+      "quote": "电压表与被测用电器并联，正、负接线柱的接法要正确（正接线柱靠近电源的正极，负接线柱靠近电源的负极），被测电压不能超过电压表的最大测量值。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.312
+    }
+  ]
+}

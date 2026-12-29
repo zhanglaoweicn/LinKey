@@ -1,0 +1,165 @@
+{
+  "title": "变化率与瞬时速度：用差商逼近瞬时值",
+  "definition": "瞬时速度是位移函数在某时刻附近平均速度随时间增量趋于0时的稳定值，也就是该时刻位移对时间的瞬时变化率。",
+  "key_points": [
+    "平均速度看一段：用位移差除以对应时间差。",
+    "瞬时速度看一刻：让时间差从两侧逐渐缩小。",
+    "差商是桥梁：先算平均速度，再观察稳定值。",
+    "位移—时间图上，割线斜率趋近切线斜率。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨情境",
+      "detail": "先区分一段时间与某一时刻：前者求平均速度，后者求瞬时速度；写出位移函数 s(t) 与目标时刻 t0。",
+      "visual": "flow",
+      "id": "step_sxp-math-7133354599d2_01"
+    },
+    {
+      "step": "建差商",
+      "detail": "取很短时间增量 h（h≠0），比较 s(t0+h) 与 s(t0)，平均速度为 [s(t0+h)-s(t0)]/h。",
+      "visual": "formula",
+      "id": "step_sxp-math-7133354599d2_02"
+    },
+    {
+      "step": "算化简",
+      "detail": "把具体位移式代入，先展开、合并同类项，再约去 h；约分前提是 h≠0。",
+      "visual": "formula",
+      "id": "step_sxp-math-7133354599d2_03"
+    },
+    {
+      "step": "看趋近",
+      "detail": "让 h 取 0.1、0.01 等小数，也可从负值侧靠近，观察平均速度是否稳定到同一个数。",
+      "visual": "motion-graph",
+      "id": "step_sxp-math-7133354599d2_04"
+    },
+    {
+      "step": "作核对",
+      "detail": "核对单位：位移单位除以时间单位；若平均速度随 h 缩小远离同一值，先查代入和化简。",
+      "visual": "table",
+      "id": "step_sxp-math-7133354599d2_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 h=0 直接代入 [s(t0+h)-s(t0)]/h。",
+      "why": "分母为0，平均速度无意义，约分前必须保留 h≠0。",
+      "fix": "先对 h≠0 的差商化简，再观察 h 趋近0时的结果。",
+      "id": "mistake_sxp-math-7133354599d2_01"
+    },
+    {
+      "wrong": "用 s(t0)/t0 当作 t0 时刻的瞬时速度。",
+      "why": "这是从起点到 t0 的平均变化，不包含 t0 附近的局部变化。",
+      "fix": "用 s(t0+h)-s(t0) 做位移差，再除以 h。",
+      "id": "mistake_sxp-math-7133354599d2_02"
+    },
+    {
+      "wrong": "只算 h=0.1 的平均速度就说等于瞬时速度。",
+      "why": "有限小间隔仍是一段时间的平均值，不能替代趋近过程。",
+      "fix": "取更小的 h 或化简差商，说明它稳定到哪个数。",
+      "id": "mistake_sxp-math-7133354599d2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目问的是一段时间还是某一时刻，确定位移函数与目标时刻。",
+    "方法：写差商 [s(t0+h)-s(t0)]/h，代入函数后展开、合并、约去 h。",
+    "关键步：观察 h 越来越接近0时差商稳定到哪个数，并保留单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "一辆小车沿直线运动，位移 s（米）与时间 t（秒）满足 s(t)=t^2+3t。求 t=2 秒时的瞬时速度，并用 h=0.1、0.01 的平均速度说明趋近过程。",
+      "answer": "7 米/秒",
+      "steps": [
+        "目标时刻 t0=2，先算 s(2)=2^2+3×2=10（米）。",
+        "取增量 h≠0，则 s(2+h)=(2+h)^2+3(2+h)=4+4h+h^2+6+3h=10+7h+h^2。",
+        "平均速度=[s(2+h)-s(2)]/h=(10+7h+h^2-10)/h=7+h。",
+        "当 h=0.1 时平均速度为7.1米/秒；当 h=0.01 时为7.01米/秒。",
+        "h 越接近0，7+h 越接近7，所以 t=2 秒的瞬时速度是7米/秒。"
+      ],
+      "check": "量纲核对：s 的单位是米，t 的单位是秒，差商单位为米/秒；7.1、7.01 均接近7米/秒，结论合理。",
+      "variants": [
+        "若 s(t)=t^2+3t，求 t=1 秒时的瞬时速度（5 米/秒）。",
+        "若 s(t)=2t^2+t，求 t=3 秒时的瞬时速度（13 米/秒）。"
+      ],
+      "id": "example_sxp-math-7133354599d2_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "motion-graph",
+    "table"
+  ],
+  "source": "自写讲义；依据导数概念及其应用、选择性必修第一册第5章目录",
+  "id": "sxp-math-7133354599d2",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.1 导数的概念",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:05:50",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平均速度看一段：用位移差除以对应时间差。",
+    "能在题目情境中运用：瞬时速度看一刻：让时间差从两侧逐渐缩小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一辆小车沿直线运动，位移 s（米）与时间 t（秒）满足 s(t)=t^2+3t。求 t=2 秒时的瞬时速度，并用 h=0.1、0.01 的平均速度说明趋近过程。",
+    "response_levels": {
+      "gap": "出现典型错误：把 h=0 直接代入 [s(t0+h)-s(t0)]/h。（原因：分母为0，平均速度无意义，约分前必须保留 h≠0。）",
+      "partial": "能复述部分结论（如：平均速度看一段：用位移差除以对应时间差。），但步骤不完整或缺少依据与检查。",
+      "full": "7 米/秒；并能说明依据：目标时刻 t0=2，先算 s(2)=2^2+3×2=10（米）。；检查：量纲核对：s 的单位是米，t 的单位是秒，差商单位为米/秒；7.1、7.01 均接近7米/秒，结论合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7133354599d2_01",
+        "pattern": "把 h=0 直接代入 [s(t0+h)-s(t0)]/h。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 h=0 直接代入 [s(t0+h)-s(t0)]/h。",
+        "next_move": "先对 h≠0 的差商化简，再观察 h 趋近0时的结果。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7133354599d2_02",
+        "pattern": "用 s(t0)/t0 当作 t0 时刻的瞬时速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用 s(t0)/t0 当作 t0 时刻的瞬时速度。",
+        "next_move": "用 s(t0+h)-s(t0) 做位移差，再除以 h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7133354599d2_03",
+        "pattern": "只算 h=0.1 的平均速度就说等于瞬时速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只算 h=0.1 的平均速度就说等于瞬时速度。",
+        "next_move": "取更小的 h 或化简差商，说明它稳定到哪个数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

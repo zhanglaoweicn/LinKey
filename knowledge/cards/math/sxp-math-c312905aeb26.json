@@ -1,0 +1,195 @@
+{
+  "title": "相似三角形的周长比和面积比：先定相似比，再判一次方与平方",
+  "definition": "若两个相似三角形按同一顺序比较，对应边比为k，则周长比等于k，面积比等于k²。",
+  "key_points": [
+    "对应边比就是相似比k，先找准对应顶点。",
+    "周长比=对应边比=k；顺序与相似式书写顺序一致。",
+    "面积比=k²；由面积比求相似比时取正平方根。",
+    "已知一种比，先转成相似比，再求另一种比。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "在两张同形三角尺图片上标出对应边，让学生观察：边长放大到原来的若干倍时，绕一圈的长度和占位大小怎样变化。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c312905aeb26_01"
+    },
+    {
+      "step": 2,
+      "detail": "写成△ABC∽△A′B′C′时，按字母顺序配对：AB对A′B′，BC对B′C′，CA对C′A′，共同比值记为k。",
+      "visual": "formula",
+      "id": "step_sxp-math-c312905aeb26_02"
+    },
+    {
+      "step": 3,
+      "detail": "周长是三条边相加。三条对应边都乘k，周长和也乘k，所以周长比仍是k，直接用一次方。",
+      "visual": "flow",
+      "id": "step_sxp-math-c312905aeb26_03"
+    },
+    {
+      "step": 4,
+      "detail": "面积可看作底与高共同决定。相似放大时对应底变为k倍，对应高也变为k倍，面积因子为k×k=k²。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c312905aeb26_04"
+    },
+    {
+      "step": 5,
+      "detail": "解题按四步走：判相似、定对应、求相似比k、选关系。所求为周长用k，所求为面积用k²。",
+      "visual": "flow",
+      "id": "step_sxp-math-c312905aeb26_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把面积比也写成相似比k。",
+      "why": "只记住周长比，忽略面积由两个方向的放大共同决定。",
+      "fix": "面积比先写成k²，再代入数值。",
+      "id": "mistake_sxp-math-c312905aeb26_01"
+    },
+    {
+      "wrong": "面积比为4:9时，直接把相似比写成4:9。",
+      "why": "相似比是一次方比，面积比是它的平方比。",
+      "fix": "相似比写成√4:√9=2:3。",
+      "id": "mistake_sxp-math-c312905aeb26_02"
+    },
+    {
+      "wrong": "对应边没对准，拿一个三角形的最长边比另一个三角形的最短边。",
+      "why": "相似比必须取对应边，顺序错会导致k错误。",
+      "fix": "先按相似式或相等角找对应顶点，再列对应边比。",
+      "id": "mistake_sxp-math-c312905aeb26_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目要求的是周长、面积，还是由面积反求边长。",
+    "方法：把相似比记作k，周长关系用一次方，面积关系用二次方。",
+    "关键步：先按对应顶点求k；若给面积比，先开方回到k，再代入所求。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知△ABC∽△DEF，且AB:DE=3:5，△ABC的周长为24 cm，面积为18 cm²。求△DEF的周长和面积。",
+      "answer": "△DEF的周长为40 cm，面积为50 cm²。",
+      "steps": [
+        "由AB:DE=3:5，且两三角形相似，得△ABC到△DEF的相似比为3:5。",
+        "设△DEF的周长为C cm。周长比等于相似比，故24:C=3:5，得3C=24×5=120，化系数得C=40。",
+        "面积比等于相似比的平方，故S△ABC:S△DEF=3²:5²=9:25。",
+        "设△DEF的面积为S cm²，则18:S=9:25，得9S=18×25=450，化系数得S=50。"
+      ],
+      "check": "周长单位为cm，面积单位为cm²；40÷24=5÷3，50÷18=25÷9=(5÷3)²，关系吻合。",
+      "variants": [
+        "若相似比改为2:7，△ABC周长为10 cm，则△DEF周长为35 cm。",
+        "若相似比改为2:7，△ABC面积为12 cm²，则△DEF面积为147 cm²。"
+      ],
+      "id": "example_sxp-math-c312905aeb26_01"
+    },
+    {
+      "question": "在△ABC中，D、E分别在AB、AC上，且DE∥BC，AD=4 cm，DB=2 cm，△ABC的面积为36 cm²。求△ADE与△ABC的周长比，以及△ADE的面积。",
+      "answer": "周长比为2:3，△ADE的面积为16 cm²。",
+      "steps": [
+        "由DE∥BC，得∠ADE=∠ABC，∠AED=∠ACB，所以△ADE∽△ABC。",
+        "AB=AD+DB=4+2=6，相似比为AD:AB=4:6=2:3。",
+        "周长比等于相似比，所以△ADE周长:△ABC周长=2:3。",
+        "面积比为2²:3²=4:9。设△ADE面积为S cm²，则S:36=4:9，得9S=36×4=144，化系数得S=16。"
+      ],
+      "check": "周长比无单位，面积单位仍为cm²；16÷36=4÷9=(2÷3)²，且16小于36，结果合理。",
+      "variants": [
+        "若AD=3 cm，DB=5 cm，△ABC面积为64 cm²，则△ADE面积为9 cm²。",
+        "若AD:DB=1:2，则△ADE与△ABC的周长比为1:3。"
+      ],
+      "id": "example_sxp-math-c312905aeb26_02"
+    },
+    {
+      "question": "两个相似三角形的面积比为25:49，周长相差12 cm。求这两个三角形的周长。",
+      "answer": "两个三角形的周长分别为30 cm和42 cm。",
+      "steps": [
+        "面积比为25:49，所以相似比为√25:√49=5:7。",
+        "周长比等于相似比，设两个周长分别为5x cm和7x cm。",
+        "由周长相差12 cm，得7x-5x=12，合并同类项得2x=12，化系数得x=6。",
+        "所以较小周长为5×6=30 cm，较大周长为7×6=42 cm。"
+      ],
+      "check": "周长单位为cm；42-30=12，30:42=5:7，且5²:7²=25:49，与已知面积比一致。",
+      "variants": [
+        "若面积比为9:16，周长相差7 cm，则两个周长分别为21 cm和28 cm。",
+        "若面积比为9:16，较小三角形周长为15 cm，则较大三角形周长为20 cm。"
+      ],
+      "id": "example_sxp-math-c312905aeb26_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据图形的相似、九年级上册数学第28章相似三角形目录",
+  "id": "sxp-math-c312905aeb26",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 28.2 相似三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:19:39",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：对应边比就是相似比k，先找准对应顶点。",
+    "能在题目情境中运用：周长比=对应边比=k；顺序与相似式书写顺序一致。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知△ABC∽△DEF，且AB:DE=3:5，△ABC的周长为24 cm，面积为18 cm²。求△DEF的周长和面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把面积比也写成相似比k。（原因：只记住周长比，忽略面积由两个方向的放大共同决定。）",
+      "partial": "能复述部分结论（如：对应边比就是相似比k，先找准对应顶点。），但步骤不完整或缺少依据与检查。",
+      "full": "△DEF的周长为40 cm，面积为50 cm²。；并能说明依据：由AB:DE=3:5，且两三角形相似，得△ABC到△DEF的相似比为3:5。；检查：周长单位为cm，面积单位为cm²；40÷24=5÷3，50÷18=25÷9=(5÷3)²，关系吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c312905aeb26_01",
+        "pattern": "把面积比也写成相似比k。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把面积比也写成相似比k。",
+        "next_move": "面积比先写成k²，再代入数值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c312905aeb26_02",
+        "pattern": "面积比为4:9时，直接把相似比写成4:9。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：面积比为4:9时，直接把相似比写成4:9。",
+        "next_move": "相似比写成√4:√9=2:3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c312905aeb26_03",
+        "pattern": "对应边没对准，拿一个三角形的最长边比另一个三角形的最短边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：对应边没对准，拿一个三角形的最长边比另一个三角形的最短边。",
+        "next_move": "先按相似式或相等角找对应顶点，再列对应边比。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

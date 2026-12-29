@@ -1,0 +1,201 @@
+{
+  "title": "质谱仪与回旋加速器：电场加速与磁场偏转建模",
+  "definition": "质谱仪借助电场加速与磁场偏转按质荷比分离带电粒子；回旋加速器利用交变电场加速、匀强磁场使粒子回旋，逐圈增大动能。",
+  "key_points": [
+    "速度选择器中 qE=qvB 时粒子直线通过，通过速度 v=E/B，只选特定速度。",
+    "偏转磁场中洛伦兹力提供向心力：qvB=mv²/r，半径 r=mv/(qB)。",
+    "回旋加速器周期 T=2πm/(qB)，与速率、半径无关，交变电压须同步。",
+    "最大动能由 D 形盒半径 R 和磁感应强度 B 决定：Ekm=q²B²R²/(2m)。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境与共同模型",
+      "detail": "从分离同位素、加速带电粒子的需求出发，指出两装置都先把电场做功转化为动能，再由磁场改变运动方向；先画电场区、磁场区和粒子轨迹。",
+      "visual": "illustration",
+      "id": "step_physics-s085_01"
+    },
+    {
+      "step": "质谱仪的速度选择",
+      "detail": "在正交电场、磁场中，带电粒子受电场力 qE 与洛伦兹力 qvB；二者平衡时 qE=qvB，得 v=E/B。速度偏大或偏小都会偏转，不能通过狭缝。",
+      "visual": "forces",
+      "id": "step_physics-s085_02"
+    },
+    {
+      "step": "质谱仪的偏转分离",
+      "detail": "进入只有匀强磁场的区域后，洛伦兹力提供向心力：qvB=mv²/r，得 r=mv/(qB)。不同比荷的粒子半径不同，打到感光板不同位置。",
+      "visual": "plot",
+      "id": "step_physics-s085_03"
+    },
+    {
+      "step": "回旋加速器结构与加速",
+      "detail": "D形盒内无电场、只有匀强磁场，粒子做匀速圆周运动；两盒间窄缝有交变电场，每过一次缝被加速一次，动能增加 qU。",
+      "visual": "circuit",
+      "id": "step_physics-s085_04"
+    },
+    {
+      "step": "回旋周期与同步",
+      "detail": "由 qvB=mv²/r 与 T=2πr/v 消去 r、v，得 T=2πm/(qB)，与速率无关；交变电源周期必须等于 T，粒子才能每次过缝都被加速。",
+      "visual": "formula",
+      "id": "step_physics-s085_05"
+    },
+    {
+      "step": "最大动能与装置限制",
+      "detail": "半径达到 D 形盒半径 R 时速度最大：v=qBR/m，故 Ekm=½mv²=q²B²R²/(2m)。加速电压只影响达到该能量所需圈数，不改变最大动能。",
+      "visual": "formula",
+      "id": "step_physics-s085_06"
+    },
+    {
+      "step": "对比建模与单位",
+      "detail": "质谱仪抓“平衡选速+偏转测比荷”，回旋加速器抓“周期同步+半径限能”；代入前把 cm、mV 等换成 m、V，并检查量纲。",
+      "visual": "table",
+      "id": "step_physics-s085_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "加速电压越大，回旋加速器最终动能越大。",
+      "why": "最大半径受 D 形盒限制，vmax=qBR/m，Ekm 由 B、R、q/m 决定；电压只改变加速次数。",
+      "fix": "用 qvB=mv²/R 求 vmax，再算 Ekm；比较不同电压时看圈数而非末动能。",
+      "id": "mistake_physics-s085_01"
+    },
+    {
+      "wrong": "速度选择器让速度大的粒子通过、速度小的被挡住。",
+      "why": "只有 qE=qvB 即 v=E/B 的粒子受力平衡直线通过；快慢偏离都会偏转。",
+      "fix": "先判电场力与洛伦兹力方向，再列平衡式 qE=qvB。",
+      "id": "mistake_physics-s085_02"
+    },
+    {
+      "wrong": "回旋加速器中粒子速度越大，回旋周期越长。",
+      "why": "非相对论范围 T=2πm/(qB) 与速度无关；半径变大但周期不变。",
+      "fix": "由 T=2πr/v 和 r=mv/(qB) 消去 v、r，得 T=2πm/(qB)。",
+      "id": "mistake_physics-s085_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清两段：电场区负责加速或选速，磁场区负责偏转；画受力方向时注意正电荷的洛伦兹力方向。",
+    "质谱仪用“平衡条件+圆周运动半径公式”；回旋加速器用“周期公式+最大半径条件”。",
+    "列式前统一为国际单位；质谱仪联立 qE=qvB 与 qvB=mv²/r，回旋加速器联立 T=2πm/(qB) 与 R=mv/(qB)。"
+  ],
+  "example_problems": [
+    {
+      "question": "质谱仪中，速度选择器的电场强度 E=2.0×10^3 V/m、磁感应强度 B1=0.10 T；粒子通过后进入 B2=0.20 T 的匀强磁场，测得圆周半径 r=0.10 m。求粒子通过速度选择器的速度 v 和比荷 q/m。",
+      "answer": "v=2.0×10^4 m/s；q/m=1.0×10^6 C/kg。",
+      "steps": [
+        "速度选择器中电场力与洛伦兹力平衡：qE=qvB1，得 v=E/B1=2.0×10^3/0.10=2.0×10^4 m/s。",
+        "偏转磁场中洛伦兹力提供向心力：qvB2=mv²/r，得 q/m=v/(B2r)。",
+        "代入：q/m=2.0×10^4/(0.20×0.10)=1.0×10^6 C/kg。"
+      ],
+      "check": "量纲核对：E/B 的单位为 m/s；v/(Br) 的单位为 C/kg，结果数量级合理。",
+      "variants": "若 B1 改为 0.20 T，其他条件不变，求 q/m。（答案：5×10^5 C/kg）",
+      "id": "example_physics-s085_01"
+    },
+    {
+      "question": "回旋加速器中，匀强磁场 B=0.50 T，D形盒半径 R=0.50 m；被加速粒子电荷量 q=1.6×10^-19 C、质量 m=1.6×10^-27 kg（取 π=3.14）。求回旋周期 T 和最大动能 Ekm。",
+      "answer": "T≈1.26×10^-7 s；Ekm≈5.0×10^-13 J。",
+      "steps": [
+        "回旋周期由洛伦兹力提供向心力推出：T=2πm/(qB)。",
+        "代入：T=2×3.14×1.6×10^-27/(1.6×10^-19×0.50)=1.26×10^-7 s。",
+        "最大半径 R 时 v=qBR/m=1.6×10^-19×0.50×0.50/(1.6×10^-27)=2.5×10^7 m/s。",
+        "Ekm=½mv²=½×1.6×10^-27×(2.5×10^7)^2=5.0×10^-13 J。"
+      ],
+      "check": "量纲核对：m/(qB) 单位为 s；mv² 单位为 J；T 与 Ekm 的数量级与给定 B、R 相符。",
+      "variants": "若 B 增大到 1.0 T、R 不变，粒子最大动能变为多少？（答案：2.0×10^-12 J，即原来的4倍）",
+      "id": "example_physics-s085_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "circuit",
+    "plot",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据“磁场对运动电荷的作用”、人教版高中物理选择性必修第二册第一章《安培力与洛伦兹力》目录",
+  "id": "physics-s085",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "安培力与洛伦兹力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：速度选择器中 qE=qvB 时粒子直线通过，通过速度 v=E/B，只选特定速度。",
+    "能在题目情境中运用：偏转磁场中洛伦兹力提供向心力：qvB=mv²/r，半径 r=mv/(qB)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "质谱仪中，速度选择器的电场强度 E=2.0×10^3 V/m、磁感应强度 B1=0.10 T；粒子通过后进入 B2=0.20 T 的匀强磁场，测得圆周半径 r=0.10 m。求粒子通过速度选择器的速度 v 和比荷 q/m。",
+    "response_levels": {
+      "gap": "出现典型错误：加速电压越大，回旋加速器最终动能越大。（原因：最大半径受 D 形盒限制，vmax=qBR/m，Ekm 由 B、R、q/m 决定；电压只改变加速次数。）",
+      "partial": "能复述部分结论（如：速度选择器中 qE=qvB 时粒子直线通过，通过速度 v=E/B，只选特定速度。），但步骤不完整或缺少依据与检查。",
+      "full": "v=2.0×10^4 m/s；q/m=1.0×10^6 C/kg。；并能说明依据：速度选择器中电场力与洛伦兹力平衡：qE=qvB1，得 v=E/B1=2.0×10^3/0.10=2.0×10^4 m/s。；检查：量纲核对：E/B 的单位为 m/s；v/(Br) 的单位为 C/kg，结果数量级合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s085_01",
+        "pattern": "加速电压越大，回旋加速器最终动能越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：加速电压越大，回旋加速器最终动能越大。",
+        "next_move": "用 qvB=mv²/R 求 vmax，再算 Ekm；比较不同电压时看圈数而非末动能。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s085_02",
+        "pattern": "速度选择器让速度大的粒子通过、速度小的被挡住。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：速度选择器让速度大的粒子通过、速度小的被挡住。",
+        "next_move": "先判电场力与洛伦兹力方向，再列平衡式 qE=qvB。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s085_03",
+        "pattern": "回旋加速器中粒子速度越大，回旋周期越长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：回旋加速器中粒子速度越大，回旋周期越长。",
+        "next_move": "由 T=2πr/v 和 r=mv/(qB) 消去 v、r，得 T=2πm/(qB)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:1.1",
+      "page": 2,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第一章 安培力与洛伦兹力",
+      "section_title": "第一章 安培力与洛伦兹力",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.888,
+      "review": "mapped"
+    }
+  ]
+}

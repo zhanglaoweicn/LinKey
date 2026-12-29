@@ -1,0 +1,243 @@
+{
+  "title": "离子晶胞中的粒子分布与数量关系：按位置分摊法确定化学式",
+  "definition": "离子晶胞中的粒子分布与数量关系，是把晶胞内粒子按所在位置折算为属于该晶胞的份额，再由阳、阴离子数目最简比确定化学式的计数方法。",
+  "key_points": [
+    "投影先看位置：顶点、棱、面、体内分摊不同。",
+    "常用份额：顶点八分之一，棱四分之一，面二分之一，体内全部。",
+    "计数式：顶点数÷8＋棱心数÷4＋面心数÷2＋体内数。",
+    "离子晶体写化学式，取阳阴离子最简整数比并查电中性。",
+    "不要把相邻晶胞共用的粒子重复算成完整粒子。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立计数对象",
+      "detail": "先把晶胞当作可平移重复的基本单元：本题中数的是每个粒子归给一个晶胞的份额，不是图上能看见的球的总个数。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-chemistry-5d796ea6f6fc_01"
+    },
+    {
+      "step": "辨认所在位置",
+      "detail": "沿三维模型看位置：顶点由8个晶胞共有，棱心由4个共有，面心由2个共有，体内粒子只属于本晶胞。",
+      "visual": "crystal-3d",
+      "id": "step_sxp-chemistry-5d796ea6f6fc_02"
+    },
+    {
+      "step": "写出分摊关系",
+      "detail": "把份额写成算式：N＝顶点数÷8＋棱心数÷4＋面心数÷2＋体内数；阳离子和阴离子要分开统计。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-5d796ea6f6fc_03"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题流程固定为：定位置→算份额→分别求N(阳)与N(阴)→约简整数比→用正负电荷守恒核查。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-5d796ea6f6fc_04"
+    },
+    {
+      "step": "三维模型辨析",
+      "detail": "转动三维球棍模型，确认面心、棱心是否被相邻晶胞共用；这里只借模型看空间位置，离子晶体不看作独立分子。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-5d796ea6f6fc_05"
+    },
+    {
+      "step": "迁移到典型晶胞",
+      "detail": "迁移到常见结构：顶点配体心时多得到一比一计数；顶点加面心与棱心加体心组合时，也要先算后写。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-chemistry-5d796ea6f6fc_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把8个顶点粒子直接算成8个，认为画在晶胞角上就该完整计数。",
+      "why": "忽略顶点粒子被多个晶胞共用，把图形中的球数误当成归属数。",
+      "fix": "先判位置，再把顶点粒子乘八分之一，棱心、面心按相应份额折算。",
+      "id": "mistake_sxp-chemistry-5d796ea6f6fc_01"
+    },
+    {
+      "wrong": "只数阳离子或阴离子，或者把未约简的总数直接写成化学式下标。",
+      "why": "化学式表示两类离子的最简数目比，不能由单类粒子数直接决定。",
+      "fix": "分别求N(阳)和N(阴)，约简为最简整数比，再用电荷守恒复查。",
+      "id": "mistake_sxp-chemistry-5d796ea6f6fc_02"
+    },
+    {
+      "wrong": "看三维球棍模型时说晶胞里有一个分子。",
+      "why": "离子晶体中模型球棍主要表示离子位置，不表示独立分子。",
+      "fix": "改说化学式单位或离子数目比；模型只辅助判断空间分布。",
+      "id": "mistake_sxp-chemistry-5d796ea6f6fc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着写化学式，先把每种离子所在位置分清楚。",
+    "方法：按共用程度折算，顶点、棱心、面心、体内分别记份额。",
+    "关键步：阳、阴离子分别求总数后再约简，并用正负电荷守恒核查；不要直接抄模型里的球数。"
+  ],
+  "example_problems": [
+    {
+      "question": "某离子晶胞中，Cl⁻位于8个顶点，Cs⁺位于体心。求每晶胞实际含有的Cl⁻数、Cs⁺数和化学式单位数。",
+      "answer": "Cl⁻为1个，Cs⁺为1个；含1个CsCl化学式单位，化学式为CsCl。",
+      "steps": [
+        "Cl⁻在顶点：8×1/8=1。",
+        "Cs⁺在体心：1×1=1。",
+        "N(Cs⁺):N(Cl⁻)=1:1，故为CsCl；每晶胞含1个CsCl化学式单位。"
+      ],
+      "check": "电荷核对：(+1)×1＋(−1)×1=0；量纲为粒子个数，结果为整数。",
+      "variants": [
+        "若一价阳离子M⁺占体心、一价阴离子X⁻占8个顶点，化学式为？（MX）"
+      ],
+      "id": "example_sxp-chemistry-5d796ea6f6fc_01"
+    },
+    {
+      "question": "某练习晶胞中，X⁻位于8个顶点和6个面心，M⁺位于12条棱心和1个体心。求每晶胞实际含有的X⁻、M⁺数，并写化学式。",
+      "answer": "X⁻为4个，M⁺为4个；化学式为MX；每晶胞含4个MX化学式单位。",
+      "steps": [
+        "X⁻：8×1/8＋6×1/2=1＋3=4。",
+        "M⁺：12×1/4＋1×1=3＋1=4。",
+        "N(M⁺):N(X⁻)=4:4=1:1，约简得MX。"
+      ],
+      "check": "电荷核对：4×(+1)＋4×(−1)=0；分摊份额相加无重复计数。",
+      "variants": [
+        "若M⁺改占顶点和面心、X⁻改占棱心和体心，化学式仍为？（MX，因为两类离子数仍各为4）"
+      ],
+      "id": "example_sxp-chemistry-5d796ea6f6fc_02"
+    },
+    {
+      "question": "某练习晶胞中，Y³⁻位于8个顶点和1个体心，Q²⁺位于6个面心。求实际含有的Y³⁻、Q²⁺数，并判断化学式能否写作Q₃Y₂。",
+      "answer": "Y³⁻为2个，Q²⁺为3个；化学式为Q₃Y₂，能这样写。",
+      "steps": [
+        "Y³⁻：8×1/8＋1×1=1＋1=2。",
+        "Q²⁺：6×1/2=3。",
+        "N(Q²⁺):N(Y³⁻)=3:2，阳离子在前写Q₃Y₂。"
+      ],
+      "check": "电荷核对：3×(+2)＋2×(−3)=+6−6=0；下标3:2由计数比推出。",
+      "variants": [
+        "若阳离子改为Q⁺、Y³⁻位置不变，能否仍写Q₃Y₂？（不能；3×(+1)＋2×(−3)≠0，占位比不满足电中性）"
+      ],
+      "id": "example_sxp-chemistry-5d796ea6f6fc_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "cell-diagram",
+    "crystal-3d"
+  ],
+  "source": "自写讲义；依据晶体结构与性质、普通高中教科书化学选择性必修第二册第三章晶体结构与性质",
+  "id": "sxp-chemistry-5d796ea6f6fc",
+  "subject": "chemistry",
+  "grade": "选择性必修2物质结构与性质",
+  "chapter": "第三章 晶体结构与性质 · 3.2 离子晶体",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 14:37:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_chem_xb2",
+        "book_title": "普通高中教科书·化学选择性必修第二册",
+        "chapter_title": "第三章 晶体结构与性质",
+        "section_id": "pep_chem_xb2:3.3",
+        "section_title": "第三节 金属晶体与离子晶体",
+        "pages": [
+          90,
+          98
+        ],
+        "score": 2.484,
+        "quote": "Ca(H2PO4)2的熔点分别为170 ℃、109 ℃。早 侧链的咪唑、嘧啶等有环状含氮结构的有机在1914年就有人发现，引入有机基团可降低 胺正离子等。离子化合物的熔点，如 C2H5NH3NO3 的熔点只有12 ℃，比NH4NO3低了158 ℃！（p.91）T/K 34.7 144 294 420 473 502 520 533 542 549 554 559第三节 金属晶体与离子晶体 91（p.94）C．离子晶体中只含有离子键，不含有共价键D．任何晶体中，若含有阳离子就一定有阴离子4. 下列物质中，含有极性共价…"
+      },
+      {
+        "book_id": "pep_chem_xb2",
+        "book_title": "普通高中教科书·化学选择性必修第二册",
+        "chapter_title": "第三章 晶体结构与性质",
+        "section_id": "pep_chem_xb2:3.2",
+        "section_title": "第二节 分子晶体与共价晶体",
+        "pages": [
+          82,
+          90
+        ],
+        "score": 2.218,
+        "quote": "二、离子晶体离子晶体是由阳离子和阴离子相互作用而形成的晶体。离子晶体种类繁多，结构多样，图3-30给出了NaCl和 离子晶体 ionic crystalCsCl两种离子晶体的晶胞。_Cl _ClNa+ Cs+图3-30 NaCl和CsCl的晶胞（p.90）在NaCl和CsCl晶体中，离子间存在着较强的离子键，使离子晶体的硬度较大，难于压缩；而且，要使它们由固态变成液态或气态，需要较多的能量破坏这些较强的离子键。因此，NaCl和CsCl具有较高的熔点和沸点，如NaCl的熔点为801 ℃，沸点为1 413 ℃；（p.9…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：投影先看位置：顶点、棱、面、体内分摊不同。",
+    "能在题目情境中运用：常用份额：顶点八分之一，棱四分之一，面二分之一，体内全部。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某离子晶胞中，Cl⁻位于8个顶点，Cs⁺位于体心。求每晶胞实际含有的Cl⁻数、Cs⁺数和化学式单位数。",
+    "response_levels": {
+      "gap": "出现典型错误：把8个顶点粒子直接算成8个，认为画在晶胞角上就该完整计数。（原因：忽略顶点粒子被多个晶胞共用，把图形中的球数误当成归属数。）",
+      "partial": "能复述部分结论（如：投影先看位置：顶点、棱、面、体内分摊不同。），但步骤不完整或缺少依据与检查。",
+      "full": "Cl⁻为1个，Cs⁺为1个；含1个CsCl化学式单位，化学式为CsCl。；并能说明依据：Cl⁻在顶点：8×1/8=1。；检查：电荷核对：(+1)×1＋(−1)×1=0；量纲为粒子个数，结果为整数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-5d796ea6f6fc_01",
+        "pattern": "把8个顶点粒子直接算成8个，认为画在晶胞角上就该完整计数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把8个顶点粒子直接算成8个，认为画在晶胞角上就该完整计数。",
+        "next_move": "先判位置，再把顶点粒子乘八分之一，棱心、面心按相应份额折算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-5d796ea6f6fc_02",
+        "pattern": "只数阳离子或阴离子，或者把未约简的总数直接写成化学式下标。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只数阳离子或阴离子，或者把未约简的总数直接写成化学式下标。",
+        "next_move": "分别求N(阳)和N(阴)，约简为最简整数比，再用电荷守恒复查。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-5d796ea6f6fc_03",
+        "pattern": "看三维球棍模型时说晶胞里有一个分子。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看三维球棍模型时说晶胞里有一个分子。",
+        "next_move": "改说化学式单位或离子数目比；模型只辅助判断空间分布。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb2",
+      "section_id": "pep_chem_xb2:3.3",
+      "page": 90,
+      "book_title": "普通高中教科书·化学选择性必修第二册",
+      "chapter_title": "第三章 晶体结构与性质",
+      "section_title": "第三节 金属晶体与离子晶体",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.484,
+      "review": "mapped"
+    }
+  ]
+}

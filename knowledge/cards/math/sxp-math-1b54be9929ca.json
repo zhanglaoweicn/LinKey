@@ -1,0 +1,185 @@
+{
+  "title": "在方格纸上画旋转90°后的图形：找准中心、方向和格数",
+  "definition": "在方格纸上画旋转90°后的图形，就是先确定旋转中心、方向和角度，再把每个关键点绕中心转过同样角度，最后按原顺序连接。",
+  "key_points": [
+    "先圈出旋转中心，未说明时看清题目给出的点。",
+    "方向分顺时针和逆时针，90°就是转过一个直角。",
+    "每个顶点都要转，离中心的格数保持不变。",
+    "对应点找齐后，按原来顶点顺序连线并标方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定规则",
+      "detail": "先圈出旋转中心，再看清是顺时针还是逆时针，角度是不是90°。中心点转后仍在原位。",
+      "visual": "flow",
+      "id": "step_sxp-math-1b54be9929ca_01"
+    },
+    {
+      "step": "标关键点",
+      "detail": "把图形的每个顶点做上小记号，尤其不要漏掉与旋转中心相连的边和不在水平、竖直方向的顶点。",
+      "visual": "grid",
+      "id": "step_sxp-math-1b54be9929ca_02"
+    },
+    {
+      "step": "判断转向",
+      "detail": "在纸角画一个小钟面：顺时针按钟针走，逆时针反着走。再从中心向某个顶点连一条细线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1b54be9929ca_03"
+    },
+    {
+      "step": "逐个转点",
+      "detail": "让细线绕中心转过直角，端点仍与中心相隔原来的格数；用同样的办法找完所有对应点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1b54be9929ca_04"
+    },
+    {
+      "step": "连线成形",
+      "detail": "按原图顶点的相邻顺序连接对应点，不跳点、不添线；旋转中心若本来是顶点，位置保持不变。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1b54be9929ca_05"
+    },
+    {
+      "step": "回看核对",
+      "detail": "检查方向、角度和格数：每个点到中心的距离不变，新图形与原图形形状、大小相同。",
+      "visual": "flow",
+      "id": "step_sxp-math-1b54be9929ca_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只移动一个顶点，就把整个图形画完了。",
+      "why": "旋转要求每个点都绕同一中心转同样角度，只动一个点会改变形状。",
+      "fix": "先标出所有顶点，再逐个找准对应点后连线。",
+      "id": "mistake_sxp-math-1b54be9929ca_01"
+    },
+    {
+      "wrong": "把顺时针画成逆时针。",
+      "why": "方向看反后，对应点会落到中心的另一侧。",
+      "fix": "在草稿角画小箭头，按钟针转动方向核对。",
+      "id": "mistake_sxp-math-1b54be9929ca_02"
+    },
+    {
+      "wrong": "转完后离中心的格数变多或变少。",
+      "why": "旋转只改变方向，不改变点到中心的距离和图形大小。",
+      "fix": "数出每个顶点到中心的格数，转后保持相同格数。",
+      "id": "mistake_sxp-math-1b54be9929ca_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先读清是顺时针还是逆时针，把旋转中心固定住。",
+    "方法提示：把每个顶点看成一根小指针，绕中心转到同样角度。",
+    "关键步提示：逐点数格子，保持每个顶点到中心的格数不变，再按原顺序连线。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：方格纸上有点O，A在O右边3格，B在O上边2格，连接OA、OB、AB成三角形OAB。以O为中心顺时针旋转90°，说出O、A、B的对应点位置。",
+      "answer": "O不动；A'在O下边3格；B'在O右边2格，连接O、A'、B'。",
+      "steps": [
+        "中心是O，O旋转后仍与O重合。",
+        "A在O右边3格，顺时针转过直角后，右转到下，所以A'在O下边3格。",
+        "B在O上边2格，顺时针转过直角后，上转到右，所以B'在O右边2格。",
+        "依次连接O、A'、B'，得到旋转后的三角形。"
+      ],
+      "check": "验算：OA=OA'=3格，OB=OB'=2格；A、B都按顺时针转过一个直角，图形大小未变。",
+      "variants": [
+        "若改为逆时针旋转90°（A'在O上边3格，B'在O左边2格）",
+        "若A在O右边4格并顺时针旋转90°（A'在O下边4格）"
+      ],
+      "id": "example_sxp-math-1b54be9929ca_01"
+    },
+    {
+      "question": "自编题：方格纸上有折线O-P-Q，O是起点，P在O右边2格，Q在O上边3格。绕O逆时针旋转90°，说出P、Q的对应点位置，并说明怎样连线。",
+      "answer": "O不动；P'在O上边2格；Q'在O左边3格，按原顺序连接O、P'、Q'。",
+      "steps": [
+        "先看方向：逆时针，即与钟针走向相反。",
+        "P在O右边2格，右转到上，所以P'在O上边2格。",
+        "Q在O上边3格，上转到左，所以Q'在O左边3格。",
+        "按原顺序连接O、P'、Q'，得到新的折线。"
+      ],
+      "check": "验算：OP=OP'=2格，OQ=OQ'=3格；两点方向均逆时针转过直角，长度不变。",
+      "variants": [
+        "若把P改在O左边2格并逆时针旋转90°（P'在O下边2格）",
+        "若把Q改在O下边3格并逆时针旋转90°（Q'在O右边3格）"
+      ],
+      "id": "example_sxp-math-1b54be9929ca_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据图形的运动条目、五年级上册数学目录",
+  "id": "sxp-math-1b54be9929ca",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "一 图形的运动 · 观察闸杆转动，在方格上旋转指定图形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 10:16:14",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先圈出旋转中心，未说明时看清题目给出的点。",
+    "能在题目情境中运用：方向分顺时针和逆时针，90°就是转过一个直角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：方格纸上有点O，A在O右边3格，B在O上边2格，连接OA、OB、AB成三角形OAB。以O为中心顺时针旋转90°，说出O、A、B的对应点位置。",
+    "response_levels": {
+      "gap": "出现典型错误：只移动一个顶点，就把整个图形画完了。（原因：旋转要求每个点都绕同一中心转同样角度，只动一个点会改变形状。）",
+      "partial": "能复述部分结论（如：先圈出旋转中心，未说明时看清题目给出的点。），但步骤不完整或缺少依据与检查。",
+      "full": "O不动；A'在O下边3格；B'在O右边2格，连接O、A'、B'。；并能说明依据：中心是O，O旋转后仍与O重合。；检查：验算：OA=OA'=3格，OB=OB'=2格；A、B都按顺时针转过一个直角，图形大小未变。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1b54be9929ca_01",
+        "pattern": "只移动一个顶点，就把整个图形画完了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只移动一个顶点，就把整个图形画完了。",
+        "next_move": "先标出所有顶点，再逐个找准对应点后连线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1b54be9929ca_02",
+        "pattern": "把顺时针画成逆时针。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把顺时针画成逆时针。",
+        "next_move": "在草稿角画小箭头，按钟针转动方向核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1b54be9929ca_03",
+        "pattern": "转完后离中心的格数变多或变少。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：转完后离中心的格数变多或变少。",
+        "next_move": "数出每个顶点到中心的格数，转后保持相同格数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "title": "联立方程后的退化检查：先看最高次项是否为零",
+  "definition": "联立消元后先检查最高次项系数：系数非零再用判别式，系数为零则按一次式或矛盾式判断，最后回代确认公共点。",
+  "key_points": [
+    "整理成 Ay²+By+C=0，先看 A，不先看 Δ。",
+    "A≠0时按二次方程处理；A=0时降为一次或更低。",
+    "A=0且B≠0：解出唯一候选值，再回代求另坐标。",
+    "A=B=0时只比较C：C≠0无解，C=0回原方程核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立图形直觉",
+      "detail": "先用圆锥面模型回顾：用平面截圆锥得到椭圆、双曲线、抛物线；本卡只研究这些平面曲线与直线的交点。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-ce2e99d1b631_01"
+    },
+    {
+      "step": "规范消元整理",
+      "detail": "把直线方程代入曲线方程，统一整理为 Ay²+By+C=0。移项、合并同类项后再读出 A、B、C，避免把未化简式子的系数看错。",
+      "visual": "formula",
+      "id": "step_sxp-math-ce2e99d1b631_02"
+    },
+    {
+      "step": "执行退化检查",
+      "detail": "按流程检查：A≠0，用判别式；A=0且B≠0，按一次方程；A=B=0且C≠0，无解；A=B=C=0，回原方程核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-ce2e99d1b631_03"
+    },
+    {
+      "step": "抛物线退化示例",
+      "detail": "抛物线例：y=2代入y²=4x，得4=4x；移项4x-4=0，化系数x-1=0，所以x=1。原式是二次曲线，消元后这里没有二次项。",
+      "visual": "formula",
+      "id": "step_sxp-math-ce2e99d1b631_04"
+    },
+    {
+      "step": "双曲线退化示例",
+      "detail": "双曲线例：y=x+1代入x²-y²=1，得x²-(x+1)²=1；展开合并为-2x-2=0，化系数x+1=0，得x=-1，y=0。",
+      "visual": "formula",
+      "id": "step_sxp-math-ce2e99d1b631_05"
+    },
+    {
+      "step": "回代确认交点",
+      "detail": "把求得坐标代回两条原方程，确认既在直线上又在曲线上；再用图形看交点数，防止把重根、无解或恒等式误判。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ce2e99d1b631_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "联立后见到 x² 或 y²，就直接用 Δ=b²-4ac 判断交点数。",
+      "why": "若整理后二次项系数为0，方程已退化，Δ不属于一次方程的判别工具。",
+      "fix": "先写成 Ay²+By+C=0，分 A≠0 与 A=0；A=0时再看B和C。",
+      "id": "mistake_sxp-math-ce2e99d1b631_01"
+    },
+    {
+      "wrong": "把 y=kx+b 代入 y²=4x 时，认定 k 取任何值都是二次方程。",
+      "why": "k=0时平方项消失，方程变成一次；不分类会漏掉水平直线情形。",
+      "fix": "先找二次项系数k²；k=0单独处理，k≠0再考虑判别式。",
+      "id": "mistake_sxp-math-ce2e99d1b631_02"
+    },
+    {
+      "wrong": "整理成 0·x-1=0 后，只写“解不出”，不说明原因。",
+      "why": "理由不完整；应明确这是常数非零导致的矛盾等式，所以没有实数解。",
+      "fix": "A=B=0时直接比较C：C≠0判无解，C=0回原方程核对。",
+      "id": "mistake_sxp-math-ce2e99d1b631_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着算判别式，先看消元后方程的最高次项会不会消失。",
+    "方法：把方程整理成 Ay²+By+C=0，按 A≠0、A=0 两类分支讨论。",
+    "关键步：A=0后继续看B；B=0时只比较C，最后把候选解代回原方程核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "求直线 y=3 与抛物线 y²=4x 的公共点个数和坐标。",
+      "answer": "一个公共点，坐标为 (9/4,3)。",
+      "steps": [
+        "代入 y=3：3²=4x，即 9=4x。",
+        "移项并化系数：4x-9=0，x=9/4。",
+        "回代直线得 y=3，所以唯一公共点为 (9/4,3)。"
+      ],
+      "check": "代入抛物线：3²=9，4×9/4=9；直线条件 y=3 也成立。消元后是关于 x 的一次方程，故只有一个交点。",
+      "variants": [
+        "直线 y=-3 与 y²=4x 的公共点？（答案：一个，(9/4,-3)）",
+        "直线 y=0 与 y²=4x 的公共点？（答案：一个，(0,0)）"
+      ],
+      "id": "example_sxp-math-ce2e99d1b631_01"
+    },
+    {
+      "question": "判断直线 y=x+1 与双曲线 x²-y²=1 的公共点，并指出退化原因。",
+      "answer": "一个公共点 (-1,0)；原因是代入后二次项抵消，方程降为一次。",
+      "steps": [
+        "代入 y=x+1：x²-(x+1)²=1。",
+        "展开：x²-(x²+2x+1)=1。",
+        "合并并移项：-2x-2=0，化系数 x+1=0，得 x=-1。",
+        "回代 y=x+1=0，得公共点 (-1,0)。"
+      ],
+      "check": "代入双曲线：(-1)²-0²=1；代入直线：0=-1+1。二次项抵消后确为一次方程，故一个交点。",
+      "variants": [
+        "直线 y=x-1 与 x²-y²=1 的公共点？（答案：一个，(1,0)）",
+        "直线 y=x 与 x²-y²=1 的公共点？（答案：无公共点，得到矛盾等式 -1=0）"
+      ],
+      "id": "example_sxp-math-ce2e99d1b631_02"
+    },
+    {
+      "question": "已知直线 y=kx+2 与抛物线 y²=4x。求使联立后关于 x 的方程退化的 k，并求此时公共点。",
+      "answer": "k=0；此时公共点为 (1,2)。",
+      "steps": [
+        "代入：(kx+2)²=4x。",
+        "展开得 k²x²+4kx+4=4x。",
+        "移项合并：k²x²+(4k-4)x+4=0。",
+        "二次项系数为 k²；退化要求 k²=0，得 k=0。",
+        "代回整理式：0·x²-4x+4=0，即 -4x+4=0；化系数 x-1=0，得 x=1。",
+        "由直线 y=2，得公共点 (1,2)。"
+      ],
+      "check": "k=0时直线确为 y=2；代入抛物线得 4=4×1，直线条件也成立。二次项消失后为一次方程，只有一个 x。",
+      "variants": [
+        "直线 y=kx-2 与 y²=4x 的退化 k 和交点？（答案：k=0，(1,-2)）",
+        "直线 y=kx+3 与 y²=4x 的退化 k 和交点？（答案：k=0，(9/4,3)）"
+      ],
+      "id": "example_sxp-math-ce2e99d1b631_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆锥曲线的方程、普通高中教科书数学选择性必修第一册第三章圆锥曲线的方程",
+  "id": "sxp-math-ce2e99d1b631",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线的方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:35:28",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.3",
+        "section_title": "3.3 抛物线",
+        "pages": [
+          135,
+          154
+        ],
+        "score": 2.142,
+        "quote": "(1) 画出图形表示直线 l 与抛物线的各种位置关系, 从图中你发现直线 l 与抛物线只有一个公共点时是什么情况?(2) $ y^{2}=4x $ 与直线l的方程组成的方程组解的个数与公共点的个数是什么关系?13. 设抛物线  $ y^{2}=2px $  (p>0) 的焦点为 F，从点 F 发出的光线经过抛物线上的点 M（不同于抛物线的顶点）反射，证明反射光线平行于抛物线的对称轴.（p.144）3. 椭圆、双曲线、抛物线的几何特征是什么？这些几何特征在研究圆锥曲线中有什么作用？4. 圆锥曲线的几何性质主要包括哪些…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 2.14,
+        "quote": "（2）有且只有一个公共点？（3）没有公共点？分析：直线 l 与椭圆 C 的公共点的个数与方程组$$\\left\\{ \\begin{array}{l} 4 x - 5 y + m = 0, \\\\ \\frac {x ^ {2}}{2 5} + \\frac {y ^ {2}}{9} = 1 \\end{array} \\right.（p.119）$$由 $\\Delta > 0$，得 $-25 < m < 25$。此时方程①有两个不相等的实数根，直线 $l$ 与椭圆 $C$ 有两个不同的公共点。由 $\\Delta = 0$ ，得…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：整理成 Ay²+By+C=0，先看 A，不先看 Δ。",
+    "能在题目情境中运用：A≠0时按二次方程处理；A=0时降为一次或更低。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求直线 y=3 与抛物线 y²=4x 的公共点个数和坐标。",
+    "response_levels": {
+      "gap": "出现典型错误：联立后见到 x² 或 y²，就直接用 Δ=b²-4ac 判断交点数。（原因：若整理后二次项系数为0，方程已退化，Δ不属于一次方程的判别工具。）",
+      "partial": "能复述部分结论（如：整理成 Ay²+By+C=0，先看 A，不先看 Δ。），但步骤不完整或缺少依据与检查。",
+      "full": "一个公共点，坐标为 (9/4,3)。；并能说明依据：代入 y=3：3²=4x，即 9=4x。；检查：代入抛物线：3²=9，4×9/4=9；直线条件 y=3 也成立。消元后是关于 x 的一次方程，故只有一个交点。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ce2e99d1b631_01",
+        "pattern": "联立后见到 x² 或 y²，就直接用 Δ=b²-4ac 判断交点数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：联立后见到 x² 或 y²，就直接用 Δ=b²-4ac 判断交点数。",
+        "next_move": "先写成 Ay²+By+C=0，分 A≠0 与 A=0；A=0时再看B和C。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ce2e99d1b631_02",
+        "pattern": "把 y=kx+b 代入 y²=4x 时，认定 k 取任何值都是二次方程。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 y=kx+b 代入 y²=4x 时，认定 k 取任何值都是二次方程。",
+        "next_move": "先找二次项系数k²；k=0单独处理，k≠0再考虑判别式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ce2e99d1b631_03",
+        "pattern": "整理成 0·x-1=0 后，只写“解不出”，不说明原因。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：整理成 0·x-1=0 后，只写“解不出”，不说明原因。",
+        "next_move": "A=B=0时直接比较C：C≠0判无解，C=0回原方程核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.3",
+      "page": 135,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.3 抛物线",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.142,
+      "review": "mapped"
+    }
+  ]
+}

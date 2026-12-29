@@ -1,0 +1,216 @@
+{
+  "title": "表头改装为电压表和电流表：用串并联电阻扩大量程",
+  "definition": "表头改装的本质是给小量程表头配电阻：测大电压时串联电阻承担多余电压，测大电流时并联电阻分走多余电流。",
+  "key_points": [
+    "满偏边界：表头电流为Ig，端电压Ug=IgRg，不能超过满偏。",
+    "改电压表用串联分压：R=U/Ig-Rg，量程越大串联电阻越大。",
+    "改电流表用并联分流：R=IgRg/(I-Ig)，量程越大分流电阻越小。",
+    "读数按新量程成比例换算；电压表总内阻U/Ig，电流表Ug/I。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识表头",
+      "detail": "把表头看成有内阻Rg的电阻，满偏电流Ig是安全上限；满偏时表头电压Ug=IgRg，这是所有改装的边界条件。",
+      "visual": "formula",
+      "id": "step_sxp-physics-44e15cec8a51_01"
+    },
+    {
+      "step": "判断改装方向",
+      "detail": "先判断目标：测更大电压时让串联支路承担多余电压；测更大电流时让并联支路带走多余电流，表头始终只到Ig。",
+      "visual": "flow",
+      "id": "step_sxp-physics-44e15cec8a51_02"
+    },
+    {
+      "step": "推导电压表",
+      "detail": "电压表推导：目标量程U下表头满偏，串联电路电流同为Ig，总电阻应为U/Ig，故外接电阻为U/Ig-Rg。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-44e15cec8a51_03"
+    },
+    {
+      "step": "推导电流表",
+      "detail": "电流表推导：目标量程I下表头满偏，表头压降为Ug；分流支路电流是I-Ig，两支路同压，故分流电阻由Ug/(I-Ig)求得。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-44e15cec8a51_04"
+    },
+    {
+      "step": "明确读数",
+      "detail": "读数时看偏转比例k：改成的电压表读kU，改成的电流表读kI；不要把原表头刻度数字直接当成新读数。",
+      "visual": "formula",
+      "id": "step_sxp-physics-44e15cec8a51_05"
+    },
+    {
+      "step": "形成流程",
+      "detail": "解题按五步走：画连接方式、标满偏条件、选同流或同压、求电阻、用单位和极限检查量程是否合理。",
+      "visual": "flow",
+      "id": "step_sxp-physics-44e15cec8a51_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "改电压表时把电阻并联到表头两端。",
+      "why": "并联不能承担串联支路中的多余电压，表头仍直接承受被测电压，容易过载。",
+      "fix": "测大电压要串联电阻承担多余电压，再按满偏条件列式求串联电阻。",
+      "id": "mistake_sxp-physics-44e15cec8a51_01"
+    },
+    {
+      "wrong": "改电流表时把电阻串联到表头前。",
+      "why": "串联只能增加总电阻，不能让超过Ig的那部分电流绕过表头，表头仍可能满偏损坏。",
+      "fix": "测大电流要给表头并联一条支路，让多余电流从该支路通过。",
+      "id": "mistake_sxp-physics-44e15cec8a51_02"
+    },
+    {
+      "wrong": "把分流电阻的分流电流直接写成目标量程I。",
+      "why": "目标电流I是干路总电流，其中表头支路已经通过了Ig，分流支路只通过剩余部分。",
+      "fix": "先写分流支路电流为I-Ig，再结合两支路电压相等求分流电阻。",
+      "id": "mistake_sxp-physics-44e15cec8a51_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先看要扩大的是电压量程还是电流量程，再决定外接电阻应与表头串联还是并联。",
+    "方法提示：满偏是边界条件，抓住表头的Ig和Rg；串联支路电流相同，并联支路电压相同。",
+    "关键步提示：先算表头满偏电压，再找多出的电压或多出的电流由谁承担；最后检查单位是否统一。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：表头内阻Rg=200 Ω，满偏电流Ig=0.50 mA。把它改装成量程0～3.0 V的电压表，需要串联多大电阻？改装后电压表总内阻是多少？",
+      "answer": "串联电阻5.8 kΩ；改装后总内阻6.0 kΩ。",
+      "steps": [
+        "先换算：Ig=0.50 mA=5.0×10^-4 A，Rg=200 Ω，目标电压U=3.0 V。",
+        "满偏时允许通过表头的电流仍为Ig，所以改装后总电阻R总=U/Ig=3.0/(5.0×10^-4)=6.0×10^3 Ω。",
+        "串联电阻承担其余电阻，R串=R总-Rg=6.0×10^3-200=5.8×10^3 Ω=5.8 kΩ。",
+        "改装后电压表总内阻就是R总=6.0×10^3 Ω=6.0 kΩ。"
+      ],
+      "check": "量纲：V/A=Ω；验算：I=3.0/(5.8×10^3+200)=5.0×10^-4 A，正好等于Ig。",
+      "variants": [
+        "若量程改为6.0 V，其他不变，串联电阻是多少？（答案：11.8 kΩ）"
+      ],
+      "id": "example_sxp-physics-44e15cec8a51_01"
+    },
+    {
+      "question": "自编题：表头内阻Rg=120 Ω，满偏电流Ig=2.0 mA。把它改装成量程0～0.50 A的电流表，需要并联多大电阻？改装后电流表内阻是多少？",
+      "answer": "并联分流电阻约0.482 Ω；改装后电流表内阻为0.480 Ω。",
+      "steps": [
+        "先换算：Ig=2.0 mA=2.0×10^-3 A，Rg=120 Ω，目标电流I=0.50 A。",
+        "表头满偏电压Ug=IgRg=(2.0×10^-3)×120=0.24 V。",
+        "满偏时分流支路电流I分=I-Ig=0.50-0.0020=0.498 A。",
+        "并联支路电压相等，R并=Ug/I分=0.24/0.498≈0.482 Ω。",
+        "改装后内阻Ra=Ug/I=0.24/0.50=0.480 Ω。"
+      ],
+      "check": "量纲：V/A=Ω；验算：分流电流0.24/0.482≈0.498 A，与表头0.0020 A相加约0.500 A，等于目标量程。",
+      "variants": [
+        "若量程改为1.0 A，其他不变，分流电阻和改装后内阻分别约为多少？（答案：0.240 Ω，0.240 Ω）"
+      ],
+      "id": "example_sxp-physics-44e15cec8a51_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula"
+  ],
+  "source": "自写讲义；依据电路及其应用、普通高中物理必修第三册第十一章 电路及其应用目录",
+  "id": "sxp-physics-44e15cec8a51",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十一章 电路及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:06:41",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 2.801,
+        "quote": "压可读的“大电阻”。串联电阻R 的作用是分担一部分电压，起这种作用的电阻常常被叫作分压电阻。I A 测量较大的电流时，则要并联一个电阻R，把小量程U 的表头改装成大量程的电流表（图11.4-6）。电流表可以看图11.4-6 把表头改装成大量 作一个电流可读的“小电阻”。（p.75）并联电阻R 的作用是分去一程电流表部分电流，起这种作用的电阻常常被叫作分流电阻。【例题】一个表头的内阻Rg 为30 Ω，满偏电流Ig 为1 mA。要把它改装为量程0〜0.6 A的电流表，需要并联多大的电阻？改装后电流表的内阻是多少？分析…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：满偏边界：表头电流为Ig，端电压Ug=IgRg，不能超过满偏。",
+    "能在题目情境中运用：改电压表用串联分压：R=U/Ig-Rg，量程越大串联电阻越大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：表头内阻Rg=200 Ω，满偏电流Ig=0.50 mA。把它改装成量程0～3.0 V的电压表，需要串联多大电阻？改装后电压表总内阻是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：改电压表时把电阻并联到表头两端。（原因：并联不能承担串联支路中的多余电压，表头仍直接承受被测电压，容易过载。）",
+      "partial": "能复述部分结论（如：满偏边界：表头电流为Ig，端电压Ug=IgRg，不能超过满偏。），但步骤不完整或缺少依据与检查。",
+      "full": "串联电阻5.8 kΩ；改装后总内阻6.0 kΩ。；并能说明依据：先换算：Ig=0.50 mA=5.0×10^-4 A，Rg=200 Ω，目标电压U=3.0 V。；检查：量纲：V/A=Ω；验算：I=3.0/(5.8×10^3+200)=5.0×10^-4 A，正好等于Ig。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-44e15cec8a51_01",
+        "pattern": "改电压表时把电阻并联到表头两端。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：改电压表时把电阻并联到表头两端。",
+        "next_move": "测大电压要串联电阻承担多余电压，再按满偏条件列式求串联电阻。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-44e15cec8a51_02",
+        "pattern": "改电流表时把电阻串联到表头前。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：改电流表时把电阻串联到表头前。",
+        "next_move": "测大电流要给表头并联一条支路，让多余电流从该支路通过。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-44e15cec8a51_03",
+        "pattern": "把分流电阻的分流电流直接写成目标量程I。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把分流电阻的分流电流直接写成目标量程I。",
+        "next_move": "先写分流支路电流为I-Ig，再结合两支路电压相等求分流电阻。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十一章 电路及其应用",
+      "section_title": "第十一章 电路及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.801,
+      "review": "mapped"
+    }
+  ]
+}

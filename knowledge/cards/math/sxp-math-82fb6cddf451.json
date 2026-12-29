@@ -1,0 +1,203 @@
+{
+  "title": "中点与特殊对称轴的对称点：抓住中点与垂直关系",
+  "definition": "求对称点就是把已知点P与像点P'看成对应点：对称轴是线段PP'的垂直平分线，对称中心是PP'的中点，坐标用中点公式和垂直关系求。",
+  "key_points": [
+    "关于点(a,b)对称：像点为(2a-x,2b-y)。",
+    "关于坐标轴或原点：只改一个或两个坐标的符号。",
+    "关于y=x交换坐标；关于y=-x变为(-y,-x)。",
+    "关于x=a、y=b：固定一个坐标，另一个按中点列式。",
+    "斜线对称轴：中点在轴上，连线与轴垂直。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先判断对称类型：点对称、水平或竖直线、y=x或y=-x、一般斜线。类型不同，不变量不同；这一判断决定后面用中点公式还是垂直关系。",
+      "visual": "flow",
+      "id": "step_sxp-math-82fb6cddf451_01"
+    },
+    {
+      "step": 2,
+      "detail": "设已知点为P(x,y)，像点为P'(u,v)。点对称时，P与P'的中点就是对称中心；轴对称时，对称轴是线段PP'的垂直平分线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-82fb6cddf451_02"
+    },
+    {
+      "step": 3,
+      "detail": "列中点条件：若中点为M(a,b)，则(x+u)/2=a，(y+v)/2=b；若是水平或竖直轴，只保留对应坐标的中点条件。",
+      "visual": "formula",
+      "id": "step_sxp-math-82fb6cddf451_03"
+    },
+    {
+      "step": 4,
+      "detail": "列垂直条件：若轴斜率k不为0，连线斜率为-1/k；若轴水平，连线竖直；若轴竖直，连线水平。特殊轴可直接用坐标规律。",
+      "visual": "flow",
+      "id": "step_sxp-math-82fb6cddf451_04"
+    },
+    {
+      "step": 5,
+      "detail": "把条件化成方程后，先去括号或乘2，再移项、合并同类项、化系数为1，最后写出u、v；不要把符号变化跳步。",
+      "visual": "formula",
+      "id": "step_sxp-math-82fb6cddf451_05"
+    },
+    {
+      "step": 6,
+      "detail": "验算两点：中点是否落在中心或轴上，连线是否与轴垂直；特殊轴再抽查坐标符号是否符合镜像方向。",
+      "visual": "flow",
+      "id": "step_sxp-math-82fb6cddf451_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "关于点(a,b)对称时，把像点写成(a-x,b-y)。",
+      "why": "漏乘2；中点坐标公式给出的是x+u=2a，不是u=a-x。",
+      "fix": "先写x+u=2a、y+v=2b，再移项得u=2a-x、v=2b-y。",
+      "id": "mistake_sxp-math-82fb6cddf451_01"
+    },
+    {
+      "wrong": "关于y=-x对称时，直接把坐标交换成(y,x)。",
+      "why": "这是y=x的做法；y=-x还要求两个坐标都变号。",
+      "fix": "记成(x,y)→(-y,-x)，并用中点在y=-x上验算。",
+      "id": "mistake_sxp-math-82fb6cddf451_02"
+    },
+    {
+      "wrong": "关于x=a对称时，把纵坐标也变成相反数。",
+      "why": "把轴对称和关于点对称混在一起；竖直镜像不改变高度。",
+      "fix": "设像点(u,v)，令(u+x)/2=a，v=y。",
+      "id": "mistake_sxp-math-82fb6cddf451_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看对称对象是点还是直线：点对称抓中点，轴对称抓垂直平分。",
+    "设像点为(u,v)，按对象列出中点条件和垂直条件，特殊轴可用坐标规律。",
+    "解方程时先去分母或括号，再移项、合并、化系数；最后用中点位置验算。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知点A(2,-3)，求它关于点M(4,1)的对称点A'。",
+      "answer": "A'(6,5)。",
+      "steps": [
+        "设A'(u,v)。因为M是对称中心，所以M是线段AA'的中点。",
+        "由中点公式：(2+u)/2=4，(-3+v)/2=1。",
+        "两边乘2：2+u=8，-3+v=2。",
+        "移项：u=8-2=6，v=2+3=5。"
+      ],
+      "check": "中点为((2+6)/2,(-3+5)/2)=(4,1)，与M一致。",
+      "variants": [
+        "点B(-1,5)关于点M(2,-3)的对称点是（5，-11）。",
+        "点C(0,4)关于原点的对称点是（0，-4）。"
+      ],
+      "id": "example_sxp-math-82fb6cddf451_01"
+    },
+    {
+      "question": "已知点P(-2,5)，分别求它关于x轴、y轴、原点、直线y=x、直线y=-x的对称点。",
+      "answer": "关于x轴：(-2,-5)；关于y轴：(2,5)；关于原点：(2,-5)；关于y=x：(5,-2)；关于y=-x：(-5,2)。",
+      "steps": [
+        "关于x轴：横坐标不变，纵坐标变为相反数，得(-2,-5)。",
+        "关于y轴：纵坐标不变，横坐标变为相反数，得(2,5)。",
+        "关于原点：两个坐标都变为相反数，得(2,-5)。",
+        "关于y=x：交换横、纵坐标，得(5,-2)。",
+        "关于y=-x：交换横、纵坐标后都取相反数，得(-5,2)。"
+      ],
+      "check": "抽查y=-x：P与像点(-5,2)的中点为(-7/2,7/2)，满足y=-x；横轴、纵轴只改变相应坐标符号，离轴距离保持一致。",
+      "variants": [
+        "点Q(3,-4)关于x轴的对称点是（3，4）。",
+        "点Q(3,-4)关于y=-x的对称点是（4，-3）。"
+      ],
+      "id": "example_sxp-math-82fb6cddf451_02"
+    },
+    {
+      "question": "已知点A(1,4)，求它关于直线l：y=x-1的对称点A'。",
+      "answer": "A'(5,0)。",
+      "steps": [
+        "设A'(u,v)。直线l的斜率为1，所以AA'的斜率为-1。",
+        "由斜率关系：(v-4)/(u-1)=-1，整理得v-4=-u+1，即u+v=5。",
+        "AA'的中点N((1+u)/2,(4+v)/2)在l上，所以(4+v)/2=(1+u)/2-1。",
+        "两边乘2：4+v=1+u-2，即v=u-5。",
+        "联立u+v=5与v=u-5：代入得u+u-5=5，合并2u-5=5，移项2u=10，化系数u=5，v=0。"
+      ],
+      "check": "中点N(3,2)，满足2=3-1；AA'斜率=(0-4)/(5-1)=-1，与l的斜率1相乘为-1。",
+      "variants": [
+        "点B(6,2)关于直线y=x-1的对称点是（3，5）。"
+      ],
+      "id": "example_sxp-math-82fb6cddf451_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据直线与方程、选择性必修第一册第1章直线与方程目录",
+  "id": "sxp-math-82fb6cddf451",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第1章 直线与方程 · 1.5 平面上的距离",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:11:52",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：关于点(a,b)对称：像点为(2a-x,2b-y)。",
+    "能在题目情境中运用：关于坐标轴或原点：只改一个或两个坐标的符号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知点A(2,-3)，求它关于点M(4,1)的对称点A'。",
+    "response_levels": {
+      "gap": "出现典型错误：关于点(a,b)对称时，把像点写成(a-x,b-y)。（原因：漏乘2；中点坐标公式给出的是x+u=2a，不是u=a-x。）",
+      "partial": "能复述部分结论（如：关于点(a,b)对称：像点为(2a-x,2b-y)。），但步骤不完整或缺少依据与检查。",
+      "full": "A'(6,5)。；并能说明依据：设A'(u,v)。因为M是对称中心，所以M是线段AA'的中点。；检查：中点为((2+6)/2,(-3+5)/2)=(4,1)，与M一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-82fb6cddf451_01",
+        "pattern": "关于点(a,b)对称时，把像点写成(a-x,b-y)。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：关于点(a,b)对称时，把像点写成(a-x,b-y)。",
+        "next_move": "先写x+u=2a、y+v=2b，再移项得u=2a-x、v=2b-y。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-82fb6cddf451_02",
+        "pattern": "关于y=-x对称时，直接把坐标交换成(y,x)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：关于y=-x对称时，直接把坐标交换成(y,x)。",
+        "next_move": "记成(x,y)→(-y,-x)，并用中点在y=-x上验算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-82fb6cddf451_03",
+        "pattern": "关于x=a对称时，把纵坐标也变成相反数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：关于x=a对称时，把纵坐标也变成相反数。",
+        "next_move": "设像点(u,v)，令(u+x)/2=a，v=y。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

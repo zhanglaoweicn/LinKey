@@ -1,0 +1,224 @@
+{
+  "title": "对数定义与基本恒等式：用互化打通定义与恒等式",
+  "definition": "当 a>0 且 a≠1、N>0 时，若 a^x=N，就把指数 x 称为以 a 为底 N 的对数，记作 x=log_a N，它与指数式表示同一关系。",
+  "key_points": [
+    "互化核心：a^x=N ⇔ x=log_a N，其中 a>0、a≠1、N>0。",
+    "真数必须为正；底数必须为正且不为1，先验条件再变形。",
+    "基本恒等式：a^{log_a N}=N，log_a a^t=t。",
+    "特殊值：log_a 1=0，log_a a=1；同底相等常转成指数相等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别对象",
+      "detail": "先圈出 log_a N 或 a^x=N 中的底数、真数和指数，检查 a>0、a≠1、N>0；条件不满足时不能套对数式。",
+      "visual": "flow",
+      "id": "step_sxp-math-c117bbaf6ea1_01"
+    },
+    {
+      "step": "建立互化",
+      "detail": "把 x=log_a N 看作“求 a 的几次幂得到 N”，于是改写成 a^x=N；反向改写也按同一骨架进行。",
+      "visual": "flow",
+      "id": "step_sxp-math-c117bbaf6ea1_02"
+    },
+    {
+      "step": "推出恒等式",
+      "detail": "令 x=log_a N 代入定义式，可得 a^{log_a N}=N；若 N=a^t，则 log_a a^t=t，这就是同底互逆的核心。",
+      "visual": "flow",
+      "id": "step_sxp-math-c117bbaf6ea1_03"
+    },
+    {
+      "step": "记牢特殊值",
+      "detail": "由 a^0=1 得 log_a 1=0；由 a^1=a 得 log_a a=1。特殊值要先看底数是否合法。",
+      "visual": "table",
+      "id": "step_sxp-math-c117bbaf6ea1_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按“验条件→定形式→互化或套恒等式→算值→代回”推进，避免在负数真数或无意义式上继续运算。",
+      "visual": "flow",
+      "id": "step_sxp-math-c117bbaf6ea1_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 log_a(-2) 当成有意义的数直接计算。",
+      "why": "真数必须为正，负数不能作真数。",
+      "fix": "先写 N>0，不满足就判定对数式无意义。",
+      "id": "mistake_sxp-math-c117bbaf6ea1_01"
+    },
+    {
+      "wrong": "由 log_2(x-1)=3 得 x-1=3。",
+      "why": "没有按定义把对数式改成指数式。",
+      "fix": "先互化：x-1=2^3，再移项求 x。",
+      "id": "mistake_sxp-math-c117bbaf6ea1_02"
+    },
+    {
+      "wrong": "把 a^{log_a N} 写成 log_a a^N。",
+      "why": "指数位置上的对数式与对数的真数不是同一结构。",
+      "fix": "记住同底互逆：a^{log_a N}=N。",
+      "id": "mistake_sxp-math-c117bbaf6ea1_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目是在求指数，还是在化简同底对数式。",
+    "求指数就写回指数式；化简就找同底互逆结构。",
+    "先圈底数和真数，确认条件后，再让幂与真数对齐。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：log_3(2x+1)=2。",
+      "answer": "x=4",
+      "steps": [
+        "由 log_3(2x+1)=2 的定义形式，得 2x+1=3^2。",
+        "计算 3^2=9，得 2x+1=9。",
+        "移项，得 2x=9-1=8。",
+        "两边除以2，得 x=4。"
+      ],
+      "check": "代回：2×4+1=9>0，log_3 9=2，成立。",
+      "variants": [
+        "log_2(3x-2)=3（x=10/3）",
+        "log_5(4x+1)=1（x=1）"
+      ],
+      "id": "example_sxp-math-c117bbaf6ea1_01"
+    },
+    {
+      "question": "求值：5^{log_5 8}+log_4 1-log_7 7。",
+      "answer": "7",
+      "steps": [
+        "底数均满足大于0且不等于1，真数8>0。",
+        "由 a^{log_a N}=N，得 5^{log_5 8}=8。",
+        "由 log_a 1=0、log_a a=1，得 log_4 1=0，log_7 7=1。",
+        "合并：8+0-1=7。"
+      ],
+      "check": "各对数有意义；8+0-1=7，结果与步骤一致。",
+      "variants": [
+        "3^{log_3 10}+log_9 1（10）",
+        "6^{log_6 2}-log_2 2（1）",
+        "2^{log_2 5}+log_3 3（6）"
+      ],
+      "id": "example_sxp-math-c117bbaf6ea1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<对数概念与运算>、<普通高中教科书数学必修第一册第四章指数函数与对数函数4.3 对数>",
+  "id": "sxp-math-c117bbaf6ea1",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:51:37",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.2",
+        "section_title": "4.3 对数",
+        "pages": [
+          129,
+          136
+        ],
+        "score": 2.556,
+        "quote": "上述问题实际上就是从 $2 = 1.11^{x}$，$3 = 1.11^{x}$，$4 = 1.11^{x}$，…中分别求出 $x$，即已知底数和幂的值，求指数。这是本节要学习的对数。一般地，如果 $a^x = N (a > 0$ ，且 $a \\neq 1)$ ，那么数 $x$ 叫做以 $a$ 为底 $N$ 的对数（logarithm），记作（p.129）这样，如果能将其他底的对数转换为以10或e为底的对数，就能方便地求出这些对数。探究(1) 利用计算工具求  $ \\ln 2 $ ， $ \\ln 3 $  的近似值…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 2.426,
+        "quote": "$(4) $ y = \\log_a |x| (a > 0, \\text{且} a \\neq 1). $2. 画出下列函数的图象：(1) $ y = \\lg 10^{x} $;(2) $ y = 10^{\\lg x} $.3. 已知集合 $A = \\{1, 2, 3, 4, \\cdots\\}$, 集合 $B = \\{2, 4, 6, 8, 10, \\cdots\\}$, 下列表达式能建立从集合 $A$ 到集合 $B$ 的函数关系的是 ____.（p.138）表4.4-4<table><tr><td>x</td><td>…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：互化核心：a^x=N ⇔ x=log_a N，其中 a>0、a≠1、N>0。",
+    "能在题目情境中运用：真数必须为正；底数必须为正且不为1，先验条件再变形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：log_3(2x+1)=2。",
+    "response_levels": {
+      "gap": "出现典型错误：把 log_a(-2) 当成有意义的数直接计算。（原因：真数必须为正，负数不能作真数。）",
+      "partial": "能复述部分结论（如：互化核心：a^x=N ⇔ x=log_a N，其中 a>0、a≠1、N>0。），但步骤不完整或缺少依据与检查。",
+      "full": "x=4；并能说明依据：由 log_3(2x+1)=2 的定义形式，得 2x+1=3^2。；检查：代回：2×4+1=9>0，log_3 9=2，成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c117bbaf6ea1_01",
+        "pattern": "把 log_a(-2) 当成有意义的数直接计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 log_a(-2) 当成有意义的数直接计算。",
+        "next_move": "先写 N>0，不满足就判定对数式无意义。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c117bbaf6ea1_02",
+        "pattern": "由 log_2(x-1)=3 得 x-1=3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 log_2(x-1)=3 得 x-1=3。",
+        "next_move": "先互化：x-1=2^3，再移项求 x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c117bbaf6ea1_03",
+        "pattern": "把 a^{log_a N} 写成 log_a a^N。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 a^{log_a N} 写成 log_a a^N。",
+        "next_move": "记住同底互逆：a^{log_a N}=N。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.2",
+      "page": 129,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.3 对数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.556,
+      "review": "mapped"
+    }
+  ]
+}

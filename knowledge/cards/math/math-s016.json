@@ -1,0 +1,212 @@
+{
+  "title": "对数函数：图象性质与单调性应用",
+  "definition": "对数函数是形如 y=log_a x（a>0且a≠1，x>0）的函数，定义域为(0,+∞)，值域为R，图象恒过(1,0)，底数a决定其单调性与图象陡缓。",
+  "key_points": [
+    "解析式 y=log_a x 中，a>0且a≠1，真数 x>0。",
+    "图象恒过(1,0)，与 y=a^x 的图象关于直线 y=x 对称。",
+    "a>1时在(0,+∞)上单调递增；0<a<1时单调递减。",
+    "比较大小：同底看单调性，异底常借0或1作中间量。",
+    "解对数方程先列真数>0，再合并或化为指数式，最后验根。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从指数式反解",
+      "detail": "若 a^y=x（a>0且a≠1，x>0），把指数 y 记为 log_a x；由此明确对数函数的自变量是真数 x，必须先保证 x>0。",
+      "visual": "formula",
+      "id": "step_math-s016_01"
+    },
+    {
+      "step": "描点画图",
+      "detail": "取 x=1/2,1,2,4 等计算 log_2 x 与 log_{0.5} x 的对应值，列表描点，观察两条曲线都过(1,0)，且关于 x 轴对称。",
+      "visual": "plot",
+      "id": "step_math-s016_02"
+    },
+    {
+      "step": "归纳性质",
+      "detail": "由图象归纳：定义域(0,+∞)，值域R，恒过(1,0)；a>1时递增，0<a<1时递减；底数变化会改变曲线陡缓。",
+      "visual": "table",
+      "id": "step_math-s016_03"
+    },
+    {
+      "step": "求定义域",
+      "detail": "令真数大于0：如 y=log_3(2x-5) 需 2x-5>0，移项得2x>5，化系数得x>5/2；含分式、根式时同时满足各部分条件。",
+      "visual": "number-line",
+      "id": "step_math-s016_04"
+    },
+    {
+      "step": "比较与解方程",
+      "detail": "同底比较用单调性；解方程先写定义域，再用对数运算合并，化为指数式，解出后回代筛根。",
+      "visual": "flow",
+      "id": "step_math-s016_05"
+    },
+    {
+      "step": "复合单调性",
+      "detail": "对 y=log_a u(x)，先求 u(x)>0，再分别判断内层 u 与外层 log_a 的增减，按“同增异减”得复合单调区间。",
+      "visual": "plot",
+      "id": "step_math-s016_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "求 y=log_2(x-1) 的定义域时写成 x>0。",
+      "why": "把自变量x与真数x-1混为一谈，只盯住对数符号里的x，没有检查真数整体为正。",
+      "fix": "令真数 x-1>0，解得 x>1；定义域看的是真数整体，不是单独的x。",
+      "id": "mistake_math-s016_01"
+    },
+    {
+      "wrong": "解 log_2(x-1)+log_2(x+1)=3 时直接得 x^2-1=3，或解出 x=-3 也保留。",
+      "why": "把对数等式右边的3直接当成真数，且合并后忘记先限制定义域，产生增根。",
+      "fix": "先列 x-1>0 且 x+1>0，再合并为 log_2[(x-1)(x+1)]=3，化为 (x-1)(x+1)=2^3=8，最后用定义域筛根。",
+      "id": "mistake_math-s016_02"
+    },
+    {
+      "wrong": "认为只要 a>0且a≠1，函数 y=log_a x 就一定单调递增。",
+      "why": "忽视底数a的范围对单调性的决定作用，把a>1与0<a<1混为一类。",
+      "fix": "分两类判断：a>1时递增；0<a<1时递减，并可结合图象确认。",
+      "id": "mistake_math-s016_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住真数必须为正，再判断底数a属于a>1还是0<a<1。",
+    "方法：同底比较用单调性；解对数方程先限制定义域，再合并或化为指数式。",
+    "关键步：把 log_a M=n 化成 a^n=M，最后回代定义域筛根。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 y=log_3(2x-5) 的定义域。",
+      "answer": "x>5/2",
+      "steps": [
+        "真数必须为正，列不等式：2x-5>0。",
+        "移项：2x>5。",
+        "化系数：x>5/2。",
+        "所以定义域为(5/2,+∞)。"
+      ],
+      "check": "取x=3时，真数2×3-5=1>0，函数有意义；取x=2时，真数2×2-5=-1<0，函数无意义。",
+      "variants": "求函数 y=log_{0.2}(6-3x) 的定义域（答案：x<2）。",
+      "id": "example_math-s016_01"
+    },
+    {
+      "question": "解方程 log_2(x-1)+log_2(x+1)=3。",
+      "answer": "x=3",
+      "steps": [
+        "先列定义域：x-1>0且x+1>0，得x>1。",
+        "合并对数：log_2[(x-1)(x+1)]=3。",
+        "化为指数式：(x-1)(x+1)=2^3=8。",
+        "展开移项：x^2-1=8，即x^2=9。",
+        "解得x=3或x=-3；因定义域x>1，舍去x=-3。",
+        "所以原方程的解为x=3。"
+      ],
+      "check": "当x=3时，左边=log_2(2)+log_2(4)=1+2=3，与右边相等。",
+      "variants": "解方程 log_2(x-2)+log_2(x+2)=3（答案：x=2√3）。",
+      "id": "example_math-s016_02"
+    },
+    {
+      "question": "求函数 y=log_{0.5}(x^2-2x) 的单调递增区间。",
+      "answer": "(-∞,0)",
+      "steps": [
+        "先求定义域：x^2-2x>0，即x(x-2)>0，解得x<0或x>2。",
+        "设内层u=x^2-2x，其在(-∞,0)上递减，在(2,+∞)上递增。",
+        "外层y=log_{0.5}u的底数0.5满足0<0.5<1，所以外层递减。",
+        "复合函数按“同增异减”：外层递减时，内层递减对应复合递增。",
+        "故单调递增区间为(-∞,0)。"
+      ],
+      "check": "在(-∞,0)内取x=-2与x=-1：x=-2时u=8，y=log_{0.5}8=-3；x=-1时u=3，y=log_{0.5}3≈-1.585，x增大时y增大，符合递增。",
+      "variants": "求函数 y=log_2(x^2-2x) 的单调递增区间（答案：(2,+∞)）。",
+      "id": "example_math-s016_03"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "table",
+    "number-line",
+    "flow"
+  ],
+  "source": "自写讲义；依据课标“函数”主题中的对数函数条目、普通高中教科书数学必修第一册“指数函数与对数函数”目录",
+  "id": "math-s016",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：解析式 y=log_a x 中，a>0且a≠1，真数 x>0。",
+    "能在题目情境中运用：图象恒过(1,0)，与 y=a^x 的图象关于直线 y=x 对称。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 y=log_3(2x-5) 的定义域。",
+    "response_levels": {
+      "gap": "出现典型错误：求 y=log_2(x-1) 的定义域时写成 x>0。（原因：把自变量x与真数x-1混为一谈，只盯住对数符号里的x，没有检查真数整体为正。）",
+      "partial": "能复述部分结论（如：解析式 y=log_a x 中，a>0且a≠1，真数 x>0。），但步骤不完整或缺少依据与检查。",
+      "full": "x>5/2；并能说明依据：真数必须为正，列不等式：2x-5>0。；检查：取x=3时，真数2×3-5=1>0，函数有意义；取x=2时，真数2×2-5=-1<0，函数无意义。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s016_01",
+        "pattern": "求 y=log_2(x-1) 的定义域时写成 x>0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 y=log_2(x-1) 的定义域时写成 x>0。",
+        "next_move": "令真数 x-1>0，解得 x>1；定义域看的是真数整体，不是单独的x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s016_02",
+        "pattern": "解 log_2(x-1)+log_2(x+1)=3 时直接得 x^2-1=3，或解出 x=-3 也保留。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 log_2(x-1)+log_2(x+1)=3 时直接得 x^2-1=3，或解出 x=-3 也保留。",
+        "next_move": "先列 x-1>0 且 x+1>0，再合并为 log_2[(x-1)(x+1)]=3，化为 (x-1)(x+1)=2^3=8，最后用定义域筛根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s016_03",
+        "pattern": "认为只要 a>0且a≠1，函数 y=log_a x 就一定单调递增。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为只要 a>0且a≠1，函数 y=log_a x 就一定单调递增。",
+        "next_move": "分两类判断：a>1时递增；0<a<1时递减，并可结合图象确认。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.3",
+      "page": 137,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.4 对数函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.61,
+      "review": "mapped"
+    }
+  ]
+}

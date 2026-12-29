@@ -1,0 +1,201 @@
+{
+  "title": "解直角三角形：已知一边与一锐角：先定角，再选函数",
+  "definition": "在直角三角形中，已知一条边和一个锐角时，先用余角关系求另一锐角，再按已知边与待求边相对该角的关系选正弦、余弦或正切列式求解。",
+  "key_points": [
+    "直角已定且已知一个锐角，另一锐角用90°减去它。",
+    "画图标出已知边、待求边，判断它们相对已知角是斜边、对边还是邻边。",
+    "已知斜边求对边用正弦，求邻边用余弦；已知邻边求对边用正切。",
+    "结果可用勾股定理或另一三角函数核对，近似值按题目要求保留。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "标图定位",
+      "detail": "读题后画直角三角形，标明直角、已知锐角、已知边和待求量；把所有名称都挂在已知锐角上，避免混淆对边与邻边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6ed0ed7e5f81_01"
+    },
+    {
+      "step": "补出另一锐角",
+      "detail": "直角三角形两锐角互余，所以另一个锐角=90°−已知锐角。先把这个角写出，可减小后续选择函数的负担。",
+      "visual": "formula",
+      "id": "step_sxp-math-6ed0ed7e5f81_02"
+    },
+    {
+      "step": "按边角色选函数",
+      "detail": "把已知边和待求边按斜边、对边、邻边归类：斜边与对边配正弦，斜边与邻边配余弦，邻边与对边配正切。",
+      "visual": "flow",
+      "id": "step_sxp-math-6ed0ed7e5f81_03"
+    },
+    {
+      "step": "代入列比例式",
+      "detail": "把锐角三角函数写成边长比，再代入已知边长。未知边在分母时先两边同乘未知边，整理成系数乘未知数等于常数。",
+      "visual": "formula",
+      "id": "step_sxp-math-6ed0ed7e5f81_04"
+    },
+    {
+      "step": "化简求解",
+      "detail": "按移项、合并或化系数的顺序求未知边；出现根式时先化到最简形式，题目要求近似值时再统一取近似。",
+      "visual": "formula",
+      "id": "step_sxp-math-6ed0ed7e5f81_05"
+    },
+    {
+      "step": "回代核对",
+      "detail": "用勾股定理检查两直角边与斜边是否匹配，也可用另一个三角函数复核边长比；最后检查单位和保留位数。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6ed0ed7e5f81_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把已知角的对边和邻边看反，列成tanA=邻边/对边。",
+      "why": "对边是不与角A相接且正对A的直角边，邻边是与角A相接的非斜边。",
+      "fix": "先在图上给角A的对边、邻边、斜边分别标注，再套tanA=对边/邻边。",
+      "id": "mistake_sxp-math-6ed0ed7e5f81_01"
+    },
+    {
+      "wrong": "已知斜边求某一直角边时，把所有未知边都用正切去求。",
+      "why": "正切只联系两条直角边，不含斜边；含斜边要优先选正弦或余弦。",
+      "fix": "看已知边是否为斜边：求对边用sin，求邻边用cos。",
+      "id": "mistake_sxp-math-6ed0ed7e5f81_02"
+    },
+    {
+      "wrong": "把30°、60°的直角边关系套到任意锐角上。",
+      "why": "特殊角关系只适用于已学特殊角，普通锐角不能直接套固定边长比。",
+      "fix": "非特殊角先按题意求三角函数近似值，再代入列式。",
+      "id": "mistake_sxp-math-6ed0ed7e5f81_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先补图，找出直角、已知锐角、已知边和要求的量，不要急着列式。",
+    "方法：把两条相关边按斜边、对边、邻边分类，再决定用sin、cos还是tan。",
+    "关键步：写出边长比并代入已知数；若未知数在分母，先同乘未知数，再化系数求解，最后核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "在Rt△ABC中，∠C=90°，∠A=30°，斜边AB=10，求∠B、BC和AC。",
+      "answer": "∠B=60°，BC=5，AC=5√3。",
+      "steps": [
+        "∠B=90°−∠A=90°−30°=60°。",
+        "∠A的对边是BC，斜边是AB，所以sinA=BC/AB。",
+        "代入sin30°=1/2，得1/2=BC/10；两边乘10得BC=5。",
+        "∠A的邻边是AC，斜边是AB，所以cosA=AC/AB。",
+        "代入cos30°=√3/2，得√3/2=AC/10；两边乘10得AC=5√3。"
+      ],
+      "check": "验算：5²+(5√3)²=25+75=100=10²；且30°+60°=90°，边角关系一致。",
+      "variants": [
+        "变式：若∠A=30°，AB=12，求两直角边（答案：对边6，邻边6√3）。"
+      ],
+      "id": "example_sxp-math-6ed0ed7e5f81_01"
+    },
+    {
+      "question": "在Rt△ABC中，∠C=90°，∠A=60°，BC=6，求∠B、AC和AB。",
+      "answer": "∠B=30°，AC=2√3，AB=4√3。",
+      "steps": [
+        "∠B=90°−60°=30°。",
+        "∠A的对边是BC=6，邻边是AC，故tanA=BC/AC。",
+        "代入tan60°=√3，得√3=6/AC；两边乘AC得√3·AC=6；化系数得AC=6/√3=2√3。",
+        "求斜边用sinA=BC/AB。",
+        "代入sin60°=√3/2，得√3/2=6/AB；两边乘AB得(√3/2)AB=6；化系数得AB=12/√3=4√3。"
+      ],
+      "check": "验算：AC²+BC²=(2√3)²+6²=12+36=48=(4√3)²；且AC=AB÷2，符合30°角所对直角边关系。",
+      "variants": [
+        "变式：若∠A=60°，BC=9，求AC和AB（答案：3√3，6√3）。"
+      ],
+      "id": "example_sxp-math-6ed0ed7e5f81_02"
+    },
+    {
+      "question": "在Rt△ABC中，∠C=90°，∠A=35°，斜边AB=12，求∠B、BC和AC（结果保留两位小数）。",
+      "answer": "∠B=55°，BC≈6.88，AC≈9.83。",
+      "steps": [
+        "∠B=90°−35°=55°。",
+        "BC是∠A的对边，AB是斜边，列sin35°=BC/12。",
+        "取sin35°≈0.5736，得BC=12×0.5736≈6.8832，保留两位小数为6.88。",
+        "AC是∠A的邻边，列cos35°=AC/12。",
+        "取cos35°≈0.8192，得AC=12×0.8192≈9.8304，保留两位小数为9.83。"
+      ],
+      "check": "量纲核对：边长单位与AB一致；按未保留值计算，两直角边平方和约为12²，而6.88²+9.83²≈143.96，差异来自保留两位小数。",
+      "variants": [
+        "变式：若∠A=35°，AB=20，求两直角边（答案：对边约11.47，邻边约16.38）。"
+      ],
+      "id": "example_sxp-math-6ed0ed7e5f81_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据锐角三角函数及其应用、九年级上册数学目录",
+  "id": "sxp-math-6ed0ed7e5f81",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第29章 三角初步 · 29.2 解直角三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:17:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：直角已定且已知一个锐角，另一锐角用90°减去它。",
+    "能在题目情境中运用：画图标出已知边、待求边，判断它们相对已知角是斜边、对边还是邻边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在Rt△ABC中，∠C=90°，∠A=30°，斜边AB=10，求∠B、BC和AC。",
+    "response_levels": {
+      "gap": "出现典型错误：把已知角的对边和邻边看反，列成tanA=邻边/对边。（原因：对边是不与角A相接且正对A的直角边，邻边是与角A相接的非斜边。）",
+      "partial": "能复述部分结论（如：直角已定且已知一个锐角，另一锐角用90°减去它。），但步骤不完整或缺少依据与检查。",
+      "full": "∠B=60°，BC=5，AC=5√3。；并能说明依据：∠B=90°−∠A=90°−30°=60°。；检查：验算：5²+(5√3)²=25+75=100=10²；且30°+60°=90°，边角关系一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6ed0ed7e5f81_01",
+        "pattern": "把已知角的对边和邻边看反，列成tanA=邻边/对边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把已知角的对边和邻边看反，列成tanA=邻边/对边。",
+        "next_move": "先在图上给角A的对边、邻边、斜边分别标注，再套tanA=对边/邻边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6ed0ed7e5f81_02",
+        "pattern": "已知斜边求某一直角边时，把所有未知边都用正切去求。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知斜边求某一直角边时，把所有未知边都用正切去求。",
+        "next_move": "看已知边是否为斜边：求对边用sin，求邻边用cos。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6ed0ed7e5f81_03",
+        "pattern": "把30°、60°的直角边关系套到任意锐角上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把30°、60°的直角边关系套到任意锐角上。",
+        "next_move": "非特殊角先按题意求三角函数近似值，再代入列式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

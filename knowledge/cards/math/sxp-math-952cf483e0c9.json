@@ -1,0 +1,190 @@
+{
+  "title": "幂的乘方：指数相乘，底数不变",
+  "definition": "幂的乘方是把一个幂再乘方，底数保持不变，指数相乘，即(a^m)^n=a^(mn)（m、n为正整数）。",
+  "key_points": [
+    "先看结构：括号里面是幂，括号外面还有指数，才是幂的乘方。",
+    "核心法则：底数不变，指数相乘，即(a^m)^n=a^(mn)。",
+    "负号、多项式作底数时，先整体看待，不急着拆开。",
+    "别与同底数幂相乘混淆：乘方乘指数，同底相乘加指数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "从(2^3)^2入手：它表示两个2^3相乘，展开后指数由3变成3+3。让学生体会外层指数表示“重复乘几次”。",
+      "visual": "flow",
+      "id": "step_sxp-math-952cf483e0c9_01"
+    },
+    {
+      "step": 2,
+      "detail": "把(2^3)^2推广到(a^m)^n：n个a^m相乘，指数是m连加n次，也就是m×n，得到(a^m)^n=a^(mn)。",
+      "visual": "formula",
+      "id": "step_sxp-math-952cf483e0c9_02"
+    },
+    {
+      "step": 3,
+      "detail": "强调适用条件：m、n是正整数；a可以是数、字母，也可以把a+b这类整式整体看作底数。",
+      "visual": "labeled",
+      "id": "step_sxp-math-952cf483e0c9_03"
+    },
+    {
+      "step": 4,
+      "detail": "并排辨析：a^m·a^n是同底数幂相乘，指数相加；(a^m)^n是幂的乘方，指数相乘。先辨认结构再动笔。",
+      "visual": "table",
+      "id": "step_sxp-math-952cf483e0c9_04"
+    },
+    {
+      "step": 5,
+      "detail": "解题顺序：圈出括号内的幂，读出内层指数和外层指数；只把两个指数相乘，底数连同符号照原样保留。",
+      "visual": "flow",
+      "id": "step_sxp-math-952cf483e0c9_05"
+    },
+    {
+      "step": 6,
+      "detail": "检查时可用小数字或展开验证：例如看成若干相同因式相乘，数一数因式个数是否与新指数一致。",
+      "visual": "formula",
+      "id": "step_sxp-math-952cf483e0c9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "(x^4)^3=x^7",
+      "why": "把内外指数相加，误用了同底数幂相乘的“加指数”。",
+      "fix": "幂的乘方要指数相乘：(x^4)^3=x^(4×3)=x^12。",
+      "id": "mistake_sxp-math-952cf483e0c9_01"
+    },
+    {
+      "wrong": "(-a^2)^3=a^6",
+      "why": "漏掉奇数次乘方带来的负号，也误把括号内看成(-a)^2。",
+      "fix": "先算(a^2)^3=a^6，三次方保留负号，结果是-a^6。",
+      "id": "mistake_sxp-math-952cf483e0c9_02"
+    },
+    {
+      "wrong": "[(x+y)^2]^3=x^5+y^5",
+      "why": "把多项式底数拆开，又把指数相加，结构判断出错。",
+      "fix": "把x+y看作整体，指数相乘，得(x+y)^6；不必展开。",
+      "id": "mistake_sxp-math-952cf483e0c9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题形是“幂的乘方”还是“同底数幂相乘”。",
+    "方法：幂的乘方里，括号内的幂当一个整体，底数不动。",
+    "关键步：数清内层指数和外层指数，把它们按法则合成新指数。"
+  ],
+  "example_problems": [
+    {
+      "question": "用幂的形式计算：(y^5)^3。",
+      "answer": "y^15",
+      "steps": [
+        "内层指数是5，外层指数是3。",
+        "按幂的乘方，底数y不变，指数相乘：5×3=15。",
+        "所以结果为y^15。"
+      ],
+      "check": "展开为y^5·y^5·y^5，同底数相乘时指数为5+5+5=15，与结果一致。",
+      "variants": "计算(m^2)^6（答案：m^12）；计算(3^4)^2（答案：3^8）。",
+      "id": "example_sxp-math-952cf483e0c9_01"
+    },
+    {
+      "question": "用幂的形式计算：[(-2)^4]^3。",
+      "answer": "(-2)^12（也可写成2^12）",
+      "steps": [
+        "把-2看作底数，内层指数是4，外层指数是3。",
+        "底数不变，指数相乘：4×3=12。",
+        "得到(-2)^12；因为12为偶数，也可写成2^12。"
+      ],
+      "check": "展开为(-2)^4·(-2)^4·(-2)^4，指数是4+4+4=12；12为偶数，与写成2^12一致。",
+      "variants": "计算[(-3)^2]^5（答案：(-3)^10）；计算(q^6)^2（答案：q^12）。",
+      "id": "example_sxp-math-952cf483e0c9_02"
+    },
+    {
+      "question": "计算：[(a+b)^2]^4·(a+b)^3，结果写成幂的形式。",
+      "answer": "(a+b)^11",
+      "steps": [
+        "把a+b看作同一个底数。",
+        "先处理幂的乘方：[(a+b)^2]^4=(a+b)^(2×4)=(a+b)^8。",
+        "再处理同底数幂相乘：指数相加，8+3=11。",
+        "所以原式=(a+b)^11。"
+      ],
+      "check": "乘方部分相当于8个(a+b)相乘，后面还有3个(a+b)，共11个相同因式，结果核对一致。",
+      "variants": "计算[(x-y)^3]^2·(x-y)^4（答案：(x-y)^10）；计算(p^3)^2·p^5（答案：p^11）。",
+      "id": "example_sxp-math-952cf483e0c9_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据<整式的乘法>、<七年级下册数学目录>",
+  "id": "sxp-math-952cf483e0c9",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第1章 整式的乘法 · 1.1 整式的乘法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:37:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看结构：括号里面是幂，括号外面还有指数，才是幂的乘方。",
+    "能在题目情境中运用：核心法则：底数不变，指数相乘，即(a^m)^n=a^(mn)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用幂的形式计算：(y^5)^3。",
+    "response_levels": {
+      "gap": "出现典型错误：(x^4)^3=x^7（原因：把内外指数相加，误用了同底数幂相乘的“加指数”。）",
+      "partial": "能复述部分结论（如：先看结构：括号里面是幂，括号外面还有指数，才是幂的乘方。），但步骤不完整或缺少依据与检查。",
+      "full": "y^15；并能说明依据：内层指数是5，外层指数是3。；检查：展开为y^5·y^5·y^5，同底数相乘时指数为5+5+5=15，与结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-952cf483e0c9_01",
+        "pattern": "(x^4)^3=x^7",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(x^4)^3=x^7",
+        "next_move": "幂的乘方要指数相乘：(x^4)^3=x^(4×3)=x^12。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-952cf483e0c9_02",
+        "pattern": "(-a^2)^3=a^6",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：(-a^2)^3=a^6",
+        "next_move": "先算(a^2)^3=a^6，三次方保留负号，结果是-a^6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-952cf483e0c9_03",
+        "pattern": "[(x+y)^2]^3=x^5+y^5",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：[(x+y)^2]^3=x^5+y^5",
+        "next_move": "把x+y看作整体，指数相乘，得(x+y)^6；不必展开。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

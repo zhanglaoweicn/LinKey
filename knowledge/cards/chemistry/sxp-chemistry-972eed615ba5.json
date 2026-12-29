@@ -1,0 +1,220 @@
+{
+  "title": "溶液电荷、物料守恒与离子浓度比较：三式搭桥与顺序判定",
+  "definition": "在盐溶液中用电荷守恒盯住正负电荷总量，用物料守恒盯住元素或原子团总量，再结合水解强弱判断离子浓度大小。",
+  "key_points": [
+    "电荷守恒：阳离子正电荷总浓度等于阴离子负电荷总浓度，系数看价数。",
+    "物料守恒：元素或原子团在各形态中的总浓度不变，系数来自化学式。",
+    "比较顺序先看盐的显酸性或显碱性，再分主次水解，最后用守恒式校正。",
+    "多元弱酸根分步水解时第一步为主；相减守恒式常能判定H⁺、OH⁻细节。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先由盐的化学式写出完全电离产生的离子，再列出水解粒子、水电离粒子和溶剂；浓度式中只写溶液中的粒子，不写未溶解固体。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-972eed615ba5_01"
+    },
+    {
+      "step": 2,
+      "detail": "写电荷守恒时把“带电粒子数×电荷数”相加：阳离子侧等于阴离子侧。二价离子前的2不能漏，H⁺和OH⁻也不能因浓度小而省去。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-972eed615ba5_02"
+    },
+    {
+      "step": 3,
+      "detail": "写物料守恒时追一种元素或原子团：Na₂CO₃中钠总量是碳总量的2倍；CH₃COONa中醋酸根骨架只分布在CH₃COO⁻和CH₃COOH中。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-972eed615ba5_03"
+    },
+    {
+      "step": 4,
+      "detail": "判定酸碱性：强碱弱酸盐的弱酸根夺水中H⁺，常使OH⁻增多；强酸弱碱盐的弱碱阳离子使H⁺增多；多元弱酸根通常第一步水解为主。",
+      "visual": "particle",
+      "id": "step_sxp-chemistry-972eed615ba5_04"
+    },
+    {
+      "step": 5,
+      "detail": "排大小按三层走：不水解离子接近投料浓度；弱水解离子略小于投料浓度；H⁺与OH⁻由酸碱性定，最后检查相差是否可能与水解程度匹配。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-972eed615ba5_05"
+    },
+    {
+      "step": 6,
+      "detail": "遇到OH⁻与HCO₃⁻这类易混关系，把物料式代入电荷式整理，得到水解产物与H⁺或OH⁻的关系，再回到具体粒子比较。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-972eed615ba5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "写Na₂CO₃电荷守恒时，把c(CO₃²⁻)直接写成c(CO₃²⁻)而不乘2。",
+      "why": "CO₃²⁻每个粒子带2个单位负电荷，电荷守恒统计的是电荷量而不是粒子个数。",
+      "fix": "阴离子侧写成2c(CO₃²⁻)+c(HCO₃⁻)+c(OH⁻)，并检查总负电荷是否为2倍关系。",
+      "id": "mistake_sxp-chemistry-972eed615ba5_01"
+    },
+    {
+      "wrong": "比较CH₃COONa溶液时写成c(CH₃COO⁻)>c(Na⁺)>c(OH⁻)>c(H⁺)。",
+      "why": "CH₃COO⁻会水解消耗少量自身，Na⁺不水解，物料守恒说明c(Na⁺)大于c(CH₃COO⁻)。",
+      "fix": "先写c(Na⁺)=c(CH₃COO⁻)+c(CH₃COOH)，再排顺序。",
+      "id": "mistake_sxp-chemistry-972eed615ba5_02"
+    },
+    {
+      "wrong": "认为Na₂CO₃溶液中c(OH⁻)=c(HCO₃⁻)。",
+      "why": "HCO₃⁻还能继续水解生成H₂CO₃和OH⁻，且水的电离也参与平衡，简单等量不成立。",
+      "fix": "由两式整理得c(OH⁻)=c(HCO₃⁻)+2c(H₂CO₃)+c(H⁺)，据此判断大小。",
+      "id": "mistake_sxp-chemistry-972eed615ba5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判定盐的来源和溶液酸碱性，列出所有含目标元素的粒子。",
+    "方法：先写电荷式，再写物料式；系数由电荷数和化学式中原子个数决定。",
+    "关键步：把物料式代入电荷式相减，得到H⁺或OH⁻与水解产物的关系，再排大小。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：25 ℃时，0.10 mol·L⁻¹ CH₃COONa溶液中，写出电荷守恒、物料守恒，并排列c(Na⁺)、c(CH₃COO⁻)、c(OH⁻)、c(H⁺)的大小。",
+      "answer": "电荷守恒：c(Na⁺)+c(H⁺)=c(CH₃COO⁻)+c(OH⁻)；物料守恒：c(Na⁺)=c(CH₃COO⁻)+c(CH₃COOH)=0.10 mol·L⁻¹；大小：c(Na⁺)>c(CH₃COO⁻)>c(OH⁻)>c(H⁺)。",
+      "steps": [
+        "CH₃COONa完全电离：CH₃COONa=Na⁺+CH₃COO⁻，Na⁺不水解，初始c(Na⁺)=0.10 mol·L⁻¹。",
+        "醋酸根水解：CH₃COO⁻+H₂O⇌CH₃COOH+OH⁻，溶液显碱性，c(OH⁻)>c(H⁺)。",
+        "正电荷只有Na⁺、H⁺，负电荷只有CH₃COO⁻、OH⁻，且都为一价，写出电荷式。",
+        "醋酸根骨架在CH₃COO⁻和CH₃COOH两种形态中总量不变，写出物料式。",
+        "水解只消耗少量CH₃COO⁻，所以c(CH₃COO⁻)仍远大于水解生成的OH⁻；结合物料式得c(Na⁺)>c(CH₃COO⁻)。"
+      ],
+      "check": "量纲核对：各项均为mol·L⁻¹；守恒核对：两式相减得c(OH⁻)=c(CH₃COOH)+c(H⁺)，与水解生成OH⁻和CH₃COOH一致。",
+      "variants": [
+        "改为0.010 mol·L⁻¹ CH₃COONa，守恒式是否改变？（守恒式形式不变，数值总量改为0.010 mol·L⁻¹，顺序仍为c(Na⁺)>c(CH₃COO⁻)>c(OH⁻)>c(H⁺)）",
+        "改为0.10 mol·L⁻¹ NH₄Cl，电荷守恒式怎么写？（c(NH₄⁺)+c(H⁺)=c(Cl⁻)+c(OH⁻)）"
+      ],
+      "id": "example_sxp-chemistry-972eed615ba5_01"
+    },
+    {
+      "question": "自编：25 ℃时，0.10 mol·L⁻¹ Na₂CO₃溶液中，写出物料守恒和电荷守恒，并判断c(OH⁻)与c(HCO₃⁻)的大小。",
+      "answer": "物料守恒：c(Na⁺)=2[c(CO₃²⁻)+c(HCO₃⁻)+c(H₂CO₃)]=0.20 mol·L⁻¹；电荷守恒：c(Na⁺)+c(H⁺)=2c(CO₃²⁻)+c(HCO₃⁻)+c(OH⁻)；c(OH⁻)>c(HCO₃⁻)。",
+      "steps": [
+        "Na₂CO₃完全电离：Na₂CO₃=2Na⁺+CO₃²⁻，所以c(Na⁺)=0.20 mol·L⁻¹，总碳浓度为0.10 mol·L⁻¹。",
+        "含碳粒子有CO₃²⁻、HCO₃⁻、H₂CO₃，碳骨架守恒得到物料式。",
+        "电荷式要按价数配平：Na⁺、H⁺带一正电；CO₃²⁻带二负电，HCO₃⁻、OH⁻带一负电。",
+        "主要水解：CO₃²⁻+H₂O⇌HCO₃⁻+OH⁻；次要水解：HCO₃⁻+H₂O⇌H₂CO₃+OH⁻。",
+        "把物料式代入电荷式并整理：c(OH⁻)=c(HCO₃⁻)+2c(H₂CO₃)+c(H⁺)，所以c(OH⁻)>c(HCO₃⁻)。"
+      ],
+      "check": "量纲核对：各浓度为mol·L⁻¹，括号前系数无单位；电荷核对：阴离子侧CO₃²⁻乘2；关系与两步水解均生成OH⁻一致。",
+      "variants": [
+        "改为0.10 mol·L⁻¹ K₂CO₃，电荷守恒式怎么写？（c(K⁺)+c(H⁺)=2c(CO₃²⁻)+c(HCO₃⁻)+c(OH⁻)）",
+        "只问总碳浓度表达式是什么？（c(CO₃²⁻)+c(HCO₃⁻)+c(H₂CO₃)=0.10 mol·L⁻¹）"
+      ],
+      "id": "example_sxp-chemistry-972eed615ba5_02"
+    },
+    {
+      "question": "自编：0.10 mol·L⁻¹ NH₄Cl溶液中，比较c(Cl⁻)、c(NH₄⁺)、c(H⁺)、c(OH⁻)的大小，并写出两条守恒式。",
+      "answer": "c(Cl⁻)>c(NH₄⁺)>c(H⁺)>c(OH⁻)；电荷守恒：c(NH₄⁺)+c(H⁺)=c(Cl⁻)+c(OH⁻)；物料守恒：c(NH₄⁺)+c(NH₃·H₂O)=c(Cl⁻)=0.10 mol·L⁻¹。",
+      "steps": [
+        "NH₄Cl完全电离，Cl⁻不水解，c(Cl⁻)=0.10 mol·L⁻¹。",
+        "NH₄⁺水解：NH₄⁺+H₂O⇌NH₃·H₂O+H⁺，溶液显酸性，c(H⁺)>c(OH⁻)。",
+        "物料式说明一部分NH₄⁺转化为NH₃·H₂O，因此c(Cl⁻)>c(NH₄⁺)。",
+        "水解程度小，剩余NH₄⁺远大于生成的H⁺，综合得到顺序。"
+      ],
+      "check": "由物料式代入电荷式得c(H⁺)=c(NH₃·H₂O)+c(OH⁻)，与溶液显酸性一致；各项浓度单位均为mol·L⁻¹。",
+      "variants": [
+        "改为0.10 mol·L⁻¹ NH₄NO₃，结论如何？（把Cl⁻换成NO₃⁻，顺序与守恒式形式不变）",
+        "只问酸碱性）（NH₄Cl溶液显酸性）"
+      ],
+      "id": "example_sxp-chemistry-972eed615ba5_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "table"
+  ],
+  "source": "自写讲义；依据水溶液中的离子反应与平衡、选择性必修1《化学反应原理》专题3目录",
+  "id": "sxp-chemistry-972eed615ba5",
+  "subject": "chemistry",
+  "grade": "选择性必修1化学反应原理",
+  "chapter": "专题3 水溶液中的离子反应 · 第三单元 盐类的水解",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 19:15:27",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电荷守恒：阳离子正电荷总浓度等于阴离子负电荷总浓度，系数看价数。",
+    "能在题目情境中运用：物料守恒：元素或原子团在各形态中的总浓度不变，系数来自化学式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：25 ℃时，0.10 mol·L⁻¹ CH₃COONa溶液中，写出电荷守恒、物料守恒，并排列c(Na⁺)、c(CH₃COO⁻)、c(OH⁻)、c(H⁺)的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：写Na₂CO₃电荷守恒时，把c(CO₃²⁻)直接写成c(CO₃²⁻)而不乘2。（原因：CO₃²⁻每个粒子带2个单位负电荷，电荷守恒统计的是电荷量而不是粒子个数。）",
+      "partial": "能复述部分结论（如：电荷守恒：阳离子正电荷总浓度等于阴离子负电荷总浓度，系数看价数。），但步骤不完整或缺少依据与检查。",
+      "full": "电荷守恒：c(Na⁺)+c(H⁺)=c(CH₃COO⁻)+c(OH⁻)；物料守恒：c(Na⁺)=c(CH₃COO⁻)+c(CH₃COOH)=0.10 mol·L⁻¹；大小：c(Na⁺)>c(CH₃COO⁻)>c(OH⁻)>c(H⁺)。；并能说明依据：CH₃COONa完全电离：CH₃COONa=Na⁺+CH₃COO⁻，Na⁺不水解，初始c(Na⁺)=0.10 mol·L⁻¹。；检查：量纲核对：各项均为mol·L⁻¹；守恒核对：两式相减得c(OH⁻)=c(CH₃COOH)+c(H⁺)，与水解生成OH⁻和CH₃COOH一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-972eed615ba5_01",
+        "pattern": "写Na₂CO₃电荷守恒时，把c(CO₃²⁻)直接写成c(CO₃²⁻)而不乘2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：写Na₂CO₃电荷守恒时，把c(CO₃²⁻)直接写成c(CO₃²⁻)而不乘2。",
+        "next_move": "阴离子侧写成2c(CO₃²⁻)+c(HCO₃⁻)+c(OH⁻)，并检查总负电荷是否为2倍关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-972eed615ba5_02",
+        "pattern": "比较CH₃COONa溶液时写成c(CH₃COO⁻)>c(Na⁺)>c(OH⁻)>c(H⁺)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较CH₃COONa溶液时写成c(CH₃COO⁻)>c(Na⁺)>c(OH⁻)>c(H⁺)。",
+        "next_move": "先写c(Na⁺)=c(CH₃COO⁻)+c(CH₃COOH)，再排顺序。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-972eed615ba5_03",
+        "pattern": "认为Na₂CO₃溶液中c(OH⁻)=c(HCO₃⁻)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为Na₂CO₃溶液中c(OH⁻)=c(HCO₃⁻)。",
+        "next_move": "由两式整理得c(OH⁻)=c(HCO₃⁻)+2c(H₂CO₃)+c(H⁺)，据此判断大小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:4.3",
+      "page": 76,
+      "book_title": "普通高中教科书·化学选择性必修第一册",
+      "chapter_title": "第三章 水溶液中的离子反应与平衡",
+      "section_title": "第三节 盐类的水解",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.031,
+      "review": "mapped"
+    }
+  ]
+}

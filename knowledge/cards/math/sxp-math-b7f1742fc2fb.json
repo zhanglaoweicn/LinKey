@@ -1,0 +1,225 @@
+{
+  "title": "任意角与终边分类：旋转定号，位置归类",
+  "definition": "把射线绕固定端点转动所留下的起始与终止位置关系称为任意角；按转向分为正角、负角和零角，放入坐标系后可按终边归类。",
+  "key_points": [
+    "看旋转方向：逆时针为正，顺时针为负，不旋转为零。",
+    "判终边前先标准化：顶点在原点，始边对齐 x 轴正半轴。",
+    "终边在象限内叫象限角；在坐标轴上单列为轴线角。",
+    "同终边角相差整周：角度制写成 α+k·360°，k 为整数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从旋转现象引入",
+      "detail": "从门扇、钟摆等旋转现象入手，让学生指出旋转中心、起始位置和转动方向，体会角不再只限于 0° 到 180°。",
+      "visual": "illustration",
+      "id": "step_sxp-math-b7f1742fc2fb_01"
+    },
+    {
+      "step": "规定正负与零角",
+      "detail": "约定方向：逆时针转动记正，顺时针转动记负，没有转动记零；强调正负号记录方向，不表示大小增减。",
+      "visual": "angle",
+      "id": "step_sxp-math-b7f1742fc2fb_02"
+    },
+    {
+      "step": "建立标准位置",
+      "detail": "建立标准位置：顶点放原点，始边对齐 x 轴正半轴；终边就是射线停止时的位置，先画箭头再判断。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b7f1742fc2fb_03"
+    },
+    {
+      "step": "梳理终边分类流程",
+      "detail": "给出分类流程：先看终边是否在坐标轴上；若在轴上归为轴线角，若不在轴上再按所在象限归类。",
+      "visual": "flow",
+      "id": "step_sxp-math-b7f1742fc2fb_04"
+    },
+    {
+      "step": "认识同终边角",
+      "detail": "说明同终边角：终边每转过一整周会重合；角度制中用 α+k·360° 表示，k 取整数，包含正反多圈。",
+      "visual": "formula",
+      "id": "step_sxp-math-b7f1742fc2fb_05"
+    },
+    {
+      "step": "应用与核对",
+      "detail": "用两道自编题固化：先定旋转方向写角，再按终边定位；最后用加、减整周核对同终边表达。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-b7f1742fc2fb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把顺时针转出的角写成正角。",
+      "why": "只看转过大小，没有记录方向。",
+      "fix": "先画箭头，逆时针记正、顺时针记负，再写数值。",
+      "id": "mistake_sxp-math-b7f1742fc2fb_01"
+    },
+    {
+      "wrong": "终边落在 x 轴负半轴时说成第二象限角。",
+      "why": "把坐标轴边界也当成象限内部。",
+      "fix": "先判是否在轴上；在轴上单列轴线角，不归入象限角。",
+      "id": "mistake_sxp-math-b7f1742fc2fb_02"
+    },
+    {
+      "wrong": "与 30° 同终边的角只写 390°。",
+      "why": "漏掉负向整周和多圈旋转。",
+      "fix": "统一写成 30°+k·360°，k 取整数。",
+      "id": "mistake_sxp-math-b7f1742fc2fb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目要判断旋向、象限，还是找同终边角。",
+    "方法：旋向定正负；先把顶点和始边放到标准位置再看终边。",
+    "关键步：沿旋转箭头定符号，检查终边是否落在坐标轴上，再按整周关系表示。"
+  ],
+  "example_problems": [
+    {
+      "question": "射线从 x 轴正半轴出发，逆时针旋转 210° 后停止。判断该角正负、终边所在象限，并写出一个与它终边相同的负角。",
+      "answer": "正角 210°；终边在第三象限；一个同终边负角为 -150°。",
+      "steps": [
+        "由逆时针旋转可知该角为正角，旋转量为 210°，所以记作 210°。",
+        "把 210° 与边界角比较：180°<210°<270°，因此终边在第三象限。",
+        "同终边角相差一整周，计算 210°-360°=-150°。"
+      ],
+      "check": "角度单位均为°；210°-360°=-150°，两者相差一整周；210° 在 180° 与 270° 之间，确为第三象限。",
+      "variants": [
+        "若从 x 轴正半轴逆时针旋转 120°，终边在哪一象限？（第二象限角）",
+        "若从 x 轴正半轴顺时针旋转 150°，该角怎样表示？（-150°）"
+      ],
+      "id": "example_sxp-math-b7f1742fc2fb_01"
+    },
+    {
+      "question": "射线从 x 轴正半轴出发，顺时针旋转 90° 后停止。判断该角、终边位置，并写出所有与它终边相同的角。",
+      "answer": "-90°；终边在 y 轴负半轴，是轴线角；所有角为 -90°+k·360°，k∈Z。",
+      "steps": [
+        "由顺时针旋转可知该角为负角，旋转量为 90°，所以记作 -90°。",
+        "在标准位置下，-90° 的终边落在 y 轴负半轴上。",
+        "终边在坐标轴上时不归入任何象限，称为轴线角。",
+        "每加或减一整周终边重合，所以所有同终边角为 β=-90°+k·360°，k∈Z。"
+      ],
+      "check": "角度单位一致；取 k=0 得 -90°，取 k=1 得 270°，两条终边都落在 y 轴负半轴；轴上角不归入象限角。",
+      "variants": [
+        "若从 x 轴正半轴顺时针旋转 180°，终边落在哪里？（x 轴负半轴，轴线角）",
+        "写出与 -90° 同终边的另一个正角。（270°）"
+      ],
+      "id": "example_sxp-math-b7f1742fc2fb_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据任意角与弧度制、普通高中数学必修第一册第五章三角函数目录",
+  "id": "sxp-math-b7f1742fc2fb",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:32:19",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.1",
+        "section_title": "5.1 任意角和弧度制",
+        "pages": [
+          175,
+          183
+        ],
+        "score": 2.958,
+        "quote": "我们规定，一条射线绕其端点按逆时针方向旋转形成的角叫做正角，按顺时针方向旋转形成的角叫做负角.图5.1-2为了简单起见，在不引起混淆的前提下，“角$\\alpha$”或“$\\angle \\alpha$”可以简记成“$\\alpha$”.（p.175）正常情况下，如果以零时为起始位置，那么钟表的时针或分针在旋转时所形成的角总是负角。(1)(2)图5.1-3这样，我们就把角的概念推广到了任意角，包括正角、负角和零角。设角 $\\alpha$ 由射线 $OA$ 绕端点 $O$ 旋转而成，角 $\\beta$ 由射线 $O'A'$…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 1.711,
+        "quote": "前面给出了三角函数的定义，如何从定义出发研究这个函数呢？类比已有的研究方法，可以先画出函数图象，通过观察图象的特征，获得函数性质的一些结论。我们知道，单位圆上任意一点在圆周上旋转一周就回到原来的位置，这一现象可以用公式$$\\sin (x \\pm 2 \\pi) = \\sin x, \\cos (x \\pm 2 \\pi) = \\cos x（p.203）如图1，在直角坐标系 $uOv$ 中，角 $x$ 的顶点与原点重合，始边与 $Ou$ 轴重合，终边与单位圆交于点 $P(\\cos x, \\sin x)$。容易发现，当角 $…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：看旋转方向：逆时针为正，顺时针为负，不旋转为零。",
+    "能在题目情境中运用：判终边前先标准化：顶点在原点，始边对齐 x 轴正半轴。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "射线从 x 轴正半轴出发，逆时针旋转 210° 后停止。判断该角正负、终边所在象限，并写出一个与它终边相同的负角。",
+    "response_levels": {
+      "gap": "出现典型错误：把顺时针转出的角写成正角。（原因：只看转过大小，没有记录方向。）",
+      "partial": "能复述部分结论（如：看旋转方向：逆时针为正，顺时针为负，不旋转为零。），但步骤不完整或缺少依据与检查。",
+      "full": "正角 210°；终边在第三象限；一个同终边负角为 -150°。；并能说明依据：由逆时针旋转可知该角为正角，旋转量为 210°，所以记作 210°。；检查：角度单位均为°；210°-360°=-150°，两者相差一整周；210° 在 180° 与 270° 之间，确为第三象限。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b7f1742fc2fb_01",
+        "pattern": "把顺时针转出的角写成正角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把顺时针转出的角写成正角。",
+        "next_move": "先画箭头，逆时针记正、顺时针记负，再写数值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b7f1742fc2fb_02",
+        "pattern": "终边落在 x 轴负半轴时说成第二象限角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：终边落在 x 轴负半轴时说成第二象限角。",
+        "next_move": "先判是否在轴上；在轴上单列轴线角，不归入象限角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b7f1742fc2fb_03",
+        "pattern": "与 30° 同终边的角只写 390°。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：与 30° 同终边的角只写 390°。",
+        "next_move": "统一写成 30°+k·360°，k 取整数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.1",
+      "page": 176,
+      "quote": "其中，$\\alpha$ 的正负由角 $\\alpha$ 的终边的旋转方向决定，即逆时针旋转为正，顺时针旋转为负。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.4
+    }
+  ]
+}

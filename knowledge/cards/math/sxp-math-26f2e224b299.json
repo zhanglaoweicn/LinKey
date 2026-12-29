@@ -1,0 +1,193 @@
+{
+  "title": "向量减法的几何意义：共起点连终点法",
+  "definition": "把两个向量平移到同一起点后，差向量a-b是从减向量b的终点指向被减向量a的终点的向量。",
+  "key_points": [
+    "作差先共起点：两向量平移到同一点后再连终点。",
+    "方向：由b的终点指向a的终点，终点顺序不能反。",
+    "a-b=a+(-b)，减法可转化为加上相反向量。",
+    "同起点时，|a-b|就是两终点之间的距离。",
+    "若a=b，则a-b为零向量，方向不讨论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "引入位置差异",
+      "detail": "两人从同一路口出发，分别到达A、B。若想知道从B到A的位移，就把它与两个出发位移联系起来，引出a-b的图示需求。",
+      "visual": "flow",
+      "id": "step_sxp-math-26f2e224b299_01"
+    },
+    {
+      "step": "统一起点",
+      "detail": "把向量a、b平移到同一点O，令向量OA=a，向量OB=b。平移不改变向量，因此可在同一图中比较终点A、B。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-26f2e224b299_02"
+    },
+    {
+      "step": "作出差向量",
+      "detail": "连接B到A，并标上箭头B→A。因为向量BA与a-b表示同一个自由向量，所以得到口诀：共起点，指被减。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-26f2e224b299_03"
+    },
+    {
+      "step": "联系相反向量",
+      "detail": "把减向量b取反得到-b，则a-b=a+(-b)。这说明减法可转化为加上相反向量，但作图时仍可用终点连线快速判断。",
+      "visual": "formula",
+      "id": "step_sxp-math-26f2e224b299_04"
+    },
+    {
+      "step": "观察模长",
+      "detail": "在三角形AOB中，|a-b|=|BA|，它由OA、OB和夹角共同决定，不能简单用|OA|-|OB|代替。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-26f2e224b299_05"
+    },
+    {
+      "step": "即时检测",
+      "detail": "给出图形先让学生说方向，再求模；检查是否把BA写成AB，是否忘记先共起点。",
+      "visual": "flow",
+      "id": "step_sxp-math-26f2e224b299_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我看到a-b，就直接把A指向B。",
+      "why": "把被减向量与减向量的位置颠倒，方向会变成b-a。",
+      "fix": "先共起点，再从减向量终点指向被减向量终点。",
+      "id": "mistake_sxp-math-26f2e224b299_01"
+    },
+    {
+      "wrong": "两个向量没共起点，我也直接连两个终点。",
+      "why": "原向量起点不同，终点连线未必代表差向量。",
+      "fix": "先把两个向量平移到同一起点，再连接终点。",
+      "id": "mistake_sxp-math-26f2e224b299_02"
+    },
+    {
+      "wrong": "求|a-b|时，我直接用|a|-|b|。",
+      "why": "模长差只在同向等特殊情形成立，一般还要看夹角。",
+      "fix": "把差向量放进由两向量构成的三角形中，再结合夹角求长度。",
+      "id": "mistake_sxp-math-26f2e224b299_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找共同起点：把两个向量都平移到同一点，只看终点。",
+    "把减法转成一条有向线段：从减向量终点出发，指向被减向量终点。",
+    "作图时先标出减向量的终点作为起点，再确认要连向哪一个终点；长度题再把它放进三角形。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知向量a、b的起点都平移到点O，向量OA=a，向量OB=b，点A、B不重合。请指出表示a-b的向量；若AB=4，求|a-b|。",
+      "answer": "向量BA；|a-b|=4。",
+      "steps": [
+        "两向量已经共起点O，终点分别是A、B。",
+        "a-b中被减向量是a，所以箭头应由减向量b的终点B指向被减向量a的终点A。",
+        "因此表示a-b的是向量BA。",
+        "差向量的模等于线段BA的长度，AB=4，所以|a-b|=4。"
+      ],
+      "check": "方向核对：向量AB表示b-a，与a-b相反；长度核对：模都是线段长度，单位为原题长度单位。",
+      "variants": "若向量OM=m，向量ON=n，则向量NM=（m-n）。",
+      "id": "example_sxp-math-26f2e224b299_01"
+    },
+    {
+      "question": "已知|a|=5，|b|=3，把a、b平移到同一起点后，两向量夹角为60°。求|a-b|。",
+      "answer": "|a-b|=√19。",
+      "steps": [
+        "令向量OA=a，向量OB=b，则|a-b|=|BA|=AB。",
+        "在三角形AOB中，OA=5，OB=3，∠AOB=60°。",
+        "由余弦定理，AB²=5²+3²-2×5×3×cos60°。",
+        "因为cos60°=1/2，所以AB²=25+9-15=19。",
+        "因此AB=√19，故|a-b|=√19。"
+      ],
+      "check": "√19约为4.36，满足2<√19<8；再代回余弦定理得25+9-15=19，计算一致。",
+      "variants": "若|a|=7，|b|=4，夹角为90°，则|a-b|=（√65）。",
+      "id": "example_sxp-math-26f2e224b299_02"
+    },
+    {
+      "question": "在三角形ABC中，设向量AB=u，向量AC=v，用u、v表示向量CB。",
+      "answer": "向量CB=u-v。",
+      "steps": [
+        "向量AB=u、向量AC=v已经有共同起点A。",
+        "向量CB从C指向B，即从减向量v的终点指向被减向量u的终点。",
+        "依据共起点连终点法，向量CB=u-v。"
+      ],
+      "check": "反向核对：向量BC=v-u，与向量CB互为相反向量，符号相反符合减法方向。",
+      "variants": "若向量AP=p，向量AQ=q，则向量QA=（p-q）。",
+      "id": "example_sxp-math-26f2e224b299_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据平面向量的概念及运算、必修第二册第9章平面向量·9.2向量运算",
+  "id": "sxp-math-26f2e224b299",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.2 向量运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:09:37",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：作差先共起点：两向量平移到同一点后再连终点。",
+    "能在题目情境中运用：方向：由b的终点指向a的终点，终点顺序不能反。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知向量a、b的起点都平移到点O，向量OA=a，向量OB=b，点A、B不重合。请指出表示a-b的向量；若AB=4，求|a-b|。",
+    "response_levels": {
+      "gap": "出现典型错误：我看到a-b，就直接把A指向B。（原因：把被减向量与减向量的位置颠倒，方向会变成b-a。）",
+      "partial": "能复述部分结论（如：作差先共起点：两向量平移到同一点后再连终点。），但步骤不完整或缺少依据与检查。",
+      "full": "向量BA；|a-b|=4。；并能说明依据：两向量已经共起点O，终点分别是A、B。；检查：方向核对：向量AB表示b-a，与a-b相反；长度核对：模都是线段长度，单位为原题长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-26f2e224b299_01",
+        "pattern": "我看到a-b，就直接把A指向B。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我看到a-b，就直接把A指向B。",
+        "next_move": "先共起点，再从减向量终点指向被减向量终点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-26f2e224b299_02",
+        "pattern": "两个向量没共起点，我也直接连两个终点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两个向量没共起点，我也直接连两个终点。",
+        "next_move": "先把两个向量平移到同一起点，再连接终点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-26f2e224b299_03",
+        "pattern": "求|a-b|时，我直接用|a|-|b|。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求|a-b|时，我直接用|a|-|b|。",
+        "next_move": "把差向量放进由两向量构成的三角形中，再结合夹角求长度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

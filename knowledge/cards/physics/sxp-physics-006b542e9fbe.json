@@ -1,0 +1,221 @@
+{
+  "title": "共点力平衡与分方向列式：把平衡条件拆成两条方程",
+  "definition": "物体静止或做匀速直线运动时，各共点力矢量和为零；实际计算常把它拆成两个互相垂直方向上的代数方程。",
+  "key_points": [
+    "平衡状态包括静止和匀速直线运动，瞬时速度为零未必平衡。",
+    "受力图只画研究对象所受的力，顺序查重力、弹力、摩擦力、绳力。",
+    "建轴让未知量少落在分解项中，斜向力按正、余弦投影。",
+    "每轴列式：正方向力之和等于反方向力之和，符号前后一致。",
+    "摩擦力方向按相对运动趋势判断，静摩擦大小由平衡式定。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨状态",
+      "detail": "先判断物体是否静止或匀速直线运动，确认是否满足平衡条件；若只是瞬时速度为零，不可直接判平衡。",
+      "visual": "flow",
+      "id": "step_sxp-physics-006b542e9fbe_01"
+    },
+    {
+      "step": "画受力图",
+      "detail": "只画别人对该物体的力，按重力、接触弹力、摩擦力、绳的拉力顺序检查，每个力标清方向和作用对象。",
+      "visual": "forces",
+      "id": "step_sxp-physics-006b542e9fbe_02"
+    },
+    {
+      "step": "选坐标轴",
+      "detail": "优先让一条轴沿斜面或可能的运动趋势，另一条轴垂直它；把斜向力投影到两轴，并标出分量方向。",
+      "visual": "angle",
+      "id": "step_sxp-physics-006b542e9fbe_03"
+    },
+    {
+      "step": "分方向列式",
+      "detail": "沿两条轴分别写平衡式：正方向力之和等于反方向力之和。符号先定好，代入时不要临时改方向。",
+      "visual": "formula",
+      "id": "step_sxp-physics-006b542e9fbe_04"
+    },
+    {
+      "step": "按流程解题",
+      "detail": "读题→判状态→受力图→建轴分解→分方向列式→求解→检查方向与单位，形成固定解题路径。",
+      "visual": "flow",
+      "id": "step_sxp-physics-006b542e9fbe_05"
+    },
+    {
+      "step": "回头检查",
+      "detail": "核对力的方向、单位是否为牛顿，并看角度变化是否合常理；静摩擦按平衡需要求，不先套最大值公式。",
+      "visual": "table",
+      "id": "step_sxp-physics-006b542e9fbe_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到物体不动就把所有力都当成相等。",
+      "why": "平衡只要求矢量和为零，不要求任意两个力大小相等。",
+      "fix": "先画受力图，再按方向配对或分轴列式。",
+      "id": "mistake_sxp-physics-006b542e9fbe_01"
+    },
+    {
+      "wrong": "把静摩擦力直接写成 μN。",
+      "why": "静摩擦会随外力需要在一定范围内变化，未给临界时不能套最大值公式。",
+      "fix": "先由对应方向的平衡式求出所需静摩擦，再判断是否合理。",
+      "id": "mistake_sxp-physics-006b542e9fbe_02"
+    },
+    {
+      "wrong": "斜面题把重力分解方向写反，或把 sin、cos 用混。",
+      "why": "角度参照不清，沿斜面分量与垂直斜面分量混淆。",
+      "fix": "画小三角形，重力沿斜面向下为 mg sinθ，垂直斜面为 mg cosθ。",
+      "id": "mistake_sxp-physics-006b542e9fbe_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定研究对象和运动状态，再按重力、接触力、绳力、摩擦力顺序找力。",
+    "方法：把斜向力投到两条互相垂直的轴上，分别写正方向力之和等于反方向力之和。",
+    "关键步：斜面上先分解重力，水平面上先拆拉力；优先列只含一个未知量的方程。"
+  ],
+  "example_problems": [
+    {
+      "question": "（g=10 N/kg）质量4 kg的物块放在光滑斜面上，斜面倾角30°，用一根平行斜面的细绳拉住，物块静止。求绳的拉力和斜面对物块的支持力。",
+      "answer": "绳的拉力为20 N；支持力为20√3 N，约34.6 N。",
+      "steps": [
+        "质量m=4 kg，重力G=mg=4×10=40 N，物块静止。",
+        "取沿斜面向上为x正方向，垂直斜面向外为y正方向。",
+        "受力有重力40 N、支持力N、绳拉力T；斜面光滑，无摩擦力。",
+        "分解重力：沿斜面向下40sin30°=20 N，垂直斜面向里40cos30°=20√3 N。",
+        "x方向：T-20=0，得T=20 N；y方向：N-20√3=0，得N=20√3 N。"
+      ],
+      "check": "量纲均为N；√(20²+(20√3)²)=40 N，两个分量合成后大小等于重力，能与重力抵消。",
+      "variants": [
+        "倾角改为60°，其他不变（拉力=20√3 N，支持力=20 N）。",
+        "仍取g=10 N/kg，质量改为2 kg、倾角30°（拉力=10 N，支持力=10√3 N）。"
+      ],
+      "id": "example_sxp-physics-006b542e9fbe_01"
+    },
+    {
+      "question": "（g=10 N/kg）水平地面上质量6 kg的箱子受斜向上拉力50 N，拉力与水平方向成37°（sin37°=0.6，cos37°=0.8），箱子静止。求地面对箱子的支持力和静摩擦力大小、方向。",
+      "answer": "支持力为30 N；静摩擦力为40 N，方向水平向左，与拉力的水平分量相反。",
+      "steps": [
+        "重力G=mg=6×10=60 N，拉力F=50 N。",
+        "水平方向：Fₓ=Fcos37°=50×0.8=40 N，方向向右。",
+        "竖直方向：Fᵧ=Fsin37°=50×0.6=30 N，方向向上。",
+        "竖直平衡：N+30-60=0，得N=30 N。",
+        "水平平衡：40-f=0，得f=40 N，方向向左。"
+      ],
+      "check": "水平合力40-40=0，竖直合力30+30-60=0；结果单位均为N，静摩擦由平衡需求得到。",
+      "variants": [
+        "拉力改为水平向右50 N，其他不变（支持力=60 N，静摩擦力=50 N，向左）。",
+        "夹角改为53°（sin53°=0.8，cos53°=0.6），其他不变（支持力=20 N，静摩擦力=30 N，向左）。"
+      ],
+      "id": "example_sxp-physics-006b542e9fbe_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "angle",
+    "formula"
+  ],
+  "source": "自写讲义；依据共点力作用下物体的平衡条件、普通高中教科书·物理必修第一册·第三章 相互作用——力",
+  "id": "sxp-physics-006b542e9fbe",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第三章 相互作用——力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:23:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第三章 相互作用——力",
+        "section_id": "pep_physics_bx1:3.1",
+        "section_title": "第三章 相互作用——力",
+        "pages": [
+          61,
+          86
+        ],
+        "score": 2.521,
+        "quote": "动状态，我们就说这个物体处于平衡状态。桌上的书、屋顶的灯、随传送带匀速运送的物体、沿直线公路匀速前进的汽车，都处于平衡状态。想一想，受共点力作用的物体，在什么条件下才能保持平衡呢？作用在同一物体上的两个力，如果大小相等、方向相反，并且在同一条直线上，这两个力平衡。（p.81）二力平衡时物体所受的合力为0。如果物体受到多个共点力作用，我们可以逐步通过力的合成，最终等效为两个力的作用。如果这两个力的合力为0，则意味着所有力的合力等于0，物体将处于平衡状态。因此，在共点力作用下物体平衡的条件是合力为0，我们把它称为共点力…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平衡状态包括静止和匀速直线运动，瞬时速度为零未必平衡。",
+    "能在题目情境中运用：受力图只画研究对象所受的力，顺序查重力、弹力、摩擦力、绳力。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "（g=10 N/kg）质量4 kg的物块放在光滑斜面上，斜面倾角30°，用一根平行斜面的细绳拉住，物块静止。求绳的拉力和斜面对物块的支持力。",
+    "response_levels": {
+      "gap": "出现典型错误：看到物体不动就把所有力都当成相等。（原因：平衡只要求矢量和为零，不要求任意两个力大小相等。）",
+      "partial": "能复述部分结论（如：平衡状态包括静止和匀速直线运动，瞬时速度为零未必平衡。），但步骤不完整或缺少依据与检查。",
+      "full": "绳的拉力为20 N；支持力为20√3 N，约34.6 N。；并能说明依据：质量m=4 kg，重力G=mg=4×10=40 N，物块静止。；检查：量纲均为N；√(20²+(20√3)²)=40 N，两个分量合成后大小等于重力，能与重力抵消。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-006b542e9fbe_01",
+        "pattern": "看到物体不动就把所有力都当成相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到物体不动就把所有力都当成相等。",
+        "next_move": "先画受力图，再按方向配对或分轴列式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-006b542e9fbe_02",
+        "pattern": "把静摩擦力直接写成 μN。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把静摩擦力直接写成 μN。",
+        "next_move": "先由对应方向的平衡式求出所需静摩擦，再判断是否合理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-006b542e9fbe_03",
+        "pattern": "斜面题把重力分解方向写反，或把 sin、cos 用混。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：斜面题把重力分解方向写反，或把 sin、cos 用混。",
+        "next_move": "画小三角形，重力沿斜面向下为 mg sinθ，垂直斜面为 mg cosθ。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:3.1",
+      "page": 61,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第三章 相互作用——力",
+      "section_title": "第三章 相互作用——力",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.521,
+      "review": "mapped"
+    }
+  ]
+}

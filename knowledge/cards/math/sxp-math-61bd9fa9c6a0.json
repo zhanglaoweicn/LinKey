@@ -1,0 +1,204 @@
+{
+  "title": "待定系数法求解析式：设—代—解—验四步锁定一次函数",
+  "definition": "待定系数法求解析式，是先按函数类型设出含未知系数的式子，再把已知点代入得到方程，解出系数并写出函数的办法。",
+  "key_points": [
+    "先定类型：一次函数通常设成 y=kx+b，且 k≠0。",
+    "一个已知点只能列一个方程；两个横坐标不同的点才能定 k、b。",
+    "代坐标时把 x、y 对号入座，负号随数一起代入。",
+    "解系数时先移项、合并同类项，再化系数为 1。",
+    "写出 k、b 后回代原式，并用已知点验算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "读题找出图像经过的两个点，或表格中两组对应的 x、y；把数据圈出来，明确要用一次函数模型。",
+      "visual": "flow",
+      "id": "step_sxp-math-61bd9fa9c6a0_01"
+    },
+    {
+      "step": 2,
+      "detail": "按一次函数形式设 y=kx+b，其中 k、b 暂时未知。提醒自己：k不能为0，b可以为0。",
+      "visual": "formula",
+      "id": "step_sxp-math-61bd9fa9c6a0_02"
+    },
+    {
+      "step": 3,
+      "detail": "把两组对应值分别代入：若点为 (x1,y1)、(x2,y2)，得到 y1=kx1+b、y2=kx2+b。",
+      "visual": "formula",
+      "id": "step_sxp-math-61bd9fa9c6a0_03"
+    },
+    {
+      "step": 4,
+      "detail": "两式相减消去 b。先合并同类项，再把 k 的系数化为 1；求出 k 后，代入任一式，先移项、合并，再化系数求 b。",
+      "visual": "flow",
+      "id": "step_sxp-math-61bd9fa9c6a0_04"
+    },
+    {
+      "step": 5,
+      "detail": "把求得的 k、b 写回设定式。若 b=0，仍可写成 y=kx；不要漏写等号右边的完整结果。",
+      "visual": "formula",
+      "id": "step_sxp-math-61bd9fa9c6a0_05"
+    },
+    {
+      "step": 6,
+      "detail": "把两个已知点的横坐标代入所得解析式，看纵坐标是否相符；一致后再用于求新量。",
+      "visual": "flow",
+      "id": "step_sxp-math-61bd9fa9c6a0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把点 (2,-3) 代入后，由 -3=2k+b 写成 3=2k+b。",
+      "why": "纵坐标是带符号的数，代入时不能把负号单独丢掉。",
+      "fix": "先写 y=-3、x=2，加括号代入：-3=2k+b，再继续解。",
+      "id": "mistake_sxp-math-61bd9fa9c6a0_01"
+    },
+    {
+      "wrong": "只用一个已知点就写出 k、b。",
+      "why": "一个点只给一个方程，两个未知系数不能同时确定。",
+      "fix": "再找横坐标不同的点，列第二个方程后相减消元。",
+      "id": "mistake_sxp-math-61bd9fa9c6a0_02"
+    },
+    {
+      "wrong": "算出 k 后直接写 y=kx。",
+      "why": "一般一次函数还有常数项 b，只有 b=0 时才能写成 y=kx。",
+      "fix": "把 k 代回原方程，移项求出 b，再写完整的 y=kx+b。",
+      "id": "mistake_sxp-math-61bd9fa9c6a0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：从题干或表格中找出两组对应的 x、y，它们就是待代入的已知点。",
+    "方法：设解析式为 y=kx+b，把两组数值分别代入，得到两个关于 k、b 的方程。",
+    "关键步：两式相减消去 b，先合并同类项、化系数求 k，再回代移项求 b。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知一次函数图像经过 A(1,3) 和 B(3,7)，求它的解析式。",
+      "answer": "y=2x+1",
+      "steps": [
+        "设解析式为 y=kx+b。",
+        "代入 A(1,3)：3=k+b；代入 B(3,7)：7=3k+b。",
+        "两式相减：7-3=(3k+b)-(k+b)，合并得 4=2k；化系数为 1，得 k=2。",
+        "把 k=2 代入 3=k+b，得 3=2+b；移项，3-2=b，得 b=1。",
+        "把 k=2、b=1 代回设定式，得 y=2x+1。"
+      ],
+      "check": "验算：x=1 时 y=2×1+1=3；x=3 时 y=2×3+1=7。两个已知点都满足。",
+      "variants": [
+        "变式1：一次函数经过 (2,5)、(4,9)，求解析式。（y=2x+1）",
+        "变式2：一次函数经过 (0,-2)、(3,4)，求解析式。（y=2x-2）"
+      ],
+      "id": "example_sxp-math-61bd9fa9c6a0_01"
+    },
+    {
+      "question": "已知一次函数图像经过 C(2,1) 和 D(5,-5)，求它的解析式。",
+      "answer": "y=-2x+5",
+      "steps": [
+        "设 y=kx+b。",
+        "代入 C(2,1)：1=2k+b；代入 D(5,-5)：-5=5k+b。",
+        "第二式减第一式：-5-1=(5k+b)-(2k+b)，合并得 -6=3k；化系数为 1，得 k=-2。",
+        "把 k=-2 代入 1=2k+b，得 1=-4+b；移项，1+4=b，得 b=5。",
+        "代回设定式，得 y=-2x+5。"
+      ],
+      "check": "验算：x=2 时 y=-4+5=1；x=5 时 y=-10+5=-5，和已知点一致。",
+      "variants": [
+        "变式1：一次函数经过 (1,4)、(3,0)，求解析式。（y=-2x+6）",
+        "变式2：一次函数经过 (-1,7)、(2,1)，求解析式。（y=-2x+5）"
+      ],
+      "id": "example_sxp-math-61bd9fa9c6a0_02"
+    },
+    {
+      "question": "一次函数当 x=-1 时 y=2，当 x=2 时 y=-4，求解析式。",
+      "answer": "y=-2x",
+      "steps": [
+        "设解析式为 y=kx+b。",
+        "代入两组值：2=-k+b；-4=2k+b。",
+        "第二式减第一式：-4-2=(2k+b)-(-k+b)，合并得 -6=3k；化系数为 1，得 k=-2。",
+        "把 k=-2 代入 2=-k+b，得 2=2+b；移项，2-2=b，得 b=0。",
+        "代回设定式，得 y=-2x+0，也就是 y=-2x。"
+      ],
+      "check": "验算：x=-1 时 y=2；x=2 时 y=-4。b=0 时式子为 y=-2x，代入仍成立。",
+      "variants": [
+        "变式1：当 x=1 时 y=3，当 x=3 时 y=9，求解析式。（y=3x）",
+        "变式2：一次函数经过 (-2,6)、(1,-3)，求解析式。（y=-3x）"
+      ],
+      "id": "example_sxp-math-61bd9fa9c6a0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据一次函数、七年级上第六章一次函数目录",
+  "id": "sxp-math-61bd9fa9c6a0",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第六章 一次函数 · 4 一次函数的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:09:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定类型：一次函数通常设成 y=kx+b，且 k≠0。",
+    "能在题目情境中运用：一个已知点只能列一个方程；两个横坐标不同的点才能定 k、b。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知一次函数图像经过 A(1,3) 和 B(3,7)，求它的解析式。",
+    "response_levels": {
+      "gap": "出现典型错误：把点 (2,-3) 代入后，由 -3=2k+b 写成 3=2k+b。（原因：纵坐标是带符号的数，代入时不能把负号单独丢掉。）",
+      "partial": "能复述部分结论（如：先定类型：一次函数通常设成 y=kx+b，且 k≠0。），但步骤不完整或缺少依据与检查。",
+      "full": "y=2x+1；并能说明依据：设解析式为 y=kx+b。；检查：验算：x=1 时 y=2×1+1=3；x=3 时 y=2×3+1=7。两个已知点都满足。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-61bd9fa9c6a0_01",
+        "pattern": "把点 (2,-3) 代入后，由 -3=2k+b 写成 3=2k+b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把点 (2,-3) 代入后，由 -3=2k+b 写成 3=2k+b。",
+        "next_move": "先写 y=-3、x=2，加括号代入：-3=2k+b，再继续解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-61bd9fa9c6a0_02",
+        "pattern": "只用一个已知点就写出 k、b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只用一个已知点就写出 k、b。",
+        "next_move": "再找横坐标不同的点，列第二个方程后相减消元。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-61bd9fa9c6a0_03",
+        "pattern": "算出 k 后直接写 y=kx。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出 k 后直接写 y=kx。",
+        "next_move": "把 k 代回原方程，移项求出 b，再写完整的 y=kx+b。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

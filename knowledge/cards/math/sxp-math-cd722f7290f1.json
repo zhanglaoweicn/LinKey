@@ -1,0 +1,226 @@
+{
+  "title": "直线、射线、线段（直线、射线、线段）：端点识别、规范表示与有序计数",
+  "definition": "直线无端点并向两端延伸，射线有一个端点并向一方延伸，线段有两个端点且长度有限；三者都是直的线状图形。",
+  "key_points": [
+    "直线无端点，两端延伸；射线一端固定；线段两端固定。",
+    "射线命名先写端点；线段AB与BA同义，直线还可写小写字母。",
+    "经过两个不同点只能画出一条直线；公共点叫交点。",
+    "线段可量全长，射线和直线不能量全长；看图先数端点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从实物中抽象",
+      "detail": "从拉紧的细线、手电筒射出的中心光线、桌边抽象出三种图形：向两端想、向一端想、两端截止。",
+      "visual": "illustration",
+      "id": "step_sxp-math-cd722f7290f1_01"
+    },
+    {
+      "step": "按端点分类",
+      "detail": "先看端点个数：0个对应直线，1个对应射线，2个对应线段；再判断是否延伸以及向哪边延伸。",
+      "visual": "flow",
+      "id": "step_sxp-math-cd722f7290f1_02"
+    },
+    {
+      "step": "规范表示",
+      "detail": "直线可记作直线AB或小写字母l；射线必须端点在前，如端点O经过A记作射线OA；线段AB和BA是同一条。",
+      "visual": "labeled",
+      "id": "step_sxp-math-cd722f7290f1_03"
+    },
+    {
+      "step": "两点与相交",
+      "detail": "经过两个不同点只能画出一条直线；两条不同直线若共有同一点，就在图上标出这个交点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cd722f7290f1_04"
+    },
+    {
+      "step": "线段长度计算",
+      "detail": "线段有有限长度。遇到同一直线上的点，先画草图确定先后顺序，再用部分相加或整体相减求长度。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cd722f7290f1_05"
+    },
+    {
+      "step": "读图与检查",
+      "detail": "读图时先看端点位置，写射线时检查首字母是否为端点，数直线时按顺序配点对，避免交换顺序重复计数。",
+      "visual": "table",
+      "id": "step_sxp-math-cd722f7290f1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把射线AO和射线OA看成同一条。",
+      "why": "它们的端点不同，延伸方向也不同，经过的范围通常不一样。",
+      "fix": "写射线名称时先找端点，端点字母必须写在前面。",
+      "id": "mistake_sxp-math-cd722f7290f1_01"
+    },
+    {
+      "wrong": "认为线段AB和线段BA是两条不同线段。",
+      "why": "线段由两个端点确定，交换端点不改变它的范围。",
+      "fix": "把它们记为同一条线段，长度也相同。",
+      "id": "mistake_sxp-math-cd722f7290f1_02"
+    },
+    {
+      "wrong": "数过四点的直线时，把AB和BA重复计算。",
+      "why": "同一条直线由任意两个点确定，交换点的顺序不会得到新直线。",
+      "fix": "按字母顺序配点对，每对只算一次。",
+      "id": "mistake_sxp-math-cd722f7290f1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目中的线有几个端点、是否延伸，不要急着列式。",
+    "方法：画草图标出点的先后顺序；求线段长时按整体等于部分和或部分等于整体减另一部分列式。",
+    "关键步：射线命名时把端点写在前；数直线时按固定顺序逐对列出，列出后检查是否重复。"
+  ],
+  "example_problems": [
+    {
+      "question": "点O在线段AB上，AO=3 cm，OB=5 cm，求AB的长。",
+      "answer": "8 cm",
+      "steps": [
+        "因为O在线段AB上，所以AB由AO和OB两段拼接而成。",
+        "AB=AO+OB=3+5=8（cm）。"
+      ],
+      "check": "用线段加法核对：8-3=5，正好等于OB；结果单位是cm。",
+      "variants": [
+        "变式：点C在线段DE上，DC=4 cm，CE=6 cm，求DE。（10 cm）"
+      ],
+      "id": "example_sxp-math-cd722f7290f1_01"
+    },
+    {
+      "question": "直线l上有A、B、C三点，B在A、C之间，AB=7 cm。点P在射线BA上，且BP=2 cm，求AP的长。",
+      "answer": "5 cm",
+      "steps": [
+        "射线BA以B为端点，方向经过A；因为BP=2 cm<BA=7 cm，所以P在B与A之间。",
+        "因此AP=AB-BP=7-2=5（cm）。"
+      ],
+      "check": "位置核对：2<7，P确实在线段BA上；长度核对：5+2=7，与AB相符。",
+      "variants": [
+        "变式：射线CD以C为端点，点E在射线CD上，CE=9 cm，点F在线段CE上且CF=3 cm，求FE。（6 cm）"
+      ],
+      "id": "example_sxp-math-cd722f7290f1_02"
+    },
+    {
+      "question": "平面上四个点A、B、C、D中，任意三点都不在同一直线上。过每两个点画直线，一共能画出多少条不同的直线？",
+      "answer": "6条",
+      "steps": [
+        "固定点A，与B、C、D分别确定直线AB、AC、AD，共3条。",
+        "固定点B，BA已数过，只再数BC、BD，共2条。",
+        "固定点C，CA、CB已数过，只再数CD，共1条。",
+        "总数为3+2+1=6（条）。"
+      ],
+      "check": "列出所有点对：AB、AC、AD、BC、BD、CD，共6个；没有把同一条直线重复计算。",
+      "variants": [
+        "变式：平面上五个点，任意三点都不在同一直线上，过每两个点画直线，共能画多少条不同的直线？（10条）"
+      ],
+      "id": "example_sxp-math-cd722f7290f1_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据图形的认识、人教版义务教育教科书·数学七年级上册·第四章 几何图形初步·4.2 直线、射线、线段",
+  "id": "sxp-math-cd722f7290f1",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第4章 图形的认识 · 4.2 线段、射线、直线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:13:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第四章 几何图形初步",
+        "section_id": "pep_math_7a_2024:4.2",
+        "section_title": "４．２直线、射线、线段",
+        "pages": [
+          132,
+          138
+        ],
+        "score": 5.288,
+        "quote": "图４．２２ 图４．２３ 图４．２４如图４．２４，当两条不同的直线有一个公共点时，我们就称这两条直线相交（ｉｎｔｅｒｓｅｃｔｉｏｎ），这个公共点叫做它们的交点（ｐｏｉｎｔｏｆｉｎｔｅｒｓｅｃｔｉｏｎ）．射线和线段都是直线的一部分．类似于直线的表示，我们可以用图４．２５（p.132）的方式来表示线段犃犅（或线段犅犃），其中点犃、点犅是线段的端点．用图４．２６的方式来表示射 怎样由一条线线犗犃，其中点犗是射线的端点． 段得到一条射线或 一条直线？a lA B O A线段犃犅或线段犪 射线犗犃或射线犾图４．２…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：直线无端点，两端延伸；射线一端固定；线段两端固定。",
+    "能在题目情境中运用：射线命名先写端点；线段AB与BA同义，直线还可写小写字母。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "点O在线段AB上，AO=3 cm，OB=5 cm，求AB的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把射线AO和射线OA看成同一条。（原因：它们的端点不同，延伸方向也不同，经过的范围通常不一样。）",
+      "partial": "能复述部分结论（如：直线无端点，两端延伸；射线一端固定；线段两端固定。），但步骤不完整或缺少依据与检查。",
+      "full": "8 cm；并能说明依据：因为O在线段AB上，所以AB由AO和OB两段拼接而成。；检查：用线段加法核对：8-3=5，正好等于OB；结果单位是cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cd722f7290f1_01",
+        "pattern": "把射线AO和射线OA看成同一条。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把射线AO和射线OA看成同一条。",
+        "next_move": "写射线名称时先找端点，端点字母必须写在前面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cd722f7290f1_02",
+        "pattern": "认为线段AB和线段BA是两条不同线段。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为线段AB和线段BA是两条不同线段。",
+        "next_move": "把它们记为同一条线段，长度也相同。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cd722f7290f1_03",
+        "pattern": "数过四点的直线时，把AB和BA重复计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：数过四点的直线时，把AB和BA重复计算。",
+        "next_move": "按字母顺序配点对，每对只算一次。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.2",
+      "page": 132,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第四章 几何图形初步",
+      "section_title": "４．２直线、射线、线段",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 5.288,
+      "review": "mapped"
+    }
+  ]
+}

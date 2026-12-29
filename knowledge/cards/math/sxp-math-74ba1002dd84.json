@@ -1,0 +1,172 @@
+{
+  "title": "图案的旋转：抓住中心、方向和角度",
+  "definition": "图案的旋转是把一个图案绕固定点按指定方向转过指定角度，形状大小不变，位置改变。",
+  "key_points": [
+    "三要素：旋转中心、旋转方向、旋转角度。",
+    "旋转不改变形状和大小，只改变位置和朝向。",
+    "对应点到中心距离相等，连线夹角等于旋转角。",
+    "作图常按找中心、连点、转角、定点、连线进行。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "找中心",
+      "detail": "先看图案绕哪个固定点转，这个点在转动中不动，常标作 O；把它圈出来，后面每条线段都围绕它转动。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-74ba1002dd84_01"
+    },
+    {
+      "step": "定方向和角度",
+      "detail": "看清题目说顺时针还是逆时针，再确定转多少：转四分之一圈是 90°，转半圈是 180°。可用直角和钟表方向帮助判断。",
+      "visual": "angle",
+      "id": "step_sxp-math-74ba1002dd84_02"
+    },
+    {
+      "step": "连关键点",
+      "detail": "选出图案的顶点或端点，用线连到中心 O。每条连线像一根小指针，转动时只改变方向，长度保持一样。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-74ba1002dd84_03"
+    },
+    {
+      "step": "逐点转动",
+      "detail": "按指定方向把小指针转到目标角度，在相同距离处点出新点；一个点也不能漏，原来相邻关系要记住。",
+      "visual": "flow",
+      "id": "step_sxp-math-74ba1002dd84_04"
+    },
+    {
+      "step": "按序连线并核对",
+      "detail": "按原图案的连接顺序连出新图案，再核对中心、方向、角度和距离：形状大小不变，只有朝向和位置变了。",
+      "visual": "grid",
+      "id": "step_sxp-math-74ba1002dd84_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把旋转做成平移，图案方向没有改变。",
+      "why": "只看位置移动，忽略了绕固定点转动。",
+      "fix": "先圈出中心，再把每个关键点按同方向同角度转动。",
+      "id": "mistake_sxp-math-74ba1002dd84_01"
+    },
+    {
+      "wrong": "把顺时针看成逆时针。",
+      "why": "方向判断反了，所有对应点会落到另一侧。",
+      "fix": "用钟表指针方向作参照，先在草稿上画出转动方向箭头。",
+      "id": "mistake_sxp-math-74ba1002dd84_02"
+    },
+    {
+      "wrong": "转动后把点画得离中心更近或更远。",
+      "why": "忘记对应点到中心距离不变。",
+      "fix": "转动前后用尺量或用方格数，保证对应点到中心一样远。",
+      "id": "mistake_sxp-math-74ba1002dd84_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找固定不动的中心点，再看清转动方向。",
+    "把关键顶点和中心相连，像转动小指针一样处理。",
+    "转角后保持每条小指针长短不变，再按原来的连接顺序落笔。"
+  ],
+  "example_problems": [
+    {
+      "question": "在方格纸上，以 O 为中心，点 A 在 O 右 2 格，点 B 在 O 右 2 格、上 1 格。把线段 OA 和 OB 组成的图案绕 O 顺时针旋转 90°，说出 A′、B′的位置。",
+      "answer": "A′在 O 正下方 2 格；B′在 O 右 1 格、下 2 格。",
+      "steps": [
+        "把 OA 看作向右的小指针。顺时针转 90°后，向右变向下，所以 A′在 O 下方 2 格。",
+        "OB 可以拆成向右 2 格、向上 1 格两步。顺时针转 90°后，向右 2 格变向下 2 格，向上 1 格变向右 1 格。",
+        "从 O 出发先向下 2 格、再向右 1 格，得到 B′；最后连接 O、A′、B′。"
+      ],
+      "check": "量一量：OA 和 OA′都占 2 格，线段 OB 和 OB′一样长。方向从向右转到向下，符合顺时针 90°。",
+      "variants": "若改为逆时针旋转 90°，说出 A′、B′的位置。（A′在 O 上 2 格，B′在 O 左 1 格、上 2 格）",
+      "id": "example_sxp-math-74ba1002dd84_01"
+    },
+    {
+      "question": "一个三角形三个顶点是 O、P、Q。P 在 O 左 3 格，Q 在 O 下 2 格。以 O 为中心逆时针旋转 180°，说出旋转后顶点的位置。",
+      "answer": "O 不动；P′在 O 右 3 格；Q′在 O 上 2 格。",
+      "steps": [
+        "180°等于连续转两个四分之一圈，顺、逆方向结果相同。",
+        "从 O 到 P 原来向左 3 格，转半圈后方向相反，变成向右 3 格，所以 P′在 O 右 3 格。",
+        "从 O 到 Q 原来向下 2 格，转半圈后变成向上 2 格，所以 Q′在 O 上 2 格。"
+      ],
+      "check": "OP=OP′=3 格，OQ=OQ′=2 格；P、O、P′在一条直线上，Q、O、Q′在一条直线上，说明转了半圈。",
+      "variants": "若改成顺时针旋转 180°，P′、Q′的位置会怎样？（仍是 P′在 O 右 3 格，Q′在 O 上 2 格）",
+      "id": "example_sxp-math-74ba1002dd84_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle",
+    "grid"
+  ],
+  "source": "自写讲义；依据图形的运动、小学数学四年级下册目录",
+  "id": "sxp-math-74ba1002dd84",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "六 图案美——对称、平移与旋转 · 图案的旋转",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 10:02:19",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：三要素：旋转中心、旋转方向、旋转角度。",
+    "能在题目情境中运用：旋转不改变形状和大小，只改变位置和朝向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在方格纸上，以 O 为中心，点 A 在 O 右 2 格，点 B 在 O 右 2 格、上 1 格。把线段 OA 和 OB 组成的图案绕 O 顺时针旋转 90°，说出 A′、B′的位置。",
+    "response_levels": {
+      "gap": "出现典型错误：把旋转做成平移，图案方向没有改变。（原因：只看位置移动，忽略了绕固定点转动。）",
+      "partial": "能复述部分结论（如：三要素：旋转中心、旋转方向、旋转角度。），但步骤不完整或缺少依据与检查。",
+      "full": "A′在 O 正下方 2 格；B′在 O 右 1 格、下 2 格。；并能说明依据：把 OA 看作向右的小指针。顺时针转 90°后，向右变向下，所以 A′在 O 下方 2 格。；检查：量一量：OA 和 OA′都占 2 格，线段 OB 和 OB′一样长。方向从向右转到向下，符合顺时针 90°。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-74ba1002dd84_01",
+        "pattern": "把旋转做成平移，图案方向没有改变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把旋转做成平移，图案方向没有改变。",
+        "next_move": "先圈出中心，再把每个关键点按同方向同角度转动。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-74ba1002dd84_02",
+        "pattern": "把顺时针看成逆时针。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把顺时针看成逆时针。",
+        "next_move": "用钟表指针方向作参照，先在草稿上画出转动方向箭头。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-74ba1002dd84_03",
+        "pattern": "转动后把点画得离中心更近或更远。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：转动后把点画得离中心更近或更远。",
+        "next_move": "转动前后用尺量或用方格数，保证对应点到中心一样远。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

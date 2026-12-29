@@ -1,0 +1,199 @@
+{
+  "title": "晶胞均摊计数与组成式：按位置分份额、化最简比",
+  "definition": "晶胞均摊计数是依据粒子在顶点、棱、面或体内的位置分配占有份额，汇总同类粒子数并化为最简整数比，从而确定晶体组成式的方法。",
+  "key_points": [
+    "顶点归1/8，棱上归1/4，面上归1/2，体内全归本晶胞。",
+    "先分类数位置，再乘份额求和，最后约成最简整数比。",
+    "离子晶体还要用电荷中性核对组成式是否合理。",
+    "同一粒子若被相邻晶胞共用，计数只看本晶胞摊到的部分。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先用三维粒子模型观察晶胞的周期性重复：相邻晶胞共用边界上的粒子，所以不能把图里看到的所有点都当作本晶胞独有。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-d4731b92120d_01"
+    },
+    {
+      "step": 2,
+      "detail": "把粒子位置分成顶点、棱上、面上、体内四类，并建立占有份额：顶点1/8，棱上1/4，面上1/2，体内1。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-d4731b92120d_02"
+    },
+    {
+      "step": 3,
+      "detail": "按固定流程操作：认粒子种类，数各类位置，乘份额求本晶胞粒子数，化成最简整数比，最后写组成式并核电荷。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-d4731b92120d_03"
+    },
+    {
+      "step": 4,
+      "detail": "用一价阴、阳离子晶胞演示：顶点阴离子8×1/8=1，体心阳离子1×1=1，粒子数比1:1，组成式写为阳离子在前。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-chemistry-d4731b92120d_04"
+    },
+    {
+      "step": 5,
+      "detail": "再用含面心的晶胞巩固：阳离子8×1/8+6×1/2=4，阴离子8×1=8，先把4:8约成1:2，再写组成式。",
+      "visual": "crystal-3d",
+      "id": "step_sxp-chemistry-d4731b92120d_05"
+    },
+    {
+      "step": 6,
+      "detail": "用化学等式核对：各离子数乘各自电荷后相加应为0；若不为0，回查粒子位置、份额和最简比，不能硬写组成式。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-d4731b92120d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把顶点粒子算作1个，8个顶点就记成8个。",
+      "why": "顶点粒子由8个相邻晶胞共用，本晶胞只摊到1/8。",
+      "fix": "顶点先乘1/8，再与其它位置粒子数相加。",
+      "id": "mistake_sxp-chemistry-d4731b92120d_01"
+    },
+    {
+      "wrong": "看到晶胞里有4个M²⁺、8个X⁻，就写成M₄X₈。",
+      "why": "组成式表示最简整数比，不是晶胞内实际粒子总数标签。",
+      "fix": "4:8约成1:2，写为MX₂，并核对电荷。",
+      "id": "mistake_sxp-chemistry-d4731b92120d_02"
+    },
+    {
+      "wrong": "把二维投影里能看见的粒子数直接相加，漏掉背面或被遮挡粒子。",
+      "why": "二维图只是三维晶胞的表示，粒子可能分布在全部顶点、棱、面和体内。",
+      "fix": "按顶点、棱上、面上、体内四类系统清点，并用表格记录。",
+      "id": "mistake_sxp-chemistry-d4731b92120d_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着写组成式，确认每种粒子分别处在顶点、棱上、面上还是体内。",
+    "按位置列表计数，顶点乘1/8，棱上乘1/4，面上乘1/2，体内乘1。",
+    "把各类粒子数相加后化为最简整数比，再用正负电荷和为0检查；若检查不过，回到位置分类重数。"
+  ],
+  "example_problems": [
+    {
+      "question": "某立方晶胞中，A⁻位于8个顶点，B⁺位于体心。求该晶体的组成式。",
+      "answer": "BA",
+      "steps": [
+        "8个A⁻按顶点份额计：8×1/8=1。",
+        "体心B⁺不与相邻晶胞共用：1×1=1。",
+        "B⁺:A⁻=1:1，按阳离子在前的规则写作BA。"
+      ],
+      "check": "电荷核对：1×(+1)+1×(-1)=0，且1:1已为最简整数比。",
+      "variants": [
+        "若8个顶点为X⁻、体心为Y⁺，则组成式为（YX）。",
+        "若8个顶点为X²⁻、体心为Y²⁺，则组成式为（YX）。"
+      ],
+      "id": "example_sxp-chemistry-d4731b92120d_01"
+    },
+    {
+      "question": "某立方晶胞中，M²⁺位于8个顶点和6个面心，X⁻全部位于晶胞内，共8个。求组成式。",
+      "answer": "MX₂",
+      "steps": [
+        "顶点M²⁺：8×1/8=1；面心M²⁺：6×1/2=3；合计4。",
+        "体内X⁻：8×1=8。",
+        "M²⁺:X⁻=4:8=1:2，写作MX₂。"
+      ],
+      "check": "电荷核对：4×(+2)+8×(-1)=0；化简后(+2)+2×(-1)=0。",
+      "variants": [
+        "若M²⁺位置不变，Y²⁻位于12条棱心和1个体心，则组成式为（MY）。"
+      ],
+      "id": "example_sxp-chemistry-d4731b92120d_02"
+    },
+    {
+      "question": "某立方晶胞中，Q⁻位于8个顶点和6个面心，P⁺位于12条棱心和1个体心。求组成式。",
+      "answer": "PQ",
+      "steps": [
+        "Q⁻：8×1/8+6×1/2=4。",
+        "P⁺：12×1/4+1=4。",
+        "P⁺:Q⁻=4:4=1:1，写作PQ。"
+      ],
+      "check": "电荷核对：4×(+1)+4×(-1)=0；1:1为最简整数比。",
+      "variants": [
+        "若Q⁻位置不变，P⁺改为4个均位于体内，则组成式为（PQ）。"
+      ],
+      "id": "example_sxp-chemistry-d4731b92120d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "cell-diagram",
+    "crystal-3d",
+    "table"
+  ],
+  "source": "自写讲义；依据晶胞计数与晶体组成学习要求、选择性必修2《物质结构与性质》专题3第二单元目录",
+  "id": "sxp-chemistry-d4731b92120d",
+  "subject": "chemistry",
+  "grade": "选择性必修2物质结构与性质",
+  "chapter": "专题3 微粒间作用力与物质性质 · 第二单元 离子键 离子晶体",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 18:08:31",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：顶点归1/8，棱上归1/4，面上归1/2，体内全归本晶胞。",
+    "能在题目情境中运用：先分类数位置，再乘份额求和，最后约成最简整数比。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某立方晶胞中，A⁻位于8个顶点，B⁺位于体心。求该晶体的组成式。",
+    "response_levels": {
+      "gap": "出现典型错误：把顶点粒子算作1个，8个顶点就记成8个。（原因：顶点粒子由8个相邻晶胞共用，本晶胞只摊到1/8。）",
+      "partial": "能复述部分结论（如：顶点归1/8，棱上归1/4，面上归1/2，体内全归本晶胞。），但步骤不完整或缺少依据与检查。",
+      "full": "BA；并能说明依据：8个A⁻按顶点份额计：8×1/8=1。；检查：电荷核对：1×(+1)+1×(-1)=0，且1:1已为最简整数比。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-d4731b92120d_01",
+        "pattern": "把顶点粒子算作1个，8个顶点就记成8个。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把顶点粒子算作1个，8个顶点就记成8个。",
+        "next_move": "顶点先乘1/8，再与其它位置粒子数相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-d4731b92120d_02",
+        "pattern": "看到晶胞里有4个M²⁺、8个X⁻，就写成M₄X₈。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到晶胞里有4个M²⁺、8个X⁻，就写成M₄X₈。",
+        "next_move": "4:8约成1:2，写为MX₂，并核对电荷。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-d4731b92120d_03",
+        "pattern": "把二维投影里能看见的粒子数直接相加，漏掉背面或被遮挡粒子。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把二维投影里能看见的粒子数直接相加，漏掉背面或被遮挡粒子。",
+        "next_move": "按顶点、棱上、面上、体内四类系统清点，并用表格记录。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "title": "特殊的平行四边形：判类型选性质，巧用对角线",
+  "definition": "矩形、菱形、正方形都是在平行四边形基础上增加特殊条件得到的图形：矩形加直角，菱形加邻边相等，正方形两者兼有；它们保留平行四边形性质并各具特殊性质。",
+  "key_points": [
+    "矩形：四个角为直角，对角线相等且互相平分。",
+    "菱形：四边相等，对角线互相垂直且平分一组对角。",
+    "正方形：四边相等且四角为直角，对角线相等、垂直且互相平分。",
+    "判定先看角、边或对角线的特殊条件，再选对应性质推理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "复习平行四边形：两组对边分别平行。给平行四边形分别添加“一个角为直角”“一组邻边相等”“两者都加”，得到矩形、菱形、正方形，明确本课研究对象。",
+      "visual": "geometry-2d",
+      "id": "step_math-055_01"
+    },
+    {
+      "step": "2",
+      "detail": "矩形性质：由直角可推出四个角都是直角；对角线相等且互相平分。解题时看到矩形，优先连接对角线找等长线段和直角三角形。",
+      "visual": "labeled",
+      "id": "step_math-055_02"
+    },
+    {
+      "step": "3",
+      "detail": "菱形性质：四边相等；两条对角线互相垂直，并且每条对角线平分一组对角。可由全等三角形或轴对称说明。",
+      "visual": "geometry-2d",
+      "id": "step_math-055_03"
+    },
+    {
+      "step": "4",
+      "detail": "正方形性质：同时具备矩形和菱形的性质，四边相等、四角为直角，对角线相等、垂直且互相平分。",
+      "visual": "labeled",
+      "id": "step_math-055_04"
+    },
+    {
+      "step": "5",
+      "detail": "判定路径：矩形看一个直角或对角线相等；菱形看邻边相等或对角线垂直；正方形需同时满足矩形和菱形的特殊条件。",
+      "visual": "flow",
+      "id": "step_math-055_05"
+    },
+    {
+      "step": "6",
+      "detail": "解题策略：先判定类型，再选性质；遇对角线交点先写“互相平分”，遇垂直关系用勾股定理，遇60°或120°找等边或等腰三角形。",
+      "visual": "formula",
+      "id": "step_math-055_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "菱形对角线一定相等",
+      "why": "把矩形的对角线性质套到菱形上",
+      "fix": "菱形对角线垂直且平分，但不一定相等",
+      "id": "mistake_math-055_01"
+    },
+    {
+      "wrong": "矩形对角线互相垂直",
+      "why": "把菱形对角线垂直的性质误给矩形",
+      "fix": "矩形对角线相等且互相平分，不一定垂直",
+      "id": "mistake_math-055_02"
+    },
+    {
+      "wrong": "一组邻边相等就判定正方形",
+      "why": "只满足菱形条件，还缺直角或对角线相等",
+      "fix": "正方形需同时满足菱形与矩形的特殊条件",
+      "id": "mistake_math-055_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先标出图中的直角、等边和对角线交点，判断图形属于矩形、菱形还是正方形。",
+    "方法：把特殊性质转化为线段相等或垂直，优先用对角线互相平分构造半对角线。",
+    "关键步：出现角度条件时，找等腰或等边三角形；出现对角线求长度时，用勾股定理列式。"
+  ],
+  "example_problems": [
+    {
+      "question": "矩形ABCD的对角线AC、BD交于点O，∠AOB=60°，AB=4，求AC的长。",
+      "answer": "8",
+      "steps": [
+        "矩形对角线相等且互相平分，所以OA=OB=OC=OD。",
+        "∠AOB=60°且OA=OB，所以△AOB是等边三角形。",
+        "等边三角形三边相等，得OA=AB=4。",
+        "AC=OA+OC=2OA=8。"
+      ],
+      "check": "OA=OB=AB=4，△AOB为等边三角形；AC=2×4=8，符合矩形对角线相等且互相平分的条件。",
+      "variants": [
+        "矩形ABCD的对角线交于点O，∠AOB=60°，AB=5，求AC。（答案：10）",
+        "矩形ABCD的对角线交于点O，∠AOB=60°，AC=12，求AB。（答案：6）"
+      ],
+      "id": "example_math-055_01"
+    },
+    {
+      "question": "菱形ABCD的周长为20，对角线AC=6，求菱形ABCD的面积。",
+      "answer": "24",
+      "steps": [
+        "菱形四边相等，边长AB=20÷4=5。",
+        "菱形对角线互相垂直且平分，交点记为O，则AO=AC÷2=3。",
+        "在Rt△AOB中，AB=5，AO=3，由勾股定理BO²=AB²-AO²=25-9=16，BO=4。",
+        "BD=2BO=8。",
+        "面积S=½·AC·BD=½×6×8=24。"
+      ],
+      "check": "BO=4满足3²+4²=5²；面积应为平方单位，6×8÷2=24，与菱形对角线垂直平分的结构一致。",
+      "variants": [
+        "菱形ABCD的周长为20，对角线AC=8，求面积。（答案：24）",
+        "菱形ABCD的面积为24，对角线AC=6，求周长。（答案：20）"
+      ],
+      "id": "example_math-055_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "labeled",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）图形与几何领域“特殊平行四边形”、人教版八年级下册第十八章平行四边形目录",
+  "id": "math-055",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "平行四边形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：矩形：四个角为直角，对角线相等且互相平分。",
+    "能在题目情境中运用：菱形：四边相等，对角线互相垂直且平分一组对角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "矩形ABCD的对角线AC、BD交于点O，∠AOB=60°，AB=4，求AC的长。",
+    "response_levels": {
+      "gap": "出现典型错误：菱形对角线一定相等（原因：把矩形的对角线性质套到菱形上）",
+      "partial": "能复述部分结论（如：矩形：四个角为直角，对角线相等且互相平分。），但步骤不完整或缺少依据与检查。",
+      "full": "8；并能说明依据：矩形对角线相等且互相平分，所以OA=OB=OC=OD。；检查：OA=OB=AB=4，△AOB为等边三角形；AC=2×4=8，符合矩形对角线相等且互相平分的条件。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-055_01",
+        "pattern": "菱形对角线一定相等",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：菱形对角线一定相等",
+        "next_move": "菱形对角线垂直且平分，但不一定相等",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-055_02",
+        "pattern": "矩形对角线互相垂直",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：矩形对角线互相垂直",
+        "next_move": "矩形对角线相等且互相平分，不一定垂直",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-055_03",
+        "pattern": "一组邻边相等就判定正方形",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：一组邻边相等就判定正方形",
+        "next_move": "正方形需同时满足菱形与矩形的特殊条件",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.2",
+      "page": 58,
+      "quote": "答案无疑是正方形.正方形的四个角相等、四条边相等、对角线相等且互相垂直平分。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.435
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.2",
+      "page": 58,
+      "quote": "反过来，对角线互相垂直的平行四边形是菱形吗？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.432
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.2",
+      "page": 58,
+      "quote": "答案无疑是正方形.正方形的四个角相等、四条边相等、对角线相等且互相垂直平分。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.462
+    }
+  ]
+}

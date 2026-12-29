@@ -1,0 +1,223 @@
+{
+  "title": "乘积函数求导：前导后加前不动后导",
+  "definition": "若两个函数在同一处可导，乘积函数的导数等于第一个因式导数乘第二个因式，加上第一个因式乘第二个因式导数，即 (uv)′=u′v+uv′。",
+  "key_points": [
+    "先确认两个因式都可导，公式才能直接使用。",
+    "口诀：前导后不动，加上前不动后导。",
+    "得到 u′v+uv′ 后先展开，再合并同类项。",
+    "常因子可看作一个因式，别与常数倍法则混淆。",
+    "三项乘积可先把其中两项合成一个因式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨结构",
+      "detail": "看到两个因式相乘，先圈出 u(x) 与 v(x)，再检查它们是否都能求导。",
+      "visual": "flow",
+      "id": "step_sxp-math-833975cd19da_01"
+    },
+    {
+      "step": "写公式",
+      "detail": "把乘积求导写成流程：分别求 u′、v′；组成 u′v 与 uv′；两项相加，不把两个导数相乘。",
+      "visual": "formula",
+      "id": "step_sxp-math-833975cd19da_02"
+    },
+    {
+      "step": "代与算",
+      "detail": "代入因式和导数时保留括号；多项式结果再展开、合并同类项，这样更容易发现漏项。",
+      "visual": "formula",
+      "id": "step_sxp-math-833975cd19da_03"
+    },
+    {
+      "step": "做验算",
+      "detail": "可先把原乘积展开成多项式逐项求导，再与乘积法则结果比对；两条路一致才放心。",
+      "visual": "flow",
+      "id": "step_sxp-math-833975cd19da_04"
+    },
+    {
+      "step": "看变式",
+      "detail": "遇到 x^2(3x^2+5x-2) 这类一个因式是幂函数时，仍按 u′v+uv′ 处理，不必另造公式。",
+      "visual": "formula",
+      "id": "step_sxp-math-833975cd19da_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 (uv)′ 写成 u′v′。",
+      "why": "乘积变化来自两个因式分别变化，不是一个导数乘另一个导数。",
+      "fix": "固定写 u′v+uv′，用口诀检查两项是否都在。",
+      "id": "mistake_sxp-math-833975cd19da_01"
+    },
+    {
+      "wrong": "只写 u′v，忘了 uv′。",
+      "why": "第二个因式也在变化，漏掉会改变一次项和常数项。",
+      "fix": "列式时先写两项空位，再分别填入前导后不动、前不动后导。",
+      "id": "mistake_sxp-math-833975cd19da_02"
+    },
+    {
+      "wrong": "求 (x^2g(x))′ 时把 x^2 的导数写成 x。",
+      "why": "幂函数求导时指数先作系数，指数再减一。",
+      "fix": "先写 (x^n)′=nx^(n-1)，再代入乘积公式。",
+      "id": "mistake_sxp-math-833975cd19da_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把函数看成两个因式的乘积，先找出 u 和 v。",
+    "方法：分别求 u′、v′，再按前导后不动、前不动后导列两项。",
+    "关键步：把 u、v、u′、v′ 对齐后先展开，最后再合并同类项，别急着收尾。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 f(x)=(2x+1)(x^2-3)，求 f′(x)。",
+      "answer": "f′(x)=6x^2+2x-6",
+      "steps": [
+        "取 u(x)=2x+1，v(x)=x^2-3，则 u′(x)=2，v′(x)=2x。",
+        "由乘积法则：f′(x)=u′(x)v(x)+u(x)v′(x)=2(x^2-3)+(2x+1)(2x)。",
+        "展开：2x^2-6+4x^2+2x=6x^2+2x-6。"
+      ],
+      "check": "先展开原函数得 2x^3+x^2-6x-3，逐项求导得 6x^2+2x-6，与上式一致。",
+      "variants": [
+        "求 f(x)=(3x-2)(x^2+4) 的导数。（9x^2-4x+12）",
+        "求 f(x)=(x+4)(2x^2+2x-9) 的导数。（6x^2+20x-1）"
+      ],
+      "id": "example_sxp-math-833975cd19da_01"
+    },
+    {
+      "question": "已知 f(x)=x^2(3x^2+5x-2)，求 f′(x)。",
+      "answer": "f′(x)=12x^3+15x^2-4x",
+      "steps": [
+        "取 u(x)=x^2，v(x)=3x^2+5x-2，则 u′(x)=2x，v′(x)=6x+5。",
+        "由乘积法则：f′(x)=2x(3x^2+5x-2)+x^2(6x+5)。",
+        "展开并合并：6x^3+10x^2-4x+6x^3+5x^2=12x^3+15x^2-4x。"
+      ],
+      "check": "先乘开得 3x^4+5x^3-2x^2，逐项求导得 12x^3+15x^2-4x，与上式一致。",
+      "variants": [
+        "求 f(x)=x^2(2x^2+x-3) 的导数。（8x^3+3x^2-6x）",
+        "求 f(x)=x(x^2+2x-5) 的导数。（3x^2+4x-5）"
+      ],
+      "id": "example_sxp-math-833975cd19da_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据导数的概念及其运算、普通高中教科书·数学选择性必修第一册·第五章 导数及其应用目录",
+  "id": "sxp-math-833975cd19da",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.2 导数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:01:50",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 12:01",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 1.375,
+        "quote": "下面给出这些函数的定义。设 $\\alpha$ 是一个任意角，$\\alpha \\in \\mathbf{R}$，它的终边 $OP$ 与单位圆相交于点 $P(x, y)$.（p.184）可以直接利用计算工具求三角函数的值. 用计算工具求值时要注意设置角的适当的度量制.（p.188）探究公式一表明终边相同的角的同一三角函数值相等，那么，终边相同的角的三个三角函数值之间是否也有某种关系呢？因为三个三角函数值都是由角的终边与单位圆交点所唯一确定的，所以终边相同的角的三个三角函数值一定有内在联系。由公式一可知，我们不妨讨论同一个…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.4",
+        "section_title": "4.5 函数的应用（二）",
+        "pages": [
+          149,
+          174
+        ],
+        "score": 1.15,
+        "quote": "小结一、本章知识结构二、回顾与思考本章我们先将指数概念由整数指数逐步拓展到了实数指数，并给出了实数指数幂的运算法则；通过对指数增长方式的实例分析，引入指数函数的概念，并研究了它的图象和性质。从对数与指数的相互联系出发，引入对数的概念，研究了对数的运算法则；（p.165）通过问题“在 $a^x = N$ （$a > 0$，且 $a \\neq 1$）中，已知 $a$，$N$ 求 $x$”引入，按照“定义—表示—性质—运算（法则）—应用”的路径研究对数。这里要注意体会数学概念推广的基本思想。整体而言，对指数函数、对数函数…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认两个因式都可导，公式才能直接使用。",
+    "能在题目情境中运用：口诀：前导后不动，加上前不动后导。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 f(x)=(2x+1)(x^2-3)，求 f′(x)。",
+    "response_levels": {
+      "gap": "出现典型错误：把 (uv)′ 写成 u′v′。（原因：乘积变化来自两个因式分别变化，不是一个导数乘另一个导数。）",
+      "partial": "能复述部分结论（如：先确认两个因式都可导，公式才能直接使用。），但步骤不完整或缺少依据与检查。",
+      "full": "f′(x)=6x^2+2x-6；并能说明依据：取 u(x)=2x+1，v(x)=x^2-3，则 u′(x)=2，v′(x)=2x。；检查：先展开原函数得 2x^3+x^2-6x-3，逐项求导得 6x^2+2x-6，与上式一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-833975cd19da_01",
+        "pattern": "把 (uv)′ 写成 u′v′。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 (uv)′ 写成 u′v′。",
+        "next_move": "固定写 u′v+uv′，用口诀检查两项是否都在。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-833975cd19da_02",
+        "pattern": "只写 u′v，忘了 uv′。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：只写 u′v，忘了 uv′。",
+        "next_move": "列式时先写两项空位，再分别填入前导后不动、前不动后导。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-833975cd19da_03",
+        "pattern": "求 (x^2g(x))′ 时把 x^2 的导数写成 x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 (x^2g(x))′ 时把 x^2 的导数写成 x。",
+        "next_move": "先写 (x^n)′=nx^(n-1)，再代入乘积公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.2",
+      "page": 184,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.2 三角函数的概念",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.375,
+      "review": "mapped"
+    }
+  ]
+}

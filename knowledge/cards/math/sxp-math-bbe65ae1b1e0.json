@@ -1,0 +1,235 @@
+{
+  "title": "等腰三角形的判定：抓角定边，找腰定底",
+  "definition": "判定等腰三角形可走两条路：直接证出两边相等，或在三角形内证出两角相等，再用等角对等边得到对应边相等。",
+  "key_points": [
+    "直接判定：找到两条边相等，就可认定该三角形为等腰。",
+    "角判定：同一三角形中两角相等，则它们所对的边相等。",
+    "写结论要指明哪两条边是腰、哪条是底边。",
+    "找等角可看已知角、角平分线、内角和或全等关系。",
+    "等边三角形是特殊的等腰三角形，三边相等也可判定。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确判定目标",
+      "detail": "先把目标翻译成边或角：要证△ABC为等腰，可证AB=AC，也可证∠B=∠C后由等角对等边推出AB=AC。",
+      "visual": "flow",
+      "id": "step_sxp-math-bbe65ae1b1e0_01"
+    },
+    {
+      "step": "从边相等入手",
+      "detail": "题目若直接给两边相等，先标出相等边，再指出第三边为底边；这一步用等腰三角形的识别定义。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bbe65ae1b1e0_02"
+    },
+    {
+      "step": "从角相等入手",
+      "detail": "题目若给两角相等，把每个角指向自己的对边；例如∠B=∠C时，对边AC、AB相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bbe65ae1b1e0_03"
+    },
+    {
+      "step": "制造相等角",
+      "detail": "角不够时，用角平分线、三角形内角和或全等关系制造相等角；只在同一三角形内比较才有效。",
+      "visual": "flow",
+      "id": "step_sxp-math-bbe65ae1b1e0_04"
+    },
+    {
+      "step": "规范书写证明",
+      "detail": "证明书写按“已知—推出—依据—结论”排列，结论中的边名必须与相等角的对边对应，不能凭位置猜。",
+      "visual": "flow",
+      "id": "step_sxp-math-bbe65ae1b1e0_05"
+    },
+    {
+      "step": "回看检验",
+      "detail": "收尾检验：圈出使用的三角形，检查相等角与对边是否配套，再看是否只需判定等腰而不是等边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bbe65ae1b1e0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到∠A=∠B，就写AB=AC。",
+      "why": "∠A对边是BC，∠B对边是AC，等角对应的是各自对边。",
+      "fix": "先在图中圈出两个角，分别找不相邻的对边，再写BC=AC。",
+      "id": "mistake_sxp-math-bbe65ae1b1e0_01"
+    },
+    {
+      "wrong": "两个相等角分属不同三角形，也直接用等角对等边。",
+      "why": "等角对等边要求两个角在同一个三角形内。",
+      "fix": "先用全等或角关系把角放进同一个三角形，再判定。",
+      "id": "mistake_sxp-math-bbe65ae1b1e0_02"
+    },
+    {
+      "wrong": "证出∠B=∠C后写△ABC是等边三角形。",
+      "why": "这只能得到AB=AC，第三边是否相等还没证据。",
+      "fix": "写腰为AB、AC，底边为BC；要证等边需再证BC与腰相等。",
+      "id": "mistake_sxp-math-bbe65ae1b1e0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先判断已知给的是边相等，还是角相等。",
+    "方法提示：若从角入手，就把每个角连线到它所对的边。",
+    "关键步提示：确认相等角在同一个三角形内，再按对应关系写边相等。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，∠B=(2x+10)°，∠C=(3x-10)°。若要利用∠B=∠C来判定△ABC为等腰，求x及此时∠A。",
+      "answer": "x=20，∠A=80°，AB=AC，△ABC为等腰三角形，腰为AB、AC。",
+      "steps": [
+        "按∠B=∠C列方程：2x+10=3x-10。",
+        "移项，把含x的项移到右边、常数移到左边：10+10=3x-2x。",
+        "合并同类项得20=x，化系数为1，得x=20。",
+        "代入得∠B=2×20+10=50°，∠C=3×20-10=50°。",
+        "由三角形内角和，∠A=180°-50°-50°=80°。",
+        "因为∠B=∠C，所以它们所对边AC、AB相等，△ABC为等腰，腰为AB、AC。"
+      ],
+      "check": "代入原式：2×20+10=50，3×20-10=50；50+50+80=180，且∠B、∠C的对边分别是AC、AB，对应关系正确。",
+      "variants": [
+        "变式：若∠B=x+28°、∠C=2x-4°，仍用∠B=∠C判定，求x和∠A。（答案：x=32，∠B=∠C=60°，∠A=60°，AB=AC）",
+        "变式：若∠B=3x-15°、∠C=x+35°，仍用两底角相等判定，求x和两底角。（答案：x=25，∠B=∠C=60°，AB=AC）"
+      ],
+      "id": "example_sxp-math-bbe65ae1b1e0_01"
+    },
+    {
+      "question": "在△ABC中，D在边AB上，CD平分∠ACB，且∠A=∠BCD。求证：△ACD是等腰三角形，并指出腰。",
+      "answer": "AD=CD，△ACD是等腰三角形，腰为AD、CD，底边为AC。",
+      "steps": [
+        "D在AB上，所以A、D、B共线，∠CAD与∠A是同一个角。",
+        "CD平分∠ACB，所以∠ACD=∠BCD。",
+        "又已知∠A=∠BCD，结合前两步得∠CAD=∠ACD。",
+        "在△ACD中，∠CAD对边是CD，∠ACD对边是AD；两角相等，所以对边相等。",
+        "因此AD=CD，△ACD是等腰三角形，腰为AD、CD。"
+      ],
+      "check": "核对使用的两个角都在△ACD内；相等角分别对着AD、CD，没有把△ABC中的边误当对边。",
+      "variants": [
+        "变式：D在AB上，CD平分∠ACB，若∠B=∠ACD，判断△BCD。（答案：∠CBD=∠BCD，BD=CD，△BCD等腰）",
+        "变式：D在AB上，若直接给出∠CAD=∠ACD，结论是什么？（答案：AD=CD，△ACD等腰）"
+      ],
+      "id": "example_sxp-math-bbe65ae1b1e0_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle",
+    "formula"
+  ],
+  "source": "自写讲义；依据等腰三角形的判定、义务教育教科书·数学八年级上册·第十一章 三角形/第十二章 全等三角形",
+  "id": "sxp-math-bbe65ae1b1e0",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 4.5 等腰三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 22:02:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十一章 三角形",
+        "section_id": "pep_math_8a:1.1",
+        "section_title": "第十一章 三角形",
+        "pages": [
+          5,
+          36
+        ],
+        "score": 2.427,
+        "quote": "我们知道：三边都相等的三角形叫做等边三角形（图１１．１２（１））；有两条边相等的三角形叫做等腰三角形（图１１．１２（２））．图１１．１２（３）中的三角形是三边都不相等的三角形．AA AB C B C B Cč1Ď č2Ď č3Ď图１１．１２（p.9）我们还知道：在等腰三角形中，相等的两边都叫做腰，另一边叫做底边，两腰的夹角叫做顶角，腰和底边的夹角叫做底角．等边三角形是特殊的等腰三角形，即底边和腰相等的等腰三角形．综上，三角形按边的相等关系分类如下：ʳᢧ 烄 ʳᩮᬌ ᎳᗆʷሶᎳ 三角形三边都不相等的三角形烅…"
+      },
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十二章 全等三角形",
+        "section_id": "pep_math_8a:2.1",
+        "section_title": "第十二章 全等三角形",
+        "pages": [
+          37,
+          63
+        ],
+        "score": 2.114,
+        "quote": "１２．２三角形全等的判定我们知道，如果△犃犅犆≌△犃′犅′犆′，那么它们的对应边相等，对应角相等．反过来，根据全等三角形的定义，如果△犃犅犆与△犃′犅′犆′满足三条边分别相等，三个角分别相等，即犃犅＝犃′犅′，犅犆＝犅′犆′，犆犃＝犆′犃′，（p.42）∴ △犃犅犆≌△犇犈犆（ＳＡＳ）．∴ 犃犅＝犇犈．从例２可以看出：因为全等三角形的对应边相等，对应角相等，所以证明线段相等或者角相等时，常常通过证明它们是全等三角形的对应边或对应角来解决．!\"#$%&'()*８３（p.45）操作和推理论证都能帮助我们获得新的结论．利…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：直接判定：找到两条边相等，就可认定该三角形为等腰。",
+    "能在题目情境中运用：角判定：同一三角形中两角相等，则它们所对的边相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，∠B=(2x+10)°，∠C=(3x-10)°。若要利用∠B=∠C来判定△ABC为等腰，求x及此时∠A。",
+    "response_levels": {
+      "gap": "出现典型错误：看到∠A=∠B，就写AB=AC。（原因：∠A对边是BC，∠B对边是AC，等角对应的是各自对边。）",
+      "partial": "能复述部分结论（如：直接判定：找到两条边相等，就可认定该三角形为等腰。），但步骤不完整或缺少依据与检查。",
+      "full": "x=20，∠A=80°，AB=AC，△ABC为等腰三角形，腰为AB、AC。；并能说明依据：按∠B=∠C列方程：2x+10=3x-10。；检查：代入原式：2×20+10=50，3×20-10=50；50+50+80=180，且∠B、∠C的对边分别是AC、AB，对应关系正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bbe65ae1b1e0_01",
+        "pattern": "看到∠A=∠B，就写AB=AC。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到∠A=∠B，就写AB=AC。",
+        "next_move": "先在图中圈出两个角，分别找不相邻的对边，再写BC=AC。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bbe65ae1b1e0_02",
+        "pattern": "两个相等角分属不同三角形，也直接用等角对等边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两个相等角分属不同三角形，也直接用等角对等边。",
+        "next_move": "先用全等或角关系把角放进同一个三角形，再判定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bbe65ae1b1e0_03",
+        "pattern": "证出∠B=∠C后写△ABC是等边三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证出∠B=∠C后写△ABC是等边三角形。",
+        "next_move": "写腰为AB、AC，底边为BC；要证等边需再证BC与腰相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十一章 三角形",
+      "section_title": "第十一章 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.427,
+      "review": "mapped"
+    }
+  ]
+}

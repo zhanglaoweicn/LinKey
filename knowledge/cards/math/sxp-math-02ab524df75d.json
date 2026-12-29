@@ -1,0 +1,205 @@
+{
+  "title": "台体的体积：补锥法与统一公式",
+  "definition": "台体是用平行底面的平面截去锥体顶端留下的立体，其体积由两底面积S上、S下和高h决定，即V=h(S上+S下+√(S上S下))/3。",
+  "key_points": [
+    "统一公式：V=h/3(S上+S下+√(S上S下))，h是两底面距离。",
+    "圆台底面半径为R、r时，V=πh(R²+Rr+r²)/3。",
+    "台体可由锥体截得；补成整锥后，用相似关系求小锥高或大锥高。",
+    "上、下底面积必须对应同一平行截面，h不是侧棱长。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 识别台体与高",
+      "detail": "观察上下底面平行且相似的台体，明确它来自锥体被平行底面的平面截去顶端；公式中的h是两底面垂直距离。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-02ab524df75d_01"
+    },
+    {
+      "step": "2. 补成整锥",
+      "detail": "把侧棱或母线延长交于锥顶，得到“大锥减小锥”。在轴截面中保留大小两个相似三角形，这是求未知高的关键。",
+      "visual": "flow",
+      "id": "step_sxp-math-02ab524df75d_02"
+    },
+    {
+      "step": "3. 建立比例",
+      "detail": "设小锥高x，台体高h，大锥高x+h；由相似得x/(x+h)=√(S上/S下)，所以x=h√S上/(√S下-√S上)。",
+      "visual": "formula",
+      "id": "step_sxp-math-02ab524df75d_03"
+    },
+    {
+      "step": "4. 推出公式",
+      "detail": "令a=√S上、b=√S下，则V=(b²(x+h)-a²x)/3；代入x=ah/(b-a)，化简得V=h(a²+b²+ab)/3。",
+      "visual": "formula",
+      "id": "step_sxp-math-02ab524df75d_04"
+    },
+    {
+      "step": "5. 圆台化简",
+      "detail": "圆台下底半径R、上底半径r时，S下=πR²、S上=πr²，代入统一公式得V=πh(R²+Rr+r²)/3。",
+      "visual": "formula",
+      "id": "step_sxp-math-02ab524df75d_05"
+    },
+    {
+      "step": "6. 解题流程",
+      "detail": "先判类型，再找高；已知面积直接用统一公式，已知半径用圆台公式；最后核对体积单位为立方单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-02ab524df75d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到母线长就直接当台体高。",
+      "why": "母线或侧棱一般斜着连接两底，只有两底面的垂直距离才是公式中的高。",
+      "fix": "作两底面垂线找高；正圆台可在轴截面中用勾股关系由母线、半径差求高。",
+      "id": "mistake_sxp-math-02ab524df75d_01"
+    },
+    {
+      "wrong": "圆台体积写成πh(R²+r²)/3，少写Rr。",
+      "why": "把上下两个圆面积简单相加，忽略台体侧面收敛造成的交叉项。",
+      "fix": "从统一公式代入，√(πR²·πr²)=πRr，三项都要保留。",
+      "id": "mistake_sxp-math-02ab524df75d_02"
+    },
+    {
+      "wrong": "补锥时把小锥与大底面、底面与大锥对应错。",
+      "why": "被截去的小锥顶端截面较小，应与上底面对应；剩余大锥与下底面对应。",
+      "fix": "先在图中写清上小下大，再设小锥高x、大锥高x+h。",
+      "id": "mistake_sxp-math-02ab524df75d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先辨认上下底面是否平行且相似，标清上小下大、台体高和已知量。",
+    "方法：若给半径或边长，补成整锥后在轴截面里找相似比；若直接给面积，就用面积平方根建立比例。",
+    "关键步：先写大锥体积减小锥体积，再统一用平方根记号整理；半径题为负的根要舍去。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个圆台的上底半径为2 cm，下底半径为5 cm，高为6 cm，求它的体积。",
+      "answer": "78π cm³",
+      "steps": [
+        "设上底半径r=2，下底半径R=5，高h=6。",
+        "圆台体积为V=πh(R²+Rr+r²)/3。",
+        "分别计算：R²=25，Rr=10，r²=4。",
+        "所以R²+Rr+r²=25+10+4=39。",
+        "代入得V=π×6×39÷3=2π×39=78π cm³。"
+      ],
+      "check": "单位为cm³，符合体积量纲；同高同下底半径的圆柱体积为150π cm³，上底圆柱体积为24π cm³，78π介于二者之间，结果合理。",
+      "variants": [
+        "圆台上底半径1 cm、下底半径4 cm、高3 cm，求体积（21π cm³）。",
+        "圆台上底半径3 cm、下底半径5 cm、高6 cm，求体积（98π cm³）。"
+      ],
+      "id": "example_sxp-math-02ab524df75d_01"
+    },
+    {
+      "question": "一个棱台的上底面积为4 dm²，下底面积为25 dm²，高为9 dm，求它的体积。",
+      "answer": "117 dm³",
+      "steps": [
+        "设S上=4，S下=25，h=9。",
+        "用统一公式V=h(S上+S下+√(S上S下))/3。",
+        "计算平方根项：√(4×25)=√100=10。",
+        "所以S上+S下+√(S上S下)=4+25+10=39。",
+        "代入得V=9×39÷3=3×39=117 dm³。"
+      ],
+      "check": "单位为dm³，符合体积量纲；以上底面积作柱体为36 dm³，以下底面积作柱体为225 dm³，117介于二者之间，结果合理。",
+      "variants": [
+        "棱台上底面积9 dm²、下底面积36 dm²、高5 dm，求体积（105 dm³）。",
+        "棱台上底面积2 dm²、下底面积18 dm²、高6 dm，求体积（52 dm³）。"
+      ],
+      "id": "example_sxp-math-02ab524df75d_02"
+    },
+    {
+      "question": "一个圆台的高为6 cm，下底半径为6 cm，体积为126π cm³，求它的上底半径。",
+      "answer": "3 cm",
+      "steps": [
+        "设上底半径为r cm，半径取正值；下底半径R=6，高h=6。",
+        "由圆台体积公式得126π=π×6÷3×(36+6r+r²)。",
+        "先合并系数：π×6÷3=2π，所以126π=2π(36+6r+r²)。",
+        "两边同除以2π，得63=36+6r+r²。",
+        "移项并合并：r²+6r+36-63=0，即r²+6r-27=0。",
+        "因式分解得(r+9)(r-3)=0，所以r=-9或r=3；半径为正，取r=3 cm。"
+      ],
+      "check": "代回验算：V=π×6÷3×(36+18+9)=2π×63=126π cm³；半径单位为cm，符合长度量纲。",
+      "variants": [
+        "圆台高3 cm、下底半径4 cm、体积28π cm³，求上底半径（2 cm）。",
+        "圆台高9 cm、下底半径5 cm、体积147π cm³，求上底半径（3 cm）。"
+      ],
+      "id": "example_sxp-math-02ab524df75d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据立体几何初步中的空间图形度量、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-02ab524df75d",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.3 空间图形的表面积和体积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:07:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：统一公式：V=h/3(S上+S下+√(S上S下))，h是两底面距离。",
+    "能在题目情境中运用：圆台底面半径为R、r时，V=πh(R²+Rr+r²)/3。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个圆台的上底半径为2 cm，下底半径为5 cm，高为6 cm，求它的体积。",
+    "response_levels": {
+      "gap": "出现典型错误：看到母线长就直接当台体高。（原因：母线或侧棱一般斜着连接两底，只有两底面的垂直距离才是公式中的高。）",
+      "partial": "能复述部分结论（如：统一公式：V=h/3(S上+S下+√(S上S下))，h是两底面距离。），但步骤不完整或缺少依据与检查。",
+      "full": "78π cm³；并能说明依据：设上底半径r=2，下底半径R=5，高h=6。；检查：单位为cm³，符合体积量纲；同高同下底半径的圆柱体积为150π cm³，上底圆柱体积为24π cm³，78π介于二者之间，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-02ab524df75d_01",
+        "pattern": "看到母线长就直接当台体高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到母线长就直接当台体高。",
+        "next_move": "作两底面垂线找高；正圆台可在轴截面中用勾股关系由母线、半径差求高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-02ab524df75d_02",
+        "pattern": "圆台体积写成πh(R²+r²)/3，少写Rr。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：圆台体积写成πh(R²+r²)/3，少写Rr。",
+        "next_move": "从统一公式代入，√(πR²·πr²)=πRr，三项都要保留。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-02ab524df75d_03",
+        "pattern": "补锥时把小锥与大底面、底面与大锥对应错。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：补锥时把小锥与大底面、底面与大锥对应错。",
+        "next_move": "先在图中写清上小下大，再设小锥高x、大锥高x+h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

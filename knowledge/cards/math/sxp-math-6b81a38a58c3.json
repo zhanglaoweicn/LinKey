@@ -1,0 +1,231 @@
+{
+  "title": "不规则图形的面积：数方格与分割估算法",
+  "definition": "不规则图形的面积，是边界不呈规则直边的平面区域大小，可用数方格估算，或分割、补形成已学图形再计算。",
+  "key_points": [
+    "数方格时先定每格面积，再数满格和接近半格的部分。",
+    "不满整格常合并估算：两个半格约合一格，零碎部分就近凑整。",
+    "分割法要沿边界或格线切开，使每块转化成长方形、三角形等已学图形。",
+    "补形法先补成规则图形，再减去补上的部分，结果仍是面积单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识对象",
+      "detail": "先看湖面、叶片这类边界弯曲的图形，确认每个方格代表的面积，再判断适合数格估算还是割补计算。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6b81a38a58c3_01"
+    },
+    {
+      "step": "明确流程",
+      "detail": "按“描轮廓—标满格—合并半格—写近似面积”的顺序操作，过程清楚就不容易漏数或重复数。",
+      "visual": "flow",
+      "id": "step_sxp-math-6b81a38a58c3_02"
+    },
+    {
+      "step": "处理边缘格",
+      "detail": "满格按整格计；边缘不满格可两两合并，很少的一角可按接近半格或接近整格处理。",
+      "visual": "grid",
+      "id": "step_sxp-math-6b81a38a58c3_03"
+    },
+    {
+      "step": "学习分割",
+      "detail": "沿明显转折点或格线切开，让每块成为长方形、平行四边形、三角形或梯形，再分别求面积相加。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6b81a38a58c3_04"
+    },
+    {
+      "step": "学习补形",
+      "detail": "遇到凹进去的图形，可先补成较大的规则图形，用总面积减去补上小块的面积。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6b81a38a58c3_05"
+    },
+    {
+      "step": "结果检查",
+      "detail": "最后核对：估计题写“约”，计算题写清每块来源和单位；平方米、平方厘米不能与长度单位混用。",
+      "visual": "formula",
+      "id": "step_sxp-math-6b81a38a58c3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把碰到轮廓的格子都算成一格。",
+      "why": "边缘格子只被覆盖一部分，全部按一格会把面积估得偏大。",
+      "fix": "满格单独数，不满格两两合并或按覆盖多少折算。",
+      "id": "mistake_sxp-math-6b81a38a58c3_01"
+    },
+    {
+      "wrong": "分割后把重叠部分也加进去。",
+      "why": "同一块区域被计算两次，会使总面积偏大。",
+      "fix": "分割时让各块只贴边不重叠，再求面积和。",
+      "id": "mistake_sxp-math-6b81a38a58c3_02"
+    },
+    {
+      "wrong": "答案只写数字，不写平方单位。",
+      "why": "面积大小和长度大小不同，缺单位表达不完整。",
+      "fix": "面积答案要写平方单位；估计结果前可加“约”。",
+      "id": "mistake_sxp-math-6b81a38a58c3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断图形边界是否规则，不直接套公式时想到数方格或割补。",
+    "方法：数格先定每格面积，满格成组，不满格合并；割补时转成已学图形。",
+    "关键步：逐类记录格子或各小块面积，合并时只加不重叠部分，最后写平方单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "方格图中每个方格代表 1 m²，一个湖面轮廓内数出满格 24 格，边缘约有 16 个半格。估计这个湖面的面积是多少平方米？",
+      "answer": "约 32 m²",
+      "steps": [
+        "满格面积为 24×1=24（m²）。",
+        "半格折合为 16÷2=8 个满格，面积为 8×1=8（m²）。",
+        "合计 24+8=32（m²），所以湖面面积约为 32 m²。"
+      ],
+      "check": "折合后共有 24+8=32 格，每格 1 m²，结果单位是 m²；这是按方格得到的近似值。",
+      "variants": [
+        "每格代表 1 m²，满格 30 个、边缘半格 14 个，估计面积约为（37 m²）。",
+        "每格代表 1 m²，满格 18 个、边缘半格 20 个，估计面积约为（28 m²）。"
+      ],
+      "id": "example_sxp-math-6b81a38a58c3_01"
+    },
+    {
+      "question": "一片叶子的轮廓近似分成一个长方形和一个三角形：长方形长 8 cm、宽 3 cm；三角形底 6 cm、高 4 cm。这片叶子的近似面积是多少平方厘米？",
+      "answer": "36 cm²",
+      "steps": [
+        "长方形面积：8×3=24（cm²）。",
+        "三角形面积：6×4÷2=12（cm²）。",
+        "两部分相加：24+12=36（cm²），所以近似面积是 36 cm²。"
+      ],
+      "check": "24 与 12 分别来自已学公式，相加时没有重叠；边长单位是 cm，面积单位写 cm²。",
+      "variants": [
+        "长方形长 6 cm、宽 4 cm，三角形底 4 cm、高 3 cm，近似面积为（30 cm²）。",
+        "长方形长 10 cm、宽 2 cm，三角形底 8 cm、高 5 cm，近似面积为（40 cm²）。"
+      ],
+      "id": "example_sxp-math-6b81a38a58c3_02"
+    },
+    {
+      "question": "一块小空地可看成 12 m×9 m 的长方形挖去一个三角形缺口，三角形以 6 m 为底、4 m 为高。小空地面积是多少平方米？",
+      "answer": "96 m²",
+      "steps": [
+        "补成的大长方形面积：12×9=108（m²）。",
+        "三角形缺口面积：6×4÷2=12（m²）。",
+        "小空地面积：108-12=96（m²）。"
+      ],
+      "check": "补回的 12 m² 加上现有的 96 m² 等于长方形 108 m²；边长单位是 m，面积单位是 m²。",
+      "variants": [
+        "10 m×8 m 的长方形挖去底 6 m、高 4 m 的三角形，面积为（68 m²）。",
+        "15 m×6 m 的长方形挖去底 5 m、高 6 m 的三角形，面积为（75 m²）。"
+      ],
+      "id": "example_sxp-math-6b81a38a58c3_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "grid",
+    "formula"
+  ],
+  "source": "自写讲义；依据第三学段图形的面积估测条目、义务教育教科书数学五年级上册多边形的面积目录",
+  "id": "sxp-math-6b81a38a58c3",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "三 多边形的面积 · 分割组合图形，数方格估计湖面和叶片面积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 06:56:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_5a",
+        "book_title": "义务教育教科书·数学五年级上册",
+        "chapter_title": "6 多边形的面积",
+        "section_id": "pep_math_5a:6.1",
+        "section_title": "6 多边形的面积",
+        "pages": [
+          89,
+          108
+        ],
+        "score": 3.859,
+        "quote": "平行四边形的面积下面两个花坛的面积哪个大？我只会算长方形的……用数方格的方式试一试。在方格纸上数一数，然后填写下表。（一个方格代表1 m2，不满一格的都按半格计算。）底 高 面积平行四边形长 宽 面积长方形你发现了什么？不数方格，能不能计算（p.90）5 右图中每个小方格的面积是1 cm2，请你估计这片叶子的面积。1 cm阅读与理解这片叶子的形状不规则， 知道了……怎么估计它的面积呢？要解决的问题是……分析与解答先在方格纸上描出叶子的轮廓图。格，不是满 小亮这样估： 方格纸上满格的一共有 18（p.103）化为学过…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：数方格时先定每格面积，再数满格和接近半格的部分。",
+    "能在题目情境中运用：不满整格常合并估算：两个半格约合一格，零碎部分就近凑整。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "方格图中每个方格代表 1 m²，一个湖面轮廓内数出满格 24 格，边缘约有 16 个半格。估计这个湖面的面积是多少平方米？",
+    "response_levels": {
+      "gap": "出现典型错误：把碰到轮廓的格子都算成一格。（原因：边缘格子只被覆盖一部分，全部按一格会把面积估得偏大。）",
+      "partial": "能复述部分结论（如：数方格时先定每格面积，再数满格和接近半格的部分。），但步骤不完整或缺少依据与检查。",
+      "full": "约 32 m²；并能说明依据：满格面积为 24×1=24（m²）。；检查：折合后共有 24+8=32 格，每格 1 m²，结果单位是 m²；这是按方格得到的近似值。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6b81a38a58c3_01",
+        "pattern": "把碰到轮廓的格子都算成一格。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把碰到轮廓的格子都算成一格。",
+        "next_move": "满格单独数，不满格两两合并或按覆盖多少折算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6b81a38a58c3_02",
+        "pattern": "分割后把重叠部分也加进去。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：分割后把重叠部分也加进去。",
+        "next_move": "分割时让各块只贴边不重叠，再求面积和。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6b81a38a58c3_03",
+        "pattern": "答案只写数字，不写平方单位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：答案只写数字，不写平方单位。",
+        "next_move": "面积答案要写平方单位；估计结果前可加“约”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_5a",
+      "section_id": "pep_math_5a:6.1",
+      "page": 89,
+      "book_title": "义务教育教科书·数学五年级上册",
+      "chapter_title": "6 多边形的面积",
+      "section_title": "6 多边形的面积",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.859,
+      "review": "mapped"
+    }
+  ]
+}

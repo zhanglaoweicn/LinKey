@@ -1,0 +1,231 @@
+{
+  "title": "分段函数模型：先判区间再选式",
+  "definition": "分段函数模型是按自变量所在区间选用不同解析式来描述同一实际变化关系的函数模型，先判区间再代对应式。",
+  "key_points": [
+    "先定自变量及单位，再找分界点，写出各段适用范围。",
+    "每段只用该区间对应的式子，端点归属看题目条件。",
+    "图象分段画，实心点与空心点体现端点是否取到。",
+    "求值时先判区间；解方程要逐段解并验区间。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识情境分层",
+      "detail": "用停车费、阶梯水价等情境让学生发现：规则会随数量改变，先把“改变处”找出来。",
+      "visual": "flow",
+      "id": "step_sxp-math-70e01a0e3cdb_01"
+    },
+    {
+      "step": "建立建模流程",
+      "detail": "带学生画出“读题—定量—划区间—列式—检验—应用”的流程图，形成先判段后计算的习惯。",
+      "visual": "flow",
+      "id": "step_sxp-math-70e01a0e3cdb_02"
+    },
+    {
+      "step": "写出分段式",
+      "detail": "对每一段选择已学的一次函数、二次函数或常量关系列式，并化简到便于计算的形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-70e01a0e3cdb_03"
+    },
+    {
+      "step": "处理端点归属",
+      "detail": "在数轴上标出分界点，结合“超过”“不超过”等词确定等号归属，再说明端点画实心或空心。",
+      "visual": "number-line",
+      "id": "step_sxp-math-70e01a0e3cdb_04"
+    },
+    {
+      "step": "训练代入求值",
+      "detail": "给出输入值后，先检验它落在哪一段，再代入该段式子；分界点附近要单独核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-70e01a0e3cdb_05"
+    },
+    {
+      "step": "处理分段方程",
+      "detail": "解分段方程时逐段列式，先移项、合并、化系数，再求根，最后筛去不满足本段范围的根。",
+      "visual": "formula",
+      "id": "step_sxp-math-70e01a0e3cdb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两段解析式同时代入同一个 x 求平均值。",
+      "why": "分段函数在同一自变量处只按所在区间取一个式子，平均没有情境依据。",
+      "fix": "先看 x 满足哪一段条件，只用对应式子。",
+      "id": "mistake_sxp-math-70e01a0e3cdb_01"
+    },
+    {
+      "wrong": "分界点 x=3 两端都写等号。",
+      "why": "两端同时取等号会使同一 x 有两个函数值，可能违背函数唯一性。",
+      "fix": "按题意把等号给其中一段，另一段用严格不等号。",
+      "id": "mistake_sxp-math-70e01a0e3cdb_02"
+    },
+    {
+      "wrong": "解方程时求出 x=2 后不看它是否在该段范围内。",
+      "why": "分段解只在对应区间有效，区间外根是伪根。",
+      "fix": "每段解后立刻代回该段条件筛选。",
+      "id": "mistake_sxp-math-70e01a0e3cdb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找“规则改变”的数量，把它作为分段界点。",
+    "方法：用自变量所在区间给每段配对应解析式，并标明单位。",
+    "关键步：求值时先验区间再代入；解方程逐段移项合并、化系数后筛选根。"
+  ],
+  "example_problems": [
+    {
+      "question": "某市临时停车按时间收费：停车时间不超过2小时收6元；超过2小时后，超出部分按每小时2元计费，按连续时间计算。设停车 x 小时，付费 y 元。求停车4.5小时的费用。",
+      "answer": "11元",
+      "steps": [
+        "由4.5>2，确定应使用第二段。",
+        "第二段式子为 y=6+2(x-2)。",
+        "代入 x=4.5：y=6+2(4.5-2)=6+2×2.5=11。"
+      ],
+      "check": "前2小时6元，超出2.5小时对应5元，共11元；结果为元，单位与收费一致。",
+      "variants": [
+        "停车1.5小时，费用是多少？（6元）",
+        "停车3小时，费用是多少？（8元）"
+      ],
+      "id": "example_sxp-math-70e01a0e3cdb_01"
+    },
+    {
+      "question": "某快递寄件费按质量 m（kg）计算：0<m≤1 时收8元；1<m≤5 时，超出1kg的部分每kg加3元；m>5 时，前5kg共收20元，超出5kg的部分每kg加2元。若付费26元，求寄件质量。",
+      "answer": "8kg",
+      "steps": [
+        "先写三段费用：0<m≤1时y=8；1<m≤5时y=8+3(m-1)=3m+5；m>5时y=20+2(m-5)=2m+10。",
+        "第一段：8=26不成立，无解。",
+        "第二段：令3m+5=26，移项得3m=26-5，合并得3m=21，化系数得m=7；但7不在1<m≤5内，舍去。",
+        "第三段：令2m+10=26，移项得2m=26-10，合并得2m=16，化系数得m=8；8满足m>5。",
+        "所以寄件质量为8kg。"
+      ],
+      "check": "当m=8时，费用=20+2×(8-5)=26元；质量单位和计费分段均吻合。",
+      "variants": [
+        "寄件质量为2kg时，费用是多少？（11元）",
+        "付费14元时，寄件质量是多少？（3kg）"
+      ],
+      "id": "example_sxp-math-70e01a0e3cdb_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据函数概念与性质及函数应用、普通高中教科书数学必修第一册第三章函数的应用（一）",
+  "id": "sxp-math-70e01a0e3cdb",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:53:52",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.3",
+        "section_title": "3.3 幂函数",
+        "pages": [
+          96,
+          99
+        ],
+        "score": 2.672,
+        "quote": "前面学习了函数的概念，利用函数概念和对图象的观察，研究了函数的一些性质。本节我们利用这些知识研究一类新的函数。先看几个实例。(1) 如果张红以 1 元/kg 的价格购买了某种蔬菜 w kg, 那么她需要支付 p = w 元, 这里 p 是 w 的函数;（p.96）(2) 函数  $ y=x,\\quad y=x^{3},\\quad y=x^{-1} $  是奇函数，函数  $ y=x^{2} $  是偶函数；（3）在区间 $ (0,+\\infty) $ 上，函数 $ y=x,\\quad y=x^{2},\\quad y…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.4",
+        "section_title": "3.4 函数的应用（一）",
+        "pages": [
+          100,
+          110
+        ],
+        "score": 2.511,
+        "quote": "我们学习过的一次函数、二次函数、幂函数等都与现实世界有紧密联系。下面通过一些实例感受它们的广泛应用，体会利用函数模型解决实际问题的过程与方法。例 1 设小王的专项扣除比例、专项附加扣除金额、依法确定的其他扣除金额与 3.1.2 例 8 相同，全年综合所得收入额为 x（单位：元），应缴纳综合所得个税税额为 y（单位：元）.（p.100）$$这个函数的图象如图 3.4-2 所示.图3.4-2本题的解答过程表明，函数图象对分析和理解题意很有帮助。因此，我们要注意提高读图能力。另外，本题用到了分段函数，解决现实问题时经常会…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定自变量及单位，再找分界点，写出各段适用范围。",
+    "能在题目情境中运用：每段只用该区间对应的式子，端点归属看题目条件。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某市临时停车按时间收费：停车时间不超过2小时收6元；超过2小时后，超出部分按每小时2元计费，按连续时间计算。设停车 x 小时，付费 y 元。求停车4.5小时的费用。",
+    "response_levels": {
+      "gap": "出现典型错误：把两段解析式同时代入同一个 x 求平均值。（原因：分段函数在同一自变量处只按所在区间取一个式子，平均没有情境依据。）",
+      "partial": "能复述部分结论（如：先定自变量及单位，再找分界点，写出各段适用范围。），但步骤不完整或缺少依据与检查。",
+      "full": "11元；并能说明依据：由4.5>2，确定应使用第二段。；检查：前2小时6元，超出2.5小时对应5元，共11元；结果为元，单位与收费一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-70e01a0e3cdb_01",
+        "pattern": "把两段解析式同时代入同一个 x 求平均值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两段解析式同时代入同一个 x 求平均值。",
+        "next_move": "先看 x 满足哪一段条件，只用对应式子。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-70e01a0e3cdb_02",
+        "pattern": "分界点 x=3 两端都写等号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：分界点 x=3 两端都写等号。",
+        "next_move": "按题意把等号给其中一段，另一段用严格不等号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-70e01a0e3cdb_03",
+        "pattern": "解方程时求出 x=2 后不看它是否在该段范围内。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解方程时求出 x=2 后不看它是否在该段范围内。",
+        "next_move": "每段解后立刻代回该段条件筛选。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.3",
+      "page": 96,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.3 幂函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.672,
+      "review": "mapped"
+    }
+  ]
+}

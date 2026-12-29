@@ -1,0 +1,253 @@
+{
+  "title": "基本不等式及取等条件：先查正数，再验相等",
+  "definition": "若a、b都为正，则和的一半不小于乘积的算术平方根，即(a+b)/2≥√(ab)；差距为0只可能是a=b。",
+  "key_points": [
+    "适用前先确认参与配对的量都为正。",
+    "核心形式是(a+b)/2≥√(ab)，和的一半与乘积平方根比较。",
+    "等号条件是参与配对的两个量相等，不是固定数值。",
+    "求最值时先写下界，再解取等条件，能取到才是最小值。",
+    "几何上可看成同周长矩形中正方形面积最大。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "锁定对象",
+      "detail": "先让学生判断a、b必须满足的条件；若题目给的是式子，要先证明该式为正，再把它看成可配对的两个量。",
+      "visual": "formula",
+      "id": "step_sxp-math-efe8ec10344a_01"
+    },
+    {
+      "step": "从平方非负出发",
+      "detail": "对正数a、b，考察(√a-√b)^2≥0。展开得到a-2√(ab)+b≥0，整理为a+b≥2√(ab)。",
+      "visual": "formula",
+      "id": "step_sxp-math-efe8ec10344a_02"
+    },
+    {
+      "step": "形成基本不等式",
+      "detail": "把a+b≥2√(ab)两边同除以2，得到和的一半与乘积算术平方根的大小关系；同时给出两个平均量的名称。",
+      "visual": "flow",
+      "id": "step_sxp-math-efe8ec10344a_03"
+    },
+    {
+      "step": "单独追踪取等",
+      "detail": "上一步的差距来自平方量；它为0时√a=√b，即a=b。反过来a=b时差距也为0，所以等号条件要双向核验。",
+      "visual": "flow",
+      "id": "step_sxp-math-efe8ec10344a_04"
+    },
+    {
+      "step": "几何画面",
+      "detail": "画出长为a、宽为b的矩形，并与周长为2(a+b)的正方形比较面积；面积关系对应√(ab)≤(a+b)/2，等号时矩形变正方形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-efe8ec10344a_05"
+    },
+    {
+      "step": "应用流程",
+      "detail": "解题按四步走：查正数、配成两项、写下界、解取等条件。只得到下界还不能报最值，必须确认能取到。",
+      "visual": "flow",
+      "id": "step_sxp-math-efe8ec10344a_06"
+    },
+    {
+      "step": "短例演示",
+      "detail": "对x>0，把x和9/x配对，乘积为9；由基本不等式得x+9/x≥6，再解x=9/x判断是否取到。",
+      "visual": "formula",
+      "id": "step_sxp-math-efe8ec10344a_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "不检查正数，直接把(a+b)/2≥√(ab)用于任意实数a、b。",
+      "why": "有负数时√(ab)可能没有实数意义，和的一半也可能为负，结论失去前提。",
+      "fix": "先写出参与配对的量大于0；含参数时先由定义域或条件筛出正数。",
+      "id": "mistake_sxp-math-efe8ec10344a_01"
+    },
+    {
+      "wrong": "看到x+9/x≥6就写最小值为6，不验证x=9/x是否有正数解。",
+      "why": "不等式只给出下界；若等号条件无解下界不能取到。",
+      "fix": "继续解取等方程，先乘x得x^2=9，再移项分解，取符合x>0的根。",
+      "id": "mistake_sxp-math-efe8ec10344a_02"
+    },
+    {
+      "wrong": "把取等条件背成两个量都等于1。",
+      "why": "等号只与配对量是否相等有关，数值取决于题目中的乘积或和。",
+      "fix": "令两个实际配对式相等，再结合定义域求值。",
+      "id": "mistake_sxp-math-efe8ec10344a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确认题目中能配对的两个量都为正，并想清楚要比较的是哪些量。",
+    "方法：从一个平方量非负入手，展开整理，把‘和’与‘乘积’联系起来。",
+    "关键步：整理后保留同除以2的动作，并追踪平方量何时为0；别急着写最值。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知x>0，求x+9/x的最小值，并写出取等时x的值。",
+      "answer": "最小值为6；当x=3时取得。",
+      "steps": [
+        "因为x>0，所以x>0且9/x>0，可以配对使用基本不等式。",
+        "x+9/x≥2√(x·9/x)=2√9=6。",
+        "取等需x=9/x。两边乘x，得x^2=9；移项得x^2-9=0；分解为(x-3)(x+3)=0。",
+        "由x>0，舍去x=-3，取x=3；因此下界6能取到。"
+      ],
+      "check": "代回x=3，3+9/3=6；x>0满足前提，两个配对项均为正，计算与基本不等式一致。",
+      "variants": [
+        "若x>0，求2x+8/x的最小值及取等x（最小值为8，x=2）。",
+        "若x>0，求x+25/x的最小值及取等x（最小值为10，x=5）。"
+      ],
+      "id": "example_sxp-math-efe8ec10344a_01"
+    },
+    {
+      "question": "已知a>0，b>0，且a+b=10，求ab的最大值，并写出取等时a、b的值。",
+      "answer": "最大值为25；当a=b=5时取得。",
+      "steps": [
+        "由(a+b)/2≥√(ab)，代入a+b=10，得5≥√(ab)。",
+        "两边均非负，平方得25≥ab，即ab≤25。",
+        "取等需a=b。把a=b代入a+b=10，合并同类项得2a=10；化系数得a=5，所以b=5。",
+        "因为a=b=5满足a>0、b>0且和为10，所以上界25能取到。"
+      ],
+      "check": "代回a=5，b=5，a+b=10，ab=25；若a=4，b=6，则ab=24<25，符合最大值判断。",
+      "variants": [
+        "若a>0，b>0，a+b=14，求ab最大值（49，a=b=7）。",
+        "若a>0，b>0，2a+2b=18，求ab最大值（81/4，a=b=9/2）。"
+      ],
+      "id": "example_sxp-math-efe8ec10344a_02"
+    },
+    {
+      "question": "已知m>0，n>0，证明m/n+n/m≥2，并指出取等条件。",
+      "answer": "不等式成立；当m=n时取等。",
+      "steps": [
+        "因为m>0，n>0，所以m/n>0且n/m>0。",
+        "由基本不等式，m/n+n/m≥2√((m/n)·(n/m))=2√1=2。",
+        "取等需m/n=n/m。两边乘mn，得m^2=n^2；移项得m^2-n^2=0；分解为(m-n)(m+n)=0。",
+        "因m+n>0，所以只能m-n=0，即m=n；此时原式等于2。"
+      ],
+      "check": "取m=n=2，原式为1+1=2；取m=1，n=2，原式为1/2+2=2.5>2，符合不等式。",
+      "variants": [
+        "若m>0，n>0，证明n/m+m/n≥2（成立，m=n时取等）。",
+        "若p>0，q>0，证明p/q+q/p-2≥0（成立，p=q时取等）。"
+      ],
+      "id": "example_sxp-math-efe8ec10344a_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据基本不等式、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式·2.2 基本不等式",
+  "id": "sxp-math-efe8ec10344a",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:37:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 4.329,
+        "quote": "$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {1}$$当且仅当 $a = b$ 时，等号成立.通常称不等式（1）为基本不等式（basic inequality）。其中，$\\frac{a + b}{2}$ 叫做正数 $a, b$ 的算术平均数，$\\sqrt{ab}$ 叫做正数 $a, b$ 的几何平均数。（p.51）基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式.…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 2.957,
+        "quote": "(第1（3）题)2. 比较 $ (x+3)(x+7) $ 和 $ (x+4)(x+6) $ 的大小.3. 已知 a > b，证明  $ a > \\frac{a + b}{2} > b $ .关于两个实数大小关系的基本事实为研究不等式的性质奠定了基础. 那么, 不等式到底有哪些性质呢?（p.47）可以发现，性质 1，2 反映了相等关系自身的特性，性质 3，4，5 是从运算的角度提出的，反映了等式在运算中保持的不变性.运算中的不变性就是性质.探究类比等式的基本性质，你能猜想不等式的基本性质，并加以证明吗？（p.47）$…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：适用前先确认参与配对的量都为正。",
+    "能在题目情境中运用：核心形式是(a+b)/2≥√(ab)，和的一半与乘积平方根比较。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知x>0，求x+9/x的最小值，并写出取等时x的值。",
+    "response_levels": {
+      "gap": "出现典型错误：不检查正数，直接把(a+b)/2≥√(ab)用于任意实数a、b。（原因：有负数时√(ab)可能没有实数意义，和的一半也可能为负，结论失去前提。）",
+      "partial": "能复述部分结论（如：适用前先确认参与配对的量都为正。），但步骤不完整或缺少依据与检查。",
+      "full": "最小值为6；当x=3时取得。；并能说明依据：因为x>0，所以x>0且9/x>0，可以配对使用基本不等式。；检查：代回x=3，3+9/3=6；x>0满足前提，两个配对项均为正，计算与基本不等式一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-efe8ec10344a_01",
+        "pattern": "不检查正数，直接把(a+b)/2≥√(ab)用于任意实数a、b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不检查正数，直接把(a+b)/2≥√(ab)用于任意实数a、b。",
+        "next_move": "先写出参与配对的量大于0；含参数时先由定义域或条件筛出正数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-efe8ec10344a_02",
+        "pattern": "看到x+9/x≥6就写最小值为6，不验证x=9/x是否有正数解。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到x+9/x≥6就写最小值为6，不验证x=9/x是否有正数解。",
+        "next_move": "继续解取等方程，先乘x得x^2=9，再移项分解，取符合x>0的根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-efe8ec10344a_03",
+        "pattern": "把取等条件背成两个量都等于1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把取等条件背成两个量都等于1。",
+        "next_move": "令两个实际配对式相等，再结合定义域求值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.2",
+      "page": 51,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.2 基本不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.329,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "title": "二次函数与一元二次方程：图象交点与方程根的转化",
+  "definition": "二次函数 y=ax²+bx+c(a≠0) 的图象与 x 轴交点的横坐标，就是方程 ax²+bx+c=0 的实数根；交点个数由判别式决定。",
+  "key_points": [
+    "令 y=0，函数问题转化为方程问题，交点横坐标即方程的根。",
+    "判别式 Δ=b²-4ac 决定交点个数：Δ>0 两个，Δ=0 一个，Δ<0 无。",
+    "图象交点横坐标与方程实数根互为对应，可互相检验。",
+    "解方程先因式分解，不能分解再用公式，结论结合图象核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立对应关系",
+      "detail": "对二次函数 y=ax²+bx+c(a≠0)，求它与 x 轴交点，就是令 y=0，解 ax²+bx+c=0；交点的横坐标即方程的实数根。",
+      "visual": "formula",
+      "id": "step_math-065_01"
+    },
+    {
+      "step": "看判别式定交点个数",
+      "detail": "计算 Δ=b²-4ac：Δ>0 时图象与 x 轴有两个交点，方程有两个不等实根；Δ=0 时相切，一个重根；Δ<0 时无交点，无实根。",
+      "visual": "plot",
+      "id": "step_math-065_02"
+    },
+    {
+      "step": "选解法求根",
+      "detail": "先尝试因式分解或配方法；不易分解时用求根公式 x=[-b±√(b²-4ac)]/(2a)。解方程先移项、合并同类项，再化系数或直接代入公式，最后写根。",
+      "visual": "formula",
+      "id": "step_math-065_03"
+    },
+    {
+      "step": "图象检验",
+      "detail": "把求得的根标在 x 轴上，检查抛物线是否在该处穿过或接触 x 轴；也可由交点个数反推判别式符号。",
+      "visual": "plot",
+      "id": "step_math-065_04"
+    },
+    {
+      "step": "例题示范",
+      "detail": "解 x²-2x-3=0：因式分解得(x-3)(x+1)=0，所以 x=3 或 x=-1；对应函数 y=x²-2x-3 与 x 轴交于(3,0)、(-1,0)。",
+      "visual": "plot",
+      "id": "step_math-065_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把函数值 y=0 与 y=k 的交点混为一谈，直接令 y=k 求根。",
+      "why": "方程 ax²+bx+c=0 只对应与 x 轴交点，不是任意水平线。",
+      "fix": "先明确求哪条线交点：与 x 轴则令 y=0；与 y=k 则解 ax²+bx+c=k。",
+      "id": "mistake_math-065_01"
+    },
+    {
+      "wrong": "判别式 Δ=b²-4ac 中把 -4ac 的符号算错，如写成 b²+4ac。",
+      "why": "公式记忆混淆，忽略 a、c 的符号。",
+      "fix": "先写出 a、b、c 并带符号，再代入公式，必要时加括号计算。",
+      "id": "mistake_math-065_02"
+    },
+    {
+      "wrong": "解方程时两边同除以含 x 的式子，丢掉一个根。",
+      "why": "除以可能为 0 的式子会破坏同解，造成漏根。",
+      "fix": "先移项合并，因式分解后令每个因式为 0，不随便约去含 x 因式。",
+      "id": "mistake_math-065_03"
+    }
+  ],
+  "hints_ladder": [
+    "先问：题目要的是抛物线与哪条直线相交？",
+    "若与 x 轴相交，就令 y=0，把交点横坐标转化为一元二次方程的根。",
+    "整理方程后看判别式或尝试因式分解，再由交点个数核对结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "求二次函数 y=x²-4x+3 与 x 轴交点坐标，并写出对应方程的根。",
+      "answer": "交点为(1,0)、(3,0)，方程 x²-4x+3=0 的根为 x=1 或 x=3。",
+      "steps": [
+        "令 y=0，得 x²-4x+3=0；",
+        "因式分解：x²-4x+3=(x-1)(x-3)，所以(x-1)(x-3)=0；",
+        "令每个因式为0：x-1=0 或 x-3=0，解得 x=1 或 x=3；",
+        "交点横坐标为1、3，纵坐标为0，故交点为(1,0)、(3,0)。"
+      ],
+      "check": "代入 x=1：1-4+3=0；代入 x=3：9-12+3=0，且图象开口向上，与 x 轴确有两个交点。",
+      "variants": [
+        "变式：求 y=x²-4x+3 与直线 y=3 的交点横坐标。（答案：x=0或x=4）",
+        "变式：判断 y=x²-4x+4 与 x 轴交点个数。（答案：1个）"
+      ],
+      "id": "example_math-065_01"
+    },
+    {
+      "question": "关于 x 的方程 x²-2x+m=0 有两个相等实数根，求 m，并说明 y=x²-2x+m 与 x 轴交点个数。",
+      "answer": "m=1；函数与 x 轴恰有1个交点(1,0)。",
+      "steps": [
+        "确定 a=1，b=-2，c=m；",
+        "两个相等实根的条件是判别式 Δ=b²-4ac=(-2)²-4×1×m=4-4m 等于0；",
+        "列方程 4-4m=0，移项得 -4m=-4，两边化系数得 m=1；",
+        "此时函数为 y=x²-2x+1=(x-1)²，与 x 轴相切于(1,0)，交点个数为1。"
+      ],
+      "check": "当 m=1 时 Δ=4-4=0；代入 x=1：1-2+1=0，故重根 x=1，交点个数1。",
+      "variants": [
+        "变式：若方程 x²-2x+m=0 有两个不等实根，求 m 的范围。（答案：m<1）",
+        "变式：若 y=x²-2x+m 与 x 轴无交点，求 m 的范围。（答案：m>1）"
+      ],
+      "id": "example_math-065_02"
+    },
+    {
+      "question": "已知抛物线 y=x²+bx+c 与 x 轴交于(-1,0)、(3,0)，求 b、c。",
+      "answer": "b=-2，c=-3。",
+      "steps": [
+        "由交点横坐标知方程 x²+bx+c=0 的两根为-1和3；",
+        "因此方程可写成(x+1)(x-3)=0；",
+        "展开得 x²-2x-3=0；",
+        "与 x²+bx+c 比较系数，得 b=-2，c=-3。"
+      ],
+      "check": "把 x=-1 代入：1+2-3=0；把 x=3 代入：9-6-3=0，两根均满足。",
+      "variants": [
+        "变式：抛物线与 x 轴交于(2,0)、(-4,0)，求对应方程两根。（答案：x=2或x=-4）",
+        "变式：若 y=x²+bx+c 与 x 轴仅交于(2,0)，求 b、c。（答案：b=-4，c=4）"
+      ],
+      "id": "example_math-065_03"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "formula",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准中“函数与方程”条目、人教版九年级上册第二十二章二次函数目录",
+  "id": "math-065",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "二次函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：令 y=0，函数问题转化为方程问题，交点横坐标即方程的根。",
+    "能在题目情境中运用：判别式 Δ=b²-4ac 决定交点个数：Δ>0 两个，Δ=0 一个，Δ<0 无。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求二次函数 y=x²-4x+3 与 x 轴交点坐标，并写出对应方程的根。",
+    "response_levels": {
+      "gap": "出现典型错误：把函数值 y=0 与 y=k 的交点混为一谈，直接令 y=k 求根。（原因：方程 ax²+bx+c=0 只对应与 x 轴交点，不是任意水平线。）",
+      "partial": "能复述部分结论（如：令 y=0，函数问题转化为方程问题，交点横坐标即方程的根。），但步骤不完整或缺少依据与检查。",
+      "full": "交点为(1,0)、(3,0)，方程 x²-4x+3=0 的根为 x=1 或 x=3。；并能说明依据：令 y=0，得 x²-4x+3=0；；检查：代入 x=1：1-4+3=0；代入 x=3：9-12+3=0，且图象开口向上，与 x 轴确有两个交点。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-065_01",
+        "pattern": "把函数值 y=0 与 y=k 的交点混为一谈，直接令 y=k 求根。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把函数值 y=0 与 y=k 的交点混为一谈，直接令 y=k 求根。",
+        "next_move": "先明确求哪条线交点：与 x 轴则令 y=0；与 y=k 则解 ax²+bx+c=k。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-065_02",
+        "pattern": "判别式 Δ=b²-4ac 中把 -4ac 的符号算错，如写成 b²+4ac。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：判别式 Δ=b²-4ac 中把 -4ac 的符号算错，如写成 b²+4ac。",
+        "next_move": "先写出 a、b、c 并带符号，再代入公式，必要时加括号计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-065_03",
+        "pattern": "解方程时两边同除以含 x 的式子，丢掉一个根。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解方程时两边同除以含 x 的式子，丢掉一个根。",
+        "next_move": "先移项合并，因式分解后令每个因式为 0，不随便约去含 x 因式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:2.1",
+      "page": 34,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十二章 二次函数",
+      "section_title": "第二十二章 二次函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.409,
+      "review": "mapped"
+    }
+  ]
+}

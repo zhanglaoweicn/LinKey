@@ -1,0 +1,183 @@
+{
+  "title": "可化为一元二次方程的分式方程及验根：去分母、化二次方程、验根",
+  "definition": "先确定各分母不为0，再同乘最简公分母把分式方程化为一元二次方程，解出候选值后逐一验根并舍去不合题意的值。",
+  "key_points": [
+    "先写限制：每个分母都不能为0。",
+    "去分母时，等式两边每一项都要乘最简公分母。",
+    "整理成一元二次方程后，先移项、合并，再求候选值。",
+    "验根要查分母、查原方程；应用题还要查实际意义。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "找限制条件",
+      "detail": "先找所有分母，写出使分母为0的禁取值；应用题还要写出量的实际范围。",
+      "visual": "flow",
+      "id": "step_sxp-math-ba77e2b07e2a_01"
+    },
+    {
+      "step": "去分母",
+      "detail": "确定最简公分母，把等式两边每一项都乘以它，逐项消去分母。",
+      "visual": "formula",
+      "id": "step_sxp-math-ba77e2b07e2a_02"
+    },
+    {
+      "step": "化为二次方程",
+      "detail": "展开括号并移项、合并同类项，把方程整理成一元二次的标准形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-ba77e2b07e2a_03"
+    },
+    {
+      "step": "求候选值",
+      "detail": "用已学的因式分解等方法求候选值，此时先不要把它直接当作原方程的解。",
+      "visual": "formula",
+      "id": "step_sxp-math-ba77e2b07e2a_04"
+    },
+    {
+      "step": "验根作答",
+      "detail": "把候选值逐个代回原分母和原方程；应用题再检查正负、单位和题意。",
+      "visual": "flow",
+      "id": "step_sxp-math-ba77e2b07e2a_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "去分母时漏乘不含分母的项。",
+      "why": "等式两边没有保持同倍变化，整理出的方程会发生改变。",
+      "fix": "圈出每一项，包括整式项，统一乘最简公分母。",
+      "id": "mistake_sxp-math-ba77e2b07e2a_01"
+    },
+    {
+      "wrong": "把整式方程解出的数都直接写成原分式方程的解。",
+      "why": "乘公分母可能把分母为0的值带进来，形成增根。",
+      "fix": "先写限制，最后把候选值代入原分母检查。",
+      "id": "mistake_sxp-math-ba77e2b07e2a_02"
+    },
+    {
+      "wrong": "应用题只验方程成立，不看正负和单位。",
+      "why": "长度、时间等量通常不能为负，负根可能不合题意。",
+      "fix": "作答前写清是否符合实际，并规范写上单位。",
+      "id": "mistake_sxp-math-ba77e2b07e2a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把分式方程看成“限制条件+整式方程”，不要急着求根。",
+    "方法：找最简公分母，逐项去分母，再展开、移项、合并成一元二次方程。",
+    "关键步：解出的每个值都先回看分母是否为0，再代回原方程核对；应用题再看实际意义。"
+  ],
+  "example_problems": [
+    {
+      "question": "某长方形花坛面积为24平方米，长比宽多2米。设长为x米，请列分式方程求长和宽。",
+      "answer": "长为6米，宽为4米。",
+      "steps": [
+        "设长为x米，则宽为24/x米；因长度为正，x>0。",
+        "由“长比宽多2米”列方程：x-24/x=2。",
+        "两边同乘x，得x²-24=2x。",
+        "移项、合并，得x²-2x-24=0。",
+        "因式分解，得(x-6)(x+4)=0。",
+        "解得候选值x=6或x=-4；x=-4不符合x>0，舍去。",
+        "取x=6，则宽为24/6=4米。"
+      ],
+      "check": "代回原方程：6-24/6=2；面积核对：6×4=24平方米；差核对：6-4=2米，单位一致。",
+      "variants": [
+        "面积35平方米、长比宽多2米，求长和宽（答案：长7米，宽5米）",
+        "面积18平方米、长比宽多3米，求长和宽（答案：长6米，宽3米）"
+      ],
+      "id": "example_sxp-math-ba77e2b07e2a_01"
+    },
+    {
+      "question": "解方程：(x²-4)/(x-2)=2x-1。",
+      "answer": "x=3。",
+      "steps": [
+        "先写限制：x-2≠0，所以x≠2。",
+        "两边同乘x-2，得x²-4=(2x-1)(x-2)。",
+        "展开右边：x²-4=2x²-5x+2。",
+        "移项、合并，得0=x²-5x+6，即x²-5x+6=0。",
+        "因式分解，得(x-2)(x-3)=0，候选值为x=2或x=3。",
+        "x=2使原分母为0，是增根，舍去；保留x=3。"
+      ],
+      "check": "把x=3代回原式：左边(9-4)/(3-2)=5，右边2×3-1=5，等式成立；x=2分母为0，不能代入。",
+      "variants": [
+        "解方程 (x²-9)/(x-3)=2x+1（答案：x=2）",
+        "解方程 (x²-1)/(x-1)=3x+1（答案：x=0）"
+      ],
+      "id": "example_sxp-math-ba77e2b07e2a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<一元二次方程的应用>、<八年级上册第21章目录>",
+  "id": "sxp-math-ba77e2b07e2a",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第21章 一元二次方程 · 21.5 一元二次方程的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:37:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先写限制：每个分母都不能为0。",
+    "能在题目情境中运用：去分母时，等式两边每一项都要乘最简公分母。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某长方形花坛面积为24平方米，长比宽多2米。设长为x米，请列分式方程求长和宽。",
+    "response_levels": {
+      "gap": "出现典型错误：去分母时漏乘不含分母的项。（原因：等式两边没有保持同倍变化，整理出的方程会发生改变。）",
+      "partial": "能复述部分结论（如：先写限制：每个分母都不能为0。），但步骤不完整或缺少依据与检查。",
+      "full": "长为6米，宽为4米。；并能说明依据：设长为x米，则宽为24/x米；因长度为正，x>0。；检查：代回原方程：6-24/6=2；面积核对：6×4=24平方米；差核对：6-4=2米，单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ba77e2b07e2a_01",
+        "pattern": "去分母时漏乘不含分母的项。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：去分母时漏乘不含分母的项。",
+        "next_move": "圈出每一项，包括整式项，统一乘最简公分母。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ba77e2b07e2a_02",
+        "pattern": "把整式方程解出的数都直接写成原分式方程的解。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把整式方程解出的数都直接写成原分式方程的解。",
+        "next_move": "先写限制，最后把候选值代入原分母检查。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ba77e2b07e2a_03",
+        "pattern": "应用题只验方程成立，不看正负和单位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：应用题只验方程成立，不看正负和单位。",
+        "next_move": "作答前写清是否符合实际，并规范写上单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

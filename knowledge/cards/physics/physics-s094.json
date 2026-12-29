@@ -1,0 +1,186 @@
+{
+  "title": "电磁振荡：LC 回路中电与磁的周期互换",
+  "definition": "电磁振荡是 LC 回路中电容器的电场能与线圈的磁场能周期性地相互转化，使电路中的电荷、电流和电压按正弦规律变化的过程。",
+  "key_points": [
+    "LC 回路中，电场能与磁场能交替转化，理想情况下总能量守恒。",
+    "电容器电压最大时电流为零；电流最大时电容器电压为零。",
+    "无阻尼振荡周期 T=2π√(LC)，频率 f=1/T。",
+    "实际回路有电阻和电磁辐射，振幅逐渐减小，为阻尼振荡。",
+    "振荡中电荷量、电流、电压都作周期性变化，但相位不同。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识 LC 回路与振荡现象",
+      "detail": "先让电容器充电，再与电感线圈组成闭合回路。电荷经线圈形成电流，电流产生磁场；磁场变化又在线圈中产生感应电动势，给电容器反向充电，如此往复。",
+      "visual": "circuit",
+      "id": "step_physics-s094_01"
+    },
+    {
+      "step": "用能量观点分析转化",
+      "detail": "放电阶段电场能转化为磁场能，充电阶段磁场能转化为电场能；理想回路中总能量守恒，能量在电容与电感之间来回转移。",
+      "visual": "illustration",
+      "id": "step_physics-s094_02"
+    },
+    {
+      "step": "抓住两个特殊状态",
+      "detail": "电容器电压最大时电流为零，电场能最大；电流最大时电容器电压为零，磁场能最大。用这两个状态可快速判断电流、电压和能量的关系。",
+      "visual": "labeled",
+      "id": "step_physics-s094_03"
+    },
+    {
+      "step": "建立周期公式",
+      "detail": "无阻尼振荡的周期由 T=2π√(LC) 决定，L 越大或 C 越大，周期越长；周期与初始电荷量无关，只由回路本身的 L、C 决定。",
+      "visual": "formula",
+      "id": "step_physics-s094_04"
+    },
+    {
+      "step": "区分理想与阻尼振荡",
+      "detail": "实际回路存在电阻和电磁辐射，能量逐渐损耗，振幅随时间减小，称为阻尼振荡；理想无阻尼振荡是忽略损耗的理想模型。",
+      "visual": "motion-graph",
+      "id": "step_physics-s094_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "电容器放电完毕时，电流也变为零。",
+      "why": "误以为电荷为零则电流为零，把电荷量与电流大小直接等同。",
+      "fix": "放电完毕时电荷为零但电流最大，磁场能最大，电场能为零。",
+      "id": "mistake_physics-s094_01"
+    },
+    {
+      "wrong": "振荡周期随电容器带电量增大而增大。",
+      "why": "混淆振幅与周期，认为初始电荷量会影响周期。",
+      "fix": "理想 LC 振荡周期只由 L、C 决定，与初始电荷量无关。",
+      "id": "mistake_physics-s094_02"
+    },
+    {
+      "wrong": "阻尼振荡中周期逐渐变短。",
+      "why": "看到振幅减小就误认为频率变快、周期变短。",
+      "fix": "阻尼主要使振幅衰减，弱阻尼时周期近似不变。",
+      "id": "mistake_physics-s094_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断回路中能量在电容和电感之间怎样转移。",
+    "抓住电压最大和电流最大两个特殊状态，比较电场能与磁场能。",
+    "用 T=2π√(LC) 只分析 L、C 的影响，不要被电荷量干扰。"
+  ],
+  "example_problems": [
+    {
+      "question": "LC 振荡回路中 L=4.0 mH，C=25 μF，忽略电阻和电磁辐射。求振荡周期（π 取 3.14，结果保留两位有效数字）。",
+      "answer": "2.0×10^-3 s",
+      "steps": [
+        "换算：L=4.0 mH=4.0×10^-3 H，C=25 μF=25×10^-6 F。",
+        "计算 LC=4.0×10^-3×25×10^-6=1.0×10^-7 H·F。",
+        "开方 √LC=√(1.0×10^-7)=3.16×10^-4 s。",
+        "T=2π√LC=2×3.14×3.16×10^-4≈1.98×10^-3 s≈2.0×10^-3 s。"
+      ],
+      "check": "H·F=(V·s/A)·(A·s/V)=s^2，开方后单位为 s；代入数值 2×3.14×3.16×10^-4≈1.98×10^-3 s，与答案一致。",
+      "variants": "若保持 L=4.0 mH，将 C 换成 100 μF，周期约为原来的几倍？（2倍）",
+      "id": "example_physics-s094_01"
+    },
+    {
+      "question": "LC 振荡中，某时刻电容器极板电荷量最大。此时电路中的电流、线圈磁场能、电容器电场能分别处于什么情况？",
+      "answer": "电流为零，线圈磁场能为零，电容器电场能最大。",
+      "steps": [
+        "电荷量最大说明电容器电压最大，电场能最大。",
+        "该瞬间电流为零，电荷没有定向流动。",
+        "磁场能与电流大小有关，电流为零则磁场能为零。"
+      ],
+      "check": "理想振荡中总能量守恒：电场能最大时磁场能最小（为零），两者之和保持不变。",
+      "variants": "若某时刻电流最大，电容器的电场能和线圈的磁场能分别如何？（电场能为零，磁场能最大）",
+      "id": "example_physics-s094_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "illustration",
+    "formula",
+    "motion-graph",
+    "labeled"
+  ],
+  "source": "自写讲义；依据“电磁振荡与电磁波”课标条目、人教版《物理》选择性必修第二册目录“电磁振荡与电磁波”",
+  "id": "physics-s094",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "电磁振荡与电磁波",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：LC 回路中，电场能与磁场能交替转化，理想情况下总能量守恒。",
+    "能在题目情境中运用：电容器电压最大时电流为零；电流最大时电容器电压为零。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "LC 振荡回路中 L=4.0 mH，C=25 μF，忽略电阻和电磁辐射。求振荡周期（π 取 3.14，结果保留两位有效数字）。",
+    "response_levels": {
+      "gap": "出现典型错误：电容器放电完毕时，电流也变为零。（原因：误以为电荷为零则电流为零，把电荷量与电流大小直接等同。）",
+      "partial": "能复述部分结论（如：LC 回路中，电场能与磁场能交替转化，理想情况下总能量守恒。），但步骤不完整或缺少依据与检查。",
+      "full": "2.0×10^-3 s；并能说明依据：换算：L=4.0 mH=4.0×10^-3 H，C=25 μF=25×10^-6 F。；检查：H·F=(V·s/A)·(A·s/V)=s^2，开方后单位为 s；代入数值 2×3.14×3.16×10^-4≈1.98×10^-3 s，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s094_01",
+        "pattern": "电容器放电完毕时，电流也变为零。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电容器放电完毕时，电流也变为零。",
+        "next_move": "放电完毕时电荷为零但电流最大，磁场能最大，电场能为零。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s094_02",
+        "pattern": "振荡周期随电容器带电量增大而增大。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：振荡周期随电容器带电量增大而增大。",
+        "next_move": "理想 LC 振荡周期只由 L、C 决定，与初始电荷量无关。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s094_03",
+        "pattern": "阻尼振荡中周期逐渐变短。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：阻尼振荡中周期逐渐变短。",
+        "next_move": "阻尼主要使振幅衰减，弱阻尼时周期近似不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:4.1",
+      "page": 75,
+      "quote": "在整个过程中，电路中的电流i（图4.1-2乙）、电容器极板上的电荷量q（图4.1-2丙）、电容器里的电场强度E、线圈里的磁感应强度B，都在周期性地变化着。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.33
+    }
+  ]
+}

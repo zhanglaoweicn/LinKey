@@ -1,0 +1,197 @@
+{
+  "title": "线段的比较：度量与叠合判长短",
+  "definition": "比较两条线段的长短，可统一单位量出长度后比数值，也可让一端重合、沿同一方向叠放看另一端落点；线段的和差与中点关系也由此建立。",
+  "key_points": [
+    "度量法：用同一长度单位量出两条线段长度，数值大的较长；单位不同先换算。",
+    "叠合法：一端重合、沿同一方向叠放，另一端在外侧者较长，重合则相等。",
+    "点M在线段AB上且AM=MB，则M为AB中点，AM=MB=AB/2。",
+    "点C在线段AB上时，AC+CB=AB；线段长度可做和差。",
+    "两点之间线段最短；两点距离是连接两点的线段长度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确比较对象",
+      "detail": "先看清两条线段的端点与位置关系，能直接判断时先估一估；不能确定时，再选度量法或叠合法。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp09_01"
+    },
+    {
+      "step": "度量法比较",
+      "detail": "用同一长度单位分别量出两条线段的长度，写成带单位的数，再比较数值大小；单位不同要先换算。",
+      "visual": "table",
+      "id": "step_math-j3-c06-kp09_02"
+    },
+    {
+      "step": "叠合法比较",
+      "detail": "把一条线段的一端与另一条线段的一端重合，并沿同一方向叠放，看另一端落在内部、重合还是外部。",
+      "visual": "labeled",
+      "id": "step_math-j3-c06-kp09_03"
+    },
+    {
+      "step": "线段和差关系",
+      "detail": "当点C在线段AB上时，AC+CB=AB，AC=AB-CB；列式前先判断点的位置，再代入长度。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp09_04"
+    },
+    {
+      "step": "中点与倍分关系",
+      "detail": "若M在线段AB上且AM=MB，则M是AB中点，AM=MB=AB/2，AB=2AM；求长度先找相等的两段。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp09_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到3 cm和25 mm，就认为25 mm的线段更长。",
+      "why": "长度单位不同，数值不能直接比较大小。",
+      "fix": "先统一单位，如25 mm=2.5 cm，再比较数值。",
+      "id": "mistake_math-j3-c06-kp09_01"
+    },
+    {
+      "wrong": "叠合时只让一个端点重合，不看另一端落在哪里，就凭图形斜不斜判断长短。",
+      "why": "叠合比较必须沿同一方向放好，并用另一端落点判定。",
+      "fix": "端点重合后把两条线段放在同一射线上，再观察另一端位置。",
+      "id": "mistake_math-j3-c06-kp09_02"
+    },
+    {
+      "wrong": "已知AM=MB，就断言M是AB的中点。",
+      "why": "忽略了M可能不在线段AB上。",
+      "fix": "先确认M在线段AB上，且AM=MB，才能判定中点。",
+      "id": "mistake_math-j3-c06-kp09_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清题目给的是长度数据、叠放位置，还是中点与和差关系，不同信息用不同方法。",
+    "有刻度就统一单位后算长度；有叠合图就找重合端点和另一端点落点；有中点就抓相等的两段。",
+    "把图形关系翻译成和差式或倍分式，先写清点在线段上的位置，再代入已知长度。"
+  ],
+  "example_problems": [
+    {
+      "question": "点C在线段AB上，AB=9 cm，AC=4 cm，M是BC的中点，求AM的长。",
+      "answer": "6.5 cm",
+      "steps": [
+        "因为C在线段AB上，所以BC=AB-AC=9-4=5 cm。",
+        "M是BC中点，所以CM=MB=BC/2=5/2=2.5 cm。",
+        "AM=AC+CM=4+2.5=6.5 cm。"
+      ],
+      "check": "AM+MB=6.5+2.5=9 cm=AB，且各长度单位均为cm，结果合理。",
+      "variants": [
+        "点C在线段AB上，AB=10 cm，AC=3 cm，M是BC中点，求AM（6.5 cm）",
+        "点C在线段AB上，AB=9 cm，AC=4 cm，M是BC中点，求MB（2.5 cm）"
+      ],
+      "id": "example_math-j3-c06-kp09_01"
+    },
+    {
+      "question": "用刻度尺量得线段a=8.4 cm，线段b=84 mm。哪条线段较长？",
+      "answer": "两条线段一样长。",
+      "steps": [
+        "统一长度单位：84 mm=8.4 cm。",
+        "比较数值：a=8.4 cm，b=8.4 cm，数值相等。",
+        "所以两条线段长度相等，不能说8.4比84小。"
+      ],
+      "check": "8.4 cm=84 mm，单位换算正确，比较结论一致。",
+      "variants": [
+        "a=7.5 cm，b=73 mm，哪条长（a长，长0.2 cm）",
+        "a=6.2 cm，b=62 mm，哪条长（一样长）"
+      ],
+      "id": "example_math-j3-c06-kp09_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）图形的性质、人教版数学七年级上册第四章几何图形初步",
+  "id": "math-j3-c06-kp09",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "几何图形初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:51",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：度量法：用同一长度单位量出两条线段长度，数值大的较长；单位不同先换算。",
+    "能在题目情境中运用：叠合法：一端重合、沿同一方向叠放，另一端在外侧者较长，重合则相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "点C在线段AB上，AB=9 cm，AC=4 cm，M是BC的中点，求AM的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到3 cm和25 mm，就认为25 mm的线段更长。（原因：长度单位不同，数值不能直接比较大小。）",
+      "partial": "能复述部分结论（如：度量法：用同一长度单位量出两条线段长度，数值大的较长；单位不同先换算。），但步骤不完整或缺少依据与检查。",
+      "full": "6.5 cm；并能说明依据：因为C在线段AB上，所以BC=AB-AC=9-4=5 cm。；检查：AM+MB=6.5+2.5=9 cm=AB，且各长度单位均为cm，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c06-kp09_01",
+        "pattern": "看到3 cm和25 mm，就认为25 mm的线段更长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到3 cm和25 mm，就认为25 mm的线段更长。",
+        "next_move": "先统一单位，如25 mm=2.5 cm，再比较数值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp09_02",
+        "pattern": "叠合时只让一个端点重合，不看另一端落在哪里，就凭图形斜不斜判断长短。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：叠合时只让一个端点重合，不看另一端落在哪里，就凭图形斜不斜判断长短。",
+        "next_move": "端点重合后把两条线段放在同一射线上，再观察另一端位置。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp09_03",
+        "pattern": "已知AM=MB，就断言M是AB的中点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知AM=MB，就断言M是AB的中点。",
+        "next_move": "先确认M在线段AB上，且AM=MB，才能判定中点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.2",
+      "page": 132,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第四章 几何图形初步",
+      "section_title": "４．２直线、射线、线段",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.478,
+      "review": "mapped"
+    }
+  ]
+}

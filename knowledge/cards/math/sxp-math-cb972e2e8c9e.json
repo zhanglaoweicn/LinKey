@@ -1,0 +1,249 @@
+{
+  "title": "指数与对数的互逆关系：用同底转换打通两种表达",
+  "definition": "当a>0且a≠1、N>0时，a^x=N与x=log_a N描述同一关系：已知底数和指数求幂值，或已知底数和幂值反查指数。",
+  "key_points": [
+    "先查条件：底数a>0且a≠1，真数N>0。",
+    "核心模板：a^x=N ⇔ x=log_a N，底数不能乱换。",
+    "对数式改指数式时，真数整体成为幂等式右边。",
+    "同底指数函数与对数函数互逆，输入、输出互换。",
+    "验算把x代回指数式，检查是否还原为真数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "出示两问：2^3等于多少？若2^x=8，x是多少？第一问顺着求幂，第二问反查指数，让学生感到需要一种“反查”的记号。",
+      "visual": "flow",
+      "id": "step_sxp-math-cb972e2e8c9e_01"
+    },
+    {
+      "step": "抽象模板",
+      "detail": "规定a>0且a≠1、N>0后，把“a的x次幂得到N”写成a^x=N；把“反查这个x”写成x=log_a N，两种写法等价。",
+      "visual": "formula",
+      "id": "step_sxp-math-cb972e2e8c9e_02"
+    },
+    {
+      "step": "双向翻译",
+      "detail": "训练两组互化：指数式3^4=81改为对数式；对数式log_5 25=2改为指数式。强调底数位置不变，指数与对数值对应。",
+      "visual": "flow",
+      "id": "step_sxp-math-cb972e2e8c9e_03"
+    },
+    {
+      "step": "图像对应",
+      "detail": "在同一直角坐标系看y=2^x与y=log_2 x：点(0,1)对应(1,0)，点(1,2)对应(2,1)，输入和输出成对交换。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cb972e2e8c9e_04"
+    },
+    {
+      "step": "解题流程",
+      "detail": "做题按“查条件—定底数—互化—化简—验算”走。遇到对数方程，先把真数整体放到幂等式右边，再移项、合并、化系数。",
+      "visual": "flow",
+      "id": "step_sxp-math-cb972e2e8c9e_05"
+    },
+    {
+      "step": "边界辨析",
+      "detail": "用数轴标出真数必须大于0，底数不能等于1。说明a^x恒为正，所以log_a 0、log_a负数不能在实数范围内取值。",
+      "visual": "number-line",
+      "id": "step_sxp-math-cb972e2e8c9e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把log_8 2看成2^3=8，所以写成3。",
+      "why": "把底数和真数对调了；log_8 2问的是8的几次方等于2。",
+      "fix": "写成8^x=2，再由8^{1/3}=2，得log_8 2=1/3。",
+      "id": "mistake_sxp-math-cb972e2e8c9e_01"
+    },
+    {
+      "wrong": "解log_2(x-1)=3时，直接写x=2^3=8。",
+      "why": "没有把真数x-1整体代入幂等式，漏掉后面的移项。",
+      "fix": "先写x-1=2^3=8，再移项得x=9，最后回代检查。",
+      "id": "mistake_sxp-math-cb972e2e8c9e_02"
+    },
+    {
+      "wrong": "认为log_3(-9)可以等于2，因为(-3)^2=9。",
+      "why": "对数底数要求为正且不等于1，负底数的指数幂不能按本课对数定义使用。",
+      "fix": "先查底数与真数；真数为-9<0，直接判定无实数对数。",
+      "id": "mistake_sxp-math-cb972e2e8c9e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目是在求幂值、求指数，还是求真数。",
+    "方法：把对数式换成同底指数式，或把指数式换成对数式。",
+    "关键步：把真数整体写在幂等式右边，再移项、合并、化系数并验算。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：log_2(3x-5)=4。",
+      "answer": "x=7",
+      "steps": [
+        "检查条件：底数2>0且2≠1；真数3x-5>0，解得x>5/3。",
+        "由互逆关系，log_2(3x-5)=4 等价于 3x-5=2^4。",
+        "计算2^4=16，得到3x-5=16。",
+        "移项：3x=16+5=21。",
+        "化系数：x=21/3=7。"
+      ],
+      "check": "代回：3×7-5=16>0，log_2 16=4，与原方程一致。",
+      "variants": [
+        "求x：log_4(2x+1)=2（答案：x=7.5）",
+        "求x：log_5(2x-3)=2（答案：x=14）"
+      ],
+      "id": "example_sxp-math-cb972e2e8c9e_01"
+    },
+    {
+      "question": "把指数式写成对数式并求x：4^x=64。",
+      "answer": "x=3",
+      "steps": [
+        "检查条件：底数4>0且4≠1，幂值64>0。",
+        "由互逆关系，4^x=64 等价于 x=log_4 64。",
+        "把64写成4^3，即64=4^3。",
+        "代入得x=log_4(4^3)=3。"
+      ],
+      "check": "回代：4^3=64；底数和真数位置没有颠倒。",
+      "variants": [
+        "把3^x=81写成对数式并求x（答案：log_3 81=4，x=4）",
+        "把10^x=0.01写成对数式并求x（答案：log_10 0.01=-2，x=-2）"
+      ],
+      "id": "example_sxp-math-cb972e2e8c9e_02"
+    },
+    {
+      "question": "求值：log_8 2，并说明它与log_2 8的关系。",
+      "answer": "log_8 2=1/3；log_2 8=3，交换底数与真数后结果改变。",
+      "steps": [
+        "设log_8 2=t，转换为8^t=2。",
+        "因为8=2^3，所以(2^3)^t=2^1，即2^{3t}=2^1。",
+        "同底幂相等且底数2>0、2≠1，得3t=1。",
+        "化系数：t=1/3。",
+        "另外log_2 8=3，因为2^3=8。"
+      ],
+      "check": "回代：8^{1/3}=2，2^3=8；两次底数位置不同，结果分别核对。",
+      "variants": [
+        "求log_9 3（答案：1/2）",
+        "求log_{1/2} 4（答案：-2）"
+      ],
+      "id": "example_sxp-math-cb972e2e8c9e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据指数函数与对数函数、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数·4.3 对数与4.4 对数函数",
+  "id": "sxp-math-cb972e2e8c9e",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:31:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.2",
+        "section_title": "4.3 对数",
+        "pages": [
+          129,
+          136
+        ],
+        "score": 3.658,
+        "quote": "根据对数的定义，可以得到对数与指数间的关系：当 $a > 0, a \\neq 1$ 时，$a^x = N \\Leftrightarrow x = \\log_a N$.由指数与对数的这个关系，可以得到关于对数的如下结论：负数和 0 没有对数；（p.129）$$所以$$M N = a ^ {m + n}.$$根据对数与指数间的关系可得$$\\log_ {a} M = m, \\log_ {a} N = n,$$$$\\log_ {a} (M N) = m + n.$$这样，就得到了对数的一个运算性质：（p.131）从对数发明…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 3.143,
+        "quote": "因此，指数函数 $y = \\left(\\frac{1}{2}\\right)^{\\frac{x}{5730}}$，$x \\in [0, +\\infty)$与对数函数 $y = \\log_{5730\\frac{x}{\\sqrt{\\frac{1}{2}}}} x$，$x \\in (0, 1]$互为反函数，它们的定义域与值域正好互换。（p.141）探究对于指数函数  $ y=2^{x} $ ，你能利用指数与对数间的关系，得到与之对应的对数函数吗？它们的定义域、值域之间有什么关系？它们也互为反函数吗？一般地，指数函数  $…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先查条件：底数a>0且a≠1，真数N>0。",
+    "能在题目情境中运用：核心模板：a^x=N ⇔ x=log_a N，底数不能乱换。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：log_3(2x+1)=2。",
+    "response_levels": {
+      "gap": "出现典型错误：把log_8 2看成2^3=8，所以写成3。（原因：把底数和真数对调了；log_8 2问的是8的几次方等于2。）",
+      "partial": "能复述部分结论（如：先查条件：底数a>0且a≠1，真数N>0。），但步骤不完整或缺少依据与检查。",
+      "full": "x=4；并能说明依据：检查条件：底数3>0且3≠1；真数2x+1>0，解得x>-1/2。；检查：代回：2×4+1=9>0，log_3 9=2，与原方程一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cb972e2e8c9e_01",
+        "pattern": "把log_8 2看成2^3=8，所以写成3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把log_8 2看成2^3=8，所以写成3。",
+        "next_move": "写成8^x=2，再由8^{1/3}=2，得log_8 2=1/3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cb972e2e8c9e_02",
+        "pattern": "解log_2(x-1)=3时，直接写x=2^3=8。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：解log_2(x-1)=3时，直接写x=2^3=8。",
+        "next_move": "先写x-1=2^3=8，再移项得x=9，最后回代检查。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cb972e2e8c9e_03",
+        "pattern": "认为log_3(-9)可以等于2，因为(-3)^2=9。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为log_3(-9)可以等于2，因为(-3)^2=9。",
+        "next_move": "先查底数与真数；真数为-9<0，直接判定无实数对数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.2",
+      "page": 129,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.3 对数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.658,
+      "review": "mapped"
+    }
+  ]
+}

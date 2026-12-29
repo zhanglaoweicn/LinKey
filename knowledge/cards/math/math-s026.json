@@ -1,0 +1,210 @@
+{
+  "title": "平面向量基本定理及坐标表示：选基底，化坐标，算向量",
+  "definition": "若e1、e2不共线，则平面内任一向量a可唯一写成a=xe1+ye2；取正交基底后，向量坐标等于终点减起点，加减数乘按分量运算。",
+  "key_points": [
+    "不共线的两个向量可作基底，任一平面向量用它们表示时系数唯一。",
+    "向量坐标是相对基底而言的，a=(x,y)表示a=xi+yj。",
+    "已知A(x1,y1)、B(x2,y2)，则AB=(x2-x1,y2-y1)。",
+    "向量加减、数乘的坐标运算逐分量进行，数乘时每个分量都乘同一个数。",
+    "a=(x1,y1)与b=(x2,y2)共线当且仅当x1y2-x2y1=0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "在方格纸上画出两个不共线向量e1、e2，再任取一个向量a；引导学生用e1、e2的“斜向步数”去凑出a，体会基底的作用。",
+      "visual": "geometry-2d",
+      "id": "step_math-s026_01"
+    },
+    {
+      "step": "归纳定理",
+      "detail": "归纳基本定理：只要e1、e2不共线，任一平面向量a都能写成xe1+ye2，而且这组系数x、y唯一；共线时不能作基底。",
+      "visual": "formula",
+      "id": "step_math-s026_02"
+    },
+    {
+      "step": "建立坐标",
+      "detail": "取互相垂直的单位向量i、j作正交基底，把a=xi+yj记作坐标(x,y)；强调坐标是相对基底而言。",
+      "visual": "grid",
+      "id": "step_math-s026_03"
+    },
+    {
+      "step": "点与向量",
+      "detail": "建立点与向量的联系：若A(x1,y1)、B(x2,y2)，则AB=(x2-x1,y2-y1)，即终点减起点。",
+      "visual": "plot",
+      "id": "step_math-s026_04"
+    },
+    {
+      "step": "运算规则",
+      "detail": "把坐标运算规则列成表：加减法逐分量算，数乘把每个分量乘同一个数。",
+      "visual": "table",
+      "id": "step_math-s026_05"
+    },
+    {
+      "step": "示范运算",
+      "detail": "示范：a=(2,-1)、b=(1,3)，则2a-3b=(4,-2)-(3,9)=(1,-11)，用分量运算并核对。",
+      "visual": "formula",
+      "id": "step_math-s026_06"
+    },
+    {
+      "step": "共线判定",
+      "detail": "用坐标判共线：a=(x1,y1)、b=(x2,y2)共线当且仅当x1y2-x2y1=0；结合图形解释“方向相同或相反”。",
+      "visual": "plot",
+      "id": "step_math-s026_07"
+    },
+    {
+      "step": "方法总结",
+      "detail": "总结解题链：选不共线基底→写系数或算坐标→按规则运算→用共线条件检验。",
+      "visual": "flow",
+      "id": "step_math-s026_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把点A(1,2)直接写成向量AB=(1,2)，忽略起点。",
+      "why": "点的坐标表示位置，向量坐标要由终点减起点得到。",
+      "fix": "求AB时统一用B的坐标减A的坐标。",
+      "id": "mistake_math-s026_01"
+    },
+    {
+      "wrong": "已知A(1,2)、B(4,6)，写成AB=A-B=(-3,-4)。",
+      "why": "方向弄反了，AB是从A指向B的向量。",
+      "fix": "终点B减起点A，得AB=(3,4)。",
+      "id": "mistake_math-s026_02"
+    },
+    {
+      "wrong": "取e1=(1,2)、e2=(2,4)作基底。",
+      "why": "两向量共线，不能张成整个平面，表示也不唯一。",
+      "fix": "先验x1y2-x2y1≠0，确认不共线后再作基底。",
+      "id": "mistake_math-s026_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先问两个参考向量是否不共线，能不能作为基底。",
+    "方法：把目标向量写成xe1+ye2，或统一用终点减起点求坐标。",
+    "关键步：算完逐分量核对，判共线时检查x1y2-x2y1是否为零。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知e1、e2不共线，a=3e1-2e2，b=-e1+4e2。求2a-3b的基底表示。",
+      "answer": "9e1-16e2",
+      "steps": [
+        "2a=2(3e1-2e2)=6e1-4e2；",
+        "3b=3(-e1+4e2)=-3e1+12e2；",
+        "2a-3b=(6e1-4e2)-(-3e1+12e2)=6e1-4e2+3e1-12e2=9e1-16e2。"
+      ],
+      "check": "代回原式：2(3e1-2e2)-3(-e1+4e2)=6e1-4e2+3e1-12e2=9e1-16e2，与答案一致。",
+      "variants": [
+        "变式：求3a+2b（答案：7e1+2e2）"
+      ],
+      "id": "example_math-s026_01"
+    },
+    {
+      "question": "已知A(-1,2)、B(3,5)、C(2,-1)，求2AB-AC的坐标。",
+      "answer": "(5,9)",
+      "steps": [
+        "AB=B-A=(3-(-1),5-2)=(4,3)；",
+        "AC=C-A=(2-(-1),-1-2)=(3,-3)；",
+        "2AB=(8,6)，所以2AB-AC=(8,6)-(3,-3)=(5,9)。"
+      ],
+      "check": "用A、B、C直接核对：2AB-AC=2(B-A)-(C-A)=2B-A-C=(6,10)-(-1,2)-(2,-1)=(5,9)。",
+      "variants": [
+        "变式：求AB+BC（答案：(3,-3)）"
+      ],
+      "id": "example_math-s026_02"
+    },
+    {
+      "question": "判断A(1,1)、B(3,4)、C(5,7)三点是否共线，并说明理由。",
+      "answer": "共线",
+      "steps": [
+        "AB=B-A=(2,3)；",
+        "AC=C-A=(4,6)；",
+        "计算2×6-3×4=12-12=0，故两向量共线；又都过点A，所以A、B、C共线。"
+      ],
+      "check": "也可看AC=(4,6)=2(2,3)=2AB，说明A、B、C在同一直线上。",
+      "variants": [
+        "变式：若D(7,10)，判断A、B、D是否共线（答案：共线）"
+      ],
+      "id": "example_math-s026_03"
+    }
+  ],
+  "visual_needs": [
+    "grid",
+    "plot",
+    "geometry-2d",
+    "formula",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据平面向量基本定理与坐标表示课标条目、高中数学必修第二册目录（平面向量及其应用）",
+  "id": "math-s026",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "平面向量及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：不共线的两个向量可作基底，任一平面向量用它们表示时系数唯一。",
+    "能在题目情境中运用：向量坐标是相对基底而言的，a=(x,y)表示a=xi+yj。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知e1、e2不共线，a=3e1-2e2，b=-e1+4e2。求2a-3b的基底表示。",
+    "response_levels": {
+      "gap": "出现典型错误：把点A(1,2)直接写成向量AB=(1,2)，忽略起点。（原因：点的坐标表示位置，向量坐标要由终点减起点得到。）",
+      "partial": "能复述部分结论（如：不共线的两个向量可作基底，任一平面向量用它们表示时系数唯一。），但步骤不完整或缺少依据与检查。",
+      "full": "9e1-16e2；并能说明依据：2a=2(3e1-2e2)=6e1-4e2；；检查：代回原式：2(3e1-2e2)-3(-e1+4e2)=6e1-4e2+3e1-12e2=9e1-16e2，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s026_01",
+        "pattern": "把点A(1,2)直接写成向量AB=(1,2)，忽略起点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把点A(1,2)直接写成向量AB=(1,2)，忽略起点。",
+        "next_move": "求AB时统一用B的坐标减A的坐标。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s026_02",
+        "pattern": "已知A(1,2)、B(4,6)，写成AB=A-B=(-3,-4)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知A(1,2)、B(4,6)，写成AB=A-B=(-3,-4)。",
+        "next_move": "终点B减起点A，得AB=(3,4)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s026_03",
+        "pattern": "取e1=(1,2)、e2=(2,4)作基底。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：取e1=(1,2)、e2=(2,4)作基底。",
+        "next_move": "先验x1y2-x2y1≠0，确认不共线后再作基底。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

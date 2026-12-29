@@ -1,0 +1,173 @@
+{
+  "title": "利用折叠对称与直角三角形证明60°角：折痕等距到角度判定",
+  "definition": "把折叠看成关于折痕的轴对称，先由对应点等距得到相等线段，再把等长关系放进直角三角形，用半斜边对应30°和余角关系推出60°。",
+  "key_points": [
+    "折叠就是轴对称：重合点关于折痕对称，折痕垂直平分对应点连线。",
+    "先把折后重合的线段标等，避免被图形画得是否标准干扰。",
+    "在直角三角形中，斜边一半对应的直角边所对锐角是30°。",
+    "目标角常是另一锐角、补角或等腰三角形底角的和。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：读图定位",
+      "detail": "读图定位：折后A到B，折痕交AC于D；D在折痕上，先锁定D是寻找等长关系的位置。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a67c0b657dd8_01"
+    },
+    {
+      "step": "第2步：把折叠写成等式",
+      "detail": "折痕转化：折痕上的点到一对重合点距离相等，所以DA=DB；这一步把“折过去”写成可用证明的等式。",
+      "visual": "flow",
+      "id": "step_sxp-math-a67c0b657dd8_02"
+    },
+    {
+      "step": "第3步：找直角三角形",
+      "detail": "看直角三角形DCB：条件CD:DB=1:2，说明直角边CD恰是斜边DB的一半，下一步找它所对锐角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a67c0b657dd8_03"
+    },
+    {
+      "step": "第4步：用半斜边判定锐角",
+      "detail": "锐角判定：直角三角形中，等于斜边一半的直角边所对锐角为30°，于是△DCB中∠DBC=30°。",
+      "visual": "formula",
+      "id": "step_sxp-math-a67c0b657dd8_04"
+    },
+    {
+      "step": "第5步：处理补角和等腰",
+      "detail": "补角与等腰：∠CDB=60°，A、D、C共线，所以∠ADB=120°；又DA=DB，得∠ABD=30°。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-a67c0b657dd8_05"
+    },
+    {
+      "step": "第6步：合成目标角并规范书写",
+      "detail": "合并结论：BD在∠ABC内部，∠ABC=∠ABD+∠DBC=30°+30°=60°；按“折痕等距—直角三角形—角度判定”书写。",
+      "visual": "flow",
+      "id": "step_sxp-math-a67c0b657dd8_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "图上看起来像60°，所以直接写∠ABC=60°。",
+      "why": "折纸示意图可能不按比例，视觉估计不能替代证明。",
+      "fix": "先从折叠写出相等线段，再进入直角三角形找角和边的关系。",
+      "id": "mistake_sxp-math-a67c0b657dd8_01"
+    },
+    {
+      "wrong": "折叠后A与B重合，所以折痕就是AB。",
+      "why": "AB连接的是原位置与像点，折痕应是AB的垂直平分线。",
+      "fix": "记住：对应点连线被折痕垂直平分，折痕上的点到两点距离相等。",
+      "id": "mistake_sxp-math-a67c0b657dd8_02"
+    },
+    {
+      "wrong": "DB是斜边且DB=2CD，所以∠DBC=60°。",
+      "why": "等于斜边一半的直角边所对的是30°角，不是60°角。",
+      "fix": "先标出CD所对的角为30°，再用余角、补角或等腰关系推目标角。",
+      "id": "mistake_sxp-math-a67c0b657dd8_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着求目标角，找出折后重合的一对点和折痕上的点。",
+    "方法：把折痕上的点到重合点的距离写成相等线段，再选含直角的三角形。",
+    "关键步：确认哪条直角边等于斜边一半，判断它所对锐角；若目标角是余角，再做互补换算。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：直角三角形纸片ABC中，∠C=90°。把点A沿某条折痕折到点B，折痕交边AC于D，且CD:DB=1:2。求∠ABC。",
+      "answer": "∠ABC=60°",
+      "steps": [
+        "设CD=x，则由CD:DB=1:2得DB=2x。",
+        "D在折痕上，折叠把A与B重合，所以DA=DB=2x。",
+        "在直角三角形DCB中，∠C=90°，DB为斜边，且CD=DB/2；半斜边所对锐角为30°，故∠DBC=30°。",
+        "直角三角形DCB的另一锐角∠CDB=90°-30°=60°。A、D、C共线，所以∠ADB=180°-60°=120°。",
+        "△ADB中DA=DB，底角相等，故∠ABD=(180°-120°)÷2=30°。",
+        "射线BD在∠ABC内部，所以∠ABC=∠ABD+∠DBC=30°+30°=60°。"
+      ],
+      "check": "验算：取CD=1，则DB=DA=2；直角三角形DCB中BC²=2²-1²=3，∠DBC=30°；△ADB顶角120°、底角各30°，合并得60°，条件与结论一致。",
+      "variants": [
+        "变式1：同图中若把问题改为求∠BAC，答案是多少？（答案：30°）",
+        "变式2：直角三角形ABC中∠C=90°，把点B折到点A，折痕交BC于E，且CE:EA=1:2，求∠BAC。（答案：60°）"
+      ],
+      "id": "example_sxp-math-a67c0b657dd8_01"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "flow",
+    "formula",
+    "angle",
+    "labeled"
+  ],
+  "source": "自写讲义；依据<轴对称及应用、直角三角形与勾股定理>、<八年级下册数学目录相关章节：勾股定理、综合与实践>",
+  "id": "sxp-math-a67c0b657dd8",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "综合与实践 · 折纸与数学",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:23:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：折叠就是轴对称：重合点关于折痕对称，折痕垂直平分对应点连线。",
+    "能在题目情境中运用：先把折后重合的线段标等，避免被图形画得是否标准干扰。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：直角三角形纸片ABC中，∠C=90°。把点A沿某条折痕折到点B，折痕交边AC于D，且CD:DB=1:2。求∠ABC。",
+    "response_levels": {
+      "gap": "出现典型错误：图上看起来像60°，所以直接写∠ABC=60°。（原因：折纸示意图可能不按比例，视觉估计不能替代证明。）",
+      "partial": "能复述部分结论（如：折叠就是轴对称：重合点关于折痕对称，折痕垂直平分对应点连线。），但步骤不完整或缺少依据与检查。",
+      "full": "∠ABC=60°；并能说明依据：设CD=x，则由CD:DB=1:2得DB=2x。；检查：验算：取CD=1，则DB=DA=2；直角三角形DCB中BC²=2²-1²=3，∠DBC=30°；△ADB顶角120°、底角各30°，合并得60°，条件与结论一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a67c0b657dd8_01",
+        "pattern": "图上看起来像60°，所以直接写∠ABC=60°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：图上看起来像60°，所以直接写∠ABC=60°。",
+        "next_move": "先从折叠写出相等线段，再进入直角三角形找角和边的关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a67c0b657dd8_02",
+        "pattern": "折叠后A与B重合，所以折痕就是AB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：折叠后A与B重合，所以折痕就是AB。",
+        "next_move": "记住：对应点连线被折痕垂直平分，折痕上的点到两点距离相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a67c0b657dd8_03",
+        "pattern": "DB是斜边且DB=2CD，所以∠DBC=60°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：DB是斜边且DB=2CD，所以∠DBC=60°。",
+        "next_move": "先标出CD所对的角为30°，再用余角、补角或等腰关系推目标角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

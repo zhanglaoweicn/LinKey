@@ -1,0 +1,173 @@
+{
+  "title": "异面直线角的平行转化：找平行线，化空间为平面",
+  "definition": "异面直线所成角，是把两条异面直线分别平移成过同一点的相交直线后，用这两条相交直线形成的锐角或直角表示原来两直线的夹角大小。",
+  "key_points": [
+    "核心动作：找平行线，把异面角搬成相交线夹角。",
+    "平移只改位置，不改方向，所以角的大小不变。",
+    "正方体、长方体中优先用平行四边形或对应面对角线。",
+    "所求角取锐角或直角；出现钝角时改取补角。",
+    "把角放进三角形，再用边长关系或余弦定理计算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别异面关系",
+      "detail": "先判断两线是否既不相交也不平行；若是异面线，就不能直接在原图上量角，要准备搬到同一平面内。",
+      "visual": "flow",
+      "id": "step_sxp-math-9ec3abfeb96f_01"
+    },
+    {
+      "step": "寻找平行替代线",
+      "detail": "在正方体或棱柱中，优先找平行四边形、对应棱、对应面的同向对角线，作为平移候选线。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-9ec3abfeb96f_02"
+    },
+    {
+      "step": "完成平行转化",
+      "detail": "让候选线与另一条异面线相交，得到两条相交直线；用平行关系说明方向不变，角的大小也就保持不变。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-9ec3abfeb96f_03"
+    },
+    {
+      "step": "构造可算三角形",
+      "detail": "连接相关顶点，把转化后的角放进一个三角形。能用等边、等腰或勾股时，先走最简边长路线。",
+      "visual": "labeled",
+      "id": "step_sxp-math-9ec3abfeb96f_04"
+    },
+    {
+      "step": "计算平面角",
+      "detail": "按边长关系求相交线夹角；若用余弦定理，先明确三边长度，再代入公式化简，避免跳步。",
+      "visual": "formula",
+      "id": "step_sxp-math-9ec3abfeb96f_05"
+    },
+    {
+      "step": "检查角的范围",
+      "detail": "最后检查角的范围：异面直线所成角取锐角或直角；若三角形内角是钝角，就取它的补角。",
+      "visual": "flow",
+      "id": "step_sxp-math-9ec3abfeb96f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两条异面直线直接延长到相交后再量角。",
+      "why": "异面直线不在同一平面内，延长后也未必能相交，原来的空间位置不会被改变。",
+      "fix": "先找一条与其中一条直线平行的线，让它与另一条相交，再在平面内研究角。",
+      "id": "mistake_sxp-math-9ec3abfeb96f_01"
+    },
+    {
+      "wrong": "转化后算出钝角，就直接把钝角写成异面直线所成角。",
+      "why": "异面直线所成角只取锐角或直角，钝角不符合取值要求。",
+      "fix": "若相交线形成钝角，用180°减去它，取补角作为答案。",
+      "id": "mistake_sxp-math-9ec3abfeb96f_02"
+    },
+    {
+      "wrong": "凭图形看起来平行，就把某条线当作平行替代线。",
+      "why": "立体图有视觉误差，看起来平行不能作为理由。",
+      "fix": "用平行四边形、对应棱平行或对应面对角线说明理由后再转化。",
+      "id": "mistake_sxp-math-9ec3abfeb96f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住两条异面直线，想能不能找一条与其中一条平行的线，让它们相交。",
+    "方法：利用正方体中的平行四边形或对应面的平行对角线，把空间角搬进同一个截面三角形。",
+    "关键步：连接能把两条转化线放进同一个三角形的点，比较三边关系，再判断所求角是否取锐角或直角。"
+  ],
+  "example_problems": [
+    {
+      "question": "在正方体 ABCD-A1B1C1D1 中，棱长为2，求异面直线 A1B 与 AD1 所成角。",
+      "answer": "60°",
+      "steps": [
+        "四边形 A1BCD1 中，A1D1∥BC 且 A1D1=BC，所以它是平行四边形，故 A1B∥D1C。",
+        "因为 A1B∥D1C，所以 A1B 与 AD1 所成角转化为相交直线 D1C 与 AD1 所成锐角，先看∠AD1C。",
+        "AD1 是正方形 AA1D1D 的对角线，AD1=√(2²+2²)=2√2；D1C 是正方形 DCC1D1 的对角线，D1C=2√2；AC 是正方形 ABCD 的对角线，AC=2√2。",
+        "于是△AD1C 三边都为2√2，是等边三角形，所以∠AD1C=60°。",
+        "60°属于锐角范围，因此异面直线 A1B 与 AD1 所成角为60°。"
+      ],
+      "check": "角度核对：60°在0°到90°之间；边长核对：三条线段都是边长2的正方形对角线，数值同为2√2；平行核对：A1B∥D1C，方向未变。",
+      "variants": [
+        "棱长改为3，其余条件不变，求 A1B 与 AD1 所成角。（60°）",
+        "仍取棱长为2，求 B1C 与 AD1 所成角。（90°）"
+      ],
+      "id": "example_sxp-math-9ec3abfeb96f_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "angle",
+    "labeled"
+  ],
+  "source": "自写讲义；依据空间点线面位置关系、必修第二册立体几何初步目录",
+  "id": "sxp-math-9ec3abfeb96f",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:44:39",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心动作：找平行线，把异面角搬成相交线夹角。",
+    "能在题目情境中运用：平移只改位置，不改方向，所以角的大小不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在正方体 ABCD-A1B1C1D1 中，棱长为2，求异面直线 A1B 与 AD1 所成角。",
+    "response_levels": {
+      "gap": "出现典型错误：把两条异面直线直接延长到相交后再量角。（原因：异面直线不在同一平面内，延长后也未必能相交，原来的空间位置不会被改变。）",
+      "partial": "能复述部分结论（如：核心动作：找平行线，把异面角搬成相交线夹角。），但步骤不完整或缺少依据与检查。",
+      "full": "60°；并能说明依据：四边形 A1BCD1 中，A1D1∥BC 且 A1D1=BC，所以它是平行四边形，故 A1B∥D1C。；检查：角度核对：60°在0°到90°之间；边长核对：三条线段都是边长2的正方形对角线，数值同为2√2；平行核对：A1B∥D1C，方向未变。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9ec3abfeb96f_01",
+        "pattern": "把两条异面直线直接延长到相交后再量角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两条异面直线直接延长到相交后再量角。",
+        "next_move": "先找一条与其中一条直线平行的线，让它与另一条相交，再在平面内研究角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9ec3abfeb96f_02",
+        "pattern": "转化后算出钝角，就直接把钝角写成异面直线所成角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：转化后算出钝角，就直接把钝角写成异面直线所成角。",
+        "next_move": "若相交线形成钝角，用180°减去它，取补角作为答案。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9ec3abfeb96f_03",
+        "pattern": "凭图形看起来平行，就把某条线当作平行替代线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：凭图形看起来平行，就把某条线当作平行替代线。",
+        "next_move": "用平行四边形、对应棱平行或对应面对角线说明理由后再转化。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "title": "斜二测直观图的作法：定轴、取长、连线三步成图",
+  "definition": "斜二测直观图是在纸面上用表示水平面的两条斜交轴和一条竖直轴表示空间图形的作图法：保留平行关系，x、z方向等长，y方向减半。",
+  "key_points": [
+    "先在原图找底面两方向和竖直高度。",
+    "画x'水平、z'竖直，y'与x'成45°或135°。",
+    "原图平行关系在直观图中继续保留。",
+    "x、z方向照原长取，y方向只取一半。",
+    "逐点定位后按原棱连接，并整理可见轮廓。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别方向",
+      "detail": "先观察立体图形：哪一组边表示水平底面，哪一条方向离开底面。把底面两条互相垂直的方向记为x、y，把竖直方向记为z。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-3e763624ecbb_01"
+    },
+    {
+      "step": "建立原图坐标",
+      "detail": "在原图选一个顶点作原点O，从它出发沿x、y、z读出各顶点的位置；不规则底面也先求出顶点在x、y方向上的偏移量。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3e763624ecbb_02"
+    },
+    {
+      "step": "画出直观轴",
+      "detail": "换到画图纸：先画x'水平，画z'竖直，再画y'与x'成45°或135°。三角板或量角器保证角度统一。",
+      "visual": "angle",
+      "id": "step_sxp-math-3e763624ecbb_03"
+    },
+    {
+      "step": "逐个搬点",
+      "detail": "逐个把顶点落到直观图中：沿x'方向的距离照原x距离取，沿z'方向照原高度取，沿y'方向只取原y距离的一半。",
+      "visual": "grid",
+      "id": "step_sxp-math-3e763624ecbb_04"
+    },
+    {
+      "step": "连接成体",
+      "detail": "按原图中顶点之间的连接关系连线；原来平行的棱在图中仍画成平行，最后补上遮挡部分的虚线。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-3e763624ecbb_05"
+    },
+    {
+      "step": "回查修正",
+      "detail": "回查三件事：轴角是否统一，x、z向是否等长，y向是否减半；再核对平行关系和顶点对应是否一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-3e763624ecbb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把y'画成与x'垂直，并按原长搬点。",
+      "why": "这是把平面直角坐标图照搬，斜二测中水平面的两轴要斜交，斜向还要压缩。",
+      "fix": "令y'与x'成45°或135°，y方向长度取原来一半。",
+      "id": "mistake_sxp-math-3e763624ecbb_01"
+    },
+    {
+      "wrong": "把正方形底面仍画成正方形。",
+      "why": "斜二测不保持原来的角度和形状，只保持规定的平行与长度规则。",
+      "fix": "先按x'、y'画邻边，通常得到平行四边形。",
+      "id": "mistake_sxp-math-3e763624ecbb_02"
+    },
+    {
+      "wrong": "顶点还没对应好就连线，导致棱交叉混乱。",
+      "why": "直观图靠对应点支撑，点错位会把前后关系画反。",
+      "fix": "先给每个对应点编号，再照原棱一条条连接。",
+      "id": "mistake_sxp-math-3e763624ecbb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找图形的底面、竖直高度和一组便于定位的坐标轴。",
+    "方法：画轴时让底面两轴斜交，竖直方向另立，所有点先按坐标定位。",
+    "关键步：把每个顶点先落到对应轴上，补齐与它相连的边，再整体核对是否变形一致。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编作图题：一个长方体ABCD-EFGH中，底面ABCD在水平面内，AB沿x方向，AD沿y方向，AE为竖直高。AB=4，AD=2，AE=3。按斜二测规则作直观图，并写出三方向应取的长度。",
+      "answer": "直观图中记对应点为A₁、B₁、D₁、E₁等。A₁B₁沿x'取4，A₁D₁沿y'取1，A₁E₁沿z'取3；底面画成邻边4和1、夹角45°的平行四边形，再竖直向上作高3并连接对应顶点。",
+      "steps": [
+        "以A为原点，AB为x轴，AD为y轴，AE为z轴；这三方向分别对应底边和竖高。",
+        "画x'水平、z'竖直、y'与x'成45°，得到直观图的三根参照轴。",
+        "AB平行x轴，所以A₁B₁=AB=4。",
+        "AD平行y轴，所以A₁D₁=1/2×AD=1。",
+        "AE平行z轴，所以A₁E₁=AE=3。",
+        "由A₁、B₁、D₁、E₁平移出其余顶点，按长方体原来的棱连接。"
+      ],
+      "check": "量纲核对：4、2、3同为长度单位；三方向取长为4、1、3，符合x、z不变、y减半。图上底面为平行四边形，对边平行。",
+      "variants": [
+        "底面长5、宽4、高2的长方体按同法作图，x、y、z三方向取长分别为多少？（5，2，2）",
+        "若一条平行y轴的棱原长为6，直观图中该棱应取多长？（3）"
+      ],
+      "id": "example_sxp-math-3e763624ecbb_01"
+    },
+    {
+      "question": "自编作图题：一个直棱柱的底面是边长为6的正三角形ABC，AB沿x方向，顶点C在AB的中垂线上；棱柱的竖直高为4。按斜二测作直观图时，C的对应点C₁沿y'方向应取多少？并说明如何定位C₁。",
+      "answer": "正三角形的高为3√3，所以C₁相对AB沿y'方向取3√3/2；先在中点位置确定横向位置，再沿y'斜向取3√3/2，两个竖直侧棱沿z'取4。",
+      "steps": [
+        "取AB中点为M。因为ABC为正三角形，CM垂直AB，AM=3。",
+        "用勾股定理：CM=√(AC²-AM²)=√(6²-3²)=√27=3√3。",
+        "C在y方向上的偏移量就是CM=3√3，横向位置是AM=3。",
+        "斜二测中y方向减半，所以C₁沿y'方向取(3√3)/2，横向仍从A₁取3到中点位置。",
+        "侧棱沿z'方向照原高取4，再连接对应的底面顶点。"
+      ],
+      "check": "数值核对：6²-3²=36-9=27，√27=3√3，减半得3√3/2；单位仍是长度单位。",
+      "variants": [
+        "正三角形边长为4、柱高为3的直棱柱，C₁沿y'方向取多少？（√3）",
+        "若底面正三角形边长为8，按同法C₁沿y'方向取多少？（2√3）"
+      ],
+      "id": "example_sxp-math-3e763624ecbb_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "angle",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据立体几何初步、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-3e763624ecbb",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.1 基本立体图形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:50:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先在原图找底面两方向和竖直高度。",
+    "能在题目情境中运用：画x'水平、z'竖直，y'与x'成45°或135°。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编作图题：一个长方体ABCD-EFGH中，底面ABCD在水平面内，AB沿x方向，AD沿y方向，AE为竖直高。AB=4，AD=2，AE=3。按斜二测规则作直观图，并写出三方向应取的长度。",
+    "response_levels": {
+      "gap": "出现典型错误：把y'画成与x'垂直，并按原长搬点。（原因：这是把平面直角坐标图照搬，斜二测中水平面的两轴要斜交，斜向还要压缩。）",
+      "partial": "能复述部分结论（如：先在原图找底面两方向和竖直高度。），但步骤不完整或缺少依据与检查。",
+      "full": "直观图中记对应点为A₁、B₁、D₁、E₁等。A₁B₁沿x'取4，A₁D₁沿y'取1，A₁E₁沿z'取3；底面画成邻边4和1、夹角45°的平行四边形，再竖直向上作高3并连接对应顶点。；并能说明依据：以A为原点，AB为x轴，AD为y轴，AE为z轴；这三方向分别对应底边和竖高。；检查：量纲核对：4、2、3同为长度单位；三方向取长为4、1、3，符合x、z不变、y减半。图上底面为平行四边形，对边平行。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3e763624ecbb_01",
+        "pattern": "把y'画成与x'垂直，并按原长搬点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把y'画成与x'垂直，并按原长搬点。",
+        "next_move": "令y'与x'成45°或135°，y方向长度取原来一半。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3e763624ecbb_02",
+        "pattern": "把正方形底面仍画成正方形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把正方形底面仍画成正方形。",
+        "next_move": "先按x'、y'画邻边，通常得到平行四边形。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3e763624ecbb_03",
+        "pattern": "顶点还没对应好就连线，导致棱交叉混乱。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：顶点还没对应好就连线，导致棱交叉混乱。",
+        "next_move": "先给每个对应点编号，再照原棱一条条连接。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

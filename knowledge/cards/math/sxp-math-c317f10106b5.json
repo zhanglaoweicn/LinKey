@@ -1,0 +1,185 @@
+{
+  "title": "有序数线段与单程车票计数：按起点分类，逐点数清",
+  "definition": "把点或车站从左到右排好，固定一个起点只向右数，依次累加可连出的对象；单程票若分方向，每组两站对应两张票。",
+  "key_points": [
+    "先给点或车站排顺序，最好从左到右编号。",
+    "数线段只看两个端点，固定左端点向右连。",
+    "从各起点数出的条数依次少1，逐类相加。",
+    "单程票分出发站和到达站，方向不同要另算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：排好顺序",
+      "detail": "画一条直线，在上面依次标出A、B、C、D、E五个点，也把五个点看成五个车站。先让学生说出相邻点、端点和顺序。",
+      "visual": "number-line",
+      "id": "step_sxp-math-c317f10106b5_01"
+    },
+    {
+      "step": "第2步：定规则",
+      "detail": "规定数线段的规则：一条线段由两个端点确定，AB和BA是同一条。为了不重复，每次只把左边的点当起点，向右连线。",
+      "visual": "flow",
+      "id": "step_sxp-math-c317f10106b5_02"
+    },
+    {
+      "step": "第3步：按起点分类",
+      "detail": "按起点分类：A能连B、C、D、E共4条；B能连C、D、E共3条；C能连2条；D能连1条；E向右没有点。",
+      "visual": "table",
+      "id": "step_sxp-math-c317f10106b5_03"
+    },
+    {
+      "step": "第4步：逐类相加",
+      "detail": "把各类合起来：4+3+2+1=10条。这里不是乱加，而是每个起点只管自己右侧的点，所有线段刚好被数一次。",
+      "visual": "flow",
+      "id": "step_sxp-math-c317f10106b5_04"
+    },
+    {
+      "step": "第5步：迁移到车票",
+      "detail": "迁移到车票：五个站之间先有10组两站。因为从A到B和从B到A方向不同，算两张不同单程票，所以共有10×2=20种。",
+      "visual": "flow",
+      "id": "step_sxp-math-c317f10106b5_05"
+    },
+    {
+      "step": "第6步：换角度核对",
+      "detail": "核对时换角度：每个站都能到达另外4个站，5个站共5×4=20种；与前面结果一致，单位从“条线段”换成“种车票”。",
+      "visual": "table",
+      "id": "step_sxp-math-c317f10106b5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把AB和BA算成两条不同的线段。",
+      "why": "线段只看两个端点，不看先说哪一个端点。",
+      "fix": "先定左端点再向右连，统一数一次。",
+      "id": "mistake_sxp-math-c317f10106b5_01"
+    },
+    {
+      "wrong": "数五个点时从每个点都向右数成5+4+3+2+1。",
+      "why": "最右端点右边没有点，不能形成以它为左端点的线段。",
+      "fix": "写成4+3+2+1+0，再加总。",
+      "id": "mistake_sxp-math-c317f10106b5_02"
+    },
+    {
+      "wrong": "求五个站单程票时只写10种。",
+      "why": "10表示两站之间的线段数，没有分清出发方向。",
+      "fix": "先数两站组数，再按两个方向各一张核对。",
+      "id": "mistake_sxp-math-c317f10106b5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先按从左到右的顺序观察，别跳着数。",
+    "方法：固定一个起点，只连它右边的点，逐类记录条数。",
+    "关键步：把各类条数依次写出来再相加；车票题最后核对是否分方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "在一条直线上依次标出A、B、C、D、E、F六个点，以这些点为端点，一共可以数出多少条不同的线段？",
+      "answer": "15条",
+      "steps": [
+        "固定A作左端点，只能连B、C、D、E、F，得5条。",
+        "固定B作左端点，只能连C、D、E、F，得4条。",
+        "固定C得3条，固定D得2条，固定E得1条，F后面没有点，得0条。",
+        "逐类相加：5+4+3+2+1=15。"
+      ],
+      "check": "按右端点反数：以B为右端点1条，C为右端点2条，D为3条，E为4条，F为5条，合计也是15；单位是条线段。",
+      "variants": [
+        "一条直线上有5个点，以这些点为端点能数出多少条线段？（10条）",
+        "一条直线上有7个点，以这些点为端点能数出多少条线段？（21条）"
+      ],
+      "id": "example_sxp-math-c317f10106b5_01"
+    },
+    {
+      "question": "一条公交线上有A、B、C、D、E五个站。若方向不同算不同的单程票，从任一站到另一站需要准备多少种不同的单程票？",
+      "answer": "20种",
+      "steps": [
+        "先按左端点想法数两站之间的线段：A向右4条，B向右3条，C向右2条，D向右1条。",
+        "两站之间共有4+3+2+1=10组。",
+        "每组两站有两张方向不同的单程票：如A到B与B到A不同。",
+        "所以单程票数为10×2=20种。"
+      ],
+      "check": "按出发站核对：A、B、C、D、E各有4个可到达站，共5×4=20种；与前面结果一致，单位是种车票。",
+      "variants": [
+        "一条线上有4个站，方向不同算不同单程票，需要准备多少种？（12种）",
+        "一条线上有6个站，方向不同算不同单程票，需要准备多少种？（30种）"
+      ],
+      "id": "example_sxp-math-c317f10106b5_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据第二学段综合与实践、小学数学四年级上册数学好玩目录",
+  "id": "sxp-math-c317f10106b5",
+  "subject": "math",
+  "grade": "四年级上",
+  "chapter": "数学好玩 数图形的学问 · 数学好玩 数图形的学问",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 12:57:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先给点或车站排顺序，最好从左到右编号。",
+    "能在题目情境中运用：数线段只看两个端点，固定左端点向右连。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在一条直线上依次标出A、B、C、D、E、F六个点，以这些点为端点，一共可以数出多少条不同的线段？",
+    "response_levels": {
+      "gap": "出现典型错误：把AB和BA算成两条不同的线段。（原因：线段只看两个端点，不看先说哪一个端点。）",
+      "partial": "能复述部分结论（如：先给点或车站排顺序，最好从左到右编号。），但步骤不完整或缺少依据与检查。",
+      "full": "15条；并能说明依据：固定A作左端点，只能连B、C、D、E、F，得5条。；检查：按右端点反数：以B为右端点1条，C为右端点2条，D为3条，E为4条，F为5条，合计也是15；单位是条线段。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c317f10106b5_01",
+        "pattern": "把AB和BA算成两条不同的线段。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把AB和BA算成两条不同的线段。",
+        "next_move": "先定左端点再向右连，统一数一次。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c317f10106b5_02",
+        "pattern": "数五个点时从每个点都向右数成5+4+3+2+1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：数五个点时从每个点都向右数成5+4+3+2+1。",
+        "next_move": "写成4+3+2+1+0，再加总。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c317f10106b5_03",
+        "pattern": "求五个站单程票时只写10种。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求五个站单程票时只写10种。",
+        "next_move": "先数两站组数，再按两个方向各一张核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

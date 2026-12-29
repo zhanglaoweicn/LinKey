@@ -1,0 +1,235 @@
+{
+  "title": "利用引力关系测定中心天体质量：由环绕运动与重力关系反推",
+  "definition": "测定中心天体质量的核心，是把引力充当环绕所需向心力（或地表重力来自引力），用可观测量r、T或g、R反推出M。",
+  "key_points": [
+    "环绕法：M=4π²r³/(GT²)，适用于近圆轨道。",
+    "地表法：M=gR²/G，g按题干取10N/kg。",
+    "r是中心到环绕体距离，不是离表高度；T用秒。",
+    "m出现在方程两边会约去，结果不依赖环绕体质量。",
+    "先换国际单位，再代回比较加速度是否相等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立模型",
+      "detail": "把中心天体记为M、环绕体记为m，r取两者中心距离，T取绕行一周时间；先用图明确引力方向。",
+      "visual": "forces",
+      "id": "step_sxp-physics-d850c5acfaff_01"
+    },
+    {
+      "step": "分析受力",
+      "detail": "忽略其他天体影响，环绕体所需向心力只由万有引力提供，画出指向中心的合力箭头。",
+      "visual": "forces",
+      "id": "step_sxp-physics-d850c5acfaff_02"
+    },
+    {
+      "step": "选用表达式",
+      "detail": "列式GMm/r²=mv²/r=mω²r；周期更易测，改用a=4π²r/T²连接观测量。",
+      "visual": "formula",
+      "id": "step_sxp-physics-d850c5acfaff_03"
+    },
+    {
+      "step": "消元求质量",
+      "detail": "由GMm/r²=m·4π²r/T²约去m，整理得M=4π²r³/(GT²)，说明m不参与结果。",
+      "visual": "flow",
+      "id": "step_sxp-physics-d850c5acfaff_04"
+    },
+    {
+      "step": "处理单位",
+      "detail": "解题前把km化为m，把天、小时化为s；计算时先写r³和T²，再统一代入G与π²。",
+      "visual": "table",
+      "id": "step_sxp-physics-d850c5acfaff_05"
+    },
+    {
+      "step": "检验迁移",
+      "detail": "用代回检验：算GM/r²是否等于4π²r/T²；地表法可另用mg=GMm/R²求M。",
+      "visual": "flow",
+      "id": "step_sxp-physics-d850c5acfaff_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把r写成天体半径或离表高度，不看成环绕半径。",
+      "why": "公式中的r是两质心距离，近地时才是星球半径加高度。",
+      "fix": "先画轨道，标出中心到环绕体距离，km一律换m。",
+      "id": "mistake_sxp-physics-d850c5acfaff_01"
+    },
+    {
+      "wrong": "把周期T直接用天或小时代入。",
+      "why": "G采用国际单位，T必须以秒计，平方后误差会放大。",
+      "fix": "先算T=天数×24×3600s，或小时数×3600s，再代入。",
+      "id": "mistake_sxp-physics-d850c5acfaff_02"
+    },
+    {
+      "wrong": "认为环绕体质量越大，算出的中心质量越大。",
+      "why": "方程两边都有m，同轨道同周期反映的是同一个中心天体质量。",
+      "fix": "列式后先约去m，再整理只含r、T、G的关系。",
+      "id": "mistake_sxp-physics-d850c5acfaff_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断谁提供向心力，画出环绕体受力指向中心。",
+    "方法：令万有引力等于向心力，选用含周期T的加速度表达式。",
+    "关键步：统一单位后约去环绕体质量，整理幂次位置，再代入已知量。"
+  ],
+  "example_problems": [
+    {
+      "question": "某行星绕一颗恒星做匀速圆周运动，轨道半径为1.50×10^8 km，周期为3.00×10^7 s，引力常量G=6.67×10^-11 N·m²/kg²，π²取10。求该恒星质量。",
+      "answer": "2.25×10^30 kg。",
+      "steps": [
+        "换算：r=1.50×10^8 km=1.50×10^11 m；T=3.00×10^7 s，已是秒。",
+        "列式：GMm/r²=m·4π²r/T²。",
+        "约去m并整理：M=4π²r³/(GT²)。",
+        "代入：M=40×(1.50×10^11)³/[6.67×10^-11×(3.00×10^7)²]≈2.25×10^30 kg。"
+      ],
+      "check": "量纲核对：m³/(N·m²·kg^-2·s²)=kg；代回a=40×1.50×10^11/(3.00×10^7)²≈6.67×10^-3 m/s²，且GM/r²≈6.67×10^-3 m/s²，吻合。",
+      "variants": [
+        "若轨道半径不变、周期变为原来的2倍，中心质量变为原来的多少？（答案：1/4）",
+        "若周期不变、轨道半径变为原来的2倍，中心质量变为原来的多少？（答案：8倍）"
+      ],
+      "id": "example_sxp-physics-d850c5acfaff_01"
+    },
+    {
+      "question": "探测器绕某行星做匀速圆周运动，轨道半径为3.84×10^8 m，周期为27.3天，引力常量G=6.67×10^-11 N·m²/kg²，π²取10。求该行星质量。",
+      "answer": "6.1×10^24 kg。",
+      "steps": [
+        "换算：T=27.3×24×3600s=2.36×10^6s；r=3.84×10^8m，已是国际单位。",
+        "列式：GMm/r²=m·4π²r/T²。",
+        "整理：M=40r³/(GT²)。",
+        "代入：M≈40×(3.84×10^8)³/[6.67×10^-11×(2.36×10^6)²]≈6.1×10^24 kg。"
+      ],
+      "check": "r应取探测器到行星中心距离，不是离表高度；代回a=40r/T²≈2.76×10^-3 m/s²，GM/r²也约为2.76×10^-3 m/s²。",
+      "variants": [
+        "若题目给的是离行星表面高度h和行星半径R，应先怎样写r？（答案：r=R+h）",
+        "若只给线速度v和半径r，中心质量怎样写？（答案：M=v²r/G）"
+      ],
+      "id": "example_sxp-physics-d850c5acfaff_02"
+    },
+    {
+      "question": "取g=10N/kg。某星球半径R=3.4×10^6m，忽略自转影响，引力常量G=6.67×10^-11 N·m²/kg²。求该星球质量。",
+      "answer": "1.73×10^24 kg。",
+      "steps": [
+        "换算：R=3.4×10^6m，g=10N/kg=10m/s²，已是国际单位。",
+        "列式：星球表面mg=GMm/R²。",
+        "约去m：M=gR²/G。",
+        "代入：M=10×(3.4×10^6)²/(6.67×10^-11)≈1.73×10^24 kg。"
+      ],
+      "check": "量纲核对：(m/s²·m²)/(m³·kg^-1·s^-2)=kg；代回GM/R²≈10m/s²，与题干g一致。",
+      "variants": [
+        "若半径变为2R而g不变，质量变为多少？（答案：4倍）",
+        "若质量不变而半径变为2R，表面g变为多少？（答案：原来的1/4）"
+      ],
+      "id": "example_sxp-physics-d850c5acfaff_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据万有引力定律及其应用、普通高中教科书·物理必修第二册·第七章 万有引力与宇宙航行",
+  "id": "sxp-physics-d850c5acfaff",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "第六章 万有引力定律 · 第三节 万有引力定律的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:30:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第七章 万有引力与宇宙航行",
+        "section_id": "pep_physics_bx2:3.1",
+        "section_title": "第七章 万有引力与宇宙航行",
+        "pages": [
+          48,
+          77
+        ],
+        "score": 1.524,
+        "quote": "计算天体的质量能用“称量”地球质量的方法“称量”太阳吗？怎样才能得到太阳的质量？行星绕太阳做匀速圆周运动，向心力是由它们之间的万有引力提供的，由此可以依据万有引力定律和牛顿第二定律列出方程，从中解出太阳的质量。设m太是太阳的质量，m是某个行星的质量，r是行星（p.61）与太阳之间的距离，行星做匀速圆周运动的向心力由它们之间的万有引力提供，列出方程mm太 G ＝mω2r r2行星运动的角速度 ω 不能直接测出，但可测出它的周期 T。把ω 和 T的关系2πω＝T代入上式得到G mm太＝m 4π 2r2 r2 T（p.6…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：环绕法：M=4π²r³/(GT²)，适用于近圆轨道。",
+    "能在题目情境中运用：地表法：M=gR²/G，g按题干取10N/kg。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某行星绕一颗恒星做匀速圆周运动，轨道半径为1.50×10^8 km，周期为3.00×10^7 s，引力常量G=6.67×10^-11 N·m²/kg²，π²取10。求该恒星质量。",
+    "response_levels": {
+      "gap": "出现典型错误：把r写成天体半径或离表高度，不看成环绕半径。（原因：公式中的r是两质心距离，近地时才是星球半径加高度。）",
+      "partial": "能复述部分结论（如：环绕法：M=4π²r³/(GT²)，适用于近圆轨道。），但步骤不完整或缺少依据与检查。",
+      "full": "2.25×10^30 kg。；并能说明依据：换算：r=1.50×10^8 km=1.50×10^11 m；T=3.00×10^7 s，已是秒。；检查：量纲核对：m³/(N·m²·kg^-2·s²)=kg；代回a=40×1.50×10^11/(3.00×10^7)²≈6.67×10^-3 m/s²，且GM/r²≈6.67×10^-3 m/s²，吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-d850c5acfaff_01",
+        "pattern": "把r写成天体半径或离表高度，不看成环绕半径。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把r写成天体半径或离表高度，不看成环绕半径。",
+        "next_move": "先画轨道，标出中心到环绕体距离，km一律换m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-d850c5acfaff_02",
+        "pattern": "把周期T直接用天或小时代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把周期T直接用天或小时代入。",
+        "next_move": "先算T=天数×24×3600s，或小时数×3600s，再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-d850c5acfaff_03",
+        "pattern": "认为环绕体质量越大，算出的中心质量越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为环绕体质量越大，算出的中心质量越大。",
+        "next_move": "列式后先约去m，再整理只含r、T、G的关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:3.1",
+      "page": 48,
+      "book_title": "普通高中教科书·物理必修第二册",
+      "chapter_title": "第七章 万有引力与宇宙航行",
+      "section_title": "第七章 万有引力与宇宙航行",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.524,
+      "review": "mapped"
+    }
+  ]
+}

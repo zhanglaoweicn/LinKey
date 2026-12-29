@@ -1,0 +1,172 @@
+{
+  "title": "先化简再求值：去括号、合并同类项后代入",
+  "definition": "先把代数式按去括号、合并同类项等规则化成最简整式，再把给定数值代入计算，这样能减少运算并保持结果准确。",
+  "key_points": [
+    "先观察括号和同类项，确定化简顺序。",
+    "去括号时符号随括号前符号变化，负号要变号。",
+    "只合并字母及指数完全相同的项，系数相加减。",
+    "代入时给负数、分数加括号，最后按运算顺序计算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "读题时先圈出待求式、给定的字母值和括号位置，明确目标是先把式子化到最简，再代入计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-10de889d0119_01"
+    },
+    {
+      "step": 2,
+      "detail": "括号前是“+”号时括号内各项符号不变；括号前是“−”号或负因数时，用分配律逐项处理符号。",
+      "visual": "formula",
+      "id": "step_sxp-math-10de889d0119_02"
+    },
+    {
+      "step": 3,
+      "detail": "把字母相同且相同字母指数也相同的项放在一起，只对系数做加减，字母部分保持不变。",
+      "visual": "flow",
+      "id": "step_sxp-math-10de889d0119_03"
+    },
+    {
+      "step": 4,
+      "detail": "代入时把每个字母替换成指定数值，负数和分数要加括号，再按乘除、加减顺序计算。",
+      "visual": "formula",
+      "id": "step_sxp-math-10de889d0119_04"
+    },
+    {
+      "step": 5,
+      "detail": "最后看化简式是否还有括号或同类项，并用原式代入作一次核对，防止符号和系数出错。",
+      "visual": "flow",
+      "id": "step_sxp-math-10de889d0119_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 -2(3a-b) 去括号写成 -6a-2b",
+      "why": "括号前是负因数时，括号内每一项都要乘这个因数，b项符号应改变。",
+      "fix": "用分配律逐项相乘：-2×3a=-6a，-2×(-b)=2b。",
+      "id": "mistake_sxp-math-10de889d0119_01"
+    },
+    {
+      "wrong": "把 3x+2y-x 合并成 4x+2y",
+      "why": "-x 与 3x 是同类项，合并时系数应算 3-1。",
+      "fix": "写成 (3-1)x+2y=2x+2y。",
+      "id": "mistake_sxp-math-10de889d0119_02"
+    },
+    {
+      "wrong": "把 a=-2 代入 3a 时写成 3-2",
+      "why": "负数代入应看作整体，省略乘号容易造成符号错误。",
+      "fix": "代入后写成 3×(-2)，先算乘法。",
+      "id": "mistake_sxp-math-10de889d0119_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着代入，观察式子中是否有括号和同类项。",
+    "方法：按先去括号、再合并同类项、最后代入计算的顺序处理。",
+    "关键步：去括号时让负号管到括号内每一项，合并时只算同类项的系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "先化简再求值：3(2x-y)-4(x-2y)，其中 x=-2，y=3。",
+      "answer": "11",
+      "steps": [
+        "去括号：3(2x-y)=6x-3y，-4(x-2y)=-4x+8y。",
+        "原式=6x-3y-4x+8y。",
+        "合并同类项：(6-4)x+(-3+8)y=2x+5y。",
+        "代入 x=-2，y=3：2×(-2)+5×3=-4+15=11。"
+      ],
+      "check": "把数值代回原式：3(-4-3)-4(-2-6)=3×(-7)-4×(-8)=-21+32=11，与化简后结果一致。",
+      "variants": "变式：先化简 2(3p+q)-5(p-2q)，再求 p=4，q=-1 时的值。（答案：-8）",
+      "id": "example_sxp-math-10de889d0119_01"
+    },
+    {
+      "question": "先化简再求值：5a-2(3a-4b)+(a-b)，其中 a=1/2，b=-1。",
+      "answer": "-7",
+      "steps": [
+        "去括号：5a-2(3a-4b)+(a-b)=5a-6a+8b+a-b。",
+        "合并 a 项：5a-6a+a=(5-6+1)a=0a。",
+        "合并 b 项：8b-b=7b，所以原式=7b。",
+        "代入 b=-1：7×(-1)=-7。"
+      ],
+      "check": "代回原式：5×1/2-2(3×1/2-4×(-1))+(1/2-(-1))=5/2-11+3/2=-7，与化简后结果一致。",
+      "variants": "变式：先化简 6t-3(2t-s)-2s，再求 t=5，s=-2 时的值。（答案：-2）",
+      "id": "example_sxp-math-10de889d0119_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<整式的加减>、<七年级上册数学第2章代数式目录>",
+  "id": "sxp-math-10de889d0119",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第2章 代数式 · 2.4 整式的加法与减法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:33:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先观察括号和同类项，确定化简顺序。",
+    "能在题目情境中运用：去括号时符号随括号前符号变化，负号要变号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "先化简再求值：3(2x-y)-4(x-2y)，其中 x=-2，y=3。",
+    "response_levels": {
+      "gap": "出现典型错误：把 -2(3a-b) 去括号写成 -6a-2b（原因：括号前是负因数时，括号内每一项都要乘这个因数，b项符号应改变。）",
+      "partial": "能复述部分结论（如：先观察括号和同类项，确定化简顺序。），但步骤不完整或缺少依据与检查。",
+      "full": "11；并能说明依据：去括号：3(2x-y)=6x-3y，-4(x-2y)=-4x+8y。；检查：把数值代回原式：3(-4-3)-4(-2-6)=3×(-7)-4×(-8)=-21+32=11，与化简后结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-10de889d0119_01",
+        "pattern": "把 -2(3a-b) 去括号写成 -6a-2b",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 -2(3a-b) 去括号写成 -6a-2b",
+        "next_move": "用分配律逐项相乘：-2×3a=-6a，-2×(-b)=2b。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-10de889d0119_02",
+        "pattern": "把 3x+2y-x 合并成 4x+2y",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 3x+2y-x 合并成 4x+2y",
+        "next_move": "写成 (3-1)x+2y=2x+2y。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-10de889d0119_03",
+        "pattern": "把 a=-2 代入 3a 时写成 3-2",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 a=-2 代入 3a 时写成 3-2",
+        "next_move": "代入后写成 3×(-2)，先算乘法。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

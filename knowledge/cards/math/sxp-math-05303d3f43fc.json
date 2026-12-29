@@ -1,0 +1,192 @@
+{
+  "title": "证明两角分别相等的两个三角形相似：构造全等与比例搭桥",
+  "definition": "两个三角形只要两组对应角相等，第三角会被内角和锁定，三组边比也随之锁定，因而两三角形相似。",
+  "key_points": [
+    "先由相等角定对应顶点，相似符号必须按对应顺序写。",
+    "第三角可用三角形内角和补足，避免只凭图形判断。",
+    "证明主线：辅助线构造全等，再用平行线比例换边。",
+    "三边对应成比例是回到相似定义的关键收束。",
+    "常用于求未知边、判断角相等和整理比例关系。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "锁定对应",
+      "detail": "先按已知等角锁定对应顶点：若∠A=∠A′、∠B=∠B′，则A对应A′、B对应B′，剩下C对应C′，写比例时顺序不能乱。",
+      "visual": "labeled",
+      "id": "step_sxp-math-05303d3f43fc_01"
+    },
+    {
+      "step": "补足第三角",
+      "detail": "由内角和可得∠C=180°-∠A-∠B，∠C′=180°-∠A′-∠B′，所以第三角也相等。",
+      "visual": "formula",
+      "id": "step_sxp-math-05303d3f43fc_02"
+    },
+    {
+      "step": "作辅助线",
+      "detail": "不妨设AB≥A′B′；若相反，交换两三角形角色。在AB上取AD=A′B′，过D作DE∥BC交AC于E。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-05303d3f43fc_03"
+    },
+    {
+      "step": "借平行写比例",
+      "detail": "因DE∥BC，△ADE与△ABC的角分别对应相等，可得AD/AB=AE/AC=DE/BC。",
+      "visual": "formula",
+      "id": "step_sxp-math-05303d3f43fc_04"
+    },
+    {
+      "step": "用全等换边",
+      "detail": "又∠DAE=∠A=∠A′，∠ADE=∠B=∠B′，且AD=A′B′，所以△ADE与△A′B′C′全等，得AE=A′C′、DE=B′C′。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-05303d3f43fc_05"
+    },
+    {
+      "step": "回到定义",
+      "detail": "把全等得到的边代入第4步比例，得A′B′/AB=A′C′/AC=B′C′/BC，取倒数后三组对应边成比例，按相似定义收束。",
+      "visual": "formula",
+      "id": "step_sxp-math-05303d3f43fc_06"
+    },
+    {
+      "step": "形成流程",
+      "detail": "解题按“定对应→补等角→作平行→证全等→换比例→按定义下结论”的顺序检查，少一步都容易跳到待证结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-05303d3f43fc_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两个角相等就直接写成△ABC∽△A′C′B′。",
+      "why": "相似符号顶点顺序错，后面所有边比都会对应错。",
+      "fix": "按相等角锁定A↔A′、B↔B′，剩下顶点自动对应。",
+      "id": "mistake_sxp-math-05303d3f43fc_01"
+    },
+    {
+      "wrong": "只证两组角相等就停笔，认为已有相似结论可用。",
+      "why": "本课任务正是证明该判定，不能拿待证定理当依据。",
+      "fix": "继续作辅助线，证三组对应边成比例，再用相似定义。",
+      "id": "mistake_sxp-math-05303d3f43fc_02"
+    },
+    {
+      "wrong": "取AD=A′B′时不限定大小，也不说明可交换三角形。",
+      "why": "点D可能落在边外，叙述不严谨。",
+      "fix": "先设AB≥A′B′；否则交换两三角形角色再构造。",
+      "id": "mistake_sxp-math-05303d3f43fc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着写结论，先固定相等角对应的顶点，并思考第三角能否由内角和补足。",
+    "方法：不妨设AB≥A′B′，在AB上取AD=A′B′，过D作与BC平行的线交AC于E，把问题转成平行比例与全等。",
+    "关键步：利用平行线写出AD、AE、DE与AB、AC、BC的比例，再用全等把AD、AE、DE换成A′B′、A′C′、B′C′。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知△ABC与△DEF中，∠A=∠D=50°，∠B=∠E=70°，AB=6 cm，DE=9 cm，AC=8 cm，求DF的长。",
+      "answer": "△ABC∽△DEF，DF=12 cm。",
+      "steps": [
+        "∠A=∠D、∠B=∠E，两组对应角分别相等，所以△ABC∽△DEF。",
+        "对应边为AB↔DE、AC↔DF、BC↔EF，故AB/DE=AC/DF。",
+        "代入AB=6、DE=9、AC=8，得6/9=8/DF。",
+        "交叉相乘得6DF=72；化系数为1，得DF=12。"
+      ],
+      "check": "比值复核：6/9=2/3，8/12=2/3；两边长度单位均为cm，结果合理。",
+      "variants": [
+        "变式1：若DE=12 cm、DF=18 cm、AC=10 cm，对应关系不变，求AB。（答案：20/3 cm）",
+        "变式2：若∠A=∠D、∠C=∠F，AB=5、DE=15、BC=6，求EF。（答案：18）"
+      ],
+      "id": "example_sxp-math-05303d3f43fc_01"
+    },
+    {
+      "question": "在△MNP和△QRS中，∠M=∠Q，∠N=∠R。请用构造法说明两三角形相似，不能直接把待证结论当理由。",
+      "answer": "△MNP∽△QRS，并且MN/QR=MP/QS=NP/RS。",
+      "steps": [
+        "不妨设MN≥QR，在MN上取MT=QR，过T作TU∥NP交MP于U。",
+        "由TU∥NP，△MTU与△MNP对应角相等，可得MT/MN=MU/MP=TU/NP。",
+        "又∠TMU=∠M=∠Q，∠MTU=∠N=∠R，且MT=QR，所以△MTU与△QRS全等，得MU=QS、TU=RS。",
+        "代入比例并取倒数，得MN/QR=MP/QS=NP/RS，符合相似定义。"
+      ],
+      "check": "对应检查：M↔Q、N↔R、P↔S；比例中MN对QR、MP对QS、NP对RS，没有交叉错配。",
+      "variants": [
+        "变式1：条件改为∠M=∠Q、∠P=∠S，写出对应顺序。（答案：△MNP∽△QRS）",
+        "变式2：条件改为∠M=∠R、∠N=∠Q，写出对应顺序。（答案：△MNP∽△RQS）"
+      ],
+      "id": "example_sxp-math-05303d3f43fc_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<图形的相似>、<九年级上册第三章 图形的相似>",
+  "id": "sxp-math-05303d3f43fc",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第三章 图形的相似 · 3 相似三角形判定定理的证明",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:24:50",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先由相等角定对应顶点，相似符号必须按对应顺序写。",
+    "能在题目情境中运用：第三角可用三角形内角和补足，避免只凭图形判断。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知△ABC与△DEF中，∠A=∠D=50°，∠B=∠E=70°，AB=6 cm，DE=9 cm，AC=8 cm，求DF的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两个角相等就直接写成△ABC∽△A′C′B′。（原因：相似符号顶点顺序错，后面所有边比都会对应错。）",
+      "partial": "能复述部分结论（如：先由相等角定对应顶点，相似符号必须按对应顺序写。），但步骤不完整或缺少依据与检查。",
+      "full": "△ABC∽△DEF，DF=12 cm。；并能说明依据：∠A=∠D、∠B=∠E，两组对应角分别相等，所以△ABC∽△DEF。；检查：比值复核：6/9=2/3，8/12=2/3；两边长度单位均为cm，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-05303d3f43fc_01",
+        "pattern": "看到两个角相等就直接写成△ABC∽△A′C′B′。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个角相等就直接写成△ABC∽△A′C′B′。",
+        "next_move": "按相等角锁定A↔A′、B↔B′，剩下顶点自动对应。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-05303d3f43fc_02",
+        "pattern": "只证两组角相等就停笔，认为已有相似结论可用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只证两组角相等就停笔，认为已有相似结论可用。",
+        "next_move": "继续作辅助线，证三组对应边成比例，再用相似定义。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-05303d3f43fc_03",
+        "pattern": "取AD=A′B′时不限定大小，也不说明可交换三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：取AD=A′B′时不限定大小，也不说明可交换三角形。",
+        "next_move": "先设AB≥A′B′；否则交换两三角形角色再构造。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

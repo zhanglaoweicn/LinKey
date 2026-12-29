@@ -1,0 +1,210 @@
+{
+  "title": "DNA的复制：半保留复制模型与复制次数计算",
+  "definition": "DNA复制是以亲代DNA的两条链为模板，按碱基互补配对原则利用游离脱氧核苷酸合成子链，形成两个子代DNA的过程，核心特点是半保留复制。",
+  "key_points": [
+    "复制发生在细胞分裂间期，真核细胞主要在细胞核，线粒体和叶绿体也可发生。",
+    "需要模板、原料、酶和能量：亲代DNA两条链为模板，四种脱氧核苷酸为原料。",
+    "半保留复制：每个子代DNA由一条母链和一条新链组成，母链被保留。",
+    "边解旋边复制，遵循碱基互补配对，子代DNA的碱基序列与亲代一致。",
+    "复制n次得2^n个DNA；含母链的DNA始终2个；新增DNA数为2^n−1。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "提出问题与假说",
+      "detail": "亲代DNA复制后母链如何分配？可提出全保留、半保留等假说；本课用半保留模型解释子代DNA一条母链一条新链。",
+      "visual": "flow",
+      "id": "step_biology-s027_01"
+    },
+    {
+      "step": "实验证据与对照思想",
+      "detail": "用同位素标记亲代DNA，再转入含未标记原料的条件复制一代，分离并比较子代DNA的标记链组成；预期半保留时两个子代DNA都含一条标记母链。",
+      "visual": "labeled",
+      "id": "step_biology-s027_02"
+    },
+    {
+      "step": "复制条件四要素",
+      "detail": "模板：亲代DNA两条链；原料：四种脱氧核苷酸；酶：解旋酶、DNA聚合酶等；能量：由细胞供能。",
+      "visual": "table",
+      "id": "step_biology-s027_03"
+    },
+    {
+      "step": "解旋",
+      "detail": "解旋酶破坏碱基对间氢键，双链局部打开，暴露碱基，为模板配对提供条件；不把DNA水解成单个核苷酸。",
+      "visual": "molecule-3d",
+      "id": "step_biology-s027_04"
+    },
+    {
+      "step": "合成子链",
+      "detail": "以两条母链分别为模板，游离脱氧核苷酸按A-T、G-C互补配对，DNA聚合酶催化形成磷酸二酯键，合成新链。",
+      "visual": "flow",
+      "id": "step_biology-s027_05"
+    },
+    {
+      "step": "形成子代DNA",
+      "detail": "新链与母链缠绕成两个子代DNA，每个子代DNA含一条母链和一条新链；复制边解旋边进行，子代碱基序列与亲代相同。",
+      "visual": "pedigree",
+      "id": "step_biology-s027_06"
+    },
+    {
+      "step": "复制次数计算",
+      "detail": "复制n次总DNA数为2^n；含母链的DNA始终2个；新增DNA数为2^n−1，用于计算游离脱氧核苷酸消耗量。",
+      "visual": "chart",
+      "id": "step_biology-s027_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "复制一次后两个子代DNA都含两条新链。",
+      "why": "把半保留复制误记成全保留复制，忽略母链去向。",
+      "fix": "画两条母链分别进入两个子代DNA，确认每个子代DNA一母一新。",
+      "id": "mistake_biology-s027_01"
+    },
+    {
+      "wrong": "复制n次所需某种脱氧核苷酸数=2^n×每个DNA中该碱基数。",
+      "why": "把子代DNA总数当成全部需新合成的DNA数，漏减亲代原有的一份。",
+      "fix": "先算新增DNA数2^n−1，再乘每个DNA中该碱基数。",
+      "id": "mistake_biology-s027_02"
+    },
+    {
+      "wrong": "解旋酶把DNA彻底水解成四种脱氧核苷酸。",
+      "why": "混淆解旋（断氢键）与水解（断磷酸二酯键）。",
+      "fix": "解旋酶只破坏碱基对间氢键，DNA聚合酶催化子链连接。",
+      "id": "mistake_biology-s027_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出题目问的是总DNA数、含母链DNA数，还是新增原料数。",
+    "用两条母链分别配对新链画一次复制，再推广到n次。",
+    "抓住总DNA=2^n、新增DNA=2^n−1、含母链DNA=2这三个关系，最后代入碱基数目。"
+  ],
+  "example_problems": [
+    {
+      "question": "某DNA分子含1000个碱基对，其中腺嘌呤300个。该DNA复制3次，需游离胞嘧啶脱氧核苷酸多少个？",
+      "answer": "4900个",
+      "steps": [
+        "总碱基数=1000×2=2000个；A=T=300个，则G=C=(2000−600)/2=700个。",
+        "复制3次，子代DNA总数=2^3=8个，新增DNA数=8−1=7个。",
+        "需游离C=7×700=4900个。"
+      ],
+      "check": "子代总C=8×700=5600个，原有DNA中C=700个，5600−700=4900个，单位一致。",
+      "variants": "若该DNA复制4次，需游离胞嘧啶脱氧核苷酸多少个？（10500个）",
+      "id": "example_biology-s027_01"
+    },
+    {
+      "question": "将双链均被15N标记的DNA分子放入含14N原料的培养液中复制3次，含15N的DNA分子有多少个？",
+      "answer": "2个",
+      "steps": [
+        "半保留复制中，亲代两条15N母链分开，分别进入两个子代DNA。",
+        "复制3次共得2^3=8个DNA，但含15N的DNA只可能是承接母链的两个。",
+        "因此含15N的DNA分子数为2个。"
+      ],
+      "check": "总DNA=8个，含15N=2个，占2/8=1/4；若复制次数增加，含15N数仍为2个。",
+      "variants": "若复制4次，含15N的DNA分子有多少个？（2个）",
+      "id": "example_biology-s027_02"
+    },
+    {
+      "question": "某DNA分子连续复制n次，含亲代母链的DNA分子数占总DNA数的比例是多少？",
+      "answer": "2/2^n（即1/2^{n−1}）",
+      "steps": [
+        "复制n次总DNA数=2^n。",
+        "亲代两条母链分别进入两个子代DNA，所以含母链的DNA数=2。",
+        "比例为2÷2^n=2/2^n=1/2^{n−1}。"
+      ],
+      "check": "取n=3，总DNA=8，含母链DNA=2，比例2/8=1/4，与公式1/2^{2}=1/4一致。",
+      "variants": "若n=4，该比例是多少？（1/8）",
+      "id": "example_biology-s027_03"
+    }
+  ],
+  "visual_needs": [
+    "pedigree",
+    "flow",
+    "molecule-3d",
+    "table",
+    "labeled",
+    "chart"
+  ],
+  "source": "自写讲义；依据普通高中生物学课程标准“遗传的分子基础”相关条目、人教版高中生物学必修2《遗传与进化》第3章“基因的本质”目录",
+  "id": "biology-s027",
+  "subject": "biology",
+  "grade": "必修2 遗传与进化",
+  "chapter": "基因的本质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：复制发生在细胞分裂间期，真核细胞主要在细胞核，线粒体和叶绿体也可发生。",
+    "能在题目情境中运用：需要模板、原料、酶和能量：亲代DNA两条链为模板，四种脱氧核苷酸为原料。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某DNA分子含1000个碱基对，其中腺嘌呤300个。该DNA复制3次，需游离胞嘧啶脱氧核苷酸多少个？",
+    "response_levels": {
+      "gap": "出现典型错误：复制一次后两个子代DNA都含两条新链。（原因：把半保留复制误记成全保留复制，忽略母链去向。）",
+      "partial": "能复述部分结论（如：复制发生在细胞分裂间期，真核细胞主要在细胞核，线粒体和叶绿体也可发生。），但步骤不完整或缺少依据与检查。",
+      "full": "4900个；并能说明依据：总碱基数=1000×2=2000个；A=T=300个，则G=C=(2000−600)/2=700个。；检查：子代总C=8×700=5600个，原有DNA中C=700个，5600−700=4900个，单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_biology-s027_01",
+        "pattern": "复制一次后两个子代DNA都含两条新链。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：复制一次后两个子代DNA都含两条新链。",
+        "next_move": "画两条母链分别进入两个子代DNA，确认每个子代DNA一母一新。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_biology-s027_02",
+        "pattern": "复制n次所需某种脱氧核苷酸数=2^n×每个DNA中该碱基数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：复制n次所需某种脱氧核苷酸数=2^n×每个DNA中该碱基数。",
+        "next_move": "先算新增DNA数2^n−1，再乘每个DNA中该碱基数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_biology-s027_03",
+        "pattern": "解旋酶把DNA彻底水解成四种脱氧核苷酸。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：解旋酶把DNA彻底水解成四种脱氧核苷酸。",
+        "next_move": "解旋酶只破坏碱基对间氢键，DNA聚合酶催化子链连接。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_bio_bx2",
+      "section_id": "pep_bio_bx2:4.2",
+      "page": 80,
+      "quote": "转录是以DNA的一条链为模板，按照碱基互补配对原则，在细胞核内合成mRNA 的过程。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.422
+    }
+  ]
+}

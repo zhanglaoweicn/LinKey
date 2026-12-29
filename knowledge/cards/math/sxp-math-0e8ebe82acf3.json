@@ -1,0 +1,229 @@
+{
+  "title": "抛物线的等距定义：抓住焦点与准线列距离等式",
+  "definition": "平面内动点P到固定点F与到固定直线l（l不经过F）的垂线段长始终相等时，P形成的轨迹就是抛物线。",
+  "key_points": [
+    "固定点叫焦点，固定直线叫准线，焦点不在准线上。",
+    "“到准线的距离”是垂线段长，不是到准线上任意点的距离。",
+    "判定动点轨迹时，先列出PF等于点到l的距离。",
+    "对称轴经过焦点且垂直准线，顶点在焦点到准线的垂线段中点。",
+    "求方程时先写距离式，平方后展开、移项、合并，再检验。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察图形",
+      "detail": "画固定点F、不过F的直线l和动点P，连接PF，作PH垂直于l，引导比较PF与PH的长度。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0e8ebe82acf3_01"
+    },
+    {
+      "step": "抽象概念",
+      "detail": "当PF始终等于PH时，P形成的曲线就是抛物线；F叫焦点，l叫准线，二者位置要先分清。",
+      "visual": "flow",
+      "id": "step_sxp-math-0e8ebe82acf3_02"
+    },
+    {
+      "step": "辨析距离",
+      "detail": "PH必须是P到l的垂线段长；若改取l上别的点，长度会变化，等距关系就被破坏。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0e8ebe82acf3_03"
+    },
+    {
+      "step": "形成判定流程",
+      "detail": "识别顺序：找定点F、找定直线l、确认l不经过F、检查动点是否满足PF等于到l的距离。",
+      "visual": "flow",
+      "id": "step_sxp-math-0e8ebe82acf3_04"
+    },
+    {
+      "step": "建立方程",
+      "detail": "设P(x,y)，分别写出PF与P到l的垂线段长，用PF=PH列式；平方后展开、移项、合并、化系数。",
+      "visual": "formula",
+      "id": "step_sxp-math-0e8ebe82acf3_05"
+    },
+    {
+      "step": "回代核对",
+      "detail": "把所得曲线与焦点、准线的位置对应，检查开口方向和特殊点是否满足原来的等距关系。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0e8ebe82acf3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把到准线的距离看成到准线上某个点的距离。",
+      "why": "准线是直线，最近长度应沿垂线取得，任取点会改变长度。",
+      "fix": "先作垂线段PH，用点到直线的距离表示。",
+      "id": "mistake_sxp-math-0e8ebe82acf3_01"
+    },
+    {
+      "wrong": "看到距离相等就判定为抛物线，不检查定点是否落在直线上。",
+      "why": "若定点在定直线上，条件会产生直线轨迹，不能直接套用抛物线。",
+      "fix": "先确认l不经过F，再使用等距定义。",
+      "id": "mistake_sxp-math-0e8ebe82acf3_02"
+    },
+    {
+      "wrong": "列式时把|y+2|直接写成y+2，平方后又忘记检验。",
+      "why": "距离非负，绝对值去掉要看范围；平方可能引入不合条件的点。",
+      "fix": "保留绝对值或先判范围，算完把解代回原等式。",
+      "id": "mistake_sxp-math-0e8ebe82acf3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在图中标出定点F、定直线l和动点P，判断比较的是哪两段长度。",
+    "方法：把PF写成两点距离，把P到l的距离写成垂线段长，再令二者相等。",
+    "关键步：列式后按平方、展开、移项、合并、化系数推进，最后把结果代回原等式核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：设焦点F(0,2)，准线l：y=-2。动点P(x,y)满足到F与到l的距离相等，求P的轨迹方程，并写出焦点、准线。",
+      "answer": "轨迹方程为y=x^2/8；焦点是F(0,2)，准线是y=-2。",
+      "steps": [
+        "由等距定义，PF=点P到l的垂线段长，即sqrt(x^2+(y-2)^2)=|y+2|。",
+        "两边平方：x^2+(y-2)^2=(y+2)^2。",
+        "展开：x^2+y^2-4y+4=y^2+4y+4。",
+        "移项、合并：x^2-8y=0。",
+        "化系数得y=x^2/8。"
+      ],
+      "check": "当y=x^2/8时，|y+2|=x^2/8+2；PF^2=x^2+(x^2/8-2)^2=(x^2/8+2)^2，故PF=|y+2|，距离相等。",
+      "variants": [
+        "变式：焦点F(0,3)，准线y=-3，求轨迹方程（y=x^2/12）。"
+      ],
+      "id": "example_sxp-math-0e8ebe82acf3_01"
+    },
+    {
+      "question": "自编题：抛物线焦点F(3,0)，准线l：x=-3。若抛物线上一点Q到准线的距离为5，求Q的横坐标，并求Q可能的纵坐标。",
+      "answer": "Q的横坐标为2；纵坐标为2√6或-2√6。",
+      "steps": [
+        "设Q(x,y)。由定义，QF=点Q到准线的距离，所以sqrt((x-3)^2+y^2)=|x+3|。",
+        "平方：(x-3)^2+y^2=(x+3)^2。",
+        "展开：x^2-6x+9+y^2=x^2+6x+9；移项、合并得y^2=12x，因此x≥0。",
+        "又点Q到准线距离为5，所以|x+3|=5。",
+        "拆绝对值：x+3=5或x+3=-5；移项得x=2或x=-8。",
+        "结合x≥0，取x=2；代入y^2=12x得y^2=24，化得y=±2√6。"
+      ],
+      "check": "当x=2，y=±2√6时，到准线距离为|2+3|=5；QF=sqrt((2-3)^2+24)=5，符合定义。",
+      "variants": [
+        "变式：焦点F(4,0)，准线x=-4，若抛物线上一点到准线距离为9，求横坐标（x=5）。"
+      ],
+      "id": "example_sxp-math-0e8ebe82acf3_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据抛物线的定义、普通高中教科书数学选择性必修第一册第三章圆锥曲线的方程3.3抛物线",
+  "id": "sxp-math-0e8ebe82acf3",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.3 抛物线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:28:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.3",
+        "section_title": "3.3 抛物线",
+        "pages": [
+          135,
+          154
+        ],
+        "score": 4.341,
+        "quote": "它的轨迹是什么形状？图3.3-1可以发现，在点 $M$ 随着点 $H$ 运动的过程中，始终有 $|MF| = |MH|$，即点 $M$ 与定点 $F$ 的距离等于它到定直线 $l$ 的距离，点 $M$ 的轨迹形状与二次函数的图象相似.我们把平面内与一个定点 $F$ 和一条定直线 $l$ （$l$ 不经过点 $F$）的距离相等的点的轨迹叫做抛物线（parabola）。（p.135）经过本节的学习我们知道，抛物线是平面内与一个定点 F 和一条定直线 l（l 不经过点 F）的距离相等的点的轨迹。因此，只要能说明二次函数的…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.2",
+        "section_title": "3.2 双曲线",
+        "pages": [
+          123,
+          134
+        ],
+        "score": 1.534,
+        "quote": "我们知道，平面内与两个定点 $F_{1}$，$F_{2}$ 的距离的和等于常数（大于 $\\left|F_{1}F_{2}\\right|$）的点的轨迹是椭圆。一个自然的问题是：平面内与两个定点的距离的差等于常数的点的轨迹是什么？下面我们先用信息技术探究一下。（p.123）探究如图3.2-1，在直线 $l$ 上取两个定点 $A, B, P$ 是直线 $l$ 上的动点。在平面内，取定点 $F_{1}, F_{2}$，以点 $F_{1}$ 为圆心、线段 $PA$ 为半径作圆，再以 $F_{2}$ 为圆心、线段 $PB$ 为…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：固定点叫焦点，固定直线叫准线，焦点不在准线上。",
+    "能在题目情境中运用：“到准线的距离”是垂线段长，不是到准线上任意点的距离。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：设焦点F(0,2)，准线l：y=-2。动点P(x,y)满足到F与到l的距离相等，求P的轨迹方程，并写出焦点、准线。",
+    "response_levels": {
+      "gap": "出现典型错误：把到准线的距离看成到准线上某个点的距离。（原因：准线是直线，最近长度应沿垂线取得，任取点会改变长度。）",
+      "partial": "能复述部分结论（如：固定点叫焦点，固定直线叫准线，焦点不在准线上。），但步骤不完整或缺少依据与检查。",
+      "full": "轨迹方程为y=x^2/8；焦点是F(0,2)，准线是y=-2。；并能说明依据：由等距定义，PF=点P到l的垂线段长，即sqrt(x^2+(y-2)^2)=|y+2|。；检查：当y=x^2/8时，|y+2|=x^2/8+2；PF^2=x^2+(x^2/8-2)^2=(x^2/8+2)^2，故PF=|y+2|，距离相等。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0e8ebe82acf3_01",
+        "pattern": "把到准线的距离看成到准线上某个点的距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把到准线的距离看成到准线上某个点的距离。",
+        "next_move": "先作垂线段PH，用点到直线的距离表示。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0e8ebe82acf3_02",
+        "pattern": "看到距离相等就判定为抛物线，不检查定点是否落在直线上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到距离相等就判定为抛物线，不检查定点是否落在直线上。",
+        "next_move": "先确认l不经过F，再使用等距定义。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0e8ebe82acf3_03",
+        "pattern": "列式时把|y+2|直接写成y+2，平方后又忘记检验。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列式时把|y+2|直接写成y+2，平方后又忘记检验。",
+        "next_move": "保留绝对值或先判范围，算完把解代回原等式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.3",
+      "page": 135,
+      "quote": "经过本节的学习我们知道，抛物线是平面内与一个定点 F 和一条定直线 l（l 不经过点 F）的距离相等的点的轨迹。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.4
+    }
+  ]
+}

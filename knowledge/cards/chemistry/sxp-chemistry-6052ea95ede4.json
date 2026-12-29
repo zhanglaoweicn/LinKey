@@ -1,0 +1,197 @@
+{
+  "title": "矿样金属含量的分层计算：从样品到金属元素的质量链",
+  "definition": "把矿样看成“样品—含矿化合物—目标金属—百分含量”四级量链，先用化学式或方程式打通质量关系，再按杂质、损耗和回收条件逐层换算目标金属含量。",
+  "key_points": [
+    "先定目标：求金属元素、含矿化合物，还是矿石品位。",
+    "分层顺序：样品质量→纯矿物质量→金属质量→质量分数。",
+    "用配平方程式建立纯净物间的质量比，不能直接套样品质量。",
+    "杂质、损耗、回收率放在最后一层处理，避免重复折算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "审题定层",
+      "detail": "圈出样品质量、目标金属、杂质是否反应、是否有回收率或损耗。先判断要求的是金属元素质量分数，还是含矿化合物质量分数，防止一开始就乘错对象。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-6052ea95ede4_01"
+    },
+    {
+      "step": "画出质量链",
+      "detail": "把题意整理为“样品质量→纯矿物质量→目标金属质量→百分含量”的流程图。样品含杂质，流程图能提醒学生样品质量只进入最后的质量分数计算。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-6052ea95ede4_02"
+    },
+    {
+      "step": "看微观组成",
+      "detail": "用 3D 粒子模型观察 Fe2O3 中 Fe 与 O 的个数比，强调化学式表示组成比例；本例把它作为含铁化合物处理，不把模型当作独立分子。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-6052ea95ede4_03"
+    },
+    {
+      "step": "建立方程式质量比",
+      "detail": "以赤铁矿为例：Fe2O3 + 3CO —高温→ 2Fe + 3CO2。由系数得纯 Fe2O3 与 Fe 的质量比为160∶112，反应物总质量244等于生成物总质量244。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-6052ea95ede4_04"
+    },
+    {
+      "step": "逐层换算",
+      "detail": "先由得到的铁质量反推纯 Fe2O3 质量，再用纯 Fe2O3 质量除以矿样质量求矿物质量分数；若求铁元素质量分数，则用铁质量除以矿样质量。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-6052ea95ede4_05"
+    },
+    {
+      "step": "验算与迁移",
+      "detail": "检查方程式质量比、百分率是否在0～100%之间、金属元素质量分数是否小于其化合物质量分数。变式只改样品质量或回收率，计算层级保持不变。",
+      "visual": "bars",
+      "id": "step_sxp-chemistry-6052ea95ede4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把20.0 g矿样直接当作Fe2O3质量代入方程式。",
+      "why": "矿样含杂质，方程式质量比只适用于参加反应的纯Fe2O3。",
+      "fix": "先由产物铁反推纯Fe2O3质量，再与样品质量相比。",
+      "id": "mistake_sxp-chemistry-6052ea95ede4_01"
+    },
+    {
+      "wrong": "算出Fe2O3质量分数60%后，就把它当成铁元素质量分数。",
+      "why": "Fe2O3中还含氧，铁元素只占其中112/160。",
+      "fix": "另算铁元素质量分数：铁质量÷矿样质量，或用60%×70%。",
+      "id": "mistake_sxp-chemistry-6052ea95ede4_02"
+    },
+    {
+      "wrong": "有回收率80%时，把1.28 g再乘80%求理论铜。",
+      "why": "实际产量已是回收后的量，反推理论量应除以回收率。",
+      "fix": "理论铜=实际铜÷0.80，再回推Cu2S质量。",
+      "id": "mistake_sxp-chemistry-6052ea95ede4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先判断题目要的是金属元素质量分数，还是含矿化合物质量分数。",
+    "方法提示：画质量链，把样品质量与方程式中的纯净物质量分开。",
+    "关键步提示：由产物金属质量反推纯矿物质量时，用配平方程式中矿物与金属的系数质量比，最后再处理回收率或损耗。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：某赤铁矿样只含Fe2O3和不与CO反应的杂质。称取20.0 g样品，在高温下用足量CO完全还原，得到铁8.40 g。求样品中Fe2O3的质量分数和铁元素的质量分数。（相对原子质量：Fe-56，O-16）",
+      "answer": "Fe2O3的质量分数为60.0%；铁元素的质量分数为42.0%。",
+      "steps": [
+        "反应为Fe2O3 + 3CO —高温→ 2Fe + 3CO2，由系数得纯Fe2O3与Fe的质量比为160∶112。",
+        "m(Fe2O3)=8.40 g×160/112=12.0 g。",
+        "w(Fe2O3)=12.0 g÷20.0 g×100%=60.0%。",
+        "w(Fe)=8.40 g÷20.0 g×100%=42.0%。"
+      ],
+      "check": "质量比验算：反应物160+84=244，生成物112+132=244；Fe2O3中铁占112/160=70.0%，12.0 g×70.0%=8.40 g，且42.0%小于60.0%，符合含氧化合物逻辑。",
+      "variants": "变式：同样矿样20.0 g，完全还原得铁7.00 g，求Fe2O3质量分数和铁元素质量分数（50.0%；35.0%）。",
+      "id": "example_sxp-chemistry-6052ea95ede4_01"
+    },
+    {
+      "question": "自编题：某铜矿样中铜只存在于Cu2S中，杂质不含铜。取10.0 g样品经过冶炼，实际得到铜1.28 g；该流程铜的回收率为80.0%。求样品中Cu2S的质量分数。（相对原子质量：Cu-64，S-32）",
+      "answer": "样品中Cu2S的质量分数为20.0%。",
+      "steps": [
+        "实际铜=理论铜×80.0%，所以理论铜质量=1.28 g÷0.800=1.60 g。",
+        "Cu2S中铜的质量分数=(2×64)/(2×64+32)=128/160=80.0%。",
+        "m(Cu2S)=1.60 g÷80.0%=2.00 g。",
+        "w(Cu2S)=2.00 g÷10.0 g×100%=20.0%。"
+      ],
+      "check": "量纲均为g或百分率；若样品含2.00 g Cu2S，则理论铜为2.00 g×80.0%=1.60 g，回收80.0%后为1.28 g，与题给一致；20.0%在0～100%之间。",
+      "variants": "变式：若样品质量仍为10.0 g，实际得铜0.960 g，回收率仍为80.0%，求Cu2S质量分数（15.0%）。",
+      "id": "example_sxp-chemistry-6052ea95ede4_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "molecule-3d",
+    "chem-eq",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据化学与可持续发展主题、必修第二册第八章目录",
+  "id": "sxp-chemistry-6052ea95ede4",
+  "subject": "chemistry",
+  "grade": "必修第二册",
+  "chapter": "第八章 化学与可持续发展",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 20:04:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定目标：求金属元素、含矿化合物，还是矿石品位。",
+    "能在题目情境中运用：分层顺序：样品质量→纯矿物质量→金属质量→质量分数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：某赤铁矿样只含Fe2O3和不与CO反应的杂质。称取20.0 g样品，在高温下用足量CO完全还原，得到铁8.40 g。求样品中Fe2O3的质量分数和铁元素的质量分数。（相对原子质量：Fe-56，O-16）",
+    "response_levels": {
+      "gap": "出现典型错误：把20.0 g矿样直接当作Fe2O3质量代入方程式。（原因：矿样含杂质，方程式质量比只适用于参加反应的纯Fe2O3。）",
+      "partial": "能复述部分结论（如：先定目标：求金属元素、含矿化合物，还是矿石品位。），但步骤不完整或缺少依据与检查。",
+      "full": "Fe2O3的质量分数为60.0%；铁元素的质量分数为42.0%。；并能说明依据：反应为Fe2O3 + 3CO —高温→ 2Fe + 3CO2，由系数得纯Fe2O3与Fe的质量比为160∶112。；检查：质量比验算：反应物160+84=244，生成物112+132=244；Fe2O3中铁占112/160=70.0%，12.0 g×70.0%=8.40 g，且42.0%小于60.0%，符合含氧化合物逻辑。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-6052ea95ede4_01",
+        "pattern": "把20.0 g矿样直接当作Fe2O3质量代入方程式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把20.0 g矿样直接当作Fe2O3质量代入方程式。",
+        "next_move": "先由产物铁反推纯Fe2O3质量，再与样品质量相比。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-6052ea95ede4_02",
+        "pattern": "算出Fe2O3质量分数60%后，就把它当成铁元素质量分数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出Fe2O3质量分数60%后，就把它当成铁元素质量分数。",
+        "next_move": "另算铁元素质量分数：铁质量÷矿样质量，或用60%×70%。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-6052ea95ede4_03",
+        "pattern": "有回收率80%时，把1.28 g再乘80%求理论铜。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：有回收率80%时，把1.28 g再乘80%求理论铜。",
+        "next_move": "理论铜=实际铜÷0.80，再回推Cu2S质量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_bx2",
+      "section_id": "pep_chem_bx2:1.3",
+      "page": 5,
+      "book_title": "普通高中教科书·化学必修第二册",
+      "chapter_title": "第八章 化学与可持续发展",
+      "section_title": "第三节 环境保护与绿色化学",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.382,
+      "review": "mapped"
+    }
+  ]
+}

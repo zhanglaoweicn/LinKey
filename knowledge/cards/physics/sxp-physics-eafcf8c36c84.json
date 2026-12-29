@@ -1,0 +1,219 @@
+{
+  "title": "油膜法估测分子大小的实验与误差：由体积和面积推直径",
+  "definition": "用已知体积的纯油酸在水面形成近似单分子膜，测出面积后按d=V/S估算分子直径的方法。",
+  "key_points": [
+    "核心关系：纯油酸体积V除以油膜面积S，得到膜厚即分子直径d=V/S。",
+    "一滴纯油酸体积要用浓度和滴数标定，不能把溶液体积当成V。",
+    "面积用方格法估算，边缘格合并折算，超过半格可按一格计数。",
+    "误差看V和S偏差方向：S偏小或V偏大都使d偏大。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立估测思路",
+      "detail": "分子太小，不能直接量直径。让油酸在水面铺成尽量薄的一层，把这层膜看成单分子紧密排列，膜厚就可当作分子直径的估测值。",
+      "visual": "flow",
+      "id": "step_sxp-physics-eafcf8c36c84_01"
+    },
+    {
+      "step": "确定纯油酸体积",
+      "detail": "取体积浓度为c的油酸酒精溶液，先数n滴溶液的总体积V总，则每滴溶液体积为V总/n；其中纯油酸体积V=cV总/n。",
+      "visual": "formula",
+      "id": "step_sxp-physics-eafcf8c36c84_02"
+    },
+    {
+      "step": "形成并描出油膜",
+      "detail": "在浅盘水面均匀撒薄粉，滴一滴溶液。酒精挥发后油酸推开粉末形成轮廓，待轮廓稳定后把边界描到透明方格纸上。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-eafcf8c36c84_03"
+    },
+    {
+      "step": "估算油膜面积",
+      "detail": "数方格：完整格计入，边缘零碎格合并；超过半格按一格，少于半格舍去。每个小格的实际面积要先换算成平方米。",
+      "visual": "grid",
+      "id": "step_sxp-physics-eafcf8c36c84_04"
+    },
+    {
+      "step": "代入关系求直径",
+      "detail": "把V和S都换成国际单位后代入d=V/S。结果数量级通常约10^-10 m；若题目用厘米或毫升，先转换单位再计算。",
+      "visual": "formula",
+      "id": "step_sxp-physics-eafcf8c36c84_05"
+    },
+    {
+      "step": "沿误差链判断",
+      "detail": "从V和S找原因：油膜没展开、粉末太厚、边界少算，使S偏小，d偏大；滴数数少、标定体积偏大，使V偏大，d偏大。",
+      "visual": "flow",
+      "id": "step_sxp-physics-eafcf8c36c84_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把一滴油酸酒精溶液的体积直接当作纯油酸体积V。",
+      "why": "溶液中大部分是酒精，真正成膜的是油酸，直接代入会高估V。",
+      "fix": "用体积分数乘每滴溶液体积，先算V=cV总/n。",
+      "id": "mistake_sxp-physics-eafcf8c36c84_01"
+    },
+    {
+      "wrong": "数边界格时把所有碰到油膜的格子都按完整格计入。",
+      "why": "边界格只有一部分属于油膜，全算会放大面积S。",
+      "fix": "边缘格合并折算，超过半格计一格，不足半格舍去或两两拼补。",
+      "id": "mistake_sxp-physics-eafcf8c36c84_02"
+    },
+    {
+      "wrong": "用厘米和毫升直接相除后把结果写成米。",
+      "why": "d=V/S的单位随输入单位变化，混用单位会得到错误数量级。",
+      "fix": "先把mL、cm²换成m³、m²，再代入并检查单位为m。",
+      "id": "mistake_sxp-physics-eafcf8c36c84_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：这不是直接测微观长度，而是用可测的体积和面积间接推厚度。",
+    "方法：先锁定一滴溶液里真正成膜的油酸体积，再用方格法估算油膜面积。",
+    "关键步：统一成国际单位后，分别盯住V、S是被放大还是缩小，再判断它们在d=V/S中的作用。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：油酸酒精溶液的体积分数为0.10%，用滴管量得200滴该溶液总体积为2.0 mL。取1滴滴到水面，稳定后油膜约占500个边长为1.0 cm的小方格。估算油酸分子直径。",
+      "answer": "d=2.0×10^-10 m。",
+      "steps": [
+        "体积分数0.10%=1.0×10^-3；总溶液体积2.0 mL=2.0×10^-6 m³。",
+        "每滴溶液体积为2.0×10^-6÷200=1.0×10^-8 m³。",
+        "每滴中纯油酸体积V=(1.0×10^-3)×(1.0×10^-8)=1.0×10^-11 m³。",
+        "每小格面积=(1.0×10^-2 m)²=1.0×10^-4 m²，S=500×1.0×10^-4=5.0×10^-2 m²。",
+        "d=V/S=(1.0×10^-11)÷(5.0×10^-2)=2.0×10^-10 m。"
+      ],
+      "check": "量纲：m³÷m²=m；反算dS=(2.0×10^-10)×(5.0×10^-2)=1.0×10^-11 m³，与纯油酸体积一致；数量级符合分子直径估测范围。",
+      "variants": [
+        "变式：若油膜只数得400小格，其他不变，直径为多少？（2.5×10^-10 m）",
+        "变式：若体积分数改为0.050%，其他不变，直径为多少？（1.0×10^-10 m）"
+      ],
+      "id": "example_sxp-physics-eafcf8c36c84_01"
+    },
+    {
+      "question": "自编：某同学量取同一段油酸酒精溶液时，实际有101滴，却误记为100滴，且总溶液体积记录无误；描轮廓时又把全部边界格都按整格计入。请分别说明这两个错误对d的影响，并判断能否确定最终方向。",
+      "answer": "滴数少记使V偏大、d偏大；边界全计使S偏大、d偏小；两误差相反，不能仅凭题干确定最终方向。",
+      "steps": [
+        "每滴溶液体积按V总/n计算；把101误记为100，n偏小，算出的每滴体积偏大。",
+        "纯油酸体积V随每滴体积偏大，d=V/S中分子偏大，趋向使d偏大。",
+        "边界格全按整格计入，S被放大，d=V/S中分母偏大，趋向使d偏小。",
+        "两个误差方向相反，若未给出各自偏差大小，不能确定最终合成方向。"
+      ],
+      "check": "量纲仍为m；判断只依据d与V成正比、与S成反比的关系，未改变单位，也未把相反方向的误差强行合并。",
+      "variants": [
+        "变式：只发生滴数少记错误，其他正确，结果如何？（偏大）",
+        "变式：只发生边界全计错误，其他正确，结果如何？（偏小）"
+      ],
+      "id": "example_sxp-physics-eafcf8c36c84_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "grid",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据通过实验估测分子的大小、普通高中教科书·物理选择性必修第三册·第一章 分子动理论·实验：用油膜法估测油酸分子的大小",
+  "id": "sxp-physics-eafcf8c36c84",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "第十章 分子动理论 · 第一节 分子的大小",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 17:05:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb3",
+        "book_title": "普通高中教科书·物理选择性必修第三册",
+        "chapter_title": "第一章 分子动理论",
+        "section_id": "pep_physics_xb3:1.1",
+        "section_title": "第一章 分子动理论",
+        "pages": [
+          2,
+          22
+        ],
+        "score": 2.469,
+        "quote": "2 实验：用油膜法估测油酸分子的大小分子十分微小。一个直径为10-3 mm 左右的水珠，它的大小与细菌差不多，用肉眼无法观察，就是在这样小的水珠里，分子的个数竟比地球上人口的总数还多上好几倍！那么，通过什么途径可以知道分子的大小呢？下面我们通过一个实验来估测分子的大小。（p.12）个。然后，把正方形的个数乘单个正方形的面积就得到油膜的面积S。数据分析用1滴油酸酒精溶液中纯油酸的体积V和该油膜面积S 用油膜法估测油酸分子计算出油膜厚度，即油酸分子的直径 直径的大小是一种通过测量宏观量来测量微观量的 d ＝VS 方法。…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心关系：纯油酸体积V除以油膜面积S，得到膜厚即分子直径d=V/S。",
+    "能在题目情境中运用：一滴纯油酸体积要用浓度和滴数标定，不能把溶液体积当成V。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：油酸酒精溶液的体积分数为0.10%，用滴管量得200滴该溶液总体积为2.0 mL。取1滴滴到水面，稳定后油膜约占500个边长为1.0 cm的小方格。估算油酸分子直径。",
+    "response_levels": {
+      "gap": "出现典型错误：把一滴油酸酒精溶液的体积直接当作纯油酸体积V。（原因：溶液中大部分是酒精，真正成膜的是油酸，直接代入会高估V。）",
+      "partial": "能复述部分结论（如：核心关系：纯油酸体积V除以油膜面积S，得到膜厚即分子直径d=V/S。），但步骤不完整或缺少依据与检查。",
+      "full": "d=2.0×10^-10 m。；并能说明依据：体积分数0.10%=1.0×10^-3；总溶液体积2.0 mL=2.0×10^-6 m³。；检查：量纲：m³÷m²=m；反算dS=(2.0×10^-10)×(5.0×10^-2)=1.0×10^-11 m³，与纯油酸体积一致；数量级符合分子直径估测范围。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-eafcf8c36c84_01",
+        "pattern": "把一滴油酸酒精溶液的体积直接当作纯油酸体积V。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把一滴油酸酒精溶液的体积直接当作纯油酸体积V。",
+        "next_move": "用体积分数乘每滴溶液体积，先算V=cV总/n。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-eafcf8c36c84_02",
+        "pattern": "数边界格时把所有碰到油膜的格子都按完整格计入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：数边界格时把所有碰到油膜的格子都按完整格计入。",
+        "next_move": "边缘格合并折算，超过半格计一格，不足半格舍去或两两拼补。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-eafcf8c36c84_03",
+        "pattern": "用厘米和毫升直接相除后把结果写成米。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用厘米和毫升直接相除后把结果写成米。",
+        "next_move": "先把mL、cm²换成m³、m²，再代入并检查单位为m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:1.1",
+      "page": 2,
+      "book_title": "普通高中教科书·物理选择性必修第三册",
+      "chapter_title": "第一章 分子动理论",
+      "section_title": "第一章 分子动理论",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.469,
+      "review": "mapped"
+    }
+  ]
+}

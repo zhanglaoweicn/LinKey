@@ -1,0 +1,177 @@
+{
+  "title": "第四比例项线段的尺规作图：造角截线，平行线定比例",
+  "definition": "给定三条线段a、b、c，求作线段x使a:b=c:x，叫第四比例项线段的尺规作图。",
+  "key_points": [
+    "把a、b放在同一射线上：OA=a，AB=b。",
+    "在另一射线取OC=c，再连接AC作参照线。",
+    "过B作BD∥AC，交另一射线于D。",
+    "相似作差可得a:b=c:CD，故CD为所求。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确作图目标",
+      "detail": "把三条已知线段记为a、b、c，目标是作出x，使a:b=c:x；先判断哪条线段要落在另一射线的末端。",
+      "visual": "formula",
+      "id": "step_sxp-math-25b8b5377815_01"
+    },
+    {
+      "step": "造角并截取线段",
+      "detail": "任取一点O，作两条射线OP、OQ；在OP上依次截取OA=a、AB=b，在OQ上截取OC=c。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-25b8b5377815_02"
+    },
+    {
+      "step": "连接参照线",
+      "detail": "连接AC，把它看成由OA、OC确定的参照边；后面所有平行关系都与它比较。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-25b8b5377815_03"
+    },
+    {
+      "step": "作平行线",
+      "detail": "过B用尺规作BD平行于AC，交OQ于D；若不用平行工具，可复制角或作两次垂线来完成。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-25b8b5377815_04"
+    },
+    {
+      "step": "识别相似三角形",
+      "detail": "观察△OAC与△OBD：两三角形共有顶点O，且AC∥BD，所以它们相似，对应关系为O↔O、A↔B、C↔D。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-25b8b5377815_05"
+    },
+    {
+      "step": "推出比例关系",
+      "detail": "由相似得OB/OA=OD/OC，又OB=OA+AB、OD=OC+CD，作差得AB/OA=CD/OC，即a:b=c:CD。",
+      "visual": "formula",
+      "id": "step_sxp-math-25b8b5377815_06"
+    },
+    {
+      "step": "复盘作图流程",
+      "detail": "按“定比例—造角—截三段—连AC—作平行—取CD—验比例”的流程复盘，强调所求截段是CD。",
+      "visual": "flow",
+      "id": "step_sxp-math-25b8b5377815_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把OD当作所求的第四比例项。",
+      "why": "OD由OC和CD合成，对应的是放大后的整条截线，不是与b对应的截段。",
+      "fix": "先用相似写出OB/OA=OD/OC，再作差锁定AB与CD的对应，取CD。",
+      "id": "mistake_sxp-math-25b8b5377815_01"
+    },
+    {
+      "wrong": "过A作AC的平行线。",
+      "why": "过A作AC的平行线就是AC本身，B点没有参与，不能形成新的相似截线。",
+      "fix": "必须过B作与AC平行的直线，让它交另一射线于D。",
+      "id": "mistake_sxp-math-25b8b5377815_02"
+    },
+    {
+      "wrong": "把a、b分别放在两条射线上。",
+      "why": "这样AB不是同一射线上的增量，不能由相似作差得到CD与b的对应。",
+      "fix": "把a、b放在同一射线上，OA=a、AB=b；c放在另一射线上。",
+      "id": "mistake_sxp-math-25b8b5377815_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把a:b=c:x翻译成“已知三边找一截段”的作图目标。",
+    "方法：在同一个角的两边上安排线段，让a、b首尾相接，c从端点起截取。",
+    "关键步：连起参照线后，盯住过B的平行线造出的两个三角形及对应边。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知线段a=4cm、b=6cm、c=5cm。用尺规作线段x，使a:b=c:x，并求作出的长度x。",
+      "answer": "作出CD=7.5cm，即x=7.5cm。",
+      "steps": [
+        "作射线OP、OQ，在OP上截OA=4cm、AB=6cm，在OQ上截OC=5cm。",
+        "连接AC；过B作BD∥AC，交OQ于D。",
+        "△OAC∽△OBD，所以OB/OA=OD/OC。",
+        "由OB=4+6=10，代入10/4=OD/5，化得4OD=50，OD=12.5cm。",
+        "CD=OD−OC=12.5−5=7.5cm，即x=7.5cm。"
+      ],
+      "check": "验算：4:6=2:3，5:7.5=2:3，比例成立；各数均为长度，单位为cm。",
+      "variants": [
+        "若a=3cm、b=8cm、c=6cm，按同法作得x=16cm。（x=16cm）",
+        "若a=5cm、b=2cm、c=10cm，按同法作得x=4cm。（x=4cm）"
+      ],
+      "id": "example_sxp-math-25b8b5377815_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据相似三角形的判定与性质、九年级上册相似三角形章节目录",
+  "id": "sxp-math-25b8b5377815",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 28.1 成比例的线段",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 22:01:18",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：把a、b放在同一射线上：OA=a，AB=b。",
+    "能在题目情境中运用：在另一射线取OC=c，再连接AC作参照线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知线段a=4cm、b=6cm、c=5cm。用尺规作线段x，使a:b=c:x，并求作出的长度x。",
+    "response_levels": {
+      "gap": "出现典型错误：把OD当作所求的第四比例项。（原因：OD由OC和CD合成，对应的是放大后的整条截线，不是与b对应的截段。）",
+      "partial": "能复述部分结论（如：把a、b放在同一射线上：OA=a，AB=b。），但步骤不完整或缺少依据与检查。",
+      "full": "作出CD=7.5cm，即x=7.5cm。；并能说明依据：作射线OP、OQ，在OP上截OA=4cm、AB=6cm，在OQ上截OC=5cm。；检查：验算：4:6=2:3，5:7.5=2:3，比例成立；各数均为长度，单位为cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-25b8b5377815_01",
+        "pattern": "把OD当作所求的第四比例项。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把OD当作所求的第四比例项。",
+        "next_move": "先用相似写出OB/OA=OD/OC，再作差锁定AB与CD的对应，取CD。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-25b8b5377815_02",
+        "pattern": "过A作AC的平行线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：过A作AC的平行线。",
+        "next_move": "必须过B作与AC平行的直线，让它交另一射线于D。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-25b8b5377815_03",
+        "pattern": "把a、b分别放在两条射线上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a、b分别放在两条射线上。",
+        "next_move": "把a、b放在同一射线上，OA=a、AB=b；c放在另一射线上。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

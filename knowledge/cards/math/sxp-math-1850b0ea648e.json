@@ -1,0 +1,254 @@
+{
+  "title": "重根及无实根的二次不等式：看开口与判别式定解集",
+  "definition": "重根或没有实根的二次不等式，先看二次项系数与判别式，再借抛物线相对 x 轴的位置判断在哪些 x 上大于零、小于零或取等号。",
+  "key_points": [
+    "Δ=0 时抛物线与 x 轴相切，只有顶点处函数值为 0。",
+    "a>0 且 Δ=0：≥0 为全体实数，>0 去掉重根点，≤0 只取重根点，<0 为空。",
+    "a<0 且 Δ=0：≤0 为全体实数，<0 去掉重根点，≥0 只取重根点，>0 为空。",
+    "Δ<0 无零点；a>0 时函数恒正，a<0 时函数恒负。",
+    "先化一边为 0 并确认 a≠0，再判 a 正负、判 Δ，最后按不等号写解集。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "整理标准式",
+      "detail": "把不等式整理成 ax²+bx+c > 0、< 0、≥0 或 ≤0 的形式，先确认二次项系数 a 的正负。",
+      "visual": "formula",
+      "id": "step_sxp-math-1850b0ea648e_01"
+    },
+    {
+      "step": "计算判别式",
+      "detail": "计算 Δ=b²-4ac。本卡只处理两类：Δ=0 表示有重根，Δ<0 表示没有实根。",
+      "visual": "formula",
+      "id": "step_sxp-math-1850b0ea648e_02"
+    },
+    {
+      "step": "建立判断路线",
+      "detail": "形成判断路线：先化标准式，再判 a，接着判 Δ，最后看不等号是否允许等号。",
+      "visual": "flow",
+      "id": "step_sxp-math-1850b0ea648e_03"
+    },
+    {
+      "step": "分析重根图象",
+      "detail": "Δ=0 时，抛物线与 x 轴只碰一下。重根处函数值为 0；其余点在开口方向上同号，反向一侧只剩重根点。",
+      "visual": "plot",
+      "id": "step_sxp-math-1850b0ea648e_04"
+    },
+    {
+      "step": "分析无实根图象",
+      "detail": "Δ<0 时，抛物线与 x 轴无交点。a>0 整条在轴上方；a<0 整条在轴下方。",
+      "visual": "plot",
+      "id": "step_sxp-math-1850b0ea648e_05"
+    },
+    {
+      "step": "写出解集",
+      "detail": "写解集时，严格符号 >、< 不取等号点；非严格符号 ≥、≤ 保留等号点。",
+      "visual": "number-line",
+      "id": "step_sxp-math-1850b0ea648e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 Δ<0 就写解集为空。",
+      "why": "把无实根误当成无解，漏看 a 的开口方向和不等号是否能被恒正或恒负满足。",
+      "fix": "先判 a：开口向上且 Δ<0 时函数恒正，开口向下且 Δ<0 时函数恒负，再按不等号取解集。",
+      "id": "mistake_sxp-math-1850b0ea648e_01"
+    },
+    {
+      "wrong": "Δ=0 时把重根点也写进 >0 或 <0 的解集。",
+      "why": "重根处函数值等于 0，严格不等式不能取等号。",
+      "fix": "严格不等式去掉重根点；≥0 或 ≤0 时保留重根点。",
+      "id": "mistake_sxp-math-1850b0ea648e_02"
+    },
+    {
+      "wrong": "右边不是 0 时直接算 Δ。",
+      "why": "未移项合并，比较对象还是原式两边，判别式对应的二次函数找错了。",
+      "fix": "先移项、合并同类项，让一边为 0，再确定 a、b、c 和 Δ。",
+      "id": "mistake_sxp-math-1850b0ea648e_03"
+    }
+  ],
+  "hints_ladder": [
+    {
+      "hint": "方向：先把不等式整理成一边为 0 的标准形式，别急着写解集。"
+    },
+    {
+      "hint": "方法：算 Δ=b²-4ac，并观察 a 的正负，它决定抛物线开口方向。"
+    },
+    {
+      "hint": "关键步：Δ=0 时盯住切点是否取等号；Δ<0 时判断整条曲线在 x 轴哪一侧。"
+    }
+  ],
+  "example_problems": [
+    {
+      "question": "解不等式 x²-6x+9>0。",
+      "answer": "x<3 或 x>3，即除去 3 的全体实数。",
+      "steps": [
+        "标准式已是 x²-6x+9>0，其中 a=1，b=-6，c=9。",
+        "Δ=(-6)²-4×1×9=36-36=0，所以有重根。",
+        "重根为 x=-b/(2a)=6/2=3，抛物线开口向上，x=3 时函数值为 0。",
+        "不等号是 >0，去掉函数值为 0 的点，取 x≠3。"
+      ],
+      "check": "验算：x=3 时左边为 0，不满足；x=2 和 x=4 时左边均为 1，满足。",
+      "variants": [
+        "x²-6x+9≥0（全体实数）",
+        "x²-6x+9<0（∅）"
+      ],
+      "id": "example_sxp-math-1850b0ea648e_01"
+    },
+    {
+      "question": "解不等式 -2x²+8x-8≤0。",
+      "answer": "全体实数。",
+      "steps": [
+        "标准式已是 -2x²+8x-8≤0，其中 a=-2，b=8，c=-8。",
+        "Δ=8²-4×(-2)×(-8)=64-64=0，所以有重根。",
+        "重根为 x=-8/(2×(-2))=2，抛物线开口向下，x=2 时函数值为 0。",
+        "除 x=2 外函数值都小于 0；≤0 允许等于 0，所以全体实数都满足。"
+      ],
+      "check": "验算：x=2 时左边为 0；x=0 时为 -8；x=5 时为 -18，均满足 ≤0。",
+      "variants": [
+        "-2x²+8x-8<0（x≠2）",
+        "-2x²+8x-8≥0（x=2）"
+      ],
+      "id": "example_sxp-math-1850b0ea648e_02"
+    },
+    {
+      "question": "解不等式 x²+4x+7<-2。",
+      "answer": "∅。",
+      "steps": [
+        "先移项并合并：x²+4x+7+2<0，得 x²+4x+9<0。",
+        "此时 a=1，b=4，c=9，Δ=4²-4×1×9=16-36=-20<0。",
+        "a>0 且 Δ<0，抛物线开口向上且与 x 轴无交点，函数值恒大于 0。",
+        "要求函数值小于 0，不可能，所以解集为空。"
+      ],
+      "check": "验算：x²+4x+9=(x+2)²+5，最小值为 5，确实始终大于 0。",
+      "variants": [
+        "x²+4x+7≥-2（全体实数）",
+        "-x²-4x-7>2（∅）"
+      ],
+      "id": "example_sxp-math-1850b0ea648e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot",
+    "number-line"
+  ],
+  "source": "自写讲义；依据一元二次函数、方程和不等式、普通高中教科书数学必修第一册第二章一元二次函数、方程和不等式",
+  "id": "sxp-math-1850b0ea648e",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:53:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 3.242,
+        "quote": "当 2<x<10 时，函数图象位于 x 轴下方，此时 y<0，即  $ x^{2}-12x+20<0 $ 。所以，一元二次不等式  $ x^{2}-12x+20<0 $  的解集是$$\\{x \\mid 2 <   x <   1 0 \\}.（p.58）因为一元二次方程的根是相应一元二次函数的零点，所以先求出一元二次方程的根，再根据二次函数图象与 $x$ 轴的相关位置确定一元二次不等式的解集。我们知道，对于一元二次方程 $ax^2 + bx + c = 0 (a > 0)$，设 $\\Delta = b^2 - 4ac…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 3.003,
+        "quote": "基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式. 能否直接利用不等式的性质推导出基本不等式呢？下面我们来分析一下.要证$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {①}（p.51）图2.2-1如图 2.2-1，可证  $ \\triangle ACD \\sim \\triangle DCB $ ，因而  $ CD = \\sqrt{ab} $ 。由于 CD 小于或等于…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：Δ=0 时抛物线与 x 轴相切，只有顶点处函数值为 0。",
+    "能在题目情境中运用：a>0 且 Δ=0：≥0 为全体实数，>0 去掉重根点，≤0 只取重根点，<0 为空。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解不等式 x²-6x+9>0。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 Δ<0 就写解集为空。（原因：把无实根误当成无解，漏看 a 的开口方向和不等号是否能被恒正或恒负满足。）",
+      "partial": "能复述部分结论（如：Δ=0 时抛物线与 x 轴相切，只有顶点处函数值为 0。），但步骤不完整或缺少依据与检查。",
+      "full": "x<3 或 x>3，即除去 3 的全体实数。；并能说明依据：标准式已是 x²-6x+9>0，其中 a=1，b=-6，c=9。；检查：验算：x=3 时左边为 0，不满足；x=2 和 x=4 时左边均为 1，满足。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1850b0ea648e_01",
+        "pattern": "看到 Δ<0 就写解集为空。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 Δ<0 就写解集为空。",
+        "next_move": "先判 a：开口向上且 Δ<0 时函数恒正，开口向下且 Δ<0 时函数恒负，再按不等号取解集。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1850b0ea648e_02",
+        "pattern": "Δ=0 时把重根点也写进 >0 或 <0 的解集。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：Δ=0 时把重根点也写进 >0 或 <0 的解集。",
+        "next_move": "严格不等式去掉重根点；≥0 或 ≤0 时保留重根点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1850b0ea648e_03",
+        "pattern": "右边不是 0 时直接算 Δ。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：右边不是 0 时直接算 Δ。",
+        "next_move": "先移项、合并同类项，让一边为 0，再确定 a、b、c 和 Δ。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.3",
+      "page": 57,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.3 二次函数与一元二次方程、不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.242,
+      "review": "mapped"
+    }
+  ]
+}

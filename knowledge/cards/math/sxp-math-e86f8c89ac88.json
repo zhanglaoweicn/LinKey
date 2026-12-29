@@ -1,0 +1,225 @@
+{
+  "title": "抛物线焦点弦的长度：联立韦达与定义转化",
+  "definition": "过抛物线焦点的直线与抛物线交于两点时，两点间的线段叫焦点弦，其长可用联立方程后的韦达关系或抛物线定义转化为两交点到准线的距离之和。",
+  "key_points": [
+    "设 y²=2px(p>0)，焦点 F(p/2,0)，准线 x=-p/2。",
+    "过焦点直线设为 y=k(x-p/2)，k≠0 时才能截得两点。",
+    "由韦达定理得 x1+x2=p(k²+2)/k²。",
+    "由定义 |AF|=x1+p/2，|BF|=x2+p/2。",
+    "所以 |AB|=2p(k²+1)/k²；竖直焦点弦长为 2p。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立直观",
+      "detail": "在坐标系中画出 y²=2px(p>0)、焦点 F 与准线，再画一条过 F 的斜线交抛物线于 A、B，明确要求的是线段 AB 的长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e86f8c89ac88_01"
+    },
+    {
+      "step": "设出直线与交点",
+      "detail": "设 F(p/2,0)，过 F 且斜率为 k 的直线写成 y=k(x-p/2)，k≠0；记交点 A(x1,y1)、B(x2,y2)。",
+      "visual": "formula",
+      "id": "step_sxp-math-e86f8c89ac88_02"
+    },
+    {
+      "step": "联立化方程",
+      "detail": "把直线代入抛物线，得 k²(x-p/2)²=2px，展开并移项合并为 k²x²-(k²p+2p)x+k²p²/4=0。",
+      "visual": "formula",
+      "id": "step_sxp-math-e86f8c89ac88_03"
+    },
+    {
+      "step": "求横坐标和",
+      "detail": "由韦达定理得 x1+x2=(k²p+2p)/k²=p(k²+2)/k²；这里不必求出每个交点坐标。",
+      "visual": "formula",
+      "id": "step_sxp-math-e86f8c89ac88_04"
+    },
+    {
+      "step": "用定义转长度",
+      "detail": "由抛物线定义，A、B 到焦点的距离等于到准线的距离，所以 |AB|=x1+p/2+x2+p/2=x1+x2+p。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e86f8c89ac88_05"
+    },
+    {
+      "step": "得到公式与特例",
+      "detail": "代入横坐标和得 |AB|=2p(k²+1)/k²；若直线竖直 x=p/2，则交点纵坐标为 ±p，弦长为 2p。",
+      "visual": "formula",
+      "id": "step_sxp-math-e86f8c89ac88_06"
+    },
+    {
+      "step": "梳理解题流程",
+      "detail": "解题按“读 p 定焦点和准线→设过焦点直线→联立化一元二次→韦达求横坐和→定义转长度→代公式检查”推进。",
+      "visual": "flow",
+      "id": "step_sxp-math-e86f8c89ac88_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y²=2px 的焦点写成 (p,0)，准线写成 x=-p。",
+      "why": "标准式中系数是 2p，参数 p 表示焦点到准线的距离，不是焦点横坐标。",
+      "fix": "先由 y²=2px 读出焦点 (p/2,0)、准线 x=-p/2，再代入后续计算。",
+      "id": "mistake_sxp-math-e86f8c89ac88_01"
+    },
+    {
+      "wrong": "把焦点弦长直接算成 x1+x2。",
+      "why": "漏掉了 |AF|、|BF| 到准线距离中的 p/2 转化。",
+      "fix": "用 |AF|=x1+p/2，|BF|=x2+p/2，故 |AB|=x1+x2+p。",
+      "id": "mistake_sxp-math-e86f8c89ac88_02"
+    },
+    {
+      "wrong": "设过焦点直线为 y=kx+b 后忘记代入焦点。",
+      "why": "截距 b 没确定，后面得到的根与系数关系会偏离焦点条件。",
+      "fix": "由 F(p/2,0) 得 b=-kp/2，统一写成 y=k(x-p/2)。",
+      "id": "mistake_sxp-math-e86f8c89ac88_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把焦点弦转化为两交点到焦点距离之和，再联系准线。",
+    "方法：设 y²=2px 的过焦点直线为 y=k(x-p/2)，联立后用韦达定理。",
+    "关键步：由 |AF|=x1+p/2、|BF|=x2+p/2 得到 |AB|=x1+x2+p，再代入 x1+x2。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知抛物线 C：y²=8x，直线 l 过 C 的焦点且斜率为 2，与 C 交于 A、B 两点，求 |AB|。",
+      "answer": "10",
+      "steps": [
+        "y²=8x 与 y²=2px 对比，得 p=4，焦点 F(2,0)。",
+        "直线过 F 且斜率为 2，所以 l：y=2(x-2)。",
+        "代入抛物线：[2(x-2)]²=8x，化简得 4(x-2)²=8x，即 (x-2)²=2x；展开得 x²-4x+4=2x，移项合并得 x²-6x+4=0。",
+        "设 A、B 横坐标为 x1、x2，由韦达定理 x1+x2=6。",
+        "准线为 x=-2，故 |AF|=x1+2，|BF|=x2+2；F 在 AB 上，|AB|=x1+x2+4=10。"
+      ],
+      "check": "用公式核对：2p(k²+1)/k²=8×5/4=10；长度单位与坐标单位一致。",
+      "variants": [
+        "改为 y²=8x、斜率为 1，求焦点弦长。（答案：16）",
+        "改为 y²=18x、斜率为 3，求焦点弦长。（答案：20）"
+      ],
+      "id": "example_sxp-math-e86f8c89ac88_01"
+    },
+    {
+      "question": "抛物线 C：y²=12x 的焦点弦长为 18，且弦所在直线斜率为正，求斜率 k。",
+      "answer": "√2",
+      "steps": [
+        "y²=12x 与 y²=2px 对比，得 p=6，焦点弦长公式 L=2p(k²+1)/k²=12(k²+1)/k²。",
+        "由 L=18 得 12(k²+1)/k²=18；因 k>0，两边乘 k²，得 12k²+12=18k²。",
+        "移项、合并同类项：18k²-12k²=12，即 6k²=12。",
+        "两边同除以 6，得 k²=2；因为 k>0，所以 k=√2。"
+      ],
+      "check": "代回：12(2+1)/2=18，与题设弦长一致；斜率为正，符号也符合。",
+      "variants": [
+        "若 y²=12x 的焦点弦长为 24 且 k>0，求 k。（答案：1）",
+        "若 y²=10x 的焦点弦长为 15 且 k>0，求 k。（答案：√2）"
+      ],
+      "id": "example_sxp-math-e86f8c89ac88_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆锥曲线与方程、普通高中教科书数学选择性必修第一册第三章圆锥曲线的方程3.3抛物线",
+  "id": "sxp-math-e86f8c89ac88",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.3 抛物线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:26:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.3",
+        "section_title": "3.3 抛物线",
+        "pages": [
+          135,
+          154
+        ],
+        "score": 3.761,
+        "quote": "思考顶点在原点，对称轴是坐标轴，并且经过点 $M(2, -2\\sqrt{2})$ 的抛物线有几条？求出这些抛物线的标准方程.例 4 斜率为 1 的直线 l 经过抛物线  $ y^{2}=4x $  的焦点 F，且与抛物线相交于 A，B 两点，求线段 AB 的长.（p.140）分析：由抛物线的方程可以得到它的焦点坐标，又直线 l 的斜率为 1，所以可以求出直线 l 的方程；与抛物线的方程联立，可以求出 A，B 两点的坐标；利用两点间的距离公式可以求出  $ \\left|AB\\right| $  。这种方法思路直接，具…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：设 y²=2px(p>0)，焦点 F(p/2,0)，准线 x=-p/2。",
+    "能在题目情境中运用：过焦点直线设为 y=k(x-p/2)，k≠0 时才能截得两点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知抛物线 C：y²=8x，直线 l 过 C 的焦点且斜率为 2，与 C 交于 A、B 两点，求 |AB|。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y²=2px 的焦点写成 (p,0)，准线写成 x=-p。（原因：标准式中系数是 2p，参数 p 表示焦点到准线的距离，不是焦点横坐标。）",
+      "partial": "能复述部分结论（如：设 y²=2px(p>0)，焦点 F(p/2,0)，准线 x=-p/2。），但步骤不完整或缺少依据与检查。",
+      "full": "10；并能说明依据：y²=8x 与 y²=2px 对比，得 p=4，焦点 F(2,0)。；检查：用公式核对：2p(k²+1)/k²=8×5/4=10；长度单位与坐标单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e86f8c89ac88_01",
+        "pattern": "把 y²=2px 的焦点写成 (p,0)，准线写成 x=-p。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y²=2px 的焦点写成 (p,0)，准线写成 x=-p。",
+        "next_move": "先由 y²=2px 读出焦点 (p/2,0)、准线 x=-p/2，再代入后续计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e86f8c89ac88_02",
+        "pattern": "把焦点弦长直接算成 x1+x2。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把焦点弦长直接算成 x1+x2。",
+        "next_move": "用 |AF|=x1+p/2，|BF|=x2+p/2，故 |AB|=x1+x2+p。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e86f8c89ac88_03",
+        "pattern": "设过焦点直线为 y=kx+b 后忘记代入焦点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设过焦点直线为 y=kx+b 后忘记代入焦点。",
+        "next_move": "由 F(p/2,0) 得 b=-kp/2，统一写成 y=k(x-p/2)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.3",
+      "page": 135,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.3 抛物线",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.761,
+      "review": "mapped"
+    }
+  ]
+}

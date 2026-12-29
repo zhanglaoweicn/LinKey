@@ -1,0 +1,222 @@
+{
+  "title": "等差数列的图象与单调性：用公差读图象、判升降",
+  "definition": "等差数列的通项可写成 a_n=dn+b，因此它的图象是直线 y=dx+b 上横坐标为正整数的离散点，升降由公差 d 的符号决定。",
+  "key_points": [
+    "通项改写：a_n=a_1+(n-1)d=dn+(a_1-d)。",
+    "图象只取 n∈N^* 的点，不是整条直线。",
+    "相邻纵坐标差恒为 d，点沿辅助直线等步变化。",
+    "d>0递增，d=0常数列，d<0递减。",
+    "判单调优先看 a_{n+1}-a_n=d，别只看首项大小。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 从通项出发",
+      "detail": "先回忆等差数列相邻项差恒为d，通项a_n=a_1+(n-1)d。把n看作自变量，a_n就是随正整数n变化的量。",
+      "visual": "formula",
+      "id": "step_sxp-math-d1b6ea9a2f8b_01"
+    },
+    {
+      "step": "2. 整理为一次式",
+      "detail": "把a_n=a_1+(n-1)d去括号合并，得a_n=dn+(a_1-d)。这里d是斜率，a_1-d是截距，但n只能取正整数。",
+      "visual": "formula",
+      "id": "step_sxp-math-d1b6ea9a2f8b_02"
+    },
+    {
+      "step": "3. 描点看图",
+      "detail": "在平面直角坐标系中描出(1,a_1),(2,a_2),(3,a_3)等点。它们等横坐标间隔排列，落在同一直线上，直线只作辅助。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d1b6ea9a2f8b_03"
+    },
+    {
+      "step": "4. 用差值判断",
+      "detail": "计算a_{n+1}-a_n=[a_1+nd]-[a_1+(n-1)d]=d。相邻两项差的正负决定前后项大小，所以单调性只看d。",
+      "visual": "flow",
+      "id": "step_sxp-math-d1b6ea9a2f8b_04"
+    },
+    {
+      "step": "5. 分类归纳",
+      "detail": "d>0时，点从左到右升高，数列递增；d=0时，点在同一水平线上；d<0时，点从左到右降低，数列递减。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d1b6ea9a2f8b_05"
+    },
+    {
+      "step": "6. 形成解题流程",
+      "detail": "已知首项和另一项，先代入通项求d；已知通项，直接读n的系数；最后用d的符号下结论，并区分离散点与辅助直线。",
+      "visual": "flow",
+      "id": "step_sxp-math-d1b6ea9a2f8b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把等差数列图象画成连续直线。",
+      "why": "忽略了n只能取正整数，点与点之间没有数列项。",
+      "fix": "先描正整数横坐标的点，再用虚线直线辅助观察。",
+      "id": "mistake_sxp-math-d1b6ea9a2f8b_01"
+    },
+    {
+      "wrong": "看到首项大就说数列递增。",
+      "why": "首项只决定起点高低，相邻两项谁大谁小由公差决定。",
+      "fix": "先算a_{n+1}-a_n=d，再看d的正负。",
+      "id": "mistake_sxp-math-d1b6ea9a2f8b_02"
+    },
+    {
+      "wrong": "把a_0当作数列首项使用。",
+      "why": "本卡中数列下标从1开始，a_0不是数列项。",
+      "fix": "比较单调性时只讨论n∈N^*，从a_1开始。",
+      "id": "mistake_sxp-math-d1b6ea9a2f8b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先抓住公差d，它是相邻两项的差，也是通项中n的系数。",
+    "方法：把通项整理成dn+b，再用差值或直线斜率判断升降。",
+    "关键步：比较d的符号，同时记住图象只取正整数横坐标的点。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知等差数列{a_n}中，a_1=2，a_5=14。求通项公式，判断单调性，并比较点(4,a_4)与(7,a_7)的高低。",
+      "answer": "a_n=3n-1；数列递增；a_7>a_4，点(7,a_7)更高。",
+      "steps": [
+        "设公差为d。由a_5=a_1+4d，代入得14=2+4d。",
+        "移项得14-2=4d，合并得12=4d，化系数得d=3。",
+        "代回通项：a_n=2+3(n-1)=3n-1。",
+        "因为d=3>0，数列递增。",
+        "计算a_4=3×4-1=11，a_7=3×7-1=20，所以点(7,a_7)高于点(4,a_4)。"
+      ],
+      "check": "验算：a_5=3×5-1=14，与已知一致；a_7-a_4=20-11=9=3×(7-4)，与公差d=3一致。",
+      "variants": [
+        "变式1：若a_1=5，a_4=17，求通项并判断单调性（a_n=4n+1，递增）。",
+        "变式2：若a_1=8，d=-2，比较a_2与a_6对应点高低（a_2=6，a_6=-2，点(2,a_2)更高）。"
+      ],
+      "id": "example_sxp-math-d1b6ea9a2f8b_01"
+    },
+    {
+      "question": "等差数列{a_n}的通项为a_n=-2n+9。求公差、辅助直线方程，判断单调性，并求a_3-a_6。",
+      "answer": "d=-2；辅助直线y=-2x+9；数列递减；a_3-a_6=6。",
+      "steps": [
+        "由通项a_n=-2n+9，可知它已写成dn+b的形式，其中n的系数为-2。",
+        "用相邻差复核：a_{n+1}-a_n=[-2(n+1)+9]-(-2n+9)=-2，所以d=-2。",
+        "把n换成连续自变量x，辅助直线为y=-2x+9；数列图象只取x为正整数的点。",
+        "因为d=-2<0，数列递减。",
+        "a_3=-2×3+9=3，a_6=-2×6+9=-3，所以a_3-a_6=3-(-3)=6。"
+      ],
+      "check": "验算：直线斜率为-2，与公差一致；a_3=3，a_6=-3，差为6；从n=3到n=6跨3步，每步减少2，总计减少6，故a_3比a_6大6。",
+      "variants": [
+        "变式1：若a_n=4n-7，写出辅助直线并判断单调性（y=4x-7，递增）。",
+        "变式2：若a_n=-n+5，求a_2-a_5（a_2=3，a_5=0，差为3）。"
+      ],
+      "id": "example_sxp-math-d1b6ea9a2f8b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "plot"
+  ],
+  "source": "自写讲义；依据等差数列概念与通项、普通高中教科书·数学选择性必修第一册第4章数列目录",
+  "id": "sxp-math-d1b6ea9a2f8b",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第4章 数列 · 4.2 等差数列",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:21:11",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 12:21",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 1.421,
+        "quote": "4.（多项选择题）函数 $y=1+\\cos x$，$x\\in\\left(\\frac{\\pi}{3},2\\pi\\right)$ 的图象与直线 $y=t$（$t$ 为常数）的交点可能有（）.(A) 0 个 (B) 1 个 (C) 2 个 (D) 3 个 (E) 4 个（p.207）(3) 单调性余弦函数的单调性：<table><tr><td>角x</td><td>2kπ→2kπ+π/2</td><td>2kπ+π/2→2kπ+π</td><td>2kπ+π→2kπ+3π/2</td><td>2kπ+3π/2→2kπ+2…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：通项改写：a_n=a_1+(n-1)d=dn+(a_1-d)。",
+    "能在题目情境中运用：图象只取 n∈N^* 的点，不是整条直线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知等差数列{a_n}中，a_1=2，a_5=14。求通项公式，判断单调性，并比较点(4,a_4)与(7,a_7)的高低。",
+    "response_levels": {
+      "gap": "出现典型错误：把等差数列图象画成连续直线。（原因：忽略了n只能取正整数，点与点之间没有数列项。）",
+      "partial": "能复述部分结论（如：通项改写：a_n=a_1+(n-1)d=dn+(a_1-d)。），但步骤不完整或缺少依据与检查。",
+      "full": "a_n=3n-1；数列递增；a_7>a_4，点(7,a_7)更高。；并能说明依据：设公差为d。由a_5=a_1+4d，代入得14=2+4d。；检查：验算：a_5=3×5-1=14，与已知一致；a_7-a_4=20-11=9=3×(7-4)，与公差d=3一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d1b6ea9a2f8b_01",
+        "pattern": "把等差数列图象画成连续直线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把等差数列图象画成连续直线。",
+        "next_move": "先描正整数横坐标的点，再用虚线直线辅助观察。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d1b6ea9a2f8b_02",
+        "pattern": "看到首项大就说数列递增。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到首项大就说数列递增。",
+        "next_move": "先算a_{n+1}-a_n=d，再看d的正负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d1b6ea9a2f8b_03",
+        "pattern": "把a_0当作数列首项使用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把a_0当作数列首项使用。",
+        "next_move": "比较单调性时只讨论n∈N^*，从a_1开始。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.4",
+      "page": 203,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.4 三角函数的图象与性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.421,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "title": "不等式的基本性质：同加同减不变号，乘除看正负",
+  "definition": "不等式的基本性质是：两边同时加或减同一个数或式子，方向不变；同时乘或除以同一个正数方向不变，同时乘或除以同一个负数方向改变。",
+  "key_points": [
+    "加减同一数或式子：不等号方向保持不变。",
+    "乘除正数不改向；乘除负数改向；除数不为0。",
+    "移项本质是两边同加或同减，跨过不等号项号改变。",
+    "化系数为1前先看正负，负数要翻转方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "用移动感知加减规律",
+      "detail": "用数轴上的两个点表示a<b。让两点同时向右或向左移动相同距离，左右次序仍不变，引出加减同量的规律。",
+      "visual": "number-line",
+      "id": "step_sxp-math-a378870f9bf3_01"
+    },
+    {
+      "step": "写出加减性质模板",
+      "detail": "把a<b写成模板：a+c<b+c，a-c<b-c。强调c可正可负，关键是两边做完全相同的加减操作。",
+      "visual": "formula",
+      "id": "step_sxp-math-a378870f9bf3_02"
+    },
+    {
+      "step": "比较乘正数的变化",
+      "detail": "让a<b的两边同乘2、1/2等正数，在数轴上仍保持左小右大，得到写法：若c>0，则ac<bc。",
+      "visual": "formula",
+      "id": "step_sxp-math-a378870f9bf3_03"
+    },
+    {
+      "step": "观察乘负数的翻转",
+      "detail": "仍取a<b，把两边同乘-1，原来较小的数会跳到右边，次序反了；同乘或同除负数都要改向。",
+      "visual": "number-line",
+      "id": "step_sxp-math-a378870f9bf3_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按流程走：去括号→移项→合并同类项→化系数为1；最后一步先判断系数正负，再决定是否翻转不等号。",
+      "visual": "flow",
+      "id": "step_sxp-math-a378870f9bf3_05"
+    },
+    {
+      "step": "回代检查边界",
+      "detail": "把边界值代回原式，再取边界两侧各一个数检查。若含负系数，重点复核是否只在乘除负数时改向。",
+      "visual": "table",
+      "id": "step_sxp-math-a378870f9bf3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "由a>b直接写成-2a>-2b",
+      "why": "把乘负数当成乘正数处理，忽略左右次序会颠倒。",
+      "fix": "两边同乘-2时，不等号改为<，即-2a<-2b。",
+      "id": "mistake_sxp-math-a378870f9bf3_01"
+    },
+    {
+      "wrong": "解-3x>6时写成x>-2",
+      "why": "两边除以-3后未改向。",
+      "fix": "除以-3要改为<，结果是x<-2。",
+      "id": "mistake_sxp-math-a378870f9bf3_02"
+    },
+    {
+      "wrong": "解x+5>8时写成x>13",
+      "why": "把加5误当成减5，移项方向处理错。",
+      "fix": "两边同减5，得到x>3。",
+      "id": "mistake_sxp-math-a378870f9bf3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断要对不等式两边做同一种什么运算。",
+    "方法：加减同数不改向；乘除正数不改向；乘除负数要改向。",
+    "关键步：化系数为1时先看系数正负，负数要翻转方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知a>b，比较a-4与b-4、5a与5b、-3a与-3b的大小。",
+      "answer": "a-4>b-4；5a>5b；-3a<-3b。",
+      "steps": [
+        "由a>b出发。",
+        "两边同减4，加减不改向，所以a-4>b-4。",
+        "两边同乘5，正数不改向，所以5a>5b。",
+        "两边同乘-3，负数要改向，所以-3a<-3b。"
+      ],
+      "check": "取a=2，b=1，则-2>-3、10>5、-6<-3，与结论一致。",
+      "variants": [
+        "若p<q，比较p-2与q-2（p-2<q-2）",
+        "若x>y，比较-4x与-4y（-4x<-4y）"
+      ],
+      "id": "example_sxp-math-a378870f9bf3_01"
+    },
+    {
+      "question": "解不等式3x-5>7，并把解集表示在数轴上。",
+      "answer": "x>4。",
+      "steps": [
+        "两边同加5，得3x>12。",
+        "两边同除以正数3，方向不变，得x>4。",
+        "数轴上在4处画空心点，向右表示。"
+      ],
+      "check": "把x=4代入：3×4-5=7，不满足>7，故4不取；取x=5，10>7，方向正确。",
+      "variants": [
+        "解2x-1≤7（x≤4）",
+        "解5x+2>17（x>3）"
+      ],
+      "id": "example_sxp-math-a378870f9bf3_02"
+    },
+    {
+      "question": "解不等式-2x+3≤9，并把解集表示在数轴上。",
+      "answer": "x≥-3。",
+      "steps": [
+        "两边同减3，得-2x≤6。",
+        "两边同除以-2，除数为负，不等号由≤改为≥，得x≥-3。",
+        "数轴上在-3处画实心点，向右表示。"
+      ],
+      "check": "x=-3时左边=-2×(-3)+3=9，满足9≤9；取x=-4，左边11不满足，取x=-2，左边7满足，方向合理。",
+      "variants": [
+        "解-4x+1>9（x<-2）",
+        "解-5x-2≤8（x≥-2）"
+      ],
+      "id": "example_sxp-math-a378870f9bf3_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据<不等式的性质>、<八年级上册数学第3章目录>",
+  "id": "sxp-math-a378870f9bf3",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第3章 一元一次不等式 · 3.2 不等式的基本性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:53:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：加减同一数或式子：不等号方向保持不变。",
+    "能在题目情境中运用：乘除正数不改向；乘除负数改向；除数不为0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知a>b，比较a-4与b-4、5a与5b、-3a与-3b的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：由a>b直接写成-2a>-2b（原因：把乘负数当成乘正数处理，忽略左右次序会颠倒。）",
+      "partial": "能复述部分结论（如：加减同一数或式子：不等号方向保持不变。），但步骤不完整或缺少依据与检查。",
+      "full": "a-4>b-4；5a>5b；-3a<-3b。；并能说明依据：由a>b出发。；检查：取a=2，b=1，则-2>-3、10>5、-6<-3，与结论一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a378870f9bf3_01",
+        "pattern": "由a>b直接写成-2a>-2b",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由a>b直接写成-2a>-2b",
+        "next_move": "两边同乘-2时，不等号改为<，即-2a<-2b。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a378870f9bf3_02",
+        "pattern": "解-3x>6时写成x>-2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解-3x>6时写成x>-2",
+        "next_move": "除以-3要改为<，结果是x<-2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a378870f9bf3_03",
+        "pattern": "解x+5>8时写成x>13",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解x+5>8时写成x>13",
+        "next_move": "两边同减5，得到x>3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

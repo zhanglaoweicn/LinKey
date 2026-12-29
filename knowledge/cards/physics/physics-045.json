@@ -1,0 +1,221 @@
+{
+  "title": "滑轮：定滑轮与动滑轮的受力分析法",
+  "definition": "滑轮是绕轴转动的轮子，绳绕轮缘可改变力的方向或大小；理想情况下定滑轮只改方向不省力，动滑轮省一半力但费一倍距离，滑轮组由二者组合。",
+  "key_points": [
+    "定滑轮：轴固定，实质等臂杠杆；理想时F=G、s=h，只改变力的方向，不省力。",
+    "动滑轮：轴随物体移动，实质动力臂为阻力臂2倍的杠杆；理想竖直拉时F=G/2、s=2h。",
+    "滑轮组：承担物重的绳子段数n决定省力程度，理想时F=G/n、s=nh，绕线方式影响n。",
+    "同一根绳（理想）拉力处处相等；分析受力先选研究对象，画重力、绳拉力等。",
+    "实际计算：不计摩擦但计动滑轮重时F=(G+G动)/n；题注“不计”才可用理想式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境导入，初判滑轮类型",
+      "detail": "展示旗杆顶端滑轮与建筑工地动滑轮图片，让学生观察：轴固定还是随重物移动？绳子拉向哪边？用分类表初判定、动滑轮。",
+      "visual": "illustration",
+      "id": "step_physics-045_01"
+    },
+    {
+      "step": "定滑轮的杠杆模型",
+      "detail": "以轴为支点，绳与轮缘相切，动力臂和阻力臂都等于轮半径，所以是等臂杠杆；理想时拉力等于物重，绳端距离等于物体上升距离。",
+      "visual": "forces",
+      "id": "step_physics-045_02"
+    },
+    {
+      "step": "动滑轮的杠杆模型",
+      "detail": "竖直拉绳时，支点可看作轮缘与绳的瞬时接触点，动力臂为直径、阻力臂为半径，理想时F=G/2；但绳端要移动2倍距离。",
+      "visual": "geometry-2d",
+      "id": "step_physics-045_03"
+    },
+    {
+      "step": "滑轮组绕线与数n",
+      "detail": "先明确哪段绳直接承托动滑轮和物体，数出n；同一根绳拉力相等，理想时nF=G，s=nh。不要把绕过定滑轮的绳段误计入n。",
+      "visual": "labeled",
+      "id": "step_physics-045_04"
+    },
+    {
+      "step": "整体受力分析示范",
+      "detail": "把物体和动滑轮看成一个整体，竖直方向受重力、n段绳向上的拉力；匀速时列平衡式nF=G+G动（不计摩擦），再代入数据。",
+      "visual": "forces",
+      "id": "step_physics-045_05"
+    },
+    {
+      "step": "理想与实际条件辨析",
+      "detail": "题目若说“不计绳重、摩擦和动滑轮重”才用F=G/n；只说“不计摩擦”则要加G动；斜拉绳时力臂变小，拉力大于G/2。",
+      "visual": "formula",
+      "id": "step_physics-045_06"
+    },
+    {
+      "step": "当堂练习与验算",
+      "detail": "给质量、动滑轮重、上升高度，先换算国际单位，再求F与s，用2F=G+G动或nF=G+G动验算，最后归纳“省力费距离”的规律。",
+      "visual": "table",
+      "id": "step_physics-045_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "动滑轮总能省一半力，所以直接用F=G/2。",
+      "why": "只有竖直向上拉绳、动力臂为阻力臂2倍时才成立；斜拉时力臂变小，F会大于G/2。",
+      "fix": "先判断拉力方向并画力臂，确认动力臂是阻力臂2倍后再用F=G/2。",
+      "id": "mistake_physics-045_01"
+    },
+    {
+      "wrong": "数n时把绕过定滑轮的绳子也算作承担物重的段数。",
+      "why": "定滑轮只改变方向，不直接承托动滑轮和物体。",
+      "fix": "遮住定滑轮，只数与动滑轮或物体直接相连的绳段。",
+      "id": "mistake_physics-045_02"
+    },
+    {
+      "wrong": "题目说“不计摩擦”，就忽略动滑轮重，用F=G/n。",
+      "why": "“不计摩擦”不等于“不计动滑轮重”；动滑轮自身重力也要由绳承担。",
+      "fix": "先看题干条件：未说明不计动滑轮重时，用F=(G+G动)/n。",
+      "id": "mistake_physics-045_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断滑轮轴是否随物体移动：轴固定是定滑轮，轴随物体移动是动滑轮。",
+    "再确定承担物重的绳子段数n，并对物体与动滑轮整体画受力图，利用同一根绳拉力相等。",
+    "最后根据匀速或静止列平衡方程，理想情况用nF=G，计动滑轮重时用nF=G+G动，再代入g=10N/kg。"
+  ],
+  "example_problems": [
+    {
+      "question": "用定滑轮将质量6kg的物体匀速竖直提升2m，取g=10N/kg，不计绳重和摩擦。求绳端拉力F和绳端移动距离s。",
+      "answer": "F=60N，s=2m。",
+      "steps": [
+        "质量换算：m=6kg已为国际单位；G=mg=6kg×10N/kg=60N。",
+        "定滑轮理想时只改变力的方向，不省力：F=G=60N。",
+        "定滑轮绳端移动距离等于物体上升距离：s=h=2m。"
+      ],
+      "check": "量纲核对：6kg×10N/kg=60N；定滑轮等臂杠杆，F与G大小相等，s与h相等，结果自洽。",
+      "variants": "变式：若绳端斜向下拉，理想定滑轮拉力大小约为多少？（60N）",
+      "id": "example_physics-045_01"
+    },
+    {
+      "question": "用动滑轮竖直向上拉绳，将重200N的物体和重20N的动滑轮匀速提升1m，取g=10N/kg，不计摩擦和绳重。求拉力F和绳端移动距离s。",
+      "answer": "F=110N，s=2m。",
+      "steps": [
+        "明确n=2，两段绳共同承担物体和动滑轮总重。",
+        "总重G总=G+G动=200N+20N=220N。",
+        "匀速时2F=G总，F=220N/2=110N。",
+        "动滑轮绳端移动距离s=2h=2×1m=2m。"
+      ],
+      "check": "验算：2F=2×110N=220N，等于G+G动；s/h=2/1=2，符合动滑轮费一倍距离。",
+      "variants": "变式：若不计动滑轮重，拉力F为多少？物体上升0.5m时绳端移动多少？（100N；1m）",
+      "id": "example_physics-045_02"
+    },
+    {
+      "question": "用承担物重绳段数n=3的滑轮组提升质量30kg的物体，动滑轮总重30N，取g=10N/kg，不计摩擦和绳重，物体匀速上升0.5m。求拉力F和绳端移动距离s。",
+      "answer": "F=110N，s=1.5m。",
+      "steps": [
+        "质量换算：m=30kg，G=mg=30kg×10N/kg=300N。",
+        "总重G总=G+G动=300N+30N=330N。",
+        "n=3，匀速时3F=G总，F=330N/3=110N。",
+        "s=nh=3×0.5m=1.5m。"
+      ],
+      "check": "验算：3F=3×110N=330N=G+G动；s/h=1.5m/0.5m=3，与n一致，量纲为N和m。",
+      "variants": "变式：若同一滑轮组改为n=2，拉力F为多少？（165N）",
+      "id": "example_physics-045_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "labeled",
+    "geometry-2d",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准（2022年版）机械与功主题中简单机械条目、人教版八年级下册第十二章简单机械目录",
+  "id": "physics-045",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "简单机械",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：定滑轮：轴固定，实质等臂杠杆；理想时F=G、s=h，只改变力的方向，不省力。",
+    "能在题目情境中运用：动滑轮：轴随物体移动，实质动力臂为阻力臂2倍的杠杆；理想竖直拉时F=G/2、s=2h。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用定滑轮将质量6kg的物体匀速竖直提升2m，取g=10N/kg，不计绳重和摩擦。求绳端拉力F和绳端移动距离s。",
+    "response_levels": {
+      "gap": "出现典型错误：动滑轮总能省一半力，所以直接用F=G/2。（原因：只有竖直向上拉绳、动力臂为阻力臂2倍时才成立；斜拉时力臂变小，F会大于G/2。）",
+      "partial": "能复述部分结论（如：定滑轮：轴固定，实质等臂杠杆；理想时F=G、s=h，只改变力的方向，不省力。），但步骤不完整或缺少依据与检查。",
+      "full": "F=60N，s=2m。；并能说明依据：质量换算：m=6kg已为国际单位；G=mg=6kg×10N/kg=60N。；检查：量纲核对：6kg×10N/kg=60N；定滑轮等臂杠杆，F与G大小相等，s与h相等，结果自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-045_01",
+        "pattern": "动滑轮总能省一半力，所以直接用F=G/2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：动滑轮总能省一半力，所以直接用F=G/2。",
+        "next_move": "先判断拉力方向并画力臂，确认动力臂是阻力臂2倍后再用F=G/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-045_02",
+        "pattern": "数n时把绕过定滑轮的绳子也算作承担物重的段数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：数n时把绕过定滑轮的绳子也算作承担物重的段数。",
+        "next_move": "遮住定滑轮，只数与动滑轮或物体直接相连的绳段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-045_03",
+        "pattern": "题目说“不计摩擦”，就忽略动滑轮重，用F=G/n。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题目说“不计摩擦”，就忽略动滑轮重，用F=G/n。",
+        "next_move": "先看题干条件：未说明不计动滑轮重时，用F=(G+G动)/n。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:6.3",
+      "page": 92,
+      "quote": "2. 定滑轮、动滑轮、滑轮组使用定滑轮不省力，但可以改变力的方向；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.312
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:6.3",
+      "page": 92,
+      "quote": "2. 定滑轮、动滑轮、滑轮组使用定滑轮不省力，但可以改变力的方向；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.346
+    }
+  ]
+}

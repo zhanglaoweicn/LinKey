@@ -1,0 +1,200 @@
+{
+  "title": "复数条件求参数：化为标准形式后列条件",
+  "definition": "复数条件求参数，就是把含参数的复数先化成实部与虚部清楚的标准形式，再依据实数、虚数、纯虚数或相等条件列方程或不等式求解。",
+  "key_points": [
+    "先化为 A+Bi（A、B为实数），明确实部 A、虚部 B。",
+    "实数条件：B=0；虚数条件：B≠0。",
+    "纯虚数条件：A=0且B≠0，0不是纯虚数。",
+    "复数相等：实部相等且虚部相等。",
+    "解出参数后回代，检查非零限制是否保留。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别条件类型",
+      "detail": "先读条件：实数、虚数、纯虚数、两复数相等，不同条件对应的式子不同。",
+      "visual": "flow",
+      "id": "step_sxp-math-bfdc905419d0_01"
+    },
+    {
+      "step": "整理标准形式",
+      "detail": "把原式展开、去括号、合并同类项，整理成 A+Bi；A、B 都要由实数式表示。",
+      "visual": "formula",
+      "id": "step_sxp-math-bfdc905419d0_02"
+    },
+    {
+      "step": "读出实部虚部",
+      "detail": "从标准形式中圈出实部 A 和虚部 B；B 是 i 前面的系数，不包含 i。",
+      "visual": "labeled",
+      "id": "step_sxp-math-bfdc905419d0_03"
+    },
+    {
+      "step": "对应列出条件",
+      "detail": "实数令 B=0，虚数令 B≠0，纯虚数令 A=0且B≠0，相等则实部与虚部分别相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-bfdc905419d0_04"
+    },
+    {
+      "step": "规范求解",
+      "detail": "解方程时先移项、合并同类项，再把未知数系数化为1；方程组要逐条处理。",
+      "visual": "formula",
+      "id": "step_sxp-math-bfdc905419d0_05"
+    },
+    {
+      "step": "回代验算",
+      "detail": "把求得的参数代回原式，尤其检查纯虚数或非零条件有没有被排除。",
+      "visual": "flow",
+      "id": "step_sxp-math-bfdc905419d0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把纯虚数只列 A=0，忘查 B≠0。",
+      "why": "若 B=0，复数就是0，它属于实数，不是纯虚数。",
+      "fix": "列完 A=0 后，把参数代回 B，保留使 B≠0 的值。",
+      "id": "mistake_sxp-math-bfdc905419d0_01"
+    },
+    {
+      "wrong": "把 Bi 当作虚部。",
+      "why": "虚部是 i 前面的实数系数 B，不包含 i。",
+      "fix": "先整理成 A+Bi，再写虚部为 B。",
+      "id": "mistake_sxp-math-bfdc905419d0_02"
+    },
+    {
+      "wrong": "复数相等只令实部相等。",
+      "why": "一个等式包含两个方向的信息，实部和虚部都要对应。",
+      "fix": "列方程组：实部相等、虚部相等，再分别求解。",
+      "id": "mistake_sxp-math-bfdc905419d0_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目属于哪类条件：实数、虚数、纯虚数，还是复数相等。",
+    "把每个复数展开合并，写成 A+Bi，并标出 A、B。",
+    "按条件列式后，先移项合并再化系数，最后回代检查限制。"
+  ],
+  "example_problems": [
+    {
+      "question": "设 z=(2m+1)+(m-3)i，其中 m∈R。若 z 为实数，求 m。",
+      "answer": "m=3",
+      "steps": [
+        "原式已是 A+Bi，实部 A=2m+1，虚部 B=m-3。",
+        "实数为条件的判定是 B=0，所以列 m-3=0。",
+        "移项得 m=3。"
+      ],
+      "check": "m=3 时，B=0，z=7，确为实数。",
+      "variants": [
+        "若 z 为虚数，则 m 的范围是（m≠3）。",
+        "若 z 为纯虚数，则 m 的值是（-1/2）。"
+      ],
+      "id": "example_sxp-math-bfdc905419d0_01"
+    },
+    {
+      "question": "设 z=(k^2-4)+(k+2)i，其中 k∈R。若 z 为纯虚数，求 k。",
+      "answer": "k=2",
+      "steps": [
+        "实部 A=k^2-4，虚部 B=k+2。",
+        "纯虚数要求 A=0 且 B≠0，先解 k^2-4=0。",
+        "移项得 k^2=4，开方得 k=2 或 k=-2。",
+        "非零条件为 k+2≠0，即 k≠-2，排除 k=-2，保留 k=2。"
+      ],
+      "check": "k=2 时，z=4i，实部为0且虚部4非零；k=-2 时，z=0，不能算纯虚数。",
+      "variants": [
+        "若 z 为实数，则 k 的值是（-2）。",
+        "若 z=0，则 k 的值是（-2）。"
+      ],
+      "id": "example_sxp-math-bfdc905419d0_02"
+    },
+    {
+      "question": "设 z=(x+2)+(y-1)i+(2x-5)+(3y+4)i，其中 x,y∈R。若 z=1，求 x,y。",
+      "answer": "x=4/3，y=-3/4",
+      "steps": [
+        "先合并同类项：实部为 x+2+2x-5=3x-3，虚部为 y-1+3y+4=4y+3。",
+        "把右端 1 看成 1+0i，由复数相等列 3x-3=1，4y+3=0。",
+        "由 3x-3=1 移项得 3x=4，化系数得 x=4/3。",
+        "由 4y+3=0 移项得 4y=-3，化系数得 y=-3/4。"
+      ],
+      "check": "x=4/3，y=-3/4 时，实部为1，虚部为0，所以 z=1。",
+      "variants": [
+        "若 (x+2)+(y-1)i=1+0i，则（x=-1，y=1）。"
+      ],
+      "id": "example_sxp-math-bfdc905419d0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据复数概念条目、必修第二册第12章复数目录",
+  "id": "sxp-math-bfdc905419d0",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第12章 复数 · 12.1 复数的概念",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:44:18",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化为 A+Bi（A、B为实数），明确实部 A、虚部 B。",
+    "能在题目情境中运用：实数条件：B=0；虚数条件：B≠0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设 z=(2m+1)+(m-3)i，其中 m∈R。若 z 为实数，求 m。",
+    "response_levels": {
+      "gap": "出现典型错误：把纯虚数只列 A=0，忘查 B≠0。（原因：若 B=0，复数就是0，它属于实数，不是纯虚数。）",
+      "partial": "能复述部分结论（如：先化为 A+Bi（A、B为实数），明确实部 A、虚部 B。），但步骤不完整或缺少依据与检查。",
+      "full": "m=3；并能说明依据：原式已是 A+Bi，实部 A=2m+1，虚部 B=m-3。；检查：m=3 时，B=0，z=7，确为实数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bfdc905419d0_01",
+        "pattern": "把纯虚数只列 A=0，忘查 B≠0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把纯虚数只列 A=0，忘查 B≠0。",
+        "next_move": "列完 A=0 后，把参数代回 B，保留使 B≠0 的值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bfdc905419d0_02",
+        "pattern": "把 Bi 当作虚部。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 Bi 当作虚部。",
+        "next_move": "先整理成 A+Bi，再写虚部为 B。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bfdc905419d0_03",
+        "pattern": "复数相等只令实部相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：复数相等只令实部相等。",
+        "next_move": "列方程组：实部相等、虚部相等，再分别求解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

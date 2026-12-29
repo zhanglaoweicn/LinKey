@@ -1,0 +1,222 @@
+{
+  "title": "尺规作三角形：已知两边及夹角：先定夹角再截两边",
+  "definition": "给定两条线段和一个夹角，用直尺、圆规先复制角，再在角的两边截取对应长度并连成第三边，得到唯一确定的三角形。",
+  "key_points": [
+    "已知量是两边和它们的夹角，角的位置不能换成别处。",
+    "先作一条已知边作基线，夹角顶点就定在这条边的端点。",
+    "用圆规转移线段长度，直尺只负责画射线、直线和连线。",
+    "连接两个截点成第三边，所得三角形由边角边条件确定。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清条件",
+      "detail": "先认清知条件：把两条已知线段记为m、n，把已知角记为∠α。目标是让m、n从同一顶点出发，且夹角等于∠α。",
+      "visual": "flow",
+      "id": "step_sxp-math-89defc8e8988_01"
+    },
+    {
+      "step": "作第一条边",
+      "detail": "作射线BX，以B为起点，用圆规量取线段m的开口，在射线BX上截取BC=m。这里B准备作为夹角顶点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-89defc8e8988_02"
+    },
+    {
+      "step": "复制夹角",
+      "detail": "以B为顶点、BC为一边，用圆规配合直尺复制∠α，作射线BY，使∠CBY=∠α。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-89defc8e8988_03"
+    },
+    {
+      "step": "截第二条边",
+      "detail": "保持圆规量取线段n的开口，在射线BY上从B截取BA=n，使A落在角的另一边上。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-89defc8e8988_04"
+    },
+    {
+      "step": "连线并核对",
+      "detail": "连接A、C，得到△ABC。核对三条记录：BC=m，BA=n，∠ABC=∠α，边与角的位置与题目要求一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-89defc8e8988_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把已知角作在其中一条边的另一端点，以为仍是两边夹角。",
+      "why": "这样两条已知边没有共同从角的顶点出发，角就不再是它们的夹角。",
+      "fix": "先确定夹角顶点，让两条已知线段都从这个顶点量出。",
+      "id": "mistake_sxp-math-89defc8e8988_01"
+    },
+    {
+      "wrong": "用刻度尺直接量出5厘米、3厘米后画边。",
+      "why": "尺规作图里直尺不带刻度，长度应靠圆规转移。",
+      "fix": "固定圆规开口，把已知线段长度搬到射线上，并保留弧痕。",
+      "id": "mistake_sxp-math-89defc8e8988_02"
+    },
+    {
+      "wrong": "只截取两条边，不连接第三个顶点。",
+      "why": "两条边和夹角只是条件，三角形还需要第三边闭合成形。",
+      "fix": "最后连接两个截点，再逐项核对边、角和目标三角形。",
+      "id": "mistake_sxp-math-89defc8e8988_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找两条已知边的公共端点，夹角必须放在这个端点处。",
+    "方法：把一条已知边先截到射线上，再以该端点为顶点复制已知角。",
+    "关键步：在角的另一边截长时，圆规起点仍是同一个顶点，别把角换成外角。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编作图题：给定线段m=5cm、n=3cm和一个已知角∠α的图形，图中标注∠α=50°。求作△ABC，使AB=m、AC=n、∠BAC=∠α，并保留作图痕迹。",
+      "answer": "作出的△ABC满足AB=5cm、AC=3cm、∠BAC=50°；第三边BC由连接B、C得到，不需先量出长度。",
+      "steps": [
+        "作射线Ax，以A为起点，用圆规量取m，在Ax上截取AB，故AB=5cm。",
+        "以A为顶点、AB为一边，按给定角图形用圆规和直尺复制∠α，作射线Ay，故∠BAy=∠α=50°。",
+        "用圆规量取n，在Ay上从A截取AC，故AC=3cm。",
+        "连接B、C，得到△ABC；此时AB与AC共同夹出∠BAC，而∠BAC=∠BAy。"
+      ],
+      "check": "长度核对：两次截取分别是5cm和3cm；位置核对：B、C都在从A出发的两条角边上，5cm与3cm的夹角就是复制出的50°角，没有用刻度尺读数。",
+      "variants": [
+        "变式：给定线段m=6cm、n=2cm和已知角∠β的图形，要求两边为6cm、2cm且夹角为∠β，应从同一顶点截取哪两段？（答案：从同一顶点分别截取6cm和2cm，使它们夹出∠β）"
+      ],
+      "id": "example_sxp-math-89defc8e8988_01"
+    },
+    {
+      "question": "自编判断题：给定6cm、4cm两条线段和已知角∠β。小明先截取AB=6cm，再在端点B处复制∠β，最后从A另作射线并截取AC=4cm。他说∠BAC就是已知夹角。判断是否正确。",
+      "answer": "不正确。AB与AC的夹角顶点在A，而小明复制的角在B；已知角没有成为这两条已知边的夹角。",
+      "steps": [
+        "AB=6cm，若另一条已知边取AC=4cm，则两边共同端点是A。",
+        "因此两边6cm和4cm的夹角应是∠BAC，复制角的顶点必须放在A。",
+        "小明把角复制在B，只能得到以B为顶点的角，不能保证∠BAC=∠β。",
+        "所以该作法不能保证满足已知两边及夹角。"
+      ],
+      "check": "条件核对：长度AB=6cm、AC=4cm可满足，但夹角条件∠BAC=∠β未核对成功，因此判定错误。",
+      "variants": [
+        "变式：若仍取AB=6cm，怎样放角并截取4cm才符合两边及夹角？（答案：在A点复制∠β，并从A出发的另一角边截取4cm）"
+      ],
+      "id": "example_sxp-math-89defc8e8988_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据<基本尺规作图>、<义务教育教科书·数学八年级上册·第十二章 全等三角形>",
+  "id": "sxp-math-89defc8e8988",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 4.4 尺规作图",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:34:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十一章 三角形",
+        "section_id": "pep_math_8a:1.1",
+        "section_title": "第十一章 三角形",
+        "pages": [
+          5,
+          36
+        ],
+        "score": 1.895,
+        "quote": "我们知道：三边都相等的三角形叫做等边三角形（图１１．１２（１））；有两条边相等的三角形叫做等腰三角形（图１１．１２（２））．图１１．１２（３）中的三角形是三边都不相等的三角形．AA AB C B C B Cč1Ď č2Ď č3Ď图１１．１２（p.9）下列图形中有稳定性的是（ ）．（Ａ）正方形 （Ｂ）长方形（Ｃ）直角三角形 （Ｄ）平行四边形፫Ջᤁၸ６．一个等腰三角形的一边长为６ｃｍ，周长为２０ｃｍ，求其他两边的长．７．（１）已知等腰三角形的一边长等于５，一边长等于６，求它的周长；（２）已知等腰三角形的一边长等…"
+      },
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十二章 全等三角形",
+        "section_id": "pep_math_8a:2.1",
+        "section_title": "第十二章 全等三角形",
+        "pages": [
+          37,
+          63
+        ],
+        "score": 1.717,
+        "quote": "由三边分别相等判定三角形全等的结论，还可以得到用直尺和圆规作一个角等于已知角的方法．已知：∠犃犗犅．求作：∠犃′犗′犅′，使∠犃′犗′犅′＝∠犃犗犅．!\"#$%&'()*６３（p.43）在△犃犅犆和△犇犈犉中，烄∠犅＝∠犈，烅犅犆＝犈犉，烆∠犆＝∠犉，∴ △犃犅犆≌△犇犈犉（ＡＳＡ）．因此，我们可以得到下面的结论：两角分别相等且其中一组等角的对边相等的两个三角形全等（可以简写成“角角边”或“ＡＡＳ”）．也就是说，三角形的两个角的大小和其中一个角的对边的长度确定了，这（p.48）个三角形的形状、大小就确定了．Ꮵ三角分…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：已知量是两边和它们的夹角，角的位置不能换成别处。",
+    "能在题目情境中运用：先作一条已知边作基线，夹角顶点就定在这条边的端点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编作图题：给定线段m=5cm、n=3cm和一个已知角∠α的图形，图中标注∠α=50°。求作△ABC，使AB=m、AC=n、∠BAC=∠α，并保留作图痕迹。",
+    "response_levels": {
+      "gap": "出现典型错误：把已知角作在其中一条边的另一端点，以为仍是两边夹角。（原因：这样两条已知边没有共同从角的顶点出发，角就不再是它们的夹角。）",
+      "partial": "能复述部分结论（如：已知量是两边和它们的夹角，角的位置不能换成别处。），但步骤不完整或缺少依据与检查。",
+      "full": "作出的△ABC满足AB=5cm、AC=3cm、∠BAC=50°；第三边BC由连接B、C得到，不需先量出长度。；并能说明依据：作射线Ax，以A为起点，用圆规量取m，在Ax上截取AB，故AB=5cm。；检查：长度核对：两次截取分别是5cm和3cm；位置核对：B、C都在从A出发的两条角边上，5cm与3cm的夹角就是复制出的50°角，没有用刻度尺读数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-89defc8e8988_01",
+        "pattern": "把已知角作在其中一条边的另一端点，以为仍是两边夹角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把已知角作在其中一条边的另一端点，以为仍是两边夹角。",
+        "next_move": "先确定夹角顶点，让两条已知线段都从这个顶点量出。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-89defc8e8988_02",
+        "pattern": "用刻度尺直接量出5厘米、3厘米后画边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用刻度尺直接量出5厘米、3厘米后画边。",
+        "next_move": "固定圆规开口，把已知线段长度搬到射线上，并保留弧痕。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-89defc8e8988_03",
+        "pattern": "只截取两条边，不连接第三个顶点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只截取两条边，不连接第三个顶点。",
+        "next_move": "最后连接两个截点，再逐项核对边、角和目标三角形。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十一章 三角形",
+      "section_title": "第十一章 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.895,
+      "review": "mapped"
+    }
+  ]
+}

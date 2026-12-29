@@ -1,0 +1,199 @@
+{
+  "title": "数量积的几何定义：用投影读懂乘积",
+  "definition": "非零向量a、b的数量积是|a||b|cosθ（θ为夹角），可理解为|a|乘b在a方向的有向投影；零向量参与时积为0。",
+  "key_points": [
+    "夹角θ取0到π，方向相反时要保留负号。",
+    "几何式：a·b=|a||b|cosθ，也可看成|a|乘b的有向投影。",
+    "锐角为正、钝角为负、直角为0；同向最大、反向最小。",
+    "投影长度不是普通长度，而是带方向的数值。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识夹角",
+      "detail": "把两个向量平移到同一起点，读出箭头方向之间的较小转角θ，限定0≤θ≤π；这个角决定余弦值和符号。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bf011c69bc2c_01"
+    },
+    {
+      "step": "作出投影",
+      "detail": "从b的终点向a所在直线作垂线，b在a方向的有向投影是|b|cosθ；投影落在a正向记正，反向记负。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bf011c69bc2c_02"
+    },
+    {
+      "step": "形成计算流程",
+      "detail": "按“定夹角→求投影→乘基准长度”计算：a·b=|a|乘b在a方向投影，也可写成|a||b|cosθ。",
+      "visual": "flow",
+      "id": "step_sxp-math-bf011c69bc2c_03"
+    },
+    {
+      "step": "读懂符号",
+      "detail": "θ为锐角时cosθ>0，θ为钝角时cosθ<0，θ=π/2时cosθ=0；数量积是实数，没有方向箭头。",
+      "visual": "formula",
+      "id": "step_sxp-math-bf011c69bc2c_04"
+    },
+    {
+      "step": "选择基准向量",
+      "detail": "若某个向量的投影更容易求，就把它作为被投影对象；例如已知投影长度时，可直接用另一向量长度去乘。",
+      "visual": "formula",
+      "id": "step_sxp-math-bf011c69bc2c_05"
+    },
+    {
+      "step": "作答前核对",
+      "detail": "作答前做三步核对：角是否按向量方向取、投影是否带符号、结果是否为标量；这能挡住多数计算偏差。",
+      "visual": "flow",
+      "id": "step_sxp-math-bf011c69bc2c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把θ取成两条所在直线的锐角，夹角为钝角时也写成正角。",
+      "why": "向量夹角看箭头方向，范围到π；反向时应为π而不是0。",
+      "fix": "把向量平移到同起点，按箭头方向读0到π内的角。",
+      "id": "mistake_sxp-math-bf011c69bc2c_01"
+    },
+    {
+      "wrong": "把b在a方向的投影写成|b|cosθ的绝对值。",
+      "why": "钝角时投影落在反向，绝对值会丢掉负号，导致数量积符号错。",
+      "fix": "先判断投影在a的正向还是反向，再决定是否取负。",
+      "id": "mistake_sxp-math-bf011c69bc2c_02"
+    },
+    {
+      "wrong": "算出a·b后画一个箭头表示结果。",
+      "why": "数量积由两个向量得到实数，只有大小和正负，不具备向量方向。",
+      "fix": "结果写成数或含参数式，不标箭头。",
+      "id": "mistake_sxp-math-bf011c69bc2c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把两个向量平移到同一起点，只盯住箭头方向形成的夹角。",
+    "方法：选一个向量作基准轴，把另一个向量投影到这条轴上，记录有向长度。",
+    "关键步：用投影长度乘基准向量长度；钝角时先给投影加负号，再代入余弦值。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知|a|=6，|b|=5，两向量夹角为60°，求a·b。",
+      "answer": "15",
+      "steps": [
+        "夹角θ=60°，所以cosθ=1/2。",
+        "b在a方向的有向投影为5×1/2=5/2。",
+        "用几何定义：a·b=|a|×投影=6×5/2=15。"
+      ],
+      "check": "再用|a||b|cosθ核对：6×5×1/2=15；结果是无方向的数，量纲为长度×长度。",
+      "variants": [
+        "若|a|=4，|b|=7，夹角仍为60°，求数量积。（14）",
+        "若|a|=6，|b|=5，夹角改为120°，求数量积。（-15）"
+      ],
+      "id": "example_sxp-math-bf011c69bc2c_01"
+    },
+    {
+      "question": "边长为4的等边三角形ABC中，设a表示从A指向B的向量，b表示从A指向C的向量，求a·b。",
+      "answer": "8",
+      "steps": [
+        "等边三角形中∠BAC=60°，所以a、b夹角θ=60°。",
+        "|a|=4，|b|=4，且cos60°=1/2。",
+        "b在a方向投影为4×1/2=2，故a·b=4×2=8。"
+      ],
+      "check": "用公式核对：4×4×1/2=8；夹角为锐角，结果为正，符号一致。",
+      "variants": [
+        "边长改为3，其余不变，求数量积。（9/2）",
+        "若两向量模仍为4、夹角改为120°，求数量积。（-8）"
+      ],
+      "id": "example_sxp-math-bf011c69bc2c_02"
+    },
+    {
+      "question": "已知|u|=3，向量v在u方向上的有向投影为-2，求u·v。",
+      "answer": "-6",
+      "steps": [
+        "以u所在方向为基准轴，题中已给出v的有向投影d=-2。",
+        "根据几何定义，u·v=|u|d。",
+        "代入|u|=3，得u·v=3×(-2)=-6。"
+      ],
+      "check": "投影为负说明v偏向u的反向，数量积应为负；3×(-2)=-6，符号和大小一致。",
+      "variants": [
+        "若|u|=5，v在u方向上的有向投影为-1，求u·v。（-5）",
+        "若|u|=3，v在u方向上的有向投影为4，求u·v。（12）"
+      ],
+      "id": "example_sxp-math-bf011c69bc2c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据平面向量数量积的几何意义、必修第二册第9章平面向量·9.2向量运算目录",
+  "id": "sxp-math-bf011c69bc2c",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.2 向量运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:46:31",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：夹角θ取0到π，方向相反时要保留负号。",
+    "能在题目情境中运用：几何式：a·b=|a||b|cosθ，也可看成|a|乘b的有向投影。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知|a|=6，|b|=5，两向量夹角为60°，求a·b。",
+    "response_levels": {
+      "gap": "出现典型错误：把θ取成两条所在直线的锐角，夹角为钝角时也写成正角。（原因：向量夹角看箭头方向，范围到π；反向时应为π而不是0。）",
+      "partial": "能复述部分结论（如：夹角θ取0到π，方向相反时要保留负号。），但步骤不完整或缺少依据与检查。",
+      "full": "15；并能说明依据：夹角θ=60°，所以cosθ=1/2。；检查：再用|a||b|cosθ核对：6×5×1/2=15；结果是无方向的数，量纲为长度×长度。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bf011c69bc2c_01",
+        "pattern": "把θ取成两条所在直线的锐角，夹角为钝角时也写成正角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把θ取成两条所在直线的锐角，夹角为钝角时也写成正角。",
+        "next_move": "把向量平移到同起点，按箭头方向读0到π内的角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bf011c69bc2c_02",
+        "pattern": "把b在a方向的投影写成|b|cosθ的绝对值。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把b在a方向的投影写成|b|cosθ的绝对值。",
+        "next_move": "先判断投影在a的正向还是反向，再决定是否取负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bf011c69bc2c_03",
+        "pattern": "算出a·b后画一个箭头表示结果。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出a·b后画一个箭头表示结果。",
+        "next_move": "结果写成数或含参数式，不标箭头。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

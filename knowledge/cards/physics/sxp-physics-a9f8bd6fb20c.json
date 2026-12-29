@@ -1,0 +1,217 @@
+{
+  "title": "依据提纽位置和力臂判断杆秤的量程：先定支点，再比力臂",
+  "definition": "杆秤量程由提纽作支点后秤砣能到达的最远刻线决定：水平静止时列 m砣g·l砣=m物g·l物，秤砣力臂与物体力臂之比越大，量程越大。",
+  "key_points": [
+    "提纽就是支点；换提纽等于换支点，两个力臂同时改变。",
+    "水平静止便于量力臂：支点到悬挂点的杆上距离就是力臂。",
+    "本题忽略杆自重；平衡时 m物=m砣·l砣/l物。",
+    "近秤钩提纽量程大、分度值大；远秤钩提纽相反。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认出支点和两种力",
+      "detail": "把杆秤看成杠杆：提纽提供支点，秤钩处物体向下拉，秤砣在另一侧向下拉；先标出两个力的作用线。",
+      "visual": "forces",
+      "id": "step_sxp-physics-a9f8bd6fb20c_01"
+    },
+    {
+      "step": "选准平衡状态",
+      "detail": "杠杆静止平衡时才可列平衡式，不要求杆一定水平；本卡取水平平衡，因为这时支点到悬挂点的杆上距离可直接当量力臂。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-a9f8bd6fb20c_02"
+    },
+    {
+      "step": "写出量程模型",
+      "detail": "设秤砣质量为m砣、物体质量为m物，对应力臂为l砣、l物。忽略杆自重，m砣g·l砣=m物g·l物，所以m物=m砣l砣/l物。",
+      "visual": "formula",
+      "id": "step_sxp-physics-a9f8bd6fb20c_03"
+    },
+    {
+      "step": "抓住最大质量",
+      "detail": "同一提纽下，l物固定；秤砣移到允许的最远刻线时l砣最大，质量最大。每换一个提纽，都要重新量两条力臂。",
+      "visual": "flow",
+      "id": "step_sxp-physics-a9f8bd6fb20c_04"
+    },
+    {
+      "step": "比较近纽和远纽",
+      "detail": "近秤钩提纽使l物短、l砣长，l砣/l物大，量程大；远秤钩提纽相反。比较时默认同一杆、同一秤砣。",
+      "visual": "forces",
+      "id": "step_sxp-physics-a9f8bd6fb20c_05"
+    },
+    {
+      "step": "代入前先换单位",
+      "detail": "长度先化成米、质量用千克，再代入平衡式。算完看单位是否为kg，并用“力臂比越大，量程越大”检查趋势。",
+      "visual": "flow",
+      "id": "step_sxp-physics-a9f8bd6fb20c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只看秤砣离提纽远不远，忘了物体一侧力臂也随提纽改变。",
+      "why": "换提纽时支点变了，两个力臂都要重新量，不能只盯秤砣。",
+      "fix": "先圈出新支点，再分别量支点到物体悬点、秤砣最远刻线的距离。",
+      "id": "mistake_sxp-physics-a9f8bd6fb20c_01"
+    },
+    {
+      "wrong": "把秤钩到秤砣的总距离当作物体力臂。",
+      "why": "力臂是支点到力的作用线的垂直距离，不是两个悬挂点间的距离。",
+      "fix": "水平平衡时，从提纽量到秤钩为l物，从提纽量到秤砣为l砣。",
+      "id": "mistake_sxp-physics-a9f8bd6fb20c_02"
+    },
+    {
+      "wrong": "认为杆越长或手柄越远，量程就一定越大。",
+      "why": "量程由l砣/l物决定，还受秤砣质量和最远可用刻线限制。",
+      "fix": "用m物=m砣l砣/l物比较，先看该提纽下秤砣能到的最大刻线。",
+      "id": "mistake_sxp-physics-a9f8bd6fb20c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把提纽看成支点，找出物体和秤砣对杆的两个拉力。",
+    "方法：静止平衡时按动力×动力臂=阻力×阻力臂列式；水平摆放时可用支点到悬点的杆上距离当量力臂。",
+    "关键步：每个提纽都重新量l物和秤砣能到的最大l砣，再比较l砣/l物，不要套上一档数据。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编杆秤：计算取 g=10 N/kg，杆自重忽略。秤钩在O点，近提纽A距O为4 cm，远提纽B距O为10 cm，秤砣可移动的最远刻线距O为60 cm，秤砣质量为0.50 kg。分别用A、B提纽时，最大称量是多少？",
+      "answer": "A提纽：7.0 kg；B提纽：2.5 kg。",
+      "steps": [
+        "统一单位：m砣=0.50 kg；OA=4 cm=0.04 m，OB=10 cm=0.10 m，最远刻线到O为60 cm=0.60 m。",
+        "用A提纽：l物=0.04 m，l砣=0.60-0.04=0.56 m。",
+        "列式：0.50×10×0.56=m物×10×0.04，得m物=0.50×0.56/0.04=7.0 kg。",
+        "用B提纽：l物=0.10 m，l砣=0.60-0.10=0.50 m，m物=0.50×0.50/0.10=2.5 kg。"
+      ],
+      "check": "量纲：(kg·m)/m=kg。A档：0.50×10×0.56=2.8 N·m，7.0×10×0.04=2.8 N·m；B档：0.50×10×0.50=2.5 N·m，2.5×10×0.10=2.5 N·m。近纽l砣/l物更大，量程7.0 kg>2.5 kg，趋势合理。",
+      "variants": [
+        "变式1：把秤砣换成1.0 kg，其他条件不变，用近提纽A时最大称量是多少？（14 kg）",
+        "变式2：若最远可用刻线距秤钩只有50 cm，仍用近提纽A，最大称量是多少？（5.75 kg）",
+        "变式3：若远提纽B距秤钩8 cm，秤砣最远刻线仍距秤钩60 cm，用B提纽时最大称量是多少？（3.25 kg）"
+      ],
+      "id": "example_sxp-physics-a9f8bd6fb20c_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据探究杠杆的平衡条件、义务教育教科书·物理八年级下册·第十二章 简单机械·第1节 杠杆",
+  "id": "sxp-physics-a9f8bd6fb20c",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "第8章 简单机械 功和能 · 第1节 杠杆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:44:53",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 02:44",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第十二章 简单机械",
+        "section_id": "pep_physics_8b:6.1",
+        "section_title": "第1节 杠杆",
+        "pages": [
+          80,
+          84
+        ],
+        "score": 2.547,
+        "quote": "当杠杆在动力和阻力作用下静止时，我们就说杠杆平衡了。杠杆的平衡条件在杠杆的使用中，杠杆的平衡状态是一种非常重要的状态。杠杆在满足什么条件时才会平衡？实验探究杠杆的平衡条件如图 12.1-2，调节杠杆两端的螺母，使杠杆在不挂钩码时，保持水平并静止，达到平衡状态。（p.81）1. 给杠杆两侧挂上不同数量的钩码，移动钩码的位置，使杠杆重新在水平位置平衡。这时杠杆两侧受到的作用力等于各自钩码所受的重力。2. 设右侧钩码对杠杆施的力为动力 $ F_{1} $ ，左侧钩码对杠杆施的力为阻力 $ F_{2} $ ；测出杠杆平衡时…"
+      },
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第七章 力",
+        "section_id": "pep_physics_8b:1.1",
+        "section_title": "第1节 力",
+        "pages": [
+          6,
+          9
+        ],
+        "score": 1.32,
+        "quote": "力的三要素和力的示意图用力越大，弹簧被拉得越长（或压得越短）；打台球时，击球用力的大小和方向都会影响到球能否入袋。更多的事实告诉我们：力的大小、方向不同，作用效果就不同。除了大小和方向以外，还有什么会影响力的作用效果？想想做做如图 7.1-3，分别在 A、B、C 处用同样大小的力推门，感受手推门的难易程度有什么不同。（p.8）想想做做1. 如图 7.1-5 甲，在两个靠得较近的小车上分别放一块磁体，松手后观察发生的现象。2. 让一位同学穿上旱冰鞋推墙（图7.1-5乙），观察发生的现象。2. 用手推墙图7.1-5 力…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：提纽就是支点；换提纽等于换支点，两个力臂同时改变。",
+    "能在题目情境中运用：水平静止便于量力臂：支点到悬挂点的杆上距离就是力臂。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编杆秤：计算取 g=10 N/kg，杆自重忽略。秤钩在O点，近提纽A距O为4 cm，远提纽B距O为10 cm，秤砣可移动的最远刻线距O为60 cm，秤砣质量为0.50 kg。分别用A、B提纽时，最大称量是多少？",
+    "response_levels": {
+      "gap": "出现典型错误：只看秤砣离提纽远不远，忘了物体一侧力臂也随提纽改变。（原因：换提纽时支点变了，两个力臂都要重新量，不能只盯秤砣。）",
+      "partial": "能复述部分结论（如：提纽就是支点；换提纽等于换支点，两个力臂同时改变。），但步骤不完整或缺少依据与检查。",
+      "full": "A提纽：7.0 kg；B提纽：2.5 kg。；并能说明依据：统一单位：m砣=0.50 kg；OA=4 cm=0.04 m，OB=10 cm=0.10 m，最远刻线到O为60 cm=0.60 m。；检查：量纲：(kg·m)/m=kg。A档：0.50×10×0.56=2.8 N·m，7.0×10×0.04=2.8 N·m；B档：0.50×10×0.50=2.5 N·m，2.5×10×0.10=2.5 N·m。近纽l砣/l物更大，量程7.0 kg>2.5 kg，趋势合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-a9f8bd6fb20c_01",
+        "pattern": "只看秤砣离提纽远不远，忘了物体一侧力臂也随提纽改变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看秤砣离提纽远不远，忘了物体一侧力臂也随提纽改变。",
+        "next_move": "先圈出新支点，再分别量支点到物体悬点、秤砣最远刻线的距离。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-a9f8bd6fb20c_02",
+        "pattern": "把秤钩到秤砣的总距离当作物体力臂。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把秤钩到秤砣的总距离当作物体力臂。",
+        "next_move": "水平平衡时，从提纽量到秤钩为l物，从提纽量到秤砣为l砣。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-a9f8bd6fb20c_03",
+        "pattern": "认为杆越长或手柄越远，量程就一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为杆越长或手柄越远，量程就一定越大。",
+        "next_move": "用m物=m砣l砣/l物比较，先看该提纽下秤砣能到的最大刻线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:6.1",
+      "page": 80,
+      "book_title": "义务教育教科书·物理八年级下册",
+      "chapter_title": "第十二章 简单机械",
+      "section_title": "第1节 杠杆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.547,
+      "review": "mapped"
+    }
+  ]
+}

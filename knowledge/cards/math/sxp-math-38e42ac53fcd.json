@@ -1,0 +1,187 @@
+{
+  "title": "过圆外一点作两条切线（教材选学）：用直径辅助圆定位切点",
+  "definition": "从圆外一点向圆作切线，可先画出以该点与圆心连线为直径的辅助圆，取它与原圆的两个交点作切点，再连接外点与切点即可。",
+  "key_points": [
+    "外点P与圆心O连线，确定OP的中点M。",
+    "以M为圆心、MO为半径画辅助圆，交原圆于A、B。",
+    "OP是辅助圆直径，所以∠OAP、∠OBP都是90°。",
+    "OA⊥PA、OB⊥PB，故PA、PB是原圆切线。",
+    "两切线关于OP对称，切线段PA、PB相等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察切点条件",
+      "detail": "先让学生观察：若PA是圆O的切线，A为切点，则OA必须垂直PA。因此任务可转化为：在原圆上找到使∠OAP为直角的点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-38e42ac53fcd_01"
+    },
+    {
+      "step": "作辅助圆",
+      "detail": "连接OP，作OP的垂直平分线，得到中点M；再以M为圆心、MO为半径画辅助圆。这个圆以OP为直径，经过O、P两点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-38e42ac53fcd_02"
+    },
+    {
+      "step": "确定两个待验证点",
+      "detail": "辅助圆与原圆相交于A、B。连接OA、OB、PA、PB，并标出两个交点，它们就是待验证的切点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-38e42ac53fcd_03"
+    },
+    {
+      "step": "证明直角关系",
+      "detail": "因为A、B在以OP为直径的辅助圆上，直径所对的圆周角是直角，所以∠OAP=∠OBP=90°，即OA⊥PA、OB⊥PB。",
+      "visual": "formula",
+      "id": "step_sxp-math-38e42ac53fcd_04"
+    },
+    {
+      "step": "判定切线",
+      "detail": "切线的判定依据是：经过半径外端且垂直于该半径的直线是圆的切线。A、B在原圆上，所以PA、PB分别是两条切线。",
+      "visual": "labeled",
+      "id": "step_sxp-math-38e42ac53fcd_05"
+    },
+    {
+      "step": "归纳作图流程",
+      "detail": "归纳作图顺序：连OP→取中点M→以M为圆心画过O、P的圆→标交点A、B→连PA、PB。强调每一步的目的。",
+      "visual": "flow",
+      "id": "step_sxp-math-38e42ac53fcd_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把OP的垂直平分线与原圆的交点直接当成切点。",
+      "why": "垂直平分线只说明点到O、P距离相等，不能保证该点与O、P形成直角。",
+      "fix": "取OP中点作辅助圆，再用辅助圆与原圆的交点作切点。",
+      "id": "mistake_sxp-math-38e42ac53fcd_01"
+    },
+    {
+      "wrong": "以O为圆心、OP为半径作圆，认为交点是切点。",
+      "why": "这些点不在原圆上，半径与连线的垂直关系也没有保证。",
+      "fix": "辅助圆的圆心是OP中点，半径是OP的一半。",
+      "id": "mistake_sxp-math-38e42ac53fcd_02"
+    },
+    {
+      "wrong": "只连接P和原圆上任意一点，就称这条线是切线。",
+      "why": "过圆外点与圆上一点相连不一定垂直该点半径。",
+      "fix": "先用辅助圆找公共点，验证OA⊥PA后再判定切线。",
+      "id": "mistake_sxp-math-38e42ac53fcd_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把“作切线”改写成“找切点”，再盯住切点处半径与切线的垂直关系。",
+    "方法：想让∠OAP成为直角，可寻找一个以OP为直径的圆，让A落在它上面。",
+    "关键步：作出OP中点并画过O、P的辅助圆；比较它与原圆的公共点能带来哪些角度信息。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知圆O和圆外一点P，尺规作出过P的两条切线，并说明依据。",
+      "answer": "作OP中点M，以M为圆心、MO为半径作辅助圆，与原圆交于A、B；连接PA、PB，它们就是所求切线。",
+      "steps": [
+        "连接OP。",
+        "作OP的垂直平分线，交OP于M，则MO=MP。",
+        "以M为圆心、MO为半径作圆，该圆经过O、P。",
+        "设辅助圆与原圆交于A、B，连接PA、PB。",
+        "因OP为辅助圆直径，∠OAP=∠OBP=90°，所以OA⊥PA、OB⊥PB，判定PA、PB为切线。"
+      ],
+      "check": "图形核查：A、B既在原圆上又在以OP为直径的圆上，故切点处满足半径垂直连线；作出的两条线都经过P。",
+      "variants": [
+        "若P在圆上，过P能作几条切线？（1条）",
+        "若P在圆内，过P能作几条切线？（0条）"
+      ],
+      "id": "example_sxp-math-38e42ac53fcd_01"
+    },
+    {
+      "question": "圆O半径为3，点P在圆外且OP=5。过P作两条切线，切点为A、B，求一条切线段PA的长。",
+      "answer": "PA=4。",
+      "steps": [
+        "由切线性质，OA⊥PA，所以△OPA是直角三角形，OP为斜边。",
+        "已知OP=5，OA=3。",
+        "由勾股定理，PA²=OP²-OA²=5²-3²=25-9=16。",
+        "因为长度为正，PA=4。"
+      ],
+      "check": "验算：3²+4²=9+16=25=5²，符合直角三角形；长度单位一致。",
+      "variants": [
+        "圆O半径为4，OP=5，求切线长。（3）",
+        "圆O半径为5，OP=13，求切线长。（12）"
+      ],
+      "id": "example_sxp-math-38e42ac53fcd_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆的位置关系与切线性质、九年级上册数学第3章 圆",
+  "id": "sxp-math-38e42ac53fcd",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.5 点与圆、直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:42:28",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：外点P与圆心O连线，确定OP的中点M。",
+    "能在题目情境中运用：以M为圆心、MO为半径画辅助圆，交原圆于A、B。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知圆O和圆外一点P，尺规作出过P的两条切线，并说明依据。",
+    "response_levels": {
+      "gap": "出现典型错误：把OP的垂直平分线与原圆的交点直接当成切点。（原因：垂直平分线只说明点到O、P距离相等，不能保证该点与O、P形成直角。）",
+      "partial": "能复述部分结论（如：外点P与圆心O连线，确定OP的中点M。），但步骤不完整或缺少依据与检查。",
+      "full": "作OP中点M，以M为圆心、MO为半径作辅助圆，与原圆交于A、B；连接PA、PB，它们就是所求切线。；并能说明依据：连接OP。；检查：图形核查：A、B既在原圆上又在以OP为直径的圆上，故切点处满足半径垂直连线；作出的两条线都经过P。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-38e42ac53fcd_01",
+        "pattern": "把OP的垂直平分线与原圆的交点直接当成切点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把OP的垂直平分线与原圆的交点直接当成切点。",
+        "next_move": "取OP中点作辅助圆，再用辅助圆与原圆的交点作切点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-38e42ac53fcd_02",
+        "pattern": "以O为圆心、OP为半径作圆，认为交点是切点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：以O为圆心、OP为半径作圆，认为交点是切点。",
+        "next_move": "辅助圆的圆心是OP中点，半径是OP的一半。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-38e42ac53fcd_03",
+        "pattern": "只连接P和原圆上任意一点，就称这条线是切线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只连接P和原圆上任意一点，就称这条线是切线。",
+        "next_move": "先用辅助圆找公共点，验证OA⊥PA后再判定切线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

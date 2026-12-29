@@ -1,0 +1,198 @@
+{
+  "title": "交变电流的描述：用图像和有效值定量刻画交流电",
+  "definition": "交变电流的描述是用周期、频率、峰值、有效值、瞬时值表达式和图像，定量刻画随时间周期性变化的电流与电压。",
+  "key_points": [
+    "正弦式交变电流瞬时值可写为i=I_m sin ωt，其中ω=2π/T=2πf。",
+    "周期T是完成一次完整变化的时间，频率f=1/T，国际单位为秒和赫兹。",
+    "峰值是最大瞬时值；正弦式有效值I=I_m/√2，U=U_m/√2。",
+    "有效值用于电功、电热和电表读数，峰值用于绝缘耐压判断。",
+    "由u-t或i-t图像可读峰值、周期和起始状态，进而写出瞬时值表达式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立描述量",
+      "detail": "用交流发电机模型观察电阻中的电流：大小和方向周期性变化。从i-t图像确认一次完整变化所用时间T，频率f=1/T；峰值I_m是最大瞬时值。",
+      "visual": "plot",
+      "id": "step_physics-s091_01"
+    },
+    {
+      "step": "写瞬时值表达式",
+      "detail": "从图像读峰值I_m和周期T，由ω=2π/T=2πf；若t=0时i=0且增大，写i=I_m sinωt；若t=0为峰值，写余弦式。注意各量用国际单位。",
+      "visual": "formula",
+      "id": "step_physics-s091_02"
+    },
+    {
+      "step": "定义有效值",
+      "detail": "有效值按热效应等效：同一电阻分别通交流与直流，相同时间内产生热量相同，该直流值即交流有效值；正弦式I=I_m/√2，U=U_m/√2。",
+      "visual": "circuit",
+      "id": "step_physics-s091_03"
+    },
+    {
+      "step": "有效值的应用",
+      "detail": "有效值用于功率、电热和电表读数：P=I^2R=U^2/R；耐压判断用峰值。不能把峰值直接当作有效值代入发热公式。",
+      "visual": "chart",
+      "id": "step_physics-s091_04"
+    },
+    {
+      "step": "与受力变化的联系",
+      "detail": "线圈在磁场中转动时，电流方向周期性改变，安培力方向随之改变；安培力大小也随电流瞬时值变化，需外力做功维持转动。",
+      "visual": "forces",
+      "id": "step_physics-s091_05"
+    },
+    {
+      "step": "图像与电路综合",
+      "detail": "综合图像与电路：先读峰值和周期，再求有效值，最后按电阻电路求电流有效值、平均功率和一段时间热量；单位先换算再代入。",
+      "visual": "circuit",
+      "id": "step_physics-s091_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "交流电通过电阻产生的热量用峰值代入Q=I^2Rt计算。",
+      "why": "有效值是按热效应等效定义的，发热计算应使用有效值。",
+      "fix": "正弦式先由I=I_m/√2求有效值，再代入Q=I^2Rt。",
+      "id": "mistake_physics-s091_01"
+    },
+    {
+      "wrong": "把相邻两个电流为零的时间间隔当作周期。",
+      "why": "半个周期内电流方向相反，完整重复一次才是周期。",
+      "fix": "取相邻同方向且同状态的时间间隔，或由ω=2π/T求周期。",
+      "id": "mistake_physics-s091_02"
+    },
+    {
+      "wrong": "所有交变电流的有效值都等于峰值除以√2。",
+      "why": "该关系只适用于正弦式（含余弦式）交变电流。",
+      "fix": "非正弦交流电必须按相同电阻、相同时间的热效应等效求有效值。",
+      "id": "mistake_physics-s091_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看表达式或图像的标准形式，确认峰值、角频率和t=0状态。",
+    "周期与频率由ω换算；有效值只对正弦式用峰值除以√2。",
+    "求功率时用有效值电压和电阻，先统一单位再代入，耐压判断才看峰值。"
+  ],
+  "example_problems": [
+    {
+      "question": "某正弦式交变电流 i=5 sin(100πt) A，通过R=10Ω的电阻。求周期、频率、电流有效值，以及一个周期内电阻产生的热量。",
+      "answer": "T=0.02s，f=50Hz，I≈3.54A，Q=2.5J。",
+      "steps": [
+        "由表达式读峰值I_m=5A，角频率ω=100π rad/s。",
+        "T=2π/ω=2π/(100π)=0.02s，f=1/T=50Hz。",
+        "正弦式有效值I=I_m/√2=5/√2≈3.54A。",
+        "Q=I^2RT=(5/√2)^2×10×0.02=12.5×10×0.02=2.5J。"
+      ],
+      "check": "有效值平方为12.5A²，量纲A²·Ω·s=J；平均功率P=125W，Q=PT=2.5J，且有效值小于峰值。",
+      "variants": "若i=2 sin(50πt) A通过R=5Ω电阻，求周期、有效值和一个周期内热量。（T=0.04s，I=√2A≈1.41A，Q=0.4J）",
+      "id": "example_physics-s091_01"
+    },
+    {
+      "question": "某正弦式交流电压的u-t图像显示峰值311V，周期0.02s，t=0时电压为零且向正方向增大。将该电压加在R=100Ω电阻上，写出u的瞬时值表达式，并求电压有效值、电流有效值和电阻平均功率。",
+      "answer": "u=311 sin(100πt) V，U≈220V，I=2.2A，P=484W。",
+      "steps": [
+        "由图像读U_m=311V，T=0.02s；ω=2π/T=100π rad/s。",
+        "t=0时u=0且增大，取正弦式u=U_m sinωt=311 sin(100πt) V。",
+        "正弦式有效值U=U_m/√2=311/√2≈220V。",
+        "电阻中电流有效值I=U/R=220/100=2.2A。",
+        "平均功率P=U^2/R=220^2/100=484W，也可由P=UI=484W。"
+      ],
+      "check": "311/√2≈219.9V；I=2.2A；P=220×2.2=484W，量纲V²/Ω=W，结果与电压有效值一致。",
+      "variants": "若t=0时电压为峰值311V，其他条件不变，写出表达式并求有效值。（u=311 cos(100πt) V；U≈220V）",
+      "id": "example_physics-s091_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "forces",
+    "plot",
+    "formula",
+    "chart"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“交变电流的描述”条目、人教版选择性必修第二册“交变电流”目录",
+  "id": "physics-s091",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "交变电流",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：正弦式交变电流瞬时值可写为i=I_m sin ωt，其中ω=2π/T=2πf。",
+    "能在题目情境中运用：周期T是完成一次完整变化的时间，频率f=1/T，国际单位为秒和赫兹。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某正弦式交变电流 i=5 sin(100πt) A，通过R=10Ω的电阻。求周期、频率、电流有效值，以及一个周期内电阻产生的热量。",
+    "response_levels": {
+      "gap": "出现典型错误：交流电通过电阻产生的热量用峰值代入Q=I^2Rt计算。（原因：有效值是按热效应等效定义的，发热计算应使用有效值。）",
+      "partial": "能复述部分结论（如：正弦式交变电流瞬时值可写为i=I_m sin ωt，其中ω=2π/T=2πf。），但步骤不完整或缺少依据与检查。",
+      "full": "T=0.02s，f=50Hz，I≈3.54A，Q=2.5J。；并能说明依据：由表达式读峰值I_m=5A，角频率ω=100π rad/s。；检查：有效值平方为12.5A²，量纲A²·Ω·s=J；平均功率P=125W，Q=PT=2.5J，且有效值小于峰值。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s091_01",
+        "pattern": "交流电通过电阻产生的热量用峰值代入Q=I^2Rt计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：交流电通过电阻产生的热量用峰值代入Q=I^2Rt计算。",
+        "next_move": "正弦式先由I=I_m/√2求有效值，再代入Q=I^2Rt。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s091_02",
+        "pattern": "把相邻两个电流为零的时间间隔当作周期。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把相邻两个电流为零的时间间隔当作周期。",
+        "next_move": "取相邻同方向且同状态的时间间隔，或由ω=2π/T求周期。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s091_03",
+        "pattern": "所有交变电流的有效值都等于峰值除以√2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：所有交变电流的有效值都等于峰值除以√2。",
+        "next_move": "非正弦交流电必须按相同电阻、相同时间的热效应等效求有效值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:3.1",
+      "page": 53,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第三章 交变电流",
+      "section_title": "第三章 交变电流",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.659,
+      "review": "mapped"
+    }
+  ]
+}

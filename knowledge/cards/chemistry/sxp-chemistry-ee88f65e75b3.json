@@ -1,0 +1,201 @@
+{
+  "title": "根据化合价写化学式：定序、标价、交叉、验算",
+  "definition": "根据化合价写化学式，是用元素或原子团的化合价确定原子个数最简比，让正负化合价总数相等，再按正价在前、负价在后的顺序写出化学式。",
+  "key_points": [
+    "先定书写顺序：正价元素在前，负价元素在后。",
+    "标出化合价，取正、负价绝对值交叉作下标。",
+    "交叉数能约分要先约分，下标为1时不写。",
+    "原子团可整体看待，多个原子团需加括号。",
+    "最后用正负化合价总数相等来验算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读名定序",
+      "detail": "读物质名称，圈出组成元素；按金属或正价在前、负价在后的规则排好顺序，先画一个空框架。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-ee88f65e75b3_01"
+    },
+    {
+      "step": "标价识别",
+      "detail": "在元素符号上方标出化合价，正价写正号，负价写负号；原子团若已给出化合价，就整体标一个价。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-ee88f65e75b3_02"
+    },
+    {
+      "step": "交叉定比",
+      "detail": "把两方化合价的绝对值交叉到对方右下角，得到初步下标；若两个下标有公因数，先约成最简比。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-ee88f65e75b3_03"
+    },
+    {
+      "step": "规范书写",
+      "detail": "按规范写出化学式：数字写在右下角，1省略；原子团不止一个时，先给原子团加括号再写下标。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-ee88f65e75b3_04"
+    },
+    {
+      "step": "化合价验算",
+      "detail": "做代数和验算：正价总数与负价总数大小相等、符号相反，合起来为0；同时核对原子个数比。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-ee88f65e75b3_05"
+    },
+    {
+      "step": "模型回看",
+      "detail": "用CO₂模型看1个碳配2个氧，明白下标表示固定个数比，不是随意添加的小数字。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-ee88f65e75b3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把氧化铝写成AlO",
+      "why": "只按名称顺序写元素，未用+3和-2确定个数比。",
+      "fix": "交叉下标并验算，写成Al₂O₃。",
+      "id": "mistake_sxp-chemistry-ee88f65e75b3_01"
+    },
+    {
+      "wrong": "把氯化镁写成MgCl",
+      "why": "忽略镁+2、氯-1，误认为各取1个。",
+      "fix": "正负总价要相等，应写成MgCl₂。",
+      "id": "mistake_sxp-chemistry-ee88f65e75b3_02"
+    },
+    {
+      "wrong": "把硫酸钠写成NaSO₄",
+      "why": "漏看硫酸根整体为-2，钠原子个数不够。",
+      "fix": "用2个钠配1个硫酸根，写Na₂SO₄。",
+      "id": "mistake_sxp-chemistry-ee88f65e75b3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先从物质名称里找组成元素，判断谁写前、谁写后。",
+    "方法：把正价和负价标出来，用绝对值交叉确定原子个数比。",
+    "关键步：把约分后的下标代回总价检查，确认正负抵消后再落笔。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：一种碳氧化物中，碳显+4价，氧显-2价，写出其化学式。",
+      "answer": "CO₂",
+      "steps": [
+        "正价碳写前，负价氧写后，先排好两种元素的位置。",
+        "交叉绝对值：氧右下角取4，碳右下角取2，初稿为C₂O₄。",
+        "把2和4约成1和2，下标1省略，得到CO₂。"
+      ],
+      "check": "验算：(+4)×1+(-2)×2=0；模型中C:O=1:2，与下标一致。",
+      "variants": [
+        "镁+2、氯-1形成的氯化物（MgCl₂）",
+        "硫+6、氧-2形成的氧化物（SO₃）"
+      ],
+      "id": "example_sxp-chemistry-ee88f65e75b3_01"
+    },
+    {
+      "question": "自编题：铝显+3价，氧显-2价，写出氧化铝的化学式。",
+      "answer": "Al₂O₃",
+      "steps": [
+        "金属铝为正价写前，氧为负价写后。",
+        "交叉绝对值：铝右下角取2，氧右下角取3。",
+        "下标2和3互质，不再约分，写作Al₂O₃。"
+      ],
+      "check": "验算：(+3)×2+(-2)×3=0；原子个数比Al:O=2:3。",
+      "variants": [
+        "铁+3、氧-2形成的氧化物（Fe₂O₃）",
+        "钙+2、氯-1形成的氯化物（CaCl₂）"
+      ],
+      "id": "example_sxp-chemistry-ee88f65e75b3_02"
+    },
+    {
+      "question": "自编题：钠显+1价，硫酸根整体显-2价，写出硫酸钠的化学式。",
+      "answer": "Na₂SO₄",
+      "steps": [
+        "钠为正价写前，硫酸根为负价写后。",
+        "整体处理硫酸根，1个-2价根需要2个+1价钠抵消。",
+        "硫酸根只有1个，括号可省，写作Na₂SO₄。"
+      ],
+      "check": "验算：(+1)×2+(-2)×1=0；Na与SO₄个数比为2:1。",
+      "variants": [
+        "钠+1、碳酸根-2形成的化合物（Na₂CO₃）",
+        "镁+2、氢氧根-1形成的化合物（Mg(OH)₂）"
+      ],
+      "id": "example_sxp-chemistry-ee88f65e75b3_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据物质的组成与表示、八年级全一册第四单元自然界的水课题3物质组成的表示",
+  "id": "sxp-chemistry-ee88f65e75b3",
+  "subject": "chemistry",
+  "grade": "八年级全一册",
+  "chapter": "第四单元 自然界的水 · 课题3 物质组成的表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 04:33:28",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定书写顺序：正价元素在前，负价元素在后。",
+    "能在题目情境中运用：标出化合价，取正、负价绝对值交叉作下标。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：一种碳氧化物中，碳显+4价，氧显-2价，写出其化学式。",
+    "response_levels": {
+      "gap": "出现典型错误：把氧化铝写成AlO（原因：只按名称顺序写元素，未用+3和-2确定个数比。）",
+      "partial": "能复述部分结论（如：先定书写顺序：正价元素在前，负价元素在后。），但步骤不完整或缺少依据与检查。",
+      "full": "CO₂；并能说明依据：正价碳写前，负价氧写后，先排好两种元素的位置。；检查：验算：(+4)×1+(-2)×2=0；模型中C:O=1:2，与下标一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-ee88f65e75b3_01",
+        "pattern": "把氧化铝写成AlO",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把氧化铝写成AlO",
+        "next_move": "交叉下标并验算，写成Al₂O₃。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-ee88f65e75b3_02",
+        "pattern": "把氯化镁写成MgCl",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把氯化镁写成MgCl",
+        "next_move": "正负总价要相等，应写成MgCl₂。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-ee88f65e75b3_03",
+        "pattern": "把硫酸钠写成NaSO₄",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把硫酸钠写成NaSO₄",
+        "next_move": "用2个钠配1个硫酸根，写Na₂SO₄。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

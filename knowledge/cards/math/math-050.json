@@ -1,0 +1,204 @@
+{
+  "title": "二次根式的乘除：先合并根号，再化到最简",
+  "definition": "二次根式相乘除时，在保证根式有意义的前提下，把被开方数分别相乘或相除后写成一个根号，再化简结果。",
+  "key_points": [
+    "乘法法则：√a·√b=√(ab)，其中a≥0，b≥0。",
+    "除法法则：√a÷√b=√(a/b)，其中a≥0，b>0。",
+    "根号外的系数与根号内的被开方数要分开处理。",
+    "运算后要化为最简二次根式，能约分先约分。",
+    "含字母或分母时，先确认根式有意义再变形。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "回顾二次根式的意义",
+      "detail": "先明确√a表示非负数a的算术平方根，因此根号内不能为负数；除法中分母根式不能等于0。",
+      "visual": "formula",
+      "id": "step_math-050_01"
+    },
+    {
+      "step": "建立乘法法则",
+      "detail": "由平方根意义可知，√a·√b的平方等于ab，所以可写成√(ab)。强调加法不能这样合并。",
+      "visual": "formula",
+      "id": "step_math-050_02"
+    },
+    {
+      "step": "建立除法法则",
+      "detail": "把√a÷√b写成√(a/b)，并说明b>0。除号可先转化为分数形式，便于约分和化简。",
+      "visual": "formula",
+      "id": "step_math-050_03"
+    },
+    {
+      "step": "处理系数与根式",
+      "detail": "遇到m√a·n√b，先算系数m·n，再算根式√a·√b，最后把根式化简并与系数合并。",
+      "visual": "table",
+      "id": "step_math-050_04"
+    },
+    {
+      "step": "按流程化简结果",
+      "detail": "先合并成一个根号，再分解被开方数找平方因数，最后约分或提取平方因数，得到最简形式。",
+      "visual": "flow",
+      "id": "step_math-050_05"
+    },
+    {
+      "step": "回代验算",
+      "detail": "把结果平方，与原来各根式平方的乘积或商比较；也可用特殊数值估算大小，检查是否合理。",
+      "visual": "formula",
+      "id": "step_math-050_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "√2·√3=√5",
+      "why": "把根号内乘法误当成加法，看到根号就合并成5。",
+      "fix": "乘法应写成√(2·3)=√6，可用平方验算：√6的平方是6，而√5的平方是5。",
+      "id": "mistake_math-050_01"
+    },
+    {
+      "wrong": "√12÷√3=√4=4",
+      "why": "把√4误算成4，混淆了平方根与平方。",
+      "fix": "√4=2，所以√12÷√3=√(12÷3)=√4=2。",
+      "id": "mistake_math-050_02"
+    },
+    {
+      "wrong": "2√3·3√5=6√8",
+      "why": "把根号内3和5相加，而没有相乘。",
+      "fix": "系数2×3=6，根式√3·√5=√15，结果为6√15。",
+      "id": "mistake_math-050_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目是乘法还是除法，确认每个根式都有意义。",
+    "把根号外的系数与根号内的被开方数分开处理，再合并成一个根号。",
+    "合并后先找平方因数或约分，最后检查结果是否最简、是否合理。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：√12·√3。",
+      "answer": "6",
+      "steps": [
+        "由乘法法则，√12·√3=√(12×3)。",
+        "计算根号内：12×3=36。",
+        "所以原式=√36。",
+        "因为6²=36，且6≥0，所以√36=6。"
+      ],
+      "check": "结果6的平方为36，而√12·√3的平方为12×3=36，二者一致。",
+      "variants": "变式1：√8·√2（答案4）；变式2：√18·√2（答案6）；变式3：√27÷√3（答案3）。",
+      "id": "example_math-050_01"
+    },
+    {
+      "question": "计算：2√3·3√5。",
+      "answer": "6√15",
+      "steps": [
+        "把系数相乘：2×3=6。",
+        "把根式相乘：√3·√5=√(3×5)=√15。",
+        "合并系数与根式：6√15。",
+        "√15中不含平方因数，结果已是最简二次根式。"
+      ],
+      "check": "结果平方为(6√15)²=36×15=540；原式平方为(2√3)²×(3√5)²=12×45=540。",
+      "variants": "变式1：3√2·2√6（答案12√3）；变式2：4√2÷2√8（答案1）；变式3：5√6÷√2（答案5√3）。",
+      "id": "example_math-050_02"
+    },
+    {
+      "question": "计算：√48÷√3。",
+      "answer": "4",
+      "steps": [
+        "由除法法则，√48÷√3=√(48÷3)。",
+        "计算根号内：48÷3=16。",
+        "所以原式=√16。",
+        "因为4²=16，且4≥0，所以√16=4。"
+      ],
+      "check": "4的平方为16，且16×3=48，符合原式。",
+      "variants": "变式1：√75÷√3（答案5）；变式2：√(2/3)÷√(1/6)（答案2）；变式3：√54÷√6（答案3）。",
+      "id": "example_math-050_03"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）“数与式”内容要求、人教版八年级下册第十六章“二次根式”目录",
+  "id": "math-050",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "二次根式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：乘法法则：√a·√b=√(ab)，其中a≥0，b≥0。",
+    "能在题目情境中运用：除法法则：√a÷√b=√(a/b)，其中a≥0，b>0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：√12·√3。",
+    "response_levels": {
+      "gap": "出现典型错误：√2·√3=√5（原因：把根号内乘法误当成加法，看到根号就合并成5。）",
+      "partial": "能复述部分结论（如：乘法法则：√a·√b=√(ab)，其中a≥0，b≥0。），但步骤不完整或缺少依据与检查。",
+      "full": "6；并能说明依据：由乘法法则，√12·√3=√(12×3)。；检查：结果6的平方为36，而√12·√3的平方为12×3=36，二者一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-050_01",
+        "pattern": "√2·√3=√5",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√2·√3=√5",
+        "next_move": "乘法应写成√(2·3)=√6，可用平方验算：√6的平方是6，而√5的平方是5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-050_02",
+        "pattern": "√12÷√3=√4=4",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：√12÷√3=√4=4",
+        "next_move": "√4=2，所以√12÷√3=√(12÷3)=√4=2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-050_03",
+        "pattern": "2√3·3√5=6√8",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：2√3·3√5=6√8",
+        "next_move": "系数2×3=6，根式√3·√5=√15，结果为6√15。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:1.3",
+      "page": 18,
+      "quote": "2. 什么叫最简二次根式？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.4
+    }
+  ]
+}

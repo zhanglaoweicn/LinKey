@@ -1,0 +1,201 @@
+{
+  "title": "比较同一条弧所对的圆周角和圆心角，应用圆周角定理：抓住同一条弧，用弧度数搭桥",
+  "definition": "同一条弧所对的圆心角等于这条弧的度数，圆周角等于它所对弧度数的一半，所以同弧圆周角是同弧圆心角的一半。",
+  "key_points": [
+    "先判顶点：圆心处是圆心角，圆周上是圆周角。",
+    "两个角必须盯住同一条弧，弧是比较的桥梁。",
+    "同弧圆周角等于该弧圆心角的一半。",
+    "点在弦的另一侧时，所对的是另一条弧，角度会变。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看图辨角",
+      "detail": "在圆O中固定A、B两点，观察顶点在圆心的角与顶点在圆上的角，先按顶点位置给角分类。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-65c18c38c667_01"
+    },
+    {
+      "step": "锁定同一条弧",
+      "detail": "让两个角的两边都落在A、B上，标出它们共同截到的弧AB，确认比较对象确实是同一条弧。",
+      "visual": "labeled",
+      "id": "step_sxp-math-65c18c38c667_02"
+    },
+    {
+      "step": "建立比较流程",
+      "detail": "流程：先看顶点定类型，再找两边截出的弧，接着写弧度数，最后比较倍数关系。",
+      "visual": "flow",
+      "id": "step_sxp-math-65c18c38c667_03"
+    },
+    {
+      "step": "写出数量关系",
+      "detail": "若∠AOB与∠ACB同对弧AB，可写：弧AB度数=∠AOB，∠ACB=弧AB度数÷2，因此∠ACB=∠AOB÷2。",
+      "visual": "formula",
+      "id": "step_sxp-math-65c18c38c667_04"
+    },
+    {
+      "step": "识别异侧情形",
+      "detail": "若圆周角顶点落在另一条弧上，它截到的是另一条弧；先用周角360°减去已知弧度数，再取一半。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-65c18c38c667_05"
+    },
+    {
+      "step": "归纳解题模板",
+      "detail": "解题按“读已知—标同弧—定关系—列式计算—检查范围”推进，避免只凭图形大小猜角。",
+      "visual": "flow",
+      "id": "step_sxp-math-65c18c38c667_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到圆周角和圆心角就一律写成∠ACB=∠AOB。",
+      "why": "忽略了二者盯住同一条弧时才存在确定的倍数关系。",
+      "fix": "先圈出两个角两边截到的弧，确认是同一条弧再列式。",
+      "id": "mistake_sxp-math-65c18c38c667_01"
+    },
+    {
+      "wrong": "点D在另一条弧上时，仍用∠ADB=1/2∠AOB。",
+      "why": "D截到的是另一条弧，不是已知圆心角所对应的那条弧。",
+      "fix": "先求所截弧度数：用360°减去已知小弧度，再取一半。",
+      "id": "mistake_sxp-math-65c18c38c667_02"
+    },
+    {
+      "wrong": "方程题直接写结果，不展示移项和合并过程。",
+      "why": "关系列错或系数处理错时不易发现，步骤也缺少依据。",
+      "fix": "由二倍关系列方程，先去括号、移项、合并，再求出未知数。",
+      "id": "mistake_sxp-math-65c18c38c667_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找角的两边在圆上截出的弧，不要只看顶点位置。",
+    "方法：圆心角直接联系所对弧，圆周角也联系自己所截的弧。",
+    "关键步：把两个角统一到同一条弧上，用弧度数作为中间量比较。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：在⊙O中，A、B为圆上两点，∠AOB=116°。点C在优弧AB上，求∠ACB。",
+      "answer": "58°",
+      "steps": [
+        "∠AOB的顶点是圆心，它所对的劣弧AB度数为116°。",
+        "点C在优弧AB上，∠ACB的两边截到的是不含C的劣弧AB。",
+        "由同弧圆周角与该弧圆心角的关系，∠ACB=116°÷2=58°。"
+      ],
+      "check": "116°是劣弧度，所得58°小于90°，与C在优弧上截小弧相符；单位为度。",
+      "variants": [
+        "若把∠AOB改为92°，其他条件不变，求∠ACB。（46°）",
+        "若点C改在劣弧AB上，∠AOB仍为116°，求∠ACB。（122°）"
+      ],
+      "id": "example_sxp-math-65c18c38c667_01"
+    },
+    {
+      "question": "自编题：在⊙O中，点C在优弧AB上，∠AOB=(3x-10)°，∠ACB=(x+10)°，其中角度单位为度，求x。",
+      "answer": "x=30",
+      "steps": [
+        "∠AOB与∠ACB同对劣弧AB，圆心角度数是圆周角度数的2倍。",
+        "列关系：3x-10=2(x+10)。",
+        "去括号：3x-10=2x+20。",
+        "移项：3x-2x=20+10。",
+        "合并：x=30。"
+      ],
+      "check": "代入得∠AOB=3×30-10=80°，∠ACB=30+10=40°，80°=2×40°，关系成立。",
+      "variants": [
+        "若∠AOB=(4x-20)°，∠ACB=(x+15)°，求x。（x=25）",
+        "若∠AOB=(3x+12)°，∠ACB=(x+16)°，求x。（x=20）"
+      ],
+      "id": "example_sxp-math-65c18c38c667_02"
+    },
+    {
+      "question": "自编题：在⊙O中，∠AOB=100°。点C在优弧AB上，点D在劣弧AB上，分别求∠ACB和∠ADB。",
+      "answer": "∠ACB=50°，∠ADB=130°",
+      "steps": [
+        "∠AOB=100°，所以劣弧AB的度数为100°，优弧AB的度数为360°-100°=260°。",
+        "点C在优弧AB上，∠ACB截到劣弧AB，因此∠ACB=100°÷2=50°。",
+        "点D在劣弧AB上，∠ADB截到优弧AB，因此∠ADB=260°÷2=130°。"
+      ],
+      "check": "50°+130°=180°，与C、D位于弦AB两侧时所得圆周角互补相符；两角均在0°到180°之间。",
+      "variants": [
+        "若∠AOB=120°，C仍在优弧上，求∠ACB。（60°）",
+        "若∠AOB=120°，D仍在劣弧上，求∠ADB。（120°）"
+      ],
+      "id": "example_sxp-math-65c18c38c667_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据<圆的基本性质>、<九年级下册数学第五章 圆>",
+  "id": "sxp-math-65c18c38c667",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第五章 圆 · 4 圆周角和圆心角的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:05:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先判顶点：圆心处是圆心角，圆周上是圆周角。",
+    "能在题目情境中运用：两个角必须盯住同一条弧，弧是比较的桥梁。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：在⊙O中，A、B为圆上两点，∠AOB=116°。点C在优弧AB上，求∠ACB。",
+    "response_levels": {
+      "gap": "出现典型错误：看到圆周角和圆心角就一律写成∠ACB=∠AOB。（原因：忽略了二者盯住同一条弧时才存在确定的倍数关系。）",
+      "partial": "能复述部分结论（如：先判顶点：圆心处是圆心角，圆周上是圆周角。），但步骤不完整或缺少依据与检查。",
+      "full": "58°；并能说明依据：∠AOB的顶点是圆心，它所对的劣弧AB度数为116°。；检查：116°是劣弧度，所得58°小于90°，与C在优弧上截小弧相符；单位为度。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-65c18c38c667_01",
+        "pattern": "看到圆周角和圆心角就一律写成∠ACB=∠AOB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到圆周角和圆心角就一律写成∠ACB=∠AOB。",
+        "next_move": "先圈出两个角两边截到的弧，确认是同一条弧再列式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-65c18c38c667_02",
+        "pattern": "点D在另一条弧上时，仍用∠ADB=1/2∠AOB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：点D在另一条弧上时，仍用∠ADB=1/2∠AOB。",
+        "next_move": "先求所截弧度数：用360°减去已知小弧度，再取一半。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-65c18c38c667_03",
+        "pattern": "方程题直接写结果，不展示移项和合并过程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：方程题直接写结果，不展示移项和合并过程。",
+        "next_move": "由二倍关系列方程，先去括号、移项、合并，再求出未知数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

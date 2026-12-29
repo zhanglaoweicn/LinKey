@@ -1,0 +1,215 @@
+{
+  "title": "导数的和差与常数倍法则：先拆分再逐项合成",
+  "definition": "若f、g在x处可导且c为常数，则(f±g)'=f'±g'、(cf)'=cf'，导数可按同样的加减和倍数逐项合成。",
+  "key_points": [
+    "先拆成基本函数与常数倍，再逐项求导。",
+    "和差导数逐项做，原来的加减号要保留。",
+    "常数倍可提到导数外，常数项导数为0。",
+    "正弦、余弦求导默认弧度制，避免混用角度制。",
+    "先判断结构，乘积、复合不能直接套本法则。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别结构",
+      "detail": "拿到函数先圈出加减号和常数倍，把式子拆成若干个“数×基本函数”；常数项单独看作导数为0的项。",
+      "visual": "flow",
+      "id": "step_sxp-math-a40d9d6d9535_01"
+    },
+    {
+      "step": "明确法则",
+      "detail": "写出通用法则：若f、g可导，c为常数，则(f+g)'=f'+g'，(f-g)'=f'-g'，(cf)'=cf'。强调“原来怎么合成，导数也怎么合成”。",
+      "visual": "formula",
+      "id": "step_sxp-math-a40d9d6d9535_02"
+    },
+    {
+      "step": "形成流程",
+      "detail": "操作流程：原式分层→逐项判断基本函数→分别求导→带回系数和符号→合并同类项。遇到括号内整体加减时，先展开或整体套用和差法则。",
+      "visual": "flow",
+      "id": "step_sxp-math-a40d9d6d9535_03"
+    },
+    {
+      "step": "理解来源",
+      "detail": "简要依据：从差商看，和的增量等于增量之和，常数倍的增量等于增量的常数倍；取极限后得到导数的和差与常数倍关系。",
+      "visual": "formula",
+      "id": "step_sxp-math-a40d9d6d9535_04"
+    },
+    {
+      "step": "示范计算",
+      "detail": "示范：对4x^3-3x^2+7x-6，分别得12x^2、-6x、7、0，再合并为12x^2-6x+7。负号和系数要跟着对应项走。",
+      "visual": "formula",
+      "id": "step_sxp-math-a40d9d6d9535_05"
+    },
+    {
+      "step": "回查纠错",
+      "detail": "检查回看：多项式求导后次数通常降低；正弦、余弦默认按弧度制求导；最后用原式的加减结构核对每一项符号。",
+      "visual": "flow",
+      "id": "step_sxp-math-a40d9d6d9535_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "(x^2+sin x)'=2x+sin x",
+      "why": "只求了多项式项，漏掉三角项求导。",
+      "fix": "写成(x^2)'+(sin x)'=2x+cos x。",
+      "id": "mistake_sxp-math-a40d9d6d9535_01"
+    },
+    {
+      "wrong": "(5x^3)'=15x^3",
+      "why": "乘了常数倍，却忘了幂函数求导后次数降低。",
+      "fix": "先算5·(x^3)'=5·3x^2=15x^2。",
+      "id": "mistake_sxp-math-a40d9d6d9535_02"
+    },
+    {
+      "wrong": "(2f(x)-g(x))'=2f'(x)-g(x)",
+      "why": "减号后面的函数没有继续求导。",
+      "fix": "按和差与常数倍法则写成2f'(x)-g'(x)。",
+      "id": "mistake_sxp-math-a40d9d6d9535_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看式子能否拆成若干项的和差，以及每项前面的常数倍。",
+    "方法：对每一项分别求导；常数倍保留在外，单独的常数项导数为0。",
+    "关键步：合并时逐项检查加减号，尤其是减号后的整项要整体求导。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数P(x)=4x^3-3x^2+7x-6的导数。",
+      "answer": "P'(x)=12x^2-6x+7。",
+      "steps": [
+        "按项拆分：P(x)=4x^3+(-3x^2)+7x+(-6)。",
+        "逐项求导：(4x^3)'=12x^2，(-3x^2)'=-6x，(7x)'=7，(-6)'=0。",
+        "合并：P'(x)=12x^2+(-6x)+7+0=12x^2-6x+7。"
+      ],
+      "check": "代入x=1，导函数值为12-6+7=13；再按原多项式逐项求导，得到同一表达式，符号和倍率吻合。",
+      "variants": [
+        "求Q(x)=5x^4-2x^3+x-9的导数（Q'(x)=20x^3-6x^2+1）。",
+        "求R(x)=-2x^3+4x^2-8的导数（R'(x)=-6x^2+8x）。"
+      ],
+      "id": "example_sxp-math-a40d9d6d9535_01"
+    },
+    {
+      "question": "求函数T(x)=2sin x-5cos x+3x的导数。",
+      "answer": "T'(x)=2cos x+5sin x+3。",
+      "steps": [
+        "按项拆分：T(x)=2sin x+(-5cos x)+3x。",
+        "用基本导数：(sin x)'=cos x，(cos x)'=-sin x，(x)'=1。",
+        "应用法则：T'(x)=2cos x-5(-sin x)+3·1=2cos x+5sin x+3。"
+      ],
+      "check": "代入x=0，导函数值为2+0+3=5；逐项看，2sin x给2cos x，-5cos x给5sin x，3x给3，符号吻合。",
+      "variants": [
+        "求U(x)=7cos x-4sin x-2x的导数（U'(x)=-7sin x-4cos x-2）。",
+        "求V(x)=3sin x+6x-4cos x的导数（V'(x)=3cos x+6+4sin x）。"
+      ],
+      "id": "example_sxp-math-a40d9d6d9535_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据导数的运算、普通高中教科书·数学选择性必修第一册·第五章 导数及其应用·5.2 导数的运算",
+  "id": "sxp-math-a40d9d6d9535",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.2 导数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:55:52",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 1.218,
+        "quote": "练习1. 利用三角函数定义，求 0， $ \\frac{\\pi}{2} $ ， $ \\pi $ ， $ \\frac{3\\pi}{2} $ 的三个三角函数值.（p.186）可以直接利用计算工具求三角函数的值. 用计算工具求值时要注意设置角的适当的度量制.（p.188）17. 从本节的例 7 可以看出， $ \\frac{\\cos x}{1-\\sin x}=\\frac{1+\\sin x}{\\cos x} $  就是  $ \\sin^{2}x+\\cos^{2}x=1 $  的一个变形。你能利用同角三角函数的基本关系推导出更多…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先拆成基本函数与常数倍，再逐项求导。",
+    "能在题目情境中运用：和差导数逐项做，原来的加减号要保留。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数P(x)=4x^3-3x^2+7x-6的导数。",
+    "response_levels": {
+      "gap": "出现典型错误：(x^2+sin x)'=2x+sin x（原因：只求了多项式项，漏掉三角项求导。）",
+      "partial": "能复述部分结论（如：先拆成基本函数与常数倍，再逐项求导。），但步骤不完整或缺少依据与检查。",
+      "full": "P'(x)=12x^2-6x+7。；并能说明依据：按项拆分：P(x)=4x^3+(-3x^2)+7x+(-6)。；检查：代入x=1，导函数值为12-6+7=13；再按原多项式逐项求导，得到同一表达式，符号和倍率吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a40d9d6d9535_01",
+        "pattern": "(x^2+sin x)'=2x+sin x",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：(x^2+sin x)'=2x+sin x",
+        "next_move": "写成(x^2)'+(sin x)'=2x+cos x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a40d9d6d9535_02",
+        "pattern": "(5x^3)'=15x^3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(5x^3)'=15x^3",
+        "next_move": "先算5·(x^3)'=5·3x^2=15x^2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a40d9d6d9535_03",
+        "pattern": "(2f(x)-g(x))'=2f'(x)-g(x)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(2f(x)-g(x))'=2f'(x)-g(x)",
+        "next_move": "按和差与常数倍法则写成2f'(x)-g'(x)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.2",
+      "page": 184,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.2 三角函数的概念",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.218,
+      "review": "mapped"
+    }
+  ]
+}

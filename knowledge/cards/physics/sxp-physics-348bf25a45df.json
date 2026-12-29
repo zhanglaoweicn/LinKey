@@ -1,0 +1,216 @@
+{
+  "title": "弹性与非弹性碰撞的动量和能量：守恒判向，能量分类",
+  "definition": "碰撞过程先看系统所受合外力冲量是否可忽略来判定动量守恒，再用碰撞前后总动能是否相等区分弹性与非弹性，完全非弹性碰后共速且动能损失最大。",
+  "key_points": [
+    "短时碰撞中内力远大于外力，系统总动量常可近似守恒。",
+    "弹性碰撞：总动量守恒，总动能也守恒。",
+    "非弹性碰撞：总动量守恒，总动能减少，转化为内能等。",
+    "给定初态下，完全非弹性碰后同速，动能损失最大。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "用两辆小车相撞的流程图引入：标出碰前速度、碰后速度和研究对象，让学生把注意力放在极短碰撞时间内。",
+      "visual": "flow",
+      "id": "step_sxp-physics-348bf25a45df_01"
+    },
+    {
+      "step": 2,
+      "detail": "画两车组成系统的受力图。水平光滑时，重力与支持力抵消，水平外力冲量可忽略，系统动量守恒。",
+      "visual": "forces",
+      "id": "step_sxp-physics-348bf25a45df_02"
+    },
+    {
+      "step": 3,
+      "detail": "数据先统一为 kg、m/s；规定向右为正方向，把碰前、碰后速度都带符号代入 m1v1+m2v2=m1v1'+m2v2'，先求未知速度。",
+      "visual": "formula",
+      "id": "step_sxp-physics-348bf25a45df_03"
+    },
+    {
+      "step": 4,
+      "detail": "分别计算碰前总动能和碰后总动能。相等时判为弹性碰撞；碰后变小时判为非弹性碰撞，并说明能量去向。",
+      "visual": "table",
+      "id": "step_sxp-physics-348bf25a45df_04"
+    },
+    {
+      "step": 5,
+      "detail": "对粘在一起的情形，抓住碰后共速条件，再与动量方程联立；不要额外套用动能相等条件。",
+      "visual": "formula",
+      "id": "step_sxp-physics-348bf25a45df_05"
+    },
+    {
+      "step": 6,
+      "detail": "按‘选系统—定正方向—列动量—用能量分类—写单位与方向’整理答案，形成可迁移的碰撞题流程。",
+      "visual": "flow",
+      "id": "step_sxp-physics-348bf25a45df_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把碰撞时两物体间的巨大作用力当作系统外力，认为动量不守恒。",
+      "why": "没有先确定系统边界，混淆内力与外力。",
+      "fix": "先把参与碰撞的物体合成系统，只统计系统外的作用。",
+      "id": "mistake_sxp-physics-348bf25a45df_01"
+    },
+    {
+      "wrong": "只看速度大小，不看方向，直接把动量写成 m v 的标量相加。",
+      "why": "动量是矢量，反向运动应带负号。",
+      "fix": "先选正方向，所有速度统一带符号代入。",
+      "id": "mistake_sxp-physics-348bf25a45df_02"
+    },
+    {
+      "wrong": "认为非弹性碰撞中动量也不守恒。",
+      "why": "把机械能损失误认为动量损失。",
+      "fix": "短时碰撞外力冲量可忽略时动量仍守恒，损失的是总动能。",
+      "id": "mistake_sxp-physics-348bf25a45df_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先画碰撞前后示意图，选好正方向，明确研究对象是否只包含相互碰撞的物体。",
+    "方法：判断极短碰撞时间内外力冲量能否忽略；若可忽略，就列系统动量守恒式。",
+    "关键步：把碰后速度代入动量式求关系，再比较碰前后总动能；若粘在一起，要抓住共速条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "在光滑水平轨道上，A 车质量为 2 kg，以 3 m/s 向右运动；B 车质量为 1 kg，静止。两车相碰后粘在一起。求碰后共同速度和碰撞中损失的动能。",
+      "answer": "碰后共同速度为 2 m/s，方向向右；动能损失为 3 J。",
+      "steps": [
+        "取向右为正方向。碰前动量 p=m_A v_A+m_B v_B=2×3+1×0=6 kg·m/s。",
+        "两车粘在一起，设共同速度为 v，由动量守恒得 6=(2+1)v，所以 v=2 m/s。",
+        "碰前动能 Ek前=1/2×2×3²=9 J；碰后动能 Ek后=1/2×3×2²=6 J。",
+        "动能损失 ΔE=9 J-6 J=3 J。"
+      ],
+      "check": "动量核对：碰后 p=3×2=6 kg·m/s，与碰前相等；量纲核对：kg·m²/s² 等于 J，损失为 3 J。",
+      "variants": [
+        "变式：若 B 车质量改为 2 kg，仍由 A 车以 3 m/s 撞入并粘在一起，求共同速度和动能损失。（答案：1.5 m/s 向右，4.5 J）"
+      ],
+      "id": "example_sxp-physics-348bf25a45df_01"
+    },
+    {
+      "question": "在光滑水平面上，甲球质量为 1 kg，以 4 m/s 向右运动；乙球质量为 3 kg，以 2 m/s 向左运动。两球发生一维弹性正碰，求碰后两球速度。",
+      "answer": "碰后甲球速度为 5 m/s，方向向左；乙球速度为 1 m/s，方向向右。",
+      "steps": [
+        "取向右为正方向，v甲前=+4 m/s，v乙前=-2 m/s。",
+        "动量守恒：1×4+3×(-2)=1v甲+3v乙，即 v甲+3v乙=-2。",
+        "弹性碰撞动能守恒：1/2×1×4²+1/2×3×2²=1/2×1v甲²+1/2×3v乙²，化简得 v甲²+3v乙²=28。",
+        "联立得两组数学解：v甲=4、v乙=-2 与 v甲=-5、v乙=1；第一组对应未碰撞，舍去，故取第二组。"
+      ],
+      "check": "动量核对：1×(-5)+3×1=-2 kg·m/s；动能核对：1/2×1×5²+1/2×3×1²=14 J，与碰前相等；方向符号与所取正方向一致。",
+      "variants": [
+        "变式：若甲、乙两球质量都为 1 kg，分别以 4 m/s 向右和 2 m/s 向左弹性正碰，求碰后速度。（答案：甲球 2 m/s 向左，乙球 4 m/s 向右）"
+      ],
+      "id": "example_sxp-physics-348bf25a45df_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据动量守恒定律、普通高中教科书物理选择性必修第一册第一章动量守恒定律",
+  "id": "sxp-physics-348bf25a45df",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "第一章 动量 · 第三节 动量守恒定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 16:59:58",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb1",
+        "book_title": "普通高中教科书·物理选择性必修第一册",
+        "chapter_title": "第一章 动量守恒定律",
+        "section_id": "pep_physics_xb1:2.1",
+        "section_title": "第一节中我们通过分析一辆运动的小车碰撞",
+        "pages": [
+          17,
+          65
+        ],
+        "score": 2.354,
+        "quote": "5 弹性碰撞和非弹性碰撞问题 ？碰撞是自然界中常见的现象。陨石撞击地球而对地表产生破坏，网球受球拍撞击而改变运动状态……物体碰撞中动量的变化情况，前面已进行了研究。那么，在各种碰撞中能量又是如何变化的？根据上节课的分析，物体碰撞时系统的动量守恒。（p.26）橡皮泥球之间的碰撞是非弹性碰撞。【例题】如图1.5-2，在光滑水平面上，两个物体的质量都是m，碰撞前一个物体静止，另一个以速度v 向它撞去。碰撞后两个物体粘在一起，成为一个质量为2m 的物体，以一定速度继续前进。碰撞后该系统的总动能是否会有损失？（p.27）碰撞…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：短时碰撞中内力远大于外力，系统总动量常可近似守恒。",
+    "能在题目情境中运用：弹性碰撞：总动量守恒，总动能也守恒。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在光滑水平轨道上，A 车质量为 2 kg，以 3 m/s 向右运动；B 车质量为 1 kg，静止。两车相碰后粘在一起。求碰后共同速度和碰撞中损失的动能。",
+    "response_levels": {
+      "gap": "出现典型错误：把碰撞时两物体间的巨大作用力当作系统外力，认为动量不守恒。（原因：没有先确定系统边界，混淆内力与外力。）",
+      "partial": "能复述部分结论（如：短时碰撞中内力远大于外力，系统总动量常可近似守恒。），但步骤不完整或缺少依据与检查。",
+      "full": "碰后共同速度为 2 m/s，方向向右；动能损失为 3 J。；并能说明依据：取向右为正方向。碰前动量 p=m_A v_A+m_B v_B=2×3+1×0=6 kg·m/s。；检查：动量核对：碰后 p=3×2=6 kg·m/s，与碰前相等；量纲核对：kg·m²/s² 等于 J，损失为 3 J。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-348bf25a45df_01",
+        "pattern": "把碰撞时两物体间的巨大作用力当作系统外力，认为动量不守恒。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把碰撞时两物体间的巨大作用力当作系统外力，认为动量不守恒。",
+        "next_move": "先把参与碰撞的物体合成系统，只统计系统外的作用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-348bf25a45df_02",
+        "pattern": "只看速度大小，不看方向，直接把动量写成 m v 的标量相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只看速度大小，不看方向，直接把动量写成 m v 的标量相加。",
+        "next_move": "先选正方向，所有速度统一带符号代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-348bf25a45df_03",
+        "pattern": "认为非弹性碰撞中动量也不守恒。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为非弹性碰撞中动量也不守恒。",
+        "next_move": "短时碰撞外力冲量可忽略时动量仍守恒，损失的是总动能。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:2.1",
+      "page": 17,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第一章 动量守恒定律",
+      "section_title": "第一节中我们通过分析一辆运动的小车碰撞",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.354,
+      "review": "mapped"
+    }
+  ]
+}

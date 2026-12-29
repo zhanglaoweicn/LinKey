@@ -1,0 +1,210 @@
+{
+  "title": "角的比较：度量与叠合双法判断大小",
+  "definition": "角的比较是判断两个角张开程度的大小：先看顶点和边的关系，再用度量法读度数或叠合法看另一边位置，度数大或落在外侧的角较大。",
+  "key_points": [
+    "角的大小由两边张开的程度决定，与边画得长短无关。",
+    "度量法：用量角器读出度数，度数大的角较大。",
+    "叠合法：顶点、一边重合，另一边放同侧，看另一边位置。",
+    "角的和差：射线在角内时，部分角之和等于整个角。",
+    "角平分线把角分成两个相等的角，可用于求未知角。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 观察本质",
+      "detail": "拿出两个边画得长短不同但张开程度相同的角，让学生判断大小；强调角的大小只看两边张开的程度，不看边的长短。",
+      "visual": "angle",
+      "id": "step_math-j3-c06-kp16_01"
+    },
+    {
+      "step": "2. 度量法",
+      "detail": "用量角器：中心对顶点，零刻度对一边，读另一边刻度；记录度数后直接比较，注意内外圈刻度选择。",
+      "visual": "labeled",
+      "id": "step_math-j3-c06-kp16_02"
+    },
+    {
+      "step": "3. 叠合法",
+      "detail": "把两个角的顶点重合、一条边重合，另一边放在重合边的同侧；看另一边落在内侧、重合还是外侧，从而判断大小。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp16_03"
+    },
+    {
+      "step": "4. 角的和差",
+      "detail": "当一条射线落在角内部时，整个角等于两个部分角之和；反过来，已知整体和一部分可求另一部分。",
+      "visual": "labeled",
+      "id": "step_math-j3-c06-kp16_04"
+    },
+    {
+      "step": "5. 度分秒整理",
+      "detail": "比较或计算前先统一单位；度分秒是六十进制，减法不够减时从度借1°化成60′再减。",
+      "visual": "table",
+      "id": "step_math-j3-c06-kp16_05"
+    },
+    {
+      "step": "6. 综合判断",
+      "detail": "先判断位置关系，再选择度量、叠合或和差；涉及平分时先写相等角，再逐步求目标角。",
+      "visual": "geometry-2d",
+      "id": "step_math-j3-c06-kp16_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "比较角大小时只看边的长短，边画得越长就越认为角越大。",
+      "why": "角的大小由两边张开的程度决定，与边的长短无关。",
+      "fix": "把顶点和一边重合，观察另一边的张开位置，或直接比较量出的度数。",
+      "id": "mistake_math-j3-c06-kp16_01"
+    },
+    {
+      "wrong": "度分秒减法时把1°当成100′，把52°18′-37°42′算成15°16′。",
+      "why": "度分秒是六十进制，1°=60′，不是100′。",
+      "fix": "先借1°化为60′：52°18′=51°78′，再减37°42′得14°36′。",
+      "id": "mistake_math-j3-c06-kp16_02"
+    },
+    {
+      "wrong": "叠合时只让顶点和一边重合，另一边在两侧也直接判断大小。",
+      "why": "两边不在同侧时，不能按叠合法的位置关系直接比较。",
+      "fix": "必须把另一边放在重合边的同侧，再观察它落在何处。",
+      "id": "mistake_math-j3-c06-kp16_03"
+    }
+  ],
+  "hints_ladder": [
+    "先想：角的大小由什么决定？边的长短会影响角的大小吗？",
+    "比较时可用度量法读度数，也可用叠合法把顶点和一边重合。",
+    "算度分秒时注意六十进制，减法不够减先从度借1°当60′；叠合时另一边要放同侧。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知OC在∠AOB内部，∠AOB=52°18′，∠BOC=37°42′。求∠AOC，并比较∠AOC与∠BOC的大小。",
+      "answer": "∠AOC=14°36′；∠AOC<∠BOC。",
+      "steps": [
+        "因为OC在∠AOB内部，所以∠AOC=∠AOB-∠BOC。",
+        "把52°18′化为51°78′，再减37°42′：51°-37°=14°，78′-42′=36′。",
+        "所以∠AOC=14°36′。",
+        "比较14°36′与37°42′，度数14<37，所以∠AOC<∠BOC。"
+      ],
+      "check": "14°36′+37°42′=51°78′=52°18′，与已知整体角相等。",
+      "variants": "若∠AOB=80°15′，∠BOC=45°40′，OC在∠AOB内部，求∠AOC（34°35′）",
+      "id": "example_math-j3-c06-kp16_01"
+    },
+    {
+      "question": "已知∠α=68°，∠β=71°30′。用度量法比较∠α与∠β的大小，并求它们的差。",
+      "answer": "∠β较大，∠β-∠α=3°30′。",
+      "steps": [
+        "把∠α写成68°0′，与∠β=71°30′统一到度分单位。",
+        "比较度数：71°>68°，所以∠β>∠α。",
+        "求差：71°30′-68°0′=3°30′。"
+      ],
+      "check": "68°+3°30′=71°30′，差值与已知角相加还原较大角。",
+      "variants": "若∠α=45°20′，∠β=45°18′，哪个角大？大多少？（∠α大，大2′）",
+      "id": "example_math-j3-c06-kp16_02"
+    },
+    {
+      "question": "已知∠AOB=96°，OC平分∠AOB，OD平分∠AOC，求∠BOD。",
+      "answer": "∠BOD=72°。",
+      "steps": [
+        "OC平分∠AOB，所以∠AOC=∠BOC=96°÷2=48°。",
+        "OD平分∠AOC，所以∠AOD=∠DOC=48°÷2=24°。",
+        "∠BOD=∠BOC+∠COD=48°+24°=72°。"
+      ],
+      "check": "∠AOD+∠BOD=24°+72°=96°=∠AOB，符合整体角。",
+      "variants": "若∠AOB=120°，OC平分∠AOB，OD平分∠BOC，求∠AOD（90°）",
+      "id": "example_math-j3-c06-kp16_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "table"
+  ],
+  "source": "自写讲义；依据“图形与几何中角的认识与比较”、人教版《数学》七年级上册第四章“几何图形初步”目录",
+  "id": "math-j3-c06-kp16",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "几何图形初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 21:32",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：角的大小由两边张开的程度决定，与边画得长短无关。",
+    "能在题目情境中运用：度量法：用量角器读出度数，度数大的角较大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知OC在∠AOB内部，∠AOB=52°18′，∠BOC=37°42′。求∠AOC，并比较∠AOC与∠BOC的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：比较角大小时只看边的长短，边画得越长就越认为角越大。（原因：角的大小由两边张开的程度决定，与边的长短无关。）",
+      "partial": "能复述部分结论（如：角的大小由两边张开的程度决定，与边画得长短无关。），但步骤不完整或缺少依据与检查。",
+      "full": "∠AOC=14°36′；∠AOC<∠BOC。；并能说明依据：因为OC在∠AOB内部，所以∠AOC=∠AOB-∠BOC。；检查：14°36′+37°42′=51°78′=52°18′，与已知整体角相等。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c06-kp16_01",
+        "pattern": "比较角大小时只看边的长短，边画得越长就越认为角越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较角大小时只看边的长短，边画得越长就越认为角越大。",
+        "next_move": "把顶点和一边重合，观察另一边的张开位置，或直接比较量出的度数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp16_02",
+        "pattern": "度分秒减法时把1°当成100′，把52°18′-37°42′算成15°16′。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：度分秒减法时把1°当成100′，把52°18′-37°42′算成15°16′。",
+        "next_move": "先借1°化为60′：52°18′=51°78′，再减37°42′得14°36′。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c06-kp16_03",
+        "pattern": "叠合时只让顶点和一边重合，另一边在两侧也直接判断大小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：叠合时只让顶点和一边重合，另一边在两侧也直接判断大小。",
+        "next_move": "必须把另一边放在重合边的同侧，再观察它落在何处。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.3",
+      "page": 139,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第四章 几何图形初步",
+      "section_title": "４．３角",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.115,
+      "review": "mapped"
+    }
+  ]
+}

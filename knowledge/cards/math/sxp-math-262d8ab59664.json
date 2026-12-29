@@ -1,0 +1,179 @@
+{
+  "title": "导数符号确定单调区间：导数正负判增减",
+  "definition": "在定义域内求出导数，以导数为零或定义域内导数不存在的点分段，再看每段导数正负：正对应递增，负对应递减。",
+  "key_points": [
+    "先写原函数定义域，导数讨论不能越过定义域断点。",
+    "解 f'(x)=0 前先移项、合并或化系数，再求根。",
+    "把导数零点与导数不存在点作为分段边界。",
+    "每段取代表数判 f' 正负：正增、负减。",
+    "答案写定义域内的区间，分界点按题意处理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "先圈定定义域",
+      "detail": "拿到函数先写定义域；导数只在定义域内讨论，分母为零、偶次根式限制等会切开区间。",
+      "visual": "flow",
+      "id": "step_sxp-math-262d8ab59664_01"
+    },
+    {
+      "step": "求导并整理",
+      "detail": "按求导法则算出 f'(x)，尽量化为因式乘积或同分母形式，便于判断正负。",
+      "visual": "formula",
+      "id": "step_sxp-math-262d8ab59664_02"
+    },
+    {
+      "step": "找分界点",
+      "detail": "令 f'(x)=0 时先移项、合并或化系数再求解；还要补上定义域内 f' 不存在的点。",
+      "visual": "formula",
+      "id": "step_sxp-math-262d8ab59664_03"
+    },
+    {
+      "step": "列表判号",
+      "detail": "用分界点把定义域分成小段，每段取一个代表数代入 f'，只记录结果是正还是负。",
+      "visual": "table",
+      "id": "step_sxp-math-262d8ab59664_04"
+    },
+    {
+      "step": "写成单调区间",
+      "detail": "正的区间写增，负的区间写减；断点不能跨，驻点一般作开区间端点。",
+      "visual": "number-line",
+      "id": "step_sxp-math-262d8ab59664_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只求导，不先看原函数定义域。",
+      "why": "导数只能在定义域内讨论，分式断点会把区间切开。",
+      "fix": "第一步先写定义域，后续分界点都取定义域内的数。",
+      "id": "mistake_sxp-math-262d8ab59664_01"
+    },
+    {
+      "wrong": "把 f'(x)=0 的点直接判成递增或递减。",
+      "why": "导数等于零不能直接说明增或减，它主要起分段作用。",
+      "fix": "用零点分段，再看两侧导数符号决定增减。",
+      "id": "mistake_sxp-math-262d8ab59664_02"
+    },
+    {
+      "wrong": "把 f'(x)>0 记成函数值越来越小。",
+      "why": "导数正负与增减方向记反，会导致整个答案反向。",
+      "fix": "记法：导数为正走上坡，导数为负走下坡。",
+      "id": "mistake_sxp-math-262d8ab59664_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确定定义域，再把导数正负和函数增减对应起来。",
+    "方法：求导后，把 f'=0 的根和定义域内 f' 不存在的点作为分界。",
+    "关键步：每段只取一个代表数代入 f'，先判定符号，再整理区间。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 f(x)=x^3-3x^2-9x+5 的单调区间。",
+      "answer": "增区间为 (-∞,-1)、(3,+∞)；减区间为 (-1,3)。",
+      "steps": [
+        "定义域为 R。",
+        "求导：f'(x)=3x^2-6x-9。",
+        "令 f'(x)=0：3x^2-6x-9=0；化系数为 x^2-2x-3=0；因式分解得 (x-3)(x+1)=0，故 x=-1 或 x=3。",
+        "以 -1、3 分段：x<-1 时 f'>0；-1<x<3 时 f'<0；x>3 时 f'>0。"
+      ],
+      "check": "取 -2、0、4 代入 f'，得 15、-9、15，符号与分段一致；多项式定义域为 R，无遗漏断点。",
+      "variants": [
+        "求 g(x)=x^3+3x^2-9x+1 的单调区间（增区间为 (-∞,-3)、(1,+∞)；减区间为 (-3,1)）。"
+      ],
+      "id": "example_sxp-math-262d8ab59664_01"
+    },
+    {
+      "question": "求函数 f(x)=(x-1)/(x+2) 的单调区间。",
+      "answer": "增区间为 (-∞,-2)、(-2,+∞)；无减区间。",
+      "steps": [
+        "分母 x+2≠0，移项得 x≠-2，所以定义域为 (-∞,-2)∪(-2,+∞)。",
+        "用商法则：f'(x)=[1·(x+2)-(x-1)·1]/(x+2)^2=3/(x+2)^2。",
+        "分子 3 不为 0；分母为零时 x+2=0，移项得 x=-2，但 -2 不在定义域内，只作断点。",
+        "在 (-∞,-2) 与 (-2,+∞) 上，(x+2)^2>0，所以 f'(x)>0。"
+      ],
+      "check": "取代表数 -3、-1，f' 均为正；再算 f(-3)=4、f(-1)=-2，说明不能跨过 -2 合并为一个区间。",
+      "variants": [
+        "求 h(x)=1/(x-3) 的单调区间（减区间为 (-∞,3)、(3,+∞)，无增区间）。"
+      ],
+      "id": "example_sxp-math-262d8ab59664_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据导数在研究函数中的应用、选择性必修第一册第5章目录",
+  "id": "sxp-math-262d8ab59664",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.3 导数在研究函数中的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:56:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先写原函数定义域，导数讨论不能越过定义域断点。",
+    "能在题目情境中运用：解 f'(x)=0 前先移项、合并或化系数，再求根。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 f(x)=x^3-3x^2-9x+5 的单调区间。",
+    "response_levels": {
+      "gap": "出现典型错误：只求导，不先看原函数定义域。（原因：导数只能在定义域内讨论，分式断点会把区间切开。）",
+      "partial": "能复述部分结论（如：先写原函数定义域，导数讨论不能越过定义域断点。），但步骤不完整或缺少依据与检查。",
+      "full": "增区间为 (-∞,-1)、(3,+∞)；减区间为 (-1,3)。；并能说明依据：定义域为 R。；检查：取 -2、0、4 代入 f'，得 15、-9、15，符号与分段一致；多项式定义域为 R，无遗漏断点。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-262d8ab59664_01",
+        "pattern": "只求导，不先看原函数定义域。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只求导，不先看原函数定义域。",
+        "next_move": "第一步先写定义域，后续分界点都取定义域内的数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-262d8ab59664_02",
+        "pattern": "把 f'(x)=0 的点直接判成递增或递减。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 f'(x)=0 的点直接判成递增或递减。",
+        "next_move": "用零点分段，再看两侧导数符号决定增减。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-262d8ab59664_03",
+        "pattern": "把 f'(x)>0 记成函数值越来越小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 f'(x)>0 记成函数值越来越小。",
+        "next_move": "记法：导数为正走上坡，导数为负走下坡。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

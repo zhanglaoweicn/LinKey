@@ -1,0 +1,192 @@
+{
+  "title": "积的乘方：先拆因式，再分别乘方",
+  "definition": "积的乘方就是把括号内每个因式分别乘方，再把所得幂相乘，即（ab）ⁿ=aⁿbⁿ（n为正整数）。",
+  "key_points": [
+    "括号内有几个因式，乘方后就有几个因式分别乘方。",
+    "数字系数也要乘方，符号随指数奇偶确定。",
+    "带指数的因式再乘方时，要按幂的乘方继续化简。",
+    "结果通常按数字系数在前、字母顺序清楚来整理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从具体连乘出发",
+      "detail": "把（2x）³看成三个（2x）相乘：先沿流程图写出连乘，再观察数字与字母分别聚在一起。",
+      "visual": "flow",
+      "id": "step_sxp-math-f544dfc61265_01"
+    },
+    {
+      "step": "概括运算规律",
+      "detail": "（ab）ⁿ表示n个ab相乘，利用交换律和结合律重排，就得到n个a与n个b相乘，因此可写成aⁿbⁿ。",
+      "visual": "flow",
+      "id": "step_sxp-math-f544dfc61265_02"
+    },
+    {
+      "step": "识别所有因式",
+      "detail": "先圈出括号整体，再数清里面所有因式；系数、字母、已经带指数的幂，都要接受同一个外指数。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-f544dfc61265_03"
+    },
+    {
+      "step": "处理系数和符号",
+      "detail": "遇到负因式时，先看外指数奇偶；数字系数直接算出数值，字母部分按乘方结果保留。",
+      "visual": "table",
+      "id": "step_sxp-math-f544dfc61265_04"
+    },
+    {
+      "step": "整理并延伸",
+      "detail": "最后按“数字系数在前、字母顺序清楚”整理；若还有同底数幂相乘，再接着化简指数。",
+      "visual": "formula",
+      "id": "step_sxp-math-f544dfc61265_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "（2x）³=2x³",
+      "why": "漏把数字系数2乘方，只处理了字母因式。",
+      "fix": "括号内每个因式都乘方，写成2³x³=8x³。",
+      "id": "mistake_sxp-math-f544dfc61265_01"
+    },
+    {
+      "wrong": "（-3a）²=-9a²",
+      "why": "负因式平方时符号处理错。",
+      "fix": "先看指数奇偶，偶次为正，结果是9a²。",
+      "id": "mistake_sxp-math-f544dfc61265_02"
+    },
+    {
+      "wrong": "（xy²）³=xy⁶",
+      "why": "只把部分因式乘方，x没有接受外指数。",
+      "fix": "每个因式独立乘方：x³·（y²）³=x³y⁶。",
+      "id": "mistake_sxp-math-f544dfc61265_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把括号看成一个整体，明确外面的指数表示重复乘几次。",
+    "方法：用乘法交换律和结合律，把数字、字母分别放到一起。",
+    "关键步：括号内每个因式都要被外指数作用，最后再整理系数和字母。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：（2x）³。",
+      "answer": "8x³",
+      "steps": [
+        "外指数3表示三个（2x）相乘：（2x）（2x）（2x）。",
+        "把数字因式和字母因式分别放在一起：2·2·2·x·x·x。",
+        "得到2³x³，计算2³=8，所以结果为8x³。"
+      ],
+      "check": "展开核对：（2x）（2x）（2x）=8x³，与结果一致。",
+      "variants": [
+        "计算（5a）²。（25a²）",
+        "计算（-2m）³。（-8m³）"
+      ],
+      "id": "example_sxp-math-f544dfc61265_01"
+    },
+    {
+      "question": "计算：（-3xy²）²。",
+      "answer": "9x²y⁴",
+      "steps": [
+        "括号内因式为-3、x、y²，外指数2作用于每个因式。",
+        "分别乘方：（-3）²·x²·（y²）²。",
+        "（-3）²=9，（y²）²=y⁴，所以结果为9x²y⁴。"
+      ],
+      "check": "展开核对：（-3xy²）（-3xy²）=9x²y⁴，与结果一致。",
+      "variants": [
+        "计算（-2ab³）²。（4a²b⁶）",
+        "计算（4xy³）²。（16x²y⁶）"
+      ],
+      "id": "example_sxp-math-f544dfc61265_02"
+    },
+    {
+      "question": "先化简再求值：（2ab²）²·a³，其中a=2，b=-1。",
+      "answer": "128",
+      "steps": [
+        "先算括号：（2ab²）²=2²·a²·（b²）²=4a²b⁴。",
+        "再乘a³：4a²b⁴·a³=4a⁵b⁴。",
+        "代入a=2，b=-1：4·2⁵·（-1）⁴=4·32·1=128。"
+      ],
+      "check": "代入原式核对：（2·2·1）²·2³=4²·8=128，与结果一致。",
+      "variants": [
+        "化简（3mn²）²·m³。（9m⁵n⁴）",
+        "当a=1，b=-2时，求（2ab²）²·a³的值。（64）"
+      ],
+      "id": "example_sxp-math-f544dfc61265_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据整式运算、七年级下册数学第1章整式的乘法目录",
+  "id": "sxp-math-f544dfc61265",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第1章 整式的乘法 · 1.1 整式的乘法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:30:33",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：括号内有几个因式，乘方后就有几个因式分别乘方。",
+    "能在题目情境中运用：数字系数也要乘方，符号随指数奇偶确定。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：（2x）³。",
+    "response_levels": {
+      "gap": "出现典型错误：（2x）³=2x³（原因：漏把数字系数2乘方，只处理了字母因式。）",
+      "partial": "能复述部分结论（如：括号内有几个因式，乘方后就有几个因式分别乘方。），但步骤不完整或缺少依据与检查。",
+      "full": "8x³；并能说明依据：外指数3表示三个（2x）相乘：（2x）（2x）（2x）。；检查：展开核对：（2x）（2x）（2x）=8x³，与结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f544dfc61265_01",
+        "pattern": "（2x）³=2x³",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：（2x）³=2x³",
+        "next_move": "括号内每个因式都乘方，写成2³x³=8x³。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f544dfc61265_02",
+        "pattern": "（-3a）²=-9a²",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：（-3a）²=-9a²",
+        "next_move": "先看指数奇偶，偶次为正，结果是9a²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f544dfc61265_03",
+        "pattern": "（xy²）³=xy⁶",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：（xy²）³=xy⁶",
+        "next_move": "每个因式独立乘方：x³·（y²）³=x³y⁶。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

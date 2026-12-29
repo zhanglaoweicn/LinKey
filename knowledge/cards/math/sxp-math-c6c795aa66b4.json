@@ -1,0 +1,231 @@
+{
+  "title": "正弦型函数参数意义：读参数、推周期、定平移",
+  "definition": "正弦型函数 y=A sin(ωx+φ)（A>0，ω>0）中，A 决定离中线的最大距离，ω 决定重复快慢，φ 决定起始相位；它对应正弦曲线的伸缩与平移。",
+  "key_points": [
+    "A>0 时振幅为 A，最大值为 A，最小值为 -A。",
+    "最小正周期 T=2π/ω，ω 越大周期越短；频率 f=1/T=ω/(2π)。",
+    "ωx+φ 是相位，x=0 时的相位 φ 叫初相。",
+    "从 y=sin x 出发，先横向缩放为 1/ω，再按 φ 的符号平移 |φ|/ω，最后纵向乘 A。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别标准形",
+      "detail": "先把它整理成标准样子 y=A sin(ωx+φ)，只讨论 A>0、ω>0。三个空位分别控制幅度、周期快慢和起始相位，不要被括号内部干扰。",
+      "visual": "formula",
+      "id": "step_sxp-math-c6c795aa66b4_01"
+    },
+    {
+      "step": "读出振幅",
+      "detail": "画中线、峰线、谷线帮助读图：峰值到中线的距离是 A，谷值到中线的距离也是 A，所以函数值在 -A 到 A 之间来回变化。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c6c795aa66b4_02"
+    },
+    {
+      "step": "推出周期",
+      "detail": "求周期时，让相位多走一轮：ω(x+T)+φ-(ωx+φ)=2π，合并得 ωT=2π，化系数得 T=2π/ω。",
+      "visual": "formula",
+      "id": "step_sxp-math-c6c795aa66b4_03"
+    },
+    {
+      "step": "判断平移",
+      "detail": "看 φ 时先别急着说左右：把 ωx+φ 写成 ω(x+φ/ω)。φ>0 对应左移，φ<0 对应右移，移动量都要除以 ω。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c6c795aa66b4_04"
+    },
+    {
+      "step": "串成流程",
+      "detail": "把变换排成流程：横向缩放 1/ω → 按 φ 的符号平移 |φ|/ω → 纵向乘 A。每一步只改变一类参数，图象不易乱。",
+      "visual": "flow",
+      "id": "step_sxp-math-c6c795aa66b4_05"
+    },
+    {
+      "step": "回代核对",
+      "detail": "最后回代三点核对：峰值是否为 A，谷值是否为 -A，横向相隔一个周期后相位是否多 2π；有平移时再检查括号能否还原。",
+      "visual": "plot",
+      "id": "step_sxp-math-c6c795aa66b4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y=3sin(2x+π/6) 的振幅写成 6。",
+      "why": "把相位常数当成能改变高度的系数，混淆了纵向系数和括号内常数。",
+      "fix": "振幅只看 sin 前的正系数，这道式中 A=3。",
+      "id": "mistake_sxp-math-c6c795aa66b4_01"
+    },
+    {
+      "wrong": "认为 y=sin(4x+π/3) 的周期是 8π。",
+      "why": "把 ω 增大误认为周期也增大，忘记相位只需增加 2π。",
+      "fix": "令 4T=2π，合并后化系数，得 T=π/2。",
+      "id": "mistake_sxp-math-c6c795aa66b4_02"
+    },
+    {
+      "wrong": "看到 y=sin(2x-π/3)，就说图象左移 π/3。",
+      "why": "只看负号前的位置，没有先提出 ω。",
+      "fix": "写成 sin 2(x-π/6)，应向右平移 π/6。",
+      "id": "mistake_sxp-math-c6c795aa66b4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目问的是幅度、周期快慢，还是起始位置。",
+    "方法：把式子整理成 A sin(ωx+φ)，依次读出 A、ω、φ 的角色。",
+    "关键步：求周期令相位增加 2π，移项合并化系数；求平移先提取 ω。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 f(x)=3sin(2x+π/6)，求振幅、最小正周期、初相，并说明图象相对 y=sin x 的变换顺序。",
+      "answer": "振幅为 3；最小正周期为 π；初相为 π/6；由 y=sin x 先横向压缩为原来的 1/2，再左移 π/12，最后纵向扩大为原来的 3 倍。",
+      "steps": [
+        "与 A sin(ωx+φ) 对照：A=3，ω=2，φ=π/6。",
+        "振幅只看 sin 前的正系数，所以振幅为 3。",
+        "求周期：令相位增加 2π，2(x+T)+π/6-(2x+π/6)=2π；合并得 2T=2π，化系数得 T=π。",
+        "求平移：2x+π/6=2(x+π/12)。从 y=sin x 先横向压缩为原来的 1/2 得 y=sin(2x)，再左移 π/12，最后纵向乘 3。"
+      ],
+      "check": "代入平移量：2(x+π/12)=2x+π/6；把 x 增加 π 后，相位增加 2π，函数值重复；峰值 3、谷值 -3 与振幅一致，π/12 与 x 同单位。",
+      "variants": [
+        "y=4sin(3x-π/4) 的振幅和最小正周期是多少？（答案：4，2π/3）",
+        "y=2sin(5x+π/3) 的初相和左移量分别是多少？（答案：π/3，π/15）"
+      ],
+      "id": "example_sxp-math-c6c795aa66b4_01"
+    },
+    {
+      "question": "已知 g(x)=2sin(3x-π/2)，求最小正周期、相对 y=sin(3x) 的平移量，并求一个最大值点。",
+      "answer": "最小正周期为 2π/3；相对 y=sin(3x) 右移 π/6；一个最大值点为 (π/3, 2)。",
+      "steps": [
+        "与标准形对照：A=2，ω=3，φ=-π/2。",
+        "求周期：3(x+T)-π/2-(3x-π/2)=2π，合并得 3T=2π，化系数得 T=2π/3。",
+        "整理括号：3x-π/2=3(x-π/6)，所以由 y=sin(3x) 向右平移 π/6；纵向乘 2 不影响横向位置。",
+        "最大值满足 3x-π/2=π/2+2kπ；移项得 3x=π+2kπ，合并得 3x=(1+2k)π，化系数得 x=π/3+2kπ/3；取 k=0 得点 (π/3,2)。"
+      ],
+      "check": "代入 x=π/3，内角为 π/2，g=2；x 增加 2π/3 时内角增加 2π，周期正确；右移量 π/6 代回得 3(x-π/6)=3x-π/2，且与 x 同单位。",
+      "variants": [
+        "y=5sin(2x+π/4) 的最小正周期是多少？（答案：π）",
+        "y=sin(4x-π) 相对 y=sin(4x) 向哪个方向平移多少？（答案：向右 π/4）"
+      ],
+      "id": "example_sxp-math-c6c795aa66b4_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "plot"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书·数学必修第一册·第五章 三角函数（5.4、5.7）",
+  "id": "sxp-math-c6c795aa66b4",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:17:28",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 2.356,
+        "quote": "$$现实生活中存在大量类似弹簧振子的运动，如钟摆的摆动，水中浮标的上下浮动，琴弦的振动，等等。这些都是物体在某一中心位置附近循环往复的运动。在物理学中，把物体受到的力（总是指向平衡位置）正比于它离开平衡位置的距离的运动称为“简谐运动”。可以证明，在适当的直角坐标系下，简谐运动可以用函数 $ y = A \\sin(\\omega x + \\varphi) $，$ x \\in [0, +\\infty) $ 表示，其中 $ A > 0 $，$ \\omega > 0 $。（p.250）描述简谐运动的物理量，如振幅、周期和频率…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 2.203,
+        "quote": "类似地，余弦函数也是周期函数， $ 2k\\pi(k\\in\\mathbf{Z} $ 且 $ k\\neq0) $ 都是它的周期，最小正周期是 $ 2k\\pi $.例 2 求下列函数的周期:(1) $ y = 3\\sin x, x \\in \\mathbf{R};（p.208）同学们可以从函数图象上观察出这一结论。今后本书中所涉及的周期，如果不加特别说明，一般都是指函数的最小正周期。（p.208）$$成立的最小正数。从而，函数$$y = A \\sin (\\omega x + \\varphi), x \\in \\mathbf…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：A>0 时振幅为 A，最大值为 A，最小值为 -A。",
+    "能在题目情境中运用：最小正周期 T=2π/ω，ω 越大周期越短；频率 f=1/T=ω/(2π)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 f(x)=3sin(2x+π/6)，求振幅、最小正周期、初相，并说明图象相对 y=sin x 的变换顺序。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y=3sin(2x+π/6) 的振幅写成 6。（原因：把相位常数当成能改变高度的系数，混淆了纵向系数和括号内常数。）",
+      "partial": "能复述部分结论（如：A>0 时振幅为 A，最大值为 A，最小值为 -A。），但步骤不完整或缺少依据与检查。",
+      "full": "振幅为 3；最小正周期为 π；初相为 π/6；由 y=sin x 先横向压缩为原来的 1/2，再左移 π/12，最后纵向扩大为原来的 3 倍。；并能说明依据：与 A sin(ωx+φ) 对照：A=3，ω=2，φ=π/6。；检查：代入平移量：2(x+π/12)=2x+π/6；把 x 增加 π 后，相位增加 2π，函数值重复；峰值 3、谷值 -3 与振幅一致，π/12 与 x 同单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c6c795aa66b4_01",
+        "pattern": "把 y=3sin(2x+π/6) 的振幅写成 6。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把 y=3sin(2x+π/6) 的振幅写成 6。",
+        "next_move": "振幅只看 sin 前的正系数，这道式中 A=3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c6c795aa66b4_02",
+        "pattern": "认为 y=sin(4x+π/3) 的周期是 8π。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 y=sin(4x+π/3) 的周期是 8π。",
+        "next_move": "令 4T=2π，合并后化系数，得 T=π/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c6c795aa66b4_03",
+        "pattern": "看到 y=sin(2x-π/3)，就说图象左移 π/3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 y=sin(2x-π/3)，就说图象左移 π/3。",
+        "next_move": "写成 sin 2(x-π/6)，应向右平移 π/6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.7",
+      "page": 249,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.7 三角函数的应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.356,
+      "review": "mapped"
+    }
+  ]
+}

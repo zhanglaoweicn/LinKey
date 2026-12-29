@@ -1,0 +1,188 @@
+{
+  "title": "库仑定律：点电荷间作用力的定量计算与方向判定",
+  "definition": "库仑定律给出真空中两个静止点电荷间作用力的大小：F=k|q1q2|/r²，方向沿连线，同种电荷相斥、异种电荷相吸。",
+  "key_points": [
+    "适用条件：真空、静止、点电荷；非点电荷不能直接套公式。",
+    "F=k|q1q2|/r²，k=9.0×10^9 N·m²/C²，r 为两电荷中心间距。",
+    "计算大小时 q 取绝对值，方向按同种相斥、异种相吸单独判断。",
+    "单位先换算：q 用 C、r 用 m，再代入公式。",
+    "多个点电荷对同一电荷的力按平行四边形定则合成。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境与模型",
+      "detail": "用两个带电小球吸引或排斥的现象，提出把带电体抽象为点电荷；明确本课研究真空中静止点电荷之间的作用。",
+      "visual": "forces",
+      "id": "step_physics-s039_01"
+    },
+    {
+      "step": "公式建立",
+      "detail": "给出库仑定律 F=k|q1q2|/r²，说明 k 是静电力常量，r 为两点电荷中心间距；公式只算大小，方向另行判断。",
+      "visual": "formula",
+      "id": "step_physics-s039_02"
+    },
+    {
+      "step": "适用条件",
+      "detail": "逐条核对真空、静止、点电荷三个条件；对不能视为点电荷的带电体，不能直接代入公式。",
+      "visual": "labeled",
+      "id": "step_physics-s039_03"
+    },
+    {
+      "step": "方向与合成",
+      "detail": "先按同种相斥、异种相吸画出每个力沿连线；同一电荷受多个库仑力时，用平行四边形定则合成。",
+      "visual": "forces",
+      "id": "step_physics-s039_04"
+    },
+    {
+      "step": "规范计算",
+      "detail": "例题按“单位换算→取绝对值代入→求大小→判方向→合成”的顺序板演，强调 r 用米、q 用库仑。",
+      "visual": "plot",
+      "id": "step_physics-s039_05"
+    },
+    {
+      "step": "易错回扣",
+      "detail": "用对比表辨析“距离用直径”“负电荷直接代入”“漏判方向”等错误，安排学生自查单位与方向。",
+      "visual": "table",
+      "id": "step_physics-s039_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两个带电小球球心间距写成小球直径或表面间距。",
+      "why": "r 应为两电荷中心间距；点电荷模型下中心距离才对应公式中的 r。",
+      "fix": "先标出两电荷中心，再量或算中心间距，并统一换算成米。",
+      "id": "mistake_physics-s039_01"
+    },
+    {
+      "wrong": "把负电荷的电荷量直接代入 F=kq1q2/r²，得到负的力大小。",
+      "why": "公式给的是作用力大小，电荷正负只决定方向，不应让大小出现负值。",
+      "fix": "计算大小时取|q1q2|，方向另用“同斥异吸”判断。",
+      "id": "mistake_physics-s039_02"
+    },
+    {
+      "wrong": "距离用 cm 或电荷量用 μC 不换算就代入。",
+      "why": "库仑定律要求国际单位制，k 的单位含 m 和 C，不换算会使结果数量级错误。",
+      "fix": "先写成 q/μC×10^-6、r/cm×10^-2，再代入并做量纲核对。",
+      "id": "mistake_physics-s039_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断研究对象能否视为点电荷，并明确要求的是哪两个电荷之间的作用力。",
+    "求大小用 F=k|q1q2|/r²：电荷量取绝对值，距离取中心间距；方向由电性单独判断。",
+    "代入前统一单位：q 换成 C、r 换成 m；若同一电荷受多个力，先分别画方向再做矢量合成。"
+  ],
+  "example_problems": [
+    {
+      "question": "真空中两个点电荷 q1=+2.0×10^-6 C、q2=-4.0×10^-6 C，相距 r=0.30 m。求它们之间的库仑力大小和方向。取 k=9.0×10^9 N·m²/C²。（本卡涉及重力时统一取 g=10 N/kg；本题不计重力。）",
+      "answer": "F=0.80 N，方向沿两电荷连线，相互吸引。",
+      "steps": [
+        "统一单位：q1=2.0×10^-6 C，q2=4.0×10^-6 C（取绝对值），r=0.30 m。",
+        "判断真空、静止、点电荷条件满足，可直接用库仑定律。",
+        "代入 F=k|q1q2|/r²=9.0×10^9×2.0×10^-6×4.0×10^-6/(0.30)²。",
+        "计算分子：9.0×10^9×8.0×10^-12=7.2×10^-2；分母为0.090；F=0.80 N。",
+        "q1 为正、q2 为负，异种电荷相互吸引，方向沿连线指向对方。"
+      ],
+      "check": "量纲：N·m²/C² × C²/m² = N；数量级：0.072/0.09=0.80 N，合理。",
+      "variants": [
+        "若两电荷间距变为 0.60 m，其他不变，求库仑力大小。（0.20 N）",
+        "若 q1 改为 +4.0×10^-6 C、q2 仍为 -4.0×10^-6 C，间距 0.30 m，求力的大小。（1.6 N）"
+      ],
+      "id": "example_physics-s039_01"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "plot",
+    "formula",
+    "labeled",
+    "table"
+  ],
+  "source": "自写讲义；依据“静电场”课标条目、人教版高中物理必修第三册《静电场及其应用》目录",
+  "id": "physics-s039",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "静电场及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：适用条件：真空、静止、点电荷；非点电荷不能直接套公式。",
+    "能在题目情境中运用：F=k|q1q2|/r²，k=9.0×10^9 N·m²/C²，r 为两电荷中心间距。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "真空中两个点电荷 q1=+2.0×10^-6 C、q2=-4.0×10^-6 C，相距 r=0.30 m。求它们之间的库仑力大小和方向。取 k=9.0×10^9 N·m²/C²。（本卡涉及重力时统一取 g=10 N/kg；本题不计重力。）",
+    "response_levels": {
+      "gap": "出现典型错误：把两个带电小球球心间距写成小球直径或表面间距。（原因：r 应为两电荷中心间距；点电荷模型下中心距离才对应公式中的 r。）",
+      "partial": "能复述部分结论（如：适用条件：真空、静止、点电荷；非点电荷不能直接套公式。），但步骤不完整或缺少依据与检查。",
+      "full": "F=0.80 N，方向沿两电荷连线，相互吸引。；并能说明依据：统一单位：q1=2.0×10^-6 C，q2=4.0×10^-6 C（取绝对值），r=0.30 m。；检查：量纲：N·m²/C² × C²/m² = N；数量级：0.072/0.09=0.80 N，合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s039_01",
+        "pattern": "把两个带电小球球心间距写成小球直径或表面间距。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两个带电小球球心间距写成小球直径或表面间距。",
+        "next_move": "先标出两电荷中心，再量或算中心间距，并统一换算成米。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s039_02",
+        "pattern": "把负电荷的电荷量直接代入 F=kq1q2/r²，得到负的力大小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把负电荷的电荷量直接代入 F=kq1q2/r²，得到负的力大小。",
+        "next_move": "计算大小时取|q1q2|，方向另用“同斥异吸”判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s039_03",
+        "pattern": "距离用 cm 或电荷量用 μC 不换算就代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：距离用 cm 或电荷量用 μC 不换算就代入。",
+        "next_move": "先写成 q/μC×10^-6、r/cm×10^-2，再代入并做量纲核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:1.1",
+      "page": 6,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第九章 静电场及其应用",
+      "section_title": "第九章 静电场及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.878,
+      "review": "mapped"
+    }
+  ]
+}

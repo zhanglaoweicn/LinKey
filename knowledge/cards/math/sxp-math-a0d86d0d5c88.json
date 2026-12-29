@@ -1,0 +1,195 @@
+{
+  "title": "等比定理及分式增量的大小比较：公共比值与作差定号",
+  "definition": "在分母及分母和均不为0时，若几个分式同等于k，则它们分子和除以分母和仍为k；比较两个分式增量时先通分作差，再由分母正负定号。",
+  "key_points": [
+    "公共比值法是等比定理的核心：先设每式等于k，再相加。",
+    "合成分式仍等于k，但必须保证原分母和合成分母不为0。",
+    "分式比大小优先作差通分；分母为正时只看分子差的符号。",
+    "增量一律按新值减旧值，不能只看其中一个量是否增加。",
+    "浓度题中总量=溶质+溶剂，变化后分母也要同步更新。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先用“溶质、溶剂、溶液总量”三栏记录变化。若原浓度为a/b，加入纯水只改总量，加入纯溶质会同时改溶质和总量。",
+      "visual": "flow",
+      "id": "step_sxp-math-a0d86d0d5c88_01"
+    },
+    {
+      "step": 2,
+      "detail": "设a/b=c/d=k，则a=kb，c=kd。相加得a+c=k(b+d)；当b、d和b+d都不为0时，(a+c)/(b+d)=k。",
+      "visual": "formula",
+      "id": "step_sxp-math-a0d86d0d5c88_02"
+    },
+    {
+      "step": 3,
+      "detail": "每一步先检查分母：b、d不能为0；合成分式还要b+d≠0。若b+d=0，a+c也可能为0，但0/0没有意义。",
+      "visual": "formula",
+      "id": "step_sxp-math-a0d86d0d5c88_03"
+    },
+    {
+      "step": 4,
+      "detail": "比较两个分式p/q与r/s，用p/q-r/s=(ps-rq)/(qs)。若q、s为正，分母qs为正，只需判断ps-rq的正负。",
+      "visual": "formula",
+      "id": "step_sxp-math-a0d86d0d5c88_04"
+    },
+    {
+      "step": 5,
+      "detail": "浓度增量按“新浓度-旧浓度”算：先写新旧溶质和新旧总量，再通分定号。盐变多不等于浓度一定变大，还要看总量变化。",
+      "visual": "flow",
+      "id": "step_sxp-math-a0d86d0d5c88_05"
+    },
+    {
+      "step": 6,
+      "detail": "解题按顺序走：读题圈量→列表记录→设公共比或作差→检查分母→定号比较→写单位或无量纲结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-a0d86d0d5c88_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到a/b=c/d，就直接写(a+c)/(b+d)=a/b，不检查b+d是否为0。",
+      "why": "合成分式的分母若为0，式子没有意义，不能套用定理。",
+      "fix": "先写条件：b、d、b+d均不为0，再用a=kb、c=kd相加。",
+      "id": "mistake_sxp-math-a0d86d0d5c88_01"
+    },
+    {
+      "wrong": "溶质增加后，就说浓度一定升高。",
+      "why": "浓度是溶质与总量的比，加入物质时总量也可能增加。",
+      "fix": "列出新旧溶质和总量，算新浓度-旧浓度并通分定号。",
+      "id": "mistake_sxp-math-a0d86d0d5c88_02"
+    },
+    {
+      "wrong": "比较a/b与c/d时，把差写成(a-c)/(b-d)。",
+      "why": "异分母分式相减不能分子、分母分别相减。",
+      "fix": "先通分：a/b-c/d=(ad-bc)/(bd)，再按分母符号判断。",
+      "id": "mistake_sxp-math-a0d86d0d5c88_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目是在求共同比值，还是比较两个浓度的高低。",
+    "方法：求共同比值就设每式等于k；比大小就作差通分。",
+    "关键步：把变化后的分子、分母分别写出，检查分母为正后只判差的分子符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知x≠-2，且a/(x+2)=b/(2x+4)=3/5，求(a+b)/(3x+6)的值。",
+      "answer": "3/5",
+      "steps": [
+        "公共比值为3/5，所以a=3/5(x+2)，b=3/5(2x+4)。",
+        "相加得a+b=3/5[(x+2)+(2x+4)]=3/5(3x+6)。",
+        "因x≠-2，3x+6≠0，故原式=(a+b)/(3x+6)=3/5。"
+      ],
+      "check": "代入x=1：a=9/5，b=18/5，(a+b)/9=27/5÷9=3/5；分母均不为0。",
+      "variants": [
+        "若公共比改为2/7，其余不变，求同式。（2/7）"
+      ],
+      "id": "example_sxp-math-a0d86d0d5c88_01"
+    },
+    {
+      "question": "甲杯盐水含盐12g、水48g。先加入12g盐并完全溶解，求浓度增加了多少。",
+      "answer": "2/15",
+      "steps": [
+        "原溶液总量=12+48=60(g)，原浓度=12/60=1/5。",
+        "加盐后盐=12+12=24(g)，总量=60+12=72(g)，新浓度=24/72=1/3。",
+        "增量=新浓度-原浓度=1/3-1/5=(5-3)/15=2/15。"
+      ],
+      "check": "浓度是无量纲比；原浓度0.2，新浓度约0.333，增量约0.133，与2/15一致。",
+      "variants": [
+        "若加入的是12g水，求新浓度。（1/6）"
+      ],
+      "id": "example_sxp-math-a0d86d0d5c88_02"
+    },
+    {
+      "question": "甲杯原盐10g、水30g，加入10g盐；乙杯原盐8g、水24g，加入8g盐。比较两杯浓度的增量。",
+      "answer": "两杯增量相等，都是3/20。",
+      "steps": [
+        "甲原总量=10+30=40(g)，原浓度=10/40=1/4；乙原总量=8+24=32(g)，原浓度=8/32=1/4。",
+        "甲加盐后浓度=(10+10)/(40+10)=20/50=2/5；乙加盐后浓度=(8+8)/(32+8)=16/40=2/5。",
+        "两杯增量都为2/5-1/4=8/20-5/20=3/20，所以增量相等。"
+      ],
+      "check": "两杯原来和后来浓度分别相同；差作差通分后均为正，结论一致。",
+      "variants": [
+        "若乙加入10g盐而非8g盐，哪杯增量大？（乙杯，甲3/20、乙5/28）"
+      ],
+      "id": "example_sxp-math-a0d86d0d5c88_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<分式的性质与运算、分式的应用>、<八年级下册第十章 分式>",
+  "id": "sxp-math-a0d86d0d5c88",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第10章 分式 · 数学探究 分式与浓度",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:39:45",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：公共比值法是等比定理的核心：先设每式等于k，再相加。",
+    "能在题目情境中运用：合成分式仍等于k，但必须保证原分母和合成分母不为0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知x≠-2，且a/(x+2)=b/(2x+4)=3/5，求(a+b)/(3x+6)的值。",
+    "response_levels": {
+      "gap": "出现典型错误：看到a/b=c/d，就直接写(a+c)/(b+d)=a/b，不检查b+d是否为0。（原因：合成分式的分母若为0，式子没有意义，不能套用定理。）",
+      "partial": "能复述部分结论（如：公共比值法是等比定理的核心：先设每式等于k，再相加。），但步骤不完整或缺少依据与检查。",
+      "full": "3/5；并能说明依据：公共比值为3/5，所以a=3/5(x+2)，b=3/5(2x+4)。；检查：代入x=1：a=9/5，b=18/5，(a+b)/9=27/5÷9=3/5；分母均不为0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a0d86d0d5c88_01",
+        "pattern": "看到a/b=c/d，就直接写(a+c)/(b+d)=a/b，不检查b+d是否为0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到a/b=c/d，就直接写(a+c)/(b+d)=a/b，不检查b+d是否为0。",
+        "next_move": "先写条件：b、d、b+d均不为0，再用a=kb、c=kd相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a0d86d0d5c88_02",
+        "pattern": "溶质增加后，就说浓度一定升高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：溶质增加后，就说浓度一定升高。",
+        "next_move": "列出新旧溶质和总量，算新浓度-旧浓度并通分定号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a0d86d0d5c88_03",
+        "pattern": "比较a/b与c/d时，把差写成(a-c)/(b-d)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较a/b与c/d时，把差写成(a-c)/(b-d)。",
+        "next_move": "先通分：a/b-c/d=(ad-bc)/(bd)，再按分母符号判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

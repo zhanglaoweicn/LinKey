@@ -1,0 +1,184 @@
+{
+  "title": "用计算器求平方根的近似值：按键、取近似与平方验算",
+  "definition": "用计算器求平方根近似值，就是先确认被开方数非负，再按平方根键读出算术平方根的显示值，按精度四舍五入，并在题目求平方根时补上相反数。",
+  "key_points": [
+    "被开方数a必须非负；负数在实数范围不能开平方。",
+    "√a表示非负的算术平方根；正数a的平方根是±√a。",
+    "常见计算器按键顺序有两种，先输入数或用根号键先调用。",
+    "显示结果是近似值，按题目要求四舍五入，不用全部抄写。",
+    "可用平方回代核对近似值，差距通常出现在末几位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清题目要求",
+      "detail": "先读题：若只出现根号√a，求的是非负算术平方根；若问“a的平方根”，要准备写出一正一负。被开方数a必须不小于0。",
+      "visual": "formula",
+      "id": "step_sxp-math-de8057ac03cd_01"
+    },
+    {
+      "step": "明确符号含义",
+      "detail": "记住关系：a>0时平方根为±√a，√a本身只表示正的那个；a=0时平方根仍是0；a<0时在实数范围不能开平方。",
+      "visual": "formula",
+      "id": "step_sxp-math-de8057ac03cd_02"
+    },
+    {
+      "step": "掌握按键流程",
+      "detail": "常见计算器可先输入a再按√，也可先按√再输入a后按等号；不同机型顺序可能不同，以本机显示为准。",
+      "visual": "flow",
+      "id": "step_sxp-math-de8057ac03cd_03"
+    },
+    {
+      "step": "读取并取近似",
+      "detail": "显示屏给的是有限位近似值。要求保留n位小数，就观察第n+1位：满5进1，不满5舍去。",
+      "visual": "flow",
+      "id": "step_sxp-math-de8057ac03cd_04"
+    },
+    {
+      "step": "进行平方验算",
+      "detail": "把得到的正数近似值平方，和原数比较；若差距只在最后几位，通常来自四舍五入，不是按键错误。",
+      "visual": "formula",
+      "id": "step_sxp-math-de8057ac03cd_05"
+    },
+    {
+      "step": "规范写出答案",
+      "detail": "√a的近似值只写非负数；a的平方根近似值写成±前面的正数近似。答案后标明保留位数。",
+      "visual": "flow",
+      "id": "step_sxp-math-de8057ac03cd_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "求√7时写成±2.65。",
+      "why": "√7只表示算术平方根，结果不能为负。",
+      "fix": "求√7只写2.65；若题目问7的平方根，才写±2.65。",
+      "id": "mistake_sxp-math-de8057ac03cd_01"
+    },
+    {
+      "wrong": "求正数a的平方根时，只抄计算器上的正数。",
+      "why": "计算器直接给的是√a，正数a还有相反数这个平方根。",
+      "fix": "先用计算器求√a，再把平方根写成±√a的近似值。",
+      "id": "mistake_sxp-math-de8057ac03cd_02"
+    },
+    {
+      "wrong": "保留两位小数时把3.605直接写成3.60。",
+      "why": "这是截断，不是按四舍五入取近似。",
+      "fix": "看第三位小数5，应向百分位进1，写成3.61。",
+      "id": "mistake_sxp-math-de8057ac03cd_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题问的是√a还是“a的平方根”，再确认a是否为非负数。",
+    "方法：用计算器读出非负显示值，按保留位数看后一位进行四舍五入。",
+    "关键步：按题意决定是否需要写负根，并用平方回代核对数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "用计算器求√13，结果保留两位小数。",
+      "answer": "√13≈3.61。",
+      "steps": [
+        "确认13>0，√13表示算术平方根，结果取非负数。",
+        "按键得到显示值约为3.605551275。",
+        "保留两位小数看第三位小数：第三位是5，向百分位进1，得3.61。"
+      ],
+      "check": "3.61²=13.0321，与13接近；3.60²=12.96，3.61更接近13。",
+      "variants": [
+        "求√52，结果保留两位小数。（7.21）",
+        "求√13，结果保留一位小数。（3.6）"
+      ],
+      "id": "example_sxp-math-de8057ac03cd_01"
+    },
+    {
+      "question": "用计算器求45的平方根，结果保留一位小数。",
+      "answer": "45的平方根约为±6.7。",
+      "steps": [
+        "45>0，题目要平方根，不是只求√45。",
+        "按键求算术平方根，显示值约为6.708203932。",
+        "保留一位小数看百分位：百分位是0，舍去，得√45≈6.7。",
+        "45的平方根是一正一负，所以写为±6.7。"
+      ],
+      "check": "6.7²=44.89，接近45；(-6.7)²也为44.89；更精确的6.708²约等于45.0。",
+      "variants": [
+        "求20的平方根，结果保留一位小数。（±4.5）",
+        "求136的算术平方根，结果保留整数。（12）"
+      ],
+      "id": "example_sxp-math-de8057ac03cd_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<平方根与近似数>、<七年级上册数学目录>",
+  "id": "sxp-math-de8057ac03cd",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第四章 实数 · 3 用计算器开方",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:54:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：被开方数a必须非负；负数在实数范围不能开平方。",
+    "能在题目情境中运用：√a表示非负的算术平方根；正数a的平方根是±√a。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用计算器求√13，结果保留两位小数。",
+    "response_levels": {
+      "gap": "出现典型错误：求√7时写成±2.65。（原因：√7只表示算术平方根，结果不能为负。）",
+      "partial": "能复述部分结论（如：被开方数a必须非负；负数在实数范围不能开平方。），但步骤不完整或缺少依据与检查。",
+      "full": "√13≈3.61。；并能说明依据：确认13>0，√13表示算术平方根，结果取非负数。；检查：3.61²=13.0321，与13接近；3.60²=12.96，3.61更接近13。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-de8057ac03cd_01",
+        "pattern": "求√7时写成±2.65。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求√7时写成±2.65。",
+        "next_move": "求√7只写2.65；若题目问7的平方根，才写±2.65。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-de8057ac03cd_02",
+        "pattern": "求正数a的平方根时，只抄计算器上的正数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求正数a的平方根时，只抄计算器上的正数。",
+        "next_move": "先用计算器求√a，再把平方根写成±√a的近似值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-de8057ac03cd_03",
+        "pattern": "保留两位小数时把3.605直接写成3.60。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：保留两位小数时把3.605直接写成3.60。",
+        "next_move": "看第三位小数5，应向百分位进1，写成3.61。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

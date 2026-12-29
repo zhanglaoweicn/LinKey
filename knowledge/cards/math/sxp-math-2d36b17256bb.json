@@ -1,0 +1,217 @@
+{
+  "title": "角的画法：用量角器按度数定边",
+  "definition": "角的画法就是先确定顶点和一条射线，再借助量角器找到指定度数的方向，从顶点沿该方向画出另一条射线。",
+  "key_points": [
+    "先画顶点和一条射线，把它作为量角的起始边。",
+    "量角器中心对准顶点，0°刻度线贴紧起始边。",
+    "从起始边对应的0刻度数起，在同一圈找到目标度数。",
+    "在目标刻度旁点点，再以顶点为端点画射线。",
+    "复核时仍从起始边对应的0刻度读，避免内外圈混用。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定起点",
+      "detail": "先确定顶点O，从O向一个方向画射线OA。射线OA就是后续读刻度的起始边，所有对齐都以O和OA为准。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2d36b17256bb_01"
+    },
+    {
+      "step": "摆工具",
+      "detail": "把量角器中心压在O点，让0°刻度线与OA重合。若量角器有内外两圈，只看OA指到的那个0对应的圈。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2d36b17256bb_02"
+    },
+    {
+      "step": "找刻度",
+      "detail": "沿这一圈从0数到目标度数，在该刻度线附近点一个点B，点要清楚但不要划伤纸面。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2d36b17256bb_03"
+    },
+    {
+      "step": "画另一边",
+      "detail": "移开量角器，用直尺从O经过B画射线OB，并让线从B端继续向外延伸，别只画成线段。",
+      "visual": "ray",
+      "id": "step_sxp-math-2d36b17256bb_04"
+    },
+    {
+      "step": "成角与检查",
+      "detail": "标出∠AOB和目标度数；再把中心对O、0°线贴OA复查，若另一边不在目标刻度上，先查是否圈选错。",
+      "visual": "flow",
+      "id": "step_sxp-math-2d36b17256bb_05"
+    },
+    {
+      "step": "归纳流程",
+      "detail": "把操作连成口诀：定顶点、贴起始边、找刻度、画射线、复核。画不同方向开口的角时，步骤不变。",
+      "visual": "flow",
+      "id": "step_sxp-math-2d36b17256bb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把量角器中心放在射线中间，不在端点。",
+      "why": "中心没和顶点重合，读出的刻度不是以该顶点为圆心的角度。",
+      "fix": "先把中心压在顶点上，再贴0°刻度线。",
+      "id": "mistake_sxp-math-2d36b17256bb_01"
+    },
+    {
+      "wrong": "让0°刻度线随便贴近射线，没完全重合。",
+      "why": "起始边偏了，目标刻度也跟着偏移，画出的角会大或小。",
+      "fix": "调整量角器，直到0°刻度线和已有射线重叠。",
+      "id": "mistake_sxp-math-2d36b17256bb_02"
+    },
+    {
+      "wrong": "把60°看成另一圈的120°，或只点不画射线。",
+      "why": "内外圈起点不同；只有点没有射线就不能形成角。",
+      "fix": "从已有边对应的0起数同一圈，再从顶点过记号画射线。",
+      "id": "mistake_sxp-math-2d36b17256bb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：已有射线决定角的起点，量角器的作用是在顶点周围确定另一条边的方向。",
+    "方法提示：中心压顶点，0°线贴已有边，从这条边对应的0刻度出发找目标刻度。",
+    "关键步提示：在目标刻度旁作记号，移开工具后从顶点穿过记号画射线，最后回到起始边复核。"
+  ],
+  "example_problems": [
+    {
+      "question": "以点O为顶点，先画一条向右的射线OA。画一个比直角小25°的角∠AOB，使另一边在OA上方，并标出度数。",
+      "answer": "∠AOB=65°，射线OB在OA上方，从OA起转过65°。",
+      "steps": [
+        "先算目标度数：直角是90°，90°-25°=65°。",
+        "从O画向右射线OA。",
+        "中心对O，0°刻度线贴OA，从OA对应的0刻度量到65°。",
+        "在65°刻度旁点点B，移开量角器，从O经过B画射线OB。",
+        "标注∠AOB=65°。"
+      ],
+      "check": "复核：中心对O、0°线贴OA时，OB应指向65°刻度；若读成115°，说明用了另一圈。单位是度，65°确实比90°小25°。",
+      "variants": [
+        "画一个比直角小30°的角（60°）",
+        "画一个比直角小10°的角（80°）"
+      ],
+      "id": "example_sxp-math-2d36b17256bb_01"
+    },
+    {
+      "question": "以点P为顶点，先画一条向左的射线PC。画一个比直角大30°的角∠CPD，使另一边在PC上方，并标出度数。",
+      "answer": "∠CPD=120°，射线PD从PC对应的0刻度起在同一圈转到120°方向。",
+      "steps": [
+        "先算目标度数：直角是90°，90°+30°=120°。",
+        "从P画向左射线PC。",
+        "中心对P，让0°刻度线与PC重合；只看PC对应的那个0所在的圈。",
+        "从该0数到120°，在刻度旁点点D。",
+        "移开量角器，从P经过D画射线PD，标注∠CPD=120°。"
+      ],
+      "check": "复核：中心对P、0°线贴PC时，PD应指向120°刻度；若读成60°，说明从另一端0读了。单位是度，120°比90°大30°。",
+      "variants": [
+        "画一个比直角大20°的角（110°）",
+        "画一个比直角大45°的角（135°）"
+      ],
+      "id": "example_sxp-math-2d36b17256bb_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "ray",
+    "labeled"
+  ],
+  "source": "自写讲义；依据角的度量与作图、义务教育教科书·数学四年级上册·3 角的度量",
+  "id": "sxp-math-2d36b17256bb",
+  "subject": "math",
+  "grade": "四年级上",
+  "chapter": "第二单元 线与角 · 角的度量（二）",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 16:09:23",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4a",
+        "book_title": "义务教育教科书·数学四年级上册",
+        "chapter_title": "3 角的度量",
+        "section_id": "pep_math_4a:3.1",
+        "section_title": "3 角的度量",
+        "pages": [
+          43,
+          51
+        ],
+        "score": 3.278,
+        "quote": "1°根据这一原理，人们制作了度量角的工具—量角器。量角器是把半圆分成180等份制成的。中心0°刻度线40（p.45）的度数？1 怎样用量角器量出上页∠11量角的步骤是：（1）把量角器的中心与角的______重合，0°刻度线与角的一条边______。（2）角的另一条边所对的量角器上的刻度，就是这个角的______。用同样的方法量出上页∠2的度数。做一做1 看量角器上的刻度，填出每个角的度数。（p.46）画角3 画一个60°的角。60°画角的步骤是：（1）画一条射线，使量角器的中心和射线的端点重合，0 °刻度线和射线重…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先画顶点和一条射线，把它作为量角的起始边。",
+    "能在题目情境中运用：量角器中心对准顶点，0°刻度线贴紧起始边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "以点O为顶点，先画一条向右的射线OA。画一个比直角小25°的角∠AOB，使另一边在OA上方，并标出度数。",
+    "response_levels": {
+      "gap": "出现典型错误：把量角器中心放在射线中间，不在端点。（原因：中心没和顶点重合，读出的刻度不是以该顶点为圆心的角度。）",
+      "partial": "能复述部分结论（如：先画顶点和一条射线，把它作为量角的起始边。），但步骤不完整或缺少依据与检查。",
+      "full": "∠AOB=65°，射线OB在OA上方，从OA起转过65°。；并能说明依据：先算目标度数：直角是90°，90°-25°=65°。；检查：复核：中心对O、0°线贴OA时，OB应指向65°刻度；若读成115°，说明用了另一圈。单位是度，65°确实比90°小25°。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2d36b17256bb_01",
+        "pattern": "把量角器中心放在射线中间，不在端点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把量角器中心放在射线中间，不在端点。",
+        "next_move": "先把中心压在顶点上，再贴0°刻度线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2d36b17256bb_02",
+        "pattern": "让0°刻度线随便贴近射线，没完全重合。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：让0°刻度线随便贴近射线，没完全重合。",
+        "next_move": "调整量角器，直到0°刻度线和已有射线重叠。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2d36b17256bb_03",
+        "pattern": "把60°看成另一圈的120°，或只点不画射线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把60°看成另一圈的120°，或只点不画射线。",
+        "next_move": "从已有边对应的0起数同一圈，再从顶点过记号画射线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_4a",
+      "section_id": "pep_math_4a:3.1",
+      "page": 45,
+      "quote": "中心0°刻度线40的度数？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.345
+    }
+  ]
+}

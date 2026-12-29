@@ -1,0 +1,222 @@
+{
+  "title": "楞次定律与感应电流方向判断：四步锁定电流方向",
+  "definition": "楞次定律指闭合回路中，感应电流产生的磁场总阻碍原磁通量变化趋势，据此可先定磁场方向再定电流方向。",
+  "key_points": [
+    "先判原磁场方向与穿过回路的磁通量是增是减。",
+    "磁通量增大时感应磁场反向，减小时同向。",
+    "用安培定则由感应磁场方向反推环路电流方向。",
+    "导体棒切割磁感线时，可用右手定则快速判断。",
+    "阻碍指反抗变化，不等于总与原磁场相反。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境观察：磁铁进出线圈",
+      "detail": "用条形磁铁靠近、远离闭合线圈，让学生记录电流表指针偏转方向不同；强调只要穿过闭合回路的磁通量变化，回路中就会出现感应电流。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-ac9c521f5cda_01"
+    },
+    {
+      "step": "把问题转成磁通量增减",
+      "detail": "先画出原磁场方向，再看磁感应强度、线圈面积或夹角是否改变，判断穿过回路的磁通量是增大还是减小。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ac9c521f5cda_02"
+    },
+    {
+      "step": "生成感应磁场方向",
+      "detail": "若原磁通量增大，感应磁场取与原磁场相反的方向；若原磁通量减小，感应磁场取与原磁场相同的方向。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ac9c521f5cda_03"
+    },
+    {
+      "step": "反推电流方向",
+      "detail": "把感应磁场当作已知，按线圈绕向用安培定则确定电流环绕方向，再沿导线标出各处电流箭头。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-ac9c521f5cda_04"
+    },
+    {
+      "step": "右手定则作快捷检验",
+      "detail": "对导体棒切割磁感线的电路，可让磁感线从掌心进入，拇指指运动方向，四指指棒中感应电流方向。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-ac9c521f5cda_05"
+    },
+    {
+      "step": "回扣阻碍而非抵消",
+      "detail": "用反例比较：原磁场减弱时感应磁场同向，说明定律关心的是磁通量变化趋势，不是机械地与原磁场反向。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ac9c521f5cda_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "原磁场向下，所以感应磁场一定向上。",
+      "why": "没有先判磁通量增减，把阻碍变化理解成永远反向。",
+      "fix": "先判原磁通量增减；若原磁通量减小，感应磁场与原磁场同向。",
+      "id": "mistake_sxp-physics-ac9c521f5cda_01"
+    },
+    {
+      "wrong": "线圈中磁场变弱时没有感应电流。",
+      "why": "只看磁场强弱，不看磁通量是否仍在变化。",
+      "fix": "闭合回路中只要磁通量发生变化，就有感应电流。",
+      "id": "mistake_sxp-physics-ac9c521f5cda_02"
+    },
+    {
+      "wrong": "导体棒中电流方向用左手定则判断。",
+      "why": "左手定则常用于通电导体受力，不是判感应电流方向的首选。",
+      "fix": "判切割产生的电流用右手定则，或用楞次定律先定磁场。",
+      "id": "mistake_sxp-physics-ac9c521f5cda_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向线索：先看清原磁场穿过线圈是向内还是向外，别急着画电流。",
+    "方法线索：把变化说成增大或减小，再让感应磁场反抗这个变化趋势。",
+    "关键步：定好感应磁场后，沿线圈绕向用安培定则反推电流箭头。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题1：水平桌面上有闭合圆形线圈，从上往下看，穿过线圈的磁场竖直向下且逐渐增强。判断感应电流方向。",
+      "answer": "从上往下看为逆时针。",
+      "steps": [
+        "原磁场向下，且磁通量向下增大。",
+        "感应磁场要阻碍向下增大，因此方向向上。",
+        "按安培定则，从上看逆时针电流产生向上磁场。"
+      ],
+      "check": "验算：所得逆时针电流对应的感应磁场向上，能阻碍向下磁通量增大；方向判断无数值量纲问题。",
+      "variants": [
+        "若磁场仍向下但逐渐减弱，从上往下看感应电流方向为？（顺时针）",
+        "若磁场改为向上且逐渐增强，从上往下看感应电流方向为？（顺时针）"
+      ],
+      "id": "example_sxp-physics-ac9c521f5cda_01"
+    },
+    {
+      "question": "自编题2：两根平行金属导轨处于纸面内，左端接电阻构成闭合回路；磁场垂直纸面向里。金属棒竖直跨在导轨上并向右滑动，判断棒中感应电流方向。",
+      "answer": "棒中电流由下端流向上端。",
+      "steps": [
+        "棒向右使闭合回路面积增大，向里的磁通量增大。",
+        "感应磁场要阻碍向里增大，所以方向向外。",
+        "向外磁场对应回路电流逆时针；在右侧金属棒上电流向上。"
+      ],
+      "check": "验算：逆时针电流按安培定则产生向外磁场，与所需方向一致；本题为方向判断，无数值量纲需换算。",
+      "variants": [
+        "若金属棒改为向左滑动，棒中电流方向为？（由上向下）",
+        "若磁场改为垂直纸面向外而棒仍向右，棒中电流方向为？（由上向下）"
+      ],
+      "id": "example_sxp-physics-ac9c521f5cda_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "illustration"
+  ],
+  "source": "自写讲义；依据电磁感应定律、普通高中教科书·物理选择性必修第二册·第二章 电磁感应",
+  "id": "sxp-physics-ac9c521f5cda",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第六章 电磁感应定律 · 第一节 楞次定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:52:05",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第二章 电磁感应",
+        "section_id": "pep_physics_xb2:2.1",
+        "section_title": "第二章 电磁感应",
+        "pages": [
+          28,
+          52
+        ],
+        "score": 1.993,
+        "quote": "概括以上的实验结果，能得出什么结论？楞次定律1834年，俄国物理学家楞次在分析了许多实验事实后，得到了关于感应电流方向的规律：感应电流具有这样的方向，即感应电流的磁场总要阻碍引起感应电流的磁通量的变化。这就是楞次定律（Lenz’s law）。（p.31）F C 磁通量是增大还是减小？图2.1-7 判定感应电流的方向 3.感应电流的磁场应该是沿哪个方向的？4.导体棒 CD中的感应电流是沿哪个方向的？可以用右手的手掌和手指的方向来判断导线切割磁感D 线时产生的感应电流的方向（图 2.1-8），即：伸开右手，（p.33）…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先判原磁场方向与穿过回路的磁通量是增是减。",
+    "能在题目情境中运用：磁通量增大时感应磁场反向，减小时同向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题1：水平桌面上有闭合圆形线圈，从上往下看，穿过线圈的磁场竖直向下且逐渐增强。判断感应电流方向。",
+    "response_levels": {
+      "gap": "出现典型错误：原磁场向下，所以感应磁场一定向上。（原因：没有先判磁通量增减，把阻碍变化理解成永远反向。）",
+      "partial": "能复述部分结论（如：先判原磁场方向与穿过回路的磁通量是增是减。），但步骤不完整或缺少依据与检查。",
+      "full": "从上往下看为逆时针。；并能说明依据：原磁场向下，且磁通量向下增大。；检查：验算：所得逆时针电流对应的感应磁场向上，能阻碍向下磁通量增大；方向判断无数值量纲问题。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-ac9c521f5cda_01",
+        "pattern": "原磁场向下，所以感应磁场一定向上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：原磁场向下，所以感应磁场一定向上。",
+        "next_move": "先判原磁通量增减；若原磁通量减小，感应磁场与原磁场同向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ac9c521f5cda_02",
+        "pattern": "线圈中磁场变弱时没有感应电流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：线圈中磁场变弱时没有感应电流。",
+        "next_move": "闭合回路中只要磁通量发生变化，就有感应电流。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ac9c521f5cda_03",
+        "pattern": "导体棒中电流方向用左手定则判断。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：导体棒中电流方向用左手定则判断。",
+        "next_move": "判切割产生的电流用右手定则，或用楞次定律先定磁场。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:2.1",
+      "page": 28,
+      "quote": "穿过闭合导体回路的磁通量发生变化，闭合导体回路中就有感应电流。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.312
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:2.1",
+      "page": 31,
+      "quote": "F C 磁通量是增大还是减小？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.333
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "title": "与三角形有关的角：内角和与外角定理的转化法",
+  "definition": "三角形的三个内角之和恒为180°；任一外角等于与它不相邻的两个内角之和，并可用补角关系把外角与内角互相转化。",
+  "key_points": [
+    "内角和定理：三个内角相加等于180°，可求第三角或列方程。",
+    "外角定理：外角等于不相邻两内角和；外角与相邻内角互补。",
+    "解题先标角：平行线、角平分线产生的等角要集中到同一三角形。",
+    "设未知角后，用内角和或外角关系建一元方程，解出再回代。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认内角与外角",
+      "detail": "先辨认三角形的三个内角与一边延长线形成的外角，复习平角180°和互补关系，明确外角与相邻内角的位置。",
+      "visual": "angle",
+      "id": "step_math-034_01"
+    },
+    {
+      "step": "得到内角和",
+      "detail": "用“撕角拼平角”或过顶点作平行线的思路，把三个内角拼成一个平角，得到内角和为180°，强调与三角形大小无关。",
+      "visual": "geometry-2d",
+      "id": "step_math-034_02"
+    },
+    {
+      "step": "推出外角定理",
+      "detail": "由平角关系推出外角定理：外角+相邻内角=180°，且内角和=180°，所以外角=两个不相邻内角和。",
+      "visual": "geometry-2d",
+      "id": "step_math-034_03"
+    },
+    {
+      "step": "设未知角列方程",
+      "detail": "遇到角度计算，先设最小或关系明确的角为x，把其余角用x表示，再代入180°或外角等式。",
+      "visual": "formula",
+      "id": "step_math-034_04"
+    },
+    {
+      "step": "综合标角转化",
+      "detail": "综合平行线、角平分线时，先把等角标在图上，再选择包含所求角的三角形或外角进行转化。",
+      "visual": "labeled",
+      "id": "step_math-034_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "外角等于三角形两个内角之和。",
+      "why": "漏掉“不相邻”条件，把相邻内角也加进去。",
+      "fix": "先标出与此外角相邻的内角，用180°减它，或只用另外两个内角相加。",
+      "id": "mistake_math-034_01"
+    },
+    {
+      "wrong": "三角形越大，内角和越大。",
+      "why": "把边长、面积与角度和混淆。",
+      "fix": "用拼平角或平行线推理说明内角和恒为180°。",
+      "id": "mistake_math-034_02"
+    },
+    {
+      "wrong": "设x后列式：x+2x=180，忘记第三角。",
+      "why": "漏写已知角或未把三个内角都纳入方程。",
+      "fix": "列式前在图中标出三个内角的表达式，逐项相加等于180°。",
+      "id": "mistake_math-034_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断所求角是内角还是外角，并找到它所在的三角形。",
+    "把已知角、未知角和等角用内角和180°或外角定理串成一个等式。",
+    "设未知角为x，写全三个内角（或外角与不相邻内角）的表达式后代数求解，最后回代看是否满足180°或互补。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，∠A=60°，∠B=2∠C，求∠B和∠C的度数。",
+      "answer": "∠C=40°，∠B=80°。",
+      "steps": [
+        "设∠C=x，则∠B=2x。",
+        "由内角和定理：60°+2x+x=180°。",
+        "合并同类项：3x=120°。",
+        "化系数为1：x=40°，所以∠B=2×40°=80°。"
+      ],
+      "check": "60°+80°+40°=180°，且80°=2×40°，符合题意。",
+      "variants": "变式：在△ABC中，∠A=50°，∠B比∠C大10°，求∠C的度数。（60°）",
+      "id": "example_math-034_01"
+    },
+    {
+      "question": "在△ABC中，∠A=55°，∠B=65°，延长BC到D，求△ABC在C处的外角∠ACD的度数。",
+      "answer": "120°。",
+      "steps": [
+        "先求内角∠ACB：∠ACB=180°−55°−65°=60°。",
+        "外角∠ACD与∠ACB相邻互补，所以∠ACD=180°−60°。",
+        "计算得∠ACD=120°；也可用外角定理：∠ACD=∠A+∠B=55°+65°=120°。"
+      ],
+      "check": "120°+60°=180°，且120°=55°+65°，两种算法一致。",
+      "variants": "变式：在△ABC中，∠A=70°，C处外角为130°，求∠B的度数。（60°）",
+      "id": "example_math-034_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "formula"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）图形与几何领域三角形相关要求、人教版八年级上册第十一章目录",
+  "id": "math-034",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：内角和定理：三个内角相加等于180°，可求第三角或列方程。",
+    "能在题目情境中运用：外角定理：外角等于不相邻两内角和；外角与相邻内角互补。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，∠A=60°，∠B=2∠C，求∠B和∠C的度数。",
+    "response_levels": {
+      "gap": "出现典型错误：外角等于三角形两个内角之和。（原因：漏掉“不相邻”条件，把相邻内角也加进去。）",
+      "partial": "能复述部分结论（如：内角和定理：三个内角相加等于180°，可求第三角或列方程。），但步骤不完整或缺少依据与检查。",
+      "full": "∠C=40°，∠B=80°。；并能说明依据：设∠C=x，则∠B=2x。；检查：60°+80°+40°=180°，且80°=2×40°，符合题意。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-034_01",
+        "pattern": "外角等于三角形两个内角之和。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：外角等于三角形两个内角之和。",
+        "next_move": "先标出与此外角相邻的内角，用180°减它，或只用另外两个内角相加。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-034_02",
+        "pattern": "三角形越大，内角和越大。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：三角形越大，内角和越大。",
+        "next_move": "用拼平角或平行线推理说明内角和恒为180°。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-034_03",
+        "pattern": "设x后列式：x+2x=180，忘记第三角。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：设x后列式：x+2x=180，忘记第三角。",
+        "next_move": "列式前在图中标出三个内角的表达式，逐项相加等于180°。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:1.1",
+      "page": 5,
+      "quote": "２．三角形的三个内角之间有怎样的关系？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.3
+    }
+  ]
+}

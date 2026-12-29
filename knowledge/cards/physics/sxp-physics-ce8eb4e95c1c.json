@@ -1,0 +1,246 @@
+{
+  "title": "测量小车的平均速度：分段测路程与时间的实验法",
+  "definition": "测量小车平均速度，就是在选定路段上量出路程和通过它的时间，用路程除以时间得到该路段的平均快慢。",
+  "key_points": [
+    "实验核心：先定路段，再量该段路程和对应时间。",
+    "平均速度等于该段路程除以通过该段所用时间。",
+    "斜面坡度要小，释放点要固定，便于准确计时。",
+    "下半段需用总路程、总时间分别减上半段数据。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确测量路段",
+      "detail": "先约定三段：顶端到底端为全程，顶端到中点为上半段，中点到终点为下半段；在图上标清各段起止点。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ce8eb4e95c1c_01"
+    },
+    {
+      "step": "观察装置与操作要点",
+      "detail": "用箭头标出小车下滑方向，标出坡度、释放点和金属片位置；本步只关注怎样让计时更稳，不展开原因。",
+      "visual": "forces",
+      "id": "step_sxp-physics-ce8eb4e95c1c_02"
+    },
+    {
+      "step": "测全程数据",
+      "detail": "刻度尺量顶端到底端的距离记为s1；释放小车同时启动停表，撞击金属片停止计时，记为t1，测量两次取平均。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ce8eb4e95c1c_03"
+    },
+    {
+      "step": "测上半段数据",
+      "detail": "金属片移到中点，量顶端到中点的距离记为s2；同样从顶端静止释放，测出上半段时间t2。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-ce8eb4e95c1c_04"
+    },
+    {
+      "step": "计算三段平均速度",
+      "detail": "列式：全程v1=s1/t1，上半段v2=s2/t2；下半段s3=s1-s2，t3=t1-t2，v3=s3/t3。",
+      "visual": "formula",
+      "id": "step_sxp-physics-ce8eb4e95c1c_05"
+    },
+    {
+      "step": "核对数据与误差",
+      "detail": "把三段数据填入表格，先统一成米和秒，再比较v2与v3；若读数或计时明显异常，检查装置后重测。",
+      "visual": "table",
+      "id": "step_sxp-physics-ce8eb4e95c1c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把顶端到底端的距离当作上半段路程，却仍用上半段时间计算。",
+      "why": "路程和时间不是同一段，所得数值没有对应运动过程。",
+      "fix": "先圈定路段，让路程、时间、速度一一对应。",
+      "id": "mistake_sxp-physics-ce8eb4e95c1c_01"
+    },
+    {
+      "wrong": "把全程时间减上半段时间算成上半段速度。",
+      "why": "这个时间差对应下半段，不是上半段。",
+      "fix": "上半段用t2；下半段才用t1-t2。",
+      "id": "mistake_sxp-physics-ce8eb4e95c1c_02"
+    },
+    {
+      "wrong": "把80 cm和2 s直接相除，写成40 m/s。",
+      "why": "长度单位没有换成米，数值和单位不一致。",
+      "fix": "先把80 cm换成0.80 m，再用0.80 m÷2 s=0.40 m/s。",
+      "id": "mistake_sxp-physics-ce8eb4e95c1c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清要求的是哪一段，是全程、上半段还是下半段。",
+    "方法：给每一段配好自己的路程和时间，再使用速度公式。",
+    "关键步：下半段路程和时间分别由全程量减去上半段量，单位先统一。"
+  ],
+  "example_problems": [
+    {
+      "question": "小车沿斜面下滑，测得全程s1=1.20 m，t1=3.0 s；上半段s2=0.60 m，t2=2.0 s。求上半段、下半段、全程的平均速度。",
+      "answer": "上半段0.30 m/s，下半段0.60 m/s，全程0.40 m/s。",
+      "steps": [
+        "数据已是米和秒，直接使用。",
+        "上半段：v2=s2/t2=0.60 m÷2.0 s=0.30 m/s。",
+        "下半段：s3=s1-s2=1.20 m-0.60 m=0.60 m；t3=t1-t2=3.0 s-2.0 s=1.0 s。",
+        "下半段：v3=s3/t3=0.60 m÷1.0 s=0.60 m/s。",
+        "全程：v1=s1/t1=1.20 m÷3.0 s=0.40 m/s。"
+      ],
+      "check": "单位为m/s；0.30×2.0+0.60×1.0=1.20 m，与全程路程相符；0.40介于0.30与0.60之间。",
+      "variants": [
+        "若全程1.00 m用2.5 s，上半段0.50 m用1.5 s，则下半段平均速度为0.50 m/s。",
+        "若上半段0.80 m用2.0 s，则上半段平均速度为0.40 m/s。"
+      ],
+      "id": "example_sxp-physics-ce8eb4e95c1c_01"
+    },
+    {
+      "question": "在另一装置中，小车通过上半段的路程为60 cm，停表读数为1.5 s。求上半段平均速度。",
+      "answer": "0.40 m/s。",
+      "steps": [
+        "先换算：60 cm=0.60 m。",
+        "代入：v=s/t=0.60 m÷1.5 s=0.40 m/s。"
+      ],
+      "check": "单位是m/s；0.40 m/s×1.5 s=0.60 m，与换算后的路程一致。",
+      "variants": [
+        "90 cm用3.0 s，平均速度为0.30 m/s。",
+        "0.45 m用1.5 s，平均速度为0.30 m/s。"
+      ],
+      "id": "example_sxp-physics-ce8eb4e95c1c_02"
+    },
+    {
+      "question": "测全程1.00 m时，三次计时为2.4 s、2.6 s、3.9 s；第三次发现是提前按表造成的无效记录。求小车全程平均速度。",
+      "answer": "0.40 m/s。",
+      "steps": [
+        "无效记录不参与计算，取前两次平均时间：t=(2.4 s+2.6 s)÷2=2.5 s。",
+        "路程已是国际单位：s=1.00 m。",
+        "代入：v=s/t=1.00 m÷2.5 s=0.40 m/s。"
+      ],
+      "check": "平均时间单位为s，速度单位为m/s；0.40 m/s×2.5 s=1.00 m，与路程相符。",
+      "variants": [
+        "路程0.80 m，两次有效时间3.0 s、3.2 s，平均速度约为0.26 m/s。",
+        "路程1.20 m，有效平均时间3.0 s，平均速度为0.40 m/s。"
+      ],
+      "id": "example_sxp-physics-ce8eb4e95c1c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "labeled",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据机械运动中速度测量与误差处理、人教版义务教育教科书物理八年级上册第一章机械运动",
+  "id": "sxp-physics-ce8eb4e95c1c",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第一章 机械运动 · 4 速度的测量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 16:33:44",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.4",
+        "section_title": "第4节 测量平均速度",
+        "pages": [
+          28,
+          31
+        ],
+        "score": 3.741,
+        "quote": "s 从公式v = 可知，如果我们测 ts1出了物体运动的路程s和通过这段路 ࡛ྟ s2᧛程所用的时间t，就可以算出物体在这段时间内运动的平均速度。图1.4-1下面我们实际测量一个物体运动的平均速度。实 验测量物体运动的平均速度实验装置如图1.4-1所示，斜面的一端用木块垫起，使它保持很小的坡度。（p.28）4. 将金属片移至斜面的中部，测出小车到金属片的距离s2。5. 测出小车从斜面顶端滑过斜面上半段路程s2所用的时间t2，算出小车通过上半段路程的平均速度v2。路程 运动时间 平均速度s1= t1= v1=s2=…"
+      },
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第一章 机械运动",
+        "section_id": "pep_physics_8a:1.1",
+        "section_title": "第1节 长度和时间的测量",
+        "pages": [
+          15,
+          20
+        ],
+        "score": 1.946,
+        "quote": "在古代，人们用日晷（图1.1-5）、沙漏等计时仪器来测量时间。你还知道有哪些测量时间的方法？在现代生活中，我们通常使用钟、表（图1.1-6）来测量时间；在运动场和实验室，经常用停表（图1.1-7）来测量时间。随着科学技术的发展，人们还制造出了更精确的计时仪器，如铯原子钟。（p.19）动的次数是 次。误差在测量长度、时间以及其他物理量时，受所用仪器和测量方法的限制，测量值与真实值之间总会有差别，这就是误差。我们不能消除误差，但应尽量减小误差。多次测量求平均值、选用精密的测量工具、改进测量方法，都可以减小误差，但不能消…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：实验核心：先定路段，再量该段路程和对应时间。",
+    "能在题目情境中运用：平均速度等于该段路程除以通过该段所用时间。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小车沿斜面下滑，测得全程s1=1.20 m，t1=3.0 s；上半段s2=0.60 m，t2=2.0 s。求上半段、下半段、全程的平均速度。",
+    "response_levels": {
+      "gap": "出现典型错误：把顶端到底端的距离当作上半段路程，却仍用上半段时间计算。（原因：路程和时间不是同一段，所得数值没有对应运动过程。）",
+      "partial": "能复述部分结论（如：实验核心：先定路段，再量该段路程和对应时间。），但步骤不完整或缺少依据与检查。",
+      "full": "上半段0.30 m/s，下半段0.60 m/s，全程0.40 m/s。；并能说明依据：数据已是米和秒，直接使用。；检查：单位为m/s；0.30×2.0+0.60×1.0=1.20 m，与全程路程相符；0.40介于0.30与0.60之间。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-ce8eb4e95c1c_01",
+        "pattern": "把顶端到底端的距离当作上半段路程，却仍用上半段时间计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把顶端到底端的距离当作上半段路程，却仍用上半段时间计算。",
+        "next_move": "先圈定路段，让路程、时间、速度一一对应。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ce8eb4e95c1c_02",
+        "pattern": "把全程时间减上半段时间算成上半段速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把全程时间减上半段时间算成上半段速度。",
+        "next_move": "上半段用t2；下半段才用t1-t2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ce8eb4e95c1c_03",
+        "pattern": "把80 cm和2 s直接相除，写成40 m/s。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把80 cm和2 s直接相除，写成40 m/s。",
+        "next_move": "先把80 cm换成0.80 m，再用0.80 m÷2 s=0.40 m/s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:1.4",
+      "page": 28,
+      "book_title": "义务教育教科书·物理八年级上册",
+      "chapter_title": "第一章 机械运动",
+      "section_title": "第4节 测量平均速度",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.741,
+      "review": "mapped"
+    }
+  ]
+}

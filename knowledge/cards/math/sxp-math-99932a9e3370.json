@@ -1,0 +1,195 @@
+{
+  "title": "弧长的计算：按圆心角截取圆周长",
+  "definition": "弧长是圆周上两点间那段曲线的长度，可用整圆周长乘以该弧所对圆心角占周角的比例来求。",
+  "key_points": [
+    "圆心角为n°时，弧长占整圆周长的n/360。",
+    "整圆周长是2πr，其中r必须是半径。",
+    "弧长公式为l=nπr/180，n用度数。",
+    "求n或r时，先代入公式，再化系数求解。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别弧与圆心角",
+      "detail": "在圆上标出弧的两个端点，连接圆心与端点，确定这段弧对应的圆心角n°；优弧、劣弧要分清。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-99932a9e3370_01"
+    },
+    {
+      "step": "建立比例关系",
+      "detail": "圆心角n°占周角360°的n/360，弧占整圆的比例相同，因此弧长等于圆周长乘这个比例。",
+      "visual": "flow",
+      "id": "step_sxp-math-99932a9e3370_02"
+    },
+    {
+      "step": "推出弧长公式",
+      "detail": "整圆周长为2πr，所以l=(n/360)×2πr；约分后得到l=nπr/180，π一般先保留。",
+      "visual": "formula",
+      "id": "step_sxp-math-99932a9e3370_03"
+    },
+    {
+      "step": "规范代入计算",
+      "detail": "先写出n和r，确认给的是半径还是直径；若给直径先取半，再代入公式，最后按长度单位作答。",
+      "visual": "flow",
+      "id": "step_sxp-math-99932a9e3370_04"
+    },
+    {
+      "step": "逆向求量",
+      "detail": "若求圆心角或半径，把已知量代入l=nπr/180，先化简系数，再同除以系数求解，并把结果代回核对。",
+      "visual": "formula",
+      "id": "step_sxp-math-99932a9e3370_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把圆心角60°直接乘圆周长，得到60×2πr。",
+      "why": "圆心角要先除以360°，表示它在整圆中所占的比例。",
+      "fix": "先算60/360=1/6，再乘圆周长。",
+      "id": "mistake_sxp-math-99932a9e3370_01"
+    },
+    {
+      "wrong": "把公式记成l=nπr/360。",
+      "why": "从2πr×n/360化简时漏约了2。",
+      "fix": "从比例式重新推一遍，保留推导中的2πr再约分。",
+      "id": "mistake_sxp-math-99932a9e3370_02"
+    },
+    {
+      "wrong": "题目给直径10 cm，却把10当r代入公式。",
+      "why": "公式中的r是半径，直径需要先减半。",
+      "fix": "读题先写d=10，所以r=5，再代入。",
+      "id": "mistake_sxp-math-99932a9e3370_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定要求的弧，再找出它所对的圆心角和所在圆的半径。",
+    "方法：用整圆周长乘圆心角占周角的比例，写出比例式再化简。",
+    "关键步：代入前确认半径与直径，最后检查化简和长度单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "圆心为O，半径OA=9 cm，∠AOB=120°，求劣弧AB的长。",
+      "answer": "6π cm",
+      "steps": [
+        "整圆周长为2π×9=18π(cm)。",
+        "弧占整圆的比例为120/360=1/3。",
+        "弧长=18π×1/3=6π(cm)。"
+      ],
+      "check": "120°是周角的三分之一，6π恰为18π的三分之一；单位为cm。",
+      "variants": [
+        "半径6 cm、圆心角90°的弧长（3π cm）",
+        "半径10 cm、圆心角216°的弧长（12π cm）"
+      ],
+      "id": "example_sxp-math-99932a9e3370_01"
+    },
+    {
+      "question": "一段弧长为5π cm，所在圆的半径为6 cm，求这段弧所对的圆心角度数。",
+      "answer": "150°",
+      "steps": [
+        "设圆心角为n°。由l=nπr/180，得5π=n×π×6/180。",
+        "化简得5π=nπ/30。",
+        "两边同除以π，得5=n/30。",
+        "两边同乘30，得n=150。"
+      ],
+      "check": "把n=150代回：150π×6/180=5π，与已知弧长相同；角度单位为°。",
+      "variants": [
+        "弧长8π cm、半径12 cm的圆心角（120°）",
+        "弧长7π cm、半径14 cm的圆心角（90°）"
+      ],
+      "id": "example_sxp-math-99932a9e3370_02"
+    },
+    {
+      "question": "某扇形的圆心角为135°，弧长为9π cm，求这个扇形的半径。",
+      "answer": "12 cm",
+      "steps": [
+        "设半径为r cm。由l=nπr/180，得9π=135×π×r/180。",
+        "约分得9π=3πr/4。",
+        "两边同除以π，得9=3r/4。",
+        "两边同乘4，得36=3r。",
+        "两边同除以3，得r=12。"
+      ],
+      "check": "代回：135π×12/180=9π；结果为长度，单位为cm。",
+      "variants": [
+        "圆心角60°、弧长4π cm，求半径（12 cm）",
+        "圆心角240°、弧长20π cm，求半径（15 cm）"
+      ],
+      "id": "example_sxp-math-99932a9e3370_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆与扇形相关计算、九年级上册数学第3章圆目录",
+  "id": "sxp-math-99932a9e3370",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.7 扇形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:49:50",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：圆心角为n°时，弧长占整圆周长的n/360。",
+    "能在题目情境中运用：整圆周长是2πr，其中r必须是半径。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "圆心为O，半径OA=9 cm，∠AOB=120°，求劣弧AB的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把圆心角60°直接乘圆周长，得到60×2πr。（原因：圆心角要先除以360°，表示它在整圆中所占的比例。）",
+      "partial": "能复述部分结论（如：圆心角为n°时，弧长占整圆周长的n/360。），但步骤不完整或缺少依据与检查。",
+      "full": "6π cm；并能说明依据：整圆周长为2π×9=18π(cm)。；检查：120°是周角的三分之一，6π恰为18π的三分之一；单位为cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-99932a9e3370_01",
+        "pattern": "把圆心角60°直接乘圆周长，得到60×2πr。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆心角60°直接乘圆周长，得到60×2πr。",
+        "next_move": "先算60/360=1/6，再乘圆周长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-99932a9e3370_02",
+        "pattern": "把公式记成l=nπr/360。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把公式记成l=nπr/360。",
+        "next_move": "从比例式重新推一遍，保留推导中的2πr再约分。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-99932a9e3370_03",
+        "pattern": "题目给直径10 cm，却把10当r代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题目给直径10 cm，却把10当r代入公式。",
+        "next_move": "读题先写d=10，所以r=5，再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

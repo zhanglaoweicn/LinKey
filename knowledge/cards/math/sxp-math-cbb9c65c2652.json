@@ -1,0 +1,232 @@
+{
+  "title": "基本三角函数区间最值：整体角定位与单位圆读值",
+  "definition": "在给定自变量区间内，先把三角函数内部角化为整体范围，再借助单位圆或图象比较端点与区间内峰谷值，得到最大、最小值。",
+  "key_points": [
+    "整体角法：令 u=ωx+φ，先求 u 的新区间。",
+    "sin u 的峰谷在 π/2+2kπ、3π/2+2kπ。",
+    "cos u 的峰谷在 2kπ、π+2kπ。",
+    "最值候选来自端点与落入区间内的峰谷点。",
+    "y=A f(x)+k 中 A<0 时，最大最小对应互换。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确对象",
+      "detail": "先圈出自变量区间和函数式，确认对象是 sin、cos 还是 A sin u+k、A cos u+k；明确要比较的是函数值，而不是角的大小。",
+      "visual": "flow",
+      "id": "step_sxp-math-cbb9c65c2652_01"
+    },
+    {
+      "step": "整体换元",
+      "detail": "令 u=ωx+φ。若 ω>0，x∈[a,b] 时 u∈[ωa+φ,ωb+φ]；若 ω<0，端点按大小重排后再继续。",
+      "visual": "formula",
+      "id": "step_sxp-math-cbb9c65c2652_02"
+    },
+    {
+      "step": "单位圆定位",
+      "detail": "在单位圆上，sin u 看点的纵坐标，cos u 看横坐标。标出 u 区间扫过的弧，直观看出哪些值可能达到。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cbb9c65c2652_03"
+    },
+    {
+      "step": "筛选峰谷",
+      "detail": "把峰谷角列为 sin：π/2+2kπ、3π/2+2kπ；cos：2kπ、π+2kπ，其中 k 为整数。只保留落在 u 区间内的峰谷角。",
+      "visual": "flow",
+      "id": "step_sxp-math-cbb9c65c2652_04"
+    },
+    {
+      "step": "列出候选",
+      "detail": "候选值由端点和保留下来的峰谷角组成。先算 sin u 或 cos u 的最小值 m、最大值 M，再做线性换算。",
+      "visual": "formula",
+      "id": "step_sxp-math-cbb9c65c2652_05"
+    },
+    {
+      "step": "换算复核",
+      "detail": "若 A=0 恒为 k；若 A>0，最小 Am+k、最大 AM+k；若 A<0，最小 AM+k、最大 Am+k。最后反解 x 查回区间。",
+      "visual": "number-line",
+      "id": "step_sxp-math-cbb9c65c2652_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只把 x 的两个端点代进 sin(ωx+φ)，不看中间峰谷。",
+      "why": "正弦、余弦在区间内可能先增后减，最值常出现在内部峰谷点。",
+      "fix": "先换元得到 u 区间，再检查峰谷角是否落入其中。",
+      "id": "mistake_sxp-math-cbb9c65c2652_01"
+    },
+    {
+      "wrong": "看到 y=2sin u+1，就直接把 sin 的最小值当成函数最小值。",
+      "why": "漏乘振幅并加上平移，函数值会被整体放大或缩小。",
+      "fix": "先求 sin u 的最小值 m、最大值 M，再按 A 的正负换算。",
+      "id": "mistake_sxp-math-cbb9c65c2652_02"
+    },
+    {
+      "wrong": "u 区间跨过 2π 后就认定最大最小一定为 1 和 -1。",
+      "why": "是否达到峰谷取决于区间是否含对应角度，不是只看区间长度。",
+      "fix": "在单位圆或数轴上标出 π/2、3π/2 等关键角再判断。",
+      "id": "mistake_sxp-math-cbb9c65c2652_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把括号里的角当成一个新的变量，别急着代原式。",
+    "方法：把 x 的区间换成 u 的区间，在单位圆上标出扫过的弧。",
+    "关键步：检查弧上是否出现正弦或余弦的峰谷角；若没有，就比较端点对应的函数值。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：求 y=2sin(2x+π/6)+1 在 x∈[0,π/3] 上的最大值和最小值。",
+      "answer": "最大值为3，最小值为2。",
+      "steps": [
+        "令 u=2x+π/6。由 x∈[0,π/3]，得 u∈[π/6,5π/6]。",
+        "sin u 在 [π/6,5π/6] 内于 u=π/2 取最大值1；两端 sin(π/6)=sin(5π/6)=1/2，所以最小值为1/2。",
+        "y=2sin u+1，故最大值为 2×1+1=3，最小值为 2×(1/2)+1=2。",
+        "回代最大值点：2x+π/6=π/2，先移项得 2x=π/3，再化系数得 x=π/6，确在原区间内。"
+      ],
+      "check": "验算：x=0、π/3 时 y=2；x=π/6 时 y=3。角度均按弧度处理，端点换算一致，结果成立。",
+      "variants": [
+        "变式1：求 y=2sin(2x+π/6)+1 在 x∈[0,π/12] 上的最值（最大值1+√3，最小值2）。",
+        "变式2：求 y=2sin(2x+π/6)+1 在 x∈[π/3,π/2] 上的最值（最大值2，最小值0）。"
+      ],
+      "id": "example_sxp-math-cbb9c65c2652_01"
+    },
+    {
+      "question": "自编题：求 y=-2cos(x+π/6)+3 在 x∈[π/3,π] 上的最大值和最小值。",
+      "answer": "最大值为5，最小值为3。",
+      "steps": [
+        "令 u=x+π/6。由 x∈[π/3,π]，得 u∈[π/2,7π/6]。",
+        "在 [π/2,π] 上，cos u 从0减到-1；在 [π,7π/6] 上，cos u 从-1增到-√3/2。",
+        "所以 cos u 的最大值为0，最小值为-1。",
+        "因 y=-2cos u+3 的系数为负，最大值为 -2×(-1)+3=5；最小值为 -2×0+3=3。"
+      ],
+      "check": "验算：u=π 对应 x=5π/6，y=5；u=π/2 对应 x=π/3，y=3；另一端 u=7π/6 时 y=3+√3，介于3和5之间。",
+      "variants": [
+        "变式1：求 y=-2cos(x+π/6)+3 在 x∈[π/3,7π/12] 上的最值（最大值3+√2，最小值3）。",
+        "变式2：求 y=-2cos(x+π/6)+3 在 x∈[2π/3,π] 上的最值（最大值5，最小值3+√3）。"
+      ],
+      "id": "example_sxp-math-cbb9c65c2652_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "number-line"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书数学必修第一册第五章三角函数",
+  "id": "sxp-math-cbb9c65c2652",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:37:39",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 3.173,
+        "quote": "以 $t$ 为横坐标，$h$ 为纵坐标，画出这个函数在一个周期的闭区间上的图象，并回答下列问题：(第2题)(1) 小球在开始振动（即 t=0）时的位置在哪里？(2) 小球的最高点和最低点与平衡位置的距离分别是多少?(3) 经过多少时间小球往复运动一次?（p.256）够借助直角坐标系中的单位圆，建立角的变化与单位圆上点的变化之间的对应关系，从而建立正弦函数、余弦函数。因此，正弦函数、余弦函数的性质与圆的几何性质（主要是对称性）之间存在着非常紧密的联系。例如，和单位圆相关的“勾股定理”与同角三角函数的基本关系有内在的一…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 3.154,
+        "quote": "图5.2-1在弧度制下，我们已经将角的范围扩展到全体实数。下面借助这些知识研究上一节开头提出的问题。不失一般性，先研究单位圆上点的运动。现在的任务是：如图 5.2-1，单位圆  $ \\odot O $  上的点 P 以 A 为起点做逆时针方向旋转，建立一个数学模型，刻画点 P 的位置变化情况.（p.184）学习了三角函数的定义，接下来研究它们的一些性质.探究根据任意角的三角函数定义，先将正弦、余弦、正切函数在弧度制下的定义域填入表5.2-1，再将这三种函数的值在各象限的符号填入图5.2-6中的括号.表5.2-1<t…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：整体角法：令 u=ωx+φ，先求 u 的新区间。",
+    "能在题目情境中运用：sin u 的峰谷在 π/2+2kπ、3π/2+2kπ。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：求 y=2sin(2x+π/6)+1 在 x∈[0,π/3] 上的最大值和最小值。",
+    "response_levels": {
+      "gap": "出现典型错误：只把 x 的两个端点代进 sin(ωx+φ)，不看中间峰谷。（原因：正弦、余弦在区间内可能先增后减，最值常出现在内部峰谷点。）",
+      "partial": "能复述部分结论（如：整体角法：令 u=ωx+φ，先求 u 的新区间。），但步骤不完整或缺少依据与检查。",
+      "full": "最大值为3，最小值为2。；并能说明依据：令 u=2x+π/6。由 x∈[0,π/3]，得 u∈[π/6,5π/6]。；检查：验算：x=0、π/3 时 y=2；x=π/6 时 y=3。角度均按弧度处理，端点换算一致，结果成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cbb9c65c2652_01",
+        "pattern": "只把 x 的两个端点代进 sin(ωx+φ)，不看中间峰谷。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只把 x 的两个端点代进 sin(ωx+φ)，不看中间峰谷。",
+        "next_move": "先换元得到 u 区间，再检查峰谷角是否落入其中。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cbb9c65c2652_02",
+        "pattern": "看到 y=2sin u+1，就直接把 sin 的最小值当成函数最小值。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到 y=2sin u+1，就直接把 sin 的最小值当成函数最小值。",
+        "next_move": "先求 sin u 的最小值 m、最大值 M，再按 A 的正负换算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cbb9c65c2652_03",
+        "pattern": "u 区间跨过 2π 后就认定最大最小一定为 1 和 -1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：u 区间跨过 2π 后就认定最大最小一定为 1 和 -1。",
+        "next_move": "在单位圆或数轴上标出 π/2、3π/2 等关键角再判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.7",
+      "page": 249,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.7 三角函数的应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.173,
+      "review": "mapped"
+    }
+  ]
+}

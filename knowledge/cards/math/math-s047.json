@@ -1,0 +1,216 @@
+{
+  "title": "直线的倾斜角与斜率：用正切值判断方向",
+  "definition": "倾斜角用直线与x轴正方向所成的角α∈[0°,180°)刻画方向；当α≠90°时，斜率k=tanα，也等于直线上两点纵坐标差与横坐标差的比值。",
+  "key_points": [
+    "倾斜角是x轴正方向逆时针转到直线向上方向所成的角，范围0°≤α<180°。",
+    "α≠90°时k=tanα；α=90°时直线竖直，斜率不存在。",
+    "过两点P1(x1,y1)、P2(x2,y2)且x1≠x2时，k=(y2-y1)/(x2-x1)。",
+    "k>0对应锐角，k<0对应钝角，k=0对应0°；直角没有斜率。"
+  ],
+  "prerequisites": [
+    "math-052"
+  ],
+  "teaching_steps": [
+    {
+      "step": "认识倾斜角",
+      "detail": "在平面直角坐标系中，以x轴正方向为基准，把直线向上方向与x轴正方向所成的角记为倾斜角α；α从0°开始，转到接近180°时不含180°。",
+      "visual": "geometry-2d",
+      "id": "step_math-s047_01"
+    },
+    {
+      "step": "熟记特殊角的斜率",
+      "detail": "α=0°时tan0°=0，α=45°时tan45°=1，α=60°时tan60°=√3，α=90°时tan无意义，α=120°时tan120°=-√3，α=135°时tan135°=-1。",
+      "visual": "angle",
+      "id": "step_math-s047_02"
+    },
+    {
+      "step": "由两点算斜率",
+      "detail": "设直线上两点P1(x1,y1)、P2(x2,y2)。先算Δy=y2-y1、Δx=x2-x1；若Δx≠0，则k=Δy/Δx，分子分母的顺序要对应。",
+      "visual": "formula",
+      "id": "step_math-s047_03"
+    },
+    {
+      "step": "由斜率判方向",
+      "detail": "Δx≠0时，k>0得α为锐角，k<0得α为钝角，k=0得α=0°；Δx=0时直线竖直，α=90°，斜率不存在。",
+      "visual": "plot",
+      "id": "step_math-s047_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "先判断两点横坐标是否相同；再按公式求k；最后用k的符号与是否为0判断倾斜角的类别。若题目给特殊角，可用tan值直接求k。",
+      "visual": "flow",
+      "id": "step_math-s047_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把倾斜角的范围写成0°≤α≤180°。",
+      "why": "180°与0°对应同一水平方向，倾斜角规定不取180°。",
+      "fix": "记为0°≤α<180°，即α∈[0°,180°)。",
+      "id": "mistake_math-s047_01"
+    },
+    {
+      "wrong": "看到k=-2，就说倾斜角是锐角。",
+      "why": "只记住斜率大小，没有看正负号；负斜率对应钝角。",
+      "fix": "先看k的符号：k<0时α∈(90°,180°)，为钝角。",
+      "id": "mistake_math-s047_02"
+    },
+    {
+      "wrong": "两点横坐标相同时，仍写k=0。",
+      "why": "Δx=0时分母为0，比值没有意义，不是0。",
+      "fix": "Δx=0时直接判断直线竖直，倾斜角为90°，斜率不存在。",
+      "id": "mistake_math-s047_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题目给的是倾斜角还是两点坐标；给倾斜角时要看它与x轴正方向的夹角位置。",
+    "方法：给两点时先算Δy、Δx，再用k=Δy/Δx；给特殊角时用tan值求k。",
+    "关键步：若Δx=0，不要写k=0，要立即判断直线竖直、倾斜角为90°，斜率不存在。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知直线l经过A(1,2)，B(2,0)。(1)求直线l的斜率；(2)判断直线l的倾斜角是锐角、直角还是钝角，并写出tanα的值。",
+      "answer": "k=-2；倾斜角为钝角，tanα=-2。",
+      "steps": [
+        "标出两点坐标，算横坐标差：Δx=2-1=1。",
+        "算纵坐标差：Δy=0-2=-2。",
+        "因Δx≠0，斜率k=Δy/Δx=-2/1=-2。",
+        "k<0，所以倾斜角α∈(90°,180°)，为钝角；由k=tanα得tanα=-2。"
+      ],
+      "check": "交换两点顺序重算：Δx=1-2=-1，Δy=2-0=2，k=2/(-1)=-2；k<0与钝角相符。",
+      "variants": [
+        "直线过C(0,1)，D(1,3)，求斜率并判断倾斜角类别。（答案：k=2，锐角）",
+        "直线过E(2,1)，F(2,5)，求斜率并判断倾斜角。（答案：斜率不存在，倾斜角90°）"
+      ],
+      "id": "example_math-s047_01"
+    },
+    {
+      "question": "已知直线m的倾斜角为120°，求它的斜率；并判断过点O(0,0)与P(1,-√3)的直线的倾斜角是否也为120°。",
+      "answer": "k_m=-√3；过O、P的直线倾斜角也为120°。",
+      "steps": [
+        "120°是第二象限角，查特殊角正切值：tan120°=-√3。",
+        "所以m的斜率k_m=tan120°=-√3。",
+        "过O(0,0)、P(1,-√3)的直线：Δx=1-0=1，Δy=-√3-0=-√3。",
+        "该直线斜率k=-√3/1=-√3，与m的斜率相等；又斜率为负，倾斜角为钝角，特殊角中为120°。"
+      ],
+      "check": "用tan120°=-√3核对：k<0说明倾斜角在90°到180°之间，120°符合该范围。",
+      "variants": [
+        "倾斜角为60°的直线斜率是多少？（答案：√3）",
+        "过点(1,2)，(3,2)的直线斜率与倾斜角分别是什么？（答案：k=0，倾斜角0°）"
+      ],
+      "id": "example_math-s047_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "formula",
+    "plot",
+    "flow"
+  ],
+  "source": "自写讲义；依据“平面解析几何”课标条目、选择性必修第一册“直线和圆的方程”目录",
+  "id": "math-s047",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "直线和圆的方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:21",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：倾斜角是x轴正方向逆时针转到直线向上方向所成的角，范围0°≤α<180°。",
+    "能在题目情境中运用：α≠90°时k=tanα；α=90°时直线竖直，斜率不存在。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知直线l经过A(1,2)，B(2,0)。(1)求直线l的斜率；(2)判断直线l的倾斜角是锐角、直角还是钝角，并写出tanα的值。",
+    "response_levels": {
+      "gap": "出现典型错误：把倾斜角的范围写成0°≤α≤180°。（原因：180°与0°对应同一水平方向，倾斜角规定不取180°。）",
+      "partial": "能复述部分结论（如：倾斜角是x轴正方向逆时针转到直线向上方向所成的角，范围0°≤α<180°。），但步骤不完整或缺少依据与检查。",
+      "full": "k=-2；倾斜角为钝角，tanα=-2。；并能说明依据：标出两点坐标，算横坐标差：Δx=2-1=1。；检查：交换两点顺序重算：Δx=1-2=-1，Δy=2-0=2，k=2/(-1)=-2；k<0与钝角相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s047_01",
+        "pattern": "把倾斜角的范围写成0°≤α≤180°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把倾斜角的范围写成0°≤α≤180°。",
+        "next_move": "记为0°≤α<180°，即α∈[0°,180°)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s047_02",
+        "pattern": "看到k=-2，就说倾斜角是锐角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到k=-2，就说倾斜角是锐角。",
+        "next_move": "先看k的符号：k<0时α∈(90°,180°)，为钝角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s047_03",
+        "pattern": "两点横坐标相同时，仍写k=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两点横坐标相同时，仍写k=0。",
+        "next_move": "Δx=0时直接判断直线竖直，倾斜角为90°，斜率不存在。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-052",
+      "strength": "soft",
+      "reason": "教研通过：解析几何通用工具",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：解析几何通用工具",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.1",
+      "page": 56,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.1 直线的倾斜角与斜率",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.719,
+      "review": "mapped"
+    }
+  ]
+}

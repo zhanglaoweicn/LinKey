@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-zh="欧姆定律与串并联电路">欧姆定律与串并联电路</title>
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#fff;--stage:#eeece6;--ink:#141618;--text:#2a2e31;--muted:#61676c;--faint:#8b9196;
+  --line:#e4e1d9;--line-strong:#cbc7bd;--accent:#d9480f;--accent-soft:#fcebe2;--blue:#1f4fd8;--teal:#1b8a4a;--amber:#b87f1c;
+  --sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",ui-sans-serif,system-ui,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#111315;--surface:#181b1e;--stage:#0b0d0f;--ink:#f3f4f2;--text:#dadedc;--muted:#a1a7ab;--faint:#7a8085;--line:#272b2f;--line-strong:#3b4045;--accent:#ff7a45;--accent-soft:#2b1a11;--blue:#7aa5ff;--teal:#4cc38a;--amber:#e0aa4d}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+button{font:600 13px/1.2 var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;min-height:34px;padding:0 14px;cursor:pointer;transition:border-color .15s,background .15s}
+button:hover{border-color:var(--ink)}
+button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 46px}
+.eyebrow{margin:0;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.14em}
+h1{margin:6px 0 8px;font-size:clamp(24px,2.4vw,32px);line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+.lead{margin:0;max-width:76ch;color:var(--muted);font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:16px;align-items:start;margin-top:18px}
+.stage-card,.panel section{border:1px solid var(--line);background:var(--surface);border-radius:18px;box-shadow:0 14px 34px -30px rgba(40,26,14,.42)}
+.stage-card{padding:16px;min-width:0}
+.stage-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.stage-title{font-size:13px;font-weight:700;color:var(--ink)}
+.mode-switch{display:inline-flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--bg)}
+.mode-switch button{min-height:28px;padding:0 12px;border-color:transparent;background:transparent}
+.mode-switch button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+#circuit{display:block;width:100%;height:auto;border-radius:14px;background:
+  radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--line) 80%,transparent) 1px,transparent 1.2px) 0 0/18px 18px,
+  var(--stage);border:1px solid var(--line)}
+.readout-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(116px,1fr));gap:1px;margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--line)}
+.readout{background:var(--surface);padding:9px 11px;min-width:0}
+.readout .k{display:block;font-size:11px;color:var(--muted)}
+.readout strong{display:block;margin-top:1px;font:700 18px/1.25 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);overflow-wrap:anywhere}
+.readout .u{display:block;font-size:11px;color:var(--faint)}
+.panel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.panel section{padding:14px 15px}
+.panel h2{margin:0 0 8px;font-size:13px;font-weight:700;color:var(--ink)}
+.panel p{margin:0 0 8px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:0;padding-left:18px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.control{display:block;margin-bottom:11px}
+.control:last-of-type{margin-bottom:6px}
+.control span.label{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.control output{font:600 12px/1 var(--mono);color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.btn-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.btn-row button{min-height:30px;padding:0 10px;font-size:12px;background:var(--bg)}
+.formula{padding:9px 11px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font:500 12.5px/1.65 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.warn{padding:9px 11px;border-radius:10px;background:var(--accent-soft);color:var(--ink)}
+.hint{font-size:11.5px;color:var(--muted)}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.wrap{padding:18px 14px 40px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow" data-zh="物理 · 初中">物理 · 初中</p>
+    <h1 data-zh="欧姆定律与串并联电路">欧姆定律与串并联电路</h1>
+    <p class="lead">同一个电源下，电阻怎么分电流、分电压？拖动电压和电阻，切换串联/并联，看电表读数、电荷流速和公式一起变化。</p>
+  </header>
+
+  <div class="layout">
+    <section class="stage-card" aria-label="电路模拟">
+      <div class="stage-head">
+        <span class="stage-title" id="stage-title">串联电路</span>
+        <div class="mode-switch" role="group" aria-label="连接方式">
+          <button type="button" id="mode-series" data-mode="series" aria-pressed="true">串联</button>
+          <button type="button" id="mode-parallel" data-mode="parallel" aria-pressed="false">并联</button>
+        </div>
+      </div>
+      <svg id="circuit" data-part="circuit" viewBox="0 0 720 430" role="img" aria-label="欧姆定律电路图"></svg>
+      <div class="readout-row" id="readouts" aria-live="polite"></div>
+    </section>
+
+    <aside class="panel">
+      <section>
+        <h2>这个实验看什么</h2>
+        <ul>
+          <li>串联时电流处处相等，电压按电阻分配</li>
+          <li>并联时各支路电压相等，电流按电阻反比分配</li>
+          <li>用 <b>I = U / R</b> 检验每个电阻的电流和电压</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>调一调</h2>
+        <label class="control">
+          <span class="label"><span>电源电压 U</span><output id="u-out">6.0 V</output></span>
+          <input id="u" type="range" min="1" max="12" step="0.5" value="6" aria-label="电源电压">
+        </label>
+        <label class="control">
+          <span class="label"><span>电阻 R1</span><output id="r1-out">6 Ω</output></span>
+          <input id="r1" type="range" min="2" max="20" step="1" value="6" aria-label="电阻 R1">
+        </label>
+        <label class="control">
+          <span class="label"><span>电阻 R2</span><output id="r2-out">12 Ω</output></span>
+          <input id="r2" type="range" min="2" max="20" step="1" value="12" aria-label="电阻 R2">
+        </label>
+        <div class="btn-row">
+          <button type="button" id="reset">重置</button>
+          <button type="button" id="preset-equal">R1 = R2</button>
+          <button type="button" id="preset-big">R2 更大</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>为什么</h2>
+        <p id="explain"></p>
+        <p class="formula" id="formula"></p>
+      </section>
+
+      <section>
+        <h2>别想错</h2>
+        <p class="warn" id="warn">固定电压下，电阻越大电流反而越小（I = U / R）；串联里电阻大的分到电压更多，但电流处处相等。并联总电阻比任何一个支路电阻都小。</p>
+      </section>
+
+      <section>
+        <h2>对应课本</h2>
+        <p class="hint">初中物理 · 欧姆定律 · 串联和并联电路 · 电压与电流规律</p>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  var state = { mode: "series", U: 6, r1: 6, r2: 12 };
+  var flowLayers = [];
+  var phase = 0;
+  var lastTs = 0;
+  var reduceMotion = false;
+  try { reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch(e) {}
+
+  var $ = function(id){ return document.getElementById(id); };
+  var svg = $("circuit");
+
+  function fmt(x, digits){
+    if (!isFinite(x)) return "—";
+    var d = digits === undefined ? 2 : digits;
+    var s = Number(x).toFixed(d);
+    return s.replace(/\.?0+$/, "");
+  }
+  function fmtFixed(x, digits){
+    if (!isFinite(x)) return "—";
+    return Number(x).toFixed(digits === undefined ? 2 : digits);
+  }
+
+  function compute(){
+    var U = state.U, r1 = state.r1, r2 = state.r2;
+    var series = state.mode === "series";
+    var rt, it, u1, u2, i1, i2;
+    if (series) {
+      rt = r1 + r2;
+      it = U / rt;
+      u1 = it * r1;
+      u2 = it * r2;
+      i1 = it;
+      i2 = it;
+    } else {
+      rt = (r1 * r2) / (r1 + r2);
+      it = U / rt;
+      u1 = U;
+      u2 = U;
+      i1 = U / r1;
+      i2 = U / r2;
+    }
+    return { series: series, U: U, r1: r1, r2: r2, rt: rt, it: it, u1: u1, u2: u2, i1: i1, i2: i2 };
+  }
+
+  function el(tag, attrs, text){
+    var node = document.createElementNS(NS, tag);
+    if (attrs) Object.keys(attrs).forEach(function(k){ node.setAttribute(k, attrs[k]); });
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+  function wire(d, cls){
+    return el("path", { d: d, fill: "none", stroke: "var(--line-strong)", "stroke-width": 5, "stroke-linecap": "round", "stroke-linejoin": "round", class: cls || "" });
+  }
+  function flow(d, speedKey){
+    var p = el("path", { d: d, fill: "none", stroke: "var(--accent)", "stroke-width": 5, "stroke-linecap": "round", "stroke-dasharray": "0.1 20", class: "flow" });
+    p.dataset.flow = speedKey;
+    return p;
+  }
+  function label(x, y, text, opts){
+    var o = opts || {};
+    return el("text", { x: x, y: y, "text-anchor": o.anchor || "middle", fill: o.fill || "var(--ink)", "font-size": o.size || 13, "font-weight": o.weight || 600, "font-family": "var(--sans)" }, text);
+  }
+
+  function addResistor(group, x, y, name, value, voltage, current){
+    var g = el("g", { "data-part": "resistor-" + name.toLowerCase() });
+    g.appendChild(el("rect", { x: x - 42, y: y - 23, width: 84, height: 46, rx: 7, fill: "var(--surface)", stroke: "var(--line-strong)", "stroke-width": 2 }));
+    g.appendChild(el("rect", { x: x - 42, y: y - 23, width: 84, height: 46, rx: 7, fill: "none", stroke: "var(--accent)", "stroke-width": 2, opacity: Math.min(0.85, current * 0.22 + 0.08) }));
+    g.appendChild(label(x, y - 30, name + " = " + fmt(value, 0) + " Ω", { size: 12 }));
+    g.appendChild(label(x, y + 5, "U" + name.slice(1) + " = " + fmtFixed(voltage, 2) + " V", { size: 11, weight: 500, fill: "var(--muted)" }));
+    group.appendChild(g);
+  }
+
+  function drawBattery(group, x, y){
+    var g = el("g", { "data-part": "battery" });
+    g.appendChild(el("line", { x1: x - 18, y1: y - 10, x2: x + 18, y2: y - 10, stroke: "var(--ink)", "stroke-width": 4, "stroke-linecap": "round" }));
+    g.appendChild(el("line", { x1: x - 9, y1: y + 8, x2: x + 9, y2: y + 8, stroke: "var(--ink)", "stroke-width": 4, "stroke-linecap": "round" }));
+    g.appendChild(label(x - 26, y - 15, "+", { size: 16, weight: 700, fill: "var(--accent)" }));
+    g.appendChild(label(x - 26, y + 16, "−", { size: 16, weight: 700, fill: "var(--muted)" }));
+    g.appendChild(label(x + 26, y + 4, "U = " + fmtFixed(state.U, 1) + " V", { anchor: "start", size: 12 }));
+    group.appendChild(g);
+  }
+
+  function drawCircuit(res){
+    svg.textContent = "";
+    flowLayers = [];
+    var bg = el("g");
+    if (res.series) {
+      // 串联：一个回路，R1、R2 都在上边
+      bg.appendChild(wire("M 80 120 L 650 120 L 650 330 L 80 330"));
+      // 电池在左边竖直支路上
+      bg.appendChild(wire("M 80 120 L 80 196 M 80 234 L 80 330"));
+      bg.appendChild(flow("M 80 120 L 650 120 L 650 330 L 80 330 Z", "main"));
+      drawBattery(bg, 80, 215);
+      addResistor(bg, 270, 120, "R1", res.r1, res.u1, res.i1);
+      addResistor(bg, 470, 120, "R2", res.r2, res.u2, res.i2);
+      bg.appendChild(el("circle", { cx: 370, cy: 120, r: 5, fill: "var(--accent)" }));
+      bg.appendChild(el("circle", { cx: 165, cy: 120, r: 5, fill: "var(--accent)" }));
+      bg.appendChild(label(360, 82, "I = " + fmtFixed(res.it, 2) + " A", { size: 12, fill: "var(--accent)" }));
+      bg.appendChild(label(360, 392, "电流只有一条路：流过 R1 的电流也流过 R2", { size: 12, weight: 500, fill: "var(--muted)" }));
+    } else {
+      // 并联：两条支路，电压相等，电流不同
+      bg.appendChild(wire("M 80 120 L 180 120 L 180 240 M 180 120 L 600 120 L 600 240 M 600 120 L 600 330 L 80 330"));
+      bg.appendChild(wire("M 80 120 L 80 196 M 80 234 L 80 330"));
+      bg.appendChild(flow("M 180 120 L 600 120", "branch1"));
+      bg.appendChild(flow("M 180 240 L 600 240", "branch2"));
+      bg.appendChild(flow("M 80 120 L 180 120 M 600 240 L 600 330 L 80 330", "main"));
+      drawBattery(bg, 80, 215);
+      addResistor(bg, 390, 120, "R1", res.r1, res.u1, res.i1);
+      addResistor(bg, 390, 240, "R2", res.r2, res.u2, res.i2);
+      bg.appendChild(el("circle", { cx: 180, cy: 120, r: 5, fill: "var(--accent)" }));
+      bg.appendChild(el("circle", { cx: 180, cy: 240, r: 5, fill: "var(--accent)" }));
+      bg.appendChild(el("circle", { cx: 600, cy: 120, r: 5, fill: "var(--accent)" }));
+      bg.appendChild(el("circle", { cx: 600, cy: 240, r: 5, fill: "var(--accent)" }));
+      bg.appendChild(label(272, 112, "I1 = " + fmtFixed(res.i1, 2) + " A", { size: 12, fill: "var(--accent)" }));
+      bg.appendChild(label(272, 232, "I2 = " + fmtFixed(res.i2, 2) + " A", { size: 12, fill: "var(--accent)" }));
+      bg.appendChild(label(360, 392, "两条支路电压相同：U1 = U2 = U；干路电流 I = I1 + I2", { size: 12, weight: 500, fill: "var(--muted)" }));
+    }
+    svg.appendChild(bg);
+    syncFlows();
+  }
+
+  function syncFlows(){
+    flowLayers = [];
+    var nodes = svg.querySelectorAll(".flow");
+    for (var i = 0; i < nodes.length; i++) {
+      var key = nodes[i].dataset.flow;
+      var speed = 0;
+      var res = compute();
+      if (key === "main") speed = res.series ? res.it : res.it;
+      else if (key === "branch1") speed = res.i1;
+      else if (key === "branch2") speed = res.i2;
+      var pxPerSec = 22 + Math.min(210, Math.max(0, speed) * 26);
+      flowLayers.push({ el: nodes[i], speed: pxPerSec });
+    }
+    if (reduceMotion) {
+      flowLayers.forEach(function(item){ item.el.setAttribute("stroke-dashoffset", "0"); });
+    }
+  }
+
+  function renderReadouts(res){
+    var items = [
+      { k: "总电阻 R总", v: fmtFixed(res.rt, 2), u: "Ω" },
+      { k: res.series ? "电路电流 I" : "干路电流 I总", v: fmtFixed(res.it, 2), u: "A" },
+      { k: "R1 两端电压 U1", v: fmtFixed(res.u1, 2), u: "V" },
+      { k: "R1 电流 I1", v: fmtFixed(res.i1, 2), u: "A" },
+      { k: "R2 两端电压 U2", v: fmtFixed(res.u2, 2), u: "V" },
+      { k: "R2 电流 I2", v: fmtFixed(res.i2, 2), u: "A" }
+    ];
+    var row = $("readouts");
+    row.textContent = "";
+    items.forEach(function(item){
+      var box = document.createElement("div");
+      box.className = "readout";
+      var k = document.createElement("span"); k.className = "k"; k.textContent = item.k;
+      var v = document.createElement("strong"); v.textContent = item.v;
+      var u = document.createElement("span"); u.className = "u"; u.textContent = item.u;
+      box.appendChild(k); box.appendChild(v); box.appendChild(u);
+      row.appendChild(box);
+    });
+  }
+
+  function renderText(res){
+    var explain = $("explain");
+    var formula = $("formula");
+    var title = $("stage-title");
+    if (res.series) {
+      title.textContent = "串联电路：一条电流路径";
+      explain.textContent = "串联电路里电流处处相等：I = U / (R1 + R2) = " + fmtFixed(res.U,1) + " / (" + fmt(res.r1,0) + " + " + fmt(res.r2,0) + ") = " + fmtFixed(res.it,2) + " A。电压按电阻分配：U1 = I·R1 = " + fmtFixed(res.u1,2) + " V，U2 = I·R2 = " + fmtFixed(res.u2,2) + " V，U1 + U2 = " + fmtFixed(res.u1 + res.u2,2) + " V = 电源电压。";
+      formula.textContent = "串联：R总 = R1 + R2；I = U / R总；U1 = I·R1；U2 = I·R2";
+    } else {
+      title.textContent = "并联电路：两条支路电压相同";
+      explain.textContent = "并联电路里各支路电压都等于电源电压：U1 = U2 = U = " + fmtFixed(res.U,1) + " V。电流按电阻反比分配：I1 = U / R1 = " + fmtFixed(res.i1,2) + " A，I2 = U / R2 = " + fmtFixed(res.i2,2) + " A；干路电流 I = I1 + I2 = " + fmtFixed(res.it,2) + " A。等效电阻 R总 = U / I = " + fmtFixed(res.rt,2) + " Ω。";
+      formula.textContent = "并联：1/R总 = 1/R1 + 1/R2；U1 = U2 = U；I = I1 + I2；R总 = R1·R2 / (R1 + R2)";
+    }
+  }
+
+  function render(){
+    var res = compute();
+    $("u-out").textContent = fmtFixed(state.U, 1) + " V";
+    $("r1-out").textContent = fmt(state.r1, 0) + " Ω";
+    $("r2-out").textContent = fmt(state.r2, 0) + " Ω";
+    $("mode-series").setAttribute("aria-pressed", String(state.mode === "series"));
+    $("mode-parallel").setAttribute("aria-pressed", String(state.mode === "parallel"));
+    drawCircuit(res);
+    renderReadouts(res);
+    renderText(res);
+  }
+
+  function tick(ts){
+    var dt = lastTs ? Math.min(0.05, (ts - lastTs) / 1000) : 0;
+    lastTs = ts;
+    if (!reduceMotion) {
+      phase += dt;
+      for (var i = 0; i < flowLayers.length; i++) {
+        var item = flowLayers[i];
+        var offset = -(phase * item.speed) % 240;
+        item.el.setAttribute("stroke-dashoffset", String(offset));
+      }
+    }
+    requestAnimationFrame(tick);
+  }
+
+  $("u").addEventListener("input", function(e){ state.U = Number(e.target.value); render(); });
+  $("r1").addEventListener("input", function(e){ state.r1 = Number(e.target.value); render(); });
+  $("r2").addEventListener("input", function(e){ state.r2 = Number(e.target.value); render(); });
+  $("mode-series").addEventListener("click", function(){ state.mode = "series"; render(); });
+  $("mode-parallel").addEventListener("click", function(){ state.mode = "parallel"; render(); });
+  $("reset").addEventListener("click", function(){
+    state = { mode: "series", U: 6, r1: 6, r2: 12 };
+    $("u").value = 6; $("r1").value = 6; $("r2").value = 12;
+    render();
+  });
+  $("preset-equal").addEventListener("click", function(){
+    state.r1 = 8; state.r2 = 8; $("r1").value = 8; $("r2").value = 8; render();
+  });
+  $("preset-big").addEventListener("click", function(){
+    state.r1 = 4; state.r2 = 16; $("r1").value = 4; $("r2").value = 16; render();
+  });
+
+  render();
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

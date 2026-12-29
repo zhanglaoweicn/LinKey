@@ -1,0 +1,171 @@
+{
+  "title": "尺规作图（作角平分线）：等距截点与三边全等",
+  "definition": "尺规作角平分线，是用圆规在角两边截取等距点，再以两截点为圆心作等半径弧交于角内，连接顶点与该交点得到平分角的射线。",
+  "key_points": [
+    "以顶点为圆心作弧，先在角两边得到两个等距截点。",
+    "以两个截点为圆心，圆规张角不变，弧要能在角内相交。",
+    "连接顶点和角内交点，保留弧痕与交点记号。",
+    "证明用三边对应相等：两截点等距、两弧等距、公共边相等。",
+    "半径太小两弧不相交；换半径会破坏全等条件。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确作图目标",
+      "detail": "目标是把一个已知角分成相等的两部分，只允许用直尺画直线和圆规转移等长，不借助量角器度数。",
+      "visual": "angle",
+      "id": "step_sxp-math-45e6ef97b6a7_01"
+    },
+    {
+      "step": "截取等距点",
+      "detail": "把圆规针尖放在顶点O，任取合适半径作弧，交角的两边于M、N；同圆半径保证OM=ON。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-45e6ef97b6a7_02"
+    },
+    {
+      "step": "作两弧交点",
+      "detail": "分别以M、N为圆心，保持同一圆规张角作弧，半径要足够大，使两条弧在角的内部交于一点P。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-45e6ef97b6a7_03"
+    },
+    {
+      "step": "连射线成图",
+      "detail": "用直尺过O、P作射线OP，并保留第一道弧和两道交弧，标出M、N、P。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-45e6ef97b6a7_04"
+    },
+    {
+      "step": "说明作图道理",
+      "detail": "证明时看△OMP和△ONP：OM=ON，MP=NP，OP是公共边，所以两三角形三边对应相等，得到∠MOP=∠PON。",
+      "visual": "formula",
+      "id": "step_sxp-math-45e6ef97b6a7_05"
+    },
+    {
+      "step": "复盘操作流程",
+      "detail": "把流程记为：定顶点截两边、等半径找内点、连线后证全等；口诀帮助检查每一步是否留下等长依据。",
+      "visual": "flow",
+      "id": "step_sxp-math-45e6ef97b6a7_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "两次以M、N为圆心作弧时改变了圆规张角。",
+      "why": "半径不同就不能得到MP=NP，后面三边对应相等的条件少了一组。",
+      "fix": "两次作弧保持同一圆规张角，并选能让两弧在角内相交的半径。",
+      "id": "mistake_sxp-math-45e6ef97b6a7_01"
+    },
+    {
+      "wrong": "把两个截点M、N连起来，认为MN就是角平分线。",
+      "why": "MN通常不经过顶点O，也不会把顶点处的原角分成两个相等角。",
+      "fix": "连接的是顶点O和两弧在角内的交点P，得到射线OP。",
+      "id": "mistake_sxp-math-45e6ef97b6a7_02"
+    },
+    {
+      "wrong": "作完后擦掉所有弧，只留下一条射线。",
+      "why": "没有弧痕就无法看出等长来源，作图过程不完整。",
+      "fix": "轻画并保留关键弧线，至少标清M、N、P三个点。",
+      "id": "mistake_sxp-math-45e6ef97b6a7_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先想怎样不用量角器，也能制造两组相等的线段。",
+    "方法：从顶点向两边截取等距点，再让两个截点到角内某点等距。",
+    "关键步：比较顶点、两个截点和角内交点组成的两个三角形，找出公共边和第三组等边。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知∠AOB=60°。只用直尺和圆规作它的平分线，并求平分后每个小角的度数。",
+      "answer": "作出的射线OP把∠AOB分成两个相等的角；每个小角为30°。",
+      "steps": [
+        "以O为圆心作弧，交OA、OB于M、N，所以OM=ON。",
+        "分别以M、N为圆心，取相同且足够大的半径作弧，两弧在角内交于P，所以MP=NP。",
+        "作射线OP；△OMP与△ONP中，OM=ON、MP=NP、OP为公共边，故两三角形全等。",
+        "全等三角形对应角相等，所以∠MOP=∠PON；它们之和是∠AOB=60°，故每个为60°÷2=30°。"
+      ],
+      "check": "角度核对：30°+30°=60°，与原角相等；长度核对：OM=ON、MP=NP且OP共用，满足证明所需条件。",
+      "variants": [
+        "若∠AOB=80°，同法作平分线后每个角为（40°）。",
+        "若∠COD=110°，同法作平分线后两个角为（55°、55°）。"
+      ],
+      "id": "example_sxp-math-45e6ef97b6a7_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据尺规作图条目、八年级上册第5章直角三角形目录",
+  "id": "sxp-math-45e6ef97b6a7",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第5章 直角三角形 · 5.4 角平分线的性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:35:46",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：以顶点为圆心作弧，先在角两边得到两个等距截点。",
+    "能在题目情境中运用：以两个截点为圆心，圆规张角不变，弧要能在角内相交。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知∠AOB=60°。只用直尺和圆规作它的平分线，并求平分后每个小角的度数。",
+    "response_levels": {
+      "gap": "出现典型错误：两次以M、N为圆心作弧时改变了圆规张角。（原因：半径不同就不能得到MP=NP，后面三边对应相等的条件少了一组。）",
+      "partial": "能复述部分结论（如：以顶点为圆心作弧，先在角两边得到两个等距截点。），但步骤不完整或缺少依据与检查。",
+      "full": "作出的射线OP把∠AOB分成两个相等的角；每个小角为30°。；并能说明依据：以O为圆心作弧，交OA、OB于M、N，所以OM=ON。；检查：角度核对：30°+30°=60°，与原角相等；长度核对：OM=ON、MP=NP且OP共用，满足证明所需条件。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-45e6ef97b6a7_01",
+        "pattern": "两次以M、N为圆心作弧时改变了圆规张角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两次以M、N为圆心作弧时改变了圆规张角。",
+        "next_move": "两次作弧保持同一圆规张角，并选能让两弧在角内相交的半径。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-45e6ef97b6a7_02",
+        "pattern": "把两个截点M、N连起来，认为MN就是角平分线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两个截点M、N连起来，认为MN就是角平分线。",
+        "next_move": "连接的是顶点O和两弧在角内的交点P，得到射线OP。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-45e6ef97b6a7_03",
+        "pattern": "作完后擦掉所有弧，只留下一条射线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作完后擦掉所有弧，只留下一条射线。",
+        "next_move": "轻画并保留关键弧线，至少标清M、N、P三个点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

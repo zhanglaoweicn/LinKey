@@ -1,0 +1,238 @@
+{
+  "title": "函数 y=Asin(ωx+φ)：参数识别与图象变换",
+  "definition": "函数 y=Asin(ωx+φ)（A>0，ω>0）是由振幅 A、周期 2π/ω、初相 φ 决定的正弦型函数，相位 ωx+φ 作为整体控制图象的伸缩与平移。",
+  "key_points": [
+    "A>0 决定振幅，值域为[-A,A]；A 越大波峰越高。",
+    "周期 T=2π/ω，ω 越大横向压缩，周期越短。",
+    "初相 φ 是 x=0 时的相位，影响左右平移位置。",
+    "五点法：令相位取 0,π/2,π,3π/2,2π 求关键点。",
+    "先伸缩后平移时平移 φ/ω；先平移后伸缩时平移 φ。"
+  ],
+  "prerequisites": [
+    "math-s018",
+    "math-s019"
+  ],
+  "teaching_steps": [
+    {
+      "step": "识别四个参数",
+      "detail": "把表达式看成 y=A sin(ωx+φ)：A 管高低，ω 管横向疏密，φ 管左右位置，整体 ωx+φ 叫相位。",
+      "visual": "formula",
+      "id": "step_math-s023_01"
+    },
+    {
+      "step": "周期与横向伸缩",
+      "detail": "由 T=2π/ω 求周期；ω>1 时图象横向压缩为原来的 1/ω，0<ω<1 时横向伸长。注意周期只看 ω，与 φ、A 无关。",
+      "visual": "plot",
+      "id": "step_math-s023_02"
+    },
+    {
+      "step": "两种变换顺序",
+      "detail": "从 y=sin x 出发：先伸缩后平移，横向伸缩 1/ω 后再平移 φ/ω；先平移后伸缩，先平移 φ 再横向伸缩 1/ω。换算关系：先平移量=先伸缩后平移量×ω。",
+      "visual": "formula",
+      "id": "step_math-s023_03"
+    },
+    {
+      "step": "相位角与五点",
+      "detail": "用整体相位 ωx+φ 取 0、π/2、π、3π/2、2π，反解 x，并算出对应 y=0、A、0、-A、0，五点连线得草图。",
+      "visual": "plot",
+      "id": "step_math-s023_04"
+    },
+    {
+      "step": "最值与单调",
+      "detail": "把相位整体代入正弦性质：相位为 π/2+2kπ 时取最大值 A，为 -π/2+2kπ 时取最小值 -A；单调区间由 -π/2+2kπ≤相位≤π/2+2kπ 反解 x。",
+      "visual": "angle",
+      "id": "step_math-s023_05"
+    },
+    {
+      "step": "检验与作答",
+      "detail": "检查 A>0、ω>0 与 φ 的范围；把求出的 x 代回相位，确认落在给定区间，再写最值和区间。",
+      "visual": "chart",
+      "id": "step_math-s023_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把最小正周期写成 2π/φ",
+      "why": "把初相 φ 当成角频率",
+      "fix": "周期只由 ω 决定，T=2π/ω；φ 只影响平移。",
+      "id": "mistake_math-s023_01"
+    },
+    {
+      "wrong": "先横向伸缩再平移时，仍按 φ 平移",
+      "why": "忘记横向伸缩会把平移量变为 φ/ω",
+      "fix": "先伸缩后平移用 φ/ω；先平移后伸缩用 φ。",
+      "id": "mistake_math-s023_02"
+    },
+    {
+      "wrong": "求区间最值时只算端点函数值",
+      "why": "忽略正弦可能在相位 π/2+2kπ 或 -π/2+2kπ 处取最值",
+      "fix": "先写相位范围，再检查这些相位对应的 x 是否在区间内。",
+      "id": "mistake_math-s023_03"
+    }
+  ],
+  "hints_ladder": [
+    "先读出 A、ω、φ，并把 ωx+φ 看成一个整体，不要拆开。",
+    "周期用 T=2π/ω；最值先看 A，再让整体相位等于 π/2+2kπ 或 -π/2+2kπ。",
+    "在给定 x 范围内列出相位端点与可能取到最值的相位，比较对应函数值即可。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知函数 y=2sin(2x+π/6)。(1)求振幅、最小正周期、初相；(2)求它在 [0,π/2] 上的最大值和最小值，并指出取到最值时的 x。",
+      "answer": "(1)振幅2，最小正周期π，初相π/6；(2)最大值2（x=π/6），最小值-1（x=π/2）。",
+      "steps": [
+        "对照 y=A sin(ωx+φ)，得 A=2，ω=2，φ=π/6。",
+        "振幅为 A=2；最小正周期 T=2π/ω=2π/2=π；初相为 φ=π/6。",
+        "当 x∈[0,π/2] 时，相位 2x+π/6∈[π/6,7π/6]。",
+        "在 [π/6,7π/6] 内，相位 π/2 可取到，此时 sin=1，y最大=2；由 2x+π/6=π/2 得 x=π/6。",
+        "相位 7π/6 在区间端点，sin(7π/6)=-1/2，y=2×(-1/2)=-1；对应 x=π/2。比较得最小值-1。"
+      ],
+      "check": "代回：x=π/6 时 y=2sin(π/2)=2；x=π/2 时 y=2sin(7π/6)=-1；结果在值域[-2,2]内。",
+      "variants": [
+        "将 y=2sin(2x+π/6) 的图象向左平移 π/6 个单位，所得函数解析式是什么？（g(x)=2cos2x）",
+        "求 y=2sin(2x+π/6) 在 [0,π/2] 上的单调递增区间。（[0,π/6]）"
+      ],
+      "id": "example_math-s023_01"
+    },
+    {
+      "question": "已知函数 y=A sin(ωx+φ)（A>0，ω>0，|φ|<π/2）的图象最高点纵坐标为3，相邻最高点与最低点横坐标之差为π/2，且图象过点(0,3/2)。求 A、ω、φ 及解析式。",
+      "answer": "A=3，T=π，ω=2，φ=π/6，y=3sin(2x+π/6)。",
+      "steps": [
+        "最高点纵坐标为 A，故 A=3。",
+        "相邻最高点与最低点横坐标差为半个周期，即 T/2=π/2，所以 T=π。",
+        "由 T=2π/ω=π，得 ω=2。",
+        "图象过(0,3/2)，代入得 3sinφ=3/2，sinφ=1/2；又 |φ|<π/2，故 φ=π/6。",
+        "所以解析式为 y=3sin(2x+π/6)。"
+      ],
+      "check": "检验：x=0 时 y=3sin(π/6)=3/2；周期 2π/2=π；最高点相位 π/2 时 x=(π/2-π/6)/2=π/6，最低点相位 -π/2 时 x=(-π/2-π/6)/2=-π/3，横坐标差 π/6-(-π/3)=π/2。",
+      "variants": [
+        "若最高点纵坐标为2，相邻最高点与最低点横坐标之差为π/2，且图象过点(0,√3)，求解析式。（y=2sin(2x+π/3)）"
+      ],
+      "id": "example_math-s023_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "angle",
+    "formula"
+  ],
+  "source": "自写讲义；依据三角函数图象与性质课标条目、普通高中教科书数学必修第一册三角函数目录",
+  "id": "math-s023",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:56",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：A>0 决定振幅，值域为[-A,A]；A 越大波峰越高。",
+    "能在题目情境中运用：周期 T=2π/ω，ω 越大横向压缩，周期越短。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知函数 y=2sin(2x+π/6)。(1)求振幅、最小正周期、初相；(2)求它在 [0,π/2] 上的最大值和最小值，并指出取到最值时的 x。",
+    "response_levels": {
+      "gap": "出现典型错误：把最小正周期写成 2π/φ（原因：把初相 φ 当成角频率）",
+      "partial": "能复述部分结论（如：A>0 决定振幅，值域为[-A,A]；A 越大波峰越高。），但步骤不完整或缺少依据与检查。",
+      "full": "(1)振幅2，最小正周期π，初相π/6；(2)最大值2（x=π/6），最小值-1（x=π/2）。；并能说明依据：对照 y=A sin(ωx+φ)，得 A=2，ω=2，φ=π/6。；检查：代回：x=π/6 时 y=2sin(π/2)=2；x=π/2 时 y=2sin(7π/6)=-1；结果在值域[-2,2]内。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s023_01",
+        "pattern": "把最小正周期写成 2π/φ",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把最小正周期写成 2π/φ",
+        "next_move": "周期只由 ω 决定，T=2π/ω；φ 只影响平移。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s023_02",
+        "pattern": "先横向伸缩再平移时，仍按 φ 平移",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：先横向伸缩再平移时，仍按 φ 平移",
+        "next_move": "先伸缩后平移用 φ/ω；先平移后伸缩用 φ。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s023_03",
+        "pattern": "求区间最值时只算端点函数值",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求区间最值时只算端点函数值",
+        "next_move": "先写相位范围，再检查这些相位对应的 x 是否在区间内。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-s018",
+      "strength": "hard",
+      "reason": "教研通过：ωx+φ 的表达以弧度制为直接语言",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：ωx+φ 的表达以弧度制为直接语言",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "math-s019",
+      "strength": "hard",
+      "reason": "教研通过：图象变换的基础是 y=sinx 单位圆定义",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：图象变换的基础是 y=sinx 单位圆定义",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.6",
+      "page": 238,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.6 函数  $ y = A \\sin(\\omega x + \\varphi) $",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.03,
+      "review": "mapped"
+    }
+  ]
+}

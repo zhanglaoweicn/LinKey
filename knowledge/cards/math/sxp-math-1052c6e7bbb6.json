@@ -1,0 +1,201 @@
+{
+  "title": "一元一次不等式：化简、反向与数轴表示",
+  "definition": "化简后只含一个未知数、该未知数最高次数为1且两边都是整式的不等式，叫一元一次不等式，其全部解组成解集并可画在数轴上。",
+  "key_points": [
+    "判定要点：化简后一个未知数，最高次数为1，两边为整式。",
+    "基本流程：去分母、去括号、移项、合并同类项、化系数为1。",
+    "化系数为1时，乘除正数不变向，乘除负数要变向。",
+    "数轴表示：严格不等号用空心点，含等号用实心点。",
+    "移项只换边换号，不移动的项要原样保留。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别对象",
+      "detail": "先看能否化成 ax+b 与0或另一个整式比较：只出现一个未知数，且未知数最高次数为1，才按本卡方法处理；含 x² 的式子先不归入本课。",
+      "visual": "formula",
+      "id": "step_sxp-math-1052c6e7bbb6_01"
+    },
+    {
+      "step": "建立流程",
+      "detail": "把解法画成箭头链：原不等式→去分母→去括号→移项→合并同类项→化系数为1→写解集并上数轴。复杂题按此顺序逐格推进。",
+      "visual": "flow",
+      "id": "step_sxp-math-1052c6e7bbb6_02"
+    },
+    {
+      "step": "去分母与去括号",
+      "detail": "去分母要乘各分母的最小公倍数；若乘的是正数，不等号不变。去括号用分配律，括号内每一项都乘到。",
+      "visual": "formula",
+      "id": "step_sxp-math-1052c6e7bbb6_03"
+    },
+    {
+      "step": "移项并合并",
+      "detail": "移项时把含未知数项集中到一边，常数项到另一边；跨过不等号的项要变号，再合并同类项，让式子变成 ax>b 或 ax≤b。",
+      "visual": "formula",
+      "id": "step_sxp-math-1052c6e7bbb6_04"
+    },
+    {
+      "step": "化系数为1",
+      "detail": "最后两边同除以未知数系数a，a≠0。a>0时不等号照写；a<0时大于改小于、小于改大于，含等号的也对应改变。",
+      "visual": "formula",
+      "id": "step_sxp-math-1052c6e7bbb6_05"
+    },
+    {
+      "step": "表示与复核",
+      "detail": "用数轴定位边界点：>或<画空心点，≥或≤画实心点；大于向右、小于向左。再取解集内外各一个数代回，检查方向。",
+      "visual": "number-line",
+      "id": "step_sxp-math-1052c6e7bbb6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "解 -3x>6 时写成 x>-2。",
+      "why": "两边同除以负数 -3 后忘记改变不等号方向。",
+      "fix": "负系数化为1时要同步反向，正确结果是 x<-2。",
+      "id": "mistake_sxp-math-1052c6e7bbb6_01"
+    },
+    {
+      "wrong": "解 2(x-1)>x+3 时去括号写成 2x-1>x+3。",
+      "why": "用分配律时漏乘括号内的 -1。",
+      "fix": "让2乘括号内每一项，先化为 2x-2>x+3。",
+      "id": "mistake_sxp-math-1052c6e7bbb6_02"
+    },
+    {
+      "wrong": "解 (x-1)/2<3 时同乘2后写成 x-1<3。",
+      "why": "去分母时只乘了左边，忘记右边也要乘2。",
+      "fix": "两边都乘正数2，得到 x-1<6。",
+      "id": "mistake_sxp-math-1052c6e7bbb6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确认化简后只有一个未知数且次数为1，再明确目标是写出解集并在数轴表示。",
+    "方法：按去分母、去括号、移项、合并、化系数的顺序操作；移项记得变号。",
+    "关键步：处理未知数系数时先看正负；遇到负系数，同除后立刻调整不等号方向，再用边界值复核。"
+  ],
+  "example_problems": [
+    {
+      "question": "解不等式 4x-7≤2x+5。",
+      "answer": "x≤6",
+      "steps": [
+        "移项：4x-2x≤5+7。",
+        "合并同类项：2x≤12。",
+        "化系数为1：两边同除以正数2，不等号方向不变，得 x≤6。"
+      ],
+      "check": "验算：x=6时左右相等，满足≤；x=7时21≤19不成立，说明边界与方向正确。",
+      "variants": [
+        "解不等式 5x-3>2x+9（x>4）",
+        "解不等式 6x+1≤x-9（x≤-2）"
+      ],
+      "id": "example_sxp-math-1052c6e7bbb6_01"
+    },
+    {
+      "question": "解不等式 3(x-2)-4>2x+1。",
+      "answer": "x>11",
+      "steps": [
+        "去括号：3x-6-4>2x+1。",
+        "合并左边常数项：3x-10>2x+1。",
+        "移项：3x-2x>1+10。",
+        "合并同类项：x>11。"
+      ],
+      "check": "验算：x=12时左式3(10)-4=26，右式25，满足>；x=11时左右同为23，不满足严格大于。",
+      "variants": [
+        "解不等式 2(x+3)-5<x+10（x<9）",
+        "解不等式 4(x-1)+3≥3x+6（x≥7）"
+      ],
+      "id": "example_sxp-math-1052c6e7bbb6_02"
+    },
+    {
+      "question": "解不等式 (2x-1)/3-(x+2)/2≥1。",
+      "answer": "x≥14",
+      "steps": [
+        "去分母：两边同乘6，6为正数，不等号不变，得 2(2x-1)-3(x+2)≥6。",
+        "去括号：4x-2-3x-6≥6。",
+        "合并同类项：x-8≥6。",
+        "移项并化简：x≥6+8，即 x≥14。"
+      ],
+      "check": "验算：x=14时左式9-8=1，满足≥；x=13时左式25/3-15/2=5/6<1，不满足。",
+      "variants": [
+        "解不等式 (x+1)/2-(x-3)/3≤2（x≤9）",
+        "解不等式 (x-2)/4>(2x+1)/3（x<-2）"
+      ],
+      "id": "example_sxp-math-1052c6e7bbb6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据一元一次不等式及其解法条目、八年级上册数学教材目录",
+  "id": "sxp-math-1052c6e7bbb6",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第3章 一元一次不等式 · 3.3 一元一次不等式及其解法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:29:41",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判定要点：化简后一个未知数，最高次数为1，两边为整式。",
+    "能在题目情境中运用：基本流程：去分母、去括号、移项、合并同类项、化系数为1。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解不等式 4x-7≤2x+5。",
+    "response_levels": {
+      "gap": "出现典型错误：解 -3x>6 时写成 x>-2。（原因：两边同除以负数 -3 后忘记改变不等号方向。）",
+      "partial": "能复述部分结论（如：判定要点：化简后一个未知数，最高次数为1，两边为整式。），但步骤不完整或缺少依据与检查。",
+      "full": "x≤6；并能说明依据：移项：4x-2x≤5+7。；检查：验算：x=6时左右相等，满足≤；x=7时21≤19不成立，说明边界与方向正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1052c6e7bbb6_01",
+        "pattern": "解 -3x>6 时写成 x>-2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 -3x>6 时写成 x>-2。",
+        "next_move": "负系数化为1时要同步反向，正确结果是 x<-2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1052c6e7bbb6_02",
+        "pattern": "解 2(x-1)>x+3 时去括号写成 2x-1>x+3。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：解 2(x-1)>x+3 时去括号写成 2x-1>x+3。",
+        "next_move": "让2乘括号内每一项，先化为 2x-2>x+3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1052c6e7bbb6_03",
+        "pattern": "解 (x-1)/2<3 时同乘2后写成 x-1<3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 (x-1)/2<3 时同乘2后写成 x-1<3。",
+        "next_move": "两边都乘正数2，得到 x-1<6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

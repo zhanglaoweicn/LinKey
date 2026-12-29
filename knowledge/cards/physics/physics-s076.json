@@ -1,0 +1,203 @@
+{
+  "title": "多普勒效应：用波长与相对速度判断接收频率变化",
+  "definition": "波源与观察者发生相对运动时，观察者接收到的频率会改变：相互靠近时升高、相互远离时降低，但介质中的波速不变。",
+  "key_points": [
+    "介质中波速由介质决定，不随波源或观察者运动而改变。",
+    "波源运动时，一个周期内波阵面间距改变，接收波长随之改变。",
+    "观察者运动时，介质中波长不变，接收频率随相对波速改变。",
+    "相互靠近接收频率升高，相互远离接收频率降低。",
+    "判断时先定波速，再比较单位时间内接收到的完整波数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "用救护车鸣笛由远及近、由近及远的情境，让学生比较听到的音调高低，提出“声源频率未变，为何听觉频率变了”。",
+      "visual": "illustration",
+      "id": "step_physics-s076_01"
+    },
+    {
+      "step": "建立两类模型",
+      "detail": "把问题分成两种：观察者静止而波源运动；波源静止而观察者运动。明确介质、波源、观察者三者角色，画出示意图。",
+      "visual": "labeled",
+      "id": "step_physics-s076_02"
+    },
+    {
+      "step": "波源运动：看波长",
+      "detail": "设波速为v、波源速度为v_s，波源靠近观察者时，每周期波源前进v_sT，相邻波阵面间距λ′=(v−v_s)T=(v−v_s)/f；接收频率f′=v/λ′。",
+      "visual": "formula",
+      "id": "step_physics-s076_03"
+    },
+    {
+      "step": "观察者运动：看相对波速",
+      "detail": "波源静止时波长λ=v/f不变；观察者靠近波源时相对波速为v+v_o，接收频率f′=(v+v_o)/λ；远离时用v−v_o。",
+      "visual": "formula",
+      "id": "step_physics-s076_04"
+    },
+    {
+      "step": "方向归纳",
+      "detail": "靠近时接收频率高于波源频率，远离时低于波源频率；波速仍由介质决定。用f′−f的正负判断升降。",
+      "visual": "plot",
+      "id": "step_physics-s076_05"
+    },
+    {
+      "step": "例题示范",
+      "detail": "按“判运动方向→选波源或观察者模型→代公式→检验频率升降”四步完成例题，强调单位统一和结果合理性。",
+      "visual": "table",
+      "id": "step_physics-s076_06"
+    },
+    {
+      "step": "应用与辨析",
+      "detail": "用测速、鸣笛等实例说明多普勒效应；辨析“频率变”不等于“波速变”，避免把观察者运动误当成波长改变。",
+      "visual": "chart",
+      "id": "step_physics-s076_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "靠近时波速变大，所以接收频率升高。",
+      "why": "把频率升高归因于波速变化；其实介质未变，波速不变。",
+      "fix": "先锁定波速由介质决定，再比较单位时间内接收到的完整波数。",
+      "id": "mistake_physics-s076_01"
+    },
+    {
+      "wrong": "波源靠近时，认为波长变长、频率降低。",
+      "why": "没有注意波源每振动一次向前推进，波阵面被压缩。",
+      "fix": "画相邻波阵面：靠近时λ′=(v−v_s)/f，波长变短，频率升高。",
+      "id": "mistake_physics-s076_02"
+    },
+    {
+      "wrong": "观察者靠近时，把介质中的波长也改成λ′=(v−v_o)/f。",
+      "why": "观察者运动不改变介质中波阵面间距。",
+      "fix": "观察者模型只改相对波速，λ=v/f保持不变。",
+      "id": "mistake_physics-s076_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断波源和观察者谁在运动，以及二者是相互靠近还是远离。",
+    "画两个相邻波阵面：波源运动看间距是否被压缩，观察者运动看单位时间遇到多少波阵面。",
+    "波源运动改波长，观察者运动改相对波速；再用接收频率=波速/波长或接收波数/时间列式。"
+  ],
+  "example_problems": [
+    {
+      "question": "汽车鸣笛频率为440 Hz，汽车以20 m/s沿直线靠近静止的观察者，空气中声速为340 m/s。求观察者接收到的频率（保留一位小数）。",
+      "answer": "约467.5 Hz",
+      "steps": [
+        "已知：f=440 Hz，v=340 m/s，v_s=20 m/s，观察者静止，波源靠近。",
+        "波源运动时波长被压缩：λ′=(v−v_s)/f=(340−20)/440≈0.7273 m。",
+        "观察者静止，接收频率f′=v/λ′=340/0.7273≈467.5 Hz。",
+        "也可用f′=f·v/(v−v_s)=440×340/(340−20)=467.5 Hz。"
+      ],
+      "check": "量纲：m/s÷m=1/s=Hz；靠近时f′应大于440 Hz，467.5 Hz符合；20 m/s已为国际单位。",
+      "variants": [
+        "若汽车以20 m/s远离静止观察者，接收频率约多少？(415.6 Hz)",
+        "若汽车以34 m/s靠近静止观察者，接收频率约多少？(约489 Hz)"
+      ],
+      "id": "example_physics-s076_01"
+    },
+    {
+      "question": "声源静止，发出频率500 Hz的声波，声速340 m/s。观察者以10 m/s朝声源运动，求观察者接收频率（保留一位小数）。",
+      "answer": "约514.7 Hz",
+      "steps": [
+        "已知：f=500 Hz，v=340 m/s，v_o=10 m/s，波源静止，观察者靠近。",
+        "波源静止，介质中波长不变：λ=v/f=340/500=0.68 m。",
+        "观察者靠近，相对波速为v+v_o=350 m/s；接收频率f′=(v+v_o)/λ=350/0.68≈514.7 Hz。",
+        "等价式f′=f·(v+v_o)/v=500×350/340≈514.7 Hz。"
+      ],
+      "check": "量纲：m/s÷m=Hz；靠近时f′应大于500 Hz，514.7 Hz符合；10 m/s已为国际单位。",
+      "variants": [
+        "若观察者以10 m/s远离静止声源，接收频率约多少？(约485.3 Hz)",
+        "若观察者以20 m/s靠近静止声源，接收频率约多少？(约529.4 Hz)"
+      ],
+      "id": "example_physics-s076_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据机械波中的多普勒效应、选择性必修第一册机械波",
+  "id": "physics-s076",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "机械波",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：介质中波速由介质决定，不随波源或观察者运动而改变。",
+    "能在题目情境中运用：波源运动时，一个周期内波阵面间距改变，接收波长随之改变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "汽车鸣笛频率为440 Hz，汽车以20 m/s沿直线靠近静止的观察者，空气中声速为340 m/s。求观察者接收到的频率（保留一位小数）。",
+    "response_levels": {
+      "gap": "出现典型错误：靠近时波速变大，所以接收频率升高。（原因：把频率升高归因于波速变化；其实介质未变，波速不变。）",
+      "partial": "能复述部分结论（如：介质中波速由介质决定，不随波源或观察者运动而改变。），但步骤不完整或缺少依据与检查。",
+      "full": "约467.5 Hz；并能说明依据：已知：f=440 Hz，v=340 m/s，v_s=20 m/s，观察者静止，波源靠近。；检查：量纲：m/s÷m=1/s=Hz；靠近时f′应大于440 Hz，467.5 Hz符合；20 m/s已为国际单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s076_01",
+        "pattern": "靠近时波速变大，所以接收频率升高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：靠近时波速变大，所以接收频率升高。",
+        "next_move": "先锁定波速由介质决定，再比较单位时间内接收到的完整波数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s076_02",
+        "pattern": "波源靠近时，认为波长变长、频率降低。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：波源靠近时，认为波长变长、频率降低。",
+        "next_move": "画相邻波阵面：靠近时λ′=(v−v_s)/f，波长变短，频率升高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s076_03",
+        "pattern": "观察者靠近时，把介质中的波长也改成λ′=(v−v_o)/f。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：观察者靠近时，把介质中的波长也改成λ′=(v−v_o)/f。",
+        "next_move": "观察者模型只改相对波速，λ=v/f保持不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:3.1",
+      "page": 66,
+      "quote": "反之，当波源与观察者相互远离时，观测到的频率变小。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.4
+    }
+  ]
+}

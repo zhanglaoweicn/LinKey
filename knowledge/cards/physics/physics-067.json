@@ -1,0 +1,253 @@
+{
+  "title": "电功率：抓住W、t、U、I四量，额定与实际分开算",
+  "definition": "电功率是电流做功的快慢，定义式P=W/t；已知电压和电流用P=UI普遍成立，只有纯电阻用电器才可由欧姆定律再用P=I²R或P=U²/R。",
+  "key_points": [
+    "电功率表示电流做功的快慢，定义式P=W/t；单位瓦，1kW=1000W，1kW·h=3.6×10^6J。",
+    "P=UI对任何用电器普遍成立；只有纯电阻才可由欧姆定律再用P=I²R、P=U²/R。",
+    "额定功率是额定电压下的功率；实际功率随实际电压改变，灯泡亮度由实际功率决定。",
+    "电能表测电功常用W=n/N kW·h，再由P=W/t求平均功率；计算前先统一国际单位。"
+  ],
+  "prerequisites": [
+    "physics-058",
+    "physics-066"
+  ],
+  "teaching_steps": [
+    {
+      "step": "情境导入",
+      "detail": "用两只亮度不同的灯泡引入：电流做功有快慢，比较“相同时间做功多少”或“做相同功所用时间”。",
+      "visual": "circuit",
+      "id": "step_physics-067_01"
+    },
+    {
+      "step": "建立定义式",
+      "detail": "建立P=W/t：W-t图像中斜率表示功率；1W=1J/s，1kW=1000W，1kW·h=3.6×10^6J。",
+      "visual": "motion-graph",
+      "id": "step_physics-067_02"
+    },
+    {
+      "step": "普适公式P=UI",
+      "detail": "结合电路图找U、I，用P=UI；已知P、U求I=P/U，已知P、I求U=P/I，代入前统一单位。",
+      "visual": "circuit",
+      "id": "step_physics-067_03"
+    },
+    {
+      "step": "纯电阻变形",
+      "detail": "纯电阻用电器：由I=U/R得P=I²R、P=U²/R；非纯电阻不能用这两个变形式。",
+      "visual": "formula",
+      "id": "step_physics-067_04"
+    },
+    {
+      "step": "额定与实际",
+      "detail": "读铭牌区分额定与实际：先求实际U或I，再算实际功率；不能把额定功率直接当实际功率。",
+      "visual": "labeled",
+      "id": "step_physics-067_05"
+    },
+    {
+      "step": "电能表测功率",
+      "detail": "电能表测平均功率：W=n/N kW·h，t换h或W换J，P=W/t；转盘转数只反映电功。",
+      "visual": "table",
+      "id": "step_physics-067_06"
+    },
+    {
+      "step": "串并联综合",
+      "detail": "串联抓I相同、并联抓U相同，结合P=UI分配功率，先画等效电路再列式。",
+      "visual": "circuit",
+      "id": "step_physics-067_07"
+    },
+    {
+      "step": "方法总结",
+      "detail": "总结解题链：判电路→找不变量→选公式→统一单位→验算量纲；额定与实际分开。",
+      "visual": "flow",
+      "id": "step_physics-067_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为P=U²/R适用于所有用电器。",
+      "why": "该式由欧姆定律变形，非纯电阻不满足I=U/R。",
+      "fix": "先判断是否纯电阻；任何用电器都可用P=UI。",
+      "id": "mistake_physics-067_01"
+    },
+    {
+      "wrong": "灯泡铭牌标100W，接实际电压一半时功率仍算100W。",
+      "why": "实际功率随实际电压变化，额定功率只是额定条件下的值。",
+      "fix": "先求实际电压、电流或电阻，再算实际功率。",
+      "id": "mistake_physics-067_02"
+    },
+    {
+      "wrong": "电能表转30圈就直接用30/3000代入P=W/t，W单位没换。",
+      "why": "n/N得到kW·h，t若用秒需换或W换J，否则单位混乱。",
+      "fix": "先W=n/N kW·h并换J，或t换h；再求P。",
+      "id": "mistake_physics-067_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目给的是W、t、U、I中的哪些量，并判断用电器是否纯电阻。",
+    "电功W可用P=W/t、W=Pt；电能表用W=n/N kW·h，计算功率前统一单位。",
+    "若求实际功率，先由实际电压和电阻或电流求实际U、I，再用P=UI；串并联先抓不变量和分配规律。"
+  ],
+  "example_problems": [
+    {
+      "question": "一只电热水壶接在220V电路中，正常工作电流为4A，工作5min。求它的电功率和消耗的电能，分别用J和kW·h表示。",
+      "answer": "P=880W；W=2.64×10^5J≈0.073kW·h。",
+      "steps": [
+        "P=UI=220V×4A=880W。",
+        "t=5min=300s。",
+        "W=Pt=880W×300s=2.64×10^5J。",
+        "W=2.64×10^5J÷3.6×10^6J/(kW·h)≈0.073kW·h。"
+      ],
+      "check": "验算：P=W/t=2.64×10^5J÷300s=880W；1W=1J/s，量纲一致。",
+      "variants": "①工作时间改为10min、电流仍4A，耗电多少？（5.28×10^5J≈0.147kW·h）②电压不变、电流降为2A，电功率多少？（440W）",
+      "id": "example_physics-067_01"
+    },
+    {
+      "question": "电热壶额定功率1000W，工作10min后，电饭锅额定功率500W工作10min，两用电器均在额定电压下工作。求总电功，分别用J和kW·h表示，并求整个20min内的平均功率。",
+      "answer": "W=9×10^5J=0.25kW·h；平均功率P=750W。",
+      "steps": [
+        "W1=1000W×600s=6×10^5J。",
+        "W2=500W×600s=3×10^5J。",
+        "总电功W=6×10^5J+3×10^5J=9×10^5J=0.25kW·h。",
+        "总时间t=1200s，平均功率P=9×10^5J÷1200s=750W。"
+      ],
+      "check": "验算：0.25kW·h=0.25×3.6×10^6J=9×10^5J；P=W/t=9×10^5J÷1200s=750W。",
+      "variants": "①只有1000W电热壶工作20min，耗电多少？（1.2×10^6J≈0.333kW·h）②1000W工作5min、500W工作15min，总电功多少？（7.5×10^5J≈0.208kW·h）",
+      "id": "example_physics-067_02"
+    },
+    {
+      "question": "电能表上标有“3000r/(kW·h)”，只让某用电器工作100s，表盘转30圈。求该用电器消耗的电能和电功率。",
+      "answer": "W=0.01kW·h=3.6×10^4J；P=360W。",
+      "steps": [
+        "W=30/3000kW·h=0.01kW·h。",
+        "W=0.01×3.6×10^6J=3.6×10^4J。",
+        "t=100s。",
+        "P=W/t=3.6×10^4J÷100s=360W。"
+      ],
+      "check": "验算：P=W/t=3.6×10^4J÷100s=360W；0.01kW·h=0.01×3.6×10^6J。",
+      "variants": "①工作600s转60圈，电功率多少？（120W）②若电能表参数为1500r/(kW·h)，仍100s转30圈，电功率多少？（720W）",
+      "id": "example_physics-067_03"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "circuit",
+    "formula",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准“电功和电功率”条目、人教版九年级全一册第十八章《电功率》目录",
+  "id": "physics-067",
+  "subject": "physics",
+  "grade": "九年级上",
+  "chapter": "电功率",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:58",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电功率表示电流做功的快慢，定义式P=W/t；单位瓦，1kW=1000W，1kW·h=3.6×10^6J。",
+    "能在题目情境中运用：P=UI对任何用电器普遍成立；只有纯电阻才可由欧姆定律再用P=I²R、P=U²/R。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一只电热水壶接在220V电路中，正常工作电流为4A，工作5min。求它的电功率和消耗的电能，分别用J和kW·h表示。",
+    "response_levels": {
+      "gap": "出现典型错误：认为P=U²/R适用于所有用电器。（原因：该式由欧姆定律变形，非纯电阻不满足I=U/R。）",
+      "partial": "能复述部分结论（如：电功率表示电流做功的快慢，定义式P=W/t；单位瓦，1kW=1000W，1kW·h=3.6×10^6J。），但步骤不完整或缺少依据与检查。",
+      "full": "P=880W；W=2.64×10^5J≈0.073kW·h。；并能说明依据：P=UI=220V×4A=880W。；检查：验算：P=W/t=2.64×10^5J÷300s=880W；1W=1J/s，量纲一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-067_01",
+        "pattern": "认为P=U²/R适用于所有用电器。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为P=U²/R适用于所有用电器。",
+        "next_move": "先判断是否纯电阻；任何用电器都可用P=UI。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-067_02",
+        "pattern": "灯泡铭牌标100W，接实际电压一半时功率仍算100W。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：灯泡铭牌标100W，接实际电压一半时功率仍算100W。",
+        "next_move": "先求实际电压、电流或电阻，再算实际功率。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-067_03",
+        "pattern": "电能表转30圈就直接用30/3000代入P=W/t，W单位没换。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电能表转30圈就直接用30/3000代入P=W/t，W单位没换。",
+        "next_move": "先W=n/N kW·h并换J，或t换h；再求P。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-058",
+      "strength": "hard",
+      "reason": "教研通过：P=UI 直接用",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：P=UI 直接用",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-066",
+      "strength": "hard",
+      "reason": "教研通过：P=W/t，教材递进",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：P=W/t，教材递进",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.4",
+      "page": 106,
+      "quote": "1 kW · h = 3.6×106 J。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.4
+    }
+  ]
+}

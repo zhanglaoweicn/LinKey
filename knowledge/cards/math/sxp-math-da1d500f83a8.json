@@ -1,0 +1,245 @@
+{
+  "title": "尺规作三角形：已知三边：定一边、画两弧、连交点",
+  "definition": "给定三条线段长，先把其中一条截成底边，再以两端点为圆心、另两条为半径作弧求交点，最后连线成三角形。",
+  "key_points": [
+    "先看最长边：它必须短于另外两边合起来的长度。",
+    "把选定的一边截取为底边，端点就是两个圆心。",
+    "另两条长度分别作半径，同侧弧交点作第三顶点。",
+    "连接第三顶点与底边两端，并逐条核对半径。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 判断能否作图",
+      "detail": "先给三条线段标上 a、b、c，找出最长的一条。若最长边小于另两边长度和，就进入作图；若不小于，不能围出三角形。",
+      "visual": "flow",
+      "id": "step_sxp-math-da1d500f83a8_01"
+    },
+    {
+      "step": "2. 截取底边",
+      "detail": "作一条射线，在射线上截取 BC 等于选定的一条已知边，把 B、C 作为后面作弧的两个圆心。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-da1d500f83a8_02"
+    },
+    {
+      "step": "3. 画两条定位弧",
+      "detail": "以 B 为圆心、一条已知边为半径画弧；以 C 为圆心、另一条已知边为半径画弧。两弧要在底边同一侧寻找共同位置。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-da1d500f83a8_03"
+    },
+    {
+      "step": "4. 取第三顶点",
+      "detail": "把两弧在 BC 同侧的交点记作 A。若上下各有一个交点，任选其一；它们到 B、C 的距离相同，不影响三边长度。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-da1d500f83a8_04"
+    },
+    {
+      "step": "5. 连接并核对",
+      "detail": "连接 AB、AC。由作图痕迹可知 AB、AC、BC 分别等于题目给出的三条线段，得到的图形满足三边要求。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-da1d500f83a8_05"
+    },
+    {
+      "step": "6. 整理作图流程",
+      "detail": "回头检查三边对应关系和弧线痕迹：底边来自选定边，两条半径来自另外两边，没有漏用或重复某条已知长度。",
+      "visual": "flow",
+      "id": "step_sxp-math-da1d500f83a8_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把三条线段首尾相接随手画成折线，觉得长度看着差不多就行。",
+      "why": "没有用圆规固定另两边到同一顶点的距离，顶点位置会偏移，三条边难以同时准确。",
+      "fix": "先截取底边，再以底边两端为圆心用另两边作弧，取共同交点。",
+      "id": "mistake_sxp-math-da1d500f83a8_01"
+    },
+    {
+      "wrong": "只用底边一端画一条弧，就把弧上任意一点当第三顶点。",
+      "why": "这样只保证一条边相等，另一条已知边没有参与定位。",
+      "fix": "必须画两条弧，取两条弧的公共点，再连接两端。",
+      "id": "mistake_sxp-math-da1d500f83a8_02"
+    },
+    {
+      "wrong": "遇到最长边等于另两边和时，仍按同样步骤硬连成三角形。",
+      "why": "这时第三点落在底边上，三点共线，围不出三角形。",
+      "fix": "先比较长度，最长边必须短于另两边合起来的长度。",
+      "id": "mistake_sxp-math-da1d500f83a8_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把三边长度按大小排队，判断这三条线段有没有围成图形的可能。",
+    "方法：选一条作底边后，把另外两条长度变成圆规半径，用两个圆心定位顶点。",
+    "关键步：取两弧同侧的公共交点，连好后逐项核对三条边的对应关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知线段长分别为 4 cm、5 cm、6 cm。作三角形 ABC，使 AB=4 cm，AC=5 cm，BC=6 cm，并说明能否作出。",
+      "answer": "能作出；取 BC=6 cm 作底边时，两弧在底边同侧有交点，连成的三角形满足三边要求。",
+      "steps": [
+        "最长边是 6 cm，另两边合起来是 4+5=9 cm，6<9，可以进入作图。",
+        "作射线，在上面截取 BC=6 cm。",
+        "以 B 为圆心、4 cm 为半径画弧；以 C 为圆心、5 cm 为半径画弧，取底边同侧交点 A。",
+        "连接 AB、AC，得到三角形 ABC。"
+      ],
+      "check": "量纲统一为 cm；由截取得 BC=6 cm，由圆规半径得 AB=4 cm、AC=5 cm；4+5=9>6，4+6>5，5+6>4。",
+      "variants": [
+        "若三边改为 4 cm、4 cm、6 cm（能作出，取 6 cm 作底边时两弧相交）",
+        "若三边改为 2 cm、3 cm、6 cm（不能作出，2+3<6）"
+      ],
+      "id": "example_sxp-math-da1d500f83a8_01"
+    },
+    {
+      "question": "已知三段长为 3 cm、4 cm、7 cm，判断能否用它们作一个三角形，并说明理由。",
+      "answer": "不能作出三角形；按 7 cm 作底边时，另外两段对应的弧不能给出底边外的第三顶点。",
+      "steps": [
+        "三段中最长的是 7 cm。",
+        "另两段合起来是 3+4=7 cm，没有比 7 cm 更长。",
+        "若截取底边 7 cm，以 3 cm、4 cm 为半径从两端画弧，只能在底边上相接，不能形成第三顶点。",
+        "所以没有符合三边的三角形可作。"
+      ],
+      "check": "单位均为 cm；3+4=7 不是严格大于；三点共线时不能围成三角形。",
+      "variants": [
+        "改为 3 cm、4 cm、6 cm（能作出，3+4>6）",
+        "改为 2 cm、2 cm、4 cm（不能作出，2+2=4）"
+      ],
+      "id": "example_sxp-math-da1d500f83a8_02"
+    },
+    {
+      "question": "已知等腰三角形的腰长 5 cm，底边长 8 cm，作三角形 ABC，使 AB=AC=5 cm，BC=8 cm。",
+      "answer": "能作出；先作 8 cm 底边，再用同一 5 cm 半径从两端画弧定位顶点。",
+      "steps": [
+        "最长边为 8 cm；5+5=10>8，可以作图。",
+        "作线段 BC=8 cm。",
+        "分别以 B、C 为圆心，取 5 cm 为半径，在 BC 同侧画弧，交点记为 A。",
+        "连接 AB、AC，由同一半径得到 AB=AC=5 cm。"
+      ],
+      "check": "单位均为 cm；5+5=10>8、5+8=13>5；半径保证两腰相等，截取保证底边为 8 cm。",
+      "variants": [
+        "若底边改为 9 cm，腰仍为 5 cm（能作出，5+5>9）",
+        "若腰改为 4 cm、底边为 8 cm（不能作出，4+4=8）"
+      ],
+      "id": "example_sxp-math-da1d500f83a8_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据尺规作图、义务教育教科书·数学八年级上册·第十一章 三角形／第十二章 全等三角形",
+  "id": "sxp-math-da1d500f83a8",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 4.4 尺规作图",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:32:45",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十一章 三角形",
+        "section_id": "pep_math_8a:1.1",
+        "section_title": "第十一章 三角形",
+        "pages": [
+          5,
+          36
+        ],
+        "score": 2.234,
+        "quote": "犃犅＋犃犆＞犅犆． ①同理有犃犆＋犅犆＞犃犅， ②犃犅＋犅犆＞犃犆． ③一般地，我们有三角形两边的和大于第三边．由不等式②③移项可得犅犆＞犃犅－犃犆，犅犆＞犃犆－犃犅．这就是说，三角形两边的差小于第三边．例 用一条长为１８ｃｍ的细绳围成一个等腰三角形．（p.10）如果４ｃｍ长的边为底边，设腰长为狓ｃｍ，则４＋２狓＝１８．解得狓＝７．如果４ｃｍ长的边为腰，设底边长为狓ｃｍ，则２×４＋狓＝１８．解得狓＝１０．因为４＋４＜１０，不符合三角形两边的和大于第三边，所以不能围成腰长是４ｃｍ的等腰三角形．由以上讨论可知，可以围成…"
+      },
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十二章 全等三角形",
+        "section_id": "pep_math_8a:2.1",
+        "section_title": "第十二章 全等三角形",
+        "pages": [
+          37,
+          63
+        ],
+        "score": 1.775,
+        "quote": "画一个△犃′犅′犆′，使犃′犅′＝犃犅，犃′犆′＝ A AĄ犃犆，犅′犆′＝犅犆：（１）画犅′犆′＝犅犆；（２）分别以点犅′，犆′为圆心，线段犃犅，犃犆B C BĄ CĄ 长为半径画弧，两弧相交于点犃′；图１２．２２ （３）连接犃′犅′，犃′犆′．（p.43）B C M BĄ CĄ （３）以点犅′为圆心，犃犅长为半径画弧，交图１２．２１１ 射线犆′犖于点犃′；（４）连接犃′犅′．图１２．２１１给出了画Ｒｔ△犃′犅′犆′的方法．你是这样画的吗？探究５的结果反映了什么规律？由探究５可以得到判定两个直角三角形全等的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看最长边：它必须短于另外两边合起来的长度。",
+    "能在题目情境中运用：把选定的一边截取为底边，端点就是两个圆心。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知线段长分别为 4 cm、5 cm、6 cm。作三角形 ABC，使 AB=4 cm，AC=5 cm，BC=6 cm，并说明能否作出。",
+    "response_levels": {
+      "gap": "出现典型错误：把三条线段首尾相接随手画成折线，觉得长度看着差不多就行。（原因：没有用圆规固定另两边到同一顶点的距离，顶点位置会偏移，三条边难以同时准确。）",
+      "partial": "能复述部分结论（如：先看最长边：它必须短于另外两边合起来的长度。），但步骤不完整或缺少依据与检查。",
+      "full": "能作出；取 BC=6 cm 作底边时，两弧在底边同侧有交点，连成的三角形满足三边要求。；并能说明依据：最长边是 6 cm，另两边合起来是 4+5=9 cm，6<9，可以进入作图。；检查：量纲统一为 cm；由截取得 BC=6 cm，由圆规半径得 AB=4 cm、AC=5 cm；4+5=9>6，4+6>5，5+6>4。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-da1d500f83a8_01",
+        "pattern": "把三条线段首尾相接随手画成折线，觉得长度看着差不多就行。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把三条线段首尾相接随手画成折线，觉得长度看着差不多就行。",
+        "next_move": "先截取底边，再以底边两端为圆心用另两边作弧，取共同交点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-da1d500f83a8_02",
+        "pattern": "只用底边一端画一条弧，就把弧上任意一点当第三顶点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只用底边一端画一条弧，就把弧上任意一点当第三顶点。",
+        "next_move": "必须画两条弧，取两条弧的公共点，再连接两端。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-da1d500f83a8_03",
+        "pattern": "遇到最长边等于另两边和时，仍按同样步骤硬连成三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：遇到最长边等于另两边和时，仍按同样步骤硬连成三角形。",
+        "next_move": "先比较长度，最长边必须短于另两边合起来的长度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十一章 三角形",
+      "section_title": "第十一章 三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.234,
+      "review": "mapped"
+    }
+  ]
+}

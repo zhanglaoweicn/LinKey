@@ -1,0 +1,200 @@
+{
+  "title": "圆内接四边形与对角互补：抓同弧圆周角，列对角和方程",
+  "definition": "四个顶点都在同一圆上的四边形叫圆内接四边形；它的两组对角分别互补，反过来若一组对角互补，则四个顶点共圆。",
+  "key_points": [
+    "前提：四个顶点必须共圆，不能只看图形像不像。",
+    "性质：内接四边形的对角互补，A配C，B配D。",
+    "外角关系：内角的外角等于与它不相邻的内角。",
+    "判定：凸四边形一组对角互补，可判定四点共圆。",
+    "常用方法：连接对角线，借同弧圆周角替换角。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "在圆上按顺序列出A、B、C、D，连BD。让学生观察∠BAD与∠BCD的位置，明确要研究的是一组对角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f1b81d49b6fc_01"
+    },
+    {
+      "step": "2",
+      "detail": "流程：标四点共圆→连辅助线BD→找同弧圆周角→替换到三角形内角和→得到对角关系。",
+      "visual": "flow",
+      "id": "step_sxp-math-f1b81d49b6fc_02"
+    },
+    {
+      "step": "3",
+      "detail": "由同弧圆周角相等，∠ABD=∠ACD，∠ADB=∠ACB；在△ABD中，∠BAD+∠ABD+∠ADB=180°。",
+      "visual": "formula",
+      "id": "step_sxp-math-f1b81d49b6fc_03"
+    },
+    {
+      "step": "4",
+      "detail": "把后两项替换为∠ACD、∠ACB，得∠BAD+∠BCD=180°；同法可得∠ABC+∠CDA=180°。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f1b81d49b6fc_04"
+    },
+    {
+      "step": "5",
+      "detail": "判定思路：凸四边形中先算一组对角和；若和为180°，则由判定可知四个顶点共圆。",
+      "visual": "flow",
+      "id": "step_sxp-math-f1b81d49b6fc_05"
+    },
+    {
+      "step": "6",
+      "detail": "解题模板：已知一角求对角，用所求角=180°-已知角；设未知数时先按对角互补列方程，再移项、合并、化系数。",
+      "visual": "formula",
+      "id": "step_sxp-math-f1b81d49b6fc_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到四边形就写∠A+∠C=180°。",
+      "why": "只有四点共圆或已能判定共圆时，才能使用内接四边形对角互补。",
+      "fix": "先圈出“四点在同圆上”的条件，再下结论。",
+      "id": "mistake_sxp-math-f1b81d49b6fc_01"
+    },
+    {
+      "wrong": "把相邻两个角相加后写成180°。",
+      "why": "性质针对相对角，邻角不一定互补。",
+      "fix": "先标号配对：A配C，B配D，再列式。",
+      "id": "mistake_sxp-math-f1b81d49b6fc_02"
+    },
+    {
+      "wrong": "求∠C时错用∠C=180°-∠B。",
+      "why": "∠B与∠C是邻角，不是圆内接四边形的一组对角。",
+      "fix": "画对角连线，确认所求角与哪个已知角相对。",
+      "id": "mistake_sxp-math-f1b81d49b6fc_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看四个顶点是否在同一圆上，并标出四边形的一组对角。",
+    "方法：用圆内接四边形对角互补，把角关系转成可计算的等式。",
+    "关键步：确认所求角与哪个已知角相对，再按关系列式，移项、合并、化系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "四边形ABCD内接于圆，∠A=72°，求∠C的度数。",
+      "answer": "108°",
+      "steps": [
+        "ABCD内接于圆，∠A与∠C是一组对角。",
+        "由圆内接四边形对角互补，得∠A+∠C=180°。",
+        "代入∠A=72°，得72°+∠C=180°。",
+        "移项，得∠C=180°-72°=108°。"
+      ],
+      "check": "72°+108°=180°，与对角互补一致。",
+      "variants": [
+        "若∠C=113°，求∠A的度数（67°）"
+      ],
+      "id": "example_sxp-math-f1b81d49b6fc_01"
+    },
+    {
+      "question": "四边形ABCD内接于圆，∠A=(3x+10)°，∠C=(2x+20)°，求x、∠A、∠C。",
+      "answer": "x=30，∠A=100°，∠C=80°",
+      "steps": [
+        "∠A与∠C是一组对角，由内接四边形性质得(3x+10)+(2x+20)=180。",
+        "去括号并合并同类项，得5x+30=180。",
+        "移项，得5x=180-30，即5x=150。",
+        "化系数为1，得x=30。",
+        "代入：∠A=3×30+10=100°，∠C=2×30+20=80°。"
+      ],
+      "check": "3×30+10=100，2×30+20=80，且100+80=180，数值吻合。",
+      "variants": [
+        "若∠A=(4x-15)°，∠C=(2x+45)°，求x及两角（x=25，∠A=85°，∠C=95°）"
+      ],
+      "id": "example_sxp-math-f1b81d49b6fc_02"
+    },
+    {
+      "question": "凸四边形EFGH中，∠F=65°，∠H=115°，判断E、F、G、H是否共圆，并说明理由。",
+      "answer": "共圆。",
+      "steps": [
+        "∠F与∠H是四边形EFGH的一组对角。",
+        "计算：65°+115°=180°，这组对角互补。",
+        "根据判定：凸四边形一组对角互补，则四个顶点共圆。"
+      ],
+      "check": "对角和确为180°；使用的是对角而非邻角，判定条件正确。",
+      "variants": [
+        "凸四边形EFGH中，若∠F=68°、∠H=111°，能否据此判定共圆（不能，对角和为179°）"
+      ],
+      "id": "example_sxp-math-f1b81d49b6fc_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据图形与几何中圆的相关条目、九年级上册第3章 圆目录",
+  "id": "sxp-math-f1b81d49b6fc",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第3章 圆 · 3.4 圆周角",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:48:19",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：前提：四个顶点必须共圆，不能只看图形像不像。",
+    "能在题目情境中运用：性质：内接四边形的对角互补，A配C，B配D。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "四边形ABCD内接于圆，∠A=72°，求∠C的度数。",
+    "response_levels": {
+      "gap": "出现典型错误：看到四边形就写∠A+∠C=180°。（原因：只有四点共圆或已能判定共圆时，才能使用内接四边形对角互补。）",
+      "partial": "能复述部分结论（如：前提：四个顶点必须共圆，不能只看图形像不像。），但步骤不完整或缺少依据与检查。",
+      "full": "108°；并能说明依据：ABCD内接于圆，∠A与∠C是一组对角。；检查：72°+108°=180°，与对角互补一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f1b81d49b6fc_01",
+        "pattern": "看到四边形就写∠A+∠C=180°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到四边形就写∠A+∠C=180°。",
+        "next_move": "先圈出“四点在同圆上”的条件，再下结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f1b81d49b6fc_02",
+        "pattern": "把相邻两个角相加后写成180°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把相邻两个角相加后写成180°。",
+        "next_move": "先标号配对：A配C，B配D，再列式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f1b81d49b6fc_03",
+        "pattern": "求∠C时错用∠C=180°-∠B。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求∠C时错用∠C=180°-∠B。",
+        "next_move": "画对角连线，确认所求角与哪个已知角相对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-zh="二次函数图像与参数">二次函数 y = ax² + bx + c：参数怎样改变图像？</title>
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#fff;--stage:#eeece6;--ink:#141618;--text:#2a2e31;--muted:#61676c;--faint:#8b9196;
+  --line:#e4e1d9;--line-strong:#cbc7bd;--accent:#d9480f;--accent-soft:#fcebe2;--blue:#1f4fd8;--teal:#1b8a4a;--amber:#b87f1c;
+  --sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",ui-sans-serif,system-ui,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#111315;--surface:#181b1e;--stage:#0b0d0f;--ink:#f3f4f2;--text:#dadedc;--muted:#a1a7ab;--faint:#7a8085;--line:#272b2f;--line-strong:#3b4045;--accent:#ff7a45;--accent-soft:#2b1a11;--blue:#7aa5ff;--teal:#4cc38a;--amber:#e0aa4d}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+button{font:600 13px/1.2 var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;min-height:34px;padding:0 14px;cursor:pointer;transition:border-color .15s,background .15s}
+button:hover{border-color:var(--ink)}
+button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 46px}
+.eyebrow{margin:0;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.14em}
+h1{margin:6px 0 8px;font-size:clamp(24px,2.4vw,32px);line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+.lead{margin:0;max-width:78ch;color:var(--muted);font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:16px;align-items:start;margin-top:18px}
+.stage-card,.panel section{border:1px solid var(--line);background:var(--surface);border-radius:18px;box-shadow:0 14px 34px -30px rgba(40,26,14,.42)}
+.stage-card{padding:16px;min-width:0}
+.stage-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.stage-title{font-size:13px;font-weight:700;color:var(--ink)}
+#graph{display:block;width:100%;height:auto;border-radius:14px;background:var(--stage);border:1px solid var(--line)}
+.readout-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(116px,1fr));gap:1px;margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--line)}
+.readout{background:var(--surface);padding:9px 11px;min-width:0}
+.readout .k{display:block;font-size:11px;color:var(--muted)}
+.readout strong{display:block;margin-top:1px;font:700 18px/1.25 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);overflow-wrap:anywhere}
+.readout.nature strong{font-size:14px;line-height:1.35}
+.readout .u{display:block;font-size:11px;color:var(--faint)}
+.panel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.panel section{padding:14px 15px}
+.panel h2{margin:0 0 8px;font-size:13px;font-weight:700;color:var(--ink)}
+.panel p{margin:0 0 8px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:0;padding-left:18px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.control{display:block;margin-bottom:11px}
+.control:last-of-type{margin-bottom:6px}
+.control span.label{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.control output{font:600 12px/1 var(--mono);color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 8px}
+.preset-row button{min-height:30px;padding:0 10px;font-size:11.5px;background:var(--bg)}
+.btn-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.btn-row button{min-height:30px;padding:0 12px;font-size:12px;background:var(--bg)}
+.btn-row button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.formula{padding:9px 11px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font:500 12.5px/1.65 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.warn{padding:9px 11px;border-radius:10px;background:var(--accent-soft);color:var(--ink)}
+.hint{font-size:11.5px;color:var(--muted)}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.wrap{padding:18px 14px 40px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow" data-zh="数学 · 初中-高中">数学 · 初中-高中</p>
+    <h1 data-zh="二次函数 y = ax² + bx + c：参数怎样改变图像？">二次函数 y = ax² + bx + c：参数怎样改变图像？</h1>
+    <p class="lead">拖动 a、b、c，看抛物线开口、对称轴、顶点和与坐标轴的交点怎样变化；还可以把当前图像记为对比曲线，直观比较参数的影响。</p>
+  </header>
+
+  <div class="layout">
+    <section class="stage-card" aria-label="二次函数图像">
+      <div class="stage-head">
+        <span class="stage-title" id="stage-title">函数图像</span>
+        <span class="hint" id="equation"></span>
+      </div>
+      <svg id="graph" data-part="graph" viewBox="0 0 760 430" role="img" aria-label="二次函数图像"></svg>
+      <div class="readout-row" id="readouts" aria-live="polite"></div>
+    </section>
+
+    <aside class="panel">
+      <section>
+        <h2>这个实验看什么</h2>
+        <ul>
+          <li><b>a</b> 决定开口方向与宽窄：a &gt; 0 向上，a &lt; 0 向下；|a| 越大开口越窄</li>
+          <li><b>a、b</b> 共同决定对称轴：x = −b / (2a)</li>
+          <li><b>c</b> 决定抛物线与 y 轴的交点 (0, c)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>调一调</h2>
+        <label class="control">
+          <span class="label"><span>二次项系数 a</span><output id="a-out">1.00</output></span>
+          <input id="a" type="range" min="-3" max="3" step="0.25" value="1" aria-label="二次项系数 a">
+        </label>
+        <label class="control">
+          <span class="label"><span>一次项系数 b</span><output id="b-out">−2.00</output></span>
+          <input id="b" type="range" min="-6" max="6" step="0.5" value="-2" aria-label="一次项系数 b">
+        </label>
+        <label class="control">
+          <span class="label"><span>常数项 c</span><output id="c-out">−3.00</output></span>
+          <input id="c" type="range" min="-8" max="8" step="0.5" value="-3" aria-label="常数项 c">
+        </label>
+        <div class="preset-row" role="group" aria-label="参数预设">
+          <button type="button" data-preset="up">开口向上</button>
+          <button type="button" data-preset="down">开口向下</button>
+          <button type="button" data-preset="zero">a = 0（直线）</button>
+          <button type="button" data-preset="noroot">无实数根</button>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="compare-btn" aria-pressed="false">记录当前曲线作对比</button>
+          <button type="button" id="reset">重置</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>为什么</h2>
+        <p id="explain"></p>
+        <p class="formula" id="formula"></p>
+      </section>
+
+      <section>
+        <h2>别想错</h2>
+        <p class="warn" id="warn">b 单独不能决定对称轴的位置：对称轴是 x = −b/(2a)，要同时看 a 和 b。c 只决定与 y 轴的交点，不改变对称轴。a = 0 时二次项消失，就不再是二次函数了。</p>
+      </section>
+
+      <section>
+        <h2>对应课本</h2>
+        <p class="hint">初中数学 · 二次函数 · 二次函数图像与性质；高中数学 · 一元二次函数</p>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  var state = { a: 1, b: -2, c: -3 };
+  var compare = null;
+  var $ = function(id){ return document.getElementById(id); };
+  var svg = $("graph");
+  var W = 760, H = 430;
+  var XMIN = -8, XMAX = 8, YMIN = -10, YMAX = 10;
+  var PAD_L = 58, PAD_R = 58, PAD_T = 26, PAD_B = 38;
+  var PLOT_W = W - PAD_L - PAD_R;
+  var PLOT_H = H - PAD_T - PAD_B;
+
+  function px(x){ return PAD_L + (x - XMIN) / (XMAX - XMIN) * PLOT_W; }
+  function py(y){ return PAD_T + (YMAX - y) / (YMAX - YMIN) * PLOT_H; }
+  function fmt(x, digits){
+    if (!isFinite(x)) return "—";
+    var d = digits === undefined ? 2 : digits;
+    return Number(x).toFixed(d);
+  }
+  function trim(x, digits){
+    if (!isFinite(x)) return "—";
+    var d = digits === undefined ? 2 : digits;
+    var s = Number(x).toFixed(d);
+    return s.replace(/\.?0+$/, "").replace("-", "−");
+  }
+  function el(tag, attrs, text){
+    var node = document.createElementNS(NS, tag);
+    if (attrs) Object.keys(attrs).forEach(function(k){ node.setAttribute(k, attrs[k]); });
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+  function text(x, y, content, opts){
+    var o = opts || {};
+    return el("text", { x: x, y: y, "text-anchor": o.anchor || "middle", fill: o.fill || "var(--ink)", "font-size": o.size || 12, "font-weight": o.weight || 600, "font-family": "var(--sans)" }, content);
+  }
+  function polyY(a, b, c, x){ return a * x * x + b * x + c; }
+  function polyText(a, b, c){
+    var parts = [];
+    function coef(v, first, varPart){
+      if (v === 0) return "";
+      var sign = v > 0 ? (first ? "" : " + ") : (first ? "−" : " − ");
+      var abs = Math.abs(v);
+      var num = Math.abs(abs - 1) < 1e-9 && varPart ? "" : trim(abs, 2);
+      return sign + num + varPart;
+    }
+    var s = coef(a, true, "x²") + coef(b, !a, "x") + coef(c, !a && !b, "");
+    if (!s) s = "0";
+    return "y = " + s;
+  }
+
+  function compute(){
+    var a = state.a, b = state.b, c = state.c;
+    var quadratic = Math.abs(a) > 1e-9;
+    var out = { a: a, b: b, c: c, quadratic: quadratic };
+    if (quadratic) {
+      out.h = -b / (2 * a);
+      out.k = (4 * a * c - b * b) / (4 * a);
+      out.delta = b * b - 4 * a * c;
+      out.direction = a > 0 ? "向上" : "向下";
+      if (out.delta > 1e-9) {
+        out.roots = [(-b - Math.sqrt(out.delta)) / (2 * a), (-b + Math.sqrt(out.delta)) / (2 * a)].sort(function(x, y){ return x - y; });
+        out.rootCount = 2;
+      } else if (Math.abs(out.delta) <= 1e-9) {
+        out.roots = [out.h];
+        out.rootCount = 1;
+      } else {
+        out.roots = [];
+        out.rootCount = 0;
+      }
+      out.nature = "抛物线 · 开口" + out.direction;
+    } else {
+      out.h = NaN; out.k = NaN; out.delta = NaN;
+      out.direction = "";
+      out.rootCount = Math.abs(b) > 1e-9 ? 1 : 0;
+      out.roots = Math.abs(b) > 1e-9 ? [-c / b] : [];
+      out.nature = "不是二次函数（直线）";
+    }
+    return out;
+  }
+
+  function pathFor(a, b, c){
+    var d = "";
+    var started = false;
+    for (var i = 0; i <= 240; i++) {
+      var x = XMIN + (XMAX - XMIN) * i / 240;
+      var y = polyY(a, b, c, x);
+      if (y < YMIN - 2 || y > YMAX + 2) { started = false; continue; }
+      var sx = px(x), sy = py(y);
+      d += (started ? " L " : "M ") + sx.toFixed(2) + " " + sy.toFixed(2);
+      started = true;
+    }
+    return d;
+  }
+
+  function drawAxes(){
+    var g = el("g", { "data-part": "axes" });
+    // 网格
+    for (var gx = XMIN; gx <= XMAX; gx += 1) {
+      var isAxis = gx === 0;
+      g.appendChild(el("line", { x1: px(gx), y1: py(YMIN), x2: px(gx), y2: py(YMAX), stroke: "var(--line)", "stroke-width": isAxis ? 1.6 : 0.7, opacity: isAxis ? 0.9 : 0.65 }));
+    }
+    for (var gy = YMIN; gy <= YMAX; gy += 1) {
+      var isX = gy === 0;
+      g.appendChild(el("line", { x1: px(XMIN), y1: py(gy), x2: px(XMAX), y2: py(gy), stroke: "var(--line)", "stroke-width": isX ? 1.6 : 0.7, opacity: isX ? 0.9 : 0.65 }));
+    }
+    // 坐标轴
+    g.appendChild(el("line", { x1: px(XMIN), y1: py(0), x2: px(XMAX), y2: py(0), stroke: "var(--line-strong)", "stroke-width": 1.8 }));
+    g.appendChild(el("line", { x1: px(0), y1: py(YMIN), x2: px(0), y2: py(YMAX), stroke: "var(--line-strong)", "stroke-width": 1.8 }));
+    // 刻度数字
+    for (var tx = -6; tx <= 6; tx += 2) {
+      if (tx === 0) continue;
+      g.appendChild(text(px(tx), py(0) + 16, String(tx), { size: 10, fill: "var(--muted)", weight: 500 }));
+    }
+    for (var ty = -8; ty <= 8; ty += 2) {
+      if (ty === 0) continue;
+      g.appendChild(text(px(0) - 9, py(ty) + 4, String(ty), { anchor: "end", size: 10, fill: "var(--muted)", weight: 500 }));
+    }
+    g.appendChild(text(px(XMAX) - 8, py(0) - 8, "x", { anchor: "end", size: 12, fill: "var(--muted)" }));
+    g.appendChild(text(px(0) + 10, py(YMAX) + 14, "y", { anchor: "start", size: 12, fill: "var(--muted)" }));
+    g.appendChild(text(px(0) - 10, py(0) + 16, "O", { anchor: "end", size: 11, fill: "var(--muted)" }));
+    return g;
+  }
+
+  function renderSVG(res){
+    svg.textContent = "";
+    svg.appendChild(drawAxes());
+    var plot = el("g", { "data-part": "curve" });
+
+    // 对比曲线（虚线）
+    if (compare && !(compare.a === res.a && compare.b === res.b && compare.c === res.c)) {
+      var d0 = pathFor(compare.a, compare.b, compare.c);
+      if (d0) plot.appendChild(el("path", { d: d0, fill: "none", stroke: "var(--muted)", "stroke-width": 2, "stroke-dasharray": "7 6", opacity: 0.6 }));
+    }
+
+    // 当前曲线
+    var d = pathFor(res.a, res.b, res.c);
+    if (d) {
+      plot.appendChild(el("path", { d: d, fill: "none", stroke: "var(--accent)", "stroke-width": 3.2, "stroke-linecap": "round", "stroke-linejoin": "round" }));
+    }
+
+    // 对称轴
+    if (res.quadratic && res.h >= XMIN && res.h <= XMAX) {
+      plot.appendChild(el("line", { x1: px(res.h), y1: py(YMIN), x2: px(res.h), y2: py(YMAX), stroke: "var(--blue)", "stroke-width": 1.4, "stroke-dasharray": "5 5", opacity: 0.75 }));
+      plot.appendChild(text(px(res.h) + 6, py(YMAX) + 16, "x = " + trim(res.h, 2), { anchor: "start", fill: "var(--blue)", size: 11, weight: 500 }));
+    }
+
+    // 与 x 轴交点
+    for (var i = 0; i < res.roots.length; i++) {
+      var rx = res.roots[i];
+      if (rx < XMIN || rx > XMAX) continue;
+      plot.appendChild(el("circle", { cx: px(rx), cy: py(0), r: 4.5, fill: "var(--surface)", stroke: "var(--teal)", "stroke-width": 2.2 }));
+      plot.appendChild(text(px(rx), py(0) - 10, trim(rx, 2), { size: 10.5, fill: "var(--teal)", weight: 600 }));
+    }
+
+    // 与 y 轴交点
+    if (res.c >= YMIN && res.c <= YMAX) {
+      plot.appendChild(el("circle", { cx: px(0), cy: py(res.c), r: 4, fill: "var(--amber)" }));
+    }
+
+    // 顶点
+    if (res.quadratic && res.h >= XMIN && res.h <= XMAX && res.k >= YMIN && res.k <= YMAX) {
+      plot.appendChild(el("circle", { cx: px(res.h), cy: py(res.k), r: 5, fill: "var(--accent)", stroke: "var(--surface)", "stroke-width": 1.5 }));
+      var labelY = res.k >= 0 ? py(res.k) - 11 : py(res.k) + 18;
+      plot.appendChild(text(px(res.h), labelY, "顶点 (" + trim(res.h, 2) + ", " + trim(res.k, 2) + ")", { fill: "var(--accent)", size: 11 }));
+    }
+
+    svg.appendChild(plot);
+  }
+
+  function renderReadouts(res){
+    var items = [
+      { k: "开口方向", v: res.quadratic ? res.direction : "—", u: res.quadratic ? "|a| = " + trim(Math.abs(res.a), 2) : "a = 0", cls: "nature" },
+      { k: "对称轴", v: res.quadratic ? "x = " + trim(res.h, 2) : "—", u: "x = −b/(2a)" },
+      { k: "顶点", v: res.quadratic ? "(" + trim(res.h, 2) + ", " + trim(res.k, 2) + ")" : "—", u: "最值点" },
+      { k: "与 y 轴交点", v: "(0, " + trim(res.c, 2) + ")", u: "c = " + trim(res.c, 2) },
+      { k: "判别式 Δ", v: res.quadratic ? trim(res.delta, 2) : "—", u: "b² − 4ac" },
+      { k: "与 x 轴交点", v: res.rootCount === 0 ? "0 个" : (res.rootCount === 1 ? "1 个" : "2 个"), u: res.rootCount > 0 ? res.roots.map(function(r){ return "x=" + trim(r, 2); }).join("，") : "Δ < 0" }
+    ];
+    var row = $("readouts");
+    row.textContent = "";
+    items.forEach(function(item){
+      var box = document.createElement("div");
+      box.className = "readout" + (item.cls ? " " + item.cls : "");
+      var k = document.createElement("span"); k.className = "k"; k.textContent = item.k;
+      var v = document.createElement("strong"); v.textContent = item.v;
+      var u = document.createElement("span"); u.className = "u"; u.textContent = item.u;
+      box.appendChild(k); box.appendChild(v); box.appendChild(u);
+      row.appendChild(box);
+    });
+  }
+
+  function renderText(res){
+    var explain = $("explain");
+    var formula = $("formula");
+    if (!res.quadratic) {
+      explain.textContent = "a = 0：二次项 ax² 消失，函数变成 y = " + trim(res.b, 2) + "x + " + trim(res.c, 2) + "，图像是一条直线，不再有抛物线的对称轴和顶点。";
+    } else {
+      var rootText;
+      if (res.rootCount === 2) rootText = "Δ = " + trim(res.delta, 2) + " > 0，与 x 轴有两个交点：x = " + trim(res.roots[0], 2) + " 和 x = " + trim(res.roots[1], 2);
+      else if (res.rootCount === 1) rootText = "Δ = 0，与 x 轴只有一个交点（顶点在 x 轴上）：x = " + trim(res.roots[0], 2);
+      else rootText = "Δ = " + trim(res.delta, 2) + " < 0，与 x 轴没有交点";
+      explain.textContent = "a = " + trim(res.a, 2) + (res.a > 0 ? " > 0，开口向上" : " < 0，开口向下") + "；对称轴 x = −b/(2a) = " + trim(res.h, 2) + "；顶点 (" + trim(res.h, 2) + ", " + trim(res.k, 2) + ")。" + rootText + "。c = " + trim(res.c, 2) + " 是与 y 轴交点 (0, " + trim(res.c, 2) + ")。";
+    }
+    formula.textContent = "y = ax² + bx + c；对称轴 x = −b/(2a)；顶点 (−b/(2a), (4ac − b²)/(4a))；Δ = b² − 4ac";
+  }
+
+  function render(){
+    var res = compute();
+    $("a-out").textContent = trim(state.a, 2);
+    $("b-out").textContent = trim(state.b, 2);
+    $("c-out").textContent = trim(state.c, 2);
+    $("equation").textContent = polyText(state.a, state.b, state.c);
+    $("compare-btn").setAttribute("aria-pressed", String(Boolean(compare)));
+    $("compare-btn").textContent = compare ? "清除对比曲线" : "记录当前曲线作对比";
+    renderSVG(res);
+    renderReadouts(res);
+    renderText(res);
+  }
+
+  $("a").addEventListener("input", function(e){ state.a = Number(e.target.value); render(); });
+  $("b").addEventListener("input", function(e){ state.b = Number(e.target.value); render(); });
+  $("c").addEventListener("input", function(e){ state.c = Number(e.target.value); render(); });
+  $("reset").addEventListener("click", function(){
+    state = { a: 1, b: -2, c: -3 };
+    compare = null;
+    $("a").value = 1; $("b").value = -2; $("c").value = -3;
+    render();
+  });
+  $("compare-btn").addEventListener("click", function(){
+    if (compare) compare = null;
+    else compare = { a: state.a, b: state.b, c: state.c };
+    render();
+  });
+  var presetBtns = document.querySelectorAll("[data-preset]");
+  for (var i = 0; i < presetBtns.length; i++) {
+    presetBtns[i].addEventListener("click", function(e){
+      var key = e.currentTarget.dataset.preset;
+      if (key === "up") state = { a: 1, b: 0, c: 0 };
+      else if (key === "down") state = { a: -1, b: 0, c: 0 };
+      else if (key === "zero") state = { a: 0, b: 2, c: 1 };
+      else if (key === "noroot") state = { a: 1, b: 0, c: 2 };
+      $("a").value = state.a; $("b").value = state.b; $("c").value = state.c;
+      render();
+    });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

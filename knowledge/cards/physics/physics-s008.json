@@ -1,0 +1,210 @@
+{
+  "title": "自由落体运动：用匀变速规律与v-t图像建模",
+  "definition": "自由落体运动是物体只在重力作用下从静止开始竖直下落的运动；忽略空气阻力时，其加速度恒为g、方向竖直向下，属于初速度为零的匀变速直线运动。",
+  "key_points": [
+    "产生条件：初速度为零，只受重力作用，或空气阻力可忽略。",
+    "运动性质：加速度恒为g、方向竖直向下的匀加速直线运动。",
+    "基本规律：取竖直向下为正，v=gt，h=½gt²，v²=2gh。",
+    "同一地点不同物体自由下落的加速度相同，与物体质量无关。",
+    "v-t图像是过原点的直线，斜率等于g；h-t图像是抛物线。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "创设情境，提出模型",
+      "detail": "让学生观察从静止释放的物体，讨论空气阻力影响；明确当阻力可忽略时，物体只受重力且初速度为零，可抽象为自由落体运动。",
+      "visual": "illustration",
+      "id": "step_physics-s008_01"
+    },
+    {
+      "step": "明确条件与正方向",
+      "detail": "板演受力示意：只画竖直向下的重力；规定竖直向下为正方向，写清初速度v0=0、加速度a=g，为列匀变速公式做准备。",
+      "visual": "forces",
+      "id": "step_physics-s008_02"
+    },
+    {
+      "step": "由匀变速规律推导公式",
+      "detail": "由v=v0+at、x=v0t+½at²，代入v0=0、a=g，得到v=gt、h=½gt²；再由v²-v0²=2ax得到v²=2gh。",
+      "visual": "formula",
+      "id": "step_physics-s008_03"
+    },
+    {
+      "step": "用v-t图像理解运动",
+      "detail": "画v-t图像：横轴时间、纵轴速度，图线过原点且为直线，斜率表示加速度g；图线与时间轴围成的面积表示下落高度。",
+      "visual": "motion-graph",
+      "id": "step_physics-s008_04"
+    },
+    {
+      "step": "实验测g与图像求斜率",
+      "detail": "用频闪照片或打点计时器记录下落位置与时间，算出各时刻速度，作v-t图像，用斜率求重力加速度；注意先统一国际单位再计算。",
+      "visual": "plot",
+      "id": "step_physics-s008_05"
+    },
+    {
+      "step": "分层例题，规范求解",
+      "detail": "先练“已知高度求时间与速度”，再练“第n秒内位移”；统一按“选正方向—列公式—代数据—写单位—验算”的流程板书。",
+      "visual": "motion-graph",
+      "id": "step_physics-s008_06"
+    },
+    {
+      "step": "小结与易错对照",
+      "detail": "用表格对比“前n秒位移”与“第n秒内位移”，强调自由落体不是匀速运动，落地速度与质量无关。",
+      "visual": "table",
+      "id": "step_physics-s008_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为越重的物体下落得越快，同一高度落地时间更短。",
+      "why": "把重力大小与加速度大小混为一谈，忽略自由落体加速度g与质量无关。",
+      "fix": "用h=½gt²说明同一地点同高度静止释放，落地时间只由g和h决定，与质量无关。",
+      "visual": "illustration",
+      "id": "mistake_physics-s008_01"
+    },
+    {
+      "wrong": "把自由落体当成匀速直线运动，认为下落速度保持不变。",
+      "why": "只看到物体在下降，忽略重力持续作用使速度均匀增大。",
+      "fix": "强调v=gt，取g=10 m/s²时每秒速度增加10 m/s，并对照v-t图像直线。",
+      "visual": "motion-graph",
+      "id": "mistake_physics-s008_02"
+    },
+    {
+      "wrong": "求第2秒内位移时，直接代入h=½g×2²计算。",
+      "why": "混淆“前2秒内位移”与“第2秒内位移”，把时间段起点当成0时刻。",
+      "fix": "第n秒内位移=前n秒位移-前n-1秒位移，先分别求两段位移再作差。",
+      "visual": "number-line",
+      "id": "mistake_physics-s008_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断研究对象是否满足初速度为零、只受重力或阻力可忽略，再确定竖直向下为正方向。",
+    "把自由落体看成v0=0、a=g的匀变速直线运动，按已知量和待求量选择速度公式或位移公式。",
+    "遇到“第几秒内”时，先算前n秒位移和前n-1秒位移，再作差；代入数据前统一单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "某同学让一小球从离地20 m处由静止自由下落，忽略空气阻力，取g=10 m/s²（即10 N/kg）。求小球落地所用时间和落地速度。",
+      "answer": "落地时间2 s，落地速度20 m/s。",
+      "steps": [
+        "取竖直向下为正方向，初速度v0=0，加速度a=g=10 m/s²。",
+        "由h=½gt²得t=√(2h/g)=√(2×20/10)=2 s。",
+        "由v=gt得v=10×2=20 m/s。"
+      ],
+      "check": "量纲核对：√(m/(m·s⁻²))=s；代回h=½×10×2²=20 m，与题设高度一致。",
+      "variants": "若小球从45 m高处由静止自由下落，取g=10 m/s²，落地时间为______s，落地速度为______m/s。（3 s；30 m/s）",
+      "id": "example_physics-s008_01"
+    },
+    {
+      "question": "一物体从静止开始自由下落，取g=10 m/s²（即10 N/kg），求物体第2 s内的位移和第2 s内的平均速度。",
+      "answer": "第2 s内位移为15 m，第2 s内平均速度为15 m/s。",
+      "steps": [
+        "前2 s位移h2=½g×2²=½×10×4=20 m。",
+        "前1 s位移h1=½g×1²=½×10×1=5 m。",
+        "第2 s内位移Δh=h2-h1=20-5=15 m。",
+        "第2 s内时间Δt=1 s，平均速度v=Δh/Δt=15/1=15 m/s。"
+      ],
+      "check": "用速度验证：第1 s末速度10 m/s，第2 s末速度20 m/s，第2 s内平均速度为(10+20)/2=15 m/s，与位移结果一致。",
+      "variants": "同一物体第3 s内的位移为______m，第3 s内平均速度为______m/s。（25 m；25 m/s）",
+      "id": "example_physics-s008_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "formula",
+    "forces",
+    "table"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“机械运动与物理模型”条目、人教版高中物理必修第一册第二章“匀变速直线运动的研究”目录",
+  "id": "physics-s008",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "匀变速直线运动的研究",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：产生条件：初速度为零，只受重力作用，或空气阻力可忽略。",
+    "能在题目情境中运用：运动性质：加速度恒为g、方向竖直向下的匀加速直线运动。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某同学让一小球从离地20 m处由静止自由下落，忽略空气阻力，取g=10 m/s²（即10 N/kg）。求小球落地所用时间和落地速度。",
+    "response_levels": {
+      "gap": "出现典型错误：认为越重的物体下落得越快，同一高度落地时间更短。（原因：把重力大小与加速度大小混为一谈，忽略自由落体加速度g与质量无关。）",
+      "partial": "能复述部分结论（如：产生条件：初速度为零，只受重力作用，或空气阻力可忽略。），但步骤不完整或缺少依据与检查。",
+      "full": "落地时间2 s，落地速度20 m/s。；并能说明依据：取竖直向下为正方向，初速度v0=0，加速度a=g=10 m/s²。；检查：量纲核对：√(m/(m·s⁻²))=s；代回h=½×10×2²=20 m，与题设高度一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s008_01",
+        "pattern": "认为越重的物体下落得越快，同一高度落地时间更短。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为越重的物体下落得越快，同一高度落地时间更短。",
+        "next_move": "用h=½gt²说明同一地点同高度静止释放，落地时间只由g和h决定，与质量无关。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s008_02",
+        "pattern": "把自由落体当成匀速直线运动，认为下落速度保持不变。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把自由落体当成匀速直线运动，认为下落速度保持不变。",
+        "next_move": "强调v=gt，取g=10 m/s²时每秒速度增加10 m/s，并对照v-t图像直线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s008_03",
+        "pattern": "求第2秒内位移时，直接代入h=½g×2²计算。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：求第2秒内位移时，直接代入h=½g×2²计算。",
+        "next_move": "第n秒内位移=前n秒位移-前n-1秒位移，先分别求两段位移再作差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:2.1",
+      "page": 40,
+      "quote": "物体只在重力作用下从静止开始下落的运动，叫作自由落体运动（free-fall motion）。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.433
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:2.1",
+      "page": 40,
+      "quote": "如的匀加速直线运动。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.483
+    }
+  ]
+}

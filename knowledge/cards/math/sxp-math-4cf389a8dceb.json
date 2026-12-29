@@ -1,0 +1,172 @@
+{
+  "title": "平移河宽确定造桥位置：把折线拉直找最短桥址",
+  "definition": "把桥长对应的河宽看作固定平移，将对岸终点沿桥的反方向平移一个河宽，使过桥路线化为两点间折线，再用直线路径最短确定桥址。",
+  "key_points": [
+    "桥长固定：河宽不变，先把它从变量中剥离。",
+    "平移等价：把终点按桥的反方向移动河宽，桥后路段可移到同岸。",
+    "拉直原则：同起终点的折线，取直线路径时长度最小。",
+    "作图顺序：先平移终点，再连线交河岸，最后作垂线还原桥位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读图建模",
+      "detail": "把两条河岸画成平行线l₁、l₂，间距为d；A、B在两岸陆地，桥PQ垂直河岸，P在下岸、Q在上岸。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4cf389a8dceb_01"
+    },
+    {
+      "step": "拆分路线",
+      "detail": "路线长为AP＋PQ＋QB。桥必须跨过同一条河，所以PQ=d不变，只需让AP＋QB最小。",
+      "visual": "formula",
+      "id": "step_sxp-math-4cf389a8dceb_02"
+    },
+    {
+      "step": "平移终点",
+      "detail": "把B按桥的反方向平移d到B′，则任意候选桥位下，QB都与PB′等长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4cf389a8dceb_03"
+    },
+    {
+      "step": "转化比较",
+      "detail": "于是AP＋QB=AP＋PB′。A、B′固定，经过同一个下岸点P的折线，拉成直的那条最短。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4cf389a8dceb_04"
+    },
+    {
+      "step": "作出桥位",
+      "detail": "连接AB′交下岸于P；过P作河岸垂线交上岸于Q。这时A、P、B′在一条直线上，路线达到最短。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4cf389a8dceb_05"
+    },
+    {
+      "step": "流程复盘",
+      "detail": "流程记为：固定河宽→平移终点→同岸比较→连线定位→作垂线还原→验算长度。",
+      "visual": "flow",
+      "id": "step_sxp-math-4cf389a8dceb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "直接连接A、B，把AB与河岸的交点当成桥头。",
+      "why": "AB跨河那段不一定等于固定河宽，也忽略了桥必须垂直河岸。",
+      "fix": "先把B沿桥的反方向平移河宽，再连接平移后的点与A。",
+      "id": "mistake_sxp-math-4cf389a8dceb_01"
+    },
+    {
+      "wrong": "把B沿河岸方向平移一段，认为平移后长度相等。",
+      "why": "桥长对应的是垂直河岸的固定宽度，沿河岸平移不能代替桥后路段。",
+      "fix": "平移方向要与桥方向一致，平移距离等于河宽。",
+      "id": "mistake_sxp-math-4cf389a8dceb_02"
+    },
+    {
+      "wrong": "连好线后随便取一点作桥，不检查桥是否垂直河岸。",
+      "why": "桥的上下端必须相差一个河宽，随意取点会破坏固定桥长。",
+      "fix": "确定下岸点P后，过P作河岸垂线，再取上岸点Q。",
+      "id": "mistake_sxp-math-4cf389a8dceb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找路线中哪一段长度不随桥址改变。",
+    "方法：把桥后那段按桥的方向反向平移到桥起点这一侧。",
+    "关键步：比较同岸两点之间的折线与直接连线，想想怎样取点才会更短。"
+  ],
+  "example_problems": [
+    {
+      "question": "河岸为平行直线y=0与y=6，A(0,-3)、B(12,9)在两岸陆地上。桥PQ垂直河岸，P在y=0，Q在y=6。求总路程最短时的桥位和最短总路程。",
+      "answer": "P(6,0)，Q(6,6)，最短总路程为6＋6√5。",
+      "steps": [
+        "设P=(x,0)，则Q=(x,6)，桥长PQ=6固定；总长=AP＋6＋QB。",
+        "把B(12,9)向下平移6，得B′=(12,3)。Q到B的相对位置与P到B′相同，所以QB=PB′。",
+        "只需最小化AP＋PB′。A、B′固定，取P在线段AB′上时，折线被拉直，和最小。",
+        "A(0,-3)、B′(12,3)的纵坐标-3和3的平均数是0，线段AB′的中点为((0＋12)/2,(-3＋3)/2)=(6,0)，它正落在下岸。",
+        "所以P=(6,0)，过P作垂线到上岸得Q=(6,6)。",
+        "AB′=√[(12-0)²＋(3-(-3))²]=√180=6√5，所以最短总长=AB′＋PQ=6√5＋6。"
+      ],
+      "check": "验算：AP=√(6²＋3²)=3√5，QB=√(6²＋3²)=3√5，PQ=6，合计6√5＋6；P、Q横坐标相同且纵距为6，桥垂直河岸并等于河宽。",
+      "variants": [
+        "若河岸改为y=0与y=8，A(0,-3)，B(12,11)，其余不变，求最短桥位和总路程（P(6,0)，Q(6,8)，最短总路程8＋6√5）。",
+        "若河宽仍为6，A(0,-4)，B(12,8)，求最短桥位和总路程（B′(12,2)，P(8,0)，Q(8,6)，最短总路程6＋6√5）。"
+      ],
+      "id": "example_sxp-math-4cf389a8dceb_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled",
+    "formula"
+  ],
+  "source": "自写讲义；依据图形的平移与旋转、八年级下册数学教材目录",
+  "id": "sxp-math-4cf389a8dceb",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第三章 图形的平移与旋转 · 问题解决活动：最短距离",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:40:06",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：桥长固定：河宽不变，先把它从变量中剥离。",
+    "能在题目情境中运用：平移等价：把终点按桥的反方向移动河宽，桥后路段可移到同岸。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "河岸为平行直线y=0与y=6，A(0,-3)、B(12,9)在两岸陆地上。桥PQ垂直河岸，P在y=0，Q在y=6。求总路程最短时的桥位和最短总路程。",
+    "response_levels": {
+      "gap": "出现典型错误：直接连接A、B，把AB与河岸的交点当成桥头。（原因：AB跨河那段不一定等于固定河宽，也忽略了桥必须垂直河岸。）",
+      "partial": "能复述部分结论（如：桥长固定：河宽不变，先把它从变量中剥离。），但步骤不完整或缺少依据与检查。",
+      "full": "P(6,0)，Q(6,6)，最短总路程为6＋6√5。；并能说明依据：设P=(x,0)，则Q=(x,6)，桥长PQ=6固定；总长=AP＋6＋QB。；检查：验算：AP=√(6²＋3²)=3√5，QB=√(6²＋3²)=3√5，PQ=6，合计6√5＋6；P、Q横坐标相同且纵距为6，桥垂直河岸并等于河宽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4cf389a8dceb_01",
+        "pattern": "直接连接A、B，把AB与河岸的交点当成桥头。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：直接连接A、B，把AB与河岸的交点当成桥头。",
+        "next_move": "先把B沿桥的反方向平移河宽，再连接平移后的点与A。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4cf389a8dceb_02",
+        "pattern": "把B沿河岸方向平移一段，认为平移后长度相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把B沿河岸方向平移一段，认为平移后长度相等。",
+        "next_move": "平移方向要与桥方向一致，平移距离等于河宽。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4cf389a8dceb_03",
+        "pattern": "连好线后随便取一点作桥，不检查桥是否垂直河岸。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：连好线后随便取一点作桥，不检查桥是否垂直河岸。",
+        "next_move": "确定下岸点P后，过P作河岸垂线，再取上岸点Q。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

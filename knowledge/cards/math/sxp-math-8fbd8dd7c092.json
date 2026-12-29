@@ -1,0 +1,181 @@
+{
+  "title": "空间垂直的证明链：从线线到面面的传递法",
+  "definition": "空间垂直证明链是把已知的线线、线面、面面垂直按判定定理与性质定理逐级传递，先证线面垂直，再推出面面垂直或新的线线垂直的推理路线。",
+  "key_points": [
+    "线面判定：垂直平面内两条相交直线。",
+    "线面性质：垂直平面就垂直面内任意直线。",
+    "面面判定：一个平面含另一平面的垂线。",
+    "两平面垂直时，一面内垂直交线的线垂直另一面。",
+    "书写要写清相交、包含、交线三个条件。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨明目标",
+      "detail": "先读题标出要证的是线线、线面还是面面垂直；在立体图中把已知垂直、平面内直线、相交点标清楚。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-8fbd8dd7c092_01"
+    },
+    {
+      "step": "造第一环",
+      "detail": "由 l⊥α 可得 l 垂直 α 内任意直线；再用底面矩形等已学平面图形，补出平面内的线线垂直。",
+      "visual": "labeled",
+      "id": "step_sxp-math-8fbd8dd7c092_02"
+    },
+    {
+      "step": "证线面垂直",
+      "detail": "目标若是某直线垂直某平面，就在该平面内找两条相交直线，分别证垂直，再写清它们相交于一点。",
+      "visual": "flow",
+      "id": "step_sxp-math-8fbd8dd7c092_03"
+    },
+    {
+      "step": "证面面垂直",
+      "detail": "目标若是两平面垂直，就在一个平面内找另一个平面的垂线；这条垂线必须在前一个平面内。",
+      "visual": "flow",
+      "id": "step_sxp-math-8fbd8dd7c092_04"
+    },
+    {
+      "step": "由面到线",
+      "detail": "拿到线面垂直后，可用性质推出它垂直该平面内任意直线；面面垂直时常先找垂直交线的线。",
+      "visual": "formula",
+      "id": "step_sxp-math-8fbd8dd7c092_05"
+    },
+    {
+      "step": "算长度",
+      "detail": "求线段时先锁定直角三角形，判断斜边，再用勾股定理；空间题通常需连续两次使用勾股定理。",
+      "visual": "formula",
+      "id": "step_sxp-math-8fbd8dd7c092_06"
+    },
+    {
+      "step": "回看链条",
+      "detail": "最后检查每个结论都有依据：相交、包含、交线不能漏；用性质的对象必须确实在相应平面内。",
+      "visual": "flow",
+      "id": "step_sxp-math-8fbd8dd7c092_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 PA⊥平面ABCD，就直接写 PB⊥平面ABCD。",
+      "why": "PA 是已知垂线，PB 只是平面 PAB 内的斜线，不能把垂线身份转移给同一平面内任意直线。",
+      "fix": "只从 PA⊥底面推出 PA⊥AB、PA⊥BC；若要证 PB 的垂直关系，必须另找依据。",
+      "id": "mistake_sxp-math-8fbd8dd7c092_01"
+    },
+    {
+      "wrong": "证 BC⊥平面PAB 时只写 BC⊥AB 就下结论。",
+      "why": "垂直平面内一条直线不够，判定要求两条相交直线。",
+      "fix": "再证 BC⊥PA，并说明 AB、PA 相交于 A 且都在平面PAB内。",
+      "id": "mistake_sxp-math-8fbd8dd7c092_02"
+    },
+    {
+      "wrong": "求 PC 时把 PC² 写成 PA²－AB²。",
+      "why": "PA、AB 是直角三角形 PAB 的直角边，PC 还要结合 BC。",
+      "fix": "先求 PB²=PA²+AB²，再在直角三角形 PBC 中求 PC²=PB²+BC²。",
+      "id": "mistake_sxp-math-8fbd8dd7c092_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把底面中的直角与 PA⊥底面翻译成可用的线线垂直。",
+    "方法：证线面垂直找两条相交线；证面面垂直找一平面内的垂线。",
+    "关键步：求 PC 前先确认 BC⊥PB，再在直角三角形 PBC 中使用勾股定理。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：四棱锥 P-ABCD 中，底面 ABCD 是矩形，AB=6，AD=8，PA⊥平面 ABCD，PA=24。证明平面 PAB⊥平面 ABCD、BC⊥平面 PAB，并求 PC 的长。",
+      "answer": "平面PAB⊥平面ABCD；BC⊥平面PAB；PC=26。",
+      "steps": [
+        "矩形 ABCD 中，AB⊥BC，且 BC=AD=8。",
+        "PA⊥平面 ABCD，AB、BC 都在底面内，所以 PA⊥AB，PA⊥BC。",
+        "AB 与 PA 相交于 A，且都在平面 PAB 内；又 BC⊥AB、BC⊥PA，所以 BC⊥平面 PAB。",
+        "PA⊥平面 ABCD，且 PA 在平面 PAB 内，所以平面 PAB⊥平面 ABCD。",
+        "PB 在平面 PAB 内，由 BC⊥平面 PAB 得 BC⊥PB。",
+        "在直角三角形 PAB 中，PB²=PA²+AB²=24²+6²=576+36=612。",
+        "在直角三角形 PBC 中，PC²=PB²+BC²=612+8²=612+64=676，所以 PC=26。"
+      ],
+      "check": "验算：PB²=612，BC²=64，676=26²；两条直角边与斜边关系成立，长度单位一致。",
+      "variants": [
+        "若 PA=12，AB=9，AD=8，其余条件不变，则 PC=(17)。",
+        "若底面改为边长为6的正方形且 PA=24，其余关系不变，BC⊥平面 PAB 是否仍成立？（成立）",
+        "若去掉 PA⊥底面，仅保留底面是矩形，能否推出 BC⊥平面 PAB？（不能）"
+      ],
+      "id": "example_sxp-math-8fbd8dd7c092_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据立体几何初步、必修第二册第13章 立体几何初步目录",
+  "id": "sxp-math-8fbd8dd7c092",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:54:42",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：线面判定：垂直平面内两条相交直线。",
+    "能在题目情境中运用：线面性质：垂直平面就垂直面内任意直线。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：四棱锥 P-ABCD 中，底面 ABCD 是矩形，AB=6，AD=8，PA⊥平面 ABCD，PA=24。证明平面 PAB⊥平面 ABCD、BC⊥平面 PAB，并求 PC 的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 PA⊥平面ABCD，就直接写 PB⊥平面ABCD。（原因：PA 是已知垂线，PB 只是平面 PAB 内的斜线，不能把垂线身份转移给同一平面内任意直线。）",
+      "partial": "能复述部分结论（如：线面判定：垂直平面内两条相交直线。），但步骤不完整或缺少依据与检查。",
+      "full": "平面PAB⊥平面ABCD；BC⊥平面PAB；PC=26。；并能说明依据：矩形 ABCD 中，AB⊥BC，且 BC=AD=8。；检查：验算：PB²=612，BC²=64，676=26²；两条直角边与斜边关系成立，长度单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8fbd8dd7c092_01",
+        "pattern": "看到 PA⊥平面ABCD，就直接写 PB⊥平面ABCD。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 PA⊥平面ABCD，就直接写 PB⊥平面ABCD。",
+        "next_move": "只从 PA⊥底面推出 PA⊥AB、PA⊥BC；若要证 PB 的垂直关系，必须另找依据。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8fbd8dd7c092_02",
+        "pattern": "证 BC⊥平面PAB 时只写 BC⊥AB 就下结论。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证 BC⊥平面PAB 时只写 BC⊥AB 就下结论。",
+        "next_move": "再证 BC⊥PA，并说明 AB、PA 相交于 A 且都在平面PAB内。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8fbd8dd7c092_03",
+        "pattern": "求 PC 时把 PC² 写成 PA²－AB²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 PC 时把 PC² 写成 PA²－AB²。",
+        "next_move": "先求 PB²=PA²+AB²，再在直角三角形 PBC 中求 PC²=PB²+BC²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

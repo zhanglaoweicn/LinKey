@@ -1,0 +1,218 @@
+{
+  "title": "勾股定理：直角三角形的三边关系与求边方法",
+  "definition": "在直角三角形中，两条直角边的平方和等于斜边的平方，即若 c 为斜边，则 a²+b²=c²。",
+  "key_points": [
+    "只适用于直角三角形，斜边是直角所对的边。",
+    "已知两边求第三边时，先判断哪条边是斜边。",
+    "计算前统一单位，长度结果取正数并按题意保留精度。",
+    "反过来，若三边满足 a²+b²=c²，则该三角形为直角三角形。",
+    "熟记 3、4、5；5、12、13；8、15、17 等勾股数可加快估算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认边定位",
+      "detail": "在直角三角形中标出直角，直角所对的边叫斜边，另外两条叫直角边；先给三边贴上 a、b、c 的标签，避免代错位置。",
+      "visual": "labeled",
+      "id": "step_math-052_01"
+    },
+    {
+      "step": "方格验证",
+      "detail": "用边长分别为 3、4、5 的直角三角形铺方格：两条直角边上的正方形面积分别为 9 和 16，斜边上的正方形面积为 25，面积关系为 9+16=25。",
+      "visual": "grid",
+      "id": "step_math-052_02"
+    },
+    {
+      "step": "归纳公式",
+      "detail": "由多个例子归纳：若 c 为斜边，则 a²+b²=c²。强调公式左边是两条直角边的平方和，右边是斜边的平方。",
+      "visual": "formula",
+      "id": "step_math-052_03"
+    },
+    {
+      "step": "已知两直角边求斜边",
+      "detail": "取 a=6，b=8，则 c²=6²+8²=36+64=100，所以 c=10（边长取正根）。",
+      "visual": "geometry-2d",
+      "id": "step_math-052_04"
+    },
+    {
+      "step": "已知斜边和一直角边求另一边",
+      "detail": "取 c=13，a=5，则 b²=13²−5²=169−25=144，所以 b=12。",
+      "visual": "formula",
+      "id": "step_math-052_05"
+    },
+    {
+      "step": "应用与检查",
+      "detail": "应用时先画图定位斜边，再代入公式；算完后检查平方关系与单位，长度取正数，近似值按题目要求保留。",
+      "visual": "geometry-2d",
+      "id": "step_math-052_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把任意两边的平方和都等于第三边的平方。",
+      "why": "没有先确认直角和斜边，把公式中的边角色混淆了。",
+      "fix": "先找直角所对的边作斜边，再按 a²+b²=c² 代入。",
+      "id": "mistake_math-052_01"
+    },
+    {
+      "wrong": "已知斜边 13 和直角边 5，求另一直角边时写成 √(13²+5²)。",
+      "why": "把斜边和直角边都当成相加项，公式变形方向反了。",
+      "fix": "另一直角边应为 √(13²−5²)，即 √144=12。",
+      "id": "mistake_math-052_02"
+    },
+    {
+      "wrong": "一条边用米、一条边用厘米，直接平方相加。",
+      "why": "单位不统一时数值不能直接运算，结果量纲会混乱。",
+      "fix": "先把所有长度化成同一单位，再代入勾股定理计算。",
+      "id": "mistake_math-052_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出直角，确认哪条边是斜边。",
+    "把两条直角边平方相加；若求直角边，则由斜边平方减去已知直角边平方。",
+    "代值后先算平方，再开方；结果取正数并检查单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个直角三角形的两条直角边分别为 6 cm 和 8 cm，求斜边长度。",
+      "answer": "10 cm",
+      "steps": [
+        "设斜边为 c（单位：cm），由勾股定理得 c²=6²+8²。",
+        "计算平方和：c²=36+64=100。",
+        "开平方：c=√100=10，边长取正数。",
+        "所以斜边长为 10 cm。"
+      ],
+      "check": "10²=100，且 6²+8²=36+64=100，平方关系成立；长度单位为 cm。",
+      "variants": [
+        "若两直角边为 9 cm 和 12 cm，斜边为多少？（15 cm）",
+        "若斜边为 10 cm，一直角边为 6 cm，另一直角边为多少？（8 cm）"
+      ],
+      "id": "example_math-052_01"
+    },
+    {
+      "question": "一个直角三角形的斜边为 13 cm，一条直角边为 5 cm，求另一条直角边。",
+      "answer": "12 cm",
+      "steps": [
+        "设另一条直角边为 b（单位：cm），由勾股定理得 b²+5²=13²。",
+        "移项：b²=13²−5²=169−25=144。",
+        "开平方：b=√144=12，边长取正数。",
+        "所以另一条直角边为 12 cm。"
+      ],
+      "check": "12²+5²=144+25=169=13²，平方关系成立；长度单位为 cm。",
+      "variants": [
+        "若斜边为 17 cm，一直角边为 8 cm，另一直角边为多少？（15 cm）",
+        "若两直角边为 5 cm 和 12 cm，斜边为多少？（13 cm）"
+      ],
+      "id": "example_math-052_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "grid",
+    "labeled",
+    "formula"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）图形的性质、人教版八年级下册第十七章勾股定理",
+  "id": "math-052",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "勾股定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：只适用于直角三角形，斜边是直角所对的边。",
+    "能在题目情境中运用：已知两边求第三边时，先判断哪条边是斜边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个直角三角形的两条直角边分别为 6 cm 和 8 cm，求斜边长度。",
+    "response_levels": {
+      "gap": "出现典型错误：把任意两边的平方和都等于第三边的平方。（原因：没有先确认直角和斜边，把公式中的边角色混淆了。）",
+      "partial": "能复述部分结论（如：只适用于直角三角形，斜边是直角所对的边。），但步骤不完整或缺少依据与检查。",
+      "full": "10 cm；并能说明依据：设斜边为 c（单位：cm），由勾股定理得 c²=6²+8²。；检查：10²=100，且 6²+8²=36+64=100，平方关系成立；长度单位为 cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-052_01",
+        "pattern": "把任意两边的平方和都等于第三边的平方。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把任意两边的平方和都等于第三边的平方。",
+        "next_move": "先找直角所对的边作斜边，再按 a²+b²=c² 代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-052_02",
+        "pattern": "已知斜边 13 和直角边 5，求另一直角边时写成 √(13²+5²)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知斜边 13 和直角边 5，求另一直角边时写成 √(13²+5²)。",
+        "next_move": "另一直角边应为 √(13²−5²)，即 √144=12。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-052_03",
+        "pattern": "一条边用米、一条边用厘米，直接平方相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：一条边用米、一条边用厘米，直接平方相加。",
+        "next_move": "先把所有长度化成同一单位，再代入勾股定理计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:2.1",
+      "page": 28,
+      "quote": "即等腰直角三角形的三边之间有一种特殊的关系：斜边的平方等于两直角边的平方和。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.349
+    },
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:2.2",
+      "page": 37,
+      "quote": "因为 a²+b²=c²，所以 A'B'=c。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.368
+    },
+    {
+      "field": "key_points[4]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:2.2",
+      "page": 37,
+      "quote": "5, 12, 13;",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.308
+    }
+  ]
+}

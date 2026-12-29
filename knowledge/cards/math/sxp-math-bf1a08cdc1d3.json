@@ -1,0 +1,200 @@
+{
+  "title": "弧长及扇形的面积：抓住圆心角占比",
+  "definition": "弧长和扇形面积就是把整圆周长、整圆面积按圆心角占360°的比例截取：l=nπr/180，S=nπr²/360=lr/2。",
+  "key_points": [
+    "n表示圆心角的度数，必须用度，不能直接用弧长。",
+    "弧长公式：l=nπr/180，本质占整圆周长的n/360。",
+    "面积公式：S=nπr²/360，也可在知弧长时用S=lr/2。",
+    "优弧要先换成360°-已知小圆心角，再代公式。",
+    "先画半径和圆心角，标清r、n与所求量再计算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨对象",
+      "detail": "画一个圆、两条半径和所截弧，让学生指出圆心角n、半径r、弧AB与扇形OAB，明确求的是弧长还是面积。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bf1a08cdc1d3_01"
+    },
+    {
+      "step": "建比例",
+      "detail": "把整个圆看成360°；圆心角是n°时，弧和扇形都占整体的n/360，先建立“部分÷整体”的思维链。",
+      "visual": "flow",
+      "id": "step_sxp-math-bf1a08cdc1d3_02"
+    },
+    {
+      "step": "推弧长",
+      "detail": "圆周长为2πr，乘n/360得l=nπr/180；强调n是度数，约分后再写结果，长度单位不平方。",
+      "visual": "formula",
+      "id": "step_sxp-math-bf1a08cdc1d3_03"
+    },
+    {
+      "step": "推面积",
+      "detail": "圆面积为πr²，乘n/360得S=nπr²/360；若已求弧长，可用S=lr/2连接两个公式。",
+      "visual": "formula",
+      "id": "step_sxp-math-bf1a08cdc1d3_04"
+    },
+    {
+      "step": "选公式",
+      "detail": "给半径和圆心角优先用原公式；给半径和弧长求面积，用S=lr/2更快；求优弧时先换圆心角。",
+      "visual": "flow",
+      "id": "step_sxp-math-bf1a08cdc1d3_05"
+    },
+    {
+      "step": "验结果",
+      "detail": "检查圆心角占比是否合理：90°是四分之一，180°是二分之一；弧长带长度单位，面积带平方单位。",
+      "visual": "table",
+      "id": "step_sxp-math-bf1a08cdc1d3_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把圆心角60°直接当作弧长，答成60cm。",
+      "why": "圆心角表示开口大小，不是圆周被截出的长度。",
+      "fix": "先算占比60/360，再乘圆周长或圆面积。",
+      "id": "mistake_sxp-math-bf1a08cdc1d3_01"
+    },
+    {
+      "wrong": "把扇形面积写成S=nπr/180。",
+      "why": "分母180来自弧长公式，面积要取圆面积πr²的n/360。",
+      "fix": "从πr²×n/360记忆，并与弧长单位区分。",
+      "id": "mistake_sxp-math-bf1a08cdc1d3_02"
+    },
+    {
+      "wrong": "已知劣弧72°，直接把72°代入求优弧长。",
+      "why": "72°对应劣弧，优弧需要补角。",
+      "fix": "先算360°-72°，再用补得的圆心角代公式。",
+      "id": "mistake_sxp-math-bf1a08cdc1d3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目给的是圆周的一部分、圆面的一部分，还是反过来求圆心角。",
+    "方法：画出两条半径，标出圆心角n和半径r；大弧要先想整体360°减去小角。",
+    "关键步：先写出占比n/360，再决定乘2πr还是πr²；求反推量时把已知数代入公式后再化简。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个扇形半径6cm，圆心角120°，求它的弧长和面积。",
+      "answer": "弧长为4π cm，面积为12π cm²。",
+      "steps": [
+        "圆心角占整圆的120°/360°=1/3。",
+        "弧长l=120π×6/180=4π（cm）。",
+        "面积S=120π×6²/360=12π（cm²）。"
+      ],
+      "check": "整圆周长12π，取三分之一为4π；整圆面积36π，取三分之一为12π；长度与面积单位匹配。",
+      "variants": [
+        "半径4cm、圆心角90°的扇形，求弧长和面积（弧长2π cm，面积4π cm²）。",
+        "半径12cm、圆心角150°的扇形，求弧长和面积（弧长10π cm，面积60π cm²）。"
+      ],
+      "id": "example_sxp-math-bf1a08cdc1d3_01"
+    },
+    {
+      "question": "一个扇形半径9cm，弧长3πcm，求圆心角与面积。",
+      "answer": "圆心角60°，面积为27π/2 cm²。",
+      "steps": [
+        "设圆心角为n°。由弧长公式得3π=nπ×9/180。",
+        "化简右边：nπ×9/180=nπ/20，所以3π=nπ/20。",
+        "两边同除以π，得3=n/20；两边同乘20，得n=60，即圆心角60°。",
+        "面积S=lr/2=3π×9/2=27π/2（cm²）。"
+      ],
+      "check": "60°占整圆1/6；半径9的圆周长18π，六分之一为3π；圆面积81π，六分之一为27π/2。",
+      "variants": [
+        "半径8cm、弧长2πcm的扇形，求圆心角和面积（圆心角45°，面积8π cm²）。",
+        "半径10cm、圆心角54°的扇形，求弧长和面积（弧长3π cm，面积15π cm²）。"
+      ],
+      "id": "example_sxp-math-bf1a08cdc1d3_02"
+    },
+    {
+      "question": "半径5cm的圆中，劣弧AB所对圆心角72°，求优弧AB的长及其对应扇形面积。",
+      "answer": "优弧长8π cm，对应扇形面积20π cm²。",
+      "steps": [
+        "劣弧角72°，优弧所对圆心角为360°-72°=288°。",
+        "优弧长l=288π×5/180=8π（cm）。",
+        "对应扇形面积S=288π×5²/360=20π（cm²）。"
+      ],
+      "check": "72°是整圆1/5，所以优弧占4/5；圆周长10π，4/5为8π；圆面积25π，4/5为20π。",
+      "variants": [
+        "半径6cm的圆中，劣弧所对圆心角100°，求优弧长和对应扇形面积（优弧长26π/3 cm，面积26π cm²）。"
+      ],
+      "id": "example_sxp-math-bf1a08cdc1d3_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据<圆与扇形中的圆心角占比关系>、<九年级下册数学第五章 圆·9 弧长及扇形的面积>",
+  "id": "sxp-math-bf1a08cdc1d3",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第五章 圆 · 9 弧长及扇形的面积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:48:46",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：n表示圆心角的度数，必须用度，不能直接用弧长。",
+    "能在题目情境中运用：弧长公式：l=nπr/180，本质占整圆周长的n/360。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个扇形半径6cm，圆心角120°，求它的弧长和面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把圆心角60°直接当作弧长，答成60cm。（原因：圆心角表示开口大小，不是圆周被截出的长度。）",
+      "partial": "能复述部分结论（如：n表示圆心角的度数，必须用度，不能直接用弧长。），但步骤不完整或缺少依据与检查。",
+      "full": "弧长为4π cm，面积为12π cm²。；并能说明依据：圆心角占整圆的120°/360°=1/3。；检查：整圆周长12π，取三分之一为4π；整圆面积36π，取三分之一为12π；长度与面积单位匹配。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bf1a08cdc1d3_01",
+        "pattern": "把圆心角60°直接当作弧长，答成60cm。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆心角60°直接当作弧长，答成60cm。",
+        "next_move": "先算占比60/360，再乘圆周长或圆面积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bf1a08cdc1d3_02",
+        "pattern": "把扇形面积写成S=nπr/180。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把扇形面积写成S=nπr/180。",
+        "next_move": "从πr²×n/360记忆，并与弧长单位区分。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bf1a08cdc1d3_03",
+        "pattern": "已知劣弧72°，直接把72°代入求优弧长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知劣弧72°，直接把72°代入求优弧长。",
+        "next_move": "先算360°-72°，再用补得的圆心角代公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

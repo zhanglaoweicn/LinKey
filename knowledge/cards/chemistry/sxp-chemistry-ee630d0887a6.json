@@ -1,0 +1,210 @@
+{
+  "title": "等效氢与一氯代物数目：对称分组计数法",
+  "definition": "等效氢是分子中化学环境相同、用氯替换后只得到同一种连接方式的氢；数一氯代物种数就是数不等效氢组数。",
+  "key_points": [
+    "先找分子中的对称位置；能翻转或旋转后重合的碳，其氢并为同组。",
+    "按连接方式计数时，同一碳上的氢按同一组处理。",
+    "甲基绕单键转动，同一甲基上的三个氢按一组处理。",
+    "连在同一碳上的相同甲基整体等效，不必逐个甲基另算。",
+    "一氯代物种数等于不等效氢组数，逐个碳位替换核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确计数任务",
+      "detail": "先用氯只替换一个氢的任务引入：产物种类由氢的位置环境决定，不按氢原子总数硬数。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-ee630d0887a6_01"
+    },
+    {
+      "step": "画结构并编号",
+      "detail": "把分子式写成能看出连接顺序的结构式，给碳编号；编号只方便记录，不代表位置一定不同。",
+      "visual": "labeled",
+      "id": "step_sxp-chemistry-ee630d0887a6_02"
+    },
+    {
+      "step": "寻找对称位置",
+      "detail": "观察碳骨架是否有对称位置；能被同一翻转或旋转互换的碳，其上的氢并入同组。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-ee630d0887a6_03"
+    },
+    {
+      "step": "合并常见等效组",
+      "detail": "同一甲基上的三个氢合为一组；连在同一碳上的相同甲基合为一组；其余按碳位记录。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-ee630d0887a6_04"
+    },
+    {
+      "step": "逐类替换计数",
+      "detail": "对每一类氢分别用一个氯替换，画出产物碳架；重合产物只算一次，不重复计数。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-ee630d0887a6_05"
+    },
+    {
+      "step": "回代检查",
+      "detail": "把各类氢数相加，核对等于原分子氢原子总数；再看每个产物是否少一个氢、多一个氯。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-ee630d0887a6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把分子中氢原子总数直接写成一氯代物种数。",
+      "why": "许多氢被替换后只得到同一种产物，直接数氢会把同一产物重复算多次。",
+      "fix": "先按对称关系分组，再用组数作答，并用各组氢数之和核对总氢数。",
+      "id": "mistake_sxp-chemistry-ee630d0887a6_01"
+    },
+    {
+      "wrong": "看到两个甲基就判定它们等效。",
+      "why": "甲基若处在碳架的不同位置，氯替换后得到的产物连接方式可能不同。",
+      "fix": "比较甲基所连碳的其他基团是否相同，或看能否通过对称操作互换。",
+      "id": "mistake_sxp-chemistry-ee630d0887a6_02"
+    },
+    {
+      "wrong": "把正丁烷判为四种一氯代物。",
+      "why": "正丁烷两端可互换，两个中间碳也可互换，左右位置不能机械区分。",
+      "fix": "先标出C1与C4等效、C2与C3等效，再只剩两类氢。",
+      "id": "mistake_sxp-chemistry-ee630d0887a6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别数氢原子总数，先找碳骨架中的对称位置。",
+    "方法：画结构式并给碳编号，把可互换的位置用同一种符号标出。",
+    "关键步：对每类氢分别尝试用氯替换，合并重合产物后再统计类别。"
+  ],
+  "example_problems": [
+    {
+      "question": "按高中常规只数连接方式不同的产物，正丁烷 CH₃CH₂CH₂CH₃ 的一氯代物有几种？",
+      "answer": "2种。",
+      "steps": [
+        "画出 CH₃—CH₂—CH₂—CH₃，并给碳从左到右编号 C1～C4。",
+        "C1与C4关于分子中部对称，两个端位甲基上的氢并为第1组。",
+        "C2与C3对称，两个中间 —CH₂— 上的氢并为第2组。",
+        "分别替换两类氢，得到1-氯丁烷和2-氯丁烷，故为2种。"
+      ],
+      "check": "氢组数核对：6个端位甲基氢+4个中间亚甲基氢=10，与 C₄H₁₀ 的10个氢一致；产物为 C₄H₉Cl，1位与2位产物不能重合。",
+      "variants": "变式：丙烷 CH₃CH₂CH₃ 的一氯代物有几种？（2种）",
+      "id": "example_sxp-chemistry-ee630d0887a6_01"
+    },
+    {
+      "question": "2-甲基丙烷（异丁烷）(CH₃)₃CH 的一氯代物有几种？",
+      "answer": "2种。",
+      "steps": [
+        "写成 (CH₃)₃CH，中心碳连3个相同甲基和1个氢。",
+        "3个甲基可被对称操作互换，9个甲基氢并为第1组。",
+        "中心碳上的1个氢单独为第2组。",
+        "替换第1组得到1-氯-2-甲基丙烷，替换第2组得到2-氯-2-甲基丙烷。"
+      ],
+      "check": "9+1=10，与 C₄H₁₀ 的10个氢一致；两种产物均为 C₄H₉Cl，原子数变化符合“一个H被一个Cl替换”。",
+      "variants": "变式：2,2-二甲基丙烷（新戊烷）(CH₃)₄C 的一氯代物有几种？（1种）",
+      "id": "example_sxp-chemistry-ee630d0887a6_02"
+    },
+    {
+      "question": "按连接方式计数，2-甲基丁烷 CH₃CH(CH₃)CH₂CH₃ 的一氯代物有几种？",
+      "answer": "4种。",
+      "steps": [
+        "写出结构 CH₃—CH(CH₃)—CH₂—CH₃，按主链编号。",
+        "与支链甲基同连在C2上的两个甲基可互换，6个氢为第1组。",
+        "C2上的那个氢为第2组，C3的 —CH₂— 氢为第3组，末端C4甲基氢为第4组。",
+        "四类氢各替换一次，可得四种不同连接方式的一氯代物。"
+      ],
+      "check": "6+1+2+3=12，与 C₅H₁₂ 的12个氢一致；每个产物为 C₅H₁₁Cl；第1组甲基与C4甲基所处环境不同，不能合并。",
+      "variants": "变式：2,2-二甲基丁烷 (CH₃)₃CCH₂CH₃ 的一氯代物有几种？（3种）",
+      "id": "example_sxp-chemistry-ee630d0887a6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "molecule-3d",
+    "labeled",
+    "table"
+  ],
+  "source": "自写讲义；依据有机化合物的结构特点、选择性必修3《有机化学基础》专题2 有机物的结构与分类",
+  "id": "sxp-chemistry-ee630d0887a6",
+  "subject": "chemistry",
+  "grade": "选择性必修3有机化学基础",
+  "chapter": "专题2 有机物的结构与分类 · 第一单元 有机化合物的结构",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 20:39:12",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找分子中的对称位置；能翻转或旋转后重合的碳，其氢并为同组。",
+    "能在题目情境中运用：按连接方式计数时，同一碳上的氢按同一组处理。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "按高中常规只数连接方式不同的产物，正丁烷 CH₃CH₂CH₂CH₃ 的一氯代物有几种？",
+    "response_levels": {
+      "gap": "出现典型错误：把分子中氢原子总数直接写成一氯代物种数。（原因：许多氢被替换后只得到同一种产物，直接数氢会把同一产物重复算多次。）",
+      "partial": "能复述部分结论（如：先找分子中的对称位置；能翻转或旋转后重合的碳，其氢并为同组。），但步骤不完整或缺少依据与检查。",
+      "full": "2种。；并能说明依据：画出 CH₃—CH₂—CH₂—CH₃，并给碳从左到右编号 C1～C4。；检查：氢组数核对：6个端位甲基氢+4个中间亚甲基氢=10，与 C₄H₁₀ 的10个氢一致；产物为 C₄H₉Cl，1位与2位产物不能重合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-ee630d0887a6_01",
+        "pattern": "把分子中氢原子总数直接写成一氯代物种数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把分子中氢原子总数直接写成一氯代物种数。",
+        "next_move": "先按对称关系分组，再用组数作答，并用各组氢数之和核对总氢数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-ee630d0887a6_02",
+        "pattern": "看到两个甲基就判定它们等效。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个甲基就判定它们等效。",
+        "next_move": "比较甲基所连碳的其他基团是否相同，或看能否通过对称操作互换。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-ee630d0887a6_03",
+        "pattern": "把正丁烷判为四种一氯代物。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把正丁烷判为四种一氯代物。",
+        "next_move": "先标出C1与C4等效、C2与C3等效，再只剩两类氢。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb3",
+      "section_id": "pep_chem_xb3:3.1",
+      "page": 10,
+      "book_title": "普通高中教科书·化学选择性必修第三册",
+      "chapter_title": "第一章 有机化合物的结构特点与研究方法",
+      "section_title": "第一节 有机化合物的结构特点",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.747,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "title": "直线截圆与弦长：用圆心距与勾股求弦长",
+  "definition": "直线截圆所得弦长，是两个交点间线段的长度；若圆心到直线距离为d、半径为r且d<r，则可用直角三角形求它。",
+  "key_points": [
+    "先把圆化为标准式，准确读出圆心和半径。",
+    "用d与r判位置：d<r相交，d=r相切，d>r相离。",
+    "相交时垂径平分弦，半弦、d、r组成直角三角形。",
+    "弦长L=2√(r²-d²)；相切时退化长度为0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "提取圆心与半径",
+      "detail": "看到圆的标准式直接读圆心(a,b)和半径r；若是一般式，先移项、配方，把x²、y²项整理成(x-a)²+(y-b)²=r²，再下结论。",
+      "visual": "formula",
+      "id": "step_sxp-math-2aa426e9db76_01"
+    },
+    {
+      "step": "计算圆心距",
+      "detail": "把直线整理成Ax+By+C=0，代入点到直线距离公式，得d=|Aa+Bb+C|/√(A²+B²)。这一步只求圆心到直线所在直线的垂直距离。",
+      "visual": "formula",
+      "id": "step_sxp-math-2aa426e9db76_02"
+    },
+    {
+      "step": "判断截圆情况",
+      "detail": "比较d与r：d>r时无交点；d=r时相切；d<r时相交并产生弦。只有相交或相切进入弦长计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-2aa426e9db76_03"
+    },
+    {
+      "step": "构造直角三角形",
+      "detail": "过圆心向弦所在直线作垂线，垂足是弦中点。连接圆心与端点，半径r为斜边，圆心距d和半弦为两条直角边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2aa426e9db76_04"
+    },
+    {
+      "step": "套用弦长公式",
+      "detail": "由勾股关系，半弦²=r²-d²，所以半弦=√(r²-d²)，弦长L=2√(r²-d²)。注意最后乘2。",
+      "visual": "formula",
+      "id": "step_sxp-math-2aa426e9db76_05"
+    },
+    {
+      "step": "必要时联立核对",
+      "detail": "也可联立直线与圆方程求两个交点，再用两点间距离公式核对；若方程求解，先移项、合并、化系数再求根。",
+      "visual": "flow",
+      "id": "step_sxp-math-2aa426e9db76_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把圆心到直线的距离d误当弦长。",
+      "why": "d只是圆心到弦所在直线的垂直距离，不是交点到交点的长度。",
+      "fix": "先由d与r判位置，再作垂径，用勾股关系求半弦并乘2。",
+      "id": "mistake_sxp-math-2aa426e9db76_01"
+    },
+    {
+      "wrong": "把圆一般方程里的常数项直接当半径平方。",
+      "why": "一般方程含x、y一次项，常数项没有扣除配方产生的量。",
+      "fix": "先移项、配方，化为(x-a)²+(y-b)²=r²后再取r。",
+      "id": "mistake_sxp-math-2aa426e9db76_02"
+    },
+    {
+      "wrong": "只算√(r²-d²)，忘记乘2。",
+      "why": "勾股式求的是弦的一半，不是整条弦。",
+      "fix": "最后明确写出弦长L=2×半弦长。",
+      "id": "mistake_sxp-math-2aa426e9db76_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断直线与圆是否相交，再考虑交点之间的距离。",
+    "把圆写成标准式，算圆心到直线的距离d，并与半径比较。",
+    "作垂径得到直角三角形，用r²-d²求半弦后再处理。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知圆(x-2)²+(y+1)²=25被直线3x+4y+13=0所截，求截得的弦长。",
+      "answer": "8",
+      "steps": [
+        "由圆的标准式读出圆心O(2,-1)，半径r=5。",
+        "代入点到直线距离公式：d=|3×2+4×(-1)+13|/√(3²+4²)=|15|/5=3。",
+        "因为d=3<r=5，所以直线与圆相交，能截得弦。",
+        "作垂径后，半弦长为√(r²-d²)=√(25-9)=√16=4。",
+        "弦长为2×4=8。"
+      ],
+      "check": "圆心距3、半弦4、半径5满足3²+4²=5²；长度单位一致，结论与2倍半弦相等。",
+      "variants": "变式：圆(x+1)²+(y-2)²=25被直线4x-3y-5=0所截，求弦长（答案：8）。",
+      "id": "example_sxp-math-2aa426e9db76_01"
+    },
+    {
+      "question": "已知圆x²+y²-4x+2y-11=0被直线3x+4y+8=0所截，求截得的弦长。",
+      "answer": "4√3",
+      "steps": [
+        "先移项：x²-4x+y²+2y=11；二次项系数已是1。",
+        "合并配方：(x-2)²+(y+1)²=16，所以圆心O(2,-1)，半径r=4。",
+        "圆心到直线距离d=|3×2+4×(-1)+8|/√(3²+4²)=|10|/5=2。",
+        "因为d=2<r=4，直线与圆相交；半弦长为√(16-4)=√12=2√3。",
+        "弦长为2×2√3=4√3。"
+      ],
+      "check": "圆心距2、半弦2√3、半径4满足2²+(2√3)²=16；长度单位一致，结果与2倍半弦相等。",
+      "variants": "变式：圆x²+y²+2x-6y+6=0被直线3x+4y-4=0所截，求弦长（答案：2√3）。",
+      "id": "example_sxp-math-2aa426e9db76_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线与圆的位置关系、普通高中教科书数学选择性必修第一册第二章直线和圆的方程",
+  "id": "sxp-math-2aa426e9db76",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第2章 圆与方程 · 2.2 直线与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:17:50",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.5",
+        "section_title": "2.5 直线与圆、圆与圆的位置关系",
+        "pages": [
+          96,
+          109
+        ],
+        "score": 3.122,
+        "quote": "分析：思路1：将判断直线 $l$ 与圆 $C$ 的位置关系转化为判断由它们的方程组成的方程组有无实数解、有几个实数解；若相交，可以由方程组解得两交点的坐标，利用两点间的距离公式求得弦长.思路 2：依据圆心到直线的距离与半径的关系，判断直线与圆的位置关系；（p.96）若相交，可以由方程组解得两交点坐标，利用两点间的距离公式求得弦长。我们还可以根据圆的方程求得圆心坐标与半径 r，从而求得圆心到直线的距离 d，通过比较 d 与 r 的大小，判断直线与圆的位置关系。若相交，则可利用勾股定理求得弦长。图2.5-1（p.97）…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.2",
+        "section_title": "2.2 直线的方程",
+        "pages": [
+          64,
+          74
+        ],
+        "score": 1.666,
+        "quote": "图2.2-1点 $P_{0}$ 的坐标 $(x_0, y_0)$ 满足关系式 $y - y_0 = k(x - x_0)$ 吗？建立直线的方程，就是利用确定直线位置的几何要素，建立直线上任意一点的横坐标 $x$ ，纵坐标$y$ 所满足的关系式.（p.64）$$\\frac {y - 2}{- 3 - 2} = \\frac {x - 0}{3 - 0},$$整理得$$5 x + 3 y - 6 = 0.$$这就是边 BC 所在直线的方程.边 BC 上的中线是顶点 A 与边 BC 中点 M 所连线段，由中点坐标公式，可得…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先把圆化为标准式，准确读出圆心和半径。",
+    "能在题目情境中运用：用d与r判位置：d<r相交，d=r相切，d>r相离。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知圆(x-2)²+(y+1)²=25被直线3x+4y+13=0所截，求截得的弦长。",
+    "response_levels": {
+      "gap": "出现典型错误：把圆心到直线的距离d误当弦长。（原因：d只是圆心到弦所在直线的垂直距离，不是交点到交点的长度。）",
+      "partial": "能复述部分结论（如：先把圆化为标准式，准确读出圆心和半径。），但步骤不完整或缺少依据与检查。",
+      "full": "8；并能说明依据：由圆的标准式读出圆心O(2,-1)，半径r=5。；检查：圆心距3、半弦4、半径5满足3²+4²=5²；长度单位一致，结论与2倍半弦相等。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2aa426e9db76_01",
+        "pattern": "把圆心到直线的距离d误当弦长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆心到直线的距离d误当弦长。",
+        "next_move": "先由d与r判位置，再作垂径，用勾股关系求半弦并乘2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2aa426e9db76_02",
+        "pattern": "把圆一般方程里的常数项直接当半径平方。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆一般方程里的常数项直接当半径平方。",
+        "next_move": "先移项、配方，化为(x-a)²+(y-b)²=r²后再取r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2aa426e9db76_03",
+        "pattern": "只算√(r²-d²)，忘记乘2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只算√(r²-d²)，忘记乘2。",
+        "next_move": "最后明确写出弦长L=2×半弦长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.5",
+      "page": 96,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.5 直线与圆、圆与圆的位置关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.122,
+      "review": "mapped"
+    }
+  ]
+}

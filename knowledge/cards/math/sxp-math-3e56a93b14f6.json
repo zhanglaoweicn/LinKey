@@ -1,0 +1,186 @@
+{
+  "title": "向量数乘与线性运算律：伸缩箭头与合并系数",
+  "definition": "实数 k 与向量 a 相乘得到 ka，它的长度变为 |k||a|，方向按 k 的正负保持或反向，再与加减配合就构成向量线性运算。",
+  "key_points": [
+    "数乘 ka：长度变为 |k||a|，方向由 k 的正负决定。",
+    "k=0 得零向量；零向量方向任意，不讨论同向反向。",
+    "合并同类向量：λa+μa=(λ+μ)a，像合并同类项。",
+    "分配律可展开：k(a+b)=ka+kb；先去括号再合并。",
+    "若 a≠0，b∥a 等价于存在实数 k 使 b=ka；可用比例检查。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "把同一条位移看成能按倍数伸缩的箭头：翻倍、减半、反向，都只改变箭头的长度或朝向，不改变它所在的平行方向。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3e56a93b14f6_01"
+    },
+    {
+      "step": 2,
+      "detail": "定义 ka：长度取 |k||a|；k>0 保持方向，k<0 改成反方向，k=0 得到零向量。先画箭头，再写长度，避免把负号塞进长度。",
+      "visual": "formula",
+      "id": "step_sxp-math-3e56a93b14f6_02"
+    },
+    {
+      "step": 3,
+      "detail": "从箭头伸缩看结合律 (λμ)a=λ(μa)；从同向向量相加看 (λ+μ)a=λa+μa；从拆开再首尾相接看 k(a+b)=ka+kb。",
+      "visual": "flow",
+      "id": "step_sxp-math-3e56a93b14f6_03"
+    },
+    {
+      "step": 4,
+      "detail": "化简流程：先去括号，再处理负系数；接着把同一向量的系数相加或相减；最后按题意写出长度、方向或坐标。",
+      "visual": "flow",
+      "id": "step_sxp-math-3e56a93b14f6_04"
+    },
+    {
+      "step": 5,
+      "detail": "画 a 与 b 的箭头，若 b=ka，则两箭头平行或反向平行；反过来，平行且方向确定时，可用长度比求出 k 的正负。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3e56a93b14f6_05"
+    },
+    {
+      "step": 6,
+      "detail": "纠错时问三句：长度是否非负？括号内每一项是否都乘到？只有同一向量才能合并系数吗？用这三问快速定位错误。",
+      "visual": "formula",
+      "id": "step_sxp-math-3e56a93b14f6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 -2a 的长度写成 -2|a|，认为长度为负。",
+      "why": "长度不能为负，负号只表示方向与 a 相反。",
+      "fix": "先算 |-2||a|=2|a|，再单独说明方向反向。",
+      "id": "mistake_sxp-math-3e56a93b14f6_01"
+    },
+    {
+      "wrong": "把 λ(a+b) 写成 λa+b。",
+      "why": "漏乘了 b，分配律要对括号内每个向量都乘 λ。",
+      "fix": "展开为 λa+λb，再检查括号内两项是否都出现。",
+      "id": "mistake_sxp-math-3e56a93b14f6_02"
+    },
+    {
+      "wrong": "看到 3a+2b 就直接写成 5ab 或 5(a+b)。",
+      "why": "不同向量的系数不能随意合并。",
+      "fix": "只有同一向量或互为相反向量时才合并系数。",
+      "id": "mistake_sxp-math-3e56a93b14f6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题目要的是向量本身、模长，还是两个向量是否平行。",
+    "方法：把数乘画成伸缩箭头；代数式按去括号、分配、合并同类向量处理。",
+    "关键步：先盯住负号和括号，再逐项合并同一向量的系数，最后用长度非负或平行关系核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知向量 a、b，按运算律化简 2(3a-b)-(a+2(2a-b))，并把结果写成 xa+yb 的形式，写出 x、y。",
+      "answer": "化简结果为 a，即 x=1，y=0。",
+      "steps": [
+        "先算第一个括号外数乘：2(3a-b)=6a-2b。",
+        "再算方括号内：2(2a-b)=4a-2b，所以 a+2(2a-b)=a+4a-2b=5a-2b。",
+        "相减：6a-2b-(5a-2b)=6a-2b-5a+2b。",
+        "合并同类向量：6a-5a+(-2b+2b)=a+0b=a。",
+        "因此 x=1，y=0。"
+      ],
+      "check": "回代：1a+0b=a；再按原式核对，a 的系数为 6-5=1，b 的系数为 -2+2=0，与结果一致。",
+      "variants": [
+        "变式：化简 4(a-2b)-2(a-3b)（答案：2a-2b）",
+        "变式：化简 3(2a+b)-(5a+2b)（答案：a+b）"
+      ],
+      "id": "example_sxp-math-3e56a93b14f6_01"
+    },
+    {
+      "question": "平面内向量 p=(2,1)，q=(-1,3)，求 r=3p-2q 的坐标及 |r|。",
+      "answer": "r=(8,-3)，|r|=√73。",
+      "steps": [
+        "先分别数乘：3p=(6,3)，-2q=(2,-6)。",
+        "相加：r=3p-2q=(6,3)+(2,-6)=(8,-3)。",
+        "求模长：|r|=√(8²+(-3)²)=√(64+9)=√73。"
+      ],
+      "check": "坐标逐项核对：第一坐标 3×2-2×(-1)=8；第二坐标 3×1-2×3=-3；模长平方 64+9=73，长度非负。",
+      "variants": [
+        "变式：p=(1,4)，q=(2,-1)，求 2p+q（答案：(4,7)）",
+        "变式：p=(-3,2)，q=(1,1)，求 p-2q（答案：(-5,0)）"
+      ],
+      "id": "example_sxp-math-3e56a93b14f6_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据平面向量的线性运算、必修第二册第9章平面向量·9.2向量运算",
+  "id": "sxp-math-3e56a93b14f6",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 9.2 向量运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:13:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：数乘 ka：长度变为 |k||a|，方向由 k 的正负决定。",
+    "能在题目情境中运用：k=0 得零向量；零向量方向任意，不讨论同向反向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知向量 a、b，按运算律化简 2(3a-b)-(a+2(2a-b))，并把结果写成 xa+yb 的形式，写出 x、y。",
+    "response_levels": {
+      "gap": "出现典型错误：把 -2a 的长度写成 -2|a|，认为长度为负。（原因：长度不能为负，负号只表示方向与 a 相反。）",
+      "partial": "能复述部分结论（如：数乘 ka：长度变为 |k||a|，方向由 k 的正负决定。），但步骤不完整或缺少依据与检查。",
+      "full": "化简结果为 a，即 x=1，y=0。；并能说明依据：先算第一个括号外数乘：2(3a-b)=6a-2b。；检查：回代：1a+0b=a；再按原式核对，a 的系数为 6-5=1，b 的系数为 -2+2=0，与结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3e56a93b14f6_01",
+        "pattern": "把 -2a 的长度写成 -2|a|，认为长度为负。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 -2a 的长度写成 -2|a|，认为长度为负。",
+        "next_move": "先算 |-2||a|=2|a|，再单独说明方向反向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3e56a93b14f6_02",
+        "pattern": "把 λ(a+b) 写成 λa+b。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 λ(a+b) 写成 λa+b。",
+        "next_move": "展开为 λa+λb，再检查括号内两项是否都出现。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3e56a93b14f6_03",
+        "pattern": "看到 3a+2b 就直接写成 5ab 或 5(a+b)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 3a+2b 就直接写成 5ab 或 5(a+b)。",
+        "next_move": "只有同一向量或互为相反向量时才合并系数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

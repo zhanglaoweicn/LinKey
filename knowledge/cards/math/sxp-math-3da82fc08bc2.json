@@ -1,0 +1,252 @@
+{
+  "title": "小数乘整数：先按整数乘，再定小数点",
+  "definition": "小数乘整数表示几个相同小数相加，计算时先按整数乘法算出积，再按小数因数的小数位数在积中点上小数点。",
+  "key_points": [
+    "小数乘整数表示几个相同小数的和。",
+    "先遮住小数点，按整数乘法算出数字结果。",
+    "小数因数有几位小数，积就从右往左数几位。",
+    "整数因数没有小数位，定位只看小数因数。",
+    "结果末尾有0时，可按小数性质化简。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "文具情境",
+      "detail": "出示自编情境：自动铅笔每支2.6元，买5支要多少钱？学生先列出连加式，感受相同价格重复出现。",
+      "visual": "bars",
+      "id": "step_sxp-math-3da82fc08bc2_01"
+    },
+    {
+      "step": "写成乘法",
+      "detail": "把5个2.6相加写成2.6×5，说明乘号左边的2.6叫小数因数，右边的5表示重复的次数。",
+      "visual": "flow",
+      "id": "step_sxp-math-3da82fc08bc2_02"
+    },
+    {
+      "step": "拆成小单位",
+      "detail": "2.6可看成26个0.1。26×5=130，也就是130个0.1，合起来是13.0元。",
+      "visual": "number-line",
+      "id": "step_sxp-math-3da82fc08bc2_03"
+    },
+    {
+      "step": "提炼算法",
+      "detail": "计算2.6×5时，先算26×5=130；原小数2.6有1位小数，就从130右端数1位点小数点。",
+      "visual": "flow",
+      "id": "step_sxp-math-3da82fc08bc2_04"
+    },
+    {
+      "step": "图形解释",
+      "detail": "画长方形表示3.2×4：长分成3和0.2两块，面积分别是12和0.8，合起来是12.8。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3da82fc08bc2_05"
+    },
+    {
+      "step": "检查表达",
+      "detail": "用估算核对：3.2接近3，3×4约12，结果应接近12；最后写清单位“元”和完整答句。",
+      "visual": "table",
+      "id": "step_sxp-math-3da82fc08bc2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "3.2×4写成3.2+4。",
+      "why": "把乘整数理解成普通加法，没看出4表示重复次数。",
+      "fix": "先说清“4个3.2”，再列连加式，最后写成乘法。",
+      "id": "mistake_sxp-math-3da82fc08bc2_01"
+    },
+    {
+      "wrong": "算26×5=130后，直接写130元。",
+      "why": "整数算对了，但忘记根据小数位数点小数点。",
+      "fix": "看小数因数2.6有1位小数，从130右端数1位点成13.0元。",
+      "id": "mistake_sxp-math-3da82fc08bc2_02"
+    },
+    {
+      "wrong": "2.6×5算成1.30。",
+      "why": "小数点向左多点了一位，混淆了小数位数。",
+      "fix": "只有2.6有1位小数，整数5不增加小数位，应只移动1位。",
+      "id": "mistake_sxp-math-3da82fc08bc2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断这是求几个相同价格的和，还是求不同价格的和。",
+    "方法：把小数暂时看成整数算出积，再想原小数里有几位小数。",
+    "关键步：从整数积的右端数出相应位数，点上小数点，再核对单位和答句。"
+  ],
+  "example_problems": [
+    {
+      "question": "每支自动铅笔2.6元，买5支需要多少元？",
+      "answer": "13元",
+      "steps": [
+        "2.6×5表示5个2.6相加。",
+        "先不看小数点：26×5=130。",
+        "2.6有1位小数，从130右端数1位点小数点，得13.0元，即13元。"
+      ],
+      "check": "连加核对：2.6+2.6+2.6+2.6+2.6=13；单位核对：元/支×支=元。",
+      "variants": [
+        "每支2.6元，买3支需要多少元？（7.8元）",
+        "每支2.6元，买8支需要多少元？（20.8元）"
+      ],
+      "id": "example_sxp-math-3da82fc08bc2_01"
+    },
+    {
+      "question": "每段彩带长1.8米，剪6段一共长多少米？",
+      "answer": "10.8米",
+      "steps": [
+        "1.8×6表示6个1.8米相加。",
+        "先算整数积：18×6=108。",
+        "1.8有1位小数，从108右端数1位点小数点，得10.8米。"
+      ],
+      "check": "估算核对：1.8接近2，2×6=12，10.8接近且小于12；单位核对：米/段×段=米。",
+      "variants": [
+        "每段1.8米，剪4段一共长多少米？（7.2米）",
+        "每段2.4米，剪6段一共长多少米？（14.4米）"
+      ],
+      "id": "example_sxp-math-3da82fc08bc2_02"
+    },
+    {
+      "question": "一本便签3.05元，买4本需要多少元？",
+      "answer": "12.2元",
+      "steps": [
+        "3.05×4表示4个3.05相加。",
+        "先按整数算：305×4=1220。",
+        "3.05有2位小数，从1220右端数2位点小数点，得12.20元，化简为12.2元。"
+      ],
+      "check": "估算核对：3.05接近3，3×4=12，12.2接近12；单位核对：元/本×本=元。",
+      "variants": [
+        "一本3.05元，买2本需要多少元？（6.1元）",
+        "一本4.02元，买3本需要多少元？（12.06元）"
+      ],
+      "id": "example_sxp-math-3da82fc08bc2_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "bars",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据数与运算中的小数乘法、义务教育教科书数学五年级上册第一单元小数乘法",
+  "id": "sxp-math-3da82fc08bc2",
+  "subject": "math",
+  "grade": "五年级上",
+  "chapter": "四 小数乘法和除法（一） · 由文具价格求积，解释小数乘整数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 10:44:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_5a",
+        "book_title": "义务教育教科书·数学五年级上册",
+        "chapter_title": "1 小数乘法",
+        "section_id": "pep_math_5a:1.1",
+        "section_title": "1 小数乘法",
+        "pages": [
+          5,
+          23
+        ],
+        "score": 4.074,
+        "quote": "观察例3和上面各题中因数与积的小数位数，你能发现什么？5（p.10）大家来讨论：小数乘法应该怎样计算？1. 先按照整数乘法算出积，再点 ；2. 点 时，看 中一共有几位小数，就从积的右边起数出几位，点上小数点。4 0.56×0.04=乘得的积的小数位数不够，怎样点小数点？……两位小数 0.5 6……两位小数 × 0.0 4（p.11）积的近似数在实际应用中，小数乘法的积往往不需要保留很多的小数位数，这时可以根据需要，按“四舍五入”法保留一定的小数位数，求出积的近似数。6 人的嗅觉细胞约有0.049亿个，狗的嗅觉细胞…"
+      },
+      {
+        "book_id": "pep_math_5a",
+        "book_title": "义务教育教科书·数学五年级上册",
+        "chapter_title": "3 小数除法",
+        "section_id": "pep_math_5a:3.1",
+        "section_title": "3 小数除法",
+        "pages": [
+          29,
+          48
+        ],
+        "score": 1.764,
+        "quote": "5 12.6÷0.28=被除数位数不 在被除数的末尾够怎么办？0 . 2 8 1 2 . 6 0 用“0”补足。4 50.2 8 1 2.6 01 1 21 4 01 4 00大家来讨论：除数是小数的除法应该怎样计算？1. 先移动除数的小数点，使它变成 ；（p.34）2. 除数的小数点向右移动几位， 的小数点也向右移动几位（位数不够的，在被除数的末尾用 补足）；3. 然后按除数是整数的小数除法进行计算。做一做1 计算下面各题。2.19÷0.3 5.58÷3.1 0.84÷3.5 7.05÷0.4751.3÷0.27…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：小数乘整数表示几个相同小数的和。",
+    "能在题目情境中运用：先遮住小数点，按整数乘法算出数字结果。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "每支自动铅笔2.6元，买5支需要多少元？",
+    "response_levels": {
+      "gap": "出现典型错误：3.2×4写成3.2+4。（原因：把乘整数理解成普通加法，没看出4表示重复次数。）",
+      "partial": "能复述部分结论（如：小数乘整数表示几个相同小数的和。），但步骤不完整或缺少依据与检查。",
+      "full": "13元；并能说明依据：2.6×5表示5个2.6相加。；检查：连加核对：2.6+2.6+2.6+2.6+2.6=13；单位核对：元/支×支=元。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3da82fc08bc2_01",
+        "pattern": "3.2×4写成3.2+4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：3.2×4写成3.2+4。",
+        "next_move": "先说清“4个3.2”，再列连加式，最后写成乘法。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3da82fc08bc2_02",
+        "pattern": "算26×5=130后，直接写130元。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算26×5=130后，直接写130元。",
+        "next_move": "看小数因数2.6有1位小数，从130右端数1位点成13.0元。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3da82fc08bc2_03",
+        "pattern": "2.6×5算成1.30。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：2.6×5算成1.30。",
+        "next_move": "只有2.6有1位小数，整数5不增加小数位，应只移动1位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_5a",
+      "section_id": "pep_math_5a:1.1",
+      "page": 5,
+      "quote": "1. 先按照整数乘法算出积，再点 ；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.314
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_5a",
+      "section_id": "pep_math_5a:1.1",
+      "page": 5,
+      "quote": "1. 先按照整数乘法算出积，再点 ；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.357
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "title": "椭圆的几何形态与离心率：用 a、b、c 读图判形",
+  "definition": "椭圆是到两个定点距离之和为定值的点的轨迹；在标准方程中，a、b决定大小，c是半焦距，e=c/a刻画扁圆程度。",
+  "key_points": [
+    "焦点在 x 轴：x²/a²+y²/b²=1，a>b>0。",
+    "焦点在 y 轴：y²/a²+x²/b²=1，a>b>0。",
+    "恒有 c²=a²-b²；焦点在长轴上，两焦点距离为 2c。",
+    "e=c/a，0<e<1；e 越接近 1 越扁，越接近 0 越圆。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "抓住几何要素",
+      "detail": "先抓住两个定点和一个距离和定值：动点到两定点的距离相加不变时形成椭圆。把“定点、定和、轨迹”连成思路链，避免只背方程。",
+      "visual": "flow",
+      "id": "step_sxp-math-cbca6f1d6101_01"
+    },
+    {
+      "step": "建立标准方程",
+      "detail": "焦点落在 x 轴时，取中心为原点，可写 x²/a²+y²/b²=1。这里 a>b>0，a 是长半轴，b 是短半轴，c 是中心到焦点的距离。",
+      "visual": "formula",
+      "id": "step_sxp-math-cbca6f1d6101_02"
+    },
+    {
+      "step": "读图判断形态",
+      "detail": "看图先定长轴：分母大的变量方向就是长轴方向。椭圆关于两坐标轴和原点对称，顶点在长轴端点，焦点也在长轴上。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cbca6f1d6101_03"
+    },
+    {
+      "step": "理解离心率来源",
+      "detail": "由直角三角形关系得到 c²=a²-b²，所以 c<a。把 c 除以 a 得到离心率 e=c/a，因此 0<e<1，它只反映形状比例。",
+      "visual": "formula",
+      "id": "step_sxp-math-cbca6f1d6101_04"
+    },
+    {
+      "step": "比较扁圆程度",
+      "detail": "固定 a 时，b 变小会使 c 变大，e 随之增大，图形更扁；e 近 0 时接近圆，e 近 1 时更狭长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cbca6f1d6101_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按“化标准式—比分母—求 c—求 e”推进；若题目给 e 和 a，先用 c=ae，再用 b²=a²-c² 求短半轴。",
+      "visual": "flow",
+      "id": "step_sxp-math-cbca6f1d6101_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把方程 x²/9+y²/16=1 的焦点放在 x 轴上。",
+      "why": "分母较大的 16 对应 a²，长轴和焦点应在 y 轴方向。",
+      "fix": "先比较分母，大分母所在坐标轴就是长轴方向。",
+      "id": "mistake_sxp-math-cbca6f1d6101_01"
+    },
+    {
+      "wrong": "算出 c²=5 后，把两焦点距离写成 √5。",
+      "why": "c 是中心到焦点的半焦距，两焦点之间是 2c。",
+      "fix": "先由 c²=a²-b² 求 c，再按题目问的是 c 还是 2c。",
+      "id": "mistake_sxp-math-cbca6f1d6101_02"
+    },
+    {
+      "wrong": "认为 e 越大椭圆越圆。",
+      "why": "e=c/a 越接近 1，b 相对越小，图形越扁。",
+      "fix": "比较 e 时先看 c/a，e 近 0 更圆，e 近 1 更扁。",
+      "id": "mistake_sxp-math-cbca6f1d6101_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断长轴在哪个坐标轴上，别急着套离心率公式。",
+    "方法：把标准方程中较大的分母记为 a²，较小分母记为 b²，再确定 c 的关系。",
+    "关键步：用 c²=a²-b² 求出 c，再代入 e=c/a，并比较 e 与 0、1 的接近程度。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知椭圆 4x²+9y²=36，求它的长轴方向、焦点坐标和离心率。",
+      "answer": "长轴在 x 轴；焦点为 (±√5,0)；离心率为 √5/3。",
+      "steps": [
+        "两边同除以 36，得 x²/9+y²/4=1。",
+        "9>4，所以 a²=9，b²=4，长轴在 x 轴，a=3，b=2。",
+        "由 c²=a²-b²，得 c²=9-4=5，所以 c=√5。",
+        "焦点在长轴上，为 (±√5,0)；离心率 e=c/a=√5/3。"
+      ],
+      "check": "把 x²/9+y²/4=1 还原为 4x²+9y²=36；且 0<√5/3<1，符合椭圆离心率范围。",
+      "variants": [
+        "若 9x²+4y²=36，求长轴方向、焦点坐标和离心率。（答案：长轴在 y 轴；焦点为 (0,±√5)；离心率为 √5/3）"
+      ],
+      "id": "example_sxp-math-cbca6f1d6101_01"
+    },
+    {
+      "question": "某椭圆焦点在 x 轴，长半轴 a=5，离心率 e=3/5，求短半轴 b 和标准方程。",
+      "answer": "b=4；标准方程为 x²/25+y²/16=1。",
+      "steps": [
+        "由 e=c/a，代入 a=5、e=3/5，得 c=5×3/5=3。",
+        "由 c²=a²-b²，移项得 b²=a²-c²=25-9=16。",
+        "b>0，所以 b=4。",
+        "焦点在 x 轴，长半轴对应 x 项，标准方程为 x²/25+y²/16=1。"
+      ],
+      "check": "由方程得 c=√(25-16)=3，e=3/5；25>16，焦点方向为 x 轴，条件吻合。",
+      "variants": [
+        "若焦点在 y 轴，a=5，e=3/5，求标准方程。（答案：y²/25+x²/16=1）",
+        "若 a=10，e=3/5，求 c 和 b。（答案：c=6，b=8）"
+      ],
+      "id": "example_sxp-math-cbca6f1d6101_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆锥曲线与方程、普通高中教科书·数学选择性必修第一册·第三章 圆锥曲线的方程·3.1 椭圆",
+  "id": "sxp-math-cbca6f1d6101",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.1 椭圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:08:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 3.249,
+        "quote": "椭圆是圆锥曲线的一种，具有丰富的几何性质，在科研、生产和人类生活中具有广泛的应用。那么，椭圆到底有怎样的几何特征？我们该如何利用这些特征建立椭圆的方程，从而为研究椭圆的几何性质奠定基础？（p.110）与利用直线的方程、圆的方程研究它们的几何性质一样，我们利用椭圆的标准方程研究椭圆的几何性质，包括椭圆的范围、形状、大小、对称性和特殊点等.下面，我们用椭圆方程 $\\frac{x^2}{a^2} +\\frac{y^2}{b^2} = 1$ （ $a > b > 0$ ）来研究椭圆的几何性质.（p.114）通过对曲线的范围…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.3",
+        "section_title": "3.3 抛物线",
+        "pages": [
+          135,
+          154
+        ],
+        "score": 1.489,
+        "quote": "小结一、本章知识结构二、回顾与思考圆锥曲线有丰富的现实背景和广泛的实际应用，例如行星运行轨道、抛物运动轨迹、探照灯的镜面等。本章我们结合具体情境探索了椭圆、双曲线和抛物线的几何特征，利用确定三类圆锥曲线的几何要素（如定点、定直线等）合理地建立坐标系，用代数语言描述这些特征，得到相应的标准方程，通过方程研究了圆锥曲线的简单几何性质，并用圆锥曲线的方程解决了一些简单问题。（p.148）距离之和等于定长的点的轨迹，这里“两个定点”“距离之和为定长”等就是确定椭圆的几何要素；然后再用坐标法解决，即利用几何特征合理建立坐标系…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：焦点在 x 轴：x²/a²+y²/b²=1，a>b>0。",
+    "能在题目情境中运用：焦点在 y 轴：y²/a²+x²/b²=1，a>b>0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知椭圆 4x²+9y²=36，求它的长轴方向、焦点坐标和离心率。",
+    "response_levels": {
+      "gap": "出现典型错误：把方程 x²/9+y²/16=1 的焦点放在 x 轴上。（原因：分母较大的 16 对应 a²，长轴和焦点应在 y 轴方向。）",
+      "partial": "能复述部分结论（如：焦点在 x 轴：x²/a²+y²/b²=1，a>b>0。），但步骤不完整或缺少依据与检查。",
+      "full": "长轴在 x 轴；焦点为 (±√5,0)；离心率为 √5/3。；并能说明依据：两边同除以 36，得 x²/9+y²/4=1。；检查：把 x²/9+y²/4=1 还原为 4x²+9y²=36；且 0<√5/3<1，符合椭圆离心率范围。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cbca6f1d6101_01",
+        "pattern": "把方程 x²/9+y²/16=1 的焦点放在 x 轴上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把方程 x²/9+y²/16=1 的焦点放在 x 轴上。",
+        "next_move": "先比较分母，大分母所在坐标轴就是长轴方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cbca6f1d6101_02",
+        "pattern": "算出 c²=5 后，把两焦点距离写成 √5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出 c²=5 后，把两焦点距离写成 √5。",
+        "next_move": "先由 c²=a²-b² 求 c，再按题目问的是 c 还是 2c。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cbca6f1d6101_03",
+        "pattern": "认为 e 越大椭圆越圆。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 e 越大椭圆越圆。",
+        "next_move": "比较 e 时先看 c/a，e 近 0 更圆，e 近 1 更扁。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.3",
+      "page": 148,
+      "quote": "距离之和等于定长的点的轨迹，这里“两个定点”“距离之和为定长”等就是确定椭圆的几何要素；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.354
+    }
+  ]
+}

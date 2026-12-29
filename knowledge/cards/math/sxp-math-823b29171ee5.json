@@ -1,0 +1,179 @@
+{
+  "title": "余弦和正切的意义：从直角三角形的边长比看角",
+  "definition": "在直角三角形中，对锐角A而言，余弦是邻直角边与斜边的比，正切是对边与邻直角边的比，它们只由角的大小决定。",
+  "key_points": [
+    "余弦：cos A=角A的邻直角边/斜边。",
+    "正切：tan A=角A的对边/邻直角边。",
+    "看同一锐角：对边、邻边、斜边要先分清。",
+    "tan A=sin A/cos A，可由同一个角的边长比相除得到。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清三条边",
+      "detail": "在直角三角形ABC中，∠C=90°。看锐角A：AB是斜边，BC是角A的对边，AC是角A的邻直角边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-823b29171ee5_01"
+    },
+    {
+      "step": "给出两个比",
+      "detail": "对固定锐角A，邻直角边与斜边的比叫余弦，写作cos A；对边与邻直角边的比叫正切，写作tan A。",
+      "visual": "formula",
+      "id": "step_sxp-math-823b29171ee5_02"
+    },
+    {
+      "step": "用相似看不变",
+      "detail": "若两个直角三角形有相同锐角，它们相似，对应边比相等，所以cos A、tan A只随角A变化，不随三角形整体大小变化。",
+      "visual": "flow",
+      "id": "step_sxp-math-823b29171ee5_03"
+    },
+    {
+      "step": "连接正弦",
+      "detail": "正弦sin A=对边/斜边。把sin A除以cos A，得到(对边/斜边)÷(邻边/斜边)=对边/邻边，也就是tan A。",
+      "visual": "formula",
+      "id": "step_sxp-math-823b29171ee5_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按“定角—定边—选比—代入—核对”的流程走，先圈出指定锐角，再判断对边、邻边和斜边，最后写比值。",
+      "visual": "flow",
+      "id": "step_sxp-math-823b29171ee5_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把cos A写成斜边/邻直角边。",
+      "why": "余弦应是邻直角边比斜边；斜边最长，倒过来写通常会大于1。",
+      "fix": "先标出直角和指定锐角，再按“邻边在上、斜边在下”写cos A。",
+      "id": "mistake_sxp-math-823b29171ee5_01"
+    },
+    {
+      "wrong": "把tan A写成邻直角边/对边。",
+      "why": "正切比较的是指定锐角的对边和邻直角边，顺序颠倒会得到它的倒数。",
+      "fix": "记住“对边在上、邻边在下”，如tan A=BC/AC。",
+      "id": "mistake_sxp-math-823b29171ee5_02"
+    },
+    {
+      "wrong": "认为大直角三角形中同一个锐角的正切更大。",
+      "why": "边长整体放大时，对边和邻直角边同倍变化，它们的比不变。",
+      "fix": "先判断锐角是否相同；同角的正弦、余弦、正切值不随图形大小改变。",
+      "id": "mistake_sxp-math-823b29171ee5_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把图中的直角三角形和指定锐角圈出来，辨认斜边、对边、邻直角边。",
+    "方法：根据题目给出的是哪两条边，选择余弦或正切建立对应的边长比。",
+    "关键步：代入前先约分；若涉及三种函数关系，用同一个角的边长比相互转换。"
+  ],
+  "example_problems": [
+    {
+      "question": "在直角三角形ABC中，∠C=90°，AC=8，BC=6，求cos A和tan A。",
+      "answer": "cos A=4/5，tan A=3/4。",
+      "steps": [
+        "由勾股定理，AB=√(8²+6²)=√100=10。",
+        "对角A看：对边是BC=6，邻直角边是AC=8，斜边是AB=10。",
+        "cos A=AC/AB=8/10=4/5。",
+        "tan A=BC/AC=6/8=3/4。"
+      ],
+      "check": "验算：sin A=BC/AB=6/10=3/5，且(3/5)÷(4/5)=3/4，与tan A一致；两者都是边长比，无单位。",
+      "variants": [
+        "变式1：∠C=90°，AC=15，BC=8，求cos A和tan A。（答案：15/17，8/15）",
+        "变式2：∠C=90°，AC=7，BC=24，求cos A和tan A。（答案：7/25，24/7）"
+      ],
+      "id": "example_sxp-math-823b29171ee5_01"
+    },
+    {
+      "question": "在直角三角形ABC中，∠C=90°，AB=13，BC=5，求AC、cos B和tan B。",
+      "answer": "AC=12，cos B=5/13，tan B=12/5。",
+      "steps": [
+        "由勾股定理，AC=√(AB²-BC²)=√(169-25)=√144=12。",
+        "对角B看：对边是AC=12，邻直角边是BC=5，斜边是AB=13。",
+        "cos B=BC/AB=5/13。",
+        "tan B=AC/BC=12/5。"
+      ],
+      "check": "验算：5²+12²=13²；cos B<1，tan B=对边/邻边可大于1，且各比值无单位。",
+      "variants": [
+        "变式1：∠C=90°，AB=10，BC=6，求∠B的cos和tan。（答案：3/5，4/3）",
+        "变式2：∠C=90°，AB=17，BC=8，求∠B的cos和tan。（答案：8/17，15/8）"
+      ],
+      "id": "example_sxp-math-823b29171ee5_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据锐角三角函数、九年级上册数学教材目录",
+  "id": "sxp-math-823b29171ee5",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第29章 三角初步 · 阅读：直角三角形中锐角的正弦、余弦与正切之间的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:23:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：余弦：cos A=角A的邻直角边/斜边。",
+    "能在题目情境中运用：正切：tan A=角A的对边/邻直角边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在直角三角形ABC中，∠C=90°，AC=8，BC=6，求cos A和tan A。",
+    "response_levels": {
+      "gap": "出现典型错误：把cos A写成斜边/邻直角边。（原因：余弦应是邻直角边比斜边；斜边最长，倒过来写通常会大于1。）",
+      "partial": "能复述部分结论（如：余弦：cos A=角A的邻直角边/斜边。），但步骤不完整或缺少依据与检查。",
+      "full": "cos A=4/5，tan A=3/4。；并能说明依据：由勾股定理，AB=√(8²+6²)=√100=10。；检查：验算：sin A=BC/AB=6/10=3/5，且(3/5)÷(4/5)=3/4，与tan A一致；两者都是边长比，无单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-823b29171ee5_01",
+        "pattern": "把cos A写成斜边/邻直角边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把cos A写成斜边/邻直角边。",
+        "next_move": "先标出直角和指定锐角，再按“邻边在上、斜边在下”写cos A。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-823b29171ee5_02",
+        "pattern": "把tan A写成邻直角边/对边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把tan A写成邻直角边/对边。",
+        "next_move": "记住“对边在上、邻边在下”，如tan A=BC/AC。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-823b29171ee5_03",
+        "pattern": "认为大直角三角形中同一个锐角的正切更大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为大直角三角形中同一个锐角的正切更大。",
+        "next_move": "先判断锐角是否相同；同角的正弦、余弦、正切值不随图形大小改变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

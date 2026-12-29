@@ -1,0 +1,212 @@
+{
+  "title": "重力做功与重力势能：抓高度差与参考平面",
+  "definition": "重力做功只由初末高度差决定，等于重力势能的减少量，重力势能是物体因所处高度而具有、需先定参考平面的能量。",
+  "key_points": [
+    "重力做功看高度差：下降做正功，上升做负功，水平段不做功。",
+    "直线路径或曲线路径，只要初末高度相同，重力做功相同。",
+    "重力势能先选参考平面，E_p=mgh，h 是相对高度。",
+    "重力做功等于势能减少量：W_G=E_p初-E_p末=-ΔE_p。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "路径感知",
+      "detail": "先画三条从同一起点到同一终点的路径：直落、斜面、弯道。让学生猜重力做功是否随路程改变，再用竖直高度差统一比较。",
+      "visual": "flow",
+      "id": "step_sxp-physics-3a7d45d2de6a_01"
+    },
+    {
+      "step": "受力辨析",
+      "detail": "对沿斜面或曲面运动的小球受力：重力竖直向下，支持力垂直接触面；位移方向会变，但重力做功只看下降高度。",
+      "visual": "forces",
+      "id": "step_sxp-physics-3a7d45d2de6a_02"
+    },
+    {
+      "step": "公式建构",
+      "detail": "规定地面或其他水平面为零势能参考面，设初位置高度 h1、末位置高度 h2，则 W_G=mg(h1-h2)，下降高度取正值。",
+      "visual": "formula",
+      "id": "step_sxp-physics-3a7d45d2de6a_03"
+    },
+    {
+      "step": "势能定义",
+      "detail": "选定参考平面后，物体在高度 h 处的重力势能写作 E_p=mgh；参考平面变了，势能数值会变，高度差对应的能量差不变。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-3a7d45d2de6a_04"
+    },
+    {
+      "step": "解题流程",
+      "detail": "解题按“定参考平面→标初末高度→算重力功或势能差→判断正负”推进，避免把路程直接当成沿重力方向的高度。",
+      "visual": "flow",
+      "id": "step_sxp-physics-3a7d45d2de6a_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "物体沿斜面下滑时，重力功按斜面长度乘 mg 计算。",
+      "why": "重力方向竖直向下，力与位移夹角不是零，斜面长度不是沿重力方向的高度差。",
+      "fix": "只取初末高度差，用 W_G=mg(h初-h末)。",
+      "id": "mistake_sxp-physics-3a7d45d2de6a_01"
+    },
+    {
+      "wrong": "把地面上方 2 m 的势能直接写成 20 J，却没说参考平面。",
+      "why": "mgh 中的 h 是相对选定参考平面的高度，不说明参考平面，势能数值就没有确定意义。",
+      "fix": "先声明零势能面，再代入相对高度。",
+      "id": "mistake_sxp-physics-3a7d45d2de6a_02"
+    },
+    {
+      "wrong": "物体上升时重力做正功，因为重力势能变大了。",
+      "why": "上升时位移方向总体向上，与重力方向相反；重力做负功，重力势能增大。",
+      "fix": "记 W_G=-ΔE_p，上升时 ΔE_p>0，所以 W_G<0。",
+      "id": "mistake_sxp-physics-3a7d45d2de6a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先找重力方向和物体初末位置，尤其标出谁高谁低。",
+    "方法提示：把路径换成高度差，确定 h初、h末，并统一写成米和千克。",
+    "关键步提示：先定参考平面，再写势能表达式；算重力功时只比较初末高度，不把路程乘进重力。"
+  ],
+  "example_problems": [
+    {
+      "question": "某实验盒质量 2.0kg，从离地 5.0m 的架台滑到离地 1.0m 的桌面，再沿桌面移动 3.0m。取地面为零势能面，g=10N/kg。求全过程中重力做功，以及重力势能的变化量。",
+      "answer": "重力做功 80J；重力势能减少 80J，即 ΔE_p=-80J。",
+      "steps": [
+        "统一单位：m=2.0kg，h初=5.0m，h末=1.0m；水平段高度不变。",
+        "算重力功：W_G=mg(h初-h末)=2.0×10×(5.0-1.0)=80J。",
+        "算势能变化：ΔE_p=mg(h末-h初)=2.0×10×(1.0-5.0)=-80J。",
+        "判断关系：W_G=-ΔE_p，说明重力做正功、势能减少。"
+      ],
+      "check": "量纲 kg·N/kg·m=N·m=J；80J 与 -80J 大小相等、符号相反，符合重力做功等于势能减少量。",
+      "variants": [
+        "若实验盒从离地 1.0m 处被搬到离地 5.0m 处，重力做功为多少？（-80J）",
+        "若只问沿桌面移动 3.0m 过程的重力功，结果为多少？（0J）"
+      ],
+      "id": "example_sxp-physics-3a7d45d2de6a_01"
+    },
+    {
+      "question": "一袋器材质量 500g，从离地 80cm 的台阶顶端沿弯曲滑道滑到离地 20cm 的低台。取低台为零势能面，g=10N/kg。求初、末重力势能和重力做功。",
+      "answer": "初重力势能 3.0J，末重力势能 0J，重力做功 3.0J。",
+      "steps": [
+        "单位换算：500g=0.500kg，80cm=0.80m，20cm=0.20m；低台为零势能面。",
+        "相对高度：初位置比低台高 0.80-0.20=0.60m，末位置高度为 0。",
+        "算势能：E初=0.500×10×0.60=3.0J，E末=0.500×10×0=0J。",
+        "算重力功：W_G=E初-E末=3.0J，也可由下降高度 0.60m 算出。"
+      ],
+      "check": "量纲为 kg·N/kg·m=J；初末势能差 3.0J 与按下降高度 0.60m 得到的重力功相同。",
+      "variants": [
+        "若改取地面为零势能面，初、末势能分别为多少？（4.0J，1.0J）",
+        "若问从低台把器材搬回 80cm 台阶，重力做功是多少？（-3.0J）"
+      ],
+      "id": "example_sxp-physics-3a7d45d2de6a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据机械能守恒定律、普通高中教科书·物理必修第二册·第八章 机械能守恒定律",
+  "id": "sxp-physics-3a7d45d2de6a",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "第七章 机械能守恒定律 · 第四节 重力势能",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:16:09",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第八章 机械能守恒定律",
+        "section_id": "pep_physics_bx2:4.1",
+        "section_title": "第八章 机械能守恒定律",
+        "pages": [
+          78,
+          114
+        ],
+        "score": 2.229,
+        "quote": "思考与讨论若重力做的功与路径有关，即对应于同样的起点和终 h点，重力对同一物体所做的功，随物体运动路径的不同而不同（图8.2-3），我们还能把mgh 叫作物体的重力势能图8.2-3吗？为什么？拓展学习物体沿曲面滑下时重力做的功假设一个物体不是竖直下落，而是沿曲面向下运动，高度都 A（p.86）定。通常选择地面为参考平面。选择不同的参考平面，物体重力势能的数值是不同的，但这并不影响问题的研究。因为在与重力势能相关的问题中，有价值的是重力势能的差值，而选择不同的参考平面对这个差值没有影响。对选定的参考平面而言，上方物体…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：重力做功看高度差：下降做正功，上升做负功，水平段不做功。",
+    "能在题目情境中运用：直线路径或曲线路径，只要初末高度相同，重力做功相同。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某实验盒质量 2.0kg，从离地 5.0m 的架台滑到离地 1.0m 的桌面，再沿桌面移动 3.0m。取地面为零势能面，g=10N/kg。求全过程中重力做功，以及重力势能的变化量。",
+    "response_levels": {
+      "gap": "出现典型错误：物体沿斜面下滑时，重力功按斜面长度乘 mg 计算。（原因：重力方向竖直向下，力与位移夹角不是零，斜面长度不是沿重力方向的高度差。）",
+      "partial": "能复述部分结论（如：重力做功看高度差：下降做正功，上升做负功，水平段不做功。），但步骤不完整或缺少依据与检查。",
+      "full": "重力做功 80J；重力势能减少 80J，即 ΔE_p=-80J。；并能说明依据：统一单位：m=2.0kg，h初=5.0m，h末=1.0m；水平段高度不变。；检查：量纲 kg·N/kg·m=N·m=J；80J 与 -80J 大小相等、符号相反，符合重力做功等于势能减少量。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-3a7d45d2de6a_01",
+        "pattern": "物体沿斜面下滑时，重力功按斜面长度乘 mg 计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：物体沿斜面下滑时，重力功按斜面长度乘 mg 计算。",
+        "next_move": "只取初末高度差，用 W_G=mg(h初-h末)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-3a7d45d2de6a_02",
+        "pattern": "把地面上方 2 m 的势能直接写成 20 J，却没说参考平面。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把地面上方 2 m 的势能直接写成 20 J，却没说参考平面。",
+        "next_move": "先声明零势能面，再代入相对高度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-3a7d45d2de6a_03",
+        "pattern": "物体上升时重力做正功，因为重力势能变大了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：物体上升时重力做正功，因为重力势能变大了。",
+        "next_move": "记 W_G=-ΔE_p，上升时 ΔE_p>0，所以 W_G<0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:4.1",
+      "page": 78,
+      "book_title": "普通高中教科书·物理必修第二册",
+      "chapter_title": "第八章 机械能守恒定律",
+      "section_title": "第八章 机械能守恒定律",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.229,
+      "review": "mapped"
+    }
+  ]
+}

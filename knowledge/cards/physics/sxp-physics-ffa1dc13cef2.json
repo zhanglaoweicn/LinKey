@@ -1,0 +1,230 @@
+{
+  "title": "照相机镜头和底片上倒立缩小的实像：用物距和光路判断成像",
+  "definition": "照相机镜头可等效为凸透镜，当被拍物体到镜头的距离大于二倍焦距时，光经镜头会聚并在另一侧底片上形成可承接的倒立、缩小实像。",
+  "key_points": [
+    "镜头相当于凸透镜，底片相当于承接实像的光屏。",
+    "物距大于二倍焦距，是照相机成缩小像的判据。",
+    "像在镜头另一侧，像距介于一倍焦距和二倍焦距之间。",
+    "像的方向上下、左右都相对物体倒置，所以叫倒立。",
+    "画光路可用平行主轴光线与过光心光线定像点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立拍照模型",
+      "detail": "先把拍照情景简化：景物是被摄物体，镜头是凸透镜，底片是承接像的位置；讨论时只看物体顶端发出的光如何到达底片。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ffa1dc13cef2_01"
+    },
+    {
+      "step": "判断物距范围",
+      "detail": "估测被拍景物到镜头的距离，并与二倍焦距比较。若距离明显超过二倍焦距，就进入照相机常用的成像情形。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-ffa1dc13cef2_02"
+    },
+    {
+      "step": "画两条典型光线",
+      "detail": "从物体顶端取两条光线：一条平行主轴，经镜头后通过另一侧焦点；一条穿过光心，方向基本不变；两条线的交点就是顶端像点。",
+      "visual": "ray",
+      "id": "step_sxp-physics-ffa1dc13cef2_03"
+    },
+    {
+      "step": "读出像的性质",
+      "detail": "看交点判断性质：交点在主轴下方说明倒立，像高小于物高说明缩小；实际光线相交并能落在底片上，说明是实像。",
+      "visual": "ray",
+      "id": "step_sxp-physics-ffa1dc13cef2_04"
+    },
+    {
+      "step": "联系底片位置",
+      "detail": "检查位置关系：物体在镜头前，清晰像在镜头后的底片附近；若交点没落在底片上，就改变镜头到底片的距离，使清晰像落在底片处。",
+      "visual": "lens",
+      "id": "step_sxp-physics-ffa1dc13cef2_05"
+    },
+    {
+      "step": "归纳解题流程",
+      "detail": "归纳解题顺序：先建凸透镜模型，再比物距和二倍焦距，接着用光路定像点，最后用底片能否承接判断实像。",
+      "visual": "flow",
+      "id": "step_sxp-physics-ffa1dc13cef2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "底片上的像看不见摸不着，所以应是虚像。",
+      "why": "把眼睛能观察到与光屏能否承接混为一谈。",
+      "fix": "底片能记录实际光线会聚形成的像，按实像判断。",
+      "id": "mistake_sxp-physics-ffa1dc13cef2_01"
+    },
+    {
+      "wrong": "照相机和放大镜一样，像都与物体在镜头同侧。",
+      "why": "只记住放大镜情形，未分清使用条件。",
+      "fix": "照相机中物体较远，像在镜头另一侧的底片上。",
+      "id": "mistake_sxp-physics-ffa1dc13cef2_02"
+    },
+    {
+      "wrong": "把焦距10 cm看成物距，认为物体离镜头只有10 cm。",
+      "why": "混淆焦距、二倍焦距和物距三个长度。",
+      "fix": "先标出光心，量物体到光心的距离作物距，再与2f比较。",
+      "id": "mistake_sxp-physics-ffa1dc13cef2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把实物场景压缩成物体、凸透镜、底片三者的位置关系。",
+    "方法：从物体顶端画一条平行主轴光线和一条过光心光线，找它们的交点。",
+    "关键步：比较交点和物体的高低、大小，并确认底片是否放在实际光线到达的位置。"
+  ],
+  "example_problems": [
+    {
+      "question": "某相机镜头焦距为10 cm，拍远处景物时，景物到镜头光心约60 cm。判断底片上像的性质，并写出清晰像距可能所在范围。",
+      "answer": "倒立、缩小的实像；像距在0.10 m～0.20 m之间，即10 cm～20 cm。",
+      "steps": [
+        "统一单位：f=10 cm=0.10 m，u=60 cm=0.60 m，2f=0.20 m。",
+        "比较：0.60 m>0.20 m，即物距大于二倍焦距。",
+        "按凸透镜成像规律，像是倒立、缩小的实像，像距位于f与2f之间。",
+        "所以清晰像距满足0.10 m<v<0.20 m，底片应放在镜头后这一区间内。"
+      ],
+      "check": "各长度均换成米后比较；不等式0.10 m<v<0.20 m量纲一致；底片承接到的像为实像。",
+      "variants": [
+        "若景物到镜头光心约50 cm，其他条件不变，结论怎样？（仍成倒立、缩小的实像；像距仍在10 cm～20 cm之间）"
+      ],
+      "id": "example_sxp-physics-ffa1dc13cef2_01"
+    },
+    {
+      "question": "在凸透镜成像模型中，透镜位于中央，蜡烛在透镜左侧较远处，光屏在右侧。请说明怎样用两条光线确定蜡烛顶端像点，并判断光屏上像的性质。",
+      "answer": "顶端像点在两条光线交点处；光屏上得到倒立、缩小的实像。",
+      "steps": [
+        "从蜡烛顶端画一条平行主轴的光线，经过透镜后通过另一侧焦点。",
+        "再从同一点画一条穿过光心的光线，方向基本不变。",
+        "两条折射光线在透镜右侧相交，该交点就是顶端像点；其他点同理。",
+        "物体在二倍焦距外时，交点低于主轴且像高较小，能落在光屏上。"
+      ],
+      "check": "本题无数值代入，核对光路：两条实际光线相交，说明可在光屏上承接；像高小于物高、方向相反，和题意一致。",
+      "variants": [
+        "若只画过光心的光线，能确定像点吗？（不能，还需另一条光线共同定位）"
+      ],
+      "id": "example_sxp-physics-ffa1dc13cef2_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "ray",
+    "lens",
+    "labeled"
+  ],
+  "source": "自写讲义；依据凸透镜成像规律及应用、义务教育教科书·物理八年级上册·第五章 透镜及其应用·生活中的透镜",
+  "id": "sxp-physics-ffa1dc13cef2",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第五章 透镜及其应用 · 第三节 生活中的透镜",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 05:59:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第五章 透镜及其应用",
+        "section_id": "pep_physics_8a:5.2",
+        "section_title": "第2节 生活中的透镜",
+        "pages": [
+          99,
+          101
+        ],
+        "score": 2.312,
+        "quote": "实像和虚像照相机和投影仪所成的像，是光通过凸透镜射出后会聚而成的。如果把感光板放在像的位置，确实能够记录下所成的像。这种像叫做实像（realimage）。凸透镜所成的实像是来自物体的光会聚而成的，它和物体分别位于凸透镜的两侧（图5.2-6）。（p.101）FF图5.2-6 凸透镜成实像情景：光屏能承接到所成的像，物和实像在凸透镜两侧。平面镜所成的像是虚像，放大镜所成的像也是虚像。凸透镜成虚像时，通过凸透镜出射的光没有会聚，只是人眼逆着出射光的方向看去，感到光是从虚像的位置发出的，物体和虚像位于凸透镜的同侧（图5.2…"
+      },
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第五章 透镜及其应用",
+        "section_id": "pep_physics_8a:5.5",
+        "section_title": "第5节 显微镜和望远镜",
+        "pages": [
+          108,
+          112
+        ],
+        "score": 1.843,
+        "quote": "想想做做取两个焦距不同的放大镜，一只手握住一个，通过两个透镜看前面的物体（图5.5-5）。调整两个放大镜间的距离，直到看得最清楚为止。物体是变大了还是变小了？把两个放大镜的位置前后对调，你有什么新的发现？图5.5-5 模拟望远镜探索宇宙第一位把望远镜指向天空的是意大利物理（p.109）凸透镜能使跟主光轴平行的光会聚在主光轴上的一点，这个点叫做凸透镜的焦点。焦点到凸透镜光心的距离叫做焦距。2. 凸透镜的成像规律及其应用当物距大于2倍焦距时，成倒立、缩小的实像。照相机利用了这条规律。当物距等于2倍焦距时，成倒立、等大的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：镜头相当于凸透镜，底片相当于承接实像的光屏。",
+    "能在题目情境中运用：物距大于二倍焦距，是照相机成缩小像的判据。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某相机镜头焦距为10 cm，拍远处景物时，景物到镜头光心约60 cm。判断底片上像的性质，并写出清晰像距可能所在范围。",
+    "response_levels": {
+      "gap": "出现典型错误：底片上的像看不见摸不着，所以应是虚像。（原因：把眼睛能观察到与光屏能否承接混为一谈。）",
+      "partial": "能复述部分结论（如：镜头相当于凸透镜，底片相当于承接实像的光屏。），但步骤不完整或缺少依据与检查。",
+      "full": "倒立、缩小的实像；像距在0.10 m～0.20 m之间，即10 cm～20 cm。；并能说明依据：统一单位：f=10 cm=0.10 m，u=60 cm=0.60 m，2f=0.20 m。；检查：各长度均换成米后比较；不等式0.10 m<v<0.20 m量纲一致；底片承接到的像为实像。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-ffa1dc13cef2_01",
+        "pattern": "底片上的像看不见摸不着，所以应是虚像。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：底片上的像看不见摸不着，所以应是虚像。",
+        "next_move": "底片能记录实际光线会聚形成的像，按实像判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ffa1dc13cef2_02",
+        "pattern": "照相机和放大镜一样，像都与物体在镜头同侧。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：照相机和放大镜一样，像都与物体在镜头同侧。",
+        "next_move": "照相机中物体较远，像在镜头另一侧的底片上。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-ffa1dc13cef2_03",
+        "pattern": "把焦距10 cm看成物距，认为物体离镜头只有10 cm。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把焦距10 cm看成物距，认为物体离镜头只有10 cm。",
+        "next_move": "先标出光心，量物体到光心的距离作物距，再与2f比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:5.2",
+      "page": 99,
+      "book_title": "义务教育教科书·物理八年级上册",
+      "chapter_title": "第五章 透镜及其应用",
+      "section_title": "第2节 生活中的透镜",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.312,
+      "review": "mapped"
+    }
+  ]
+}

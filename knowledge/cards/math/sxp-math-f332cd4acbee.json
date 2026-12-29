@@ -1,0 +1,204 @@
+{
+  "title": "尺规作线段垂直平分线：两弧交点连线法",
+  "definition": "作已知线段的垂直平分线，就是用圆规在线段两侧找两个到两端点距离相等的点，再连成直线，这条直线垂直且平分原线段。",
+  "key_points": [
+    "两圆心必须是线段两个端点。",
+    "圆规开口保持相同且大于线段一半。",
+    "两弧在线段两侧各交一次，得到两个点。",
+    "连接两个交点，得到所求垂直平分线。",
+    "理由：等距点在线段垂直平分线上。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确作图目标",
+      "detail": "明确已知线段AB，目标作出一条直线：它与AB垂直，并把AB分成相等两段。先标出端点A、B。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f332cd4acbee_01"
+    },
+    {
+      "step": "确定圆规开口",
+      "detail": "把圆规开口调到大于AB一半的长度。开口太小两弧互不相遇；刚好一半通常只能碰到线段中点，不能确定直线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f332cd4acbee_02"
+    },
+    {
+      "step": "作两组等半径弧",
+      "detail": "保持同一开口，分别以A、B为圆心作弧，使两组弧在线段上方交于P、下方交于Q，并保留弧痕。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f332cd4acbee_03"
+    },
+    {
+      "step": "连接两个交点",
+      "detail": "用直尺连接P、Q，交AB于M。直线PQ就是作出的线，M是AB与它的交点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f332cd4acbee_04"
+    },
+    {
+      "step": "说明作图依据",
+      "detail": "说明依据：PA=PB、QA=QB，所以P、Q都到A、B等距；过这两个等距点的直线就是所求位置。",
+      "visual": "flow",
+      "id": "step_sxp-math-f332cd4acbee_05"
+    },
+    {
+      "step": "检查作图质量",
+      "detail": "检查作图：两弧半径相等、交点在两侧、连线经过两交点；若交点靠得太近，可扩大开口再作以减小偏差。",
+      "visual": "labeled",
+      "id": "step_sxp-math-f332cd4acbee_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把圆规开口调到比线段一半还小，仍继续找交点。",
+      "why": "两弧够不到一起，无法确定上下两个交点，作图自然中断。",
+      "fix": "先估计半长，把开口调到大于半长再作弧。",
+      "id": "mistake_sxp-math-f332cd4acbee_01"
+    },
+    {
+      "wrong": "以A、B为圆心作弧时，圆规开口一大一小。",
+      "why": "半径不同后，交点不再保证到两端距离相等，说理失效。",
+      "fix": "两圆心作弧时固定同一圆规开口。",
+      "id": "mistake_sxp-math-f332cd4acbee_02"
+    },
+    {
+      "wrong": "只找一个交点，就凭感觉画中垂线。",
+      "why": "一个等距点不能唯一确定一条直线，方向容易画偏。",
+      "fix": "在线段两侧各取一个交点，再过两点作直线。",
+      "id": "mistake_sxp-math-f332cd4acbee_03"
+    }
+  ],
+  "hints_ladder": [
+    "先抓住中垂线的特征：线上任一点到线段两端的距离相等。",
+    "用圆规作弧，制造两个到A、B等距的点；两端作弧时开口要一样。",
+    "让两组弧在线段两侧分别相交，再想想两个交点能确定什么。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知线段AB=6cm，只用尺规作AB的垂直平分线，并说明交点M把AB分成多长。",
+      "answer": "所作直线是两弧交点的连线；M为AB中点，AM=BM=3cm。",
+      "steps": [
+        "取圆规开口为大于3cm的同一长度。",
+        "分别以A、B为圆心作弧，在AB两侧交于P、Q。",
+        "连接P、Q，交AB于M。",
+        "因P、Q都到A、B等距，PQ为AB的垂直平分线，所以M是中点。",
+        "AB=6cm，故AM=BM=6÷2=3cm。"
+      ],
+      "check": "核对：AM+BM=3+3=6cm，且AM=BM；作图中两弧开口相同且大于3cm。",
+      "variants": [
+        "若AB=8cm，M为中点，则AM=（4cm）。",
+        "若AB=6cm，圆规开口取3cm，应判断为（不合适，开口须大于半长）。"
+      ],
+      "id": "example_sxp-math-f332cd4acbee_01"
+    },
+    {
+      "question": "线段AB长5cm，小明把圆规开口定为2cm作两弧，为什么作不出垂直平分线？应怎样改？",
+      "answer": "2cm小于AB半长2.5cm，两弧不能相交；应把开口改为大于2.5cm。",
+      "steps": [
+        "先求半长：5÷2=2.5cm。",
+        "圆规开口2cm时，从A、B出发的弧最多各覆盖2cm。",
+        "两端合计只能覆盖4cm，中间还差1cm，因此上下都找不到共同交点。",
+        "没有两个交点，就无法确定所求直线。",
+        "把开口调到大于2.5cm，再按两弧交点法作图。"
+      ],
+      "check": "核对：2+2=4<5，原开口确实不足；大于2.5后两弧可在两侧相遇。",
+      "variants": [
+        "若AB长9cm，圆规开口应取（大于4.5cm的同一长度）。",
+        "若AB长7cm，开口3cm作弧，判断为（不合适，3cm小于半长3.5cm）。"
+      ],
+      "id": "example_sxp-math-f332cd4acbee_02"
+    },
+    {
+      "question": "点P、Q都在线段AB的垂直平分线上。若PA=6cm，QB=9cm，求PB和QA。",
+      "answer": "PB=6cm，QA=9cm。",
+      "steps": [
+        "垂直平分线上的点到线段两端距离相等。",
+        "P在线上，所以PB=PA=6cm。",
+        "Q在线上，所以QA=QB=9cm。",
+        "因此PB=6cm，QA=9cm。"
+      ],
+      "check": "核对等距关系：P到A、B均为6cm，Q到A、B均为9cm，没有互换数值。",
+      "variants": [
+        "若点R也在该垂直平分线上，且RA=4cm，则RB=（4cm）。",
+        "若点S在该垂直平分线上，且SB=12cm，则SA=（12cm）。"
+      ],
+      "id": "example_sxp-math-f332cd4acbee_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据<基本作图与线段垂直平分线性质>、<八年级上册第4章三角形目录>",
+  "id": "sxp-math-f332cd4acbee",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 4.6 线段的垂直平分线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:36:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：两圆心必须是线段两个端点。",
+    "能在题目情境中运用：圆规开口保持相同且大于线段一半。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知线段AB=6cm，只用尺规作AB的垂直平分线，并说明交点M把AB分成多长。",
+    "response_levels": {
+      "gap": "出现典型错误：把圆规开口调到比线段一半还小，仍继续找交点。（原因：两弧够不到一起，无法确定上下两个交点，作图自然中断。）",
+      "partial": "能复述部分结论（如：两圆心必须是线段两个端点。），但步骤不完整或缺少依据与检查。",
+      "full": "所作直线是两弧交点的连线；M为AB中点，AM=BM=3cm。；并能说明依据：取圆规开口为大于3cm的同一长度。；检查：核对：AM+BM=3+3=6cm，且AM=BM；作图中两弧开口相同且大于3cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f332cd4acbee_01",
+        "pattern": "把圆规开口调到比线段一半还小，仍继续找交点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆规开口调到比线段一半还小，仍继续找交点。",
+        "next_move": "先估计半长，把开口调到大于半长再作弧。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f332cd4acbee_02",
+        "pattern": "以A、B为圆心作弧时，圆规开口一大一小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：以A、B为圆心作弧时，圆规开口一大一小。",
+        "next_move": "两圆心作弧时固定同一圆规开口。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f332cd4acbee_03",
+        "pattern": "只找一个交点，就凭感觉画中垂线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只找一个交点，就凭感觉画中垂线。",
+        "next_move": "在线段两侧各取一个交点，再过两点作直线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

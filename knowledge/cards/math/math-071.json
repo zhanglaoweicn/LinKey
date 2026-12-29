@@ -1,0 +1,222 @@
+{
+  "title": "点和圆、直线和圆的位置关系：距离比较定位置",
+  "definition": "点和圆、直线和圆的位置关系，本质是把点到圆心距离或圆心到直线距离与半径作大小比较，由d与r的大小确定内/上/外或相离/相切/相交。",
+  "key_points": [
+    "点与圆：算点到圆心距离d，d<r在圆内，d=r在圆上，d>r在圆外。",
+    "直线与圆：算圆心到直线距离d，d>r相离，d=r相切，d<r相交。",
+    "判定前先定圆心、半径，再找对应距离，不能凭图形外观猜测。",
+    "相切时直线与圆只有1个公共点，相交有2个，相离有0个。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立框架",
+      "detail": "先复习圆的确定要素：圆心定位置、半径定大小；本课所有判断都围绕“距离与半径比大小”展开。",
+      "visual": "geometry-2d",
+      "id": "step_math-071_01"
+    },
+    {
+      "step": "点与圆分类",
+      "detail": "在圆内、圆上、圆外各取一点，分别连圆心，标出OP、OQ、OM与r，比较大小归纳三种关系。",
+      "visual": "labeled",
+      "id": "step_math-071_02"
+    },
+    {
+      "step": "直线与圆分类",
+      "detail": "画相交、相切、相离三种图，过圆心作直线的垂线，标出垂线段d与半径r，观察公共点个数。",
+      "visual": "geometry-2d",
+      "id": "step_math-071_03"
+    },
+    {
+      "step": "整理判定表",
+      "detail": "整理判定表：点圆看d与r的<、=、>；线圆看d与r的>、=、<，并对应公共点数。",
+      "visual": "table",
+      "id": "step_math-071_04"
+    },
+    {
+      "step": "示范计算",
+      "detail": "给半径和距离的具体数值，先算d，再比较，最后写位置关系，不凭图形感觉。",
+      "visual": "formula",
+      "id": "step_math-071_05"
+    },
+    {
+      "step": "强调距离取法",
+      "detail": "点圆用点到圆心线段，线圆用圆心到直线的垂线段；斜线情形尤其不能量任意连线。",
+      "visual": "labeled",
+      "id": "step_math-071_06"
+    },
+    {
+      "step": "小结流程",
+      "detail": "找圆心和半径→找对应距离→比较d与r→写位置关系和公共点数。",
+      "visual": "flow",
+      "id": "step_math-071_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "判断点与圆位置时，量点P到圆上某一点的距离，若小于半径就说在圆内。",
+      "why": "位置关系由P到圆心距离决定，到圆上点的距离不是统一标准。",
+      "fix": "先连OP，比较OP与半径r。",
+      "id": "mistake_math-071_01"
+    },
+    {
+      "wrong": "判断直线与圆相切时，把圆心到直线上任意一点的距离当作d。",
+      "why": "圆心到直线的距离应取垂线段长度，任意连线一般偏大。",
+      "fix": "过圆心作直线的垂线，量垂线段。",
+      "id": "mistake_math-071_02"
+    },
+    {
+      "wrong": "把d<r时直线与圆有两个公共点记成无公共点。",
+      "why": "大小关系与公共点个数对应记反。",
+      "fix": "画图并列表：d<r相交2个，d=r相切1个，d>r相离0个。",
+      "id": "mistake_math-071_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找圆心和半径，再明确题目中的“距离”是谁到谁的距离。",
+    "点与圆连OP；直线与圆过圆心作垂线OH，分别比较d与r。",
+    "算出d后按小于、等于、大于分别对应位置，不要用眼睛猜。"
+  ],
+  "example_problems": [
+    {
+      "question": "圆O半径5，点P到圆心O的距离OP=3，点Q到圆心O的距离OQ=7，判断P、Q的位置；若点M在圆上，求OM。",
+      "answer": "P在圆内，Q在圆外，OM=5。",
+      "steps": [
+        "圆O半径r=5，点P到圆心O的距离OP=3。",
+        "比较：3<5，即d<r，所以点P在圆内。",
+        "点Q到圆心O的距离OQ=7，比较：7>5，即d>r，所以点Q在圆外。",
+        "点M在圆上，由定义得OM=r=5。"
+      ],
+      "check": "按定义复核：OP=3<5，OQ=7>5；圆上点到圆心距离都等于半径5。",
+      "variants": [
+        "圆O半径4，点A满足OA=6，判断A的位置；点B满足OB=4，判断B的位置。（A在圆外，B在圆上）"
+      ],
+      "id": "example_math-071_01"
+    },
+    {
+      "question": "圆O半径4，圆心O到直线l的距离d=3，判断直线l与圆O的位置关系；若d改为4或5，结论如何？",
+      "answer": "d=3时相交；d=4时相切；d=5时相离。",
+      "steps": [
+        "圆O半径r=4，圆心O到直线l的距离d=3。",
+        "比较：d=3<r=4，直线l与圆O相交，公共点有2个。",
+        "若d=4，则d=r，直线l与圆O相切，公共点有1个。",
+        "若d=5，则d>r，直线l与圆O相离，公共点有0个。"
+      ],
+      "check": "复核大小关系：3<4、4=4、5>4，对应公共点数2、1、0。",
+      "variants": [
+        "圆O半径5，圆心到直线m的距离为3、5、7时，分别判断直线m与圆O的位置关系。（3时相交，5时相切，7时相离）"
+      ],
+      "id": "example_math-071_02"
+    },
+    {
+      "question": "在Rt△ABC中，∠C=90°，AC=3，BC=4，以C为圆心作圆。半径分别为2、2.4、3时，判断直线AB与圆C的位置关系。",
+      "answer": "半径2时相离；半径2.4时相切；半径3时相交，对应公共点数0、1、2。",
+      "steps": [
+        "在Rt△ABC中，∠C=90°，AC=3，BC=4，由勾股定理AB=√(3²+4²)=5。",
+        "设圆心C到直线AB的垂线段长为d，用面积法：S△ABC=½×AC×BC=½×AB×d，所以d=AC×BC/AB=3×4/5=12/5=2.4。",
+        "当r=2时，d=2.4>2，直线AB与圆C相离，公共点0个。",
+        "当r=2.4时，d=r，直线AB与圆C相切，公共点1个。",
+        "当r=3时，d=2.4<3，直线AB与圆C相交，公共点2个。"
+      ],
+      "check": "面积法核对：½×3×4=6，½×5×2.4=6，d=2.4正确；再比较2.4与2、2.4、3。",
+      "variants": [
+        "若AC=6，BC=8，以C为圆心作圆，半径分别4、4.8、5，判断直线AB与圆的位置关系。（4时相离，4.8时相切，5时相交）"
+      ],
+      "id": "example_math-071_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "labeled",
+    "table",
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）“图形的性质与位置关系”相关条目、人教版九年级上册第二十四章《圆》目录",
+  "id": "math-071",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：点与圆：算点到圆心距离d，d<r在圆内，d=r在圆上，d>r在圆外。",
+    "能在题目情境中运用：直线与圆：算圆心到直线距离d，d>r相离，d=r相切，d<r相交。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "圆O半径5，点P到圆心O的距离OP=3，点Q到圆心O的距离OQ=7，判断P、Q的位置；若点M在圆上，求OM。",
+    "response_levels": {
+      "gap": "出现典型错误：判断点与圆位置时，量点P到圆上某一点的距离，若小于半径就说在圆内。（原因：位置关系由P到圆心距离决定，到圆上点的距离不是统一标准。）",
+      "partial": "能复述部分结论（如：点与圆：算点到圆心距离d，d<r在圆内，d=r在圆上，d>r在圆外。），但步骤不完整或缺少依据与检查。",
+      "full": "P在圆内，Q在圆外，OM=5。；并能说明依据：圆O半径r=5，点P到圆心O的距离OP=3。；检查：按定义复核：OP=3<5，OQ=7>5；圆上点到圆心距离都等于半径5。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-071_01",
+        "pattern": "判断点与圆位置时，量点P到圆上某一点的距离，若小于半径就说在圆内。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断点与圆位置时，量点P到圆上某一点的距离，若小于半径就说在圆内。",
+        "next_move": "先连OP，比较OP与半径r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-071_02",
+        "pattern": "判断直线与圆相切时，把圆心到直线上任意一点的距离当作d。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断直线与圆相切时，把圆心到直线上任意一点的距离当作d。",
+        "next_move": "过圆心作直线的垂线，量垂线段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-071_03",
+        "pattern": "把d<r时直线与圆有两个公共点记成无公共点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把d<r时直线与圆有两个公共点记成无公共点。",
+        "next_move": "画图并列表：d<r相交2个，d=r相切1个，d>r相离0个。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:4.1",
+      "page": 85,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十四章 圆",
+      "section_title": "第二十四章 圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.267,
+      "review": "mapped"
+    }
+  ]
+}

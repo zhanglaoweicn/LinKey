@@ -1,0 +1,246 @@
+{
+  "title": "两点确定的直线方程：用斜率串起点斜式",
+  "definition": "已知直线上两个不同点，先在横坐标不等时求斜率，再代入点斜式整理；若横坐标相等，直接写成竖直线方程。",
+  "key_points": [
+    "两点不同才能确定直线；先比较横坐标。",
+    "x₁≠x₂ 时，k=(y₂-y₁)/(x₂-x₁)，作差顺序要一致。",
+    "斜率代入点斜式 y-y₁=k(x-x₁)，再整理成目标形式。",
+    "两点式由斜率替换而来，分母为 0 时换特殊处理。",
+    "x₁=x₂ 时为竖直线，方程 x=x₁；别套斜率公式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立直观",
+      "detail": "在坐标系中描出 A(x₁,y₁)、B(x₂,y₂)。两点不重合时，经过它们的直线只有一条，先建立几何直观。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ed6d522c96c5_01"
+    },
+    {
+      "step": "先作分支",
+      "detail": "先比较 x₁ 与 x₂：若相等，直线竖直，直接写 x=x₁；若不相等，再求斜率。",
+      "visual": "flow",
+      "id": "step_sxp-math-ed6d522c96c5_02"
+    },
+    {
+      "step": "求斜率",
+      "detail": "按同一顺序作差，取 k=(y₂-y₁)/(x₂-x₁)。顺序混用会让斜率变成相反数。",
+      "visual": "formula",
+      "id": "step_sxp-math-ed6d522c96c5_03"
+    },
+    {
+      "step": "代入点斜式",
+      "detail": "把 k 和任一点代入 y-y₁=k(x-x₁)。例如选 A，就写 y-y_A=k(x-x_A)，再展开整理。",
+      "visual": "formula",
+      "id": "step_sxp-math-ed6d522c96c5_04"
+    },
+    {
+      "step": "处理水平线",
+      "detail": "若 y₁=y₂ 且 x₁≠x₂，计算得 k=0；代入后得到水平线，整理时不要丢掉 y₁。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ed6d522c96c5_05"
+    },
+    {
+      "step": "回代检验",
+      "detail": "把两个已知点分别代回所得方程，检查都成立；再回看是否出现过分母为 0 的误用。",
+      "visual": "flow",
+      "id": "step_sxp-math-ed6d522c96c5_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把斜率写成 (x₂-x₁)/(y₂-y₁)。",
+      "why": "把斜率看成横向变化比纵向变化，和斜率的含义相反。",
+      "fix": "固定“纵坐标差除以横坐标差”，两点作差顺序保持一致。",
+      "id": "mistake_sxp-math-ed6d522c96c5_01"
+    },
+    {
+      "wrong": "x₁=x₂ 时仍套斜率公式求直线方程。",
+      "why": "竖直线斜率不存在，代入斜率公式会出现分母为 0。",
+      "fix": "先比较横坐标，相等时直接写 x=x₁。",
+      "id": "mistake_sxp-math-ed6d522c96c5_02"
+    },
+    {
+      "wrong": "把 y-y₁=k(x-x₁) 错写成 y=kx-x₁。",
+      "why": "漏乘括号或忽略点的纵坐标，导致常数项错误。",
+      "fix": "先展开 k(x-x₁)=kx-kx₁，再合并常数项。",
+      "id": "mistake_sxp-math-ed6d522c96c5_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看两个点的横坐标是否相同，决定能否求斜率。",
+    "横坐标不同时，用纵坐标差除以横坐标差，分子分母按同一顺序取点。",
+    "把求出的斜率与任一点配对代入点斜式，整理前检查括号是否完整展开。"
+  ],
+  "example_problems": [
+    {
+      "question": "求经过 A(1,2)、B(4,8) 的直线方程。",
+      "answer": "y=2x",
+      "steps": [
+        "先比较横坐标：1≠4，可以求斜率。",
+        "k=(8-2)/(4-1)=6/3=2。",
+        "选 A(1,2) 代入点斜式：y-2=2(x-1)。",
+        "展开得 y-2=2x-2，两边加 2 得 y=2x。"
+      ],
+      "check": "把 A 代入：2=2×1；把 B 代入：8=2×4，两个点都在直线上。",
+      "variants": [
+        "经过 C(2,5)、D(5,11) 的直线方程为（y=2x+1）。",
+        "经过 C(0,-3)、D(3,3) 的直线方程为（y=2x-3）。"
+      ],
+      "id": "example_sxp-math-ed6d522c96c5_01"
+    },
+    {
+      "question": "求经过 P(-2,5)、Q(3,5) 的直线方程。",
+      "answer": "y=5",
+      "steps": [
+        "横坐标 -2≠3，可以求斜率。",
+        "k=(5-5)/(3-(-2))=0/5=0。",
+        "选 P(-2,5) 代入点斜式：y-5=0(x-(-2))。",
+        "化简得 y-5=0，两边加 5 得 y=5。"
+      ],
+      "check": "P、Q 的纵坐标都是 5；方程 y=5 上所有点纵坐标均为 5，吻合。",
+      "variants": [
+        "经过 R(-4,1)、S(6,1) 的直线方程为（y=1）。",
+        "经过 R(0,-2)、S(7,-2) 的直线方程为（y=-2）。"
+      ],
+      "id": "example_sxp-math-ed6d522c96c5_02"
+    },
+    {
+      "question": "求经过 M(3,-1)、N(3,4) 的直线方程。",
+      "answer": "x=3",
+      "steps": [
+        "先比较横坐标：3=3，两点在同一条竖直线上。",
+        "横坐标相等时斜率不存在，不套用斜率公式。",
+        "竖直线上所有点的横坐标都等于 3，所以方程为 x=3。"
+      ],
+      "check": "M、N 的横坐标均为 3；代回 x=3 均成立，且纵坐标 -1、4 可取不同值，符合竖直线特征。",
+      "variants": [
+        "经过 U(-2,6)、V(-2,-5) 的直线方程为（x=-2）。",
+        "经过 U(5,0)、V(5,9) 的直线方程为（x=5）。"
+      ],
+      "id": "example_sxp-math-ed6d522c96c5_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据平面解析几何、普通高中数学选择性必修第一册第二章 直线和圆的方程",
+  "id": "sxp-math-ed6d522c96c5",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第1章 直线与方程 · 1.2 直线的方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:05:40",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.2",
+        "section_title": "2.2 直线的方程",
+        "pages": [
+          64,
+          74
+        ],
+        "score": 3.346,
+        "quote": "在对直线的定量刻画中，斜率处于核心地位。点斜式方程是其他所有形式的方程的基础，其他所有形式的方程都是点斜式方程在一定条件下的变式。另外，利用直线的斜率、两点式等，我们可以进一步理解平面几何中“两点确定一条直线”的含义。事实上，对于直线 l 上的四个不同点  $ P_{i}(x_{i}, y_{i}) $ ，i=1,2,3,4，由  $ P_{1} $ ， $ P_{2} $  确定的直线方程与由  $ P_{3} $ ， $ P_{4} $  确定的直线方程是同一个方程，你能给出证明吗？（p.69）练习1. 求经过…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.4",
+        "section_title": "2.4 圆的方程",
+        "pages": [
+          87,
+          95
+        ],
+        "score": 1.783,
+        "quote": "多边形和圆是平面几何中的两类基本图形。建立直线的方程后，我们可以运用它研究多边形这些“直线形”，解决边所在直线的平行或垂直、边与边的交点以及点到线段所在直线的距离等问题。类似地，为了研究圆的有关性质，解决与圆有关的问题，我们首先需要建立圆的方程。（p.87）类似于直线方程的建立过程，为建立圆的方程，我们首先考虑确定一个圆的几何要素.思考在平面直角坐标系中，如何确定一个圆呢？我们知道，圆是平面上到定点的距离等于定长的点的集合。在平面直角坐标系中，如果一个圆的圆心坐标和半径确定了，圆就唯一确定了。（p.87）8. 长为…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：两点不同才能确定直线；先比较横坐标。",
+    "能在题目情境中运用：x₁≠x₂ 时，k=(y₂-y₁)/(x₂-x₁)，作差顺序要一致。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求经过 A(1,2)、B(4,8) 的直线方程。",
+    "response_levels": {
+      "gap": "出现典型错误：把斜率写成 (x₂-x₁)/(y₂-y₁)。（原因：把斜率看成横向变化比纵向变化，和斜率的含义相反。）",
+      "partial": "能复述部分结论（如：两点不同才能确定直线；先比较横坐标。），但步骤不完整或缺少依据与检查。",
+      "full": "y=2x；并能说明依据：先比较横坐标：1≠4，可以求斜率。；检查：把 A 代入：2=2×1；把 B 代入：8=2×4，两个点都在直线上。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ed6d522c96c5_01",
+        "pattern": "把斜率写成 (x₂-x₁)/(y₂-y₁)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把斜率写成 (x₂-x₁)/(y₂-y₁)。",
+        "next_move": "固定“纵坐标差除以横坐标差”，两点作差顺序保持一致。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ed6d522c96c5_02",
+        "pattern": "x₁=x₂ 时仍套斜率公式求直线方程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：x₁=x₂ 时仍套斜率公式求直线方程。",
+        "next_move": "先比较横坐标，相等时直接写 x=x₁。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ed6d522c96c5_03",
+        "pattern": "把 y-y₁=k(x-x₁) 错写成 y=kx-x₁。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 y-y₁=k(x-x₁) 错写成 y=kx-x₁。",
+        "next_move": "先展开 k(x-x₁)=kx-kx₁，再合并常数项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.2",
+      "page": 64,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.2 直线的方程",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.346,
+      "review": "mapped"
+    }
+  ]
+}

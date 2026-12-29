@@ -1,0 +1,200 @@
+{
+  "title": "ASA判定与AAS推论：锁定夹边与补出第三角",
+  "definition": "ASA判定指两角及其夹边对应相等可判两三角形全等；AAS则由两角及一条非夹对应边相等，先补出第三角，再用ASA。",
+  "key_points": [
+    "ASA看三要素：两角相等，且这两角的夹边也相等。",
+    "AAS给的是两角与一条非夹对应边，先补第三角。",
+    "公共边、对顶角、平行线角常用来凑齐条件。",
+    "只有三个角相等不能判全等，还要有一条对应边。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 识别夹边",
+      "detail": "给出两个三角形，先把相等的两角涂同色。只有同时挨着这两个角的边，才是ASA要用的夹边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-de87502a2dfb_01"
+    },
+    {
+      "step": "2. 用图形变换理解ASA",
+      "detail": "把两条夹边通过平移重合，再用必要的轴对称或旋转贴合两侧边；两条射线位置确定，第三个顶点就只能落在同一点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-de87502a2dfb_02"
+    },
+    {
+      "step": "3. 提炼ASA条件",
+      "detail": "由此提炼ASA：两角与夹边对应相等即可判全等。强调对应关系，写全等式时顶点顺序要一一对应。",
+      "visual": "flow",
+      "id": "step_sxp-math-de87502a2dfb_03"
+    },
+    {
+      "step": "4. 转化AAS",
+      "detail": "遇到两角和非夹边，不急着否定。用三角形内角和补出第三角，再把这条边看成新两角的夹边。",
+      "visual": "flow",
+      "id": "step_sxp-math-de87502a2dfb_04"
+    },
+    {
+      "step": "5. 寻找隐藏条件",
+      "detail": "在复杂图中找隐藏条件：公共边天然相等，对顶角相等，平行线可给出内错角或同位角相等。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-de87502a2dfb_05"
+    },
+    {
+      "step": "6. 形成判定流程",
+      "detail": "形成流程：标对应→找两角→看边的位置→夹边用ASA，非夹边先补角再用ASA。",
+      "visual": "flow",
+      "id": "step_sxp-math-de87502a2dfb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只要两角分别相等，就能判定两个三角形全等。",
+      "why": "三个角相等只能说明形状一样，大小可能不同。",
+      "fix": "必须再找一条对应边；若是非夹边，先补第三角。",
+      "id": "mistake_sxp-math-de87502a2dfb_01"
+    },
+    {
+      "wrong": "把任意一个已知边都叫作ASA的夹边。",
+      "why": "夹边必须同时是两个已知角的公共边。",
+      "fix": "在图上圈出两角，检查哪条边两端都是角的顶点。",
+      "id": "mistake_sxp-math-de87502a2dfb_02"
+    },
+    {
+      "wrong": "AAS中把非夹边直接套进ASA。",
+      "why": "原两角之间并没有这条边，条件位置不对应。",
+      "fix": "先求第三角，换用含该边的两个角再判定。",
+      "id": "mistake_sxp-math-de87502a2dfb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把两个三角形中已知道的条件按顶点对应标出来，别急着下结论。",
+    "方法：检查已知边是不是两个已知角的公共边；若是，走向ASA。",
+    "关键步：若已知边不在两角之间，就用内角和补第三角，再重新选夹边。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC和△DEF中，已知∠A=∠D=50°，∠B=∠E=65°，AB=DE=6 cm。判断两三角形是否全等，并说明理由。",
+      "answer": "能，△ABC≌△DEF，依据ASA，对应关系为A↔D，B↔E，C↔F。",
+      "steps": [
+        "在两个三角形中，∠A和∠B的公共边是AB；∠D和∠E的公共边是DE。",
+        "已知∠A=∠D=50°，∠B=∠E=65°，且AB=DE=6 cm。",
+        "两角及其夹边分别对应相等，所以按ASA判定△ABC≌△DEF。"
+      ],
+      "check": "角和为50°+65°+65°=180°，AB、DE都为6 cm，夹边对应无误。",
+      "variants": [
+        "若把AB=DE改为AC=DF，其他条件不变，还能直接用ASA吗？（不能直接ASA，AC不是∠A、∠B的夹边；补第三角后可走AAS）",
+        "若已知∠A=∠D=50°、∠B=∠E=65°、AB=7 cm、DE=6 cm，能否全等？（不能，夹边不相等）"
+      ],
+      "id": "example_sxp-math-de87502a2dfb_01"
+    },
+    {
+      "question": "在△PQR和△XYZ中，已知∠P=∠X=46°，∠Q=∠Y=71°，QR=YZ=5 cm。判断两三角形是否全等，并说明理由。",
+      "answer": "能，△PQR≌△XYZ；先用内角和得∠R=∠Z，再用ASA，属于AAS推论。",
+      "steps": [
+        "已知∠P=∠X=46°，∠Q=∠Y=71°，QR=YZ=5 cm。",
+        "QR不是∠P与∠Q的夹边，因此不能一开始按ASA写。",
+        "∠R=180°-46°-71°=63°，∠Z=180°-46°-71°=63°，所以∠R=∠Z。",
+        "现在∠Q=∠Y，∠R=∠Z，且QR=YZ；QR、YZ分别是这两组角的夹边，按ASA判定全等。"
+      ],
+      "check": "46°+71°+63°=180°，长度单位同为cm；用到的边确实是∠Q、∠R和∠Y、∠Z的夹边。",
+      "variants": [
+        "若把QR=YZ改为PR=XZ，其他不变，能否用AAS？（能，PR与XZ是非夹对应边，补第三角后可用ASA）",
+        "若只给∠P=∠X、∠Q=∠Y、∠R=∠Z，不给边，能否全等？（不能，只能判定形状相同，大小未定）"
+      ],
+      "id": "example_sxp-math-de87502a2dfb_02"
+    },
+    {
+      "question": "直线AD与BC交于O，OA=OD=4 cm，∠OAB=∠ODC=65°，∠AOB=40°。判断△AOB与△DOC是否全等，并说明理由。",
+      "answer": "能，△AOB≌△DOC，依据ASA，对应关系为A↔D，O↔O，B↔C。",
+      "steps": [
+        "直线AD与BC交于O，所以OA与OD反向，OB与OC反向，∠AOB和∠DOC是对顶角。",
+        "对顶角相等，故∠DOC=∠AOB=40°。",
+        "题给∠OAB=∠ODC=65°，且OA=OD=4 cm。",
+        "OA夹在∠OAB与∠AOB之间，OD夹在∠ODC与∠DOC之间，按ASA判定△AOB≌△DOC。"
+      ],
+      "check": "第三角∠ABO=∠DCO=180°-65°-40°=75°；夹边同为4 cm，顶点顺序一致。",
+      "variants": [
+        "若把OA=OD改成OB=OC，其他条件不变，用这里的两个角还能按ASA吗？（不能，OB、OC不是这两个已知角的夹边；可改用补出的75°角后再判）",
+        "若只知∠AOB=∠DOC与OA=OD，能否判定？（不能，缺少另一组角相等）"
+      ],
+      "id": "example_sxp-math-de87502a2dfb_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据三角形全等的判定、八年级上册第4章三角形目录",
+  "id": "sxp-math-de87502a2dfb",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 多知道一点：利用平移、轴对称和旋转证明角边角与边边边定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 22:27:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：ASA看三要素：两角相等，且这两角的夹边也相等。",
+    "能在题目情境中运用：AAS给的是两角与一条非夹对应边，先补第三角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC和△DEF中，已知∠A=∠D=50°，∠B=∠E=65°，AB=DE=6 cm。判断两三角形是否全等，并说明理由。",
+    "response_levels": {
+      "gap": "出现典型错误：只要两角分别相等，就能判定两个三角形全等。（原因：三个角相等只能说明形状一样，大小可能不同。）",
+      "partial": "能复述部分结论（如：ASA看三要素：两角相等，且这两角的夹边也相等。），但步骤不完整或缺少依据与检查。",
+      "full": "能，△ABC≌△DEF，依据ASA，对应关系为A↔D，B↔E，C↔F。；并能说明依据：在两个三角形中，∠A和∠B的公共边是AB；∠D和∠E的公共边是DE。；检查：角和为50°+65°+65°=180°，AB、DE都为6 cm，夹边对应无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-de87502a2dfb_01",
+        "pattern": "只要两角分别相等，就能判定两个三角形全等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要两角分别相等，就能判定两个三角形全等。",
+        "next_move": "必须再找一条对应边；若是非夹边，先补第三角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-de87502a2dfb_02",
+        "pattern": "把任意一个已知边都叫作ASA的夹边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把任意一个已知边都叫作ASA的夹边。",
+        "next_move": "在图上圈出两角，检查哪条边两端都是角的顶点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-de87502a2dfb_03",
+        "pattern": "AAS中把非夹边直接套进ASA。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：AAS中把非夹边直接套进ASA。",
+        "next_move": "先求第三角，换用含该边的两个角再判定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "title": "正弦型图象变换：先化标准形再定四要素",
+  "definition": "正弦型图象变换就是把 y=sin x 经过竖直伸缩、横向伸缩、左右平移和上下平移，得到 y=A sin(ωx+φ)+k 的图象，其中 A 控振幅，ω 控周期，φ 与水平位置有关，k 控中线。",
+  "key_points": [
+    "先化为 y=A sin(ωx+φ)+k，约定 A>0、ω>0。",
+    "振幅为 A，中线为 y=k，值域为 [k-A,k+A]。",
+    "周期 T=2π/ω，横向伸缩只由 ω 决定。",
+    "把 ωx+φ 写成 ω(x+φ/ω)，再判断左右平移量。",
+    "五点作图：令相位取 0、π/2、π、3π/2、2π，解出 x 后算 y。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别标准形",
+      "detail": "把函数整理成 y=A sin(ωx+φ)+k 的形式，必要时先提取 ω：ωx+φ=ω(x+φ/ω)，这样平移量才不会被 ω 干扰。",
+      "visual": "formula",
+      "id": "step_sxp-math-f4900271b6b2_01"
+    },
+    {
+      "step": "提取四要素",
+      "detail": "读出 A、ω、φ、k：A 决定离中线的最大距离，ω 决定周期 T=2π/ω，k 决定中线，φ 与相位位置有关。",
+      "visual": "formula",
+      "id": "step_sxp-math-f4900271b6b2_02"
+    },
+    {
+      "step": "安排图象变换",
+      "detail": "可按“先横向伸缩，再左右平移，最后竖直伸缩并上移”的顺序操作；若先平移，平移量必须按 x 的实际增量计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-f4900271b6b2_03"
+    },
+    {
+      "step": "五点定位",
+      "detail": "令 ωx+φ 依次等于 0、π/2、π、3π/2、2π，逐次解出 x，再算 y=k+A sin(ωx+φ)，得到一轮图象的五个关键点。",
+      "visual": "table",
+      "id": "step_sxp-math-f4900271b6b2_04"
+    },
+    {
+      "step": "连成曲线",
+      "detail": "在坐标纸上标出五点，按正弦曲线从中线上升到最高点、回到中线、到最低点、再回中线的走势平滑连接，并周期性延拓。",
+      "visual": "plot",
+      "id": "step_sxp-math-f4900271b6b2_05"
+    },
+    {
+      "step": "反向检验",
+      "detail": "检查最大值 k+A、最小值 k-A、周期 2π/ω 是否与图象一致；若左右位置看不准，代回一个零点或最高点验证。",
+      "visual": "formula",
+      "id": "step_sxp-math-f4900271b6b2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 y=sin(2x+π/3)，就认为图象向左平移 π/3 个单位。",
+      "why": "没有把括号化成 2(x+π/6)，实际左移量是 π/6。",
+      "fix": "先提 ω，按 ω(x+φ/ω) 判断水平平移。",
+      "id": "mistake_sxp-math-f4900271b6b2_01"
+    },
+    {
+      "wrong": "把 y=2sin x 的周期写成 2。",
+      "why": "把振幅 2 当成周期倍数。",
+      "fix": "周期只看 x 的系数，y=A sin(ωx+φ)+k 的周期为 2π/ω。",
+      "id": "mistake_sxp-math-f4900271b6b2_02"
+    },
+    {
+      "wrong": "作 y=sin x+1 时把图象向上平移后又把中线留在 x 轴。",
+      "why": "忽略 k 对中线的影响。",
+      "fix": "先画中线 y=k，再围绕中线标最高点和最低点。",
+      "id": "mistake_sxp-math-f4900271b6b2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看中线、振幅、周期，再判断左右位置。",
+    "方法：把括号内的系数提出来，观察 x 真正增加了多少。",
+    "关键步：用五个标准角对应的相位反解 x，再用函数值定 y。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 f(x)=2 sin(2x+π/3)+1。求它的振幅、周期、中线，并说明由 y=sin x 到它的图象变换顺序，同时写出一个周期内的五个关键点。",
+      "answer": "振幅 2；周期 π；中线 y=1；可由 y=sin x 横向压缩为原来的 1/2，向左平移 π/6，竖直伸长 2 倍，再上移 1 得到。五个关键点为 (-π/6,1)、(π/12,3)、(π/3,1)、(7π/12,-1)、(5π/6,1)。",
+      "steps": [
+        "与 y=A sin(ωx+φ)+k 对照，A=2，ω=2，φ=π/3，k=1。",
+        "把相位写成 2x+π/3=2(x+π/6)，所以水平平移量是向左 π/6；周期 T=2π/2=π。",
+        "令 2x+π/3=0，移项得 2x=-π/3，除以 2 得 x=-π/6，此时 y=2sin0+1=1。",
+        "令 2x+π/3=π/2，移项得 2x=π/6，除以 2 得 x=π/12，此时 y=2sin(π/2)+1=3。",
+        "令 2x+π/3=π，移项得 2x=2π/3，除以 2 得 x=π/3，此时 y=1。",
+        "令 2x+π/3=3π/2，移项得 2x=7π/6，除以 2 得 x=7π/12，此时 y=-1。",
+        "令 2x+π/3=2π，移项得 2x=5π/3，除以 2 得 x=5π/6，此时 y=1。"
+      ],
+      "check": "最大值 1+2=3、最小值 1-2=-1，与五点一致；首末同相位点横坐标差 5π/6-(-π/6)=π，与周期 π 一致，横坐标单位为弧度。",
+      "variants": [
+        "变式1：把 f(x) 改成 y=3 sin(2x-π/4)-2，写出振幅、周期、中线和水平平移量（振幅 3，周期 π，中线 y=-2，向右平移 π/8）。",
+        "变式2：若 f(x) 改为 y=2 sin(2x+π/6)+1，写出一个周期五个关键点的首点横坐标（首点相位为 0 时，x=-π/12）。"
+      ],
+      "id": "example_sxp-math-f4900271b6b2_01"
+    },
+    {
+      "question": "某正弦型函数振幅为 3，周期为 4π，中线为 y=-1，并且一个最高点的横坐标为 π/2。若取 A>0、ω>0，写出一个符合条件的解析式。",
+      "answer": "一个符合条件的函数是 y=3 sin(x/2+π/4)-1。",
+      "steps": [
+        "振幅为 3 且中线为 y=-1，所以 A=3，k=-1。",
+        "周期为 4π，由 T=2π/ω 得 4π=2π/ω，两边乘 ω 得 4πω=2π，再除以 4π 得 ω=1/2。",
+        "最高点处相位可取 π/2。把 x=π/2 代入 x/2+φ，得到 π/4+φ=π/2，移项得 φ=π/4。",
+        "把 A、ω、φ、k 代入 y=A sin(ωx+φ)+k，得 y=3 sin(x/2+π/4)-1。"
+      ],
+      "check": "代入 x=π/2：x/2+π/4=π/2，函数值 3×1-1=2，等于 k+A；周期 2π/(1/2)=4π，条件全部吻合。",
+      "variants": [
+        "变式1：若最高点横坐标改为 3π/2，其他条件不变，写出一个解析式（y=3 sin(x/2-π/4)-1）。",
+        "变式2：若周期改为 2π，中线改为 y=2，振幅仍为 3，最高点仍为 x=π/2，写出一个解析式（y=3 sin x+2）。"
+      ],
+      "id": "example_sxp-math-f4900271b6b2_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "plot"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书数学必修第一册第五章三角函数",
+  "id": "sxp-math-f4900271b6b2",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:51:23",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.5",
+        "section_title": "5.5 三角恒等变换",
+        "pages": [
+          222,
+          237
+        ],
+        "score": 2.231,
+        "quote": "分析：已知条件给出了 $2 \\alpha$ 的正弦函数值。由于 $4 \\alpha$ 是 $2 \\alpha$ 的二倍角，因此可以考虑用倍角公式。解：由 $\\frac{\\pi}{4} < \\alpha < \\frac{\\pi}{2}$，得$$（p.228）因为不同的三角函数式不仅会有结构形式方面的差异，而且还会存在所包含的角，以及这些角的三角函数种类方面的差异，所以进行三角恒等变换时，常常要先寻找式子所包含的各个角之间的联系，并以此为依据选择适当的公式。这是三角恒等变换的一个重要特点。例8 求证：（p.232）由例…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.4",
+        "section_title": "5.4 三角函数的图象与性质",
+        "pages": [
+          203,
+          221
+        ],
+        "score": 2.127,
+        "quote": "由三角函数的定义可知，正弦函数、余弦函数是一对密切关联的函数。下面我们利用这种关系，借助正弦函数的图象画出余弦函数的图象。思考你认为应该利用正弦函数和余弦函数的哪些关系，通过怎样的图形变换，才能将正弦函数的图象变换为余弦函数的图象？对于函数 $ y = \\cos x $，由诱导公式 $ \\cos x = \\sin \\left( x + \\frac{\\pi}{2} \\right) $ 得，（p.205）$$的图象可以通过正弦函数$$y = \\sin x, x \\in \\mathbf {R}$$的图象向左平移 $\\fr…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化为 y=A sin(ωx+φ)+k，约定 A>0、ω>0。",
+    "能在题目情境中运用：振幅为 A，中线为 y=k，值域为 [k-A,k+A]。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 f(x)=2 sin(2x+π/3)+1。求它的振幅、周期、中线，并说明由 y=sin x 到它的图象变换顺序，同时写出一个周期内的五个关键点。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 y=sin(2x+π/3)，就认为图象向左平移 π/3 个单位。（原因：没有把括号化成 2(x+π/6)，实际左移量是 π/6。）",
+      "partial": "能复述部分结论（如：先化为 y=A sin(ωx+φ)+k，约定 A>0、ω>0。），但步骤不完整或缺少依据与检查。",
+      "full": "振幅 2；周期 π；中线 y=1；可由 y=sin x 横向压缩为原来的 1/2，向左平移 π/6，竖直伸长 2 倍，再上移 1 得到。五个关键点为 (-π/6,1)、(π/12,3)、(π/3,1)、(7π/12,-1)、(5π/6,1)。；并能说明依据：与 y=A sin(ωx+φ)+k 对照，A=2，ω=2，φ=π/3，k=1。；检查：最大值 1+2=3、最小值 1-2=-1，与五点一致；首末同相位点横坐标差 5π/6-(-π/6)=π，与周期 π 一致，横坐标单位为弧度。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f4900271b6b2_01",
+        "pattern": "看到 y=sin(2x+π/3)，就认为图象向左平移 π/3 个单位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 y=sin(2x+π/3)，就认为图象向左平移 π/3 个单位。",
+        "next_move": "先提 ω，按 ω(x+φ/ω) 判断水平平移。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f4900271b6b2_02",
+        "pattern": "把 y=2sin x 的周期写成 2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y=2sin x 的周期写成 2。",
+        "next_move": "周期只看 x 的系数，y=A sin(ωx+φ)+k 的周期为 2π/ω。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f4900271b6b2_03",
+        "pattern": "作 y=sin x+1 时把图象向上平移后又把中线留在 x 轴。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作 y=sin x+1 时把图象向上平移后又把中线留在 x 轴。",
+        "next_move": "先画中线 y=k，再围绕中线标最高点和最低点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.5",
+      "page": 222,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.5 三角恒等变换",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.231,
+      "review": "mapped"
+    }
+  ]
+}

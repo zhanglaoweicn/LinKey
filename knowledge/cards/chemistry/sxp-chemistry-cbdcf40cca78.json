@@ -1,0 +1,204 @@
+{
+  "title": "键能、键长与键角：三参数联用的判断路径",
+  "definition": "键能、键长、键角是描述共价键强弱、原子间距离和分子空间取向的三个参数，分别服务于反应热估算、稳定性比较与构型判断。",
+  "key_points": [
+    "平均键能越大，同类键越强，断裂越难。",
+    "反应热估算：ΔH≈反应物断键总能−生成物成键总能。",
+    "键长是成键原子核间平衡距离，受原子半径和键型影响。",
+    "同类键通常键长越短、键能越大；异类比较要谨慎。",
+    "键角反映空间构型，孤电子对会压缩成键电子对夹角。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立参数分工",
+      "detail": "先看三个参数回答不同问题：键能看强弱与反应热，键长看核间距，键角看空间形状。建立“断键吸热、成键放热”的能量账本。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-cbdcf40cca78_01"
+    },
+    {
+      "step": "用键能算能量",
+      "detail": "用平均键能估算反应焓变：先数反应物中断裂的键和生成物中形成的键，再按ΔH≈ΣE(断键)−ΣE(成键)计算，结果为负表示放热。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-cbdcf40cca78_02"
+    },
+    {
+      "step": "用模型看键长",
+      "detail": "观察分子的三维模型：键长是两成键原子核间的平衡距离；原子半径越大，键长通常越长；多重键一般比同类单键短。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-cbdcf40cca78_03"
+    },
+    {
+      "step": "用模型辨键角",
+      "detail": "转动模型辨认键角：键角不是纸面画线角，而是同一中心原子两条键在空间的夹角；CO₂为直线形，H₂O为折线形。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-chemistry-cbdcf40cca78_04"
+    },
+    {
+      "step": "用电子对推构型",
+      "detail": "用价层电子对互斥作快速判断：先数中心原子周围成键电子对和孤电子对，再按排斥强弱推键角变化；孤电子对越多，成键电子对越被压近。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-cbdcf40cca78_05"
+    },
+    {
+      "step": "形成解题路线",
+      "detail": "把三类信息合并成解题路线：反应热题按系数乘键数；稳定性题优先看同类键能或键长；空间题先定构型再读键角。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-cbdcf40cca78_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "用生成物键能总和减反应物键能总和求ΔH。",
+      "why": "把断键吸热和成键放热的方向弄反了；键能取正值时，反应热应按断键总能减成键总能估算。",
+      "fix": "固定写“断反应物中的键−成生成物中的键”，再按系数和键数逐项相乘。",
+      "id": "mistake_sxp-chemistry-cbdcf40cca78_01"
+    },
+    {
+      "wrong": "把H₂O画成直线形，认为两个O—H键夹角是180°。",
+      "why": "只看了中心原子连了两根键，忽略了氧原子上的孤电子对；孤电子对排斥较强，会把成键电子对压近。",
+      "fix": "先数中心原子周围价层电子对数，再判断孤电子对对键角的影响。",
+      "id": "mistake_sxp-chemistry-cbdcf40cca78_02"
+    },
+    {
+      "wrong": "认为键长越短，任何情况下反应越容易放热。",
+      "why": "单个键长只能辅助判断键强弱，反应放热与否取决于断键吸收和成键放出的总账。",
+      "fix": "比较稳定性时可看同类键长或键能；判断反应热必须用键能完整列式。",
+      "id": "mistake_sxp-chemistry-cbdcf40cca78_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题眼是能量、距离还是空间角度，三类参数不要混用。",
+    "方法：能量题列断键账和成键账；空间题先数中心原子的价层电子对。",
+    "关键步：按化学计量数乘键数，注意ΔH的符号；比较键角时再看孤电子对排斥是否压缩夹角。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知平均键能：H—H为436 kJ·mol⁻¹，Cl—Cl为243 kJ·mol⁻¹，H—Cl为431 kJ·mol⁻¹。估算反应H₂(g)+Cl₂(g)→2HCl(g)的反应焓变。",
+      "answer": "ΔH≈−183 kJ·mol⁻¹；按所写方程式进行1 mol反应时放热约183 kJ。",
+      "steps": [
+        "配平方程式：H₂(g)+Cl₂(g)→2HCl(g)，H、Cl原子数两边均为2。",
+        "断键：反应物中断开1 mol H—H键和1 mol Cl—Cl键，吸收436+243=679 kJ。",
+        "成键：生成2 mol H—Cl键，放出2×431=862 kJ。",
+        "计算：ΔH≈679−862=−183 kJ·mol⁻¹。"
+      ],
+      "check": "质量守恒：H为2对2，Cl为2对2；相对质量核对：H₂、Cl₂、2HCl为2、71、73，2+71=73。单位核对：单项为kJ，按1 mol反应进度合并后写作kJ·mol⁻¹；符号核对：成键放出多于断键吸收，ΔH为负。",
+      "variants": [
+        "逆向反应2HCl(g)→H₂(g)+Cl₂(g)的ΔH约为多少？（+183 kJ·mol⁻¹）",
+        "若H—Cl键能改取430 kJ·mol⁻¹，原反应ΔH约为多少？（−181 kJ·mol⁻¹）"
+      ],
+      "id": "example_sxp-chemistry-cbdcf40cca78_01"
+    },
+    {
+      "question": "在CH₄、NH₃、H₂O中，中心原子周围价层电子对数均为4。比较键角大小并解释孤电子对作用。",
+      "answer": "CH₄>NH₃>H₂O；约为109°28′、107°、104.5°。孤电子对越多，成键电子对夹角越小。",
+      "steps": [
+        "CH₄中心C有4对成键电子对、0对孤电子对，构型接近正四面体，键角约109°28′。",
+        "NH₃中心N有3对成键电子对、1对孤电子对，孤电子对压缩H—N—H，键角约107°。",
+        "H₂O中心O有2对成键电子对、2对孤电子对，压缩更明显，键角约104.5°。",
+        "比较时三者价层电子对数相同，主要差异来自孤电子对数，故按上述顺序排列。"
+      ],
+      "check": "核对对象：比较的是中心原子处成键电子对夹角，不是任意两原子连线；三者中心原子周围均为4对电子，比较条件一致。",
+      "variants": [
+        "BF₃中B周围无孤电子对、呈平面三角形，F—B—F约为多少？（120°）",
+        "NH₄⁺中N周围无孤电子对，和NH₃相比H—N—H键角怎样？（变大，接近109°28′）"
+      ],
+      "id": "example_sxp-chemistry-cbdcf40cca78_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "molecule-3d",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据共价键参数学习要求、选择性必修2物质结构与性质教材目录",
+  "id": "sxp-chemistry-cbdcf40cca78",
+  "subject": "chemistry",
+  "grade": "选择性必修2物质结构与性质",
+  "chapter": "专题3 微粒间作用力与物质性质 · 第三单元 共价键 共价晶体",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 22:35:31",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平均键能越大，同类键越强，断裂越难。",
+    "能在题目情境中运用：反应热估算：ΔH≈反应物断键总能−生成物成键总能。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知平均键能：H—H为436 kJ·mol⁻¹，Cl—Cl为243 kJ·mol⁻¹，H—Cl为431 kJ·mol⁻¹。估算反应H₂(g)+Cl₂(g)→2HCl(g)的反应焓变。",
+    "response_levels": {
+      "gap": "出现典型错误：用生成物键能总和减反应物键能总和求ΔH。（原因：把断键吸热和成键放热的方向弄反了；键能取正值时，反应热应按断键总能减成键总能估算。）",
+      "partial": "能复述部分结论（如：平均键能越大，同类键越强，断裂越难。），但步骤不完整或缺少依据与检查。",
+      "full": "ΔH≈−183 kJ·mol⁻¹；按所写方程式进行1 mol反应时放热约183 kJ。；并能说明依据：配平方程式：H₂(g)+Cl₂(g)→2HCl(g)，H、Cl原子数两边均为2。；检查：质量守恒：H为2对2，Cl为2对2；相对质量核对：H₂、Cl₂、2HCl为2、71、73，2+71=73。单位核对：单项为kJ，按1 mol反应进度合并后写作kJ·mol⁻¹；符号核对：成键放出多于断键吸收，ΔH为负。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-cbdcf40cca78_01",
+        "pattern": "用生成物键能总和减反应物键能总和求ΔH。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用生成物键能总和减反应物键能总和求ΔH。",
+        "next_move": "固定写“断反应物中的键−成生成物中的键”，再按系数和键数逐项相乘。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-cbdcf40cca78_02",
+        "pattern": "把H₂O画成直线形，认为两个O—H键夹角是180°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把H₂O画成直线形，认为两个O—H键夹角是180°。",
+        "next_move": "先数中心原子周围价层电子对数，再判断孤电子对对键角的影响。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-cbdcf40cca78_03",
+        "pattern": "认为键长越短，任何情况下反应越容易放热。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为键长越短，任何情况下反应越容易放热。",
+        "next_move": "比较稳定性时可看同类键长或键能；判断反应热必须用键能完整列式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb2",
+      "section_id": "pep_chem_xb2:2.1",
+      "page": 38,
+      "book_title": "普通高中教科书·化学选择性必修第二册",
+      "chapter_title": "第二章 分子结构与性质",
+      "section_title": "第一节 共价键",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.89,
+      "review": "mapped"
+    }
+  ]
+}

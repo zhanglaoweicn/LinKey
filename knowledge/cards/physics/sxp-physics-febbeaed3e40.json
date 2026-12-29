@@ -1,0 +1,219 @@
+{
+  "title": "理想气体的等压、等容变化与分段计算：锁不变量、换温标、接中间态",
+  "definition": "同一团气体被锁住体积时，升温会使压强按热力学温度同倍率变化；压强被外界固定时，升温会使体积按热力学温度同倍率变化；分段题用中间状态串接。",
+  "key_points": [
+    "温度先换成热力学温度：T=t+273 K，不能直接用摄氏度。",
+    "等容过程抓住V不变，比较p/T；升温时压强增大。",
+    "等压过程抓住p不变，比较V/T；升温时体积增大。",
+    "分段题先画状态链：A到B再到C，前段末态就是后段初态。",
+    "活塞题先画受力图，用外压和重力项确定气体压强。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定状态",
+      "detail": "读题时只跟踪同一团气体，把各状态的p、V、T列成表；摄氏温度先改成K，L、cm³、kPa统一化为SI单位。",
+      "visual": "table",
+      "id": "step_sxp-physics-febbeaed3e40_01"
+    },
+    {
+      "step": "判断过程类型",
+      "detail": "看约束判过程：刚性密闭容器是等容；无摩擦活塞在外压恒定下缓慢移动是等压；复杂变化要拆段。",
+      "visual": "flow",
+      "id": "step_sxp-physics-febbeaed3e40_02"
+    },
+    {
+      "step": "处理等容段",
+      "detail": "等容段体积锁死，分子碰壁随升温加剧，用p1/T1=p2/T2；只代入热力学温度，压强单位保持一致。",
+      "visual": "particle",
+      "id": "step_sxp-physics-febbeaed3e40_03"
+    },
+    {
+      "step": "处理等压段",
+      "detail": "等压段先画活塞受力：气体压力平衡外压与重力，确定气体压强后用V1/T1=V2/T2。",
+      "visual": "forces",
+      "id": "step_sxp-physics-febbeaed3e40_04"
+    },
+    {
+      "step": "衔接中间态",
+      "detail": "衔接时把第一段的末态三要素原样搬成第二段初态，重新判断不变量，不能把等容式跨段使用。",
+      "visual": "flow",
+      "id": "step_sxp-physics-febbeaed3e40_05"
+    },
+    {
+      "step": "核算与回代",
+      "detail": "核算时检查T是否大于0 K，等容看p/T是否相等，等压看V/T是否相等；结果保留合理有效数字。",
+      "visual": "formula",
+      "id": "step_sxp-physics-febbeaed3e40_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把27 ℃写成T=27 K后直接代入。",
+      "why": "比例式需要热力学温度，摄氏温度的零点和比例关系不匹配。",
+      "fix": "先写T=t+273 K，27 ℃记为300 K再计算。",
+      "id": "mistake_sxp-physics-febbeaed3e40_01"
+    },
+    {
+      "wrong": "看到升温就套p1/T1=p2/T2，不管活塞是否移动。",
+      "why": "等容式只适用于体积不变；活塞自由移动时体积改变、压强由外压决定。",
+      "fix": "先圈出不变量：V不变用p/T，p不变用V/T。",
+      "id": "mistake_sxp-physics-febbeaed3e40_02"
+    },
+    {
+      "wrong": "活塞题中把重力mg直接当压强，或忘记把cm²换成m²。",
+      "why": "压强等于压力除以面积，量纲和数值都会错。",
+      "fix": "画受力图，按p气=p外+mg/S求压强，并把面积换成m²。",
+      "id": "mistake_sxp-physics-febbeaed3e40_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先锁定研究对象，把题目的每个状态用p、V、T三列列出。",
+    "方法：判断每段是体积不变还是压强不变，再选对应的比例式。",
+    "关键步：把上一段末态数据搬到下一段初态，重新开始判定不变量；温度先换成K。"
+  ],
+  "example_problems": [
+    {
+      "question": "竖直气缸开口向上，活塞下封闭一团气体；活塞质量4 kg、截面积20 cm²，外界大气压1.0×10^5 Pa，取g=10 N/kg。初态气体压强1.0×10^5 Pa、体积3.0×10^-4 m³、温度27 ℃。先固定活塞等容加热到87 ℃，再解除固定，让活塞无摩擦缓慢移动，并继续加热到327 ℃。求解除固定时气体压强和最终体积。",
+      "answer": "解除固定时气体压强为1.2×10^5 Pa；最终体积为5.0×10^-4 m³，即500 cm³。",
+      "steps": [
+        "单位换算：S=20 cm²=2.0×10^-3 m²，T_A=27+273=300 K，T_B=87+273=360 K，T_C=327+273=600 K，V_A=V_B=3.0×10^-4 m³。",
+        "活塞自由时的平衡压强：p外=p0+mg/S=1.0×10^5+4×10/(2.0×10^-3)=1.2×10^5 Pa。",
+        "固定活塞阶段等容：p_B=p_A×T_B/T_A=1.0×10^5×360/300=1.2×10^5 Pa，刚好等于自由平衡压强。",
+        "解除后等压：V_C=V_B×T_C/T_B=3.0×10^-4×600/360=5.0×10^-4 m³。"
+      ],
+      "check": "受力核对：p外=1.0×10^5+40/0.002=1.2×10^5 Pa；等容核对：p_A/T_A=1.0×10^5/300，p_B/T_B=1.2×10^5/360，均约333 Pa/K；等压核对：V_B/T_B=3.0×10^-4/360，V_C/T_C=5.0×10^-4/600，均约8.33×10^-7 m³/K。",
+      "variants": [
+        "若活塞质量改为2 kg，其他初态不变且仍在87 ℃解除固定，能否无压强跃变？（不能；自由平衡压强为1.1×10^5 Pa，而等容末压仍为1.2×10^5 Pa）",
+        "若等压末温改为567 ℃，最终体积是多少？（T_C=840 K，V_C=7.0×10^-4 m³）"
+      ],
+      "id": "example_sxp-physics-febbeaed3e40_01"
+    },
+    {
+      "question": "刚性密闭容器内装有一定质量气体，初温−23 ℃，压强80 kPa。加热过程中容器体积不变，末压强为120 kPa。求末温，用K和℃表示。",
+      "answer": "末温为375 K，约为102 ℃。",
+      "steps": [
+        "单位换算：T_1=−23+273=250 K，p_1=80 kPa=8.0×10^4 Pa，p_2=120 kPa=1.2×10^5 Pa；V不变。",
+        "等容关系为p_1/T_1=p_2/T_2，变形得T_2=T_1×p_2/p_1。",
+        "代入：T_2=250×1.2×10^5/(8.0×10^4)=375 K。",
+        "换回摄氏温度：t_2=375−273=102 ℃。"
+      ],
+      "check": "量纲核对：压强比无量纲，T的单位仍为K；关系核对：p_1/T_1=8.0×10^4/250=320 Pa/K，p_2/T_2=1.2×10^5/375=320 Pa/K。",
+      "variants": [
+        "若末压强为160 kPa，末温是多少？（T_2=500 K，约227 ℃）",
+        "若初温为27 ℃、压强由100 kPa升至150 kPa，末温是多少？（T_2=450 K，约177 ℃）"
+      ],
+      "id": "example_sxp-physics-febbeaed3e40_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "table",
+    "plot"
+  ],
+  "source": "自写讲义；依据气体实验定律、普通高中教科书物理选择性必修第三册第二章 气体、固体和液体",
+  "id": "sxp-physics-febbeaed3e40",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "第十一章 气体、液体和固体 · 第三节 气体的等容变化和等压变化",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:24:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb3",
+        "book_title": "普通高中教科书·物理选择性必修第三册",
+        "chapter_title": "第二章 气体、固体和液体",
+        "section_id": "pep_physics_xb3:2.1",
+        "section_title": "第二章 气体、固体和液体",
+        "pages": [
+          23,
+          49
+        ],
+        "score": 1.842,
+        "quote": "化的过程叫作气体的等压变化。我们可以用实验研究一定质量的某种气体在压强不变的情况下，其体积V与热力学温度T的关系。实验表明，在V-T 图像中，等压线是一条过原点的直线（图2.3-1）。法国科学家盖-吕萨克首先通过实验发现了这一线性关O T系，这个规律可以表述为：一定质量的某种气体，在压强（p.31）图2.3-1 压强不变时体积与温度的关系 不变的情况下，其体积V 与热力学温度T 成正比，即V ＝CT （1）其中C 是常量。或者V1 V2 ＝T1 T2其中V1、T1 和V2、T2分别表示气体在不同状态下的体积和热力学…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：温度先换成热力学温度：T=t+273 K，不能直接用摄氏度。",
+    "能在题目情境中运用：等容过程抓住V不变，比较p/T；升温时压强增大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "竖直气缸开口向上，活塞下封闭一团气体；活塞质量4 kg、截面积20 cm²，外界大气压1.0×10^5 Pa，取g=10 N/kg。初态气体压强1.0×10^5 Pa、体积3.0×10^-4 m³、温度27 ℃。先固定活塞等容加热到87 ℃，再解除固定，让活塞无摩擦缓慢移动，并继续加热到327 ℃。求解除固定时气体压强和最终体积。",
+    "response_levels": {
+      "gap": "出现典型错误：把27 ℃写成T=27 K后直接代入。（原因：比例式需要热力学温度，摄氏温度的零点和比例关系不匹配。）",
+      "partial": "能复述部分结论（如：温度先换成热力学温度：T=t+273 K，不能直接用摄氏度。），但步骤不完整或缺少依据与检查。",
+      "full": "解除固定时气体压强为1.2×10^5 Pa；最终体积为5.0×10^-4 m³，即500 cm³。；并能说明依据：单位换算：S=20 cm²=2.0×10^-3 m²，T_A=27+273=300 K，T_B=87+273=360 K，T_C=327+273=600 K，V_A=V_B=3.0×10^-4 m³。；检查：受力核对：p外=1.0×10^5+40/0.002=1.2×10^5 Pa；等容核对：p_A/T_A=1.0×10^5/300，p_B/T_B=1.2×10^5/360，均约333 Pa/K；等压核对：V_B/T_B=3.0×10^-4/360，V_C/T_C=5.0×10^-4/600，均约8.33×10^-7 m³"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-febbeaed3e40_01",
+        "pattern": "把27 ℃写成T=27 K后直接代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把27 ℃写成T=27 K后直接代入。",
+        "next_move": "先写T=t+273 K，27 ℃记为300 K再计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-febbeaed3e40_02",
+        "pattern": "看到升温就套p1/T1=p2/T2，不管活塞是否移动。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到升温就套p1/T1=p2/T2，不管活塞是否移动。",
+        "next_move": "先圈出不变量：V不变用p/T，p不变用V/T。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-febbeaed3e40_03",
+        "pattern": "活塞题中把重力mg直接当压强，或忘记把cm²换成m²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：活塞题中把重力mg直接当压强，或忘记把cm²换成m²。",
+        "next_move": "画受力图，按p气=p外+mg/S求压强，并把面积换成m²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:2.1",
+      "page": 23,
+      "book_title": "普通高中教科书·物理选择性必修第三册",
+      "chapter_title": "第二章 气体、固体和液体",
+      "section_title": "第二章 气体、固体和液体",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.842,
+      "review": "mapped"
+    }
+  ]
+}

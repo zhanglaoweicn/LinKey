@@ -1,0 +1,182 @@
+{
+  "title": "带电粒子在电场中的运动：受力分解与能量两条主线",
+  "definition": "带电粒子在电场中的运动，指粒子仅在电场力（或按题意计入重力）作用下发生的加速或偏转；分析时先受力、再分解运动，并用牛顿第二定律和动能定理求解。",
+  "key_points": [
+    "只受电场力且初速为零时，可用 qU=ΔEk 求加速后的速度。",
+    "垂直进入匀强电场时，沿初速方向匀速、沿电场方向匀加速，轨迹为类平抛。",
+    "解题先画受力图并判断是否忽略重力，再选牛顿第二定律或动能定理。",
+    "偏转量 y=qUL²/(2mdv0²)，计算前把 cm、mm 换算成 m。",
+    "注意板间距限制：侧移超过 d/2 时粒子会打在极板上。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "判断是否忽略重力并画受力图",
+      "detail": "先明确题干是否说明不计重力；若忽略重力，粒子只受电场力，方向由电荷正负和场强方向共同决定。",
+      "visual": "forces",
+      "id": "step_physics-s046_01"
+    },
+    {
+      "step": "沿初速方向与电场方向建坐标",
+      "detail": "取初速度方向为 x 轴、电场力方向为 y 轴；垂直场方向不受力，做匀速直线运动，沿场方向做匀加速运动。",
+      "visual": "motion-graph",
+      "id": "step_physics-s046_02"
+    },
+    {
+      "step": "写出加速、偏转两段方程",
+      "detail": "加速段用 qU=1/2mv0²；偏转段用 E=U/d、a=qE/m、t=L/v0，注意各物理量单位统一。",
+      "visual": "formula",
+      "id": "step_physics-s046_03"
+    },
+    {
+      "step": "求侧移与偏转角",
+      "detail": "由 y=1/2at² 得侧移，由 tanθ=vy/v0=at/v0 得偏转角；d、L 必须换算成米后再代入。",
+      "visual": "plot",
+      "id": "step_physics-s046_04"
+    },
+    {
+      "step": "结果检验",
+      "detail": "核对 y 是否小于 d/2、速度是否合理、单位是否一致，并可用能量关系复核加速段结果。",
+      "visual": "table",
+      "id": "step_physics-s046_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "粒子垂直进入匀强电场后做匀速直线运动。",
+      "why": "只看到垂直方向不受力，忽略沿电场方向有恒定加速度。",
+      "fix": "把运动分解：垂直场方向匀速，沿场方向匀加速。",
+      "id": "mistake_physics-s046_01"
+    },
+    {
+      "wrong": "计算时直接把极板长 5 cm 写成 5 代入公式。",
+      "why": "长度单位未统一为米，导致结果差 100 倍。",
+      "fix": "代入前把 cm 换算成 m，如 5 cm=0.05 m。",
+      "id": "mistake_physics-s046_02"
+    },
+    {
+      "wrong": "没看清“不计重力”，仍把重力加入受力分析。",
+      "why": "题目已说明忽略重力，多画重力会改变合力与加速度。",
+      "fix": "先圈出题干中的“不计重力”等条件，再确定合力。",
+      "id": "mistake_physics-s046_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题干是否说明不计重力，并画出电场力方向，确定粒子做加速还是偏转。",
+    "把运动分解到初速度方向和电场力方向，分别列匀速与匀加速方程。",
+    "用加速段求进入偏转场的速度，再由板长求时间，最后用加速度求侧移；别忘了统一单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "一价正离子质量 m=2×10^-26 kg、电荷量 q=1.6×10^-19 C，从静止经电压 U1=500 V 加速后，垂直进入偏转电场。偏转极板长 L=0.05 m、板间距 d=0.02 m、电压 U2=50 V，不计重力。求：(1) 进入偏转电场速度 v0；(2) 偏转场中加速度 a；(3) 侧移 y；(4) 偏转角正切 tanθ。",
+      "answer": "v0≈8.9×10^4 m/s；a=2.0×10^10 m/s²；y≈3.1×10^-3 m；tanθ≈0.125。",
+      "steps": [
+        "加速段：qU1=1/2mv0²，所以 v0=√(2qU1/m)=√(2×1.6×10^-19×500/(2×10^-26))≈8.94×10^4 m/s。",
+        "偏转场强 E=U2/d=50/0.02=2.5×10^3 V/m，a=qE/m=1.6×10^-19×2.5×10^3/(2×10^-26)=2.0×10^10 m/s²。",
+        "垂直场方向匀速：t=L/v0=0.05/(8.94×10^4)≈5.59×10^-7 s。",
+        "沿场方向初速为零：y=1/2at²=0.5×2.0×10^10×(5.59×10^-7)²≈3.13×10^-3 m。",
+        "出射沿场分速度 vy=at≈1.12×10^4 m/s，tanθ=vy/v0≈0.125。"
+      ],
+      "check": "y≈3.1 mm，小于 d/2=10 mm，不会撞板；速度、加速度单位均为国际单位，量纲一致。",
+      "variants": [
+        "若 U2 改为 100 V，其他不变，侧移约多少？(约 6.25×10^-3 m)",
+        "若 L 改为 0.08 m，U2 仍为 50 V，侧移约多少？(约 8.0×10^-3 m)"
+      ],
+      "id": "example_physics-s046_01"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "forces",
+    "plot",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“静电场中的能量”、人教版普通高中物理必修第三册目录“静电场中的能量”",
+  "id": "physics-s046",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "静电场中的能量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：只受电场力且初速为零时，可用 qU=ΔEk 求加速后的速度。",
+    "能在题目情境中运用：垂直进入匀强电场时，沿初速方向匀速、沿电场方向匀加速，轨迹为类平抛。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一价正离子质量 m=2×10^-26 kg、电荷量 q=1.6×10^-19 C，从静止经电压 U1=500 V 加速后，垂直进入偏转电场。偏转极板长 L=0.05 m、板间距 d=0.02 m、电压 U2=50 V，不计重力。求：(1) 进入偏转电场速度 v0；(2) 偏转场中加速度 a；(3) 侧移 y；(4) 偏转角正切 tanθ。",
+    "response_levels": {
+      "gap": "出现典型错误：粒子垂直进入匀强电场后做匀速直线运动。（原因：只看到垂直方向不受力，忽略沿电场方向有恒定加速度。）",
+      "partial": "能复述部分结论（如：只受电场力且初速为零时，可用 qU=ΔEk 求加速后的速度。），但步骤不完整或缺少依据与检查。",
+      "full": "v0≈8.9×10^4 m/s；a=2.0×10^10 m/s²；y≈3.1×10^-3 m；tanθ≈0.125。；并能说明依据：加速段：qU1=1/2mv0²，所以 v0=√(2qU1/m)=√(2×1.6×10^-19×500/(2×10^-26))≈8.94×10^4 m/s。；检查：y≈3.1 mm，小于 d/2=10 mm，不会撞板；速度、加速度单位均为国际单位，量纲一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s046_01",
+        "pattern": "粒子垂直进入匀强电场后做匀速直线运动。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：粒子垂直进入匀强电场后做匀速直线运动。",
+        "next_move": "把运动分解：垂直场方向匀速，沿场方向匀加速。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s046_02",
+        "pattern": "计算时直接把极板长 5 cm 写成 5 代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算时直接把极板长 5 cm 写成 5 代入公式。",
+        "next_move": "代入前把 cm 换算成 m，如 5 cm=0.05 m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s046_03",
+        "pattern": "没看清“不计重力”，仍把重力加入受力分析。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：没看清“不计重力”，仍把重力加入受力分析。",
+        "next_move": "先圈出题干中的“不计重力”等条件，再确定合力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 30,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十章 静电场中的能量",
+      "section_title": "第十章 静电场中的能量",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.065,
+      "review": "mapped"
+    }
+  ]
+}

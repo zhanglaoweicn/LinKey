@@ -1,0 +1,239 @@
+{
+  "title": "对数运算与化简：同底合并与定义域检查",
+  "definition": "对数运算与化简就是把真数间的乘、除、幂关系转化为对数的加、减、倍数关系，并在同底、真数为正的前提下合并或拆开式子。",
+  "key_points": [
+    "先查底数：底数相同且a>0，a≠1才能直接合并。",
+    "先查真数：所有真数必须为正，化简后还要回看定义域。",
+    "乘积变加法，商变减法，幂次变系数：log_a(MN)=log_aM+log_aN。",
+    "拆式服务合并：遇到加减式先因式分解，不能把真数加法硬拆。",
+    "方程题先合并成单个对数，再转指数式求解并验根。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨条件",
+      "detail": "先看底数是否相同、是否大于0且不等于1，再看每个真数是否为正；条件不满足时，不急着套性质。",
+      "visual": "formula",
+      "id": "step_sxp-math-5e38cf42a6c1_01"
+    },
+    {
+      "step": "定路线",
+      "detail": "目标是“少而整”：能合并成单个对数的先合并；需要求已知量时，再把已知对数当作字母代换。",
+      "visual": "flow",
+      "id": "step_sxp-math-5e38cf42a6c1_02"
+    },
+    {
+      "step": "用三类性质",
+      "detail": "同底时，真数相乘化为对数相加，真数相除化为对数相减，真数的幂化为幂指数乘对数；每步写明方向。",
+      "visual": "formula",
+      "id": "step_sxp-math-5e38cf42a6c1_03"
+    },
+    {
+      "step": "处理复杂式",
+      "detail": "分子分母先因式分解，把能约去的因数约去；遇到1、a、a^n等特殊真数，直接化成0、1、n。",
+      "visual": "flow",
+      "id": "step_sxp-math-5e38cf42a6c1_04"
+    },
+    {
+      "step": "回查与验算",
+      "detail": "化简题检查定义域是否保留；方程题把解代回原对数式，确认真数为正且等式成立。",
+      "visual": "formula",
+      "id": "step_sxp-math-5e38cf42a6c1_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "log_a(M+N)=log_aM+log_aN",
+      "why": "把真数的加法误当成乘法；对数性质针对乘积、商和幂，不针对和差。",
+      "fix": "先尝试因式分解或通分；不能拆时保留整体，必要时换思路。",
+      "id": "mistake_sxp-math-5e38cf42a6c1_01"
+    },
+    {
+      "wrong": "log_aM·log_aN=log_a(MN)",
+      "why": "把两个对数的乘积误当成真数相乘。",
+      "fix": "只有同底对数相加才对应真数相乘；对数相乘按代数式处理。",
+      "id": "mistake_sxp-math-5e38cf42a6c1_02"
+    },
+    {
+      "wrong": "由log_a(x^2)=2log_a x直接得出，不检查x正负",
+      "why": "性质里幂的底数作为真数时需为正，x<0时右侧无意义。",
+      "fix": "先写原式定义域x≠0；降次时按x>0、x<0分类，或写2log_a|x|。",
+      "id": "mistake_sxp-math-5e38cf42a6c1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确认底数统一和真数为正，再决定是合并成一个对数，还是拆开代换。",
+    "方法：乘积、商、幂分别对应加、减、倍数；特殊真数1和底数a可直接化简。",
+    "关键步：把已知对数设成字母后，先把目标式写成同底对数式，再合并同类项，最后才代回。"
+  ],
+  "example_problems": [
+    {
+      "question": "化简 log_2(8)+log_2(5)-log_2(10)。",
+      "answer": "2",
+      "steps": [
+        "同底合并：log_2(8)+log_2(5)-log_2(10)=log_2(8×5÷10)。",
+        "算真数：8×5÷10=4，所以原式=log_2(4)。",
+        "化幂：4=2^2，故原式=2。"
+      ],
+      "check": "验算：8×5÷10=4，且2^2=4，所以log_2(4)=2；各真数8、5、10均为正。",
+      "variants": [
+        "化简 log_3(27)+log_3(2)-log_3(6)（答案：2）",
+        "化简 lg(4)+lg(25)（答案：2）"
+      ],
+      "id": "example_sxp-math-5e38cf42a6c1_01"
+    },
+    {
+      "question": "已知 log_3(2)=a，求 log_3(18)-2log_3(6)，用a表示。",
+      "answer": "-a",
+      "steps": [
+        "拆已知相关的数：18=2×3^2，6=2×3。",
+        "代换：log_3(18)=log_3(2)+log_3(3^2)=a+2；log_3(6)=log_3(2)+log_3(3)=a+1。",
+        "代入并合并同类项：原式=(a+2)-2(a+1)=a+2-2a-2=-a。"
+      ],
+      "check": "核对：-a=log_3(2^-1)=log_3(1/2)，而18÷6^2=1/2，原式可合并为log_3(1/2)。",
+      "variants": [
+        "已知 log_5(2)=b，求 log_5(50)-2log_5(10)（答案：-b）",
+        "已知 log_2(3)=c，求 log_2(24)-2log_2(6)（答案：1-c）"
+      ],
+      "id": "example_sxp-math-5e38cf42a6c1_02"
+    },
+    {
+      "question": "解方程 log_2(x+3)-log_2(x)=2。",
+      "answer": "x=1",
+      "steps": [
+        "先定定义域：x>0且x+3>0，所以x>0。",
+        "合并同底对数：log_2((x+3)/x)=2。",
+        "转指数式：(x+3)/x=2^2=4。",
+        "去分母并移项合并：x+3=4x，3=3x，化系数得x=1。",
+        "验根：x=1满足x>0，保留。"
+      ],
+      "check": "代入原式：log_2(4)-log_2(1)=2-0=2，等式成立。",
+      "variants": [
+        "解方程 log_3(x+8)-log_3(x)=2（答案：x=1）",
+        "解方程 log_5(x+24)-log_5(x)=2（答案：x=1）"
+      ],
+      "id": "example_sxp-math-5e38cf42a6c1_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据对数运算性质、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数",
+  "id": "sxp-math-5e38cf42a6c1",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:54:28",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.2",
+        "section_title": "4.3 对数",
+        "pages": [
+          129,
+          136
+        ],
+        "score": 2.899,
+        "quote": "在引入对数之后，自然应研究对数的运算性质。你认为可以怎样研究？探究我们知道了对数与指数间的关系，能否利用指数幂运算性质得出相应的对数运算性质呢？设$$M = a ^ {m}, N = a ^ {n},$$因为$$a ^ {m} a ^ {n} = a ^ {m + n},（p.131）$$所以$$M N = a ^ {m + n}.$$根据对数与指数间的关系可得$$\\log_ {a} M = m, \\log_ {a} N = n,$$$$\\log_ {a} (M N) = m + n.$$这样，就得到了对数的一个运…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 2.627,
+        "quote": "探究选取底数 $a(a > 0$，且 $a \\neq 1)$ 的若干个不同的值，在同一直角坐标系内画出相应的对数函数的图象。观察这些图象的位置、公共点和变化趋势，它们有哪些共性？由此你能概括出对数函数 $y = \\log_a x (a > 0$，且 $a \\neq 1)$ 的值域和性质吗？（p.139）如图 4.4-4，选取底数 a 的若干值，用计算工具画图，发现对数函数  $ y=\\log_{a}x $  的图象按底数 a 的取值，可分为 0<a<1 和 a>1 两种类型。因此，对数函数的性质也可以分 0<a<1…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先查底数：底数相同且a>0，a≠1才能直接合并。",
+    "能在题目情境中运用：先查真数：所有真数必须为正，化简后还要回看定义域。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "化简 log_2(8)+log_2(5)-log_2(10)。",
+    "response_levels": {
+      "gap": "出现典型错误：log_a(M+N)=log_aM+log_aN（原因：把真数的加法误当成乘法；对数性质针对乘积、商和幂，不针对和差。）",
+      "partial": "能复述部分结论（如：先查底数：底数相同且a>0，a≠1才能直接合并。），但步骤不完整或缺少依据与检查。",
+      "full": "2；并能说明依据：同底合并：log_2(8)+log_2(5)-log_2(10)=log_2(8×5÷10)。；检查：验算：8×5÷10=4，且2^2=4，所以log_2(4)=2；各真数8、5、10均为正。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5e38cf42a6c1_01",
+        "pattern": "log_a(M+N)=log_aM+log_aN",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：log_a(M+N)=log_aM+log_aN",
+        "next_move": "先尝试因式分解或通分；不能拆时保留整体，必要时换思路。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5e38cf42a6c1_02",
+        "pattern": "log_aM·log_aN=log_a(MN)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：log_aM·log_aN=log_a(MN)",
+        "next_move": "只有同底对数相加才对应真数相乘；对数相乘按代数式处理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5e38cf42a6c1_03",
+        "pattern": "由log_a(x^2)=2log_a x直接得出，不检查x正负",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由log_a(x^2)=2log_a x直接得出，不检查x正负",
+        "next_move": "先写原式定义域x≠0；降次时按x>0、x<0分类，或写2log_a|x|。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.2",
+      "page": 129,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.3 对数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.899,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "title": "直线与圆、圆与圆的位置关系：距离比较与垂径定理",
+  "definition": "直线与圆的位置由圆心到直线距离d与半径r比较判定；两圆位置由圆心距d与半径和差比较判定；相交弦长可用垂径定理求出。",
+  "key_points": [
+    "直线与圆：比较圆心到直线距离d与半径r，d<r相交、d=r相切、d>r相离。",
+    "相交弦长：弦长=2√(r²-d²)，其中d为圆心到直线的距离，也称弦心距。",
+    "两圆：比较圆心距d与r₁+r₂、|r₁-r₂|，可判外离、外切、相交、内切、内含。",
+    "解题先配方读出圆心与半径，再算距离；代数联立用判别式可作校验。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "配方定圆心与半径",
+      "detail": "将圆的一般方程移项、配方为(x-a)²+(y-b)²=r²，读出圆心(a,b)和半径r；这是后续所有判断的起点。",
+      "visual": "formula",
+      "id": "step_math-s051_01"
+    },
+    {
+      "step": "算圆心到直线距离",
+      "detail": "把直线化为Ax+By+C=0，用d=|Aa+Bb+C|/√(A²+B²)计算；分子要带绝对值，分母是系数平方和开方。",
+      "visual": "geometry-2d",
+      "id": "step_math-s051_02"
+    },
+    {
+      "step": "比较d与r判位置",
+      "detail": "d<r时相交，d=r时相切，d>r时相离；若相交，d就是弦心距，为求弦长作准备。",
+      "visual": "labeled",
+      "id": "step_math-s051_03"
+    },
+    {
+      "step": "用垂径定理求弦长",
+      "detail": "在半径、弦心距和半弦长构成的直角三角形中，半弦长=√(r²-d²)，所以弦长=2√(r²-d²)。",
+      "visual": "formula",
+      "id": "step_math-s051_04"
+    },
+    {
+      "step": "两圆位置比较圆心距",
+      "detail": "先求两圆圆心距d，再与r₁+r₂及|r₁-r₂|比较：外离、外切、相交、内切、内含依次对应不同区间。",
+      "visual": "geometry-2d",
+      "id": "step_math-s051_05"
+    },
+    {
+      "step": "代数法联立校验",
+      "detail": "联立直线与圆消元得一元二次方程，用判别式Δ判断交点个数；注意二次项系数不为0，且判别式只反映交点个数。",
+      "visual": "formula",
+      "id": "step_math-s051_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "联立直线与圆后，看到判别式Δ>0就说直线过圆心。",
+      "why": "把“有两个交点”和“过圆心”混为一谈；Δ>0只说明相交。",
+      "fix": "另外算圆心到直线的距离，只有距离为0才过圆心。",
+      "id": "mistake_math-s051_01"
+    },
+    {
+      "wrong": "判断两圆位置时只比较圆心距d和r₁+r₂。",
+      "why": "漏掉|r₁-r₂|这一临界值，无法区分内含、内切与相交。",
+      "fix": "同时比较d与|r₁-r₂|、r₁+r₂，按区间判断。",
+      "id": "mistake_math-s051_02"
+    },
+    {
+      "wrong": "求相交弦长时直接用r-d。",
+      "why": "忘记垂径定理中是半弦长与弦心距、半径构成勾股关系。",
+      "fix": "先求半弦长√(r²-d²)，再把半弦长乘以2。",
+      "id": "mistake_math-s051_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断本问比较的是“圆心到直线距离与半径”，还是“两圆心距离与半径和差”。",
+    "直线与圆优先用几何法：配方、算距离、比半径；要求弦长时联想垂径定理。",
+    "关键步是把绝对值、半径差和半弦长关系写清楚，再代入相应公式计算。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知圆C：x²+y²-4x+2y-4=0，直线l：x-2y+1=0，判断直线与圆的位置关系；若相交，求弦长。",
+      "answer": "相交，弦长为4。",
+      "steps": [
+        "移项：x²-4x+y²+2y=4；配方：x²-4x=(x-2)²-4，y²+2y=(y+1)²-1，合并常数得(x-2)²+(y+1)²=9，所以圆心为(2,-1)，半径r=3。",
+        "直线x-2y+1=0中，A=1，B=-2，C=1；圆心到直线距离d=|1×2+(-2)×(-1)+1|/√(1²+(-2)²)=5/√5=√5。",
+        "因为√5<3，即d<r，所以直线与圆相交。",
+        "由垂径定理，弦长=2√(r²-d²)=2√(3²-(√5)²)=2√4=4。"
+      ],
+      "check": "d²+(弦长/2)²=(√5)²+2²=5+4=9=r²，且d<r，结果自洽。",
+      "variants": [
+        "判断直线x-2y-9=0与该圆的位置关系，并求截得弦长（相交，弦长为4）。"
+      ],
+      "id": "example_math-s051_01"
+    },
+    {
+      "question": "圆C₁：(x-1)²+(y-2)²=4，圆C₂：(x-4)²+(y-2)²=9，判断两圆的位置关系。",
+      "answer": "两圆相交。",
+      "steps": [
+        "由方程读出C₁的圆心为(1,2)，半径r₁=2；C₂的圆心为(4,2)，半径r₂=3。",
+        "圆心距d=√[(4-1)²+(2-2)²]=√9=3。",
+        "计算|r₂-r₁|=|3-2|=1，r₁+r₂=2+3=5。",
+        "因为1<3<5，即|r₂-r₁|<d<r₁+r₂，所以两圆相交。"
+      ],
+      "check": "d²=9，而(r₂-r₁)²=1，(r₁+r₂)²=25，满足1<9<25；且d≠1、d≠5，排除内切、外切，结论正确。",
+      "variants": [
+        "若圆C₂改为(x-7)²+(y-2)²=9，判断两圆的位置关系（外离）。"
+      ],
+      "id": "example_math-s051_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "formula",
+    "labeled",
+    "table"
+  ],
+  "source": "自写讲义；依据普通高中数学课程标准“平面解析几何”、人教A版选择性必修第一册“直线和圆的方程”",
+  "id": "math-s051",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "直线和圆的方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：直线与圆：比较圆心到直线距离d与半径r，d<r相交、d=r相切、d>r相离。",
+    "能在题目情境中运用：相交弦长：弦长=2√(r²-d²)，其中d为圆心到直线的距离，也称弦心距。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知圆C：x²+y²-4x+2y-4=0，直线l：x-2y+1=0，判断直线与圆的位置关系；若相交，求弦长。",
+    "response_levels": {
+      "gap": "出现典型错误：联立直线与圆后，看到判别式Δ>0就说直线过圆心。（原因：把“有两个交点”和“过圆心”混为一谈；Δ>0只说明相交。）",
+      "partial": "能复述部分结论（如：直线与圆：比较圆心到直线距离d与半径r，d<r相交、d=r相切、d>r相离。），但步骤不完整或缺少依据与检查。",
+      "full": "相交，弦长为4。；并能说明依据：移项：x²-4x+y²+2y=4；配方：x²-4x=(x-2)²-4，y²+2y=(y+1)²-1，合并常数得(x-2)²+(y+1)²=9，所以圆心为(2,-1)，半径r=3。；检查：d²+(弦长/2)²=(√5)²+2²=5+4=9=r²，且d<r，结果自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s051_01",
+        "pattern": "联立直线与圆后，看到判别式Δ>0就说直线过圆心。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：联立直线与圆后，看到判别式Δ>0就说直线过圆心。",
+        "next_move": "另外算圆心到直线的距离，只有距离为0才过圆心。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s051_02",
+        "pattern": "判断两圆位置时只比较圆心距d和r₁+r₂。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：判断两圆位置时只比较圆心距d和r₁+r₂。",
+        "next_move": "同时比较d与|r₁-r₂|、r₁+r₂，按区间判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s051_03",
+        "pattern": "求相交弦长时直接用r-d。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求相交弦长时直接用r-d。",
+        "next_move": "先求半弦长√(r²-d²)，再把半弦长乘以2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.5",
+      "page": 96,
+      "quote": "我们还可以根据圆的方程求得圆心坐标与半径 r，从而求得圆心到直线的距离 d，通过比较 d 与 r 的大小，判断直线与圆的位置关系。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.352
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.5",
+      "page": 96,
+      "quote": "我们还可以根据圆的方程求得圆心坐标与半径 r，从而求得圆心到直线的距离 d，通过比较 d 与 r 的大小，判断直线与圆的位置关系。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.333
+    }
+  ]
+}

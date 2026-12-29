@@ -1,0 +1,198 @@
+{
+  "title": "凸透镜成像的规律：按物距分区判断像的虚实大小倒正",
+  "definition": "凸透镜成像由物距u与焦距f的大小关系决定：u>2f成倒立缩小实像，f<u<2f成倒立放大实像，u<f成正立放大虚像，u=f不成像。",
+  "key_points": [
+    "先找焦距f，再把物距u与f、2f比较，分四区判断像的性质。",
+    "u>2f：倒立、缩小、实像，像距f<v<2f，光屏可承接。",
+    "f<u<2f：倒立、放大、实像，像距v>2f，光屏可承接。",
+    "u<f：正立、放大、虚像，光屏接不到；u=f时折射光平行，不成像。",
+    "成实像时，物近像远像变大，物远像近像变小。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确焦距与物距",
+      "detail": "先读题标出凸透镜焦距f和物体到透镜的距离u，统一换算为米；若给光屏距离则标为像距v。",
+      "visual": "lens",
+      "id": "step_physics-020_01"
+    },
+    {
+      "step": "用2f分界画数轴",
+      "detail": "在光具座上以透镜为原点，标出F、2F和物体位置，把u与f、2f比较，先判断属于哪一区。",
+      "visual": "number-line",
+      "id": "step_physics-020_02"
+    },
+    {
+      "step": "画特殊光线定像点",
+      "detail": "平行主光轴的光线经透镜后过焦点；过光心的光线方向不变；过焦点的光线折射后平行主光轴。任选两条交点即像点。",
+      "visual": "ray",
+      "id": "step_physics-020_03"
+    },
+    {
+      "step": "判断实像与虚像",
+      "detail": "折射光线实际相交成实像，可用光屏承接；折射光线反向延长线相交成虚像，光屏接不到。",
+      "visual": "geometry-2d",
+      "id": "step_physics-020_04"
+    },
+    {
+      "step": "归纳成像规律表",
+      "detail": "把u>2f、f<u<2f、u=f、u<f四区对应像的倒正、大小、虚实和像距范围填入表格，避免死记。",
+      "visual": "table",
+      "id": "step_physics-020_05"
+    },
+    {
+      "step": "动态变化验证",
+      "detail": "成实像时，物体靠近透镜，像距变大、像变大；物体远离透镜，像距变小、像变小。用光具座移动光屏验证。",
+      "visual": "chart",
+      "id": "step_physics-020_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "虚像也能用光屏承接，只是比较暗。",
+      "why": "虚像由折射光线反向延长线相交形成，没有实际光线会聚。",
+      "fix": "用“光屏能否接到”判断实虚：能接为实像，不能接为虚像。",
+      "id": "mistake_physics-020_01"
+    },
+    {
+      "wrong": "物距越大，像一定越大。",
+      "why": "成实像时物距越大像距越小、像越小；放大像出现在f<u<2f。",
+      "fix": "先分区再判断，配合“物近像远像变大”记忆。",
+      "id": "mistake_physics-020_02"
+    },
+    {
+      "wrong": "u=f时成无限大的像，所以光屏放远处能接到。",
+      "why": "u=f时折射光线平行射出，不会相交，既不成实像也不成虚像。",
+      "fix": "把u=f作为不成像的分界点，不写“像无穷大”。",
+      "id": "mistake_physics-020_03"
+    }
+  ],
+  "hints_ladder": [
+    "先确认题目给的是焦距还是物距，单位是否已换成米。",
+    "把u与f、2f比较，按u>2f、f<u<2f、u=f、u<f四区归类。",
+    "画平行主光轴和过光心两条特殊光线，看折射光线实际相交还是反向延长相交。"
+  ],
+  "example_problems": [
+    {
+      "question": "凸透镜焦距为0.10 m，物体放在透镜前0.30 m处。请判断像的倒正、大小、虚实，并说明光屏能否承接。",
+      "answer": "成倒立、缩小的实像，光屏能承接。",
+      "steps": [
+        "已知f=0.10 m，u=0.30 m，均已是国际单位。",
+        "比较：2f=0.20 m，因u=0.30 m>2f。",
+        "由凸透镜成像规律，u>2f时成倒立、缩小实像，像距在f与2f之间。",
+        "实像由实际折射光线相交形成，故光屏能承接。"
+      ],
+      "check": "u=0.30 m>0.20 m=2f，符合倒立缩小实像条件；像距应在0.10 m<v<0.20 m，用光具座移动光屏可找到清晰像。",
+      "variants": "变式1：焦距0.10 m，物距0.15 m，像的性质？（倒立放大实像，光屏能承接）；变式2：焦距0.10 m，物距0.05 m，像的性质？（正立放大虚像，光屏接不到）",
+      "id": "example_physics-020_01"
+    },
+    {
+      "question": "同一凸透镜f=0.10 m，物体从距透镜0.30 m处移到0.15 m处，像的大小和虚实如何变化？光屏应如何移动？",
+      "answer": "先成倒立缩小实像，后成倒立放大实像；像变大，像距变大，光屏应向远离透镜方向移动。",
+      "steps": [
+        "初态u1=0.30 m>2f=0.20 m，成倒立缩小实像。",
+        "末态u2=0.15 m，满足f<u2<2f，成倒立放大实像。",
+        "成实像时物近像远像变大，所以像距增大、像变大。",
+        "光屏应远离透镜移动以承接更远的像。"
+      ],
+      "check": "两位置均u>f，像为实像；从u>2f进入f<u<2f，像由缩小变放大，符合“物近像远像变大”。",
+      "variants": "变式1：若物体从0.15 m移到0.30 m，像如何变化？（由倒立放大实像变为倒立缩小实像，像距变小，像变小）；变式2：若物体移到0.08 m，光屏还能承接吗？（不能，成正立放大虚像）",
+      "id": "example_physics-020_02"
+    }
+  ],
+  "visual_needs": [
+    "ray",
+    "lens",
+    "number-line",
+    "geometry-2d",
+    "table",
+    "chart"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准（2022年版）“透镜及其应用”相关条目、人教版八年级物理上册第五章《透镜及其应用》目录",
+  "id": "physics-020",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "透镜及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找焦距f，再把物距u与f、2f比较，分四区判断像的性质。",
+    "能在题目情境中运用：u>2f：倒立、缩小、实像，像距f<v<2f，光屏可承接。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "凸透镜焦距为0.10 m，物体放在透镜前0.30 m处。请判断像的倒正、大小、虚实，并说明光屏能否承接。",
+    "response_levels": {
+      "gap": "出现典型错误：虚像也能用光屏承接，只是比较暗。（原因：虚像由折射光线反向延长线相交形成，没有实际光线会聚。）",
+      "partial": "能复述部分结论（如：先找焦距f，再把物距u与f、2f比较，分四区判断像的性质。），但步骤不完整或缺少依据与检查。",
+      "full": "成倒立、缩小的实像，光屏能承接。；并能说明依据：已知f=0.10 m，u=0.30 m，均已是国际单位。；检查：u=0.30 m>0.20 m=2f，符合倒立缩小实像条件；像距应在0.10 m<v<0.20 m，用光具座移动光屏可找到清晰像。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-020_01",
+        "pattern": "虚像也能用光屏承接，只是比较暗。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：虚像也能用光屏承接，只是比较暗。",
+        "next_move": "用“光屏能否接到”判断实虚：能接为实像，不能接为虚像。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-020_02",
+        "pattern": "物距越大，像一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：物距越大，像一定越大。",
+        "next_move": "先分区再判断，配合“物近像远像变大”记忆。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-020_03",
+        "pattern": "u=f时成无限大的像，所以光屏放远处能接到。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：u=f时成无限大的像，所以光屏放远处能接到。",
+        "next_move": "把u=f作为不成像的分界点，不写“像无穷大”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:5.3",
+      "page": 102,
+      "book_title": "义务教育教科书·物理八年级上册",
+      "chapter_title": "第五章 透镜及其应用",
+      "section_title": "第3节 凸透镜成像的规律",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.77,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "title": "用计算器求锐角三角比与反求角：按键流程与几何核验",
+  "definition": "借助计算器的 sin、cos、tan 键可由锐角求三角比，借助反求角键可由比值反求锐角，计算前要确认度制，计算后要检查范围与近似精度。",
+  "key_points": [
+    "先确认屏幕显示 DEG，避免把度数按其他角度单位计算。",
+    "已知锐角求比值：输入角度，再按 sin、cos 或 tan 键。",
+    "已知比值求角：用第二功能对应的反求角键。",
+    "锐角结果应落在 0°到90°之间，并符合三角比增减趋势。",
+    "近似题保留全过程精度，最后按题目要求取位数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清输入与输出",
+      "detail": "看题目给的是锐角还是三角比：角→比值用三角比键；比值→角用反求角键。先在题旁写出目标量，减少按错键。",
+      "visual": "flow",
+      "id": "step_sxp-math-f982f473f774_01"
+    },
+    {
+      "step": "检查计算器状态",
+      "detail": "开机后确认屏幕显示 DEG；若不是，先切换到角度制。度制没有设好，后面按键顺序再正确，数值也会完全不同。",
+      "visual": "table",
+      "id": "step_sxp-math-f982f473f774_02"
+    },
+    {
+      "step": "由角求三角比",
+      "detail": "以 35°为例：确认 DEG 后输入 35，按 sin 得正弦值，按 cos 得余弦值，按 tan 得正切值，再按精度要求取近似。",
+      "visual": "formula",
+      "id": "step_sxp-math-f982f473f774_03"
+    },
+    {
+      "step": "由比值反求锐角",
+      "detail": "若已知 sinA 的值，按第二功能键后选 sin 反求角，输入该比值并确认；cos、tan 同理，不要把普通三角比键和反求角键混用。",
+      "visual": "formula",
+      "id": "step_sxp-math-f982f473f774_04"
+    },
+    {
+      "step": "用图形检查合理性",
+      "detail": "画直角三角形，标出斜边、某锐角的对边和邻边：sin 看对边比斜边，cos 看邻边比斜边，tan 看对边比邻边，判断结果是否合理。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f982f473f774_05"
+    },
+    {
+      "step": "规范书写答案",
+      "detail": "先写计算器原始读数，再写取近似后的结果；反求角要注明锐角和单位，涉及等式条件时先化简条件，最后代回验证。",
+      "visual": "flow",
+      "id": "step_sxp-math-f982f473f774_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "计算器没有显示 DEG 时，直接输入 35 按 sin，把屏幕数当作 sin35°。",
+      "why": "角度单位不统一，计算器没有按度数解释 35，得到的数不能表示 35° 的正弦。",
+      "fix": "先切到 DEG；若屏幕没有 DEG，不开始计算，设置完成后再重新输入。",
+      "id": "mistake_sxp-math-f982f473f774_01"
+    },
+    {
+      "wrong": "看到 sinA=0.6428，就输入 0.6428 后按 sin 求角。",
+      "why": "普通 sin 键是角求比值，输入比值不会再给出角。",
+      "fix": "按第二功能键后再按 sin，输入 0.6428，确认输出的是角度值。",
+      "id": "mistake_sxp-math-f982f473f774_02"
+    },
+    {
+      "wrong": "算 tanB=1.20 后，直接把答案写成 B=1.20。",
+      "why": "1.20 是正切比，不是角度；条件和目标量混淆。",
+      "fix": "把 1.20 作为反求角键的输入，输出角并写单位，再代回检查。",
+      "id": "mistake_sxp-math-f982f473f774_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分类型：题目给角就求比值，题目给比值就求角。",
+    "角求比值用 sin、cos、tan；比值求角用第二功能对应的反求角键。",
+    "开始前看 DEG，结束后查锐角范围、增减趋势和题目要求的近似位数。"
+  ],
+  "example_problems": [
+    {
+      "question": "在直角三角形 ABC 中，∠C=90°，∠A=35°。用计算器求 sin35°、cos35°、tan35°，结果保留两位小数。",
+      "answer": "sin35°≈0.57，cos35°≈0.82，tan35°≈0.70。",
+      "steps": [
+        "确认计算器显示 DEG。",
+        "输入 35，按 sin，读数约 0.5736，保留两位得 0.57。",
+        "重新输入 35，按 cos，读数约 0.8192，保留两位得 0.82。",
+        "重新输入 35，按 tan，读数约 0.7002，保留两位得 0.70。"
+      ],
+      "check": "用保留前数值核对：0.5736²+0.8192²≈1.0001，接近 1；0.5736÷0.8192≈0.7002，与正切读数一致。",
+      "variants": [
+        "若∠A=55°，求 sin55°、cos55°，结果保留两位小数。（答案：sin55°≈0.82，cos55°≈0.57）"
+      ],
+      "id": "example_sxp-math-f982f473f774_01"
+    },
+    {
+      "question": "已知锐角 A 满足 sinA=0.6428，用计算器求 A，结果精确到 1°。",
+      "answer": "A≈40°。",
+      "steps": [
+        "确认计算器显示 DEG。",
+        "按第二功能键，再按 sin，调用反求角功能。",
+        "输入 0.6428 并确认，屏幕读数约 40.00°。",
+        "按 1°取近似，得 A≈40°。"
+      ],
+      "check": "回代：sin40°≈0.6428；40°在 0°到90°内，符合锐角条件。",
+      "variants": [
+        "已知锐角 B 满足 cosB=0.7660，求 B，结果精确到 1°。（答案：B≈40°）"
+      ],
+      "id": "example_sxp-math-f982f473f774_02"
+    },
+    {
+      "question": "在直角三角形中，锐角 B 满足 tanB+0.25=1.45。用计算器求 B，结果精确到 0.1°；再用未过早舍入的 B 求 sinB，结果保留三位小数。",
+      "answer": "B≈50.2°，sinB≈0.768。",
+      "steps": [
+        "由 tanB+0.25=1.45，先移项：tanB=1.45-0.25。",
+        "合并数值：tanB=1.20，这里的 1.20 是正切比，不是角度。",
+        "确认 DEG，按第二功能键与 tan 反求角，输入 1.20，读数约 50.194°。",
+        "把 50.194°按 0.1°取近似，得 B≈50.2°。",
+        "用 50.194°继续按 sin，读数约 0.7682，保留三位得 sinB≈0.768。"
+      ],
+      "check": "代回条件：tan50.194°≈1.20，1.20+0.25=1.45；50.2°在 0°到90°内，且正切为正，符合锐角条件。",
+      "variants": [
+        "若锐角 C 满足 cosC-0.10=0.60，求 C，结果精确到 0.1°。（答案：cosC=0.70，C≈45.6°）"
+      ],
+      "id": "example_sxp-math-f982f473f774_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据<锐角三角函数>、<九年级上册数学目录>",
+  "id": "sxp-math-f982f473f774",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第29章 三角初步 · 29.1 锐角的正弦、余弦与正切",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:56:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认屏幕显示 DEG，避免把度数按其他角度单位计算。",
+    "能在题目情境中运用：已知锐角求比值：输入角度，再按 sin、cos 或 tan 键。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在直角三角形 ABC 中，∠C=90°，∠A=35°。用计算器求 sin35°、cos35°、tan35°，结果保留两位小数。",
+    "response_levels": {
+      "gap": "出现典型错误：计算器没有显示 DEG 时，直接输入 35 按 sin，把屏幕数当作 sin35°。（原因：角度单位不统一，计算器没有按度数解释 35，得到的数不能表示 35° 的正弦。）",
+      "partial": "能复述部分结论（如：先确认屏幕显示 DEG，避免把度数按其他角度单位计算。），但步骤不完整或缺少依据与检查。",
+      "full": "sin35°≈0.57，cos35°≈0.82，tan35°≈0.70。；并能说明依据：确认计算器显示 DEG。；检查：用保留前数值核对：0.5736²+0.8192²≈1.0001，接近 1；0.5736÷0.8192≈0.7002，与正切读数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f982f473f774_01",
+        "pattern": "计算器没有显示 DEG 时，直接输入 35 按 sin，把屏幕数当作 sin35°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算器没有显示 DEG 时，直接输入 35 按 sin，把屏幕数当作 sin35°。",
+        "next_move": "先切到 DEG；若屏幕没有 DEG，不开始计算，设置完成后再重新输入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f982f473f774_02",
+        "pattern": "看到 sinA=0.6428，就输入 0.6428 后按 sin 求角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 sinA=0.6428，就输入 0.6428 后按 sin 求角。",
+        "next_move": "按第二功能键后再按 sin，输入 0.6428，确认输出的是角度值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f982f473f774_03",
+        "pattern": "算 tanB=1.20 后，直接把答案写成 B=1.20。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：算 tanB=1.20 后，直接把答案写成 B=1.20。",
+        "next_move": "把 1.20 作为反求角键的输入，输出角并写单位，再代回检查。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

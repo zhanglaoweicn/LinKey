@@ -1,0 +1,184 @@
+{
+  "title": "正方形的性质与判定：双身份法与对角线法",
+  "definition": "正方形是四边相等、四角都是直角，且两条对角线相等、互相垂直并互相平分的特殊平行四边形，它同时具备矩形和菱形的特征。",
+  "key_points": [
+    "边角性质：四边相等，四角都是直角，对边平行且邻边互相垂直。",
+    "对角线性质：相等、垂直、互相平分，每条还平分一组对角。",
+    "从平行四边形出发：有一个直角且一组邻边相等，即可判定。",
+    "从矩形或菱形出发：矩形加邻边等或对角线垂直；菱形加直角或对角线等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：看清身份叠加",
+      "detail": "先用流程图梳理：普通平行四边形加直角成为矩形，加邻边相等成为菱形；两条限制同时满足时落到正方形。",
+      "visual": "flow",
+      "id": "step_sxp-math-e761cfa72709_01"
+    },
+    {
+      "step": "步骤2：归纳边角性质",
+      "detail": "在图上标出四条等边、四个直角。讲性质时提醒学生：正方形的边角结论最密，很多长度和角度都能直接追到。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e761cfa72709_02"
+    },
+    {
+      "step": "步骤3：拆解对角线",
+      "detail": "只画两条对角线，让学生观察它们把正方形分成四个全等直角三角形，再归纳相等、垂直、平分与角平分线。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e761cfa72709_03"
+    },
+    {
+      "step": "步骤4：建立判定流程",
+      "detail": "判定按流程走：先证平行四边形，再补“直角+邻边等”；已知矩形就补邻边等或对角线垂直，已知菱形就补直角或对角线等。",
+      "visual": "flow",
+      "id": "step_sxp-math-e761cfa72709_04"
+    },
+    {
+      "step": "步骤5：示范翻译条件",
+      "detail": "把已知逐条翻译成可用条件：平行给出平行四边形，直角指向矩形，等边或垂直对角线指向菱形，最后合成结论。",
+      "visual": "table",
+      "id": "step_sxp-math-e761cfa72709_05"
+    },
+    {
+      "step": "步骤6：辨析易错点",
+      "detail": "用反例提醒：菱形不一定有直角，矩形不一定邻边等。必须说明“由哪条判定”，不能凭图形外观直接下结论。",
+      "visual": "illustration",
+      "id": "step_sxp-math-e761cfa72709_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到图形画得像正方形，就直接判定为正方形。",
+      "why": "图形直观不能代替证明条件，缺少边角或对角线依据。",
+      "fix": "先找平行四边形依据，再补直角、邻边相等或对角线条件。",
+      "id": "mistake_sxp-math-e761cfa72709_01"
+    },
+    {
+      "wrong": "把“对角线互相垂直”单独当作正方形判定。",
+      "why": "菱形也有互相垂直的对角线，不一定是正方形。",
+      "fix": "先说明是矩形，再证对角线垂直；或先证菱形，再证对角线相等。",
+      "id": "mistake_sxp-math-e761cfa72709_02"
+    },
+    {
+      "wrong": "认为正方形的对角线相等但不平分顶角。",
+      "why": "漏掉菱形性质，正方形每条对角线还平分一组对角。",
+      "fix": "把性质按矩形、菱形两类叠加记忆。",
+      "id": "mistake_sxp-math-e761cfa72709_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目是让你用性质求数量，还是让你证明某四边形的形状。",
+    "方法：把已知中的平行、直角、等边、对角线相等或垂直逐条圈出，对应到矩形条件和菱形条件。",
+    "关键步：先补齐平行四边形的身份，再判断还缺直角特征还是邻边相等特征；缺什么就证什么。"
+  ],
+  "example_problems": [
+    {
+      "question": "正方形ABCD的边长为10，E在边AB上，AE=4。过点C作CG∥DE，交AB在B端的延长线于G，求BG的长。",
+      "answer": "BG=4",
+      "steps": [
+        "由正方形ABCD得DC∥AB，DC=AB=10；E、B、G在AB所在直线上，所以DC∥EG。",
+        "又CG∥DE，因此四边形DEGC两组对边分别平行，是平行四边形。",
+        "平行四边形对边相等，所以EG=DC=10。",
+        "EB=AB-AE=10-4=6，BG=EG-EB=10-6=4。"
+      ],
+      "check": "逆查线段关系：AE+EB=4+6=10，EB+BG=6+4=10，与AB=DC=EG一致；各长度单位相同。",
+      "variants": [
+        "若正方形边长为12，AE=5，其余条件不变，则BG=(5)。",
+        "若正方形边长为9，AE=3，其余条件不变，则BG=(3)。"
+      ],
+      "id": "example_sxp-math-e761cfa72709_01"
+    },
+    {
+      "question": "已知四边形ABCD中，AB∥CD，AD∥BC，∠ABC=90°，AB=BC。请判定ABCD的形状，并写出依据。",
+      "answer": "ABCD是正方形。",
+      "steps": [
+        "AB∥CD且AD∥BC，所以四边形ABCD是平行四边形。",
+        "平行四边形有一个角是直角，所以它是矩形。",
+        "AB与BC是相邻边；矩形有一组邻边相等，所以它是正方形。"
+      ],
+      "check": "逆查条件：若为矩形，则∠ABC=90°满足；若为菱形，则AB=BC满足；两类条件叠加与判定一致。",
+      "variants": [
+        "若四边形ABCD是矩形且AB=BC，则ABCD是(正方形)。",
+        "若四边形ABCD是菱形且∠ABC=90°，则ABCD是(正方形)。"
+      ],
+      "id": "example_sxp-math-e761cfa72709_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据图形与几何·四边形关系条目、八年级下册·第六章 特殊平行四边形目录",
+  "id": "sxp-math-e761cfa72709",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第六章 特殊平行四边形 · 3 正方形的性质与判定",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:00:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：边角性质：四边相等，四角都是直角，对边平行且邻边互相垂直。",
+    "能在题目情境中运用：对角线性质：相等、垂直、互相平分，每条还平分一组对角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "正方形ABCD的边长为10，E在边AB上，AE=4。过点C作CG∥DE，交AB在B端的延长线于G，求BG的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到图形画得像正方形，就直接判定为正方形。（原因：图形直观不能代替证明条件，缺少边角或对角线依据。）",
+      "partial": "能复述部分结论（如：边角性质：四边相等，四角都是直角，对边平行且邻边互相垂直。），但步骤不完整或缺少依据与检查。",
+      "full": "BG=4；并能说明依据：由正方形ABCD得DC∥AB，DC=AB=10；E、B、G在AB所在直线上，所以DC∥EG。；检查：逆查线段关系：AE+EB=4+6=10，EB+BG=6+4=10，与AB=DC=EG一致；各长度单位相同。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e761cfa72709_01",
+        "pattern": "看到图形画得像正方形，就直接判定为正方形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到图形画得像正方形，就直接判定为正方形。",
+        "next_move": "先找平行四边形依据，再补直角、邻边相等或对角线条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e761cfa72709_02",
+        "pattern": "把“对角线互相垂直”单独当作正方形判定。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把“对角线互相垂直”单独当作正方形判定。",
+        "next_move": "先说明是矩形，再证对角线垂直；或先证菱形，再证对角线相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e761cfa72709_03",
+        "pattern": "认为正方形的对角线相等但不平分顶角。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：认为正方形的对角线相等但不平分顶角。",
+        "next_move": "把性质按矩形、菱形两类叠加记忆。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

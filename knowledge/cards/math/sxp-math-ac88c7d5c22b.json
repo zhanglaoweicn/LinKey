@@ -1,0 +1,189 @@
+{
+  "title": "用人体简化模型比较行进速度与淋雨量：用投影面积和相对速度建模",
+  "definition": "设雨水含量系数为k，把人拆成顶面与正面，用t=L/v和相对速度分别算两块受雨体积，再相加比较。",
+  "key_points": [
+    "设k为雨水体积分数，人≈顶面S_t与正面S_f的长方体。",
+    "总时间t=L/v，顶淋雨量=kS_t·u·t，正面=kS_f·|v-w|·t。",
+    "无风时Q=kL(S_tu/v+S_f)，v越大顶淋越少。",
+    "顺风临界看S_tu与S_fw大小，分界速度为w。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "抽象变量",
+      "detail": "先固定行进方向为正方向，标出路程L、人速v、雨竖直速度u、水平风速w、顶面面积S_t、正面面积S_f。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ac88c7d5c22b_01"
+    },
+    {
+      "step": "建立流程",
+      "detail": "按“路程→时间→相对速度→分面受雨→相加”建模；先算t=L/v，再分别看顶面与正面。",
+      "visual": "flow",
+      "id": "step_sxp-math-ac88c7d5c22b_02"
+    },
+    {
+      "step": "计算顶面",
+      "detail": "顶面接收的是雨的竖直分量：单位时间扫过S_t·u的空间雨水，乘k和时间t，得Q_t=kS_tuL/v。",
+      "visual": "formula",
+      "id": "step_sxp-math-ac88c7d5c22b_03"
+    },
+    {
+      "step": "计算正面",
+      "detail": "正面接收的是沿路方向的相对雨水：相对速度取|v-w|，所以Q_f=kS_f|v-w|L/v。",
+      "visual": "formula",
+      "id": "step_sxp-math-ac88c7d5c22b_04"
+    },
+    {
+      "step": "合并公式",
+      "detail": "合并得Q=kL/v[S_tu+S_f|v-w|]。无风w=0时，Q=kL(S_tu/v+S_f)，只有顶淋随v增大而减小。",
+      "visual": "formula",
+      "id": "step_sxp-math-ac88c7d5c22b_05"
+    },
+    {
+      "step": "比较速度",
+      "detail": "比较两速度时先代入同一公式，正数分母可用同分母或同乘vL化简；顺风若出现临界，用S_tu与S_fw判断。",
+      "visual": "chart",
+      "id": "step_sxp-math-ac88c7d5c22b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把所有雨都算到头顶，认为跑得越快全身淋雨一定按1/v减少。",
+      "why": "正面也会迎雨；无风时正面项与v无关，顺风时还会受|v-w|影响。",
+      "fix": "把人拆成顶面和正面，分别用对应投影面积与相对速度计算。",
+      "id": "mistake_sxp-math-ac88c7d5c22b_01"
+    },
+    {
+      "wrong": "顺风时直接把水平相对速度写成v+w。",
+      "why": "雨与人同向时，相对速度应看两者速度差，而不是机械相加。",
+      "fix": "先规定正方向，再写雨相对人的水平速度|v-w|。",
+      "id": "mistake_sxp-math-ac88c7d5c22b_02"
+    },
+    {
+      "wrong": "把面积取成人的表面积或身高乘体重。",
+      "why": "淋雨量取决于迎雨投影面积，不是人体总表面积。",
+      "fix": "顶面取水平投影面积，正面取沿路方向的竖直投影面积。",
+      "id": "mistake_sxp-math-ac88c7d5c22b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先固定人的前进方向，分清雨的竖直分量和沿路方向分量。",
+    "方法：把人拆成顶面与正面两块，分别用“面积×相对速度×时间”求体积。",
+    "关键步：写出总时间L/v，再判断正面相对速度是v-w、w-v还是无风时的v；最后统一分母比较。"
+  ],
+  "example_problems": [
+    {
+      "question": "无风，雨竖直下落速度u=6 m/s；雨水含量系数k=0.0001。小明走一段L=120 m的路，顶面投影S_t=0.05 m²，正面投影S_f=0.50 m²。比较v=2 m/s和v=4 m/s时淋到身上的雨水体积。",
+      "answer": "v=2 m/s时0.0078 m³（7.8 L）；v=4 m/s时0.0069 m³（6.9 L），后者少0.0009 m³（0.9 L）。",
+      "steps": [
+        "无风w=0，正面相对速度=v，代入Q=kL(S_tu/v+S_f)。",
+        "先算公共因子kL=0.0001×120=0.012。",
+        "v=2：S_tu/v=0.05×6÷2=0.15，Q=0.012×(0.15+0.50)=0.0078 m³。",
+        "v=4：S_tu/v=0.05×6÷4=0.075，Q=0.012×(0.075+0.50)=0.0069 m³。",
+        "相减：0.0078-0.0069=0.0009 m³=0.9 L，所以4 m/s更少。"
+      ],
+      "check": "量纲：k无单位，L(S_tu/v+S_f)为m³，结果用m³合理；无风时正面项S_f不随v变，数值差只来自顶面项，趋势吻合。",
+      "variants": [
+        "路程改为240 m，其余不变，v=4 m/s时淋雨量为多少？（13.8 L）",
+        "若v=8 m/s，其余不变，比v=4 m/s少多少？（0.45 L）"
+      ],
+      "id": "example_sxp-math-ac88c7d5c22b_01"
+    },
+    {
+      "question": "雨沿人前进方向吹，水平风速w=2 m/s，竖直速度u=5 m/s；k=0.0001。路程90 m，S_t=0.06 m²，S_f=0.45 m²。比较v=1.5、2、3 m/s时淋雨量，指出较小者。",
+      "answer": "v=1.5 m/s时3.15 L，v=2 m/s时1.35 L，v=3 m/s时2.25 L；2 m/s最小。",
+      "steps": [
+        "取行进方向为正，正面相对速度是|v-w|，总式Q=kL/v[S_tu+S_f|v-w|]。",
+        "先算竖直部分S_tu=0.06×5=0.30，公共因子kL=0.0001×90=0.009。",
+        "v=1.5：|v-w|=0.5，括号=0.30+0.45×0.5=0.525，Q=0.009÷1.5×0.525=0.00315 m³=3.15 L。",
+        "v=2：|v-w|=0，括号=0.30，Q=0.009÷2×0.30=0.00135 m³=1.35 L。",
+        "v=3：|v-w|=1，括号=0.30+0.45=0.75，Q=0.009÷3×0.75=0.00225 m³=2.25 L。",
+        "比较1.35<2.25<3.15，所以2 m/s淋雨量最小。"
+      ],
+      "check": "量纲：括号中S_tu和S_f|v-w|为m³/s，L/v为s，乘k后为m³；正面项在v=w时为0，结果不应出现负值，1.35 L与模型相符。",
+      "variants": [
+        "若顺风w=3 m/s，其余不变，v=3 m/s时淋雨量为多少？（0.9 L）",
+        "若竖直速度u=4 m/s，其余不变，v=2 m/s时淋雨量为多少？（1.08 L）"
+      ],
+      "id": "example_sxp-math-ac88c7d5c22b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "chart"
+  ],
+  "source": "自写讲义；依据数学建模活动与数学探究活动、必修第四册第1部分 数学建模活动案例目录",
+  "id": "sxp-math-ac88c7d5c22b",
+  "subject": "math",
+  "grade": "必修第四册",
+  "chapter": "第1部分 数学建模活动案例 · 4 雨中行",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:11:26",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：设k为雨水体积分数，人≈顶面S_t与正面S_f的长方体。",
+    "能在题目情境中运用：总时间t=L/v，顶淋雨量=kS_t·u·t，正面=kS_f·|v-w|·t。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "无风，雨竖直下落速度u=6 m/s；雨水含量系数k=0.0001。小明走一段L=120 m的路，顶面投影S_t=0.05 m²，正面投影S_f=0.50 m²。比较v=2 m/s和v=4 m/s时淋到身上的雨水体积。",
+    "response_levels": {
+      "gap": "出现典型错误：把所有雨都算到头顶，认为跑得越快全身淋雨一定按1/v减少。（原因：正面也会迎雨；无风时正面项与v无关，顺风时还会受|v-w|影响。）",
+      "partial": "能复述部分结论（如：设k为雨水体积分数，人≈顶面S_t与正面S_f的长方体。），但步骤不完整或缺少依据与检查。",
+      "full": "v=2 m/s时0.0078 m³（7.8 L）；v=4 m/s时0.0069 m³（6.9 L），后者少0.0009 m³（0.9 L）。；并能说明依据：无风w=0，正面相对速度=v，代入Q=kL(S_tu/v+S_f)。；检查：量纲：k无单位，L(S_tu/v+S_f)为m³，结果用m³合理；无风时正面项S_f不随v变，数值差只来自顶面项，趋势吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ac88c7d5c22b_01",
+        "pattern": "把所有雨都算到头顶，认为跑得越快全身淋雨一定按1/v减少。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把所有雨都算到头顶，认为跑得越快全身淋雨一定按1/v减少。",
+        "next_move": "把人拆成顶面和正面，分别用对应投影面积与相对速度计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ac88c7d5c22b_02",
+        "pattern": "顺风时直接把水平相对速度写成v+w。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：顺风时直接把水平相对速度写成v+w。",
+        "next_move": "先规定正方向，再写雨相对人的水平速度|v-w|。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ac88c7d5c22b_03",
+        "pattern": "把面积取成人的表面积或身高乘体重。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把面积取成人的表面积或身高乘体重。",
+        "next_move": "顶面取水平投影面积，正面取沿路方向的竖直投影面积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

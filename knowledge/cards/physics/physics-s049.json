@@ -1,0 +1,201 @@
+{
+  "title": "实验：导体电阻率的测量：伏安法测电阻与几何量测量求电阻率",
+  "definition": "用伏安法测导体电阻R，用刻度尺测长度L、螺旋测微器测直径d，由R=ρL/S和S=πd²/4得ρ=πd²R/(4L)，统一国际单位后计算。",
+  "key_points": [
+    "核心式ρ=RS/L=πd²R/(4L)；先统一国际单位再代入。",
+    "伏安法测R：根据R与电表内阻关系选择电流表内/外接。",
+    "L用刻度尺多次测；d用螺旋测微器在不同位置测并取平均。",
+    "改变滑片位置记录多组U、I，逐组算R或用U-I图斜率求R。",
+    "连线前开关断开、变阻器置安全端，电表选合适量程并读数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确原理与待测量",
+      "detail": "从R=ρL/S出发，要测ρ需测R、L和S；S不便直接测，改为测直径d并由S=πd²/4换算。",
+      "visual": "formula",
+      "id": "step_physics-s049_01"
+    },
+    {
+      "step": "设计并连接测量电路",
+      "detail": "画伏安法电路：电源、开关、滑动变阻器、待测导体、电流表、电压表；按待测电阻与电表内阻关系选定内接或外接，滑动变阻器先置阻值最大处。",
+      "visual": "circuit",
+      "id": "step_physics-s049_02"
+    },
+    {
+      "step": "测量长度与直径",
+      "detail": "用刻度尺测导体接入电路的长度L，多次测量取平均；用螺旋测微器在导体不同位置测直径d，记录并取平均，注意单位换算为m。",
+      "visual": "labeled",
+      "id": "step_physics-s049_03"
+    },
+    {
+      "step": "伏安法测电阻并记录数据",
+      "detail": "闭合开关，改变滑动变阻器滑片位置，读取多组电压U和电流I，填入数据表；读数时视线正对表盘，选合适量程。",
+      "visual": "table",
+      "id": "step_physics-s049_04"
+    },
+    {
+      "step": "数据处理与求电阻率",
+      "detail": "由每组U、I算R=U/I并取平均，或作U-I图用斜率求R；再由S=πd²/4和ρ=RS/L计算电阻率，保留合理有效数字。",
+      "visual": "plot",
+      "id": "step_physics-s049_05"
+    },
+    {
+      "step": "误差分析与改进",
+      "detail": "比较多次结果，分析电表内阻带来的系统误差和读数、直径测量带来的偶然误差，提出换接法、多测取平均等改进。",
+      "visual": "flow",
+      "id": "step_physics-s049_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把横截面积直接写成S=πd²，漏掉除以4。",
+      "why": "直径d对应半径r=d/2，S=πr²=πd²/4。",
+      "fix": "先写S=πd²/4再代入，或先求r=d/2。",
+      "id": "mistake_physics-s049_01"
+    },
+    {
+      "wrong": "只在导体一端测一次直径，并直接用该值。",
+      "why": "导体可能不圆或不均匀，单次测量偶然误差大。",
+      "fix": "在不同位置和方向多次测d，取平均。",
+      "id": "mistake_physics-s049_02"
+    },
+    {
+      "wrong": "伏安法测电阻时电流表内接、外接随意选，未比较R与电表内阻。",
+      "why": "两种接法系统误差不同，选错会明显偏大或偏小。",
+      "fix": "根据待测R与R_A、R_V的大小关系选择接法，并说明误差来源。",
+      "id": "mistake_physics-s049_03"
+    }
+  ],
+  "hints_ladder": [
+    "先明确要测哪些物理量，以及横截面积怎样由直径换算。",
+    "电阻用伏安法测；长度用刻度尺；直径用螺旋测微器，多测取平均。",
+    "处理数据时先把mm换算成m，再算S、R，最后代入ρ=RS/L并核对量纲。"
+  ],
+  "example_problems": [
+    {
+      "question": "某金属丝接入电路的长度L=1.000 m，直径d=0.400 mm；伏安法测得电压U=2.40 V、电流I=0.300 A。求该金属丝的电阻率ρ。",
+      "answer": "约1.01×10^{-6} Ω·m",
+      "steps": [
+        "d=0.400 mm=4.00×10^{-4} m；S=πd²/4=π(4.00×10^{-4})²/4≈1.257×10^{-7} m²。",
+        "R=U/I=2.40 V/0.300 A=8.00 Ω。",
+        "ρ=RS/L=8.00×1.257×10^{-7}/1.000≈1.01×10^{-6} Ω·m。"
+      ],
+      "check": "量纲Ω·m²/m=Ω·m；用π≈3.14复算得约1.00×10^{-6} Ω·m，数量级合理。",
+      "variants": [
+        "若L改为2.000 m、R仍为8.00 Ω，其他不变，ρ约多少？(约5.03×10^{-7} Ω·m)",
+        "若d改为0.200 mm、其他不变，ρ约多少？(约2.51×10^{-7} Ω·m)"
+      ],
+      "id": "example_physics-s049_01"
+    },
+    {
+      "question": "某导体长度L=0.500 m，直径d=0.200 mm；伏安法测得三组数据：(U,I)=(1.00 V,0.100 A)、(2.00 V,0.200 A)、(3.00 V,0.300 A)。求该导体的电阻率ρ。",
+      "answer": "约6.28×10^{-7} Ω·m",
+      "steps": [
+        "d=0.200 mm=2.00×10^{-4} m；S=πd²/4=π(2.00×10^{-4})²/4≈3.142×10^{-8} m²。",
+        "三组U/I分别为10.0 Ω、10.0 Ω、10.0 Ω，平均R=10.0 Ω。",
+        "ρ=RS/L=10.0×3.142×10^{-8}/0.500≈6.28×10^{-7} Ω·m。"
+      ],
+      "check": "量纲Ω·m²/m=Ω·m；三组R一致说明在实验范围内电阻稳定，取平均减小读数偶然误差。",
+      "variants": [
+        "若仅将直径改为0.400 mm，其他数据不变，ρ约多少？(约2.51×10^{-6} Ω·m)",
+        "若仅将长度改为1.000 m、R仍取10.0 Ω，ρ约多少？(约3.14×10^{-7} Ω·m)"
+      ],
+      "id": "example_physics-s049_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "table",
+    "plot",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“电路及其应用”条目、人教版普通高中教科书物理必修第三册“电路及其应用”目录",
+  "id": "physics-s049",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "电路及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心式ρ=RS/L=πd²R/(4L)；先统一国际单位再代入。",
+    "能在题目情境中运用：伏安法测R：根据R与电表内阻关系选择电流表内/外接。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某金属丝接入电路的长度L=1.000 m，直径d=0.400 mm；伏安法测得电压U=2.40 V、电流I=0.300 A。求该金属丝的电阻率ρ。",
+    "response_levels": {
+      "gap": "出现典型错误：把横截面积直接写成S=πd²，漏掉除以4。（原因：直径d对应半径r=d/2，S=πr²=πd²/4。）",
+      "partial": "能复述部分结论（如：核心式ρ=RS/L=πd²R/(4L)；先统一国际单位再代入。），但步骤不完整或缺少依据与检查。",
+      "full": "约1.01×10^{-6} Ω·m；并能说明依据：d=0.400 mm=4.00×10^{-4} m；S=πd²/4=π(4.00×10^{-4})²/4≈1.257×10^{-7} m²。；检查：量纲Ω·m²/m=Ω·m；用π≈3.14复算得约1.00×10^{-6} Ω·m，数量级合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s049_01",
+        "pattern": "把横截面积直接写成S=πd²，漏掉除以4。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把横截面积直接写成S=πd²，漏掉除以4。",
+        "next_move": "先写S=πd²/4再代入，或先求r=d/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s049_02",
+        "pattern": "只在导体一端测一次直径，并直接用该值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只在导体一端测一次直径，并直接用该值。",
+        "next_move": "在不同位置和方向多次测d，取平均。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s049_03",
+        "pattern": "伏安法测电阻时电流表内接、外接随意选，未比较R与电表内阻。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：伏安法测电阻时电流表内接、外接随意选，未比较R与电表内阻。",
+        "next_move": "根据待测R与R_A、R_V的大小关系选择接法，并说明误差来源。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十一章 电路及其应用",
+      "section_title": "第十一章 电路及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.671,
+      "review": "mapped"
+    }
+  ]
+}

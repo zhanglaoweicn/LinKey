@@ -1,0 +1,228 @@
+{
+  "title": "函数求值与分段条件：先判条件，再代表达式",
+  "definition": "函数求值就是先确认自变量属于哪个允许范围或分段条件，再按对应的确定关系代入计算，得到唯一函数值。",
+  "key_points": [
+    "先看输入是否在允许范围内，不在范围内不能求值。",
+    "分段函数先判条件再选式子，边界点按等号归属。",
+    "代入负数、分数时先加括号，避免符号和运算顺序出错。",
+    "由函数值找自变量时，要逐段求解并回验条件。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确求值对象",
+      "detail": "读题时圈出自变量和要代入的数，判断题目是求 f(a)，还是已知 f(a) 反找 a。",
+      "visual": "flow",
+      "id": "step_sxp-math-6baae584d536_01"
+    },
+    {
+      "step": "检查允许范围",
+      "detail": "若题目给出自变量范围，先核对输入是否落在范围内；不在范围内，就不能套用该式计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-6baae584d536_02"
+    },
+    {
+      "step": "判断分段条件",
+      "detail": "面对分段式，从上到下核对条件。输入满足哪一段就用哪一段；边界处重点看等号写在哪一段。",
+      "visual": "flow",
+      "id": "step_sxp-math-6baae584d536_03"
+    },
+    {
+      "step": "代入并计算",
+      "detail": "把输入整体放进括号，再代入所选式子；按先乘方、再乘除、后加减的顺序算出函数值。",
+      "visual": "formula",
+      "id": "step_sxp-math-6baae584d536_04"
+    },
+    {
+      "step": "反求自变量",
+      "detail": "若已知函数值，设自变量为 t。每段列方程后先移项、合并、化系数，再检验 t 是否满足该段条件。",
+      "visual": "formula",
+      "id": "step_sxp-math-6baae584d536_05"
+    },
+    {
+      "step": "回看验算",
+      "detail": "把求得的 t 代回它满足的那一段，算出函数值并与题目给出的值比较；不满足条件的解要舍去。",
+      "visual": "table",
+      "id": "step_sxp-math-6baae584d536_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 f(2) 就把所有分段式子都算一遍，然后任选一个作为结果。",
+      "why": "分段式中条件决定使用哪一条式子，几条式子不是并列答案。",
+      "fix": "先判断 2 满足哪一条条件，只把 2 代入那一条式子。",
+      "id": "mistake_sxp-math-6baae584d536_01"
+    },
+    {
+      "wrong": "边界 x=1 时，把 x≥1 和 x<1 两段都代入。",
+      "why": "等号只能归属其中一个条件，两段不会同时对同一个边界生效。",
+      "fix": "按题目写出的等号位置判断，例如 x≥1 包含 1，x<1 不包含 1。",
+      "id": "mistake_sxp-math-6baae584d536_02"
+    },
+    {
+      "wrong": "求 f(-3) 时写成 -3^2+1=-8。",
+      "why": "负数代入没有加括号，平方的对象变成了 3，符号处理出错。",
+      "fix": "写成 f(-3)=(-3)^2+1=10。",
+      "id": "mistake_sxp-math-6baae584d536_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清是求函数值，还是由函数值反找自变量。",
+    "方法：按输入、判条件、选式子、计算、回验的顺序处理。",
+    "关键步：代入负数或分数时先加括号；边界点只按带等号归属的那段处理。"
+  ],
+  "example_problems": [
+    {
+      "question": "设 f(x)：当 x<1 时，f(x)=2x+1；当 x≥1 时，f(x)=x^2-3。求 f(0)，f(1)，f(-2)。",
+      "answer": "f(0)=1，f(1)=-2，f(-2)=-3。",
+      "steps": [
+        "求 f(0)：0<1，选 f(x)=2x+1，代入得 f(0)=2×0+1=1。",
+        "求 f(1)：1≥1，选 f(x)=x^2-3，代入得 f(1)=1^2-3=-2。",
+        "求 f(-2)：-2<1，选 f(x)=2x+1，代入得 f(-2)=2×(-2)+1=-3。"
+      ],
+      "check": "回看条件：0 和 -2 满足 x<1，1 满足 x≥1；三个结果分别来自对应式子，没有跨段代入。",
+      "variants": [
+        "若 g(x)=5-2x（x≤2），求 g(2)（答案：1）。",
+        "若 h(x)=x^2+1（x<0），求 h(-4)（答案：17）。"
+      ],
+      "id": "example_sxp-math-6baae584d536_01"
+    },
+    {
+      "question": "设 f(x)：当 x<0 时，f(x)=x+2；当 x≥0 时，f(x)=3x-1。若 f(t)=5，求 t。",
+      "answer": "t=2。",
+      "steps": [
+        "第一段：假设 t<0，用 t+2=5。移项得 t=5-2，合并得 t=3；但 3<0 不成立，舍去。",
+        "第二段：假设 t≥0，用 3t-1=5。移项得 3t=5+1，合并得 3t=6；化系数得 t=2。",
+        "检验条件：2≥0 成立，所以 t=2 符合第二段。"
+      ],
+      "check": "代回第二段：f(2)=3×2-1=5，与已知值一致；第一段得到的 3 不满足 t<0，已排除。",
+      "variants": [
+        "若 f(x)=2x+1（x≥1），且 f(a)=9，求 a（答案：4）。",
+        "若 f(x)=x-4（x<1），且 f(a)=-6，求 a（答案：-2）。"
+      ],
+      "id": "example_sxp-math-6baae584d536_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据函数概念与性质、普通高中数学必修第一册第三章 函数的概念与性质",
+  "id": "sxp-math-6baae584d536",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:49:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.4",
+        "section_title": "3.4 函数的应用（一）",
+        "pages": [
+          100,
+          110
+        ],
+        "score": 2.545,
+        "quote": "小结一、本章知识结构二、回顾与思考本章我们用集合的语言与对应关系进一步描述了函数概念。与初中的函数定义相比较，突出了函数概念的本质：两个数集之间的一种确定的对应关系；明确了函数的三个构成要素：定义域、对应关系和值域；引入了函数符号： $ y=f(x) $ 。（p.106）与初中基于变量关系的函数定义相比，本章基于两个实数集之间对应关系的函数定义，抽象层次显然提高了。在今后的学习中我们会逐渐体会到这种函数定义的必要性，例如，在这种定义下，不同的函数可以进行加、减、乘、除等运算，从而使函数研究的内容和应用的范围得到扩展…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.1",
+        "section_title": "3.1 函数的概念及其表示",
+        "pages": [
+          67,
+          82
+        ],
+        "score": 2.545,
+        "quote": "在初中我们已经接触过函数的概念，知道函数是刻画变量之间对应关系的数学模型和工具。例如，正方形的周长 $l$ 与边长 $x$ 的对应关系是 $l = 4x$ ，而且对于每一个确定的 $x$ 都有唯一的 $l$ 与之对应，所以 $l$ 是 $x$ 的函数。（p.67）由函数的定义可知，一个函数的构成要素为：定义域、对应关系和值域。因为值域是由定义域和对应关系决定的，所以，如果两个函数的定义域相同，并且对应关系完全一致，即相同的自变量对应的函数值也相同，那么这两个函数是同一个函数。两个函数如果仅有对应关系相同，但定义域不…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看输入是否在允许范围内，不在范围内不能求值。",
+    "能在题目情境中运用：分段函数先判条件再选式子，边界点按等号归属。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设 f(x)：当 x<1 时，f(x)=2x+1；当 x≥1 时，f(x)=x^2-3。求 f(0)，f(1)，f(-2)。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 f(2) 就把所有分段式子都算一遍，然后任选一个作为结果。（原因：分段式中条件决定使用哪一条式子，几条式子不是并列答案。）",
+      "partial": "能复述部分结论（如：先看输入是否在允许范围内，不在范围内不能求值。），但步骤不完整或缺少依据与检查。",
+      "full": "f(0)=1，f(1)=-2，f(-2)=-3。；并能说明依据：求 f(0)：0<1，选 f(x)=2x+1，代入得 f(0)=2×0+1=1。；检查：回看条件：0 和 -2 满足 x<1，1 满足 x≥1；三个结果分别来自对应式子，没有跨段代入。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6baae584d536_01",
+        "pattern": "看到 f(2) 就把所有分段式子都算一遍，然后任选一个作为结果。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 f(2) 就把所有分段式子都算一遍，然后任选一个作为结果。",
+        "next_move": "先判断 2 满足哪一条条件，只把 2 代入那一条式子。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6baae584d536_02",
+        "pattern": "边界 x=1 时，把 x≥1 和 x<1 两段都代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：边界 x=1 时，把 x≥1 和 x<1 两段都代入。",
+        "next_move": "按题目写出的等号位置判断，例如 x≥1 包含 1，x<1 不包含 1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6baae584d536_03",
+        "pattern": "求 f(-3) 时写成 -3^2+1=-8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 f(-3) 时写成 -3^2+1=-8。",
+        "next_move": "写成 f(-3)=(-3)^2+1=10。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.4",
+      "page": 100,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.4 函数的应用（一）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.545,
+      "review": "mapped"
+    }
+  ]
+}

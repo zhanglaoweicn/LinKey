@@ -1,0 +1,188 @@
+{
+  "title": "复数辐角与主值：用象限定位主辐角",
+  "definition": "非零复数 z=x+yi 对应向量与正实轴的有向角为辐角，彼此相差 2π；落在 (-π,π] 中的唯一辐角叫主值 Arg z。",
+  "key_points": [
+    "先化 z=x+yi，读出点 (x,y)，零复数无辐角。",
+    "模 r=√(x²+y²)，辐角满足 cosθ=x/r，sinθ=y/r。",
+    "先用 tanθ=y/x 的绝对值求参考角，再按象限调整。",
+    "右半平面取 0 或正负锐角；左上取钝角，左下取负钝角。",
+    "主值范围 (-π,π]；全部辐角为主值加 2kπ。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "把复数变成坐标点",
+      "detail": "把 z=x+yi 放到复平面：横坐标为实部 x，纵坐标为虚部 y，记点 P(x,y)。先检查 P 不是原点，因为零向量没有确定方向。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-28b1979477eb_01"
+    },
+    {
+      "step": "画出射线看方向",
+      "detail": "从原点向 P 作射线，量它与正实轴的有向角：逆时针为正，顺时针为负。同一条射线绕整圈后方向不变，所以辐角不唯一。",
+      "visual": "angle",
+      "id": "step_sxp-math-28b1979477eb_02"
+    },
+    {
+      "step": "锁定主值范围",
+      "detail": "主值只在 (-π,π]：右半平面 x>0 取0或正、负锐角；左上取钝角，左下取负钝角；负实轴取π，正实轴取0。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-28b1979477eb_03"
+    },
+    {
+      "step": "求参考角",
+      "detail": "x≠0 时，由 tanα=|y/x| 找锐角参考角 α；x=0 时直接看正、负虚轴。不要只凭 y/x 的正负定方向。",
+      "visual": "formula",
+      "id": "step_sxp-math-28b1979477eb_04"
+    },
+    {
+      "step": "按象限换算主值",
+      "detail": "按位置换算：第一象限为α，第二象限为π-α，第三象限为α-π，第四象限为-α；轴上用特殊方向。",
+      "visual": "table",
+      "id": "step_sxp-math-28b1979477eb_05"
+    },
+    {
+      "step": "验算并写通式",
+      "detail": "用 cosθ=x/r、sinθ=y/r 复核坐标符号；最后写成 θ+2kπ。流程是化坐标→定象限→取主值→验算→加整圈。",
+      "visual": "flow",
+      "id": "step_sxp-math-28b1979477eb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 y/x 的反正切结果直接当作所有复数的主值。",
+      "why": "反正切只给右半平面附近的角度，第二、三象限的方向会被压到错误位置。",
+      "fix": "先判象限：第二象限用 π-α，第三象限用 α-π，第四象限用 -α。",
+      "id": "mistake_sxp-math-28b1979477eb_01"
+    },
+    {
+      "wrong": "认为 3π/2 不是辐角，因为主值已经写成 -π/2。",
+      "why": "主值只是代表角，凡与主值相差整圈 2π 的角都表示同一方向。",
+      "fix": "先写主值，再写全部辐角 θ+2kπ，k∈Z。",
+      "id": "mistake_sxp-math-28b1979477eb_02"
+    },
+    {
+      "wrong": "零复数也写成 Arg 0=0。",
+      "why": "零向量没有确定方向，不能与正实轴形成唯一的有向角。",
+      "fix": "先检查 z≠0；若 z=0，直接说明辐角不存在。",
+      "id": "mistake_sxp-math-28b1979477eb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先把复数看成复平面上的点或向量，观察它落在哪条半轴或哪个象限。",
+    "方法提示：用 r=√(x²+y²) 和 tan 的绝对值求参考角，不要直接用 y/x 的正负替代方向。",
+    "关键步：把参考角按象限改成 (-π,π] 内的角，再用 cos、sin 与坐标符号核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 z=-1+√3 i，求它的主辐角 Arg z，并写出全部辐角。",
+      "answer": "Arg z=2π/3；全部辐角为 2π/3+2kπ，k∈Z。",
+      "steps": [
+        "写成 x=-1，y=√3，点 (-1,√3) 在复平面第二象限。",
+        "计算模：r=√[(-1)²+(√3)²]=√4=2。",
+        "由 cosθ=x/r=-1/2，sinθ=y/r=√3/2，第二象限对应角为 2π/3。",
+        "主值在 (-π,π] 内，所以 Arg z=2π/3；全部辐角加整圈 2kπ。",
+        "因此全部辐角为 2π/3+2kπ，k∈Z。"
+      ],
+      "check": "代回：2cos(2π/3)=-1，2sin(2π/3)=√3；加 2kπ 后正弦、余弦不变，方向相同。",
+      "variants": [
+        "求 -1-√3 i 的主辐角（答案：-2π/3）"
+      ],
+      "id": "example_sxp-math-28b1979477eb_01"
+    },
+    {
+      "question": "已知 u=-3i，求 u 的主辐角 Arg u，并写出一个与它相差一圈的辐角。",
+      "answer": "Arg u=-π/2；另一个辐角为 3π/2。",
+      "steps": [
+        "写成 x=0，y=-3，点 (0,-3) 在负虚轴。",
+        "计算模：r=√(0²+(-3)²)=3。",
+        "负虚轴方向满足 cosθ=0，sinθ=-1；在 (-π,π] 内取 θ=-π/2。",
+        "所以 Arg u=-π/2。",
+        "加一圈：-π/2+2π=3π/2。"
+      ],
+      "check": "代回：3cos(-π/2)=0，3sin(-π/2)=-3；3π/2 与 -π/2 相差 2π，方向相同。",
+      "variants": [
+        "求 3i 的主辐角及另一个辐角（答案：π/2，5π/2）"
+      ],
+      "id": "example_sxp-math-28b1979477eb_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "angle"
+  ],
+  "source": "自写讲义；依据<复数几何表示与三角函数基础>、<必修第二册第12章 复数目录>",
+  "id": "sxp-math-28b1979477eb",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第12章 复数 · 12.4 复数的三角形式、复数的开方（拓展）",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:46:18",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-19 19:46",
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化 z=x+yi，读出点 (x,y)，零复数无辐角。",
+    "能在题目情境中运用：模 r=√(x²+y²)，辐角满足 cosθ=x/r，sinθ=y/r。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 z=-1+√3 i，求它的主辐角 Arg z，并写出全部辐角。",
+    "response_levels": {
+      "gap": "出现典型错误：把 y/x 的反正切结果直接当作所有复数的主值。（原因：反正切只给右半平面附近的角度，第二、三象限的方向会被压到错误位置。）",
+      "partial": "能复述部分结论（如：先化 z=x+yi，读出点 (x,y)，零复数无辐角。），但步骤不完整或缺少依据与检查。",
+      "full": "Arg z=2π/3；全部辐角为 2π/3+2kπ，k∈Z。；并能说明依据：写成 x=-1，y=√3，点 (-1,√3) 在复平面第二象限。；检查：代回：2cos(2π/3)=-1，2sin(2π/3)=√3；加 2kπ 后正弦、余弦不变，方向相同。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-28b1979477eb_01",
+        "pattern": "把 y/x 的反正切结果直接当作所有复数的主值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 y/x 的反正切结果直接当作所有复数的主值。",
+        "next_move": "先判象限：第二象限用 π-α，第三象限用 α-π，第四象限用 -α。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-28b1979477eb_02",
+        "pattern": "认为 3π/2 不是辐角，因为主值已经写成 -π/2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为 3π/2 不是辐角，因为主值已经写成 -π/2。",
+        "next_move": "先写主值，再写全部辐角 θ+2kπ，k∈Z。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-28b1979477eb_03",
+        "pattern": "零复数也写成 Arg 0=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：零复数也写成 Arg 0=0。",
+        "next_move": "先检查 z≠0；若 z=0，直接说明辐角不存在。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

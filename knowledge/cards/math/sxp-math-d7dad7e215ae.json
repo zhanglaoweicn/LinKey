@@ -1,0 +1,218 @@
+{
+  "title": "圆柱表面积与实际用料选面：先辨面再套式",
+  "definition": "圆柱表面积是侧面与两个底面面积的总和，解决实际用料时先判断需要哪些面，再把相应面积相加。",
+  "key_points": [
+    "圆柱侧面积等于底面周长乘高，展开后是长方形。",
+    "两个底面积合起来是2πr²。",
+    "完整圆柱表面积等于侧面积加两个底面积。",
+    "实际问题先辨盖、底、侧面，再决定加几个面。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识面",
+      "detail": "观察圆柱模型，指出上下两个相同圆形底面和一个曲面侧面；想象给它包纸，哪些地方会被盖住。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-d7dad7e215ae_01"
+    },
+    {
+      "step": "展开",
+      "detail": "按观察、剪开、摊平、对应的流程处理侧面：展开后得到长方形，长贴合底面一周，宽贴合圆柱的高。",
+      "visual": "flow",
+      "id": "step_sxp-math-d7dad7e215ae_02"
+    },
+    {
+      "step": "求侧面",
+      "detail": "长方形长是底面周长2πr，宽是高h，所以侧面积等于2πr乘h。计算时先写周长再乘高，不易漏乘。",
+      "visual": "formula",
+      "id": "step_sxp-math-d7dad7e215ae_03"
+    },
+    {
+      "step": "求底面",
+      "detail": "一个底面是半径r的圆，面积为πr²；两个底面合起来是2πr²。若没有盖或没有底，只算需要的那一个。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d7dad7e215ae_04"
+    },
+    {
+      "step": "合式",
+      "detail": "完整圆柱表面积等于侧面积加两个底面积。遇到用料题，先在图上圈出要做哪些面，再把对应面积相加。",
+      "visual": "flow",
+      "id": "step_sxp-math-d7dad7e215ae_05"
+    },
+    {
+      "step": "作答",
+      "detail": "按读题、选面、求半径、列式、写单位检查的流程作答。题目另给接缝或重叠用量时，只在最后按题意加上。",
+      "visual": "flow",
+      "id": "step_sxp-math-d7dad7e215ae_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到“圆柱”就把侧面积和两个底面积全加上。",
+      "why": "没有分清完整包装、只包侧面、无盖容器等不同用料要求。",
+      "fix": "先画简图，标出侧面、上底、下底，再删去不做的面。",
+      "id": "mistake_sxp-math-d7dad7e215ae_01"
+    },
+    {
+      "wrong": "把侧面积写成πr²h。",
+      "why": "把底面积公式和高相乘，误当成侧面展开面积。",
+      "fix": "记成“侧面=底面周长×高=2πrh”，先求周长。",
+      "id": "mistake_sxp-math-d7dad7e215ae_02"
+    },
+    {
+      "wrong": "题中给直径12厘米，直接用12当半径算底面积。",
+      "why": "没有先把直径化成半径，底面积公式里的量应是半径。",
+      "fix": "动笔前写r=d÷2，再用πr²计算。",
+      "id": "mistake_sxp-math-d7dad7e215ae_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目要的是完整表面积，还是只做侧面、只加一个底面等部分面。",
+    "方法：把圆柱想成展开图，侧面对应长方形，长为底面周长，宽为圆柱高。",
+    "关键步：先统一半径和高，再按需要的面逐项列式，最后核对单位和题中的接缝说明。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个圆柱形花盆外侧套一圈防晒网套，只覆盖侧面不覆盖上口和底面，底面半径4厘米，高10厘米。网套刚好贴合且不计接缝，需要多少平方厘米网套？π取3.14。",
+      "answer": "251.2平方厘米",
+      "steps": [
+        "只覆盖侧面，所以只求圆柱侧面积。",
+        "底面周长=2πr=2×3.14×4=25.12厘米。",
+        "侧面积=底面周长×高=25.12×10=251.2平方厘米。"
+      ],
+      "check": "2×3.14×4=25.12厘米，周长乘高后单位为平方厘米；只套侧面，结果不应加底面积。",
+      "variants": [
+        "若半径3厘米、高12厘米，其他条件不变，需要多少平方厘米网套？（226.08平方厘米）"
+      ],
+      "id": "example_sxp-math-d7dad7e215ae_01"
+    },
+    {
+      "question": "做一个无盖圆柱形收纳筒，底面直径12厘米，高15厘米，不计厚度和接缝，至少需要多少平方厘米纸板？π取3.14。",
+      "answer": "678.24平方厘米",
+      "steps": [
+        "无盖收纳筒需要侧面和1个底面。",
+        "底面直径是12厘米，所以半径r=12÷2=6厘米。",
+        "底面周长=πd=3.14×12=37.68厘米。",
+        "侧面积=底面周长×高=37.68×15=565.2平方厘米。",
+        "一个底面积=πr²=3.14×6²=3.14×36=113.04平方厘米。",
+        "总面积=565.2+113.04=678.24平方厘米。"
+      ],
+      "check": "侧面565.2平方厘米加一个底面113.04平方厘米得678.24平方厘米；无盖只加一个底，单位均为平方厘米。",
+      "variants": [
+        "若改成有盖圆筒，其他条件不变，需要多少平方厘米纸板？（791.28平方厘米）",
+        "若只做筒身不要底，其他条件不变，需要多少平方厘米纸板？（565.2平方厘米）"
+      ],
+      "id": "example_sxp-math-d7dad7e215ae_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形的认识与测量、人教版数学六年级下册圆柱与圆锥目录",
+  "id": "sxp-math-d7dad7e215ae",
+  "subject": "math",
+  "grade": "六年级下",
+  "chapter": "第一单元 圆柱与圆锥 · 圆柱的表面积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:54:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_6b",
+        "book_title": "义务教育教科书·数学六年级下册",
+        "chapter_title": "3 圆柱与圆锥",
+        "section_id": "pep_math_6b:3.1",
+        "section_title": "3 圆柱与圆锥",
+        "pages": [
+          21,
+          40
+        ],
+        "score": 1.728,
+        "quote": "这张商标纸的面积是多少？20（p.25）如图 cm 12段，这些木料的表面积之和比原木 所示，将它截成4料的表面积增加了多少平方米？12 一个圆柱的侧面展开图是一个正方形，求这个圆柱的底面直径与高的比。23（p.28）阿基米德发现并证明了球的体积公式是V 4 πr3，所以V 2 V 圆柱，即当圆柱容球时，球的体积正 球= 球= 3 3 好是圆柱体积的三分之二。阿基米德还发现，当圆柱容球时，球的表面积也是圆柱表面积的三分之二。你能表示出球的表面积吗？29（p.34）"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：圆柱侧面积等于底面周长乘高，展开后是长方形。",
+    "能在题目情境中运用：两个底面积合起来是2πr²。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个圆柱形花盆外侧套一圈防晒网套，只覆盖侧面不覆盖上口和底面，底面半径4厘米，高10厘米。网套刚好贴合且不计接缝，需要多少平方厘米网套？π取3.14。",
+    "response_levels": {
+      "gap": "出现典型错误：看到“圆柱”就把侧面积和两个底面积全加上。（原因：没有分清完整包装、只包侧面、无盖容器等不同用料要求。）",
+      "partial": "能复述部分结论（如：圆柱侧面积等于底面周长乘高，展开后是长方形。），但步骤不完整或缺少依据与检查。",
+      "full": "251.2平方厘米；并能说明依据：只覆盖侧面，所以只求圆柱侧面积。；检查：2×3.14×4=25.12厘米，周长乘高后单位为平方厘米；只套侧面，结果不应加底面积。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d7dad7e215ae_01",
+        "pattern": "看到“圆柱”就把侧面积和两个底面积全加上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“圆柱”就把侧面积和两个底面积全加上。",
+        "next_move": "先画简图，标出侧面、上底、下底，再删去不做的面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d7dad7e215ae_02",
+        "pattern": "把侧面积写成πr²h。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把侧面积写成πr²h。",
+        "next_move": "记成“侧面=底面周长×高=2πrh”，先求周长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d7dad7e215ae_03",
+        "pattern": "题中给直径12厘米，直接用12当半径算底面积。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题中给直径12厘米，直接用12当半径算底面积。",
+        "next_move": "动笔前写r=d÷2，再用πr²计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_6b",
+      "section_id": "pep_math_6b:3.1",
+      "page": 21,
+      "book_title": "义务教育教科书·数学六年级下册",
+      "chapter_title": "3 圆柱与圆锥",
+      "section_title": "3 圆柱与圆锥",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.728,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "title": "二次根式混合运算与化简求值：先化简再合并",
+  "definition": "二次根式混合运算与化简求值，是按运算顺序处理括号、乘除和加减，把各项化为最简二次根式后合并同类项，再代入符合条件的数计算。",
+  "key_points": [
+    "先化为最简二次根式：根号内不留可开方因数。",
+    "同类二次根式才能合并：化简后被开方数相同。",
+    "混合运算按顺序：括号、乘除乘方、加减；去括号用分配律。",
+    "代入求值先验条件：根号内非负，分母不为0。",
+    "结果要核查：系数合并完，符号无误，根式最简。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨结构，定顺序",
+      "detail": "先看括号、乘除和加减的位置；有括号先括号，无括号先乘除乘方后加减，把原式分层。",
+      "visual": "flow",
+      "id": "step_sxp-math-65ed90eee218_01"
+    },
+    {
+      "step": "化到最简",
+      "detail": "把每个二次根式拆出完全平方因数，如√12=2√3；系数留在根号外，根号内不留可开方因数。",
+      "visual": "formula",
+      "id": "step_sxp-math-65ed90eee218_02"
+    },
+    {
+      "step": "标记同类项",
+      "detail": "化简后只把被开方数相同的项归为一组；系数相加减，根式部分保持不变。",
+      "visual": "bars",
+      "id": "step_sxp-math-65ed90eee218_03"
+    },
+    {
+      "step": "去括号与乘法",
+      "detail": "括号前是负号要逐项变号；遇到根式乘根式，先乘系数和被开方数，再继续化简。",
+      "visual": "formula",
+      "id": "step_sxp-math-65ed90eee218_04"
+    },
+    {
+      "step": "化简后代入",
+      "detail": "若含字母，先化成最简根式并合并；代入前检查每个根号内非负、分母不为0，再计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-65ed90eee218_05"
+    },
+    {
+      "step": "核对结果",
+      "detail": "检查结果是否仍含可开方因数、同类项是否合并完、符号是否遗漏，必要时用原式再算一次。",
+      "visual": "formula",
+      "id": "step_sxp-math-65ed90eee218_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "√8+√2=√10",
+      "why": "把被开方数直接相加了，且√8没有先化简。",
+      "fix": "先化√8=2√2，再合并同类项，得3√2。",
+      "id": "mistake_sxp-math-65ed90eee218_01"
+    },
+    {
+      "wrong": "(√3+√2)^2=3+2",
+      "why": "漏掉了2×√3×√2这一项。",
+      "fix": "用(a+b)^2=a^2+2ab+b^2，得5+2√6。",
+      "id": "mistake_sxp-math-65ed90eee218_02"
+    },
+    {
+      "wrong": "把x=1代入√(x-3)+2，得到2",
+      "why": "根号内1-3<0，实数范围无意义，不能继续计算。",
+      "fix": "先列x-3≥0；不满足就不取该值。",
+      "id": "mistake_sxp-math-65ed90eee218_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把原式按括号、乘除、加减分层，确定哪些项能合并。",
+    "方法：每项先化最简，再给被开方数相同的项做标记，只合并这些项。",
+    "关键步：去括号看符号，根式相乘后继续化简；代入前先验根号和分母条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：2√8-√18+(√2)^2。",
+      "answer": "√2+2",
+      "steps": [
+        "√8=√(4×2)=2√2，√18=√(9×2)=3√2。",
+        "所以2√8-√18=2×2√2-3√2=4√2-3√2=√2。",
+        "(√2)^2=2。",
+        "原式=√2+2。"
+      ],
+      "check": "用近似值估算：原式约2×2.828-4.243+2=3.414，√2+2约3.414；结果中√2已最简。",
+      "variants": [
+        "计算：3√12-√27+(√3)^2。（括号内答案：3√3+3）"
+      ],
+      "id": "example_sxp-math-65ed90eee218_01"
+    },
+    {
+      "question": "已知x=√3，求(√12-√27)x+(x+1)(x-1)的值。",
+      "answer": "-1",
+      "steps": [
+        "√12=2√3，√27=3√3，所以√12-√27=-√3。",
+        "把x=√3代入第一部分：(√12-√27)x=(-√3)×√3=-3。",
+        "第二部分：(x+1)(x-1)=x^2-1=(√3)^2-1=3-1=2。",
+        "原式=-3+2=-1。"
+      ],
+      "check": "直接回代原式：(2√3-3√3)√3+(√3+1)(√3-1)=-3+(3-1)=-1；根号内均为正，代入合法。",
+      "variants": [
+        "已知x=√5，求(√20-√45)x+(x+1)(x-1)的值。（括号内答案：-1）"
+      ],
+      "id": "example_sxp-math-65ed90eee218_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据<二次根式的加法和减法>、<八年级上册数学目录>",
+  "id": "sxp-math-65ed90eee218",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第3章 二次根式 · 3.3 二次根式的加法和减法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:03:00",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化为最简二次根式：根号内不留可开方因数。",
+    "能在题目情境中运用：同类二次根式才能合并：化简后被开方数相同。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：2√8-√18+(√2)^2。",
+    "response_levels": {
+      "gap": "出现典型错误：√8+√2=√10（原因：把被开方数直接相加了，且√8没有先化简。）",
+      "partial": "能复述部分结论（如：先化为最简二次根式：根号内不留可开方因数。），但步骤不完整或缺少依据与检查。",
+      "full": "√2+2；并能说明依据：√8=√(4×2)=2√2，√18=√(9×2)=3√2。；检查：用近似值估算：原式约2×2.828-4.243+2=3.414，√2+2约3.414；结果中√2已最简。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-65ed90eee218_01",
+        "pattern": "√8+√2=√10",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√8+√2=√10",
+        "next_move": "先化√8=2√2，再合并同类项，得3√2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-65ed90eee218_02",
+        "pattern": "(√3+√2)^2=3+2",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：(√3+√2)^2=3+2",
+        "next_move": "用(a+b)^2=a^2+2ab+b^2，得5+2√6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-65ed90eee218_03",
+        "pattern": "把x=1代入√(x-3)+2，得到2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把x=1代入√(x-3)+2，得到2",
+        "next_move": "先列x-3≥0；不满足就不取该值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

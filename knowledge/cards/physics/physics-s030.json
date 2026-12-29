@@ -1,0 +1,185 @@
+{
+  "title": "万有引力理论的成就：用环绕运动称量中心天体",
+  "definition": "万有引力理论的成就，是把天体运动看成万有引力提供向心力的圆周运动，用可测的周期、轨道半径或表面重力加速度，推算中心天体质量并预言未知天体。",
+  "key_points": [
+    "环绕天体做圆周运动时，中心天体的万有引力提供向心力。",
+    "由 GMm/r^2=m(4π^2/T^2)r 可求中心天体质量 M。",
+    "地面物体近似满足 mg=GMm/R^2，可得 M=gR^2/G。",
+    "公式中环绕天体质量 m 被约去，只能求中心天体质量。",
+    "海王星等未知天体的发现体现理论预言与观测的结合。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确中心天体与环绕天体",
+      "detail": "先判断谁绕谁转，画出环绕天体只受中心天体引力的受力图；轨道半径 r 是两天体中心距离，不是天体半径，也不是卫星到地表的距离。",
+      "visual": "forces",
+      "id": "step_physics-s030_01"
+    },
+    {
+      "step": "列万有引力提供向心力方程",
+      "detail": "对匀速圆周运动的环绕天体写 GMm/r^2=m(4π^2/T^2)r；代入前把周期 T 换算成秒、半径 r 换算成米。",
+      "visual": "formula",
+      "id": "step_physics-s030_02"
+    },
+    {
+      "step": "消去环绕天体质量并整理",
+      "detail": "两边约去 m，得到 M=4π^2r^3/(GT^2)，其中 M 是中心天体质量；检查 T 是否为一个完整周期，r 是否为轨道半径。",
+      "visual": "formula",
+      "id": "step_physics-s030_03"
+    },
+    {
+      "step": "用表面重力加速度称量地球",
+      "detail": "忽略地球自转影响时，地面物体重力近似等于万有引力：mg≈GMm/R^2，得 M=gR^2/G；R 是地球半径，题干注明 g=10N/kg。",
+      "visual": "forces",
+      "id": "step_physics-s030_04"
+    },
+    {
+      "step": "结果检验与理论预言",
+      "detail": "比较不同方法所得质量的数量级，用量纲检查结果；理论可预言未知天体位置，再由观测证实，体现万有引力理论的应用价值。",
+      "visual": "illustration",
+      "id": "step_physics-s030_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把卫星到地表的距离 h 直接当作轨道半径 r 代入公式。",
+      "why": "轨道半径应是地心到卫星的距离 R+h，少加 R 会使 r 偏小，算出的中心天体质量也偏小。",
+      "fix": "画图标注 r=R+h，先统一为国际单位再代入。",
+      "id": "mistake_physics-s030_01"
+    },
+    {
+      "wrong": "由环绕天体的周期和轨道半径求出卫星自身质量。",
+      "why": "方程两边环绕天体质量 m 被约去，剩下的未知量只有中心天体质量 M。",
+      "fix": "明确 M 与 m 的角色，求环绕天体质量需要另给条件。",
+      "id": "mistake_physics-s030_02"
+    },
+    {
+      "wrong": "周期用小时或天直接代入公式。",
+      "why": "G 的国际单位制中含秒，T 必须用秒，否则量纲不一致。",
+      "fix": "先把 T 换算成秒，把 r 换算成米，再代入公式。",
+      "id": "mistake_physics-s030_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清谁是中心天体、谁是环绕天体，并找出真正的轨道半径。",
+    "用“万有引力=向心力”列方程，把周期 T 和轨道半径 r 放进同一个等式。",
+    "把环绕天体质量 m 约去，整理出只含 M、r、T、G 的式子，再代国际单位制数据。"
+  ],
+  "example_problems": [
+    {
+      "question": "某探测器绕一行星做匀速圆周运动，轨道半径 r=4.0×10^8 m，周期 T=2.0×10^4 s。取 G=6.67×10^-11 N·m^2/kg^2，π^2≈9.87，求该行星质量（结果保留两位有效数字）。",
+      "answer": "约 9.5×10^28 kg",
+      "steps": [
+        "确认 r=4.0×10^8 m、T=2.0×10^4 s 均为国际单位制。",
+        "列式：GMm/r^2=m(4π^2/T^2)r。",
+        "约去 m，得 M=4π^2r^3/(GT^2)。",
+        "代入：r^3=6.4×10^25 m^3，T^2=4.0×10^8 s^2，M=(4×9.87×6.4×10^25)/(6.67×10^-11×4.0×10^8)≈9.47×10^28 kg，保留两位有效数字为 9.5×10^28 kg。"
+      ],
+      "check": "量纲：G T^2 的单位为 m^3/kg，r^3/(G T^2) 的单位为 kg；结果数量级与行星质量相符。",
+      "variants": "若同一行星的卫星轨道半径变为 8.0×10^8 m，中心天体质量不变，求新周期（约 5.7×10^4 s）。",
+      "id": "example_physics-s030_01"
+    },
+    {
+      "question": "已知地球半径 R=6.4×10^6 m，地面附近 g=10 N/kg（题干已注明），G=6.67×10^-11 N·m^2/kg^2，忽略地球自转影响，求地球质量（结果保留两位有效数字）。",
+      "answer": "约 6.1×10^24 kg",
+      "steps": [
+        "地面物体近似有 mg=GMm/R^2。",
+        "约去 m，得 M=gR^2/G。",
+        "R^2=(6.4×10^6)^2=4.096×10^13 m^2。",
+        "M=10×4.096×10^13/(6.67×10^-11)≈6.14×10^24 kg，保留两位有效数字为 6.1×10^24 kg。"
+      ],
+      "check": "量纲：(N/kg)·m^2/(N·m^2/kg^2)=kg；与地球质量数量级相符。",
+      "variants": "若某星球半径是地球的 1/2，表面 g 仍为 10 N/kg，求其质量与地球质量的比值（1/4）。",
+      "id": "example_physics-s030_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "formula",
+    "illustration"
+  ],
+  "source": "自写讲义；依据“万有引力定律及其应用”课标条目、人教版必修第二册“万有引力与宇宙航行”目录",
+  "id": "physics-s030",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "万有引力与宇宙航行",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：环绕天体做圆周运动时，中心天体的万有引力提供向心力。",
+    "能在题目情境中运用：由 GMm/r^2=m(4π^2/T^2)r 可求中心天体质量 M。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某探测器绕一行星做匀速圆周运动，轨道半径 r=4.0×10^8 m，周期 T=2.0×10^4 s。取 G=6.67×10^-11 N·m^2/kg^2，π^2≈9.87，求该行星质量（结果保留两位有效数字）。",
+    "response_levels": {
+      "gap": "出现典型错误：把卫星到地表的距离 h 直接当作轨道半径 r 代入公式。（原因：轨道半径应是地心到卫星的距离 R+h，少加 R 会使 r 偏小，算出的中心天体质量也偏小。）",
+      "partial": "能复述部分结论（如：环绕天体做圆周运动时，中心天体的万有引力提供向心力。），但步骤不完整或缺少依据与检查。",
+      "full": "约 9.5×10^28 kg；并能说明依据：确认 r=4.0×10^8 m、T=2.0×10^4 s 均为国际单位制。；检查：量纲：G T^2 的单位为 m^3/kg，r^3/(G T^2) 的单位为 kg；结果数量级与行星质量相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s030_01",
+        "pattern": "把卫星到地表的距离 h 直接当作轨道半径 r 代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把卫星到地表的距离 h 直接当作轨道半径 r 代入公式。",
+        "next_move": "画图标注 r=R+h，先统一为国际单位再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s030_02",
+        "pattern": "由环绕天体的周期和轨道半径求出卫星自身质量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由环绕天体的周期和轨道半径求出卫星自身质量。",
+        "next_move": "明确 M 与 m 的角色，求环绕天体质量需要另给条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s030_03",
+        "pattern": "周期用小时或天直接代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：周期用小时或天直接代入公式。",
+        "next_move": "先把 T 换算成秒，把 r 换算成米，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:3.1",
+      "page": 64,
+      "quote": "万有引力提供物体运动所需的向心力，所以",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.41
+    }
+  ]
+}

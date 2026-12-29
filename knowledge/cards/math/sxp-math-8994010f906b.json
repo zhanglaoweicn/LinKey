@@ -1,0 +1,184 @@
+{
+  "title": "图形的相似（相似图形、比例线段）：抓对应、列比例、验顺序",
+  "definition": "相似图形是形状相同、大小可不同的图形，其对应角相等、对应边成比例；四条线段能按某顺序写成两比相等时叫成比例线段。",
+  "key_points": [
+    "先看形状：相似可放大、缩小、旋转或翻折，角的大小不变。",
+    "对应点是关键：按位置或标记配对，边与角必须一一对应。",
+    "比例式a:b=c:d中，a、d为外项，b、c为内项，ad=bc。",
+    "列比例要同序：对应边比对应边，避免把不同图形的边混比。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "观察同一图案的放大图、缩小图，让学生说出“形状没变”的依据：角不变，边长可按同一倍数变化。",
+      "visual": "illustration",
+      "id": "step_sxp-math-8994010f906b_01"
+    },
+    {
+      "step": 2,
+      "detail": "在两幅相似多边形上标出A、B、C与A′、B′、C′，引导学生按顺序说对应关系，明确对应边和对应角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8994010f906b_02"
+    },
+    {
+      "step": 3,
+      "detail": "把两条线段的长度相除得到比；若a:b=c:d，就说a、b、c、d按这个顺序成比例，顺序不能随意换。",
+      "visual": "bars",
+      "id": "step_sxp-math-8994010f906b_03"
+    },
+    {
+      "step": 4,
+      "detail": "由a:b=c:d改写为a/b=c/d，两边同乘bd，得到ad=bc；这就是交叉相乘的来源。",
+      "visual": "formula",
+      "id": "step_sxp-math-8994010f906b_04"
+    },
+    {
+      "step": 5,
+      "detail": "按“找对应—定同序—列比例—交叉相乘—解方程—检验”的流程处理题目，先写关系再计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-8994010f906b_05"
+    },
+    {
+      "step": 6,
+      "detail": "在相似图形的边上代入数据求未知线段，算出后把结果放回原比例，检查比值是否一致、单位是否统一。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8994010f906b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到图形旋转或翻折，就认为它们不相似。",
+      "why": "旋转、翻折只改变位置或朝向，不改变角的形状和边长的比例关系。",
+      "fix": "先找对应角是否相等、对应边是否成比例，不要用摆放方向判断。",
+      "id": "mistake_sxp-math-8994010f906b_01"
+    },
+    {
+      "wrong": "列比例时把两个图形的边混着配对。",
+      "why": "没有先确定对应关系，容易把非对应边放进同一个比中。",
+      "fix": "先标对应顶点，再按同一顺序写“对应边比对应边”。",
+      "id": "mistake_sxp-math-8994010f906b_02"
+    },
+    {
+      "wrong": "由a:b=c:d交叉相乘写成ab=cd。",
+      "why": "把内项、外项认错了；正确关系是外项乘外项等于内项乘内项。",
+      "fix": "先写成a/b=c/d，再两边同乘bd，得到ad=bc。",
+      "id": "mistake_sxp-math-8994010f906b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着算，找出相似图形的对应顶点和对应边。",
+    "方法：把同一组对应关系写成同序比例，例如小图边:大图边。",
+    "关键步：含未知数的比例先交叉相乘，再化系数为1，最后代回检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "四条线段长分别为3cm、5cm、6cm、10cm。它们能否按给出顺序组成比例线段？若能，写出比例式。",
+      "answer": "能，3:5=6:10。",
+      "steps": [
+        "比较两项可能的交叉乘积：3×10=30，5×6=30。",
+        "两组乘积相等，所以按3、5、6、10这个顺序可组成比例。",
+        "写成比例式：3:5=6:10。"
+      ],
+      "check": "交叉乘积同为30；四条线段单位都是cm，数量纲一致。",
+      "variants": [
+        "变式：线段长为2cm、5cm、4cm、10cm，按顺序能否成比例？（答案：能，2:5=4:10）"
+      ],
+      "id": "example_sxp-math-8994010f906b_01"
+    },
+    {
+      "question": "两个相似四边形ABCD与EFGH对应为A↔E、B↔F、C↔G、D↔H。已知AB=6cm，BC=9cm，CD=12cm，EF=10cm，GH=20cm，求FG的长。",
+      "answer": "15cm",
+      "steps": [
+        "由对应边可得比例：AB:EF=BC:FG=CD:GH。",
+        "核对已知比：6:10=3:5，12:20=3:5，所以小图到大图的对应比为3:5。",
+        "设FG=x，则9:x=3:5。",
+        "交叉相乘：9×5=3x，即45=3x。",
+        "化系数为1：x=15。"
+      ],
+      "check": "代回得9:15=3:5，与6:10、12:20一致；结果单位为cm。",
+      "variants": [
+        "变式：若AB=8cm、EF=12cm、BC=x、FG=18cm，求x。（答案：12cm）"
+      ],
+      "id": "example_sxp-math-8994010f906b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "bars",
+    "formula"
+  ],
+  "source": "自写讲义；依据<图形与几何·相似图形>、<九年级上册第28章 相似三角形·28.1 成比例的线段>",
+  "id": "sxp-math-8994010f906b",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 28.1 成比例的线段",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:45:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看形状：相似可放大、缩小、旋转或翻折，角的大小不变。",
+    "能在题目情境中运用：对应点是关键：按位置或标记配对，边与角必须一一对应。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "四条线段长分别为3cm、5cm、6cm、10cm。它们能否按给出顺序组成比例线段？若能，写出比例式。",
+    "response_levels": {
+      "gap": "出现典型错误：看到图形旋转或翻折，就认为它们不相似。（原因：旋转、翻折只改变位置或朝向，不改变角的形状和边长的比例关系。）",
+      "partial": "能复述部分结论（如：先看形状：相似可放大、缩小、旋转或翻折，角的大小不变。），但步骤不完整或缺少依据与检查。",
+      "full": "能，3:5=6:10。；并能说明依据：比较两项可能的交叉乘积：3×10=30，5×6=30。；检查：交叉乘积同为30；四条线段单位都是cm，数量纲一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8994010f906b_01",
+        "pattern": "看到图形旋转或翻折，就认为它们不相似。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到图形旋转或翻折，就认为它们不相似。",
+        "next_move": "先找对应角是否相等、对应边是否成比例，不要用摆放方向判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8994010f906b_02",
+        "pattern": "列比例时把两个图形的边混着配对。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列比例时把两个图形的边混着配对。",
+        "next_move": "先标对应顶点，再按同一顺序写“对应边比对应边”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8994010f906b_03",
+        "pattern": "由a:b=c:d交叉相乘写成ab=cd。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由a:b=c:d交叉相乘写成ab=cd。",
+        "next_move": "先写成a/b=c/d，再两边同乘bd，得到ad=bc。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

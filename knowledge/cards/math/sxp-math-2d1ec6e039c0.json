@@ -1,0 +1,267 @@
+{
+  "title": "按角分辨锐角、直角、钝角三角形：看最大角与直角标记",
+  "definition": "按三角形的角来分类：三个角都小于90°的是锐角三角形，有一个90°角的是直角三角形，有一个大于90°而小于180°的角的是钝角三角形。",
+  "key_points": [
+    "先找直角标记，再比较每个角与90°的大小。",
+    "一个三角形最多只有一个直角，也最多只有一个钝角。",
+    "三个角都小于90°，才叫锐角三角形。",
+    "有一个直角就是直角三角形，不用再看另外两角。",
+    "有一个钝角就是钝角三角形，另外两角必为锐角。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先画出或观察三角形的三个内角，特别留意有没有直角小方块标记；有标记时，这个角就是90°。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2d1ec6e039c0_01"
+    },
+    {
+      "step": 2,
+      "detail": "若没有直角标记，就把每个角与90°比较：小于90°、正好90°、大于90°是三种不同情况。",
+      "visual": "flow",
+      "id": "step_sxp-math-2d1ec6e039c0_02"
+    },
+    {
+      "step": 3,
+      "detail": "比较后若三个角都小于90°，就把这个三角形放入“全是小角”的一类，记作锐角三角形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2d1ec6e039c0_03"
+    },
+    {
+      "step": 4,
+      "detail": "若发现一个角大于90°且小于180°，就抓住这个特殊角判断，把它归为钝角三角形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2d1ec6e039c0_04"
+    },
+    {
+      "step": 5,
+      "detail": "若发现一个角正好是90°，就不必再纠结另外两个角，直接归为直角三角形。",
+      "visual": "flow",
+      "id": "step_sxp-math-2d1ec6e039c0_05"
+    },
+    {
+      "step": 6,
+      "detail": "最后用内角和180°核对：带特殊角的两类三角形，剩下两个角的和分别是90°或小于90°，可帮助检查。",
+      "visual": "formula",
+      "id": "step_sxp-math-2d1ec6e039c0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到一个锐角，就马上说这个三角形是锐角三角形。",
+      "why": "许多三角形都有锐角，单看一个角不够，关键要看有没有直角或钝角。",
+      "fix": "先找直角或钝角；若都没有，再确认三个角都小于90°。",
+      "id": "mistake_sxp-math-2d1ec6e039c0_01"
+    },
+    {
+      "wrong": "角画得有点方，就把它当作直角。",
+      "why": "直角必须正好90°，图形歪一点或看起来接近都不能代替判断依据。",
+      "fix": "看小方块标记，或用三角尺的直角边比一比。",
+      "id": "mistake_sxp-math-2d1ec6e039c0_02"
+    },
+    {
+      "wrong": "认为一个三角形里可以有两个钝角。",
+      "why": "两个钝角合起来已经超过180°，与三角形三个内角和为180°矛盾。",
+      "fix": "找到一个钝角后先归钝角类，再用内角和检查另两个角。",
+      "id": "mistake_sxp-math-2d1ec6e039c0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：不要只看一个角，先把三个内角都纳入判断。",
+    "方法：先找直角标记，再逐个把角和90°比较，记录特殊情况。",
+    "关键步：确认三个角里有没有正好90°或超过90°的角，再决定归入哪一类。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个三角形的三个内角分别是42°、63°、75°。它按角分类是什么三角形？",
+      "answer": "锐角三角形",
+      "steps": [
+        "42°小于90°，63°小于90°，75°小于90°。",
+        "三个内角都小于90°，符合锐角三角形的判断条件。"
+      ],
+      "check": "42°+63°+75°=180°，角和为180°；三个角中没有90°角，也没有大于90°的角。",
+      "variants": [
+        "三个角分别是50°、60°、70°。（锐角三角形）",
+        "三个角分别是30°、60°、90°。（直角三角形）"
+      ],
+      "id": "example_sxp-math-2d1ec6e039c0_01"
+    },
+    {
+      "question": "一个三角形有一个角是104°，另外两个角相等。它按角分类是什么三角形？",
+      "answer": "钝角三角形",
+      "steps": [
+        "另外两个相等角的和：180°-104°=76°。",
+        "每个相等角：76°÷2=38°。",
+        "104°大于90°且小于180°，所以这个三角形有一个钝角，按角分类是钝角三角形。"
+      ],
+      "check": "104°+38°+38°=180°；另外两个角都小于90°，只有104°这个钝角。",
+      "variants": [
+        "一个角是112°，另外两个角相等，另两个角各是34°。（钝角三角形）",
+        "一个角是100°，另外两个角分别是30°和50°。（钝角三角形）"
+      ],
+      "id": "example_sxp-math-2d1ec6e039c0_02"
+    },
+    {
+      "question": "一个直角三角形中，一个锐角是35°。另一个锐角是多少度？按角分类是什么三角形？",
+      "answer": "另一个锐角是55°；它仍是直角三角形。",
+      "steps": [
+        "直角三角形有一个角是90°。",
+        "另一个锐角：180°-90°-35°=55°。",
+        "因为三角形中已有一个90°角，所以按角分类是直角三角形。"
+      ],
+      "check": "90°+35°+55°=180°；35°和55°都小于90°，只有直角这一个特殊角。",
+      "variants": [
+        "直角三角形中一个锐角是28°，另一个锐角是62°。（62°，直角三角形）",
+        "直角三角形中一个锐角是47°，另一个锐角是43°。（43°，直角三角形）"
+      ],
+      "id": "example_sxp-math-2d1ec6e039c0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle",
+    "formula"
+  ],
+  "source": "自写讲义；依据三角形的分类、义务教育教科书·数学四年级下册·5 三角形目录",
+  "id": "sxp-math-2d1ec6e039c0",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "二 三角形和四边形 · 三角形和四边形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 12:10:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "5 三角形",
+        "section_id": "pep_math_4b:5.1",
+        "section_title": "5 三角形",
+        "pages": [
+          62,
+          73
+        ],
+        "score": 2.674,
+        "quote": "三角形的分类5 三角形是多种多样的。按照三角形中角的不同把下面的三角形分一分。有的三角形3个 有的三角形有一个角都是锐角。钝角，两个……三个角都是锐角的三角形叫作锐角三角形；有一个角是直角的三角形叫作直角三角形；有一个角是钝角的三角形叫作钝角三角形。（p.66）练习十六1 算出下面各个未知角的度数。？？20°65° 37° 30° 25° ？2 求出下列三角形各个角的度数。（1） 一个等边三角形。（2） 一个等腰三角形，顶角是96°。（3） 一个直角三角形，其中一个锐角是40°。3 爸爸给小红买了一个（p.72）5…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先找直角标记，再比较每个角与90°的大小。",
+    "能在题目情境中运用：一个三角形最多只有一个直角，也最多只有一个钝角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个三角形的三个内角分别是42°、63°、75°。它按角分类是什么三角形？",
+    "response_levels": {
+      "gap": "出现典型错误：看到一个锐角，就马上说这个三角形是锐角三角形。（原因：许多三角形都有锐角，单看一个角不够，关键要看有没有直角或钝角。）",
+      "partial": "能复述部分结论（如：先找直角标记，再比较每个角与90°的大小。），但步骤不完整或缺少依据与检查。",
+      "full": "锐角三角形；并能说明依据：42°小于90°，63°小于90°，75°小于90°。；检查：42°+63°+75°=180°，角和为180°；三个角中没有90°角，也没有大于90°的角。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2d1ec6e039c0_01",
+        "pattern": "看到一个锐角，就马上说这个三角形是锐角三角形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到一个锐角，就马上说这个三角形是锐角三角形。",
+        "next_move": "先找直角或钝角；若都没有，再确认三个角都小于90°。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2d1ec6e039c0_02",
+        "pattern": "角画得有点方，就把它当作直角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：角画得有点方，就把它当作直角。",
+        "next_move": "看小方块标记，或用三角尺的直角边比一比。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2d1ec6e039c0_03",
+        "pattern": "认为一个三角形里可以有两个钝角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为一个三角形里可以有两个钝角。",
+        "next_move": "找到一个钝角后先归钝角类，再用内角和检查另两个角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:5.1",
+      "page": 62,
+      "quote": "钝角，两个……三个角都是锐角的三角形叫作锐角三角形；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.351
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:5.1",
+      "page": 62,
+      "quote": "有一个角是直角的三角形叫作直角三角形；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.345
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:5.1",
+      "page": 62,
+      "quote": "钝角，两个……三个角都是锐角的三角形叫作锐角三角形；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.424
+    },
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:5.1",
+      "page": 62,
+      "quote": "有一个角是直角的三角形叫作直角三角形；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.438
+    },
+    {
+      "field": "key_points[4]",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:5.1",
+      "page": 62,
+      "quote": "有一个角是钝角的三角形叫作钝角三角形。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.438
+    }
+  ]
+}

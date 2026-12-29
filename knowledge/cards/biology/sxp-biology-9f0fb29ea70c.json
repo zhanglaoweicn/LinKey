@@ -1,0 +1,232 @@
+{
+  "title": "DNA双螺旋、互补序列与碱基计数：四要素建模与守恒计数",
+  "definition": "DNA双螺旋由两条反向平行的脱氧核苷酸链组成，含氮碱基按A与T、G与C配对；互补序列由配对规律确定，碱基计数遵循两链等长与总数守恒。",
+  "key_points": [
+    "结构要素：两条脱氧核苷酸链反向平行，糖磷酸骨架位于外侧。",
+    "配对要素：A与T配对、G与C配对，配对关系决定互补链碱基。",
+    "方向要素：写互补序列先标5′、3′端，防止把同向序列当成互补链。",
+    "计数要素：双链DNA中A=T、G=C，单链要用互补关系逐项转换。",
+    "复核要素：两链等长，四种碱基数相加必须等于总碱基数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先做四要素定位：圈出链数、方向、已知碱基信息和所求对象。若题目只给一条链，要立刻补记“另一条链与其互补且反向平行”。",
+      "visual": "flow",
+      "id": "step_sxp-biology-9f0fb29ea70c_01"
+    },
+    {
+      "step": 2,
+      "detail": "抓住结构因果：脱氧核苷酸连成单链，糖和磷酸构成外侧骨架，碱基伸向内侧，两条链反向盘绕成双螺旋。",
+      "visual": "molecule-3d",
+      "id": "step_sxp-biology-9f0fb29ea70c_02"
+    },
+    {
+      "step": 3,
+      "detail": "建立配对规则：A只能与T配对，G只能与C配对；因此已知链每位碱基确定后，互补链对应位也就确定。",
+      "visual": "labeled",
+      "id": "step_sxp-biology-9f0fb29ea70c_03"
+    },
+    {
+      "step": 4,
+      "detail": "从已知端开始逐位替换：A配T、T配A、G配C、C配G；替换完成后立刻在另一端标出相反方向，不急着倒读。",
+      "visual": "flow",
+      "id": "step_sxp-biology-9f0fb29ea70c_04"
+    },
+    {
+      "step": 5,
+      "detail": "设两条链为1和2，A₂=T₁、T₂=A₁、G₂=C₁、C₂=G₁；先算另一条链，再按同类碱基相加。",
+      "visual": "table",
+      "id": "step_sxp-biology-9f0fb29ea70c_05"
+    },
+    {
+      "step": 6,
+      "detail": "做守恒复核：两链长度必须相等；双链中A与T相等、G与C相等；所有碱基数或比例相加要回到题目给出的总量。",
+      "visual": "flow",
+      "id": "step_sxp-biology-9f0fb29ea70c_06"
+    },
+    {
+      "step": 7,
+      "detail": "对照辨析“互补链序列”和“按5′→3′写出的互补链”：前者保留反向标记，后者需要把逐位配对结果倒序呈现。",
+      "visual": "table",
+      "id": "step_sxp-biology-9f0fb29ea70c_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到5′-ATGC-3′就直接写5′-TACG-3′。",
+      "why": "只逐位替换，没有把互补链方向反过来。",
+      "fix": "先写3′-TACG-5′；若按5′→3′呈现，再倒排为5′-GCAT-3′。",
+      "id": "mistake_sxp-biology-9f0fb29ea70c_01"
+    },
+    {
+      "wrong": "认为双链DNA中A+G与T+C不一定相等。",
+      "why": "忽略A=T、G=C这两个配对关系。",
+      "fix": "先列A=T、G=C，再合并得到A+G=T+C。",
+      "id": "mistake_sxp-biology-9f0fb29ea70c_02"
+    },
+    {
+      "wrong": "已知一条链A占30%，就说另一条链A也占30%。",
+      "why": "另一条链的A等于已知链的T，不等于已知链的A。",
+      "fix": "用A₂=T₁、T₂=A₁逐项转换，再按题意求比例。",
+      "id": "mistake_sxp-biology-9f0fb29ea70c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先把题目中的单链方向标清，再判断要求写的是互补链，还是按同一书写方向呈现的序列。",
+    "方法提示：逐位配对时A只配T、G只配C，同时给互补链标出相反的两端。",
+    "关键步提示：若答案要求从5′端写起，不要直接照抄逐位结果；完成反向排列后再检查两端标记。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知某DNA一条链的序列为5′-ATCGGA-3′。请分别写出其互补链按3′→5′方向和5′→3′方向呈现的序列。",
+      "answer": "按3′→5′写为3′-TAGCCT-5′；按5′→3′写为5′-TCCGAT-3′。",
+      "steps": [
+        "标出已知链方向：5′-ATCGGA-3′。",
+        "逐位配对得到反向平行的互补链：3′-TAGCCT-5′。",
+        "若按5′→3′呈现，从互补链右端向左读，得到5′-TCCGAT-3′。"
+      ],
+      "check": "两个结果长度均为6；逐位对应为A-T、T-A、C-G、G-C、G-C、A-T，符合配对规律。",
+      "variants": [
+        "变式：已知链为5′-AAGCT-3′，互补链按5′→3′写为（5′-AGCTT-3′）。"
+      ],
+      "id": "example_sxp-biology-9f0fb29ea70c_01"
+    },
+    {
+      "question": "某双链DNA分子共有200个碱基，其中一条链上A=36个、T=24个、G=30个。求该链的C数，以及整个DNA分子中A、T、G、C各多少个。",
+      "answer": "该链C=10个；整个DNA分子中A=60个、T=60个、G=40个、C=40个。",
+      "steps": [
+        "双链DNA两条链等长，共有200个碱基，所以每条链100个碱基。",
+        "已知链C=100-36-24-30=10个。",
+        "互补链中A=24、T=36、G=10、C=30。",
+        "双链逐项相加：A=36+24=60，T=24+36=60，G=30+10=40，C=10+30=40。"
+      ],
+      "check": "60+60+40+40=200，与题设总数一致；且A=T、G=C，符合双链DNA配对关系。",
+      "variants": [
+        "变式：双链DNA共160个碱基，一条链A=30、T=26、G=15，则该链C=（9），双链A=（56）、T=（56）、G=（24）、C=（24）。"
+      ],
+      "id": "example_sxp-biology-9f0fb29ea70c_02"
+    },
+    {
+      "question": "某双链DNA中A占28%。若其中一条链上A占该链碱基的30%，求双链DNA中T、G、C所占比例，以及该链上T所占比例。",
+      "answer": "双链DNA中T=28%、G=22%、C=22%；该链上T=26%。",
+      "steps": [
+        "双链DNA中A=T，所以T=28%。",
+        "剩余比例为100%-28%-28%=44%，又因G=C，所以G=C=22%。",
+        "设该链T为x%，两条链等长，则双链A比例为(30+x)÷2=28%。",
+        "解方程得x=26，即该链T占26%。"
+      ],
+      "check": "(30+26)÷2=28%，且28%+28%+22%+22%=100%，比例核对无误。",
+      "variants": [
+        "变式：某双链DNA中G=18%，一条链A=24%，则该链T=（40%）。"
+      ],
+      "id": "example_sxp-biology-9f0fb29ea70c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "molecule-3d",
+    "table"
+  ],
+  "source": "自写讲义；依据遗传的分子基础、高中生物学必修2《遗传与进化》第1章目录",
+  "id": "sxp-biology-9f0fb29ea70c",
+  "subject": "biology",
+  "grade": "必修2遗传与进化",
+  "chapter": "第1章 遗传的分子基础 · 第1节 DNA是主要的遗传物质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-16 19:34:23",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：结构要素：两条脱氧核苷酸链反向平行，糖磷酸骨架位于外侧。",
+    "能在题目情境中运用：配对要素：A与T配对、G与C配对，配对关系决定互补链碱基。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知某DNA一条链的序列为5′-ATCGGA-3′。请分别写出其互补链按3′→5′方向和5′→3′方向呈现的序列。",
+    "response_levels": {
+      "gap": "出现典型错误：看到5′-ATGC-3′就直接写5′-TACG-3′。（原因：只逐位替换，没有把互补链方向反过来。）",
+      "partial": "能复述部分结论（如：结构要素：两条脱氧核苷酸链反向平行，糖磷酸骨架位于外侧。），但步骤不完整或缺少依据与检查。",
+      "full": "按3′→5′写为3′-TAGCCT-5′；按5′→3′写为5′-TCCGAT-3′。；并能说明依据：标出已知链方向：5′-ATCGGA-3′。；检查：两个结果长度均为6；逐位对应为A-T、T-A、C-G、G-C、G-C、A-T，符合配对规律。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-biology-9f0fb29ea70c_01",
+        "pattern": "看到5′-ATGC-3′就直接写5′-TACG-3′。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到5′-ATGC-3′就直接写5′-TACG-3′。",
+        "next_move": "先写3′-TACG-5′；若按5′→3′呈现，再倒排为5′-GCAT-3′。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-9f0fb29ea70c_02",
+        "pattern": "认为双链DNA中A+G与T+C不一定相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为双链DNA中A+G与T+C不一定相等。",
+        "next_move": "先列A=T、G=C，再合并得到A+G=T+C。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-biology-9f0fb29ea70c_03",
+        "pattern": "已知一条链A占30%，就说另一条链A也占30%。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知一条链A占30%，就说另一条链A也占30%。",
+        "next_move": "用A₂=T₁、T₂=A₁逐项转换，再按题意求比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_bio_bx2",
+      "section_id": "pep_bio_bx2:3.1",
+      "page": 66,
+      "quote": "● DNA双螺旋结构的主要特点是：DNA是由两条单链组成的，这两条链按反向平行方式盘旋成双螺旋结构；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.25,
+      "review": "ai_reviewed",
+      "review_model": "deepseek-v4.1-flash",
+      "review_batch": "2026-12-23"
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_bio_bx2",
+      "section_id": "pep_bio_bx2:3.1",
+      "page": 66,
+      "quote": "DNA中的脱氧核糖和磷酸交替连接，排列在外侧，构成基本骨架，碱基排列在内侧；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.182,
+      "review": "ai_reviewed",
+      "review_model": "deepseek-v4.1-flash",
+      "review_batch": "2026-12-23"
+    }
+  ]
+}

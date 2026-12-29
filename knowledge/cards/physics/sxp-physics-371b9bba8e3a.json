@@ -1,0 +1,219 @@
+{
+  "title": "库仑定律与静电力的叠加：先定方向再矢量合成",
+  "definition": "真空中两个静止点电荷的相互作用力大小为 F=k|q₁q₂|/r²，方向沿两电荷连线，同号相斥异号相吸；多个电荷对同一电荷的作用按矢量叠加求合力。",
+  "key_points": [
+    "适用条件：真空、静止、可视为点电荷的带电体。",
+    "大小关系：F=k|q₁q₂|/r²，r 是两电荷位置间距离。",
+    "方向判断：同号相斥、异号相吸，力沿两电荷连线。",
+    "叠加方法：逐个求库仑力，再按平行四边形定则合成。",
+    "单位换算：电荷用 C、距离用 m、力用 N，k≈9.0×10⁹。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立点电荷模型",
+      "detail": "先读题画出电荷位置，判断带电体能否看作点电荷；明确研究对象，只分析它受到的力，不把别的电荷受力画进来。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-371b9bba8e3a_01"
+    },
+    {
+      "step": "判断单个力方向",
+      "detail": "在连线上标方向：同号相斥、异号相吸；两端电荷之间的作用力大小相等、方向相反，但分别作用在不同物体上。",
+      "visual": "forces",
+      "id": "step_sxp-physics-371b9bba8e3a_02"
+    },
+    {
+      "step": "计算单个力大小",
+      "detail": "统一单位后计算单个力：电荷用 C、距离用 m，代入 F=k|q₁q₂|/r²；正负号只帮助判方向，大小取绝对值。",
+      "visual": "formula",
+      "id": "step_sxp-physics-371b9bba8e3a_03"
+    },
+    {
+      "step": "按来源逐个分析",
+      "detail": "遇到三个及以上电荷，按来源逐个求力并编号；流程是选目标电荷、画连线、判方向、算大小、标箭头。",
+      "visual": "flow",
+      "id": "step_sxp-physics-371b9bba8e3a_04"
+    },
+    {
+      "step": "完成矢量合成",
+      "detail": "合成时把各力平移到共同作用点，用平行四边形定则或正交分解；先规定正方向，再分别求合分量。",
+      "visual": "forces",
+      "id": "step_sxp-physics-371b9bba8e3a_05"
+    },
+    {
+      "step": "检查结果合理性",
+      "detail": "结尾核对单位、方向和平方反比趋势：距离加倍，单个力变为原来的四分之一；电荷量加倍，力随之加倍。",
+      "visual": "table",
+      "id": "step_sxp-physics-371b9bba8e3a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "异号电荷相吸，所以我把库仑力写成 F=-2.7 N。",
+      "why": "负号不是力的大小，大小应取正值；方向由箭头或坐标轴表示。",
+      "fix": "先用绝对值算大小，再用受力图或分量正负表示方向。",
+      "id": "mistake_sxp-physics-371b9bba8e3a_01"
+    },
+    {
+      "wrong": "我把 r 写成两个小球表面之间的距离。",
+      "why": "点电荷模型的 r 是两电荷所在位置之间的距离。",
+      "fix": "若给半径或直径，先求球心间距，再代入公式。",
+      "id": "mistake_sxp-physics-371b9bba8e3a_02"
+    },
+    {
+      "wrong": "两个电荷同时作用时，我只算较大的那个力。",
+      "why": "静电力满足叠加，合效果由所有力矢量相加决定。",
+      "fix": "给每个源电荷编号，逐个画力，最后合成。",
+      "id": "mistake_sxp-physics-371b9bba8e3a_03"
+    }
+  ],
+  "hints_ladder": [
+    "先问自己：题目要求哪个电荷受力？把它圈出来，再找所有会对它施力的电荷。",
+    "对每一对电荷画连线，按同号相斥、异号相吸定箭头，再用 F=k|q₁q₂|/r² 求单个力。",
+    "合成前规定正方向或坐标轴；把各力分解到轴上，分别相加后再判断合力方向和大小。"
+  ],
+  "example_problems": [
+    {
+      "question": "A、B、C 三点共线，B 在 A、C 之间。q_A=+2.0 μC，q_B=+3.0 μC，q_C=-4.0 μC，AB=30 cm，BC=20 cm。取 k=9.0×10⁹ N·m²/C²，求 B 受到的静电合力。",
+      "answer": "3.3 N，方向向右。",
+      "steps": [
+        "单位换算：2.0 μC=2.0×10⁻⁶ C，3.0 μC=3.0×10⁻⁶ C，4.0 μC=4.0×10⁻⁶ C；AB=0.30 m，BC=0.20 m。",
+        "A 对 B：同号相斥，A 在左，B 受力向右；F_AB=9.0×10⁹×(2.0×10⁻⁶)(3.0×10⁻⁶)/(0.30)²=0.60 N。",
+        "C 对 B：异号相吸，C 在右，B 受力向右；F_CB=9.0×10⁹×(3.0×10⁻⁶)(4.0×10⁻⁶)/(0.20)²=2.7 N。",
+        "两力同向，F合=0.60+2.7=3.3 N，方向向右。"
+      ],
+      "check": "量纲核对：N·m²/C²×C²÷m²=N；趋势核对：C 的电荷量更大且离 B 更近，C 对 B 的力应大于 A 对 B 的力，结果 2.7 N>0.60 N，合理。",
+      "variants": [
+        "若把 C 的电荷量改为 +4.0 μC，其他不变，B 所受合力为多少？（2.1 N，方向向左）",
+        "若 AB 距离改为 60 cm，其他不变，B 所受合力为多少？（2.85 N，方向向右）"
+      ],
+      "id": "example_sxp-physics-371b9bba8e3a_01"
+    },
+    {
+      "question": "O、A、B 构成直角三角形，OA=30 cm，OB=40 cm，OA⊥OB。O 点放 q_O=+2.0 μC，A 点放 q_A=+3.0 μC，B 点放 q_B=-4.0 μC。取 k=9.0×10⁹ N·m²/C²，求 O 受到的静电合力大小和方向。",
+      "answer": "0.75 N，方向向左上，与水平向左方向夹角约 37°。",
+      "steps": [
+        "建立坐标：以 O 为原点，OA 方向为 +x，OB 方向为 +y；30 cm=0.30 m，40 cm=0.40 m，各电荷量换成 ×10⁻⁶ C。",
+        "A 对 O：同号相斥，O 受力沿 -x；F_A=9.0×10⁹×(2.0×10⁻⁶)(3.0×10⁻⁶)/(0.30)²=0.60 N。",
+        "B 对 O：异号相吸，O 受力沿 +y；F_B=9.0×10⁹×(2.0×10⁻⁶)(4.0×10⁻⁶)/(0.40)²=0.45 N。",
+        "合分量：F_x=-0.60 N，F_y=+0.45 N；F=√[(-0.60)²+(0.45)²]=0.75 N。设合力与 -x 方向夹角为 θ，tanθ=0.45/0.60=0.75，θ≈37°，方向左上。"
+      ],
+      "check": "量纲核对：合成后仍为 N；比例核对：0.45:0.60:0.75=3:4:5，合力大于任一分力且小于两分力之和，符合矢量合成。",
+      "variants": [
+        "若 q_A 改为 -3.0 μC，其他不变，O 受到的合力为多少？（0.75 N，方向右上，tanθ=0.45/0.60=0.75）",
+        "若 OB 改为 30 cm，其他不变，O 受到的合力为多少？（1.0 N，方向左上，tanθ=0.80/0.60=4/3）"
+      ],
+      "id": "example_sxp-physics-371b9bba8e3a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据库仑定律、普通高中教科书·物理必修第三册·第九章 静电场及其应用·第二节 电荷的相互作用 库仑定律",
+  "id": "sxp-physics-371b9bba8e3a",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第九章 静电场 · 第二节 电荷的相互作用 库仑定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 09:17:31",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第九章 静电场及其应用",
+        "section_id": "pep_physics_bx3:1.1",
+        "section_title": "第九章 静电场及其应用",
+        "pages": [
+          6,
+          29
+        ],
+        "score": 1.649,
+        "quote": "他1736—1806） 设计了一个十分精妙的实验（扭秤实验），对电荷之间的作类比在库仑定律的建 用力开展研究。最后确认：真空中两个静止点电荷之间的立过程中发挥了重要作用。相互作用力，与它们的电荷量的乘积成正比，与它们的距类比会引起人们的联想， 离的二次方成反比，作用力的方向在它们的连线上。（p.11）它们自身的大小、形状以及电荷分布都有关系。任何带电体都有形状和大小。当带电体之间的距离比它们自身的大小大得多，以致带电体的形状、大小及电荷分布状 点电荷类似于力学中况对它们之间的作用力的影响可以忽略时，这样的带电 的质…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：适用条件：真空、静止、可视为点电荷的带电体。",
+    "能在题目情境中运用：大小关系：F=k|q₁q₂|/r²，r 是两电荷位置间距离。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "A、B、C 三点共线，B 在 A、C 之间。q_A=+2.0 μC，q_B=+3.0 μC，q_C=-4.0 μC，AB=30 cm，BC=20 cm。取 k=9.0×10⁹ N·m²/C²，求 B 受到的静电合力。",
+    "response_levels": {
+      "gap": "出现典型错误：异号电荷相吸，所以我把库仑力写成 F=-2.7 N。（原因：负号不是力的大小，大小应取正值；方向由箭头或坐标轴表示。）",
+      "partial": "能复述部分结论（如：适用条件：真空、静止、可视为点电荷的带电体。），但步骤不完整或缺少依据与检查。",
+      "full": "3.3 N，方向向右。；并能说明依据：单位换算：2.0 μC=2.0×10⁻⁶ C，3.0 μC=3.0×10⁻⁶ C，4.0 μC=4.0×10⁻⁶ C；AB=0.30 m，BC=0.20 m。；检查：量纲核对：N·m²/C²×C²÷m²=N；趋势核对：C 的电荷量更大且离 B 更近，C 对 B 的力应大于 A 对 B 的力，结果 2.7 N>0.60 N，合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-371b9bba8e3a_01",
+        "pattern": "异号电荷相吸，所以我把库仑力写成 F=-2.7 N。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：异号电荷相吸，所以我把库仑力写成 F=-2.7 N。",
+        "next_move": "先用绝对值算大小，再用受力图或分量正负表示方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-371b9bba8e3a_02",
+        "pattern": "我把 r 写成两个小球表面之间的距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我把 r 写成两个小球表面之间的距离。",
+        "next_move": "若给半径或直径，先求球心间距，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-371b9bba8e3a_03",
+        "pattern": "两个电荷同时作用时，我只算较大的那个力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两个电荷同时作用时，我只算较大的那个力。",
+        "next_move": "给每个源电荷编号，逐个画力，最后合成。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:1.1",
+      "page": 6,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第九章 静电场及其应用",
+      "section_title": "第九章 静电场及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.649,
+      "review": "mapped"
+    }
+  ]
+}

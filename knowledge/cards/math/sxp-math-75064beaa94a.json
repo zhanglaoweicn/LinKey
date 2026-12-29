@@ -1,0 +1,203 @@
+{
+  "title": "射影法求线面角：把空间角转成平面角",
+  "definition": "直线与平面所成角，非垂直时等于该直线与其在平面内正射影的锐角，垂直时为90°、平行或在面内时为0°。",
+  "key_points": [
+    "线面角看斜线与其在面内射影的夹角。",
+    "从斜线上一点作平面的垂线，垂足确定射影端点。",
+    "斜足、垂足、所作点构成直角三角形。",
+    "常用正弦、正切；先求垂距、斜线长或射影长。",
+    "平行或在面内记0°，垂直记90°，先判别。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "用斜放的笔和桌面作对比：直接看空间夹角容易失真，把笔端向桌面作垂线，观察桌面上留下的“影子方向”。",
+      "visual": "illustration",
+      "id": "step_sxp-math-75064beaa94a_01"
+    },
+    {
+      "step": 2,
+      "detail": "设斜线l交平面α于A，取l上一点P，作PH⊥α于H；AH就是l在α内的射影，∠PAH表示l与α所成角。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-75064beaa94a_02"
+    },
+    {
+      "step": 3,
+      "detail": "按四步操作：判位置关系，作垂线定垂足，连接斜足与垂足，最后在直角三角形中求角。",
+      "visual": "flow",
+      "id": "step_sxp-math-75064beaa94a_03"
+    },
+    {
+      "step": 4,
+      "detail": "在Rt△PAH中，若θ=∠PAH，则sinθ=PH/PA，cosθ=AH/PA，tanθ=PH/AH；按已知边选式子。",
+      "visual": "formula",
+      "id": "step_sxp-math-75064beaa94a_04"
+    },
+    {
+      "step": 5,
+      "detail": "求长度时，垂线长度常来自已知垂直关系；射影长可用平面内勾股或线段关系先算出来。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-75064beaa94a_05"
+    },
+    {
+      "step": 6,
+      "detail": "收尾检查：角只在0°到90°之间；垂线只负责定位射影，不是最终要认的角。",
+      "visual": "labeled",
+      "id": "step_sxp-math-75064beaa94a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把斜线与平面内任意一条直线的夹角都当作线面角。",
+      "why": "平面内直线方向很多，只有射影方向代表斜线在平面上的方向。",
+      "fix": "先作垂足，连接斜足与垂足，取斜线与这条射影的夹角。",
+      "id": "mistake_sxp-math-75064beaa94a_01"
+    },
+    {
+      "wrong": "把斜线与过斜足的垂线所成角当成线面角。",
+      "why": "垂线垂直平面，和平面角关系不对应射影。",
+      "fix": "垂线只用来确定射影端点，最后认“斜线与射影”的夹角。",
+      "id": "mistake_sxp-math-75064beaa94a_02"
+    },
+    {
+      "wrong": "算出sinθ=1/2后写成150°。",
+      "why": "线面角取0°到90°，不能照搬三角形中钝角的可能值。",
+      "fix": "按线面角范围取锐角，得到30°。",
+      "id": "mistake_sxp-math-75064beaa94a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：别直接量空间角，先把它转移到平面内。",
+    "方法：从斜线上一点向平面作垂线，再连接斜足与垂足。",
+    "关键步：在由斜线、垂线、射影组成的直角三角形中，核对已知的是哪条边，再选正弦或正切。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：点P在平面ABC外，PA⊥平面ABC，PB=12，AB=6√3，求直线PB与平面ABC所成的角。",
+      "answer": "30°",
+      "steps": [
+        "因为PA⊥平面ABC，所以A是P在平面ABC内的垂足。",
+        "PB交平面ABC于B，连接B与垂足A，BA就是PB在平面ABC内的射影，∠PBA为所求角。",
+        "在直角三角形PAB中，PA=√(PB²-AB²)=√(12²-(6√3)²)=√(144-108)=6。",
+        "设∠PBA=θ，则sinθ=PA/PB=6/12=1/2，所以θ=30°。"
+      ],
+      "check": "核对：PA²+AB²=6²+(6√3)²=36+108=144=PB²；sin30°=1/2，与PA/PB一致，边长比无单位。",
+      "variants": [
+        "若PA⊥平面ABC，PB=10，AB=5√3，求PB与平面ABC所成角（30°）。",
+        "若PA⊥平面ABC，PB=10，AB=5，求PB与平面ABC所成角（60°）。"
+      ],
+      "id": "example_sxp-math-75064beaa94a_01"
+    },
+    {
+      "question": "自编题：点D在平面ABC外，DB⊥平面ABC，BC=4√3，DB=4，求直线DC与平面ABC所成的角。",
+      "answer": "30°",
+      "steps": [
+        "DB⊥平面ABC，垂足是B。",
+        "DC交平面ABC于C，连接C与垂足B，CB是DC在平面ABC内的射影，∠DCB为所求角。",
+        "△DBC中DB⊥BC，tan∠DCB=DB/BC=4/(4√3)=√3/3。",
+        "线面角取0°到90°，所以∠DCB=30°。"
+      ],
+      "check": "核对：DB²+BC²=16+48=64，故DC=8；sin30°=4/8=DB/DC，正切值与正弦值相互吻合。",
+      "variants": [
+        "若DB=6，BC=6，求DC与平面ABC所成角（45°）。",
+        "若DB=8，BC=8√3，求DC与平面ABC所成角（30°）。"
+      ],
+      "id": "example_sxp-math-75064beaa94a_02"
+    },
+    {
+      "question": "自编题：点P在矩形ABCD所在平面外，PA⊥平面ABCD，AB=6，BC=6√2，PA=6，求直线PC与平面ABCD所成的角。",
+      "answer": "30°",
+      "steps": [
+        "PA⊥平面ABCD，P到该平面的垂足是A。",
+        "PC交平面ABCD于C，连接C与A，AC是PC在该平面内的射影，∠PCA为所求角。",
+        "矩形ABCD中，AC=√(AB²+BC²)=√(6²+(6√2)²)=√(36+72)=6√3。",
+        "在直角三角形PAC中，tan∠PCA=PA/AC=6/(6√3)=√3/3，所以角为30°。"
+      ],
+      "check": "核对：AC²+PA²=(6√3)²+6²=108+36=144，PC=12；sin30°=6/12=PA/PC，比例无单位。",
+      "variants": [
+        "若PA=6√3，AB=6，BC=6√2，其余不变，求PC与底面所成角（45°）。",
+        "若PA=6，AB=3√3，BC=3，其余不变，求PC与底面所成角（45°）。"
+      ],
+      "id": "example_sxp-math-75064beaa94a_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据立体几何初步、必修第二册目录",
+  "id": "sxp-math-75064beaa94a",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:58:38",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：线面角看斜线与其在面内射影的夹角。",
+    "能在题目情境中运用：从斜线上一点作平面的垂线，垂足确定射影端点。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：点P在平面ABC外，PA⊥平面ABC，PB=12，AB=6√3，求直线PB与平面ABC所成的角。",
+    "response_levels": {
+      "gap": "出现典型错误：把斜线与平面内任意一条直线的夹角都当作线面角。（原因：平面内直线方向很多，只有射影方向代表斜线在平面上的方向。）",
+      "partial": "能复述部分结论（如：线面角看斜线与其在面内射影的夹角。），但步骤不完整或缺少依据与检查。",
+      "full": "30°；并能说明依据：因为PA⊥平面ABC，所以A是P在平面ABC内的垂足。；检查：核对：PA²+AB²=6²+(6√3)²=36+108=144=PB²；sin30°=1/2，与PA/PB一致，边长比无单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-75064beaa94a_01",
+        "pattern": "把斜线与平面内任意一条直线的夹角都当作线面角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把斜线与平面内任意一条直线的夹角都当作线面角。",
+        "next_move": "先作垂足，连接斜足与垂足，取斜线与这条射影的夹角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-75064beaa94a_02",
+        "pattern": "把斜线与过斜足的垂线所成角当成线面角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把斜线与过斜足的垂线所成角当成线面角。",
+        "next_move": "垂线只用来确定射影端点，最后认“斜线与射影”的夹角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-75064beaa94a_03",
+        "pattern": "算出sinθ=1/2后写成150°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出sinθ=1/2后写成150°。",
+        "next_move": "按线面角范围取锐角，得到30°。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

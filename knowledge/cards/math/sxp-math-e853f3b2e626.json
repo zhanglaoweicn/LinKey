@@ -1,0 +1,200 @@
+{
+  "title": "空间向量模长与两点距离：坐标差平方和开方法",
+  "definition": "空间向量的模长是其坐标平方和的算术平方根；两空间点的距离等于连接它们的向量模长，即对应坐标差平方和的算术平方根。",
+  "key_points": [
+    "向量a=(x,y,z)的模长只看三个坐标平方和。",
+    "点A到B的距离先写向量AB，再求其模长。",
+    "坐标差统一用终点坐标减起点坐标，符号不影响平方。",
+    "模长非负；若用距离方程，先平方再去根号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立空间模型",
+      "detail": "把空间两点放进同一个空间直角坐标系，连接两点得到线段；线段长度可转化为对应空间向量的模长。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-e853f3b2e626_01"
+    },
+    {
+      "step": "写出对应向量",
+      "detail": "若A(x1,y1,z1)，B(x2,y2,z2)，则AB=(x2-x1,y2-y1,z2-z1)；BA方向相反，但模长相同。",
+      "visual": "labeled",
+      "id": "step_sxp-math-e853f3b2e626_02"
+    },
+    {
+      "step": "形成模长公式",
+      "detail": "把坐标差记为Δx、Δy、Δz，先求前两方向差的平方和，再加上第三方向差的平方，最后开方。",
+      "visual": "formula",
+      "id": "step_sxp-math-e853f3b2e626_03"
+    },
+    {
+      "step": "规范解题流程",
+      "detail": "课堂操作顺序：标出两点→写向量→作差→平方求和→开方→写清结果，避免漏掉某个方向。",
+      "visual": "flow",
+      "id": "step_sxp-math-e853f3b2e626_04"
+    },
+    {
+      "step": "集中辨析错因",
+      "detail": "对比三类错误：只求坐标差不求模长、漏掉某个坐标、把平方和直接当距离；用表格归类更清楚。",
+      "visual": "table",
+      "id": "step_sxp-math-e853f3b2e626_05"
+    },
+    {
+      "step": "处理逆向问题",
+      "detail": "已知距离求未知坐标时，先由模长平方建立方程，移项、合并、化系数后再开方，并代回原条件检验。",
+      "visual": "formula",
+      "id": "step_sxp-math-e853f3b2e626_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两点距离写成√((x1-x2)+(y1-y2)+(z1-z2))。",
+      "why": "没有把三个坐标差平方，且可能出现负数被开方的情况。",
+      "fix": "先统一作差，再把三个差分别平方，求和后才开方。",
+      "id": "mistake_sxp-math-e853f3b2e626_01"
+    },
+    {
+      "wrong": "求AB时把坐标差写成(x1-x2,y2-y1,z1-z2)，起终点混用。",
+      "why": "向量方向由起点和终点决定，混用会让所写向量不再对应AB。",
+      "fix": "固定为终点坐标减起点坐标；求模长时平方会消去整体符号。",
+      "id": "mistake_sxp-math-e853f3b2e626_02"
+    },
+    {
+      "wrong": "已知AB=13时直接写z=13或z=144。",
+      "why": "距离是向量模长，不是某个坐标值，也不能跳过模长方程。",
+      "fix": "先用|AB|²=169建立方程，移项合并后再开方。",
+      "id": "mistake_sxp-math-e853f3b2e626_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把题中对象统一成空间点或一个空间向量，明确要求的到底是线段长还是向量模长。",
+    "方法：若给两点，先写终点减起点的坐标差；若给向量，直接取三个坐标代入平方和公式。",
+    "关键步：平方求和后最后才开方；若题目给距离求未知数，先建立模长平方方程，再移项合并、化系数。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：已知A(1,-2,3)，B(4,2,-1)，求线段AB的长。",
+      "answer": "√41",
+      "steps": [
+        "写向量：AB=(4-1,2-(-2),-1-3)=(3,4,-4)。",
+        "平方求和：3²+4²+(-4)²=9+16+16=41。",
+        "开方：|AB|=√41。"
+      ],
+      "check": "坐标差为3、4、-4，平方和为41；长度应非负，√41在6和7之间，结果合理。",
+      "variants": [
+        "A(0,1,2)，B(3,5,2)，求AB（5）",
+        "A(2,-1,4)，B(2,3,-2)，求AB（2√13）"
+      ],
+      "id": "example_sxp-math-e853f3b2e626_01"
+    },
+    {
+      "question": "自编题：设a=(2,-1,2)，b=(-1,3,1)，求|a-b|。",
+      "answer": "√26",
+      "steps": [
+        "先作差：a-b=(2-(-1),-1-3,2-1)=(3,-4,1)。",
+        "代模长公式：|a-b|=√(3²+(-4)²+1²)。",
+        "算得：|a-b|=√(9+16+1)=√26。"
+      ],
+      "check": "三个分量为3、-4、1，平方和为26；模长非负，√26约为5.1，数量级合理。",
+      "variants": [
+        "a=(1,2,-2)，b=(-1,-1,2)，求|a-b|（√29）",
+        "a=(4,0,1)，b=(1,-3,5)，求|a-b|（√34）"
+      ],
+      "id": "example_sxp-math-e853f3b2e626_02"
+    },
+    {
+      "question": "自编题：已知A(1,2,0)，B(4,6,z)，且AB=13，求z。",
+      "answer": "z=12或z=-12",
+      "steps": [
+        "写向量：AB=(4-1,6-2,z-0)=(3,4,z)。",
+        "由模长平方得：|AB|²=3²+4²+z²=25+z²。",
+        "代入已知：169=25+z²。",
+        "移项：z²=169-25=144；开方得z=12或z=-12。"
+      ],
+      "check": "当z=12或z=-12时，|AB|=√(9+16+144)=√169=13，与条件一致。",
+      "variants": [
+        "A(1,0,2)，B(5,0,z)，AB=5，求z（5或-1）",
+        "A(-2,1,3)，B(1,5,z)，AB=√26，求z（4或2）"
+      ],
+      "id": "example_sxp-math-e853f3b2e626_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "table"
+  ],
+  "source": "自写讲义；依据空间向量的坐标表示、选择性必修第二册第六章空间向量与立体几何",
+  "id": "sxp-math-e853f3b2e626",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第6章 空间向量与立体几何 · 6.2 空间向量的坐标表示",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:50:40",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：向量a=(x,y,z)的模长只看三个坐标平方和。",
+    "能在题目情境中运用：点A到B的距离先写向量AB，再求其模长。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：已知A(1,-2,3)，B(4,2,-1)，求线段AB的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把两点距离写成√((x1-x2)+(y1-y2)+(z1-z2))。（原因：没有把三个坐标差平方，且可能出现负数被开方的情况。）",
+      "partial": "能复述部分结论（如：向量a=(x,y,z)的模长只看三个坐标平方和。），但步骤不完整或缺少依据与检查。",
+      "full": "√41；并能说明依据：写向量：AB=(4-1,2-(-2),-1-3)=(3,4,-4)。；检查：坐标差为3、4、-4，平方和为41；长度应非负，√41在6和7之间，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e853f3b2e626_01",
+        "pattern": "把两点距离写成√((x1-x2)+(y1-y2)+(z1-z2))。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两点距离写成√((x1-x2)+(y1-y2)+(z1-z2))。",
+        "next_move": "先统一作差，再把三个差分别平方，求和后才开方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e853f3b2e626_02",
+        "pattern": "求AB时把坐标差写成(x1-x2,y2-y1,z1-z2)，起终点混用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求AB时把坐标差写成(x1-x2,y2-y1,z1-z2)，起终点混用。",
+        "next_move": "固定为终点坐标减起点坐标；求模长时平方会消去整体符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e853f3b2e626_03",
+        "pattern": "已知AB=13时直接写z=13或z=144。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知AB=13时直接写z=13或z=144。",
+        "next_move": "先用|AB|²=169建立方程，移项合并后再开方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

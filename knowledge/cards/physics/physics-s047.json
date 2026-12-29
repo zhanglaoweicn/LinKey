@@ -1,0 +1,211 @@
+{
+  "title": "电源和电流：用守恒与微观模型分析恒定电流",
+  "definition": "电源把其他形式能转化为电势能，维持导体两端电势差，使电荷持续定向移动；大小和方向都不随时间变化的电流叫恒定电流。",
+  "key_points": [
+    "电源不创造电荷，它把其他形式能转化为电势能，维持两极间电势差。",
+    "电流规定正电荷定向移动方向为正方向；金属中自由电子定向移动方向与电流方向相反。",
+    "恒定电流的大小和方向不随时间变化，定义式 I=q/t，q 是 t 内通过某横截面的电荷量。",
+    "微观模型 I=nqSv：n 为数密度，q 为单个电荷量，v 为定向移动速率，S 为横截面积。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境导入：点亮小灯泡",
+      "detail": "展示电源—开关—灯泡电路，闭合开关后灯泡持续发光。提问：导线中的电荷为何能持续定向移动？电源在电路中起什么作用？",
+      "visual": "circuit",
+      "id": "step_physics-s047_01"
+    },
+    {
+      "step": "电源的作用",
+      "detail": "电源通过非静电力做功，把其他形式能转化为电势能，维持两极间电势差，从而在导体中维持电场，使电荷持续定向移动；电源不创造电荷。",
+      "visual": "cell-diagram",
+      "id": "step_physics-s047_02"
+    },
+    {
+      "step": "恒定电场与恒定电流",
+      "detail": "接通电路后导体内部形成动态稳定电场，电荷定向移动形成电流。若电流大小和方向不随时间变化，就是恒定电流。",
+      "visual": "flow",
+      "id": "step_physics-s047_03"
+    },
+    {
+      "step": "电流的定义与方向",
+      "detail": "取一段时间 t，统计通过某一横截面的电荷量 q，定义 I=q/t。规定正电荷定向移动方向为电流方向；电子定向移动方向与之相反。",
+      "visual": "formula",
+      "id": "step_physics-s047_04"
+    },
+    {
+      "step": "微观解释与例题",
+      "detail": "把电流看成电荷的定向迁移：I=nqSv。结合 q=Ne 与 I=q/t 做例题，先统一单位，再算电荷量，最后判断方向并验算量纲。",
+      "visual": "particle",
+      "id": "step_physics-s047_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "电流方向就是电子定向移动的方向。",
+      "why": "混淆了电流方向的规定：规定正电荷定向移动方向为电流方向，电子带负电。",
+      "fix": "先判断定向移动电荷的正负；电子定向移动方向与电流方向相反。",
+      "id": "mistake_physics-s047_01"
+    },
+    {
+      "wrong": "电源的作用是在电路中创造电荷。",
+      "why": "电源不创造电荷，而是把其他形式能转化为电势能并维持电势差。",
+      "fix": "用能量转化和维持电势差解释电源作用，不用“产生电荷”表述。",
+      "id": "mistake_physics-s047_02"
+    },
+    {
+      "wrong": "用 I=q/t 时，q 取导体中所有自由电荷的总电荷量。",
+      "why": "电流定义中的 q 是在时间 t 内通过某一横截面的电荷量，不是导体内部总电荷量。",
+      "fix": "选定同一横截面，统计一段时间内通过它的电荷量后再代入 I=q/t。",
+      "id": "mistake_physics-s047_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清“通过某横截面的电荷量”与“导体中总电荷量”，并明确电流方向的规定。",
+    "方法：用 I=q/t 求电流；若给电子个数，先用 q=Ne 求通过横截面的电荷量，注意单位换算。",
+    "关键步：确定时间 t 和同一横截面，代入前检查 q 的符号与大小；电子定向移动方向与电流方向相反，最后用量纲 C/s=A 核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "某段导体横截面在 2.0 s 内通过 3.0 C 的正电荷，且没有其他电荷反向通过。求通过该横截面的电流大小和方向。",
+      "answer": "1.5 A，方向与正电荷定向移动方向相同。",
+      "steps": [
+        "已知 q=3.0 C，t=2.0 s。",
+        "由 I=q/t 得 I=3.0 C/2.0 s=1.5 A。",
+        "正电荷定向移动方向即规定电流方向，故方向与正电荷移动方向相同。"
+      ],
+      "check": "量纲核对：C/s=A；1.5 A×2.0 s=3.0 C，与已知电荷量一致。",
+      "variants": [
+        "若 4.0 s 内通过 6.0 C 正电荷，电流为多少？（1.5 A）",
+        "若电流为 2.0 A，3.0 s 内通过横截面的电荷量为多少？（6.0 C）"
+      ],
+      "id": "example_physics-s047_01"
+    },
+    {
+      "question": "铜导线横截面积 S=1.0×10^-7 m²，自由电子数密度 n=2.0×10^28 m^-3，电子定向移动速率 v=1.0×10^-2 m/s，每个电子电荷量 e=1.6×10^-19 C。求导线中电流大小；电子定向移动方向与电流方向的关系如何？",
+      "answer": "3.2 A；电流方向与电子定向移动方向相反。",
+      "steps": [
+        "统一单位：S=1.0×10^-7 m²，v=1.0×10^-2 m/s，n=2.0×10^28 m^-3，e=1.6×10^-19 C。",
+        "由微观表达式 I=n e S v，代入得 I=(2.0×10^28)(1.6×10^-19)(1.0×10^-7)(1.0×10^-2) A。",
+        "计算：2.0×1.6×1.0×1.0=3.2，指数 28-19-7-2=0，故 I=3.2 A。",
+        "电子带负电，其定向移动方向与规定的电流方向相反。"
+      ],
+      "check": "量纲核对：m^-3·C·m²·(m/s)=C/s=A；指数运算复核得 3.2 A。",
+      "variants": [
+        "若横截面积变为 2.0×10^-7 m²，其他条件不变，电流为多少？（6.4 A）",
+        "若电子定向移动速率变为 2.0×10^-2 m/s，其他条件不变，电流为多少？（6.4 A）"
+      ],
+      "id": "example_physics-s047_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "cell-diagram",
+    "flow",
+    "formula",
+    "particle"
+  ],
+  "source": "自写讲义；依据“电路及其应用”课标条目、人教版普通高中教科书物理必修第三册第十一章“电路及其应用”目录",
+  "id": "physics-s047",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "电路及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电源不创造电荷，它把其他形式能转化为电势能，维持两极间电势差。",
+    "能在题目情境中运用：电流规定正电荷定向移动方向为正方向；金属中自由电子定向移动方向与电流方向相反。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某段导体横截面在 2.0 s 内通过 3.0 C 的正电荷，且没有其他电荷反向通过。求通过该横截面的电流大小和方向。",
+    "response_levels": {
+      "gap": "出现典型错误：电流方向就是电子定向移动的方向。（原因：混淆了电流方向的规定：规定正电荷定向移动方向为电流方向，电子带负电。）",
+      "partial": "能复述部分结论（如：电源不创造电荷，它把其他形式能转化为电势能，维持两极间电势差。），但步骤不完整或缺少依据与检查。",
+      "full": "1.5 A，方向与正电荷定向移动方向相同。；并能说明依据：已知 q=3.0 C，t=2.0 s。；检查：量纲核对：C/s=A；1.5 A×2.0 s=3.0 C，与已知电荷量一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s047_01",
+        "pattern": "电流方向就是电子定向移动的方向。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：电流方向就是电子定向移动的方向。",
+        "next_move": "先判断定向移动电荷的正负；电子定向移动方向与电流方向相反。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s047_02",
+        "pattern": "电源的作用是在电路中创造电荷。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电源的作用是在电路中创造电荷。",
+        "next_move": "用能量转化和维持电势差解释电源作用，不用“产生电荷”表述。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s047_03",
+        "pattern": "用 I=q/t 时，q 取导体中所有自由电荷的总电荷量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用 I=q/t 时，q 取导体中所有自由电荷的总电荷量。",
+        "next_move": "选定同一横截面，统计一段时间内通过它的电荷量后再代入 I=q/t。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "quote": "我们把大小、方向都不随时间变化的电流向。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.364
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:4.1",
+      "page": 83,
+      "quote": "从能量转化的角度看，电源是通过非静电力做功把其他形式的能转化为电势能的装置。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.367
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "quote": "我们把大小、方向都不随时间变化的电流向。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.34
+    }
+  ]
+}

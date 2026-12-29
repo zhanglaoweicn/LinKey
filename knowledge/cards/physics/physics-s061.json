@@ -1,0 +1,212 @@
+{
+  "title": "动量：矢量运算与动量变化量",
+  "definition": "动量是描述物体平动强弱的矢量，大小等于质量与速度大小的乘积，方向与速度方向相同，单位kg·m/s；它是状态量，选取不同参考系时数值和方向表述会不同。",
+  "key_points": [
+    "动量p=mv，质量与速度同时决定动量；速度为零时动量也为零。",
+    "动量是矢量，一维问题先规定正方向，方向用正负号表示。",
+    "动量变化量Δp=p末-p初，是矢量差，不能只把大小相减。",
+    "动量与动能不同：动量矢量、与v成正比；动能标量、与v²成正比。",
+    "单位kg·m/s；计算前把质量、速度统一为国际单位制。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "比较同速但质量不同的物体、同质量但速度不同的物体，在碰撞中产生的效果不同，引出“质量与速度共同决定”的动量概念。",
+      "visual": "illustration",
+      "id": "step_physics-s061_01"
+    },
+    {
+      "step": "建立定义式",
+      "detail": "写出p=mv，说明m取国际单位kg、v取m/s，动量单位由此推出为kg·m/s；强调p与v同向。",
+      "visual": "formula",
+      "id": "step_physics-s061_02"
+    },
+    {
+      "step": "处理矢量方向",
+      "detail": "一维问题先画正方向，把与正方向同向的速度取正、反向取负，再代入p=mv，使动量运算转化为带符号的代数运算。",
+      "visual": "number-line",
+      "id": "step_physics-s061_03"
+    },
+    {
+      "step": "求动量变化量",
+      "detail": "用v-t图或运动示意图辨认初、末速度方向，按Δp=p末-p初列式；结果为负表示Δp方向与所选正方向相反。",
+      "visual": "motion-graph",
+      "id": "step_physics-s061_04"
+    },
+    {
+      "step": "辨析动量与动能",
+      "detail": "用表格对比：动量是矢量、与v一次方成正比；动能是标量、与v²成正比。相同动量不代表相同动能。",
+      "visual": "table",
+      "id": "step_physics-s061_05"
+    },
+    {
+      "step": "联系受力与方向",
+      "detail": "结合受力示意图说明：合外力方向决定速度变化方向，进而决定动量变化量方向；不能把动量方向与合外力方向混为一谈。",
+      "visual": "forces",
+      "id": "step_physics-s061_06"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "按“定正方向—写初末速度—算p=mv—作Δp—解释正负号”的流程规范书写，先判断方向再比较大小。",
+      "visual": "flow",
+      "id": "step_physics-s061_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "动量是标量，两个物体的动量可以直接按大小相加。",
+      "why": "忽略动量方向，动量合成需按矢量规则处理，一维中也必须带正负号。",
+      "fix": "先规定正方向，用带符号的p=mv参与运算，结果再解释方向。",
+      "id": "mistake_physics-s061_01"
+    },
+    {
+      "wrong": "速度变为原来的2倍，动量变为2倍，动能也变为2倍。",
+      "why": "动能与v²成正比，速度2倍时动能变为4倍；动量才与v成正比。",
+      "fix": "分别用p=mv和Ek=½mv²核对，不能把两个规律混用。",
+      "id": "mistake_physics-s061_02"
+    },
+    {
+      "wrong": "动量变化量总等于末动量大小减初动量大小。",
+      "why": "速度反向时，只减大小会漏掉方向变化，Δp是矢量差。",
+      "fix": "一维取正方向，按Δp=mv末-mv初计算，负号表示方向。",
+      "id": "mistake_physics-s061_03"
+    }
+  ],
+  "hints_ladder": [
+    "先问自己：题目中的速度方向是否改变？应选定哪个方向为正方向？",
+    "把每个状态的速度代入p=mv，写出带正负号的初、末动量。",
+    "用Δp=p末-p初作矢量差，检查结果的正负号对应哪个方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "质量0.5 kg的小球从高1.8 m处由静止自由下落，g取10 N/kg。落地前瞬间动量多大、方向如何？若小球与地面碰撞后以4 m/s的速度竖直向上反弹，取竖直向下为正方向，求碰撞过程中动量的变化量。",
+      "answer": "落地动量3 kg·m/s，方向竖直向下；碰撞过程动量变化量为-5 kg·m/s，即大小为5 kg·m/s、方向竖直向上。",
+      "steps": [
+        "统一单位：m=0.5 kg，h=1.8 m；g=10 N/kg。",
+        "自由下落落地速度v1=√(2gh)=√(2×10×1.8)=6 m/s，方向向下。",
+        "落地动量p1=mv1=0.5×6=3 kg·m/s，方向向下。",
+        "取向下为正，反弹速度v2=-4 m/s，末动量p2=0.5×(-4)=-2 kg·m/s。",
+        "Δp=p2-p1=-2-3=-5 kg·m/s，负号表示方向向上。"
+      ],
+      "check": "量纲：kg·m/s；√(2gh)量纲为m/s；Δp=-5与p2-p1一致，方向由所选正方向判定。",
+      "variants": [
+        "若小球反弹速度为2 m/s，取向下为正，动量变化量为多少？（-4 kg·m/s，即4 kg·m/s向上）",
+        "若小球质量为0.2 kg，其余条件不变，落地动量多大？（1.2 kg·m/s，方向向下）"
+      ],
+      "id": "example_physics-s061_01"
+    },
+    {
+      "question": "甲物体质量2 kg、速度3 m/s向东；乙物体质量1 kg、速度6 m/s向西。取向东为正方向。分别求甲、乙的动量；比较甲、乙动量是否相同，并求甲的动能。",
+      "answer": "p甲=6 kg·m/s（向东），p乙=-6 kg·m/s（向西）；动量不相同，因为方向相反；甲的动能为9 J。",
+      "steps": [
+        "统一单位，取向东为正方向。",
+        "p甲=m甲v甲=2×3=6 kg·m/s，方向向东。",
+        "p乙=m乙v乙=1×(-6)=-6 kg·m/s，负号表示向西。",
+        "两动量大小相等但方向相反，动量是矢量，故不相同。",
+        "Ek甲=½m甲v甲²=½×2×3²=9 J。"
+      ],
+      "check": "p单位为kg·m/s，Ek单位为J；p乙负号只表示方向，大小仍为6 kg·m/s。",
+      "variants": [
+        "若甲速度改为4 m/s向东，动量多大？（8 kg·m/s向东）",
+        "若乙质量改为2 kg、速度6 m/s向西，动量多大？（-12 kg·m/s，即12 kg·m/s向西）"
+      ],
+      "id": "example_physics-s061_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "motion-graph",
+    "formula",
+    "number-line",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据“动量”、选择性必修第一册“第一章 动量守恒定律”",
+  "id": "physics-s061",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "动量守恒定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：动量p=mv，质量与速度同时决定动量；速度为零时动量也为零。",
+    "能在题目情境中运用：动量是矢量，一维问题先规定正方向，方向用正负号表示。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "质量0.5 kg的小球从高1.8 m处由静止自由下落，g取10 N/kg。落地前瞬间动量多大、方向如何？若小球与地面碰撞后以4 m/s的速度竖直向上反弹，取竖直向下为正方向，求碰撞过程中动量的变化量。",
+    "response_levels": {
+      "gap": "出现典型错误：动量是标量，两个物体的动量可以直接按大小相加。（原因：忽略动量方向，动量合成需按矢量规则处理，一维中也必须带正负号。）",
+      "partial": "能复述部分结论（如：动量p=mv，质量与速度同时决定动量；速度为零时动量也为零。），但步骤不完整或缺少依据与检查。",
+      "full": "落地动量3 kg·m/s，方向竖直向下；碰撞过程动量变化量为-5 kg·m/s，即大小为5 kg·m/s、方向竖直向上。；并能说明依据：统一单位：m=0.5 kg，h=1.8 m；g=10 N/kg。；检查：量纲：kg·m/s；√(2gh)量纲为m/s；Δp=-5与p2-p1一致，方向由所选正方向判定。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s061_01",
+        "pattern": "动量是标量，两个物体的动量可以直接按大小相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：动量是标量，两个物体的动量可以直接按大小相加。",
+        "next_move": "先规定正方向，用带符号的p=mv参与运算，结果再解释方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s061_02",
+        "pattern": "速度变为原来的2倍，动量变为2倍，动能也变为2倍。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：速度变为原来的2倍，动量变为2倍，动能也变为2倍。",
+        "next_move": "分别用p=mv和Ek=½mv²核对，不能把两个规律混用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s061_03",
+        "pattern": "动量变化量总等于末动量大小减初动量大小。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：动量变化量总等于末动量大小减初动量大小。",
+        "next_move": "一维取正方向，按Δp=mv末-mv初计算，负号表示方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:2.1",
+      "page": 17,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第一章 动量守恒定律",
+      "section_title": "第一节中我们通过分析一辆运动的小车碰撞",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.05,
+      "review": "mapped"
+    }
+  ]
+}

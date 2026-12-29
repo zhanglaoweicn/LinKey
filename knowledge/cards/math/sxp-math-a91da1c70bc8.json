@@ -1,0 +1,247 @@
+{
+  "title": "含绝对值的一元一次不等式的距离解释：先认距离，再转不等式",
+  "definition": "|x-a|表示数轴上x到a的距离，所以这类不等式就是把“距离”与大小限制对应起来，再转成普通一元一次不等式求解。",
+  "key_points": [
+    "|x-a|表示数轴上数x与定点a的距离，先找中心和界限。",
+    "r>0时，|x-a|<r表示夹在a两侧，得a-r<x<a+r。",
+    "r>0时，|x-a|>r表示落在两端，得x<a-r或x>a+r。",
+    "右边为负时，小于型无解，大于型对所有数成立；等于零另判。",
+    "转成不等式后移项、合并、化系数，除以负数要反向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认距离",
+      "detail": "把|x-a|读作数轴上x到定点a的距离；a是中心，右边的数是允许离开中心多远。",
+      "visual": "number-line",
+      "id": "step_sxp-math-a91da1c70bc8_01"
+    },
+    {
+      "step": "定形状",
+      "detail": "先整理成|X|<r或|X|>r。这里X是绝对值里的整体，r为正数；若r不为正，先按距离非负判断。",
+      "visual": "formula",
+      "id": "step_sxp-math-a91da1c70bc8_02"
+    },
+    {
+      "step": "走小于流程",
+      "detail": "|X|<r表示X落在-r与r之间，画成被夹住的图；再写成-r<X<r，逐步解一元一次不等式。",
+      "visual": "flow",
+      "id": "step_sxp-math-a91da1c70bc8_03"
+    },
+    {
+      "step": "走大于流程",
+      "detail": "|X|>r表示X离0超过r，只能到左侧或右侧；画成分叉图，写成X<-r或X>r，最后合并两支解集。",
+      "visual": "flow",
+      "id": "step_sxp-math-a91da1c70bc8_04"
+    },
+    {
+      "step": "处理系数",
+      "detail": "若X=2x-1，先转为-5≤2x-1≤5，再移项、合并、化系数；除以正数不反向，除以负数要反向。",
+      "visual": "formula",
+      "id": "step_sxp-math-a91da1c70bc8_05"
+    },
+    {
+      "step": "回图验算",
+      "detail": "把边界点代回原式判断是否包含，再取解集内一点、解集外一点检查；空心点表示不含，实心点表示包含。",
+      "visual": "number-line",
+      "id": "step_sxp-math-a91da1c70bc8_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "解|x-2|<3时只写x-2<3，得x<5。",
+      "why": "只想到右边限制，忘了距离小于3还要求离中心左侧不超过3。",
+      "fix": "先用距离图夹住中心，写成-3<x-2<3，再求解。",
+      "id": "mistake_sxp-math-a91da1c70bc8_01"
+    },
+    {
+      "wrong": "解|x-2|>3时写成-3<x-2<3。",
+      "why": "把距离大于看成距离小于，且漏掉两种情况之间的“或”。",
+      "fix": "画分叉图，写成x-2<-3或x-2>3。",
+      "id": "mistake_sxp-math-a91da1c70bc8_02"
+    },
+    {
+      "wrong": "解-2x>6时直接除以-2，写成x>-3。",
+      "why": "不等式两边除以负数时方向应改变。",
+      "fix": "除以-2时把>改成<，得到x<-3。",
+      "id": "mistake_sxp-math-a91da1c70bc8_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看绝对值式子表示哪两个位置之间的距离，判断是限制“靠近中心”还是“远离中心”。",
+    "方法：设绝对值里的式子为X；右边为正数r时，小于型抓中间，大于型分两边。",
+    "关键步：转成不等式或不等式组后，按移项、合并、化系数推进；系数为负就改向，最后代回边界检查。"
+  ],
+  "example_problems": [
+    {
+      "question": "解不等式|x-1|<4，并说明数轴表示。",
+      "answer": "-3<x<5，数轴上表示-3与5之间，两端为空心点。",
+      "steps": [
+        "把|x-1|看成x到1的距离；小于4表示这个距离小于4。",
+        "中心是1，界限长度为4，所以端点为1-4=-3，1+4=5。",
+        "不含等号，得到-3<x<5；数轴两端画空心点。"
+      ],
+      "check": "取x=1，|1-1|=0<4成立；取x=-3，|-3-1|=4，不满足严格小于，边界不含。",
+      "variants": [
+        "解不等式|x-1|≤4（答案：-3≤x≤5）",
+        "解不等式|x-1|>4（答案：x<-3或x>5）"
+      ],
+      "id": "example_sxp-math-a91da1c70bc8_01"
+    },
+    {
+      "question": "解不等式|2x-1|≤5。",
+      "answer": "-2≤x≤3。",
+      "steps": [
+        "把2x-1看成一个整体X；|X|≤5表示X到0的距离不超过5。",
+        "转成-5≤2x-1≤5。",
+        "三边同时加1，得-4≤2x≤6。",
+        "三边同时除以正数2，得-2≤x≤3。"
+      ],
+      "check": "代入x=-2，|2×(-2)-1|=5成立；代入x=3，|5|=5成立；代入x=4，|7|>5不成立。除以正数，方向未变。",
+      "variants": [
+        "解不等式|2x-1|<5（答案：-2<x<3）",
+        "解不等式|3x+2|≤8（答案：-10/3≤x≤2）"
+      ],
+      "id": "example_sxp-math-a91da1c70bc8_02"
+    },
+    {
+      "question": "解不等式|3-2x|>7。",
+      "answer": "x<-2或x>5。",
+      "steps": [
+        "把3-2x看成整体X；距离大于7会落在0的两侧。",
+        "转成3-2x<-7或3-2x>7。",
+        "解3-2x<-7：移项得-2x<-10，除以-2并反向，得x>5。",
+        "解3-2x>7：移项得-2x>4，除以-2并反向，得x<-2。",
+        "合并两支；严格大于不含端点。"
+      ],
+      "check": "取x=6，|3-12|=9>7成立；取x=0，|3|=3不成立；取x=-3，|9|=9成立。端点x=-2、x=5时都等于7，不满足严格大于。",
+      "variants": [
+        "解不等式|5-2x|≥9（答案：x≤-2或x≥7）",
+        "解不等式|3-2x|≤7（答案：-2≤x≤5）"
+      ],
+      "id": "example_sxp-math-a91da1c70bc8_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据不等式与不等式组、义务教育教科书·数学七年级下册第九章不等式与不等式组目录",
+  "id": "sxp-math-a91da1c70bc8",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第3章 一元一次不等式（组） · 多知道一点：含有绝对值的一元一次不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:42:07",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7b",
+        "book_title": "义务教育教科书·数学七年级下册",
+        "chapter_title": "第九章 不等式与不等式组",
+        "section_id": "pep_math_7b:5.2",
+        "section_title": "9.2 一元一次不等式",
+        "pages": [
+          128,
+          132
+        ],
+        "score": 3.521,
+        "quote": "我们已经知道了什么是不等式以及不等式的性质。本节我们将学习一元一次不等式及其解法，并用它解决一些实际问题。思考观察下面的不等式：$$x - 7 > 2 6, 3 x <   2 x + 1, \\frac {2}{3} x > 5 0, - 4 x > 3.（p.128）一般地，利用不等式的性质，采取与解一元一次方程相类似的步骤，就可以求出一元一次不等式的解集.例 1 解下列不等式，并在数轴上表示解集：(1)  $ 2(1+x)<3;$(2) $ \\frac{2+x}{2}\\geqslant\\frac{2x-1}{3…"
+      },
+      {
+        "book_id": "pep_math_7b",
+        "book_title": "义务教育教科书·数学七年级下册",
+        "chapter_title": "第九章 不等式与不等式组",
+        "section_id": "pep_math_7b:5.3",
+        "section_title": "9.3 一元一次不等式组",
+        "pages": [
+          133,
+          140
+        ],
+        "score": 3.342,
+        "quote": "$$怎样确定不等式组中 x 的可取值的范围呢？类比方程组的解，不等式组中的各不等式解集的公共部分，就是不等式组中 x 可以取值的范围.由不等式①，解得$$x > 4 0.$$由不等式②，解得$$x <   5 0.$$把不等式①和②的解集在数轴上表示出来（图 9.3-1）.（p.133）与解方程是逐步将方程化为 x=a 的形式类似，解不等式是逐步将不等式化为 x>a 或 x<a 的形式，两者都运用了化归的思想.请你带着下面的问题，复习一下全章的内容吧.1. 总结不等式的性质，并与等式的性质进行比较.2. 总结一元一…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：|x-a|表示数轴上数x与定点a的距离，先找中心和界限。",
+    "能在题目情境中运用：r>0时，|x-a|<r表示夹在a两侧，得a-r<x<a+r。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解不等式|x-1|<4，并说明数轴表示。",
+    "response_levels": {
+      "gap": "出现典型错误：解|x-2|<3时只写x-2<3，得x<5。（原因：只想到右边限制，忘了距离小于3还要求离中心左侧不超过3。）",
+      "partial": "能复述部分结论（如：|x-a|表示数轴上数x与定点a的距离，先找中心和界限。），但步骤不完整或缺少依据与检查。",
+      "full": "-3<x<5，数轴上表示-3与5之间，两端为空心点。；并能说明依据：把|x-1|看成x到1的距离；小于4表示这个距离小于4。；检查：取x=1，|1-1|=0<4成立；取x=-3，|-3-1|=4，不满足严格小于，边界不含。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a91da1c70bc8_01",
+        "pattern": "解|x-2|<3时只写x-2<3，得x<5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解|x-2|<3时只写x-2<3，得x<5。",
+        "next_move": "先用距离图夹住中心，写成-3<x-2<3，再求解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a91da1c70bc8_02",
+        "pattern": "解|x-2|>3时写成-3<x-2<3。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：解|x-2|>3时写成-3<x-2<3。",
+        "next_move": "画分叉图，写成x-2<-3或x-2>3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a91da1c70bc8_03",
+        "pattern": "解-2x>6时直接除以-2，写成x>-3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解-2x>6时直接除以-2，写成x>-3。",
+        "next_move": "除以-2时把>改成<，得到x<-3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:5.2",
+      "page": 128,
+      "book_title": "义务教育教科书·数学七年级下册",
+      "chapter_title": "第九章 不等式与不等式组",
+      "section_title": "9.2 一元一次不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.521,
+      "review": "mapped"
+    }
+  ]
+}

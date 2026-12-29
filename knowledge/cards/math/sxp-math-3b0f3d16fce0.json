@@ -1,0 +1,231 @@
+{
+  "title": "线段的比较与两点间距离：叠合比较与最短路线判断",
+  "definition": "线段比较就是判断两条线段谁长、谁短或是否相等，可量出长度比大小，也可对齐一端叠合观察；两点距离是连接这两点的线段的长度。",
+  "key_points": [
+    "测长度比较：先把单位统一，再用刻度尺量出长度并按数的大小比较。",
+    "叠合比较：让两条线段一端重合、方向相同，看另一端落在哪儿。",
+    "线段和差：小线段在同一大线段上时，可用相加或相减求长度。",
+    "两点距离：连接指定两点的线段长度才是距离，弯曲路线只是路径长。",
+    "最短判断：在连接两点的各种路线中，线段路线最短，可用于抄近路问题。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：情境引入",
+      "detail": "展示从A到B的直路和弯路：让学生说哪条更短，再把路线画成连接A、B的线段与折线，明确本课研究线段长短和两点距离。",
+      "visual": "flow",
+      "id": "step_sxp-math-3b0f3d16fce0_01"
+    },
+    {
+      "step": "步骤2：梳理比较路径",
+      "detail": "提出问题：两条线段差别不明显时怎么办？板书两条路径：量出长度比大小；把一端对齐后叠合观察。强调先统一单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-3b0f3d16fce0_02"
+    },
+    {
+      "step": "步骤3：落实测量法",
+      "detail": "示范刻度尺测量：线段一端对准0刻度，另一端读数；若不用0刻度，用末端读数减起点读数。单位一致后再比较数。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3b0f3d16fce0_03"
+    },
+    {
+      "step": "步骤4：落实叠合法",
+      "detail": "把两条线段移到同一起点、同一方向：另一端更靠外的较长，重合则相等，更靠内的较短。可用纸片辅助搬移。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3b0f3d16fce0_04"
+    },
+    {
+      "step": "步骤5：归纳距离与最短性",
+      "detail": "连接A、B的线段长度叫A、B两点的距离；比较折线与线段总长，发现线段路线最短。用这个结论解释走直路更省路程。",
+      "visual": "flow",
+      "id": "step_sxp-math-3b0f3d16fce0_05"
+    },
+    {
+      "step": "步骤6：形成解题流程",
+      "detail": "读题后按流程走：明确对象→选比较方法→统一单位→计算或叠合判断→检查答案是否符合最短性。用流程图板书。",
+      "visual": "flow",
+      "id": "step_sxp-math-3b0f3d16fce0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两条线段随便摆放，看谁画得斜就认为谁长。",
+      "why": "起点和方向不同会干扰视觉判断，图上看起来更斜不等于实际更长。",
+      "fix": "先量出长度比较，或把一端对齐并放到同一方向再观察另一端。",
+      "id": "mistake_sxp-math-3b0f3d16fce0_01"
+    },
+    {
+      "wrong": "刻度尺不从0开始，就把所见数字当成线段长度。",
+      "why": "起点不是0时，末端读数包含了起点之前的刻度，不是线段本身长度。",
+      "fix": "一端对准0刻度；若不能对0，就用末端读数减起点读数。",
+      "id": "mistake_sxp-math-3b0f3d16fce0_02"
+    },
+    {
+      "wrong": "把弯弯曲曲的路线长度也叫做两点距离。",
+      "why": "两点距离指的是连接这两点的线段长度，弯曲路线只是经过的路径。",
+      "fix": "先找指定两点之间的线段，再取这条线段的长度作为距离。",
+      "id": "mistake_sxp-math-3b0f3d16fce0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先看清题目是比较两条线段，还是求指定两点间的距离。",
+    "方法提示：比较线段可量出长度比大小，也可把一端对齐后看另一端的位置。",
+    "关键步提示：求距离时先锁定连接两点的线段，再按长度单位核对和计算。"
+  ],
+  "example_problems": [
+    {
+      "question": "有两条线段MN和PQ。用刻度尺量得MN=4.2 cm，PQ=39 mm，哪条更长？长多少？",
+      "answer": "MN更长，长3 mm，也就是0.3 cm。",
+      "steps": [
+        "统一单位：4.2 cm=42 mm。",
+        "比较大小：42 mm>39 mm，所以MN更长。",
+        "作差：42-39=3 mm。"
+      ],
+      "check": "反算：39 mm+3 mm=42 mm=4.2 cm，与测量值一致；计算中都用毫米作单位。",
+      "variants": [
+        "若MN=4.2 cm，PQ=45 mm，哪条更长？长多少？（PQ更长，长3 mm）",
+        "若MN=3.9 cm，PQ=39 mm，两条线段怎样比较？（一样长）"
+      ],
+      "id": "example_sxp-math-3b0f3d16fce0_01"
+    },
+    {
+      "question": "点B在线段AC上，AB=28 mm，BC=36 mm。求AC的长度，并换算成厘米。",
+      "answer": "AC=64 mm=6.4 cm。",
+      "steps": [
+        "点B在线段AC上，所以AC由AB和BC两段拼成。",
+        "相加：AC=28+36=64 mm。",
+        "换算：64 mm=6.4 cm。"
+      ],
+      "check": "反算：6.4 cm=64 mm；64-28=36 mm，与BC一致，长度单位换算正确。",
+      "variants": [
+        "若AB=25 mm，BC=36 mm，求AC。（AC=61 mm，即6.1 cm）",
+        "若AC=70 mm，AB=28 mm，求BC。（BC=42 mm，即4.2 cm）"
+      ],
+      "id": "example_sxp-math-3b0f3d16fce0_02"
+    },
+    {
+      "question": "从教学楼门口A到操场入口B，直路AB长120 m。绕行路线A-C-B中，AC=75 m，CB=58 m。绕行比直路多走多少米？这体现了什么事实？",
+      "answer": "绕行多走13 m；它体现了连接两点的线段路线最短。",
+      "steps": [
+        "先求绕行总长：AC+CB=75+58=133 m。",
+        "再求多走的路程：133-120=13 m。",
+        "因为133 m>120 m，所以绕行路线比直线路线长；直线路线对应线段AB，说明连接两点的线段路线最短。"
+      ],
+      "check": "反算：120 m+13 m=133 m，等于75 m+58 m；各长度单位都是米。",
+      "variants": [
+        "若AB=120 m，AC=80 m，CB=45 m，绕行比直路多多少？（5 m）",
+        "若AB=130 m，AC=75 m，CB=58 m，绕行比直路多多少？（3 m）"
+      ],
+      "id": "example_sxp-math-3b0f3d16fce0_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "number-line"
+  ],
+  "source": "自写讲义；依据线段长短比较与两点间距离、义务教育教科书·数学七年级上册·第四章 几何图形初步·4.2 直线、射线、线段",
+  "id": "sxp-math-3b0f3d16fce0",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第4章 图形的认识 · 4.2 线段、射线、直线",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:48:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第四章 几何图形初步",
+        "section_id": "pep_math_7a_2024:4.2",
+        "section_title": "４．２直线、射线、线段",
+        "pages": [
+          132,
+          138
+        ],
+        "score": 2.189,
+        "quote": "Ꮵ ภͽᷩᨨᷩ 1.533 cm m!怎样比较两条线段的长短呢？ᨨᷩ 1.5 m 你能从比身高上受到一些启发吗（图４．２８）？你能再举出一些比较线段长短的实例吗？图４．２８比较两条线段的长短，我们可用刻度尺分别测量出它们的长度来比较，或（p.134）经过比较，我们可以得到一个关于线段的基本事实：两点的所有连线中，线段最短．简单说 这里最后一句话说成：两点之间，线段最短． 明了什么是“两点的距 你能举出这条性质在生活中的一些应用吗？离”，它是两点的距离连接两点间的线段的长度，叫做这两点的距 的定义（ｄｅｆｉｎｉｔ…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：测长度比较：先把单位统一，再用刻度尺量出长度并按数的大小比较。",
+    "能在题目情境中运用：叠合比较：让两条线段一端重合、方向相同，看另一端落在哪儿。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "有两条线段MN和PQ。用刻度尺量得MN=4.2 cm，PQ=39 mm，哪条更长？长多少？",
+    "response_levels": {
+      "gap": "出现典型错误：把两条线段随便摆放，看谁画得斜就认为谁长。（原因：起点和方向不同会干扰视觉判断，图上看起来更斜不等于实际更长。）",
+      "partial": "能复述部分结论（如：测长度比较：先把单位统一，再用刻度尺量出长度并按数的大小比较。），但步骤不完整或缺少依据与检查。",
+      "full": "MN更长，长3 mm，也就是0.3 cm。；并能说明依据：统一单位：4.2 cm=42 mm。；检查：反算：39 mm+3 mm=42 mm=4.2 cm，与测量值一致；计算中都用毫米作单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3b0f3d16fce0_01",
+        "pattern": "把两条线段随便摆放，看谁画得斜就认为谁长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两条线段随便摆放，看谁画得斜就认为谁长。",
+        "next_move": "先量出长度比较，或把一端对齐并放到同一方向再观察另一端。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3b0f3d16fce0_02",
+        "pattern": "刻度尺不从0开始，就把所见数字当成线段长度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：刻度尺不从0开始，就把所见数字当成线段长度。",
+        "next_move": "一端对准0刻度；若不能对0，就用末端读数减起点读数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3b0f3d16fce0_03",
+        "pattern": "把弯弯曲曲的路线长度也叫做两点距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把弯弯曲曲的路线长度也叫做两点距离。",
+        "next_move": "先找指定两点之间的线段，再取这条线段的长度作为距离。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:4.2",
+      "page": 132,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第四章 几何图形初步",
+      "section_title": "４．２直线、射线、线段",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.189,
+      "review": "mapped"
+    }
+  ]
+}

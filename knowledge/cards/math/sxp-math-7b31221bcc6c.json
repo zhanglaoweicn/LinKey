@@ -1,0 +1,240 @@
+{
+  "title": "三角不等式及其等号条件：看方向、比长度、判等号",
+  "definition": "任意实数a,b满足||a|-|b||≤|a+b|≤|a|+|b|；右端当且仅当ab≥0取等，左端当且仅当ab≤0取等，本质是折线路程受方向影响。",
+  "key_points": [
+    "上界：|a+b|≤|a|+|b|，当且仅当ab≥0时取等。",
+    "下界：||a|-|b||≤|a+b|，当且仅当ab≤0时取等。",
+    "几何意义：两段长度的和给上界，长度之差给下界。",
+    "同向相加不抵消，反向相加会抵消；含0时两端都取等。",
+    "证明下界可把|a|看成|(a+b)+(-b)|，再用上界。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "在数轴上把a、b看成两次有向移动，终点是a+b。分段路程为|a|+|b|，两段长度差为||a|-|b||，先猜终点距离夹在两者之间。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-7b31221bcc6c_01"
+    },
+    {
+      "step": 2,
+      "detail": "若ab≥0：同号或含0，去绝对值得|a+b|=|a|+|b|。若ab<0：设|a|≥|b|，则|a+b|=|a|-|b|<|a|+|b|；另一情形同理。",
+      "visual": "formula",
+      "id": "step_sxp-math-7b31221bcc6c_02"
+    },
+    {
+      "step": 3,
+      "detail": "由上界用于(a+b)+(-b)：|a|≤|a+b|+|b|，移项得|a|-|b|≤|a+b|；交换a,b再得相反差不超过|a+b|，合并成下界。",
+      "visual": "formula",
+      "id": "step_sxp-math-7b31221bcc6c_03"
+    },
+    {
+      "step": 4,
+      "detail": "回看上界证明：ab≥0时两段同向，终点距离等于两段和；ab<0时产生抵消，终点距离小于两段和。因此上界等号条件锁定为ab≥0。",
+      "visual": "formula",
+      "id": "step_sxp-math-7b31221bcc6c_04"
+    },
+    {
+      "step": 5,
+      "detail": "回看下界：ab<0时两段反向，终点距离正好是两段长度之差；含0时也相等；若ab>0，两段同向相加，下界严格小于终点距离。",
+      "visual": "formula",
+      "id": "step_sxp-math-7b31221bcc6c_05"
+    },
+    {
+      "step": 6,
+      "detail": "解题流程：先算ab符号和两绝对值大小；若ab≥0，上界取等；若ab≤0，下界取等；公共的ab=0会让两端同时取等。",
+      "visual": "flow",
+      "id": "step_sxp-math-7b31221bcc6c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把上界等号条件写成a=b。",
+      "why": "把基本不等式的取等条件照搬过来；这里真正比较的是两数的方向。",
+      "fix": "改为判断ab：ab≥0时上界取等，ab<0时上界不取等。",
+      "id": "mistake_sxp-math-7b31221bcc6c_01"
+    },
+    {
+      "wrong": "把下界等号条件也写成ab≥0。",
+      "why": "把上界结论套到下界；下界比较的是两段相抵后的剩余长度。",
+      "fix": "下界看ab≤0；若ab>0，下界严格小于|a+b|。",
+      "id": "mistake_sxp-math-7b31221bcc6c_02"
+    },
+    {
+      "wrong": "算a=-3,b=5时，直接写|a+b|=|a|+|b|=8。",
+      "why": "异号相加会抵消，不能先把绝对值拆开再相加。",
+      "fix": "先算a+b=2，得|a+b|=2；这时下界取等，上界不取等。",
+      "id": "mistake_sxp-math-7b31221bcc6c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把a、b看成数轴上的两次移动，关注终点距离与两段长度的和、差。",
+    "方法：上界按同向、反向分类；下界把|a|写成|(a+b)+(-b)|后套用上界。",
+    "关键步：相抵时先比较两个绝对值的大小，化去绝对值后再判断哪一端取等。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知a=7,b=-3，求||a|-|b||、|a+b|、|a|+|b|，并指出取等端。",
+      "answer": "4，4，10；下界取等，上界不取等。",
+      "steps": [
+        "|a|=7，|b|=3。",
+        "||a|-|b||=|7-3|=4。",
+        "a+b=7+(-3)=4，所以|a+b|=|4|=4。",
+        "|a|+|b|=7+3=10。",
+        "比较得4=4<10，故下界取等，上界不取等。"
+      ],
+      "check": "代入核对：两数异号，和7+(-3)=4；结果与下界等号现象一致。纯数无量纲。",
+      "variants": "a=8,b=-5，求三式并判等号（答案：3，3，13；下界取等，上界不取等）。",
+      "id": "example_sxp-math-7b31221bcc6c_01"
+    },
+    {
+      "question": "设x>0,y>0，求|x+y|-|x|-|y|，并判断上下界是否取等。",
+      "answer": "0；上界取等，下界不取等。",
+      "steps": [
+        "由x>0,y>0，得|x|=x，|y|=y，且|x+y|=x+y。",
+        "所以原式=(x+y)-x-y=0。",
+        "|x+y|=|x|+|y|，上界取等。",
+        "x,y同为正，xy>0，下界严格小于|x+y|，所以下界不取等。"
+      ],
+      "check": "取x=2,y=5：|7|-2-5=0；下界3<7，上界7=7，与结论一致。纯数无量纲。",
+      "variants": "若x<0,y<0，求差值并判上下界取等（答案：0；上界取等，下界不取等）。",
+      "id": "example_sxp-math-7b31221bcc6c_02"
+    },
+    {
+      "question": "求实数t使上界取等：|t+4|=|t|+4。",
+      "answer": "t≥0。",
+      "steps": [
+        "按t+4与t的零点-4、0分段。",
+        "当t<-4时，|t+4|=-t-4，|t|=-t；代入得-t-4=-t+4，移项合并得-4=4，矛盾，无解。",
+        "当-4≤t<0时，|t+4|=t+4，|t|=-t；代入得t+4=-t+4，移项得2t=0，化系数得t=0，不在本段，无解。",
+        "当t≥0时，|t+4|=t+4，|t|=t；两边都化为t+4，恒成立。",
+        "合并各段，解集为t≥0。"
+      ],
+      "check": "取t=-1核对：左边|3|=3，右边|-1|+4=5，不成立；取t=2核对：左边6，右边6，成立；符合t≥0。纯数无量纲。",
+      "variants": "求实数s使|s+6|=|s|+6成立（答案：s≥0）。",
+      "id": "example_sxp-math-7b31221bcc6c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据基本不等式及其应用、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式·2.1 等式性质与不等式性质；2.2 基本不等式",
+  "id": "sxp-math-7b31221bcc6c",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 等式与不等式 · 2.3 基本不等式及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:28:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 2.231,
+        "quote": "$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {1}$$当且仅当 $a = b$ 时，等号成立.通常称不等式（1）为基本不等式（basic inequality）。其中，$\\frac{a + b}{2}$ 叫做正数 $a, b$ 的算术平均数，$\\sqrt{ab}$ 叫做正数 $a, b$ 的几何平均数。（p.51）基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式.…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 1.552,
+        "quote": "为此，我们需要先研究不等式的性质。实际上，在初中我们已经通过具体实例归纳出了一些不等式的性质。那么，这些性质为什么是正确的？还有其他不等式的性质吗？回答这些问题要用到关于两个实数大小关系的基本事实。由于数轴上的点与实数一一对应，所以可以利用数轴上点的位置关系来规定实数的大小关系：如图2.1-2，设 $a, b$ 是两个实数，它们在数轴上所对应的点分别是 $A, B$。（p.45）$$类比等式的性质 3～5，可以猜想不等式还有如下性质：性质 3 如果 a > b，那么  $ a + c > b + c $ .这就是说…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：上界：|a+b|≤|a|+|b|，当且仅当ab≥0时取等。",
+    "能在题目情境中运用：下界：||a|-|b||≤|a+b|，当且仅当ab≤0时取等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知a=7,b=-3，求||a|-|b||、|a+b|、|a|+|b|，并指出取等端。",
+    "response_levels": {
+      "gap": "出现典型错误：把上界等号条件写成a=b。（原因：把基本不等式的取等条件照搬过来；这里真正比较的是两数的方向。）",
+      "partial": "能复述部分结论（如：上界：|a+b|≤|a|+|b|，当且仅当ab≥0时取等。），但步骤不完整或缺少依据与检查。",
+      "full": "4，4，10；下界取等，上界不取等。；并能说明依据：|a|=7，|b|=3。；检查：代入核对：两数异号，和7+(-3)=4；结果与下界等号现象一致。纯数无量纲。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-7b31221bcc6c_01",
+        "pattern": "把上界等号条件写成a=b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把上界等号条件写成a=b。",
+        "next_move": "改为判断ab：ab≥0时上界取等，ab<0时上界不取等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7b31221bcc6c_02",
+        "pattern": "把下界等号条件也写成ab≥0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把下界等号条件也写成ab≥0。",
+        "next_move": "下界看ab≤0；若ab>0，下界严格小于|a+b|。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-7b31221bcc6c_03",
+        "pattern": "算a=-3,b=5时，直接写|a+b|=|a|+|b|=8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算a=-3,b=5时，直接写|a+b|=|a|+|b|=8。",
+        "next_move": "先算a+b=2，得|a+b|=2；这时下界取等，上界不取等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.2",
+      "page": 51,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.2 基本不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.231,
+      "review": "mapped"
+    }
+  ]
+}

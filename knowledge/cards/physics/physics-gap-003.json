@@ -1,0 +1,171 @@
+{
+  "id": "physics-gap-003",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "电能 能量守恒定律",
+  "title": "闭合电路的动态分析与功率：先局部后整体再回到局部",
+  "definition": "闭合电路中某电阻变化时，按“局部电阻→总电阻→总电流→路端电压→各部分”的顺序分析电流电压变化，并区分电源功率与输出功率。",
+  "key_points": [
+    "外电阻增大，总电阻增大，总电流减小，路端电压增大。",
+    "路端电压 U=E−Ir，动态分析必须抓住干路电流变化。",
+    "电源总功率 P总=EI，输出功率 P出=UI=EI−I²r。",
+    "纯电阻外电路且 R外=r 时，电源输出功率最大。"
+  ],
+  "prerequisites": [
+    "physics-s053"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_physics-gap-003_01",
+      "step": "识别变化元件",
+      "detail": "标出电路中哪个电阻变化、是串联还是并联，写出总电阻 R外的表达式。",
+      "visual": "circuit"
+    },
+    {
+      "id": "step_physics-gap-003_02",
+      "step": "判断总电阻与总电流",
+      "detail": "外电阻增大（减小）则总电阻增大（减小），由 I=E/(R+r) 判断干路电流。",
+      "visual": "formula"
+    },
+    {
+      "id": "step_physics-gap-003_03",
+      "step": "回到局部",
+      "detail": "由 U=E−Ir 判断路端电压，再按串联分压、并联分流判断各支路电流电压。",
+      "visual": "flow"
+    },
+    {
+      "id": "step_physics-gap-003_04",
+      "step": "功率与极值",
+      "detail": "写出 P出=EI−I²r，必要时配方求 R外=r 时的最大输出功率与对应效率。",
+      "visual": "formula"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_physics-gap-003_01",
+      "wrong": "认为外电阻增大时路端电压一定减小。",
+      "why": "把路端电压当成固定值，忽略 U=E−Ir。",
+      "fix": "先判总电阻增大→总电流减小→Ir 减小→U 增大。"
+    },
+    {
+      "id": "mistake_physics-gap-003_02",
+      "wrong": "把电源总功率 EI 与输出功率 UI 混为一谈。",
+      "why": "没有区分电源内部消耗与对外输出。",
+      "fix": "写清 P总=EI、P内=I²r、P出=UI=EI−I²r。"
+    }
+  ],
+  "hints_ladder": [
+    "先找变化的是哪一个电阻，再问总电阻怎么变。",
+    "总电阻变了，干路电流怎么变？路端电压 U=E−Ir 呢？",
+    "求输出功率最大时，比较外电阻与内阻的大小。"
+  ],
+  "example_problems": [
+    {
+      "id": "example_physics-gap-003_01",
+      "question": "电源电动势 E=12 V、内阻 r=1 Ω，外电路电阻 R 从 2 Ω 增大到 4 Ω。求路端电压和输出功率的变化，以及 R 为多少时输出功率最大。",
+      "answer": "R=2 Ω 时 U=8 V、P出=32 W；R=4 Ω 时 U=9.6 V、P出=23.04 W；R=r=1 Ω 时输出功率最大，为 36 W。",
+      "steps": [
+        "R=2 Ω：I=12/(2+1)=4 A，U=IR=8 V，P出=UI=32 W。",
+        "R=4 Ω：I=12/(4+1)=2.4 A，U=IR=9.6 V，P出=23.04 W。",
+        "P出=I²R=E²R/(R+r)²，当 R=r=1 Ω 时分母最小、输出功率最大，Pmax=E²/(4r)=144/4=36 W。"
+      ],
+      "check": "R 增大时总电流减小、路端电压增大；R=1 Ω 时 I=6 A，U=6 V，P出=36 W，效率 50%。",
+      "variants": [
+        "若电源内阻 r=0.5 Ω，R 为多少时输出功率最大？（R=0.5 Ω，Pmax=72 W）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中物理必修第三册“电能 能量守恒定律”闭合电路欧姆定律；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能按“局部→整体→局部”的顺序判断动态电路中各量变化",
+    "能区分电源总功率、内耗功率与输出功率",
+    "能推导 R外=r 时输出功率最大"
+  ],
+  "diagnostic": {
+    "prompt": "电源电动势 E=12 V、内阻 r=1 Ω，外电路电阻 R 从 2 Ω 增大到 4 Ω。求路端电压和输出功率的变化，以及 R 为多少时输出功率最大。",
+    "response_levels": {
+      "gap": "出现典型错误：认为外电阻增大时路端电压一定减小。（原因：把路端电压当成固定值，忽略 U=E−Ir。）",
+      "partial": "能复述部分结论（如：外电阻增大，总电阻增大，总电流减小，路端电压增大。），但步骤不完整或缺少依据与检查。",
+      "full": "R=2 Ω 时 U=8 V、P出=32 W；R=4 Ω 时 U=9.6 V、P出=23.04 W；R=r=1 Ω 时输出功率最大，为 36 W。；并能说明依据：R=2 Ω：I=12/(2+1)=4 A，U=IR=8 V，P出=UI=32 W。；检查：R 增大时总电流减小、路端电压增大；R=1 Ω 时 I=6 A，U=6 V，P出=36 W，效率 50%。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-gap-003_01",
+        "pattern": "认为外电阻增大时路端电压一定减小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为外电阻增大时路端电压一定减小。",
+        "next_move": "先判总电阻增大→总电流减小→Ir 减小→U 增大。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-gap-003_02",
+        "pattern": "把电源总功率 EI 与输出功率 UI 混为一谈。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电源总功率 EI 与输出功率 UI 混为一谈。",
+        "next_move": "写清 P总=EI、P内=I²r、P出=UI=EI−I²r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-s053",
+      "strength": "hard",
+      "reason": "动态分析每一步都要用闭合电路欧姆定律 I=E/(R+r) 和 U=E−Ir。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "动态分析每一步都要用闭合电路欧姆定律 I=E/(R+r) 和 U=E−Ir。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "闭合电路",
+    "闭合电路欧姆定律",
+    "动态分析",
+    "路端电压",
+    "电源输出功率",
+    "外电阻变化",
+    "干路电流",
+    "电源效率"
+  ]
+}

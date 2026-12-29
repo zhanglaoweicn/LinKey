@@ -1,0 +1,196 @@
+{
+  "title": "机械能及其转化：判条件、找变化、列式算",
+  "definition": "机械能是动能与势能的总和；在忽略摩擦和空气阻力、只有重力做功时，动能和势能相互转化，机械能总量保持不变。",
+  "key_points": [
+    "动能与质量、速度有关；重力势能与质量、高度、参考面有关，比较势能要先统一参考面。",
+    "动能和势能可相互转化：高度下降、速度增大时，重力势能主要转化为动能。",
+    "忽略摩擦和空气阻力时机械能总量不变；有摩擦时机械能会减少，不能直接套守恒。",
+    "计算先统一国际单位，再用Ep=mgh、Ek=½mv²分析转化和求量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境观察",
+      "detail": "展示小球从光滑斜面滑下：高度降低、速度增大。让学生先描述高度和速度变化，再猜测能量形式如何变化。",
+      "visual": "illustration",
+      "id": "step_physics-043_01"
+    },
+    {
+      "step": "明确概念",
+      "detail": "机械能=动能+势能；动能Ek=½mv²，重力势能Ep=mgh。强调m用kg、h用m、v用m/s，g取10N/kg，先统一国际单位再代入。",
+      "visual": "formula",
+      "id": "step_physics-043_02"
+    },
+    {
+      "step": "转化分析",
+      "detail": "取斜面底端为零势能面：下滑时Ep减少、Ek增加；若光滑且忽略空气阻力，减少的Ep等于增加的Ek。用箭头图标出“势能→动能”。",
+      "visual": "flow",
+      "id": "step_physics-043_03"
+    },
+    {
+      "step": "读运动图像",
+      "detail": "看速度—时间图像：斜面段速度随时间增大，对应动能增大；水平光滑段速度不变，动能不变。图像斜率变化只描述速度变化，不直接等于机械能。",
+      "visual": "motion-graph",
+      "id": "step_physics-043_04"
+    },
+    {
+      "step": "守恒条件",
+      "detail": "只有重力做功、忽略摩擦和空气阻力时，机械能总量不变；有摩擦时机械能减少，不能直接套“减少的势能全变动能”。",
+      "visual": "forces",
+      "id": "step_physics-043_05"
+    },
+    {
+      "step": "列式求解",
+      "detail": "例题：m=2kg、h=5m、g=10N/kg，光滑斜面由静止下滑。先算Ep减少=mgh，再由守恒得Ek，最后由Ek=½mv²求v。",
+      "visual": "table",
+      "id": "step_physics-043_06"
+    },
+    {
+      "step": "方法小结",
+      "detail": "解题顺序：判条件→找高度和速度变化→列Ep、Ek关系→代国际单位计算→检查结果是否合理。",
+      "visual": "flow",
+      "id": "step_physics-043_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "速度越大，机械能一定越大。",
+      "why": "只比较动能中的速度，忽略质量，也忽略重力势能。",
+      "fix": "比较机械能要同时看动能和势能，先确认质量、高度和参考面。",
+      "id": "mistake_physics-043_01"
+    },
+    {
+      "wrong": "物体高度降低，动能就一定增加。",
+      "why": "未判断速度是否真的增大，例如受阻力匀速下降时动能不变。",
+      "fix": "先看速度变化，再结合是否只有重力做功判断转化。",
+      "id": "mistake_physics-043_02"
+    },
+    {
+      "wrong": "有摩擦的斜面也直接用mgh=½mv²求速度。",
+      "why": "忽略了摩擦做功，机械能不守恒，势能没有全部转化为动能。",
+      "fix": "先判断阻力和空气阻力是否做功；有摩擦时不能用机械能总量不变。",
+      "id": "mistake_physics-043_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先盯住物体的高度和速度怎么变，判断重力势能和动能谁增谁减。",
+    "方法：若忽略摩擦和空气阻力，减少的重力势能等于增加的动能，可列等式。",
+    "关键步：先选零势能面，用mgh算势能变化，再用½mv²算动能；求速度时把已知量换成国际单位后代入。"
+  ],
+  "example_problems": [
+    {
+      "question": "质量2kg的小球从高5m的光滑斜面顶端由静止滑下，g取10N/kg，忽略空气阻力。取斜面底端为重力势能零参考面。求：(1)重力势能减少量；(2)到达底端时的动能；(3)到达底端时的速度。",
+      "answer": "(1)100J；(2)100J；(3)10m/s。",
+      "steps": [
+        "已知m=2kg，h=5m，g=10N/kg；取底端为零势能面，初态Ep1=mgh=2×10×5=100J，末态Ep2=0，重力势能减少100J。",
+        "光滑斜面且忽略空气阻力，只有重力做功，机械能守恒，减少的重力势能转化为动能，故Ek=100J。",
+        "由Ek=½mv²得v=√(2Ek/m)=√(2×100/2)=√100=10m/s。"
+      ],
+      "check": "量纲核对：mgh的单位kg×(N/kg)×m=N·m=J；½mv²的单位kg×(m/s)²=kg·m²/s²=J。回代：½×2×10²=100J，与势能减少量相等。",
+      "variants": [
+        "质量改为0.5kg，仍从高0.8m的光滑斜面由静止滑下，忽略空气阻力，求到达底端速度。（4m/s）"
+      ],
+      "id": "example_physics-043_01"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "formula",
+    "flow",
+    "forces",
+    "table"
+  ],
+  "source": "自写讲义；依据课标‘能量’主题中‘机械能及其转化’条目、人教版八年级下册第十一章‘功和机械能’目录",
+  "id": "physics-043",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "功和机械能",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：动能与质量、速度有关；重力势能与质量、高度、参考面有关，比较势能要先统一参考面。",
+    "能在题目情境中运用：动能和势能可相互转化：高度下降、速度增大时，重力势能主要转化为动能。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "质量2kg的小球从高5m的光滑斜面顶端由静止滑下，g取10N/kg，忽略空气阻力。取斜面底端为重力势能零参考面。求：(1)重力势能减少量；(2)到达底端时的动能；(3)到达底端时的速度。",
+    "response_levels": {
+      "gap": "出现典型错误：速度越大，机械能一定越大。（原因：只比较动能中的速度，忽略质量，也忽略重力势能。）",
+      "partial": "能复述部分结论（如：动能与质量、速度有关；重力势能与质量、高度、参考面有关，比较势能要先统一参考面。），但步骤不完整或缺少依据与检查。",
+      "full": "(1)100J；(2)100J；(3)10m/s。；并能说明依据：已知m=2kg，h=5m，g=10N/kg；取底端为零势能面，初态Ep1=mgh=2×10×5=100J，末态Ep2=0，重力势能减少100J。；检查：量纲核对：mgh的单位kg×(N/kg)×m=N·m=J；½mv²的单位kg×(m/s)²=kg·m²/s²=J。回代：½×2×10²=100J，与势能减少量相等。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-043_01",
+        "pattern": "速度越大，机械能一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：速度越大，机械能一定越大。",
+        "next_move": "比较机械能要同时看动能和势能，先确认质量、高度和参考面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-043_02",
+        "pattern": "物体高度降低，动能就一定增加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：物体高度降低，动能就一定增加。",
+        "next_move": "先看速度变化，再结合是否只有重力做功判断转化。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-043_03",
+        "pattern": "有摩擦的斜面也直接用mgh=½mv²求速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：有摩擦的斜面也直接用mgh=½mv²求速度。",
+        "next_move": "先判断阻力和空气阻力是否做功；有摩擦时不能用机械能总量不变。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:5.4",
+      "page": 75,
+      "quote": "如果只有动能和势能相互转化，机械能是守恒的。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.426
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:5.4",
+      "page": 75,
+      "quote": "动能和势能可以相互转化。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.444
+    }
+  ]
+}

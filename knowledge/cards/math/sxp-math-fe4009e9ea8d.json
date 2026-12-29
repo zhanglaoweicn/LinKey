@@ -1,0 +1,233 @@
+{
+  "title": "解三元一次方程组：代入消元逐层化简",
+  "definition": "解三元一次方程组就是在三个等式中用代入逐层减少未知数，先化成二元问题，再化为一元一次方程求解，最后回代并检验。",
+  "key_points": [
+    "优先选系数简单、缺项的方程表示某个未知数。",
+    "代入后先去括号、移项、合并，再化系数为1。",
+    "第一次代入通常得到二元方程组，不要直接下结论。",
+    "回代按表达式顺序进行，最后逐式验算。",
+    "答案要按 x、y、z 对应写清，不能只写一个数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察结构，选定先消去的未知数",
+      "detail": "观察三式结构，找系数最简单或缺少某个未知数的等式；只借助等式性质、代入求值和一元方程解法，不引入新公式。",
+      "visual": "flow",
+      "id": "step_sxp-math-fe4009e9ea8d_01"
+    },
+    {
+      "step": "把某个未知数表示出来",
+      "detail": "把选中的等式变形，写成 z=14-x-y 或 x=7-y 的形式；变形时写清等号两边，避免把移项与代入混在一步。",
+      "visual": "formula",
+      "id": "step_sxp-math-fe4009e9ea8d_02"
+    },
+    {
+      "step": "代入其余等式，整理成二元问题",
+      "detail": "把表达式代入另外两式，分别去括号、移项、合并同类项，整理成只含两个未知数的方程组。",
+      "visual": "formula",
+      "id": "step_sxp-math-fe4009e9ea8d_03"
+    },
+    {
+      "step": "继续消元，得到一元一次方程",
+      "detail": "在二元方程组中选简单一式再表示一个未知数，代入另一式，得到一元一次方程后再移项、合并、化系数为1。",
+      "visual": "flow",
+      "id": "step_sxp-math-fe4009e9ea8d_04"
+    },
+    {
+      "step": "按顺序回代",
+      "detail": "先解出的一元方程结果只是中间量，按表达式回代求其余未知数，并用表格记录 x、y、z 的对应关系。",
+      "visual": "table",
+      "id": "step_sxp-math-fe4009e9ea8d_05"
+    },
+    {
+      "step": "逐式检验",
+      "detail": "把三数逐一代回原三个等式，检查每个等式左右相等；若有一式不成立，按代入链条向前查找。",
+      "visual": "table",
+      "id": "step_sxp-math-fe4009e9ea8d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 z=14-x-y 代入后，只化简其中一个方程就写出 x、y、z。",
+      "why": "另外一式还会给出重要限制，忽略它不能保证三式同时成立。",
+      "fix": "代入另外两式，整理成二元方程组后再继续消元。",
+      "id": "mistake_sxp-math-fe4009e9ea8d_01"
+    },
+    {
+      "wrong": "移项时只改未知数项符号，常数项不换号。",
+      "why": "跨等号移项本质是等式两边同加同减，符号处理错误会改变方程。",
+      "fix": "先画等号，逐项移项并立即合并同类项。",
+      "id": "mistake_sxp-math-fe4009e9ea8d_02"
+    },
+    {
+      "wrong": "把先求出的 y 当成 x 写在答案第一位。",
+      "why": "消元顺序和书写顺序容易混淆，导致对应关系错位。",
+      "fix": "列表记录 x、y、z，回代后再按题目顺序写解。",
+      "id": "mistake_sxp-math-fe4009e9ea8d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找最容易变形的方程，让一个未知数用另外两个未知数表示。",
+    "方法：把这个表达式代入其余两式，整理成只含两个未知数的方程组。",
+    "关键步：从二元方程中再表示一个未知数，代入另一式得到一元一次方程，解出后再回代；不要漏掉验算。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程组：① x+y+z=14；② x-2y+z=5；③ 2x+y-z=10。",
+      "answer": "x=6，y=3，z=5",
+      "steps": [
+        "由①得 z=14-x-y。",
+        "代入②：x-2y+14-x-y=5。去括号并合并同类项，得 -3y+14=5。",
+        "移项，得 -3y=5-14=-9；化系数为1，得 y=3。",
+        "把 z=14-x-y 代入③：2x+y-(14-x-y)=10。去括号、合并，得 3x+2y-14=10。",
+        "移项，得 3x+2y=24；把 y=3 代入，得 3x+6=24，移项得 3x=18，化系数为1得 x=6。",
+        "回代①：z=14-6-3=5。"
+      ],
+      "check": "代回：6+3+5=14，6-2×3+5=5，2×6+3-5=10，三式成立。",
+      "variants": [
+        "变式：解方程组 x+y+z=18，x-2y+z=6，2x+y-z=14。（答案：x=8，y=4，z=6）"
+      ],
+      "id": "example_sxp-math-fe4009e9ea8d_01"
+    },
+    {
+      "question": "解方程组：① x+y=7；② 2y+z=13；③ 3x+z=14。",
+      "answer": "x=3，y=4，z=5",
+      "steps": [
+        "由①得 x=7-y；由②得 z=13-2y。",
+        "把两个表达式代入③：3(7-y)+(13-2y)=14。",
+        "去括号，得 21-3y+13-2y=14；合并同类项，得 34-5y=14。",
+        "移项，得 -5y=14-34=-20；化系数为1，得 y=4。",
+        "回代：x=7-4=3，z=13-2×4=5。"
+      ],
+      "check": "代回：3+4=7，2×4+5=13，3×3+5=14，三式成立。",
+      "variants": [
+        "变式：解方程组 x+y=9，2y+z=16，3x+z=18。（答案：x=4，y=5，z=6）"
+      ],
+      "id": "example_sxp-math-fe4009e9ea8d_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据一元一次方程的解法、义务教育教科书·数学七年级上册·第三章 一元一次方程目录",
+  "id": "sxp-math-fe4009e9ea8d",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第3章 一次方程（组） · 3.8 三元一次方程组",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:37:55",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 11:37",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第三章 一元一次方程",
+        "section_id": "pep_math_7a_2024:3.3",
+        "section_title": "３．３解一元一次方程（二）",
+        "pages": [
+          100,
+          106
+        ],
+        "score": 3.417,
+        "quote": "———去括号与去分母当方程的形式较复杂时，解方程的步骤也相应更多些．本节重点讨论如何利用“去括号”和“去分母”解一元一次方程．问题１ 某工厂加强节能措施，去年下半年与上半年相比，月平均用电量减少２０００ｋＷ·ｈ（千瓦·时），全年用电１５万ｋＷ·ｈ．这个工厂去年上半年（p.100）即２８狓＋２１狓＋６狓＋４２狓＝１３８６．合并同类项，得９７狓＝１３８６．系数化为１，得狓＝１３８６ ９７．为更全面地讨论问题，我们再以方程３狓＋１２－２＝３狓－２１０－２狓＋３５为例，看看解有分数系数的一元一次方程的步骤．这个方程中各分母…"
+      },
+      {
+        "book_id": "pep_math_7a_2024",
+        "book_title": "义务教育教科书·数学七年级上册",
+        "chapter_title": "第三章 一元一次方程",
+        "section_id": "pep_math_7a_2024:3.2",
+        "section_title": "３．２解一元一次方程（一）",
+        "pages": [
+          93,
+          99
+        ],
+        "score": 3.367,
+        "quote": "———合并同类项与移项我们已经知道，直接利用等式的基本性质可以解简单的方程，本节重点讨论如何利用“合并同类项”和“移项”解一元一次方程．约公元８２０年，中亚细亚数学家阿尔花拉子米写了一本代数书，重点论述怎样解方程．这本书的拉丁文译本取名为《对消与还原》．“对消”与“还（p.93）本，这批书共（３狓＋２０）本．每人分４本，需要４狓本，减去缺的２５本，这批书共（４狓－２５）本．这批书的总数是一个定值，表示它的两个式子应相等，根据这一相等关系列得方程３狓＋２０＝４狓－２５．Ꮵ方程３狓＋２０＝４狓－２５的两边都有含狓的项（…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：优先选系数简单、缺项的方程表示某个未知数。",
+    "能在题目情境中运用：代入后先去括号、移项、合并，再化系数为1。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程组：① x+y+z=14；② x-2y+z=5；③ 2x+y-z=10。",
+    "response_levels": {
+      "gap": "出现典型错误：把 z=14-x-y 代入后，只化简其中一个方程就写出 x、y、z。（原因：另外一式还会给出重要限制，忽略它不能保证三式同时成立。）",
+      "partial": "能复述部分结论（如：优先选系数简单、缺项的方程表示某个未知数。），但步骤不完整或缺少依据与检查。",
+      "full": "x=6，y=3，z=5；并能说明依据：由①得 z=14-x-y。；检查：代回：6+3+5=14，6-2×3+5=5，2×6+3-5=10，三式成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-fe4009e9ea8d_01",
+        "pattern": "把 z=14-x-y 代入后，只化简其中一个方程就写出 x、y、z。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 z=14-x-y 代入后，只化简其中一个方程就写出 x、y、z。",
+        "next_move": "代入另外两式，整理成二元方程组后再继续消元。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-fe4009e9ea8d_02",
+        "pattern": "移项时只改未知数项符号，常数项不换号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：移项时只改未知数项符号，常数项不换号。",
+        "next_move": "先画等号，逐项移项并立即合并同类项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-fe4009e9ea8d_03",
+        "pattern": "把先求出的 y 当成 x 写在答案第一位。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把先求出的 y 当成 x 写在答案第一位。",
+        "next_move": "列表记录 x、y、z，回代后再按题目顺序写解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:3.3",
+      "page": 100,
+      "book_title": "义务教育教科书·数学七年级上册",
+      "chapter_title": "第三章 一元一次方程",
+      "section_title": "３．３解一元一次方程（二）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.417,
+      "review": "mapped"
+    }
+  ]
+}

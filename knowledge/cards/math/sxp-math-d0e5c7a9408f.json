@@ -1,0 +1,186 @@
+{
+  "title": "过给定点的曲线切线：先判点，再设切点求斜率",
+  "definition": "过给定点的曲线切线，是经过给定点且与曲线在某切点处有相同瞬时变化率的直线，给定点未必是切点。",
+  "key_points": [
+    "先读清“在该点处”还是“过该点”，再决定是否只需已知切点。",
+    "题意为“在该点处”且点在曲线上时，斜率取该点导数值。",
+    "题意为“过该点”时设切点(a,f(a))，用f'(a)作斜率。",
+    "让切线方程经过给定点，解出切点参数，再写切线方程。",
+    "一个点可能对应多条切线，答案须逐条列出。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨题意",
+      "detail": "先读题并代入：说“在该点处”按已知切点；只说“过该点”时设切点(a,f(a))，再代入给定点筛出所有a。",
+      "visual": "flow",
+      "id": "step_sxp-math-d0e5c7a9408f_01"
+    },
+    {
+      "step": "定斜率",
+      "detail": "已知切点时求该横坐标处导数；未知切点时斜率写成f'(a)，不要拿给定点横坐标替代a。",
+      "visual": "formula",
+      "id": "step_sxp-math-d0e5c7a9408f_02"
+    },
+    {
+      "step": "搭方程",
+      "detail": "过点(x0,y0)、斜率k的直线写成y-y0=k(x-x0)；未知切点时用切点坐标套这个式子。",
+      "visual": "formula",
+      "id": "step_sxp-math-d0e5c7a9408f_03"
+    },
+    {
+      "step": "列参数式",
+      "detail": "未知切点情形把给定点代入切线，只保留a为未知量；先去括号，再移项、合并同类项。",
+      "visual": "flow",
+      "id": "step_sxp-math-d0e5c7a9408f_04"
+    },
+    {
+      "step": "回代写线",
+      "detail": "解出a后，逐一代入切点坐标与斜率f'(a)，写出每条切线，不漏解。",
+      "visual": "flow",
+      "id": "step_sxp-math-d0e5c7a9408f_05"
+    },
+    {
+      "step": "验结果",
+      "detail": "检查每条直线经过给定点，并与对应切点处导数一致；外点题要检查所有切点。",
+      "visual": "formula",
+      "id": "step_sxp-math-d0e5c7a9408f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到点就把它当切点，直接用该横坐标求导。",
+      "why": "给定点若不在曲线上，它不是切点，其横坐标处导数不是切线斜率。",
+      "fix": "先代入曲线方程判断；外点必须先设切点(a,f(a))。",
+      "id": "mistake_sxp-math-d0e5c7a9408f_01"
+    },
+    {
+      "wrong": "外点题只设斜率k，不再要求切点在曲线上。",
+      "why": "只用点斜式会有无数条直线，缺少与曲线相切的约束。",
+      "fix": "设切点a，用k=f'(a)，再让切线过给定点列方程。",
+      "id": "mistake_sxp-math-d0e5c7a9408f_02"
+    },
+    {
+      "wrong": "解出两个切点后只写一条切线。",
+      "why": "不同切点对应不同斜率，可能形成多条符合条件的切线。",
+      "fix": "把每个a分别回代，逐条写出并验算。",
+      "id": "mistake_sxp-math-d0e5c7a9408f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断给定点是否在曲线上，别急着写斜率。",
+    "方法：在曲线上求导即可；在曲线外设切点(a,f(a))，用f'(a)作斜率。",
+    "关键步：把给定点代入切线方程，先去括号、移项、合并，再解a并逐个回代。"
+  ],
+  "example_problems": [
+    {
+      "question": "求曲线 y=x² 在点 A(3,9) 处的切线方程。",
+      "answer": "y=6x-9",
+      "steps": [
+        "代入检验：3²=9，所以A在曲线上，A就是切点。",
+        "由导数概念，y=x²在横坐标x处的斜率为2x，故k=2×3=6。",
+        "用点斜式：y-9=6(x-3)。",
+        "去括号并合并：y-9=6x-18，移项得y=6x-9。"
+      ],
+      "check": "A代入右边得6×3-9=9，直线过A；斜率为6，与x=3处导数2×3一致。",
+      "variants": [
+        "曲线 y=x² 在点 A(-2,4) 处的切线方程为（y=-4x-4）。"
+      ],
+      "id": "example_sxp-math-d0e5c7a9408f_01"
+    },
+    {
+      "question": "求过点 P(0,-1) 作曲线 y=x² 的切线方程。",
+      "answer": "y=2x-1 或 y=-2x-1",
+      "steps": [
+        "代入检验：0²=0≠-1，所以P不在曲线上，P不是切点。",
+        "设切点为T(a,a²)，则该处斜率为f'(a)=2a。",
+        "切线方程为y-a²=2a(x-a)。",
+        "把P(0,-1)代入：-1-a²=2a(0-a)，化简得-1-a²=-2a²。",
+        "移项：-1-a²+2a²=0；合并同类项：a²-1=0；系数已为1，解得a=1或a=-1。",
+        "当a=1时，切点(1,1)，斜率2，切线y-1=2(x-1)，即y=2x-1。",
+        "当a=-1时，切点(-1,1)，斜率-2，切线y-1=-2(x+1)，即y=-2x-1。"
+      ],
+      "check": "两条直线代入P均得-1：2×0-1=-1，-2×0-1=-1；斜率2、-2分别等于切点横坐标1、-1处的导数2a。",
+      "variants": [
+        "过点P(0,-4)作曲线y=x²的切线方程为（y=4x-4或y=-4x-4）。"
+      ],
+      "id": "example_sxp-math-d0e5c7a9408f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据导数概念及其应用、选择性必修第一册第5章目录",
+  "id": "sxp-math-d0e5c7a9408f",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.1 导数的概念",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:46:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先读清“在该点处”还是“过该点”，再决定是否只需已知切点。",
+    "能在题目情境中运用：题意为“在该点处”且点在曲线上时，斜率取该点导数值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求曲线 y=x² 在点 A(3,9) 处的切线方程。",
+    "response_levels": {
+      "gap": "出现典型错误：看到点就把它当切点，直接用该横坐标求导。（原因：给定点若不在曲线上，它不是切点，其横坐标处导数不是切线斜率。）",
+      "partial": "能复述部分结论（如：先读清“在该点处”还是“过该点”，再决定是否只需已知切点。），但步骤不完整或缺少依据与检查。",
+      "full": "y=6x-9；并能说明依据：代入检验：3²=9，所以A在曲线上，A就是切点。；检查：A代入右边得6×3-9=9，直线过A；斜率为6，与x=3处导数2×3一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d0e5c7a9408f_01",
+        "pattern": "看到点就把它当切点，直接用该横坐标求导。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到点就把它当切点，直接用该横坐标求导。",
+        "next_move": "先代入曲线方程判断；外点必须先设切点(a,f(a))。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d0e5c7a9408f_02",
+        "pattern": "外点题只设斜率k，不再要求切点在曲线上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：外点题只设斜率k，不再要求切点在曲线上。",
+        "next_move": "设切点a，用k=f'(a)，再让切线过给定点列方程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d0e5c7a9408f_03",
+        "pattern": "解出两个切点后只写一条切线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出两个切点后只写一条切线。",
+        "next_move": "把每个a分别回代，逐条写出并验算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

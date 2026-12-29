@@ -1,0 +1,241 @@
+{
+  "title": "电能表读数与用电量：读数差、单位换算与表常数",
+  "definition": "电能表累计记录用电器消耗的电能，某段用电量等于结束时读数减去开始时读数，常用单位是千瓦时（kW·h），也就是生活中说的“度”。",
+  "key_points": [
+    "读数先看单位kW·h，末位若为小数框或红框，要按小数读。",
+    "某段用电量=末读数-初读数；累计示数不能相加。",
+    "1 kW·h=3.6×10^6 J；求焦耳时功率用W、时间用s。",
+    "表常数如600 r/(kW·h)，表示每消耗1 kW·h转600转。",
+    "给单价时，电费=用电量×单价；分档计价要逐档相加。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "用家中月末、月初电表照片引入：电表记到的是累计值，真正要交费的是两次累计值的增加量，形成“读数差”意识。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1d92e29b2591_01"
+    },
+    {
+      "step": 2,
+      "detail": "示范读数：先看单位是否为kW·h，再找小数位，按位读出整数和小数；把读数写成同一单位、同一小数位后再比较。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-1d92e29b2591_02"
+    },
+    {
+      "step": 3,
+      "detail": "画出用电量流程：读前次→读本次→对齐小数→末减初→写kW·h→乘单价。让每题都按这条链检查。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1d92e29b2591_03"
+    },
+    {
+      "step": 4,
+      "detail": "讲单位换算：1 kW·h=3.6×10^6 J。若用W=Pt求J，先把min或h换成s，功率用W，结果单位是J。",
+      "visual": "formula",
+      "id": "step_sxp-physics-1d92e29b2591_04"
+    },
+    {
+      "step": 5,
+      "detail": "讲表常数：600 r/(kW·h)表示转盘转600转对应消耗1 kW·h；用电能=转数÷表常数，再按需换成J。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1d92e29b2591_05"
+    },
+    {
+      "step": 6,
+      "detail": "组织练习与互查：同桌交换答案，检查小数位、正负号、单位、量纲和费用是否匹配生活常识。",
+      "visual": "table",
+      "id": "step_sxp-physics-1d92e29b2591_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电能表上的两次读数直接相加作为本月用电量。",
+      "why": "电能表显示的是累计量，本月用量是累计量的增加量。",
+      "fix": "用末读数减初读数，先对齐小数位再计算。",
+      "id": "mistake_sxp-physics-1d92e29b2591_01"
+    },
+    {
+      "wrong": "看到末位是红框仍把它当个位，读数扩大10倍。",
+      "why": "小数框表示十分位，位置判断错会使读数整体错位。",
+      "fix": "先找小数点或小数框，按位读成如3256.8 kW·h。",
+      "id": "mistake_sxp-physics-1d92e29b2591_02"
+    },
+    {
+      "wrong": "算W=Pt时把150 W直接和3 h相乘，写成450 J。",
+      "why": "单位没统一，功率用W时，时间要用s，结果才是J。",
+      "fix": "若求J，先把3 h换成10800 s再算；若求kW·h，把J结果除以3.6×10^6。",
+      "id": "mistake_sxp-physics-1d92e29b2591_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目问的是电表两次读数之间的用电量，还是由功率和时间求电能。",
+    "方法：读数题用末读数减初读数；功率题先统一单位，再按W=Pt列式。",
+    "关键步：算完把小数位和单位带回原情境，若求电费再乘题目给出的单价。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明家4月初电能表示数为3246.8 kW·h，5月初示数为3321.3 kW·h。若每kW·h电费0.58元，求4月用电量和电费。",
+      "answer": "4月用电量为74.5 kW·h，电费为43.21元。",
+      "steps": [
+        "电能表读数是累计量，末读数为3321.3 kW·h，初读数为3246.8 kW·h。",
+        "用电量ΔW=3321.3 kW·h-3246.8 kW·h=74.5 kW·h。",
+        "电费=74.5×0.58=43.21元。"
+      ],
+      "check": "量纲核对：kW·h-kW·h=kW·h；费用=kW·h×元/(kW·h)=元。估算74.5×0.6≈44.7元，与43.21元接近。",
+      "variants": [
+        "若月初示数改为3288.6 kW·h，月末仍为3321.3 kW·h，用电量是多少？（答案：32.7 kW·h）",
+        "若单价为0.62元/(kW·h)，74.5 kW·h对应电费是多少？（答案：46.19元）"
+      ],
+      "id": "example_sxp-physics-1d92e29b2591_01"
+    },
+    {
+      "question": "一台电热水器工作功率为2000 W，每天正常工作45 min。求它每天消耗的电能，分别用J和kW·h表示。",
+      "answer": "每天消耗电能5.4×10^6 J，合1.5 kW·h。",
+      "steps": [
+        "先把时间换成国际单位：45 min=45×60 s=2700 s，功率P=2000 W。",
+        "由W=Pt得W=2000 W×2700 s=5.4×10^6 J。",
+        "换算：5.4×10^6 J÷(3.6×10^6 J/(kW·h))=1.5 kW·h。"
+      ],
+      "check": "量纲核对：W×s=J。用kW·h口径复核：2000 W=2 kW，45 min=0.75 h，2×0.75=1.5 kW·h，与换算结果一致。",
+      "variants": [
+        "若每天工作30 min，功率1000 W，每天消耗多少kW·h？（答案：0.5 kW·h）",
+        "若每天45 min、功率1000 W，每天消耗多少J？（答案：2.7×10^6 J）"
+      ],
+      "id": "example_sxp-physics-1d92e29b2591_02"
+    },
+    {
+      "question": "电能表标有600 r/(kW·h)。某用电器工作时转盘转了180转，求消耗的电能；若这些电能由功率900 W的用电器消耗，求工作时间。",
+      "answer": "消耗电能0.3 kW·h，合1.08×10^6 J；工作时间为1200 s，即20 min。",
+      "steps": [
+        "表常数600 r/(kW·h)表示消耗1 kW·h时转盘转600转。",
+        "电能W=180÷600=0.3 kW·h。",
+        "换成国际单位：0.3×3.6×10^6 J=1.08×10^6 J。",
+        "由W=Pt得t=W/P=1.08×10^6 J÷900 W=1200 s=20 min。"
+      ],
+      "check": "量纲核对：J÷W=s。反代：900×1200=1.08×10^6 J，等于0.3 kW·h；转数核对：0.3×600=180转。",
+      "variants": [
+        "若转盘转90转，消耗多少kW·h？（答案：0.15 kW·h）",
+        "若表常数为1200 r/(kW·h)，转盘转600转消耗多少kW·h？（答案：0.5 kW·h）"
+      ],
+      "id": "example_sxp-physics-1d92e29b2591_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据电能的计量与电功计算、义务教育教科书·物理九年级全一册·第十八章 电功率·第1节 电能 电功和第2节 电功率",
+  "id": "sxp-physics-1d92e29b2591",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十三章 电功和电功率 · 第一节 电能和电功",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:47:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十八章 电功率",
+        "section_id": "pep_physics_9:6.1",
+        "section_title": "第1节 电能 电功",
+        "pages": [
+          94,
+          97
+        ],
+        "score": 2.25,
+        "quote": "“度”，就是电能的单位，它的学名叫做千瓦时，符号是kW · h。在物理学中，常用的能量单位是焦耳。1千瓦时比1焦耳大得多。它们之间的关系是1 kW · h = 1×103 W×3 600 s = 3.6×106 J电能的计量用电器在一段时间内消耗的电能，可以通过电（p.95）时的电流不应超过额定最大在220 V的电路中使用。电流。“600 revs/（kW · h）”表示接在 “50 ~”表示这个电能表在频率这个电能表上的用电器，每消 为50 Hz的交流电路中使用。耗1 kW · h的电能，电能表上的转盘转过600…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十八章 电功率",
+        "section_id": "pep_physics_9:6.2",
+        "section_title": "第2节 电功率",
+        "pages": [
+          98,
+          102
+        ],
+        "score": 1.332,
+        "quote": "们相乘之后，就得到电能的另一个单位——千瓦时（度）。1千瓦时可以看做电功率为1 kW的用电器使 千瓦和千瓦时是用1 h所消耗的电能。两个不同物理量的单例题 某电视机的电功率是150 W（图18.2-2）， 位，不能混淆!每天使用3 h，一个月用电多少千瓦时？（p.100）（按30天计算）解 P = 150 W = 0.15 kWt = 3 h × 30 = 90 hW 由 P = 变形，得tW = Pt一个月内消耗的电能是W = Pt = 0.15 kW × 90 h = 13.5 kW · h图18.2-2 多数…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：读数先看单位kW·h，末位若为小数框或红框，要按小数读。",
+    "能在题目情境中运用：某段用电量=末读数-初读数；累计示数不能相加。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明家4月初电能表示数为3246.8 kW·h，5月初示数为3321.3 kW·h。若每kW·h电费0.58元，求4月用电量和电费。",
+    "response_levels": {
+      "gap": "出现典型错误：把电能表上的两次读数直接相加作为本月用电量。（原因：电能表显示的是累计量，本月用量是累计量的增加量。）",
+      "partial": "能复述部分结论（如：读数先看单位kW·h，末位若为小数框或红框，要按小数读。），但步骤不完整或缺少依据与检查。",
+      "full": "4月用电量为74.5 kW·h，电费为43.21元。；并能说明依据：电能表读数是累计量，末读数为3321.3 kW·h，初读数为3246.8 kW·h。；检查：量纲核对：kW·h-kW·h=kW·h；费用=kW·h×元/(kW·h)=元。估算74.5×0.6≈44.7元，与43.21元接近。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-1d92e29b2591_01",
+        "pattern": "把电能表上的两次读数直接相加作为本月用电量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电能表上的两次读数直接相加作为本月用电量。",
+        "next_move": "用末读数减初读数，先对齐小数位再计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1d92e29b2591_02",
+        "pattern": "看到末位是红框仍把它当个位，读数扩大10倍。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到末位是红框仍把它当个位，读数扩大10倍。",
+        "next_move": "先找小数点或小数框，按位读成如3256.8 kW·h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1d92e29b2591_03",
+        "pattern": "算W=Pt时把150 W直接和3 h相乘，写成450 J。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算W=Pt时把150 W直接和3 h相乘，写成450 J。",
+        "next_move": "若求J，先把3 h换成10800 s再算；若求kW·h，把J结果除以3.6×10^6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:6.1",
+      "page": 94,
+      "quote": "耗1 kW · h的电能，电能表上的转盘转过600转。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.359
+    }
+  ]
+}

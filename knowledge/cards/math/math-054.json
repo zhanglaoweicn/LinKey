@@ -1,0 +1,259 @@
+{
+  "title": "平行四边形：边角对角线判定与性质",
+  "definition": "平行四边形是两组对边分别平行的四边形，具有对边相等、对角相等、对角线互相平分的性质。",
+  "key_points": [
+    "定义：两组对边分别平行的四边形是平行四边形。",
+    "性质：对边相等，对角相等，相邻两角互补。",
+    "对角线互相平分；平行四边形是中心对称图形。",
+    "判定：两组对边分别相等，或一组对边平行且相等，或对角线互相平分。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "画图识形",
+      "detail": "在两条平行横线与两条平行斜线中取交点A、B、C、D，按顺序连成四边形；标出AB∥CD、AD∥BC，明确“两组对边分别平行”是定义核心。",
+      "visual": "geometry-2d",
+      "id": "step_math-054_01"
+    },
+    {
+      "step": "规范记法",
+      "detail": "按顶点顺序记作▱ABCD；指出AB与CD、AD与BC是对边，∠A与∠C、∠B与∠D是对角，∠A与∠B是邻角。",
+      "visual": "geometry-2d",
+      "id": "step_math-054_02"
+    },
+    {
+      "step": "性质发现",
+      "detail": "连接对角线AC、BD交于O；由平行线内错角可证三角形全等，得到AB=CD、AD=BC、∠A=∠C、∠B=∠D，且AO=CO、BO=DO。",
+      "visual": "geometry-2d",
+      "id": "step_math-054_03"
+    },
+    {
+      "step": "判定整理",
+      "detail": "判定从边或对角线入手：两组对边分别平行；两组对边分别相等；一组对边平行且相等；对角线互相平分。满足其一即可。",
+      "visual": "flow",
+      "id": "step_math-054_04"
+    },
+    {
+      "step": "例题建模",
+      "detail": "遇到邻角关系，先写∠A+∠B=180°，再把已知倍数关系代入，按“移项—合并—化系数”求角。",
+      "visual": "formula",
+      "id": "step_math-054_05"
+    },
+    {
+      "step": "易错对比",
+      "detail": "把“对角线相等”与“对角线互相平分”分开记；把“一组对边平行且相等”与“一组对边平行、另一组对边相等”分开记。",
+      "visual": "table",
+      "id": "step_math-054_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "对角线相等的四边形就是平行四边形。",
+      "why": "等腰梯形的对角线也相等，但它不是平行四边形。",
+      "fix": "平行四边形看对角线是否互相平分，不是看对角线是否相等。",
+      "id": "mistake_math-054_01"
+    },
+    {
+      "wrong": "一组对边平行，另一组对边相等，就是平行四边形。",
+      "why": "等腰梯形可能满足一组对边平行、两腰相等，但不是平行四边形。",
+      "fix": "应记为“一组对边平行且相等”，不能拆成两组分别判断。",
+      "id": "mistake_math-054_02"
+    },
+    {
+      "wrong": "平行四边形的对角线一定互相垂直。",
+      "why": "一般平行四边形只保证对角线互相平分，垂直是菱形等特殊图形的性质。",
+      "fix": "先记互相平分；遇到垂直条件要另作判断。",
+      "id": "mistake_math-054_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找图中同一边上的两个邻角，回忆它们有什么关系。",
+    "设未知角为x，用邻角互补把两个角放进同一个方程。",
+    "把另一个角写成含x的式子后合并同类项，化系数为1。"
+  ],
+  "example_problems": [
+    {
+      "question": "在平行四边形ABCD中，∠A=3∠B-20°，求∠A和∠B的度数。",
+      "answer": "∠B=50°，∠A=130°。",
+      "steps": [
+        "平行四边形相邻两角互补，所以∠A+∠B=180°。",
+        "把∠A=3∠B-20°代入：3∠B-20°+∠B=180°。",
+        "合并同类项：4∠B-20°=180°。",
+        "移项得4∠B=200°，化系数为1得∠B=50°。",
+        "求∠A=3×50°-20°=130°。"
+      ],
+      "check": "130°+50°=180°，且130°=3×50°-20°，结果自洽。",
+      "variants": "若∠A=2∠B+30°，求∠A、∠B。（∠A=130°，∠B=50°）",
+      "id": "example_math-054_01"
+    },
+    {
+      "question": "平行四边形ABCD的周长为34 cm，且AB比BC长5 cm，求AB、BC的长。",
+      "answer": "AB=11 cm，BC=6 cm。",
+      "steps": [
+        "设BC=x cm，则AB=x+5 cm。",
+        "平行四边形周长=2(AB+BC)，所以2(x+5+x)=34。",
+        "合并括号内：2(2x+5)=34。",
+        "展开得4x+10=34，移项得4x=24。",
+        "化系数为1得x=6，所以BC=6 cm，AB=11 cm。"
+      ],
+      "check": "2(11+6)=34 cm，且11-6=5 cm，符合题意。",
+      "variants": "若周长40 cm，AB比BC长4 cm，求AB、BC。（AB=12 cm，BC=8 cm）",
+      "id": "example_math-054_02"
+    },
+    {
+      "question": "平行四边形ABCD的对角线AC、BD交于O，AC=10 cm，BD=16 cm，求AO与BO。",
+      "answer": "AO=5 cm，BO=8 cm。",
+      "steps": [
+        "平行四边形的对角线互相平分。",
+        "O是AC的中点，所以AO=AC÷2=10÷2=5 cm。",
+        "O是BD的中点，所以BO=BD÷2=16÷2=8 cm。"
+      ],
+      "check": "AO+OC=5+5=10 cm，BO+OD=8+8=16 cm，说明O为两对角线中点。",
+      "variants": "若AC+BD=26 cm，AC比BD长4 cm，求AO、BO。（AO=7.5 cm，BO=5.5 cm）",
+      "id": "example_math-054_03"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）图形的性质与判定相关要求、人教版八年级下册第十八章平行四边形目录",
+  "id": "math-054",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "平行四边形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.1",
+      "page": 47,
+      "quote": "反过来，对边相等，或对角相等，或对角线互相平分的四边形是平行四边形吗？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.63
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.1",
+      "page": 47,
+      "quote": "两组对角分别相等的四边形是平行四边形；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.645
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.1",
+      "page": 47,
+      "quote": "反过来，对边相等，或对角相等，或对角线互相平分的四边形是平行四边形吗？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.524
+    },
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.1",
+      "page": 47,
+      "quote": "反过来，对边相等，或对角相等，或对角线互相平分的四边形是平行四边形吗？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.468
+    }
+  ],
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：定义：两组对边分别平行的四边形是平行四边形。",
+    "能在题目情境中运用：性质：对边相等，对角相等，相邻两角互补。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在平行四边形ABCD中，∠A=3∠B-20°，求∠A和∠B的度数。",
+    "response_levels": {
+      "gap": "出现典型错误：对角线相等的四边形就是平行四边形。（原因：等腰梯形的对角线也相等，但它不是平行四边形。）",
+      "partial": "能复述部分结论（如：定义：两组对边分别平行的四边形是平行四边形。），但步骤不完整或缺少依据与检查。",
+      "full": "∠B=50°，∠A=130°。；并能说明依据：平行四边形相邻两角互补，所以∠A+∠B=180°。；检查：130°+50°=180°，且130°=3×50°-20°，结果自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-054_01",
+        "pattern": "对角线相等的四边形就是平行四边形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：对角线相等的四边形就是平行四边形。",
+        "next_move": "平行四边形看对角线是否互相平分，不是看对角线是否相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-054_02",
+        "pattern": "一组对边平行，另一组对边相等，就是平行四边形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：一组对边平行，另一组对边相等，就是平行四边形。",
+        "next_move": "应记为“一组对边平行且相等”，不能拆成两组分别判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-054_03",
+        "pattern": "平行四边形的对角线一定互相垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：平行四边形的对角线一定互相垂直。",
+        "next_move": "先记互相平分；遇到垂直条件要另作判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_math-054_01",
+      "claim": "支撑 definition",
+      "source": "pep_math_8b pep_math_8b:3.1",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.1",
+      "page": 47,
+      "quote": "反过来，对边相等，或对角相等，或对角线互相平分的四边形是平行四边形吗？",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    },
+    {
+      "id": "ev_math-054_02",
+      "claim": "支撑 key_points[0]",
+      "source": "pep_math_8b pep_math_8b:3.1",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.1",
+      "page": 47,
+      "quote": "两组对角分别相等的四边形是平行四边形；",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

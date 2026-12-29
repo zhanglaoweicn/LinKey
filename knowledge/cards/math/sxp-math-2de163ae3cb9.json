@@ -1,0 +1,244 @@
+{
+  "title": "不等式乘除中的符号条件：先定符号再定方向",
+  "definition": "不等式两边同乘或同除一个数（式）时，正数保持方向，负数反转方向，零不能作除数且乘零会破坏原不等关系，符号不明时要先判断或分类。",
+  "key_points": [
+    "乘除前先圈出乘数或除数，单独判断它是正、负还是零。",
+    "乘正数或除正数，不等号方向不变；乘负数或除负数，方向反转。",
+    "除数不能为0；乘数为0会把两边都变成0，不能保留原不等关系。",
+    "含字母的乘数符号不明时，先由已知条件定号，否则分类讨论。",
+    "解一次不等式先移项合并，再化系数为1，最后按系数符号定方向。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别乘除对象",
+      "detail": "先找出不等式两边共同乘上或除以的数（式），把它单独圈出；不要把加减项误认成乘除因子。",
+      "visual": "flow",
+      "id": "step_sxp-math-2de163ae3cb9_01"
+    },
+    {
+      "step": "建立符号分支",
+      "detail": "把这个数（式）分成正、负、零三类：正数保向，负数反向，零不能作除数，乘零会使不等关系失效。",
+      "visual": "flow",
+      "id": "step_sxp-math-2de163ae3cb9_02"
+    },
+    {
+      "step": "用数轴理解方向",
+      "detail": "用数轴看 a>b：较大点在右。乘正数仍保持左右顺序；乘负数相当于翻折并放缩，左右顺序会颠倒。",
+      "visual": "number-line",
+      "id": "step_sxp-math-2de163ae3cb9_03"
+    },
+    {
+      "step": "规范解题顺序",
+      "detail": "解一次不等式时，先移项、合并同类项，再把未知数系数化为1；化简的最后一步特别要盯住系数正负。",
+      "visual": "formula",
+      "id": "step_sxp-math-2de163ae3cb9_04"
+    },
+    {
+      "step": "处理含字母因子",
+      "detail": "含字母的乘数或除数，先利用已知条件判断符号；若符号不确定，不能直接约去，要分情况处理。",
+      "visual": "flow",
+      "id": "step_sxp-math-2de163ae3cb9_05"
+    },
+    {
+      "step": "回代检查结论",
+      "detail": "回代边界值和附近值检查：边界是否取到、方向是否反转、除数是否为0，三项都过关再写结论。",
+      "visual": "table",
+      "id": "step_sxp-math-2de163ae3cb9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "解 -2x>6 时直接写 x>-3。",
+      "why": "除以负数 -2 后没有反转不等号方向。",
+      "fix": "除以 -2 时把 > 改为 <，得 x<-3。",
+      "id": "mistake_sxp-math-2de163ae3cb9_01"
+    },
+    {
+      "wrong": "看到 a>b、c<0，就写 ac>bc。",
+      "why": "把正数乘法的结论套到负数上，方向应反转。",
+      "fix": "先标出 c<0，再写 ac<bc。",
+      "id": "mistake_sxp-math-2de163ae3cb9_02"
+    },
+    {
+      "wrong": "由 (x-1)a>(x-1)b 直接约去 x-1 得 a>b。",
+      "why": "不知道 x-1 的正负，约去可能改变方向，也可能忽略为0的情形。",
+      "fix": "已知原式成立时先排除 x-1=0，再按 x-1>0、x-1<0 分情况。",
+      "id": "mistake_sxp-math-2de163ae3cb9_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看要乘或除的是谁，不要急着算。",
+    "把乘数或除数按正、负、零分类，写出每类对不等号方向的影响。",
+    "化系数为1时，盯住系数正负再决定是否改向；含字母时先补足符号条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "解不等式：4x-7>9。",
+      "answer": "x>4",
+      "steps": [
+        "两边加 7，完成移项：4x>16。",
+        "两边同除以正数 4，不等号方向不变：x>4。"
+      ],
+      "check": "取 x=5，左边 4×5-7=13>9，成立；取 x=4，左边为 9，不大于 9，边界正确。",
+      "variants": [
+        "解 3x-5>10（答案：x>5）",
+        "解 2x+1≤11（答案：x≤5）"
+      ],
+      "id": "example_sxp-math-2de163ae3cb9_01"
+    },
+    {
+      "question": "解不等式：10-3x≥1。",
+      "answer": "x≤3",
+      "steps": [
+        "两边减 10，完成移项：-3x≥-9。",
+        "两边同除以负数 -3，不等号方向反转：x≤3。"
+      ],
+      "check": "x=3 时左边为 1，满足 1≥1；x=2 时左边为 4，满足不等式；x=4 时左边为 -2，不满足，方向正确。",
+      "variants": [
+        "解 8-2x>2（答案：x<3）",
+        "解 1-4x≤9（答案：x≥-2）"
+      ],
+      "id": "example_sxp-math-2de163ae3cb9_02"
+    },
+    {
+      "question": "已知 a>b，且 c<0，比较 ac 与 bc、a/c 与 b/c，并说明 c=0 时能否除以 c。",
+      "answer": "ac<bc，a/c<b/c；c=0 时不能除以 c，也不能由乘 0 得到原不等关系。",
+      "steps": [
+        "由 c<0 可知乘数 c 是负数。",
+        "a>b 两边同乘负数 c，方向反转：ac<bc。",
+        "因为 c<0，所以倒数 1/c<0；除以 c 等于乘 1/c，方向反转：a/c<b/c。",
+        "若 c=0，除以 0 无意义；两边乘 0 只会得到 0=0，原大小关系不能保留。"
+      ],
+      "check": "取 a=5，b=1，c=-2：ac=-10< -2=bc，a/c=-2.5< -0.5=b/c；c=0 时式子 a/c 无意义。",
+      "variants": [
+        "若 t<0，比较 6t 与 2t（答案：6t<2t）",
+        "若 t>0，比较 -5/t 与 -8/t（答案：-5/t>-8/t）"
+      ],
+      "id": "example_sxp-math-2de163ae3cb9_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据《不等式的基本性质》、《普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式》",
+  "id": "sxp-math-2de163ae3cb9",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:01:34",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 3.119,
+        "quote": "$$类比等式的性质 3～5，可以猜想不等式还有如下性质：性质 3 如果 a > b，那么  $ a + c > b + c $ .这就是说，不等式的两边都加上同一个实数，所得不等式与原不等式同向.如图 2.1-5，把数轴上的两个点 A 与 B 同时沿相同方向移动相等的距离，得到另两个点  $ A_{1} $  与  $ B_{1} $ ，A 与 B 和  $ A_{1} $  与  $ B_{1} $  的左右位置关系不会改变。（p.48）$$这表明，不等式中任何一项可以改变符号后移到不等号的另一边.性质 4 如果…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 3.002,
+        "quote": "图2.3-2图2.3-3对于二次项系数是负数（即 $a < 0$）的不等式，可以先把二次项系数化成正数，再求解.（p.59）其中，“运算中的不变性就是性质”指引我们发现了一些不等式的性质；等号没有方向性而不等号具有方向性，这使我们注意到，在不等式两边同乘一个数（式）时，所乘数（式）的符号对不等号方向的影响；等等。以实数大小关系的基本事实为基础，先通过类比，归纳猜想出不等式性质；（p.63）1. 举出一些蕴含不等关系的实际例子，并用不等式描述这些不等关系。2. 你能说说用两个实数大小关系的基本事实解决问题时的基本思路…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：乘除前先圈出乘数或除数，单独判断它是正、负还是零。",
+    "能在题目情境中运用：乘正数或除正数，不等号方向不变；乘负数或除负数，方向反转。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解不等式：4x-7>9。",
+    "response_levels": {
+      "gap": "出现典型错误：解 -2x>6 时直接写 x>-3。（原因：除以负数 -2 后没有反转不等号方向。）",
+      "partial": "能复述部分结论（如：乘除前先圈出乘数或除数，单独判断它是正、负还是零。），但步骤不完整或缺少依据与检查。",
+      "full": "x>4；并能说明依据：两边加 7，完成移项：4x>16。；检查：取 x=5，左边 4×5-7=13>9，成立；取 x=4，左边为 9，不大于 9，边界正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2de163ae3cb9_01",
+        "pattern": "解 -2x>6 时直接写 x>-3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 -2x>6 时直接写 x>-3。",
+        "next_move": "除以 -2 时把 > 改为 <，得 x<-3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2de163ae3cb9_02",
+        "pattern": "看到 a>b、c<0，就写 ac>bc。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 a>b、c<0，就写 ac>bc。",
+        "next_move": "先标出 c<0，再写 ac<bc。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2de163ae3cb9_03",
+        "pattern": "由 (x-1)a>(x-1)b 直接约去 x-1 得 a>b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 (x-1)a>(x-1)b 直接约去 x-1 得 a>b。",
+        "next_move": "已知原式成立时先排除 x-1=0，再按 x-1>0、x-1<0 分情况。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.1",
+      "page": 44,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.1 等式性质与不等式性质",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.119,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "title": "平面向量的应用：建系与数量积建模",
+  "definition": "平面向量的应用是把几何中的位置、长度、夹角关系和物理中的矢量合成，转化为向量的线性运算或数量积运算，算完再回到原情境解释。",
+  "key_points": [
+    "先建系或选基底，让关键点、方向都能用坐标或基底分量表示。",
+    "证共线可找比例系数，坐标式用 x1y2−x2y1=0。",
+    "求长度用模，求夹角用 a·b=|a||b|cosθ，证垂直用 a·b=0。",
+    "力、速度、位移按三角形或平行四边形法则先分解再合成。",
+    "结果要回到图形或物理量，检查方向、单位和取值范围。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "审题定向",
+      "detail": "先判断目标是长度、夹角、垂直、共线还是合力；在图中标出已知点、线段、力或速度的方向，明确要求的是向量还是标量。",
+      "visual": "geometry-2d",
+      "id": "step_math-s027_01"
+    },
+    {
+      "step": "选基底或建系",
+      "detail": "图形规则时以直角顶点或已知点为原点建系；不便建系时选两个不共线向量作基底，把其余向量写成基底的线性组合。",
+      "visual": "labeled",
+      "id": "step_math-s027_02"
+    },
+    {
+      "step": "向量化条件",
+      "detail": "把垂直写成数量积为0，把共线写成坐标交叉积为0或存在比例系数，把长度写成模，把夹角写成余弦公式。",
+      "visual": "formula",
+      "id": "step_math-s027_03"
+    },
+    {
+      "step": "执行运算",
+      "detail": "按坐标或基底展开运算，先算分量再算目标量；遇到根式先平方再开方，注意符号和方向。",
+      "visual": "geometry-2d",
+      "id": "step_math-s027_04"
+    },
+    {
+      "step": "还原解释",
+      "detail": "将结果翻译回几何结论或物理量，说明方向、单位与取值范围，排除由平方产生的增解。",
+      "visual": "illustration",
+      "id": "step_math-s027_05"
+    },
+    {
+      "step": "检验",
+      "detail": "用另一路径或估算核对；几何题看图形位置是否吻合，物理题看合力是否落在两分力夹角内。",
+      "visual": "geometry-2d",
+      "id": "step_math-s027_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把向量 AB 与 BA 当作同一向量，代入坐标时也照抄。",
+      "why": "向量有方向，AB=−BA，方向反了会使合力或位移结论相反。",
+      "fix": "写坐标前先标起点终点，反向时整体取负。",
+      "id": "mistake_math-s027_01"
+    },
+    {
+      "wrong": "用 a·b=|a||b| 判断夹角，漏掉 cosθ。",
+      "why": "数量积还含夹角余弦，只有同向时才等于两模长乘积。",
+      "fix": "先算点积再除以两模长；只有证垂直才直接用点积为0。",
+      "id": "mistake_math-s027_02"
+    },
+    {
+      "wrong": "把坐标共线条件写成 x1x2+y1y2=0。",
+      "why": "这是垂直条件；共线应看两向量是否成比例，即交叉积为0。",
+      "fix": "共线用 x1y2−x2y1=0，垂直用 x1x2+y1y2=0。",
+      "id": "mistake_math-s027_03"
+    }
+  ],
+  "hints_ladder": [
+    "先问自己要证或求的是长度、夹角、共线垂直，还是物理量的合成。",
+    "优先建系或选一组不共线基底，把关键点写成向量，再翻译条件。",
+    "把目标落到数量积、模或共线比例上，算完记得回到原图形检查方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 A(0,0)，B(4,0)，C(1,3)，M 为 BC 中点。用向量方法求中线 AM 的长度。",
+      "answer": "√34/2",
+      "steps": [
+        "以 A 为原点，则 OB=(4,0)，OC=(1,3)。",
+        "M 为 BC 中点，所以 OM=(OB+OC)/2=((4,0)+(1,3))/2=(5/2,3/2)。",
+        "AM=OM−OA=(5/2,3/2)。",
+        "|AM|=√[(5/2)²+(3/2)²]=√(25/4+9/4)=√(34/4)=√34/2。"
+      ],
+      "check": "用两点距离公式：M(2.5,1.5)，AM²=2.5²+1.5²=8.5=34/4，开方得√34/2，量纲为长度单位。",
+      "variants": [
+        "变式：B(6,0)，C(2,4)，M 为 BC 中点，求 AM 长度。（2√5）"
+      ],
+      "id": "example_math-s027_01"
+    },
+    {
+      "question": "两个力 F1=(3,4)，F2=(−1,2) 作用于同一点，单位略。求合力大小，以及合力与 x 轴正方向夹角的余弦。",
+      "answer": "合力大小为 2√10，cosθ=√10/10",
+      "steps": [
+        "合力 F=F1+F2=(3−1,4+2)=(2,6)。",
+        "|F|=√(2²+6²)=√40=2√10。",
+        "x 轴正方向单位向量 e=(1,0)，F·e=2，|e|=1。",
+        "cosθ=(F·e)/(|F||e|)=2/(2√10)=1/√10=√10/10。"
+      ],
+      "check": "分量平方和 2²+6²=40，开方得 2√10；cosθ=2/(2√10)=√10/10∈[0,1]，结果合理。",
+      "variants": [
+        "变式：F1=(1,2)，F2=(3,−1)，求合力大小及与 x 轴正方向夹角余弦。（√17；4√17/17）"
+      ],
+      "id": "example_math-s027_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "formula",
+    "labeled",
+    "forces"
+  ],
+  "source": "自写讲义；依据高中数学课程标准“平面向量及其应用”、人教A版必修第二册第六章目录",
+  "id": "math-s027",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "平面向量及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先建系或选基底，让关键点、方向都能用坐标或基底分量表示。",
+    "能在题目情境中运用：证共线可找比例系数，坐标式用 x1y2−x2y1=0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 A(0,0)，B(4,0)，C(1,3)，M 为 BC 中点。用向量方法求中线 AM 的长度。",
+    "response_levels": {
+      "gap": "出现典型错误：把向量 AB 与 BA 当作同一向量，代入坐标时也照抄。（原因：向量有方向，AB=−BA，方向反了会使合力或位移结论相反。）",
+      "partial": "能复述部分结论（如：先建系或选基底，让关键点、方向都能用坐标或基底分量表示。），但步骤不完整或缺少依据与检查。",
+      "full": "√34/2；并能说明依据：以 A 为原点，则 OB=(4,0)，OC=(1,3)。；检查：用两点距离公式：M(2.5,1.5)，AM²=2.5²+1.5²=8.5=34/4，开方得√34/2，量纲为长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s027_01",
+        "pattern": "把向量 AB 与 BA 当作同一向量，代入坐标时也照抄。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把向量 AB 与 BA 当作同一向量，代入坐标时也照抄。",
+        "next_move": "写坐标前先标起点终点，反向时整体取负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s027_02",
+        "pattern": "用 a·b=|a||b| 判断夹角，漏掉 cosθ。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：用 a·b=|a||b| 判断夹角，漏掉 cosθ。",
+        "next_move": "先算点积再除以两模长；只有证垂直才直接用点积为0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s027_03",
+        "pattern": "把坐标共线条件写成 x1x2+y1y2=0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把坐标共线条件写成 x1x2+y1y2=0。",
+        "next_move": "共线用 x1y2−x2y1=0，垂直用 x1x2+y1y2=0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb2",
+      "section_id": "pep_math_xb2:2.3",
+      "page": 89,
+      "book_title": "普通高中教科书·数学选择性必修第二册",
+      "chapter_title": "第五章 一元函数的导数及其应用",
+      "section_title": "5.3 导数在研究函数中的应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.481,
+      "review": "mapped"
+    }
+  ]
+}

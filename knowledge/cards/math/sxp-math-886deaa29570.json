@@ -1,0 +1,188 @@
+{
+  "title": "圆锥侧面展开与表面积：抓住弧长与底面周长的对应",
+  "definition": "圆锥侧面沿一条母线剪开后展成扇形，扇形半径是母线长、弧长是底面周长，因此侧面积是πrl，表面积再加底面积πr²。",
+  "key_points": [
+    "侧面展开为扇形，半径为圆锥母线长l。",
+    "扇形弧长等于底面圆周长2πr，是列式关键。",
+    "侧面积S侧=1/2·2πr·l=πrl。",
+    "表面积S表=πrl+πr²=πr(l+r)，无底另算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察模型",
+      "detail": "拿圆锥模型标出底面半径r和母线l，提醒母线是顶点到底面圆周上一点的线段，不是圆锥的高。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-886deaa29570_01"
+    },
+    {
+      "step": "模拟剪开",
+      "detail": "沿一条母线剪开并摊平：圆锥侧面变成扇形，原母线成为扇形两条直边，底面圆周变成扇形弧。",
+      "visual": "flow",
+      "id": "step_sxp-math-886deaa29570_02"
+    },
+    {
+      "step": "建立对应",
+      "detail": "在展开图上写对应关系：扇形半径=l，扇形弧长=2πr；若给圆心角，再用弧长占比建立等式。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-886deaa29570_03"
+    },
+    {
+      "step": "推导侧面积",
+      "detail": "把侧面当作扇形求面积：用‘弧长×半径÷2’，代入弧长2πr和半径l，整理得到侧面积式。",
+      "visual": "formula",
+      "id": "step_sxp-math-886deaa29570_04"
+    },
+    {
+      "step": "判断加底面积",
+      "detail": "判断模型是否带底：封闭圆锥加一个半径r的圆；纸罩、标签等无底模型只算侧面积。",
+      "visual": "formula",
+      "id": "step_sxp-math-886deaa29570_05"
+    },
+    {
+      "step": "规范作答",
+      "detail": "做题先统一长度单位，再写下底面积、侧面积、表面积的名称；最后用平方厘米等面积单位作答。",
+      "visual": "labeled",
+      "id": "step_sxp-math-886deaa29570_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把展开扇形的半径当成底面半径r。",
+      "why": "混淆扇形半径与母线，弧长才对应底面周长。",
+      "fix": "先标母线l，展开后扇形两条直边都是l。",
+      "id": "mistake_sxp-math-886deaa29570_01"
+    },
+    {
+      "wrong": "侧面积写成πr²，或求表面积时漏掉底面。",
+      "why": "把底面积与侧面积混用，或没有看清模型是否有底。",
+      "fix": "先写S侧=πrl，再按题意判断是否加πr²。",
+      "id": "mistake_sxp-math-886deaa29570_02"
+    },
+    {
+      "wrong": "由圆心角求半径时列成n/360×2πr=2πl。",
+      "why": "弧长公式中的半径应是扇形半径l，不是底面半径r。",
+      "fix": "用n/360×2πl=2πr建立关系。",
+      "id": "mistake_sxp-math-886deaa29570_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看展开前后哪些量不变：母线长度和底面圆周长度。",
+    "把侧面按扇形处理，半径看母线，弧长看底面周长。",
+    "列好弧长对应关系后，用扇形面积=弧长×半径÷2完成侧面积，再按题意决定是否加底面。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个圆锥模型底面半径为3 cm，母线长为5 cm，求侧面积和完整表面积（π保留）。",
+      "answer": "侧面积为15π cm²，完整表面积为24π cm²。",
+      "steps": [
+        "底面周长=2π×3=6π(cm)。",
+        "展开扇形的半径等于母线长5 cm，弧长等于6π cm。",
+        "侧面积=1/2×6π×5=15π(cm²)。",
+        "底面积=π×3²=9π(cm²)。",
+        "完整表面积=15π+9π=24π(cm²)。"
+      ],
+      "check": "展开弧长6π与底面周长6π一致；15π+9π=24π，结果单位为cm²。",
+      "variants": [
+        "底面半径为4 cm、母线长为7 cm，求完整表面积（答案：44π cm²）。",
+        "底面半径为2 cm、母线长为6 cm，求侧面积（答案：12π cm²）。"
+      ],
+      "id": "example_sxp-math-886deaa29570_01"
+    },
+    {
+      "question": "一张扇形纸片半径为10 cm、弧长为12π cm，卷成无底圆锥形纸罩。求纸罩底面半径和侧面积。",
+      "answer": "底面半径为6 cm，侧面积为60π cm²。",
+      "steps": [
+        "扇形半径就是圆锥母线，所以l=10 cm。",
+        "扇形弧长就是底面周长，设底面半径为r，则2πr=12π。",
+        "由2πr=12π，两边同除以2π，化系数为1，得r=6 cm。",
+        "侧面积等于扇形面积：S侧=1/2×12π×10=60π(cm²)。"
+      ],
+      "check": "底面周长2π×6=12π，与扇形弧长相同；面积结果单位为cm²，不是cm。",
+      "variants": [
+        "扇形半径9 cm、弧长10π cm，卷成无底圆锥模型（答案：r=5 cm，侧面积45π cm²）。",
+        "扇形半径12 cm、弧长14π cm，求底面半径和侧面积（答案：r=7 cm，侧面积84π cm²）。"
+      ],
+      "id": "example_sxp-math-886deaa29570_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据圆与扇形、九年级上册第30章投影与视图（含立体模型的制作）目录",
+  "id": "sxp-math-886deaa29570",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第30章 投影与视图 · 30.3 立体模型的制作",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:04:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：侧面展开为扇形，半径为圆锥母线长l。",
+    "能在题目情境中运用：扇形弧长等于底面圆周长2πr，是列式关键。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个圆锥模型底面半径为3 cm，母线长为5 cm，求侧面积和完整表面积（π保留）。",
+    "response_levels": {
+      "gap": "出现典型错误：把展开扇形的半径当成底面半径r。（原因：混淆扇形半径与母线，弧长才对应底面周长。）",
+      "partial": "能复述部分结论（如：侧面展开为扇形，半径为圆锥母线长l。），但步骤不完整或缺少依据与检查。",
+      "full": "侧面积为15π cm²，完整表面积为24π cm²。；并能说明依据：底面周长=2π×3=6π(cm)。；检查：展开弧长6π与底面周长6π一致；15π+9π=24π，结果单位为cm²。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-886deaa29570_01",
+        "pattern": "把展开扇形的半径当成底面半径r。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把展开扇形的半径当成底面半径r。",
+        "next_move": "先标母线l，展开后扇形两条直边都是l。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-886deaa29570_02",
+        "pattern": "侧面积写成πr²，或求表面积时漏掉底面。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：侧面积写成πr²，或求表面积时漏掉底面。",
+        "next_move": "先写S侧=πrl，再按题意判断是否加πr²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-886deaa29570_03",
+        "pattern": "由圆心角求半径时列成n/360×2πr=2πl。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由圆心角求半径时列成n/360×2πr=2πl。",
+        "next_move": "用n/360×2πl=2πr建立关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

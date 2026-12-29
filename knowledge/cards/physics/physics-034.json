@@ -1,0 +1,229 @@
+{
+  "title": "液体的压强：用p=ρgh抓深度与密度",
+  "definition": "液体受重力且有流动性，会向容器底、侧壁和内部各方向产生压强；同种液体压强随深度增大，液体密度越大压强越大。",
+  "key_points": [
+    "产生条件：液体受重力且具有流动性，向各个方向都有压强。",
+    "同种液体中，深度越深压强越大；同一深度各方向压强相等。",
+    "液体压强由ρ和h决定，p=ρgh；h是自由液面到该点的竖直深度。",
+    "计算先统一国际单位：ρ用kg/m³、h用m、g=10N/kg、p用Pa。",
+    "容器形状不影响同深度液体压强；连通器静止同种液体液面相平。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境感知",
+      "detail": "用侧壁不同高度开孔的容器演示：水从小孔喷出，低处喷得更远；引导学生说出液体对侧壁有压强且随深度变化。",
+      "visual": "labeled",
+      "id": "step_physics-034_01"
+    },
+    {
+      "step": "模型示意",
+      "detail": "用密集微粒表示液体，各方向挤压容器壁和内部各面；只作为直观图像，不展开分子运动理论，重点记液体向各方向有压强。",
+      "visual": "particle",
+      "id": "step_physics-034_02"
+    },
+    {
+      "step": "液柱推导",
+      "detail": "取底面积为S、深度为h的竖直液柱：液柱重力G=ρShg，底部支持力F=G，故p=F/S=ρgh；强调h竖直量到自由液面。",
+      "visual": "forces",
+      "id": "step_physics-034_03"
+    },
+    {
+      "step": "实验归纳",
+      "detail": "保持液体种类和方向不变，改变深度；再保持深度不变，换不同密度液体。记录数据，归纳p与h、ρ的关系。",
+      "visual": "table",
+      "id": "step_physics-034_04"
+    },
+    {
+      "step": "图像检查",
+      "detail": "用p-h图像检查规律：同种液体p与h成正比，图线过原点；读图时先看坐标单位和深度起点。",
+      "visual": "plot",
+      "id": "step_physics-034_05"
+    },
+    {
+      "step": "连通器应用",
+      "detail": "连通器：静止同种液体各容器液面保持相平；解释水位计、茶壶等实例，提醒液面静止且同种液体条件。",
+      "visual": "illustration",
+      "id": "step_physics-034_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把h当作容器高度或斜边长度。",
+      "why": "h应是从自由液面到研究点的竖直深度，斜边和容器高度不一定等于h。",
+      "fix": "先找自由液面，再作竖直线量到研究点。",
+      "id": "mistake_physics-034_01"
+    },
+    {
+      "wrong": "认为容器越大、液体越多，底部压强一定越大。",
+      "why": "p=ρgh只由液体密度和深度决定，容器形状和总液体多少不直接决定同深度压强。",
+      "fix": "比较同深度时只看ρ和h，用公式或实验对照。",
+      "id": "mistake_physics-034_02"
+    },
+    {
+      "wrong": "计算液体压强时代入物体的密度。",
+      "why": "公式中的ρ是液体密度，不是浸入物体的密度；单位也要用kg/m³。",
+      "fix": "先圈定液体种类，查液体密度并统一单位后再代入。",
+      "id": "mistake_physics-034_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清是求液体内部某点压强，还是求容器对桌面的固体压强。",
+    "方法：液体内部压强优先抓住ρ和h，写出p=ρgh，不要先绕到压力或总重。",
+    "关键步：把h换成自由液面到该点的竖直深度，所有量先化成kg/m³、m、N/kg，再代入g=10。"
+  ],
+  "example_problems": [
+    {
+      "question": "水深0.2m，求容器底部受到水的压强。g取10N/kg，ρ水=1.0×10³ kg/m³。",
+      "answer": "2 000 Pa（2 kPa）",
+      "steps": [
+        "统一单位：h=0.2m，ρ=1.0×10³ kg/m³。",
+        "写液体压强公式p=ρgh。",
+        "代入p=1.0×10³×10×0.2。",
+        "得p=2 000 Pa。"
+      ],
+      "check": "单位：kg/m³×N/kg×m=N/m²=Pa；数值1000×10×0.2=2000。",
+      "variants": "变式：水深0.5m时底部压强为多少？（5 000 Pa）",
+      "id": "example_physics-034_01"
+    },
+    {
+      "question": "某液体密度为0.8×10³ kg/m³，容器中某点深度15cm，求该点液体压强。g取10N/kg。",
+      "answer": "1 200 Pa",
+      "steps": [
+        "先换算：h=15cm=0.15m。",
+        "ρ=0.8×10³ kg/m³。",
+        "用p=ρgh，代入p=0.8×10³×10×0.15。",
+        "得p=1 200 Pa。"
+      ],
+      "check": "量纲：kg/m³×N/kg×m=Pa；数值800×10×0.15=1200。",
+      "variants": "变式：同一液体中深度20cm处压强为多少？（1 600 Pa）",
+      "id": "example_physics-034_02"
+    },
+    {
+      "question": "某容器底部受到水的压强为2 500Pa，求该处水的深度。g取10N/kg，ρ水=1.0×10³ kg/m³。",
+      "answer": "0.25m",
+      "steps": [
+        "由p=ρgh变形得h=p/(ρg)。",
+        "代入h=2 500/(1.0×10³×10)。",
+        "计算得h=0.25m。"
+      ],
+      "check": "回代p=1.0×10³×10×0.25=2 500Pa；单位m。",
+      "variants": "变式：水的压强为4 000Pa时，水深为多少？（0.4m）",
+      "id": "example_physics-034_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "particle",
+    "plot",
+    "labeled",
+    "table",
+    "illustration"
+  ],
+  "source": "自写讲义；依据“液体压强”课标条目、人教版八年级下册第九章“压强”目录",
+  "id": "physics-034",
+  "subject": "physics",
+  "grade": "八年级下",
+  "chapter": "压强",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.2",
+      "page": 37,
+      "quote": "由于液体具有流动性，液体内向各个方向都有压强。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.619
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.2",
+      "page": 37,
+      "quote": "深度越深，压强越大。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.5
+    }
+  ],
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：产生条件：液体受重力且具有流动性，向各个方向都有压强。",
+    "能在题目情境中运用：同种液体中，深度越深压强越大；同一深度各方向压强相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "水深0.2m，求容器底部受到水的压强。g取10N/kg，ρ水=1.0×10³ kg/m³。",
+    "response_levels": {
+      "gap": "出现典型错误：把h当作容器高度或斜边长度。（原因：h应是从自由液面到研究点的竖直深度，斜边和容器高度不一定等于h。）",
+      "partial": "能复述部分结论（如：产生条件：液体受重力且具有流动性，向各个方向都有压强。），但步骤不完整或缺少依据与检查。",
+      "full": "2 000 Pa（2 kPa）；并能说明依据：统一单位：h=0.2m，ρ=1.0×10³ kg/m³。；检查：单位：kg/m³×N/kg×m=N/m²=Pa；数值1000×10×0.2=2000。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-034_01",
+        "pattern": "把h当作容器高度或斜边长度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把h当作容器高度或斜边长度。",
+        "next_move": "先找自由液面，再作竖直线量到研究点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-034_02",
+        "pattern": "认为容器越大、液体越多，底部压强一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为容器越大、液体越多，底部压强一定越大。",
+        "next_move": "比较同深度时只看ρ和h，用公式或实验对照。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-034_03",
+        "pattern": "计算液体压强时代入物体的密度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算液体压强时代入物体的密度。",
+        "next_move": "先圈定液体种类，查液体密度并统一单位后再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_physics-034_01",
+      "claim": "支撑 key_points[0]",
+      "source": "pep_physics_8b pep_physics_8b:3.2",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:3.2",
+      "page": 37,
+      "quote": "由于液体具有流动性，液体内向各个方向都有压强。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "title": "空间向量与几何线性运算：用路径拆分与数乘合成",
+  "definition": "空间向量是空间中具有大小和方向的量，可用有向线段表示；本卡只把平面向量的平移、首尾相接、相反向量和数乘推广到三维图形中。",
+  "key_points": [
+    "空间向量可平移比较，只看方向和长度，不看起点位置。",
+    "加法用首尾相接：向量AB+向量BC=向量AC；也可用平行四边形合成。",
+    "减法先化相反向量：向量AB-向量AC=向量CB，注意终点顺序。",
+    "数乘改变长度与方向：正数同向，负数反向，零倍得零向量。",
+    "本阶段只用加减与数乘，不碰空间坐标和空间数量积。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察三维中的相等向量",
+      "detail": "观察长方体或房间框架：方向相同且等长的有向线段平移后可重合；判断向量时只看方向和长度，不看起点位置。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-844c9cf0b3da_01"
+    },
+    {
+      "step": "迁移首尾相接法则",
+      "detail": "把平面中的三角形法则照搬到空间折线：空间折线不要求各段画在同一平面内，首尾相接仍表示连续的合位移。",
+      "visual": "flow",
+      "id": "step_sxp-math-844c9cf0b3da_02"
+    },
+    {
+      "step": "写清加法与减法",
+      "detail": "加法记作向量AB+向量BC=向量AC；减法先改成加相反向量：向量AB-向量AC=向量AB+向量CA=向量CB。",
+      "visual": "formula",
+      "id": "step_sxp-math-844c9cf0b3da_03"
+    },
+    {
+      "step": "处理数乘与连写式",
+      "detail": "正数按倍数伸缩且方向不变；负数先反向再按绝对值伸缩；连写式中的同类向量最后合并。",
+      "visual": "formula",
+      "id": "step_sxp-math-844c9cf0b3da_04"
+    },
+    {
+      "step": "在长方体中读向量",
+      "detail": "在长方体ABCD-A1B1C1D1中，取向量AB=a、AD=b、AA1=c。沿A-B-C-C1读出向量AC1=a+b+c；沿B-A-D-D1读出向量BD1=-a+b+c。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-844c9cf0b3da_05"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题顺序：定目标向量的起终点→找可走的棱或已知向量→按方向添正负号→合并同类向量→回看起终点是否吻合；不展开坐标、夹角和长度公式。",
+      "visual": "flow",
+      "id": "step_sxp-math-844c9cf0b3da_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为空间中的向量不能平移，只有原来的有向线段才代表它。",
+      "why": "这把向量当成了固定线段；相等判断依据是方向和长度。",
+      "fix": "先把平行且同向等长的线段看成同一个向量，再参与运算。",
+      "id": "mistake_sxp-math-844c9cf0b3da_01"
+    },
+    {
+      "wrong": "计算向量AB-向量AC时，直接写成向量BC。",
+      "why": "减法应加相反向量，正确方向是从减向量终点指向被减向量终点。",
+      "fix": "写成向量AB+向量CA=向量CB，并用起终点核对方向。",
+      "id": "mistake_sxp-math-844c9cf0b3da_02"
+    },
+    {
+      "wrong": "看到-2向量a，只把长度变成2倍，忘了反向。",
+      "why": "负系数既改变倍数，也改变方向。",
+      "fix": "先按2倍伸缩，再因负号取反方向，得到与向量a反向的向量。",
+      "id": "mistake_sxp-math-844c9cf0b3da_03"
+    }
+  ],
+  "hints_ladder": [
+    "先圈出目标向量的起点和终点，再看图中有哪些已知向量能连成一条从起点到终点的路。",
+    "每段与行走方向一致就取正，反向就取负；平行且同向等长的棱可换成同一个向量。",
+    "把路上各段相加后合并同类向量，最后用起点、终点核对路径是否真的落到目标。"
+  ],
+  "example_problems": [
+    {
+      "question": "在长方体ABCD-A1B1C1D1中，设向量AB=向量a，向量AD=向量b，向量AA1=向量c。用向量a、向量b、向量c表示向量AC1和向量BD1。",
+      "answer": "向量AC1=向量a+向量b+向量c；向量BD1=-向量a+向量b+向量c。",
+      "steps": [
+        "长方体底面中，向量BC与向量AD同向等长，所以向量BC=向量b；竖棱向量CC1和向量DD1都等于向量AA1=向量c。",
+        "从A到C1走A-B-C-C1：向量AC1=向量AB+向量BC+向量CC1=向量a+向量b+向量c。",
+        "从B到D1走B-A-D-D1，向量BA=-向量AB=-向量a，且向量AD=向量b，向量DD1=向量c。",
+        "所以向量BD1=向量BA+向量AD+向量DD1=-向量a+向量b+向量c。"
+      ],
+      "check": "第一条路径起于A止于C1；第二条路径起于B止于D1；各段正负号与行走方向一致。",
+      "variants": [
+        "保持上题设定，求向量CA1。（答案：向量CA1=-向量a-向量b+向量c）"
+      ],
+      "id": "example_sxp-math-844c9cf0b3da_01"
+    },
+    {
+      "question": "空间中三点P、Q、R满足向量PQ=2向量u+向量v，向量PR=向量u-3向量v，求向量QR。",
+      "answer": "向量QR=-向量u-4向量v。",
+      "steps": [
+        "由向量PR=向量PQ+向量QR，先移项得向量QR=向量PR-向量PQ。",
+        "代入：向量QR=(向量u-3向量v)-(2向量u+向量v)。",
+        "去括号并合并：向量u-3向量v-2向量u-向量v=-向量u-4向量v。"
+      ],
+      "check": "把结果代回：向量PQ+向量QR=(2向量u+向量v)+(-向量u-4向量v)=向量u-3向量v，等于向量PR。",
+      "variants": [
+        "若向量PQ=3向量u-向量v，向量PR=向量u+2向量v，求向量QR。（答案：向量QR=-2向量u+3向量v）"
+      ],
+      "id": "example_sxp-math-844c9cf0b3da_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据平面向量的概念及线性运算、必修第二册教材目录",
+  "id": "sxp-math-844c9cf0b3da",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第9章 平面向量 · 问题与探究：由平面向量到空间向量的推广",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:48:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：空间向量可平移比较，只看方向和长度，不看起点位置。",
+    "能在题目情境中运用：加法用首尾相接：向量AB+向量BC=向量AC；也可用平行四边形合成。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在长方体ABCD-A1B1C1D1中，设向量AB=向量a，向量AD=向量b，向量AA1=向量c。用向量a、向量b、向量c表示向量AC1和向量BD1。",
+    "response_levels": {
+      "gap": "出现典型错误：认为空间中的向量不能平移，只有原来的有向线段才代表它。（原因：这把向量当成了固定线段；相等判断依据是方向和长度。）",
+      "partial": "能复述部分结论（如：空间向量可平移比较，只看方向和长度，不看起点位置。），但步骤不完整或缺少依据与检查。",
+      "full": "向量AC1=向量a+向量b+向量c；向量BD1=-向量a+向量b+向量c。；并能说明依据：长方体底面中，向量BC与向量AD同向等长，所以向量BC=向量b；竖棱向量CC1和向量DD1都等于向量AA1=向量c。；检查：第一条路径起于A止于C1；第二条路径起于B止于D1；各段正负号与行走方向一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-844c9cf0b3da_01",
+        "pattern": "认为空间中的向量不能平移，只有原来的有向线段才代表它。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为空间中的向量不能平移，只有原来的有向线段才代表它。",
+        "next_move": "先把平行且同向等长的线段看成同一个向量，再参与运算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-844c9cf0b3da_02",
+        "pattern": "计算向量AB-向量AC时，直接写成向量BC。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算向量AB-向量AC时，直接写成向量BC。",
+        "next_move": "写成向量AB+向量CA=向量CB，并用起终点核对方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-844c9cf0b3da_03",
+        "pattern": "看到-2向量a，只把长度变成2倍，忘了反向。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到-2向量a，只把长度变成2倍，忘了反向。",
+        "next_move": "先按2倍伸缩，再因负号取反方向，得到与向量a反向的向量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

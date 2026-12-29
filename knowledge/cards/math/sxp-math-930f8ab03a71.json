@@ -1,0 +1,185 @@
+{
+  "title": "维吉尼亚密码的循环密钥与逐位移位：用循环对齐完成逐字母平移",
+  "definition": "把字母按A=0到Z=25编号，将明文与循环密钥逐位对齐相加，超过25就减26得到密文，解密时反向相减。",
+  "key_points": [
+    "统一编号：A=0，B=1，…，Z=25，移位只处理字母编号。",
+    "密钥按原顺序反复使用，直到与明文每个位置对齐。",
+    "加密逐位相加：明文编号+密钥编号，超过25就减26。",
+    "解密逐位相减：密文编号-密钥编号，小于0就加26。",
+    "先约定空格和标点是否保留，本卡例题只处理大写字母。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识编号",
+      "detail": "先约定A=0，B=1，…，Z=25。把每个字母看成一个0到25的数，移位就是在这个范围内前后移动。",
+      "visual": "table",
+      "id": "step_sxp-math-930f8ab03a71_01"
+    },
+    {
+      "step": "循环对齐",
+      "detail": "把密钥写在明文下方，一位对一位；密钥到末尾后从头再来。如KEY配MATH，对应为K、E、Y、K。",
+      "visual": "flow",
+      "id": "step_sxp-math-930f8ab03a71_02"
+    },
+    {
+      "step": "逐位加密",
+      "detail": "每一格单独相加：明文编号加该位密钥编号。第1位不加第2位的密钥，避免把移位错位。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-930f8ab03a71_03"
+    },
+    {
+      "step": "处理回绕",
+      "detail": "相加结果若在0到25之间直接用；若大于25，就减26，直到回到0到25，再按编号换成字母。",
+      "visual": "number-line",
+      "id": "step_sxp-math-930f8ab03a71_04"
+    },
+    {
+      "step": "逆向解密",
+      "detail": "解密时仍按同一循环密钥对齐，但每位改成密文编号减密钥编号；结果为负就加26。",
+      "visual": "flow",
+      "id": "step_sxp-math-930f8ab03a71_05"
+    },
+    {
+      "step": "双向检查",
+      "detail": "把得到的明文再按同一密钥加密，看是否回到原密文；同时检查每个编号都在0到25。",
+      "visual": "table",
+      "id": "step_sxp-math-930f8ab03a71_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把密钥写到明文一半后停下，后面几位不再配密钥。",
+      "why": "没有按周期重复密钥，后半段的位置对应错了。",
+      "fix": "先逐格补齐密钥，到最后一个密钥字母后回到第一个继续。",
+      "id": "mistake_sxp-math-930f8ab03a71_01"
+    },
+    {
+      "wrong": "把相加得到的28直接当成字母编号。",
+      "why": "编号只在0到25内对应字母，超过25必须回绕。",
+      "fix": "用和减26，若还超过25继续减，再换字母。",
+      "id": "mistake_sxp-math-930f8ab03a71_02"
+    },
+    {
+      "wrong": "解密时仍用密文编号加密钥编号。",
+      "why": "加密做的是加，解密要反着做，不能继续往外移。",
+      "fix": "每位用密文编号减密钥编号；结果为负时加26。",
+      "id": "mistake_sxp-math-930f8ab03a71_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看明文字母和密钥字母是否一位一位对齐，别急着写出密文。",
+    "方法：把字母换成0到25的编号，加密时每位相加，解密时每位相减，超界就回绕。",
+    "关键步：密钥到末尾要回到开头继续数；算完每一位后再统一换回字母，并核对位置。"
+  ],
+  "example_problems": [
+    {
+      "question": "明文MATH，密钥KEY。按A=0到Z=25编号，密钥循环使用，求密文。",
+      "answer": "WERR",
+      "steps": [
+        "编号：M=12，A=0，T=19，H=7；K=10，E=4，Y=24。",
+        "四位明文对应密钥循环为K、E、Y、K。",
+        "逐位相加：12+10=22→W；0+4=4→E；19+24=43，43-26=17→R；7+10=17→R。",
+        "依次连接密文字母：WERR。"
+      ],
+      "check": "验算：22-10=12(M)，4-4=0(A)，17-24=-7，-7+26=19(T)，17-10=7(H)，还原MATH；编号均在0到25。",
+      "variants": [
+        "明文MATE，密钥BE，按同一规则求密文。（答案：NEUI）"
+      ],
+      "id": "example_sxp-math-930f8ab03a71_01"
+    },
+    {
+      "question": "收到密文VIFG，已知密钥是CAT。按同一规则解密，求明文。",
+      "answer": "TIME",
+      "steps": [
+        "编号：V=21，I=8，F=5，G=6；C=2，A=0，T=19。",
+        "四位密文对应密钥循环为C、A、T、C。",
+        "逐位相减：21-2=19→T；8-0=8→I；5-19=-14，-14+26=12→M；6-2=4→E。",
+        "依次连接明文字母：TIME。"
+      ],
+      "check": "验算：19+2=21(V)，8+0=8(I)，12+19=31，31-26=5(F)，4+2=6(G)，重新得到VIFG；位置对应未错位。",
+      "variants": [
+        "密文NSE，密钥KEY，按同一规则求明文。（答案：DOG）"
+      ],
+      "id": "example_sxp-math-930f8ab03a71_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "table",
+    "number-line",
+    "cell-diagram"
+  ],
+  "source": "自写讲义；依据综合与实践、八年级下册数学教材目录",
+  "id": "sxp-math-930f8ab03a71",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "综合与实践 · 神奇的密码",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:55:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：统一编号：A=0，B=1，…，Z=25，移位只处理字母编号。",
+    "能在题目情境中运用：密钥按原顺序反复使用，直到与明文每个位置对齐。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "明文MATH，密钥KEY。按A=0到Z=25编号，密钥循环使用，求密文。",
+    "response_levels": {
+      "gap": "出现典型错误：把密钥写到明文一半后停下，后面几位不再配密钥。（原因：没有按周期重复密钥，后半段的位置对应错了。）",
+      "partial": "能复述部分结论（如：统一编号：A=0，B=1，…，Z=25，移位只处理字母编号。），但步骤不完整或缺少依据与检查。",
+      "full": "WERR；并能说明依据：编号：M=12，A=0，T=19，H=7；K=10，E=4，Y=24。；检查：验算：22-10=12(M)，4-4=0(A)，17-24=-7，-7+26=19(T)，17-10=7(H)，还原MATH；编号均在0到25。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-930f8ab03a71_01",
+        "pattern": "把密钥写到明文一半后停下，后面几位不再配密钥。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把密钥写到明文一半后停下，后面几位不再配密钥。",
+        "next_move": "先逐格补齐密钥，到最后一个密钥字母后回到第一个继续。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-930f8ab03a71_02",
+        "pattern": "把相加得到的28直接当成字母编号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把相加得到的28直接当成字母编号。",
+        "next_move": "用和减26，若还超过25继续减，再换字母。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-930f8ab03a71_03",
+        "pattern": "解密时仍用密文编号加密钥编号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解密时仍用密文编号加密钥编号。",
+        "next_move": "每位用密文编号减密钥编号；结果为负时加26。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

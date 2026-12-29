@@ -1,0 +1,207 @@
+{
+  "title": "导数的运算：公式为基，法则为桥",
+  "definition": "导数的运算是在熟记基本初等函数导数公式的基础上，运用和差积商与复合函数求导法则，把复杂函数拆成可求导结构并逐层求导的过程。",
+  "key_points": [
+    "基本公式：C'=0，(x^n)'=nx^{n-1}，(e^x)'=e^x，(ln x)'=1/x，三角导数按公式表记。",
+    "和差逐项求导，常数因子提出；积法则 (uv)'=u'v+uv'，商法则 (u/v)'=(u'v-uv')/v^2。",
+    "复合函数由外到内分层，外导乘内导，逐层乘到最内层。",
+    "先化简再求导，结果合并整理；分母不为零与定义域变化要核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 回顾基本公式",
+      "detail": "先写出常函数、幂函数、指数函数、对数函数及 sin x、cos x 的导数公式，把 x^n、e^x、ln x、sin x、cos x 作为求导的基本零件。",
+      "visual": "formula",
+      "id": "step_math-s061_01"
+    },
+    {
+      "step": "2. 和差与数乘",
+      "detail": "和差法则逐项求导，常数因子可提出：若 y=af(x)+bg(x)，则 y'=af'(x)+bg'(x)；先分项再合并同类项。",
+      "visual": "formula",
+      "id": "step_math-s061_02"
+    },
+    {
+      "step": "3. 积商法则",
+      "detail": "积法则记作 (uv)'=u'v+uv'，商法则记作 (u/v)'=(u'v-uv')/v^2；先识别 u、v，再按分子两项或平方分母写，避免漏项。",
+      "visual": "formula",
+      "id": "step_math-s061_03"
+    },
+    {
+      "step": "4. 复合函数链式法则",
+      "detail": "复合函数先设内层 g(x)，外层 f(u)，按“外导乘内导”写成 y'=f'(g(x))·g'(x)；逐层写到最内层为止。",
+      "visual": "flow",
+      "id": "step_math-s061_04"
+    },
+    {
+      "step": "5. 化简与验算",
+      "detail": "求导后先合并化简，再用展开式或特殊点数值核对；图象上切线斜率可作为几何验算，定义域变化要单独检查。",
+      "visual": "plot",
+      "id": "step_math-s061_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "(uv)'=u'v'",
+      "why": "把积的导数误当成两个导数相乘，忽略了交叉项。",
+      "fix": "先写 (uv)'=u'v+uv'，再分别算 u'v 与 uv' 并合并。",
+      "id": "mistake_math-s061_01"
+    },
+    {
+      "wrong": "(sin 2x)'=cos 2x",
+      "why": "复合函数只求了外层，漏乘内层 2x 的导数。",
+      "fix": "设 u=2x，则 y'=cos u·u'=2cos 2x。",
+      "id": "mistake_math-s061_02"
+    },
+    {
+      "wrong": "(u/v)'=(u'v-uv')/v",
+      "why": "商法则分母漏平方，分子顺序也易混。",
+      "fix": "套 (u/v)'=(u'v-uv')/v^2，分母整体平方。",
+      "id": "mistake_math-s061_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看函数由哪些基本函数经过加、乘、除或复合而成。",
+    "方法：和差逐项，积商套对应法则，复合按“外导乘内导”分层。",
+    "关键步：写出 u、v 或内层 g(x)，先求外层导数再乘内层导数，最后化简核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 y=(2x+1)^3 的导数。",
+      "answer": "y'=6(2x+1)^2",
+      "steps": [
+        "设内层 u=2x+1，则 y=u^3。",
+        "外层对 u 求导：dy/du=3u^2。",
+        "内层对 x 求导：du/dx=2。",
+        "链式相乘：y'=3u^2·2=6(2x+1)^2。"
+      ],
+      "check": "展开 y=8x^3+12x^2+6x+1，逐项求导得 24x^2+24x+6=6(2x+1)^2，一致。",
+      "variants": [
+        "求 y=(3x-2)^4 的导数（12(3x-2)^3）",
+        "求 y=ln(2x+1) 的导数（2/(2x+1)）"
+      ],
+      "id": "example_math-s061_01"
+    },
+    {
+      "question": "求 y=(x^2+1)(x-3) 的导数。",
+      "answer": "y'=3x^2-6x+1",
+      "steps": [
+        "设 u=x^2+1，v=x-3，则 u'=2x，v'=1。",
+        "积法则：y'=u'v+uv'=2x(x-3)+(x^2+1)·1。",
+        "展开合并：2x^2-6x+x^2+1=3x^2-6x+1。"
+      ],
+      "check": "先展开 y=x^3-3x^2+x-3，逐项求导得 3x^2-6x+1，一致。",
+      "variants": [
+        "求 y=(x+2)(x^2-1) 的导数（3x^2+4x-1）"
+      ],
+      "id": "example_math-s061_02"
+    },
+    {
+      "question": "求 y=(x+1)/(x-1) 的导数。",
+      "answer": "y'=-2/(x-1)^2",
+      "steps": [
+        "设 u=x+1，v=x-1，则 u'=1，v'=1。",
+        "商法则：y'=(u'v-uv')/v^2=[1·(x-1)-(x+1)·1]/(x-1)^2。",
+        "分子化简：(x-1-x-1)=-2，故 y'=-2/(x-1)^2。"
+      ],
+      "check": "把 y 改写为 1+2/(x-1)，其导数为 -2/(x-1)^2；在 x=2 处原式导数 -2，改写式导数 -2，一致。",
+      "variants": [
+        "求 y=(2x+1)/(x+3) 的导数（5/(x+3)^2）",
+        "求 y=x/(x^2+1) 的导数（(1-x^2)/(x^2+1)^2）"
+      ],
+      "id": "example_math-s061_03"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据普通高中数学课程标准中“一元函数导数及其应用”主题、选择性必修第二册“一元函数的导数及其应用”目录",
+  "id": "math-s061",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "一元函数的导数及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：基本公式：C'=0，(x^n)'=nx^{n-1}，(e^x)'=e^x，(ln x)'=1/x，三角导数按公式表记。",
+    "能在题目情境中运用：和差逐项求导，常数因子提出；积法则 (uv)'=u'v+uv'，商法则 (u/v)'=(u'v-uv')/v^2。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 y=(2x+1)^3 的导数。",
+    "response_levels": {
+      "gap": "出现典型错误：(uv)'=u'v'（原因：把积的导数误当成两个导数相乘，忽略了交叉项。）",
+      "partial": "能复述部分结论（如：基本公式：C'=0，(x^n)'=nx^{n-1}，(e^x)'=e^x，(ln x)'=1/x，三角导数按公式表记。），但步骤不完整或缺少依据与检查。",
+      "full": "y'=6(2x+1)^2；并能说明依据：设内层 u=2x+1，则 y=u^3。；检查：展开 y=8x^3+12x^2+6x+1，逐项求导得 24x^2+24x+6=6(2x+1)^2，一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s061_01",
+        "pattern": "(uv)'=u'v'",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(uv)'=u'v'",
+        "next_move": "先写 (uv)'=u'v+uv'，再分别算 u'v 与 uv' 并合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s061_02",
+        "pattern": "(sin 2x)'=cos 2x",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：(sin 2x)'=cos 2x",
+        "next_move": "设 u=2x，则 y'=cos u·u'=2cos 2x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s061_03",
+        "pattern": "(u/v)'=(u'v-uv')/v",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(u/v)'=(u'v-uv')/v",
+        "next_move": "套 (u/v)'=(u'v-uv')/v^2，分母整体平方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb2",
+      "section_id": "pep_math_xb2:2.2",
+      "page": 77,
+      "book_title": "普通高中教科书·数学选择性必修第二册",
+      "chapter_title": "第五章 一元函数的导数及其应用",
+      "section_title": "5.2 导数的运算",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.06,
+      "review": "mapped"
+    }
+  ]
+}

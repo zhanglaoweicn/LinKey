@@ -1,0 +1,247 @@
+{
+  "title": "同角关系求值：先定象限，再用平方与商数关系",
+  "definition": "同角关系求值，就是锁定同一个角，利用平方关系和商数关系把正弦、余弦、正切联立，再借助象限符号确定目标值。",
+  "key_points": [
+    "平方关系：sin²α+cos²α=1，可由一个值求另一个值的绝对值。",
+    "商数关系：tanα=sinα/cosα，使用前提是cosα≠0。",
+    "同角关系只作用于同一个角，角不同时先用本章诱导公式转化。",
+    "先判象限定符号，再代公式；漏判符号会导致正负相反。",
+    "已知tanα时，可设sinα与cosα成同一比例，再代入平方关系。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "锁定同角与象限",
+      "detail": "先圈出题目中的目标角，确认已知量和待求量是否属于同一个角；再标出角的象限或取值区间，为后面定正负做准备。",
+      "visual": "flow",
+      "id": "step_sxp-math-c0dbcf355b8a_01"
+    },
+    {
+      "step": "画出符号示意",
+      "detail": "画单位圆或终边示意，标明正弦看纵坐标、余弦看横坐标、正切看两者之比；结合象限写出三个函数值的正负。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c0dbcf355b8a_02"
+    },
+    {
+      "step": "写出核心关系",
+      "detail": "固定写出两条关系式：sin²α+cos²α=1；当cosα≠0时，tanα=sinα/cosα。提醒自己不要把不同角的三角函数混在一起。",
+      "visual": "formula",
+      "id": "step_sxp-math-c0dbcf355b8a_03"
+    },
+    {
+      "step": "选择求值路线",
+      "detail": "已知sin求cos，走平方关系；已知tan求sin和cos，可设比例；已知cos求sin，也要分类看象限是否唯一。",
+      "visual": "flow",
+      "id": "step_sxp-math-c0dbcf355b8a_04"
+    },
+    {
+      "step": "规范代数求解",
+      "detail": "代入后先移项、合并、化系数，再开方或作商；开方前先根据象限确定正负，不能只凭算术平方根写结果。",
+      "visual": "formula",
+      "id": "step_sxp-math-c0dbcf355b8a_05"
+    },
+    {
+      "step": "回填验算",
+      "detail": "把结果代回平方关系和商数关系，检查数值是否吻合；再核对符号是否与题设象限一致，不一致就回到符号判断处修正。",
+      "visual": "formula",
+      "id": "step_sxp-math-c0dbcf355b8a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "由sin²α+cos²α=1求出cos²α后，直接写cosα=√cos²α。",
+      "why": "忽略角所在象限，cosα可能为负，算术平方根不能直接代表余弦值。",
+      "fix": "先判象限，再给cosα取正或负；条件不足时保留±并结合题意筛选。",
+      "id": "mistake_sxp-math-c0dbcf355b8a_01"
+    },
+    {
+      "wrong": "看到tanα=sinα/cosα，就把cosα=0也代入求tanα。",
+      "why": "商数关系要求cosα≠0；当cosα=0时，正切没有定义。",
+      "fix": "使用商数关系前先注明cosα≠0；若cosα=0，停止代入并说明tanα无定义。",
+      "id": "mistake_sxp-math-c0dbcf355b8a_02"
+    },
+    {
+      "wrong": "题目给α和β的值，却把它们都当成同一个角套同角关系。",
+      "why": "同角关系只适用于同一个角，不同角的三角函数不能随意联立。",
+      "fix": "先用本章诱导公式把不同角化为同角，或确认题设是否允许替换。",
+      "id": "mistake_sxp-math-c0dbcf355b8a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着代公式，先找题目中反复出现的那个角，并把它所在象限或区间标出来。",
+    "方法：已知一个三角函数值时，平方关系负责补另一个的绝对值，商数关系负责把正切和正余弦连起来。",
+    "关键步：开方前先写出函数值的正负判断；若由正切设比，记得用平方关系先把比例系数求出来。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知sinα=3/5，且α在第二象限，求cosα和tanα。",
+      "answer": "cosα=-4/5，tanα=-3/4。",
+      "steps": [
+        "α在第二象限，所以sinα>0，cosα<0，tanα<0。",
+        "由平方关系得cos²α=1-sin²α=1-(3/5)²=1-9/25=16/25。",
+        "因为cosα<0，所以cosα=-√(16/25)=-4/5。",
+        "由商数关系得tanα=sinα/cosα=(3/5)/(-4/5)=-3/4。"
+      ],
+      "check": "验算：sin²α+cos²α=9/25+16/25=1；sinα/cosα=(3/5)/(-4/5)=-3/4，符号与第二象限一致。",
+      "variants": [
+        "若sinα=3/5且α在第一象限，求cosα、tanα。（cosα=4/5，tanα=3/4）",
+        "若sinα=-3/5且α在第三象限，求cosα、tanα。（cosα=-4/5，tanα=3/4）"
+      ],
+      "id": "example_sxp-math-c0dbcf355b8a_01"
+    },
+    {
+      "question": "已知tanα=-5/12，且α在第四象限，求sinα和cosα。",
+      "answer": "sinα=-5/13，cosα=12/13。",
+      "steps": [
+        "α在第四象限，所以sinα<0，cosα>0，tanα<0，与已知tanα=-5/12一致。",
+        "由tanα=sinα/cosα=-5/12，设sinα=-5k，cosα=12k，其中k>0。",
+        "代入平方关系：(-5k)²+(12k)²=25k²+144k²=169k²=1，所以k²=1/169。",
+        "因为k>0，所以k=1/13，进而sinα=-5/13，cosα=12/13。"
+      ],
+      "check": "验算：sin²α+cos²α=25/169+144/169=1；sinα/cosα=(-5/13)/(12/13)=-5/12，与已知相同。",
+      "variants": [
+        "若tanα=5/12且α在第三象限，求sinα、cosα。（sinα=-5/13，cosα=-12/13）",
+        "若tanα=-5/12且α在第二象限，求sinα、cosα。（sinα=5/13，cosα=-12/13）"
+      ],
+      "id": "example_sxp-math-c0dbcf355b8a_02"
+    },
+    {
+      "question": "已知cosα=-8/17，求sinα的可能值，并分别求tanα。",
+      "answer": "sinα=±15/17；若α在第二象限，tanα=-15/8；若α在第三象限，tanα=15/8。",
+      "steps": [
+        "cosα<0，α可能在第二象限或第三象限，因此需要分类讨论。",
+        "由平方关系得sin²α=1-cos²α=1-(-8/17)²=1-64/289=225/289，所以sinα=±15/17。",
+        "若α在第二象限，sinα>0，所以sinα=15/17，tanα=(15/17)/(-8/17)=-15/8。",
+        "若α在第三象限，sinα<0，所以sinα=-15/17，tanα=(-15/17)/(-8/17)=15/8。"
+      ],
+      "check": "验算：两种情况下sin²α+cos²α=225/289+64/289=1；商值符号分别与第二、第三象限一致。",
+      "variants": [
+        "若cosα=8/17且α在第四象限，求sinα、tanα。（sinα=-15/17，tanα=-15/8）",
+        "若cosα=-8/17且α在第二象限，求sinα、tanα。（sinα=15/17，tanα=-15/8）"
+      ],
+      "id": "example_sxp-math-c0dbcf355b8a_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据任意角三角函数的概念与同角三角函数基本关系、普通高中数学必修第一册第五章三角函数目录（含5.3诱导公式、5.7三角函数的应用）",
+  "id": "sxp-math-c0dbcf355b8a",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:08:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 1.845,
+        "quote": "小结一、本章知识结构二、回顾与思考现实世界中存在着大量周期现象，任意角的三角函数就是刻画这种现象的基本而有效的数学模型。为了建立三角函数概念，本章我们先把角的范围推广到任意角，并引进弧度制；然后借助单位圆建立了一般三角函数的概念。接着，利用单位圆的性质（主要是对称性），用几何直观和代数运算的方法研究了三角函数的周期性、对称性、单调性和最大（小）值等性质。（p.258）够借助直角坐标系中的单位圆，建立角的变化与单位圆上点的变化之间的对应关系，从而建立正弦函数、余弦函数。因此，正弦函数、余弦函数的性质与圆的几何性质（主…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.3",
+        "section_title": "5.3 诱导公式",
+        "pages": [
+          195,
+          202
+        ],
+        "score": 1.779,
+        "quote": "前面利用圆的几何性质，得到了同角三角函数之间的基本关系。我们知道，圆的最重要的性质是对称性，而对称性（如奇偶性）也是函数的重要性质。由此想到，可以利用圆的对称性，研究三角函数的对称性。探究1如图 5.3-1，在直角坐标系内，设任意角  $ \\alpha $  的终边与单位圆交于点  $ P_{1} $ .（p.195）数学史上，求三角函数值曾经是一个重要而困难的问题。数学家制作了锐角三角函数表，并通过公式一～公式四，按上述步骤解决了问题。现在，我们可以利用计算工具方便地求任意角的三角函数值，所以这些公式的“求值”作…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平方关系：sin²α+cos²α=1，可由一个值求另一个值的绝对值。",
+    "能在题目情境中运用：商数关系：tanα=sinα/cosα，使用前提是cosα≠0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知sinα=3/5，且α在第二象限，求cosα和tanα。",
+    "response_levels": {
+      "gap": "出现典型错误：由sin²α+cos²α=1求出cos²α后，直接写cosα=√cos²α。（原因：忽略角所在象限，cosα可能为负，算术平方根不能直接代表余弦值。）",
+      "partial": "能复述部分结论（如：平方关系：sin²α+cos²α=1，可由一个值求另一个值的绝对值。），但步骤不完整或缺少依据与检查。",
+      "full": "cosα=-4/5，tanα=-3/4。；并能说明依据：α在第二象限，所以sinα>0，cosα<0，tanα<0。；检查：验算：sin²α+cos²α=9/25+16/25=1；sinα/cosα=(3/5)/(-4/5)=-3/4，符号与第二象限一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c0dbcf355b8a_01",
+        "pattern": "由sin²α+cos²α=1求出cos²α后，直接写cosα=√cos²α。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由sin²α+cos²α=1求出cos²α后，直接写cosα=√cos²α。",
+        "next_move": "先判象限，再给cosα取正或负；条件不足时保留±并结合题意筛选。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c0dbcf355b8a_02",
+        "pattern": "看到tanα=sinα/cosα，就把cosα=0也代入求tanα。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到tanα=sinα/cosα，就把cosα=0也代入求tanα。",
+        "next_move": "使用商数关系前先注明cosα≠0；若cosα=0，停止代入并说明tanα无定义。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c0dbcf355b8a_03",
+        "pattern": "题目给α和β的值，却把它们都当成同一个角套同角关系。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题目给α和β的值，却把它们都当成同一个角套同角关系。",
+        "next_move": "先用本章诱导公式把不同角化为同角，或确认题设是否允许替换。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.7",
+      "page": 249,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.7 三角函数的应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.845,
+      "review": "mapped"
+    }
+  ]
+}

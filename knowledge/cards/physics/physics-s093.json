@@ -1,0 +1,253 @@
+{
+  "title": "电能的输送：高压降流与线损建模",
+  "definition": "电能输送是用升压变压器提高输电电压、减小线路电流，从而降低输电线上的焦耳损耗，再经降压变压器把电压降到用户所需值。",
+  "key_points": [
+    "输送功率P由电站和用户决定；提高输电电压U可减小电流I=P/U。",
+    "线损功率P损=I²R=(P/U)²R；P、R一定时，提高U可显著减小线损。",
+    "线路电压损失U损=IR；送端到线末的电压关系为U末=U送-U损。",
+    "线末电压U末不是用户电压；用户电压U用=U末·n2/n1（降压变压器）。",
+    "理想变压器不计损耗；实际线路还有变压器损耗，定量题通常先抓I²R线损主线。"
+  ],
+  "prerequisites": [
+    "physics-s052",
+    "physics-s053",
+    "physics-s089"
+  ],
+  "teaching_steps": [
+    {
+      "step": "建立输送模型",
+      "detail": "画出“升压变压器—输电线—降压变压器—用户”的电路链，明确送端电压U送、线末电压U末和用户电压U用是三个不同电压层级。",
+      "visual": "circuit",
+      "id": "step_physics-s093_01"
+    },
+    {
+      "step": "由功率决定电流",
+      "detail": "输送功率一定时，先用P=UI求输电线电流I=P/U；强调I是线路电流，不是用户电流。",
+      "visual": "formula",
+      "id": "step_physics-s093_02"
+    },
+    {
+      "step": "计算线路损耗",
+      "detail": "导线有电阻R，电流通过时产生焦耳热：P损=I²R，电压损失U损=IR。注意U损不是送端输电电压。",
+      "visual": "plot",
+      "id": "step_physics-s093_03"
+    },
+    {
+      "step": "解释高压输电",
+      "detail": "P一定时I与U成反比，而P损与I²成正比，所以P损近似与U²成反比；用图像展示I增大时P损迅速增大。",
+      "visual": "plot",
+      "id": "step_physics-s093_04"
+    },
+    {
+      "step": "区分线末电压与用户电压",
+      "detail": "先算U末=U送-U损；再把U末作为降压变压器原线圈电压，按U末/U用=n原/n副求用户电压，不能把U送-U损直接叫用户电压。",
+      "visual": "labeled",
+      "id": "step_physics-s093_05"
+    },
+    {
+      "step": "工程情境中的导线受力",
+      "detail": "输电导线受重力、风载和张力作用，架设时需控制受力与弧垂；该图只作工程情境说明，不进入本课线损定量计算。",
+      "visual": "forces",
+      "id": "step_physics-s093_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为输电电压越高，输电线损耗一定越大。",
+      "why": "误以为电压直接决定损耗，忽略P损=I²R，且电流由I=P/U决定。",
+      "fix": "在输送功率P一定时，提高U会减小I，从而减小I²R线损。",
+      "id": "mistake_physics-s093_01"
+    },
+    {
+      "wrong": "用P损=U送²/R计算线路损耗。",
+      "why": "把送端输电电压U送误当成导线两端的电压。",
+      "fix": "导线两端电压是U损=IR，故P损=I²R=U损²/R。",
+      "id": "mistake_physics-s093_02"
+    },
+    {
+      "wrong": "忽略线路压降，认为降压变压器原线圈电压等于输电电压；或忽略降压变压器，把线末电压当用户电压。",
+      "why": "没有区分送端电压、线末电压和用户电压三个层级。",
+      "fix": "先算U线末=U送-U损；用户电压U用=U线末·n2/n1（降压变压器）。",
+      "id": "mistake_physics-s093_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：从“输送功率一定”入手，先想电流由P=UI决定，再想线损由I²R决定。",
+    "方法：先求输电电流，再分别求P损和U损；最后把线末电压送入降压变压器求用户电压。",
+    "关键步：线末电压要由U送减去U损得到，再经降压变压器按匝数比得用户电压，不能把U送-U损直接当作用户电压。"
+  ],
+  "example_problems": [
+    {
+      "question": "某水电站向远处输电，输送功率P=50 kW，升压变压器原、副线圈匝数比n1:n2=1:20，副线圈输出电压U送=10 kV，输电线总电阻R=20 Ω。求输电线电流I、线路损耗功率P损、线路电压损失U损和输电线末端电压U末。若末端接理想降压变压器使用户得到220 V，求降压变压器原、副线圈匝数比。（取g=10N/kg；本题不涉及重力）",
+      "answer": "I=5 A；P损=500 W；U损=100 V；U末=9900 V；降压变压器n原:n副=45:1。",
+      "steps": [
+        "统一单位：P=50 kW=5×10^4 W，U送=10 kV=10^4 V。",
+        "由P=U送I得I=P/U送=5×10^4/10^4=5 A。",
+        "线损功率P损=I²R=5²×20=500 W。",
+        "线路电压损失U损=IR=5×20=100 V；线末电压U末=U送-U损=10000-100=9900 V。",
+        "降压变压器：U末/U用=n原/n副，故n原:n副=9900:220=45:1。"
+      ],
+      "check": "用U损²/R=100²/20=500 W核对P损；U末=P末/I=(50000-500)/5=9900 V，量纲W/A=V，结果自洽。",
+      "variants": [
+        "输送功率改为100 kW，其他不变，求线路损耗。（2000 W）",
+        "输电线总电阻改为5 Ω，输送功率和电压不变，求线损。（125 W）"
+      ],
+      "id": "example_physics-s093_01"
+    },
+    {
+      "question": "某电站输送功率P=200 kW，输电电压U=20 kV，输电线总电阻R=10 Ω。现要求线损降到250 W，输送功率不变，求输电电压应提高到多少kV。（取g=10N/kg；本题不涉及重力）",
+      "answer": "输电电压应提高到40 kV。",
+      "steps": [
+        "统一单位：P=200 kW=2×10^5 W，U=20 kV=2×10^4 V。",
+        "原输电电流I=P/U=2×10^5/2×10^4=10 A。",
+        "目标线损P损=250 W，由I新²R=250得I新=√(250/10)=5 A。",
+        "输送功率不变，则U新=P/I新=2×10^5/5=4×10^4 V=40 kV。"
+      ],
+      "check": "P=U新I新=40000×5=200000 W；P损=I新²R=5²×10=250 W，量纲与数值均自洽。",
+      "variants": [
+        "若线损要求100 W，输送功率不变，求所需输电电压约多少kV。（约63.2 kV）",
+        "若输电电压提高到50 kV，输送功率不变，求线损。（160 W）"
+      ],
+      "id": "example_physics-s093_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "forces",
+    "plot",
+    "formula",
+    "labeled",
+    "chart"
+  ],
+  "source": "自写讲义；依据“交变电流”课标条目、人教版选择性必修第二册目录",
+  "id": "physics-s093",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "交变电流",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:28",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：输送功率P由电站和用户决定；提高输电电压U可减小电流I=P/U。",
+    "能在题目情境中运用：线损功率P损=I²R=(P/U)²R；P、R一定时，提高U可显著减小线损。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某水电站向远处输电，输送功率P=50 kW，升压变压器原、副线圈匝数比n1:n2=1:20，副线圈输出电压U送=10 kV，输电线总电阻R=20 Ω。求输电线电流I、线路损耗功率P损、线路电压损失U损和输电线末端电压U末。若末端接理想降压变压器使用户得到220 V，求降压变压器原、副线圈匝数比。（取g=10N/kg；本题不涉及重力）",
+    "response_levels": {
+      "gap": "出现典型错误：认为输电电压越高，输电线损耗一定越大。（原因：误以为电压直接决定损耗，忽略P损=I²R，且电流由I=P/U决定。）",
+      "partial": "能复述部分结论（如：输送功率P由电站和用户决定；提高输电电压U可减小电流I=P/U。），但步骤不完整或缺少依据与检查。",
+      "full": "I=5 A；P损=500 W；U损=100 V；U末=9900 V；降压变压器n原:n副=45:1。；并能说明依据：统一单位：P=50 kW=5×10^4 W，U送=10 kV=10^4 V。；检查：用U损²/R=100²/20=500 W核对P损；U末=P末/I=(50000-500)/5=9900 V，量纲W/A=V，结果自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s093_01",
+        "pattern": "认为输电电压越高，输电线损耗一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为输电电压越高，输电线损耗一定越大。",
+        "next_move": "在输送功率P一定时，提高U会减小I，从而减小I²R线损。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s093_02",
+        "pattern": "用P损=U送²/R计算线路损耗。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用P损=U送²/R计算线路损耗。",
+        "next_move": "导线两端电压是U损=IR，故P损=I²R=U损²/R。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s093_03",
+        "pattern": "忽略线路压降，认为降压变压器原线圈电压等于输电电压；或忽略降压变压器，把线末电压当用户电压。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：忽略线路压降，认为降压变压器原线圈电压等于输电电压；或忽略降压变压器，把线末电压当用户电压。",
+        "next_move": "先算U线末=U送-U损；用户电压U用=U线末·n2/n1（降压变压器）。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-s052",
+      "strength": "hard",
+      "reason": "教研通过：线损 Q=I²Rt 直接用",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：线损 Q=I²Rt 直接用",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-s053",
+      "strength": "hard",
+      "reason": "教研通过：路端电压与降流分析",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：路端电压与降流分析",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-s089",
+      "strength": "hard",
+      "reason": "教研通过：变压器原理是互感",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：变压器原理是互感",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:3.1",
+      "page": 53,
+      "quote": "为了减小输电电流，同时又要保证向用户提供一定的电功率，就要提高输电电压。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.31
+    }
+  ]
+}

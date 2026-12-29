@@ -1,0 +1,181 @@
+{
+  "title": "已知切点的切线方程：斜率代入点斜式",
+  "definition": "若函数 y=f(x) 在 x0 处可导，切点为 P(x0,f(x0))，则切线斜率是 f'(x0)，代入点斜式得 y-f(x0)=f'(x0)(x-x0)。",
+  "key_points": [
+    "先锁定切点横坐标 x0，并确定纵坐标 f(x0)。",
+    "斜率只取该点处的导数值 k=f'(x0)。",
+    "切点已知时直接用点斜式，不用另设截距。",
+    "最后按题目要求保留点斜式或化为斜截式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨明已知信息",
+      "detail": "读题圈出切点横坐标 x0 或切点坐标 P(x0,y0)，确认 y0=f(x0)，并判断函数在该点是否可导。",
+      "visual": "flow",
+      "id": "step_sxp-math-024d430ab806_01"
+    },
+    {
+      "step": "求切线斜率",
+      "detail": "用导数定义或已学求导方法算出 f'(x0)。本卡强调几何意义：导数值就是该点切线的斜率。",
+      "visual": "formula",
+      "id": "step_sxp-math-024d430ab806_02"
+    },
+    {
+      "step": "代入点斜式",
+      "detail": "把 P(x0,y0) 与 k=f'(x0) 代入 y-y0=k(x-x0)，得到切线方程。",
+      "visual": "formula",
+      "id": "step_sxp-math-024d430ab806_03"
+    },
+    {
+      "step": "图像核对",
+      "detail": "在坐标系中描出切点与斜率方向：正斜率右上，负斜率右下，零斜率水平，检查方程走向是否一致。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-024d430ab806_04"
+    },
+    {
+      "step": "整理表达",
+      "detail": "按题目要求保留点斜式，或展开、移项、合并化为 y=kx+b；化简时保持等价。",
+      "visual": "flow",
+      "id": "step_sxp-math-024d430ab806_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 f'(x0) 当成切线上的点，写成 y-f'(x0)=f(x0)(x-x0)。",
+      "why": "混淆纵坐标与斜率，点斜式中点坐标和斜率位置颠倒。",
+      "fix": "先写 P(x0,f(x0)) 和 k=f'(x0)，再代入 y-f(x0)=k(x-x0)。",
+      "id": "mistake_sxp-math-024d430ab806_01"
+    },
+    {
+      "wrong": "把割线斜率 f(x0)/x0 当作切线斜率。",
+      "why": "割线连接原点与点，切线斜率要看该点附近变化率的极限。",
+      "fix": "按导数定义求极限，或先求 f'(x) 再代 x0。",
+      "id": "mistake_sxp-math-024d430ab806_02"
+    },
+    {
+      "wrong": "求出 y-3=4(x-1) 后直接答 y=4x+3。",
+      "why": "去括号后常数项移项出错。",
+      "fix": "展开为 y-3=4x-4，再两边加3，得 y=4x-1。",
+      "id": "mistake_sxp-math-024d430ab806_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题目给的是切点横坐标还是完整切点，并把它记作 x0。",
+    "方法：斜率不是点的纵坐标；用导数定义或已学求导法求 f'(x0)。",
+    "关键步：把 y0=f(x0)、k=f'(x0) 对准点斜式中的字母，再化简；最后用图像方向核一遍。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知函数 f(x)=x^2+2x，求曲线 y=f(x) 在 x=1 处切点的切线方程。",
+      "answer": "y=4x-1",
+      "steps": [
+        "切点横坐标 x0=1，纵坐标 f(1)=1^2+2×1=3，所以切点为 (1,3)。",
+        "用导数定义：f'(1)=lim_{h→0}[f(1+h)-f(1)]/h。",
+        "f(1+h)=(1+h)^2+2(1+h)=3+4h+h^2，故 f(1+h)-f(1)=4h+h^2。",
+        "当 h≠0 时，[4h+h^2]/h=4+h，令 h→0，得 f'(1)=4，即切线斜率 k=4。",
+        "代入点斜式：y-3=4(x-1)。展开得 y-3=4x-4，两边加3，得 y=4x-1。"
+      ],
+      "check": "验算：切点代入 y=4x-1 得 4×1-1=3；直线斜率为4，与 f'(1)=4 一致，且图像在 (1,3) 处应向右上倾斜。",
+      "variants": [
+        "求 y=x^2+2x 在 x=-1 处的切线方程。（y=-1）",
+        "求 y=x^2+2x 在 x=2 处的切线方程。（y=6x-4）"
+      ],
+      "id": "example_sxp-math-024d430ab806_01"
+    },
+    {
+      "question": "已知函数 f(x)=x^2-3x，求曲线 y=f(x) 在切点 P(2,-2) 处的切线方程。",
+      "answer": "y=x-4",
+      "steps": [
+        "核对切点：f(2)=2^2-3×2=-2，与 P(2,-2) 一致。",
+        "用导数定义：f'(2)=lim_{h→0}[f(2+h)-f(2)]/h。",
+        "f(2+h)=(2+h)^2-3(2+h)=4+4h+h^2-6-3h=-2+h+h^2。",
+        "所以 f(2+h)-f(2)=h+h^2；当 h≠0 时商为 1+h，令 h→0，得 f'(2)=1。",
+        "代入点斜式：y-(-2)=1(x-2)，即 y+2=x-2；移项得 y=x-4。"
+      ],
+      "check": "验算：x=2 时 y=2-4=-2，直线经过切点；直线斜率为1，与 f'(2)=1 一致。",
+      "variants": [
+        "求 y=x^2-3x 在 x=0 处的切线方程。（y=-3x）",
+        "求 y=x^2-3x 在 x=3 处的切线方程。（y=3x-9）"
+      ],
+      "id": "example_sxp-math-024d430ab806_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据导数概念及其几何意义、选择性必修第一册第5章导数及其应用",
+  "id": "sxp-math-024d430ab806",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.1 导数的概念",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:02:22",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先锁定切点横坐标 x0，并确定纵坐标 f(x0)。",
+    "能在题目情境中运用：斜率只取该点处的导数值 k=f'(x0)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知函数 f(x)=x^2+2x，求曲线 y=f(x) 在 x=1 处切点的切线方程。",
+    "response_levels": {
+      "gap": "出现典型错误：把 f'(x0) 当成切线上的点，写成 y-f'(x0)=f(x0)(x-x0)。（原因：混淆纵坐标与斜率，点斜式中点坐标和斜率位置颠倒。）",
+      "partial": "能复述部分结论（如：先锁定切点横坐标 x0，并确定纵坐标 f(x0)。），但步骤不完整或缺少依据与检查。",
+      "full": "y=4x-1；并能说明依据：切点横坐标 x0=1，纵坐标 f(1)=1^2+2×1=3，所以切点为 (1,3)。；检查：验算：切点代入 y=4x-1 得 4×1-1=3；直线斜率为4，与 f'(1)=4 一致，且图像在 (1,3) 处应向右上倾斜。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-024d430ab806_01",
+        "pattern": "把 f'(x0) 当成切线上的点，写成 y-f'(x0)=f(x0)(x-x0)。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把 f'(x0) 当成切线上的点，写成 y-f'(x0)=f(x0)(x-x0)。",
+        "next_move": "先写 P(x0,f(x0)) 和 k=f'(x0)，再代入 y-f(x0)=k(x-x0)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-024d430ab806_02",
+        "pattern": "把割线斜率 f(x0)/x0 当作切线斜率。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把割线斜率 f(x0)/x0 当作切线斜率。",
+        "next_move": "按导数定义求极限，或先求 f'(x) 再代 x0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-024d430ab806_03",
+        "pattern": "求出 y-3=4(x-1) 后直接答 y=4x+3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求出 y-3=4(x-1) 后直接答 y=4x+3。",
+        "next_move": "展开为 y-3=4x-4，再两边加3，得 y=4x-1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "title": "三角恒等式证明：化同角、用和差与倍角",
+  "definition": "三角恒等式证明是在三角函数式两边都有意义的前提下，用同角关系、和差角与倍角公式等把较繁一侧化到较简一侧或同一形式的推理过程。",
+  "key_points": [
+    "先化角：用诱导公式处理负角、π±x 等，把角统一到 x 或同一角。",
+    "再认结构：看函数名、次数、分母因式，判断用平方和、和差角还是倍角。",
+    "从繁到简：优先化简项数多、含分母或次数高的一侧。",
+    "公式定向：见 1±2sinxcosx 想到 (sinx±cosx)²。",
+    "分母变形先记条件：通分、约分都不能丢掉式子有意义的限制。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确目标与定义域",
+      "detail": "先约定：只在等式两边都有意义时证明。目标是让两边化成同一个式子，不能把无意义点算进去。",
+      "visual": "flow",
+      "id": "step_sxp-math-5d136c9110f6_01"
+    },
+    {
+      "step": "观察角与结构",
+      "detail": "引导学生看角、看函数名、看次数：负角或 π±x 先化角；出现 sin2x、cos2x 再考虑倍角展开。",
+      "visual": "flow",
+      "id": "step_sxp-math-5d136c9110f6_02"
+    },
+    {
+      "step": "选择化简方向",
+      "detail": "从项数多、含分母或次数高的一侧入手；另一侧保持目标形状，避免来回变形越化越乱。",
+      "visual": "flow",
+      "id": "step_sxp-math-5d136c9110f6_03"
+    },
+    {
+      "step": "列出公式工具",
+      "detail": "现场列工具：sin²x+cos²x=1，tan x=sin x/cos x，和差角公式，sin2x 与 cos2x 的常用形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-5d136c9110f6_04"
+    },
+    {
+      "step": "执行通分与配方",
+      "detail": "示范通分和因式分解：分子展开后先找公因式或平方结构，再在已知条件下约分。",
+      "visual": "formula",
+      "id": "step_sxp-math-5d136c9110f6_05"
+    },
+    {
+      "step": "几何回看符号",
+      "detail": "用单位圆回看符号：sin、cos 的正负与角所在象限有关，特殊值代入能快速发现明显错误。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-5d136c9110f6_06"
+    },
+    {
+      "step": "收束并检查",
+      "detail": "收束时比较两边是否完全一致；若用过平方，必须补符号条件；最后用特殊值做一次回代检查。",
+      "visual": "flow",
+      "id": "step_sxp-math-5d136c9110f6_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 sin²x+cos²x=1 写成 sinx+cosx=1。",
+      "why": "把平方和误当函数值相加，忽略变量取值。",
+      "fix": "把 sin²x、cos²x 看成两个量，先保持平方再套关系。",
+      "id": "mistake_sxp-math-5d136c9110f6_01"
+    },
+    {
+      "wrong": "通分后直接约去含 sinx 的因式，不说明 sinx≠0。",
+      "why": "约分只在同一因式不为零时合法，可能改变定义域。",
+      "fix": "先写原式有意义条件，再在条件内约分；否则分开讨论。",
+      "id": "mistake_sxp-math-5d136c9110f6_02"
+    },
+    {
+      "wrong": "证明时两边同时平方，最后说原式相等。",
+      "why": "平方会丢失符号信息，A²=B² 不推出 A=B。",
+      "fix": "尽量从一边化到另一边；若必须平方，要补充符号条件。",
+      "id": "mistake_sxp-math-5d136c9110f6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看哪一边更复杂，把目标定成另一边的形状。",
+    "方法：若出现 1 与 sin²x、cos²x 混用，优先用平方和关系替换 1；出现二倍角就展开。",
+    "关键步：处理分母时先通分并记条件，分子展开后按公因式或平方结构收束。"
+  ],
+  "example_problems": [
+    {
+      "question": "在式子有意义时，证明：(1 + 2 sin x cos x)/(sin x + cos x) = sin x + cos x。",
+      "answer": "原式化简为 sin x + cos x，等式成立。",
+      "steps": [
+        "原式有意义需 sin x + cos x ≠ 0。",
+        "由 sin²x + cos²x = 1，分子 1 + 2sin x cos x = sin²x + 2sin x cos x + cos²x。",
+        "分子配成 (sin x + cos x)²。",
+        "在 sin x + cos x ≠ 0 下，原式 = (sin x + cos x)²/(sin x + cos x) = sin x + cos x。"
+      ],
+      "check": "取 x=0，左边=(1+0)/1=1，右边=0+1=1；同时分母不为零。",
+      "variants": [
+        "在式子有意义时，证明：(1 - 2 sin x cos x)/(sin x - cos x) = sin x - cos x（答案：分子=(sin x - cos x)²，约分得 sin x - cos x）。"
+      ],
+      "id": "example_sxp-math-5d136c9110f6_01"
+    },
+    {
+      "question": "在 cos u cos v ≠ 0 时，证明：[cos(u+v)+cos(u-v)]/(cos u cos v)=2。",
+      "answer": "原式 = 2，等式成立。",
+      "steps": [
+        "展开 cos(u+v)=cos u cos v - sin u sin v。",
+        "展开 cos(u-v)=cos u cos v + sin u sin v。",
+        "两式相加，sin u sin v 项抵消，分子 = 2 cos u cos v。",
+        "因 cos u cos v ≠ 0，原式 = 2cos u cos v/(cos u cos v)=2。"
+      ],
+      "check": "取 u=0，v=π/3，分子=cosπ/3+cos(-π/3)=1，分母=1×1/2=1/2，商=2。",
+      "variants": [
+        "在 sin p cos q ≠ 0 时，证明：[sin(p+q)+sin(p-q)]/(sin p cos q)=2（答案：分子=2sin p cos q，原式=2）。"
+      ],
+      "id": "example_sxp-math-5d136c9110f6_02"
+    },
+    {
+      "question": "在式子有意义时，证明：sin 2t/(1 + cos 2t)=tan t。",
+      "answer": "原式化简为 tan t，等式成立。",
+      "steps": [
+        "原式有意义需 1+cos 2t≠0 且 cos t≠0；由倍角关系可知这与 cos t≠0 一致。",
+        "用倍角公式 sin 2t=2sin t cos t。",
+        "由 cos 2t=2cos²t-1，得 1+cos 2t=2cos²t。",
+        "原式=(2sin t cos t)/(2cos²t)=sin t/cos t=tan t。"
+      ],
+      "check": "取 t=π/4，左边=sin(π/2)/(1+cos(π/2))=1/1=1，右边=tan(π/4)=1。",
+      "variants": [
+        "在 sin 2t≠0 时，证明：(1 - cos 2t)/sin 2t = tan t（答案：分子=2sin²t，分母=2sin t cos t，原式=tan t）。"
+      ],
+      "id": "example_sxp-math-5d136c9110f6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据三角函数中的恒等变换、普通高中数学必修第一册·第五章 三角函数·5.5 三角恒等变换",
+  "id": "sxp-math-5d136c9110f6",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:57:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.5",
+        "section_title": "5.5 三角恒等变换",
+        "pages": [
+          222,
+          237
+        ],
+        "score": 3.682,
+        "quote": "例 9 求下列函数的周期，最大值和最小值：(1) $ y = \\sin x + \\sqrt{3}\\cos x $;(2) $ y = 3\\sin x + 4\\cos x $.分析：便于求周期和最大值、最小值的三角函数式是 $ y = A\\sin (x + \\varphi) $，利用和角公式将其展开，可化为 $ y = a\\sin x + b\\cos x $ 的形式。（p.234）反之，利用和（差）角公式，可将 $ y = a\\sin x + b\\cos x $ 转化为 $ y = A\\sin (x + \\varph…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 2.384,
+        "quote": "2. (口答) 设 $\\alpha$ 是三角形的一个内角, 在 $\\sin \\alpha$, $\\cos \\alpha$, $\\tan \\alpha$, $\\tan \\frac{\\alpha}{2}$ 中, 哪些有可能取负值?3. 确定下列三角函数值的符号：（p.189）$$左边 $= \\frac{\\cos x(1 + \\sin x)}{(1 - \\sin x)(1 + \\sin x)}$今后，除特殊注明外，我们假定三角恒等式是在使两边都有意义的情况下的恒等式.（p.190）17. 从本节的例 7 可以看出， $…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化角：用诱导公式处理负角、π±x 等，把角统一到 x 或同一角。",
+    "能在题目情境中运用：再认结构：看函数名、次数、分母因式，判断用平方和、和差角还是倍角。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在式子有意义时，证明：(1 + 2 sin x cos x)/(sin x + cos x) = sin x + cos x。",
+    "response_levels": {
+      "gap": "出现典型错误：把 sin²x+cos²x=1 写成 sinx+cosx=1。（原因：把平方和误当函数值相加，忽略变量取值。）",
+      "partial": "能复述部分结论（如：先化角：用诱导公式处理负角、π±x 等，把角统一到 x 或同一角。），但步骤不完整或缺少依据与检查。",
+      "full": "原式化简为 sin x + cos x，等式成立。；并能说明依据：原式有意义需 sin x + cos x ≠ 0。；检查：取 x=0，左边=(1+0)/1=1，右边=0+1=1；同时分母不为零。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-5d136c9110f6_01",
+        "pattern": "把 sin²x+cos²x=1 写成 sinx+cosx=1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 sin²x+cos²x=1 写成 sinx+cosx=1。",
+        "next_move": "把 sin²x、cos²x 看成两个量，先保持平方再套关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5d136c9110f6_02",
+        "pattern": "通分后直接约去含 sinx 的因式，不说明 sinx≠0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：通分后直接约去含 sinx 的因式，不说明 sinx≠0。",
+        "next_move": "先写原式有意义条件，再在条件内约分；否则分开讨论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-5d136c9110f6_03",
+        "pattern": "证明时两边同时平方，最后说原式相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明时两边同时平方，最后说原式相等。",
+        "next_move": "尽量从一边化到另一边；若必须平方，要补充符号条件。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.5",
+      "page": 222,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.5 三角恒等变换",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.682,
+      "review": "mapped"
+    }
+  ]
+}

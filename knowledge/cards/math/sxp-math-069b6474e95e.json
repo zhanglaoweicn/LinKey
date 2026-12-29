@@ -1,0 +1,232 @@
+{
+  "title": "两根情形的二次不等式：先定根，再看开口与等号",
+  "definition": "当二次不等式对应的方程有两个实根时，用两根把数轴分段，再依据抛物线开口方向判断各段正负，确定解集。",
+  "key_points": [
+    "先移项合并，化为 ax²+bx+c 与 0 比较，且 a≠0。",
+    "求对应方程的两个根，按 r₁<r₂ 标在数轴上。",
+    "a>0 时，小于零取两根之间，大于零取两根之外。",
+    "a<0 时先乘 -1 并反向，或按开口向下反判符号。",
+    "含等号就保留根，不含等号就去掉根。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "整理成标准式",
+      "detail": "先移项、合并同类项，把不等式整理成 ax²+bx+c>0、<0、≥0 或 ≤0；若首项系数为负，可两边同乘 -1 并反转不等号，记录新的 a。",
+      "visual": "formula",
+      "id": "step_sxp-math-069b6474e95e_01"
+    },
+    {
+      "step": "求两个分界根",
+      "detail": "令 ax²+bx+c=0，用因式分解或求根公式找分界点。确认有两个不等实根后，记为 r₁、r₂，并规定 r₁<r₂。",
+      "visual": "formula",
+      "id": "step_sxp-math-069b6474e95e_02"
+    },
+    {
+      "step": "判断开口方向",
+      "detail": "画开口草图：a>0 时抛物线两端向上，根外在 x 轴上方、根内在下方；a<0 时上下相反。",
+      "visual": "plot",
+      "id": "step_sxp-math-069b6474e95e_03"
+    },
+    {
+      "step": "在数轴上选区间",
+      "detail": "把 r₁、r₂ 标到数轴上，数轴被分成三段。根据题目要“正”还是“负”，选出中间段或两侧段。",
+      "visual": "number-line",
+      "id": "step_sxp-math-069b6474e95e_04"
+    },
+    {
+      "step": "处理端点并表示解集",
+      "detail": "看不等号是否带等号：>、< 不取根；≥、≤ 取根。把选中的区间写成不等式、区间或集合形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-069b6474e95e_05"
+    },
+    {
+      "step": "抽样回代核验",
+      "detail": "每段的符号可用一个代表数回代原式核验，尤其检查两个根处是否满足，避免端点处理出错。",
+      "visual": "flow",
+      "id": "step_sxp-math-069b6474e95e_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 x²-5x+6>0 就直接写 2<x<3。",
+      "why": "把“大于零”误判成两根之间，忽略了开口向上时根外为正。",
+      "fix": "先确认 a>0，再记口诀：小于零取中间，大于零取两边。",
+      "id": "mistake_sxp-math-069b6474e95e_01"
+    },
+    {
+      "wrong": "解 (x-1)(x-4)≤0 时写成 (1,4)。",
+      "why": "不等号含等号，两个根也能使左边等于0，不能漏掉端点。",
+      "fix": "把圆括号改成方括号，写成 [1,4]。",
+      "id": "mistake_sxp-math-069b6474e95e_02"
+    },
+    {
+      "wrong": "-x²+x+6>0 不变号就照用 a>0 的口诀。",
+      "why": "首项系数为负时抛物线开口向下，正负区间与开口向上相反。",
+      "fix": "先同乘 -1 变号，化成 x²-x-6<0，再按开口向上处理。",
+      "id": "mistake_sxp-math-069b6474e95e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把所有项移到一边，别急着套两根之间或两根之外。",
+    "方法：求对应方程两个根，再画出开口方向草图或数轴符号图。",
+    "关键步：比较不等号是否含等号，最后用根把数轴分段，每段取一点验号。"
+  ],
+  "example_problems": [
+    {
+      "question": "解不等式 x²-3x+2<4x-4。",
+      "answer": "1<x<6",
+      "steps": [
+        "移项：x²-3x+2-4x+4<0。",
+        "合并同类项：x²-7x+6<0；首项系数已是1，无需化系数。",
+        "对应方程 x²-7x+6=0 已是标准形式，因式分解得 (x-1)(x-6)=0，所以 x=1 或 x=6。",
+        "a=1>0，抛物线开口向上；二次式小于0在两根之间，且原不等式不含等号，所以 1<x<6。"
+      ],
+      "check": "验算：取 x=2，原式 0<4 成立；取 x=0，2<-4 不成立；取 x=7，30<24 不成立。根 x=1、6 处两边相等，严格不等式不取，端点判断正确。",
+      "variants": [
+        "解 x²-3x+2≤4x-4（答案：1≤x≤6）",
+        "解 x²-3x+2>4x-4（答案：x<1 或 x>6）"
+      ],
+      "id": "example_sxp-math-069b6474e95e_01"
+    },
+    {
+      "question": "解不等式 -x²+2x+8≥0。",
+      "answer": "-2≤x≤4",
+      "steps": [
+        "为把首项系数化为正，两边同乘 -1，不等号反向：x²-2x-8≤0；首项系数已化为1。",
+        "对应方程 x²-2x-8=0 已是标准形式，因式分解得 (x-4)(x+2)=0，所以 x=4 或 x=-2。",
+        "按从小到大记根为 -2、4。对 x²-2x-8，a=1>0，开口向上；≤0 取两根之间并含根。",
+        "因此解集为 -2≤x≤4。"
+      ],
+      "check": "验算：取 x=0，8≥0 成立；取 x=-3，-9-6+8=-7<0 不成立；取 x=5，-25+10+8=-7<0 不成立。x=-2、4 时左边为0，含等号应取。",
+      "variants": [
+        "解 -x²+2x+8<0（答案：x<-2 或 x>4）",
+        "解 x²-2x-8≤0（答案：-2≤x≤4）"
+      ],
+      "id": "example_sxp-math-069b6474e95e_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "plot"
+  ],
+  "source": "自写讲义；依据二次函数与一元二次方程、不等式、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式·2.3 二次函数与一元二次方程、不等式",
+  "id": "sxp-math-069b6474e95e",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 一元二次函数、方程和不等式",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:04:19",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.3",
+        "section_title": "2.3 二次函数与一元二次方程、不等式",
+        "pages": [
+          57,
+          66
+        ],
+        "score": 3.32,
+        "quote": "当 2<x<10 时，函数图象位于 x 轴下方，此时 y<0，即  $ x^{2}-12x+20<0 $ 。所以，一元二次不等式  $ x^{2}-12x+20<0 $  的解集是$$\\{x \\mid 2 <   x <   1 0 \\}.（p.58）因为一元二次方程的根是相应一元二次函数的零点，所以先求出一元二次方程的根，再根据二次函数图象与 $x$ 轴的相关位置确定一元二次不等式的解集。我们知道，对于一元二次方程 $ax^2 + bx + c = 0 (a > 0)$，设 $\\Delta = b^2 - 4ac…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 3.163,
+        "quote": "基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式. 能否直接利用不等式的性质推导出基本不等式呢？下面我们来分析一下.要证$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {①}（p.51）图2.2-1如图 2.2-1，可证  $ \\triangle ACD \\sim \\triangle DCB $ ，因而  $ CD = \\sqrt{ab} $ 。由于 CD 小于或等于…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先移项合并，化为 ax²+bx+c 与 0 比较，且 a≠0。",
+    "能在题目情境中运用：求对应方程的两个根，按 r₁<r₂ 标在数轴上。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解不等式 x²-3x+2<4x-4。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 x²-5x+6>0 就直接写 2<x<3。（原因：把“大于零”误判成两根之间，忽略了开口向上时根外为正。）",
+      "partial": "能复述部分结论（如：先移项合并，化为 ax²+bx+c 与 0 比较，且 a≠0。），但步骤不完整或缺少依据与检查。",
+      "full": "1<x<6；并能说明依据：移项：x²-3x+2-4x+4<0。；检查：验算：取 x=2，原式 0<4 成立；取 x=0，2<-4 不成立；取 x=7，30<24 不成立。根 x=1、6 处两边相等，严格不等式不取，端点判断正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-069b6474e95e_01",
+        "pattern": "看到 x²-5x+6>0 就直接写 2<x<3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 x²-5x+6>0 就直接写 2<x<3。",
+        "next_move": "先确认 a>0，再记口诀：小于零取中间，大于零取两边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-069b6474e95e_02",
+        "pattern": "解 (x-1)(x-4)≤0 时写成 (1,4)。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：解 (x-1)(x-4)≤0 时写成 (1,4)。",
+        "next_move": "把圆括号改成方括号，写成 [1,4]。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-069b6474e95e_03",
+        "pattern": "-x²+x+6>0 不变号就照用 a>0 的口诀。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：-x²+x+6>0 不变号就照用 a>0 的口诀。",
+        "next_move": "先同乘 -1 变号，化成 x²-x-6<0，再按开口向上处理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.3",
+      "page": 57,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.3 二次函数与一元二次方程、不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.32,
+      "review": "mapped"
+    }
+  ]
+}

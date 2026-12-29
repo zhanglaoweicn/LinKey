@@ -1,0 +1,181 @@
+{
+  "title": "以原点为中心的位似与坐标：坐标倍乘定位法",
+  "definition": "以原点为位似中心作位似时，每个点沿过原点的直线移动，横、纵坐标同时乘同一个非零带符号数 k，所得图形与原图形相似。",
+  "key_points": [
+    "原点为中心时，带符号倍数 k 使 P(x,y) 变为 P'(kx,ky)。",
+    "长度倍数是 |k|：|k|>1 放大，0<|k|<1 缩小。",
+    "k>0 时对应点在原点同侧，k<0 时分居两侧。",
+    "作图先算各顶点坐标，再描点连线，最后查共线与比例。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别中心与符号",
+      "detail": "先看位似中心是不是 O(0,0)，再看对应点在同侧还是异侧，为倍数定正负：同侧取正，异侧取负。",
+      "visual": "flow",
+      "id": "step_sxp-math-3d16ad3c1bc7_01"
+    },
+    {
+      "step": "建立坐标规则",
+      "detail": "设带符号倍数为 k。任一点 P(x,y) 的像为 P'(kx,ky)，也就是横坐标、纵坐标同乘 k。",
+      "visual": "formula",
+      "id": "step_sxp-math-3d16ad3c1bc7_02"
+    },
+    {
+      "step": "逐点作图",
+      "detail": "把多边形每个顶点都按同一规则算出像点，再按原来的连接顺序描点连线，得到位似图形。",
+      "visual": "grid",
+      "id": "step_sxp-math-3d16ad3c1bc7_03"
+    },
+    {
+      "step": "判断方向与大小",
+      "detail": "判断方向只看 k 的正负，判断大小只看 |k|。不要把“缩小”和“异侧”混成同一件事。",
+      "visual": "flow",
+      "id": "step_sxp-math-3d16ad3c1bc7_04"
+    },
+    {
+      "step": "验算共线与比例",
+      "detail": "验算时连接 O 与一对对应点，检查三点共线，并用坐标核对 OP' 是 OP 的 |k| 倍。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-3d16ad3c1bc7_05"
+    },
+    {
+      "step": "反求倍数",
+      "detail": "遇到只知道像点的情况，用对应坐标相除求 k；方程先化系数为1，再求另一个点。",
+      "visual": "flow",
+      "id": "step_sxp-math-3d16ad3c1bc7_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 P(2,3) 在 k=2 的位似下写成 P'(4,3)。",
+      "why": "只乘了横坐标，误以为纵坐标不变。",
+      "fix": "横纵坐标都乘同一个倍数，P'(4,6)。",
+      "id": "mistake_sxp-math-3d16ad3c1bc7_01"
+    },
+    {
+      "wrong": "异侧位似仍把坐标乘正数 k。",
+      "why": "忽略异侧方向，对应点应在原点另一侧。",
+      "fix": "异侧用带符号倍数 -k，如 k=2 时 (x,y) 变为 (-2x,-2y)。",
+      "id": "mistake_sxp-math-3d16ad3c1bc7_02"
+    },
+    {
+      "wrong": "看到 |k|<1 就说图形一定在原点另一侧。",
+      "why": "混淆缩放大小和方向。",
+      "fix": "|k|只管大小，正负才管同侧或异侧。",
+      "id": "mistake_sxp-math-3d16ad3c1bc7_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找位似中心和对应点位置，判断图形在原点同侧还是异侧。",
+    "把倍数写成带符号数 k，每个顶点都按同一个规则处理。",
+    "逐个顶点横纵坐标同乘 k，描点连回原图顺序，再检查共线和比例。"
+  ],
+  "example_problems": [
+    {
+      "question": "三角形 ABC 的顶点为 A(1,2)、B(-2,1)、C(0,-3)。以原点 O 为位似中心，带符号倍数 k=2 作位似，求 A'B'C' 的坐标，并说明大小与方向。",
+      "answer": "A'(2,4)，B'(-4,2)，C'(0,-6)；图形放大到原来的2倍，且与原图在原点同侧。",
+      "steps": [
+        "先确认中心为 O(0,0)，k=2>0，所以对应点同向，坐标都乘 2。",
+        "点 A(1,2)：A'(1×2,2×2)=A'(2,4)。",
+        "点 B(-2,1)：B'((-2)×2,1×2)=B'(-4,2)。",
+        "点 C(0,-3)：C'(0×2,(-3)×2)=C'(0,-6)。",
+        "|k|=2>1，所以长度放大到原来的2倍；k>0，所以同侧。"
+      ],
+      "check": "用原点核对：OA'=2OA，OB'=2OB，OC'=2OC；三个像点坐标都等于原坐标乘2，比例一致。",
+      "variants": "若改为带符号倍数 k=-2，求三个像点（A'(-2,-4)，B'(4,-2)，C'(0,6)）",
+      "id": "example_sxp-math-3d16ad3c1bc7_01"
+    },
+    {
+      "question": "线段 MN 的端点为 M(3,-2)、N(-1,4)。以原点为中心的位似把 M 映到 M'(-6,4)，求带符号倍数 k、N' 的坐标，并判断方向。",
+      "answer": "k=-2，N'(2,-8)；对应点在原点异侧，长度放大到原来的2倍。",
+      "steps": [
+        "设带符号倍数为 k，则 M(3,-2) 的像应满足 (3k,-2k)=(-6,4)。",
+        "由横坐标得 3k=-6，两边同除以3，化系数为1，得 k=-2。",
+        "把 k=-2 代入纵坐标：-2×(-2)=4，与 M' 的纵坐标一致。",
+        "再算 N'：N'((-1)×(-2),4×(-2))=(2,-8)。",
+        "k<0 说明异侧；|k|=2>1 说明放大到原来的2倍。"
+      ],
+      "check": "坐标核对：3×(-2)=-6，-2×(-2)=4；(-1)×(-2)=2，4×(-2)=-8；横纵方向同乘一数。",
+      "variants": "若 M'=(6,-4)，求 k 与 N'（k=2，N'=(-2,8)）",
+      "id": "example_sxp-math-3d16ad3c1bc7_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "grid",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形的相似、九年级上册第28章 相似三角形目录",
+  "id": "sxp-math-3d16ad3c1bc7",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 28.4 位似多边形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:21:13",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：原点为中心时，带符号倍数 k 使 P(x,y) 变为 P'(kx,ky)。",
+    "能在题目情境中运用：长度倍数是 |k|：|k|>1 放大，0<|k|<1 缩小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "三角形 ABC 的顶点为 A(1,2)、B(-2,1)、C(0,-3)。以原点 O 为位似中心，带符号倍数 k=2 作位似，求 A'B'C' 的坐标，并说明大小与方向。",
+    "response_levels": {
+      "gap": "出现典型错误：把 P(2,3) 在 k=2 的位似下写成 P'(4,3)。（原因：只乘了横坐标，误以为纵坐标不变。）",
+      "partial": "能复述部分结论（如：原点为中心时，带符号倍数 k 使 P(x,y) 变为 P'(kx,ky)。），但步骤不完整或缺少依据与检查。",
+      "full": "A'(2,4)，B'(-4,2)，C'(0,-6)；图形放大到原来的2倍，且与原图在原点同侧。；并能说明依据：先确认中心为 O(0,0)，k=2>0，所以对应点同向，坐标都乘 2。；检查：用原点核对：OA'=2OA，OB'=2OB，OC'=2OC；三个像点坐标都等于原坐标乘2，比例一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3d16ad3c1bc7_01",
+        "pattern": "把 P(2,3) 在 k=2 的位似下写成 P'(4,3)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 P(2,3) 在 k=2 的位似下写成 P'(4,3)。",
+        "next_move": "横纵坐标都乘同一个倍数，P'(4,6)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3d16ad3c1bc7_02",
+        "pattern": "异侧位似仍把坐标乘正数 k。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：异侧位似仍把坐标乘正数 k。",
+        "next_move": "异侧用带符号倍数 -k，如 k=2 时 (x,y) 变为 (-2x,-2y)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3d16ad3c1bc7_03",
+        "pattern": "看到 |k|<1 就说图形一定在原点另一侧。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：看到 |k|<1 就说图形一定在原点另一侧。",
+        "next_move": "|k|只管大小，正负才管同侧或异侧。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

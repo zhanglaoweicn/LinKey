@@ -1,0 +1,196 @@
+{
+  "title": "简谐运动的描述：用振幅、周期、相位与x-t图像刻画振动",
+  "definition": "简谐运动可用振幅、周期（频率）、相位和x-t图像完整描述，其位移随时间按正弦或余弦规律变化。",
+  "key_points": [
+    "振幅A是振子偏离平衡位置的最大距离，单位m；周期T是完成一次全振动所需时间，单位s。",
+    "频率f=1/T，角频率ω=2π/T=2πf；ω的单位是rad/s，T与f互为倒数。",
+    "相位ωt+φ决定振子某时刻的振动状态；t=0时的φ叫初相，需由初始位移和速度方向确定。",
+    "x-t图像是正弦或余弦曲线，可直接读A和T，斜率正负反映速度方向；它不是运动轨迹。",
+    "位移表达式可写为x=A sin(ωt+φ)或x=A cos(ωt+φ)，两种形式只差相位π/2。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "用弹簧振子的位移—时间记录引入：要定量描述振动，需要最大偏离、重复快慢和某时刻状态三个信息，分别对应振幅、周期（频率）和相位。",
+      "visual": "motion-graph",
+      "id": "step_physics-s068_01"
+    },
+    {
+      "step": "读图定描述量",
+      "detail": "在x-t图上找最大偏离得到A，找相邻同向最大值间隔得到T；由f=1/T、ω=2π/T建立周期、频率和角频率的换算。",
+      "visual": "plot",
+      "id": "step_physics-s068_02"
+    },
+    {
+      "step": "建立振动表达式",
+      "detail": "以x=A sin(ωt+φ)为例，说明(ωt+φ)是相位，φ是初相；t=0的位移定sinφ，t=0的速度方向定cosφ正负，从而确定φ。",
+      "visual": "formula",
+      "id": "step_physics-s068_03"
+    },
+    {
+      "step": "图像与运动状态",
+      "detail": "在x-t图上取点训练：位移看纵坐标，速度方向看切线斜率，最大位移处斜率为零；注意横轴是时间而非空间位置。",
+      "visual": "motion-graph",
+      "id": "step_physics-s068_04"
+    },
+    {
+      "step": "例题示范",
+      "detail": "示范例题：由A、T和t=0运动方向写振动方程，再代入某时刻求位移；强调先算相位、再取正弦、最后乘A并统一国际单位。",
+      "visual": "table",
+      "id": "step_physics-s068_05"
+    },
+    {
+      "step": "变式辨析",
+      "detail": "比较轨迹图与x-t图，说明简谐运动轨迹是一段直线，而x-t图是曲线；用图像判断速度方向不能只看位移正负。",
+      "visual": "illustration",
+      "id": "step_physics-s068_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把x-t图像当成振子的运动轨迹。",
+      "why": "混淆“位移随时间变化”与“空间运动路径”，把时间轴当作空间轴。",
+      "fix": "明确x-t图横轴是时间，纵轴是位移；简谐运动的轨迹是沿平衡位置两侧的一段直线。",
+      "id": "mistake_physics-s068_01"
+    },
+    {
+      "wrong": "把振幅当作某时刻的位移或半个周期的路程。",
+      "why": "振幅是最大偏离大小，而瞬时位移会变化，半周期路程为2A。",
+      "fix": "记住A=|x|max；一个周期路程4A，半个周期路程2A，但位移不是路程。",
+      "id": "mistake_physics-s068_02"
+    },
+    {
+      "wrong": "由x-t图判断速度方向时，只看位移x的正负。",
+      "why": "位移正负表示在平衡位置哪一侧，不表示运动方向。",
+      "fix": "看图像切线斜率正负：斜率为正速度向正方向，斜率为负速度向负方向；最大位移处斜率为零。",
+      "id": "mistake_physics-s068_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清题目给的是x-t图像还是振动方程，并圈出振幅A、周期T和t=0时的位移与速度方向。",
+    "由T求ω，再由t=0的位移定sinφ、由t=0的速度方向定cosφ的正负，从而确定初相φ。",
+    "求某时刻位移时，先算相位ωt+φ，再取正弦值，最后乘振幅A，并检查单位是否统一为国际单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "一弹簧振子沿x轴做简谐运动，振幅A=0.10 m，周期T=0.80 s。t=0时振子经过平衡位置且向x轴正方向运动，取向右为正。求角频率，写出位移随时间变化的表达式，并求t=0.20 s时的位移及速度方向。",
+      "answer": "ω=2.5π rad/s≈7.85 rad/s；x=0.10 sin(2.5πt) m；t=0.20 s时x=0.10 m，速度为0（到达正向最大位移）。",
+      "steps": [
+        "由T=0.80 s，ω=2π/T=2π/0.80=2.5π rad/s≈7.85 rad/s。",
+        "t=0时x=0且向正方向运动，设x=A sin(ωt+φ)。由sinφ=0且cosφ>0，得φ=0。",
+        "A=0.10 m，故振动方程为x=0.10 sin(2.5πt) m。",
+        "t=0.20 s时，相位=2.5π×0.20=0.5π，x=0.10 sin(0.5π)=0.10 m；位于正向最大位移，速度为0。"
+      ],
+      "check": "t=0.20 s=T/4，从平衡位置向正方向运动经T/4到达正向最大位移，x=A=0.10 m，与计算一致；相位量纲为rad/s×s=rad，A×sin无量纲得m。",
+      "variants": "若t=0时振子位于正向最大位移，其余条件不变，写出振动方程（x=0.10 cos(2.5πt) m 或 x=0.10 sin(2.5πt+π/2) m）。",
+      "id": "example_physics-s068_01"
+    },
+    {
+      "question": "某简谐运动的x-t图像为正弦曲线。由图读出振幅A=2.0 cm、周期T=0.40 s；t=0时位移x=0且向正方向运动。求频率f、角频率ω，并写出t=0.10 s时的位移（取国际单位）。",
+      "answer": "f=2.5 Hz；ω=5π rad/s≈15.7 rad/s；x=0.020 m（即2.0 cm）。",
+      "steps": [
+        "T=0.40 s，f=1/T=1/0.40=2.5 Hz。",
+        "ω=2π/T=2π/0.40=5π rad/s≈15.7 rad/s。",
+        "t=0时x=0且向正方向运动，取x=A sin(ωt)，A=0.020 m，则x=0.020 sin(5πt) m。",
+        "t=0.10 s时，相位=5π×0.10=0.5π，x=0.020 sin(0.5π)=0.020 m。"
+      ],
+      "check": "T=0.40 s，t=0.10 s=T/4，从平衡位置向正方向运动经T/4到达正向最大位移，x=A=0.020 m，与计算一致；所有量均换算为国际单位。",
+      "variants": "若t=0.05 s，求位移（x=0.020 sin(π/4)≈1.4×10^-2 m）。",
+      "id": "example_physics-s068_02"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "plot",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据“机械振动”课标条目、人教版选择性必修第一册第二章“机械振动”目录",
+  "id": "physics-s068",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "机械振动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：振幅A是振子偏离平衡位置的最大距离，单位m；周期T是完成一次全振动所需时间，单位s。",
+    "能在题目情境中运用：频率f=1/T，角频率ω=2π/T=2πf；ω的单位是rad/s，T与f互为倒数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一弹簧振子沿x轴做简谐运动，振幅A=0.10 m，周期T=0.80 s。t=0时振子经过平衡位置且向x轴正方向运动，取向右为正。求角频率，写出位移随时间变化的表达式，并求t=0.20 s时的位移及速度方向。",
+    "response_levels": {
+      "gap": "出现典型错误：把x-t图像当成振子的运动轨迹。（原因：混淆“位移随时间变化”与“空间运动路径”，把时间轴当作空间轴。）",
+      "partial": "能复述部分结论（如：振幅A是振子偏离平衡位置的最大距离，单位m；周期T是完成一次全振动所需时间，单位s。），但步骤不完整或缺少依据与检查。",
+      "full": "ω=2.5π rad/s≈7.85 rad/s；x=0.10 sin(2.5πt) m；t=0.20 s时x=0.10 m，速度为0（到达正向最大位移）。；并能说明依据：由T=0.80 s，ω=2π/T=2π/0.80=2.5π rad/s≈7.85 rad/s。；检查：t=0.20 s=T/4，从平衡位置向正方向运动经T/4到达正向最大位移，x=A=0.10 m，与计算一致；相位量纲为rad/s×s=rad，A×sin无量纲得m。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s068_01",
+        "pattern": "把x-t图像当成振子的运动轨迹。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把x-t图像当成振子的运动轨迹。",
+        "next_move": "明确x-t图横轴是时间，纵轴是位移；简谐运动的轨迹是沿平衡位置两侧的一段直线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s068_02",
+        "pattern": "把振幅当作某时刻的位移或半个周期的路程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把振幅当作某时刻的位移或半个周期的路程。",
+        "next_move": "记住A=|x|max；一个周期路程4A，半个周期路程2A，但位移不是路程。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s068_03",
+        "pattern": "由x-t图判断速度方向时，只看位移x的正负。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由x-t图判断速度方向时，只看位移x的正负。",
+        "next_move": "看图像切线斜率正负：斜率为正速度向正方向，斜率为负速度向负方向；最大位移处斜率为零。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:1.1",
+      "page": 2,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第二章 机械振动",
+      "section_title": "第二章 机械振动",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.916,
+      "review": "mapped"
+    }
+  ]
+}

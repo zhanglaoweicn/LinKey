@@ -1,0 +1,239 @@
+{
+  "title": "滑动摩擦力与静摩擦力的判断：先判相对运动，再定大小方向",
+  "definition": "摩擦力在相互接触且挤压的物体间产生，阻碍相对运动或相对运动趋势；已相对滑动为滑动摩擦，未滑动但有趋势为静摩擦。",
+  "key_points": [
+    "先判接触与挤压：不接触或不挤压，一般无摩擦。",
+    "有相对滑动用滑动摩擦，方向沿接触面反相对运动。",
+    "无相对滑动看趋势，静摩擦方向反相对运动趋势。",
+    "静摩擦大小按平衡或题设范围取，不等于 μN。",
+    "滑动摩擦 f=μN，N是垂直接触面的压力，不恒等于重力。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立判断流程",
+      "detail": "按“接触挤压→是否相对滑动→分类→定方向→定大小”走流程，先分类再计算，避免一上来套公式。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6c074a153b88_01"
+    },
+    {
+      "step": "画出接触面受力",
+      "detail": "隔离研究对象，画重力、支持力、外力；摩擦力一定沿接触面，方向暂先用箭头设为待判。",
+      "visual": "forces",
+      "id": "step_sxp-physics-6c074a153b88_02"
+    },
+    {
+      "step": "识别滑动摩擦",
+      "detail": "若两接触面相对位置改变，就是滑动摩擦。大小用 f=μN，方向与该物体相对另一接触面的运动方向相反。",
+      "visual": "forces",
+      "id": "step_sxp-physics-6c074a153b88_03"
+    },
+    {
+      "step": "识别静摩擦",
+      "detail": "若没有相对滑动，先假设接触面光滑，判断物体会向哪边相对滑动；静摩擦方向就与这个趋势相反。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6c074a153b88_04"
+    },
+    {
+      "step": "确定大小",
+      "detail": "滑动摩擦可直接用 f=μN；静摩擦先用平衡条件或题给数据确定，再检查是否不超过最大静摩擦力。",
+      "visual": "formula",
+      "id": "step_sxp-physics-6c074a153b88_05"
+    },
+    {
+      "step": "纠偏与迁移",
+      "detail": "摩擦阻碍的是相对运动或趋势，不一定阻碍物体对地运动；传送带、走路都可能出现摩擦助推。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-6c074a153b88_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "物体静止，所以一定没有摩擦力。",
+      "why": "静止只说明相对地面没动，接触面间可能有相对运动趋势。",
+      "fix": "先假设接触面光滑；有相对滑动趋势，就有静摩擦。",
+      "id": "mistake_sxp-physics-6c074a153b88_01"
+    },
+    {
+      "wrong": "摩擦力总是与物体运动方向相反。",
+      "why": "摩擦力针对接触面间的相对运动，不是针对物体对地运动。",
+      "fix": "先找相对接触面的运动或趋势，再沿接触面取反方向。",
+      "id": "mistake_sxp-physics-6c074a153b88_02"
+    },
+    {
+      "wrong": "静摩擦力大小总用 f=μN 计算。",
+      "why": "f=μN适用于滑动摩擦；静摩擦会随外力在范围内改变。",
+      "fix": "先分类；静止时按平衡或题设取值，并检验不超过最大静摩擦力。",
+      "id": "mistake_sxp-physics-6c074a153b88_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：盯住研究对象相对于接触面往哪边动，或将要往哪边动。",
+    "方法提示：已有相对滑动走滑动摩擦；未滑动但有趋势走静摩擦。",
+    "关键步：隔离物体画受力图，沿接触面定方向，再由竖直平衡求压力后定大小。"
+  ],
+  "example_problems": [
+    {
+      "question": "取 g=10N/kg。质量2 kg的木块放在水平桌面上，最大静摩擦力为6 N。先加5 N水平向右拉力，木块未动；再把拉力加到8 N，木块开始滑动。已知动摩擦因数 μ=0.30。分别求两次摩擦力大小和方向。",
+      "answer": "5 N时静摩擦力为5 N，方向向左；8 N时滑动摩擦力为6 N，方向向左。",
+      "steps": [
+        "m=2 kg，水平桌面且竖直无其他力，N=mg=2×10=20 N。",
+        "5 N时木块未动，水平方向平衡，静摩擦力与拉力等大反向，f静=5 N。",
+        "检验5 N≤最大静摩擦力6 N，静摩擦成立。",
+        "8 N>6 N，木块相对桌面向右滑动，摩擦为滑动摩擦。",
+        "f滑=μN=0.30×20=6 N，方向阻碍相对滑动，向左。"
+      ],
+      "check": "量纲：kg·N/kg=N，μN也是N；大小关系：5 N未超最大静摩擦，8 N超过最大静摩擦后改用滑动摩擦，结论自洽。",
+      "variants": [
+        "若水平拉力为4 N且木块仍静止，摩擦力为多少？（4 N，向左）",
+        "若最大静摩擦力改为9 N、拉力8 N仍未动，摩擦力为多少？（8 N，向左）"
+      ],
+      "id": "example_sxp-physics-6c074a153b88_01"
+    },
+    {
+      "question": "取 g=10N/kg。质量10 kg的箱子在水平地面上，用18 N水平推力推它，箱子未动；改用30 N水平推力时，箱子匀速滑动。求两次摩擦力，并求动摩擦因数。",
+      "answer": "18 N推力时静摩擦力18 N，方向与推力相反；30 N匀速时滑动摩擦力30 N，方向与推力相反；动摩擦因数0.30。",
+      "steps": [
+        "m=10 kg，水平地面竖直方向平衡，N=mg=10×10=100 N。",
+        "18 N时未动，静摩擦力按水平平衡取值，f静=18 N。",
+        "30 N时匀速滑动，水平方向合力为零，f滑=30 N。",
+        "f滑=μN，所以 μ=30/100=0.30。"
+      ],
+      "check": "单位：N/N无单位；μ=0.30合理；匀速条件与滑动摩擦公式给出的 f滑=0.30×100=30 N一致。",
+      "variants": [
+        "若推力22 N仍未动，摩擦力是多少？（22 N，与推力相反）",
+        "在另一水平面上匀速推动需要24 N，动摩擦力是多少？（24 N，与推力相反）"
+      ],
+      "id": "example_sxp-physics-6c074a153b88_02"
+    },
+    {
+      "question": "取 g=10N/kg。水平传送带向右匀速运动，把质量1 kg的小物块轻放到带上，物块刚放上时相对传送带向左滑动。已知动摩擦因数 μ=0.20，求物块刚放上时受到的摩擦力大小和方向。",
+      "answer": "摩擦力大小为2 N，方向向右。",
+      "steps": [
+        "m=1 kg，水平传送带，竖直方向平衡，N=mg=1×10=10 N。",
+        "物块相对传送带向左滑动，滑动摩擦方向与相对运动方向相反。",
+        "f滑=μN=0.20×10=2 N，方向向右。"
+      ],
+      "check": "量纲：kg·N/kg=N，μN=N；方向核对：向右摩擦能减小物块相对带面向左滑动，符合阻碍相对滑动。",
+      "variants": [
+        "若传送带向左匀速运动，物块刚放上时相对带面向右滑动，摩擦力方向怎样？（向左）",
+        "若取 g=10N/kg、μ=0.15，质量仍1 kg，摩擦力大小是多少？（1.5 N）"
+      ],
+      "id": "example_sxp-physics-6c074a153b88_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces"
+  ],
+  "source": "自写讲义；依据相互作用——力、普通高中教科书·物理必修第一册·第三章 相互作用——力",
+  "id": "sxp-physics-6c074a153b88",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第三章 相互作用——力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 10:07:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第三章 相互作用——力",
+        "section_id": "pep_physics_bx1:3.1",
+        "section_title": "第三章 相互作用——力",
+        "pages": [
+          61,
+          86
+        ],
+        "score": 2.566,
+        "quote": "我们知道，两个相互接触的物体，当它们相对滑动时，在接触面上会产生一种阻碍相对运动的力，这种力叫作滑动摩擦力（sliding frictional force）。滑动摩擦力的方向总是沿着接触面，并且跟物体相对运动的方向相反。我们还知道，滑动摩擦力的大小跟接触面上压力的大小（p.68）FN 在图3.2-1 中，以木块在水平木板上滑动为例，木块所受的支持力为FN。由于木块对木板的压力大小等于FN，① 所以动摩擦因数µ也可以表示为图3.2-1 Ff µ＝ FNFf 和FN 是接触面上木块所受的两个力，Ff 在接触面内且与相…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先判接触与挤压：不接触或不挤压，一般无摩擦。",
+    "能在题目情境中运用：有相对滑动用滑动摩擦，方向沿接触面反相对运动。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "取 g=10N/kg。质量2 kg的木块放在水平桌面上，最大静摩擦力为6 N。先加5 N水平向右拉力，木块未动；再把拉力加到8 N，木块开始滑动。已知动摩擦因数 μ=0.30。分别求两次摩擦力大小和方向。",
+    "response_levels": {
+      "gap": "出现典型错误：物体静止，所以一定没有摩擦力。（原因：静止只说明相对地面没动，接触面间可能有相对运动趋势。）",
+      "partial": "能复述部分结论（如：先判接触与挤压：不接触或不挤压，一般无摩擦。），但步骤不完整或缺少依据与检查。",
+      "full": "5 N时静摩擦力为5 N，方向向左；8 N时滑动摩擦力为6 N，方向向左。；并能说明依据：m=2 kg，水平桌面且竖直无其他力，N=mg=2×10=20 N。；检查：量纲：kg·N/kg=N，μN也是N；大小关系：5 N未超最大静摩擦，8 N超过最大静摩擦后改用滑动摩擦，结论自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-6c074a153b88_01",
+        "pattern": "物体静止，所以一定没有摩擦力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：物体静止，所以一定没有摩擦力。",
+        "next_move": "先假设接触面光滑；有相对滑动趋势，就有静摩擦。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6c074a153b88_02",
+        "pattern": "摩擦力总是与物体运动方向相反。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：摩擦力总是与物体运动方向相反。",
+        "next_move": "先找相对接触面的运动或趋势，再沿接触面取反方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6c074a153b88_03",
+        "pattern": "静摩擦力大小总用 f=μN 计算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：静摩擦力大小总用 f=μN 计算。",
+        "next_move": "先分类；静止时按平衡或题设取值，并检验不超过最大静摩擦力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:3.1",
+      "page": 61,
+      "quote": "滑动摩擦力的方向总是沿着接触面，并且跟物体相对运动的方向相反。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.409
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:3.1",
+      "page": 61,
+      "quote": "静摩擦力的方向总是跟物体相对运动趋势的方向相反。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.432
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "title": "仅用电流表或电压表的特殊电阻测量方法：借已知电阻做参照",
+  "definition": "把已知电阻当作参照，让待测电阻与它在串联中同电流或在并联中同电压，只靠一种电表取得相关读数，再用欧姆定律和电路规律算出未知阻值。",
+  "key_points": [
+    "串联提供相同电流，适合只有电压表时比较两电阻分压。",
+    "并联提供相同电压，适合只有电流表时比较两支路电流。",
+    "已知电阻是参照，两次读数必须落在同一个等量关系中。",
+    "换接表位前先断开开关，核对量程与正负接线柱。",
+    "改变电源电压重复测量，取平均可减小偶然误差。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确任务",
+      "detail": "先比较伏安法需要同时得到电流和电压；现在少一种表，就借已知电阻作参照，流程为判断缺表、找共用量、连电路、读两次数、列式验算。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6873bd4a9c8f_01"
+    },
+    {
+      "step": "找共用量",
+      "detail": "串联支路电流相等，所以电压表可抓“同电流”；并联支路电压相等，所以电流表可抓“同电压”。让学生先说清用哪条电路规律。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-6873bd4a9c8f_02"
+    },
+    {
+      "step": "只有电流表",
+      "detail": "只有电流表时，将已知电阻R0与待测电阻Rx并联，电流表先测R0支路电流I0，再测Rx支路电流Ix；两支路电压相等，可列I0R0=IxRx。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-6873bd4a9c8f_03"
+    },
+    {
+      "step": "只有电压表",
+      "detail": "只有电压表时，将R0与Rx串联，电压表先测R0两端电压U0，再测Rx两端电压Ux；串联电流相等，可列U0/R0=Ux/Rx。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-6873bd4a9c8f_04"
+    },
+    {
+      "step": "规范操作",
+      "detail": "连接电路时开关断开，滑动变阻器调到阻值较大处；根据预期电流、电压选量程，注意正负接线柱；换接电表位置后再次检查再闭合。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6873bd4a9c8f_05"
+    },
+    {
+      "step": "列式计算",
+      "detail": "先由已知电阻所在支路或电阻求出共用量，再把共用量代入待测电阻所在支路或电阻；书写时带单位，最后整理成所求阻值。",
+      "visual": "formula",
+      "id": "step_sxp-physics-6873bd4a9c8f_06"
+    },
+    {
+      "step": "结果检查",
+      "detail": "计算后做两项检查：单位统一为A、V、Ω；方向符合阻值大小关系，例如串联中阻值大的分压大，并联中阻值大的支路电流小。",
+      "visual": "table",
+      "id": "step_sxp-physics-6873bd4a9c8f_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只有电压表时，把R0与Rx并联后直接用电压除以电流求Rx。",
+      "why": "并联只能保证两支路电压相等，电压表本身不能给出电流，缺少列式所需的电流信息。",
+      "fix": "改成串联，利用电流相等，测出U0和Ux，再借助R0求同一个电流。",
+      "id": "mistake_sxp-physics-6873bd4a9c8f_01"
+    },
+    {
+      "wrong": "只有电流表时，把R0与Rx串联后认为两电阻两端电压相等。",
+      "why": "串联电路中相等的是电流，不是电压；只有阻值恰好相等时电压才相等。",
+      "fix": "把R0与Rx并联，利用两支路电压相等，再测支路电流来求Rx。",
+      "id": "mistake_sxp-physics-6873bd4a9c8f_02"
+    },
+    {
+      "wrong": "算出Rx时把mA直接当作A代入欧姆定律。",
+      "why": "欧姆定律代入前要统一国际单位制，mA与A相差1000倍，直接代入会使阻值错误。",
+      "fix": "先把mA除以1000换成A，把kΩ乘以1000换成Ω，再代入公式。",
+      "id": "mistake_sxp-physics-6873bd4a9c8f_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断手里只有哪一种电表，再想缺少的电流或电压能不能借已知电阻和电路规律补出来。",
+    "缺电压表时寻找相同电压，让待测电阻与已知电阻并联；缺电流表时寻找相同电流，让它们串联。",
+    "把两次读数放进同一个等量关系：要么比较支路电流与已知电阻的乘积，要么比较电阻两端电压与已知电阻的比值，再整理未知量。"
+  ],
+  "example_problems": [
+    {
+      "question": "实验中只有一只电压表和一只已知电阻R0=20Ω。把R0与待测电阻Rx串联，电压表先测得R0两端电压为3.0V，再测得Rx两端电压为4.5V。求Rx。",
+      "answer": "30 Ω",
+      "steps": [
+        "识别方法：只有电压表且R0与Rx串联，串联电流相等。",
+        "用已知支路求电流：I=U0/R0=3.0 V÷20 Ω=0.15 A。",
+        "用同一电流求未知电阻：Rx=Ux/I=4.5 V÷0.15 A=30 Ω。"
+      ],
+      "check": "验算：U0/R0=3.0 V÷20 Ω=0.15 A，Ux/Rx=4.5 V÷30 Ω=0.15 A，串联电流一致；V÷Ω得A、V÷A得Ω，量纲正确。",
+      "variants": [
+        "R0=10Ω，U0=2.0V，Ux=3.0V（15Ω）",
+        "R0=12Ω，串联总电压9.0V，R0两端3.0V（24Ω）"
+      ],
+      "id": "example_sxp-physics-6873bd4a9c8f_01"
+    },
+    {
+      "question": "实验中只有一只电流表和一只已知电阻R0=30Ω。把R0与待测电阻Rx并联，电流表先测得通过R0的电流为0.20A，再测得通过Rx的电流为0.12A。求Rx。",
+      "answer": "50 Ω",
+      "steps": [
+        "识别方法：只有电流表且R0与Rx并联，并联电压相等。",
+        "用已知支路求电压：U=I0R0=0.20 A×30 Ω=6.0 V。",
+        "用同一电压求未知电阻：Rx=U/Ix=6.0 V÷0.12 A=50 Ω。"
+      ],
+      "check": "验算：I0R0=0.20 A×30 Ω=6.0 V，IxRx=0.12 A×50 Ω=6.0 V，并联电压一致；A×Ω得V、V÷A得Ω，量纲正确。",
+      "variants": [
+        "R0=20Ω，I0=0.30A，Ix=0.20A（30Ω）",
+        "R0=15Ω，干路电流0.50A，R0支路电流0.20A（10Ω）"
+      ],
+      "id": "example_sxp-physics-6873bd4a9c8f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据欧姆定律及其应用、义务教育教科书·物理九年级全一册·第十七章 欧姆定律·第3节 电阻的测量",
+  "id": "sxp-physics-6873bd4a9c8f",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十二章 欧姆定律 · 第五节 测量导体的电阻",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:22:40",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.3",
+        "section_title": "第3节 电阻的测量",
+        "pages": [
+          87,
+          93
+        ],
+        "score": 2.041,
+        "quote": "电流可以用电流表测量，电压可以用电压表测量。那么，用什么方法测量电阻呢？根据前面学过的欧姆定律知道，可以通过对电流和电压的测量来间接地测出导体的电阻。想想议议 本章第2节图17.2-1所示的电路就可以测量电阻，对于这样测量电阻的方法，有时又简称为“伏（p.87）的规律，通过电阻R2的电流和通过电阻R1的电流相等，都等于I。电阻R1 两端的电压U1=I R1，R2两端的电压U2=I R2。根据串联电路电压的规律U = U1 + U2，有U = I R1 + I R2= I（R1 + R2）可求得U 6 V I = =…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.1",
+        "section_title": "第1节第1节 电流与电压和电流与电压和",
+        "pages": [
+          81,
+          84
+        ],
+        "score": 1.71,
+        "quote": "● 设计实验怎样测量电阻两端的电压U ？怎样测量通过电阻的电流I ？要研究通过电阻的电流I 怎样随着电阻两端的电压U 的改变而变化，需要确定改变电阻两端电压的方法。想一想，如果用干电池做实验，怎样改变电压？如果用学生电源做实验，怎样改变电压？（p.82）实 验探究电流与电阻的关系● 设计实验要探究电流与电阻的关系，需要知道电阻的阻值和通过电阻的电流，还需要知道更换电阻后控制电阻两端电压不变的方法。在方框中画出你设计的电路图。● 进行实验按图连接电路，测量并记下几组电阻值和电流值。U＝ V电阻R /Ω（p.83）这是…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：串联提供相同电流，适合只有电压表时比较两电阻分压。",
+    "能在题目情境中运用：并联提供相同电压，适合只有电流表时比较两支路电流。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "实验中只有一只电压表和一只已知电阻R0=20Ω。把R0与待测电阻Rx串联，电压表先测得R0两端电压为3.0V，再测得Rx两端电压为4.5V。求Rx。",
+    "response_levels": {
+      "gap": "出现典型错误：只有电压表时，把R0与Rx并联后直接用电压除以电流求Rx。（原因：并联只能保证两支路电压相等，电压表本身不能给出电流，缺少列式所需的电流信息。）",
+      "partial": "能复述部分结论（如：串联提供相同电流，适合只有电压表时比较两电阻分压。），但步骤不完整或缺少依据与检查。",
+      "full": "30 Ω；并能说明依据：识别方法：只有电压表且R0与Rx串联，串联电流相等。；检查：验算：U0/R0=3.0 V÷20 Ω=0.15 A，Ux/Rx=4.5 V÷30 Ω=0.15 A，串联电流一致；V÷Ω得A、V÷A得Ω，量纲正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-6873bd4a9c8f_01",
+        "pattern": "只有电压表时，把R0与Rx并联后直接用电压除以电流求Rx。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只有电压表时，把R0与Rx并联后直接用电压除以电流求Rx。",
+        "next_move": "改成串联，利用电流相等，测出U0和Ux，再借助R0求同一个电流。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6873bd4a9c8f_02",
+        "pattern": "只有电流表时，把R0与Rx串联后认为两电阻两端电压相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只有电流表时，把R0与Rx串联后认为两电阻两端电压相等。",
+        "next_move": "把R0与Rx并联，利用两支路电压相等，再测支路电流来求Rx。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6873bd4a9c8f_03",
+        "pattern": "算出Rx时把mA直接当作A代入欧姆定律。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出Rx时把mA直接当作A代入欧姆定律。",
+        "next_move": "先把mA除以1000换成A，把kΩ乘以1000换成Ω，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:5.3",
+      "page": 87,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第十七章 欧姆定律",
+      "section_title": "第3节 电阻的测量",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.041,
+      "review": "mapped"
+    }
+  ]
+}

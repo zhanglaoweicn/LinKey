@@ -1,0 +1,246 @@
+{
+  "title": "常数与幂函数求导：先化幂，再降次",
+  "definition": "常数函数导数为0；幂函数写成x^a后，在可导点把指数a作系数、新指数减1成x^(a-1)。",
+  "key_points": [
+    "常数函数图像水平，任意点瞬时变化率都是0。",
+    "幂项先化为x^a：根式、倒数可写成x^(1/2)、x^(-1)。",
+    "求导规则：指数a作系数，新指数比a少1。",
+    "先定可导范围：x^(1/2)取x>0，x^(-1)取x≠0。",
+    "只处理已接触的常数指数，不随意扩大公式适用范围。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别对象",
+      "detail": "先圈出常数项和幂项：常数如5、-2；幂项如x^3、√x、1/x。常数项不随x改变，幂项要把底数固定为自变量。",
+      "visual": "flow",
+      "id": "step_sxp-math-75d8f786f374_01"
+    },
+    {
+      "step": "统一幂的形式",
+      "detail": "把根式、倒数改写成幂：√x=x^(1/2)，1/x=x^(-1)。只在原式有意义且可导的点讨论导数。",
+      "visual": "formula",
+      "id": "step_sxp-math-75d8f786f374_02"
+    },
+    {
+      "step": "记住两条基本公式",
+      "detail": "若f(x)=C，则f'(x)=0；在可导点，若f(x)=x^a，则f'(x)=a x^(a-1)。本卡只处理已学过的常见指数。",
+      "visual": "formula",
+      "id": "step_sxp-math-75d8f786f374_03"
+    },
+    {
+      "step": "按项运算",
+      "detail": "遇到常数倍或和差式，先把式子拆成若干幂项；每一项分别求导，再按原来的加减号合并。",
+      "visual": "flow",
+      "id": "step_sxp-math-75d8f786f374_04"
+    },
+    {
+      "step": "检查定义域",
+      "detail": "求导后回看原式：含√x时导数通常在x>0；含1/x时x≠0；正整数幂可在全体实数讨论。",
+      "visual": "number-line",
+      "id": "step_sxp-math-75d8f786f374_05"
+    },
+    {
+      "step": "回代与验证",
+      "detail": "若要求某点导数值，先求导函数再代入；若给导数值解方程，先移项、合并、化系数，最后再求未知数。",
+      "visual": "flow",
+      "id": "step_sxp-math-75d8f786f374_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把f(x)=8的导数写成8。",
+      "why": "8只是函数值，常数不随x变化，图像水平，斜率应为0。",
+      "fix": "看到不含x的常数项，直接记为0。",
+      "id": "mistake_sxp-math-75d8f786f374_01"
+    },
+    {
+      "wrong": "把x^5的导数写成5x^5。",
+      "why": "用了指数作系数，却忘了新指数要减1。",
+      "fix": "写成5x^(5-1)=5x^4。",
+      "id": "mistake_sxp-math-75d8f786f374_02"
+    },
+    {
+      "wrong": "求√x的导数时不限定x>0。",
+      "why": "x=0处普通导数不存在，且要先改写为x^(1/2)。",
+      "fix": "先写x^(1/2)，求导后注明x>0。",
+      "id": "mistake_sxp-math-75d8f786f374_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目里是常数、单纯的幂，还是需要先改写的根式或倒数形式。",
+    "方法：常数看水平变化率；幂函数统一写成x^a后再套幂求导规则。",
+    "关键步：原指数变成系数，新指数比它少1，并回看原式限制。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：求 f(x)=7 与 g(x)=x^5 的导数，并求 g'(2)。",
+      "answer": "f'(x)=0，g'(x)=5x^4，g'(2)=80。",
+      "steps": [
+        "常数函数不随x变化，所以f'(x)=0。",
+        "g(x)=x^5是幂函数，指数5作系数，新指数为5-1=4，所以g'(x)=5x^4。",
+        "代入x=2：g'(2)=5×2^4=5×16=80。"
+      ],
+      "check": "常数图像水平，斜率为0；2^4=16，5×16=80，数值与导函数一致。",
+      "variants": [
+        "求 A(x)=12 与 B(x)=x^8 的导数（A'(x)=0，B'(x)=8x^7）。",
+        "求 B'(1)（8）。"
+      ],
+      "id": "example_sxp-math-75d8f786f374_01"
+    },
+    {
+      "question": "自编题：求 h(x)=3√x-2/x 的导数，并写出可导范围。",
+      "answer": "h'(x)=3/(2√x)+2/x^2，可导范围为x>0。",
+      "steps": [
+        "先改写：3√x=3x^(1/2)，2/x=2x^(-1)，所以h(x)=3x^(1/2)-2x^(-1)。",
+        "含√x要求x≥0，含1/x要求x≠0；幂函数求导在x=0处不适用，故可导范围取x>0。",
+        "分别求导：3x^(1/2)的导数为3×(1/2)x^(-1/2)=3/(2√x)。",
+        "-2x^(-1)的导数为(-2)×(-1)x^(-2)=2/x^2。因此h'(x)=3/(2√x)+2/x^2。"
+      ],
+      "check": "两项导数均为正：√x递增，-2/x在x>0递增；x>0也避开了根式求导点和分母为0的情形。",
+      "variants": [
+        "求 y=2√x 的导数（y'=1/√x，x>0）。",
+        "求 y=4/x 的导数（y'=-4/x^2，x≠0）。"
+      ],
+      "id": "example_sxp-math-75d8f786f374_02"
+    },
+    {
+      "question": "自编题：已知 f(x)=x^3-6x，求满足 f'(x)=6 的 x。",
+      "answer": "x=-2 或 x=2。",
+      "steps": [
+        "先求导：x^3的导数为3x^2，6x的导数为6，所以f'(x)=3x^2-6。",
+        "令导数等于6，得3x^2-6=6。",
+        "移项并合并同类项：3x^2=12。",
+        "化系数为1：x^2=4，所以x=-2或x=2。"
+      ],
+      "check": "把x=2和x=-2代回f'(x)：3×4-6=6，两根都满足原条件。",
+      "variants": [
+        "若 f(x)=x^2-3x，求 f'(x)=1 的 x（x=2）。",
+        "若 f(x)=x^3-12x，求 f'(x)=0 的 x（x=-2或x=2）。"
+      ],
+      "id": "example_sxp-math-75d8f786f374_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据导数的运算、普通高中教科书·数学选择性必修第一册第五章导数及其应用和必修第一册第三章函数的概念与性质3.3幂函数",
+  "id": "sxp-math-75d8f786f374",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第5章 导数及其应用 · 5.2 导数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:03:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.3",
+        "section_title": "3.3 幂函数",
+        "pages": [
+          96,
+          99
+        ],
+        "score": 1.681,
+        "quote": "$\\sqrt{S}$ 也可以表示为 $S^{\\frac{1}{2}}$观察观察（1）～（5）中的函数解析式，它们有什么共同特征？实际上，这些函数的解析式都具有幂的形式，而且都是以幂的底数为自变量；幂的指数都是常数，分别是1，2，3， $ \\frac{1}{2} $ ，-1；（p.96）(4) 在第一象限内, 函数 $ y = x^{-1} $ 的图象向上与 $ y $ 轴无限接近, 向右与 $ x $ 轴无限接近.例 证明幂函数  $ f(x)=\\sqrt{x} $  是增函数.证明：函数的定义域是  $ [0,…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 1.303,
+        "quote": "图5.2-1在弧度制下，我们已经将角的范围扩展到全体实数。下面借助这些知识研究上一节开头提出的问题。不失一般性，先研究单位圆上点的运动。现在的任务是：如图 5.2-1，单位圆  $ \\odot O $  上的点 P 以 A 为起点做逆时针方向旋转，建立一个数学模型，刻画点 P 的位置变化情况.（p.184）练习1. 利用三角函数定义，求 0， $ \\frac{\\pi}{2} $ ， $ \\pi $ ， $ \\frac{3\\pi}{2} $ 的三个三角函数值.（p.186）5. 求证： $ \\sin^{4}\\alph…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：常数函数图像水平，任意点瞬时变化率都是0。",
+    "能在题目情境中运用：幂项先化为x^a：根式、倒数可写成x^(1/2)、x^(-1)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：求 f(x)=7 与 g(x)=x^5 的导数，并求 g'(2)。",
+    "response_levels": {
+      "gap": "出现典型错误：把f(x)=8的导数写成8。（原因：8只是函数值，常数不随x变化，图像水平，斜率应为0。）",
+      "partial": "能复述部分结论（如：常数函数图像水平，任意点瞬时变化率都是0。），但步骤不完整或缺少依据与检查。",
+      "full": "f'(x)=0，g'(x)=5x^4，g'(2)=80。；并能说明依据：常数函数不随x变化，所以f'(x)=0。；检查：常数图像水平，斜率为0；2^4=16，5×16=80，数值与导函数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-75d8f786f374_01",
+        "pattern": "把f(x)=8的导数写成8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把f(x)=8的导数写成8。",
+        "next_move": "看到不含x的常数项，直接记为0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-75d8f786f374_02",
+        "pattern": "把x^5的导数写成5x^5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把x^5的导数写成5x^5。",
+        "next_move": "写成5x^(5-1)=5x^4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-75d8f786f374_03",
+        "pattern": "求√x的导数时不限定x>0。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求√x的导数时不限定x>0。",
+        "next_move": "先写x^(1/2)，求导后注明x>0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.3",
+      "page": 96,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.3 幂函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.681,
+      "review": "mapped"
+    }
+  ]
+}

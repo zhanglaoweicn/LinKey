@@ -1,0 +1,229 @@
+{
+  "title": "全等三角形的判定定理-SSS：三边配对与图形重合",
+  "definition": "三组对应边长度一致的两个三角形必能完全重合，即可用 SSS 判定全等。",
+  "key_points": [
+    "判定只需三组对应边，不必先求角。",
+    "先配对应顶点，再按同一顺序写全等式。",
+    "公共边、中点线段、已知等边是常见桥梁。",
+    "SSS 成立后，对应角相等可作为后续结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从稳定性引入",
+      "detail": "用三根固定长度的小棒围三角形，学生会发现形状被边长卡住；再用四根小棒围四边形，容易变形，由此引出三边定形的直观。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-593ce2af5e37_01"
+    },
+    {
+      "step": "提炼符号表达",
+      "detail": "把判定写成符号链：AB=A'B'、BC=B'C'、CA=C'A'，推出△ABC≌△A'B'C'；等号比较线段长度，全等式表示两个三角形能重合。",
+      "visual": "formula",
+      "id": "step_sxp-math-593ce2af5e37_02"
+    },
+    {
+      "step": "寻找三组边",
+      "detail": "先圈出公共边、中点带来的相等线段和题目给出的等边，再把它们按端点配成三组；配对顺序错，后面的全等式也会错。",
+      "visual": "flow",
+      "id": "step_sxp-math-593ce2af5e37_03"
+    },
+    {
+      "step": "理解为什么成立",
+      "detail": "可用平移和转动先把一对对应边贴合；第三个顶点到这条边两端距离固定，只会落在这条边两侧的对称位置之一，必要时翻折即可重合。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-593ce2af5e37_04"
+    },
+    {
+      "step": "规范书写",
+      "detail": "书写时按对应顶点排列：若AB对应DE、BC对应EF、CA对应FD，就写△ABC≌△DEF；不要按图形位置随手排序。",
+      "visual": "formula",
+      "id": "step_sxp-math-593ce2af5e37_05"
+    },
+    {
+      "step": "课堂检查",
+      "detail": "判断条件够不够时问三句：是否三组边？是否对应？是否都是同一对三角形？三问都通过，再落笔写依据。",
+      "visual": "flow",
+      "id": "step_sxp-math-593ce2af5e37_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我只找到两组对应边相等，就写 SSS。",
+      "why": "SSS 需要三组边都配对相等，少一组时形状可能不唯一。",
+      "fix": "继续找公共边、中点条件或题目直接给出的第三组边。",
+      "id": "mistake_sxp-math-593ce2af5e37_01"
+    },
+    {
+      "wrong": "我把△ABC≌△DEF写成△ABC≌△DFE。",
+      "why": "字母顺序变了，对应边不再按原配对落位。",
+      "fix": "先列出三组对应边，再按对应顶点顺序重排名称。",
+      "id": "mistake_sxp-math-593ce2af5e37_02"
+    },
+    {
+      "wrong": "我证完三边相等后，又非要先证三个角相等。",
+      "why": "角相等是在全等成立后才能得到的结论，不是 SSS 的额外条件。",
+      "fix": "确认三组边后直接用 SSS，角相等放到结论环节。",
+      "id": "mistake_sxp-math-593ce2af5e37_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：别急着求角，先观察题目给了哪些线段相等。",
+    "方法：把公共边、中点分出的相等线段和已知等边列成清单。",
+    "关键步：把清单中的线段按端点配成三对，并让两个三角形的顶点顺序保持一致。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知△ABC与△DEF中，AB=5cm，DE=5cm，BC=7cm，EF=7cm，CA=6cm，FD=6cm。判断它们是否全等，并说明依据。",
+      "answer": "△ABC≌△DEF，依据是 SSS。",
+      "steps": [
+        "列配对：AB↔DE，BC↔EF，CA↔FD。",
+        "代长度：5=5，7=7，6=6，三组对应边长度都相等。",
+        "三组配对边齐全，按 SSS 得到△ABC≌△DEF。"
+      ],
+      "check": "单位都是 cm；5+6>7、5+7>6、6+7>5，边长能围成三角形，数据自洽。",
+      "variants": [
+        "若只给出 AB=DE 和 BC=EF，还差什么才能用本判定？（CA=FD）",
+        "若第三组写成 AC=EF，其他条件不变，能否按△ABC与△DEF的顺序使用本判定？（不能，配对错）"
+      ],
+      "id": "example_sxp-math-593ce2af5e37_01"
+    },
+    {
+      "question": "点D在线段BC上，BD=DC，且AB=AC。连接AD后，判断△ABD与△ACD是否全等。",
+      "answer": "△ABD≌△ACD，依据是 SSS。",
+      "steps": [
+        "由已知得到一组边：AB=AC。",
+        "由 D 在线段 BC 上且 BD=DC，得到第二组边：BD=DC。",
+        "AD 同时属于两个三角形，所以 AD=AD，得到第三组边。",
+        "按 A↔A、B↔C、D↔D 的顺序，三组对应边齐全，用 SSS 判定。"
+      ],
+      "check": "三对边都是线段长度，单位一致；对应顺序与三组等边完全吻合，没有把 BD 错配成 AD。",
+      "variants": [
+        "若删去BD=DC，只保留AB=AC和公共边AD，能否用本判定？（不能，少一组边）",
+        "若把条件改为BD=AD、CD=AD，且AB=AC，能否得到BD=CD？（能，由等量代换）"
+      ],
+      "id": "example_sxp-math-593ce2af5e37_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据三角形全等的判定、义务教育教科书·数学八年级上册第十一章 三角形及第十二章 全等三角形",
+  "id": "sxp-math-593ce2af5e37",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 多知道一点：利用平移、轴对称和旋转证明角边角与边边边定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:34:30",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十二章 全等三角形",
+        "section_id": "pep_math_8a:2.1",
+        "section_title": "第十二章 全等三角形",
+        "pages": [
+          37,
+          63
+        ],
+        "score": 2.499,
+        "quote": "１２．２三角形全等的判定我们知道，如果△犃犅犆≌△犃′犅′犆′，那么它们的对应边相等，对应角相等．反过来，根据全等三角形的定义，如果△犃犅犆与△犃′犅′犆′满足三条边分别相等，三个角分别相等，即犃犅＝犃′犅′，犅犆＝犅′犆′，犆犃＝犆′犃′，（p.42）图１２．２２给出了画△犃′犅′犆′的方法，你是这样画的吗？探究２的结果反映了什么规律？由探究２可以得到以下基本事实，用它可以判定两个三角形全等：三边分别相等的两个三角形全等（可以简写成“边边边”或“ＳＳＳ”）．我们曾经做过这样的实验：将三根木条钉成一个三角形木架，…"
+      },
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十一章 三角形",
+        "section_id": "pep_math_8a:1.1",
+        "section_title": "第十一章 三角形",
+        "pages": [
+          5,
+          36
+        ],
+        "score": 1.712,
+        "quote": "的顶点连接起来，然后再扭动它，这时木架的形状还会改变吗？为什么？（１） （２） （３）图１１．１７可以发现，三角形木架的形状不会改变，而四边形木架的形状会改变．这就是说，三角形是具有稳定性的图形，而四边形没有稳定性．!\"#$%&'(６（p.13）还可以发现，斜钉一根木条的四边形木架的形状不会改变．这是因为斜钉一根木条后，四边形变成两个三角形，由于三角形有稳定性，斜钉一根木条的窗框在未安装好之前也不会变形．三角形的稳定性有广泛的应用，图１１．１８表示其中一些例子．你能再举一些例子吗？（p.14）的两个内角有怎样的…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判定只需三组对应边，不必先求角。",
+    "能在题目情境中运用：先配对应顶点，再按同一顺序写全等式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知△ABC与△DEF中，AB=5cm，DE=5cm，BC=7cm，EF=7cm，CA=6cm，FD=6cm。判断它们是否全等，并说明依据。",
+    "response_levels": {
+      "gap": "出现典型错误：我只找到两组对应边相等，就写 SSS。（原因：SSS 需要三组边都配对相等，少一组时形状可能不唯一。）",
+      "partial": "能复述部分结论（如：判定只需三组对应边，不必先求角。），但步骤不完整或缺少依据与检查。",
+      "full": "△ABC≌△DEF，依据是 SSS。；并能说明依据：列配对：AB↔DE，BC↔EF，CA↔FD。；检查：单位都是 cm；5+6>7、5+7>6、6+7>5，边长能围成三角形，数据自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-593ce2af5e37_01",
+        "pattern": "我只找到两组对应边相等，就写 SSS。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我只找到两组对应边相等，就写 SSS。",
+        "next_move": "继续找公共边、中点条件或题目直接给出的第三组边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-593ce2af5e37_02",
+        "pattern": "我把△ABC≌△DEF写成△ABC≌△DFE。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我把△ABC≌△DEF写成△ABC≌△DFE。",
+        "next_move": "先列出三组对应边，再按对应顶点顺序重排名称。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-593ce2af5e37_03",
+        "pattern": "我证完三边相等后，又非要先证三个角相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我证完三边相等后，又非要先证三个角相等。",
+        "next_move": "确认三组边后直接用 SSS，角相等放到结论环节。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:2.1",
+      "page": 37,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十二章 全等三角形",
+      "section_title": "第十二章 全等三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.499,
+      "review": "mapped"
+    }
+  ]
+}

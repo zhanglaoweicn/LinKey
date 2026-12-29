@@ -1,0 +1,200 @@
+{
+  "title": "探索三角形相似的条件：三类判定与判形流程",
+  "definition": "探索三角形相似的条件，就是用尽可能少的角、边关系，可靠判断两个三角形对应角相等且对应边成比例。",
+  "key_points": [
+    "两角分别相等：找到两组对应角相等，即可判定相似。",
+    "两边夹角：两组对应边成比例且夹角相等，即可判定相似。",
+    "三边成比例：三组对应边比例相同，即可判定相似。",
+    "先定对应关系，再列比例；对应点顺序要前后一致。",
+    "判相似后，可用相似比求未知边：对应边比都相等。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：从形状相同入手",
+      "detail": "从两个形状相同的三角形入手，让学生比较角和边：全等要求边也相等，相似只要求角对应相等、边对应成比例。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-25cc5dcf1145_01"
+    },
+    {
+      "step": "步骤2：建立判断流程",
+      "detail": "建立判断流程：先标出可能相等的角，再按顺序确定对应顶点，最后选择角条件或边条件验证。",
+      "visual": "flow",
+      "id": "step_sxp-math-25cc5dcf1145_02"
+    },
+    {
+      "step": "步骤3：探索两角条件",
+      "detail": "若两组角分别相等，利用三角形内角和可知第三组角也相等；再用相似定义确认两个三角形相似。",
+      "visual": "angle",
+      "id": "step_sxp-math-25cc5dcf1145_03"
+    },
+    {
+      "step": "步骤4：探索两边夹角条件",
+      "detail": "观察两边及夹角：先配好夹角两边，再检查两条对应边的比是否相同；比值相同就能锁定形状。",
+      "visual": "formula",
+      "id": "step_sxp-math-25cc5dcf1145_04"
+    },
+    {
+      "step": "步骤5：探索三边条件",
+      "detail": "观察三边：把最长边、最短边和中间边分别配对，若三组比值相同，就得到三边成比例判定。",
+      "visual": "bars",
+      "id": "step_sxp-math-25cc5dcf1145_05"
+    },
+    {
+      "step": "步骤6：规范应用与核对",
+      "detail": "应用时按“对应点—条件—比例—结论”书写；求边长先列比例方程，解出后再把比值代回核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-25cc5dcf1145_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两个三角形有一个角相等，就判定相似。",
+      "why": "一个角相等只能说明有一处相同，不能保证其余角和边的对应关系满足条件。",
+      "fix": "再找另一组相等角，或检查夹角两边成比例、三组边成比例。",
+      "id": "mistake_sxp-math-25cc5dcf1145_01"
+    },
+    {
+      "wrong": "写比例时把相邻边和对应边混用。",
+      "why": "对应关系没有先确定，比例式中的边不是同类对应边，计算结果会失真。",
+      "fix": "先按相等角或边长配对确定对应顶点，再按同一顺序写三角形和比例。",
+      "id": "mistake_sxp-math-25cc5dcf1145_02"
+    },
+    {
+      "wrong": "两角相等时还要求对应边长度相等。",
+      "why": "这把相似和全等混在一起；相似允许对应边按同一比例放大或缩小。",
+      "fix": "只验证角相等；若要求边长，用相似比列比例，不要求边相等。",
+      "id": "mistake_sxp-math-25cc5dcf1145_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先不要急着求边长，先把两个三角形可能对应的顶点写出来。",
+    "方法：已知角就找另一组角；已知边就检查比值，并看这些边是否夹着同一个角。",
+    "关键步：把可验证的条件写成等式或比例，确认对应关系一致后再下判断。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC和△DEF中，∠A=48°，∠B=67°，∠D=48°，∠E=67°。判断两三角形是否相似，并写出对应顺序。",
+      "answer": "△ABC∽△DEF，对应关系为A↔D，B↔E，C↔F。",
+      "steps": [
+        "∠A=48°，∠D=48°，所以∠A=∠D。",
+        "∠B=67°，∠E=67°，所以∠B=∠E。",
+        "两组对应角分别相等，因此按A↔D、B↔E、C↔F可判定△ABC∽△DEF。"
+      ],
+      "check": "由内角和得∠C=180°-48°-67°=65°，∠F=180°-48°-67°=65°，第三组角也相等；角度核对无误。",
+      "variants": [
+        "若∠A=52°，∠B=61°，∠D=52°，∠F=61°，写出对应顺序。（答案：△ABC∽△DFE）",
+        "若只知道∠A=∠D，能否判定相似？（答案：不能，条件不足）"
+      ],
+      "id": "example_sxp-math-25cc5dcf1145_01"
+    },
+    {
+      "question": "△ABC与△DEF中，AB与DE对应，AC与DF对应，∠A=∠D。已知AB=6，DE=8，AC=9，且AB/DE=AC/DF。求DF，并判断两三角形是否相似。",
+      "answer": "DF=12；△ABC∽△DEF。",
+      "steps": [
+        "先写已知比值：AB/DE=6/8=3/4。",
+        "由AB/DE=AC/DF，得6/8=9/DF。",
+        "交叉相乘后整理：6DF=8×9=72；这里无同类项可合并，直接两边同除以6，得DF=12。",
+        "此时AB/DE=AC/DF=3/4，且夹角∠A=∠D，所以△ABC∽△DEF。"
+      ],
+      "check": "代回：AC/DF=9/12=3/4，与AB/DE=6/8=3/4相同；DF为长度，单位与原边长一致。",
+      "variants": [
+        "若AB=5，DE=10，AC=7，且AB/DE=AC/DF，求DF。（答案：DF=14）",
+        "若∠A与∠D不相等，但AB/DE=AC/DF，能否用两边夹角判定？（答案：不能）"
+      ],
+      "id": "example_sxp-math-25cc5dcf1145_02"
+    },
+    {
+      "question": "△PQR的三边为PQ=5，QR=7，PR=8；△XYZ的三边为XY=10，YZ=14，XZ=16。判断两三角形是否相似，并写对应顺序。",
+      "answer": "△PQR∽△XYZ，对应关系为P↔X，Q↔Y，R↔Z。",
+      "steps": [
+        "把边长按可能对应配对：5与10，7与14，8与16。",
+        "计算比值：PQ/XY=5/10=1/2，QR/YZ=7/14=1/2，PR/XZ=8/16=1/2。",
+        "三组对应边比值相同，所以按P↔X、Q↔Y、R↔Z可判定△PQR∽△XYZ。"
+      ],
+      "check": "从△PQR到△XYZ的放大倍数为2：5×2=10，7×2=14，8×2=16；三组边均吻合。",
+      "variants": [
+        "若PQ=4，QR=6，PR=7；XY=8，YZ=12，XZ=14，判断是否相似。（答案：相似，比例为1/2）",
+        "若上题中XZ改为15，其他边不变，能否由三边判定相似？（答案：不能）"
+      ],
+      "id": "example_sxp-math-25cc5dcf1145_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<图形的相似>、<八年级下册数学第九章 图形的相似>",
+  "id": "sxp-math-25cc5dcf1145",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第九章 图形的相似 · 4 探索三角形相似的条件",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:08:33",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：两角分别相等：找到两组对应角相等，即可判定相似。",
+    "能在题目情境中运用：两边夹角：两组对应边成比例且夹角相等，即可判定相似。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC和△DEF中，∠A=48°，∠B=67°，∠D=48°，∠E=67°。判断两三角形是否相似，并写出对应顺序。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两个三角形有一个角相等，就判定相似。（原因：一个角相等只能说明有一处相同，不能保证其余角和边的对应关系满足条件。）",
+      "partial": "能复述部分结论（如：两角分别相等：找到两组对应角相等，即可判定相似。），但步骤不完整或缺少依据与检查。",
+      "full": "△ABC∽△DEF，对应关系为A↔D，B↔E，C↔F。；并能说明依据：∠A=48°，∠D=48°，所以∠A=∠D。；检查：由内角和得∠C=180°-48°-67°=65°，∠F=180°-48°-67°=65°，第三组角也相等；角度核对无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-25cc5dcf1145_01",
+        "pattern": "看到两个三角形有一个角相等，就判定相似。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个三角形有一个角相等，就判定相似。",
+        "next_move": "再找另一组相等角，或检查夹角两边成比例、三组边成比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-25cc5dcf1145_02",
+        "pattern": "写比例时把相邻边和对应边混用。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：写比例时把相邻边和对应边混用。",
+        "next_move": "先按相等角或边长配对确定对应顶点，再按同一顺序写三角形和比例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-25cc5dcf1145_03",
+        "pattern": "两角相等时还要求对应边长度相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：两角相等时还要求对应边长度相等。",
+        "next_move": "只验证角相等；若要求边长，用相似比列比例，不要求边相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

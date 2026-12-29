@@ -1,0 +1,202 @@
+{
+  "title": "广播电视和移动通信：用“发射—传播—接收”链路分析信号",
+  "definition": "广播电视和移动通信本质是把声音、图像等信息加载到电磁波上，经发射、传播、接收与解调实现远距离传递。",
+  "key_points": [
+    "电磁波可在真空中传播，速度约3×10^8 m/s；波长、频率满足c=λf。",
+    "广播电视信号经调制、发射、传播、调谐解调后还原为声像。",
+    "移动通信中手机与基站用电磁波联系，再经网络交换，不是手机间直接通话。",
+    "不同频道对应不同频率；接收端需调谐选频，避免相互干扰。",
+    "基站覆盖有限，手机发射功率受控，信号弱时可切换基站。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境导入",
+      "detail": "从听广播、看直播的情境切入：问信号由谁携带、怎样从远方到达。引导学生分清声波与电磁波，提出“信息要先加载到电磁波上”的问题。",
+      "visual": "illustration",
+      "id": "step_physics-080_01"
+    },
+    {
+      "step": "梳理发射与接收链路",
+      "detail": "用流程图梳理发射与接收：话筒或摄像机把声像转为电信号，发射台调制到高频电流，天线辐射电磁波；接收端调谐选频、解调放大，再由扬声器或屏幕还原。",
+      "visual": "flow",
+      "id": "step_physics-080_02"
+    },
+    {
+      "step": "建立定量关系",
+      "detail": "给出c=λf，强调真空中c≈3×10^8 m/s；频率用Hz、波长用m。示范把100 MHz换成1×10^8 Hz再代入，避免未换算就计算。",
+      "visual": "formula",
+      "id": "step_physics-080_03"
+    },
+    {
+      "step": "分析移动通信链路",
+      "detail": "画移动通信链路：手机甲—基站—通信网络—基站—手机乙。说明基站负责覆盖与转发，手机功率小，离基站远或遮挡会影响通信。",
+      "visual": "cell-diagram",
+      "id": "step_physics-080_04"
+    },
+    {
+      "step": "认识接收电路组成",
+      "detail": "用简单接收电路示意图说明天线、调谐选频、检波解调、放大输出各环节；只要求识别组成与作用，不展开复杂电路计算。",
+      "visual": "circuit",
+      "id": "step_physics-080_05"
+    },
+    {
+      "step": "比较归纳",
+      "detail": "用表格比较广播、电视、移动通信：信息类型、发射与接收方式、是否需要基站或网络；归纳共同点是都靠电磁波传递信息。",
+      "visual": "table",
+      "id": "step_physics-080_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为电磁波传播需要空气，真空不能传",
+      "why": "把声波需要介质的条件错误迁移到电磁波上",
+      "fix": "明确电磁波可在真空传播，声波才需要介质",
+      "id": "mistake_physics-080_01"
+    },
+    {
+      "wrong": "认为频率越高，波长越长",
+      "why": "混淆波长与频率的正反比关系",
+      "fix": "由c=λf可知，c不变时波长与频率成反比，频率越高波长越短",
+      "id": "mistake_physics-080_02"
+    },
+    {
+      "wrong": "认为手机之间直接靠声波通话",
+      "why": "把说话声当成信号的传播载体",
+      "fix": "手机把声音转为电信号并加载到电磁波，通常经基站和网络转发",
+      "id": "mistake_physics-080_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断信息靠什么载体传播：是声波还是电磁波。",
+    "定量问题抓住c=λf，先把频率从MHz换算成Hz。",
+    "代入前明确c的单位和数值，算完用“m/s÷1/s=m”核对量纲。"
+  ],
+  "example_problems": [
+    {
+      "question": "某广播电台发射频率为100 MHz的电磁波，求其在真空中的波长。取c=3×10^8 m/s。",
+      "answer": "3 m",
+      "steps": [
+        "先换算频率：100 MHz=100×10^6 Hz=1×10^8 Hz。",
+        "由c=λf得λ=c/f。",
+        "代入：λ=3×10^8 m/s÷1×10^8 Hz=3 m。"
+      ],
+      "check": "量纲核对：(m/s)÷(1/s)=m；数值3×10^8÷1×10^8=3，结果3 m合理。",
+      "variants": [
+        "某电视台发射频率为300 MHz，求真空中波长。（1 m）",
+        "某电磁波在真空中波长为2 m，求频率。（1.5×10^8 Hz，即150 MHz）"
+      ],
+      "id": "example_physics-080_01"
+    },
+    {
+      "question": "手机甲给不在身旁的手机乙打电话，简述信号传递的主要路径，并说明为什么不能只靠甲、乙两机直接联系。",
+      "answer": "甲发射电磁波到附近基站，基站经通信网络传到乙所在基站，再由基站发射电磁波到乙；手机发射功率小、覆盖有限，且网络需要交换管理。",
+      "steps": [
+        "甲把声音转为电信号并加载到电磁波，向附近基站发射。",
+        "基站把信号送入通信网络，网络找到乙所在基站并转送。",
+        "乙所在基站再向乙发射电磁波，乙接收解调后还原声音。"
+      ],
+      "check": "路径中应同时出现“基站”和“通信网络”，且传播载体是电磁波而非声波。",
+      "variants": [
+        "某基站天线损坏，其覆盖区内手机通信会怎样？（会受到明显影响）",
+        "两部手机在同一基站覆盖范围内通话，是否通常仍经基站转发？（是，通常仍由基站和网络转发）"
+      ],
+      "id": "example_physics-080_02"
+    }
+  ],
+  "visual_needs": [
+    "illustration",
+    "circuit",
+    "flow",
+    "formula",
+    "cell-diagram",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准“电磁波与现代通信”相关条目、人教版《物理》九年级全一册第二十一章“信息的传递”目录",
+  "id": "physics-080",
+  "subject": "physics",
+  "grade": "九年级下",
+  "chapter": "信息的传递",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电磁波可在真空中传播，速度约3×10^8 m/s；波长、频率满足c=λf。",
+    "能在题目情境中运用：广播电视信号经调制、发射、传播、调谐解调后还原为声像。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某广播电台发射频率为100 MHz的电磁波，求其在真空中的波长。取c=3×10^8 m/s。",
+    "response_levels": {
+      "gap": "出现典型错误：认为电磁波传播需要空气，真空不能传（原因：把声波需要介质的条件错误迁移到电磁波上）",
+      "partial": "能复述部分结论（如：电磁波可在真空中传播，速度约3×10^8 m/s；波长、频率满足c=λf。），但步骤不完整或缺少依据与检查。",
+      "full": "3 m；并能说明依据：先换算频率：100 MHz=100×10^6 Hz=1×10^8 Hz。；检查：量纲核对：(m/s)÷(1/s)=m；数值3×10^8÷1×10^8=3，结果3 m合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-080_01",
+        "pattern": "认为电磁波传播需要空气，真空不能传",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为电磁波传播需要空气，真空不能传",
+        "next_move": "明确电磁波可在真空传播，声波才需要介质",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-080_02",
+        "pattern": "认为频率越高，波长越长",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：认为频率越高，波长越长",
+        "next_move": "由c=λf可知，c不变时波长与频率成反比，频率越高波长越短",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-080_03",
+        "pattern": "认为手机之间直接靠声波通话",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为手机之间直接靠声波通话",
+        "next_move": "手机把声音转为电信号并加载到电磁波，通常经基站和网络转发",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:9.3",
+      "page": 161,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第二十一章 信息的传递",
+      "section_title": "第3节 广播、电视和移动通信",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.833,
+      "review": "mapped"
+    }
+  ]
+}

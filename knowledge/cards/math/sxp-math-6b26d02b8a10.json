@@ -1,0 +1,188 @@
+{
+  "title": "梯形中位线的性质：补形成三角形，抓中点与平行",
+  "definition": "梯形两腰中点的连线叫做梯形的中位线，它平行于两条底边，长度等于两底长度和的一半。",
+  "key_points": [
+    "先认清两底：梯形中互相平行的一组对边。",
+    "中位线端点必须分别落在两条腰的中点上。",
+    "性质含两件事：平行关系与长度关系。",
+    "长度公式：中位线=(上底+下底)÷2。",
+    "求底或求中位线时，可用方程反推未知量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "画梯形ABCD，令AD∥BC，E、F分别在AB、CD上且为中点，连接EF；这时EF才是要研究的线段。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6b26d02b8a10_01"
+    },
+    {
+      "step": "2",
+      "detail": "把问题拆成两问：EF与两底是否平行？EF长度怎样由两底决定？先标出两腰中点是关键。",
+      "visual": "flow",
+      "id": "step_sxp-math-6b26d02b8a10_02"
+    },
+    {
+      "step": "3",
+      "detail": "证明可用补形：延长AF交BC的延长线于G。由F为CD中点且AD∥BG，可证△ADF≌△GCF，得AD=CG、AF=FG。",
+      "visual": "flow",
+      "id": "step_sxp-math-6b26d02b8a10_03"
+    },
+    {
+      "step": "4",
+      "detail": "在△ABG中，E是AB中点，F是AG中点，得EF∥BG且EF=BG/2；又BG=BC+CG=BC+AD，所以EF=(AD+BC)/2。",
+      "visual": "formula",
+      "id": "step_sxp-math-6b26d02b8a10_04"
+    },
+    {
+      "step": "5",
+      "detail": "解题按四步走：判两底、验中点、代公式、写单位。若求未知底，先把公式变形：底=2×中位线-另一底。",
+      "visual": "flow",
+      "id": "step_sxp-math-6b26d02b8a10_05"
+    },
+    {
+      "step": "6",
+      "detail": "检验时看两点：中位线长度应位于两底长度之间；结果代回公式后，应还原已知中位线或已知底。",
+      "visual": "bars",
+      "id": "step_sxp-math-6b26d02b8a10_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两腰长度相加除以2当中位线。",
+      "why": "误把腰当成底，没有先辨认互相平行的两边。",
+      "fix": "先标出梯形的两条平行边，再只用两底长度代入公式。",
+      "id": "mistake_sxp-math-6b26d02b8a10_01"
+    },
+    {
+      "wrong": "看到E、F在梯形两边上就直接套中位线公式。",
+      "why": "缺少中点条件，线段位置不确定，性质不能使用。",
+      "fix": "核对E、F分别是两条腰的中点后，再使用中位线性质。",
+      "id": "mistake_sxp-math-6b26d02b8a10_02"
+    },
+    {
+      "wrong": "已知中位线和一底，却用“中位线加已知底再除以2”求另一底。",
+      "why": "公式对象混乱，没有先把未知底单独解出来。",
+      "fix": "由m=(a+b)÷2变形为a=2m-b或b=2m-a后再算。",
+      "id": "mistake_sxp-math-6b26d02b8a10_03"
+    }
+  ],
+  "hints_ladder": [
+    "先找梯形的两条平行边，把它们作为底；中点连线只与两底有关。",
+    "把两个腰中点标出来，可延长线段构造三角形，转化为两边中点的问题。",
+    "设上底为a、下底为b、中位线为m，先写出三者关系式，再按未知量移项化简。"
+  ],
+  "example_problems": [
+    {
+      "question": "梯形ABCD中，AD∥BC，E、F分别是AB、CD的中点，AD=8 cm，BC=14 cm，求EF的长。",
+      "answer": "EF=11 cm",
+      "steps": [
+        "E、F分别是两腰AB、CD的中点，所以EF是梯形ABCD的中位线。",
+        "根据梯形中位线长度关系：EF=(AD+BC)÷2。",
+        "代入数据：EF=(8+14)÷2=22÷2=11 cm。"
+      ],
+      "check": "验算：11×2=22=8+14，且11在8和14之间，单位为cm。",
+      "variants": [
+        "若AD=6 cm，BC=18 cm，求EF。（12 cm）",
+        "若EF=9 cm，AD=7 cm，求BC。（11 cm）"
+      ],
+      "id": "example_sxp-math-6b26d02b8a10_01"
+    },
+    {
+      "question": "梯形PQRS中，PQ∥RS，M、N分别是腰PS、QR的中点，MN=13 cm，较长底RS比上底PQ多6 cm，求PQ和RS的长。",
+      "answer": "PQ=10 cm，RS=16 cm",
+      "steps": [
+        "设PQ=x cm，则RS=(x+6) cm。",
+        "M、N是两腰中点，所以MN是梯形中位线，代入关系：(x+x+6)÷2=13。",
+        "两边同乘2，得2x+6=26；合并同类项后仍为2x+6=26。",
+        "移项，得2x=26-6=20。",
+        "化系数，得x=10。",
+        "所以PQ=10 cm，RS=10+6=16 cm。"
+      ],
+      "check": "代入公式：(10+16)÷2=13；16-10=6，两个结果均为长度，单位cm。",
+      "variants": [
+        "若中位线长15 cm、两底差8 cm，求两底长。（11 cm，19 cm）",
+        "若两底分别为9 cm和21 cm，求中位线长。（15 cm）"
+      ],
+      "id": "example_sxp-math-6b26d02b8a10_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "flow",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据图形与几何·四边形、八年级上册·第五章 四边形",
+  "id": "sxp-math-6b26d02b8a10",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第五章 四边形 · 4 梯形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:51:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先认清两底：梯形中互相平行的一组对边。",
+    "能在题目情境中运用：中位线端点必须分别落在两条腰的中点上。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "梯形ABCD中，AD∥BC，E、F分别是AB、CD的中点，AD=8 cm，BC=14 cm，求EF的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把两腰长度相加除以2当中位线。（原因：误把腰当成底，没有先辨认互相平行的两边。）",
+      "partial": "能复述部分结论（如：先认清两底：梯形中互相平行的一组对边。），但步骤不完整或缺少依据与检查。",
+      "full": "EF=11 cm；并能说明依据：E、F分别是两腰AB、CD的中点，所以EF是梯形ABCD的中位线。；检查：验算：11×2=22=8+14，且11在8和14之间，单位为cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6b26d02b8a10_01",
+        "pattern": "把两腰长度相加除以2当中位线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两腰长度相加除以2当中位线。",
+        "next_move": "先标出梯形的两条平行边，再只用两底长度代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6b26d02b8a10_02",
+        "pattern": "看到E、F在梯形两边上就直接套中位线公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到E、F在梯形两边上就直接套中位线公式。",
+        "next_move": "核对E、F分别是两条腰的中点后，再使用中位线性质。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6b26d02b8a10_03",
+        "pattern": "已知中位线和一底，却用“中位线加已知底再除以2”求另一底。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知中位线和一底，却用“中位线加已知底再除以2”求另一底。",
+        "next_move": "由m=(a+b)÷2变形为a=2m-b或b=2m-a后再算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

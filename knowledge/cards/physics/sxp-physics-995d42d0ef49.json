@@ -1,0 +1,250 @@
+{
+  "title": "电磁波频率、波长及单位：先换单位再用 c=λf",
+  "definition": "电磁波的波长是相邻波峰或相邻波谷之间的距离，频率是1秒内通过某点的波峰或波谷次数，波速等于波长与频率的乘积。",
+  "key_points": [
+    "波长λ用米(m)，频率f用赫兹(Hz)，波速c用米每秒(m/s)。",
+    "相邻波峰与波峰、波谷与波谷的间隔表示波长。",
+    "1秒内通过某点的起伏次数表示频率。",
+    "空气中常取c≈3.0×10^8 m/s，便于估算。",
+    "c一定时，λ=c/f，频率越高波长越短。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从波峰波谷认识波长",
+      "detail": "先用波峰、波谷示意一列波，让学生指出相邻同类点间的距离；再说明电磁波也可用波长描述空间间隔。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-995d42d0ef49_01"
+    },
+    {
+      "step": "从每秒次数认识频率",
+      "detail": "固定观察点，数1秒内经过的波峰或波谷次数，引出频率；强调“每秒”是理解赫兹的关键。",
+      "visual": "flow",
+      "id": "step_sxp-physics-995d42d0ef49_02"
+    },
+    {
+      "step": "统一单位",
+      "detail": "列出m、Hz、m/s及1 kHz=10^3 Hz、1 MHz=10^6 Hz；计算先换成国际单位，再代入公式。",
+      "visual": "table",
+      "id": "step_sxp-physics-995d42d0ef49_03"
+    },
+    {
+      "step": "建立公式",
+      "detail": "1秒内通过f个完整波形，每个完整波形长度是λ，因此1秒传播距离为f个λ，得到c=λf。",
+      "visual": "formula",
+      "id": "step_sxp-physics-995d42d0ef49_04"
+    },
+    {
+      "step": "看变化趋势",
+      "detail": "在c不变时画f与λ的关系图：横轴取频率，纵轴取波长，频率增大时波长减小。",
+      "visual": "plot",
+      "id": "step_sxp-physics-995d42d0ef49_05"
+    },
+    {
+      "step": "规范解题",
+      "detail": "按“圈已知量→换单位→选公式→代数值→验单位”完成计算，最后检查是否符合频率越高波长越短。",
+      "visual": "flow",
+      "id": "step_sxp-physics-995d42d0ef49_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把90 MHz直接写成90代入c=λf",
+      "why": "MHz不是Hz，少乘10^6会使算出的波长变成正确值的10^6倍。",
+      "fix": "先把MHz换成Hz：90 MHz=90×10^6 Hz，再代入。",
+      "id": "mistake_sxp-physics-995d42d0ef49_01"
+    },
+    {
+      "wrong": "认为频率越高，波长越长",
+      "why": "在c一定时，λ=c/f，f在分母。",
+      "fix": "先确认传播速度相同或取同一近似值，再用反比关系判断。",
+      "id": "mistake_sxp-physics-995d42d0ef49_02"
+    },
+    {
+      "wrong": "把相邻波峰到相邻波谷的距离当波长",
+      "why": "这段只相当于半个完整波形。",
+      "fix": "找波峰到相邻波峰，或波谷到相邻波谷。",
+      "id": "mistake_sxp-physics-995d42d0ef49_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题中给的是波长、频率还是传播速度，并把单位统一到国际单位制。",
+    "方法：用c=λf整理三个量，已知其中两个量才能求第三个量。",
+    "关键步：MHz换成Hz后再代入；若求波长，用传播速度除以频率。"
+  ],
+  "example_problems": [
+    {
+      "question": "某调频广播信号的频率为90.0 MHz，空气中传播速度近似取3.0×10^8 m/s。求它的波长。",
+      "answer": "约3.3 m",
+      "steps": [
+        "把频率换成国际单位：90.0 MHz=90.0×10^6 Hz=9.00×10^7 Hz。",
+        "空气中取c≈3.0×10^8 m/s。",
+        "由c=λf得λ=c/f。",
+        "代入：λ=(3.0×10^8 m/s)/(9.00×10^7 s^-1)≈3.3 m。"
+      ],
+      "check": "单位：(m/s)÷(1/s)=m；再算3.3×9.00×10^7≈3.0×10^8 m/s，数量级相符。",
+      "variants": [
+        "若频率改为180 MHz，空气中波长约是多少？（约1.7 m）",
+        "若频率改为45.0 MHz，空气中波长约是多少？（约6.7 m）"
+      ],
+      "id": "example_sxp-physics-995d42d0ef49_01"
+    },
+    {
+      "question": "某电磁波在空气中的波长为0.50 m，传播速度取3.0×10^8 m/s。求它的频率，并写成MHz。",
+      "answer": "6.0×10^8 Hz，即600 MHz",
+      "steps": [
+        "波长已是国际单位：0.50 m。",
+        "空气中取c≈3.0×10^8 m/s。",
+        "由c=λf得f=c/λ。",
+        "代入：f=(3.0×10^8 m/s)/(0.50 m)=6.0×10^8 s^-1=6.0×10^8 Hz。",
+        "换成MHz：6.0×10^8 Hz=600 MHz。"
+      ],
+      "check": "单位：(m/s)÷m=1/s=Hz；0.50 m×6.0×10^8 Hz=3.0×10^8 m/s，与已知相符。",
+      "variants": [
+        "若波长改为1.0 m，频率是多少？（3.0×10^8 Hz，即300 MHz）",
+        "若波长改为0.25 m，频率是多少？（1.2×10^9 Hz，即1200 MHz）"
+      ],
+      "id": "example_sxp-physics-995d42d0ef49_02"
+    },
+    {
+      "question": "空气中甲、乙两种电磁波的传播速度都取3.0×10^8 m/s，乙的频率为5.0×10^7 Hz，甲的频率是乙的2倍。求甲的波长。",
+      "answer": "3.0 m",
+      "steps": [
+        "乙频率已是Hz。",
+        "甲频率：f甲=2×5.0×10^7 Hz=1.0×10^8 Hz。",
+        "空气中取c≈3.0×10^8 m/s。",
+        "由λ=c/f，λ甲=(3.0×10^8 m/s)/(1.0×10^8 Hz)=3.0 m。"
+      ],
+      "check": "甲的频率比乙大，波长应比乙小；乙波长为6.0 m，甲为3.0 m，符合反比关系。",
+      "variants": [
+        "若甲频率是乙的3倍，且乙波长6.0 m，甲波长约是多少？（2.0 m）",
+        "若乙频率改为2.0×10^7 Hz，甲为其2倍，甲波长是多少？（7.5 m）"
+      ],
+      "id": "example_sxp-physics-995d42d0ef49_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "plot",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据电磁波及其应用、义务教育教科书·物理九年级全一册·第二十一章 信息的传递·第2节 电磁波的海洋",
+  "id": "sxp-physics-995d42d0ef49",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十五章 电磁波与通信技术 · 第一节 电磁波",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:42:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第二十一章 信息的传递",
+        "section_id": "pep_physics_9:9.2",
+        "section_title": "第2节 电磁波的海洋",
+        "pages": [
+          157,
+          160
+        ],
+        "score": 2.32,
+        "quote": "电磁波是怎样传播的在一列水波的传播中，凸起的最高处，叫做波峰；凹下的最低处，叫做波谷。邻近的两个波峰（或波谷）的距离（图21.2-3），叫做波长（wavelength）。在某确定位置，1 s内有多少次波峰或波谷通过，波的频率就是多少。波长水波不停地向远处传播，用来描述波传播快慢（p.158）的物理量叫做波速（wave velocity）。跟水波类似，图21.2-3 单位时间里有多少次电磁波也有自己的频率、波长和波速。起伏通过，波的频率就是多少声音的传播要靠固体、液体、气体等介质，电磁波的传播需要介质吗？演 示把一个…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第二十章 电与磁",
+        "section_id": "pep_physics_9:8.3",
+        "section_title": "第3节 电磁铁 电磁继电器",
+        "pages": [
+          136,
+          139
+        ],
+        "score": 1.25,
+        "quote": "首先，电磁铁只有在线圈中通有电流时才有磁性，那么电流的大小应该会影响电磁铁磁性的强弱。其次，构成电磁铁的主要部件是线圈，线圈的形状和匝数可能也会影响电磁铁的磁性强弱。那么，对于外形相同的线圈，电磁铁磁性的强弱跟线圈的匝数会有怎样的关系？演 示（p.137）由于磁极间的相互作用，列车能够在铁轨上方几厘米的高度上飞驰（图20.3-3），避免了来自车轮与轨道之间的摩图20.3-3 磁体之间的相互作用擦力，突破了以往列车的速度极限，每小时可 使列车悬浮130 物理 九年级（p.137）GMRᇒᨠૈ ᇧ༤PS1 图20.3-…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：波长λ用米(m)，频率f用赫兹(Hz)，波速c用米每秒(m/s)。",
+    "能在题目情境中运用：相邻波峰与波峰、波谷与波谷的间隔表示波长。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某调频广播信号的频率为90.0 MHz，空气中传播速度近似取3.0×10^8 m/s。求它的波长。",
+    "response_levels": {
+      "gap": "出现典型错误：把90 MHz直接写成90代入c=λf（原因：MHz不是Hz，少乘10^6会使算出的波长变成正确值的10^6倍。）",
+      "partial": "能复述部分结论（如：波长λ用米(m)，频率f用赫兹(Hz)，波速c用米每秒(m/s)。），但步骤不完整或缺少依据与检查。",
+      "full": "约3.3 m；并能说明依据：把频率换成国际单位：90.0 MHz=90.0×10^6 Hz=9.00×10^7 Hz。；检查：单位：(m/s)÷(1/s)=m；再算3.3×9.00×10^7≈3.0×10^8 m/s，数量级相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-995d42d0ef49_01",
+        "pattern": "把90 MHz直接写成90代入c=λf",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把90 MHz直接写成90代入c=λf",
+        "next_move": "先把MHz换成Hz：90 MHz=90×10^6 Hz，再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-995d42d0ef49_02",
+        "pattern": "认为频率越高，波长越长",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为频率越高，波长越长",
+        "next_move": "先确认传播速度相同或取同一近似值，再用反比关系判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-995d42d0ef49_03",
+        "pattern": "把相邻波峰到相邻波谷的距离当波长",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把相邻波峰到相邻波谷的距离当波长",
+        "next_move": "找波峰到相邻波峰，或波谷到相邻波谷。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:9.2",
+      "page": 157,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第二十一章 信息的传递",
+      "section_title": "第2节 电磁波的海洋",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.32,
+      "review": "mapped"
+    }
+  ]
+}

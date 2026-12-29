@@ -1,0 +1,201 @@
+{
+  "title": "二项式系数的最大位置：用相邻比值找峰值",
+  "definition": "正整数n的(a+b)^n展开式中，二项式系数C(n,k)随k先增后减，最大位置只由n的奇偶决定：n偶时k=n/2，n奇时k=(n-1)/2与(n+1)/2。",
+  "key_points": [
+    "相邻比值：C(n,k+1)/C(n,k)=(n-k)/(k+1)。",
+    "比值大于1时递增，小于1时递减，等于1时相邻两项相等。",
+    "n为偶数：k=n/2处唯一最大，左右逐步减小。",
+    "n为奇数：k=(n-1)/2与k=(n+1)/2并列最大。",
+    "下标k从0开始，先判奇偶再定位，避免平移错位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1｜锁定比较对象",
+      "detail": "把目标限定在C(n,k)这一列数上；若题目问最大项，还要另看字母和数值因子，本卡只处理二项式系数。",
+      "visual": "flow",
+      "id": "step_sxp-math-388f9c968d70_01"
+    },
+    {
+      "step": "2｜写出相邻比值",
+      "detail": "设r_k=C(n,k+1)/C(n,k)，用组合数相邻关系化简得r_k=(n-k)/(k+1)，其中k=0,1,...,n-1。",
+      "visual": "formula",
+      "id": "step_sxp-math-388f9c968d70_02"
+    },
+    {
+      "step": "3｜判断增减方向",
+      "detail": "比较r_k与1：r_k>1等价于n-k>k+1，即k<(n-1)/2；r_k<1等价于k>(n-1)/2。",
+      "visual": "flow",
+      "id": "step_sxp-math-388f9c968d70_03"
+    },
+    {
+      "step": "4｜按奇偶确定落点",
+      "detail": "n偶时(n-1)/2不是整数，峰值落在k=n/2；n奇时k=(n-1)/2处r_k=1，左右两项并列最大。",
+      "visual": "number-line",
+      "id": "step_sxp-math-388f9c968d70_04"
+    },
+    {
+      "step": "5｜图形化复核",
+      "detail": "把系数序列画成流线：递增段→峰值段→递减段；再用C(n,k)=C(n,n-k)检查是否关于中点对称。",
+      "visual": "bars",
+      "id": "step_sxp-math-388f9c968d70_05"
+    },
+    {
+      "step": "6｜形成解题模板",
+      "detail": "解题按“判奇偶—写相邻比值—找临界下标—定位置”四步走，并核对题目问的是系数还是项。",
+      "visual": "flow",
+      "id": "step_sxp-math-388f9c968d70_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到(2a-b)^9就把含2a、-b的项大小一起比较。",
+      "why": "二项式系数只指C(n,k)，项的大小还会受字母取值和数值因子影响。",
+      "fix": "题干问二项式系数时只比较C(n,k)；问最大项时再另行分析因子。",
+      "id": "mistake_sxp-math-388f9c968d70_01"
+    },
+    {
+      "wrong": "n为7时只写k=3，漏掉k=4。",
+      "why": "奇数指数没有单个整数中点，中间两项系数相等且同为最大。",
+      "fix": "遇到奇数n，写出两个相邻下标k=(n-1)/2与k=(n+1)/2。",
+      "id": "mistake_sxp-math-388f9c968d70_02"
+    },
+    {
+      "wrong": "把第7项的下标直接写成k=7。",
+      "why": "通项下标从0开始，第m项对应的是k=m-1。",
+      "fix": "先把“第几项”换成k值，再判断最大位置。",
+      "id": "mistake_sxp-math-388f9c968d70_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：只比较同一展开式里的C(n,k)，别把字母因子混进来。",
+    "方法：写相邻系数比C(n,k+1)/C(n,k)，化简后与1比较。",
+    "关键步：把比较转成k与(n-1)/2的大小关系，再根据n的奇偶落点。"
+  ],
+  "example_problems": [
+    {
+      "question": "不求全部系数，确定(1+x)^10展开式中二项式系数最大的位置（用k表示，k=0对应首项）。",
+      "answer": "最大位置为k=5，且只在这一处取得。",
+      "steps": [
+        "指数n=10为偶数，按相邻比值法找峰值。",
+        "r_k=C(10,k+1)/C(10,k)=(10-k)/(k+1)。",
+        "r_k>1等价于10-k>k+1，即k<4.5；r_k<1等价于k>4.5。",
+        "所以C(10,k)从k=0到k=5递增，从k=5以后递减，唯一峰值是k=5。"
+      ],
+      "check": "验算：r_4=6/5>1，说明C(10,5)>C(10,4)；r_5=5/6<1，说明C(10,6)<C(10,5)。",
+      "variants": [
+        "(1+x)^11的二项式系数最大位置在哪里？（k=5、k=6）",
+        "(1+x)^8的二项式系数最大位置在哪里？（k=4）"
+      ],
+      "id": "example_sxp-math-388f9c968d70_01"
+    },
+    {
+      "question": "求(2a-b)^9展开式中二项式系数最大的位置；只讨论二项式系数，不讨论项的大小。",
+      "answer": "最大位置为k=4和k=5，两处并列最大。",
+      "steps": [
+        "这里比较的是C(9,k)，字母因子2^(9-k)与(-1)^k不参与。",
+        "r_k=C(9,k+1)/C(9,k)=(9-k)/(k+1)。",
+        "r_3=6/4>1，r_4=5/5=1，r_5=4/6<1。",
+        "因此C(9,4)>C(9,3)，C(9,5)=C(9,4)，C(9,6)<C(9,5)，并列峰值为k=4、5。"
+      ],
+      "check": "验算：C(9,4)=126，C(9,5)=126；两侧C(9,3)=84，C(9,6)=84。",
+      "variants": [
+        "(a+b)^7的二项式系数最大位置在哪里？（k=3、k=4）",
+        "(a+b)^12的二项式系数最大位置在哪里？（k=6）"
+      ],
+      "id": "example_sxp-math-388f9c968d70_02"
+    },
+    {
+      "question": "某展开式的二项式系数只在k=6与k=7两处同时达到最大，求指数n。",
+      "answer": "n=13。",
+      "steps": [
+        "两处相邻且并列最大，故n应为奇数。",
+        "由左峰得(n-1)/2=6；两边乘2，得n-1=12；移项，得n=13。",
+        "由右峰得(n+1)/2=7；两边乘2，得n+1=14；移项，得n=13，两次结果一致。"
+      ],
+      "check": "代入验算：n=13时(13-1)/2=6，(13+1)/2=7，正好对应k=6、7。",
+      "variants": [
+        "若最大值只在k=9处取得，求n。（n=18）",
+        "若最大值在k=8与k=9处并列取得，求n。（n=17）"
+      ],
+      "id": "example_sxp-math-388f9c968d70_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "number-line",
+    "bars"
+  ],
+  "source": "自写讲义；依据<二项式定理>、<选择性必修第二册第7章计数原理目录>",
+  "id": "sxp-math-388f9c968d70",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第7章 计数原理 · 7.4 二项式定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:26:05",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：相邻比值：C(n,k+1)/C(n,k)=(n-k)/(k+1)。",
+    "能在题目情境中运用：比值大于1时递增，小于1时递减，等于1时相邻两项相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "不求全部系数，确定(1+x)^10展开式中二项式系数最大的位置（用k表示，k=0对应首项）。",
+    "response_levels": {
+      "gap": "出现典型错误：看到(2a-b)^9就把含2a、-b的项大小一起比较。（原因：二项式系数只指C(n,k)，项的大小还会受字母取值和数值因子影响。）",
+      "partial": "能复述部分结论（如：相邻比值：C(n,k+1)/C(n,k)=(n-k)/(k+1)。），但步骤不完整或缺少依据与检查。",
+      "full": "最大位置为k=5，且只在这一处取得。；并能说明依据：指数n=10为偶数，按相邻比值法找峰值。；检查：验算：r_4=6/5>1，说明C(10,5)>C(10,4)；r_5=5/6<1，说明C(10,6)<C(10,5)。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-388f9c968d70_01",
+        "pattern": "看到(2a-b)^9就把含2a、-b的项大小一起比较。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到(2a-b)^9就把含2a、-b的项大小一起比较。",
+        "next_move": "题干问二项式系数时只比较C(n,k)；问最大项时再另行分析因子。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-388f9c968d70_02",
+        "pattern": "n为7时只写k=3，漏掉k=4。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：n为7时只写k=3，漏掉k=4。",
+        "next_move": "遇到奇数n，写出两个相邻下标k=(n-1)/2与k=(n+1)/2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-388f9c968d70_03",
+        "pattern": "把第7项的下标直接写成k=7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把第7项的下标直接写成k=7。",
+        "next_move": "先把“第几项”换成k值，再判断最大位置。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

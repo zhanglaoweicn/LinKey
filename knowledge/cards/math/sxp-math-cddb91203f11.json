@@ -1,0 +1,179 @@
+{
+  "title": "正弦的意义与对边斜边：先定角再找对边和斜边",
+  "definition": "在直角三角形中，指定一个锐角，它的正弦等于这个角的对边长度除以斜边长度，记作sin A=对边/斜边。",
+  "key_points": [
+    "先锁定所研究的锐角，换角后对边会改变。",
+    "斜边固定为直角所对的最长边，不随锐角更换。",
+    "正弦只取边长之比，与图形整体放大缩小无关。",
+    "求sin A时按对边除以斜边列式，别用邻边。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "出示直角三角形ABC，∠C=90°，先标出直角、斜边AB，再指定锐角A。强调斜边是直角对面的边。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cddb91203f11_01"
+    },
+    {
+      "step": 2,
+      "detail": "从锐角A出发，找出正对着它的边BC；用不同颜色标出BC与AB，建立对边和斜边的对应关系。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-cddb91203f11_02"
+    },
+    {
+      "step": 3,
+      "detail": "换一个同样锐角的直角三角形，测量两组对边与斜边，发现对边除以斜边得到的数保持一致。",
+      "visual": "angle",
+      "id": "step_sxp-math-cddb91203f11_03"
+    },
+    {
+      "step": 4,
+      "detail": "引出记号sin A=BC/AB，读作A的正弦。强调它表示边长比值，不是把sin和A相乘。",
+      "visual": "formula",
+      "id": "step_sxp-math-cddb91203f11_04"
+    },
+    {
+      "step": 5,
+      "detail": "按圈角、找对边、认斜边、写比值、化简的流程完成基础题，并让学生复述判断理由。",
+      "visual": "flow",
+      "id": "step_sxp-math-cddb91203f11_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把∠A的邻边AC当作对边来算sin A。",
+      "why": "AC与A相邻，不是正对A的边。",
+      "fix": "先圈出A，沿A看过去找不接触A端点的那一边。",
+      "id": "mistake_sxp-math-cddb91203f11_01"
+    },
+    {
+      "wrong": "把任意较长的直角边叫作斜边。",
+      "why": "斜边只由直角决定，不由长短或位置决定。",
+      "fix": "先找直角，再取直角正对的边作斜边。",
+      "id": "mistake_sxp-math-cddb91203f11_02"
+    },
+    {
+      "wrong": "写sin A=AB/BC，把分子分母颠倒。",
+      "why": "正弦规定为对边除以斜边，不是斜边除以对边。",
+      "fix": "列式前写对在分子、斜在分母，再把数值代入。",
+      "id": "mistake_sxp-math-cddb91203f11_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清题目指定的是哪一个锐角。",
+    "方法：在图上圈出该角、标出直角，再找它的对边和斜边。",
+    "关键步：把对边长度写在分子、斜边长度写在分母，化简前再核对一次。"
+  ],
+  "example_problems": [
+    {
+      "question": "在直角三角形ABC中，∠C=90°，BC=6，AB=10，求sin A。",
+      "answer": "3/5",
+      "steps": [
+        "指定锐角A；因为∠C=90°，所以斜边是直角对面的AB，AB=10。",
+        "∠A的对边是与A相对、不经过A点的边BC，BC=6。",
+        "按定义列式：sin A=BC/AB=6/10=3/5。"
+      ],
+      "check": "验算：对边6小于斜边10，3/5=0.6<1；又由AC^2=AB^2-BC^2=100-36=64，得AC=8，三边数据相符；长度除以长度后单位抵消。",
+      "variants": [
+        "若BC=9，AB=15，求sin A。（3/5）",
+        "若AC=8，AB=10，求sin B。（4/5）"
+      ],
+      "id": "example_sxp-math-cddb91203f11_01"
+    },
+    {
+      "question": "一架梯子斜靠在墙上，梯子长13米，梯脚离墙5米。设梯子与地面的夹角为θ，求sin θ。",
+      "answer": "12/13",
+      "steps": [
+        "把墙、地面和梯子看成直角三角形；梯子是斜边，长13米。",
+        "梯脚到墙的距离是一条直角边，长5米；设梯顶到地面的高度为h米。",
+        "先移项：h^2=13^2-5^2=169-25=144，取正值h=12。",
+        "θ的对边是高度h，斜边是梯子，所以sin θ=12/13。"
+      ],
+      "check": "验算：5^2+12^2=25+144=169=13^2；高度12小于梯长13，且12/13<1；米除以米后单位抵消。",
+      "variants": [
+        "若梯子长10米，梯脚离墙6米，求sin θ。（4/5）",
+        "若梯子长13米，梯脚离墙12米，求sin θ。（5/13）"
+      ],
+      "id": "example_sxp-math-cddb91203f11_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle",
+    "formula"
+  ],
+  "source": "自写讲义；依据锐角三角函数条目、九年级上册数学章节目录",
+  "id": "sxp-math-cddb91203f11",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第29章 三角初步 · 29.1 锐角的正弦、余弦与正切",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:56:29",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先锁定所研究的锐角，换角后对边会改变。",
+    "能在题目情境中运用：斜边固定为直角所对的最长边，不随锐角更换。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在直角三角形ABC中，∠C=90°，BC=6，AB=10，求sin A。",
+    "response_levels": {
+      "gap": "出现典型错误：把∠A的邻边AC当作对边来算sin A。（原因：AC与A相邻，不是正对A的边。）",
+      "partial": "能复述部分结论（如：先锁定所研究的锐角，换角后对边会改变。），但步骤不完整或缺少依据与检查。",
+      "full": "3/5；并能说明依据：指定锐角A；因为∠C=90°，所以斜边是直角对面的AB，AB=10。；检查：验算：对边6小于斜边10，3/5=0.6<1；又由AC^2=AB^2-BC^2=100-36=64，得AC=8，三边数据相符；长度除以长度后单位抵消。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cddb91203f11_01",
+        "pattern": "把∠A的邻边AC当作对边来算sin A。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把∠A的邻边AC当作对边来算sin A。",
+        "next_move": "先圈出A，沿A看过去找不接触A端点的那一边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cddb91203f11_02",
+        "pattern": "把任意较长的直角边叫作斜边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把任意较长的直角边叫作斜边。",
+        "next_move": "先找直角，再取直角正对的边作斜边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cddb91203f11_03",
+        "pattern": "写sin A=AB/BC，把分子分母颠倒。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：写sin A=AB/BC，把分子分母颠倒。",
+        "next_move": "列式前写对在分子、斜在分母，再把数值代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

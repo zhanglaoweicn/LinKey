@@ -1,0 +1,240 @@
+{
+  "title": "并联电路的电流规律：干路支路对照法找电流关系",
+  "definition": "并联电路里，电流在分叉处分开、在汇合处合拢，干路电流等于各支路电流之和，即I=I1+I2+……。",
+  "key_points": [
+    "先分清干路与支路：分叉前、汇合后是干路，各并排通路是支路。",
+    "规律：I干=I支1+I支2+……；两支路时可写I=I1+I2。",
+    "测电流时电流表串联接入被测处，电流从正接线柱流入。",
+    "支路用电器不同，电流可不同；干路电流仍为各支路电流之和。",
+    "读数先确认量程和分度值，单位统一用安培（A）。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察分流",
+      "detail": "从分流点前、分流点后和各条支路三个位置观察同一电路：支路像并排通道，干路像总通道。让学生先猜总电流与分电流谁大，并说明猜想依据。",
+      "visual": "flow",
+      "id": "step_sxp-physics-fc4e256c6157_01"
+    },
+    {
+      "step": "设计测量",
+      "detail": "在同一并联电路中分别把电流表串联到干路A、支路B、支路C，保持电源和小灯泡不变，记录三次读数；强调电流表不能并联在灯泡两端。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-fc4e256c6157_02"
+    },
+    {
+      "step": "整理数据",
+      "detail": "把读数填入表格：I干、I支1、I支2。比较I支1+I支2与I干，多组数据都用同一方法核对，避免只凭一次读数下结论。",
+      "visual": "table",
+      "id": "step_sxp-physics-fc4e256c6157_03"
+    },
+    {
+      "step": "归纳表达",
+      "detail": "由多组数据归纳：干路电流等于各支路电流之和。两支路时写I=I1+I2；三支路及以上时把各支路电流全部相加。",
+      "visual": "formula",
+      "id": "step_sxp-physics-fc4e256c6157_04"
+    },
+    {
+      "step": "迁移应用",
+      "detail": "遇到复杂图先标出分流点和汇合点，再从分流点沿每条支路走一圈列式；若某支路开关断开，该支路电流为0，不再参与相加。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-fc4e256c6157_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电流表并联在小灯泡两端测支路电流。",
+      "why": "电流表相当于电阻很小的导线，并联后容易形成近似短路，读数也不是该支路正常电流。",
+      "fix": "把电流表串联在要测的那一段电路中，接线前先断开开关。",
+      "id": "mistake_sxp-physics-fc4e256c6157_01"
+    },
+    {
+      "wrong": "看到两个支路灯泡不同，就认为干路电流等于较大的支路电流。",
+      "why": "干路要同时供给所有支路，不能只取其中一条；各支路电流共同汇入干路。",
+      "fix": "先标出所有支路，再用I干=I1+I2求干路电流。",
+      "id": "mistake_sxp-physics-fc4e256c6157_02"
+    },
+    {
+      "wrong": "把0.25 A和300 mA直接相加，写成300.25 A。",
+      "why": "安培和毫安没有统一单位，数量级出错。",
+      "fix": "先换成同一单位：300 mA=0.30 A，再算0.25 A+0.30 A=0.55 A。",
+      "id": "mistake_sxp-physics-fc4e256c6157_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先找电流分叉的位置和重新汇合的位置，把电路分成干路与几条支路。",
+    "方法提示：把电流表串联在待测位置，分别记录干路和各支路读数，列成表格比较。",
+    "关键步：对每一组读数，只看同一时刻的干路数与各支路数，统一单位后做加减核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个并联电路有两条支路：A测干路，A1测L1支路，A2测L2支路。某次A1示数为0.24 A，A2示数为180 mA，求A的示数。",
+      "answer": "A的示数为0.42 A。",
+      "steps": [
+        "统一单位：180 mA=0.180 A。",
+        "确定位置：A在干路，A1、A2分别在两条支路，干路示数由两支路示数相加得到。",
+        "计算：I_A=0.24 A+0.180 A=0.420 A=0.42 A。"
+      ],
+      "check": "量纲均为A；0.42 A大于任一支路电流0.24 A和0.180 A，且0.42 A-0.24 A=0.180 A，与A2示数一致。",
+      "variants": [
+        "若A1=0.31 A，A=0.50 A，求A2示数。（0.19 A）",
+        "若A1=120 mA，A2=0.26 A，求干路电流。（0.38 A）"
+      ],
+      "id": "example_sxp-physics-fc4e256c6157_01"
+    },
+    {
+      "question": "三条支路并联，S1、S2、S3分别控制三条支路。三开关都闭合时，三支路电流为0.12 A、250 mA、0.18 A；断开S3后其余不变，求干路电流表闭合时和断开后的示数。",
+      "answer": "闭合时干路示数为0.55 A，断开S3后干路示数为0.37 A。",
+      "steps": [
+        "统一单位：250 mA=0.250 A。",
+        "三支路都通时：I前=0.12 A+0.250 A+0.18 A=0.550 A。",
+        "断开S3后该支路电流为0：I后=0.12 A+0.250 A=0.370 A。"
+      ],
+      "check": "两次结果单位均为A；0.550 A-0.370 A=0.180 A，正好等于被断开支路原来的电流。",
+      "variants": [
+        "若三支路电流分别为0.10 A、0.20 A、0.15 A，干路示数是多少？（0.45 A）",
+        "若上题中去掉0.15 A所在支路，干路示数变为多少？（0.30 A）"
+      ],
+      "id": "example_sxp-physics-fc4e256c6157_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据并联电路电流关系探究、义务教育教科书·物理九年级全一册·第十五章 电流和电路·第5节 串、并联电路中电流的规律",
+  "id": "sxp-physics-fc4e256c6157",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十一章 电路、电流和电压 · 第四节 电流及其测量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 04:19:50",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十五章 电流和电路",
+        "section_id": "pep_physics_9:3.5",
+        "section_title": "第5节 串、并联电路中",
+        "pages": [
+          56,
+          61
+        ],
+        "score": 3.803,
+        "quote": "流过A、B、C各点的电流可能有什么关系？请做出猜想。图15.5-3 并联电路中的电流实 验探究并联电路中干路电流与各支路电流的关系1. 设计实验电路。请在下面空白处分别画出用电流表测量A、B、C三点电流的电路图。50 物理 九年级（p.57）L1 L2A1 A2 A3图15.5-64. 小明用三个电流表和两个小灯泡做实验，检验并联电路干路电流是否等于各支路电流之和，其连接的电路如图15.5-7所示。这个电路中有一根导线接错了，请在这根导线上打“×”，表示这根导线不能这样连接，然后画出正确的连接位置。（p.59）使电…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十六章 电压 电阻",
+        "section_id": "pep_physics_9:4.2",
+        "section_title": "第2节 串、并联电路中",
+        "pages": [
+          67,
+          69
+        ],
+        "score": 2.355,
+        "quote": "关系？实验结果显示，串联电池组两端的电压等于每节电池两端电压之和。并联电路的电压规律如果两个或两个以上的用电器并联，那么各支路用电器两端的电压与电源两端电压的关系如何？这种关系与并联电路中电流的关系一样吗？与串联电路中电压的关系一样吗？请你做出猜想。（p.68）实 验探究并联电路各支路用电器两端的电压与电源两端电压的关系如果分别测出图16.2-3中小灯泡L1、L2两端的 L1电压及电源两端电压，就可以找出并联电路中各支L2路用电器两端的电压与电源两端电压的关系。通过实验验证你的猜想，实验中要注意下面几（p.68）用…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先分清干路与支路：分叉前、汇合后是干路，各并排通路是支路。",
+    "能在题目情境中运用：规律：I干=I支1+I支2+……；两支路时可写I=I1+I2。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个并联电路有两条支路：A测干路，A1测L1支路，A2测L2支路。某次A1示数为0.24 A，A2示数为180 mA，求A的示数。",
+    "response_levels": {
+      "gap": "出现典型错误：把电流表并联在小灯泡两端测支路电流。（原因：电流表相当于电阻很小的导线，并联后容易形成近似短路，读数也不是该支路正常电流。）",
+      "partial": "能复述部分结论（如：先分清干路与支路：分叉前、汇合后是干路，各并排通路是支路。），但步骤不完整或缺少依据与检查。",
+      "full": "A的示数为0.42 A。；并能说明依据：统一单位：180 mA=0.180 A。；检查：量纲均为A；0.42 A大于任一支路电流0.24 A和0.180 A，且0.42 A-0.24 A=0.180 A，与A2示数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-fc4e256c6157_01",
+        "pattern": "把电流表并联在小灯泡两端测支路电流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电流表并联在小灯泡两端测支路电流。",
+        "next_move": "把电流表串联在要测的那一段电路中，接线前先断开开关。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-fc4e256c6157_02",
+        "pattern": "看到两个支路灯泡不同，就认为干路电流等于较大的支路电流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两个支路灯泡不同，就认为干路电流等于较大的支路电流。",
+        "next_move": "先标出所有支路，再用I干=I1+I2求干路电流。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-fc4e256c6157_03",
+        "pattern": "把0.25 A和300 mA直接相加，写成300.25 A。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把0.25 A和300 mA直接相加，写成300.25 A。",
+        "next_move": "先换成同一单位：300 mA=0.30 A，再算0.25 A+0.30 A=0.55 A。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:3.5",
+      "page": 56,
+      "quote": "并联电路干路中的电流等于各支路中的电流之和。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.453
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:3.5",
+      "page": 59,
+      "quote": "使电流从正接线柱流入，从负接线柱流出；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.485
+    },
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:3.5",
+      "page": 56,
+      "quote": "并联电路干路中的电流等于各支路中的电流之和。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.343
+    }
+  ]
+}

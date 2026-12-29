@@ -1,0 +1,247 @@
+{
+  "title": "光速与传播时间：用路程除以光速算传播延迟",
+  "definition": "光速是光在单位时间内通过的路程，计算传播时间时先统一国际单位，再用路程除以对应光速。",
+  "key_points": [
+    "真空光速 c≈3.0×10^8 m/s，精确值为2.99792×10^8 m/s。",
+    "空气中常按真空光速估算，其他物质中通常更小。",
+    "求时间先换单位：km 变 m，min 变 s，再用 t=s/v。",
+    "光年是长度单位，不是时间单位，表示光一年走过的路程。",
+    "同一路程中，光速越小，传播时间越长。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1：生活情境引入",
+      "detail": "用“先看见远处闪光，后听到声音”的生活经验开场：本课只追问光从发出到到达眼睛用了多久，不讨论声音传播。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-36f7f9ba9897_01"
+    },
+    {
+      "step": "步骤2：建立光速概念",
+      "detail": "把速度定义迁移到光：光速表示光每秒通过多远。真空光速用 c 表示，精确值很长，计算通常取约3.0×10^8 m/s。",
+      "visual": "formula",
+      "id": "step_sxp-physics-36f7f9ba9897_02"
+    },
+    {
+      "step": "步骤3：明确计算流程",
+      "detail": "处理题目时按“换单位—定速度—代公式”走：千米先化米，分钟先化秒，再用 t=s/v，避免单位混杂。",
+      "visual": "flow",
+      "id": "step_sxp-physics-36f7f9ba9897_03"
+    },
+    {
+      "step": "步骤4：画光路标量",
+      "detail": "画一条从光源指向接收点的直线，在线段旁标 s、v、t；光沿直线走过多少路程，就代入多少路程。",
+      "visual": "ray",
+      "id": "step_sxp-physics-36f7f9ba9897_04"
+    },
+    {
+      "step": "步骤5：认识光年",
+      "detail": "光年是很大的长度单位，不是钟表单位。遇到星体距离时，先看清给的是距离还是时间，再用同一公式互求。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-36f7f9ba9897_05"
+    },
+    {
+      "step": "步骤6：归纳检查方法",
+      "detail": "用表格收束：已知 s、v 求 t；已知 v、t 求 s；每一步都保留单位参与运算，最后检查结果是否合常识。",
+      "visual": "table",
+      "id": "step_sxp-physics-36f7f9ba9897_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把真空光速写成3.0×10^8 km/s。",
+      "why": "把 m/s 错写成 km/s，会使数值放大1000倍，算出的传播时间偏小。",
+      "fix": "记准 c≈3.0×10^8 m/s，换成千米每秒时应为3.0×10^5 km/s。",
+      "id": "mistake_sxp-physics-36f7f9ba9897_01"
+    },
+    {
+      "wrong": "题目给1.5 km，直接用1.5÷(3.0×10^8)求秒。",
+      "why": "路程单位没有先换成米，代入的是千米数，结果会小1000倍。",
+      "fix": "先把1.5 km化为1500 m，再用秒作时间单位代入公式。",
+      "id": "mistake_sxp-physics-36f7f9ba9897_02"
+    },
+    {
+      "wrong": "把“光年”当作时间单位来回答传播用了多久。",
+      "why": "光年描述的是距离，不能表示钟表的长短。",
+      "fix": "时间写 s、min 或年；距离写 m、km 或光年。",
+      "id": "mistake_sxp-physics-36f7f9ba9897_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目求的是传播时间还是传播路程，再找对应物理量。",
+    "方法：把路程统一为米，把时间统一为秒；空气或真空常用 c≈3.0×10^8 m/s。",
+    "关键步：画光线标出实际路程，确认速度后列出 t=s/v，最后检查单位与数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "某次测距得到地面到月面某点的直线距离约为3.84×10^8 m。若光沿这段路程传播，速度近似取3.0×10^8 m/s，求单程传播时间。",
+      "answer": "1.28 s",
+      "steps": [
+        "已知 s=3.84×10^8 m，v=3.0×10^8 m/s，单位已是国际单位。",
+        "由 t=s/v，得 t=(3.84×10^8 m)÷(3.0×10^8 m/s)。",
+        "计算得 t=1.28 s。"
+      ],
+      "check": "量纲：m÷(m/s)=s；验算：3.0×10^8×1.28=3.84×10^8 m，与路程相符。",
+      "variants": [
+        "路程改为1.92×10^8 m，求单程时间。（0.64 s）",
+        "路程改为7.68×10^5 km，求单程时间。（2.56 s）"
+      ],
+      "id": "example_sxp-physics-36f7f9ba9897_01"
+    },
+    {
+      "question": "真空中两探测器相距9.0×10^5 km，光信号从一个探测器传到另一个探测器需多久？取真空光速 c=3.0×10^8 m/s。",
+      "answer": "3.0 s",
+      "steps": [
+        "先换单位：9.0×10^5 km=9.0×10^8 m。",
+        "用 t=s/v，得 t=(9.0×10^8 m)÷(3.0×10^8 m/s)。",
+        "计算得 t=3.0 s。"
+      ],
+      "check": "量纲核对为秒；验算：3.0×10^8 m/s×3.0 s=9.0×10^8 m=9.0×10^5 km。",
+      "variants": [
+        "距离改为4.5×10^5 km，求传播时间。（1.5 s）",
+        "距离改为1.8×10^6 km，求传播时间。（6.0 s）"
+      ],
+      "id": "example_sxp-physics-36f7f9ba9897_02"
+    },
+    {
+      "question": "一束光在真空中传播了2.0×10^-4 s，求它通过的路程；取真空光速 c=3.0×10^8 m/s。",
+      "answer": "6.0×10^4 m，即60 km",
+      "steps": [
+        "已知 v=3.0×10^8 m/s，t=2.0×10^-4 s。",
+        "由 t=s/v 变形得 s=vt。",
+        "s=(3.0×10^8 m/s)×(2.0×10^-4 s)=6.0×10^4 m=60 km。"
+      ],
+      "check": "量纲：(m/s)×s=m；验算：6.0×10^4 m÷(3.0×10^8 m/s)=2.0×10^-4 s。",
+      "variants": [
+        "传播时间改为4.0×10^-4 s，求路程。（1.2×10^5 m，即120 km）",
+        "传播时间改为1.0×10^-5 s，求路程。（3.0×10^3 m，即3.0 km）"
+      ],
+      "id": "example_sxp-physics-36f7f9ba9897_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "ray",
+    "formula",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据光在真空中的传播速度、义务教育教科书·物理八年级上册·第四章 光现象·第1节 光的直线传播",
+  "id": "sxp-physics-36f7f9ba9897",
+  "subject": "physics",
+  "grade": "八年级上",
+  "chapter": "第四章 光现象 · 1 光的直线传播",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:53:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第四章 光现象",
+        "section_id": "pep_physics_8a:4.1",
+        "section_title": "第1节 光的直线传播",
+        "pages": [
+          74,
+          77
+        ],
+        "score": 2.499,
+        "quote": "与声音不同，光不仅可以在空气、水等物质中传播，而且可以在真空中传播。真空中的光速是宇宙间最快的速度，在物理学中用字母c表示。光在真空中1 s能传播299 792 000 m，也就是说，真空中的光速为c = 2.997 92×108 m/s在通常情况下，真空中的光速可以近似取为（p.76）大的距离单位——光年，它等于光在真空中1年内传播的距离。这样说来，牛郎星和织女星的距离就是16光年。（p.76）图4.1-9 手影成的。3. 举出一些例子，说明光的直线传播在生活中的应用。4. 太阳发出的光，要经过大约8 min才能…"
+      },
+      {
+        "book_id": "pep_physics_8a",
+        "book_title": "义务教育教科书·物理八年级上册",
+        "chapter_title": "第四章 光现象",
+        "section_id": "pep_physics_8a:4.5",
+        "section_title": "第5节 光的色散",
+        "pages": [
+          90,
+          94
+        ],
+        "score": 1.592,
+        "quote": "太阳发出的光，照亮了地球，使万物生辉。17世纪以前，人们一直认为白色是最单纯的颜色。直到1666年，英国物理学家牛顿用玻璃三棱镜分解了太阳光，这才揭开了光的颜色之谜。彩虹就是太阳光在传播中遇到空气中的水滴，经反射、折射后产生的现象。色散演 示（p.90）绿、蓝三种色条合成的。看不见的光三棱镜把太阳光分解成不同颜色的光，它们按照一定的顺序排列，形成太阳的可见光谱（图4.5-5）。图4.5-5 太阳的可见光谱。在红光之外是红外线，紫光之外是紫外线，人眼都看不见。太阳的能量以光的形式辐射到地球。（p.91）学到了什么1.…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：真空光速 c≈3.0×10^8 m/s，精确值为2.99792×10^8 m/s。",
+    "能在题目情境中运用：空气中常按真空光速估算，其他物质中通常更小。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某次测距得到地面到月面某点的直线距离约为3.84×10^8 m。若光沿这段路程传播，速度近似取3.0×10^8 m/s，求单程传播时间。",
+    "response_levels": {
+      "gap": "出现典型错误：把真空光速写成3.0×10^8 km/s。（原因：把 m/s 错写成 km/s，会使数值放大1000倍，算出的传播时间偏小。）",
+      "partial": "能复述部分结论（如：真空光速 c≈3.0×10^8 m/s，精确值为2.99792×10^8 m/s。），但步骤不完整或缺少依据与检查。",
+      "full": "1.28 s；并能说明依据：已知 s=3.84×10^8 m，v=3.0×10^8 m/s，单位已是国际单位。；检查：量纲：m÷(m/s)=s；验算：3.0×10^8×1.28=3.84×10^8 m，与路程相符。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-36f7f9ba9897_01",
+        "pattern": "把真空光速写成3.0×10^8 km/s。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把真空光速写成3.0×10^8 km/s。",
+        "next_move": "记准 c≈3.0×10^8 m/s，换成千米每秒时应为3.0×10^5 km/s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-36f7f9ba9897_02",
+        "pattern": "题目给1.5 km，直接用1.5÷(3.0×10^8)求秒。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题目给1.5 km，直接用1.5÷(3.0×10^8)求秒。",
+        "next_move": "先把1.5 km化为1500 m，再用秒作时间单位代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-36f7f9ba9897_03",
+        "pattern": "把“光年”当作时间单位来回答传播用了多久。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把“光年”当作时间单位来回答传播用了多久。",
+        "next_move": "时间写 s、min 或年；距离写 m、km 或光年。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_8a",
+      "section_id": "pep_physics_8a:4.1",
+      "page": 74,
+      "book_title": "义务教育教科书·物理八年级上册",
+      "chapter_title": "第四章 光现象",
+      "section_title": "第1节 光的直线传播",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.499,
+      "review": "mapped"
+    }
+  ]
+}

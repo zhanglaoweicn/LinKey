@@ -1,0 +1,198 @@
+{
+  "title": "通过锐角三角比的具体值探究正弦与余弦的平方和：算比值、看平方和、用边长验证",
+  "definition": "在锐角A所在的直角三角形里，sinA=对边/斜边，cosA=邻边/斜边，由勾股关系可得sin²A+cos²A=1。",
+  "key_points": [
+    "先分清角A的对边、邻边和斜边。",
+    "正弦等于对比斜边，余弦等于邻比斜边。",
+    "同角在不同大小的直角三角形中，比值保持一致。",
+    "平方和=(对边²+邻边²)/斜边²=1。",
+    "结论针对同一个锐角，不能混用不同角。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "标清三类边",
+      "detail": "画出一个含锐角A的直角三角形，标出斜边、∠A的对边和邻边，明确今天只研究同一个锐角的两个比值。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-727696f4e942_01"
+    },
+    {
+      "step": "算第一组具体值",
+      "detail": "取对边3、邻边4、斜边5的三角形，算得sinA=3/5，cosA=4/5，再算平方和：9/25+16/25=25/25=1。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-727696f4e942_02"
+    },
+    {
+      "step": "放大后再比较",
+      "detail": "把边长同时放大2倍，对边6、邻边8、斜边10，重新算sinA=6/10，cosA=8/10；化简后仍是3/5和4/5。",
+      "visual": "table",
+      "id": "step_sxp-math-727696f4e942_03"
+    },
+    {
+      "step": "换一组数据验证",
+      "detail": "再取对边5、邻边12、斜边13的三角形，算sinB=5/13，cosB=12/13，平方和为25/169+144/169=169/169=1。",
+      "visual": "formula",
+      "id": "step_sxp-math-727696f4e942_04"
+    },
+    {
+      "step": "抽象成边长关系",
+      "detail": "一般地，设斜边为c，锐角A的对边为a、邻边为b，则sin²A+cos²A=(a/c)²+(b/c)²=(a²+b²)/c²。",
+      "visual": "formula",
+      "id": "step_sxp-math-727696f4e942_05"
+    },
+    {
+      "step": "勾股化简化结论",
+      "detail": "利用勾股关系a²+b²=c²，上一步的分子可换成c²，所以同角正弦、余弦的平方和等于1；流程是标边、写比、平方、同分母相加、化简。",
+      "visual": "flow",
+      "id": "step_sxp-math-727696f4e942_06"
+    },
+    {
+      "step": "小步应用",
+      "detail": "应用时若sinA=8/17，先写64/289+cos²A=1，移项并合并得cos²A=225/289；A为锐角，cosA取正值15/17。",
+      "visual": "formula",
+      "id": "step_sxp-math-727696f4e942_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把∠A的邻边和斜边写反，算成sinA=斜边/对边。",
+      "why": "正弦是对比斜边，余弦是邻比斜边，斜边不能作这两个比值的分子。",
+      "fix": "先圈出角A，再标对边、邻边、斜边，按“对比斜、邻比斜”书写。",
+      "id": "mistake_sxp-math-727696f4e942_01"
+    },
+    {
+      "wrong": "看到sin²A+cos²A，就直接写成sinA+cosA=1。",
+      "why": "平方后再相加与原数相加不是一回事，例如3/5+4/5并不等于1。",
+      "fix": "先分别平方，再同分母相加，最后利用边长关系化简。",
+      "id": "mistake_sxp-math-727696f4e942_02"
+    },
+    {
+      "wrong": "把不同角的正弦和余弦也套进平方和为1。",
+      "why": "平方和关系要求正弦和余弦来自同一个锐角，换角后对应边也变了。",
+      "fix": "检查角标是否相同，只有sin²A+cos²A这类同角形式才能直接用。",
+      "id": "mistake_sxp-math-727696f4e942_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着套结论，盯着同一个锐角，把对边、邻边、斜边标清楚。",
+    "把正弦和余弦都写成边长比，再分别平方，想办法化成同分母相加。",
+    "把两个平方项化到同一分母后，观察分子与斜边平方之间有什么关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "在Rt△ABC中，∠C=90°，∠A为锐角，BC=8，AC=15，AB=17。求sinA、cosA以及sin²A+cos²A。",
+      "answer": "sinA=8/17，cosA=15/17，sin²A+cos²A=1。",
+      "steps": [
+        "对∠A而言，对边BC=8，邻边AC=15，斜边AB=17。",
+        "由定义，sinA=BC/AB=8/17，cosA=AC/AB=15/17。",
+        "平方相加：sin²A+cos²A=(8/17)²+(15/17)²=64/289+225/289=289/289=1。"
+      ],
+      "check": "验算：8²+15²=64+225=289=17²，所以两个平方和的分子正好等于分母；三角比是边长比，无单位。",
+      "variants": "变式题：在Rt△ABC中，∠C=90°，BC=5，AC=12，AB=13，求sinA、cosA和平方和。（答案：sinA=5/13，cosA=12/13，平方和=1）",
+      "id": "example_sxp-math-727696f4e942_01"
+    },
+    {
+      "question": "已知锐角A满足sinA=7/25，求cosA。",
+      "answer": "cosA=24/25。",
+      "steps": [
+        "由同角平方和关系，sin²A+cos²A=1。",
+        "代入sinA=7/25，得49/625+cos²A=1。",
+        "移项：cos²A=1-49/625；合并：cos²A=576/625。",
+        "开平方得cosA=±24/25；A是锐角，余弦为正，所以cosA=24/25。"
+      ],
+      "check": "验算：(7/25)²+(24/25)²=49/625+576/625=625/625=1；结果符合锐角余弦为正。",
+      "variants": "变式题：锐角A满足sinA=9/41，求cosA。（答案：cosA=40/41）",
+      "id": "example_sxp-math-727696f4e942_02"
+    },
+    {
+      "question": "在锐角A、D所在的两个直角三角形中，∠A=∠D。第一个三角形中sinA=3/5，cosA=4/5；第二个三角形斜边为20，求∠D的对边、邻边和sin²D+cos²D。",
+      "answer": "对边=12，邻边=16，sin²D+cos²D=1。",
+      "steps": [
+        "因为∠A=∠D，同角的正弦、余弦比值相同，所以sinD=3/5，cosD=4/5。",
+        "由sinD=对边/斜边、cosD=邻边/斜边，对边=20×3/5=12，邻边=20×4/5=16。",
+        "平方和：sin²D+cos²D=(12/20)²+(16/20)²=144/400+256/400=400/400=1。"
+      ],
+      "check": "验算：12²+16²=144+256=400=20²；边长符合勾股关系，三角比无单位。",
+      "variants": "变式题：∠A=∠D，sinA=5/13，cosA=12/13；第二个三角形斜边为26，求∠D的对边、邻边和平方和。（答案：对边10，邻边24，平方和=1）",
+      "id": "example_sxp-math-727696f4e942_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据锐角三角比的意义与简单计算、九年级上册第29章三角初步目录",
+  "id": "sxp-math-727696f4e942",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第29章 三角初步 · 29.1 锐角的正弦、余弦与正切",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:51:10",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先分清角A的对边、邻边和斜边。",
+    "能在题目情境中运用：正弦等于对比斜边，余弦等于邻比斜边。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在Rt△ABC中，∠C=90°，∠A为锐角，BC=8，AC=15，AB=17。求sinA、cosA以及sin²A+cos²A。",
+    "response_levels": {
+      "gap": "出现典型错误：把∠A的邻边和斜边写反，算成sinA=斜边/对边。（原因：正弦是对比斜边，余弦是邻比斜边，斜边不能作这两个比值的分子。）",
+      "partial": "能复述部分结论（如：先分清角A的对边、邻边和斜边。），但步骤不完整或缺少依据与检查。",
+      "full": "sinA=8/17，cosA=15/17，sin²A+cos²A=1。；并能说明依据：对∠A而言，对边BC=8，邻边AC=15，斜边AB=17。；检查：验算：8²+15²=64+225=289=17²，所以两个平方和的分子正好等于分母；三角比是边长比，无单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-727696f4e942_01",
+        "pattern": "把∠A的邻边和斜边写反，算成sinA=斜边/对边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把∠A的邻边和斜边写反，算成sinA=斜边/对边。",
+        "next_move": "先圈出角A，再标对边、邻边、斜边，按“对比斜、邻比斜”书写。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-727696f4e942_02",
+        "pattern": "看到sin²A+cos²A，就直接写成sinA+cosA=1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到sin²A+cos²A，就直接写成sinA+cosA=1。",
+        "next_move": "先分别平方，再同分母相加，最后利用边长关系化简。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-727696f4e942_03",
+        "pattern": "把不同角的正弦和余弦也套进平方和为1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把不同角的正弦和余弦也套进平方和为1。",
+        "next_move": "检查角标是否相同，只有sin²A+cos²A这类同角形式才能直接用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

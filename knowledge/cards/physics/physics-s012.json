@@ -1,0 +1,227 @@
+{
+  "title": "力的合成与分解：平行四边形定则与正交分解",
+  "definition": "当几个力共同作用的效果与一个力相同，这个力就是它们的合力；已知合力求分力叫力的分解，二者都遵循平行四边形定则，把矢量运算转化为几何关系。",
+  "key_points": [
+    "合力与分力是等效替代关系，受力分析时不能把合力与分力重复计入。",
+    "平行四边形定则：两分力为邻边作平行四边形，共起点的对角线表示合力。",
+    "合力范围是|F1-F2|≤F≤F1+F2，两力夹角越大，合力越小。",
+    "正交分解先选坐标轴，把力沿轴分解，再按轴合成，适合多力问题。",
+    "分解可按实际效果或坐标轴进行，分力不一定比合力小。"
+  ],
+  "prerequisites": [
+    "physics-028"
+  ],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "让两名同学分别用两个方向和一名同学用一个方向提起同一桶水，观察到效果相同。引出合力与分力的等效替代关系，强调研究对象不变、作用效果相同。",
+      "visual": "illustration",
+      "id": "step_physics-s012_01"
+    },
+    {
+      "step": "建立平行四边形定则",
+      "detail": "在共同起点画出两个分力的有向线段，以它们为邻边作平行四边形，从共同起点到对顶点的对角线就是合力。作图时标度、箭头、角度要完整。",
+      "visual": "geometry-2d",
+      "id": "step_physics-s012_02"
+    },
+    {
+      "step": "讨论合力范围",
+      "detail": "改变两分力夹角，比较合力长度：夹角越小合力越大，夹角越大合力越小；由三角形边长关系得到合力范围。",
+      "visual": "formula",
+      "id": "step_physics-s012_03"
+    },
+    {
+      "step": "明确分解依据",
+      "detail": "已知合力求分力时，先确定分解依据：按实际效果确定分力方向，或按直角坐标轴确定方向，再作平行四边形。",
+      "visual": "forces",
+      "id": "step_physics-s012_04"
+    },
+    {
+      "step": "示例：重力分解",
+      "detail": "以斜面上物体重力分解为例：沿斜面方向和垂直斜面方向分解，分别用G sinθ和G cosθ计算，注意分力是重力的分量。",
+      "visual": "forces",
+      "id": "step_physics-s012_05"
+    },
+    {
+      "step": "多力正交分解",
+      "detail": "多力合成可先建立直角坐标系，把各力沿x、y轴分解，分别求代数和，再用勾股定理求合力大小，用方向角表示方向。",
+      "visual": "geometry-2d",
+      "id": "step_physics-s012_06"
+    },
+    {
+      "step": "规范与验算",
+      "detail": "规范书写：先画图后计算，统一国际单位，标明合力方向；用合力范围或勾股关系验算，最后回到物理情境解释。",
+      "visual": "table",
+      "id": "step_physics-s012_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为合力一定大于每一个分力。",
+      "why": "把矢量合成误当成代数相加，忽略夹角对合力大小的影响。",
+      "fix": "用合力范围|F1-F2|≤F≤F1+F2判断，并用平行四边形对角线长度检验。",
+      "id": "mistake_physics-s012_01"
+    },
+    {
+      "wrong": "受力分析时把合力与分力同时画在物体上。",
+      "why": "混淆等效替代关系，把合力当成额外受到的力。",
+      "fix": "先明确研究对象，只画实际受到的力；求合力时再用分力合成或分解。",
+      "id": "mistake_physics-s012_02"
+    },
+    {
+      "wrong": "把斜面上重力垂直斜面的分力直接说成物体对斜面的压力。",
+      "why": "混淆重力分量与弹力，忽视施力物体和受力物体不同。",
+      "fix": "分清重力的分力仍是重力分量，压力是斜面受到的弹力；大小关系需结合接触面分析。",
+      "id": "mistake_physics-s012_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目是已知分力求合力，还是已知合力求分力，画图前先定起点和方向。",
+    "把各力平移到共同起点，用平行四边形定则或三角形定则作矢量图；多力可先正交分解。",
+    "检查合力范围与夹角关系，注意分力方向是否唯一；最后用勾股定理或三角函数算出大小并标明方向。"
+  ],
+  "example_problems": [
+    {
+      "question": "两个共点力F1=6N、F2=8N，夹角为90°，求它们的合力大小及合力与F1方向的夹角。",
+      "answer": "合力大小为10N，方向与F1成约53°（tanθ=4/3）。",
+      "steps": [
+        "以F1、F2为邻边作平行四边形，因夹角90°，该平行四边形为矩形，合力为共起点对角线。",
+        "用勾股定理：F=√(F1²+F2²)=√(6²+8²)=√100=10N。",
+        "方向：tanθ=F2/F1=8/6=4/3，θ≈53°，即合力偏F2一侧。"
+      ],
+      "check": "10²=100，6²+8²=36+64=100；结果单位为N，量纲一致。",
+      "variants": "若F1=3N、F2=4N，夹角90°，合力大小及与F1夹角？（5N，约53°）",
+      "id": "example_physics-s012_01"
+    },
+    {
+      "question": "同一物体在同一平面内受三个共点力：F1=4N向东，F2=3N向北，F3=4N向西，求合力。",
+      "answer": "合力大小为3N，方向向北。",
+      "steps": [
+        "F1与F3大小相等、方向相反，沿东西方向的合力为0。",
+        "剩余F2=3N向北，即为总合力。",
+        "作图检查：先合成F1、F3为零，再与F2合成，方向不变。"
+      ],
+      "check": "东西方向代数和4N-4N=0；南北方向只有3N，总合力3N，方向向北。",
+      "variants": "若F1=5N向东、F2=2N向北、F3=5N向西，求合力？（2N向北）",
+      "id": "example_physics-s012_02"
+    },
+    {
+      "question": "质量m=2kg的物体放在倾角θ=30°的斜面上，取g=10N/kg，求重力沿斜面下滑方向的分力和垂直斜面方向的分力。",
+      "answer": "沿斜面分力为10N，垂直斜面分力为10√3N≈17.3N。",
+      "steps": [
+        "先求重力：G=mg=2kg×10N/kg=20N。",
+        "沿斜面方向分力F1=G sin30°=20×0.5=10N。",
+        "垂直斜面方向分力F2=G cos30°=20×√3/2=10√3N≈17.3N。"
+      ],
+      "check": "10²+(10√3)²=100+300=400=20²；单位为N，符合勾股关系。",
+      "variants": "若m=1kg、θ=37°（sin37°=0.6，cos37°=0.8），g=10N/kg，求两分力？（沿斜面6N，垂直斜面8N）",
+      "id": "example_physics-s012_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "geometry-2d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据“力的合成与分解”课标条目、人教版普通高中教科书物理必修第一册第三章“相互作用——力”",
+  "id": "physics-s012",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "相互作用——力",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：合力与分力是等效替代关系，受力分析时不能把合力与分力重复计入。",
+    "能在题目情境中运用：平行四边形定则：两分力为邻边作平行四边形，共起点的对角线表示合力。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "两个共点力F1=6N、F2=8N，夹角为90°，求它们的合力大小及合力与F1方向的夹角。",
+    "response_levels": {
+      "gap": "出现典型错误：认为合力一定大于每一个分力。（原因：把矢量合成误当成代数相加，忽略夹角对合力大小的影响。）",
+      "partial": "能复述部分结论（如：合力与分力是等效替代关系，受力分析时不能把合力与分力重复计入。），但步骤不完整或缺少依据与检查。",
+      "full": "合力大小为10N，方向与F1成约53°（tanθ=4/3）。；并能说明依据：以F1、F2为邻边作平行四边形，因夹角90°，该平行四边形为矩形，合力为共起点对角线。；检查：10²=100，6²+8²=36+64=100；结果单位为N，量纲一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s012_01",
+        "pattern": "认为合力一定大于每一个分力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为合力一定大于每一个分力。",
+        "next_move": "用合力范围|F1-F2|≤F≤F1+F2判断，并用平行四边形对角线长度检验。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s012_02",
+        "pattern": "受力分析时把合力与分力同时画在物体上。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：受力分析时把合力与分力同时画在物体上。",
+        "next_move": "先明确研究对象，只画实际受到的力；求合力时再用分力合成或分解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s012_03",
+        "pattern": "把斜面上重力垂直斜面的分力直接说成物体对斜面的压力。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把斜面上重力垂直斜面的分力直接说成物体对斜面的压力。",
+        "next_move": "分清重力的分力仍是重力分量，压力是斜面受到的弹力；大小关系需结合接触面分析。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-028",
+      "strength": "hard",
+      "reason": "教研通过：受力分析中弹力方向是核心",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：受力分析中弹力方向是核心",
+          "source_method": "ai_proposal_2026-12-20_physics",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:3.1",
+      "page": 61,
+      "quote": "F1 F2 假设一个力单独作用的效果跟某几个力共同作用的效果相同，这个力就叫作那几个力的合力（resultant force）。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.318
+    }
+  ]
+}

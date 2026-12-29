@@ -1,0 +1,186 @@
+{
+  "title": "正午太阳高度在采光布局中的应用：用最小高度校核朝向与楼距",
+  "definition": "正午太阳高度是正午太阳光线与地平面的夹角，它决定同高物体的影长和日照强弱，采光布局据此校核朝向、楼距与遮阳。",
+  "key_points": [
+    "公式：H=90°-|φ-δ|，δ为太阳直射点纬度。",
+    "北半球中纬度常用冬至最小H校核底层采光。",
+    "同高物体影长S=h/tanH，H越小影子越长。",
+    "朝向按半球和纬度带判断，回归线之间需看季节。",
+    "楼距还要叠加道路、用地、规范等人文约束。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读取布局任务",
+      "detail": "先读任务中的纬度、季节、建筑高度和遮挡对象；把太阳高度、直射点移动归为自然因素，把用途、道路、规范和用地成本归为人文因素。",
+      "visual": "flow",
+      "id": "step_sxp-geography-847cad2ce3cd_01"
+    },
+    {
+      "step": "确定控制日与太阳高度",
+      "detail": "用H=90°-|φ-δ|求目标日正午高度。φ取当地纬度，δ取直射点纬度；北半球中纬度冬季H较小，南半球则需另判控制日。",
+      "visual": "formula",
+      "id": "step_sxp-geography-847cad2ce3cd_02"
+    },
+    {
+      "step": "把高度转成影长",
+      "detail": "把光线、墙高和地面影长画成直角三角形：S=h/tanH。H越小，影子越长；校核采光通常取最小H。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-geography-847cad2ce3cd_03"
+    },
+    {
+      "step": "判断主采光朝向",
+      "detail": "判朝向：北回归线以北有日照时正午太阳在南方，主采光面宜朝南；南回归线以南宜朝北；回归线之间按直射点相对位置判断。",
+      "visual": "ray",
+      "id": "step_sxp-geography-847cad2ce3cd_04"
+    },
+    {
+      "step": "校核楼间距",
+      "detail": "设南楼高h、北楼在其北侧，平坦地面且冬至为正午控制日时，底层不被挡需D≥h/tanH；再用道路、消防等条件修正。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-geography-847cad2ce3cd_05"
+    },
+    {
+      "step": "形成布局结论",
+      "detail": "按“找控制日—算H—算影长—比楼距—调方案”画流程图，结论要写明适用地点、日期、朝向和是否遮挡。",
+      "visual": "flow",
+      "id": "step_sxp-geography-847cad2ce3cd_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把北半球所有城市的住宅主采光面都写成朝南。",
+      "why": "低纬热带正午太阳可能转到北侧，南半球规律相反。",
+      "fix": "先判纬度带和太阳直射点位置，再定采光朝向。",
+      "id": "mistake_sxp-geography-847cad2ce3cd_01"
+    },
+    {
+      "wrong": "用夏至正午太阳高度计算楼间距。",
+      "why": "夏至H较大、影子短，不能保证冬季底层日照。",
+      "fix": "北半球中纬度用冬至最小H校核最长影；南半球用当地最小H。",
+      "id": "mistake_sxp-geography-847cad2ce3cd_02"
+    },
+    {
+      "wrong": "认为太阳高度越大，影子越长。",
+      "why": "同高物体影长随tanH增大而减小。",
+      "fix": "用S=h/tanH判断，H越小影越长。",
+      "id": "mistake_sxp-geography-847cad2ce3cd_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清自然因素与人文因素，抓住纬度、季节、建筑高度三个入口。",
+    "方法：用H=90°-|φ-δ|找控制日，再把太阳高度转成水平影长。",
+    "关键步：比较影子端点与北侧建筑窗台的位置，若不满足再调整间距或朝向。"
+  ],
+  "example_problems": [
+    {
+      "question": "某地北纬40°，冬至日太阳直射23.5°S。南楼在北楼正南侧，两楼平行，地面平坦，南楼高18m，楼间距40m。求冬至正午南楼影长，并判断北楼墙脚是否被遮挡。",
+      "answer": "冬至正午太阳高度约26.5°，南楼影长约36m；40m楼距大于影长，北楼墙脚不被遮挡。",
+      "steps": [
+        "写作地纬度φ=40°N，冬至直射纬度δ=23.5°S，即-23.5°。",
+        "H=90°-|40°-(-23.5°)|=90°-63.5°=26.5°。",
+        "影长S=h/tanH=18/tan26.5°≈18/0.50≈36m。",
+        "比较：40m>36m，影端未到北楼墙脚，遮挡判断为否。"
+      ],
+      "check": "tan26.5°约0.50，18m÷0.50约36m；比较对象同为水平距离，单位为m。",
+      "variants": [
+        "若纬度的绝对值增大而楼高不变，冬至正午影子会怎样变化？（变长）",
+        "若楼高增至20m、H仍为26.5°，影长约多少？（约40m）"
+      ],
+      "id": "example_sxp-geography-847cad2ce3cd_01"
+    },
+    {
+      "question": "某地北纬30°，冬至日太阳直射23.5°S。拟建南楼高24m，地面平坦，要求冬至正午南楼影子不到达北楼墙脚。最小楼距约多少？若规划楼距只有30m，南楼高度不宜超过多少？",
+      "answer": "最小理论楼距约32.4m，设计取不小于33m；若楼距30m，南楼高度不宜超过约22m。",
+      "steps": [
+        "冬至δ=-23.5°，H=90°-|30°-(-23.5°)|=36.5°。",
+        "墙脚不被挡要求水平影长不超过楼距，即h/tanH≤D。",
+        "最小D=24/tan36.5°≈24/0.74≈32.4m。",
+        "若D=30m，则h≤D×tan36.5°≈30×0.74≈22.2m。"
+      ],
+      "check": "32.4×0.74约24m；30×0.74约22.2m；等式两端均为长度，量纲一致。",
+      "variants": [
+        "若该地在南纬30°且求当地最小正午高度，控制日应换成哪一天附近？（北半球夏至前后）",
+        "若规划楼距增至36m，按36.5°可容纳的楼高约多少？（约27m）"
+      ],
+      "id": "example_sxp-geography-847cad2ce3cd_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据地球运动的地理意义、选择性必修1自然地理基础第一章地球的运动·第二节地球的公转",
+  "id": "sxp-geography-847cad2ce3cd",
+  "subject": "geography",
+  "grade": "选择性必修1自然地理基础",
+  "chapter": "第一章 地球的运动 · 第二节 地球的公转",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 19:42:27",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：公式：H=90°-|φ-δ|，δ为太阳直射点纬度。",
+    "能在题目情境中运用：北半球中纬度常用冬至最小H校核底层采光。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某地北纬40°，冬至日太阳直射23.5°S。南楼在北楼正南侧，两楼平行，地面平坦，南楼高18m，楼间距40m。求冬至正午南楼影长，并判断北楼墙脚是否被遮挡。",
+    "response_levels": {
+      "gap": "出现典型错误：把北半球所有城市的住宅主采光面都写成朝南。（原因：低纬热带正午太阳可能转到北侧，南半球规律相反。）",
+      "partial": "能复述部分结论（如：公式：H=90°-|φ-δ|，δ为太阳直射点纬度。），但步骤不完整或缺少依据与检查。",
+      "full": "冬至正午太阳高度约26.5°，南楼影长约36m；40m楼距大于影长，北楼墙脚不被遮挡。；并能说明依据：写作地纬度φ=40°N，冬至直射纬度δ=23.5°S，即-23.5°。；检查：tan26.5°约0.50，18m÷0.50约36m；比较对象同为水平距离，单位为m。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-geography-847cad2ce3cd_01",
+        "pattern": "把北半球所有城市的住宅主采光面都写成朝南。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把北半球所有城市的住宅主采光面都写成朝南。",
+        "next_move": "先判纬度带和太阳直射点位置，再定采光朝向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-geography-847cad2ce3cd_02",
+        "pattern": "用夏至正午太阳高度计算楼间距。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用夏至正午太阳高度计算楼间距。",
+        "next_move": "北半球中纬度用冬至最小H校核最长影；南半球用当地最小H。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-geography-847cad2ce3cd_03",
+        "pattern": "认为太阳高度越大，影子越长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为太阳高度越大，影子越长。",
+        "next_move": "用S=h/tanH判断，H越小影越长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

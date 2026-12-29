@@ -1,0 +1,199 @@
+{
+  "title": "圆的面积及基础应用：化曲为直，半径优先",
+  "definition": "圆的面积表示圆内平面部分的大小，可把圆平均分成许多小扇形拼成近似长方形来推导，常用S=πr²，圆环与组合图形用面积加减求。",
+  "key_points": [
+    "推导关键：等分后交错拼成近似长方形，长近半周长，宽为半径。",
+    "整圆公式：S=πr²；给直径先除以2，给周长先用C=2πr求半径。",
+    "圆环公式：S=π(R²-r²)，先分清外半径R和内半径r。",
+    "组合图形：按加减拆分，半圆取二分之一，四分之一圆取四分之一。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确任务",
+      "detail": "出示圆形花坛铺草皮的任务，让学生判断要计算的是圆内平面大小，明确本课从会求周长走向会求面积。",
+      "visual": "flow",
+      "id": "step_sxp-math-bea660e1956f_01"
+    },
+    {
+      "step": "唤醒基础",
+      "detail": "在圆上标出圆心、半径r、直径d和周长C，回忆d=2r、C=2πr；强调面积计算前通常先把已知量转成半径。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bea660e1956f_02"
+    },
+    {
+      "step": "动手推导",
+      "detail": "把圆平均分成16份、32份等小扇形，再交错拼成近似长方形；份数越多，拼成的图形越接近长方形。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bea660e1956f_03"
+    },
+    {
+      "step": "形成公式",
+      "detail": "观察拼成的近似长方形：长相当于圆周长的一半πr，宽相当于r，因此面积可写成πr×r，也就是πr²。",
+      "visual": "formula",
+      "id": "step_sxp-math-bea660e1956f_04"
+    },
+    {
+      "step": "整理流程",
+      "detail": "整理解题流程：读题圈数据→找或求半径→统一单位→判断整圆、半圆、四分之一圆或圆环→列式并写平方单位。",
+      "visual": "flow",
+      "id": "step_sxp-math-bea660e1956f_05"
+    },
+    {
+      "step": "分类应用",
+      "detail": "应用时先画图分区：整圆直接用公式；圆环用外圆减内圆；半圆、四分之一圆先算整圆再取相应部分，避免见圆就乱套。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-bea660e1956f_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把直径当半径直接代入S=πr²。",
+      "why": "公式里的r只表示半径，直径比半径大一倍，直接代入会把面积放大4倍。",
+      "fix": "先写d=已知数，再算r=d÷2，最后代入面积公式。",
+      "id": "mistake_sxp-math-bea660e1956f_01"
+    },
+    {
+      "wrong": "已知周长是18.84 cm，就直接算S=3.14×18.84²。",
+      "why": "18.84 cm表示绕圆一周的长度，不是半径，不能直接平方。",
+      "fix": "先用r=C÷(2π)求半径，再算面积，并保留平方厘米单位。",
+      "id": "mistake_sxp-math-bea660e1956f_02"
+    },
+    {
+      "wrong": "求圆环时列成S=π(R-r)²。",
+      "why": "圆环是外圆面积减内圆面积，半径平方的差不等于半径差的平方。",
+      "fix": "按S=πR²-πr²或S=π(R²-r²)列式，先分别算平方再相减。",
+      "id": "mistake_sxp-math-bea660e1956f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清题目求整圆、半圆、四分之一圆还是圆环，把要求的区域在图上圈出来。",
+    "方法：整圆先把已知量转成半径；圆环按外减内；半圆和四分之一圆先求整圆再取相应份数。",
+    "关键步：检查直径、周长、半径是否混淆，单位是否统一，最后面积要用平方单位表示。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个半径5 cm的圆形杯垫，面积是多少平方厘米？π取3.14。",
+      "answer": "78.5平方厘米",
+      "steps": [
+        "半径已给出：r=5 cm。",
+        "套用整圆面积公式：S=πr²=3.14×5²。",
+        "先算5²=25，再算3.14×25=78.5。"
+      ],
+      "check": "cm乘cm得到cm²，算式3.14×25=78.5与答案一致。",
+      "variants": [
+        "半径3 dm的圆形纸片面积是多少？（28.26平方分米）",
+        "直径8 m的圆形花坛面积是多少？（50.24平方米）"
+      ],
+      "id": "example_sxp-math-bea660e1956f_01"
+    },
+    {
+      "question": "一个圆形花坛的周长是18.84 m，它的面积是多少平方米？π取3.14。",
+      "answer": "28.26平方米",
+      "steps": [
+        "已知周长C=18.84 m，先用C=2πr求半径。",
+        "2π=2×3.14=6.28，所以r=18.84÷6.28=3 m。",
+        "再求面积：S=πr²=3.14×3²=3.14×9=28.26 m²。"
+      ],
+      "check": "用r=3 m反算周长：2×3.14×3=18.84 m，与题目相符；面积单位是平方米。",
+      "variants": [
+        "周长12.56 cm的圆面积是多少？（12.56平方厘米）",
+        "周长31.4 dm的圆面积是多少？（78.5平方分米）"
+      ],
+      "id": "example_sxp-math-bea660e1956f_02"
+    },
+    {
+      "question": "一个圆环，外圆半径6 dm，内圆半径4 dm，求圆环面积。π取3.14。",
+      "answer": "62.8平方分米",
+      "steps": [
+        "外半径R=6 dm，内半径r=4 dm。",
+        "圆环面积=外圆面积-内圆面积：S=πR²-πr²=π(R²-r²)。",
+        "R²-r²=6²-4²=36-16=20，S=3.14×20=62.8 dm²。"
+      ],
+      "check": "外圆面积3.14×36=113.04 dm²，内圆面积3.14×16=50.24 dm²，相减为62.8 dm²。",
+      "variants": [
+        "外半径5 cm、内半径3 cm的圆环面积是多少？（50.24平方厘米）",
+        "半径4 cm的半圆面积是多少？（25.12平方厘米）",
+        "外直径10 m、内直径6 m的圆环面积是多少？（50.24平方米）"
+      ],
+      "id": "example_sxp-math-bea660e1956f_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形面积计算主题、六年级上册数学第四单元目录",
+  "id": "sxp-math-bea660e1956f",
+  "subject": "math",
+  "grade": "六年级上",
+  "chapter": "第四单元 完美的图形——圆 · 信息窗3 圆面积的推导与圆环等组合图形面积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 10:10:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：推导关键：等分后交错拼成近似长方形，长近半周长，宽为半径。",
+    "能在题目情境中运用：整圆公式：S=πr²；给直径先除以2，给周长先用C=2πr求半径。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个半径5 cm的圆形杯垫，面积是多少平方厘米？π取3.14。",
+    "response_levels": {
+      "gap": "出现典型错误：把直径当半径直接代入S=πr²。（原因：公式里的r只表示半径，直径比半径大一倍，直接代入会把面积放大4倍。）",
+      "partial": "能复述部分结论（如：推导关键：等分后交错拼成近似长方形，长近半周长，宽为半径。），但步骤不完整或缺少依据与检查。",
+      "full": "78.5平方厘米；并能说明依据：半径已给出：r=5 cm。；检查：cm乘cm得到cm²，算式3.14×25=78.5与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-bea660e1956f_01",
+        "pattern": "把直径当半径直接代入S=πr²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把直径当半径直接代入S=πr²。",
+        "next_move": "先写d=已知数，再算r=d÷2，最后代入面积公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bea660e1956f_02",
+        "pattern": "已知周长是18.84 cm，就直接算S=3.14×18.84²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知周长是18.84 cm，就直接算S=3.14×18.84²。",
+        "next_move": "先用r=C÷(2π)求半径，再算面积，并保留平方厘米单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-bea660e1956f_03",
+        "pattern": "求圆环时列成S=π(R-r)²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求圆环时列成S=π(R-r)²。",
+        "next_move": "按S=πR²-πr²或S=π(R²-r²)列式，先分别算平方再相减。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

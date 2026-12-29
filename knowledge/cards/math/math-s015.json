@@ -1,0 +1,209 @@
+{
+  "title": "对数：指数式与对数式互化求值",
+  "definition": "对数式 log_a N=b 表示 a^b=N（a>0且a≠1，N>0），它把“已知底数和幂求指数”写成等式。",
+  "key_points": [
+    "定义：log_a N=b ⇔ a^b=N，且底数a>0、a≠1，真数N>0。",
+    "互化：指数式与对数式可互相改写，底数位置不变，指数与对数值对应。",
+    "恒等式：a^{log_a N}=N，log_a a=1，log_a 1=0。",
+    "运算性质：log_a(MN)=log_a M+log_a N，商化差，幂化倍数。",
+    "常用对数记作lg N，自然对数记作ln N。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "用细胞分裂情境：1个细胞每次分裂后数量为2,4,8,…，提出“2的几次方等于8”，把“求指数”命名为对数。",
+      "visual": "plot",
+      "id": "step_math-s015_01"
+    },
+    {
+      "step": "2",
+      "detail": "给出定义：若a^b=N（a>0，a≠1，N>0），则b=log_a N；读作以a为底N的对数，并强调底数与真数范围。",
+      "visual": "formula",
+      "id": "step_math-s015_02"
+    },
+    {
+      "step": "3",
+      "detail": "示范互化：log_2 8=3与2^3=8对应，底数2不变；把指数式改写成对数式时，指数就是对数值。",
+      "visual": "formula",
+      "id": "step_math-s015_03"
+    },
+    {
+      "step": "4",
+      "detail": "梳理恒等式与运算性质：由a^b=N直接得a^{log_a N}=N；积的对数化加、商化减、幂化倍。",
+      "visual": "table",
+      "id": "step_math-s015_04"
+    },
+    {
+      "step": "5",
+      "detail": "解题流程：先验真数大于0，再化为指数式或拆成同底幂，算出结果后代回原式检验。",
+      "visual": "flow",
+      "id": "step_math-s015_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "log_2 8=4，因为2×4=8",
+      "why": "把对数当成找乘法因数，混淆了指数关系与乘法关系。",
+      "fix": "应看2的几次方等于8：2^3=8，所以log_2 8=3。",
+      "id": "mistake_math-s015_01"
+    },
+    {
+      "wrong": "log_3(-9)=2，因为(-3)^2=9",
+      "why": "忽略真数必须为正，也忽略底数必须为正且不等于1。",
+      "fix": "先写清真数N>0，负数不能作为真数，不能随意取负底数。",
+      "id": "mistake_math-s015_02"
+    },
+    {
+      "wrong": "解log_2(x-1)=3时，直接得x-1=3",
+      "why": "把对数式右边的3误当成真数，没有按定义化为指数式。",
+      "fix": "由定义化成x-1=2^3，再计算、移项并检验真数范围。",
+      "id": "mistake_math-s015_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目是在问“已知底数和幂求指数”，还是指数式与对数式改写。",
+    "把对数式写成a^b=N，再观察N能否写成a的整数次幂。",
+    "解含对数的方程时，先写清真数大于0，再把对数式化为指数式，最后移项并检验。"
+  ],
+  "example_problems": [
+    {
+      "question": "求 log_2 16 + log_3(1/9) 的值。",
+      "answer": "2",
+      "steps": [
+        "设log_2 16=t，则2^t=16=2^4，故t=4。",
+        "设log_3(1/9)=s，则3^s=1/9=3^{-2}，故s=-2。",
+        "所以原式=4+(-2)=2。"
+      ],
+      "check": "2^4=16，3^{-2}=1/9，且4+(-2)=2，结果与对数定义一致。",
+      "variants": [
+        "求 log_5 125 + log_2(1/8) 的值。（0）"
+      ],
+      "id": "example_math-s015_01"
+    },
+    {
+      "question": "解方程 log_2(x-1)=3。",
+      "answer": "x=9",
+      "steps": [
+        "先确定真数范围：x-1>0，即x>1。",
+        "由对数定义把方程化为指数式：x-1=2^3。",
+        "计算右边：2^3=8，得x-1=8。",
+        "移项得x=8+1=9。",
+        "检验：x=9>1，且log_2(9-1)=log_2 8=3，符合原方程。"
+      ],
+      "check": "代回：2^3=8=x-1，真数8>0，方程成立。",
+      "variants": [
+        "解方程 log_3(x+2)=2。（x=7）"
+      ],
+      "id": "example_math-s015_02"
+    },
+    {
+      "question": "已知 log_a 27=3，求底数a。",
+      "answer": "a=3",
+      "steps": [
+        "由对数定义，log_a 27=3可化为a^3=27。",
+        "把27写成3^3，得a^3=3^3。",
+        "比较同底幂得a=3。",
+        "检验a=3>0且a≠1，符合底数要求。"
+      ],
+      "check": "3^3=27，所以log_3 27=3，与题设一致。",
+      "variants": [
+        "已知 log_b 16=2，求底数b。（b=4）"
+      ],
+      "id": "example_math-s015_03"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "formula",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据对数概念与运算、必修第一册指数函数与对数函数目录",
+  "id": "math-s015",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：定义：log_a N=b ⇔ a^b=N，且底数a>0、a≠1，真数N>0。",
+    "能在题目情境中运用：互化：指数式与对数式可互相改写，底数位置不变，指数与对数值对应。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求 log_2 16 + log_3(1/9) 的值。",
+    "response_levels": {
+      "gap": "出现典型错误：log_2 8=4，因为2×4=8（原因：把对数当成找乘法因数，混淆了指数关系与乘法关系。）",
+      "partial": "能复述部分结论（如：定义：log_a N=b ⇔ a^b=N，且底数a>0、a≠1，真数N>0。），但步骤不完整或缺少依据与检查。",
+      "full": "2；并能说明依据：设log_2 16=t，则2^t=16=2^4，故t=4。；检查：2^4=16，3^{-2}=1/9，且4+(-2)=2，结果与对数定义一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s015_01",
+        "pattern": "log_2 8=4，因为2×4=8",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：log_2 8=4，因为2×4=8",
+        "next_move": "应看2的几次方等于8：2^3=8，所以log_2 8=3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s015_02",
+        "pattern": "log_3(-9)=2，因为(-3)^2=9",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：log_3(-9)=2，因为(-3)^2=9",
+        "next_move": "先写清真数N>0，负数不能作为真数，不能随意取负底数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s015_03",
+        "pattern": "解log_2(x-1)=3时，直接得x-1=3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解log_2(x-1)=3时，直接得x-1=3",
+        "next_move": "由定义化成x-1=2^3，再计算、移项并检验真数范围。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.2",
+      "page": 129,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.3 对数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.164,
+      "review": "mapped"
+    }
+  ]
+}

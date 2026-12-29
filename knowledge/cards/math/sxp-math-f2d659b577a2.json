@@ -1,0 +1,245 @@
+{
+  "title": "函数值域的求法：先定域再看形与式",
+  "definition": "函数值域就是在定义域内所有自变量代入对应关系后所得函数值组成的集合，求值时必须先看定义域再确定函数能取到哪些数。",
+  "key_points": [
+    "先定定义域：分母、偶次根号和给定区间都要先写清。",
+    "图象法看纵向覆盖：图象在 y 轴方向投下的范围就是值域。",
+    "解析式法抓结构：配方、分离常数、单调性都要会用。",
+    "端点、顶点和不可取点要核对，最后用区间或集合表示。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "先圈定义域",
+      "detail": "拿到题目先圈定义域：分母不为0、偶次根号内非负、给定区间端点是否包含。定义域改变，值域常随之改变。",
+      "visual": "flow",
+      "id": "step_sxp-math-f2d659b577a2_01"
+    },
+    {
+      "step": "看图象纵向范围",
+      "detail": "把解析式对应图象想成一条曲线，值域就是曲线在纵轴方向盖住的数的范围；草图关注最高、最低、断点和趋势。",
+      "visual": "plot",
+      "id": "step_sxp-math-f2d659b577a2_02"
+    },
+    {
+      "step": "把式子化简单",
+      "detail": "解析式有二次结构先配方，有线性分式先分离常数，有根式先从被开方数非负出发，把表达式化到易判断的形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-f2d659b577a2_03"
+    },
+    {
+      "step": "抓关键点",
+      "detail": "若给出区间且函数单调，值域端点由区间端点决定；若区间内含顶点，要同时比较顶点值与端点值。",
+      "visual": "flow",
+      "id": "step_sxp-math-f2d659b577a2_04"
+    },
+    {
+      "step": "核对能否取到",
+      "detail": "检查能否取到：实心点表示能取，空心点表示不能取；无穷端点用圆括号，有限端点按是否取到选方括号。",
+      "visual": "number-line",
+      "id": "step_sxp-math-f2d659b577a2_05"
+    },
+    {
+      "step": "规范写出并验算",
+      "detail": "最后写区间或集合，并回代关键值验算：最小、最大值对应哪个 x，被排除的 y 是否有方程矛盾。",
+      "visual": "formula",
+      "id": "step_sxp-math-f2d659b577a2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "不写定义域，直接把二次函数顶点当最小值。",
+      "why": "顶点横坐标可能不在给定区间内，或定义域排除了某些点。",
+      "fix": "先圈定定义域，再判断顶点、端点是否属于定义域。",
+      "id": "mistake_sxp-math-f2d659b577a2_01"
+    },
+    {
+      "wrong": "看到 y=2+3/(x-1) 就写值域为全体实数。",
+      "why": "漏掉了 3/(x-1) 永远不等于0，所以 y=2 取不到。",
+      "fix": "先指出不可取的函数值，再写成 (-∞,2)∪(2,+∞)。",
+      "id": "mistake_sxp-math-f2d659b577a2_02"
+    },
+    {
+      "wrong": "把闭区间端点代入后只写两个端值。",
+      "why": "值域不是两个端值，而是函数实际覆盖的一整段函数值。",
+      "fix": "结合图象或单调性说明中间值也能取到，再写成区间。",
+      "id": "mistake_sxp-math-f2d659b577a2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先问自变量能取哪些值，再看函数值随图象怎样变化。",
+    "方法：二次式先配方；分式先分离常数；区间上可用单调性。",
+    "关键步：把顶点、端点、分母为零导致的空缺逐一核对，再写成区间。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知函数 f(x)=x²-4x+3，定义域为 [1,4]，求它的值域。",
+      "answer": "[-1,3]",
+      "steps": [
+        "配方：f(x)=(x-2)²-1。",
+        "由 x∈[1,4] 得 x-2∈[-1,2]。",
+        "在区间 [-1,2] 上，(x-2)² 的最小值为0，最大值为4。",
+        "所以 f(x) 的最小值为 -1，最大值为 3，图象纵向覆盖从 -1 到 3，值域为 [-1,3]。"
+      ],
+      "check": "验算：f(2)=-1，f(4)=3，顶点 x=2 在 [1,4] 内；端点与顶点都与区间表示一致。",
+      "variants": [
+        "变式：f(x)=x²-4x+3，x∈[2,4]（答案：[-1,3]）。",
+        "变式：f(x)=x²-4x+3，x∈[3,4]（答案：[0,3]）。"
+      ],
+      "id": "example_sxp-math-f2d659b577a2_01"
+    },
+    {
+      "question": "求函数 g(x)=(2x+1)/(x-1) 的值域。",
+      "answer": "(-∞,2)∪(2,+∞)",
+      "steps": [
+        "先定定义域：分母 x-1≠0，所以 x≠1。",
+        "分离常数：2x+1=2(x-1)+3，因此 g(x)=2+3/(x-1)。",
+        "因为 x≠1，所以 x-1≠0，进而 3/(x-1)≠0。",
+        "当 x-1 取任意非零实数时，3/(x-1) 可取任意非零实数，所以 g(x) 可取除2外的一切实数。"
+      ],
+      "check": "验算：若设 2+3/(x-1)=2，先移项得 3/(x-1)=0，分子3不为0，矛盾；取 y=5 时，x=2 可取到。",
+      "variants": [
+        "变式：g(x)=(3x+2)/(x-1)（答案：(-∞,3)∪(3,+∞)）。"
+      ],
+      "id": "example_sxp-math-f2d659b577a2_02"
+    },
+    {
+      "question": "求函数 h(x)=√(x+1) 的值域。",
+      "answer": "[0,+∞)",
+      "steps": [
+        "定义域由 x+1≥0 得 x≥-1，根号值非负，所以 h(x)≥0。",
+        "任取 t≥0，令 √(x+1)=t，两边平方得 x+1=t²，移项得 x=t²-1。",
+        "因为 t²-1≥-1，符合定义域，所以每个非负数 t 都能取到。",
+        "因此值域为 [0,+∞)。"
+      ],
+      "check": "验算：x=-1 时 h(-1)=0；取 t=4，可得 x=15，h(15)=4，说明正值也能取到。",
+      "variants": [
+        "变式：h(x)=√(2-x)（答案：[0,+∞)）。"
+      ],
+      "id": "example_sxp-math-f2d659b577a2_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot",
+    "number-line"
+  ],
+  "source": "自写讲义；依据函数概念与性质、普通高中教科书数学必修第一册第三章 函数的概念与性质",
+  "id": "sxp-math-f2d659b577a2",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:34:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.3",
+        "section_title": "3.3 幂函数",
+        "pages": [
+          96,
+          99
+        ],
+        "score": 2.659,
+        "quote": "通常可以先根据函数解析式求出函数的定义域，画出函数的图象；再利用图象和解析式，讨论函数的值域、单调性、奇偶性等问题.在同一坐标系中画出函数 $ y = x $，$ y = x^2 $，$ y = x^3 $，$ y = x^{\\frac{1}{2}} $ 和 $ y = x^{-1} $ 的图象（图3.3-1）.（p.97）图3.3-1探究观察函数图象并结合函数解析式，将你发现的结论写在表3.3-1内.表3.3-1<table><tr><td></td><td>y=x</td><td>y=x2</td><td>y=…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.4",
+        "section_title": "3.4 函数的应用（一）",
+        "pages": [
+          100,
+          110
+        ],
+        "score": 2.546,
+        "quote": "小结一、本章知识结构二、回顾与思考本章我们用集合的语言与对应关系进一步描述了函数概念。与初中的函数定义相比较，突出了函数概念的本质：两个数集之间的一种确定的对应关系；明确了函数的三个构成要素：定义域、对应关系和值域；引入了函数符号： $ y=f(x) $ 。（p.106）请你带着下面的问题，复习一下全章内容吧！1. 通过本章学习，你对函数概念有什么新的认识？2. 你能结合具体实例，分析、比较函数的各种表示方法的特点吗？3. 函数的性质一般包括哪些方面？为什么要研究这些性质？你能总结一下研究函数性质的一般过程和方法吗…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定定义域：分母、偶次根号和给定区间都要先写清。",
+    "能在题目情境中运用：图象法看纵向覆盖：图象在 y 轴方向投下的范围就是值域。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知函数 f(x)=x²-4x+3，定义域为 [1,4]，求它的值域。",
+    "response_levels": {
+      "gap": "出现典型错误：不写定义域，直接把二次函数顶点当最小值。（原因：顶点横坐标可能不在给定区间内，或定义域排除了某些点。）",
+      "partial": "能复述部分结论（如：先定定义域：分母、偶次根号和给定区间都要先写清。），但步骤不完整或缺少依据与检查。",
+      "full": "[-1,3]；并能说明依据：配方：f(x)=(x-2)²-1。；检查：验算：f(2)=-1，f(4)=3，顶点 x=2 在 [1,4] 内；端点与顶点都与区间表示一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f2d659b577a2_01",
+        "pattern": "不写定义域，直接把二次函数顶点当最小值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：不写定义域，直接把二次函数顶点当最小值。",
+        "next_move": "先圈定定义域，再判断顶点、端点是否属于定义域。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f2d659b577a2_02",
+        "pattern": "看到 y=2+3/(x-1) 就写值域为全体实数。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到 y=2+3/(x-1) 就写值域为全体实数。",
+        "next_move": "先指出不可取的函数值，再写成 (-∞,2)∪(2,+∞)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f2d659b577a2_03",
+        "pattern": "把闭区间端点代入后只写两个端值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把闭区间端点代入后只写两个端值。",
+        "next_move": "结合图象或单调性说明中间值也能取到，再写成区间。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.3",
+      "page": 96,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.3 幂函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.659,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "title": "底数变化与指数图象：定点、分流、左右比较",
+  "definition": "底数变化改变指数函数 y=a^x 的升降和左右高低：a>1 时递增，0<a<1 时递减，所有图象同过(0,1)，x>0 处底数越大越高，x<0 处相反。",
+  "key_points": [
+    "先认条件：a>0且a≠1，定义域为R，值域为(0,+∞)。",
+    "所有图象经过(0,1)，并在x轴上方无限靠近x轴。",
+    "a>1时随x增大而增大；0<a<1时随x增大而减小。",
+    "固定同一x比较：x>0时底数越大越高，x<0时相反。",
+    "y=(1/a)^x与y=a^x关于y轴对称，可用于快速作图。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别底数并分流",
+      "detail": "拿到 y=a^x 后先圈出 a，确认 a>0且a≠1；再按 a>1、0<a<1 两条路线判断升降，最后才考虑比较高低。",
+      "visual": "flow",
+      "id": "step_sxp-math-13c0e2f2cd3b_01"
+    },
+    {
+      "step": "抓住共同点",
+      "detail": "令 x=0，则 y=a^0=1，所以底数怎样变，图象都过(0,1)；又因为正数幂恒为正，图象始终在x轴上方。",
+      "visual": "formula",
+      "id": "step_sxp-math-13c0e2f2cd3b_02"
+    },
+    {
+      "step": "画出两类基本形状",
+      "detail": "同坐标系画 y=2^x 与 y=(1/2)^x：前者向右抬升、向左贴近x轴；后者向左抬升、向右贴近x轴，二者关于y轴对称。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-13c0e2f2cd3b_03"
+    },
+    {
+      "step": "比较多个底数",
+      "detail": "再添 y=3^x 与 y=(1/3)^x。取 x=1，函数值依次为3、2、1/2、1/3；取 x=-1，函数值依次为1/3、1/2、2、3，左右高低翻转。",
+      "visual": "table",
+      "id": "step_sxp-math-13c0e2f2cd3b_04"
+    },
+    {
+      "step": "形成判断口诀",
+      "detail": "判图象按“三点”走：先找(0,1)，再看左低右高还是左高右低，最后只在指定x范围内比较底数大小。",
+      "visual": "flow",
+      "id": "step_sxp-math-13c0e2f2cd3b_05"
+    },
+    {
+      "step": "迁移到含参比较",
+      "detail": "若两图在 x>0 处一高一低，高者底数更大；若比较点在 x<0，结论反向；若在同一 x=0，二者必然重合。",
+      "visual": "formula",
+      "id": "step_sxp-math-13c0e2f2cd3b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "底数大的图象一定在上方。",
+      "why": "只在 x>0 成立；x<0 时底数越大，幂值反而越小。",
+      "fix": "先标出比较的 x 范围，再分 x>0、x=0、x<0 判断。",
+      "id": "mistake_sxp-math-13c0e2f2cd3b_01"
+    },
+    {
+      "wrong": "把 a=1 也画成指数函数。",
+      "why": "a=1 时 y=1 是常函数，不能体现指数函数的升降特征。",
+      "fix": "作图前先排除 a=1，只取 a>0且a≠1。",
+      "id": "mistake_sxp-math-13c0e2f2cd3b_02"
+    },
+    {
+      "wrong": "认为图象会碰到 x 轴。",
+      "why": "任何正底数的幂都大于0，y 只能无限靠近0。",
+      "fix": "画左端或右端时留空隙，并标明图象在x轴上方。",
+      "id": "mistake_sxp-math-13c0e2f2cd3b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把底数按大于1和在0与1之间分成两类，不要直接凭感觉连曲线。",
+    "方法：每个图象先标共同点(0,1)，再取 x=1 和 x=-1 两个点判断左右走势。",
+    "关键步：比较两条曲线高低时，一定固定同一个 x；若 x<0，检查底数大小与幂值大小是否反向。"
+  ],
+  "example_problems": [
+    {
+      "question": "在同一坐标系中比较 y=2^x、y=3^x、y=(1/2)^x 的图象：指出公共点、升降性，以及在 x>0 和 x<0 时的高低顺序。",
+      "answer": "公共点为(0,1)；y=2^x、y=3^x递增，y=(1/2)^x递减；x>0时 y=3^x 在 y=2^x 上方，且二者都在 y=(1/2)^x 上方；x<0时 y=(1/2)^x 在 y=2^x 上方，y=2^x 在 y=3^x 上方。",
+      "steps": [
+        "底数判断：2、3大于1，所以 y=2^x、y=3^x 递增；1/2在0与1之间，所以 y=(1/2)^x 递减。",
+        "公共点：令 x=0，三个函数值都是1，所以同过(0,1)。",
+        "右侧比较：取 x>0，底数越大，正数幂值越大，得3^x>2^x>(1/2)^x。",
+        "左侧比较：令 t=-x>0，则(1/2)^x=2^t，2^x=1/2^t，3^x=1/3^t；又2^t>1且1/2^t>1/3^t，所以(1/2)^x>2^x>3^x。"
+      ],
+      "check": "取 x=1：3、2、1/2 满足右侧顺序；取 x=-1：2、1/2、1/3 满足左侧顺序；代入 x=0 时三值均为1。",
+      "variants": [
+        "比较 y=4^x 与 y=2^x 在 x>0 时的高低（y=4^x 在上方）。",
+        "比较 y=(1/3)^x 与 y=2^x 在 x<0 时的高低（y=(1/3)^x 在上方）。"
+      ],
+      "id": "example_sxp-math-13c0e2f2cd3b_01"
+    },
+    {
+      "question": "已知 0<a<1，比较 a^2、1、a^{-1} 的大小，并说明与图象的哪条规律对应。",
+      "answer": "a^2<1<a^{-1}。对应底数在0与1之间时函数递减：指数2>0使值小于1，指数-1<0使值大于1。",
+      "steps": [
+        "由0<a<1，正数a小于1，所以 a^1=a<1。",
+        "因为乘以0<a<1会变小，a^2=a·a<a·1=a<1。",
+        "由负指数幂 a^{-1}=1/a，因0<a<1，倒数大于1。",
+        "合并前两步，得到 a^2<1<a^{-1}。"
+      ],
+      "check": "取 a=1/2，a^2=1/4，a^{-1}=2，确有1/4<1<2，与结论一致。",
+      "variants": [
+        "若 a>1，比较 a^{-1}、1、a^2 的大小（a^{-1}<1<a^2）。",
+        "若 0<a<1，比较 a、a^{-1}、a^0 的大小（a<a^0<a^{-1}）。"
+      ],
+      "id": "example_sxp-math-13c0e2f2cd3b_02"
+    },
+    {
+      "question": "三条指数曲线都过(0,1)。曲线A递增，曲线B递减且与A关于y轴对称；在x>0处，曲线C位于A上方。若A为y=2^x，请在 y=3^x、y=(1/3)^x、y=(1/2)^x 中判断C，并说明B。",
+      "answer": "C为y=3^x；B为y=(1/2)^x。",
+      "steps": [
+        "A递增且底数为2，符合A=y=2^x。",
+        "与 y=2^x 关于y轴对称的指数式是 y=(1/2)^x，因为 (1/2)^x=2^{-x}，所以B为 y=(1/2)^x。",
+        "C在x>0处位于A上方，需底数比2大；备选项中只有3>2，所以C为 y=3^x。",
+        "y=(1/3)^x 在x>0时小于1，而 y=2^x 大于1，所以它不在A上方，排除。"
+      ],
+      "check": "取x=1：3^1=3>2^1=2；(1/2)^1=1/2，(1/3)^1=1/3，均不符合C的“上方”条件。",
+      "variants": [
+        "若A为y=4^x，在x>0处位于A上方的候选可取（y=5^x）。",
+        "若D递减且与 y=3^x 关于y轴对称，则D的解析式为（y=(1/3)^x）。"
+      ],
+      "id": "example_sxp-math-13c0e2f2cd3b_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据指数函数的图象和性质、普通高中教科书数学必修第一册第四章 指数函数与对数函数",
+  "id": "sxp-math-13c0e2f2cd3b",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:13:18",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.1",
+        "section_title": "4.1 指数",
+        "pages": [
+          111,
+          128
+        ],
+        "score": 2.735,
+        "quote": "探究选取底数 $a(a > 0$，且 $a \\neq 1)$ 的若干个不同的值，在同一直角坐标系内画出相应的指数函数的图象。观察这些图象的位置、公共点和变化趋势，它们有哪些共性？由此你能概括出指数函数 $y = a^x (a > 0$，且 $a \\neq 1)$ 的值域和性质吗？（p.124）一般地，指数函数的图象和性质如表 4.2-3 所示.图4.2-6表 4.2-3<table><tr><td></td><td>0</td><td>a&gt;1</td></tr><tr><td>图象</td><td></td>…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 2.16,
+        "quote": "探究选取底数 $a(a > 0$，且 $a \\neq 1)$ 的若干个不同的值，在同一直角坐标系内画出相应的对数函数的图象。观察这些图象的位置、公共点和变化趋势，它们有哪些共性？由此你能概括出对数函数 $y = \\log_a x (a > 0$，且 $a \\neq 1)$ 的值域和性质吗？（p.139）一般地，对数函数的图象和性质如表 4.4-2 所示.表4.4-2图4.4-4<table><tr><td></td><td>0</td><td>a&gt;1</td></tr><tr><td>图象</td><td><…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先认条件：a>0且a≠1，定义域为R，值域为(0,+∞)。",
+    "能在题目情境中运用：所有图象经过(0,1)，并在x轴上方无限靠近x轴。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在同一坐标系中比较 y=2^x、y=3^x、y=(1/2)^x 的图象：指出公共点、升降性，以及在 x>0 和 x<0 时的高低顺序。",
+    "response_levels": {
+      "gap": "出现典型错误：底数大的图象一定在上方。（原因：只在 x>0 成立；x<0 时底数越大，幂值反而越小。）",
+      "partial": "能复述部分结论（如：先认条件：a>0且a≠1，定义域为R，值域为(0,+∞)。），但步骤不完整或缺少依据与检查。",
+      "full": "公共点为(0,1)；y=2^x、y=3^x递增，y=(1/2)^x递减；x>0时 y=3^x 在 y=2^x 上方，且二者都在 y=(1/2)^x 上方；x<0时 y=(1/2)^x 在 y=2^x 上方，y=2^x 在 y=3^x 上方。；并能说明依据：底数判断：2、3大于1，所以 y=2^x、y=3^x 递增；1/2在0与1之间，所以 y=(1/2)^x 递减。；检查：取 x=1：3、2、1/2 满足右侧顺序；取 x=-1：2、1/2、1/3 满足左侧顺序；代入 x=0 时三值均为1。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-13c0e2f2cd3b_01",
+        "pattern": "底数大的图象一定在上方。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：底数大的图象一定在上方。",
+        "next_move": "先标出比较的 x 范围，再分 x>0、x=0、x<0 判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-13c0e2f2cd3b_02",
+        "pattern": "把 a=1 也画成指数函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 a=1 也画成指数函数。",
+        "next_move": "作图前先排除 a=1，只取 a>0且a≠1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-13c0e2f2cd3b_03",
+        "pattern": "认为图象会碰到 x 轴。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为图象会碰到 x 轴。",
+        "next_move": "画左端或右端时留空隙，并标明图象在x轴上方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.1",
+      "page": 111,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.1 指数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.735,
+      "review": "mapped"
+    }
+  ]
+}

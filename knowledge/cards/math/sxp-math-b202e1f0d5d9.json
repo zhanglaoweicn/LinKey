@@ -1,0 +1,228 @@
+{
+  "title": "数轴法求集合运算：把集合关系画在数轴上",
+  "definition": "数轴法求集合运算，就是把不等式确定的实数集合画在同一条数轴上，借端点、开闭和覆盖关系读出交集、并集或补集。",
+  "key_points": [
+    "先解不等式，再把每个集合落到数轴上，标清端点开闭。",
+    "交集取重叠部分，并集取全部覆盖部分，补集取剩余部分。",
+    "端点要单独判断：是否满足不等式决定实心或空心。",
+    "重叠、断开、相接三种位置关系会直接改变答案形式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确对象",
+      "detail": "先确认全集通常是实数集 R，集合由不等式或描述法给出；把每个条件改写成 x 与端点比较的形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-b202e1f0d5d9_01"
+    },
+    {
+      "step": "解出范围",
+      "detail": "逐条解不等式，移项、合并同类项、化系数为 1 后再写解集，避免未化简就上数轴。",
+      "visual": "formula",
+      "id": "step_sxp-math-b202e1f0d5d9_02"
+    },
+    {
+      "step": "画数轴草图",
+      "detail": "同一条数轴画所有集合，端点满足取实心，不满足取空心；用不同线层区分不同集合。",
+      "visual": "number-line",
+      "id": "step_sxp-math-b202e1f0d5d9_03"
+    },
+    {
+      "step": "按运算读图",
+      "detail": "并集看任一集合覆盖到的全部点；交集看同时被覆盖的点；补集看全集里未被该集合覆盖的点。",
+      "visual": "flow",
+      "id": "step_sxp-math-b202e1f0d5d9_04"
+    },
+    {
+      "step": "处理端点",
+      "detail": "重叠区间的端点若同时满足两个条件才保留；只满足一个条件时，交点处不能进入交集。",
+      "visual": "number-line",
+      "id": "step_sxp-math-b202e1f0d5d9_05"
+    },
+    {
+      "step": "写回集合",
+      "detail": "把图形结果写成区间或描述法，再检查端点符号与不等号是否对应，完成答案。",
+      "visual": "formula",
+      "id": "step_sxp-math-b202e1f0d5d9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 [2,5) 与 (5,7] 的交集写成 {5}。",
+      "why": "5 在第一个集合中不属于，因为右端开；交集必须同时满足两个条件。",
+      "fix": "先标端点开闭，只有两层都覆盖且端点都满足才保留。",
+      "id": "mistake_sxp-math-b202e1f0d5d9_01"
+    },
+    {
+      "wrong": "求 A∪B 时把重叠部分减去，只写两边不重合的部分。",
+      "why": "这是对称差思路，并集要求属于 A 或属于 B，重叠部分也在并集里。",
+      "fix": "画数轴时把任一集合盖住的地方全部涂色，重叠处不删。",
+      "id": "mistake_sxp-math-b202e1f0d5d9_02"
+    },
+    {
+      "wrong": "求 ∁_R A 时把端点开闭照抄到补集。",
+      "why": "补集改变归属，原集合未取的端点要被补集取到，原集合取到的端点要排除。",
+      "fix": "先判断端点是否属于 A，再在实数集里取相反归属。",
+      "id": "mistake_sxp-math-b202e1f0d5d9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把每个集合化成端点清楚的区间，不要急着做交并补。",
+    "方法：在同一数轴上分层画集合，重叠看交集，总覆盖看并集，剩余看补集。",
+    "关键步：逐个检查端点的开闭；最后把图上保留的部分翻译成区间，注意是否合并。"
+  ],
+  "example_problems": [
+    {
+      "question": "A={x∈R | 2x-3≤7}，B={x∈R | -x+4<1}，求 A∩B 与 A∪B。",
+      "answer": "A∩B=(3,5]，A∪B=R。",
+      "steps": [
+        "解 A：2x-3≤7，移项得 2x≤10，化系数为 1 得 x≤5，所以 A=(-∞,5]。",
+        "解 B：-x+4<1，移项得 -x<-3，化系数为 1 并反向得 x>3，所以 B=(3,+∞)。",
+        "同轴观察：A 覆盖 5 及左侧，B 覆盖 3 右侧，重叠部分为 3<x≤5。",
+        "并集覆盖全部实数：x≤5 已在 A 中，x>5 必在 B 中，所以没有空缺。"
+      ],
+      "check": "代入 x=3：3∈A 但 3∉B，故不在交集中却在并集中；代入 x=5：5 同时满足，故交集中保留；两端向外延伸无断点。",
+      "variants": [
+        "变式：把 B 改为 {x∈R | -x+4≤1}，求 A∩B、A∪B（答案：[3,5]，R）。"
+      ],
+      "id": "example_sxp-math-b202e1f0d5d9_01"
+    },
+    {
+      "question": "设 U=R，A={x∈R | 2x+1≥7}，B={x∈R | x+2>0}，求 (∁_U A)∩B。",
+      "answer": "(-2,3)",
+      "steps": [
+        "解 A：2x+1≥7，移项得 2x≥6，化系数为 1 得 x≥3，所以 A=[3,+∞)。",
+        "在全集 U=R 中取补集，A 未覆盖的是 x<3，所以 ∁_U A=(-∞,3)。",
+        "解 B：x+2>0，移项得 x>-2，所以 B=(-2,+∞)。",
+        "同轴取重叠：-2<x<3；-2 不属于 B，3 不属于 ∁_U A，两个端点都去掉。"
+      ],
+      "check": "取 x=0 验算：0<3 且 0>-2，属于结果；取 x=-2 或 x=3，均有条件不成立，端点处理正确。",
+      "variants": [
+        "变式：把 B 改为 {x∈R | x+2≥0}，求 (∁_U A)∩B（答案：[-2,3)）。"
+      ],
+      "id": "example_sxp-math-b202e1f0d5d9_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据集合的基本运算、普通高中教科书·数学必修第一册·第一章 集合与常用逻辑用语",
+  "id": "sxp-math-b202e1f0d5d9",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 23:48:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.3",
+        "section_title": "1.3 集合的基本运算",
+        "pages": [
+          17,
+          23
+        ],
+        "score": 2.957,
+        "quote": "如图 1.3-2，还可以利用数轴直观表示例 2 中求并集  $ A \\cup B $  的过程.图1.3-2思考下列关系式成立吗？(1) $A \\cup A = A$;(2) $A \\cup \\varnothing = A$.交集思考观察下面的集合，集合 $A$ ， $B$ 与集合 $C$ 之间有什么关系？（p.18）3. 学校开运动会，设 $A = \\{x \\mid x$ 是参加 $100 \\mathrm{~m}$ 跑的同学 $\\}$，$B = \\{x \\mid x$ 是参加 $200 \\mathrm{~m}$…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.1",
+        "section_title": "1.1 集合的概念",
+        "pages": [
+          9,
+          13
+        ],
+        "score": 2.529,
+        "quote": "\\{x \\in A \\mid P (x) \\},$$这种表示集合的方法称为描述法.例如，实数集 $\\mathbf{R}$ 中，有限小数和无限循环小数都具有 $\\frac{q}{p}$ $(p, q \\in \\mathbf{Z}, p \\neq 0)$ 的形式，这些数组成有理数集，我们将它表示为（p.11）显然，对于任何 $y \\in \\{x \\in A \\mid P(x)\\}$，都有 $y \\in A$，且 $P(y)$ 成立.例 2 试分别用描述法和列举法表示下列集合:(1) 方程  $ x^{2}-2=0 $…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先解不等式，再把每个集合落到数轴上，标清端点开闭。",
+    "能在题目情境中运用：交集取重叠部分，并集取全部覆盖部分，补集取剩余部分。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "A={x∈R | 2x-3≤7}，B={x∈R | -x+4<1}，求 A∩B 与 A∪B。",
+    "response_levels": {
+      "gap": "出现典型错误：把 [2,5) 与 (5,7] 的交集写成 {5}。（原因：5 在第一个集合中不属于，因为右端开；交集必须同时满足两个条件。）",
+      "partial": "能复述部分结论（如：先解不等式，再把每个集合落到数轴上，标清端点开闭。），但步骤不完整或缺少依据与检查。",
+      "full": "A∩B=(3,5]，A∪B=R。；并能说明依据：解 A：2x-3≤7，移项得 2x≤10，化系数为 1 得 x≤5，所以 A=(-∞,5]。；检查：代入 x=3：3∈A 但 3∉B，故不在交集中却在并集中；代入 x=5：5 同时满足，故交集中保留；两端向外延伸无断点。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-b202e1f0d5d9_01",
+        "pattern": "把 [2,5) 与 (5,7] 的交集写成 {5}。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 [2,5) 与 (5,7] 的交集写成 {5}。",
+        "next_move": "先标端点开闭，只有两层都覆盖且端点都满足才保留。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b202e1f0d5d9_02",
+        "pattern": "求 A∪B 时把重叠部分减去，只写两边不重合的部分。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 A∪B 时把重叠部分减去，只写两边不重合的部分。",
+        "next_move": "画数轴时把任一集合盖住的地方全部涂色，重叠处不删。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-b202e1f0d5d9_03",
+        "pattern": "求 ∁_R A 时把端点开闭照抄到补集。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 ∁_R A 时把端点开闭照抄到补集。",
+        "next_move": "先判断端点是否属于 A，再在实数集里取相反归属。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.3",
+      "page": 17,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.3 集合的基本运算",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.957,
+      "review": "mapped"
+    }
+  ]
+}

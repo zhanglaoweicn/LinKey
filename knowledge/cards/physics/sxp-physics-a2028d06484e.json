@@ -1,0 +1,222 @@
+{
+  "title": "阿基米德原理与排开体积：先判排液，再算浮力",
+  "definition": "浸入液体或气体的物体受到竖直向上的浮力，浮力大小等于它排开的那部分流体所受重力，即F浮=G排=ρ液gV排，其中ρ液泛指液体或气体密度。",
+  "key_points": [
+    "公式：F浮=G排=ρ液gV排；ρ液是液体或气体密度，不是物体密度。",
+    "V排只看浸入部分体积；完全浸没时V排=V物，部分浸入时不能取总体积。",
+    "称重法：F浮=G物-F示；示数变小来自液体向上托举。",
+    "单位先统一：1cm³=1×10⁻⁶m³，1mL=1cm³，代入公式用国际单位。",
+    "浮力方向竖直向上；静止漂浮时F浮=G物，可用平衡关系联立公式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 从现象切入",
+      "detail": "把石块挂在测力计下读数，再让它浸入水中，示数变小。引导学生画出重力、拉力和浮力的方向，明确浮力竖直向上。",
+      "visual": "forces",
+      "id": "step_sxp-physics-a2028d06484e_01"
+    },
+    {
+      "step": "2. 建立定量关系",
+      "detail": "用溢水杯收集被物体挤出的液体，分别比较测力计示数的减少量与收集液体的重力，归纳出浮力等于排开液体的重力。",
+      "visual": "flow",
+      "id": "step_sxp-physics-a2028d06484e_02"
+    },
+    {
+      "step": "3. 认清排开体积",
+      "detail": "强调V排是被物体占据的液体体积：全部浸没才等于物体体积；露出液面时只等于水下部分体积，不能盲目取物体总体积。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-a2028d06484e_03"
+    },
+    {
+      "step": "4. 规范计算",
+      "detail": "按“判状态—定V排—查流体密度—统一单位—代入F浮=ρ液gV排—写单位”的顺序解题；本卡计算统一取g=10N/kg。",
+      "visual": "flow",
+      "id": "step_sxp-physics-a2028d06484e_04"
+    },
+    {
+      "step": "5. 迁移与检查",
+      "detail": "遇到称重数据先用F浮=G物-F示；遇到漂浮静止先用F浮=G物。最后检查ρ是否用液体密度、V排是否用国际单位。",
+      "visual": "formula",
+      "id": "step_sxp-physics-a2028d06484e_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把物体密度代入F浮=ρgV排。",
+      "why": "公式中的ρ描述排开的液体或气体，物体密度只用于质量、重力等计算。",
+      "fix": "先在题中圈出液体种类，再写ρ水、ρ酒精等；物体密度另作标记。",
+      "id": "mistake_sxp-physics-a2028d06484e_01"
+    },
+    {
+      "wrong": "部分浸入水中时，把物体总体积当V排。",
+      "why": "露出液面的部分没有排开液体，不能贡献浮力。",
+      "fix": "画液面线，只取液面以下浸入部分的体积。",
+      "id": "mistake_sxp-physics-a2028d06484e_02"
+    },
+    {
+      "wrong": "把200cm³直接代入公式，不换单位。",
+      "why": "ρ用kg/m³、g用N/kg时，V排必须用m³，否则数量级会错。",
+      "fix": "先写200cm³=200×10⁻⁶m³=2.0×10⁻⁴m³，再代入。",
+      "id": "mistake_sxp-physics-a2028d06484e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找谁被排开，画受力图，确认浮力方向竖直向上。",
+    "方法：已知浸入体积用F浮=ρ液gV排；已知称重差用F浮=G物-F示。",
+    "关键步：先判断V排，再把cm³换成m³，用液体密度代入公式；本卡取g=10N/kg。"
+  ],
+  "example_problems": [
+    {
+      "question": "把一块金属块完全浸没在水中，金属块体积为200cm³，水的密度为1.0×10³kg/m³。取g=10N/kg，求金属块受到的浮力。",
+      "answer": "2N",
+      "steps": [
+        "完全浸没，所以V排=V物=200cm³。",
+        "换算单位：200cm³=200×10⁻⁶m³=2.0×10⁻⁴m³。",
+        "代入：F浮=ρ水gV排=1.0×10³kg/m³×10N/kg×2.0×10⁻⁴m³=2N。"
+      ],
+      "check": "量纲核对：(kg/m³)×(N/kg)×m³=N；完全浸没时V排与物体体积一致，2N合理。",
+      "variants": [
+        "若金属块体积改为350cm³，仍完全浸没在水中，取g=10N/kg，求浮力（答案：3.5N）。",
+        "若换成体积200cm³的塑料块完全浸没在水中，取g=10N/kg，求浮力（答案：2N）。"
+      ],
+      "id": "example_sxp-physics-a2028d06484e_01"
+    },
+    {
+      "question": "把一物体挂在测力计下，读数为5.6N；将该物体完全浸没在某液体中且不碰杯底，测力计读数为4.1N。物体体积为150cm³。取g=10N/kg，求该液体的密度。",
+      "answer": "1.0×10³kg/m³",
+      "steps": [
+        "称重差：F浮=G物-F示=5.6N-4.1N=1.5N。",
+        "完全浸没，V排=V物=150cm³=150×10⁻⁶m³=1.5×10⁻⁴m³。",
+        "由F浮=ρ液gV排变形，ρ液=F浮/(gV排)=1.5N/(10N/kg×1.5×10⁻⁴m³)=1.0×10³kg/m³。"
+      ],
+      "check": "代回：1.0×10³kg/m³×10N/kg×1.5×10⁻⁴m³=1.5N；5.6N-1.5N=4.1N，与示数相符。",
+      "variants": [
+        "若浸没后示数为3.6N，物体体积仍为150cm³，取g=10N/kg，求液体密度（答案：1.33×10³kg/m³）。",
+        "若液体改为水，物体体积150cm³，完全浸没，取g=10N/kg，求浮力（答案：1.5N）。"
+      ],
+      "id": "example_sxp-physics-a2028d06484e_02"
+    },
+    {
+      "question": "一块木块质量为0.6kg，漂浮在水面上静止，水的密度为1.0×10³kg/m³。取g=10N/kg，求木块排开水的体积。",
+      "answer": "6.0×10⁻⁴m³（即600cm³）",
+      "steps": [
+        "木块漂浮且静止，竖直方向受力平衡，F浮=G物。",
+        "G物=mg=0.6kg×10N/kg=6N，所以F浮=6N。",
+        "由F浮=ρ水gV排，V排=6N/(1.0×10³kg/m³×10N/kg)=6.0×10⁻⁴m³=600cm³。"
+      ],
+      "check": "代回：1.0×10³kg/m³×10N/kg×6.0×10⁻⁴m³=6N，与木块重力相等；m³换成cm³乘10⁶，得到600cm³。",
+      "variants": [
+        "若木块质量改为0.9kg，仍漂浮在水面，取g=10N/kg，求排开水体积（答案：900cm³）。",
+        "若排开水体积为4.0×10⁻⁴m³，木块漂浮静止，取g=10N/kg，求木块重力（答案：4N）。"
+      ],
+      "id": "example_sxp-physics-a2028d06484e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据浮力与阿基米德原理条目、义务教育教科书·物理八年级下册·第十章 浮力·第2节 阿基米德原理",
+  "id": "sxp-physics-a2028d06484e",
+  "subject": "physics",
+  "grade": "八年级全一册",
+  "chapter": "第九章 浮力 · 阿基米德原理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 07:57:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_8b",
+        "book_title": "义务教育教科书·物理八年级下册",
+        "chapter_title": "第十章 浮力",
+        "section_id": "pep_physics_8b:4.2",
+        "section_title": "第2节 阿基米德原理",
+        "pages": [
+          57,
+          60
+        ],
+        "score": 4.593,
+        "quote": "浮力的大小物体所受浮力的大小跟它排开液体所受的重力有什么定量关系？下面我们通过实验来研究。实验探究浮力的大小跟排开液体所受重力的关系我们首先设计实验方案。浸在液体中的物体都会受到浮力的作用，所受浮力的大小可以用弹簧测力计测出：先测出物体所受的重力，再读出物体浸在液体中时测力计的示数，两者之差就是浮力的大小。（p.58）物体排开液体所受的重力可以用溢水杯和测力计测出：溢水杯中盛满液体，再把物体浸在液体中，让溢出的液体流入一个小桶中，桶中的液体就是被物体排开的液体，用测力计测出排开液体所受的重力。进行实验操作。1. 如…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：公式：F浮=G排=ρ液gV排；ρ液是液体或气体密度，不是物体密度。",
+    "能在题目情境中运用：V排只看浸入部分体积；完全浸没时V排=V物，部分浸入时不能取总体积。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把一块金属块完全浸没在水中，金属块体积为200cm³，水的密度为1.0×10³kg/m³。取g=10N/kg，求金属块受到的浮力。",
+    "response_levels": {
+      "gap": "出现典型错误：把物体密度代入F浮=ρgV排。（原因：公式中的ρ描述排开的液体或气体，物体密度只用于质量、重力等计算。）",
+      "partial": "能复述部分结论（如：公式：F浮=G排=ρ液gV排；ρ液是液体或气体密度，不是物体密度。），但步骤不完整或缺少依据与检查。",
+      "full": "2N；并能说明依据：完全浸没，所以V排=V物=200cm³。；检查：量纲核对：(kg/m³)×(N/kg)×m³=N；完全浸没时V排与物体体积一致，2N合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-a2028d06484e_01",
+        "pattern": "把物体密度代入F浮=ρgV排。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把物体密度代入F浮=ρgV排。",
+        "next_move": "先在题中圈出液体种类，再写ρ水、ρ酒精等；物体密度另作标记。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-a2028d06484e_02",
+        "pattern": "部分浸入水中时，把物体总体积当V排。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：部分浸入水中时，把物体总体积当V排。",
+        "next_move": "画液面线，只取液面以下浸入部分的体积。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-a2028d06484e_03",
+        "pattern": "把200cm³直接代入公式，不换单位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把200cm³直接代入公式，不换单位。",
+        "next_move": "先写200cm³=200×10⁻⁶m³=2.0×10⁻⁴m³，再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_8b",
+      "section_id": "pep_physics_8b:4.2",
+      "page": 57,
+      "quote": "大量的实验结果表明，浸在液体中的物体受到向上的浮力，浮力的大小等于它排开的液体所受的重力。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.421
+    }
+  ]
+}

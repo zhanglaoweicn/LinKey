@@ -1,0 +1,228 @@
+{
+  "title": "借助商余关系列出同时满足多个条件的整数：用商和余数搭方程组",
+  "definition": "把一个整数写成除数×商+余数且余数小于除数，再把其他条件转成关于商、余数的方程，逐步解出整数。",
+  "key_points": [
+    "设整数N=dq+r，其中q为商，r为余数，且0≤r<d。",
+    "把“商与余数的和、差”直接转成含q、r的方程。",
+    "条件涉及N时，先代入N=dq+r，再整理方程组。",
+    "解出q、r后先查余数范围，再回代求N。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清对象",
+      "detail": "先圈出除数、原整数、商和余数的关系，再圈出另一个数量条件；画“原数→商余式→条件方程→回代”的流程。",
+      "visual": "flow",
+      "id": "step_sxp-math-f245adcdfb7b_01"
+    },
+    {
+      "step": "写出商余式",
+      "detail": "设原整数为N，除数为d，商为q，余数为r。写出N=dq+r，并同时记下q、r为整数且0≤r<d。",
+      "visual": "formula",
+      "id": "step_sxp-math-f245adcdfb7b_02"
+    },
+    {
+      "step": "翻译其他条件",
+      "detail": "把题目给出的和、差、倍数关系列成两列表：左边是文字，右边是含q、r或N的式子，避免漏条件。",
+      "visual": "table",
+      "id": "step_sxp-math-f245adcdfb7b_03"
+    },
+    {
+      "step": "联立求解",
+      "detail": "选系数简单的方程先变形，用一个未知数表示另一个；代入另一个方程后移项、合并、化系数为1，逐步确定q和r。",
+      "visual": "flow",
+      "id": "step_sxp-math-f245adcdfb7b_04"
+    },
+    {
+      "step": "回代检验",
+      "detail": "把q、r代回商余式求N；最后检查余数范围、整数性，并逐条代回原题条件。",
+      "visual": "number-line",
+      "id": "step_sxp-math-f245adcdfb7b_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把余数写成可以等于除数，如除以6时取r=6。",
+      "why": "余数必须小于除数，否则还能再分出一组。",
+      "fix": "先写0≤r<d，解出后立刻筛掉不合范围的值。",
+      "id": "mistake_sxp-math-f245adcdfb7b_01"
+    },
+    {
+      "wrong": "看到“少4本”就写成N=6a+4。",
+      "why": "少4表示离下一个整组差4，不是余4。",
+      "fix": "写成N=6(a+1)-4，再化简为6a+2，确定余数2。",
+      "id": "mistake_sxp-math-f245adcdfb7b_02"
+    },
+    {
+      "wrong": "只求出商和余数，就当作题目答案。",
+      "why": "题目通常问原整数或物品总数。",
+      "fix": "最后回代N=dq+r，并代入所有条件验算。",
+      "id": "mistake_sxp-math-f245adcdfb7b_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清题目里哪个数在分组，哪个数是商和余数。",
+    "设原数为N，除数为d，写出N=dq+r，并补上0≤r<d。",
+    "把另一个条件中的N替换成dq+r，先移项合并，再代入消元求q、r。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个整数N除以6，商是a，余数是b。已知a+b=12，且N-a=52。求N。",
+      "answer": "N=62",
+      "steps": [
+        "由商余关系得N=6a+b，且0≤b<6。",
+        "由N-a=52，代入N=6a+b，得6a+b-a=52，合并得5a+b=52。",
+        "由a+b=12，移项得b=12-a。",
+        "把b=12-a代入5a+b=52，得5a+12-a=52，合并得4a+12=52；移项得4a=40；化系数得a=10。",
+        "b=12-10=2，N=6×10+2=62。"
+      ],
+      "check": "b=2满足0≤b<6；a+b=10+2=12；N-a=62-10=52；62÷6=10余2，条件都成立。",
+      "variants": [
+        "一个整数N除以6，商是a，余数是b。已知a+b=15，且N-a=67。求N。（80）",
+        "一个整数N除以6，商是a，余数是b。已知a+b=10，且N-a=42。求N。（50）"
+      ],
+      "id": "example_sxp-math-f245adcdfb7b_01"
+    },
+    {
+      "question": "一批练习本平均分给6个小组，每组分得a本，还剩b本。若每组分得a+1本，则总数可写成6(a+1)-4本。已知a+b=10，求这批练习本总数。",
+      "answer": "50本",
+      "steps": [
+        "由“每组分a本，还剩b本”得N=6a+b，且0≤b<6。",
+        "又总数可写成6(a+1)-4，化简得6a+6-4=6a+2。",
+        "两个式子都表示N，所以6a+b=6a+2；两边减6a，得b=2。",
+        "把b=2代入a+b=10，得a+2=10；移项得a=8。",
+        "回代N=6×8+2=50。"
+      ],
+      "check": "b=2满足0≤2<6；6×8+2=50；若每组9本需54本，少4本正好50本；a+b=8+2=10，数量关系成立。",
+      "variants": [
+        "一批练习本平均分给8个小组，每组分得a本，还剩b本；若每组分得a+1本，则总数可写成8(a+1)-5本。已知a+b=12，求总数。（75本）",
+        "一批练习本平均分给6个小组，每组分得a本，还剩b本；若每组分得a+1本，则总数可写成6(a+1)-1本。已知a+b=9，求总数。（29本）"
+      ],
+      "id": "example_sxp-math-f245adcdfb7b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据二元一次方程组、义务教育教科书·数学七年级下册·第八章 二元一次方程组",
+  "id": "sxp-math-f245adcdfb7b",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第七章 二元一次方程组 · 问题解决策略：逐步确定",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:30:28",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-18 23:30",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_7b",
+        "book_title": "义务教育教科书·数学七年级下册",
+        "chapter_title": "第八章 二元一次方程组",
+        "section_id": "pep_math_7b:4.1",
+        "section_title": "8.1 二元一次方程组",
+        "pages": [
+          94,
+          96
+        ],
+        "score": 1.31,
+        "quote": "思考引言中的问题包含了哪些必须同时满足的条件？设胜的场数是 x，负的场数是 y，你能用方程把这些条件表示出来吗？由问题知道，题中包含两个必须同时满足的条件：胜的场数+负的场数=总场数，胜场积分+负场积分=总积分.这两个条件可以用方程$$x + y = 1 0,（p.94）$$$$2 x + y = 1 6$$表示.上面两个方程中，每个方程都含有两个未知数（x 和 y），并且含有未知数的项的次数都是 1，像这样的方程叫做二元一次方程（linear equation in two unknowns）.上面的问题中包含两…"
+      },
+      {
+        "book_id": "pep_math_7b",
+        "book_title": "义务教育教科书·数学七年级下册",
+        "chapter_title": "第八章 二元一次方程组",
+        "section_id": "pep_math_7b:4.3",
+        "section_title": "8.3 实际问题与二元一次方程组",
+        "pages": [
+          105,
+          119
+        ],
+        "score": 1.296,
+        "quote": "前面我们讨论了二元一次方程组的解法，并用二元一次方程组解决了一些实际问题。本节我们继续探究如何用二元一次方程组解决实际问题。同学们可以先独立分析问题中的数量关系，列出方程组，得出问题的解答，然后再互相交流。探究1养牛场原有 30 头大牛和 15 头小牛，1 天约用饲料 675 kg；（p.105）从以上探究可以看出，方程组是解决含有多个未知数问题的重要工具。用方程组解决问题时，要根据问题中的数量关系列出方程组，求出方程组的解后，应进一步考虑它是否符合问题的实际意义。习题8.3复习巩固1. 解下列方程组：(1) $…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：设整数N=dq+r，其中q为商，r为余数，且0≤r<d。",
+    "能在题目情境中运用：把“商与余数的和、差”直接转成含q、r的方程。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个整数N除以6，商是a，余数是b。已知a+b=12，且N-a=52。求N。",
+    "response_levels": {
+      "gap": "出现典型错误：把余数写成可以等于除数，如除以6时取r=6。（原因：余数必须小于除数，否则还能再分出一组。）",
+      "partial": "能复述部分结论（如：设整数N=dq+r，其中q为商，r为余数，且0≤r<d。），但步骤不完整或缺少依据与检查。",
+      "full": "N=62；并能说明依据：由商余关系得N=6a+b，且0≤b<6。；检查：b=2满足0≤b<6；a+b=10+2=12；N-a=62-10=52；62÷6=10余2，条件都成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f245adcdfb7b_01",
+        "pattern": "把余数写成可以等于除数，如除以6时取r=6。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把余数写成可以等于除数，如除以6时取r=6。",
+        "next_move": "先写0≤r<d，解出后立刻筛掉不合范围的值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f245adcdfb7b_02",
+        "pattern": "看到“少4本”就写成N=6a+4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“少4本”就写成N=6a+4。",
+        "next_move": "写成N=6(a+1)-4，再化简为6a+2，确定余数2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f245adcdfb7b_03",
+        "pattern": "只求出商和余数，就当作题目答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只求出商和余数，就当作题目答案。",
+        "next_move": "最后回代N=dq+r，并代入所有条件验算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:4.1",
+      "page": 94,
+      "book_title": "义务教育教科书·数学七年级下册",
+      "chapter_title": "第八章 二元一次方程组",
+      "section_title": "8.1 二元一次方程组",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.31,
+      "review": "mapped"
+    }
+  ]
+}

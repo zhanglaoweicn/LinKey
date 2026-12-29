@@ -1,0 +1,199 @@
+{
+  "title": "平方根与开平方：先化平方式再开方",
+  "definition": "平方根是平方后等于给定数的数；开平方是反求这些数：正数有两个互为相反数的平方根，0的平方根是0，负数在实数范围内没有平方根。",
+  "key_points": [
+    "若 x²=a，则 x 是 a 的平方根；a≥0 时才有平方根。",
+    "正数 a 的平方根是 ±√a，√a 表示其中非负的那个。",
+    "0 的平方根是 0；负数在实数范围内没有平方根。",
+    "开平方前先把式子化成 x²=k 的形式，再按 k 的符号结论。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "从面积反求边长入手：边长平方得到面积，已知面积反求边长就是平方的逆过程。用流程呈现“数—平方—平方值”及反向追问。",
+      "visual": "flow",
+      "id": "step_sxp-math-3e61c780bb5b_01"
+    },
+    {
+      "step": "建立概念",
+      "detail": "把“哪个数平方后等于 a”记作 x²=a，满足等式的 x 就是 a 的平方根。用式子同时记录正、负两个候选。",
+      "visual": "formula",
+      "id": "step_sxp-math-3e61c780bb5b_02"
+    },
+    {
+      "step": "分类判断",
+      "detail": "按 a 的符号分类：a>0 时有互为相反数的两个平方根，a=0 时只有 0，a<0 时没有平方根。数轴上可看成关于 0 对称。",
+      "visual": "number-line",
+      "id": "step_sxp-math-3e61c780bb5b_03"
+    },
+    {
+      "step": "辨析符号",
+      "detail": "比较 √a、−√a、±√a：√a 只取非负平方根，−√a 取负平方根，±√a 表示一对相反数。",
+      "visual": "formula",
+      "id": "step_sxp-math-3e61c780bb5b_04"
+    },
+    {
+      "step": "梳理流程",
+      "detail": "解平方方程按流程做：先移项、合并同类项，再把 x² 的系数化为 1，得到 x²=k 后再开平方；k<0 时停止并说明无实数解。",
+      "visual": "flow",
+      "id": "step_sxp-math-3e61c780bb5b_05"
+    },
+    {
+      "step": "回代检查",
+      "detail": "最后回代检查：把每个候选值代回原方程，确认满足原等式；应用题还要检查长度、面积等实际量是否取非负值。",
+      "visual": "table",
+      "id": "step_sxp-math-3e61c780bb5b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 √16 写成 ±4。",
+      "why": "√ 符号本身只表示非负平方根。",
+      "fix": "问“平方根”写 ±4；问“√16 的值”写 4。",
+      "id": "mistake_sxp-math-3e61c780bb5b_01"
+    },
+    {
+      "wrong": "解 x²=9 只写 x=3。",
+      "why": "漏掉负数平方也会得到正数。",
+      "fix": "化到 x²=k 后，若 k>0 写 x=±√k，再回代检查。",
+      "id": "mistake_sxp-math-3e61c780bb5b_02"
+    },
+    {
+      "wrong": "解 2x²+8=0 时写 x=±2。",
+      "why": "没有先化成 x²=k，丢掉了移项后的负号。",
+      "fix": "先移项得 2x²=-8，再化系数 x²=-4，负数没有平方根，故无实数解。",
+      "id": "mistake_sxp-math-3e61c780bb5b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题目问的是平方根、算术平方根，还是由平方关系求未知数。",
+    "方法：把数量关系写成 x²=a，再按 a 大于 0、等于 0、小于 0 分类处理。",
+    "关键步：方程先移项、合并、化系数；开平方时分清 √a 与 ±√a，并逐个回代。"
+  ],
+  "example_problems": [
+    {
+      "question": "求 81 的平方根和算术平方根。",
+      "answer": "平方根为 ±9，算术平方根为 9。",
+      "steps": [
+        "设某数的平方等于 81，即 x²=81。",
+        "因为 9²=81，且 (-9)²=81。",
+        "所以 81 的平方根是 9 和 -9，即 ±9。",
+        "其中非负的平方根是 9，所以 √81=9。"
+      ],
+      "check": "代回验证：9²=81，(-9)²=81；√81 按符号约定只取非负值 9。",
+      "variants": [
+        "求 0.25 的平方根和算术平方根（平方根 ±0.5，算术平方根 0.5）。"
+      ],
+      "id": "example_sxp-math-3e61c780bb5b_01"
+    },
+    {
+      "question": "解方程：3x²-12=0。",
+      "answer": "x=2 或 x=-2。",
+      "steps": [
+        "移项：3x²=12。",
+        "化系数：x²=4。",
+        "开平方：x=±√4=±2。",
+        "所以方程的解为 x=2 或 x=-2。"
+      ],
+      "check": "代回原方程：3×2²-12=0，3×(-2)²-12=0，两个值都满足。",
+      "variants": [
+        "解方程：2x²-18=0（x=3 或 x=-3）。",
+        "解方程：5x²=45（x=3 或 x=-3）。"
+      ],
+      "id": "example_sxp-math-3e61c780bb5b_02"
+    },
+    {
+      "question": "一块正方形菜地的面积是 49/16 平方米，求它的边长。",
+      "answer": "边长为 7/4 米。",
+      "steps": [
+        "设正方形边长为 a 米，根据长度意义有 a>0。",
+        "由面积公式得 a²=49/16。",
+        "开平方得 a=±7/4。",
+        "长度不能为负，取 a=7/4，所以边长为 7/4 米。"
+      ],
+      "check": "验算：(7/4)²=49/16，面积单位对应平方米；边长取正值，单位为米。",
+      "variants": [
+        "正方形面积为 121/25 平方米，求边长（11/5 米）。"
+      ],
+      "id": "example_sxp-math-3e61c780bb5b_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据实数概念与运算、七年级上册数学第四章实数目录",
+  "id": "sxp-math-3e61c780bb5b",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第四章 实数 · 2 平方根与立方根",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:39:16",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：若 x²=a，则 x 是 a 的平方根；a≥0 时才有平方根。",
+    "能在题目情境中运用：正数 a 的平方根是 ±√a，√a 表示其中非负的那个。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求 81 的平方根和算术平方根。",
+    "response_levels": {
+      "gap": "出现典型错误：把 √16 写成 ±4。（原因：√ 符号本身只表示非负平方根。）",
+      "partial": "能复述部分结论（如：若 x²=a，则 x 是 a 的平方根；a≥0 时才有平方根。），但步骤不完整或缺少依据与检查。",
+      "full": "平方根为 ±9，算术平方根为 9。；并能说明依据：设某数的平方等于 81，即 x²=81。；检查：代回验证：9²=81，(-9)²=81；√81 按符号约定只取非负值 9。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3e61c780bb5b_01",
+        "pattern": "把 √16 写成 ±4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 √16 写成 ±4。",
+        "next_move": "问“平方根”写 ±4；问“√16 的值”写 4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3e61c780bb5b_02",
+        "pattern": "解 x²=9 只写 x=3。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：解 x²=9 只写 x=3。",
+        "next_move": "化到 x²=k 后，若 k>0 写 x=±√k，再回代检查。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3e61c780bb5b_03",
+        "pattern": "解 2x²+8=0 时写 x=±2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 2x²+8=0 时写 x=±2。",
+        "next_move": "先移项得 2x²=-8，再化系数 x²=-4，负数没有平方根，故无实数解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

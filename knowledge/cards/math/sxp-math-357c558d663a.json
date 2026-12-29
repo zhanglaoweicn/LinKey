@@ -1,0 +1,216 @@
+{
+  "title": "用总价模型说明乘法分配律并逆向合并相同因数：先合数量，再合算式",
+  "definition": "同一件商品按两种数量购买，总价既可先合数量再乘单价，也可分别乘单价再相加，这就是乘法分配律；倒过来可合并相同因数。",
+  "key_points": [
+    "正向：单价×(数量1+数量2)=单价×数量1+单价×数量2。",
+    "逆向：两项有完全相同的因数时，可写成相同因数×另两个数之和。",
+    "相同因数在前或在后都可以，如 c×a+c×b=c×(a+b)。",
+    "合并时括号里只加剩余因数，相同因数只写一次。",
+    "算完用另一种算法核对，避免漏乘或重复乘。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "创设总价问题",
+      "detail": "每本笔记本8元，一组买12本，二组买18本。让学生说出“单价×数量=总价”，明确两组买的是同一种笔记本。",
+      "visual": "table",
+      "id": "step_sxp-math-357c558d663a_01"
+    },
+    {
+      "step": "先合数量再求总价",
+      "detail": "两组共买：12+18=30（本）。再算总价：8×30=240（元）。这条线表示“先把数量合起来，再求总价”。",
+      "visual": "flow",
+      "id": "step_sxp-math-357c558d663a_02"
+    },
+    {
+      "step": "分别求总价再相加",
+      "detail": "一组总价：8×12=96（元）；二组总价：8×18=144（元）；合起来：96+144=240（元）。",
+      "visual": "flow",
+      "id": "step_sxp-math-357c558d663a_03"
+    },
+    {
+      "step": "对照两种算法",
+      "detail": "8×(12+18)和8×12+8×18的结果相同，说明先合数量再乘，与分别乘后相加可以互化。",
+      "visual": "formula",
+      "id": "step_sxp-math-357c558d663a_04"
+    },
+    {
+      "step": "抽象成字母式",
+      "detail": "把具体数换成字母：a×(b+c)=a×b+a×c；反过来a×b+a×c=a×(b+c)。这里a是两项都有的相同因数。",
+      "visual": "formula",
+      "id": "step_sxp-math-357c558d663a_05"
+    },
+    {
+      "step": "归纳逆向合并方法",
+      "detail": "一找相同因数，二把它写在括号外，三把各自剩下的因数相加写进括号，四乘回去并核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-357c558d663a_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "8×(12+18)=8×12+18",
+      "why": "第二个加数没有乘8，少算了一份单价。",
+      "fix": "括号里的12和18都要分别与8相乘。",
+      "id": "mistake_sxp-math-357c558d663a_01"
+    },
+    {
+      "wrong": "36×7+64×7=(36+64)×(7+7)",
+      "why": "把相同因数7重复放进括号，改变了算式意义。",
+      "fix": "相同因数只保留一次，写成(36+64)×7。",
+      "id": "mistake_sxp-math-357c558d663a_02"
+    },
+    {
+      "wrong": "12×5+8×4=(12+8)×(5+4)",
+      "why": "两项没有完全相同的因数，不能套用这种方法。",
+      "fix": "先圈出相同因数；没有相同因数就按原式计算。",
+      "id": "mistake_sxp-math-357c558d663a_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目是“合数量求总价”，还是“两项乘积里有同一个乘数”。",
+    "方法：合数量时先加括号里的数；逆向时先圈出两项完全相同的乘数。",
+    "关键步：相同乘数写在括号外，括号里只写另外两个数相加，最后检查每项是否都乘到了。"
+  ],
+  "example_problems": [
+    {
+      "question": "文具店每本练习本8元，甲组买12本，乙组买18本。两组一共要付多少钱？",
+      "answer": "240元",
+      "steps": [
+        "甲、乙两组共买：12+18=30（本）。",
+        "按总价模型计算：8×30=240（元）。",
+        "分别购买再相加：8×12+8×18=96+144=240（元）。"
+      ],
+      "check": "两种算法都得到240元；价格乘本数得到钱数，单位用元。",
+      "variants": [
+        "每本8元，丙组买15本，丁组买5本，一共要付多少元？（160元）",
+        "每本6元，甲组买14本，乙组买16本，一共要付多少元？（180元）"
+      ],
+      "id": "example_sxp-math-357c558d663a_01"
+    },
+    {
+      "question": "用简便方法计算：36×7+64×7。",
+      "answer": "700",
+      "steps": [
+        "两项都有相同乘数7。",
+        "先把另外两个乘数相加：36+64=100。",
+        "再乘相同乘数：100×7=700。"
+      ],
+      "check": "原式直接算：36×7=252，64×7=448，252+448=700；与简便结果一致。",
+      "variants": [
+        "48×9+52×9。（900）",
+        "7×23+7×77。（700）"
+      ],
+      "id": "example_sxp-math-357c558d663a_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据数的运算——运算律、义务教育教科书·数学四年级下册·3 运算律·运算律",
+  "id": "sxp-math-357c558d663a",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "三 运算律 · 运算律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 14:27:39",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "3 运算律",
+        "section_id": "pep_math_4b:3.1",
+        "section_title": "3 运算律",
+        "pages": [
+          22,
+          36
+        ],
+        "score": 2.062,
+        "quote": "两个数的和与一个数相乘，可以先把它们与这个数分别相乘，再相加。这叫作乘法分配律。___ 用字母怎样表示？（a+b）× c=___× ___+___×___ 想一想：a×（b+c）=___× ___+___×做一做1 下面哪些算式是正确的？正确的画“ ”，错误的画“×”。（p.31）125×（8× ）=（125× ）× 14） 3× 4× 8× 5=（3× 4）×（ ×3 一个游泳池长50 m。小东游了7个来回，他一共游了多少米？4 下面哪些算式运用了乘法分配律？117×（3+7）=117× 3+117× 7 24×…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：正向：单价×(数量1+数量2)=单价×数量1+单价×数量2。",
+    "能在题目情境中运用：逆向：两项有完全相同的因数时，可写成相同因数×另两个数之和。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "文具店每本练习本8元，甲组买12本，乙组买18本。两组一共要付多少钱？",
+    "response_levels": {
+      "gap": "出现典型错误：8×(12+18)=8×12+18（原因：第二个加数没有乘8，少算了一份单价。）",
+      "partial": "能复述部分结论（如：正向：单价×(数量1+数量2)=单价×数量1+单价×数量2。），但步骤不完整或缺少依据与检查。",
+      "full": "240元；并能说明依据：甲、乙两组共买：12+18=30（本）。；检查：两种算法都得到240元；价格乘本数得到钱数，单位用元。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-357c558d663a_01",
+        "pattern": "8×(12+18)=8×12+18",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：8×(12+18)=8×12+18",
+        "next_move": "括号里的12和18都要分别与8相乘。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-357c558d663a_02",
+        "pattern": "36×7+64×7=(36+64)×(7+7)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：36×7+64×7=(36+64)×(7+7)",
+        "next_move": "相同因数只保留一次，写成(36+64)×7。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-357c558d663a_03",
+        "pattern": "12×5+8×4=(12+8)×(5+4)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：12×5+8×4=(12+8)×(5+4)",
+        "next_move": "先圈出相同因数；没有相同因数就按原式计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:3.1",
+      "page": 22,
+      "book_title": "义务教育教科书·数学四年级下册",
+      "chapter_title": "3 运算律",
+      "section_title": "3 运算律",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.062,
+      "review": "mapped"
+    }
+  ]
+}

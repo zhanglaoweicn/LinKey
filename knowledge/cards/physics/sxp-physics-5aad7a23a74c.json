@@ -1,0 +1,231 @@
+{
+  "title": "圆轨道卫星规律与地球同步条件：受力定式、半径定快慢",
+  "definition": "忽略阻力时，同一中心天体的圆轨道卫星由万有引力提供向心力，轨道半径决定速度、角速度、周期和加速度；静止同步还要求周期同地球自转、赤道面内同向运行。",
+  "key_points": [
+    "核心方程：GMm/r²=mv²/r=mω²r=m4π²r/T²，r=R+h。",
+    "由式得 v=√(GM/r)，ω=√(GM/r³)，T=2π√(r³/GM)，a=GM/r²。",
+    "半径越大，v、ω、a越小，T越大；与卫星质量无关。",
+    "静止同步卫星：周期等于地球自转周期，赤道圆轨道，同向运行。",
+    "地表近似可用 GM=gR²，题中 g 按 10 N/kg 处理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立圆轨道模型",
+      "detail": "把卫星看成质点，忽略阻力和其他天体影响。只受地球引力，方向指向地心；圆周运动的向心力就由这份引力承担。",
+      "visual": "forces",
+      "id": "step_sxp-physics-5aad7a23a74c_01"
+    },
+    {
+      "step": "写出主方程",
+      "detail": "设地球质量 M、卫星质量 m、轨道半径 r。地心到卫星距离才是 r，若给离地高度 h，则 r=R+h。写成 GMm/r²=mv²/r=mω²r=m4π²r/T²。",
+      "visual": "formula",
+      "id": "step_sxp-physics-5aad7a23a74c_02"
+    },
+    {
+      "step": "推出半径规律",
+      "detail": "由主方程解出 v、ω、T、a。对同一中心天体，r 越大，v、ω、a 越小，T 越大；卫星质量 m 在等式中约去。",
+      "visual": "bars",
+      "id": "step_sxp-physics-5aad7a23a74c_03"
+    },
+    {
+      "step": "梳理同步条件",
+      "detail": "先让周期与地球自转周期相同；若要求相对地面静止，还要轨道平面与赤道面重合、运动方向与地球自转同向，并用 r=R+h 区分高度。",
+      "visual": "flow",
+      "id": "step_sxp-physics-5aad7a23a74c_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "先选中心天体，再统一 SI 单位；接着确定 r，按已知量选公式；最后代回检查量纲、半径是否大于地球半径、结论是否符合半径规律。",
+      "visual": "flow",
+      "id": "step_sxp-physics-5aad7a23a74c_05"
+    },
+    {
+      "step": "专项纠错",
+      "detail": "对比两个高频混淆：离地高度与轨道半径；同步周期与静止条件。画出受力图后，再判断公式中该用 r 还是 h。",
+      "visual": "forces",
+      "id": "step_sxp-physics-5aad7a23a74c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把离地高度 36000 km 直接作为 r 代入 GMm/r²。",
+      "why": "公式中的距离是地心到卫星的距离，漏加地球半径会使结果偏小。",
+      "fix": "先写 r=R+h，并把 km 化成 m。",
+      "id": "mistake_sxp-physics-5aad7a23a74c_01"
+    },
+    {
+      "wrong": "只写 T=24 h，就断定卫星对地面静止。",
+      "why": "周期相同只保证重复性；对地静止还要求赤道面、同向、圆轨道。",
+      "fix": "同步题逐项核对周期、轨道面、方向。",
+      "id": "mistake_sxp-physics-5aad7a23a74c_02"
+    },
+    {
+      "wrong": "认为轨道越高，卫星绕行速度越大，因为路程更长。",
+      "why": "高轨道万有引力更弱，所需向心力也更小，圆轨道速度随 r 增大而减小。",
+      "fix": "用 v=√(GM/r) 判断，别凭直觉。",
+      "id": "mistake_sxp-physics-5aad7a23a74c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断卫星绕谁转，画指向中心天体的万有引力，并把它当作向心力。",
+    "方法：用 GMm/r²=mv²/r=mω²r=m4π²r/T² 选式，注意 r=R+h。",
+    "关键步：同步题先由周期求 r，再减地球半径；最后核对轨道面、方向和单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：一颗近地圆轨道卫星可近似取轨道半径等于地球半径 R=6.4×10^6 m。已知 g=10 N/kg，π²取10，忽略阻力。求卫星速度大小和绕行周期。",
+      "answer": "v=8.0×10^3 m/s；T≈5.1×10^3 s，约84 min。",
+      "steps": [
+        "单位已为 SI：R=6.4×10^6 m，g=10 N/kg；近地圆轨道取 r=R。",
+        "由 GMm/R²=mg 得 GM=gR²；再由 GMm/R²=mv²/R 得 v=√(gR)。",
+        "代入 v=√(10×6.4×10^6)=8.0×10^3 m/s。",
+        "T=2πR/v，所以 T²=4π²R/g=4×10×6.4×10^6/10=2.56×10^7 s²，T≈5.1×10^3 s。"
+      ],
+      "check": "量纲：gR 的单位为 m²/s²，开方得 m/s；T=2πR/v 的单位为 s。代回 v²/R=10 m/s²，与 g 一致。",
+      "variants": [
+        "若轨道半径变为 4R，速度变为原来的多少？（1/2）",
+        "若轨道半径变为 4R，周期变为原来的多少？（8 倍）"
+      ],
+      "id": "example_sxp-physics-5aad7a23a74c_01"
+    },
+    {
+      "question": "自编题：要发射一颗相对地面静止的同步卫星。取地球半径 R=6.4×10^6 m，g=10 N/kg，π²取10，24 h 按地球自转周期使用。求卫星离地高度 h。",
+      "answer": "r≈4.24×10^7 m，h≈3.60×10^7 m=3.6×10^4 km。",
+      "steps": [
+        "换算周期：T=24 h=24×3600 s=8.64×10^4 s；R 已为米。",
+        "同步静止条件：T 与地球自转周期相同，轨道在赤道面且同向；计算半径用 GMm/r²=m4π²r/T²。",
+        "由 GM=gR² 得 r³=gR²T²/(4π²)=10×(6.4×10^6)²×(8.64×10^4)²/(4×10)。",
+        "化简得 r³≈7.64×10^22 m³，r≈4.24×10^7 m；h=r-R≈4.24×10^7-6.4×10^6=3.60×10^7 m。"
+      ],
+      "check": "量纲：gR²T² 的单位为 m³，开立方后为 m。代回 a=4π²r/T²≈0.23 m/s²，与 GM/r²≈0.23 m/s² 接近。",
+      "variants": [
+        "若只给同步周期而不说明赤道面和同向，能否断定对地静止？（不能）",
+        "若地球自转周期变大，同步轨道半径应如何变化？（变大）"
+      ],
+      "id": "example_sxp-physics-5aad7a23a74c_02"
+    },
+    {
+      "question": "自编题：同一中心天体有两颗圆轨道卫星 A、B，轨道半径之比 r_A:r_B=1:4。求 v_A:v_B、T_A:T_B、a_A:a_B。",
+      "answer": "v_A:v_B=2:1；T_A:T_B=1:8；a_A:a_B=16:1。",
+      "steps": [
+        "对同一中心天体，GM 不变，卫星质量约去。",
+        "由 v=√(GM/r)，v∝1/√r，所以 v_A:v_B=√4:√1=2:1。",
+        "由 T=2π√(r³/GM)，T∝r^(3/2)，所以 T_A:T_B=1^(3/2):4^(3/2)=1:8。",
+        "由 a=GM/r²，a∝1/r²，所以 a_A:a_B=1:(1/16)=16:1。"
+      ],
+      "check": "比值无单位；r 比为 1:4 时，v 比按平方根反比、T 比按 3/2 次方、a 比按平方反比，彼此一致。",
+      "variants": [
+        "若 r_A:r_B=1:9，v_A:v_B 为多少？（3:1）",
+        "若 r_A:r_B=1:9，T_A:T_B 为多少？（1:27）"
+      ],
+      "id": "example_sxp-physics-5aad7a23a74c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据万有引力定律的应用、普通高中教科书·物理必修第二册·第七章 万有引力与宇宙航行",
+  "id": "sxp-physics-5aad7a23a74c",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "第六章 万有引力定律 · 第三节 万有引力定律的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:51:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx2",
+        "book_title": "普通高中教科书·物理必修第二册",
+        "chapter_title": "第七章 万有引力与宇宙航行",
+        "section_id": "pep_physics_bx2:3.1",
+        "section_title": "第七章 万有引力与宇宙航行",
+        "pages": [
+          48,
+          77
+        ],
+        "score": 1.22,
+        "quote": "与太阳之间的距离，行星做匀速圆周运动的向心力由它们之间的万有引力提供，列出方程mm太 G ＝mω2r r2行星运动的角速度 ω 不能直接测出，但可测出它的周期 T。把ω 和 T的关系2πω＝T代入上式得到G mm太＝m 4π 2r2 r2 T（p.61）了人类的生活。地球同步卫星位于地面上方高度约36 000 km 处，周期与地球自转周期相同。其中一种的轨道平面与赤道平面成0 度角，运动方向与地球自转方向相同。因其相钱学森（1911—2009）对地面静止，也称静止卫星。载人航天与太空探索人类一直有“飞天”的梦想，万…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：核心方程：GMm/r²=mv²/r=mω²r=m4π²r/T²，r=R+h。",
+    "能在题目情境中运用：由式得 v=√(GM/r)，ω=√(GM/r³)，T=2π√(r³/GM)，a=GM/r²。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：一颗近地圆轨道卫星可近似取轨道半径等于地球半径 R=6.4×10^6 m。已知 g=10 N/kg，π²取10，忽略阻力。求卫星速度大小和绕行周期。",
+    "response_levels": {
+      "gap": "出现典型错误：把离地高度 36000 km 直接作为 r 代入 GMm/r²。（原因：公式中的距离是地心到卫星的距离，漏加地球半径会使结果偏小。）",
+      "partial": "能复述部分结论（如：核心方程：GMm/r²=mv²/r=mω²r=m4π²r/T²，r=R+h。），但步骤不完整或缺少依据与检查。",
+      "full": "v=8.0×10^3 m/s；T≈5.1×10^3 s，约84 min。；并能说明依据：单位已为 SI：R=6.4×10^6 m，g=10 N/kg；近地圆轨道取 r=R。；检查：量纲：gR 的单位为 m²/s²，开方得 m/s；T=2πR/v 的单位为 s。代回 v²/R=10 m/s²，与 g 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-5aad7a23a74c_01",
+        "pattern": "把离地高度 36000 km 直接作为 r 代入 GMm/r²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把离地高度 36000 km 直接作为 r 代入 GMm/r²。",
+        "next_move": "先写 r=R+h，并把 km 化成 m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-5aad7a23a74c_02",
+        "pattern": "只写 T=24 h，就断定卫星对地面静止。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只写 T=24 h，就断定卫星对地面静止。",
+        "next_move": "同步题逐项核对周期、轨道面、方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-5aad7a23a74c_03",
+        "pattern": "认为轨道越高，卫星绕行速度越大，因为路程更长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为轨道越高，卫星绕行速度越大，因为路程更长。",
+        "next_move": "用 v=√(GM/r) 判断，别凭直觉。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[3]",
+      "book_id": "pep_physics_bx2",
+      "section_id": "pep_physics_bx2:3.1",
+      "page": 48,
+      "quote": "地球同步卫星位于地面上方高度约36 000 km 处，周期与地球自转周期相同。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.34
+    }
+  ]
+}

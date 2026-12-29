@@ -1,0 +1,189 @@
+{
+  "title": "全等三角形：找准对应边角，用判定条件说理",
+  "definition": "若两个三角形能通过平移、旋转或翻折完全重合，就称它们全等；记作△ABC≌△DEF时，字母位置表示对应顶点，对应边相等、对应角相等。",
+  "key_points": [
+    "全等符号“≌”两侧顶点按对应顺序书写，顺序错会导致对应边、角全错。",
+    "全等三角形对应边相等、对应角相等，周长和面积也分别相等。",
+    "判定常用SSS、SAS、ASA、AAS；直角三角形还可用HL。",
+    "找对应元素先看公共边、公共角、对顶角，再结合中点、平行线等已知。",
+    "证明全等按“准备条件—选判定—写结论”推进，不能把要证的结论当条件。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 建立对应关系",
+      "detail": "把两个可重合的三角形放在一起，先确定哪个顶点与哪个顶点重合，再按对应顺序读出全等符号；提醒学生字母顺序就是对应关系。",
+      "visual": "geometry-2d",
+      "id": "step_math-036_01"
+    },
+    {
+      "step": "2. 由全等得性质",
+      "detail": "由完全重合可知：对应边长度相等，对应角大小相等。用一组对应角标号，说明全等性质是在已知全等之后使用，不能拿来判定全等。",
+      "visual": "angle",
+      "id": "step_math-036_02"
+    },
+    {
+      "step": "3. 梳理判定条件",
+      "detail": "常用判定有SSS、SAS、ASA、AAS，直角三角形另有HL。强调SAS中的角必须是两边的夹角，ASA中的边必须是两角的夹边。",
+      "visual": "geometry-2d",
+      "id": "step_math-036_03"
+    },
+    {
+      "step": "4. 寻找相等条件",
+      "detail": "先从图形中找公共边、公共角、对顶角，再利用中点、角平分线、平行线的内错角等转化出相等边或相等角，凑齐判定所需条件。",
+      "visual": "angle",
+      "id": "step_math-036_04"
+    },
+    {
+      "step": "5. 规范书写证明",
+      "detail": "按“已知条件—选用判定—得出全等—需要时再用性质”的顺序书写；全等符号两侧的顶点对应顺序要与条件中的边角对应一致。",
+      "visual": "flow",
+      "id": "step_math-036_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "写△ABC≌△DEF时随意调换字母顺序，认为只要两个三角形形状一样即可。",
+      "why": "没有理解全等符号中字母位置表示对应顶点，顺序一乱对应边角就找不到。",
+      "fix": "先找对应顶点并标同色记号，再按对应顺序写全等符号，边和角的对应同步核对。",
+      "id": "mistake_math-036_01"
+    },
+    {
+      "wrong": "用“两边及其中一边的对角相等”或“三个角相等”来判定三角形全等。",
+      "why": "SSA不能唯一确定三角形，AAA只能说明形状相同，可能大小不同。",
+      "fix": "认准SAS的夹角、ASA的夹边；AAA不能判全等，遇到SSA要换条件或作辅助线。",
+      "id": "mistake_math-036_02"
+    },
+    {
+      "wrong": "证明时直接把“对应角相等”当作全等条件，出现循环论证。",
+      "why": "把全等的性质和全等的判定混在一起，结论被提前使用。",
+      "fix": "先由已知或已证条件凑齐判定，再得全等，最后才使用全等三角形的性质。",
+      "id": "mistake_math-036_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先在图里标出所有已知相等的边和角，问自己还缺哪一类条件。",
+    "方法：优先找公共边、公共角、对顶角；要证角等可借平行线、角平分线或等腰三角形。",
+    "关键步：把准备使用的三个条件按判定顺序排好，检查夹角或夹边位置，再写全等符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知△ABC≌△DEF，∠A=55°，∠B=65°，DE=8 cm，求∠F和AB。",
+      "answer": "∠F=60°，AB=8 cm。",
+      "steps": [
+        "由△ABC≌△DEF且字母顺序对应，得∠A=∠D，∠B=∠E，∠C=∠F，AB=DE。",
+        "在△ABC中，∠C=180°-55°-65°=60°。",
+        "因为∠F与∠C对应，所以∠F=60°。",
+        "因为AB与DE是对应边，且DE=8 cm，所以AB=8 cm。"
+      ],
+      "check": "三角形内角和为55°+65°+60°=180°；全等对应边AB=DE=8 cm，长度单位一致。",
+      "variants": "变式：已知△ABC≌△DEF，∠A=40°，∠E=75°，DF=10 cm，求∠F和AC。（答案：∠F=65°，AC=10 cm。）",
+      "id": "example_math-036_01"
+    },
+    {
+      "question": "如图，点B、D在AC两侧，AB=AD，∠BAC=∠DAC，AC为公共边。求证：△ABC≌△ADC。",
+      "answer": "△ABC≌△ADC（SAS）。",
+      "steps": [
+        "已知AB=AD，∠BAC=∠DAC，且AC是公共边，所以AC=AC。",
+        "∠BAC是边AB与AC的夹角，∠DAC是边AD与AC的夹角，两角分别夹在两组相等边之间。",
+        "由SAS判定，得△ABC≌△ADC。"
+      ],
+      "check": "对应顶点A↔A、B↔D、C↔C；对应边AB↔AD、AC↔AC、BC↔DC，条件与结论的对应关系一致。",
+      "variants": "变式：已知AB=AD，BC=DC，AC为公共边，求证△ABC≌△ADC。（答案：由SSS得△ABC≌△ADC。）",
+      "id": "example_math-036_02"
+    }
+  ],
+  "visual_needs": [
+    "geometry-2d",
+    "angle",
+    "labeled",
+    "flow"
+  ],
+  "source": "自写讲义；依据课标“图形的性质”条目、人教版八年级上册第十二章“全等三角形”目录",
+  "id": "math-036",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "全等三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：全等符号“≌”两侧顶点按对应顺序书写，顺序错会导致对应边、角全错。",
+    "能在题目情境中运用：全等三角形对应边相等、对应角相等，周长和面积也分别相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知△ABC≌△DEF，∠A=55°，∠B=65°，DE=8 cm，求∠F和AB。",
+    "response_levels": {
+      "gap": "出现典型错误：写△ABC≌△DEF时随意调换字母顺序，认为只要两个三角形形状一样即可。（原因：没有理解全等符号中字母位置表示对应顶点，顺序一乱对应边角就找不到。）",
+      "partial": "能复述部分结论（如：全等符号“≌”两侧顶点按对应顺序书写，顺序错会导致对应边、角全错。），但步骤不完整或缺少依据与检查。",
+      "full": "∠F=60°，AB=8 cm。；并能说明依据：由△ABC≌△DEF且字母顺序对应，得∠A=∠D，∠B=∠E，∠C=∠F，AB=DE。；检查：三角形内角和为55°+65°+60°=180°；全等对应边AB=DE=8 cm，长度单位一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-036_01",
+        "pattern": "写△ABC≌△DEF时随意调换字母顺序，认为只要两个三角形形状一样即可。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：写△ABC≌△DEF时随意调换字母顺序，认为只要两个三角形形状一样即可。",
+        "next_move": "先找对应顶点并标同色记号，再按对应顺序写全等符号，边和角的对应同步核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-036_02",
+        "pattern": "用“两边及其中一边的对角相等”或“三个角相等”来判定三角形全等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用“两边及其中一边的对角相等”或“三个角相等”来判定三角形全等。",
+        "next_move": "认准SAS的夹角、ASA的夹边；AAA不能判全等，遇到SSA要换条件或作辅助线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-036_03",
+        "pattern": "证明时直接把“对应角相等”当作全等条件，出现循环论证。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：证明时直接把“对应角相等”当作全等条件，出现循环论证。",
+        "next_move": "先由已知或已证条件凑齐判定，再得全等，最后才使用全等三角形的性质。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:2.1",
+      "page": 37,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十二章 全等三角形",
+      "section_title": "第十二章 全等三角形",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.423,
+      "review": "mapped"
+    }
+  ]
+}

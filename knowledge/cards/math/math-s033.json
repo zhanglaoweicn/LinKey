@@ -1,0 +1,201 @@
+{
+  "title": "简单几何体的表面积与体积：展开求表，底高求体",
+  "definition": "简单几何体的表面积是各面面积之和，体积是所占空间大小；求法核心是把侧面展开成平面图形求面积，用底面积乘高求体积，锥体再除以3。",
+  "key_points": [
+    "表面积先分解为底面与侧面，侧面常展开成矩形、扇形等平面图形。",
+    "柱体V=S底h，锥体V=⅓S底h，台体用两底面积与高计算。",
+    "圆锥侧面积πrl，圆柱侧面积2πrh，球表面积4πr²，球体积(4/3)πr³。",
+    "组合体用割补或和差，按外露面计数，单位先统一。",
+    "高与母线、斜高不同，代公式前先找垂直关系。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识体定元",
+      "detail": "观察模型，找出底面形状、高、半径、母线或斜高，判断属于柱、锥、台、球中的哪一类，并明确题目要求表面积还是体积。",
+      "visual": "solid-3d",
+      "id": "step_math-s033_01"
+    },
+    {
+      "step": "展开求表",
+      "detail": "表面积按“侧面+所有底面”处理：圆柱侧面展开为长2πr、宽h的矩形；圆锥侧面展开为弧长2πr、半径l的扇形；再与底面积相加。",
+      "visual": "geometry-2d",
+      "id": "step_math-s033_02"
+    },
+    {
+      "step": "统一体积",
+      "detail": "体积抓住底面积S和高h：柱体V=S h，锥体V=⅓S h；台体可用两底面积与高求；球用半径直接代入球体积公式。",
+      "visual": "formula",
+      "id": "step_math-s033_03"
+    },
+    {
+      "step": "辨识高线",
+      "detail": "圆锥中母线l、半径r、高h满足l²=r²+h²；圆台中母线与两底半径差、高构成直角三角形，先求所需线段再代入。",
+      "visual": "labeled",
+      "id": "step_math-s033_04"
+    },
+    {
+      "step": "组合割补",
+      "detail": "组合体先拆成基本体，体积可相加或相减；表面积只算外露面，注意拼接处是否被遮挡、是否漏底面。",
+      "visual": "flow",
+      "id": "step_math-s033_05"
+    },
+    {
+      "step": "代入检验",
+      "detail": "所有长度单位统一后代入公式，结果保留单位；用展开图核对面数、用估算或量纲检查答案是否合理。",
+      "visual": "table",
+      "id": "step_math-s033_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "圆锥侧面积直接写成πr²。",
+      "why": "把侧面扇形与底面圆混淆，忽略了母线。",
+      "fix": "侧面积用πrl，其中l是母线，底面另算πr²。",
+      "id": "mistake_math-s033_01"
+    },
+    {
+      "wrong": "圆锥体积用母线l代替高h。",
+      "why": "母线是斜线段，高必须垂直底面。",
+      "fix": "先用l²=r²+h²求高，再代V=⅓πr²h。",
+      "id": "mistake_math-s033_02"
+    },
+    {
+      "wrong": "组合体表面积把所有面相加，拼接面也算进去。",
+      "why": "拼接面不在外表面，重复计算。",
+      "fix": "逐面判定是否外露，减去被遮挡或重合的面。",
+      "id": "mistake_math-s033_03"
+    }
+  ],
+  "hints_ladder": [
+    "先辨认几何体由哪些基本体组成，并圈出“表面积”还是“体积”的所求量。",
+    "表面积把侧面展开成矩形或扇形，体积抓底面积和高，锥体再除3。",
+    "圆锥中先用半径和高确定母线，代入前检查是否漏底、单位是否一致。"
+  ],
+  "example_problems": [
+    {
+      "question": "圆柱的底面半径为2 cm，高为5 cm，求它的表面积和体积（结果保留π）。",
+      "answer": "表面积28π cm²，体积20π cm³。",
+      "steps": [
+        "底面积：π×2²=4π cm²。",
+        "侧面积：2π×2×5=20π cm²。",
+        "表面积：2×4π+20π=28π cm²。",
+        "体积：π×2²×5=20π cm³。"
+      ],
+      "check": "表面积=两个底面积8π加侧面积20π得28π；体积底面积4π乘高5得20π；面积单位cm²、体积单位cm³。",
+      "variants": [
+        "底面半径3 cm、高4 cm的圆柱，求表面积和体积。（表面积42π cm²，体积36π cm³）"
+      ],
+      "id": "example_math-s033_01"
+    },
+    {
+      "question": "圆锥的底面半径为3 cm，高为4 cm，求它的侧面积和体积（结果保留π）。",
+      "answer": "侧面积15π cm²，体积12π cm³。",
+      "steps": [
+        "母线：l=√(3²+4²)=5 cm。",
+        "侧面积：πrl=π×3×5=15π cm²。",
+        "体积：⅓πr²h=⅓π×3²×4=12π cm³。"
+      ],
+      "check": "母线5大于半径3；侧面积按扇形πrl核对；体积为底面积9π乘高4再除以3，量纲为cm³。",
+      "variants": [
+        "底面半径6 cm、高8 cm的圆锥，求侧面积和体积。（侧面积60π cm²，体积96π cm³）"
+      ],
+      "id": "example_math-s033_02"
+    }
+  ],
+  "visual_needs": [
+    "solid-3d",
+    "geometry-2d",
+    "formula",
+    "labeled",
+    "flow",
+    "table"
+  ],
+  "source": "自写讲义；依据普通高中数学课程标准（2017年版2020年修订）立体几何初步、人教A版高中数学必修第二册第八章立体几何初步目录",
+  "id": "math-s033",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "立体几何初步",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：表面积先分解为底面与侧面，侧面常展开成矩形、扇形等平面图形。",
+    "能在题目情境中运用：柱体V=S底h，锥体V=⅓S底h，台体用两底面积与高计算。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "圆柱的底面半径为2 cm，高为5 cm，求它的表面积和体积（结果保留π）。",
+    "response_levels": {
+      "gap": "出现典型错误：圆锥侧面积直接写成πr²。（原因：把侧面扇形与底面圆混淆，忽略了母线。）",
+      "partial": "能复述部分结论（如：表面积先分解为底面与侧面，侧面常展开成矩形、扇形等平面图形。），但步骤不完整或缺少依据与检查。",
+      "full": "表面积28π cm²，体积20π cm³。；并能说明依据：底面积：π×2²=4π cm²。；检查：表面积=两个底面积8π加侧面积20π得28π；体积底面积4π乘高5得20π；面积单位cm²、体积单位cm³。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s033_01",
+        "pattern": "圆锥侧面积直接写成πr²。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：圆锥侧面积直接写成πr²。",
+        "next_move": "侧面积用πrl，其中l是母线，底面另算πr²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s033_02",
+        "pattern": "圆锥体积用母线l代替高h。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：圆锥体积用母线l代替高h。",
+        "next_move": "先用l²=r²+h²求高，再代V=⅓πr²h。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s033_03",
+        "pattern": "组合体表面积把所有面相加，拼接面也算进去。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：组合体表面积把所有面相加，拼接面也算进去。",
+        "next_move": "逐面判定是否外露，减去被遮挡或重合的面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx2",
+      "section_id": "pep_math_bx2:3.1",
+      "page": 103,
+      "book_title": "普通高中教科书·数学必修第二册",
+      "chapter_title": "第八章",
+      "section_title": "第八章",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.299,
+      "review": "mapped"
+    }
+  ]
+}

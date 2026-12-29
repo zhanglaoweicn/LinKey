@@ -1,0 +1,183 @@
+{
+  "title": "最短路径（将军饮马问题）：对称转化找折线最短",
+  "definition": "在同侧两点到同一直线上一点再相连的折线路径中，通过把其中一点关于该直线对称，把折线和转化为两点间线段长，从而找到最短路径的方法。",
+  "key_points": [
+    "同侧折线先对称：把A映到直线另一侧的A′。",
+    "对称保距：直线上任一点P都有PA=PA′。",
+    "连接A′B交直线于P0，此时AP0+P0B=A′B。",
+    "任取其他点Q，用三角形两边和大于第三边比较。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境建模",
+      "detail": "把河岸看作直线l，马厩与目的地看作同侧定点A、B，饮水点P只能在l上移动；目标是让AP+PB尽可能小。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ca294fe8e1b0_01"
+    },
+    {
+      "step": "动态探究",
+      "detail": "用计算机拖动P，记录AP+PB的变化，再回到多个候选位置比较；图像只能帮助猜想，还要找出能证明的位置。",
+      "visual": "flow",
+      "id": "step_sxp-math-ca294fe8e1b0_02"
+    },
+    {
+      "step": "对称转化",
+      "detail": "作A关于l的对称点A′。因为P在l上，所以PA=PA′，原来的两段AP+PB可改写成A′P+PB。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ca294fe8e1b0_03"
+    },
+    {
+      "step": "确定交点",
+      "detail": "连接A′B，交l于P0。由于A′、P0、B在一条直线上，A′P0+P0B正好等于线段A′B的长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ca294fe8e1b0_04"
+    },
+    {
+      "step": "比较证明",
+      "detail": "任取l上另一点Q，AQ+QB=A′Q+QB，而A′Q+QB不小于A′B，所以经过P0的路线不长于其他路线。",
+      "visual": "formula",
+      "id": "step_sxp-math-ca294fe8e1b0_05"
+    },
+    {
+      "step": "方法归纳",
+      "detail": "归纳：同侧点求折线和最短，先对称再连接；若两点本来在直线两侧，直接连接两点找与直线的交点。",
+      "visual": "flow",
+      "id": "step_sxp-math-ca294fe8e1b0_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把A、B直接连起来，取它与直线的交点。",
+      "why": "A、B同侧时这条交点未必存在，也没有利用对称把折线转化。",
+      "fix": "先作A或B关于直线的对称点，再连接对称点与另一个定点。",
+      "id": "mistake_sxp-math-ca294fe8e1b0_01"
+    },
+    {
+      "wrong": "把A的对称点A′和A连接来找交点。",
+      "why": "这样找到的是对称关系中的垂足位置，不能表示AP+PB的最短折线。",
+      "fix": "应连接A′B；因为替换的是AP，另一端仍是B。",
+      "id": "mistake_sxp-math-ca294fe8e1b0_02"
+    },
+    {
+      "wrong": "认为软件拖到最小就结束，不写理由。",
+      "why": "图像观察只能提示猜想，不能代替几何说明。",
+      "fix": "任取另一点Q，用等长替换和线段最短完成比较。",
+      "id": "mistake_sxp-math-ca294fe8e1b0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着在直线上试无数个点，把路线看成从定点到定点的一条折线。",
+    "方法：把其中一个定点关于这条直线作对称点，让靠近直线的一段换成等长的另一段。",
+    "关键步：连接对称点与另一个定点，取它与直线的交点作为候选位置，再任取别点作比较。"
+  ],
+  "example_problems": [
+    {
+      "question": "直线l表示河岸，A、B在l同侧。作A关于l的对称点A′，连接A′B交l于P0。已知A′P0=4 cm，P0B=7 cm。若从A出发，先到l上一点饮水，再到B，求最短总路程，并指出饮水点位置。",
+      "answer": "最短总路程为11 cm，饮水点取P0。",
+      "steps": [
+        "A′是A关于l的对称点，P0在l上，所以AP0=A′P0=4 cm。",
+        "此时A′、P0、B在一条直线上，AP0+P0B=A′P0+P0B=4+7=11 cm。",
+        "任取l上点Q，AQ+QB=A′Q+QB≥A′B=A′P0+P0B=11 cm，所以P0处最小。"
+      ],
+      "check": "长度单位为厘米；4+7=11，且比较式中的A′B与分段求和一致；换用其他点Q时路线长不会更小。",
+      "variants": [
+        "若A′P0=5 cm，P0B=6 cm，最短总路程是多少？（11 cm）",
+        "若只问饮水点位置，应选l上哪一点？（连接A′B与l的交点P0）"
+      ],
+      "id": "example_sxp-math-ca294fe8e1b0_01"
+    },
+    {
+      "question": "直线m两侧有C、D两点，连线CD与m交于R，CR=6，RD=3。要从C到m上一点再到D，怎样选点最短？最短长度是多少？",
+      "answer": "选R点；最短长度为9，长度单位与题设一致。",
+      "steps": [
+        "C、D在m两侧，任取m上一点S，路线C到S再到D是一条连接C、D的折线。",
+        "连接两点的线段不长于任何连接这两点的折线，所以CS+SD≥CD。",
+        "当S=R时，C、R、D共线，CR+RD=6+3=9=CD，因此R点使路线最短。"
+      ],
+      "check": "数值单位为题设长度单位；6+3=9，与整条CD的长度相符；若S离开R，折线不会比直线段更短。",
+      "variants": [
+        "若CR=4，RD=8，最短是多少？（12）",
+        "若C、D改为同侧，还能直接连CD找交点吗？（不能，应先作一点关于m的对称点）"
+      ],
+      "id": "example_sxp-math-ca294fe8e1b0_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据<图形与几何：轴对称及应用>、<八年级上册第4章三角形目录>",
+  "id": "sxp-math-ca294fe8e1b0",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第4章 三角形 · 现代技术应用：用计算机探究“将军饮马”问题",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 02:23:37",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同侧折线先对称：把A映到直线另一侧的A′。",
+    "能在题目情境中运用：对称保距：直线上任一点P都有PA=PA′。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "直线l表示河岸，A、B在l同侧。作A关于l的对称点A′，连接A′B交l于P0。已知A′P0=4 cm，P0B=7 cm。若从A出发，先到l上一点饮水，再到B，求最短总路程，并指出饮水点位置。",
+    "response_levels": {
+      "gap": "出现典型错误：把A、B直接连起来，取它与直线的交点。（原因：A、B同侧时这条交点未必存在，也没有利用对称把折线转化。）",
+      "partial": "能复述部分结论（如：同侧折线先对称：把A映到直线另一侧的A′。），但步骤不完整或缺少依据与检查。",
+      "full": "最短总路程为11 cm，饮水点取P0。；并能说明依据：A′是A关于l的对称点，P0在l上，所以AP0=A′P0=4 cm。；检查：长度单位为厘米；4+7=11，且比较式中的A′B与分段求和一致；换用其他点Q时路线长不会更小。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ca294fe8e1b0_01",
+        "pattern": "把A、B直接连起来，取它与直线的交点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把A、B直接连起来，取它与直线的交点。",
+        "next_move": "先作A或B关于直线的对称点，再连接对称点与另一个定点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ca294fe8e1b0_02",
+        "pattern": "把A的对称点A′和A连接来找交点。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把A的对称点A′和A连接来找交点。",
+        "next_move": "应连接A′B；因为替换的是AP，另一端仍是B。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ca294fe8e1b0_03",
+        "pattern": "认为软件拖到最小就结束，不写理由。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为软件拖到最小就结束，不写理由。",
+        "next_move": "任取另一点Q，用等长替换和线段最短完成比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

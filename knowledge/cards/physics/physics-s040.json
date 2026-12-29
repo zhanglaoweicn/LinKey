@@ -1,0 +1,214 @@
+{
+  "title": "电场 电场强度：比值定义与矢量叠加求场强",
+  "definition": "电场是电荷周围存在的一种特殊物质，对放入其中的电荷有力的作用；电场强度用E=F/q描述，方向规定为正电荷在该点所受电场力的方向，是矢量。",
+  "key_points": [
+    "电场看不见，但可通过放入电荷所受的力来检测其存在和强弱。",
+    "E=F/q是比值定义式，q是试探电荷，E由场源电荷和空间位置决定，与q无关。",
+    "点电荷场强E=kQ/r²，Q为场源电荷，方向：正电荷向外、负电荷向内。",
+    "多个场源同时存在时，各场源在该点产生的场强按矢量平行四边形法则叠加。",
+    "F-q图像为过原点直线时，斜率等于该点电场强度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境与问题",
+      "detail": "先让学生观察两带电体不接触也相互推斥或吸引，提出“力通过什么传递”的问题，引出电场。",
+      "visual": "forces",
+      "id": "step_physics-s040_01"
+    },
+    {
+      "step": "试探电荷与检测",
+      "detail": "说明试探电荷电量小、对场源影响可忽略；把同一试探电荷放在不同位置，比较受力大小和方向。",
+      "visual": "labeled",
+      "id": "step_physics-s040_02"
+    },
+    {
+      "step": "定义场强",
+      "detail": "在同一位置换用不同电量的试探电荷，发现F与q成正比，F/q为定值；定义E=F/q，并规定其方向。",
+      "visual": "formula",
+      "id": "step_physics-s040_03"
+    },
+    {
+      "step": "点电荷场强",
+      "detail": "把库仑定律与定义式结合，推出E=kQ/r²；强调Q是场源电荷，r是到Q的距离，方向沿连线。",
+      "visual": "geometry-2d",
+      "id": "step_physics-s040_04"
+    },
+    {
+      "step": "场强叠加",
+      "detail": "对多个场源，先分别求各场源在该点的场强，再按矢量合成；共线时先定方向再代数相加。",
+      "visual": "forces",
+      "id": "step_physics-s040_05"
+    },
+    {
+      "step": "图像与检测",
+      "detail": "用F-q图像斜率读出E，检验E与q无关；完成一道点电荷场强与叠加练习。",
+      "visual": "plot",
+      "id": "step_physics-s040_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "电场强度E与试探电荷q成反比，q越大E越小。",
+      "why": "E由场源和位置决定，F随q同比例增大，F/q不变。",
+      "fix": "在同一位置换不同q，计算F/q并比较。",
+      "id": "mistake_physics-s040_01"
+    },
+    {
+      "wrong": "点电荷场强公式E=kQ/r²中，Q应代入试探电荷的电量。",
+      "why": "该公式描述场源Q产生的场，试探电荷q只用于测力或求F。",
+      "fix": "先标出谁是场源，再代Q。",
+      "id": "mistake_physics-s040_02"
+    },
+    {
+      "wrong": "电场线就是带电粒子的运动轨迹。",
+      "why": "电场线切线只表示场强方向，粒子轨迹还受初速度和力方向影响。",
+      "fix": "把场强方向与运动轨迹分开画，不能混用。",
+      "id": "mistake_physics-s040_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清：谁产生电场，谁是被放入的试探电荷。",
+    "测场强用比值定义：先测电场力，再除以试探电荷电量，并盯住方向规定。",
+    "遇到点电荷先看距离平方，遇到多个场源先分别求场强再矢量合成，必要时用F-q图像斜率。"
+  ],
+  "example_problems": [
+    {
+      "question": "真空中点电荷Q=+2.0×10⁻⁸ C，在距Q 0.30 m的P点放入试探电荷q=+1.0×10⁻⁹ C。取k=9.0×10⁹ N·m²/C²。（1）求P点电场强度大小和方向；（2）求q所受电场力；（3）撤去q后P点场强是否改变？",
+      "answer": "（1）2.0×10³ N/C，方向沿Q到P向外；（2）2.0×10⁻⁶ N，方向沿Q到P向外；（3）不改变。",
+      "steps": [
+        "由点电荷场强公式E=kQ/r²，代入Q=2.0×10⁻⁸ C、r=0.30 m、k=9.0×10⁹ N·m²/C²，得E=9.0×10⁹×2.0×10⁻⁸/(0.30)²=2.0×10³ N/C。",
+        "Q为正电荷，P点场强方向沿Q指向P向外。",
+        "由F=Eq，代入q=1.0×10⁻⁹ C，得F=2.0×10³×1.0×10⁻⁹=2.0×10⁻⁶ N，方向与场强相同。",
+        "场强由场源Q和位置决定，撤去试探电荷不改变P点场强。"
+      ],
+      "check": "量纲：N·m²/C²×C/m²=N/C；数值2.0×10³ N/C合理；F=Eq量纲为(N/C)×C=N。",
+      "variants": [
+        "将Q改为−2.0×10⁻⁸ C，其他不变，求P点场强方向。（沿P指向Q，即指向负电荷）",
+        "将距离改为0.60 m，求P点场强大小。（5.0×10² N/C）"
+      ],
+      "id": "example_physics-s040_01"
+    },
+    {
+      "question": "真空中A、B两点电荷相距0.30 m，A带+4.0×10⁻⁸ C，B带−1.0×10⁻⁸ C，P为AB连线中点。取k=9.0×10⁹ N·m²/C²，求P点电场强度的大小和方向。",
+      "answer": "2.0×10⁴ N/C，方向由A指向B。",
+      "steps": [
+        "P到A、B距离均为r=0.15 m。",
+        "A在P点场强E_A=kQ_A/r²=9.0×10⁹×4.0×10⁻⁸/(0.15)²=1.6×10⁴ N/C，方向由A指向B，即背离正电荷A。",
+        "B在P点场强E_B=k|Q_B|/r²=9.0×10⁹×1.0×10⁻⁸/(0.15)²=4.0×10³ N/C，方向由A指向B，即指向负电荷B。",
+        "两者同向，E=E_A+E_B=2.0×10⁴ N/C，方向由A指向B。"
+      ],
+      "check": "距离平方0.0225 m²；E_A=360/0.0225=16000 N/C，E_B=90/0.0225=4000 N/C；相加20000 N/C，量纲N/C。",
+      "variants": [
+        "若B改为+1.0×10⁻⁸ C，其他不变，求P点合场强。（1.2×10⁴ N/C，方向由A指向B）",
+        "若P改为AB连线上距A 0.20 m的点，能否直接用中点距离计算？说明理由。（不能，需分别用r_A=0.20 m、r_B=0.10 m重新计算再叠加）"
+      ],
+      "id": "example_physics-s040_02"
+    },
+    {
+      "question": "在某一电场的同一点，放入不同电量的试探电荷q，测得对应电场力F。以q为横轴、F为纵轴得到的图像是一条过原点的直线，直线斜率k=2.0×10³ N/C。取试探电荷q=3.0×10⁻⁶ C时，求该点电场强度E和此时电场力F。",
+      "answer": "E=2.0×10³ N/C；F=6.0×10⁻³ N。",
+      "steps": [
+        "由E=F/q可知，F-q图像斜率等于F/q，即该点场强E=k=2.0×10³ N/C。",
+        "场强由场源和位置决定，与所放试探电荷无关，故E不变。",
+        "F=Eq=2.0×10³ N/C×3.0×10⁻⁶ C=6.0×10⁻³ N。"
+      ],
+      "check": "斜率单位N/C即场强单位；F量纲(N/C)×C=N，结果6.0×10⁻³ N与q=3.0×10⁻⁶ C、E=2.0×10³ N/C相符。",
+      "variants": [
+        "若图像斜率变为4.0×10³ N/C，说明该点场强如何变化？（场强变为4.0×10³ N/C，方向由具体场源判断）",
+        "若q=1.0×10⁻⁶ C，求F。（2.0×10⁻³ N）"
+      ],
+      "id": "example_physics-s040_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "plot",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“静电场”主题、人教版普通高中教科书物理必修第三册“静电场及其应用”目录",
+  "id": "physics-s040",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "静电场及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：电场看不见，但可通过放入电荷所受的力来检测其存在和强弱。",
+    "能在题目情境中运用：E=F/q是比值定义式，q是试探电荷，E由场源电荷和空间位置决定，与q无关。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "真空中点电荷Q=+2.0×10⁻⁸ C，在距Q 0.30 m的P点放入试探电荷q=+1.0×10⁻⁹ C。取k=9.0×10⁹ N·m²/C²。（1）求P点电场强度大小和方向；（2）求q所受电场力；（3）撤去q后P点场强是否改变？",
+    "response_levels": {
+      "gap": "出现典型错误：电场强度E与试探电荷q成反比，q越大E越小。（原因：E由场源和位置决定，F随q同比例增大，F/q不变。）",
+      "partial": "能复述部分结论（如：电场看不见，但可通过放入电荷所受的力来检测其存在和强弱。），但步骤不完整或缺少依据与检查。",
+      "full": "（1）2.0×10³ N/C，方向沿Q到P向外；（2）2.0×10⁻⁶ N，方向沿Q到P向外；（3）不改变。；并能说明依据：由点电荷场强公式E=kQ/r²，代入Q=2.0×10⁻⁸ C、r=0.30 m、k=9.0×10⁹ N·m²/C²，得E=9.0×10⁹×2.0×10⁻⁸/(0.30)²=2.0×10³ N/C。；检查：量纲：N·m²/C²×C/m²=N/C；数值2.0×10³ N/C合理；F=Eq量纲为(N/C)×C=N。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s040_01",
+        "pattern": "电场强度E与试探电荷q成反比，q越大E越小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电场强度E与试探电荷q成反比，q越大E越小。",
+        "next_move": "在同一位置换不同q，计算F/q并比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s040_02",
+        "pattern": "点电荷场强公式E=kQ/r²中，Q应代入试探电荷的电量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：点电荷场强公式E=kQ/r²中，Q应代入试探电荷的电量。",
+        "next_move": "先标出谁是场源，再代Q。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s040_03",
+        "pattern": "电场线就是带电粒子的运动轨迹。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电场线就是带电粒子的运动轨迹。",
+        "next_move": "把场强方向与运动轨迹分开画，不能混用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:1.1",
+      "page": 18,
+      "quote": "物理学中规定，电场中某点的电场强度的方向与正电荷在该点所受的静电力的方向相同。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.341
+    }
+  ]
+}

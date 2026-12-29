@@ -1,0 +1,191 @@
+{
+  "title": "球面与球体的度量：抓半径、辨面体、代公式",
+  "definition": "球心到球面各点距离都等于半径R，球面是球的边界，面积S=4πR²；球体包含内部，体积V=(4/3)πR³，关键是先找准半径。",
+  "key_points": [
+    "球面按面积度量：S=4πR²。",
+    "球体按体积度量：V=(4/3)πR³。",
+    "给直径d时先化半径R=d/2。",
+    "组合体先分加减，再查外露面与单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：找球心与半径",
+      "detail": "用三维球模型观察球心和球面，明确球心到球面任一点的距离叫半径R，直径d=2R；后续所有度量都围绕R展开。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-4f8936db4b1f_01"
+    },
+    {
+      "step": "第2步：区分球面与球体",
+      "detail": "把球看成“外壳”和“内部”两部分：球面是边界，计算面积；球体包含内部，计算体积。审题先圈出求哪一个。",
+      "visual": "labeled",
+      "id": "step_sxp-math-4f8936db4b1f_02"
+    },
+    {
+      "step": "第3步：建立公式感",
+      "detail": "球面面积S=4πR²，球体体积V=(4/3)πR³。可用“面积二次、体积三次”帮助检查公式和单位是否匹配。",
+      "visual": "formula",
+      "id": "step_sxp-math-4f8936db4b1f_03"
+    },
+    {
+      "step": "第4步：走通解题流程",
+      "detail": "读题→统一长度单位→由直径求R→判断求面积还是体积→代公式→写单位。流程固定后，计算错误会减少。",
+      "visual": "flow",
+      "id": "step_sxp-math-4f8936db4b1f_04"
+    },
+    {
+      "step": "第5步：处理简单组合",
+      "detail": "遇到球与长方体、圆柱等组合体，先分清所求部分是相加还是相减；求表面积时特别检查接触面是否外露。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-4f8936db4b1f_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把直径d当成半径R，直接代入公式。",
+      "why": "公式中的R表示球心到球面的距离，直径跨过整个球。",
+      "fix": "先写R=d/2，再把R代入S或V。",
+      "id": "mistake_sxp-math-4f8936db4b1f_01"
+    },
+    {
+      "wrong": "求面积写成4πR³，求体积写成(4/3)πR²。",
+      "why": "面积应是平方量，体积应是立方量，指数不能互换。",
+      "fix": "代公式前默念面积二次、体积三次，算完看单位。",
+      "id": "mistake_sxp-math-4f8936db4b1f_02"
+    },
+    {
+      "wrong": "题目求体积，最后单位却写cm²。",
+      "why": "只算数值，没有检查所求量的量纲。",
+      "fix": "面积配平方单位，体积配立方单位，答案末尾核对。",
+      "id": "mistake_sxp-math-4f8936db4b1f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目求球面面积还是球体体积，并圈出半径或直径。",
+    "方法：若给直径，先把半径写成d的一半；再选用面积公式或体积公式。",
+    "关键步：代入前统一长度单位，算完用平方单位或立方单位检查是否匹配。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：一个装饰球的半径为3 cm，求它的球面面积和球体体积，π保留。",
+      "answer": "球面面积为36π cm²，球体体积为36π cm³。",
+      "steps": [
+        "已知R=3 cm。",
+        "球面面积：S=4πR²=4π×3²=4π×9=36π（cm²）。",
+        "球体体积：V=(4/3)πR³=(4/3)π×3³=(4/3)π×27=36π（cm³）。"
+      ],
+      "check": "面积结果用cm²，体积结果用cm³；把R=3 cm反代入两个公式，数值与答案一致。",
+      "variants": [
+        "半径为2 cm的球，求球面面积和球体体积，π保留。（S=16π cm²，V=32π/3 cm³）"
+      ],
+      "id": "example_sxp-math-4f8936db4b1f_01"
+    },
+    {
+      "question": "自编题：一个球形水球的直径为10 dm，求它的球面面积和球体体积，π保留。",
+      "answer": "球面面积为100π dm²，球体体积为500π/3 dm³。",
+      "steps": [
+        "已知直径d=10 dm，先化半径：R=d/2=10/2=5 dm。",
+        "球面面积：S=4πR²=4π×5²=4π×25=100π（dm²）。",
+        "球体体积：V=(4/3)πR³=(4/3)π×5³=(4/3)π×125=500π/3（dm³）。"
+      ],
+      "check": "半径是直径的一半；面积单位为dm²，体积单位为dm³，指数与单位均匹配。",
+      "variants": [
+        "直径为6 dm的球，求球面面积，π保留。（S=36π dm²）"
+      ],
+      "id": "example_sxp-math-4f8936db4b1f_02"
+    },
+    {
+      "question": "自编题：一个球面的面积为64π m²，求这个球的半径和直径。",
+      "answer": "半径为4 m，直径为8 m。",
+      "steps": [
+        "设半径为R m。由球面面积公式得4πR²=64π。",
+        "两边同除以4π，得R²=16。",
+        "半径取正数，所以R=4 m。",
+        "直径d=2R=2×4=8 m。"
+      ],
+      "check": "反代：4π×4²=4π×16=64π m²，与题设一致；直径是半径的2倍。",
+      "variants": [
+        "球面面积为100π cm²，求直径。（d=10 cm）"
+      ],
+      "id": "example_sxp-math-4f8936db4b1f_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "solid-3d",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据空间图形的表面积和体积、必修第二册第13章目录",
+  "id": "sxp-math-4f8936db4b1f",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.3 空间图形的表面积和体积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:07:55",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：球面按面积度量：S=4πR²。",
+    "能在题目情境中运用：球体按体积度量：V=(4/3)πR³。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：一个装饰球的半径为3 cm，求它的球面面积和球体体积，π保留。",
+    "response_levels": {
+      "gap": "出现典型错误：把直径d当成半径R，直接代入公式。（原因：公式中的R表示球心到球面的距离，直径跨过整个球。）",
+      "partial": "能复述部分结论（如：球面按面积度量：S=4πR²。），但步骤不完整或缺少依据与检查。",
+      "full": "球面面积为36π cm²，球体体积为36π cm³。；并能说明依据：已知R=3 cm。；检查：面积结果用cm²，体积结果用cm³；把R=3 cm反代入两个公式，数值与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4f8936db4b1f_01",
+        "pattern": "把直径d当成半径R，直接代入公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把直径d当成半径R，直接代入公式。",
+        "next_move": "先写R=d/2，再把R代入S或V。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4f8936db4b1f_02",
+        "pattern": "求面积写成4πR³，求体积写成(4/3)πR²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求面积写成4πR³，求体积写成(4/3)πR²。",
+        "next_move": "代公式前默念面积二次、体积三次，算完看单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4f8936db4b1f_03",
+        "pattern": "题目求体积，最后单位却写cm²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：题目求体积，最后单位却写cm²。",
+        "next_move": "面积配平方单位，体积配立方单位，答案末尾核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

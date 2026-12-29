@@ -1,0 +1,234 @@
+{
+  "title": "一次函数模型：抓初始量与变化量建模",
+  "definition": "一次函数模型是用 y=kx+b（k≠0）描述两个量每单位变化量保持不变的关系，并用实际问题中的定义域解释自变量、因变量取值的函数模型。",
+  "key_points": [
+    "建模先找初始量 b 和每增加 1 单位自变量时 y 的变化量 k。",
+    "k 决定增减方向和变化快慢，b 是 x=0 时的函数值。",
+    "由两组数据求式：先相减消去 b 求 k，再回代求 b。",
+    "结果必须回到情境检查定义域、单位、非负性和整数要求。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别变化对象",
+      "detail": "先读情境，确定随时间、数量、用量等变化的量为自变量x，随之变化的费用、路程等为因变量y，并圈出“初始值”和“每单位变化量”。",
+      "visual": "flow",
+      "id": "step_sxp-math-cee913de40df_01"
+    },
+    {
+      "step": "建立解析式",
+      "detail": "若初始值就是x=0时的y值b，每增加1个x，y固定改变k，则把关系写成y=kx+b；k的正负表示增减方向。",
+      "visual": "formula",
+      "id": "step_sxp-math-cee913de40df_02"
+    },
+    {
+      "step": "求待定系数",
+      "detail": "已知两组对应值(x1,y1)、(x2,y2)时，先相减消去b：y2-y1=k(x2-x1)，再化系数求k，最后回代求b。",
+      "visual": "formula",
+      "id": "step_sxp-math-cee913de40df_03"
+    },
+    {
+      "step": "回到函数视角",
+      "detail": "把式子放回函数视角：x只能在实际允许范围内取值；k>0图象上升，k<0图象下降，b对应纵轴截距。",
+      "visual": "plot",
+      "id": "step_sxp-math-cee913de40df_04"
+    },
+    {
+      "step": "翻译成求解任务",
+      "detail": "根据问题类型决定求y、求x还是比较：代入求y直接计算；求x时先移项、合并同类项、化系数为1，再下结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-cee913de40df_05"
+    },
+    {
+      "step": "检验并作答",
+      "detail": "最后核对单位、定义域和实际意义：费用不能为负，件数人数常需整数；答语要写清对象、数值和单位。",
+      "visual": "table",
+      "id": "step_sxp-math-cee913de40df_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 b 误认为自变量增加一次时增加的量。",
+      "why": "b 是 x=0 时的初始值，变化量由 k 表示。",
+      "fix": "先标出初始量与每单位变化量，再分别对应 b、k。",
+      "id": "mistake_sxp-math-cee913de40df_01"
+    },
+    {
+      "wrong": "由两点求式时写成 k=(x2-x1)/(y2-y1)。",
+      "why": "k 表示 y 的变化量与 x 的变化量之比，分子分母颠倒。",
+      "fix": "先算 Δy 与 Δx，再用 Δy÷Δx。",
+      "id": "mistake_sxp-math-cee913de40df_02"
+    },
+    {
+      "wrong": "算出 x=12.5 后直接答“12.5人”。",
+      "why": "人数等实际量可能要求整数，还需满足定义域。",
+      "fix": "按实际意义取整或舍去不合理解，并写单位。",
+      "id": "mistake_sxp-math-cee913de40df_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找出哪个量是自变量，哪个量随它变化，并标出初始值。",
+    "方法：把“初始量”和“每单位变化量”分别放到 y=kx+b 的 b 与 k 上。",
+    "关键步：用两组对应值先求 k，再回代求 b；最后检查定义域和单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "某社团定制徽章，制版费固定为30元，每枚徽章另收2.5元。设制作x枚的总费用为y元。求y关于x的函数关系式；若制作48枚，求费用；若预算为180元，最多制作多少枚？",
+      "answer": "关系式为 y=2.5x+30（x为非负整数）；制作48枚需150元；预算180元最多制作60枚。",
+      "steps": [
+        "固定费不随x变化，所以初始量b=30；每多制作1枚，总费用增加2.5元，所以k=2.5。",
+        "因此函数关系式为 y=2.5x+30，其中x表示徽章枚数，取非负整数。",
+        "当x=48时，y=2.5×48+30=120+30=150。",
+        "预算180元时，先列不等式2.5x+30≤180；移项得2.5x≤150；化系数得x≤60。",
+        "x为非负整数，所以最多制作60枚。"
+      ],
+      "check": "2.5元/枚乘枚数得到元，再加30元，单位一致；60枚费用为2.5×60+30=180元，61枚费用为182.5元，超过预算，所以最多60枚正确。",
+      "variants": [
+        "若制版费改为24元、每枚3元，求y关于x的关系式（答案：y=3x+24）。",
+        "在原题费用关系下，预算150元最多制作多少枚（答案：48枚）。"
+      ],
+      "id": "example_sxp-math-cee913de40df_01"
+    },
+    {
+      "question": "小明从家沿直路匀速步行，出发12分钟时离家900米，20分钟时离家1500米。设出发t分钟后离家s米。求s关于t的关系式；按这个变化继续行走，30分钟时离家多远？何时离家2100米？",
+      "answer": "关系式为 s=75t（t≥0）；30分钟时离家2250米；出发28分钟后离家2100米。",
+      "steps": [
+        "设关系式为s=kt+b，把两组数据代入，得900=12k+b，1500=20k+b。",
+        "两式相减，得1500-900=20k-12k，即600=8k；化系数得k=75。",
+        "把k=75代入900=12k+b，得900=900+b；移项得b=0。",
+        "所以关系式为s=75t，其中t≥0。",
+        "当t=30时，s=75×30=2250。",
+        "当s=2100时，75t=2100；化系数得t=28。"
+      ],
+      "check": "75的单位是米/分，乘t分钟后得到米；代回t=12得900米，代回t=20得1500米，均符合题意；75×28=2100，结论自洽。",
+      "variants": [
+        "若12分钟离家960米、20分钟离家1600米，求关系式（答案：s=80t）。",
+        "在原题关系下，24分钟时离家多远（答案：1800米）。"
+      ],
+      "id": "example_sxp-math-cee913de40df_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot",
+    "table"
+  ],
+  "source": "自写讲义；依据函数的应用、普通高中教科书数学必修第一册第三章函数的概念与性质3.4函数的应用（一）",
+  "id": "sxp-math-cee913de40df",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:49:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.3",
+        "section_title": "3.3 幂函数",
+        "pages": [
+          96,
+          99
+        ],
+        "score": 2.717,
+        "quote": "图3.3-1探究观察函数图象并结合函数解析式，将你发现的结论写在表3.3-1内.表3.3-1<table><tr><td></td><td>y=x</td><td>y=x2</td><td>y=x3</td><td>y=x1/2</td><td>y=x-1</td></tr><tr><td>定义域</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>值域</td><td></td><td></td><td></td><td></td><td><…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.4",
+        "section_title": "3.4 函数的应用（一）",
+        "pages": [
+          100,
+          110
+        ],
+        "score": 2.648,
+        "quote": "我们学习过的一次函数、二次函数、幂函数等都与现实世界有紧密联系。下面通过一些实例感受它们的广泛应用，体会利用函数模型解决实际问题的过程与方法。例 1 设小王的专项扣除比例、专项附加扣除金额、依法确定的其他扣除金额与 3.1.2 例 8 相同，全年综合所得收入额为 x（单位：元），应缴纳综合所得个税税额为 y（单位：元）.（p.100）小结一、本章知识结构二、回顾与思考本章我们用集合的语言与对应关系进一步描述了函数概念。与初中的函数定义相比较，突出了函数概念的本质：两个数集之间的一种确定的对应关系；明确了函数的三个构…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：建模先找初始量 b 和每增加 1 单位自变量时 y 的变化量 k。",
+    "能在题目情境中运用：k 决定增减方向和变化快慢，b 是 x=0 时的函数值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某社团定制徽章，制版费固定为30元，每枚徽章另收2.5元。设制作x枚的总费用为y元。求y关于x的函数关系式；若制作48枚，求费用；若预算为180元，最多制作多少枚？",
+    "response_levels": {
+      "gap": "出现典型错误：把 b 误认为自变量增加一次时增加的量。（原因：b 是 x=0 时的初始值，变化量由 k 表示。）",
+      "partial": "能复述部分结论（如：建模先找初始量 b 和每增加 1 单位自变量时 y 的变化量 k。），但步骤不完整或缺少依据与检查。",
+      "full": "关系式为 y=2.5x+30（x为非负整数）；制作48枚需150元；预算180元最多制作60枚。；并能说明依据：固定费不随x变化，所以初始量b=30；每多制作1枚，总费用增加2.5元，所以k=2.5。；检查：2.5元/枚乘枚数得到元，再加30元，单位一致；60枚费用为2.5×60+30=180元，61枚费用为182.5元，超过预算，所以最多60枚正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cee913de40df_01",
+        "pattern": "把 b 误认为自变量增加一次时增加的量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 b 误认为自变量增加一次时增加的量。",
+        "next_move": "先标出初始量与每单位变化量，再分别对应 b、k。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cee913de40df_02",
+        "pattern": "由两点求式时写成 k=(x2-x1)/(y2-y1)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由两点求式时写成 k=(x2-x1)/(y2-y1)。",
+        "next_move": "先算 Δy 与 Δx，再用 Δy÷Δx。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cee913de40df_03",
+        "pattern": "算出 x=12.5 后直接答“12.5人”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出 x=12.5 后直接答“12.5人”。",
+        "next_move": "按实际意义取整或舍去不合理解，并写单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.3",
+      "page": 96,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.3 幂函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.717,
+      "review": "mapped"
+    }
+  ]
+}

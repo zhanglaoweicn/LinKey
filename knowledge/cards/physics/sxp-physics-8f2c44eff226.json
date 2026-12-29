@@ -1,0 +1,237 @@
+{
+  "title": "超重、失重与视重计算：先判加速度再列牛顿第二定律",
+  "definition": "视重是秤或测力计对被测对象的作用力大小；超重、失重不是重力变了，而是竖直加速度使这个作用力大于或小于重力的现象。",
+  "key_points": [
+    "先选人为研究对象，只画重力mg和竖直支持力或拉力F。",
+    "视重等于人对称量装置的压力或拉力，大小等于装置对人的作用力。",
+    "加速度向上：F-mg=ma，视重=m(g+a)，判为超重。",
+    "加速度向下：mg-F=ma，视重=m(g-a)，判为失重。",
+    "只看加速度方向，不看速度方向；完全失重时F=0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从现象进入模型",
+      "detail": "让学生想电梯刚启动、下蹲起步时秤数变化。强调秤上读数不是重力本身，本课要把它转化为支持力或拉力来计算。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-8f2c44eff226_01"
+    },
+    {
+      "step": "画受力图",
+      "detail": "把人单独隔离，水平方向不参与列式；竖直方向标出重力mg和称量装置对人的力F，先约定F的正方向。",
+      "visual": "forces",
+      "id": "step_sxp-physics-8f2c44eff226_02"
+    },
+    {
+      "step": "接通视重",
+      "detail": "人对装置的压力或拉力与装置对人的力是一对相互作用力，大小相等；所以求秤的读数大小可转化为求F。",
+      "visual": "flow",
+      "id": "step_sxp-physics-8f2c44eff226_03"
+    },
+    {
+      "step": "判定加速度",
+      "detail": "不要按速度方向下结论。速度变大看加速度同向，速度变小看加速度反向；先判加速度朝上还是朝下。",
+      "visual": "flow",
+      "id": "step_sxp-physics-8f2c44eff226_04"
+    },
+    {
+      "step": "分类列式",
+      "detail": "取加速度方向为正：向上加速时F-mg=ma；向下加速时mg-F=ma。统一g=10 N/kg，m用kg，a用m/s²。",
+      "visual": "formula",
+      "id": "step_sxp-physics-8f2c44eff226_05"
+    },
+    {
+      "step": "完成计算与判断",
+      "detail": "算出F后与mg比较：F大于mg是超重，F小于mg是失重；若题目要求折合质量，再用F除以g。",
+      "visual": "flow",
+      "id": "step_sxp-physics-8f2c44eff226_06"
+    },
+    {
+      "step": "检查边界",
+      "detail": "若算得F为零，就是完全失重；若F算出负值，先检查受力是否漏掉或加速度方向是否判反，不直接把负数当示数。",
+      "visual": "forces",
+      "id": "step_sxp-physics-8f2c44eff226_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "人向下运动时一定失重。",
+      "why": "速度方向不等于加速度方向；向下减速时加速度向上，视重反而增大。",
+      "fix": "先由速度变化判断加速度方向，再选对应表达式。",
+      "id": "mistake_sxp-physics-8f2c44eff226_01"
+    },
+    {
+      "wrong": "超重就是人的重力变大了。",
+      "why": "质量没变且g取10 N/kg，重力mg不变；变化的是称量装置对人的力。",
+      "fix": "把mg和F分开标注，只让F随加速度变化。",
+      "id": "mistake_sxp-physics-8f2c44eff226_02"
+    },
+    {
+      "wrong": "向下加速时写F-mg=ma。",
+      "why": "若取向上为正，式子符号会错；若取向下为正，左边应写成mg-F。",
+      "fix": "先取加速度方向为正，向下加速写mg-F=ma。",
+      "id": "mistake_sxp-physics-8f2c44eff226_03"
+    }
+  ],
+  "hints_ladder": [
+    "【方向】先别看人往哪儿走，盯住速度是变大还是变小，判断加速度朝上还是朝下。",
+    "【方法】把人单独隔离画受力图，只保留重力和称量装置对人的力；再用相互作用关系联系示数。",
+    "【关键步】取加速度方向为正列牛顿第二定律，m用kg、a用m/s²、g=10 N/kg，最后只比较所求力与重力。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明质量60 kg，站在水平体重计上随电梯以0.50 m/s²的加速度竖直向上加速。已知g=10 N/kg，求体重计示数是多少N？若体重计按kg刻度显示，应显示多少kg？",
+      "answer": "体重计示数为630 N，折合63 kg。",
+      "steps": [
+        "m=60 kg，a=0.50 m/s²，g=10 N/kg，均已是国际单位，直接代入。",
+        "取向上为正，小明受重力mg和体重计支持力F，有F-mg=ma。",
+        "F=m(g+a)=60×(10+0.50)=630 N。",
+        "折合质量读数为F/g=630/10=63 kg。"
+      ],
+      "check": "mg=600 N；因加速度向上，F=630 N>mg，符合超重；N的量纲为kg·m/s²，F/g的单位为kg。",
+      "variants": [
+        "若电梯以0.50 m/s²向下加速，其他条件不变，体重计示数为多少？（570 N，折合57 kg）"
+      ],
+      "id": "example_sxp-physics-8f2c44eff226_01"
+    },
+    {
+      "question": "小红质量50 kg，站在体重计上，从静止开始以2.0 m/s²的加速度竖直向下运动。已知g=10 N/kg，求她对体重计的压力大小，并判断处于超重还是失重。",
+      "answer": "她对体重计的压力为400 N，处于失重状态。",
+      "steps": [
+        "m=50 kg，a=2.0 m/s²，g=10 N/kg，均已是国际单位，直接代入。",
+        "取向下为正，小红受重力mg和体重计支持力F，有mg-F=ma。",
+        "F=m(g-a)=50×(10-2.0)=400 N。",
+        "由相互作用关系，她对体重计的压力大小等于F；又F<mg，所以失重。"
+      ],
+      "check": "mg=500 N，F=400 N<mg，与向下加速度对应；力的单位为N。",
+      "variants": [
+        "若小红仍在下行但以2.0 m/s²减速，其他条件不变，压力为多少？（600 N，超重）"
+      ],
+      "id": "example_sxp-physics-8f2c44eff226_02"
+    },
+    {
+      "question": "质量2.0 kg的物体挂在竖直测力计下，已知g=10 N/kg，测力计示数为16 N，求物体加速度大小和方向。",
+      "answer": "物体加速度大小为2.0 m/s²，方向竖直向下，处于失重状态。",
+      "steps": [
+        "m=2.0 kg，T=16 N，g=10 N/kg，均已是国际单位；先算mg=2.0×10=20 N。",
+        "取向上为正，物体受测力计拉力T和重力mg，有T-mg=ma。",
+        "a=(T-mg)/m=(16-20)/2.0=-2.0 m/s²，负号表示加速度向下。",
+        "T<mg，测力计示数小于重力，物体处于失重状态。"
+      ],
+      "check": "N/kg=(kg·m/s²)/kg=m/s²；T=16 N<mg=20 N，与加速度向下一致。",
+      "variants": [
+        "若测力计示数变为24 N，物体加速度怎样？（2.0 m/s²，竖直向上）"
+      ],
+      "id": "example_sxp-physics-8f2c44eff226_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "formula"
+  ],
+  "source": "自写讲义；依据牛顿运动定律的应用、普通高中教科书·物理必修第一册·第四章 运动和力的关系",
+  "id": "sxp-physics-8f2c44eff226",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第四章 运动和力的关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:12:36",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第四章 运动和力的关系",
+        "section_id": "pep_physics_bx1:4.1",
+        "section_title": "第四章 运动和力的关系",
+        "pages": [
+          87,
+          134
+        ],
+        "score": 2.655,
+        "quote": "这是测量重力最常用的方法。超重和失重FN人站在体重计上向下蹲的过程中，为什么体重计的示数会变化呢？v 体重计的示数称为视重，反映了人对体重计的压力。根据牛顿第三定律，人对体重计的压力与体重计对人的支持力FN 大小相等，方向相反。如图4.6-1，选取人为研究对象。（p.114）FN 设竖直向下方向为坐标轴正方向。人加速向下运动的过程中（图4.6-2），根据牛顿第二 a v定律，有mg － FN ＝ mamgFN ＝ m（g － a）< mg图4.6-2即体重计的示数所反映的视重（力）小于人所受的重力。物体对支持物的压…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先选人为研究对象，只画重力mg和竖直支持力或拉力F。",
+    "能在题目情境中运用：视重等于人对称量装置的压力或拉力，大小等于装置对人的作用力。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明质量60 kg，站在水平体重计上随电梯以0.50 m/s²的加速度竖直向上加速。已知g=10 N/kg，求体重计示数是多少N？若体重计按kg刻度显示，应显示多少kg？",
+    "response_levels": {
+      "gap": "出现典型错误：人向下运动时一定失重。（原因：速度方向不等于加速度方向；向下减速时加速度向上，视重反而增大。）",
+      "partial": "能复述部分结论（如：先选人为研究对象，只画重力mg和竖直支持力或拉力F。），但步骤不完整或缺少依据与检查。",
+      "full": "体重计示数为630 N，折合63 kg。；并能说明依据：m=60 kg，a=0.50 m/s²，g=10 N/kg，均已是国际单位，直接代入。；检查：mg=600 N；因加速度向上，F=630 N>mg，符合超重；N的量纲为kg·m/s²，F/g的单位为kg。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-8f2c44eff226_01",
+        "pattern": "人向下运动时一定失重。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：人向下运动时一定失重。",
+        "next_move": "先由速度变化判断加速度方向，再选对应表达式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-8f2c44eff226_02",
+        "pattern": "超重就是人的重力变大了。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：超重就是人的重力变大了。",
+        "next_move": "把mg和F分开标注，只让F随加速度变化。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-8f2c44eff226_03",
+        "pattern": "向下加速时写F-mg=ma。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：向下加速时写F-mg=ma。",
+        "next_move": "先取加速度方向为正，向下加速写mg-F=ma。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:4.1",
+      "page": 87,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第四章 运动和力的关系",
+      "section_title": "第四章 运动和力的关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.655,
+      "review": "mapped"
+    }
+  ]
+}

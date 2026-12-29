@@ -1,0 +1,195 @@
+{
+  "title": "集合的基本运算：交集、并集与补集的判断方法",
+  "definition": "集合的基本运算是由两个集合按交集、并集、补集等规则生成新集合，核心是准确判断元素是否同时或分别满足条件。",
+  "key_points": [
+    "交集由同时属于两个集合的元素组成，记作A∩B。",
+    "并集由属于至少一个集合的元素组成，记作A∪B。",
+    "补集是在给定全集U中不属于A的元素组成，记作∁UA。",
+    "数轴法先标端点并注明开闭，再读重叠段或覆盖段。",
+    "运算后要检查空集、全集、元素互异性与端点取舍。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "复习元素归属判断",
+      "detail": "先判断每个候选元素是否属于集合，可用∈和∉标记；这是交集、并集、补集判断的共同基础。",
+      "visual": "illustration",
+      "id": "step_math-s003_01"
+    },
+    {
+      "step": "交集运算",
+      "detail": "以A={1,2,3,4}、B={3,4,5}为例，逐个检查A中元素是否同时属于B，保留3、4，得A∩B={3,4}。",
+      "visual": "venn",
+      "id": "step_math-s003_02"
+    },
+    {
+      "step": "并集运算",
+      "detail": "把A、B的元素全部列出，再按互异性去重，得到{1,2,3,4,5}；不能把重复的3、4写两遍。",
+      "visual": "table",
+      "id": "step_math-s003_03"
+    },
+    {
+      "step": "补集与差集",
+      "detail": "在全集U={1,2,3,4,5,6}中，A={1,2,3,4}的补集是{5,6}；A中不属于B的部分为{1,2}。",
+      "visual": "illustration",
+      "id": "step_math-s003_04"
+    },
+    {
+      "step": "数轴处理连续区间",
+      "detail": "先画数轴标端点，实心表示可取、空心表示不可取；交集读重叠段，并集读覆盖段，逐段检查端点。",
+      "visual": "number-line",
+      "id": "step_math-s003_05"
+    },
+    {
+      "step": "结果复核",
+      "detail": "交集元素必须同时属于两集合，并集元素至少属于一个集合且无重复，补集元素必须来自全集且不在原集合。",
+      "visual": "flow",
+      "id": "step_math-s003_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "求并集时写成{1,2,3,4,3,4,5}，保留重复元素。",
+      "why": "集合元素具有互异性，重复元素只算一个。",
+      "fix": "先合并所有元素，再删除重复项。",
+      "id": "mistake_math-s003_01"
+    },
+    {
+      "wrong": "求交集时把只属于A或只属于B的元素也保留。",
+      "why": "混淆了交集与并集的筛选条件。",
+      "fix": "对每个元素问：是否同时属于两个集合，只有“是”才保留。",
+      "id": "mistake_math-s003_02"
+    },
+    {
+      "wrong": "数轴求交并时把空心端点也算进结果。",
+      "why": "没有区分端点是否可取。",
+      "fix": "先标开闭，再按区间条件单独检验端点。",
+      "id": "mistake_math-s003_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把问题化成“判断每个元素属于哪些集合”，再确定用交集、并集还是补集。",
+    "方法：离散集合用列举或韦恩图，连续区间用数轴标出端点并注明开闭。",
+    "关键步：交集只留同时属于两个集合的元素，并集合并后去重，补集只取全集中不在原集合的元素；最后逐项复核端点。"
+  ],
+  "example_problems": [
+    {
+      "question": "设全集U={1,2,3,4,5,6}，A={1,2,3,4}，B={3,4,5}。求A∩B、A∪B、∁UA与A−B。",
+      "answer": "A∩B={3,4}；A∪B={1,2,3,4,5}；∁UA={5,6}；A−B={1,2}。",
+      "steps": [
+        "判断交集：逐个看A中元素是否也在B。1∉B，2∉B，3∈B，4∈B，所以A∩B={3,4}。",
+        "判断并集：把A、B中所有元素列出并去重：1、2、3、4、5，所以A∪B={1,2,3,4,5}。",
+        "求补集：全集U中不属于A的元素是5、6，所以∁UA={5,6}。",
+        "求差集：在A中去掉也属于B的元素3、4，剩下1、2，所以A−B={1,2}。"
+      ],
+      "check": "核对：A∩B的每个元素都同时属于A、B；A∪B含A、B的所有元素且无重复；∁UA中元素均在U且不在A。",
+      "variants": "变式1：设U={1,2,3,4,5}，A={1,3,5}，B={2,3,4}，求A∩B与A∪B。（A∩B={3}；A∪B={1,2,3,4,5}）；变式2：设U={1,2,3,4,5,6}，A={2,4,6}，求∁UA。（{1,3,5}）",
+      "id": "example_math-s003_01"
+    },
+    {
+      "question": "设全集U=R，A={x|-1≤x≤3}，B={x|1<x<5}。求A∩B与A∪B。",
+      "answer": "A∩B={x|1<x≤3}；A∪B={x|-1≤x<5}。",
+      "steps": [
+        "在数轴上标出A的端点-1、3，均为实心；标出B的端点1、5，均为空心。",
+        "交集取两区间重叠部分：重叠在1与3之间，左端1不属于B（空心），右端3属于A（实心），故A∩B={x|1<x≤3}。",
+        "并集覆盖两区间全部部分：从-1到5，-1属于A，5不属于B，故A∪B={x|-1≤x<5}。"
+      ],
+      "check": "取x=2在交集中，满足-1≤2≤3且1<2<5；取x=4只在并集中，不满足A；端点1不在交集，5不在并集。",
+      "variants": "变式：设U=R，A={x|0≤x<4}，B={x|2<x≤6}，求A∩B与A∪B。（A∩B={x|2<x<4}；A∪B={x|0≤x≤6}）",
+      "id": "example_math-s003_02"
+    }
+  ],
+  "visual_needs": [
+    "illustration",
+    "venn",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据集合与常用逻辑用语、高中数学必修第一册目录",
+  "id": "math-s003",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：交集由同时属于两个集合的元素组成，记作A∩B。",
+    "能在题目情境中运用：并集由属于至少一个集合的元素组成，记作A∪B。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设全集U={1,2,3,4,5,6}，A={1,2,3,4}，B={3,4,5}。求A∩B、A∪B、∁UA与A−B。",
+    "response_levels": {
+      "gap": "出现典型错误：求并集时写成{1,2,3,4,3,4,5}，保留重复元素。（原因：集合元素具有互异性，重复元素只算一个。）",
+      "partial": "能复述部分结论（如：交集由同时属于两个集合的元素组成，记作A∩B。），但步骤不完整或缺少依据与检查。",
+      "full": "A∩B={3,4}；A∪B={1,2,3,4,5}；∁UA={5,6}；A−B={1,2}。；并能说明依据：判断交集：逐个看A中元素是否也在B。1∉B，2∉B，3∈B，4∈B，所以A∩B={3,4}。；检查：核对：A∩B的每个元素都同时属于A、B；A∪B含A、B的所有元素且无重复；∁UA中元素均在U且不在A。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s003_01",
+        "pattern": "求并集时写成{1,2,3,4,3,4,5}，保留重复元素。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求并集时写成{1,2,3,4,3,4,5}，保留重复元素。",
+        "next_move": "先合并所有元素，再删除重复项。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s003_02",
+        "pattern": "求交集时把只属于A或只属于B的元素也保留。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：求交集时把只属于A或只属于B的元素也保留。",
+        "next_move": "对每个元素问：是否同时属于两个集合，只有“是”才保留。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s003_03",
+        "pattern": "数轴求交并时把空心端点也算进结果。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：数轴求交并时把空心端点也算进结果。",
+        "next_move": "先标开闭，再按区间条件单独检验端点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.3",
+      "page": 17,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.3 集合的基本运算",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.995,
+      "review": "mapped"
+    }
+  ]
+}

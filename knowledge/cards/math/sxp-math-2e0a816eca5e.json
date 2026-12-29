@@ -1,0 +1,244 @@
+{
+  "title": "方程组与两直线交点：联立求解与交点验算",
+  "definition": "两条直线的交点就是同时满足两条直线方程的有序实数对，联立方程组解出的唯一解给出交点坐标；无解表示平行，无穷多解表示重合。",
+  "key_points": [
+    "交点坐标同时满足两条直线方程。",
+    "先整理方程为统一形式，再移项、合并、化系数。",
+    "加减消元或代入消元都可求共同解。",
+    "唯一解相交，无解平行，无穷多解重合。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识公共点",
+      "detail": "先把两条直线看成两个坐标条件：同一点的坐标若同时让两式成立，这点就在两条直线上，也就是公共点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2e0a816eca5e_01"
+    },
+    {
+      "step": "建立方程组",
+      "detail": "把方程整理成 ax+by+c=0 或便于消元的形式，组成关于 x、y 的二元一次方程组。",
+      "visual": "formula",
+      "id": "step_sxp-math-2e0a816eca5e_02"
+    },
+    {
+      "step": "选择消元法",
+      "detail": "按“移项—合并—化系数”的顺序化简，再选加减消元或代入消元，先求一个未知量。",
+      "visual": "flow",
+      "id": "step_sxp-math-2e0a816eca5e_03"
+    },
+    {
+      "step": "回代求坐标",
+      "detail": "把求得的未知量代回较简单的一式，按运算顺序求另一个未知量，交点写成 P(x,y)。",
+      "visual": "formula",
+      "id": "step_sxp-math-2e0a816eca5e_04"
+    },
+    {
+      "step": "验算与判别",
+      "detail": "最后把 P(x,y) 分别代回两条直线方程核验；若消元出现矛盾或恒等式，要改判平行或重合。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-2e0a816eca5e_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "只解第一条方程，就把得到的 x 当作交点横坐标。",
+      "why": "这样得到的点只保证在一条直线上，不一定满足另一条直线方程。",
+      "fix": "必须联立两条方程求共同解，并把所得坐标代回两式验算。",
+      "id": "mistake_sxp-math-2e0a816eca5e_01"
+    },
+    {
+      "wrong": "加减消元时只把左边相加，右边忘记相加。",
+      "why": "等式两边必须同时做同一运算，否则新的方程与原方程组不等价。",
+      "fix": "先把同类项对齐，再把两个等式整体相加或相减。",
+      "id": "mistake_sxp-math-2e0a816eca5e_02"
+    },
+    {
+      "wrong": "解出 x=2 后直接写交点为 (2,0)。",
+      "why": "交点是有序数对，横坐标不能代替完整坐标，也不等于默认的纵坐标。",
+      "fix": "继续代回求出 y，再写成 P(2,y) 的形式。",
+      "id": "mistake_sxp-math-2e0a816eca5e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把两条直线看成两个关于 x、y 的条件，公共点必须同时满足它们。",
+    "方法：先整理成二元一次方程组，再按题目特点选代入消元或加减消元。",
+    "关键步：先移项、合并、化系数，求出一个未知量后立刻代回另一个方程。"
+  ],
+  "example_problems": [
+    {
+      "question": "求直线 2x-y=3 与 x+y=6 的交点。",
+      "answer": "P(3,3)。",
+      "steps": [
+        "联立两式：2x-y=3，x+y=6。",
+        "两式相加消去 y，得 3x=9。",
+        "化系数，得 x=3。",
+        "把 x=3 代入 x+y=6，得 3+y=6；移项得 y=3。",
+        "所以交点是 P(3,3)。"
+      ],
+      "check": "代入第一式：2×3-3=3；代入第二式：3+3=6，两个等式都成立。",
+      "variants": [
+        "求直线 2x-y=1 与 x+y=5 的交点（P(2,3)）。",
+        "求直线 2x-y=9 与 x+y=6 的交点（P(5,1)）。"
+      ],
+      "id": "example_sxp-math-2e0a816eca5e_01"
+    },
+    {
+      "question": "求直线 3x+2y-12=0 与 2x=y+1 的交点。",
+      "answer": "P(2,3)。",
+      "steps": [
+        "先整理：3x+2y-12=0 移项得 3x+2y=12；2x=y+1 移项得 2x-y=1。",
+        "把 2x-y=1 两边乘 2，得 4x-2y=2。",
+        "与 3x+2y=12 相加，得 7x=14。",
+        "化系数，得 x=2。",
+        "把 x=2 代入 2x-y=1，得 4-y=1；移项得 -y=-3，化系数得 y=3。",
+        "所以交点是 P(2,3)。"
+      ],
+      "check": "代入原第一式：3×2+2×3-12=0；代入原第二式：2×2=3+1，均成立。",
+      "variants": [
+        "求直线 3x+2y=10 与 2x-y=1 的交点（P(12/7,17/7)）。",
+        "求直线 3x+2y-6=0 与 2x=y 的交点（P(6/7,12/7)）。"
+      ],
+      "id": "example_sxp-math-2e0a816eca5e_02"
+    },
+    {
+      "question": "判断直线 x-2y=4 与 2x-4y=10 是否有交点；若有，求交点。",
+      "answer": "无交点，两直线平行。",
+      "steps": [
+        "联立两式：x-2y=4，2x-4y=10。",
+        "把第一式两边乘 2，得 2x-4y=8。",
+        "用第二式减去变形后的第一式：0=2。",
+        "出现矛盾等式，说明方程组无解。",
+        "因此两条直线没有公共点，位置关系为平行。"
+      ],
+      "check": "由第一式得 y=x/2-2，由第二式得 y=x/2-5/2；斜率相同、截距不同，所以不相交。",
+      "variants": [
+        "判断直线 x-2y=4 与 2x-4y=8 的交点情况（两直线重合，有无穷多个公共点）。",
+        "判断直线 x-2y=4 与 2x-4y=12 的交点情况（平行，无交点）。"
+      ],
+      "id": "example_sxp-math-2e0a816eca5e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据直线与方程、普通高中教科书数学选择性必修第一册第二章直线和圆的方程",
+  "id": "sxp-math-2e0a816eca5e",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第1章 直线与方程 · 1.4 两条直线的交点",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:53:08",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.2",
+        "section_title": "2.2 直线的方程",
+        "pages": [
+          64,
+          74
+        ],
+        "score": 2.043,
+        "quote": "观察直线的点斜式、斜截式、两点式、截距式方程，我们发现，它们都是关于 $x$ ，$y$ 的二元一次方程。直线与二元一次方程是否都有这种关系呢？下面我们探讨这个问题。思考(1) 平面直角坐标系中的任意一条直线都可以用一个关于 $x, y$ 的二元一次方程表示吗?（p.69）$$x = - 6,$$即直线 l 在 x 轴上的截距是 -6.由上面可得直线 l 与 x 轴、y 轴的交点分别为$$A (- 6, 0), B (0, 3),$$过 A, B 两点作直线，就得直线 l(图 2.2-7).结合例 6，我们可以从几何…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.3",
+        "section_title": "2.3 直线的交点坐标与距离公式",
+        "pages": [
+          75,
+          86
+        ],
+        "score": 1.996,
+        "quote": "在平面几何中，我们对直线作了定性研究。引入平面直角坐标系后，我们用二元一次方程表示直线，直线的方程就是相应直线上每一点的坐标所满足的一个关系式。这样，我们可以通过方程把握直线上的点，进而用代数方法对直线进行定量研究，例如求两条直线的交点坐标，平面内与点、直线相关的距离问题等。（p.75）①和②可以化成同一个方程，即①和②表示同一条直线， $ l_{1} $  与  $ l_{2} $  重合.思考你能用直线的斜率判断上述各对直线的位置关系吗？比较用斜率判断和解方程组这两种方法，你有什么体会？（p.76）(第3题)习…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：交点坐标同时满足两条直线方程。",
+    "能在题目情境中运用：先整理方程为统一形式，再移项、合并、化系数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求直线 2x-y=3 与 x+y=6 的交点。",
+    "response_levels": {
+      "gap": "出现典型错误：只解第一条方程，就把得到的 x 当作交点横坐标。（原因：这样得到的点只保证在一条直线上，不一定满足另一条直线方程。）",
+      "partial": "能复述部分结论（如：交点坐标同时满足两条直线方程。），但步骤不完整或缺少依据与检查。",
+      "full": "P(3,3)。；并能说明依据：联立两式：2x-y=3，x+y=6。；检查：代入第一式：2×3-3=3；代入第二式：3+3=6，两个等式都成立。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-2e0a816eca5e_01",
+        "pattern": "只解第一条方程，就把得到的 x 当作交点横坐标。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只解第一条方程，就把得到的 x 当作交点横坐标。",
+        "next_move": "必须联立两条方程求共同解，并把所得坐标代回两式验算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2e0a816eca5e_02",
+        "pattern": "加减消元时只把左边相加，右边忘记相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：加减消元时只把左边相加，右边忘记相加。",
+        "next_move": "先把同类项对齐，再把两个等式整体相加或相减。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-2e0a816eca5e_03",
+        "pattern": "解出 x=2 后直接写交点为 (2,0)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出 x=2 后直接写交点为 (2,0)。",
+        "next_move": "继续代回求出 y，再写成 P(2,y) 的形式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.2",
+      "page": 64,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.2 直线的方程",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.043,
+      "review": "mapped"
+    }
+  ]
+}

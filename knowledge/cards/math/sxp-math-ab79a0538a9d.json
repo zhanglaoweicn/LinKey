@@ -1,0 +1,225 @@
+{
+  "title": "用等式解释运算律、选择简算方法：先看结构，再写等式",
+  "definition": "本卡指用等号把原式与变形后的式子连接，说明每一步因加法或乘法运算律而相等，再按凑整和减少计算量选择简算路径。",
+  "key_points": [
+    "等号两边必须相等；变形要有运算律作依据。",
+    "看见和乘一个数，优先想到乘法分配律。",
+    "连加、连乘先看能否交换或结合后凑整。",
+    "简算不是越快越好，要检查每一步是否等值。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读式找结构",
+      "detail": "先圈出算式中的加号、乘号、括号和相同数。若没有凑整或重复结构，按常规顺序算更稳。",
+      "visual": "table",
+      "id": "step_sxp-math-ab79a0538a9d_01"
+    },
+    {
+      "step": "写等式依据",
+      "detail": "每变形一次就写一行等式，并在等号旁标明依据：交换位置、改变结合或分配展开，不能只写结果。",
+      "visual": "formula",
+      "id": "step_sxp-math-ab79a0538a9d_02"
+    },
+    {
+      "step": "寻找凑整机会",
+      "detail": "先找能凑成整十、整百的数，再看这些数能否通过交换或结合放到一起；能放一起再简算。",
+      "visual": "flow",
+      "id": "step_sxp-math-ab79a0538a9d_03"
+    },
+    {
+      "step": "匹配运算律",
+      "detail": "连加多用加法交换律、结合律；连乘多用乘法交换律、结合律；一个和乘一个数再用乘法分配律。",
+      "visual": "flow",
+      "id": "step_sxp-math-ab79a0538a9d_04"
+    },
+    {
+      "step": "回代验算",
+      "detail": "把原式按通常顺序算一遍，或用估算比较大小；若两个结果一致，说明等式变形和简算选择可靠。",
+      "visual": "formula",
+      "id": "step_sxp-math-ab79a0538a9d_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "48×(12+7)=48×12+7",
+      "why": "漏乘括号里的第二个加数，等号两边不再相等。",
+      "fix": "写成48×(12+7)=48×12+48×7。",
+      "id": "mistake_sxp-math-ab79a0538a9d_01"
+    },
+    {
+      "wrong": "25×(4×6)=25×4+25×6",
+      "why": "把连乘误当成和乘一个数，用错了运算律。",
+      "fix": "连乘可写成25×(4×6)=(25×4)×6。",
+      "id": "mistake_sxp-math-ab79a0538a9d_02"
+    },
+    {
+      "wrong": "73×18+27×18=(73+27)×(18+18)",
+      "why": "反向变形时把两个乘法里都有的数重复相加了。",
+      "fix": "两个乘法里都有的数是18，应写(73+27)×18。",
+      "id": "mistake_sxp-math-ab79a0538a9d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出相同数、括号和能凑整的数，再决定用哪条运算律。",
+    "方法：连加看交换和结合；和乘一个数看分配；连乘看交换和结合。",
+    "关键步：把每次变形写成一行等式，并在等号旁标出依据，再数一数计算是否变少。"
+  ],
+  "example_problems": [
+    {
+      "question": "用等式写出简算过程，并说明用了什么运算律：36+58+64。",
+      "answer": "158",
+      "steps": [
+        "36+58+64=36+64+58（加法交换律，把58和64交换位置）",
+        "= (36+64)+58（加法结合律，先算36+64）",
+        "=100+58=158"
+      ],
+      "check": "验算：按原顺序先算36+58=94，再算94+64=158；简算结果相同。",
+      "variants": [
+        "28+47+72（147）",
+        "19+35+81（135）"
+      ],
+      "id": "example_sxp-math-ab79a0538a9d_01"
+    },
+    {
+      "question": "选择合适方法计算：48×102。要求用等式说明。",
+      "answer": "4896",
+      "steps": [
+        "102=100+2",
+        "48×102=48×(100+2)",
+        "=48×100+48×2（乘法分配律）",
+        "=4800+96=4896"
+      ],
+      "check": "验算：估算48×102接近50×100=5000，4896在合理范围；展开前后都是同一个乘法式。",
+      "variants": [
+        "36×101（3636）",
+        "52×103（5356）"
+      ],
+      "id": "example_sxp-math-ab79a0538a9d_02"
+    },
+    {
+      "question": "选择能减少计算的方法计算：63×17+37×17。",
+      "answer": "1700",
+      "steps": [
+        "两个乘法里都有17，并且63+37=100。",
+        "63×17+37×17=(63+37)×17（乘法分配律反过来用）",
+        "=100×17=1700"
+      ],
+      "check": "验算：直接算63×17=1071，37×17=629，1071+629=1700，与简算结果相同。",
+      "variants": [
+        "46×8+54×8（800）",
+        "29×25+71×25（2500）"
+      ],
+      "id": "example_sxp-math-ab79a0538a9d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据运算律、义务教育教科书·数学四年级下册·3 运算律",
+  "id": "sxp-math-ab79a0538a9d",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "三、四年级复习 · 三、四年级复习",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 14:52:37",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "3 运算律",
+        "section_id": "pep_math_4b:3.1",
+        "section_title": "3 运算律",
+        "pages": [
+          22,
+          36
+        ],
+        "score": 1.403,
+        "quote": "两个数的和与一个数相乘，可以先把它们与这个数分别相乘，再相加。这叫作乘法分配律。___ 用字母怎样表示？（a+b）× c=___× ___+___×___ 想一想：a×（b+c）=___× ___+___×做一做1 下面哪些算式是正确的？正确的画“ ”，错误的画“×”。（p.31）（ ） 56×（19+28）=56× 19+28（ ） 32×（7× 3）=32× 7+32× 3（ ） 64× 64+36× 64=（64+36）× 642 观察右边的竖式，说说在计算的过程中 2 5 × 运用了什么运算律。1 25 0…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：等号两边必须相等；变形要有运算律作依据。",
+    "能在题目情境中运用：看见和乘一个数，优先想到乘法分配律。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用等式写出简算过程，并说明用了什么运算律：36+58+64。",
+    "response_levels": {
+      "gap": "出现典型错误：48×(12+7)=48×12+7（原因：漏乘括号里的第二个加数，等号两边不再相等。）",
+      "partial": "能复述部分结论（如：等号两边必须相等；变形要有运算律作依据。），但步骤不完整或缺少依据与检查。",
+      "full": "158；并能说明依据：36+58+64=36+64+58（加法交换律，把58和64交换位置）；检查：验算：按原顺序先算36+58=94，再算94+64=158；简算结果相同。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ab79a0538a9d_01",
+        "pattern": "48×(12+7)=48×12+7",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：48×(12+7)=48×12+7",
+        "next_move": "写成48×(12+7)=48×12+48×7。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ab79a0538a9d_02",
+        "pattern": "25×(4×6)=25×4+25×6",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：25×(4×6)=25×4+25×6",
+        "next_move": "连乘可写成25×(4×6)=(25×4)×6。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ab79a0538a9d_03",
+        "pattern": "73×18+27×18=(73+27)×(18+18)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：73×18+27×18=(73+27)×(18+18)",
+        "next_move": "两个乘法里都有的数是18，应写(73+27)×18。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:3.1",
+      "page": 22,
+      "book_title": "义务教育教科书·数学四年级下册",
+      "chapter_title": "3 运算律",
+      "section_title": "3 运算律",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.403,
+      "review": "mapped"
+    }
+  ]
+}

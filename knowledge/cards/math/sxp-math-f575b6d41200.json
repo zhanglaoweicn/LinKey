@@ -1,0 +1,244 @@
+{
+  "title": "黄金分割的比例关系与线段作图：设元解方程，按半长作分点",
+  "definition": "把线段AB按点P分成较长段AP和较短段PB，若AP/AB=PB/AP，则P为黄金分割点，较长段占全长的比约0.618。",
+  "key_points": [
+    "设全长为1、较长段为x，则较短段为1-x。",
+    "比例关系：x/1=(1-x)/x，整理得x²+x-1=0。",
+    "正根给出较长比(√5-1)/2≈0.618，较短比约0.382。",
+    "作图关键：取半长作垂线，连斜边后截去半长。",
+    "用方程根与系数关系，可快速核查两根和、积。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "确定设元对象",
+      "detail": "先读题确定哪一段较长，再把整条线段设为1；若较长段为x，较短段就是1-x，且0<x<1。",
+      "visual": "flow",
+      "id": "step_sxp-math-f575b6d41200_01"
+    },
+    {
+      "step": "建立比例关系",
+      "detail": "按“较长段/全长=较短段/较长段”列式x/1=(1-x)/x，明确两段的角色，避免前后项颠倒。",
+      "visual": "formula",
+      "id": "step_sxp-math-f575b6d41200_02"
+    },
+    {
+      "step": "化为一元二次方程",
+      "detail": "交叉相乘得x²=1-x，移项合并得x²+x-1=0；二次项系数为1，再用求根公式取正根。",
+      "visual": "formula",
+      "id": "step_sxp-math-f575b6d41200_03"
+    },
+    {
+      "step": "作出辅助斜边",
+      "detail": "已知线段AB，过B作垂线，在垂线上截取BC=AB/2，连接AC，为得到含√5的长度作准备。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f575b6d41200_04"
+    },
+    {
+      "step": "转移黄金长度",
+      "detail": "以C为圆心、CB为半径画弧交AC于D，得到AD=AC-CB；以A为圆心、AD为半径在AB上截点P。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-f575b6d41200_05"
+    },
+    {
+      "step": "验证作图结果",
+      "detail": "由勾股定理AC=√5·AB/2，所以AD=(√5-1)AB/2；再用比例式检验AP²=AB·PB。",
+      "visual": "formula",
+      "id": "step_sxp-math-f575b6d41200_06"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "应用流程：读图定较长段→设元列比例→化为一元二次方程→取正根→回代作图或计算。",
+      "visual": "flow",
+      "id": "step_sxp-math-f575b6d41200_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "设AP为较长段，却列成PB/AB=PB/AP。",
+      "why": "把较短段放到两个分子，比例角色混乱，交叉相乘后会得到不合实际的结论。",
+      "fix": "先标出较长段，再固定关系：较长/全长=较短/较长。",
+      "id": "mistake_sxp-math-f575b6d41200_01"
+    },
+    {
+      "wrong": "解出两个根后，把负根也当作线段比例。",
+      "why": "线段比值为正且小于1，负根没有几何意义。",
+      "fix": "由0<x<1筛选根，只保留正且小于1的根。",
+      "id": "mistake_sxp-math-f575b6d41200_02"
+    },
+    {
+      "wrong": "作黄金分割点时，以A为圆心、CB为半径直接截AB。",
+      "why": "CB只是半长，截得的是AB的一半，不是黄金分割后的较长段。",
+      "fix": "先作出AD=AC-CB，再以A为圆心、AD为半径截取分点。",
+      "id": "mistake_sxp-math-f575b6d41200_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断谁是较长段，并把整条线段统一成一个量。",
+    "方法：用较长/全长=较短/较长列比例，再交叉相乘。",
+    "关键步：整理成一元二次方程后，根据线段长度为正筛选根。"
+  ],
+  "example_problems": [
+    {
+      "question": "线段AB长10cm，点P在AB上且AP为较长段，若P是黄金分割点，求AP和PB。",
+      "answer": "AP=5(√5-1)cm，PB=5(3-√5)cm。",
+      "steps": [
+        "设AP=x cm，则PB=(10-x)cm，且5<x<10。",
+        "由比例关系得x/10=(10-x)/x，交叉相乘得x²=100-10x。",
+        "移项合并：x²+10x-100=0；二次项系数为1，无需再化系数。",
+        "用求根公式：x=(-10±√(100+400))/2=(-10±10√5)/2=-5±5√5。",
+        "因x>0，舍去-5-5√5，得x=5√5-5=5(√5-1)。",
+        "PB=10-x=10-5(√5-1)=15-5√5=5(3-√5)。"
+      ],
+      "check": "验算：AP²=25(√5-1)²=150-50√5，AB·PB=10×5(3-√5)=150-50√5；单位均为cm²，比例无单位。",
+      "variants": [
+        "若AB长20cm且AP为较长段，求AP。（10(√5-1)cm）",
+        "若AB长20cm且AP为较长段，求PB。（10(3-√5)cm）"
+      ],
+      "id": "example_sxp-math-f575b6d41200_01"
+    },
+    {
+      "question": "黄金分割点把一条线段分成两段，已知较短段为4cm，求较长段和全长。",
+      "answer": "较长段为2(1+√5)cm，全长为2(3+√5)cm。",
+      "steps": [
+        "设较长段为x cm，则全长为(x+4)cm，且x>4。",
+        "列比例：x/(x+4)=4/x；交叉相乘得x²=4x+16。",
+        "移项合并：x²-4x-16=0；二次项系数为1，无需再化系数。",
+        "求根：x=(4±√(16+64))/2=(4±4√5)/2=2±2√5。",
+        "因x>0，舍去2-2√5，得x=2+2√5=2(1+√5)。",
+        "全长为x+4=6+2√5=2(3+√5)。"
+      ],
+      "check": "验算：x²=(2+2√5)²=24+8√5，4(x+4)=4(6+2√5)=24+8√5；长度单位cm，等式两边单位cm²。",
+      "variants": [
+        "若较短段为6cm，求较长段。（3(1+√5)cm）",
+        "若较短段为2cm，求全长。（(3+√5)cm）"
+      ],
+      "id": "example_sxp-math-f575b6d41200_02"
+    },
+    {
+      "question": "设较长段与全长的比为r，r是方程t²+t-1=0的正根；另一根为s。求r+s、rs，并写出r²与r的关系。",
+      "answer": "r+s=-1，rs=-1；r²=1-r。",
+      "steps": [
+        "方程t²+t-1=0中，二次项系数为1，一次项系数为1，常数项为-1。",
+        "由根与系数关系，两根和r+s=-1/1=-1。",
+        "由根与系数关系，两根积rs=-1/1=-1。",
+        "把正根r代回方程，得r²+r-1=0；移项得r²=1-r。"
+      ],
+      "check": "核对：r≈0.618，s≈-1.618，和约为-1，积约为-1；r²≈0.382，1-r≈0.382，且均为无单位比值。",
+      "variants": [
+        "若m、n是t²+t-1=0的两根，求m+n与mn。（-1，-1）",
+        "若r为较长段比，求较短段比1-r与r²的大小关系。（相等）"
+      ],
+      "id": "example_sxp-math-f575b6d41200_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据一元二次方程的根与系数的关系、义务教育教科书·数学九年级上册·第二十一章 一元二次方程",
+  "id": "sxp-math-f575b6d41200",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第1章 一元二次方程 · 综合与实践 黄金分割",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 06:04:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_9a",
+        "book_title": "义务教育教科书·数学九年级上册",
+        "chapter_title": "第二十一章 一元二次方程",
+        "section_id": "pep_math_9a:1.1",
+        "section_title": "第二十一章 一元二次方程",
+        "pages": [
+          5,
+          33
+        ],
+        "score": 1.169,
+        "quote": "２１．２．４ 一元二次方程的根与系数的关系方程犪狓２＋犫狓＋犮＝０（犪≠０）的求根公式狓＝－犫±槡犫２－４犪犮，不仅表示 ２犪可以由方程的系数犪，犫，犮决定根的值，而且反映了根与系数之间的联系．一元二次方程根与系数之间的联系还有其他表现方式吗？（p.22）关系为：两个根的和等于一次项系数与二次项系数的比的相反数，两个根的积等于常数项与二次项系数的比．例４ 根据一元二次方程的根与系数的关系，求下列方程两个根狓１，狓２的和与积：（１）狓２－６狓－１５＝０；（２）３狓２＋７狓－９＝０；（３）５狓－１＝４狓２．（p.23…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：设全长为1、较长段为x，则较短段为1-x。",
+    "能在题目情境中运用：比例关系：x/1=(1-x)/x，整理得x²+x-1=0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "线段AB长10cm，点P在AB上且AP为较长段，若P是黄金分割点，求AP和PB。",
+    "response_levels": {
+      "gap": "出现典型错误：设AP为较长段，却列成PB/AB=PB/AP。（原因：把较短段放到两个分子，比例角色混乱，交叉相乘后会得到不合实际的结论。）",
+      "partial": "能复述部分结论（如：设全长为1、较长段为x，则较短段为1-x。），但步骤不完整或缺少依据与检查。",
+      "full": "AP=5(√5-1)cm，PB=5(3-√5)cm。；并能说明依据：设AP=x cm，则PB=(10-x)cm，且5<x<10。；检查：验算：AP²=25(√5-1)²=150-50√5，AB·PB=10×5(3-√5)=150-50√5；单位均为cm²，比例无单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f575b6d41200_01",
+        "pattern": "设AP为较长段，却列成PB/AB=PB/AP。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设AP为较长段，却列成PB/AB=PB/AP。",
+        "next_move": "先标出较长段，再固定关系：较长/全长=较短/较长。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f575b6d41200_02",
+        "pattern": "解出两个根后，把负根也当作线段比例。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出两个根后，把负根也当作线段比例。",
+        "next_move": "由0<x<1筛选根，只保留正且小于1的根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f575b6d41200_03",
+        "pattern": "作黄金分割点时，以A为圆心、CB为半径直接截AB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作黄金分割点时，以A为圆心、CB为半径直接截AB。",
+        "next_move": "先作出AD=AC-CB，再以A为圆心、AD为半径截取分点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_9a",
+      "section_id": "pep_math_9a:1.1",
+      "page": 5,
+      "book_title": "义务教育教科书·数学九年级上册",
+      "chapter_title": "第二十一章 一元二次方程",
+      "section_title": "第二十一章 一元二次方程",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.169,
+      "review": "mapped"
+    }
+  ]
+}

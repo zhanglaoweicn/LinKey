@@ -1,0 +1,221 @@
+{
+  "title": "因式分解-公式法：认结构、逆用公式、验彻底",
+  "definition": "公式法就是把多项式先整理成平方差或完全平方的结构，再逆用乘法公式写成几个整式乘积的方法。",
+  "key_points": [
+    "先看结构：两项多查平方差，三项多查完全平方；有公因式先提出。",
+    "平方差：X²-Y²=(X+Y)(X-Y)，X、Y可代表整式。",
+    "完全平方：X²±2XY+Y²=(X±Y)²，中间项必须核对。",
+    "分解要彻底：括号内若还能套公式，应继续分到不能再分。",
+    "验算靠展开：乘回去等于原式，符号和系数都要对齐。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨形分类",
+      "detail": "先数项数并查公因式：两项优先想平方差，三项优先想完全平方；若有公因式，先提到括号外。",
+      "visual": "flow",
+      "id": "step_sxp-math-9dc0b7e1a37c_01"
+    },
+    {
+      "step": "走平方差通道",
+      "detail": "平方差通道：把两项都写成某个整式的平方，且中间是减号，再按X²-Y²=(X+Y)(X-Y)落笔。",
+      "visual": "formula",
+      "id": "step_sxp-math-9dc0b7e1a37c_02"
+    },
+    {
+      "step": "走完全平方通道",
+      "detail": "完全平方通道：找首末两项的平方根，再算倍积2XY；倍积与中间项完全相同，才能配成平方。",
+      "visual": "formula",
+      "id": "step_sxp-math-9dc0b7e1a37c_03"
+    },
+    {
+      "step": "处理系数遮挡",
+      "detail": "系数遮挡时先改写，例如9x²-16先看成(3x)²-4²；25是5²，不是25²。",
+      "visual": "formula",
+      "id": "step_sxp-math-9dc0b7e1a37c_04"
+    },
+    {
+      "step": "收尾验算",
+      "detail": "收尾要展开验算，并看每个因式能否继续分；若只是换了位置或漏掉公因式，都算未完成。",
+      "visual": "flow",
+      "id": "step_sxp-math-9dc0b7e1a37c_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "a²+b²=(a+b)²",
+      "why": "平方和缺少正确的中间项，展开(a+b)²会多出2ab。",
+      "fix": "a²+b²通常不能按完全平方分解；只有a²±2ab+b²才配平方。",
+      "id": "mistake_sxp-math-9dc0b7e1a37c_01"
+    },
+    {
+      "wrong": "x²-9=(x-9)(x+9)",
+      "why": "把9当成了9的平方，实际9=3²。",
+      "fix": "先把9写成3²，再用平方差公式。",
+      "id": "mistake_sxp-math-9dc0b7e1a37c_02"
+    },
+    {
+      "wrong": "2x²-8=2(x²-8)",
+      "why": "提公因式后括号内数值算错，8没有一起除以2。",
+      "fix": "先提2得到2(x²-4)，括号里再用平方差。",
+      "id": "mistake_sxp-math-9dc0b7e1a37c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先数项数，再查公因式；两项往平方差靠，三项往完全平方靠。",
+    "方法：两项要能写成平方之差；三项要看首末平方与中间倍积是否吻合。",
+    "关键步：套公式前先改写平方形式，套完再展开核对，并确认因式还能不能再分。"
+  ],
+  "example_problems": [
+    {
+      "question": "分解因式：9x²-25。",
+      "answer": "(3x+5)(3x-5)",
+      "steps": [
+        "9x²=(3x)²，25=5²。",
+        "原式=(3x)²-5²，符合平方差结构。",
+        "逆用平方差公式，得到(3x+5)(3x-5)。"
+      ],
+      "check": "展开(3x+5)(3x-5)=9x²-15x+15x-25=9x²-25，与原式一致。",
+      "variants": [
+        "分解因式：16y²-49（答案：(4y+7)(4y-7)）"
+      ],
+      "id": "example_sxp-math-9dc0b7e1a37c_01"
+    },
+    {
+      "question": "分解因式：x²+10x+25。",
+      "answer": "(x+5)²",
+      "steps": [
+        "x²是x的平方，25是5的平方。",
+        "2·x·5=10x，正好等于中间项。",
+        "逆用完全平方和公式，得到(x+5)²。"
+      ],
+      "check": "展开(x+5)²=x²+10x+25，与原式一致。",
+      "variants": [
+        "分解因式：m²-12m+36（答案：(m-6)²）"
+      ],
+      "id": "example_sxp-math-9dc0b7e1a37c_02"
+    },
+    {
+      "question": "分解因式：12a²-27b²。",
+      "answer": "3(2a+3b)(2a-3b)",
+      "steps": [
+        "12和27的最大公因数是3，先提出3：12a²-27b²=3(4a²-9b²)。",
+        "括号内4a²=(2a)²，9b²=(3b)²，符合平方差结构。",
+        "括号内逆用平方差公式，得到3(2a+3b)(2a-3b)。"
+      ],
+      "check": "展开3(2a+3b)(2a-3b)=3(4a²-9b²)=12a²-27b²，与原式一致。",
+      "variants": [
+        "分解因式：20p²-45q²（答案：5(2p+3q)(2p-3q)）"
+      ],
+      "id": "example_sxp-math-9dc0b7e1a37c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据整式的乘法与因式分解、义务教育教科书·数学八年级上册·第十四章 整式的乘法与因式分解·14.3.2 公式法",
+  "id": "sxp-math-9dc0b7e1a37c",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第1章 因式分解 · 1.3 公式法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:43:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十四章 整式的乘法与因式分解",
+        "section_id": "pep_math_8a:4.1",
+        "section_title": "第十四章 整式的乘法与因式分解",
+        "pages": [
+          101,
+          132
+        ],
+        "score": 2.208,
+        "quote": "Ꮵ你能根据图１４．２２和图１４．２３中图形的面积说明完全平方公式吗？b baaba b a图１４．２２ 图１４．２３!\"#$%&'()*+,'-. ９０１（p.116）１４．３．２ 公式法Ꮵ多项式犪２－犫２有什么特点？你能将它分解因式吗？这个多项式是两个数的平方差的形式．由于整式的乘法与因式分解是方向相反的变形，把整式乘法的平方差公式（犪＋犫）（犪－犫）＝犪２－犫２的等号两边互换位置，就得到犪２－犫２＝（犪＋犫）（犪－犫），（p.123）两个数的和或差的平方，我们把犪２＋２犪犫＋犫２和犪２－２犪犫＋犫２这样…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看结构：两项多查平方差，三项多查完全平方；有公因式先提出。",
+    "能在题目情境中运用：平方差：X²-Y²=(X+Y)(X-Y)，X、Y可代表整式。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "分解因式：9x²-25。",
+    "response_levels": {
+      "gap": "出现典型错误：a²+b²=(a+b)²（原因：平方和缺少正确的中间项，展开(a+b)²会多出2ab。）",
+      "partial": "能复述部分结论（如：先看结构：两项多查平方差，三项多查完全平方；有公因式先提出。），但步骤不完整或缺少依据与检查。",
+      "full": "(3x+5)(3x-5)；并能说明依据：9x²=(3x)²，25=5²。；检查：展开(3x+5)(3x-5)=9x²-15x+15x-25=9x²-25，与原式一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9dc0b7e1a37c_01",
+        "pattern": "a²+b²=(a+b)²",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：a²+b²=(a+b)²",
+        "next_move": "a²+b²通常不能按完全平方分解；只有a²±2ab+b²才配平方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9dc0b7e1a37c_02",
+        "pattern": "x²-9=(x-9)(x+9)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：x²-9=(x-9)(x+9)",
+        "next_move": "先把9写成3²，再用平方差公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9dc0b7e1a37c_03",
+        "pattern": "2x²-8=2(x²-8)",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：2x²-8=2(x²-8)",
+        "next_move": "先提2得到2(x²-4)，括号里再用平方差。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:4.1",
+      "page": 101,
+      "book_title": "义务教育教科书·数学八年级上册",
+      "chapter_title": "第十四章 整式的乘法与因式分解",
+      "section_title": "第十四章 整式的乘法与因式分解",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.208,
+      "review": "mapped"
+    }
+  ]
+}

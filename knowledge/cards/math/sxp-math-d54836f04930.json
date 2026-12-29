@@ -1,0 +1,202 @@
+{
+  "title": "线段内分点的向量表达：用定比分点公式定位",
+  "definition": "若P在线段AB上且AP:PB=m:n，则以O为起点的位置向量满足OP=(nOA+mOB)/(m+n)，等价于从A沿AB走全程的m/(m+n)。",
+  "key_points": [
+    "先定方向：P在线段内时，AP与AB同向，且0<t<1。",
+    "由AP:PB=m:n得t=m/(m+n)，m对应AP，n对应PB。",
+    "核心式：OP=(1-t)OA+tOB=(nOA+mOB)/(m+n)。",
+    "坐标化：x_P=(n x_A+m x_B)/(m+n)，y同理。",
+    "系数和为1，且两系数为正，可作为内分核对。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 读图定内分",
+      "detail": "画A—P—B，标出AP:PB=m:n。先确认P在线段内，所以AP、PB、AB方向一致，且AP+PB=AB。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-d54836f04930_01"
+    },
+    {
+      "step": "2. 把比化成分数",
+      "detail": "AP占AB的m/(m+n)，记t=m/(m+n)。于是AP=tAB，0<t<1；这一步把长度比转成向量同向的倍数。",
+      "visual": "formula",
+      "id": "step_sxp-math-d54836f04930_02"
+    },
+    {
+      "step": "3. 接入向量加法",
+      "detail": "由路径O到A再到P，得OP=OA+AP。再用AB=OB-OA替换AP中的AB，得到OP=OA+t(OB-OA)。",
+      "visual": "flow",
+      "id": "step_sxp-math-d54836f04930_03"
+    },
+    {
+      "step": "4. 合并系数",
+      "detail": "展开为OP=(1-t)OA+tOB，再代入t=m/(m+n)，化为OP=(nOA+mOB)/(m+n)。强调m落在B端系数上。",
+      "visual": "formula",
+      "id": "step_sxp-math-d54836f04930_04"
+    },
+    {
+      "step": "5. 坐标落地",
+      "detail": "若A(x1,y1)、B(x2,y2)，则x_P=(n x1+m x2)/(m+n)，y_P=(n y1+m y2)/(m+n)。",
+      "visual": "formula",
+      "id": "step_sxp-math-d54836f04930_05"
+    },
+    {
+      "step": "6. 回头核验",
+      "detail": "看两件事：系数和是否为1；P是否更靠近份数较小的一端。若AP:PB=1:3，P应靠近A，不应靠近B。",
+      "visual": "bars",
+      "id": "step_sxp-math-d54836f04930_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "AP:PB=2:3时，写成OP=(2OA+3OB)/5。",
+      "why": "把AP的前项直接配给OA，忽视了系数要落在对端B上。",
+      "fix": "先写OP=(nOA+mOB)/(m+n)，再代入m=2,n=3。",
+      "id": "mistake_sxp-math-d54836f04930_01"
+    },
+    {
+      "wrong": "内分时写成AP=-(m/(m+n))AB。",
+      "why": "负号表示反向，与P在线段AB内矛盾。",
+      "fix": "画A—P—B，确认AP与AB同向后取正系数。",
+      "id": "mistake_sxp-math-d54836f04930_02"
+    },
+    {
+      "wrong": "坐标题只算x_P，就算完成。",
+      "why": "向量等式两边相等时，横纵坐标必须分别相等。",
+      "fix": "横纵坐标都套同一权重，最后用比值验算。",
+      "id": "mistake_sxp-math-d54836f04930_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先画A—P—B，确认要求的是从A到B的内分点。",
+    "方法：把AP:PB=m:n化为AP占AB的m/(m+n)，设成tAB。",
+    "关键步：从OP=OA+AP出发，把AB换成OB-OA，合并同类向量后再代入份数。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知A、B为定点，O为任意原点，P在线段AB上且AP:PB=2:3。用向量OA、OB表示OP。",
+      "answer": "OP=(3/5)OA+(2/5)OB。",
+      "steps": [
+        "设向量OA=a，向量OB=b，则向量AB=b-a。",
+        "AP占AB的2/(2+3)=2/5，所以向量AP=(2/5)(b-a)。",
+        "向量OP=向量OA+向量AP=a+(2/5)(b-a)。",
+        "展开并合并：OP=(1-2/5)a+(2/5)b=(3/5)a+(2/5)b。"
+      ],
+      "check": "系数3/5+2/5=1；两个系数都为正；B端系数2/5正好等于AP占AB的份额，符合内分。",
+      "variants": [
+        "若AP:PB=1:4，用OA、OB表示OP。（OP=4/5OA+1/5OB）",
+        "若AP:PB=3:2，用OA、OB表示OP。（OP=2/5OA+3/5OB）"
+      ],
+      "id": "example_sxp-math-d54836f04930_01"
+    },
+    {
+      "question": "在平面直角坐标系中，A(1,2)，B(7,10)，P在线段AB上且AP:PB=1:3，求P坐标。",
+      "answer": "P(5/2,4)。",
+      "steps": [
+        "AP占AB的1/(1+3)=1/4，所以P=A+(1/4)AB。",
+        "向量AB=(7-1,10-2)=(6,8)。",
+        "向量AP=(1/4)(6,8)=(3/2,2)。",
+        "所以P=(1,2)+(3/2,2)=(5/2,4)。"
+      ],
+      "check": "P的横、纵坐标都在A与B之间；AP=(3/2,2)，PB=(9/2,6)，分量均满足PB=3AP，故比值核对通过。",
+      "variants": [
+        "若AP:PB=3:1，求P坐标。（P(11/2,8)）",
+        "若P为AB中点，求P坐标。（P(4,6)）"
+      ],
+      "id": "example_sxp-math-d54836f04930_02"
+    },
+    {
+      "question": "已知A(0,0)，B(6,9)，点P(4,6)在线段AB上，求AP:PB。",
+      "answer": "AP:PB=2:1。",
+      "steps": [
+        "设AP:PB=m:n，m,n>0，则P的横坐标为6m/(m+n)。",
+        "由横坐标列式：6m/(m+n)=4，去分母得6m=4m+4n。",
+        "移项合并得2m=4n，化系数得m=2n。",
+        "纵坐标：9m/(m+n)=6，去分母得9m=6m+6n，移项得3m=6n，化系数得m=2n，所以m:n=2:1。"
+      ],
+      "check": "取m:n=2:1，则P=A+2/3(B-A)=(0,0)+2/3(6,9)=(4,6)，回到题设点P。",
+      "variants": [
+        "若A(0,0)、B(6,9)、P(2,3)，求AP:PB。（1:2）",
+        "若A(0,0)、B(6,9)、P(5,15/2)，求AP:PB。（5:1）"
+      ],
+      "id": "example_sxp-math-d54836f04930_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据<平面向量及其应用>、<必修第二册第6章平面向量及其应用目录>",
+  "id": "sxp-math-d54836f04930",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第6章 平面向量及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:16:21",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先定方向：P在线段内时，AP与AB同向，且0<t<1。",
+    "能在题目情境中运用：由AP:PB=m:n得t=m/(m+n)，m对应AP，n对应PB。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知A、B为定点，O为任意原点，P在线段AB上且AP:PB=2:3。用向量OA、OB表示OP。",
+    "response_levels": {
+      "gap": "出现典型错误：AP:PB=2:3时，写成OP=(2OA+3OB)/5。（原因：把AP的前项直接配给OA，忽视了系数要落在对端B上。）",
+      "partial": "能复述部分结论（如：先定方向：P在线段内时，AP与AB同向，且0<t<1。），但步骤不完整或缺少依据与检查。",
+      "full": "OP=(3/5)OA+(2/5)OB。；并能说明依据：设向量OA=a，向量OB=b，则向量AB=b-a。；检查：系数3/5+2/5=1；两个系数都为正；B端系数2/5正好等于AP占AB的份额，符合内分。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d54836f04930_01",
+        "pattern": "AP:PB=2:3时，写成OP=(2OA+3OB)/5。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：AP:PB=2:3时，写成OP=(2OA+3OB)/5。",
+        "next_move": "先写OP=(nOA+mOB)/(m+n)，再代入m=2,n=3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d54836f04930_02",
+        "pattern": "内分时写成AP=-(m/(m+n))AB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：内分时写成AP=-(m/(m+n))AB。",
+        "next_move": "画A—P—B，确认AP与AB同向后取正系数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d54836f04930_03",
+        "pattern": "坐标题只算x_P，就算完成。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：坐标题只算x_P，就算完成。",
+        "next_move": "横纵坐标都套同一权重，最后用比值验算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

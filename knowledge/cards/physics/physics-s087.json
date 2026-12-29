@@ -1,0 +1,192 @@
+{
+  "title": "法拉第电磁感应定律：紧盯磁通量变化率求电动势",
+  "definition": "穿过回路的磁通量发生变化时，回路中产生的感应电动势与线圈匝数成正比、与磁通量变化率成正比，即 E=nΔΦ/Δt。",
+  "key_points": [
+    "磁通量 Φ=BS 仅在 B 与面积 S 垂直时直接成立；变化量 ΔΦ=Φ₂−Φ₁ 要统一正方向。",
+    "平均感应电动势 E=nΔΦ/Δt，n 为线圈匝数，Δt 为磁通量变化所用时间。",
+    "电动势大小取决于磁通量变化率 ΔΦ/Δt，不是磁通量 Φ 越大越大。",
+    "导体棒垂直于 B 和 L 运动时 E=BLv；三者不垂直时要分解速度或长度。",
+    "求大小用法拉第定律，判方向用楞次定律，两者分开处理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "用线圈、灵敏电流计和可调磁体组成回路：只把磁体靠近或远离线圈，观察指针偏转；改变磁体运动快慢，比较偏转幅度。学生记录“磁通量变化”和“变化快慢”两个变量。",
+      "visual": "circuit",
+      "id": "step_physics-s087_01"
+    },
+    {
+      "step": "辨析磁通量变化",
+      "detail": "规定面积正方向，写出 Φ=BScosθ（本课重点用 B⊥S 的情形）；比较初末磁通量，ΔΦ 的正负只表示增减，计算电动势大小时取绝对值。",
+      "visual": "illustration",
+      "id": "step_physics-s087_02"
+    },
+    {
+      "step": "读实验图像",
+      "detail": "展示实验数据：Δt 相同、ΔΦ 越大，E 越大；ΔΦ 相同、Δt 越小，E 越大。作图 E-ΔΦ/Δt 近似过原点直线，说明 E 与变化率成正比。",
+      "visual": "plot",
+      "id": "step_physics-s087_03"
+    },
+    {
+      "step": "归纳定律",
+      "detail": "归纳 E=nΔΦ/Δt。强调 n 是串联匝数，不是面积；Δt 必须与 ΔΦ 对应；平均电动势对应一段时间，瞬时电动势对应极短时间。",
+      "visual": "formula",
+      "id": "step_physics-s087_04"
+    },
+    {
+      "step": "推导切割特例",
+      "detail": "棒长 L 垂直 B 匀速切割，经 Δt 扫过面积 LvΔt，ΔΦ=BLvΔt，故 E=ΔΦ/Δt=BLv。只对 B、L、v 两两垂直时直接使用。",
+      "visual": "formula",
+      "id": "step_physics-s087_05"
+    },
+    {
+      "step": "大小与方向分工",
+      "detail": "先用楞次定律判断感应电流方向，再用法拉第定律算电动势大小；涉及力时，用左手定则判断安培力，安培力阻碍相对运动。",
+      "visual": "forces",
+      "id": "step_physics-s087_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 E=nΔΦ/Δt 写成 E=Φ/t，或漏掉匝数 n。",
+      "why": "只看见磁通量或时间，没有抓住“变化量”和“变化率”，多匝线圈每匝电动势串联叠加。",
+      "fix": "先算 ΔΦ=Φ₂−Φ₁，再除以 Δt，最后乘匝数 n。",
+      "id": "mistake_physics-s087_01"
+    },
+    {
+      "wrong": "认为磁通量 Φ 越大，感应电动势一定越大。",
+      "why": "电动势由 ΔΦ/Δt 决定，Φ 大但不变时 E=0。",
+      "fix": "比较相同时间内的 ΔΦ，或看 Φ-t 图像的斜率。",
+      "id": "mistake_physics-s087_02"
+    },
+    {
+      "wrong": "导体棒斜着运动时，直接把实际速度代入 E=BLv。",
+      "why": "公式要求 v 垂直于 B 且垂直于棒；不垂直时只有垂直分量贡献。",
+      "fix": "分解速度，取垂直于 B 和棒的速度分量，或先算 ΔΦ/Δt。",
+      "id": "mistake_physics-s087_03"
+    }
+  ],
+  "hints_ladder": [
+    "先问：穿过回路的磁通量变了吗？是增大还是减小？",
+    "再算：用 Φ=BS 求初末磁通量，作差得 ΔΦ，除以对应时间；别忘线圈匝数。",
+    "若题目给导体棒运动，先检查 B、L、v 是否两两垂直；不垂直就分解，再代入或回到 ΔΦ/Δt。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个100匝线圈，面积0.02 m²，处在匀强磁场中，磁场方向与线圈平面垂直。磁感应强度在0.4 s内由0.5 T均匀减小到0.1 T。求线圈中平均感应电动势大小。",
+      "answer": "2 V",
+      "steps": [
+        "取线圈平面法线与B同向，Φ1=B1S=0.5×0.02=0.010 Wb",
+        "Φ2=B2S=0.1×0.02=0.002 Wb",
+        "ΔΦ=Φ2−Φ1=−0.008 Wb，大小0.008 Wb",
+        "E=n|ΔΦ|/Δt=100×0.008/0.4=2 V"
+      ],
+      "check": "量纲：Wb/s=V；数值 100×0.008=0.8，0.8÷0.4=2。",
+      "variants": "若匝数改为50匝，其他不变，平均电动势为多少？(1 V)",
+      "id": "example_physics-s087_01"
+    },
+    {
+      "question": "长0.5 m的导体棒在B=0.4 T的匀强磁场中，以v=2 m/s垂直于B并垂直于棒匀速运动，棒与导轨、电阻R=0.2 Ω组成闭合回路，棒和导轨电阻不计。求(1)感应电动势；(2)回路电流；(3)棒受到的安培力大小。",
+      "answer": "E=0.4 V，I=2 A，F=0.4 N",
+      "steps": [
+        "确认B、L、v两两垂直，E=BLv=0.4×0.5×2=0.4 V",
+        "由欧姆定律 I=E/R=0.4/0.2=2 A",
+        "安培力 F=BIL=0.4×2×0.5=0.4 N"
+      ],
+      "check": "E量纲 T·m·m/s=V；I量纲 V/Ω=A；F量纲 T·A·m=N。",
+      "variants": "若速度变为4 m/s，其他不变，安培力变为多少？(0.8 N)",
+      "id": "example_physics-s087_02"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "illustration",
+    "forces",
+    "plot",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中物理课程标准“电磁感应”相关内容、人教版普通高中教科书物理选择性必修第二册第二章《电磁感应》目录",
+  "id": "physics-s087",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "电磁感应",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：磁通量 Φ=BS 仅在 B 与面积 S 垂直时直接成立；变化量 ΔΦ=Φ₂−Φ₁ 要统一正方向。",
+    "能在题目情境中运用：平均感应电动势 E=nΔΦ/Δt，n 为线圈匝数，Δt 为磁通量变化所用时间。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个100匝线圈，面积0.02 m²，处在匀强磁场中，磁场方向与线圈平面垂直。磁感应强度在0.4 s内由0.5 T均匀减小到0.1 T。求线圈中平均感应电动势大小。",
+    "response_levels": {
+      "gap": "出现典型错误：把 E=nΔΦ/Δt 写成 E=Φ/t，或漏掉匝数 n。（原因：只看见磁通量或时间，没有抓住“变化量”和“变化率”，多匝线圈每匝电动势串联叠加。）",
+      "partial": "能复述部分结论（如：磁通量 Φ=BS 仅在 B 与面积 S 垂直时直接成立；变化量 ΔΦ=Φ₂−Φ₁ 要统一正方向。），但步骤不完整或缺少依据与检查。",
+      "full": "2 V；并能说明依据：取线圈平面法线与B同向，Φ1=B1S=0.5×0.02=0.010 Wb；检查：量纲：Wb/s=V；数值 100×0.008=0.8，0.8÷0.4=2。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s087_01",
+        "pattern": "把 E=nΔΦ/Δt 写成 E=Φ/t，或漏掉匝数 n。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把 E=nΔΦ/Δt 写成 E=Φ/t，或漏掉匝数 n。",
+        "next_move": "先算 ΔΦ=Φ₂−Φ₁，再除以 Δt，最后乘匝数 n。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s087_02",
+        "pattern": "认为磁通量 Φ 越大，感应电动势一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为磁通量 Φ 越大，感应电动势一定越大。",
+        "next_move": "比较相同时间内的 ΔΦ，或看 Φ-t 图像的斜率。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s087_03",
+        "pattern": "导体棒斜着运动时，直接把实际速度代入 E=BLv。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：导体棒斜着运动时，直接把实际速度代入 E=BLv。",
+        "next_move": "分解速度，取垂直于 B 和棒的速度分量，或先算 ΔΦ/Δt。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:2.1",
+      "page": 28,
+      "quote": "穿过闭合导体回路的磁通量发生变化，闭合导体回路中就有感应电流。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.394
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "title": "空间两直线的位置关系：先共面再交点的分类法",
+  "definition": "空间中两条不同直线只有三类：有唯一公共点的是相交；无公共点且同处一平面的是平行；不能同处一平面的是异面。",
+  "key_points": [
+    "先确认两线不同；若未说明，重合要单独排除。",
+    "分类先问是否共面：共面看交点，异面不共面。",
+    "平行线与相交线都能确定一个平面，异面线不能共面。",
+    "判定异面常用反证：假设共面，再推出矛盾。",
+    "别凭图判断；“不相交”还要补“共面”才可判平行。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从实物模型抽象直线",
+      "detail": "从长方体棱、桌面边等模型中抽出两条直线，先让学生说出“相交、无交点”等直观判断，再保留“是否同面”这个关键问题。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-1aa690f10bac_01"
+    },
+    {
+      "step": "建立分类流程",
+      "detail": "画分类流程：两线不同→是否共面；共面→有无公共点；无公共点判平行，有公共点判相交；不共面判异面。",
+      "visual": "flow",
+      "id": "step_sxp-math-1aa690f10bac_02"
+    },
+    {
+      "step": "用符号压缩判断",
+      "detail": "用符号整理：a,b共面且a∩b≠∅ ⇔ 相交；a,b共面且a∩b=∅ ⇔ 平行；a,b不共面 ⇔ 异面。",
+      "visual": "formula",
+      "id": "step_sxp-math-1aa690f10bac_03"
+    },
+    {
+      "step": "在长方体中对照",
+      "detail": "在三维模型中固定一条棱AB，比较A₁B₁、CD、CC₁、B₁C₁，让学生指出共同平面或说明找不到共同平面。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-1aa690f10bac_04"
+    },
+    {
+      "step": "示范反证表达",
+      "detail": "假设两线共面，利用“一条直线和线外一点确定唯一平面”推出某点应在该平面内，再与模型事实对照，形成矛盾。",
+      "visual": "labeled",
+      "id": "step_sxp-math-1aa690f10bac_05"
+    },
+    {
+      "step": "归纳解题顺序",
+      "detail": "解题时先排除重合，再找共同平面；有共面再查公共点；不共面时用反证或已知平面关系排除共面可能。",
+      "visual": "flow",
+      "id": "step_sxp-math-1aa690f10bac_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "两条直线不相交，所以它们平行。",
+      "why": "把平面经验直接搬到空间，漏掉“共面”这个条件。",
+      "fix": "先判断能否找到同一个平面同时包含两线，再判平行。",
+      "id": "mistake_sxp-math-1aa690f10bac_01"
+    },
+    {
+      "wrong": "图上画得离得远、方向不同，所以一定是异面。",
+      "why": "直观图会有视觉误差，不能替代定义和证明。",
+      "fix": "用是否共面作核心标准，并用模型或已知关系核对。",
+      "id": "mistake_sxp-math-1aa690f10bac_02"
+    },
+    {
+      "wrong": "没有公共点就只能是平行。",
+      "why": "无公共点还可能不共面，分类不能只看交点。",
+      "fix": "无公共点后继续追查是否存在共同平面。",
+      "id": "mistake_sxp-math-1aa690f10bac_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先从“有没有公共点”和“能不能同处一平面”两个角度观察。",
+    "方法：画长方体模型，把两条线分别放到同面、相邻面、不同高度的位置去比较。",
+    "关键步：若能找到一个平面同时包含两线，再看交点；若找不到，尝试反证说明不共面。"
+  ],
+  "example_problems": [
+    {
+      "question": "在长方体ABCD-A₁B₁C₁D₁中，底面按A-B-C-D顺次连接，上面对应点为A₁-B₁-C₁-D₁。判断下列直线位置关系：①AB与A₁B₁；②AB与CD；③AB与CC₁；④AB与B₁C₁。",
+      "answer": "①平行；②平行；③异面；④异面。",
+      "steps": [
+        "看①：AB与A₁B₁同在侧面ABB₁A₁内，且没有公共点，所以两线平行。",
+        "看②：AB与CD同在底面ABCD内，且没有公共点，所以两线平行。",
+        "看③：CC₁与AB没有公共点。若二者共面，该平面含AB和点C，只能是底面ABCD；但C₁不在底面ABCD内，矛盾，所以二者异面。",
+        "看④：B₁C₁与AB没有公共点。若二者共面，该平面含AB和点B₁，只能是侧面ABB₁A₁；但C₁不在该侧面内，矛盾，所以二者异面。"
+      ],
+      "check": "复核：①②都有共同平面且无公共点；③④都无公共点，且反证说明找不到共同平面，分类不重不漏。",
+      "variants": [
+        "在长方体中，判断AB与BB₁的位置关系（相交）。",
+        "在长方体中，判断AB与DD₁的位置关系（异面）。",
+        "在长方体中，判断AB与DC的位置关系（平行）。"
+      ],
+      "id": "example_sxp-math-1aa690f10bac_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "table"
+  ],
+  "source": "自写讲义；依据空间点线面位置关系条目、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-1aa690f10bac",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:45:24",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认两线不同；若未说明，重合要单独排除。",
+    "能在题目情境中运用：分类先问是否共面：共面看交点，异面不共面。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在长方体ABCD-A₁B₁C₁D₁中，底面按A-B-C-D顺次连接，上面对应点为A₁-B₁-C₁-D₁。判断下列直线位置关系：①AB与A₁B₁；②AB与CD；③AB与CC₁；④AB与B₁C₁。",
+    "response_levels": {
+      "gap": "出现典型错误：两条直线不相交，所以它们平行。（原因：把平面经验直接搬到空间，漏掉“共面”这个条件。）",
+      "partial": "能复述部分结论（如：先确认两线不同；若未说明，重合要单独排除。），但步骤不完整或缺少依据与检查。",
+      "full": "①平行；②平行；③异面；④异面。；并能说明依据：看①：AB与A₁B₁同在侧面ABB₁A₁内，且没有公共点，所以两线平行。；检查：复核：①②都有共同平面且无公共点；③④都无公共点，且反证说明找不到共同平面，分类不重不漏。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1aa690f10bac_01",
+        "pattern": "两条直线不相交，所以它们平行。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：两条直线不相交，所以它们平行。",
+        "next_move": "先判断能否找到同一个平面同时包含两线，再判平行。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1aa690f10bac_02",
+        "pattern": "图上画得离得远、方向不同，所以一定是异面。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：图上画得离得远、方向不同，所以一定是异面。",
+        "next_move": "用是否共面作核心标准，并用模型或已知关系核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1aa690f10bac_03",
+        "pattern": "没有公共点就只能是平行。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：没有公共点就只能是平行。",
+        "next_move": "无公共点后继续追查是否存在共同平面。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

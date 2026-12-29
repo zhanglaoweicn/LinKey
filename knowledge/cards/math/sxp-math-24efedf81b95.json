@@ -1,0 +1,188 @@
+{
+  "title": "反比例函数（概念、解析式）：乘积定值判定法",
+  "definition": "若两个变量x、y满足xy=k（k为常数且k≠0），则y是x的反比例函数，可写成y=k/x，其中x≠0。",
+  "key_points": [
+    "标准式：y=k/x（k≠0，x≠0），等价于xy=k。",
+    "判定关键：两个变量的乘积始终是不为0的定值。",
+    "写解析式：用一组对应值先求k=xy，再代回标准式。",
+    "范围提醒：x不能为0，k不能为0，漏写容易误判。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "固定面积引入",
+      "detail": "取一个长方形面积为24，设长为x、宽为y，则xy=24，整理得y=24/x。让学生观察：x变大时y随之变小，但乘积不变。",
+      "visual": "table",
+      "id": "step_sxp-math-24efedf81b95_01"
+    },
+    {
+      "step": "抽象共同特征",
+      "detail": "把xy=24中的24换成一个固定常数k，得到xy=k。若k≠0，就可写成y=k/x；这就是本课要认识的函数形式。",
+      "visual": "formula",
+      "id": "step_sxp-math-24efedf81b95_02"
+    },
+    {
+      "step": "建立判断流程",
+      "detail": "判断时依次问：是否只有x、y两个变量？能否化成y=k/x或xy=k？k是否为非零常数？x是否避开0？",
+      "visual": "flow",
+      "id": "step_sxp-math-24efedf81b95_03"
+    },
+    {
+      "step": "实例求解析式",
+      "detail": "已知一组对应值，如x=3、y=8，先算乘积k=xy，再把k代回y=k/x；这样解析式和常数来源都清楚。",
+      "visual": "formula",
+      "id": "step_sxp-math-24efedf81b95_04"
+    },
+    {
+      "step": "辨析相似式子",
+      "detail": "把y=4/x、y=2x、y=1/(x-3)、xy=-5放在一起比较，重点看乘积xy是否固定，而不是只看式子中有没有分母。",
+      "visual": "table",
+      "id": "step_sxp-math-24efedf81b95_05"
+    },
+    {
+      "step": "课堂收束",
+      "detail": "用一句话复盘：定值乘积是核心，标准式是外形，非零限制是底线；以后遇到新关系先化形再判断。",
+      "visual": "flow",
+      "id": "step_sxp-math-24efedf81b95_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把y=2/(x+1)判成反比例函数，理由是分母里有x。",
+      "why": "反比例函数应能化为y=k/x或xy=k，分母不是单独的x时，乘积未必是固定常数。",
+      "fix": "先整理关系式，再检查xy是否等于同一个非零常数。",
+      "id": "mistake_sxp-math-24efedf81b95_01"
+    },
+    {
+      "wrong": "由x=2、y=6求k时写成k=x/y=1/3。",
+      "why": "反比例函数中的定值来自两个变量的乘积，不是商。",
+      "fix": "固定使用k=xy，代入对应值计算。",
+      "id": "mistake_sxp-math-24efedf81b95_02"
+    },
+    {
+      "wrong": "认为y=0/x也是反比例函数，因为能写成y=k/x。",
+      "why": "此时k=0，乘积不是非零定值，不符合反比例函数条件。",
+      "fix": "写完解析式后检查k≠0，并注明x≠0。",
+      "id": "mistake_sxp-math-24efedf81b95_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看清题目是在“认形式”还是在“求解析式”。",
+    "方法：把关系尽量整理成乘积形式，观察是否出现固定不变的乘积。",
+    "关键步：取一组对应值先定常数，再检查分母和常数是否满足限制条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知y与x成反比例，且当x=3时y=8。求y关于x的解析式，并求x=4时y的值。",
+      "answer": "解析式为y=24/x；当x=4时，y=6。",
+      "steps": [
+        "设反比例函数解析式为y=k/x，其中k≠0，x≠0。",
+        "把x=3、y=8代入，得8=k/3。",
+        "两边同乘3，得k=24。",
+        "把k=24代回标准式，得y=24/x。",
+        "当x=4时，y=24/4=6。"
+      ],
+      "check": "验算：当x=3时，24/3=8；当x=4时，4×6=24，乘积仍为定值，且k≠0、x≠0。",
+      "variants": [
+        "若当x=2时y=9，求解析式。（y=18/x）",
+        "若反比例函数经过点(6,-2)，求k。（k=-12）"
+      ],
+      "id": "example_sxp-math-24efedf81b95_01"
+    },
+    {
+      "question": "判断下列关系是否为y关于x的反比例函数：①xy=-5；②y=4/x；③y=2x；④y=1/(x-3)。",
+      "answer": "①、②是；③、④不是。",
+      "steps": [
+        "判断标准：能化成y=k/x或xy=k，且k为非零常数。",
+        "①xy=-5，已是非零常数乘积形式，所以是。",
+        "②y=4/x，k=4，所以是。",
+        "③y=2x时，xy=2x²，随x改变而改变，不是定值，所以不是。",
+        "④y=1/(x-3)整理得(x-3)y=1，得不到xy为非零常数，所以不是。"
+      ],
+      "check": "验算：③中x=1时xy=2，x=2时xy=8；④中x=4时xy=4，x=5时xy=5/2，乘积都不固定。",
+      "variants": [
+        "xy=0是不是反比例函数？（不是，因为k=0）",
+        "y=-7/x中k是多少？（k=-7）",
+        "若3y=12/x，整理后是否为反比例函数？（是，y=4/x）"
+      ],
+      "id": "example_sxp-math-24efedf81b95_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据<反比例函数概念与解析式学习要求>、<九年级上册第三章 反比例函数目录>",
+  "id": "sxp-math-24efedf81b95",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第三章 反比例函数 · 1 认识反比例函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:34:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：标准式：y=k/x（k≠0，x≠0），等价于xy=k。",
+    "能在题目情境中运用：判定关键：两个变量的乘积始终是不为0的定值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知y与x成反比例，且当x=3时y=8。求y关于x的解析式，并求x=4时y的值。",
+    "response_levels": {
+      "gap": "出现典型错误：把y=2/(x+1)判成反比例函数，理由是分母里有x。（原因：反比例函数应能化为y=k/x或xy=k，分母不是单独的x时，乘积未必是固定常数。）",
+      "partial": "能复述部分结论（如：标准式：y=k/x（k≠0，x≠0），等价于xy=k。），但步骤不完整或缺少依据与检查。",
+      "full": "解析式为y=24/x；当x=4时，y=6。；并能说明依据：设反比例函数解析式为y=k/x，其中k≠0，x≠0。；检查：验算：当x=3时，24/3=8；当x=4时，4×6=24，乘积仍为定值，且k≠0、x≠0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-24efedf81b95_01",
+        "pattern": "把y=2/(x+1)判成反比例函数，理由是分母里有x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把y=2/(x+1)判成反比例函数，理由是分母里有x。",
+        "next_move": "先整理关系式，再检查xy是否等于同一个非零常数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-24efedf81b95_02",
+        "pattern": "由x=2、y=6求k时写成k=x/y=1/3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由x=2、y=6求k时写成k=x/y=1/3。",
+        "next_move": "固定使用k=xy，代入对应值计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-24efedf81b95_03",
+        "pattern": "认为y=0/x也是反比例函数，因为能写成y=k/x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为y=0/x也是反比例函数，因为能写成y=k/x。",
+        "next_move": "写完解析式后检查k≠0，并注明x≠0。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

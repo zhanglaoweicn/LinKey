@@ -1,0 +1,181 @@
+{
+  "title": "异面直线的公垂线与距离（拓展）：找公垂线，化空间为平面",
+  "definition": "异面直线的距离，是与两条异面直线都垂直且都相交的公垂线段长度；它是所有连接两线线段中的最短长度。",
+  "key_points": [
+    "公垂线要同时垂直于两条异面直线，并分别与它们相交。",
+    "距离是公垂线段长度，不能拿任意两点的连线代替。",
+    "作不出公垂线时，可过一线作平面平行于另一线，转为线面距离。",
+    "长方体、正方体中先用棱面垂直关系，再用勾股或面积求长。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 识别异面",
+      "detail": "先看两线是否既不相交也不平行；确认异面后，只考虑端点分别落在两线、能同时垂直两线的线段。",
+      "visual": "flow",
+      "id": "step_sxp-math-94e3ab1460bf_01"
+    },
+    {
+      "step": "2. 找公垂线",
+      "detail": "在长方体或正方体中，利用棱与面、面与面的垂直关系找公垂线；把两个垂足在图上标清。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-94e3ab1460bf_02"
+    },
+    {
+      "step": "3. 转化模型",
+      "detail": "若直接公垂线不明显，过其中一线作平面平行于另一线，把空间距离转为直线到平面的距离。",
+      "visual": "flow",
+      "id": "step_sxp-math-94e3ab1460bf_03"
+    },
+    {
+      "step": "4. 列式计算",
+      "detail": "把公垂线段放进直角三角形或矩形截面，已知边用勾股补出，再用面积关系或比例求长度。",
+      "visual": "formula",
+      "id": "step_sxp-math-94e3ab1460bf_04"
+    },
+    {
+      "step": "5. 反向检查",
+      "detail": "结束时核对三件事：端点在两线上、与两线都垂直、结果是长度且取正值；别忘单位。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-94e3ab1460bf_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两条异面直线上的任意两点连线当作距离。",
+      "why": "这样的线段不一定同时垂直于两条直线，通常也不是最短线段。",
+      "fix": "先检验端点是否分别在两线上，再检查线段是否同时垂直于两线。",
+      "id": "mistake_sxp-math-94e3ab1460bf_01"
+    },
+    {
+      "wrong": "只要线段垂直于其中一条直线，就把它叫做公垂线。",
+      "why": "公垂线必须同时垂直于两条异面直线，少一个垂直条件都不成立。",
+      "fix": "补查另一个垂直关系，并确认两个端点都落在对应直线上。",
+      "id": "mistake_sxp-math-94e3ab1460bf_02"
+    },
+    {
+      "wrong": "看到图上像垂直就直接列勾股，不说明垂直依据。",
+      "why": "空间图形不能凭视觉判断垂直，容易把投影关系误认为真实垂直。",
+      "fix": "用线面垂直、矩形棱关系或已知平面内垂线说明依据。",
+      "id": "mistake_sxp-math-94e3ab1460bf_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断这两条线是否异面，再找端点分别落在两线上的候选线段。",
+    "方法：把候选线段放入某个垂直平面内，用线面垂直或矩形棱关系证明垂直。",
+    "关键步：标出两个垂足，算出截面中的已知边，再用勾股或面积关系列式。"
+  ],
+  "example_problems": [
+    {
+      "question": "在长方体 ABCD-A'B'C'D' 中，AB=4，AD=7，AA'=3。求异面直线 AB 与 CC' 的距离。",
+      "answer": "7",
+      "steps": [
+        "底面 ABCD 是矩形，所以 BC=AD=7，且 BC⊥AB。",
+        "侧棱 CC'⊥底面 ABCD，BC 在底面内且过 C，所以 BC⊥CC'。",
+        "B∈AB，C∈CC'，故 BC 同时垂直两线并连接两线，BC 是公垂线。",
+        "因此异面直线 AB 与 CC' 的距离为 BC=7。"
+      ],
+      "check": "核对公垂条件：BC⊥AB、BC⊥CC' 都成立；量纲核对：BC 由底边长度得到，结果仍是长度单位。",
+      "variants": [
+        "若把 AD 改为 6，其他条件不变，求 AB 与 CC' 的距离（答案：6）。",
+        "若改求 AB 与 DD' 的距离，其他条件不变（答案：7）。"
+      ],
+      "id": "example_sxp-math-94e3ab1460bf_01"
+    },
+    {
+      "question": "在长方体 ABCD-A'B'C'D' 中，AB=5，BC=8，AA'=6。求异面直线 AB 与 CB' 的距离。",
+      "answer": "24/5",
+      "steps": [
+        "在矩形 BCC'B' 中，BC=8，BB'=AA'=6，且 BC⊥BB'。",
+        "过 B 作 BH⊥CB'，垂足为 H。",
+        "因为 AB⊥BC 且 AB⊥BB'，BC、BB' 是平面 BCC'B' 内相交直线，所以 AB⊥平面 BCC'B'。",
+        "BH 在平面 BCC'B' 内且过 B，所以 BH⊥AB；又 BH⊥CB'，故 BH 是 AB 与 CB' 的公垂线。",
+        "由勾股定理，CB'=√(8²+6²)=10。",
+        "由三角形面积相等：1/2×BC×BB'=1/2×CB'×BH，故 BH=8×6÷10=24/5。"
+      ],
+      "check": "核对：BH<BC 且 BH<BB'，符合直角三角形斜边上的高；量纲核对：长度×长度÷长度仍为长度。AB=5 不参与计算，因为公垂线位于右侧面内。",
+      "variants": [
+        "若 BC=10、BB'=24，其他条件不变，求 AB 与 CB' 的距离（答案：120/13）。",
+        "若 BC=BB'=6，其他条件不变，求 AB 与 CB' 的距离（答案：3√2）。"
+      ],
+      "id": "example_sxp-math-94e3ab1460bf_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据<空间直线与平面>、<必修第三册第10章目录>",
+  "id": "sxp-math-94e3ab1460bf",
+  "subject": "math",
+  "grade": "必修第三册",
+  "chapter": "第10章 空间直线与平面 · *10.5 异面直线之间的距离",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 20:15:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：公垂线要同时垂直于两条异面直线，并分别与它们相交。",
+    "能在题目情境中运用：距离是公垂线段长度，不能拿任意两点的连线代替。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在长方体 ABCD-A'B'C'D' 中，AB=4，AD=7，AA'=3。求异面直线 AB 与 CC' 的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把两条异面直线上的任意两点连线当作距离。（原因：这样的线段不一定同时垂直于两条直线，通常也不是最短线段。）",
+      "partial": "能复述部分结论（如：公垂线要同时垂直于两条异面直线，并分别与它们相交。），但步骤不完整或缺少依据与检查。",
+      "full": "7；并能说明依据：底面 ABCD 是矩形，所以 BC=AD=7，且 BC⊥AB。；检查：核对公垂条件：BC⊥AB、BC⊥CC' 都成立；量纲核对：BC 由底边长度得到，结果仍是长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-94e3ab1460bf_01",
+        "pattern": "把两条异面直线上的任意两点连线当作距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两条异面直线上的任意两点连线当作距离。",
+        "next_move": "先检验端点是否分别在两线上，再检查线段是否同时垂直于两线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-94e3ab1460bf_02",
+        "pattern": "只要线段垂直于其中一条直线，就把它叫做公垂线。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要线段垂直于其中一条直线，就把它叫做公垂线。",
+        "next_move": "补查另一个垂直关系，并确认两个端点都落在对应直线上。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-94e3ab1460bf_03",
+        "pattern": "看到图上像垂直就直接列勾股，不说明垂直依据。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到图上像垂直就直接列勾股，不说明垂直依据。",
+        "next_move": "用线面垂直、矩形棱关系或已知平面内垂线说明依据。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

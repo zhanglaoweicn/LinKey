@@ -1,0 +1,185 @@
+{
+  "title": "平行线间的距离：作垂线段与处处相等",
+  "definition": "在两条互相平行的直线之间，从任一条线上取点向另一条线作垂直线段，这些线段的长一致，这个共同长度就是两线间距。",
+  "key_points": [
+    "距离只看垂线段，斜着连出的线段不能代表间距。",
+    "同一组平行线中，任意两条垂线段长度相等。",
+    "平行四边形的高，就是对边所在直线之间的间距。",
+    "常用路径：作垂线、标垂足、用等长或面积反求。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 情境观察",
+      "detail": "把两条平行线想成两条笔直跑道，先找出能横跨两线的线段，再比较哪些线段最短，形成“垂直才表示间距”的直觉。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1804ce04f107_01"
+    },
+    {
+      "step": "2. 明确对象",
+      "detail": "从同一直线取两点，分别向另一条线作垂线，并标出直角符号；再画一条斜线段作对比，强调斜线长度会随方向改变。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1804ce04f107_02"
+    },
+    {
+      "step": "3. 梳理流程",
+      "detail": "整理操作流程：确定哪两条线平行→选点作垂线→找垂足并写垂直关系→判断用“处处相等”还是用面积公式求长度。",
+      "visual": "flow",
+      "id": "step_sxp-math-1804ce04f107_03"
+    },
+    {
+      "step": "4. 说明结论",
+      "detail": "两条垂线都垂直于同一条平行线，所以彼此平行；再与原平行线围成平行四边形，由对边相等得到两条垂线段等长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1804ce04f107_04"
+    },
+    {
+      "step": "5. 联系平行四边形",
+      "detail": "以某边为底时，高是从对边向这条边作垂线所得线段，它正好量出这组对边所在直线的间距。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1804ce04f107_05"
+    },
+    {
+      "step": "6. 课堂收束",
+      "detail": "先说清研究对象，再写垂直符号和单位；面积题中统一单位后，再用“距离=面积÷对应底”检查是否合理。",
+      "visual": "flow",
+      "id": "step_sxp-math-1804ce04f107_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把两平行线间任意斜线段的长叫作距离。",
+      "why": "距离要求垂直，斜线会随倾斜程度变长。",
+      "fix": "先作垂线并标直角符号，只量垂线段。",
+      "id": "mistake_sxp-math-1804ce04f107_01"
+    },
+    {
+      "wrong": "在平行四边形中，把斜边当作两条平行边间的距离。",
+      "why": "斜边不垂直于底边，不能表示高。",
+      "fix": "以一条边为底时，从对边上一点向这条边作垂线。",
+      "id": "mistake_sxp-math-1804ce04f107_02"
+    },
+    {
+      "wrong": "算面积反求距离时忘记单位换算。",
+      "why": "面积单位和长度单位不同，直接比较会出错。",
+      "fix": "先统一单位，再用距离=面积÷底，结果写长度单位。",
+      "id": "mistake_sxp-math-1804ce04f107_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目求的是哪两条平行线之间的间距。",
+    "方法：从其中一条线上选点，向另一条线作垂线，垂线段长就是候选距离。",
+    "关键步：面积题把这条垂线段看作平行四边形的高，用面积除以对应底边求它。"
+  ],
+  "example_problems": [
+    {
+      "question": "直线 a∥b，点 A、B 在 a 上，AC⊥b、BD⊥b，垂足分别为 C、D。若 AC=5 cm，求 BD 的长。",
+      "answer": "BD=5 cm",
+      "steps": [
+        "因为 a∥b，A、B 在同一直线 a 上，C、D 在直线 b 上，所以 AB∥CD。",
+        "又因为 AC⊥b，BD⊥b，同一平面内垂直于同一直线的两条直线平行，所以 AC∥BD。",
+        "四边形 ABDC 两组对边分别平行，是平行四边形，因此 AC=BD。",
+        "已知 AC=5 cm，所以 BD=5 cm。"
+      ],
+      "check": "BD 是点 B 到直线 b 的垂线段，单位与 AC 一致，均为 cm；两条平行线间距离处处相等，结果合理。",
+      "variants": [
+        "若 BD=7.2 cm，其他条件不变，求 AC。（7.2 cm）",
+        "若把 AC 改成斜线段 AE 且 E 在 b 上，已知 AE=6 cm，能否直接说两线距离是 6 cm？（不能，必须是垂线段）"
+      ],
+      "id": "example_sxp-math-1804ce04f107_01"
+    },
+    {
+      "question": "平行四边形 ABCD 中，AB=8 cm，面积为 32 cm²，求 AB 与 CD 所在直线间的距离。",
+      "answer": "4 cm",
+      "steps": [
+        "以 AB 为底时，高是从 CD 上一点向 AB 作垂线所得线段，它表示 AB 与 CD 所在直线间的距离。",
+        "设两线距离为 d cm，则 32=8d。",
+        "两边同除以 8，化系数得 d=4。",
+        "所以 AB 与 CD 所在直线间的距离为 4 cm。"
+      ],
+      "check": "面积单位 cm² 除以底边单位 cm 得到长度单位 cm；8×4=32 cm²，与已知面积相符。",
+      "variants": [
+        "若 AB=10 cm，面积为 45 cm²，求两线距离。（4.5 cm）",
+        "若两线距离为 3 cm，AB=12 cm，求面积。（36 cm²）"
+      ],
+      "id": "example_sxp-math-1804ce04f107_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据平行四边形性质、八年级上册第五章四边形目录",
+  "id": "sxp-math-1804ce04f107",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第五章 四边形 · 1 平行四边形的性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:44:23",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：距离只看垂线段，斜着连出的线段不能代表间距。",
+    "能在题目情境中运用：同一组平行线中，任意两条垂线段长度相等。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "直线 a∥b，点 A、B 在 a 上，AC⊥b、BD⊥b，垂足分别为 C、D。若 AC=5 cm，求 BD 的长。",
+    "response_levels": {
+      "gap": "出现典型错误：把两平行线间任意斜线段的长叫作距离。（原因：距离要求垂直，斜线会随倾斜程度变长。）",
+      "partial": "能复述部分结论（如：距离只看垂线段，斜着连出的线段不能代表间距。），但步骤不完整或缺少依据与检查。",
+      "full": "BD=5 cm；并能说明依据：因为 a∥b，A、B 在同一直线 a 上，C、D 在直线 b 上，所以 AB∥CD。；检查：BD 是点 B 到直线 b 的垂线段，单位与 AC 一致，均为 cm；两条平行线间距离处处相等，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1804ce04f107_01",
+        "pattern": "把两平行线间任意斜线段的长叫作距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两平行线间任意斜线段的长叫作距离。",
+        "next_move": "先作垂线并标直角符号，只量垂线段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1804ce04f107_02",
+        "pattern": "在平行四边形中，把斜边当作两条平行边间的距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在平行四边形中，把斜边当作两条平行边间的距离。",
+        "next_move": "以一条边为底时，从对边上一点向这条边作垂线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1804ce04f107_03",
+        "pattern": "算面积反求距离时忘记单位换算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算面积反求距离时忘记单位换算。",
+        "next_move": "先统一单位，再用距离=面积÷底，结果写长度单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

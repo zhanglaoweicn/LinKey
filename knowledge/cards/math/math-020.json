@@ -1,0 +1,201 @@
+{
+  "title": "平方根：逆运算与数轴定位法",
+  "definition": "若 x²=a（a≥0），则 x 叫做 a 的平方根；正数有两个互为相反数的平方根，0 的平方根是 0，负数在实数范围内没有平方根。",
+  "key_points": [
+    "平方根是平方的逆运算：x²=a（a≥0）时，x=±√a。",
+    "正数有两个平方根且互为相反数，0 的平方根只有 0。",
+    "负数在实数范围内没有平方根；√a 只表示非负的那个平方根。",
+    "求平方根先检验被开方数非负，再找平方数并借数轴定符号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从平方回到平方根",
+      "detail": "先算几个平方：3²=9，(-3)²=9。既然平方后都得到9，就要反向问：哪些数的平方是9？这引出平方根。",
+      "visual": "formula",
+      "id": "step_math-020_01"
+    },
+    {
+      "step": "定义与符号约定",
+      "detail": "若 x²=a（a≥0），则 x 叫 a 的平方根，记作 x=±√a；其中 √a 单独出现时只取非负值，叫算术平方根。",
+      "visual": "formula",
+      "id": "step_math-020_02"
+    },
+    {
+      "step": "在数轴上成对定位",
+      "detail": "以 a=9 为例，√9=3，-√9=-3；在数轴上标出3与-3，它们关于原点对称，说明正数的两个平方根互为相反数。",
+      "visual": "number-line",
+      "id": "step_math-020_03"
+    },
+    {
+      "step": "按被开方数分类",
+      "detail": "正数：两个平方根；0：只有一个平方根0；负数：实数范围内没有平方根。先分类再计算，可避免漏根或硬算。",
+      "visual": "table",
+      "id": "step_math-020_04"
+    },
+    {
+      "step": "估算非完全平方数",
+      "detail": "如√17：因为4²=16<17<25=5²，所以4<√17<5；在数轴上把√17放在4与5之间，可判断大小和符号。",
+      "visual": "number-line",
+      "id": "step_math-020_05"
+    },
+    {
+      "step": "规范解题流程",
+      "detail": "一看 a 是否非负；二求 ±√a；三写清“平方根”还是“算术平方根”；四用平方回代检验。流程固定后，符号错误会明显减少。",
+      "visual": "flow",
+      "id": "step_math-020_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "9的平方根是3。",
+      "why": "只想到正根，漏掉了负根。",
+      "fix": "正数有两个平方根且互为相反数，9的平方根应写成±3。",
+      "id": "mistake_math-020_01"
+    },
+    {
+      "wrong": "√16=±4。",
+      "why": "把算术平方根与平方根混为一谈。",
+      "fix": "√16只取非负值，等于4；16的平方根才是±4。",
+      "id": "mistake_math-020_02"
+    },
+    {
+      "wrong": "负数有平方根，如√(-4)=-2。",
+      "why": "误把平方结果与平方根符号对应错。",
+      "fix": "(-2)²=4而不是-4，实数范围内负数没有平方根。",
+      "id": "mistake_math-020_03"
+    }
+  ],
+  "hints_ladder": [
+    "先问“哪个数的平方等于它”，并检查被开方数是否非负。",
+    "正数别漏负根，0 只有一个，负数直接判定无实数平方根。",
+    "求值时把 ±√a 与 √a 分开：前者是平方根，后者只取非负。"
+  ],
+  "example_problems": [
+    {
+      "question": "求 49 的平方根。",
+      "answer": "±7",
+      "steps": [
+        "因为 7²=49，且 (-7)²=49，",
+        "所以 49 的平方根有两个：7 和 -7，",
+        "合并写作 ±7。"
+      ],
+      "check": "7²=49，(-7)²=49，两个数都满足 x²=49。",
+      "variants": "求36的平方根（±6）；求0的平方根（0）。",
+      "id": "example_math-020_01"
+    },
+    {
+      "question": "分别求 √81 的值和 81 的平方根。",
+      "answer": "√81=9；81的平方根是±9。",
+      "steps": [
+        "81=9²，且9≥0，所以√81=9；",
+        "平方根要包含负根：(-9)²=81，",
+        "因此81的平方根为±9，注意与√81区分。"
+      ],
+      "check": "9²=81，(-9)²=81；√81只取非负值9。",
+      "variants": "√121的值与121的平方根（√121=11；121的平方根±11）；√0与0的平方根（√0=0；0的平方根0）。",
+      "id": "example_math-020_02"
+    },
+    {
+      "question": "不查表，估算√20在哪两个相邻整数之间，并说明理由。",
+      "answer": "在4与5之间（4<√20<5）。",
+      "steps": [
+        "因为4²=16，5²=25，",
+        "16<20<25，",
+        "所以4<√20<5。"
+      ],
+      "check": "若4<√20<5，则平方后16<20<25，与已知一致。",
+      "variants": "√30在哪两个相邻整数之间（5与6之间）；√50在哪两个相邻整数之间（7与8之间）。",
+      "id": "example_math-020_03"
+    }
+  ],
+  "visual_needs": [
+    "number-line",
+    "formula",
+    "table",
+    "flow"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准“数与代数·实数”相关内容、人教版七年级下册第六章《实数》目录",
+  "id": "math-020",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "实数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平方根是平方的逆运算：x²=a（a≥0）时，x=±√a。",
+    "能在题目情境中运用：正数有两个平方根且互为相反数，0 的平方根只有 0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求 49 的平方根。",
+    "response_levels": {
+      "gap": "出现典型错误：9的平方根是3。（原因：只想到正根，漏掉了负根。）",
+      "partial": "能复述部分结论（如：平方根是平方的逆运算：x²=a（a≥0）时，x=±√a。），但步骤不完整或缺少依据与检查。",
+      "full": "±7；并能说明依据：因为 7²=49，且 (-7)²=49，；检查：7²=49，(-7)²=49，两个数都满足 x²=49。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-020_01",
+        "pattern": "9的平方根是3。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：9的平方根是3。",
+        "next_move": "正数有两个平方根且互为相反数，9的平方根应写成±3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-020_02",
+        "pattern": "√16=±4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√16=±4。",
+        "next_move": "√16只取非负值，等于4；16的平方根才是±4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-020_03",
+        "pattern": "负数有平方根，如√(-4)=-2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：负数有平方根，如√(-4)=-2。",
+        "next_move": "(-2)²=4而不是-4，实数范围内负数没有平方根。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_7b",
+      "section_id": "pep_math_7b:2.1",
+      "page": 52,
+      "quote": "0 的平方根是 0;",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.32
+    }
+  ]
+}

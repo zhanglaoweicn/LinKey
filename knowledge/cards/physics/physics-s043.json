@@ -1,0 +1,222 @@
+{
+  "title": "电势差：用功—电压比值与场强投影求两点电压",
+  "definition": "电势差U_AB=φ_A−φ_B，等于把单位正电荷从A移到B时静电力做的功W_AB/q，是标量，正负表示A、B电势的高低关系。",
+  "key_points": [
+    "U_AB=φ_A−φ_B，单位伏特(V)，1 V=1 J/C；它是标量，正负由A、B电势高低决定。",
+    "U_AB=W_AB/q，W_AB是静电力从A到B做的功，q必须带正负号代入。",
+    "U_BA=−U_AB；沿电场线方向电势降低，U_AB>0表示φ_A>φ_B。",
+    "匀强电场中U_AB=E d_AB，d_AB为A、B沿场强方向的投影距离；垂直场强方向两点电势差为零。",
+    "电势差由电场和两点位置决定，与试探电荷的电荷量、正负及是否移动无关。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从做功比值引出电势差",
+      "detail": "先复习重力做功与路径无关，类比静电力做功。设A、B两点，提问：把不同试探电荷从A移到B，静电力做功与q的比值是否相同？由此引出电势差。",
+      "visual": "illustration",
+      "id": "step_physics-s043_01"
+    },
+    {
+      "step": "给出电势差定义式",
+      "detail": "规定A到B为正向：U_AB=φ_A−φ_B=W_AB/q。W_AB是静电力从A到B做的功，q带正负号；单位V，1 V=1 J/C。",
+      "visual": "formula",
+      "id": "step_physics-s043_02"
+    },
+    {
+      "step": "符号与方向规则",
+      "detail": "沿电场线方向电势降低：正电荷顺场移动做正功，U_AB>0；U_BA=−U_AB。做题先写A→B，再代符号，避免正负颠倒。",
+      "visual": "number-line",
+      "id": "step_physics-s043_03"
+    },
+    {
+      "step": "匀强电场中的投影法",
+      "detail": "匀强电场中E大小方向不变，U_AB=E d_AB；d_AB是A到B位移沿场强方向的投影，取正对场方向。场强垂直方向两点U=0。",
+      "visual": "forces",
+      "id": "step_physics-s043_04"
+    },
+    {
+      "step": "负电荷例题示范",
+      "detail": "q=-2.0×10^-8 C从A到B，W_AB=4.0×10^-7 J。由U=W/q得-20 V；强调q负号不能漏，换正电荷时W=qU符号相反。",
+      "visual": "plot",
+      "id": "step_physics-s043_05"
+    },
+    {
+      "step": "联系电势能变化",
+      "detail": "W_AB=qU_AB；ΔEp=-W_AB。静电力做正功电势能减少，做负功增加。不要把电势差的正负与电势能增减混为一谈。",
+      "visual": "chart",
+      "id": "step_physics-s043_06"
+    },
+    {
+      "step": "当堂检测与互评",
+      "detail": "给E、d、θ求U_AB，再用U_BA=-U_AB核对；给q、U求W，检查量纲J/C=V。学生板演后互评符号和投影是否正确。",
+      "visual": "table",
+      "id": "step_physics-s043_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "计算U_AB时把q只代绝对值，忘了正负号",
+      "why": "电势差的正负与q正负、W方向都有关，漏符号会得到相反结论",
+      "fix": "先定A→B，q带符号代入W=qU或U=W/q，最后用U_BA=-U_AB核对",
+      "id": "mistake_physics-s043_01"
+    },
+    {
+      "wrong": "认为试探电荷q越大，两点间电势差越大",
+      "why": "U由电场和两点位置决定，W随q成比例变化，W/q不变",
+      "fix": "换不同q算W/q，观察比值不变",
+      "id": "mistake_physics-s043_02"
+    },
+    {
+      "wrong": "匀强电场中把两点直线距离直接当d代入U=Ed",
+      "why": "E只沿场方向有效，垂直分量不贡献电势差",
+      "fix": "先投影到场强方向，取平行分量；垂直方向两点U=0",
+      "id": "mistake_physics-s043_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断所求是U_AB还是U_BA，画出A→B位移和电场方向，标出正方向。",
+    "用U_AB=W_AB/q或U_AB=φ_A−φ_B；若为匀强电场，再用U=Ed的投影法。",
+    "代入时q和W都带符号，算完用U_BA=-U_AB及单位J/C=V检查，不急着写结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "匀强电场E=200 N/C，方向向右。A在B左侧，A到B的连线与场强方向成60°，AB=0.30 m。求U_AB。",
+      "answer": "U_AB=30 V",
+      "steps": [
+        "取A→B为正向，画AB与场强方向夹角60°，A在B的上游侧。",
+        "沿场强方向投影d=AB cos60°=0.30×0.5=0.15 m。",
+        "匀强电场中U_AB=E d=200×0.15=30 V；因A电势高于B，取正号。"
+      ],
+      "check": "量纲：N/C·m=(J/C·m)·m=J/C=V；U_BA=-30 V可反查符号。",
+      "variants": [
+        "若AB=0.50 m且θ=0°，求U_AB（答案：100 V）",
+        "若θ=90°，求U_AB（答案：0 V）",
+        "求原题情形下的U_BA（答案：-30 V）"
+      ],
+      "id": "example_physics-s043_01"
+    },
+    {
+      "question": "电荷量q=-2.0×10^-8 C从A移到B，静电力做功W_AB=4.0×10^-7 J。求U_AB；若换q=+2.0×10^-8 C，求它从A移到B时静电力做功。",
+      "answer": "U_AB=-20 V；q=+2.0×10^-8 C时W_AB=-4.0×10^-7 J",
+      "steps": [
+        "由U_AB=W_AB/q，q代符号：U_AB=4.0×10^-7/(-2.0×10^-8)=-20 V。",
+        "负号表示φ_A<φ_B，即A比B低20 V。",
+        "换正电荷用W_AB=qU_AB=2.0×10^-8×(-20)=-4.0×10^-7 J，静电力做负功。"
+      ],
+      "check": "量纲J/C=V；符号核对：负电荷受静电力向高电势，做正功对应U_AB<0。",
+      "variants": [
+        "若q=-4.0×10^-8 C且W_AB=8.0×10^-7 J，求U_AB（答案：-20 V）",
+        "求上述情形的U_BA（答案：20 V）",
+        "若q=+2.0×10^-8 C从B移到A，求W_BA（答案：4.0×10^-7 J）"
+      ],
+      "id": "example_physics-s043_02"
+    },
+    {
+      "question": "q=+3.0×10^-6 C从A移到B，U_AB=-150 V。求静电力做功W_AB和电势能变化量。",
+      "answer": "W_AB=-4.5×10^-4 J；电势能增加4.5×10^-4 J",
+      "steps": [
+        "由W_AB=qU_AB=3.0×10^-6×(-150)=-4.5×10^-4 J。",
+        "静电力做负功，电势能变化ΔEp=-W_AB=+4.5×10^-4 J。",
+        "U_AB为负，正电荷从A到B逆着静电力方向移动，故静电力做负功。"
+      ],
+      "check": "W=qU量纲J；ΔEp=-W，数值与符号均可反查。",
+      "variants": [
+        "若q=-3.0×10^-6 C，求W_AB（答案：4.5×10^-4 J）",
+        "求U_BA（答案：150 V）",
+        "若U_AB=150 V，正电荷从A到B电势能如何变化（答案：减少4.5×10^-4 J）"
+      ],
+      "id": "example_physics-s043_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "plot",
+    "formula",
+    "number-line",
+    "table",
+    "chart"
+  ],
+  "source": "自写讲义；依据<普通高中物理课程标准“静电场中的能量”>、<人教版高中物理必修第三册第十章《静电场中的能量》目录>",
+  "id": "physics-s043",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "静电场中的能量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：U_AB=φ_A−φ_B，单位伏特(V)，1 V=1 J/C；它是标量，正负由A、B电势高低决定。",
+    "能在题目情境中运用：U_AB=W_AB/q，W_AB是静电力从A到B做的功，q必须带正负号代入。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "匀强电场E=200 N/C，方向向右。A在B左侧，A到B的连线与场强方向成60°，AB=0.30 m。求U_AB。",
+    "response_levels": {
+      "gap": "出现典型错误：计算U_AB时把q只代绝对值，忘了正负号（原因：电势差的正负与q正负、W方向都有关，漏符号会得到相反结论）",
+      "partial": "能复述部分结论（如：U_AB=φ_A−φ_B，单位伏特(V)，1 V=1 J/C；它是标量，正负由A、B电势高低决定。），但步骤不完整或缺少依据与检查。",
+      "full": "U_AB=30 V；并能说明依据：取A→B为正向，画AB与场强方向夹角60°，A在B的上游侧。；检查：量纲：N/C·m=(J/C·m)·m=J/C=V；U_BA=-30 V可反查符号。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s043_01",
+        "pattern": "计算U_AB时把q只代绝对值，忘了正负号",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算U_AB时把q只代绝对值，忘了正负号",
+        "next_move": "先定A→B，q带符号代入W=qU或U=W/q，最后用U_BA=-U_AB核对",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s043_02",
+        "pattern": "认为试探电荷q越大，两点间电势差越大",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为试探电荷q越大，两点间电势差越大",
+        "next_move": "换不同q算W/q，观察比值不变",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s043_03",
+        "pattern": "匀强电场中把两点直线距离直接当d代入U=Ed",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：匀强电场中把两点直线距离直接当d代入U=Ed",
+        "next_move": "先投影到场强方向，取平行分量；垂直方向两点U=0",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 30,
+      "quote": "电荷q 在电场中从A 点移动到B点时，静电力做的功WAB等于电荷在 A、B 两点的电势能之差。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.353
+    }
+  ]
+}

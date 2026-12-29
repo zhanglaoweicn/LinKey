@@ -1,0 +1,236 @@
+{
+  "title": "自由落体运动的模型与规律：建模—受力—公式链",
+  "definition": "自由落体是物体从静止开始、空气阻力可忽略时仅受重力作用的竖直下落模型，可按加速度为 g 的匀加速直线运动处理。",
+  "key_points": [
+    "模型条件：初速度为零；空气阻力相对重力可忽略。",
+    "受力图景：只画竖直向下的重力，合力大小为 mg。",
+    "基本公式：v=gt，h=1/2gt²，v²=2gh。",
+    "图像特征：v-t 过原点且斜率为 g，h-t 二次增大。",
+    "解题流程：判模型、定正方向、换单位、选公式、查符号。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情景建模",
+      "detail": "从静止释放的小球、下落的纸片都可作为观察对象；比较纸片揉成团前后的下落，提炼出“阻力可忽略”这一建模条件。",
+      "visual": "flow",
+      "id": "step_sxp-physics-d38b97364e77_01"
+    },
+    {
+      "step": "受力判定",
+      "detail": "在受力图上只画竖直向下的重力，说明模型里不再补画空气阻力；加速度方向取竖直向下，大小用 g 表示。",
+      "visual": "forces",
+      "id": "step_sxp-physics-d38b97364e77_02"
+    },
+    {
+      "step": "公式建构",
+      "detail": "规定下落方向为正，初速度为零，把匀变速直线运动公式改写为速度式、位移式、速度位移式，形成公式链。",
+      "visual": "formula",
+      "id": "step_sxp-physics-d38b97364e77_03"
+    },
+    {
+      "step": "图像理解",
+      "detail": "观察 v-t 图像为过原点的直线，斜率表示 g；h-t 图像随时间按二次关系增大，不要把两条图像混为一谈。",
+      "visual": "motion-graph",
+      "id": "step_sxp-physics-d38b97364e77_04"
+    },
+    {
+      "step": "解题流程",
+      "detail": "解题时先判断是否真能忽略阻力，再把厘米、毫秒等换成国际单位，最后根据题意选择公式并检查方向。",
+      "visual": "flow",
+      "id": "step_sxp-physics-d38b97364e77_05"
+    },
+    {
+      "step": "易错辨析",
+      "detail": "对比同高释放的不同质量小球：在模型中两者加速度相同，质量不同只改变重力大小，不改变下落规律。",
+      "visual": "forces",
+      "id": "step_sxp-physics-d38b97364e77_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把自由落体当成匀速运动，认为越重的物体一定下落越快。",
+      "why": "忽略初速度为零和空气阻力可忽略这两个模型条件。",
+      "fix": "先判 v0=0、阻力可忽略，再用 a=g 的匀加速规律。",
+      "id": "mistake_sxp-physics-d38b97364e77_01"
+    },
+    {
+      "wrong": "把 50 ms 直接写成 50 s 代入 h=1/2gt²。",
+      "why": "毫秒没有换算成秒，单位不统一会让结果放大很多。",
+      "fix": "先写 50 ms=0.050 s，再代入国际单位制公式。",
+      "id": "mistake_sxp-physics-d38b97364e77_02"
+    },
+    {
+      "wrong": "取向上为正方向时，仍把下落位移写成正的 1/2gt²。",
+      "why": "正方向与位移符号冲突，导致后续速度和位移不一致。",
+      "fix": "先定正方向：向下为正则位移为正；向上为正则位移取负。",
+      "id": "mistake_sxp-physics-d38b97364e77_03"
+    }
+  ],
+  "hints_ladder": [
+    "先辨认方向：物体从静止释放后竖直下落，通常把下落方向定为正方向。",
+    "再选方法：把问题接入匀变速直线运动公式链，确认初速度为零、加速度大小取 g。",
+    "最后抓关键步：统一单位后按已知量选公式，并核对时间、位移和速度的符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "小球从高处由静止释放，忽略空气阻力。取 g=10N/kg（即 10 m/s²），经过 2.0 s，求下落高度和此时速度。",
+      "answer": "下落高度为 20 m；此时速度为 20 m/s，方向竖直向下。",
+      "steps": [
+        "已知 v0=0，t=2.0 s，g=10N/kg 对应 10 m/s²，均已用国际单位。",
+        "用位移式：h=1/2gt²=1/2×10×(2.0)²=20 m。",
+        "用速度式：v=gt=10×2.0=20 m/s，方向竖直向下。"
+      ],
+      "check": "再用 v²=2gh 核对：20²=400，2×10×20=400；量纲上 m/s²×s²=m，m/s²×s=m/s。",
+      "variants": "仍取 g=10N/kg（即 10 m/s²），若下落时间为 1.5 s，求下落高度和速度（11.25 m，15 m/s，方向向下）。",
+      "id": "example_sxp-physics-d38b97364e77_01"
+    },
+    {
+      "question": "水滴从屋檐由静止滴下，忽略空气阻力。取 g=10N/kg（即 10 m/s²），计时器显示下落时间为 400 ms，求屋檐离地高度。",
+      "answer": "屋檐离地高度为 0.80 m。",
+      "steps": [
+        "先换算单位：400 ms=0.400 s。",
+        "已知 v0=0，g=10N/kg 对应 10 m/s²，t=0.400 s。",
+        "用位移式：h=1/2gt²=1/2×10×(0.400)²=0.80 m。"
+      ],
+      "check": "先求末速度 v=gt=10×0.400=4.0 m/s，再用平均速度核对：h=(0+4.0)/2×0.400=0.80 m。",
+      "variants": "仍取 g=10N/kg（即 10 m/s²），若计时器显示下落时间为 200 ms，求屋檐高度（0.20 m）。",
+      "id": "example_sxp-physics-d38b97364e77_02"
+    },
+    {
+      "question": "小石块由静止自由下落，忽略空气阻力。取 g=10N/kg（即 10 m/s²），落地瞬间速度为 30 m/s，求下落时间和下落高度。",
+      "answer": "下落时间为 3.0 s，下落高度为 45 m。",
+      "steps": [
+        "已知 v0=0，v=30 m/s，g=10N/kg 对应 10 m/s²。",
+        "由速度式 v=gt 得 t=v/g=30/10=3.0 s。",
+        "用速度位移式：h=v²/(2g)=30²/(2×10)=900/20=45 m。"
+      ],
+      "check": "再用 h=1/2gt² 核对：1/2×10×3.0²=45 m；量纲上 m/s÷m/s²=s，(m/s)²÷m/s²=m。",
+      "variants": "仍取 g=10N/kg（即 10 m/s²），若落地瞬间速度为 20 m/s，求下落时间和高度（2.0 s，20 m）。",
+      "id": "example_sxp-physics-d38b97364e77_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "motion-graph",
+    "formula"
+  ],
+  "source": "自写讲义；依据自由落体运动规律、普通高中教科书·物理必修第一册·第二章 匀变速直线运动的研究",
+  "id": "sxp-physics-d38b97364e77",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "第二章 匀变速直线运动的研究",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:03:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第二章 匀变速直线运动的研究",
+        "section_id": "pep_physics_bx1:2.1",
+        "section_title": "第二章 匀变速直线运动的研究",
+        "pages": [
+          40,
+          60
+        ],
+        "score": 3.404,
+        "quote": "以忽略，物体的下落可以近似看作自由落体运动。由上面的实验我们可以看到，自由落体运动是加速运动。那么，它的加速度在下落过程中是否变化呢？实 验研究自由落体运动的规律如图2.4-2，固定打点计时器，纸带一端系着重物，另一端穿过计时器。用手捏住纸带上端，启动打点计时器，（p.53）用手接住手机时手机做减速运动的加速度，方向向上。世界是物质的，物质 自由落体运动是初速度为0的匀加速直线运动，所以的运动有多种形式，例如 匀变速直线运动的基本公式及其推论都适用于自由落体机械运动、热运动和电磁 运动。运动等。这些不同的运动 把初…"
+      },
+      {
+        "book_id": "pep_physics_bx1",
+        "book_title": "普通高中教科书·物理必修第一册",
+        "chapter_title": "第一章 运动的描述",
+        "section_id": "pep_physics_bx1:1.1",
+        "section_title": "第一章 运动的描述",
+        "pages": [
+          15,
+          39
+        ],
+        "score": 1.649,
+        "quote": "位移和时间的测量生活中，人们可以用多种方法记录某一时刻物体运动的位置，从而推断出它在一段时间内的位移。例如，可以用照相的方法记录物体的位置，用钟表记录物体运动的时刻，也可以用频闪照相的方法同时记录物体运动的时刻和线圈 接电源 位置。学校实验室中常用打点计时器来记录时间和位移。（p.23）评分。（ ） 的路线。（4）教练在训练中观察跳高运动员的跳高 同学丁：其实，位移和路程是一回事。过程。（ ） 5. 一辆汽车沿直线从甲地开往乙地，前2. 图1-1是特技跳伞运动员的空中造型图。一半位移内的平均速度为30 km/h，后…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：模型条件：初速度为零；空气阻力相对重力可忽略。",
+    "能在题目情境中运用：受力图景：只画竖直向下的重力，合力大小为 mg。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小球从高处由静止释放，忽略空气阻力。取 g=10N/kg（即 10 m/s²），经过 2.0 s，求下落高度和此时速度。",
+    "response_levels": {
+      "gap": "出现典型错误：把自由落体当成匀速运动，认为越重的物体一定下落越快。（原因：忽略初速度为零和空气阻力可忽略这两个模型条件。）",
+      "partial": "能复述部分结论（如：模型条件：初速度为零；空气阻力相对重力可忽略。），但步骤不完整或缺少依据与检查。",
+      "full": "下落高度为 20 m；此时速度为 20 m/s，方向竖直向下。；并能说明依据：已知 v0=0，t=2.0 s，g=10N/kg 对应 10 m/s²，均已用国际单位。；检查：再用 v²=2gh 核对：20²=400，2×10×20=400；量纲上 m/s²×s²=m，m/s²×s=m/s。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-d38b97364e77_01",
+        "pattern": "把自由落体当成匀速运动，认为越重的物体一定下落越快。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把自由落体当成匀速运动，认为越重的物体一定下落越快。",
+        "next_move": "先判 v0=0、阻力可忽略，再用 a=g 的匀加速规律。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-d38b97364e77_02",
+        "pattern": "把 50 ms 直接写成 50 s 代入 h=1/2gt²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 50 ms 直接写成 50 s 代入 h=1/2gt²。",
+        "next_move": "先写 50 ms=0.050 s，再代入国际单位制公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-d38b97364e77_03",
+        "pattern": "取向上为正方向时，仍把下落位移写成正的 1/2gt²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：取向上为正方向时，仍把下落位移写成正的 1/2gt²。",
+        "next_move": "先定正方向：向下为正则位移为正；向上为正则位移取负。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx1",
+      "section_id": "pep_physics_bx1:2.1",
+      "page": 40,
+      "book_title": "普通高中教科书·物理必修第一册",
+      "chapter_title": "第二章 匀变速直线运动的研究",
+      "section_title": "第二章 匀变速直线运动的研究",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.404,
+      "review": "mapped"
+    }
+  ]
+}

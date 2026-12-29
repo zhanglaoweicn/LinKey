@@ -1,0 +1,238 @@
+{
+  "title": "二次根式的乘除：合并被开方数后化简",
+  "definition": "二次根式的乘除，是先用乘除法则把根号内外的因数合并或相除，再化为最简、分母不含根号的结果。",
+  "key_points": [
+    "乘法：√a·√b=√ab（a、b非负），再把完全平方因数提出根号。",
+    "除法：√a÷√b=√(a÷b)（a非负、b为正），结果分母不留根号。",
+    "带系数时，系数与系数运算，被开方数与被开方数运算，最后合并整理。",
+    "最简要求：被开方数无分母，也无还能开得尽方的整数因数。",
+    "估算可查错：乘除前后大小应接近，平方核对能验证分母有理化。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨类型与条件",
+      "detail": "先回忆算术平方根和最简形式，再判类型：乘法、除法，还是带括号的混合式；确认被开方数非负、除数不为0。",
+      "visual": "flow",
+      "id": "step_sxp-math-fe4452b1a2c3_01"
+    },
+    {
+      "step": "用乘法法则",
+      "detail": "乘法用√a·√b=√ab（a、b非负）。先合并被开方数，再把4、9、25这类完全平方因数提出根号。",
+      "visual": "formula",
+      "id": "step_sxp-math-fe4452b1a2c3_02"
+    },
+    {
+      "step": "用除法法则",
+      "detail": "除法用√a÷√b=√(a÷b)（a非负、b为正）。若分母含根号，分子分母同乘这个根式，让分母变成有理数。",
+      "visual": "formula",
+      "id": "step_sxp-math-fe4452b1a2c3_03"
+    },
+    {
+      "step": "处理系数与括号",
+      "detail": "带系数或括号时，按运算顺序处理：系数单独算，根式部分按乘除法则算；括号可用分配律展开后再整理。",
+      "visual": "flow",
+      "id": "step_sxp-math-fe4452b1a2c3_04"
+    },
+    {
+      "step": "化简并核对",
+      "detail": "最后做两项检查：被开方数里不再有分母或可开方因数，分母不含根号；再用估算或反乘核对大小。",
+      "visual": "table",
+      "id": "step_sxp-math-fe4452b1a2c3_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "√12×√27=√39",
+      "why": "学生把被开方数相加，说明把乘法法则记错了。",
+      "fix": "按√a·√b=√ab写成√324，再由18²=324得18。",
+      "id": "mistake_sxp-math-fe4452b1a2c3_01"
+    },
+    {
+      "wrong": "√45÷√5=√40",
+      "why": "学生把被开方数相减，除法法则与根的运算混淆。",
+      "fix": "先算45÷5=9，再取算术平方根，结果为3。",
+      "id": "mistake_sxp-math-fe4452b1a2c3_02"
+    },
+    {
+      "wrong": "√7÷√3=√7/3",
+      "why": "学生只把分母的根号改成3，分子没有同步乘同式。",
+      "fix": "分子分母同乘√3，得到√21/3。",
+      "id": "mistake_sxp-math-fe4452b1a2c3_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目是乘法、除法，还是带括号的混合运算。",
+    "乘法合并被开方数后相乘，除法先算被开方数的商；分母有根号就同乘同式。",
+    "把完全平方因数提出根号，检查分母是否还有根号、被开方数是否含分母。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：√12×√27。",
+      "answer": "18",
+      "steps": [
+        "两个数都是非负数，按乘法法则合并被开方数：√12×√27=√(12×27)。",
+        "算乘积：12×27=324，所以原式=√324。",
+        "324=18²，且18≥0，所以√324=18。"
+      ],
+      "check": "估算：√12≈3.46，√27≈5.20，乘积≈18.0；与18一致。",
+      "variants": [
+        "计算：√8×√18。（12）",
+        "计算：√20×√5。（10）"
+      ],
+      "id": "example_sxp-math-fe4452b1a2c3_01"
+    },
+    {
+      "question": "计算：√45÷√5。",
+      "answer": "3",
+      "steps": [
+        "被除数非负、除数为正，可用除法法则：√45÷√5=√(45÷5)。",
+        "45÷5=9，所以原式=√9。",
+        "√9=3。"
+      ],
+      "check": "反算：3×√5=√9×√5=√45，成立。",
+      "variants": [
+        "计算：√72÷√8。（3）",
+        "计算：√50÷√2。（5）"
+      ],
+      "id": "example_sxp-math-fe4452b1a2c3_02"
+    },
+    {
+      "question": "计算：√7÷√3，并把结果化为分母不含根号的形式。",
+      "answer": "√21/3",
+      "steps": [
+        "除数为正，先写成分式：√7÷√3=√7/√3。",
+        "分母含根号，分子分母同乘√3：√7/√3=(√7×√3)/(√3×√3)。",
+        "化简得√21/3。"
+      ],
+      "check": "反乘核对：(√21/3)×√3=√63/3=3√7/3=√7，分母3不含根号。",
+      "variants": [
+        "计算：√5÷√2。（√10/2）",
+        "计算：√11÷√6。（√66/6）"
+      ],
+      "id": "example_sxp-math-fe4452b1a2c3_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据二次根式的乘除、义务教育教科书·数学八年级下册·第十六章 二次根式·16.2 二次根式的乘除",
+  "id": "sxp-math-fe4452b1a2c3",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第七章 二次根式 · 4 二次根式的乘除",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:06:11",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-18 23:06",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十六章 二次根式",
+        "section_id": "pep_math_8b:1.2",
+        "section_title": "16.2 二次根式的乘除",
+        "pages": [
+          12,
+          17
+        ],
+        "score": 5.354,
+        "quote": "由算术平方根的意义，$\\sqrt{2}$，$\\sqrt{3}$，$\\sqrt{4}$，…都是实数。当 $a$ 取某个非负数值时，$\\sqrt{a}$ 就是非负数 $a$ 的算术平方根，也是一个实数。这类实数的运算满足怎样的运算法则呢？我们该如何进行二次根式的加、减、乘、除运算呢？（p.12）下面先探究二次根式的乘法法则.探究计算下列各式，观察计算结果，你能发现什么规律？(1) $\\sqrt{4} \\times \\sqrt{9} =$ ____，$\\sqrt{4 \\times 9} =$ ____；(2) $\\sqr…"
+      },
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十六章 二次根式",
+        "section_id": "pep_math_8b:1.3",
+        "section_title": "16.3 二次根式的加减",
+        "pages": [
+          18,
+          27
+        ],
+        "score": 3.667,
+        "quote": "$$例 3（1）运用了分配律.例 4（1）用了多项式乘法法则，（2）用了公式 $ (a+b)(a-b)=a^{2}-b^{2} $ .在二次根式的运算中，多项式乘法法则和乘法公式仍然适用.练习1. 计算：(1)  $ \\sqrt{2}(\\sqrt{3}+\\sqrt{5}) $ ;（p.20）小结一、本章知识结构图二、回顾与思考本章在数的开方知识的基础上，学习了二次根式的概念、运算法则和加减乘除运算.对于二次根式，要注意被开方数必须是非负数。在二次根式的运算和化简中，要利用运算法则。二次根式的加减法与整式的加减法类似…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：乘法：√a·√b=√ab（a、b非负），再把完全平方因数提出根号。",
+    "能在题目情境中运用：除法：√a÷√b=√(a÷b)（a非负、b为正），结果分母不留根号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：√12×√27。",
+    "response_levels": {
+      "gap": "出现典型错误：√12×√27=√39（原因：学生把被开方数相加，说明把乘法法则记错了。）",
+      "partial": "能复述部分结论（如：乘法：√a·√b=√ab（a、b非负），再把完全平方因数提出根号。），但步骤不完整或缺少依据与检查。",
+      "full": "18；并能说明依据：两个数都是非负数，按乘法法则合并被开方数：√12×√27=√(12×27)。；检查：估算：√12≈3.46，√27≈5.20，乘积≈18.0；与18一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-fe4452b1a2c3_01",
+        "pattern": "√12×√27=√39",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√12×√27=√39",
+        "next_move": "按√a·√b=√ab写成√324，再由18²=324得18。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-fe4452b1a2c3_02",
+        "pattern": "√45÷√5=√40",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：√45÷√5=√40",
+        "next_move": "先算45÷5=9，再取算术平方根，结果为3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-fe4452b1a2c3_03",
+        "pattern": "√7÷√3=√7/3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：√7÷√3=√7/3",
+        "next_move": "分子分母同乘√3，得到√21/3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:1.2",
+      "page": 12,
+      "book_title": "义务教育教科书·数学八年级下册",
+      "chapter_title": "第十六章 二次根式",
+      "section_title": "16.2 二次根式的乘除",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 5.354,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "title": "工业平衡数据、分离与循环方案：用三段式读数据，用分离循环提效率",
+  "definition": "工业合成氨中，用反应方程和平衡数据判断限度，再通过冷却液化氨、分离产物和未反应气体循环，把单次平衡转化为连续生产。",
+  "key_points": [
+    "反应为 N₂(g)+3H₂(g) ⇌ 2NH₃(g)，正反应放热且气体物质的量减少。",
+    "三段式用起始、变化、平衡量；求 Kc 时先除以体积，不能直接用物质的量。",
+    "分离液氨会降低生成物浓度，推动平衡向生成 NH₃ 的方向移动。",
+    "未反应的 N₂、H₂循环回反应器，提高原料利用率；催化剂不移动平衡。",
+    "高压利于平衡右移，也要兼顾设备与安全；温度需兼顾速率和限度。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读方程，定方向",
+      "detail": "先写 N₂(g)+3H₂(g) ⇌ 2NH₃(g)，标出正反应放热、气体总物质的量由4变2，为后续判断压强和温度影响打底。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-9dbbf2db7ac6_01"
+    },
+    {
+      "step": "整理平衡数据",
+      "detail": "把题给起始量、变化量、平衡量排成三段式；若有体积，先统一单位再由物质的量换算浓度。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-9dbbf2db7ac6_02"
+    },
+    {
+      "step": "计算限度指标",
+      "detail": "按化学计量数设变化量，求转化率和 Kc；Kc 表达式只写气态反应物与生成物，系数作幂。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-9dbbf2db7ac6_03"
+    },
+    {
+      "step": "判断条件取舍",
+      "detail": "压强增大偏向气体物质的量少的一侧；升温偏向吸热侧；催化剂只改变达平衡快慢，不改变化学平衡。",
+      "visual": "chart",
+      "id": "step_sxp-chemistry-9dbbf2db7ac6_04"
+    },
+    {
+      "step": "设计分离循环",
+      "detail": "把流程画成合成塔、冷却器、氨分离器、循环压缩机回路；液氨作为产品移出，未反应气回到合成塔。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-9dbbf2db7ac6_05"
+    },
+    {
+      "step": "形成答题链",
+      "detail": "考试作答按“方程—数据—移动—流程”顺序：先算清量，再说明分离降低生成物浓度，循环提高利用率。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-9dbbf2db7ac6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把催化剂写进 Kc 表达式，或说催化剂能提高氨的平衡产率。",
+      "why": "催化剂同时加快正、逆反应，缩短达到平衡的时间，不改变平衡常数和平衡组成。",
+      "fix": "写 Kc 时只看平衡浓度；分析催化剂时只答速率影响。",
+      "id": "mistake_sxp-chemistry-9dbbf2db7ac6_01"
+    },
+    {
+      "wrong": "求 Kc 时直接用物质的量代入，忘记把 2 L 容积换成浓度。",
+      "why": "Kc 的表达式由浓度组成，分子分母都必须是 mol·L⁻¹ 的数值。",
+      "fix": "先算 c=n/V，再代入，且 H₂浓度要三次方。",
+      "id": "mistake_sxp-chemistry-9dbbf2db7ac6_02"
+    },
+    {
+      "wrong": "认为温度越低越有利于工业合成氨，所以生产中应无限降温。",
+      "why": "低温虽利于放热反应限度，却使反应速率过慢，无法满足连续生产。",
+      "fix": "答条件时同时写限度和速率，说明选择适宜温度而非越低越好。",
+      "id": "mistake_sxp-chemistry-9dbbf2db7ac6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先抓住合成氨反应的气体物质的量变化和热效应。",
+    "方法：把题给数据放进起始—变化—平衡表，再判断浓度改变引起的移动。",
+    "关键步：把塔后物流拆成产品流与回流流，逐项核对浓度和原料去向；数值先统一体积。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：2 L 密闭合成塔中充入 1.0 mol N₂和3.0 mol H₂，某温度下达到平衡时测得 NH₃ 为0.80 mol。求 N₂转化率、平衡时 H₂的物质的量和 Kc。",
+      "answer": "N₂转化率为40%；平衡时 n(H₂)=1.80 mol；Kc≈0.73（按浓度单位代入）。",
+      "steps": [
+        "列三段式：生成0.80 mol NH₃，对应消耗 N₂ 0.40 mol、H₂ 1.20 mol。",
+        "平衡量：n(N₂)=0.60 mol，n(H₂)=3.0-1.20=1.80 mol，n(NH₃)=0.80 mol。",
+        "除以2 L得 c(N₂)=0.30 mol·L⁻¹，c(H₂)=0.90 mol·L⁻¹，c(NH₃)=0.40 mol·L⁻¹。",
+        "N₂转化率=0.40/1.0×100%=40%；Kc=0.40²/(0.30×0.90³)≈0.73。"
+      ],
+      "check": "变化量比0.40:1.20:0.80=1:3:2，与方程一致；质量核对：平衡时0.60×28+1.80×2+0.80×17=34.0 g，等于初始1.0×28+3.0×2=34.0 g；Kc中各浓度均由mol除以L得到。",
+      "variants": [
+        "若平衡时 NH₃为1.00 mol，则消耗 H₂多少？（1.50 mol）",
+        "若初始 N₂为2.0 mol、H₂为6.0 mol且体积不变，反应消耗比仍是多少？（1:3）"
+      ],
+      "id": "example_sxp-chemistry-9dbbf2db7ac6_01"
+    },
+    {
+      "question": "自编题：合成塔出口气体含 NH₃、N₂、H₂。某流程为合成塔→冷却器→氨分离器→循环压缩机→合成塔。说明冷却、分离和循环各自的作用，并判断及时移出 NH₃ 后平衡向哪侧移动。",
+      "answer": "冷却使 NH₃液化便于分离；分离 NH₃降低生成物浓度，平衡向生成 NH₃ 的一侧移动；循环未反应的 N₂、H₂，提高原料利用率。",
+      "steps": [
+        "写出反应：N₂(g)+3H₂(g) ⇌ 2NH₃(g)，NH₃沸点相对高，冷却后易液化。",
+        "液氨从分离器移出，气相中 NH₃浓度降低，按平衡移动判断向右补偿。",
+        "未反应的 N₂、H₂经压缩机回到合成塔，相当于让原料再次参加反应。",
+        "催化剂若存在，只影响速率，不写入这个平衡移动判断。"
+      ],
+      "check": "流程中产品流为NH₃，回流流主要为N₂和H₂；未发生新反应，物料去向闭合，且没有把催化剂当作反应物。",
+      "variants": [
+        "若取消氨分离，生成物积累会使继续向右的推动力减弱。（正确）",
+        "若尾气直接排放而不循环，原料利用率降低。（正确）"
+      ],
+      "id": "example_sxp-chemistry-9dbbf2db7ac6_02"
+    },
+    {
+      "question": "自编题：一批新鲜原料含 N₂ 28 kg、H₂ 6 kg。若合成塔中实际反应掉 N₂ 20 kg，按 N₂+3H₂ ⇌ 2NH₃ 计算理论生成 NH₃ 的质量、剩余 H₂的质量；若分离 NH₃ 后未反应气全部循环，为恢复本批进料量需补加 N₂和H₂各多少？",
+      "answer": "理论生成 NH₃ 为24.29 kg；剩余 H₂为1.71 kg；需补加 N₂ 20 kg、H₂ 4.29 kg。",
+      "steps": [
+        "方程式质量比：N₂:H₂:NH₃=28:6:34，即 28 kg N₂ 恰好与 6 kg H₂生成34 kg NH₃。",
+        "反应掉 N₂ 20 kg，消耗 H₂=20×6/28=4.29 kg，生成 NH₃=20×34/28=24.29 kg。",
+        "剩余 N₂=28-20=8 kg，剩余 H₂=6-4.29=1.71 kg。",
+        "全部循环未反应气后，为回到28 kg N₂和6 kg H₂，补加量等于消耗量：N₂ 20 kg、H₂ 4.29 kg。"
+      ],
+      "check": "质量比核算：20.00 kg N₂+4.29 kg H₂≈24.29 kg NH₃；剩余气体8.00 kg+1.71 kg=9.71 kg，总质量24.29+9.71=34.00 kg，与初始28.00+6.00=34.00 kg一致。",
+      "variants": [
+        "若反应掉 N₂ 14 kg，则理论生成 NH₃ 17 kg、消耗 H₂ 3 kg。（17 kg；3 kg）",
+        "若只循环未反应 N₂而不循环 H₂，则 H₂仍需按消耗量新鲜补充。（正确）"
+      ],
+      "id": "example_sxp-chemistry-9dbbf2db7ac6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据化学平衡常数及化学平衡移动的应用、选择性必修1《化学反应原理》第二章 化学反应的方向、限度与速率",
+  "id": "sxp-chemistry-9dbbf2db7ac6",
+  "subject": "chemistry",
+  "grade": "选择性必修1化学反应原理",
+  "chapter": "第二章 化学反应的方向、限度与速率 · 2.4 工业合成氨",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 17:43:33",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：反应为 N₂(g)+3H₂(g) ⇌ 2NH₃(g)，正反应放热且气体物质的量减少。",
+    "能在题目情境中运用：三段式用起始、变化、平衡量；求 Kc 时先除以体积，不能直接用物质的量。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：2 L 密闭合成塔中充入 1.0 mol N₂和3.0 mol H₂，某温度下达到平衡时测得 NH₃ 为0.80 mol。求 N₂转化率、平衡时 H₂的物质的量和 Kc。",
+    "response_levels": {
+      "gap": "出现典型错误：把催化剂写进 Kc 表达式，或说催化剂能提高氨的平衡产率。（原因：催化剂同时加快正、逆反应，缩短达到平衡的时间，不改变平衡常数和平衡组成。）",
+      "partial": "能复述部分结论（如：反应为 N₂(g)+3H₂(g) ⇌ 2NH₃(g)，正反应放热且气体物质的量减少。），但步骤不完整或缺少依据与检查。",
+      "full": "N₂转化率为40%；平衡时 n(H₂)=1.80 mol；Kc≈0.73（按浓度单位代入）。；并能说明依据：列三段式：生成0.80 mol NH₃，对应消耗 N₂ 0.40 mol、H₂ 1.20 mol。；检查：变化量比0.40:1.20:0.80=1:3:2，与方程一致；质量核对：平衡时0.60×28+1.80×2+0.80×17=34.0 g，等于初始1.0×28+3.0×2=34.0 g；Kc中各浓度均由mol除以L得到。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-9dbbf2db7ac6_01",
+        "pattern": "把催化剂写进 Kc 表达式，或说催化剂能提高氨的平衡产率。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把催化剂写进 Kc 表达式，或说催化剂能提高氨的平衡产率。",
+        "next_move": "写 Kc 时只看平衡浓度；分析催化剂时只答速率影响。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-9dbbf2db7ac6_02",
+        "pattern": "求 Kc 时直接用物质的量代入，忘记把 2 L 容积换成浓度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 Kc 时直接用物质的量代入，忘记把 2 L 容积换成浓度。",
+        "next_move": "先算 c=n/V，再代入，且 H₂浓度要三次方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-9dbbf2db7ac6_03",
+        "pattern": "认为温度越低越有利于工业合成氨，所以生产中应无限降温。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为温度越低越有利于工业合成氨，所以生产中应无限降温。",
+        "next_move": "答条件时同时写限度和速率，说明选择适宜温度而非越低越好。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:3.2",
+      "page": 38,
+      "book_title": "普通高中教科书·化学选择性必修第一册",
+      "chapter_title": "第二章 化学反应速率与化学平衡",
+      "section_title": "第二节 化学平衡",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.693,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "title": "椭圆标准方程的轴与参数：先定标准形，再读轴和参数",
+  "definition": "椭圆标准方程把中心在原点且轴与坐标轴重合的椭圆写成统一形式，分母较大的项指出长轴方向，分母的算术平方根给出相应半轴长，参数a、b、c满足a>b>0且c²=a²-b²。",
+  "key_points": [
+    "先化成右边为1、分母为正的标准形，再比较分母。",
+    "大分母所在项决定长轴方向，其算术平方根是长半轴长a。",
+    "小分母对应短轴方向，其算术平方根是短半轴长b，a>b>0。",
+    "半焦距c满足c²=a²-b²，焦点在长轴上，离心率e=c/a。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：整理成标准形",
+      "detail": "先判断方程是否等价于x²/A+y²/B=1；若不是，就把两边同除以同一常数，并把分母写成正数。",
+      "visual": "formula",
+      "id": "step_sxp-math-707454a51757_01"
+    },
+    {
+      "step": "第2步：比较分母定轴",
+      "detail": "比较A、B大小：较大分母对应较长半轴，所在变量方向就是长轴；较小分母对应短轴。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-707454a51757_02"
+    },
+    {
+      "step": "第3步：读出半轴长",
+      "detail": "令较大分母为a²，较小分母为b²，取正平方根得a、b；长轴长为2a，短轴长为2b。",
+      "visual": "formula",
+      "id": "step_sxp-math-707454a51757_03"
+    },
+    {
+      "step": "第4步：求焦距参数",
+      "detail": "在直角三角形关系中，长半轴、短半轴、半焦距满足a²=b²+c²，所以c²=a²-b²；焦点落在长轴上。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-707454a51757_04"
+    },
+    {
+      "step": "第5步：流程化检查",
+      "detail": "按“化标准形→比分母→定轴→取a、b→算c、e”检查答案，特别核对e是否小于1。",
+      "visual": "flow",
+      "id": "step_sxp-math-707454a51757_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到x²写在前面就认定长轴在x轴上。",
+      "why": "分母大小才决定半轴长短，项的位置不能单独判定。",
+      "fix": "先化成标准形，再比较x²与y²的分母，大分母对应长轴。",
+      "id": "mistake_sxp-math-707454a51757_01"
+    },
+    {
+      "wrong": "把方程x²/16+y²/9=1中的a写成16。",
+      "why": "分母表示a²或b²，a、b是半轴长。",
+      "fix": "开平方并取正，得a=4，b=3。",
+      "id": "mistake_sxp-math-707454a51757_02"
+    },
+    {
+      "wrong": "计算半焦距时用c²=a²+b²。",
+      "why": "椭圆中a为长半轴长，c为半焦距，关系是a²=b²+c²。",
+      "fix": "改用c²=a²-b²，并核对c<a。",
+      "id": "mistake_sxp-math-707454a51757_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把给出的方程整理成右边为1的形式，不要急着读轴。",
+    "方法：比较整理后两个分母的大小，较大的分母对应长轴所在方向。",
+    "关键步：从大、小分母分别开平方得到a、b，再用a²-b²求c²，最后写e=c/a。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：把椭圆4x²+9y²=36化为标准方程，并求长轴长、短轴长、焦点坐标和离心率。",
+      "answer": "标准方程为x²/9+y²/4=1；长轴长6，短轴长4；焦点为(±√5,0)；离心率为√5/3。",
+      "steps": [
+        "两边同除以36，得4x²/36+9y²/36=36/36。",
+        "化简得到x²/9+y²/4=1，方程已成标准形。",
+        "比较分母：9>4，且较大的9在x²项下，所以长轴在x轴上。",
+        "取a²=9、b²=4，因a>b>0，得a=3、b=2。",
+        "由c²=a²-b²=9-4=5，得c=√5，焦点为(±√5,0)。",
+        "离心率e=c/a=√5/3。"
+      ],
+      "check": "代回原方程：4(±3)²+9·0=36，4·0+9(±2)²=36；又4+5=9，且0<√5/3<1。",
+      "variants": [
+        "若9x²+4y²=36，求长轴长和焦点坐标。（长轴长6，焦点为(0,±√5)）"
+      ],
+      "id": "example_sxp-math-707454a51757_01"
+    },
+    {
+      "question": "自编题：已知椭圆x²/9+y²/25=1，求长轴所在轴、a、b、c、短轴端点和离心率。",
+      "answer": "长轴在y轴上；a=5，b=3，c=4；短轴端点为(±3,0)；离心率为4/5。",
+      "steps": [
+        "方程已是右边为1的标准形，可直接比较两个分母。",
+        "因为25>9，且25在y²项下，所以长轴在y轴上，短轴在x轴上。",
+        "令a²=25、b²=9，取正平方根得a=5、b=3。",
+        "由c²=a²-b²=25-9=16，得c=4。",
+        "短轴在x轴上，端点为(±b,0)，即(±3,0)。",
+        "离心率e=c/a=4/5。"
+      ],
+      "check": "长轴端点(0,±5)代入得25/25=1；短轴端点(±3,0)代入得9/9=1；4²+3²=5²，且4/5<1。",
+      "variants": [
+        "若x²/25+y²/9=1，求长轴所在轴和焦点坐标。（长轴在x轴，焦点为(±4,0)）"
+      ],
+      "id": "example_sxp-math-707454a51757_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据椭圆、普通高中教科书·数学选择性必修第一册·第三章 圆锥曲线的方程·3.1 椭圆",
+  "id": "sxp-math-707454a51757",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.1 椭圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:07:34",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 3.212,
+        "quote": "图3.1-8线段 $A_{1}A_{2}$ ， $B_{1}B_{2}$ 分别叫做椭圆的长轴和短轴，它们的长分别等于 $2a$ 和 $2b$ ， $a$ 和 $b$ 分别叫做椭圆的长半轴长和短半轴长.4. 离心率思考观察图 3.1-9，我们发现，不同形状的椭圆的扁平程度不同，相同形状的椭圆的扁平程度相同。（p.116）利用信息技术，保持长半轴长 a 不变，改变椭圆的半焦距 c，可以发现，c 越接近 a，椭圆越扁平。类似地，保持 c 不变，改变 a 的大小，则 a 越接近 c，椭圆越扁平；而当 a，c 扩大或缩小相同…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.3",
+        "section_title": "3.3 抛物线",
+        "pages": [
+          135,
+          154
+        ],
+        "score": 1.443,
+        "quote": "由抛物线与其方程之间的关系可知，如果能用适当的方式将  $ y=ax^{2}+bx+c $  转化为抛物线标准方程的形式，那么就可以说明二次函数  $ y=ax^{2}+bx+c $  的图象是抛物线。按照这种思路，我们对  $ y=ax^{2}+bx+c $  的右边配方，得（p.138）我们发现，用坐标法研究几何图形时，代数式的化简、方程的变形与等价转化等起着很重要的作用。例如，当我们把椭圆的方程化简为标准方程后，就能容易地看出椭圆的范围、对称性、顶点等，发现长轴、短轴、焦距之间的关系，并由此得到刻画椭圆扁平程…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先化成右边为1、分母为正的标准形，再比较分母。",
+    "能在题目情境中运用：大分母所在项决定长轴方向，其算术平方根是长半轴长a。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：把椭圆4x²+9y²=36化为标准方程，并求长轴长、短轴长、焦点坐标和离心率。",
+    "response_levels": {
+      "gap": "出现典型错误：看到x²写在前面就认定长轴在x轴上。（原因：分母大小才决定半轴长短，项的位置不能单独判定。）",
+      "partial": "能复述部分结论（如：先化成右边为1、分母为正的标准形，再比较分母。），但步骤不完整或缺少依据与检查。",
+      "full": "标准方程为x²/9+y²/4=1；长轴长6，短轴长4；焦点为(±√5,0)；离心率为√5/3。；并能说明依据：两边同除以36，得4x²/36+9y²/36=36/36。；检查：代回原方程：4(±3)²+9·0=36，4·0+9(±2)²=36；又4+5=9，且0<√5/3<1。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-707454a51757_01",
+        "pattern": "看到x²写在前面就认定长轴在x轴上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到x²写在前面就认定长轴在x轴上。",
+        "next_move": "先化成标准形，再比较x²与y²的分母，大分母对应长轴。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-707454a51757_02",
+        "pattern": "把方程x²/16+y²/9=1中的a写成16。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把方程x²/16+y²/9=1中的a写成16。",
+        "next_move": "开平方并取正，得a=4，b=3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-707454a51757_03",
+        "pattern": "计算半焦距时用c²=a²+b²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算半焦距时用c²=a²+b²。",
+        "next_move": "改用c²=a²-b²，并核对c<a。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.1",
+      "page": 110,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.1 椭圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.212,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "title": "空间向量及其运算：坐标化与线性运算的统一",
+  "definition": "空间向量是既有大小又有方向的量，可用有序实数组表示；其加减、数乘、数量积与平面向量规则一致，并可用坐标把立体几何关系转化为代数运算。",
+  "key_points": [
+    "坐标表示：向量AB=(x_B-x_A,y_B-y_A,z_B-z_A)，必须终点减起点。",
+    "线性运算逐分量进行：a+b、a-b、λa分别对x、y、z分量作加减或倍乘。",
+    "数量积a·b=x1x2+y1y2+z1z2，结果为数，可求夹角、模与垂直关系。",
+    "共线看存在比例系数，共面看能否用两个不共线向量线性表示。",
+    "解题优先建系写坐标，把几何证明转化为向量运算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立空间向量概念",
+      "detail": "空间向量是既有大小又有方向的量，可平移，用有向线段表示；在空间直角坐标系中，起点与终点的坐标差给出向量的三个分量。",
+      "visual": "solid-3d",
+      "id": "step_math-s043_01"
+    },
+    {
+      "step": "坐标线性运算",
+      "detail": "设a=(x1,y1,z1)，b=(x2,y2,z2)，则a+b=(x1+x2,y1+y2,z1+z2)，λa=(λx1,λy1,λz1)，逐分量算，避免漏项。",
+      "visual": "formula",
+      "id": "step_math-s043_02"
+    },
+    {
+      "step": "数量积与度量",
+      "detail": "a·b=x1x2+y1y2+z1z2，结果是数；|a|²=a·a，cosθ=a·b/(|a||b|)，垂直当且仅当a·b=0。",
+      "visual": "geometry-2d",
+      "id": "step_math-s043_03"
+    },
+    {
+      "step": "共线与共面判定",
+      "detail": "a∥b（b非零）等价于存在λ使a=λb；三向量共面等价于其中一个可由另两个不共线向量线性表示。",
+      "visual": "labeled",
+      "id": "step_math-s043_04"
+    },
+    {
+      "step": "几何问题代数化",
+      "detail": "建系、写点坐标、求向量、做运算、回译结论；证明平行看比例，证明垂直看数量积，求长度用模。",
+      "visual": "flow",
+      "id": "step_math-s043_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把a·b写成(x1x2,y1y2,z1z2)，当成新向量。",
+      "why": "混淆数量积与对应分量相乘，数量积的结果应为实数。",
+      "fix": "先逐项相乘，再把三个积相加，最后检查结果没有逗号分量。",
+      "id": "mistake_math-s043_01"
+    },
+    {
+      "wrong": "求AB的坐标时用A的坐标减B的坐标。",
+      "why": "方向弄反，得到的是BA而不是AB。",
+      "fix": "牢记终点减起点：AB=B-A，并可用平移后的有向线段复核。",
+      "id": "mistake_math-s043_02"
+    },
+    {
+      "wrong": "判断四点共面时只看其中三个向量两两垂直。",
+      "why": "两两垂直不是共面的判定条件，共面要看线性表示关系。",
+      "fix": "取两个不共线向量作基，设法把第三个向量写成它们的线性组合。",
+      "id": "mistake_math-s043_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目给的是点还是向量，确定用坐标法还是基向量法。",
+    "把所求关系翻译成线性运算或数量积，求向量时注意终点减起点。",
+    "算完各分量后回到几何结论：平行看比例，垂直看数量积是否为零。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知A(1,-1,2)，B(3,2,0)，C(0,1,4)。求向量AB、AC、AB+AC，计算AB·AC，并判断AB与AC是否垂直，求|AB|。",
+      "answer": "AB=(2,3,-2)，AC=(-1,2,2)，AB+AC=(1,5,0)，AB·AC=0，故AB⊥AC；|AB|=√17。",
+      "steps": [
+        "终点减起点：AB=(3-1,2-(-1),0-2)=(2,3,-2)。",
+        "同理AC=(0-1,1-(-1),4-2)=(-1,2,2)。",
+        "逐分量相加：AB+AC=(2-1,3+2,-2+2)=(1,5,0)。",
+        "数量积：AB·AC=2×(-1)+3×2+(-2)×2=-2+6-4=0。",
+        "数量积为0说明两向量垂直；|AB|=√(2²+3²+(-2)²)=√17。"
+      ],
+      "check": "复核AB+AC各分量与坐标差；AB·AC=0与|AB|²=17、|AC|²=9分别核对，数量积结果为实数。",
+      "variants": [
+        "变式：求AB-AC。（答案：(3,1,-4)）",
+        "变式：求2AB+AC。（答案：(3,8,-2)）",
+        "变式：求cos∠BAC。（答案：0）"
+      ],
+      "id": "example_math-s043_01"
+    },
+    {
+      "question": "判断点A(0,0,0)、B(1,0,1)、C(0,1,1)、D(2,1,3)是否共面；若共面，把AD表示为AB与AC的线性组合。",
+      "answer": "共面，AD=2AB+AC。",
+      "steps": [
+        "AB=(1,0,1)，AC=(0,1,1)，AD=(2,1,3)。",
+        "设AD=λAB+μAC，则按分量得(λ,μ,λ+μ)=(2,1,3)。",
+        "由前两分量λ=2，μ=1；代入第三分量λ+μ=3，与AD的z分量3相符。",
+        "所以存在表示AD=2AB+AC，四点共面。"
+      ],
+      "check": "代回坐标：2(1,0,1)+(0,1,1)=(2,1,3)，与AD一致；表示系数由前两分量唯一确定。",
+      "variants": [
+        "变式：若D(2,1,2)，判断四点是否共面。（答案：不共面）",
+        "变式：若AD=3AB-AC，求D的坐标（A、B、C同上）。（答案：(3,-1,2)）"
+      ],
+      "id": "example_math-s043_02"
+    }
+  ],
+  "visual_needs": [
+    "solid-3d",
+    "geometry-2d",
+    "formula",
+    "flow",
+    "labeled"
+  ],
+  "source": "自写讲义；依据高中数学课标“空间向量与立体几何”主题、选择性必修第一册第一章目录",
+  "id": "math-s043",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "空间向量与立体几何",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：坐标表示：向量AB=(x_B-x_A,y_B-y_A,z_B-z_A)，必须终点减起点。",
+    "能在题目情境中运用：线性运算逐分量进行：a+b、a-b、λa分别对x、y、z分量作加减或倍乘。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知A(1,-1,2)，B(3,2,0)，C(0,1,4)。求向量AB、AC、AB+AC，计算AB·AC，并判断AB与AC是否垂直，求|AB|。",
+    "response_levels": {
+      "gap": "出现典型错误：把a·b写成(x1x2,y1y2,z1z2)，当成新向量。（原因：混淆数量积与对应分量相乘，数量积的结果应为实数。）",
+      "partial": "能复述部分结论（如：坐标表示：向量AB=(x_B-x_A,y_B-y_A,z_B-z_A)，必须终点减起点。），但步骤不完整或缺少依据与检查。",
+      "full": "AB=(2,3,-2)，AC=(-1,2,2)，AB+AC=(1,5,0)，AB·AC=0，故AB⊥AC；|AB|=√17。；并能说明依据：终点减起点：AB=(3-1,2-(-1),0-2)=(2,3,-2)。；检查：复核AB+AC各分量与坐标差；AB·AC=0与|AB|²=17、|AC|²=9分别核对，数量积结果为实数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s043_01",
+        "pattern": "把a·b写成(x1x2,y1y2,z1z2)，当成新向量。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把a·b写成(x1x2,y1y2,z1z2)，当成新向量。",
+        "next_move": "先逐项相乘，再把三个积相加，最后检查结果没有逗号分量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s043_02",
+        "pattern": "求AB的坐标时用A的坐标减B的坐标。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求AB的坐标时用A的坐标减B的坐标。",
+        "next_move": "牢记终点减起点：AB=B-A，并可用平移后的有向线段复核。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s043_03",
+        "pattern": "判断四点共面时只看其中三个向量两两垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判断四点共面时只看其中三个向量两两垂直。",
+        "next_move": "取两个不共线向量作基，设法把第三个向量写成它们的线性组合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:1.3",
+      "page": 21,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第一章 空间向量与立体几何",
+      "section_title": "1.3 空间向量及其运算的坐标表示",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.68,
+      "review": "mapped"
+    }
+  ]
+}

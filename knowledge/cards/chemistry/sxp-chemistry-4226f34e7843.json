@@ -1,0 +1,197 @@
+{
+  "title": "平衡常数、平衡组成与转化率：三段式与表达式法",
+  "definition": "平衡常数用平衡时气体或溶液粒子的浓度按系数构成比值衡量反应限度，平衡组成是平衡时各物质的量或浓度，转化率表示指定反应物的转化比例。",
+  "key_points": [
+    "平衡常数只写气体、溶液中粒子，纯固体和纯液体不列入。",
+    "三段式按系数变化：初始量、变化量、平衡量一一对应。",
+    "同温下K一定；改浓度或压强不改K，改温度才改K。",
+    "转化率α=已转化量/初始量×100%，必须指明反应物。",
+    "Qc<K正向，Qc=K平衡，Qc>K逆向；不判断快慢。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "用密闭容器中合成氨达到平衡作情境：反应并未停止，而是正逆反应速率相等。追问两个量：平衡时各物质剩多少，某反应物转化了多少。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-4226f34e7843_01"
+    },
+    {
+      "step": 2,
+      "detail": "对一般式mA+nB⇌pC+qD，写Kc=c(C)^p·c(D)^q/[c(A)^m·c(B)^n]；气体和溶液粒子入式，纯固液略去，系数作指数。",
+      "visual": "chem-eq",
+      "id": "step_sxp-chemistry-4226f34e7843_02"
+    },
+    {
+      "step": 3,
+      "detail": "设某反应物变化浓度为x，按系数推出其他物质变化量；把初始、变化、平衡三行列表，单位保持mol·L^-1一致。",
+      "visual": "table",
+      "id": "step_sxp-chemistry-4226f34e7843_03"
+    },
+    {
+      "step": 4,
+      "detail": "将平衡行代入Kc表达式，得到关于x的方程；解出后舍去使浓度为负或不合题意的根，再回写平衡组成。",
+      "visual": "formula",
+      "id": "step_sxp-chemistry-4226f34e7843_04"
+    },
+    {
+      "step": 5,
+      "detail": "用目标反应物的消耗量除以其初始量求转化率；若题给物质的量或浓度均可，但分子分母必须同一对象、同一单位。",
+      "visual": "bars",
+      "id": "step_sxp-chemistry-4226f34e7843_05"
+    },
+    {
+      "step": 6,
+      "detail": "给非平衡状态先算Qc，再与Kc比较；Kc大只说明产物占比大，不等于反应快，快慢要看速率因素。",
+      "visual": "flow",
+      "id": "step_sxp-chemistry-4226f34e7843_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把纯固体或纯液体的浓度写进K表达式",
+      "why": "这些物质的浓度近似为常数，改变其用量不改变平衡表达式中的变量。",
+      "fix": "只写气体和溶液中粒子，并把化学计量数写成指数。",
+      "id": "mistake_sxp-chemistry-4226f34e7843_01"
+    },
+    {
+      "wrong": "把某物质的平衡浓度直接除以初始浓度算转化率",
+      "why": "转化率要反映已消耗量；平衡浓度只是剩余量，二者不同。",
+      "fix": "用三段式先求消耗量，再除以同一物质的初始量。",
+      "id": "mistake_sxp-chemistry-4226f34e7843_02"
+    },
+    {
+      "wrong": "看到K很大就说反应一定很快达到平衡",
+      "why": "K刻画平衡偏向，速率受浓度、温度、催化剂等影响。",
+      "fix": "限度用K或Q判断，快慢另用速率知识分析。",
+      "id": "mistake_sxp-chemistry-4226f34e7843_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目要算K、算平衡组成，还是算转化率；限度类优先找平衡数据。",
+    "方法：选定一个反应物设变化量x，按方程式系数写出其他粒子的变化与平衡量。",
+    "关键步：代入Kc时只用平衡行，求转化率时用消耗量；解x后检查浓度非负。"
+  ],
+  "example_problems": [
+    {
+      "question": "在2 L密闭容器中加入0.40 mol CO和0.40 mol NO2，发生反应CO(g)+NO2(g)⇌CO2(g)+NO(g)。某温度下达到平衡时CO剩余0.10 mol，求该温度下的Kc和CO的平衡转化率。",
+      "answer": "Kc=9；CO的平衡转化率为75%。",
+      "steps": [
+        "初始浓度：c(CO)=c(NO2)=0.40/2=0.20 mol·L^-1；平衡时c(CO)=0.10/2=0.05 mol·L^-1。",
+        "CO消耗0.20-0.05=0.15 mol·L^-1。由系数比1∶1∶1∶1，NO2也消耗0.15 mol·L^-1，CO2和NO各生成0.15 mol·L^-1。",
+        "平衡浓度：c(CO)=0.05，c(NO2)=0.05，c(CO2)=0.15，c(NO)=0.15 mol·L^-1。",
+        "Kc=0.15×0.15/(0.05×0.05)=9；CO转化率=(0.20-0.05)/0.20×100%=75%。"
+      ],
+      "check": "按方程式核对质量比：CO、NO2、CO2、NO的摩尔质量分别为28、46、44、30，28+46=44+30=74，消耗与生成质量相符；把平衡浓度代回K表达式仍得9，浓度幂次相消。",
+      "variants": "另设一温度下，初始CO为0.60 mol、NO2为0.40 mol，容积仍为2 L，平衡时NO2剩余0.10 mol（答案：Kc=3；NO2转化率75%）。",
+      "id": "example_sxp-chemistry-4226f34e7843_01"
+    },
+    {
+      "question": "某温度下反应H2(g)+I2(g)⇌2HI(g)的Kc=50。某时刻测得c(H2)=0.10 mol·L^-1，c(I2)=0.20 mol·L^-1，c(HI)=0.50 mol·L^-1，判断反应进行方向。",
+      "answer": "Qc=12.5<Kc，反应向正反应方向进行。",
+      "steps": [
+        "写浓度商：Qc=c(HI)^2/[c(H2)·c(I2)]。",
+        "代入数据：Qc=0.50^2/(0.10×0.20)=12.5。",
+        "比较：12.5<50，说明此刻产物相对不足，体系会正向进行使Qc增大。"
+      ],
+      "check": "方程式H2+I2⇌2HI原子数守恒；Qc与Kc的浓度幂次相同，量纲相消，可直接比较数值。",
+      "variants": "若c(HI)=2.0 mol·L^-1，其余条件不变（答案：Qc=200>Kc，反应逆向进行）。",
+      "id": "example_sxp-chemistry-4226f34e7843_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chem-eq",
+    "table",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据化学反应速率与化学平衡、选择性必修1《化学反应原理》教材目录",
+  "id": "sxp-chemistry-4226f34e7843",
+  "subject": "chemistry",
+  "grade": "选择性必修1化学反应原理",
+  "chapter": "第二章 化学反应的方向、限度与速率 · 2.2 化学反应的限度",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-17 17:45:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-admin",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：平衡常数只写气体、溶液中粒子，纯固体和纯液体不列入。",
+    "能在题目情境中运用：三段式按系数变化：初始量、变化量、平衡量一一对应。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在2 L密闭容器中加入0.40 mol CO和0.40 mol NO2，发生反应CO(g)+NO2(g)⇌CO2(g)+NO(g)。某温度下达到平衡时CO剩余0.10 mol，求该温度下的Kc和CO的平衡转化率。",
+    "response_levels": {
+      "gap": "出现典型错误：把纯固体或纯液体的浓度写进K表达式（原因：这些物质的浓度近似为常数，改变其用量不改变平衡表达式中的变量。）",
+      "partial": "能复述部分结论（如：平衡常数只写气体、溶液中粒子，纯固体和纯液体不列入。），但步骤不完整或缺少依据与检查。",
+      "full": "Kc=9；CO的平衡转化率为75%。；并能说明依据：初始浓度：c(CO)=c(NO2)=0.40/2=0.20 mol·L^-1；平衡时c(CO)=0.10/2=0.05 mol·L^-1。；检查：按方程式核对质量比：CO、NO2、CO2、NO的摩尔质量分别为28、46、44、30，28+46=44+30=74，消耗与生成质量相符；把平衡浓度代回K表达式仍得9，浓度幂次相消。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-chemistry-4226f34e7843_01",
+        "pattern": "把纯固体或纯液体的浓度写进K表达式",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把纯固体或纯液体的浓度写进K表达式",
+        "next_move": "只写气体和溶液中粒子，并把化学计量数写成指数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-4226f34e7843_02",
+        "pattern": "把某物质的平衡浓度直接除以初始浓度算转化率",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把某物质的平衡浓度直接除以初始浓度算转化率",
+        "next_move": "用三段式先求消耗量，再除以同一物质的初始量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-chemistry-4226f34e7843_03",
+        "pattern": "看到K很大就说反应一定很快达到平衡",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到K很大就说反应一定很快达到平衡",
+        "next_move": "限度用K或Q判断，快慢另用速率知识分析。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:3.2",
+      "page": 38,
+      "book_title": "普通高中教科书·化学选择性必修第一册",
+      "chapter_title": "第二章 化学反应速率与化学平衡",
+      "section_title": "第二节 化学平衡",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.867,
+      "review": "mapped"
+    }
+  ]
+}

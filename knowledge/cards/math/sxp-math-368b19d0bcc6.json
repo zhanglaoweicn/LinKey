@@ -1,0 +1,233 @@
+{
+  "title": "矩形的性质与判定：从平行四边形到等对角线判定",
+  "definition": "矩形可看作把平行四边形的一个内角变成直角后的特殊图形，它保留对边平行、对边相等，并新增四个直角和相等对角线。",
+  "key_points": [
+    "性质：对边平行且相等，四个角都是直角，对角线相等且互相平分。",
+    "对角线交点O满足OA=OB=OC=OD，能把计算转成等腰三角形或勾股题。",
+    "判定主线：先证平行四边形，再补一个直角或一对等长对角线。",
+    "另法：四边形有三个直角，则第四个角也必为直角，可判矩形。",
+    "易混点：对角线垂直不是矩形必备性质，别与菱形性质混用。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 建立图形来源",
+      "detail": "画一个一般平行四边形和一个内角为90°的平行四边形，比较边、角、对角线的变化，形成矩形的直观认识。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-368b19d0bcc6_01"
+    },
+    {
+      "step": "2. 推出核心性质",
+      "detail": "从定义出发，邻角互补且一个角为90°可推出四个直角；再比较△ABC与△DCB，由边角边全等得到AC=BD。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-368b19d0bcc6_02"
+    },
+    {
+      "step": "3. 写成符号语言",
+      "detail": "设对角线交于O，整理为∠A=∠B=∠C=∠D=90°；AC=BD；OA=OC，OB=OD；进一步得到OA=OB=OC=OD。",
+      "visual": "formula",
+      "id": "step_sxp-math-368b19d0bcc6_03"
+    },
+    {
+      "step": "4. 梳理判定路线",
+      "detail": "判定分三路：平行四边形加直角；平行四边形加等对角线；四边形有三个直角。每条路线都要先确认前提条件。",
+      "visual": "flow",
+      "id": "step_sxp-math-368b19d0bcc6_04"
+    },
+    {
+      "step": "5. 建立解题流程",
+      "detail": "先圈已知：出现平行、等边、互相平分，优先凑平行四边形；出现直角或等对角线，再接矩形判定。",
+      "visual": "flow",
+      "id": "step_sxp-math-368b19d0bcc6_05"
+    },
+    {
+      "step": "6. 归纳计算模型",
+      "detail": "已知相邻两边可用勾股求对角线；已知对角线交角可用OA=OB构造等腰三角形，再按内角和求角。",
+      "visual": "formula",
+      "id": "step_sxp-math-368b19d0bcc6_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "有一个角是直角的四边形就是矩形。",
+      "why": "只说明一个角，不能保证对边平行或另外三个角为直角。",
+      "fix": "先证两组对边平行，再找一个直角；或证三个角都是直角。",
+      "id": "mistake_sxp-math-368b19d0bcc6_01"
+    },
+    {
+      "wrong": "矩形的对角线一定互相垂直。",
+      "why": "把菱形的常用性质搬到了矩形上，一般矩形只保证相等和互相平分。",
+      "fix": "画图检验长宽不相等的情形，只写AC=BD及对角线互相平分。",
+      "id": "mistake_sxp-math-368b19d0bcc6_02"
+    },
+    {
+      "wrong": "看到OA=OB就直接说原四边形是矩形。",
+      "why": "缺少O是两条对角线共同中点等前提，现有条件不足。",
+      "fix": "先证四边形是平行四边形，再用等对角线补判矩形。",
+      "id": "mistake_sxp-math-368b19d0bcc6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分辨题目是求性质还是证判定，圈出直角、平行边、等边、等对角线信息。",
+    "方法：性质题从平行四边形继承边和平分，再补四直角与等对角线；判定题先凑平行四边形。",
+    "关键步：把等对角线与互相平分合写成OA=OB=OC=OD，计算角时找等腰三角形并列内角和。"
+  ],
+  "example_problems": [
+    {
+      "question": "在矩形ABCD中，AB=8，BC=6，对角线交于O。求AC与AO的长。",
+      "answer": "AC=10，AO=5。",
+      "steps": [
+        "矩形四角为直角，所以△ABC是直角三角形，且AC为斜边。",
+        "由勾股定理：AC²=AB²+BC²=8²+6²=64+36=100。",
+        "长度取正值，所以AC=10。",
+        "矩形对角线互相平分，O是AC中点，所以AO=AC÷2=10÷2=5。"
+      ],
+      "check": "验算：10²=8²+6²；AO=OC且AO+OC=AC=10，量纲均为长度单位。",
+      "variants": "变式：矩形长为9，宽为12，求对角线长。（15）",
+      "id": "example_sxp-math-368b19d0bcc6_01"
+    },
+    {
+      "question": "四边形ABCD中，AB=CD，AD=BC，AC=BD。求证：ABCD是矩形。",
+      "answer": "ABCD是矩形。",
+      "steps": [
+        "由AB=CD、AD=BC，两组对边分别相等，可得ABCD是平行四边形。",
+        "在平行四边形ABCD中，又已知对角线AC=BD。",
+        "对角线相等的平行四边形是矩形，所以ABCD是矩形。"
+      ],
+      "check": "条件核对：第一步得到平行四边形，第二步使用AC=BD；若缺少等对角线条件，只能确定为平行四边形。",
+      "variants": "变式：四边形EFGH中EF=GH，FG=EH，EG=FH，判断形状。（矩形）",
+      "id": "example_sxp-math-368b19d0bcc6_02"
+    },
+    {
+      "question": "矩形ABCD的对角线交于O，已知∠AOB=70°，求∠OAB。",
+      "answer": "∠OAB=55°。",
+      "steps": [
+        "矩形对角线相等且互相平分，所以OA=AC÷2，OB=BD÷2，而AC=BD，故OA=OB。",
+        "设∠OAB=x。因OA=OB，△AOB为等腰三角形，所以∠OBA=x。",
+        "由三角形内角和：x+x+70°=180°。合并同类项得2x+70°=180°；移项得2x=110°；化系数得x=55°。",
+        "所以∠OAB=55°。"
+      ],
+      "check": "验算：55°+55°+70°=180°，与OA=OB推出的等底角一致。",
+      "variants": "变式：矩形对角线交于O，∠AOB=80°，求∠OAB。（50°）",
+      "id": "example_sxp-math-368b19d0bcc6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据特殊平行四边形的性质与判定、义务教育教科书·数学八年级下册·第十八章 平行四边形·18.2 特殊的平行四边形",
+  "id": "sxp-math-368b19d0bcc6",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第六章 特殊平行四边形 · 2 矩形的性质与判定",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:27:47",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十八章 平行四边形",
+        "section_id": "pep_math_8b:3.2",
+        "section_title": "18.2 特殊的平行四边形",
+        "pages": [
+          58,
+          76
+        ],
+        "score": 1.273,
+        "quote": "矩形的四个角都是直角；矩形的对角线相等.上节我们运用平行四边形的判定和性质研究了三角形的中位线，下面我们用矩形的性质研究直角三角形的一个性质.（p.58）由矩形的定义可知，有一个角是直角的平行四边形是矩形。除此之外，还有没有其他判定方法呢？与研究平行四边形的判定方法类似，我们研究矩形的性质定理的逆命题，看看它们是否成立.思考我们知道，矩形的对角线相等。反过来，对角线相等的平行四边形是矩形吗？（p.60）丰富多彩的正方形我们学习了平行四边形、矩形、菱形和正方形. 比较一下, 哪种图形的性质最多?答案无疑是正方形.正方…"
+      },
+      {
+        "book_id": "pep_math_8b",
+        "book_title": "义务教育教科书·数学八年级下册",
+        "chapter_title": "第十八章 平行四边形",
+        "section_id": "pep_math_8b:3.1",
+        "section_title": "18.1 平行四边形",
+        "pages": [
+          47,
+          57
+        ],
+        "score": 1.16,
+        "quote": "思考通过前面的学习，我们知道，平行四边形的对边相等、对角相等、对角线互相平分。反过来，对边相等，或对角相等，或对角线互相平分的四边形是平行四边形吗？也就是说，平行四边形的性质定理的逆命题成立吗？可以证明，这些逆命题都成立。这样我们得到平行四边形的判定定理：（p.51）两组对边分别相等的四边形是平行四边形；两组对角分别相等的四边形是平行四边形；对角线互相平分的四边形是平行四边形.你能根据平行四边形的定义证明它们吗？下面我们以“对角线互相平分的四边形是平行四边形”为例，通过三角形全等进行证明.如图 18.1-10，在四…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：性质：对边平行且相等，四个角都是直角，对角线相等且互相平分。",
+    "能在题目情境中运用：对角线交点O满足OA=OB=OC=OD，能把计算转成等腰三角形或勾股题。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在矩形ABCD中，AB=8，BC=6，对角线交于O。求AC与AO的长。",
+    "response_levels": {
+      "gap": "出现典型错误：有一个角是直角的四边形就是矩形。（原因：只说明一个角，不能保证对边平行或另外三个角为直角。）",
+      "partial": "能复述部分结论（如：性质：对边平行且相等，四个角都是直角，对角线相等且互相平分。），但步骤不完整或缺少依据与检查。",
+      "full": "AC=10，AO=5。；并能说明依据：矩形四角为直角，所以△ABC是直角三角形，且AC为斜边。；检查：验算：10²=8²+6²；AO=OC且AO+OC=AC=10，量纲均为长度单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-368b19d0bcc6_01",
+        "pattern": "有一个角是直角的四边形就是矩形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：有一个角是直角的四边形就是矩形。",
+        "next_move": "先证两组对边平行，再找一个直角；或证三个角都是直角。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-368b19d0bcc6_02",
+        "pattern": "矩形的对角线一定互相垂直。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：矩形的对角线一定互相垂直。",
+        "next_move": "画图检验长宽不相等的情形，只写AC=BD及对角线互相平分。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-368b19d0bcc6_03",
+        "pattern": "看到OA=OB就直接说原四边形是矩形。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到OA=OB就直接说原四边形是矩形。",
+        "next_move": "先证四边形是平行四边形，再用等对角线补判矩形。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_8b",
+      "section_id": "pep_math_8b:3.2",
+      "page": 58,
+      "quote": "答案无疑是正方形.正方形的四个角相等、四条边相等、对角线相等且互相垂直平分。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.415
+    }
+  ]
+}

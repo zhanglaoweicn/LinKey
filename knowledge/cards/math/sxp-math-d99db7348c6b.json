@@ -1,0 +1,184 @@
+{
+  "title": "按变化的相反顺序还原初始数量：从结果倒着走回去",
+  "definition": "倒着推想求原数，就是从最后结果出发，按原来变化的相反顺序，一步一步做相反的运算，直到回到开始的数量。",
+  "key_points": [
+    "先看结果，再按变化过程倒着走。",
+    "顺序要倒过来：最后一步最先还原。",
+    "加法用减，减法用加，乘法用除，除法用乘。",
+    "每还原一步，都用上一步的结果继续算。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "把题意写成一条变化链：原来经过哪些变化，最后变成多少。箭头从左到右表示事情发生的顺序。",
+      "visual": "flow",
+      "id": "step_sxp-math-d99db7348c6b_01"
+    },
+    {
+      "step": 2,
+      "detail": "倒推时眼睛先看“最后有多少”，把它写在最右边，作为第一步计算的起点。",
+      "visual": "flow",
+      "id": "step_sxp-math-d99db7348c6b_02"
+    },
+    {
+      "step": 3,
+      "detail": "还原顺序和发生顺序相反：最后发生的变化先还原，最早发生的变化最后还原。",
+      "visual": "flow",
+      "id": "step_sxp-math-d99db7348c6b_03"
+    },
+    {
+      "step": 4,
+      "detail": "判断每一步的相反运算：加了就减，减了就加，乘了就除，除了就乘。",
+      "visual": "formula",
+      "id": "step_sxp-math-d99db7348c6b_04"
+    },
+    {
+      "step": 5,
+      "detail": "每算出一个数，就在它的箭头旁标清“还原后是多少”，再用这个数继续往前推。",
+      "visual": "flow",
+      "id": "step_sxp-math-d99db7348c6b_05"
+    },
+    {
+      "step": 6,
+      "detail": "最后顺着题意验算：从求出的原数开始按原顺序算，若回到题目最后数量，说明还原正确。",
+      "visual": "flow",
+      "id": "step_sxp-math-d99db7348c6b_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "从第一个变化开始按顺序正着算。",
+      "why": "这样是在求变化后的结果，不是找原来的数量。",
+      "fix": "从最后结果开始，按变化的相反顺序还原。",
+      "id": "mistake_sxp-math-d99db7348c6b_01"
+    },
+    {
+      "wrong": "看到“增加6”就继续加6。",
+      "why": "还原时要用相反运算，增加的反过来是减少。",
+      "fix": "先判断原变化是加还是减，再换成相反运算。",
+      "id": "mistake_sxp-math-d99db7348c6b_02"
+    },
+    {
+      "wrong": "算完中间数就忘记接着往前推。",
+      "why": "中间数只是途中结果，还不是原来的数量。",
+      "fix": "把每个中间数标在流程图上，一直推到起点。",
+      "id": "mistake_sxp-math-d99db7348c6b_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：从题目给出的最后数量出发，朝“原来”反着找。",
+    "方法：把每次变化写成箭头，倒着走时每一步都换成相反运算。",
+    "关键步：先还原最后一步，再用得到的数还原前一步，直到所有箭头走完。"
+  ],
+  "example_problems": [
+    {
+      "question": "小松鼠原来有一些松果。它先送给朋友12个，后来又采到8个，现在有35个。原来有多少个松果？",
+      "answer": "39个松果",
+      "steps": [
+        "最后有35个松果。",
+        "还原“又采到8个”：35-8=27（个）。",
+        "还原“送给朋友12个”：27+12=39（个）。",
+        "所以原来有39个松果。"
+      ],
+      "check": "顺着算：39-12=27，27+8=35，和题目最后数量相同；单位是“个”。",
+      "variants": [
+        "小松鼠原来有一些松果，先送给朋友15个，又采到7个，现在有28个。原来有多少个？（答案：36个）",
+        "小松鼠原来有一些松果，先采到9个，又送给朋友14个，现在有26个。原来有多少个？（答案：31个）"
+      ],
+      "id": "example_sxp-math-d99db7348c6b_01"
+    },
+    {
+      "question": "班级图书角原来有一些书。借出9本后，又买来3盒书，每盒8本，现在有38本。原来有多少本？",
+      "answer": "23本",
+      "steps": [
+        "最后有38本书。",
+        "还原“买来3盒，每盒8本”：3×8=24（本），38-24=14（本）。",
+        "还原“借出9本”：14+9=23（本）。",
+        "所以原来有23本。"
+      ],
+      "check": "顺着算：23-9=14，14+3×8=38，和现在数量相同；单位是“本”。",
+      "variants": [
+        "图书角原来有一些书，借出12本后，又买来4盒书，每盒6本，现在有33本。原来有多少本？（答案：21本）",
+        "图书角原来有一些书，买来5盒书，每盒4本后，又借出7本，现在有31本。原来有多少本？（答案：18本）"
+      ],
+      "id": "example_sxp-math-d99db7348c6b_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据数与运算、三年级下册数学教材目录智慧广场",
+  "id": "sxp-math-d99db7348c6b",
+  "subject": "math",
+  "grade": "三年级下",
+  "chapter": "智慧广场 · 倒着推想求原来的数量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 11:51:15",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看结果，再按变化过程倒着走。",
+    "能在题目情境中运用：顺序要倒过来：最后一步最先还原。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小松鼠原来有一些松果。它先送给朋友12个，后来又采到8个，现在有35个。原来有多少个松果？",
+    "response_levels": {
+      "gap": "出现典型错误：从第一个变化开始按顺序正着算。（原因：这样是在求变化后的结果，不是找原来的数量。）",
+      "partial": "能复述部分结论（如：先看结果，再按变化过程倒着走。），但步骤不完整或缺少依据与检查。",
+      "full": "39个松果；并能说明依据：最后有35个松果。；检查：顺着算：39-12=27，27+8=35，和题目最后数量相同；单位是“个”。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d99db7348c6b_01",
+        "pattern": "从第一个变化开始按顺序正着算。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：从第一个变化开始按顺序正着算。",
+        "next_move": "从最后结果开始，按变化的相反顺序还原。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d99db7348c6b_02",
+        "pattern": "看到“增加6”就继续加6。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到“增加6”就继续加6。",
+        "next_move": "先判断原变化是加还是减，再换成相反运算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d99db7348c6b_03",
+        "pattern": "算完中间数就忘记接着往前推。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算完中间数就忘记接着往前推。",
+        "next_move": "把每个中间数标在流程图上，一直推到起点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

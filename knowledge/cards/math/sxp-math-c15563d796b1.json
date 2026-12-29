@@ -1,0 +1,184 @@
+{
+  "title": "证明三边成比例的两个三角形相似：平行线造相似、全等来搭桥",
+  "definition": "若两个三角形三组对应边的比相等，则它们相似；证明时用平行线造相似，再用全等搭桥。",
+  "key_points": [
+    "先按同一对应顺序写比例，锁定A↔D、B↔E、C↔F。",
+    "在较大三角形内截取等边，过截点作平行线可造小相似三角形。",
+    "比较平行线给出的比例与题设比例，推出截得三角形三边对应相等。",
+    "全等只是搭桥，结论要落回原来的两个三角形相似。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1. 统一对应关系",
+      "detail": "把条件写成AB/DE=BC/EF=CA/FD=k，先在图上标出A↔D、B↔E、C↔F，避免后面配错边。",
+      "visual": "formula",
+      "id": "step_sxp-math-c15563d796b1_01"
+    },
+    {
+      "step": "2. 选择外框三角形",
+      "detail": "令AB/DE=BC/EF=CA/FD=k。k=1可直接全等；k<1时交换两三角形，之后统一按△ABC较大来写。",
+      "visual": "flow",
+      "id": "step_sxp-math-c15563d796b1_02"
+    },
+    {
+      "step": "3. 作辅助线",
+      "detail": "在外框△ABC的AB上取M使AM=DE，过M作MN∥BC交AC于N；把AM=DE和平行符号标清。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-c15563d796b1_03"
+    },
+    {
+      "step": "4. 得到小大相似",
+      "detail": "由MN∥BC，可得△AMN∽△ABC，于是AM/AB=AN/AC=MN/BC。这里用的是平行线截三角形形成相似。",
+      "visual": "formula",
+      "id": "step_sxp-math-c15563d796b1_04"
+    },
+    {
+      "step": "5. 比对题设比例",
+      "detail": "已知可写成DE/AB=DF/AC=EF/BC。又AM=DE，所以AN/AC=DF/AC，MN/BC=EF/BC，推出AN=DF、MN=EF。",
+      "visual": "formula",
+      "id": "step_sxp-math-c15563d796b1_05"
+    },
+    {
+      "step": "6. 搭桥收束",
+      "detail": "△AMN与△DEF三边对应相等，可搭全等桥；结合△AMN∽△ABC传递角关系，按原对应顺序得两三角形相似。",
+      "visual": "flow",
+      "id": "step_sxp-math-c15563d796b1_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两组边成比例就判定两个三角形相似。",
+      "why": "两边成比例但夹角不明时，第三边可能不同，形状不一定相同。",
+      "fix": "先核对三组对应边比都相等，再按三边成比例判定。",
+      "id": "mistake_sxp-math-c15563d796b1_01"
+    },
+    {
+      "wrong": "作一条随便的MN连接AB、AC，就说△AMN∽△ABC。",
+      "why": "任意截线不能保证对应角相等，平行关系才是造相似的依据。",
+      "fix": "必须过M作MN∥BC，并在几何图上标出平行符号。",
+      "id": "mistake_sxp-math-c15563d796b1_02"
+    },
+    {
+      "wrong": "得到△AMN≌△DEF后，直接写△ABC≌△DEF。",
+      "why": "△AMN只是外框三角形的一部分，除非M、N恰好落在B、C处。",
+      "fix": "先用△AMN∽△ABC传递角关系，再回到原三角形判相似。",
+      "id": "mistake_sxp-math-c15563d796b1_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把三条已知比按同一对应顺序排好，并在两个三角形上标出对应顶点。",
+    "方法：若一个三角形较小，可在较大三角形中截取与它三边相等的小三角形，截取时借平行线完成。",
+    "关键步：把平行线给出的三组比与题设的三组比逐项比较，确认截得小三角形的边长关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：△ABC中AB=10，BC=15，CA=20；△DEF中DE=4，EF=6，FD=8。判断两三角形是否相似，并写出对应顺序。",
+      "answer": "相似，△ABC∽△DEF，对应为A↔D、B↔E、C↔F，ABC与DEF的对应边比为5∶2。",
+      "steps": [
+        "按题中边名配对应边：AB↔DE，BC↔EF，CA↔FD。",
+        "计算三组比：AB/DE=10/4=5/2，BC/EF=15/6=5/2，CA/FD=20/8=5/2。",
+        "三组对应边比相等，所以按三边成比例判定两三角形相似，顺序为ABC↔DEF。"
+      ],
+      "check": "把比值乘回：4×5/2=10，6×5/2=15，8×5/2=20；比值无单位，且两组三边均为正并满足三角形不等式。",
+      "variants": [
+        "△GHI三边为6、9、12，△JKL三边为10、15、20，按最短边对最短边判断（相似，比为3∶5）。",
+        "△MNO三边为5、7、9，△PQR三边为10、14、19，按对应边判断（不相似，9/19≠1/2）。"
+      ],
+      "id": "example_sxp-math-c15563d796b1_01"
+    },
+    {
+      "question": "自编题：△PQR三边为PQ=6，QR=9，RP=12；△XYZ中XY=8。若P↔X、Q↔Y、R↔Z且两三角形相似，求YZ、ZX。",
+      "answer": "YZ=12，ZX=16；△PQR∽△XYZ，PQR与XYZ的对应边比为3∶4。",
+      "steps": [
+        "确定对应边：PQ↔XY，QR↔YZ，RP↔ZX。",
+        "由PQ=6、XY=8得XYZ相对PQR的放大比XY/PQ=8/6=4/3。",
+        "YZ=QR×4/3=9×4/3=12。",
+        "ZX=RP×4/3=12×4/3=16。"
+      ],
+      "check": "反查三组比：6/8=9/12=12/16=3/4；边长单位为原单位，且8+12>16，数据能组成三角形。",
+      "variants": [
+        "若PQ=7，QR=10，RP=14，XY=10.5，按P↔X、Q↔Y、R↔Z求另两边（YZ=15，ZX=21）。",
+        "若仍取PQ=6，QR=9，RP=12，且YZ=18，按同一对应顺序求XY、ZX（XY=12，ZX=24）。"
+      ],
+      "id": "example_sxp-math-c15563d796b1_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据相似三角形判定条目、九年级上册第三章目录",
+  "id": "sxp-math-c15563d796b1",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第三章 图形的相似 · 3 相似三角形判定定理的证明",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:23:26",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先按同一对应顺序写比例，锁定A↔D、B↔E、C↔F。",
+    "能在题目情境中运用：在较大三角形内截取等边，过截点作平行线可造小相似三角形。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：△ABC中AB=10，BC=15，CA=20；△DEF中DE=4，EF=6，FD=8。判断两三角形是否相似，并写出对应顺序。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两组边成比例就判定两个三角形相似。（原因：两边成比例但夹角不明时，第三边可能不同，形状不一定相同。）",
+      "partial": "能复述部分结论（如：先按同一对应顺序写比例，锁定A↔D、B↔E、C↔F。），但步骤不完整或缺少依据与检查。",
+      "full": "相似，△ABC∽△DEF，对应为A↔D、B↔E、C↔F，ABC与DEF的对应边比为5∶2。；并能说明依据：按题中边名配对应边：AB↔DE，BC↔EF，CA↔FD。；检查：把比值乘回：4×5/2=10，6×5/2=15，8×5/2=20；比值无单位，且两组三边均为正并满足三角形不等式。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c15563d796b1_01",
+        "pattern": "看到两组边成比例就判定两个三角形相似。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两组边成比例就判定两个三角形相似。",
+        "next_move": "先核对三组对应边比都相等，再按三边成比例判定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c15563d796b1_02",
+        "pattern": "作一条随便的MN连接AB、AC，就说△AMN∽△ABC。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作一条随便的MN连接AB、AC，就说△AMN∽△ABC。",
+        "next_move": "必须过M作MN∥BC，并在几何图上标出平行符号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c15563d796b1_03",
+        "pattern": "得到△AMN≌△DEF后，直接写△ABC≌△DEF。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：得到△AMN≌△DEF后，直接写△ABC≌△DEF。",
+        "next_move": "先用△AMN∽△ABC传递角关系，再回到原三角形判相似。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "title": "三角测距与测高：用正弦、余弦定理建立可测三角形",
+  "definition": "三角测距与测高是把不能直接到达或竖起尺量的对象放入可测三角形中，借助角、边关系和正弦定理、余弦定理求未知距离或高度。",
+  "key_points": [
+    "先把现场转成点线图，明确已知边、已知角和所求线段。",
+    "两角一边求边常用正弦定理；两边夹角求第三边用余弦定理。",
+    "仰角从水平线向上量，俯角从水平线向下量，仪器高别漏加。",
+    "算完检查内角和、边角大小和长度单位，答案要回到实际量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "画情境图",
+      "detail": "读题后画点线图：把目标、测点、水平线、竖直线标清；能直接测的写实线，所求量用字母表示，先判断图形在水平面还是竖直截面。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4e90d0f4bee0_01"
+    },
+    {
+      "step": "选定理",
+      "detail": "整理三角形元素：已知两角一边，优先正弦定理；已知两边及夹角，用余弦定理；测高常先构造直角三角形再做水平线与竖直线的转换。",
+      "visual": "flow",
+      "id": "step_sxp-math-4e90d0f4bee0_02"
+    },
+    {
+      "step": "统一基准",
+      "detail": "统一基准与单位：仰角、俯角都相对水平线，方位角按同一方向起算；度、米、仪器高、高差要统一，避免把内角和外角混用。",
+      "visual": "formula",
+      "id": "step_sxp-math-4e90d0f4bee0_03"
+    },
+    {
+      "step": "列式求解",
+      "detail": "列式时先写定理关系，再代入数值；若设未知数，先移项、合并同类项、化系数，再求结果，并按题目要求保留近似值。",
+      "visual": "formula",
+      "id": "step_sxp-math-4e90d0f4bee0_04"
+    },
+    {
+      "step": "回检作答",
+      "detail": "回检结果：用内角和、大边对大角、量纲和实际意义核对；回答时写清是视线长、水平距离还是竖直高度，不把斜线当高度。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-4e90d0f4bee0_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把仰角标成视线与竖直线的夹角。",
+      "why": "仰角的规定基准是水平线，标错后内角会变成余角，后续边长容易全错。",
+      "fix": "先画过测点的水平线，再把仰角写在水平线和向上视线之间。",
+      "id": "mistake_sxp-math-4e90d0f4bee0_01"
+    },
+    {
+      "wrong": "已知两角一边却先用余弦定理硬算第三边。",
+      "why": "余弦定理适合两边夹角或三边求角；两角一边时用正弦定理更直接。",
+      "fix": "先数已知元素：两角一边选正弦定理，两边夹角选余弦定理。",
+      "id": "mistake_sxp-math-4e90d0f4bee0_02"
+    },
+    {
+      "wrong": "测高时把视线长或仪器高以上部分当成建筑物总高。",
+      "why": "斜距不是竖直高度，且观测点常离地一段距离。",
+      "fix": "标出水平线交点，先求顶部高出观测水平线的部分，再加仪器高。",
+      "id": "mistake_sxp-math-4e90d0f4bee0_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把文字情境画成点线图，分清哪些长度和角能直接测，哪一段是所求。",
+    "方法：若已知两角一边，用正弦定理；若已知两边及夹角，用余弦定理；测高先找水平线与竖直线。",
+    "关键步：把仪器高、水平距离和仰俯角放进同一图形，先化简关系式再代入数值，最后核对量纲。"
+  ],
+  "example_problems": [
+    {
+      "question": "在河岸选 A、B 两点，AB=80 m；从 A、B 看对岸同一标志物 C，测得∠CAB=45°，∠CBA=45°。若 A、B、C 在同一水平面内，求 A 到标志物 C 的距离。",
+      "answer": "AC=40√2 m（约56.6 m）",
+      "steps": [
+        "由三角形内角和，∠ACB=180°-45°-45°=90°。",
+        "由正弦定理，AC/sin∠ABC=AB/sin∠ACB，即 AC/sin45°=80/sin90°。",
+        "代入特殊角值：AC=80×sin45°÷sin90°=80×√2/2=40√2 m。",
+        "取近似值，AC≈56.6 m。"
+      ],
+      "check": "因另外两角相等，AC=BC，AB为斜边，AC应小于AB且等于AB/√2=40√2 m；单位为m。",
+      "variants": [
+        "AB改为60 m，两个观测角仍为45°、45°，求AC（30√2 m）。",
+        "AB改为100 m，两个观测角仍为45°、45°，求AC（50√2 m）。"
+      ],
+      "id": "example_sxp-math-4e90d0f4bee0_01"
+    },
+    {
+      "question": "水平地面上，测点 A 到塔底 B 的水平距离 AB=30 m。测角仪架在 A 点，镜心 E 离地1.5 m；从 E 观测塔顶 D 的仰角为45°。过 E 作水平线交塔身于 F，求塔高 BD。",
+      "answer": "BD=31.5 m",
+      "steps": [
+        "在竖直截面中，E为测角仪镜心，F为E向塔身作水平线的交点，所以 EF=AB=30 m，BF=1.5 m。",
+        "三角形 EFD 中，∠EFD=90°，∠FED=45°，故∠EDF=45°。",
+        "由正弦定理，FD/sin45°=EF/sin45°，即 FD=EF=30 m。",
+        "塔高 BD=BF+FD=1.5+30=31.5 m。"
+      ],
+      "check": "EF、FD、BF单位均为m；45°直角三角形两直角边相等，FD=30 m合理；BD大于仪器高1.5 m。",
+      "variants": [
+        "若水平距离为24 m，仰角45°，仪高1.2 m，求塔高（25.2 m）。",
+        "若水平距离为30 m，仰角30°，仪高1.5 m，求塔高（1.5+10√3 m）。"
+      ],
+      "id": "example_sxp-math-4e90d0f4bee0_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据解三角形应用、必修第二册第11章解三角形",
+  "id": "sxp-math-4e90d0f4bee0",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第11章 解三角形 · 11.3 余弦定理、正弦定理的应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 17:58:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先把现场转成点线图，明确已知边、已知角和所求线段。",
+    "能在题目情境中运用：两角一边求边常用正弦定理；两边夹角求第三边用余弦定理。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在河岸选 A、B 两点，AB=80 m；从 A、B 看对岸同一标志物 C，测得∠CAB=45°，∠CBA=45°。若 A、B、C 在同一水平面内，求 A 到标志物 C 的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把仰角标成视线与竖直线的夹角。（原因：仰角的规定基准是水平线，标错后内角会变成余角，后续边长容易全错。）",
+      "partial": "能复述部分结论（如：先把现场转成点线图，明确已知边、已知角和所求线段。），但步骤不完整或缺少依据与检查。",
+      "full": "AC=40√2 m（约56.6 m）；并能说明依据：由三角形内角和，∠ACB=180°-45°-45°=90°。；检查：因另外两角相等，AC=BC，AB为斜边，AC应小于AB且等于AB/√2=40√2 m；单位为m。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-4e90d0f4bee0_01",
+        "pattern": "把仰角标成视线与竖直线的夹角。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把仰角标成视线与竖直线的夹角。",
+        "next_move": "先画过测点的水平线，再把仰角写在水平线和向上视线之间。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4e90d0f4bee0_02",
+        "pattern": "已知两角一边却先用余弦定理硬算第三边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：已知两角一边却先用余弦定理硬算第三边。",
+        "next_move": "先数已知元素：两角一边选正弦定理，两边夹角选余弦定理。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-4e90d0f4bee0_03",
+        "pattern": "测高时把视线长或仪器高以上部分当成建筑物总高。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：测高时把视线长或仪器高以上部分当成建筑物总高。",
+        "next_move": "标出水平线交点，先求顶部高出观测水平线的部分，再加仪器高。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

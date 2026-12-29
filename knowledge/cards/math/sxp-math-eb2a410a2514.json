@@ -1,0 +1,183 @@
+{
+  "title": "移取给定线段并以相等半径作出等边三角形：保持开口、两弧定形",
+  "definition": "把圆规两脚对准给定线段两端，保持开口不变，在另一处截取等长线段；再以新线段两端为落针点画同开口弧，交点连到两端即成等边三角形。",
+  "key_points": [
+    "移线段时圆规开口不能变，落点要在同一直线上。",
+    "画两边弧时，两次开口都等于新线段长。",
+    "两弧要在同一侧相交，另一侧也能作出同样图形。",
+    "交点分别连到两端，三条线段长度相同。",
+    "作图痕迹要轻，最后用直尺把端点与交点连直。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看清任务",
+      "detail": "先认出给定线段AB和新起点C，目标是把AB的长短带到C处，再以这段新线段作三边相等的三角形。",
+      "visual": "flow",
+      "id": "step_sxp-math-eb2a410a2514_01"
+    },
+    {
+      "step": "移取线段",
+      "detail": "圆规针尖放A，笔尖调到B；保持开口，针尖放C，在射线CX上画弧交射线于D，得到CD=AB。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-eb2a410a2514_02"
+    },
+    {
+      "step": "复核长度",
+      "detail": "复核开口：圆规仍能对准A、B，且C、D在同一直线上；若开口变松或落点偏出射线，要重新截取。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-eb2a410a2514_03"
+    },
+    {
+      "step": "画两弧交点",
+      "detail": "以C为落针点、开口到D在上方画弧；开口不变，再以D为落针点在上方画弧，两弧交于E。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-eb2a410a2514_04"
+    },
+    {
+      "step": "连线成形",
+      "detail": "用直尺连接CE、DE，保留弧线痕迹，得到三角形CDE。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-eb2a410a2514_05"
+    },
+    {
+      "step": "说理检查",
+      "detail": "因为CE、DE都来自同一个开口，长度都等于CD，所以CDE三条边相等，是等边三角形。",
+      "visual": "flow",
+      "id": "step_sxp-math-eb2a410a2514_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "移完线段后把圆规合上，再凭感觉重新张开画弧。",
+      "why": "重新张开很难与AB或CD完全一样，边长会改变。",
+      "fix": "从对准AB到画两弧，全程保持圆规开口不动。",
+      "id": "mistake_sxp-math-eb2a410a2514_01"
+    },
+    {
+      "wrong": "只画一条弧，找到点E后马上连接CE、DE。",
+      "why": "单个弧上的点只保证到C或D其中一端等长，不能确定到另一端也等长。",
+      "fix": "从C、D两端各画一条同开口弧，取两弧交点。",
+      "id": "mistake_sxp-math-eb2a410a2514_02"
+    },
+    {
+      "wrong": "把两条弧的交点选在很尖的位置，却用了不同圆规开口。",
+      "why": "图形看起来尖不代表三边相等；开口不同会让两条边长不同。",
+      "fix": "第二次画弧前不调圆规，并与新线段长度核对。",
+      "id": "mistake_sxp-math-eb2a410a2514_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把原来线段的长短原封不动带到新起点。",
+    "方法：圆规先对准原线段两端，保持开口，在新起点处截取。",
+    "关键步：从新线段两端画弧前，先核对两次圆规开口是否相同。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知线段AB长4 cm。在射线CX上从C起移取CD，使CD=AB，再以CD为边作出等边三角形CDE。新三角形每条边多长？",
+      "answer": "CD=CE=DE=4 cm，所以新三角形每条边都是4 cm。",
+      "steps": [
+        "圆规针尖放A，笔尖调到B，开口对应4 cm。",
+        "保持开口，针尖放C，在射线CX上画弧交于D，得到CD=AB=4 cm。",
+        "开口不变，以C、D为落针点分别画弧，交于E，因此CE=CD，DE=CD。",
+        "由CD=4 cm可得CE=4 cm，DE=4 cm。"
+      ],
+      "check": "验算与单位核对：AB、CD、CE、DE都用厘米；圆规开口未变，三条边都等于4 cm。",
+      "variants": [
+        "若AB长5 cm，按同样方法移取并作图，新三角形每边长多少？（5 cm）"
+      ],
+      "id": "example_sxp-math-eb2a410a2514_01"
+    },
+    {
+      "question": "小宁已移取CD=AB=6 cm。她画第一条弧时开口等于CD，画第二条弧时把圆规收窄了一点。她说连出的三角形一定是等边三角形。对吗？",
+      "answer": "不对。第二条弧的开口变了，交点到另一端的长度不再等于CD，不能保证三边相等。",
+      "steps": [
+        "移取后已知CD=6 cm。",
+        "第一条弧开口等于CD，所以交点到对应落针点的距离是6 cm。",
+        "第二条弧收窄后，交点到另一落针点的距离小于6 cm。",
+        "两条边长度不同，连出的三角形不一定是等边三角形。"
+      ],
+      "check": "验算与单位核对：长度单位仍是厘米；比较三条边长可知，圆规开口变化会破坏三边相等。",
+      "variants": [
+        "若两次画弧开口都等于CD，AB=6 cm，新三角形每边长多少？（6 cm）"
+      ],
+      "id": "example_sxp-math-eb2a410a2514_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形的认识与测量、四年级上册第七单元线与角",
+  "id": "sxp-math-eb2a410a2514",
+  "subject": "math",
+  "grade": "四年级上",
+  "chapter": "七 线与角 · 用直尺、圆规移线段并作等边三角形",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 15:39:56",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：移线段时圆规开口不能变，落点要在同一直线上。",
+    "能在题目情境中运用：画两边弧时，两次开口都等于新线段长。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知线段AB长4 cm。在射线CX上从C起移取CD，使CD=AB，再以CD为边作出等边三角形CDE。新三角形每条边多长？",
+    "response_levels": {
+      "gap": "出现典型错误：移完线段后把圆规合上，再凭感觉重新张开画弧。（原因：重新张开很难与AB或CD完全一样，边长会改变。）",
+      "partial": "能复述部分结论（如：移线段时圆规开口不能变，落点要在同一直线上。），但步骤不完整或缺少依据与检查。",
+      "full": "CD=CE=DE=4 cm，所以新三角形每条边都是4 cm。；并能说明依据：圆规针尖放A，笔尖调到B，开口对应4 cm。；检查：验算与单位核对：AB、CD、CE、DE都用厘米；圆规开口未变，三条边都等于4 cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-eb2a410a2514_01",
+        "pattern": "移完线段后把圆规合上，再凭感觉重新张开画弧。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：移完线段后把圆规合上，再凭感觉重新张开画弧。",
+        "next_move": "从对准AB到画两弧，全程保持圆规开口不动。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-eb2a410a2514_02",
+        "pattern": "只画一条弧，找到点E后马上连接CE、DE。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只画一条弧，找到点E后马上连接CE、DE。",
+        "next_move": "从C、D两端各画一条同开口弧，取两弧交点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-eb2a410a2514_03",
+        "pattern": "把两条弧的交点选在很尖的位置，却用了不同圆规开口。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两条弧的交点选在很尖的位置，却用了不同圆规开口。",
+        "next_move": "第二次画弧前不调圆规，并与新线段长度核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

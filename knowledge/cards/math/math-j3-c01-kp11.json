@@ -1,0 +1,270 @@
+{
+  "title": "绝对值的概念：用数轴距离理解|a|",
+  "definition": "在数轴上，表示数a的点到原点的距离叫做数a的绝对值，记作|a|；它表示距离，因此总是非负数。",
+  "key_points": [
+    "绝对值是数轴上的距离，不表示方向。",
+    "正数的绝对值是它本身，负数的绝对值是它的相反数，0的绝对值是0。",
+    "任何数的绝对值都大于或等于0，即|a|≥0。",
+    "若|a|=k且k>0，则a=k或a=-k；若k=0，则a=0。"
+  ],
+  "prerequisites": [
+    "math-j3-c01-kp03",
+    "math-j3-c01-kp04"
+  ],
+  "teaching_steps": [
+    {
+      "step": "1. 数轴情境导入",
+      "detail": "在数轴上标出原点O和表示-3的点A，引导学生观察A到O之间有3个单位长度，初步把绝对值与“距离”联系起来。",
+      "visual": "number-line",
+      "id": "step_math-j3-c01-kp11_01"
+    },
+    {
+      "step": "2. 给出绝对值定义",
+      "detail": "说明数轴上表示数a的点到原点的距离叫做数a的绝对值，记作|a|；强调这个距离与点在原点哪一侧无关。",
+      "visual": "labeled",
+      "id": "step_math-j3-c01-kp11_02"
+    },
+    {
+      "step": "3. 分三类归纳取值规则",
+      "detail": "正数的绝对值是它本身；负数的绝对值是它的相反数；0的绝对值是0。用具体数如5、-4、0分别验证。",
+      "visual": "formula",
+      "id": "step_math-j3-c01-kp11_03"
+    },
+    {
+      "step": "4. 用数轴理解非负性",
+      "detail": "距离不可能为负，所以|a|≥0。可在数轴上标出距原点2个单位的两个点，说明它们对应的数不同，但绝对值都是2。",
+      "visual": "number-line",
+      "id": "step_math-j3-c01-kp11_04"
+    },
+    {
+      "step": "5. 由绝对值反求原数",
+      "detail": "若|a|=k（k>0），则数轴上距原点k个单位的点有两个，对应a=k或a=-k；若k=0，则只有a=0。",
+      "visual": "number-line",
+      "id": "step_math-j3-c01-kp11_05"
+    },
+    {
+      "step": "6. 绝对值参与运算的顺序",
+      "detail": "遇到含绝对值的式子，先把每个绝对值化成非负数，再按有理数加减运算顺序计算，避免把绝对值符号当括号随意运算。",
+      "visual": "formula",
+      "id": "step_math-j3-c01-kp11_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "|−3|=−3",
+      "why": "把绝对值符号看成普通括号，忽略了负数的绝对值应取相反数。",
+      "fix": "先看数轴距离：−3到原点距离是3，所以|−3|=3。",
+      "id": "mistake_math-j3-c01-kp11_01"
+    },
+    {
+      "wrong": "认为|a|一定等于a",
+      "why": "只记住正数情形，没有讨论a为负数或0。",
+      "fix": "按正数、负数、0三种情况分别判断，或直接用数轴距离理解。",
+      "id": "mistake_math-j3-c01-kp11_02"
+    },
+    {
+      "wrong": "由|a|=4只得到a=4",
+      "why": "忽略数轴上距原点4的点有两个，漏掉负值。",
+      "fix": "画数轴找距原点4的两个点，得a=4或a=−4。",
+      "id": "mistake_math-j3-c01-kp11_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把绝对值读成“数轴上到原点的距离”，距离没有负方向。",
+    "方法：先判断数或字母表示的是正数、负数还是0，再按对应规则去掉绝对值符号。",
+    "关键步：遇到多个绝对值时，先逐个化成非负数，再按有理数运算顺序计算；遇到|a|=k，先想数轴上到原点距离为k的点有几个。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：|−7|+|3|−|−2|。",
+      "answer": "8",
+      "steps": [
+        "分别求绝对值：|−7|=7，|3|=3，|−2|=2；",
+        "把原式化为7+3−2；",
+        "按从左到右计算：7+3=10，10−2=8。"
+      ],
+      "check": "验算：三个绝对值均为非负数，7+3−2=8，结果与逐步计算一致。",
+      "variants": [
+        "计算：|−9|−|−1|+2（答案：10）",
+        "计算：|−4|+|0|−|−6|（答案：−2）"
+      ],
+      "id": "example_math-j3-c01-kp11_01"
+    },
+    {
+      "question": "若|x|=5，且x<0，求x。",
+      "answer": "x=−5",
+      "steps": [
+        "由绝对值的几何意义，|x|=5表示数轴上表示x的点到原点距离为5；",
+        "距原点5的点对应两个数：x=5或x=−5；",
+        "结合条件x<0，舍去x=5，所以x=−5。"
+      ],
+      "check": "把x=−5代回：|−5|=5，且−5<0，两个条件都满足。",
+      "variants": [
+        "若|m|=3，且m>0，求m。（答案：3）",
+        "若|n|=0，求n。（答案：0）"
+      ],
+      "id": "example_math-j3-c01-kp11_02"
+    },
+    {
+      "question": "数轴上点A表示−3，点B表示5，求点A、点B到原点的距离之和。",
+      "answer": "8",
+      "steps": [
+        "点A表示−3，到原点距离为|−3|=3；",
+        "点B表示5，到原点距离为|5|=5；",
+        "距离之和为3+5=8。"
+      ],
+      "check": "用数轴核对：A在原点左侧3个单位，B在原点右侧5个单位，合计8个单位。",
+      "variants": [
+        "点C表示−6，点D表示2，求C、D到原点距离之和。（答案：8）",
+        "点E表示−1，点F表示−4，求E、F到原点距离之和。（答案：5）"
+      ],
+      "id": "example_math-j3-c01-kp11_03"
+    }
+  ],
+  "visual_needs": [
+    "number-line",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）“有理数”内容要求、人教版七年级上册第一章《有理数》目录",
+  "id": "math-j3-c01-kp11",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "有理数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:12",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.2",
+      "page": 18,
+      "quote": "一个负数的绝对值是它的相反数；",
+      "anchor_type": "textbook_span",
+      "alignment": "paraphrase",
+      "score": 0.71
+    },
+    {
+      "field": "definition",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.2",
+      "page": 13,
+      "quote": "B O A10 1010 0 10图１．２６一般地，数轴上表示数犪的点与原点的距离叫做数犪的绝对值（ａｂｓｏｌｕｔｅｖａｌｕｅ），记作∣犪∣． 这里的数犪可以例如，图１．２６中犃，犅两点分别表示１０和 是正数、负数和０．…",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.321
+    }
+  ],
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：绝对值是数轴上的距离，不表示方向。",
+    "能在题目情境中运用：正数的绝对值是它本身，负数的绝对值是它的相反数，0的绝对值是0。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：|−7|+|3|−|−2|。",
+    "response_levels": {
+      "gap": "出现典型错误：|−3|=−3（原因：把绝对值符号看成普通括号，忽略了负数的绝对值应取相反数。）",
+      "partial": "能复述部分结论（如：绝对值是数轴上的距离，不表示方向。），但步骤不完整或缺少依据与检查。",
+      "full": "8；并能说明依据：分别求绝对值：|−7|=7，|3|=3，|−2|=2；；检查：验算：三个绝对值均为非负数，7+3−2=8，结果与逐步计算一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c01-kp11_01",
+        "pattern": "|−3|=−3",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：|−3|=−3",
+        "next_move": "先看数轴距离：−3到原点距离是3，所以|−3|=3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c01-kp11_02",
+        "pattern": "认为|a|一定等于a",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为|a|一定等于a",
+        "next_move": "按正数、负数、0三种情况分别判断，或直接用数轴距离理解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c01-kp11_03",
+        "pattern": "由|a|=4只得到a=4",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：由|a|=4只得到a=4",
+        "next_move": "画数轴找距原点4的两个点，得a=4或a=−4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-j3-c01-kp03",
+      "strength": "soft",
+      "reason": "教研通过：0 是绝对值分类讨论的分界点",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：0 是绝对值分类讨论的分界点",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "math-j3-c01-kp04",
+      "strength": "soft",
+      "reason": "教研通过：正负判定是分类讨论基础",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：正负判定是分类讨论基础",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ev_math-j3-c01-kp11_01",
+      "claim": "支撑 key_points[1]",
+      "source": "pep_math_7a_2024 pep_math_7a_2024:1.2",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.2",
+      "page": 18,
+      "quote": "一个负数的绝对值是它的相反数；",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

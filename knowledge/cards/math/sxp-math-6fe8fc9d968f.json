@@ -1,0 +1,224 @@
+{
+  "title": "普通退位与个位为0的两位数减两位数：按流程先看个位再算十位",
+  "definition": "做这类题时，把两位数的个位和十位分别排在同一列，先看个位；个位不够减就从十位拿1个十换成10个一，个位是0时退位后按10个一减，最后算十位。",
+  "key_points": [
+    "竖着写时，个位对个位、十位对十位。",
+    "先处理个位，不够减就从十位退1个十。",
+    "退位后十位少1，个位变成原数加10。",
+    "个位是0时，退位后个位按10去减。",
+    "算完用差加减数是否等于被减数来检查。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定位",
+      "detail": "先找出被减数和减数，判断个位够不够减；本卡重点处理个位不够减时要退位的两类题。",
+      "visual": "flow",
+      "id": "step_sxp-math-6fe8fc9d968f_01"
+    },
+    {
+      "step": "竖着排列",
+      "detail": "把个位写在个位那一列，十位写在十位那一列，减数放在被减数下面，横线下面准备写差。",
+      "visual": "flow",
+      "id": "step_sxp-math-6fe8fc9d968f_02"
+    },
+    {
+      "step": "先查个位",
+      "detail": "用上面的个位减下面的个位；如果上面的个位小，就从十位拿1个十来换成10个一。",
+      "visual": "flow",
+      "id": "step_sxp-math-6fe8fc9d968f_03"
+    },
+    {
+      "step": "普通退位",
+      "detail": "个位不是0时，退位后个位变成原来的个位加10，再减下面的个位；十位要记住少1。",
+      "visual": "flow",
+      "id": "step_sxp-math-6fe8fc9d968f_04"
+    },
+    {
+      "step": "个位为0",
+      "detail": "个位是0时也要退位，退来的1个十只变成10个一，个位用10去减，十位同样少1。",
+      "visual": "flow",
+      "id": "step_sxp-math-6fe8fc9d968f_05"
+    },
+    {
+      "step": "再算十位",
+      "detail": "用退位后的十位数减减数十位；普通退位和个位为0两种情况，十位都不能忘掉少1。",
+      "visual": "flow",
+      "id": "step_sxp-math-6fe8fc9d968f_06"
+    },
+    {
+      "step": "检查结果",
+      "detail": "把算出的差和减数相加，看是否回到被减数；相等时，说明这次退位减法比较可靠。",
+      "visual": "flow",
+      "id": "step_sxp-math-6fe8fc9d968f_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "52-27算成35，个位用7减2。",
+      "why": "把上下两个数的个位减反了，没有用被减数的个位去减。",
+      "fix": "先算2减7，不够就从十位退1，个位变12后再减。",
+      "id": "mistake_sxp-math-6fe8fc9d968f_01"
+    },
+    {
+      "wrong": "60-28算成48，个位直接落下8。",
+      "why": "看到0减8不够，却没有从十位退位，也没有把0看成退位后的10。",
+      "fix": "从6个十中退1个十，个位按10减8，十位再按5减2。",
+      "id": "mistake_sxp-math-6fe8fc9d968f_02"
+    },
+    {
+      "wrong": "52-27算成35，个位算对但十位仍按5减2。",
+      "why": "个位退位后忘了十位少1。",
+      "fix": "十位要按4减2算，个位仍是12减7。",
+      "id": "mistake_sxp-math-6fe8fc9d968f_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看被减数个位是不是够减减数个位。",
+    "方法：个位不够时，从十位退1个十，换成10个一后再减。",
+    "关键步：退位后十位先少1，个位用原个位加10；原个位是0时就用10去减。"
+  ],
+  "example_problems": [
+    {
+      "question": "潜水员收集了52枚贝壳，送给同学27枚，还剩多少枚？",
+      "answer": "25枚",
+      "steps": [
+        "列竖式：52在上，27在下，个位对个位，十位对十位。",
+        "看个位：2减7不够，从十位退1个十，5个十变成4个十，个位变成12个一。",
+        "算个位：12-7=5。",
+        "算十位：4-2=2。",
+        "合起来是25。"
+      ],
+      "check": "25+27=52，差加减数回到被减数，计算正确。",
+      "variants": [
+        "43-18（25）",
+        "74-36（38）"
+      ],
+      "id": "example_sxp-math-6fe8fc9d968f_01"
+    },
+    {
+      "question": "小鱼缸里原来有60条彩色小纸鱼，捞走28条，还剩多少条？",
+      "answer": "32条",
+      "steps": [
+        "列竖式：60在上，28在下，相同数位对齐。",
+        "看个位：0减8不够，从十位退1个十，6个十变成5个十，个位变成10个一。",
+        "算个位：10-8=2。",
+        "算十位：5-2=3。",
+        "合起来是32。"
+      ],
+      "check": "32+28=60，差加减数等于被减数，计算正确。",
+      "variants": [
+        "70-46（24）",
+        "90-57（33）"
+      ],
+      "id": "example_sxp-math-6fe8fc9d968f_02"
+    }
+  ],
+  "visual_needs": [
+    "flow"
+  ],
+  "source": "自写讲义；依据数与运算中的100以内加减法、人教版义务教育教科书·数学一年级下册目录（20以内的退位减法、100以内的加法和减法）",
+  "id": "sxp-math-6fe8fc9d968f",
+  "subject": "math",
+  "grade": "一年级下",
+  "chapter": "第五单元 海底趣——100以内的加减法（二） · 信息窗4 两位数减两位数退位减法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 12:51:26",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_1b",
+        "book_title": "义务教育教科书·数学一年级下册",
+        "chapter_title": "2 20以内的退位减法",
+        "section_id": "pep_math_1b:2.1",
+        "section_title": "2 20以内的退位减法",
+        "pages": [
+          13,
+          31
+        ],
+        "score": 1.192,
+        "quote": "练习三1 连一连。13-8 17-8 12-8 11-8 14-84 6 9 5 32 移动 ，每次用方格里的数减去 。8 810-8=2 10 13 16 9 11 17 12 14 18 1583 照样子在 里填一填。513 15 12 14 11（p.20）整理和复习1 以内的所有退位减法算式并进行整理。在卡片上写出2011-9 11-8 11-7 11-6 11-5 11-4 11-3 11-212-913-914-9 12-15-916-9晶晶 17-918-9（1）说一说晶晶是怎样整理的，再把其余的算式…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：竖着写时，个位对个位、十位对十位。",
+    "能在题目情境中运用：先处理个位，不够减就从十位退1个十。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "潜水员收集了52枚贝壳，送给同学27枚，还剩多少枚？",
+    "response_levels": {
+      "gap": "出现典型错误：52-27算成35，个位用7减2。（原因：把上下两个数的个位减反了，没有用被减数的个位去减。）",
+      "partial": "能复述部分结论（如：竖着写时，个位对个位、十位对十位。），但步骤不完整或缺少依据与检查。",
+      "full": "25枚；并能说明依据：列竖式：52在上，27在下，个位对个位，十位对十位。；检查：25+27=52，差加减数回到被减数，计算正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6fe8fc9d968f_01",
+        "pattern": "52-27算成35，个位用7减2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：52-27算成35，个位用7减2。",
+        "next_move": "先算2减7，不够就从十位退1，个位变12后再减。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6fe8fc9d968f_02",
+        "pattern": "60-28算成48，个位直接落下8。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：60-28算成48，个位直接落下8。",
+        "next_move": "从6个十中退1个十，个位按10减8，十位再按5减2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6fe8fc9d968f_03",
+        "pattern": "52-27算成35，个位算对但十位仍按5减2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：52-27算成35，个位算对但十位仍按5减2。",
+        "next_move": "十位要按4减2算，个位仍是12减7。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_1b",
+      "section_id": "pep_math_1b:2.1",
+      "page": 13,
+      "book_title": "义务教育教科书·数学一年级下册",
+      "chapter_title": "2 20以内的退位减法",
+      "section_title": "2 20以内的退位减法",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.192,
+      "review": "mapped"
+    }
+  ]
+}

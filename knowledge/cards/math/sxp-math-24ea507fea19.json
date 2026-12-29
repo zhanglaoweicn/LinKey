@@ -1,0 +1,219 @@
+{
+  "title": "图形与几何：看图定位、按规旋转、公式验算",
+  "definition": "图形与几何是把形状和位置当作可观察的对象，借助方格、对称轴、旋转中心及长宽高数据，先确定关系，再作图或计算的过程。",
+  "key_points": [
+    "观察物体先定方向，再用行列层次还原遮挡。",
+    "旋转作图抓三件事：中心、方向、角度。",
+    "长方体分面计算，表面积看外面，体积看三维大小。",
+    "算完核对单位和结果大小，避免面积体积混用。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "先分题型",
+      "detail": "先给题目分类：看物体形状与位置、做平移旋转对称、算长方体正方体的面积和体积。分类后再选方法，能减少漏条件。",
+      "visual": "flow",
+      "id": "step_sxp-math-24ea507fea19_01"
+    },
+    {
+      "step": "再看位置",
+      "detail": "观察小正方体搭成的物体时，先找正面能看到的列，再想侧面和上面，最后补出被挡住但必须支撑的小方块。",
+      "visual": "grid",
+      "id": "step_sxp-math-24ea507fea19_02"
+    },
+    {
+      "step": "旋转定位",
+      "detail": "旋转作图先圈出旋转中心、方向和角度；把中心到每个关键点的连线按要求转动，格数保持不变。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-24ea507fea19_03"
+    },
+    {
+      "step": "连线检查",
+      "detail": "新位置点找齐后，按原来顺序连接；再用两条检查线核对：到中心的距离相同，对应线段长度相同。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-24ea507fea19_04"
+    },
+    {
+      "step": "公式整理",
+      "detail": "长方体记三组数据：长、宽、高。棱长和用4组长宽高；表面积按上下面、前后面、左右面分组；体积用长×宽×高。",
+      "visual": "formula",
+      "id": "step_sxp-math-24ea507fea19_05"
+    },
+    {
+      "step": "结果验算",
+      "detail": "交付答案前看两件事：单位是长度、面积还是体积；结果大小是否合常识。图形题再回看旋转方向是否一致。",
+      "visual": "flow",
+      "id": "step_sxp-math-24ea507fea19_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把顺时针90°画成逆时针90°。",
+      "why": "只盯住角度，漏看方向，新位置会落到另一侧。",
+      "fix": "先圈出“顺”或“逆”，再按钟面转向判断。",
+      "id": "mistake_sxp-math-24ea507fea19_01"
+    },
+    {
+      "wrong": "旋转后改变点到旋转中心的距离。",
+      "why": "旋转主要改变方向和位置，不改变对应线段的长度。",
+      "fix": "用格数或尺子核对每个对应点到中心的距离。",
+      "id": "mistake_sxp-math-24ea507fea19_02"
+    },
+    {
+      "wrong": "表面积和体积都写成a×b×h。",
+      "why": "表面积要合计各个面的大小，体积才用三维数据相乘。",
+      "fix": "列式前先写单位：面积用平方厘米等，体积用立方厘米等。",
+      "id": "mistake_sxp-math-24ea507fea19_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题型：定位、变换，还是计算，不要急着列式或落笔。",
+    "变换题标中心、方向、角度；计算题先列出长宽高和单位。",
+    "旋转时先移动关键点再连线；表面积按面分组，体积按三维相乘核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "在方格纸上，点O为旋转中心。点A在O右边3格，点B在O上边2格。把线段OA、OB绕点O顺时针旋转90°，说出A′、B′相对O的位置，并说出∠A′OB′的大小。",
+      "answer": "A′在O下边3格，B′在O右边2格，∠A′OB′=90°。",
+      "steps": [
+        "先记录原位置：A在O右3格，B在O上2格。",
+        "顺时针转90°时，“右”转到“下”，“上”转到“右”。",
+        "旋转不改变点到中心的距离，所以A′离O仍为3格，B′离O仍为2格。",
+        "旋转不改变角度，原来两条线段互相垂直，所以新夹角仍是90°。"
+      ],
+      "check": "用格数核对：OA和OA′都是3格，OB和OB′都是2格；新线段OA′与OB′互相垂直，符合旋转特点。",
+      "variants": [
+        "若A在O左边4格，绕O顺时针90°后A′在O的哪边几格？（上4格）",
+        "若B在O下边2格，绕O逆时针90°后B′在O的哪边几格？（右2格）"
+      ],
+      "id": "example_sxp-math-24ea507fea19_01"
+    },
+    {
+      "question": "做一个无盖长方体纸盒，长8厘米、宽5厘米、高4厘米。不计接缝和损耗，至少需要多少平方厘米的纸板？这个纸盒的容积是多少立方厘米？",
+      "answer": "至少需要144平方厘米纸板，容积是160立方厘米。",
+      "steps": [
+        "列数据：长8厘米，宽5厘米，高4厘米。",
+        "无盖纸盒有一个底面：8×5=40平方厘米。",
+        "前后两个面：8×4×2=64平方厘米；左右两个面：5×4×2=40平方厘米。",
+        "纸板总面积：40+64+40=144平方厘米。",
+        "容积：8×5×4=160立方厘米。"
+      ],
+      "check": "面积结果是平方厘米，容积结果是立方厘米；若补上一个盖，会多出8×5=40平方厘米，说明无盖时少算上面是合理的。",
+      "variants": [
+        "长6厘米、宽4厘米、高3厘米的无盖纸盒，纸板面积和容积分别是多少？（84平方厘米，72立方厘米）",
+        "若长8厘米、宽5厘米、高4厘米的长方体有盖，表面积是多少？（184平方厘米）"
+      ],
+      "id": "example_sxp-math-24ea507fea19_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "grid"
+  ],
+  "source": "自写讲义；依据图形的运动、义务教育教科书·数学五年级下册·5 图形的运动（三）",
+  "id": "sxp-math-24ea507fea19",
+  "subject": "math",
+  "grade": "五年级下",
+  "chapter": "总复习 · 图形与几何",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 09:55:16",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_5b",
+        "book_title": "义务教育教科书·数学五年级下册",
+        "chapter_title": "5 图形的运动（三）",
+        "section_id": "pep_math_5b:5.1",
+        "section_title": "5 图形的运动（三）",
+        "pages": [
+          88,
+          93
+        ],
+        "score": 1.463,
+        "quote": "格。再画 点A和点B按顺时针方向 离还应该是4旋转90°后的位置…… 点B′，OB′垂直于……O B A′做一做在例3的方格纸上画出三角形AOB绕点O按逆时针方向旋转90°后的图形。84（p.89）6 如图，长方形的两条对称轴相交于点O。绕点O旋转长方形，你能发现什么？旋转90° OO O 旋转180°O 旋转360°将下列图形按上面的方法试一试，你能发现什么？你知道吗？数学与艺术设计师们利用几何学中的平移、对称和旋转，设计出了许多美丽（p.91）练习二十二1 观察下面三组图形，说一说你的发现，并回答后面的问题。（…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：观察物体先定方向，再用行列层次还原遮挡。",
+    "能在题目情境中运用：旋转作图抓三件事：中心、方向、角度。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在方格纸上，点O为旋转中心。点A在O右边3格，点B在O上边2格。把线段OA、OB绕点O顺时针旋转90°，说出A′、B′相对O的位置，并说出∠A′OB′的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：把顺时针90°画成逆时针90°。（原因：只盯住角度，漏看方向，新位置会落到另一侧。）",
+      "partial": "能复述部分结论（如：观察物体先定方向，再用行列层次还原遮挡。），但步骤不完整或缺少依据与检查。",
+      "full": "A′在O下边3格，B′在O右边2格，∠A′OB′=90°。；并能说明依据：先记录原位置：A在O右3格，B在O上2格。；检查：用格数核对：OA和OA′都是3格，OB和OB′都是2格；新线段OA′与OB′互相垂直，符合旋转特点。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-24ea507fea19_01",
+        "pattern": "把顺时针90°画成逆时针90°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把顺时针90°画成逆时针90°。",
+        "next_move": "先圈出“顺”或“逆”，再按钟面转向判断。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-24ea507fea19_02",
+        "pattern": "旋转后改变点到旋转中心的距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：旋转后改变点到旋转中心的距离。",
+        "next_move": "用格数或尺子核对每个对应点到中心的距离。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-24ea507fea19_03",
+        "pattern": "表面积和体积都写成a×b×h。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：表面积和体积都写成a×b×h。",
+        "next_move": "列式前先写单位：面积用平方厘米等，体积用立方厘米等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_5b",
+      "section_id": "pep_math_5b:5.1",
+      "page": 88,
+      "book_title": "义务教育教科书·数学五年级下册",
+      "chapter_title": "5 图形的运动（三）",
+      "section_title": "5 图形的运动（三）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.463,
+      "review": "mapped"
+    }
+  ]
+}

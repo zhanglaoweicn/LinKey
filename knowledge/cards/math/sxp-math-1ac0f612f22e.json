@@ -1,0 +1,209 @@
+{
+  "title": "密度计刻度与液体密度的函数建模：用反比例关系读刻度",
+  "definition": "密度计漂浮时重力固定，液体密度与排开液体体积成反比；均匀细管模型中，浸入深度也按反比例规律变化，形成可标定的刻度。",
+  "key_points": [
+    "漂浮平衡给出ρ液gV排=G，G不变时V排与ρ液成反比。",
+    "简化模型中V排=Sh，所以h=k/ρ液，k为正数。",
+    "ρ液越大，h越小，液面标记越靠近密度计下端。",
+    "等密度差对应深度差不等，密度较大处刻度更密。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "观察情境，抓住不变量",
+      "detail": "把同一支密度计依次放入不同液体，观察它都竖直漂浮，但液面落点不同。追问：换液体时哪个量没有变？答案是密度计自身重力。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-1ac0f612f22e_01"
+    },
+    {
+      "step": "用漂浮平衡建立乘积关系",
+      "detail": "漂浮时浮力等于重力：ρ液gV排=G。两边同除以g，得ρ液V排=G/g，为常数，因此密度越大，所需排开体积越小。",
+      "visual": "formula",
+      "id": "step_sxp-math-1ac0f612f22e_02"
+    },
+    {
+      "step": "引入等截面简化模型",
+      "detail": "为便于刻度建模，把可变排液部分看成横截面积S不变的细管，V排=Sh。代入常数关系，得到Sh与ρ液的乘积固定。",
+      "visual": "labeled",
+      "id": "step_sxp-math-1ac0f612f22e_03"
+    },
+    {
+      "step": "转化为反比例函数",
+      "detail": "设固定常数为k，则浸入深度与液体密度满足h=k/ρ液（ρ液>0）。用描点法画第一象限分支，说明这是一支反比例函数图像。",
+      "visual": "plot",
+      "id": "step_sxp-math-1ac0f612f22e_04"
+    },
+    {
+      "step": "解释刻度方向",
+      "detail": "由h=k/ρ液判断：ρ液增大时，h减小，液面在杆上的位置下降并靠近下端；所以密度大值在下，密度小值在上。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-1ac0f612f22e_05"
+    },
+    {
+      "step": "比较刻度疏密",
+      "detail": "取等间隔密度如1、2、3、4，算出的h下降量会越来越小。用分式计算即可比较，说明密度大处刻度更密。",
+      "visual": "table",
+      "id": "step_sxp-math-1ac0f612f22e_06"
+    },
+    {
+      "step": "归纳解题流程",
+      "detail": "解题按流程走：确认漂浮→写出ρ液V排为常数→用V排=Sh消元→求h或ρ液→最后判断刻度位置和疏密。",
+      "visual": "flow",
+      "id": "step_sxp-math-1ac0f612f22e_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "密度越大，密度计浸入越深，所以大密度刻度在上。",
+      "why": "把浮力变大误认为排开体积也变大，忽略了密度计重力固定。",
+      "fix": "从ρ液V排=常数出发，ρ液越大则V排和h越小，液面标记靠近下端。",
+      "id": "mistake_sxp-math-1ac0f612f22e_01"
+    },
+    {
+      "wrong": "h=kρ液，所以刻度应该是等间距的。",
+      "why": "把反比例关系写成了正比例关系。",
+      "fix": "先写h=k/ρ液，再取两组等间隔密度计算深度差，发现差值不相等。",
+      "id": "mistake_sxp-math-1ac0f612f22e_02"
+    },
+    {
+      "wrong": "由h=k/ρ液得ρ液=k/h后，把h当作液面到容器底的距离。",
+      "why": "没有明确h是密度计下端到液面的浸入深度。",
+      "fix": "在图上标出h的起点和终点，确认它属于密度计上的长度后再代入。",
+      "id": "mistake_sxp-math-1ac0f612f22e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找换液体时不变的量，再看密度计为什么能静止漂浮。",
+    "方法：分别用漂浮平衡和排液体积表示同一个重力，再消去不必要的量。",
+    "关键步：设常数为k，取两组等间隔密度，只比较对应的浸入深度差，不急着写结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "把一支密度计简化为下端到液面的一段等截面柱体，横截面积S=2cm²，质量m=30g。放入某液体后漂浮，液体密度ρ=1.2g/cm³，求浸入深度h。",
+      "answer": "12.5 cm",
+      "steps": [
+        "漂浮时ρShg=mg，约去g，得ρSh=m。",
+        "代入数据：1.2×2h=30。",
+        "合并系数：2.4h=30。",
+        "化系数为1：h=30÷2.4=12.5（cm）。"
+      ],
+      "check": "排开液体质量=1.2×2×12.5=30g，等于密度计质量；cm³×(g/cm³)=g，量纲正确。",
+      "variants": [
+        "若ρ=0.8g/cm³，求h。（18.75 cm）",
+        "若h=10cm，求ρ。（1.5g/cm³）"
+      ],
+      "id": "example_sxp-math-1ac0f612f22e_01"
+    },
+    {
+      "question": "同一支简化密度计质量m=36g，横截面积S=3cm²。先后放入甲、乙液体，密度分别为0.8g/cm³、1.2g/cm³。求两次浸入深度之差，并判断哪一处液面标记对应更大密度。",
+      "answer": "两次深度为15 cm和10 cm，相差5 cm；1.2g/cm³对应深度较小、标记更靠近下端。",
+      "steps": [
+        "漂浮时ρSh=m；这里m=36，S=3。",
+        "甲液体：0.8×3×h甲=36，合并得2.4h甲=36，化系数得h甲=15（cm）。",
+        "乙液体：1.2×3×h乙=36，合并得3.6h乙=36，化系数得h乙=10（cm）。",
+        "求差：h甲-h乙=15-10=5（cm）。深度越小，液面位置越靠近下端。"
+      ],
+      "check": "甲排开质量=0.8×3×15=36g，乙排开质量=1.2×3×10=36g；深度差5cm与计算一致。",
+      "variants": [
+        "若密度改为0.6g/cm³，求h。（20 cm）",
+        "若液面深度为8cm，求ρ。（1.5g/cm³）"
+      ],
+      "id": "example_sxp-math-1ac0f612f22e_02"
+    },
+    {
+      "question": "设某简化密度计的m/S=24g/cm²，取四种密度1、2、3、4g/cm³，求对应浸入深度，并比较密度从1到2与从3到4时液面标记的距离大小。",
+      "answer": "对应深度为24 cm、12 cm、8 cm、6 cm；1到2的距离为12 cm，3到4的距离为2 cm，前者更大，密度较大处刻度更密。",
+      "steps": [
+        "由漂浮关系ρSh=m，化得h=(m/S)/ρ。",
+        "代入m/S=24：ρ=1时h=24；ρ=2时h=12；ρ=3时h=8；ρ=4时h=6（cm）。",
+        "比较等密度差的距离：24-12=12（cm），8-6=2（cm）。",
+        "因为12>2，密度从1到2的标记距离更大，密度较大处更密。"
+      ],
+      "check": "每组ρh均为24g/cm²，与m/S一致；h的单位为cm，标记距离的单位也为cm。",
+      "variants": [
+        "若m/S=30g/cm²，求ρ=1、2、5时的h。（30 cm、15 cm、6 cm）",
+        "若m/S=30g/cm²，求ρ=5、6时两刻度的距离。（1 cm）"
+      ],
+      "id": "example_sxp-math-1ac0f612f22e_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "plot",
+    "table"
+  ],
+  "source": "自写讲义；依据反比例函数、九年级上册数学第2章反比例函数目录",
+  "id": "sxp-math-1ac0f612f22e",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第2章 反比例函数 · 综合与实践 密度计中的函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:31:34",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：漂浮平衡给出ρ液gV排=G，G不变时V排与ρ液成反比。",
+    "能在题目情境中运用：简化模型中V排=Sh，所以h=k/ρ液，k为正数。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "把一支密度计简化为下端到液面的一段等截面柱体，横截面积S=2cm²，质量m=30g。放入某液体后漂浮，液体密度ρ=1.2g/cm³，求浸入深度h。",
+    "response_levels": {
+      "gap": "出现典型错误：密度越大，密度计浸入越深，所以大密度刻度在上。（原因：把浮力变大误认为排开体积也变大，忽略了密度计重力固定。）",
+      "partial": "能复述部分结论（如：漂浮平衡给出ρ液gV排=G，G不变时V排与ρ液成反比。），但步骤不完整或缺少依据与检查。",
+      "full": "12.5 cm；并能说明依据：漂浮时ρShg=mg，约去g，得ρSh=m。；检查：排开液体质量=1.2×2×12.5=30g，等于密度计质量；cm³×(g/cm³)=g，量纲正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1ac0f612f22e_01",
+        "pattern": "密度越大，密度计浸入越深，所以大密度刻度在上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：密度越大，密度计浸入越深，所以大密度刻度在上。",
+        "next_move": "从ρ液V排=常数出发，ρ液越大则V排和h越小，液面标记靠近下端。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1ac0f612f22e_02",
+        "pattern": "h=kρ液，所以刻度应该是等间距的。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：h=kρ液，所以刻度应该是等间距的。",
+        "next_move": "先写h=k/ρ液，再取两组等间隔密度计算深度差，发现差值不相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1ac0f612f22e_03",
+        "pattern": "由h=k/ρ液得ρ液=k/h后，把h当作液面到容器底的距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由h=k/ρ液得ρ液=k/h后，把h当作液面到容器底的距离。",
+        "next_move": "在图上标出h的起点和终点，确认它属于密度计上的长度后再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

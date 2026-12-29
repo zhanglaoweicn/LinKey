@@ -1,0 +1,188 @@
+{
+  "title": "点或平行线到平面的距离：垂足定位与等距转化",
+  "definition": "从点向平面作垂线，点与垂足间的垂线段长度叫点到平面的距离；若直线平行于平面，线上任一点到该平面的距离都相等，称为这条平行线到平面的距离。",
+  "key_points": [
+    "点到平面的距离要先找垂足，长度取垂线段。",
+    "垂线段最短，距离是唯一确定的非负长度。",
+    "直线与平面平行时，线上各点到平面的距离相等。",
+    "求平行线距离，可在线上选便于计算的点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认清距离对象",
+      "detail": "先认清对象：点不在平面内时，从它向平面作垂线；交点叫垂足，点与垂足之间的线段才是距离的载体。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-054e02e0e640_01"
+    },
+    {
+      "step": "作垂线找垂足",
+      "detail": "作图时先标出垂足H，再写出PH⊥平面α。若只连到平面内某点而没有垂直关系，那条线段不能代表距离。",
+      "visual": "flow",
+      "id": "step_sxp-math-054e02e0e640_02"
+    },
+    {
+      "step": "写出距离关系",
+      "detail": "记忆关系：d(P,α)=PH。若l∥α，在线l上取P，则d(l,α)=d(P,α)，因为平行线到平面的距离处处相等。",
+      "visual": "formula",
+      "id": "step_sxp-math-054e02e0e640_03"
+    },
+    {
+      "step": "把垂线段放入可算图形",
+      "detail": "求PH时，把它放进直角三角形：先利用已知垂直关系找直角，再用勾股定理或面积关系求线段长。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-054e02e0e640_04"
+    },
+    {
+      "step": "规范求平行线距离",
+      "detail": "遇到平行线到平面的距离，按“先证平行、再选点、后作垂线、求线段长”的流程书写，结论要说明选取点具有代表性。",
+      "visual": "flow",
+      "id": "step_sxp-math-054e02e0e640_05"
+    },
+    {
+      "step": "回查条件",
+      "detail": "检验时看三点：垂线是否垂直平面、垂足是否在平面内、线段长度是否与所选点无关。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-054e02e0e640_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把点到平面内任意一点的连线长度当作点到平面的距离。",
+      "why": "斜线段一般比垂线段长，缺少垂直条件就不是距离。",
+      "fix": "先作垂线并标垂足，只取垂线段长度。",
+      "id": "mistake_sxp-math-054e02e0e640_01"
+    },
+    {
+      "wrong": "只要直线在平面外，就用这条线上一点到平面的距离表示线到平面的距离。",
+      "why": "直线若在平面外但与平面相交，线上不同点到平面的距离不同。",
+      "fix": "先证明直线与平面平行，再取任一点作垂线。",
+      "id": "mistake_sxp-math-054e02e0e640_02"
+    },
+    {
+      "wrong": "算平行线到平面的距离时，在线上换一个点就重新得到一个不同长度。",
+      "why": "线与平面平行时各点到平面的距离相等，不同结果说明作图或计算有误。",
+      "fix": "固定一个方便点求垂线段，并用平行关系说明结果通用。",
+      "id": "mistake_sxp-math-054e02e0e640_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清题目要的是点到平面，还是直线到平面；后者要先确认直线与平面平行。",
+    "从选定点向平面作垂线，标出垂足，把垂线段作为所求距离。",
+    "利用已知垂直关系嵌入直角三角形，优先用勾股或面积关系求垂线段。"
+  ],
+  "example_problems": [
+    {
+      "question": "在三棱锥P-ABC中，PA⊥平面ABC，AB=15，AC=20，∠BAC=90°，PA=9。求点A到平面PBC的距离。",
+      "answer": "36/5",
+      "steps": [
+        "在Rt△ABC中，BC=√(15²+20²)=25。",
+        "设E为A到BC的垂足。由面积相等，1/2×AB×AC=1/2×BC×AE，所以AE=15×20÷25=12。",
+        "过E作EF∥PA，EF在平面PAE内且EF与AE交于E。由PA⊥平面ABC知EF⊥BC，又AE⊥BC，所以BC⊥平面PAE，故PE⊥BC。",
+        "在Rt△PAE中，PE=√(PA²+AE²)=√(9²+12²)=15。",
+        "△PBC以BC为底的高是PE，所以S△PBC=1/2×25×15=375/2。",
+        "又S△ABC=1/2×15×20=150，V三棱锥P-ABC=1/3×150×9=450。",
+        "设距离为h。由1/3×375/2×h=450，先同乘3得375/2×h=1350，再同除以375/2，得h=36/5。"
+      ],
+      "check": "代入方程：1/3×375/2×36/5=450，与前面的体积450一致；长度单位与原线段一致。",
+      "variants": [
+        "若把PA改为5，其余条件不变，求点A到平面PBC的距离。（60/13）",
+        "若把AB、AC分别改为20、15，PA仍为9，其余条件不变，求点A到平面PBC的距离。（36/5）"
+      ],
+      "id": "example_sxp-math-054e02e0e640_01"
+    },
+    {
+      "question": "在长方体ABCD-A1B1C1D1中，底面ABCD为矩形，AB=5，AD=7，AA1=6。求直线A1B1到平面ABCD的距离。",
+      "answer": "6",
+      "steps": [
+        "A1B1∥AB，AB在平面ABCD内，且A1B1不在平面ABCD内，所以A1B1∥平面ABCD。",
+        "在A1B1上取点A1。长方体中AA1⊥平面ABCD，所以A1A是A1到平面ABCD的垂线段。",
+        "平行线到平面的距离等于线上任一点到平面的距离，所以d(A1B1,平面ABCD)=A1A=6。"
+      ],
+      "check": "量纲核对：AB、AD只确定底面大小，不参与距离；结果为长度单位6。",
+      "variants": [
+        "若把AA1改为10，其他条件不变，求A1B1到平面ABCD的距离。（10）",
+        "若求C1D1到平面ABCD的距离，其他条件不变，距离是多少？（6）"
+      ],
+      "id": "example_sxp-math-054e02e0e640_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "solid-3d"
+  ],
+  "source": "自写讲义；依据空间点、直线、平面之间的位置关系条目、必修第二册第13章立体几何初步目录",
+  "id": "sxp-math-054e02e0e640",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第13章 立体几何初步 · 13.2 基本图形位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:03:43",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：点到平面的距离要先找垂足，长度取垂线段。",
+    "能在题目情境中运用：垂线段最短，距离是唯一确定的非负长度。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在三棱锥P-ABC中，PA⊥平面ABC，AB=15，AC=20，∠BAC=90°，PA=9。求点A到平面PBC的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把点到平面内任意一点的连线长度当作点到平面的距离。（原因：斜线段一般比垂线段长，缺少垂直条件就不是距离。）",
+      "partial": "能复述部分结论（如：点到平面的距离要先找垂足，长度取垂线段。），但步骤不完整或缺少依据与检查。",
+      "full": "36/5；并能说明依据：在Rt△ABC中，BC=√(15²+20²)=25。；检查：代入方程：1/3×375/2×36/5=450，与前面的体积450一致；长度单位与原线段一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-054e02e0e640_01",
+        "pattern": "把点到平面内任意一点的连线长度当作点到平面的距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把点到平面内任意一点的连线长度当作点到平面的距离。",
+        "next_move": "先作垂线并标垂足，只取垂线段长度。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-054e02e0e640_02",
+        "pattern": "只要直线在平面外，就用这条线上一点到平面的距离表示线到平面的距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只要直线在平面外，就用这条线上一点到平面的距离表示线到平面的距离。",
+        "next_move": "先证明直线与平面平行，再取任一点作垂线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-054e02e0e640_03",
+        "pattern": "算平行线到平面的距离时，在线上换一个点就重新得到一个不同长度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算平行线到平面的距离时，在线上换一个点就重新得到一个不同长度。",
+        "next_move": "固定一个方便点求垂线段，并用平行关系说明结果通用。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

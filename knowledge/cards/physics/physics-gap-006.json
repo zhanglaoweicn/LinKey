@@ -1,0 +1,189 @@
+{
+  "id": "physics-gap-006",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "机械波",
+  "title": "波的图像与振动图像：先看横轴，再判传播与振动",
+  "definition": "波的图像是某一时刻各质点的位移随位置分布，振动图像是某一质点位移随时间变化；两者横轴含义不同，不能混读。",
+  "key_points": [
+    "y-x 图像：某一时刻的波形，横轴是质点平衡位置 x。",
+    "y-t 图像：某一质点的振动，横轴是时间 t。",
+    "波的图像中波长 λ 是相邻同相点距离；振动图像中周期 T 是完成一次全振动的时间。",
+    "由波的传播方向判断质点振动方向可用“上下坡法”或“同侧法”。"
+  ],
+  "prerequisites": [
+    "sxp-physics-d012536a43ce",
+    "physics-s067"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_physics-gap-006_01",
+      "step": "辨认图像类型",
+      "detail": "先看横轴：x 是波的图像（某时刻），t 是振动图像（某质点）。",
+      "visual": "plot"
+    },
+    {
+      "id": "step_physics-gap-006_02",
+      "step": "读波长/周期",
+      "detail": "波形图上找相邻波峰或同相点得 λ；振动图上找相邻同方向过平衡位置得 T。",
+      "visual": "formula"
+    },
+    {
+      "id": "step_physics-gap-006_03",
+      "step": "判断振动方向",
+      "detail": "已知波传播方向，在波形图上用“上下坡法”：沿传播方向看，上坡向下、下坡向上。",
+      "visual": "flow"
+    },
+    {
+      "id": "step_physics-gap-006_04",
+      "step": "关联两图",
+      "detail": "由 v=λ/T 求波速；把某时刻波形与某质点振动图对应，检查时间差是否为 T 的整数倍。",
+      "visual": "flow"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_physics-gap-006_01",
+      "wrong": "把波形图的横轴 x 当成时间 t，直接用图像读周期。",
+      "why": "没有先确认横轴物理量。",
+      "fix": "先看横轴标签：x 读波长，t 读周期。"
+    },
+    {
+      "id": "mistake_physics-gap-006_02",
+      "wrong": "由波的传播方向判断质点振动方向时方向相反。",
+      "why": "上下坡法用反了。",
+      "fix": "沿波传播方向看波形：上坡处质点向下振动，下坡处向上振动。"
+    }
+  ],
+  "hints_ladder": [
+    "看图像先看横轴是 x 还是 t。",
+    "波形图读波长，振动图读周期，两者不要混。",
+    "波向右传播时，沿传播方向看上坡还是下坡？"
+  ],
+  "example_problems": [
+    {
+      "id": "example_physics-gap-006_01",
+      "question": "一列简谐横波沿 x 轴正方向传播，某时刻波形图显示波长 λ=4 m；x=2 m 处质点的振动图像显示周期 T=0.5 s。求波速，并判断该时刻 x=2 m 处质点的振动方向（该点位于平衡位置且波形上坡）。",
+      "answer": "v=8 m/s；x=2 m 处质点沿 y 轴负方向振动。",
+      "steps": [
+        "波速 v=λ/T=4/0.5=8 m/s。",
+        "波沿 x 正方向传播，沿传播方向看 x=2 m 处为上坡，按上下坡法质点向下（y 负方向）振动。",
+        "与振动图像核对：该时刻质点过平衡位置向负方向运动，斜率应为负。"
+      ],
+      "check": "v=λ/T=4/0.5=8 m/s；上下坡法方向与振动图像斜率符号一致。",
+      "variants": [
+        "若波沿 x 轴负方向传播，x=2 m 处质点该时刻向哪个方向振动？（y 正方向）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中物理选择性必修第一册“机械波”；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能根据横轴区分波的图像和振动图像",
+    "能从图像读出波长、周期并计算波速",
+    "能由传播方向判断质点振动方向"
+  ],
+  "diagnostic": {
+    "prompt": "一列简谐横波沿 x 轴正方向传播，某时刻波形图显示波长 λ=4 m；x=2 m 处质点的振动图像显示周期 T=0.5 s。求波速，并判断该时刻 x=2 m 处质点的振动方向（该点位于平衡位置且波形上坡）。",
+    "response_levels": {
+      "gap": "出现典型错误：把波形图的横轴 x 当成时间 t，直接用图像读周期。（原因：没有先确认横轴物理量。）",
+      "partial": "能复述部分结论（如：y-x 图像：某一时刻的波形，横轴是质点平衡位置 x。），但步骤不完整或缺少依据与检查。",
+      "full": "v=8 m/s；x=2 m 处质点沿 y 轴负方向振动。；并能说明依据：波速 v=λ/T=4/0.5=8 m/s。；检查：v=λ/T=4/0.5=8 m/s；上下坡法方向与振动图像斜率符号一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-gap-006_01",
+        "pattern": "把波形图的横轴 x 当成时间 t，直接用图像读周期。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把波形图的横轴 x 当成时间 t，直接用图像读周期。",
+        "next_move": "先看横轴标签：x 读波长，t 读周期。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-gap-006_02",
+        "pattern": "由波的传播方向判断质点振动方向时方向相反。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由波的传播方向判断质点振动方向时方向相反。",
+        "next_move": "沿波传播方向看波形：上坡处质点向下振动，下坡处向上振动。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "sxp-physics-d012536a43ce",
+      "strength": "hard",
+      "reason": "先理解机械波的形成、传播方向与质点振动方向的关系。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "先理解机械波的形成、传播方向与质点振动方向的关系。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-s067",
+      "strength": "soft",
+      "reason": "振动图像的本质是简谐运动的 x-t 图像。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "振动图像的本质是简谐运动的 x-t 图像。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "波的图像",
+    "振动图像",
+    "波形图",
+    "波动图像",
+    "波的传播方向",
+    "质点振动方向",
+    "上下坡法",
+    "同侧法"
+  ]
+}

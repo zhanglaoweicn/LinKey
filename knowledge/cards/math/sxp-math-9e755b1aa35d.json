@@ -1,0 +1,236 @@
+{
+  "title": "集合与元素关系：先定对象，再判属于",
+  "definition": "集合是把若干确定对象合成一个整体，元素就是这个整体里的成员；判断元素与集合的关系，只需看该对象是否满足集合的划定规则。",
+  "key_points": [
+    "判集合先看确定性：对象是否入选不能含糊。",
+    "a∈A表示a是A的成员，a∉A表示不是。",
+    "元素常用小写，集合常用大写；{a}是集合，不是元素a。",
+    "描述法先看代表元素，再代入竖线后的条件。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "给出三组对象：本班今天出勤的人、很矮的同学、小于10的正整数。让学生判断哪组能明确回答“某个对象在不在其中”，引出确定性。",
+      "visual": "flow",
+      "id": "step_sxp-math-9e755b1aa35d_01"
+    },
+    {
+      "step": 2,
+      "detail": "把能明确划定的对象整体称为集合，其中每个对象称为元素。强调研究对象先确定，再谈成员关系。",
+      "visual": "labeled",
+      "id": "step_sxp-math-9e755b1aa35d_02"
+    },
+    {
+      "step": 3,
+      "detail": "用A表示集合、a表示候选对象：满足规则写a∈A，不满足写a∉A。符号左边是对象，右边是集合。",
+      "visual": "formula",
+      "id": "step_sxp-math-9e755b1aa35d_03"
+    },
+    {
+      "step": 4,
+      "detail": "列举法把元素逐个写出；描述法写成{x|条件}。读描述法时先圈出x代表什么，再把候选对象代入条件。",
+      "visual": "flow",
+      "id": "step_sxp-math-9e755b1aa35d_04"
+    },
+    {
+      "step": 5,
+      "detail": "辨析a与{a}：a是对象本身，{a}是装了a的集合。若讨论集合之间关系，再用包含；本卡先用∈、∉判元素关系。",
+      "visual": "table",
+      "id": "step_sxp-math-9e755b1aa35d_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "“较小的数可以组成一个集合。”",
+      "why": "“较小”没有给出明确界限，无法判断某个数是否入选。",
+      "fix": "改成有界限的规则，如“小于10的正整数”。",
+      "id": "mistake_sxp-math-9e755b1aa35d_01"
+    },
+    {
+      "wrong": "因为3在A中，所以写成{3}∈A。",
+      "why": "3是元素，{3}是只含3的集合，两者层次不同。",
+      "fix": "元素与集合用3∈A；若说集合整体，另用集合之间的关系。",
+      "id": "mistake_sxp-math-9e755b1aa35d_02"
+    },
+    {
+      "wrong": "看到A={x|x是偶数}就说1∈A，2∉A。",
+      "why": "没有把代入条件作为判断依据。",
+      "fix": "把x=1、2代入“是偶数”，满足才属于。",
+      "id": "mistake_sxp-math-9e755b1aa35d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看题目给的是具体对象，还是一类对象组成的整体。",
+    "方法：若是描述法，先圈出代表元素，再把候选对象代入条件。",
+    "关键步：代入后只回答满足或不满足，再把它翻译成∈或∉。"
+  ],
+  "example_problems": [
+    {
+      "question": "设A={x|2x-3=5}，求A中的元素，并判断4与A的关系。",
+      "answer": "A={4}，4∈A。",
+      "steps": [
+        "由2x-3=5，两边加3，得2x=8。",
+        "两边同除以2，得x=4。",
+        "因此满足条件的元素只有4，A={4}；所以4∈A。"
+      ],
+      "check": "把x=4代回：2×4-3=5，等式成立，说明4确实属于A。",
+      "variants": [
+        "若B={x|3x+1=10}，则B中元素为？（3）"
+      ],
+      "id": "example_sxp-math-9e755b1aa35d_01"
+    },
+    {
+      "question": "设C={x|x为整数且-2<x≤3}，判断-2、0、3、4与C的关系。",
+      "answer": "-2∉C，0∈C，3∈C，4∉C。",
+      "steps": [
+        "条件有两条：x为整数，且x大于-2、不大于3。",
+        "-2不大于-2，所以-2∉C；0和3满足两条条件，所以0∈C，3∈C。",
+        "4大于3，不满足x≤3，所以4∉C。"
+      ],
+      "check": "符合条件的整数是-1、0、1、2、3，和上述判断一致。",
+      "variants": [
+        "若D={x|x为整数且-1≤x<2}，则D中整数有哪些？（-1，0，1）"
+      ],
+      "id": "example_sxp-math-9e755b1aa35d_02"
+    },
+    {
+      "question": "设M={1，2，a}，若5∈M，求a，并判断5∈M与{5}∈M哪些写法正确。",
+      "answer": "a=5；5∈M正确，{5}∈M不正确。",
+      "steps": [
+        "因为5∈M，而M中已列出的数是1和2，所以5只能与a对应。",
+        "由a=5，得M={1，2，5}。",
+        "M的元素是数1、2、5；{5}是一个集合，不是这三个数中的某一个。",
+        "因此5∈M正确，{5}∈M不正确。"
+      ],
+      "check": "重新列出M的元素为1、2、5，其中没有对象{5}；代入a=5也与5∈M一致。",
+      "variants": [
+        "若N={3，b，7}且4∈N，求b。（4）"
+      ],
+      "id": "example_sxp-math-9e755b1aa35d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "cell-diagram",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据集合的含义与表示、普通高中数学必修第一册第一章 集合与常用逻辑用语",
+  "id": "sxp-math-9e755b1aa35d",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:59:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.2",
+        "section_title": "1.2 集合间的基本关系",
+        "pages": [
+          14,
+          16
+        ],
+        "score": 3.137,
+        "quote": "你能举出几个空集的例子吗？思考包含关系 $\\{a\\} \\subseteq A$ 与属于关系 $a \\in A$ 有什么区别？试结合实例作出解释.由上述集合之间的基本关系，可以得到下列结论：(1) 任何一个集合是它本身的子集，即$$A \\subseteq A;（p.15）(5) $\\{0\\}$ $\\{x|x^2 = x\\}$;(6) $\\{2, 1\\}$ $\\{x|x^2 - 3x + 2 = 0\\}$.3. 判断下列两个集合之间的关系：(1) $ A=\\{x\\mid x<0\\} $ ， $ B=\\{x\\mid x<…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.1",
+        "section_title": "1.1 集合的概念",
+        "pages": [
+          9,
+          13
+        ],
+        "score": 2.888,
+        "quote": "在小学和初中，我们已经接触过一些集合。例如，自然数的集合，同一平面内到一个定点的距离等于定长的点的集合（即圆）等。为了更有效地使用集合语言，我们需要进一步了解集合的有关知识。下面先从集合的含义开始。看下面的例子：(1) 1~10 之间的所有偶数；（p.9）给定的集合，它的元素必须是确定的。也就是说，给定一个集合，那么一个元素在或不在这个集合中就确定了。例如，“1～10之间的所有偶数”构成一个集合，2，4，6，8，10是这个集合的元素，1，3，5，7，9，…不是它的元素；“较小的数”不能构成集合，因为组成它的元素是不…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：判集合先看确定性：对象是否入选不能含糊。",
+    "能在题目情境中运用：a∈A表示a是A的成员，a∉A表示不是。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设A={x|2x-3=5}，求A中的元素，并判断4与A的关系。",
+    "response_levels": {
+      "gap": "出现典型错误：“较小的数可以组成一个集合。”（原因：“较小”没有给出明确界限，无法判断某个数是否入选。）",
+      "partial": "能复述部分结论（如：判集合先看确定性：对象是否入选不能含糊。），但步骤不完整或缺少依据与检查。",
+      "full": "A={4}，4∈A。；并能说明依据：由2x-3=5，两边加3，得2x=8。；检查：把x=4代回：2×4-3=5，等式成立，说明4确实属于A。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-9e755b1aa35d_01",
+        "pattern": "“较小的数可以组成一个集合。”",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：“较小的数可以组成一个集合。”",
+        "next_move": "改成有界限的规则，如“小于10的正整数”。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9e755b1aa35d_02",
+        "pattern": "因为3在A中，所以写成{3}∈A。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：因为3在A中，所以写成{3}∈A。",
+        "next_move": "元素与集合用3∈A；若说集合整体，另用集合之间的关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-9e755b1aa35d_03",
+        "pattern": "看到A={x|x是偶数}就说1∈A，2∉A。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到A={x|x是偶数}就说1∈A，2∉A。",
+        "next_move": "把x=1、2代入“是偶数”，满足才属于。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.2",
+      "page": 14,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.2 集合间的基本关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.137,
+      "review": "mapped"
+    }
+  ]
+}

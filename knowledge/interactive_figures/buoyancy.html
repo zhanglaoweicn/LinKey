@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-zh="浮力与阿基米德原理">浮力与阿基米德原理：为什么木块浮、铁块沉？</title>
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#fff;--stage:#eeece6;--ink:#141618;--text:#2a2e31;--muted:#61676c;--faint:#8b9196;
+  --line:#e4e1d9;--line-strong:#cbc7bd;--accent:#d9480f;--accent-soft:#fcebe2;--blue:#1f4fd8;--teal:#1b8a4a;--amber:#b87f1c;
+  --sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",ui-sans-serif,system-ui,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#111315;--surface:#181b1e;--stage:#0b0d0f;--ink:#f3f4f2;--text:#dadedc;--muted:#a1a7ab;--faint:#7a8085;--line:#272b2f;--line-strong:#3b4045;--accent:#ff7a45;--accent-soft:#2b1a11;--blue:#7aa5ff;--teal:#4cc38a;--amber:#e0aa4d}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+button{font:600 13px/1.2 var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;min-height:34px;padding:0 14px;cursor:pointer;transition:border-color .15s,background .15s}
+button:hover{border-color:var(--ink)}
+button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 46px}
+.eyebrow{margin:0;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.14em}
+h1{margin:6px 0 8px;font-size:clamp(24px,2.4vw,32px);line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+.lead{margin:0;max-width:78ch;color:var(--muted);font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:16px;align-items:start;margin-top:18px}
+.stage-card,.panel section{border:1px solid var(--line);background:var(--surface);border-radius:18px;box-shadow:0 14px 34px -30px rgba(40,26,14,.42)}
+.stage-card{padding:16px;min-width:0}
+.stage-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.stage-title{font-size:13px;font-weight:700;color:var(--ink)}
+#beaker{display:block;width:100%;height:auto;border-radius:14px;background:
+  radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--line) 80%,transparent) 1px,transparent 1.2px) 0 0/18px 18px,
+  var(--stage);border:1px solid var(--line)}
+.readout-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(116px,1fr));gap:1px;margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--line)}
+.readout{background:var(--surface);padding:9px 11px;min-width:0}
+.readout .k{display:block;font-size:11px;color:var(--muted)}
+.readout strong{display:block;margin-top:1px;font:700 18px/1.25 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);overflow-wrap:anywhere}
+.readout.state strong{font-size:14px;line-height:1.35}
+.readout .u{display:block;font-size:11px;color:var(--faint)}
+.panel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.panel section{padding:14px 15px}
+.panel h2{margin:0 0 8px;font-size:13px;font-weight:700;color:var(--ink)}
+.panel p{margin:0 0 8px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:0;padding-left:18px;font-size:12.5px;line-height:1.7;color:var(--text)}
+.control{display:block;margin-bottom:11px}
+.control:last-of-type{margin-bottom:6px}
+.control span.label{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.control output{font:600 12px/1 var(--mono);color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 8px}
+.preset-row button{min-height:30px;padding:0 10px;font-size:11.5px;background:var(--bg)}
+.preset-row button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.btn-row button{min-height:30px;padding:0 12px;font-size:12px;background:var(--bg)}
+.formula{padding:9px 11px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font:500 12.5px/1.65 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.warn{padding:9px 11px;border-radius:10px;background:var(--accent-soft);color:var(--ink)}
+.hint{font-size:11.5px;color:var(--muted)}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.wrap{padding:18px 14px 40px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow" data-zh="物理 · 初中">物理 · 初中</p>
+    <h1 data-zh="浮力与阿基米德原理">浮力与阿基米德原理：为什么木块浮、铁块沉？</h1>
+    <p class="lead">改变物体密度、液体密度和体积，观察物体是漂浮、悬浮还是下沉；比较重力 G 与浮力 F浮，看清“排开液体体积”怎样决定浮力。</p>
+  </header>
+
+  <div class="layout">
+    <section class="stage-card" aria-label="浮力实验模拟">
+      <div class="stage-head">
+        <span class="stage-title" id="stage-title">液体中的物体</span>
+        <span class="hint">取 g = 10 N/kg</span>
+      </div>
+      <svg id="beaker" data-part="beaker" viewBox="0 0 760 430" role="img" aria-label="浮力实验装置"></svg>
+      <div class="readout-row" id="readouts" aria-live="polite"></div>
+    </section>
+
+    <aside class="panel">
+      <section>
+        <h2>这个实验看什么</h2>
+        <ul>
+          <li>物体密度小于液体密度：<b>漂浮</b>，F浮 = G</li>
+          <li>物体密度等于液体密度：<b>悬浮</b>，F浮 = G</li>
+          <li>物体密度大于液体密度：<b>下沉</b>，F浮 &lt; G（杯底有支持力）</li>
+          <li>浮力大小：<b>F浮 = ρ液 g V排</b></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>调一调</h2>
+        <label class="control">
+          <span class="label"><span>物体密度 ρ物</span><output id="rho-o-out">0.6 g/cm³</output></span>
+          <input id="rho-o" type="range" min="0.2" max="8" step="0.1" value="0.6" aria-label="物体密度">
+        </label>
+        <div class="preset-row" role="group" aria-label="物体材料">
+          <button type="button" data-material="wood">木块</button>
+          <button type="button" data-material="aluminum">铝块</button>
+          <button type="button" data-material="iron">铁块</button>
+        </div>
+        <label class="control">
+          <span class="label"><span>液体密度 ρ液</span><output id="rho-l-out">1.00 g/cm³</output></span>
+          <input id="rho-l" type="range" min="0.6" max="1.3" step="0.05" value="1" aria-label="液体密度">
+        </label>
+        <div class="preset-row" role="group" aria-label="液体种类">
+          <button type="button" data-liquid="alcohol">酒精</button>
+          <button type="button" data-liquid="water">水</button>
+          <button type="button" data-liquid="brine">盐水</button>
+        </div>
+        <label class="control">
+          <span class="label"><span>物体体积 V</span><output id="vol-out">100 cm³</output></span>
+          <input id="vol" type="range" min="50" max="200" step="10" value="100" aria-label="物体体积">
+        </label>
+        <div class="btn-row">
+          <button type="button" id="reset">重置</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>为什么</h2>
+        <p id="explain"></p>
+        <p class="formula" id="formula"></p>
+      </section>
+
+      <section>
+        <h2>别想错</h2>
+        <p class="warn" id="warn">漂浮和悬浮时都是 F浮 = G，不是“浮力大于重力”。浮力大小由 ρ液 和 V排 决定，不是物体越重浮力越大；沉底时物体还受到杯底向上的支持力。</p>
+      </section>
+
+      <section>
+        <h2>对应课本</h2>
+        <p class="hint">初中物理 · 浮力 · 阿基米德原理 · 物体的浮沉条件</p>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  var state = { rhoO: 0.6, rhoL: 1.0, vol: 100 };
+  var $ = function(id){ return document.getElementById(id); };
+  var svg = $("beaker");
+  var W = 760, H = 430;
+
+  function fmt(x, digits){
+    if (!isFinite(x)) return "—";
+    var d = digits === undefined ? 2 : digits;
+    return Number(x).toFixed(d);
+  }
+  function el(tag, attrs, text){
+    var node = document.createElementNS(NS, tag);
+    if (attrs) Object.keys(attrs).forEach(function(k){ node.setAttribute(k, attrs[k]); });
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+  function text(x, y, content, opts){
+    var o = opts || {};
+    return el("text", { x: x, y: y, "text-anchor": o.anchor || "middle", fill: o.fill || "var(--ink)", "font-size": o.size || 12.5, "font-weight": o.weight || 600, "font-family": "var(--sans)" }, content);
+  }
+  function arrow(x1, y1, x2, y2, color, width){
+    var g = el("g");
+    g.appendChild(el("line", { x1: x1, y1: y1, x2: x2, y2: y2, stroke: color, "stroke-width": width || 3, "stroke-linecap": "round" }));
+    var dx = x2 - x1, dy = y2 - y1;
+    var len = Math.sqrt(dx * dx + dy * dy) || 1;
+    var ux = dx / len, uy = dy / len;
+    var px = -uy, py = ux;
+    var size = 9;
+    var bx = x2 - ux * size, by = y2 - uy * size;
+    g.appendChild(el("path", { d: "M " + x2 + " " + y2 + " L " + (bx + px * 5) + " " + (by + py * 5) + " L " + (bx - px * 5) + " " + (by - py * 5) + " Z", fill: color }));
+    return g;
+  }
+
+  function compute(){
+    var rhoO = state.rhoO, rhoL = state.rhoL, V = state.vol;
+    var G = rhoO * V / 100; // N, g=10N/kg
+    var fullF = rhoL * V / 100;
+    var eps = 0.02;
+    var stateKey, submergedFraction, vDisp, F, support;
+    if (rhoO < rhoL - eps) {
+      stateKey = "float";
+      submergedFraction = rhoO / rhoL;
+      vDisp = V * submergedFraction;
+      F = G;
+      support = 0;
+    } else if (rhoO > rhoL + eps) {
+      stateKey = "sink";
+      submergedFraction = 1;
+      vDisp = V;
+      F = fullF;
+      support = Math.max(0, G - F);
+    } else {
+      stateKey = "suspend";
+      submergedFraction = 1;
+      vDisp = V;
+      F = fullF;
+      support = 0;
+    }
+    return { rhoO: rhoO, rhoL: rhoL, V: V, G: G, F: F, vDisp: vDisp, support: support, fraction: submergedFraction, stateKey: stateKey };
+  }
+
+  function stateLabel(key){
+    if (key === "float") return "漂浮";
+    if (key === "suspend") return "悬浮";
+    return "下沉（杯底）";
+  }
+
+  function renderSVG(res){
+    svg.textContent = "";
+    var beakerG = el("g", { "data-part": "beaker" });
+    var left = 210, right = 550, top = 86, bottom = 382;
+    var beakerW = right - left, beakerH = bottom - top;
+    // 玻璃杯背景
+    beakerG.appendChild(el("rect", { x: left, y: top, width: beakerW, height: beakerH, rx: 16, fill: "rgba(255,255,255,0.45)", stroke: "var(--line-strong)", "stroke-width": 3 }));
+
+    // 液体
+    var liquidG = el("g", { "data-part": "liquid" });
+    var liquidBase = 332; // 初始液柱高度基准（底部向上）
+    var rise = (res.vDisp / 100) * 42; // 液面上升像素
+    var surfaceY = liquidBase - rise;
+    var liquidTop = Math.max(top + 28, surfaceY);
+    liquidG.appendChild(el("rect", { x: left + 4, y: liquidTop, width: beakerW - 8, height: bottom - liquidTop - 4, rx: 12, fill: "rgba(31,79,216,0.16)" }));
+    liquidG.appendChild(el("line", { x1: left + 6, y1: liquidTop, x2: right - 6, y2: liquidTop, stroke: "var(--blue)", "stroke-width": 2, opacity: 0.75 }));
+    liquidG.appendChild(text(left + 14, liquidTop - 7, "液面", { anchor: "start", fill: "var(--blue)", size: 11, weight: 500 }));
+    beakerG.appendChild(liquidG);
+
+    // 刻度
+    for (var k = 0; k < 5; k++) {
+      var ty = bottom - 58 - k * 48;
+      if (ty < top + 26) break;
+      beakerG.appendChild(el("line", { x1: left + 8, y1: ty, x2: left + 28, y2: ty, stroke: "var(--faint)", "stroke-width": 1.2 }));
+    }
+    beakerG.appendChild(el("path", { d: "M " + left + " " + (top - 4) + " L " + (left - 6) + " " + bottom + " L " + (right + 6) + " " + bottom + " L " + (right + 6) + " " + bottom, fill: "none", stroke: "var(--line-strong)", "stroke-width": 0 }));
+    svg.appendChild(beakerG);
+
+    // 物体尺寸与位置
+    var side = Math.cbrt(res.V) * 14.5; // 体积越大，方块越大
+    var cx = (left + right) / 2;
+    var blockX = cx - side / 2;
+    var blockBottom;
+    if (res.stateKey === "float") {
+      var submergedPx = side * res.fraction;
+      blockBottom = liquidTop + submergedPx;
+    } else if (res.stateKey === "suspend") {
+      blockBottom = liquidTop + 88 + side * 0.35;
+      if (blockBottom > bottom - 8) blockBottom = bottom - 8;
+    } else {
+      blockBottom = bottom - 5;
+    }
+    var blockTop = blockBottom - side;
+    var blockG = el("g", { "data-part": "block" });
+    blockG.appendChild(el("rect", { x: blockX, y: blockTop, width: side, height: side, rx: 7, fill: "var(--accent)", opacity: 0.88, stroke: "var(--line-strong)", "stroke-width": 2 }));
+    // 浸入部分略深，看得见“排开体积”
+    if (res.stateKey !== "float" || res.fraction >= 0.999) {
+      blockG.appendChild(el("rect", { x: blockX, y: Math.max(blockTop, liquidTop), width: side, height: blockBottom - Math.max(blockTop, liquidTop), rx: 5, fill: "rgba(20,22,24,0.18)" }));
+    } else {
+      blockG.appendChild(el("rect", { x: blockX, y: liquidTop, width: side, height: blockBottom - liquidTop, rx: 5, fill: "rgba(20,22,24,0.18)" }));
+    }
+    blockG.appendChild(text(cx, blockTop - 9, "ρ物 = " + fmt(res.rhoO, 1) + " g/cm³", { fill: "var(--ink)", size: 11.5 }));
+    svg.appendChild(blockG);
+
+    // 受力箭头
+    var forces = el("g", { "data-part": "forces" });
+    var centerY = (blockTop + blockBottom) / 2;
+    var maxF = Math.max(res.G, res.F, 0.01);
+    var scaleLen = 92 / maxF;
+    var gLen = Math.max(22, res.G * scaleLen);
+    var fLen = Math.max(18, res.F * scaleLen);
+    // G 向下，F浮 向上，左右错开避免箭头重叠
+    forces.appendChild(arrow(cx - 20, centerY - 5, cx - 20, centerY - 5 + gLen, "#c0392b", 3.2));
+    forces.appendChild(text(cx - 36, centerY + gLen + 4, "G = " + fmt(res.G, 2) + " N", { anchor: "end", fill: "#c0392b", size: 11.5 }));
+    forces.appendChild(arrow(cx + 20, centerY + 5, cx + 20, centerY + 5 - fLen, "var(--blue)", 3.2));
+    forces.appendChild(text(cx + 36, centerY - fLen - 4, "F浮 = " + fmt(res.F, 2) + " N", { anchor: "start", fill: "var(--blue)", size: 11.5 }));
+    if (res.support > 0.001) {
+      forces.appendChild(arrow(cx + 78, bottom - 4, cx + 78, bottom - 4 - 36, "var(--teal)", 2.6));
+      forces.appendChild(text(cx + 90, bottom - 18, "N = " + fmt(res.support, 2) + " N", { anchor: "start", fill: "var(--teal)", size: 11 }));
+    }
+    svg.appendChild(forces);
+
+    // 液面与状态说明
+    svg.appendChild(text(left, 52, "ρ液 = " + fmt(res.rhoL, 2) + " g/cm³", { anchor: "start", fill: "var(--muted)", size: 12, weight: 500 }));
+    svg.appendChild(text(right, 52, "V = " + fmt(res.V, 0) + " cm³ · " + stateLabel(res.stateKey), { anchor: "end", fill: "var(--ink)", size: 12 }));
+  }
+
+  function renderReadouts(res){
+    var items = [
+      { k: "重力 G", v: fmt(res.G, 2), u: "N" },
+      { k: "浮力 F浮", v: fmt(res.F, 2), u: "N" },
+      { k: "排开液体体积 V排", v: fmt(res.vDisp, 1), u: "cm³" },
+      { k: "浸入体积比例", v: fmt(res.fraction * 100, 0) + "%", u: "占物体体积" },
+      { k: "杯底支持力 N", v: fmt(res.support, 2), u: "N" },
+      { k: "状态", v: stateLabel(res.stateKey), u: "ρ物 " + (res.rhoO < res.rhoL ? "<" : res.rhoO > res.rhoL ? ">" : "=") + " ρ液", cls: "state" }
+    ];
+    var row = $("readouts");
+    row.textContent = "";
+    items.forEach(function(item){
+      var box = document.createElement("div");
+      box.className = "readout" + (item.cls ? " " + item.cls : "");
+      var k = document.createElement("span"); k.className = "k"; k.textContent = item.k;
+      var v = document.createElement("strong"); v.textContent = item.v;
+      var u = document.createElement("span"); u.className = "u"; u.textContent = item.u;
+      box.appendChild(k); box.appendChild(v); box.appendChild(u);
+      row.appendChild(box);
+    });
+  }
+
+  function renderText(res){
+    var explain = $("explain");
+    var formula = $("formula");
+    if (res.stateKey === "float") {
+      explain.textContent = "ρ物 = " + fmt(res.rhoO, 1) + " g/cm³ < ρ液 = " + fmt(res.rhoL, 2) + " g/cm³，物体漂浮：F浮 = G = " + fmt(res.G, 2) + " N。由 F浮 = ρ液 g V排 得 V排 = " + fmt(res.vDisp, 1) + " cm³，是物体体积的 " + fmt(res.fraction * 100, 0) + "%。物体越轻（密度越小），浸入液体的比例越小。";
+    } else if (res.stateKey === "suspend") {
+      explain.textContent = "ρ物 = ρ液 = " + fmt(res.rhoO, 1) + " g/cm³，物体完全浸没并悬浮：V排 = V = " + fmt(res.V, 0) + " cm³，F浮 = ρ液 g V排 = " + fmt(res.F, 2) + " N = G，二力平衡。";
+    } else {
+      explain.textContent = "ρ物 = " + fmt(res.rhoO, 1) + " g/cm³ > ρ液 = " + fmt(res.rhoL, 2) + " g/cm³，物体下沉到杯底：V排 = V = " + fmt(res.V, 0) + " cm³，F浮 = ρ液 g V排 = " + fmt(res.F, 2) + " N < G = " + fmt(res.G, 2) + " N；杯底支持力 N = G − F浮 = " + fmt(res.support, 2) + " N。";
+    }
+    formula.textContent = "G = mg = ρ物 V g；F浮 = ρ液 g V排；漂浮/悬浮：F浮 = G；下沉：F浮 < G（受杯底支持力 N）";
+  }
+
+  function syncPresetButtons(){
+    var mats = document.querySelectorAll("[data-material]");
+    for (var i = 0; i < mats.length; i++) mats[i].setAttribute("aria-pressed", String(Math.abs(state.rhoO - Number(mats[i].dataset.value || 0)) < 0.001));
+    var liqs = document.querySelectorAll("[data-liquid]");
+    for (var j = 0; j < liqs.length; j++) liqs[j].setAttribute("aria-pressed", String(Math.abs(state.rhoL - Number(liqs[j].dataset.value || 0)) < 0.001));
+  }
+
+  function render(){
+    var res = compute();
+    $("rho-o-out").textContent = fmt(state.rhoO, 1) + " g/cm³";
+    $("rho-l-out").textContent = fmt(state.rhoL, 2) + " g/cm³";
+    $("vol-out").textContent = fmt(state.vol, 0) + " cm³";
+    renderSVG(res);
+    renderReadouts(res);
+    renderText(res);
+    syncPresetButtons();
+  }
+
+  function bindMaterial(name, rho){
+    var btn = document.querySelector('[data-material="' + name + '"]');
+    if (btn) btn.dataset.value = String(rho);
+  }
+  bindMaterial("wood", 0.6);
+  bindMaterial("aluminum", 2.7);
+  bindMaterial("iron", 7.9);
+  function bindLiquid(name, rho){
+    var btn = document.querySelector('[data-liquid="' + name + '"]');
+    if (btn) btn.dataset.value = String(rho);
+  }
+  bindLiquid("alcohol", 0.8);
+  bindLiquid("water", 1.0);
+  bindLiquid("brine", 1.15);
+
+  $("rho-o").addEventListener("input", function(e){ state.rhoO = Number(e.target.value); render(); });
+  $("rho-l").addEventListener("input", function(e){ state.rhoL = Number(e.target.value); render(); });
+  $("vol").addEventListener("input", function(e){ state.vol = Number(e.target.value); render(); });
+  $("reset").addEventListener("click", function(){
+    state = { rhoO: 0.6, rhoL: 1.0, vol: 100 };
+    $("rho-o").value = 0.6; $("rho-l").value = 1; $("vol").value = 100;
+    render();
+  });
+  var matBtns = document.querySelectorAll("[data-material]");
+  for (var i = 0; i < matBtns.length; i++) {
+    matBtns[i].addEventListener("click", function(e){
+      var val = Number(e.currentTarget.dataset.value || 0);
+      if (val) { state.rhoO = val; $("rho-o").value = val; render(); }
+    });
+  }
+  var liqBtns = document.querySelectorAll("[data-liquid]");
+  for (var j = 0; j < liqBtns.length; j++) {
+    liqBtns[j].addEventListener("click", function(e){
+      var val = Number(e.currentTarget.dataset.value || 0);
+      if (val) { state.rhoL = val; $("rho-l").value = val; render(); }
+    });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

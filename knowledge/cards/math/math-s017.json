@@ -1,0 +1,220 @@
+{
+  "title": "函数的应用（二）：指数与对数模型及方程近似求解",
+  "definition": "把实际问题转化为指数型或对数型函数，借助图象、单调性和零点分析增长差异，并用二分法求方程近似解。",
+  "key_points": [
+    "建模先设变量、列等量关系，再选指数型或对数型函数并写明定义域。",
+    "比较增长要结合图象和关键点：指数增长先慢后快，对数增长先快后慢。",
+    "方程f(x)=0的根就是函数零点，可用图象判个数，用二分法求近似解。",
+    "实际问题的解要代回检验，注意底数、真数限制及单位、范围。"
+  ],
+  "prerequisites": [
+    "math-028"
+  ],
+  "teaching_steps": [
+    {
+      "step": "审题建模",
+      "detail": "先设自变量与因变量，找出等量关系；若变量按固定倍数变化选指数型，若由幂关系反解选对数型，并写出定义域。",
+      "visual": "labeled",
+      "id": "step_math-s017_01"
+    },
+    {
+      "step": "画图定位",
+      "detail": "在同一坐标系画函数图象，标出关键点、交点与零点所在区间；用表格补充几个特殊值，避免只凭草图下结论。",
+      "visual": "plot",
+      "id": "step_math-s017_02"
+    },
+    {
+      "step": "比较增长",
+      "detail": "结合图象和数值表比较增长速度：指数型先慢后快，对数型先快后慢；结论要说明自变量的取值范围。",
+      "visual": "chart",
+      "id": "step_math-s017_03"
+    },
+    {
+      "step": "锁定零点",
+      "detail": "若求f(x)=0的近似根，先找端点a,b使f(a)f(b)<0，确认区间内连续且单调，根被锁定。",
+      "visual": "number-line",
+      "id": "step_math-s017_04"
+    },
+    {
+      "step": "二分逼近",
+      "detail": "每步取中点m，算f(m)；若f(a)f(m)<0保留[a,m]，否则保留[m,b]，直到区间长度满足精度。",
+      "visual": "table",
+      "id": "step_math-s017_05"
+    },
+    {
+      "step": "检验作答",
+      "detail": "把近似解或模型结果代回原关系，检查定义域、单位、实际范围与精度要求，再写答句。",
+      "visual": "table",
+      "id": "step_math-s017_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "比较2^x与x^2时，直接说x^2增长快。",
+      "why": "忽略增长阶段和定义域，指数增长最终会超过幂函数。",
+      "fix": "取若干特殊值列表画图，分段比较并说明所在范围。",
+      "id": "mistake_math-s017_01"
+    },
+    {
+      "wrong": "二分法只算中点，不判断函数值符号就继续。",
+      "why": "未用端点与中点的异号关系确定根所在半区间，区间会缩错。",
+      "fix": "每步先算端点与中点函数值，按符号确定保留哪一半。",
+      "id": "mistake_math-s017_02"
+    },
+    {
+      "wrong": "解出x后不检验实际问题的定义域和单位。",
+      "why": "指数、对数模型有底数和真数限制，实际量也常非负。",
+      "fix": "先写定义域，答前代回并检查单位和实际范围。",
+      "id": "mistake_math-s017_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断任务：是比较增长、建立模型，还是求方程近似根？据此把文字转成函数关系。",
+    "画图看交点和单调性；求近似根时先找两端函数值异号的区间。",
+    "二分法每步算中点函数值，用端点与中点的符号确定保留哪一半，直到区间长度达到精度。"
+  ],
+  "example_problems": [
+    {
+      "question": "某细菌数量N(t)=100·2^{t/3}（t小时）。问多少小时后数量达到800？",
+      "answer": "9小时",
+      "steps": [
+        "列方程：100·2^{t/3}=800。",
+        "两边同除以100，化系数得2^{t/3}=8。",
+        "把8写成2^3，由同底指数相等得t/3=3。",
+        "两边乘3，化系数得t=9。"
+      ],
+      "check": "代回：100·2^{9/3}=100·2^3=800，与目标数量一致；时间单位为小时。",
+      "variants": [
+        "若N(t)=50·2^{t/2}，达到400需几小时？（6小时）"
+      ],
+      "id": "example_math-s017_01"
+    },
+    {
+      "question": "用二分法求方程x^3-x-1=0在区间(1,2)内的近似解，精确到0.1。",
+      "answer": "约1.3",
+      "steps": [
+        "设f(x)=x^3-x-1，算f(1)=-1<0，f(2)=5>0，根在(1,2)。",
+        "取m=1.5，f(1.5)=0.875>0，保留(1,1.5)。",
+        "取m=1.25，f(1.25)=-0.296875<0，保留(1.25,1.5)。",
+        "取m=1.375，f(1.375)≈0.225>0，保留(1.25,1.375)。",
+        "取m=1.3125，f(1.3125)≈-0.052<0，保留(1.3125,1.375)。",
+        "区间长度0.0625<0.1，取近似中点1.34375，精确到0.1得1.3。"
+      ],
+      "check": "f(1.3)≈-0.103<0，f(1.4)≈0.344>0，根在(1.3,1.4)，与近似值相符；区间长度小于0.1。",
+      "variants": [
+        "用二分法求x^3-x-2=0在(1,2)内近似解，精确到0.1。（约1.5）"
+      ],
+      "id": "example_math-s017_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "table",
+    "number-line",
+    "labeled"
+  ],
+  "source": "自写讲义；依据高中数学课程标准中函数模型及其应用条目、普通高中教科书数学必修第一册指数函数与对数函数目录",
+  "id": "math-s017",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：建模先设变量、列等量关系，再选指数型或对数型函数并写明定义域。",
+    "能在题目情境中运用：比较增长要结合图象和关键点：指数增长先慢后快，对数增长先快后慢。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某细菌数量N(t)=100·2^{t/3}（t小时）。问多少小时后数量达到800？",
+    "response_levels": {
+      "gap": "出现典型错误：比较2^x与x^2时，直接说x^2增长快。（原因：忽略增长阶段和定义域，指数增长最终会超过幂函数。）",
+      "partial": "能复述部分结论（如：建模先设变量、列等量关系，再选指数型或对数型函数并写明定义域。），但步骤不完整或缺少依据与检查。",
+      "full": "9小时；并能说明依据：列方程：100·2^{t/3}=800。；检查：代回：100·2^{9/3}=100·2^3=800，与目标数量一致；时间单位为小时。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s017_01",
+        "pattern": "比较2^x与x^2时，直接说x^2增长快。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：比较2^x与x^2时，直接说x^2增长快。",
+        "next_move": "取若干特殊值列表画图，分段比较并说明所在范围。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s017_02",
+        "pattern": "二分法只算中点，不判断函数值符号就继续。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：二分法只算中点，不判断函数值符号就继续。",
+        "next_move": "每步先算端点与中点函数值，按符号确定保留哪一半。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s017_03",
+        "pattern": "解出x后不检验实际问题的定义域和单位。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出x后不检验实际问题的定义域和单位。",
+        "next_move": "先写定义域，答前代回并检查单位和实际范围。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-028",
+      "strength": "soft",
+      "reason": "教研通过：区间端点判断的参考",
+      "review": "human_reviewed",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "human_reviewed",
+          "reason": "教研通过：区间端点判断的参考",
+          "source_method": "ai_proposal_2026-12-20_math",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.4",
+      "page": 149,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.5 函数的应用（二）",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 4.27,
+      "review": "mapped"
+    }
+  ]
+}

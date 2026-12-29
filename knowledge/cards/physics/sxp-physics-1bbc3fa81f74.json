@@ -1,0 +1,211 @@
+{
+  "title": "电磁波的传播条件与速度：用“无需介质”和公式关系解题",
+  "definition": "电磁波能在真空中传播，不需要介质；真空中传播速度约为3.0×10^8 m/s，计算时满足波速=波长×频率。",
+  "key_points": [
+    "传播条件：电磁波可在真空中传播，不需要空气等介质。",
+    "真空速度：c≈3.0×10^8 m/s，空气中可近似取此值。",
+    "关系式：c=λf；λ用米、f用赫兹时，c单位为米每秒。",
+    "辨析：月球上声音不能传，电磁波仍能传，可支持无线通信。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境设问",
+      "detail": "用月球上通话和真空罩手机的情境提问：声音与电磁波通过真空的能力是否相同？让学生先预测现象，再明确本课要回答的两个问题：需不需要介质、速度多大。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-1bbc3fa81f74_01"
+    },
+    {
+      "step": "归纳传播条件",
+      "detail": "根据现象归纳：抽去空气后仍能收到信号，说明电磁波传播不靠空气等物质；把声音需要介质、电磁波无需介质画成对照流程图。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1bbc3fa81f74_02"
+    },
+    {
+      "step": "认识传播速度",
+      "detail": "给出真空中电磁波速度约3.0×10^8 m/s，与光速相同；说明空气中常可近似取该值。强调这是速度大小，不代表传播必须依赖介质。",
+      "visual": "formula",
+      "id": "step_sxp-physics-1bbc3fa81f74_03"
+    },
+    {
+      "step": "建立计算关系",
+      "detail": "建立计算关系：波速=波长×频率。解题先统一单位，MHz换为Hz，km或cm换为m；再用移项求波长或频率。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1bbc3fa81f74_04"
+    },
+    {
+      "step": "射线示意应用",
+      "detail": "用射线示意展示信号从发射端到接收端：发射产生电磁波，空间传播，接收装置识别。标出真空可传播、速度取c、同一真空中频率变高则波长变短。",
+      "visual": "ray",
+      "id": "step_sxp-physics-1bbc3fa81f74_05"
+    },
+    {
+      "step": "解题收束",
+      "detail": "解题收束：先判传播条件，再判所求量；给频率求波长用λ=c/f，给波长求频率用f=c/λ；最后做单位与数量级检查。",
+      "visual": "flow",
+      "id": "step_sxp-physics-1bbc3fa81f74_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "认为电磁波必须靠空气传播，真空中收不到信号。",
+      "why": "把声音传播条件迁移到电磁波上，忽略两者传播条件不同。",
+      "fix": "用真空罩手机、月球通信等现象建立结论：电磁波无需介质。",
+      "id": "mistake_sxp-physics-1bbc3fa81f74_01"
+    },
+    {
+      "wrong": "把100 MHz直接写成100代入c=λf。",
+      "why": "MHz不是公式要求的Hz，直接代入会使波长差10^6倍。",
+      "fix": "先换算：1 MHz=10^6 Hz，100 MHz=1.0×10^8 Hz，再代入。",
+      "id": "mistake_sxp-physics-1bbc3fa81f74_02"
+    },
+    {
+      "wrong": "认为频率越高，真空中电磁波速度越大。",
+      "why": "把波速与波长、频率的变化关系混在一起。",
+      "fix": "真空中c固定，频率增大时波长减小。",
+      "id": "mistake_sxp-physics-1bbc3fa81f74_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先读清题目问的是“能否传播”还是“波长、频率、速度计算”。",
+    "方法：计算题先统一国际单位，再写出波速、波长、频率的关系式。",
+    "关键步：遇到真空或太空情境抓传播条件；遇到数值题先换单位，再移项求未知量。"
+  ],
+  "example_problems": [
+    {
+      "question": "某广播信号的频率为100 MHz，求它在真空中传播时的波长。",
+      "answer": "3.0 m。",
+      "steps": [
+        "已知f=100 MHz=100×10^6 Hz=1.0×10^8 Hz。",
+        "真空中取c=3.0×10^8 m/s，关系式为c=λf。",
+        "移项得λ=c/f=3.0×10^8÷(1.0×10^8)=3.0 m。"
+      ],
+      "check": "单位核对：Hz等于1/s，(m/s)÷(1/s)=m；回代3.0 m×1.0×10^8 Hz=3.0×10^8 m/s，数值自洽。",
+      "variants": [
+        "若频率改为50 MHz，波长是多少？（6.0 m）"
+      ],
+      "id": "example_sxp-physics-1bbc3fa81f74_01"
+    },
+    {
+      "question": "一束电磁波在真空中的波长为0.60 m，求它的频率，并写出等于多少MHz。",
+      "answer": "5.0×10^8 Hz，即500 MHz。",
+      "steps": [
+        "已知λ=0.60 m，真空中取c=3.0×10^8 m/s。",
+        "由c=λf得f=c/λ=3.0×10^8÷0.60。",
+        "计算得f=5.0×10^8 Hz；因1 MHz=10^6 Hz，所以f=500 MHz。"
+      ],
+      "check": "单位核对：m/s除以m得到1/s，即Hz；回代0.60 m×5.0×10^8 Hz=3.0×10^8 m/s，且5.0×10^8÷10^6=500。",
+      "variants": [
+        "若波长变为1.20 m，频率是多少？（2.5×10^8 Hz，即250 MHz）"
+      ],
+      "id": "example_sxp-physics-1bbc3fa81f74_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "ray",
+    "formula",
+    "illustration"
+  ],
+  "source": "自写讲义；依据电磁波与通信技术条目、人教版物理九年级全一册第二十一章信息的传递目录",
+  "id": "sxp-physics-1bbc3fa81f74",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十五章 电磁波与通信技术 · 第一节 电磁波",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:41:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第二十一章 信息的传递",
+        "section_id": "pep_physics_9:9.2",
+        "section_title": "第2节 电磁波的海洋",
+        "pages": [
+          157,
+          160
+        ],
+        "score": 2.896,
+        "quote": "的物理量叫做波速（wave velocity）。跟水波类似，图21.2-3 单位时间里有多少次电磁波也有自己的频率、波长和波速。起伏通过，波的频率就是多少声音的传播要靠固体、液体、气体等介质，电磁波的传播需要介质吗？演 示把一个移动电话放在真空罩中，并给这个移动（p.158）电话打电话。这个移动电话能够收到此信号吗？由实验可以看到，放在真空罩中的移动电话可以收到罩外传给它的电磁波。这说明电磁波在真空中也可以传播。月球上没有空气，声音无法传播。但是电磁波可以在真空中传播，所以宇航员在月球上可以用电电磁波的传播速磁波来…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：传播条件：电磁波可在真空中传播，不需要空气等介质。",
+    "能在题目情境中运用：真空速度：c≈3.0×10^8 m/s，空气中可近似取此值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某广播信号的频率为100 MHz，求它在真空中传播时的波长。",
+    "response_levels": {
+      "gap": "出现典型错误：认为电磁波必须靠空气传播，真空中收不到信号。（原因：把声音传播条件迁移到电磁波上，忽略两者传播条件不同。）",
+      "partial": "能复述部分结论（如：传播条件：电磁波可在真空中传播，不需要空气等介质。），但步骤不完整或缺少依据与检查。",
+      "full": "3.0 m。；并能说明依据：已知f=100 MHz=100×10^6 Hz=1.0×10^8 Hz。；检查：单位核对：Hz等于1/s，(m/s)÷(1/s)=m；回代3.0 m×1.0×10^8 Hz=3.0×10^8 m/s，数值自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-1bbc3fa81f74_01",
+        "pattern": "认为电磁波必须靠空气传播，真空中收不到信号。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为电磁波必须靠空气传播，真空中收不到信号。",
+        "next_move": "用真空罩手机、月球通信等现象建立结论：电磁波无需介质。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1bbc3fa81f74_02",
+        "pattern": "把100 MHz直接写成100代入c=λf。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把100 MHz直接写成100代入c=λf。",
+        "next_move": "先换算：1 MHz=10^6 Hz，100 MHz=1.0×10^8 Hz，再代入。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-1bbc3fa81f74_03",
+        "pattern": "认为频率越高，真空中电磁波速度越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为频率越高，真空中电磁波速度越大。",
+        "next_move": "真空中c固定，频率增大时波长减小。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:9.2",
+      "page": 157,
+      "quote": "这说明电磁波在真空中也可以传播。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.353
+    }
+  ]
+}

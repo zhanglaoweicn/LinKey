@@ -1,0 +1,217 @@
+{
+  "title": "分子的数量与尺度估算：摩尔量搭桥，模型开方",
+  "definition": "用摩尔质量、密度或气体摩尔体积配合阿伏伽德罗常数，先求单个微粒占有体积或总分子数，再用球模型或立方模型估算尺度。",
+  "key_points": [
+    "单位先换成 SI：kg、m³、kg/mol、mol⁻¹。",
+    "数量关系：n=m/M 或 n=V/Vm，N=nNA。",
+    "固液可近似紧密排列：V0≈M/(ρNA)。",
+    "球模型估算直径：d≈(6V0/π)^(1/3)。",
+    "气体估平均间距：L≈(Vm/NA)^(1/3)。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "读题先圈出对象：求分子数、直径还是平均间距；再标出密度ρ、摩尔质量M、体积V和标准状态信息，明确要用哪条路径。",
+      "visual": "flow",
+      "id": "step_sxp-physics-74e5493f248c_01"
+    },
+    {
+      "step": 2,
+      "detail": "把单位统一到 SI：cm³、mL、L 先化 m³；g/cm³ 化为 kg/m³；g/mol 化为 kg/mol。单位不统一，数量级必错。",
+      "visual": "table",
+      "id": "step_sxp-physics-74e5493f248c_02"
+    },
+    {
+      "step": 3,
+      "detail": "数量路径：先求物质的量 n=m/M 或 n=V/Vm，再乘阿伏伽德罗常数得 N=nNA。",
+      "visual": "formula",
+      "id": "step_sxp-physics-74e5493f248c_03"
+    },
+    {
+      "step": 4,
+      "detail": "尺度路径：固液先由 Vm=M/ρ 求摩尔体积，再除以 NA 得单个微粒占有体积；气体用 Vm/NA。",
+      "visual": "formula",
+      "id": "step_sxp-physics-74e5493f248c_04"
+    },
+    {
+      "step": 5,
+      "detail": "按对象选模型：固液近似紧密排列，常用球模型；气体求平均间距，用立方模型，不能把间距当作分子直径。",
+      "visual": "particle",
+      "id": "step_sxp-physics-74e5493f248c_05"
+    },
+    {
+      "step": 6,
+      "detail": "计算时保留一到两位有效数字，最后查量纲：体积开立方得到长度，并比较 10^-10 m 与 10^-9 m 的尺度。",
+      "visual": "number-line",
+      "id": "step_sxp-physics-74e5493f248c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 1 cm³ 直接当成 1 m³ 代入。",
+      "why": "体积单位未换 SI，结果会差 10^6 倍。",
+      "fix": "先写 1 cm³=10^-6 m³，再代入公式。",
+      "id": "mistake_sxp-physics-74e5493f248c_01"
+    },
+    {
+      "wrong": "估算气体分子间距时套用固体紧密排列模型。",
+      "why": "气体分子间距远大于分子本身尺度。",
+      "fix": "用 Vm/NA 求每个分子占有体积，再开立方。",
+      "id": "mistake_sxp-physics-74e5493f248c_02"
+    },
+    {
+      "wrong": "把摩尔质量 M 当成单个分子的质量。",
+      "why": "M 是每摩尔物质的质量，需除以 NA。",
+      "fix": "单个分子质量用 m0=M/NA。",
+      "id": "mistake_sxp-physics-74e5493f248c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清题目要分子数、分子直径，还是气体平均间距。",
+    "方法：数量走 nNA；尺度先求单个分子占有体积，再按球模型或立方模型开方。",
+    "关键步：所有体积化到 m³，写出 V0=M/(ρNA) 或 V0=Vm/NA 后再估算。"
+  ],
+  "example_problems": [
+    {
+      "question": "一小块铝的密度 ρ=2.7×10^3 kg/m³，摩尔质量 M=2.7×10^-2 kg/mol，阿伏伽德罗常数 NA=6.0×10^23 mol^-1。把铝微粒近似看成紧密排列的小球，估算一个微粒的直径。（本题不涉及重力；若需取值，g=10 N/kg）",
+      "answer": "约 3.2×10^-10 m。",
+      "steps": [
+        "摩尔体积 Vm=M/ρ=(2.7×10^-2)/(2.7×10^3)=1.0×10^-5 m³/mol。",
+        "单个微粒体积 V0=Vm/NA=(1.0×10^-5)/(6.0×10^23)≈1.7×10^-29 m³。",
+        "球模型 V0=πd³/6，d=(6V0/π)^(1/3)≈(6×1.7×10^-29/3.14)^(1/3)≈3.2×10^-10 m。"
+      ],
+      "check": "V0 的单位是 m³，d 的单位是 (m³)^(1/3)=m；d 处于 10^-10 m 量级，符合分子尺度。",
+      "variants": [
+        "若改用数量级模型 d≈V0^(1/3)，结果约 2.6×10^-10 m（同量级）。"
+      ],
+      "id": "example_sxp-physics-74e5493f248c_01"
+    },
+    {
+      "question": "一只实验气袋在标准状态下装有 2.4 L 氧气，标准状态摩尔体积为 22.4 L/mol，NA=6.0×10^23 mol^-1。估算袋内氧气分子数，并估算标准状态下氧气分子的平均间距。（本题不涉及重力；若需取值，g=10 N/kg）",
+      "answer": "分子数约 6.4×10^22 个；平均间距约 3.3×10^-9 m。",
+      "steps": [
+        "换算：V=2.4 L=2.4×10^-3 m³，Vm=22.4 L/mol=2.24×10^-2 m³/mol。",
+        "物质的量 n=V/Vm=(2.4×10^-3)/(2.24×10^-2)≈0.107 mol。",
+        "分子数 N=nNA≈0.107×6.0×10^23≈6.4×10^22 个。",
+        "每个分子平均占有体积 V0=Vm/NA=(2.24×10^-2)/(6.0×10^23)≈3.7×10^-26 m³。",
+        "立方模型 L=V0^(1/3)≈(3.7×10^-26)^(1/3)≈3.3×10^-9 m。"
+      ],
+      "check": "V/Vm 的单位为 mol，乘 NA 后为个；Vm/NA 为 m³/个，开立方为 m；L 大于 10^-10 m，符合气体分子间距远大于分子尺度。",
+      "variants": [
+        "若气袋体积改为 4.8 L，分子数变为多少？平均间距是否改变？（约 1.3×10^23 个；不变）"
+      ],
+      "id": "example_sxp-physics-74e5493f248c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "particle",
+    "number-line"
+  ],
+  "source": "自写讲义；依据分子动理论、普通高中教科书·物理选择性必修第三册目录",
+  "id": "sxp-physics-74e5493f248c",
+  "subject": "physics",
+  "grade": "选择性必修第三册",
+  "chapter": "第十章 分子动理论 · 第一节 分子的大小",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 08:27:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb3",
+        "book_title": "普通高中教科书·物理选择性必修第三册",
+        "chapter_title": "第一章 分子动理论",
+        "section_id": "pep_physics_xb3:1.1",
+        "section_title": "第一章 分子动理论",
+        "pages": [
+          2,
+          22
+        ],
+        "score": 2.341,
+        "quote": "但是，在研究物体的热运动性质和规律时，不必区分它们在化学变化中所起的不同作用，而把组成物体的微粒统称为分子。我们知道，1 mol 水中含有水分子的数量就达6.02×1023个。②这足以表明，组成物体的分子是大量的。人们用肉眼无法直接看到分子，就是用高倍的光学显微镜也看不到。（p.7）紧密排列，试估算铜分子的直径。铜的密度为 固体小颗粒的无规则运动证明水分子的运动是8.9×103 kg/m3，铜的摩尔质量为6.4×10-2 kg/mol。无规则的。小李不同意小张的结论，他认为：2. 标准状态下氧气分子间的平均距离是多…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：单位先换成 SI：kg、m³、kg/mol、mol⁻¹。",
+    "能在题目情境中运用：数量关系：n=m/M 或 n=V/Vm，N=nNA。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一小块铝的密度 ρ=2.7×10^3 kg/m³，摩尔质量 M=2.7×10^-2 kg/mol，阿伏伽德罗常数 NA=6.0×10^23 mol^-1。把铝微粒近似看成紧密排列的小球，估算一个微粒的直径。（本题不涉及重力；若需取值，g=10 N/kg）",
+    "response_levels": {
+      "gap": "出现典型错误：把 1 cm³ 直接当成 1 m³ 代入。（原因：体积单位未换 SI，结果会差 10^6 倍。）",
+      "partial": "能复述部分结论（如：单位先换成 SI：kg、m³、kg/mol、mol⁻¹。），但步骤不完整或缺少依据与检查。",
+      "full": "约 3.2×10^-10 m。；并能说明依据：摩尔体积 Vm=M/ρ=(2.7×10^-2)/(2.7×10^3)=1.0×10^-5 m³/mol。；检查：V0 的单位是 m³，d 的单位是 (m³)^(1/3)=m；d 处于 10^-10 m 量级，符合分子尺度。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-74e5493f248c_01",
+        "pattern": "把 1 cm³ 直接当成 1 m³ 代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 1 cm³ 直接当成 1 m³ 代入。",
+        "next_move": "先写 1 cm³=10^-6 m³，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-74e5493f248c_02",
+        "pattern": "估算气体分子间距时套用固体紧密排列模型。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：估算气体分子间距时套用固体紧密排列模型。",
+        "next_move": "用 Vm/NA 求每个分子占有体积，再开立方。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-74e5493f248c_03",
+        "pattern": "把摩尔质量 M 当成单个分子的质量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把摩尔质量 M 当成单个分子的质量。",
+        "next_move": "单个分子质量用 m0=M/NA。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb3",
+      "section_id": "pep_physics_xb3:1.1",
+      "page": 2,
+      "book_title": "普通高中教科书·物理选择性必修第三册",
+      "chapter_title": "第一章 分子动理论",
+      "section_title": "第一章 分子动理论",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.341,
+      "review": "mapped"
+    }
+  ]
+}

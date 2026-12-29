@@ -1,0 +1,213 @@
+{
+  "title": "单摆模型、小角度条件与周期：受力分解与小角近似建简谐模型",
+  "definition": "单摆是轻而不可伸长的细线悬挂可视为质点的小球，在小摆角下重力切向分力近似与弧位移成正比反向，形成周期由摆长和重力加速度决定的简谐振动模型。",
+  "key_points": [
+    "摆长为悬点到球心距离，细线轻且不可伸长，小球视为质点。",
+    "小角度时摆角要很小，θ用弧度，sinθ≈θ且s=lθ。",
+    "切向回复力Ft≈-mgθ=-(mg/l)s，满足简谐条件。",
+    "周期T=2π√(l/g)，小振幅内与质量、振幅近似无关。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立单摆模型",
+      "detail": "先画摆球和悬点，确认细线轻且不可伸长、小球可看作质点；摆长取悬点到球心距离，单位统一换成米。",
+      "visual": "flow",
+      "id": "step_sxp-physics-28f88021b134_01"
+    },
+    {
+      "step": "分析受力方向",
+      "detail": "沿半径方向，张力与重力分量共同决定向心效果；沿切线方向只剩重力分力，它把摆球拉回平衡位置。",
+      "visual": "forces",
+      "id": "step_sxp-physics-28f88021b134_02"
+    },
+    {
+      "step": "引入小角近似",
+      "detail": "设偏角θ用弧度，弧位移s=lθ。摆角很小时sinθ接近θ，因此切向力可写成与s反向的线性回复力。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-physics-28f88021b134_03"
+    },
+    {
+      "step": "对接简谐条件",
+      "detail": "把Ft=-(mg/l)s与简谐回复力F=-ks对照，得到角频率平方为g/l；摆长越长，回复越慢，周期越长。",
+      "visual": "formula",
+      "id": "step_sxp-physics-28f88021b134_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "用T=2π√(l/g)解题：先把cm换成m，g按10N/kg取；小振幅内质量、摆球材料不进公式。",
+      "visual": "flow",
+      "id": "step_sxp-physics-28f88021b134_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把细线长度直接当摆长，忽略小球半径。",
+      "why": "摆长定义为悬点到球心的距离，不只是线长。",
+      "fix": "先画图标出悬点、线端和球心，再按悬点到球心量取。",
+      "id": "mistake_sxp-physics-28f88021b134_01"
+    },
+    {
+      "wrong": "把角度制下的偏角数值直接代入sinθ≈θ。",
+      "why": "小角近似中的θ必须用弧度，角度制数值会使关系失真。",
+      "fix": "若给的是度数，先乘π再除以180，再判断能否近似。",
+      "id": "mistake_sxp-physics-28f88021b134_02"
+    },
+    {
+      "wrong": "认为摆球越重周期越小，或稍大摆角仍直接套周期公式。",
+      "why": "小角度条件下质量会在动力学关系中约去，大摆角不再满足线性回复力。",
+      "fix": "先检查小角条件和摆长，再确认公式中不含摆球质量。",
+      "id": "mistake_sxp-physics-28f88021b134_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断装置能否看成单摆，摆动偏角是否足够小。",
+    "方法：画受力图，把重力分解到切线和半径方向，只抓切向回复力。",
+    "关键步：把弧位移s写成lθ，再把切向力整理成与s成正比且反向的形式，完成对照。"
+  ],
+  "example_problems": [
+    {
+      "question": "某同学在实验室让一个小角度单摆摆动，摆长为90cm，取g=10N/kg。求它的周期；若连续摆动20个周期，约需多长时间？",
+      "answer": "T=0.6πs≈1.88s；20T=12πs≈37.7s。",
+      "steps": [
+        "先换算单位：l=90cm=0.90m。",
+        "代入小角度单摆周期公式：T=2π√(l/g)=2π√(0.90/10)。",
+        "化简：0.90/10=0.09，√0.09=0.30，所以T=2π×0.30=0.6πs≈1.88s。",
+        "连续20个周期：20T=20×0.6πs=12πs≈37.7s。"
+      ],
+      "check": "单位核对：√(m÷(N/kg))=√(m÷(m/s²))=s；数值核对：0.6π≈1.88，乘20得12π≈37.7，量级合理。",
+      "variants": [
+        "若摆长改为3.60m，仍取g=10N/kg，周期变为多少？（T=1.2πs≈3.77s）",
+        "若摆球质量加倍但摆长仍为0.90m，周期怎样变化？（不变，仍为0.6πs≈1.88s）"
+      ],
+      "id": "example_sxp-physics-28f88021b134_01"
+    },
+    {
+      "question": "同一地点有两个小角度单摆，摆长分别为25cm和100cm，取g=10N/kg。求两摆周期之比和各自周期，并判断哪个摆摆动更快。",
+      "answer": "T₁:T₂=1:2；T₁≈0.99s，T₂≈1.99s；25cm短摆摆动更快。",
+      "steps": [
+        "先换算单位：l₁=25cm=0.25m，l₂=100cm=1.00m。",
+        "同地g相同，T∝√l，所以T₁:T₂=√0.25:√1.00=0.50:1.00=1:2。",
+        "计算短摆：T₁=2π√(0.25/10)=2π√0.025≈0.99s。",
+        "计算长摆：T₂=2π√(1.00/10)=2π√0.10≈1.99s。"
+      ],
+      "check": "单位核对：√(m/s²)的倒数给出s；逻辑核对：l₂=4l₁，所以T₂=2T₁，且T₁<T₂，短摆单位时间内往复次数更多。",
+      "variants": [
+        "若短摆摆长改为4.00m，仍取g=10N/kg，周期约是多少？（约3.97s）",
+        "若两摆同时移到另一个同一重力加速度环境，摆长不变，周期比是否改变？（不改变）"
+      ],
+      "id": "example_sxp-physics-28f88021b134_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "geometry-2d",
+    "formula"
+  ],
+  "source": "自写讲义；依据机械振动、普通高中教科书·物理选择性必修第一册·第二章 机械振动·第三节 单摆",
+  "id": "sxp-physics-28f88021b134",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "第二章 机械振动 · 第三节 单摆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 17:34:55",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 17:34",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb1",
+        "book_title": "普通高中教科书·物理选择性必修第一册",
+        "chapter_title": "第二章 机械振动",
+        "section_id": "pep_physics_xb1:1.1",
+        "section_title": "第二章 机械振动",
+        "pages": [
+          2,
+          17
+        ],
+        "score": 1.791,
+        "quote": "那么，对于所有的碰撞，碰撞前后到底什么量会是不变的呢？下面我们通过分析实验数据来研究上述问题。实验如图1.1-2，两辆小车都放在滑轨上，用一辆运动的小车碰撞一辆静止的小车，碰撞后两辆小车粘在一起运动。小车的速度用滑轨上的数字计时器测量。下表中的数（p.8）据是某次实验时采集的。其中，m1 是运动小车的质量，m2是静止小车的质量；v 是运动小车碰撞前的速度，v′是碰撞后两辆小车的共同速度。表 两辆小车的质量和碰撞前后的速度次数 m1 / kg m2 / kg v/（m·s -1） v′/（m·s-1）（p.8）理，通…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：摆长为悬点到球心距离，细线轻且不可伸长，小球视为质点。",
+    "能在题目情境中运用：小角度时摆角要很小，θ用弧度，sinθ≈θ且s=lθ。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某同学在实验室让一个小角度单摆摆动，摆长为90cm，取g=10N/kg。求它的周期；若连续摆动20个周期，约需多长时间？",
+    "response_levels": {
+      "gap": "出现典型错误：把细线长度直接当摆长，忽略小球半径。（原因：摆长定义为悬点到球心的距离，不只是线长。）",
+      "partial": "能复述部分结论（如：摆长为悬点到球心距离，细线轻且不可伸长，小球视为质点。），但步骤不完整或缺少依据与检查。",
+      "full": "T=0.6πs≈1.88s；20T=12πs≈37.7s。；并能说明依据：先换算单位：l=90cm=0.90m。；检查：单位核对：√(m÷(N/kg))=√(m÷(m/s²))=s；数值核对：0.6π≈1.88，乘20得12π≈37.7，量级合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-28f88021b134_01",
+        "pattern": "把细线长度直接当摆长，忽略小球半径。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把细线长度直接当摆长，忽略小球半径。",
+        "next_move": "先画图标出悬点、线端和球心，再按悬点到球心量取。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-28f88021b134_02",
+        "pattern": "把角度制下的偏角数值直接代入sinθ≈θ。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把角度制下的偏角数值直接代入sinθ≈θ。",
+        "next_move": "若给的是度数，先乘π再除以180，再判断能否近似。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-28f88021b134_03",
+        "pattern": "认为摆球越重周期越小，或稍大摆角仍直接套周期公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为摆球越重周期越小，或稍大摆角仍直接套周期公式。",
+        "next_move": "先检查小角条件和摆长，再确认公式中不含摆球质量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:1.1",
+      "page": 2,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第二章 机械振动",
+      "section_title": "第二章 机械振动",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.791,
+      "review": "mapped"
+    }
+  ]
+}

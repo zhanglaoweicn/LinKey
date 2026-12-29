@@ -1,0 +1,205 @@
+{
+  "title": "电势差与电场强度的关系：沿场线取投影，匀强场中用U=Ed",
+  "definition": "在匀强电场中，两点间电势差等于电场强度与两点沿电场线方向投影距离的乘积，即U=Ed；沿电场线方向电势降低，非匀强电场不能直接套用。",
+  "key_points": [
+    "U_AB=φ_A−φ_B，正负由初末位置决定；沿电场线方向电势降低。",
+    "匀强电场中U=Ed，d必须取两点沿电场强度方向的投影距离。",
+    "由U=Ed可得E=U/d，E的单位V/m与N/C等价。",
+    "电场强度方向是电势降低最快的方向，等势面与电场线垂直。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立电势差与场强方向的关系",
+      "detail": "先用U_AB=φ_A−φ_B定义电势差，结合电场线方向判断电势升降；强调U的正负表示A、B哪端电势高，不能只看绝对值。",
+      "visual": "formula",
+      "id": "step_physics-s044_01"
+    },
+    {
+      "step": "用两种做功表达式推出匀强场关系",
+      "detail": "让正电荷沿电场线从A移到B：电场力做功可写成qEd，也可写成qU_AB；消去q得到匀强电场中U_AB与E、d的关系。",
+      "visual": "forces",
+      "id": "step_physics-s044_02"
+    },
+    {
+      "step": "处理不沿场线的位移",
+      "detail": "若A、B连线与电场线成θ角，只有沿场线投影距离d=Lcosθ贡献电势差；垂直电场线移动时电场力不做功，两点电势差为零。",
+      "visual": "geometry-2d",
+      "id": "step_physics-s044_03"
+    },
+    {
+      "step": "由电势差反求场强",
+      "detail": "在匀强电场中已知U和沿场线距离d，可用E=U/d求场强大小；场强方向由高电势指向低电势，并核对V/m与N/C单位等价。",
+      "visual": "formula",
+      "id": "step_physics-s044_04"
+    },
+    {
+      "step": "用U-d图像判读场强",
+      "detail": "作沿场线方向的U随d变化图像，直线斜率的绝对值表示场强大小；沿场线向下坡方向电势降低，斜率为负说明U随d增大而减小。",
+      "visual": "plot",
+      "id": "step_physics-s044_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把A、B两点间的任意距离都当作d，直接写成U=EL。",
+      "why": "U=Ed只计沿电场线方向的投影距离，垂直场线分量不做功，不产生电势差。",
+      "fix": "先分解A到B的位移，取沿场线距离d=Lcosθ；垂直场线移动的两点电势差为零。",
+      "id": "mistake_physics-s044_01"
+    },
+    {
+      "wrong": "在非匀强电场中直接用E=U/d求某点场强。",
+      "why": "U=Ed是匀强电场中的量值关系；非匀强场中各点场强不同，不能把U/d当作各点场强。",
+      "fix": "先判断电场是否为匀强电场；只有匀强场才能直接使用U=Ed或E=U/d计算。",
+      "id": "mistake_physics-s044_02"
+    },
+    {
+      "wrong": "认为电场强度E由U和d决定，U越大E一定越大。",
+      "why": "E由场源和空间位置决定，U=Ed只是匀强场中电势差与场强、距离的量值联系。",
+      "fix": "先分析场源和位置；在匀强场中可用E=U/d算大小，但不能反推E由U、d决定。",
+      "id": "mistake_physics-s044_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断电场是不是匀强电场，再看两点位移中哪一段沿电场线方向。",
+    "把电场力做功分别用电势差和场强、距离两种方式表示，消去电荷量后比较。",
+    "关键是把两点距离投影到电场线方向，并注意U_AB的正负与电势升降；最后核对单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "匀强电场场强E=200 V/m，方向水平向右。A、B两点在同一条电场线上，A在左、B在右，相距0.30 m。求U_AB。",
+      "answer": "U_AB=60 V",
+      "steps": [
+        "电场为匀强电场，A、B沿电场线方向，d=0.30 m。",
+        "由U_AB=Ed得U_AB=200 V/m×0.30 m=60 V。",
+        "电场线向右，电势向右降低，所以φ_A>φ_B，U_AB=φ_A−φ_B为正。"
+      ],
+      "check": "单位：V/m×m=V；符号：沿场线方向电势降低，A到B为正值，结果合理。",
+      "variants": "变式1：若B在A左侧0.30 m，U_AB为多少？（答案：−60 V）；变式2：若A、B连线长0.60 m且与场线成60°，U_AB为多少？（答案：60 V）",
+      "id": "example_physics-s044_01"
+    },
+    {
+      "question": "匀强电场中A、B两点沿电场线方向相距0.20 m，已知U_AB=12 V。求电场强度大小，并说明场强方向与A、B电势高低的关系。",
+      "answer": "E=60 V/m，方向由A指向B",
+      "steps": [
+        "匀强电场中沿场线距离d=0.20 m。",
+        "由E=U/d得E=12 V/0.20 m=60 V/m。",
+        "U_AB=φ_A−φ_B=12 V>0，说明A电势高、B电势低；场强方向由高电势指向低电势，即由A指向B。"
+      ],
+      "check": "单位：V/m；量纲：V/m=m×N/C/m=N/C，与场强单位等价；方向与电势降低方向一致。",
+      "variants": "变式1：若U_AB=−12 V，场强大小为多少？方向如何？（答案：60 V/m，方向由B指向A）；变式2：若d变为0.40 m而U_AB仍为12 V，E为多少？（答案：30 V/m）",
+      "id": "example_physics-s044_02"
+    },
+    {
+      "question": "匀强电场E=100 V/m，方向水平向右。A、B两点相距0.50 m，A到B的连线与电场线成60°。求U_AB。",
+      "answer": "U_AB=25 V",
+      "steps": [
+        "取A到B的位移沿电场线方向的投影，d=Lcos60°=0.50 m×0.5=0.25 m。",
+        "由U_AB=Ed得U_AB=100 V/m×0.25 m=25 V。",
+        "B在A的右上方，沿场线方向电势降低，故φ_A>φ_B，U_AB为正。"
+      ],
+      "check": "投影距离0.25 m小于0.50 m；单位V/m×m=V；若连线垂直场线则投影为0、U_AB=0，可作极限核对。",
+      "variants": "变式1：若B在A正上方0.50 m，U_AB为多少？（答案：0 V）；变式2：若连线与场线成120°，U_AB为多少？（答案：−25 V）",
+      "id": "example_physics-s044_03"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "plot",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据“静电场”课标条目、人教版普通高中教科书物理必修第三册“静电场中的能量”目录",
+  "id": "physics-s044",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "静电场中的能量",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：U_AB=φ_A−φ_B，正负由初末位置决定；沿电场线方向电势降低。",
+    "能在题目情境中运用：匀强电场中U=Ed，d必须取两点沿电场强度方向的投影距离。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "匀强电场场强E=200 V/m，方向水平向右。A、B两点在同一条电场线上，A在左、B在右，相距0.30 m。求U_AB。",
+    "response_levels": {
+      "gap": "出现典型错误：把A、B两点间的任意距离都当作d，直接写成U=EL。（原因：U=Ed只计沿电场线方向的投影距离，垂直场线分量不做功，不产生电势差。）",
+      "partial": "能复述部分结论（如：U_AB=φ_A−φ_B，正负由初末位置决定；沿电场线方向电势降低。），但步骤不完整或缺少依据与检查。",
+      "full": "U_AB=60 V；并能说明依据：电场为匀强电场，A、B沿电场线方向，d=0.30 m。；检查：单位：V/m×m=V；符号：沿场线方向电势降低，A到B为正值，结果合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s044_01",
+        "pattern": "把A、B两点间的任意距离都当作d，直接写成U=EL。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把A、B两点间的任意距离都当作d，直接写成U=EL。",
+        "next_move": "先分解A到B的位移，取沿场线距离d=Lcosθ；垂直场线移动的两点电势差为零。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s044_02",
+        "pattern": "在非匀强电场中直接用E=U/d求某点场强。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：在非匀强电场中直接用E=U/d求某点场强。",
+        "next_move": "先判断电场是否为匀强电场；只有匀强场才能直接使用U=Ed或E=U/d计算。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s044_03",
+        "pattern": "认为电场强度E由U和d决定，U越大E一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为电场强度E由U和d决定，U越大E一定越大。",
+        "next_move": "先分析场源和位置；在匀强场中可用E=U/d算大小，但不能反推E由U、d决定。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 40,
+      "quote": "在匀强电场中，电荷q所受的静 与电场强度的关系电力F是恒力，它所做的功为W＝Fd＝qEd比较功的两个计算结果，得到UAB＝Ed即：匀强电场中两点间的电势差等于电场强度与这两点沿电场方向的距离的乘积。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.391
+    },
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:2.1",
+      "page": 30,
+      "quote": "即 它的意义是：在匀强电场中，电场强度的大小等于两点1 V/m＝1 N/C 之间的电势差与两点沿电场强度方向的距离之比。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.371
+    }
+  ]
+}

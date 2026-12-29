@@ -1,0 +1,241 @@
+{
+  "title": "利用单调性比较函数值：先定区间，再看增减",
+  "definition": "若两个自变量同在函数的某个单调区间内，增函数按自变量同向比较函数值，减函数按自变量反向比较函数值。",
+  "key_points": [
+    "先确认两个自变量落在同一个单调区间。",
+    "递增时，自变量越大，函数值越大。",
+    "递减时，自变量越大，函数值越小。",
+    "幂式比较先统一形式，并留意定义域和正负。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "步骤1",
+      "detail": "比较函数值不是先盲算，而是把待比较对象看成同一个函数的两个输入，先锁定自变量大小关系。",
+      "visual": "flow",
+      "id": "step_sxp-math-3ec0d75f1235_01"
+    },
+    {
+      "step": "步骤2",
+      "detail": "借助图象或已学性质，确认两个输入同属一个单调区间；若跨区间，不能直接套用同增同减规则。",
+      "visual": "number-line",
+      "id": "step_sxp-math-3ec0d75f1235_02"
+    },
+    {
+      "step": "步骤3",
+      "detail": "若该区间递增，输入大的输出也大；若该区间递减，输入大的输出反而小。先用箭头记录方向。",
+      "visual": "formula",
+      "id": "step_sxp-math-3ec0d75f1235_03"
+    },
+    {
+      "step": "步骤4",
+      "detail": "遇到幂值，先改写成同一幂函数形式，核对指数、定义域和正负，再去比较自变量。",
+      "visual": "formula",
+      "id": "step_sxp-math-3ec0d75f1235_04"
+    },
+    {
+      "step": "步骤5",
+      "detail": "书写时按“区间—单调性—自变量大小—函数值大小”的顺序表达，避免只写结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-3ec0d75f1235_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到 a<b 就直接写 f(a)<f(b)。",
+      "why": "忽略函数可能递减，把自变量顺序当成函数值顺序。",
+      "fix": "先判断所在区间上的单调方向，再决定同向比较还是反向比较。",
+      "id": "mistake_sxp-math-3ec0d75f1235_01"
+    },
+    {
+      "wrong": "看到 -2.1<-1.8，就写成 (-2.1)^3>(-1.8)^3。",
+      "why": "只比了绝对值，忘了负数三次方仍为负数且 x^3 递增。",
+      "fix": "先判 y=x^3 递增，再由 -2.1<-1.8 得 (-2.1)^3<(-1.8)^3。",
+      "id": "mistake_sxp-math-3ec0d75f1235_02"
+    },
+    {
+      "wrong": "把 x^{-1} 的递减性跨过 0 使用，认为 -2<3 就推出 1/(-2)>1/3。",
+      "why": "x^{-1} 在 (-∞,0) 与 (0,+∞) 上分别讨论，0 处无定义，不能把两侧合成一段。",
+      "fix": "先看符号：-1/2<0<1/3，所以 1/(-2)<1/3；若同侧再用递减性。",
+      "id": "mistake_sxp-math-3ec0d75f1235_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着算具体值，要看自变量是否落在同一段单调区间。",
+    "把两个数看作同一个函数的两个输入，判断这段区间是增还是减。",
+    "同增同向、同减反向；若幂式不统一，先化成同一种幂函数形式再排序。"
+  ],
+  "example_problems": [
+    {
+      "question": "比较 (-2.1)^3 与 (-1.8)^3 的大小。",
+      "answer": "(-2.1)^3<(-1.8)^3。",
+      "steps": [
+        "比较自变量：-2.1<-1.8。",
+        "函数 y=x^3 在定义域上递增。",
+        "由递增性可知，输入较小的 -2.1 对应较小的函数值。",
+        "所以 (-2.1)^3<(-1.8)^3。"
+      ],
+      "check": "直接计算：(-2.1)^3=-9.261，(-1.8)^3=-5.832，确有 -9.261<-5.832。",
+      "variants": [
+        "比较 (-1.6)^3 与 (-1.3)^3（答案：(-1.6)^3<(-1.3)^3）",
+        "比较 2.3^3 与 2.6^3（答案：2.3^3<2.6^3）"
+      ],
+      "id": "example_sxp-math-3ec0d75f1235_01"
+    },
+    {
+      "question": "已知 f(x)=x^{-1}，比较 f(2/3) 与 f(3/4) 的大小。",
+      "answer": "f(2/3)>f(3/4)，即 3/2>4/3。",
+      "steps": [
+        "通分：2/3=8/12，3/4=9/12，所以 2/3<3/4。",
+        "f(x)=x^{-1}=1/x 在 (0,+∞) 上递减。",
+        "两个自变量都在正半轴，输入较小者函数值较大，所以 f(2/3)>f(3/4)。",
+        "计算：f(2/3)=3/2，f(3/4)=4/3。"
+      ],
+      "check": "直接验算：3/2=1.5，4/3≈1.333，确有 1.5>1.333。",
+      "variants": [
+        "比较 (-1/2)^{-1} 与 (-1/3)^{-1}（答案：(-1/2)^{-1}>(-1/3)^{-1}）",
+        "已知 f(x)=x^{-1}，比较 f(5/6) 与 f(6/7)（答案：f(5/6)>f(6/7)）"
+      ],
+      "id": "example_sxp-math-3ec0d75f1235_02"
+    },
+    {
+      "question": "已知函数 f 在区间 [1,5] 上单调递增，且 f(2)=a，f(4)=b，比较 a 与 b 的大小。",
+      "answer": "a<b。",
+      "steps": [
+        "自变量 2 和 4 都在区间 [1,5] 内。",
+        "比较自变量：2<4。",
+        "因为 f 在 [1,5] 上单调递增，所以 f(2)<f(4)。",
+        "由 f(2)=a，f(4)=b，得 a<b。"
+      ],
+      "check": "递增性要求区间内较大的自变量对应较大的函数值；a、b 来自同一函数，量纲一致。",
+      "variants": [
+        "已知函数 h 在 [0,10] 上单调递减，比较 h(3) 与 h(8)（答案：h(3)>h(8)）",
+        "已知函数 h 在 [0,10] 上单调递增，比较 h(4) 与 h(7)（答案：h(4)<h(7)）"
+      ],
+      "id": "example_sxp-math-3ec0d75f1235_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "plot"
+  ],
+  "source": "自写讲义；依据函数基本性质与幂函数性质的应用、普通高中教科书·数学必修第一册·第三章 函数的概念与性质",
+  "id": "sxp-math-3ec0d75f1235",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第3章 函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:57:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.3",
+        "section_title": "3.3 幂函数",
+        "pages": [
+          96,
+          99
+        ],
+        "score": 2.546,
+        "quote": "(2) 函数  $ y=x,\\quad y=x^{3},\\quad y=x^{-1} $  是奇函数，函数  $ y=x^{2} $  是偶函数；（3）在区间 $ (0,+\\infty) $ 上，函数 $ y=x,\\quad y=x^{2},\\quad y=x^{3},\\quad y=x^{\\frac{1}{2}} $ 单调递增，函数 $ y=x^{-1} $ 单调递减；（p.97）2. 利用幂函数的性质，比较下列各题中两个值的大小：(1)$(-1.5)^{3},(-1.4)^{3};$(2)$\\frac{1}{-…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第三章 函数的概念与性质",
+        "section_id": "pep_math_bx1:3.2",
+        "section_title": "3.2 函数的基本性质",
+        "pages": [
+          83,
+          95
+        ],
+        "score": 2.476,
+        "quote": "特别地，当函数 $ f(x) $ 在它的定义域上单调递减时，我们就称它是减函数（decreasing function）.如果函数 $ y = f(x) $ 在区间 $ I $ 上单调递增或单调递减，那么就说函数 $ y = f(x) $ 在这一区间具有（严格的）单调性，区间 $ I $ 叫做 $ y = f(x) $ 的单调区间.（p.84）1. 根据下图说出函数的单调区间及在每一单调区间上的单调性.(第1题)（p.92）2. 画出下列函数的图象，并根据图象说出函数 $ y = f(x) $ 的单调区间及在每一单…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先确认两个自变量落在同一个单调区间。",
+    "能在题目情境中运用：递增时，自变量越大，函数值越大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "比较 (-2.1)^3 与 (-1.8)^3 的大小。",
+    "response_levels": {
+      "gap": "出现典型错误：看到 a<b 就直接写 f(a)<f(b)。（原因：忽略函数可能递减，把自变量顺序当成函数值顺序。）",
+      "partial": "能复述部分结论（如：先确认两个自变量落在同一个单调区间。），但步骤不完整或缺少依据与检查。",
+      "full": "(-2.1)^3<(-1.8)^3。；并能说明依据：比较自变量：-2.1<-1.8。；检查：直接计算：(-2.1)^3=-9.261，(-1.8)^3=-5.832，确有 -9.261<-5.832。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-3ec0d75f1235_01",
+        "pattern": "看到 a<b 就直接写 f(a)<f(b)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 a<b 就直接写 f(a)<f(b)。",
+        "next_move": "先判断所在区间上的单调方向，再决定同向比较还是反向比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3ec0d75f1235_02",
+        "pattern": "看到 -2.1<-1.8，就写成 (-2.1)^3>(-1.8)^3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 -2.1<-1.8，就写成 (-2.1)^3>(-1.8)^3。",
+        "next_move": "先判 y=x^3 递增，再由 -2.1<-1.8 得 (-2.1)^3<(-1.8)^3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-3ec0d75f1235_03",
+        "pattern": "把 x^{-1} 的递减性跨过 0 使用，认为 -2<3 就推出 1/(-2)>1/3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 x^{-1} 的递减性跨过 0 使用，认为 -2<3 就推出 1/(-2)>1/3。",
+        "next_move": "先看符号：-1/2<0<1/3，所以 1/(-2)<1/3；若同侧再用递减性。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.3",
+      "page": 96,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第三章 函数的概念与性质",
+      "section_title": "3.3 幂函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.546,
+      "review": "mapped"
+    }
+  ]
+}

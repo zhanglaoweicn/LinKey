@@ -1,0 +1,177 @@
+{
+  "title": "单项式乘单项式：分系数、配同底、留独有字母",
+  "definition": "单项式乘单项式，就是把两个单项式的系数相乘，同底数字母的指数相加，只在一个因式出现的字母连同指数照抄，得到新的单项式。",
+  "key_points": [
+    "先分清系数、同底数字母和只出现在一个因式中的字母。",
+    "系数带符号相乘，先定正负，再算绝对值。",
+    "同底数字母相乘，底数不变，指数相加；指数1不能漏。",
+    "独有字母连同原指数照抄，最后整理成规范单项式。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从面积问题引入",
+      "detail": "给出小任务：长为3a²、宽为2a⁴的矩形面积怎样表示？引导学生写成(3×2)·(a²·a⁴)，自然过渡到单项式相乘。",
+      "visual": "formula",
+      "id": "step_sxp-math-0f745bcea287_01"
+    },
+    {
+      "step": "建立处理流程",
+      "detail": "按“分系数—找同底数—留独有字母—合并结果”四步观察算式，先圈出数字部分和每类字母。",
+      "visual": "flow",
+      "id": "step_sxp-math-0f745bcea287_02"
+    },
+    {
+      "step": "处理系数",
+      "detail": "系数相乘时负号一起参与。如(-4x²y)·(3xy³)的系数是-12，先定符号可减少漏负号。",
+      "visual": "formula",
+      "id": "step_sxp-math-0f745bcea287_03"
+    },
+    {
+      "step": "处理字母",
+      "detail": "同底数字母相乘，底数不变、指数相加：x²·x=x³，y·y³=y⁴；只在一边出现的字母照原指数保留。",
+      "visual": "formula",
+      "id": "step_sxp-math-0f745bcea287_04"
+    },
+    {
+      "step": "整理并表达",
+      "detail": "把数字写在前，字母按常用顺序整理；最后核对是否把所有因式都乘到，并说出每步依据。",
+      "visual": "flow",
+      "id": "step_sxp-math-0f745bcea287_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "3a²·2a³=6a⁶",
+      "why": "把指数相乘了，同底数幂相乘时指数应相加。",
+      "fix": "保留底数a，计算2+3=5，结果写成6a⁵。",
+      "id": "mistake_sxp-math-0f745bcea287_01"
+    },
+    {
+      "wrong": "(-2x³)·4x=-8x³",
+      "why": "第二个因式中的x指数是1，乘同底数字母时漏加了指数1。",
+      "fix": "系数得-8，x³·x=x⁴，结果写成-8x⁴。",
+      "id": "mistake_sxp-math-0f745bcea287_02"
+    },
+    {
+      "wrong": "2ab·3ac=6abc",
+      "why": "同底数字母a应计入指数变化，不能只写一次；b、c也不是同类字母。",
+      "fix": "系数得6，a·a=a²，b、c照抄，结果写成6a²bc。",
+      "id": "mistake_sxp-math-0f745bcea287_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题目要处理的是系数、同底数字母，还是独有字母。",
+    "方法：把每个因式拆成数字因数和字母因数，再分别配对。",
+    "关键步：逐类核对指数，重复字母先配对，只在一边出现的字母先圈住。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：(-4a²b³)·(3ab²c)。",
+      "answer": "-12a³b⁵c",
+      "steps": [
+        "系数相乘：(-4)×3=-12。",
+        "同底数字母：a²·a=a^(2+1)=a³，b³·b²=b^(3+2)=b⁵。",
+        "只在第二个因式出现的c照写为c；合并得-12a³b⁵c。"
+      ],
+      "check": "验算：取a=1，b=2，c=3，左边=(-4×1²×2³)×(3×1×2²×3)=(-32)×36=-1152；右边=-12×1³×2⁵×3=-1152，一致。",
+      "variants": [
+        "计算：(5x³y)·(-2xy²)（答案：-10x⁴y³）",
+        "计算：(-6m²n)·(-mn³)（答案：6m³n⁴）"
+      ],
+      "id": "example_sxp-math-0f745bcea287_01"
+    },
+    {
+      "question": "计算：(2x²y)·(-3xy³)·(-xy²)。",
+      "answer": "6x⁴y⁶",
+      "steps": [
+        "把第三个因式看作系数-1，系数相乘：2×(-3)×(-1)=6。",
+        "同底数字母x：x²·x·x=x^(2+1+1)=x⁴。",
+        "同底数字母y：y·y³·y²=y^(1+3+2)=y⁶。",
+        "合并系数和各字母幂，得6x⁴y⁶。"
+      ],
+      "check": "验算：取x=1，y=2，左边=(2×1²×2)×(-3×1×2³)×(-1×1×2²)=4×(-24)×(-4)=384；右边=6×1⁴×2⁶=384，一致。",
+      "variants": [
+        "计算：(3p²q)·(-2pq²)·(-p)（答案：6p⁴q³）",
+        "计算：(-a²b)·(4ab²)·(2b)（答案：-8a³b⁴）"
+      ],
+      "id": "example_sxp-math-0f745bcea287_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据<整式的乘法>、<七年级下册数学教材目录>",
+  "id": "sxp-math-0f745bcea287",
+  "subject": "math",
+  "grade": "七年级下",
+  "chapter": "第1章 整式的乘法 · 1.1 整式的乘法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 00:28:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先分清系数、同底数字母和只出现在一个因式中的字母。",
+    "能在题目情境中运用：系数带符号相乘，先定正负，再算绝对值。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：(-4a²b³)·(3ab²c)。",
+    "response_levels": {
+      "gap": "出现典型错误：3a²·2a³=6a⁶（原因：把指数相乘了，同底数幂相乘时指数应相加。）",
+      "partial": "能复述部分结论（如：先分清系数、同底数字母和只出现在一个因式中的字母。），但步骤不完整或缺少依据与检查。",
+      "full": "-12a³b⁵c；并能说明依据：系数相乘：(-4)×3=-12。；检查：验算：取a=1，b=2，c=3，左边=(-4×1²×2³)×(3×1×2²×3)=(-32)×36=-1152；右边=-12×1³×2⁵×3=-1152，一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0f745bcea287_01",
+        "pattern": "3a²·2a³=6a⁶",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：3a²·2a³=6a⁶",
+        "next_move": "保留底数a，计算2+3=5，结果写成6a⁵。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0f745bcea287_02",
+        "pattern": "(-2x³)·4x=-8x³",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(-2x³)·4x=-8x³",
+        "next_move": "系数得-8，x³·x=x⁴，结果写成-8x⁴。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0f745bcea287_03",
+        "pattern": "2ab·3ac=6abc",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：2ab·3ac=6abc",
+        "next_move": "系数得6，a·a=a²，b、c照抄，结果写成6a²bc。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

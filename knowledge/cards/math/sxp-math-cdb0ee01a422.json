@@ -1,0 +1,218 @@
+{
+  "title": "分式的加减：通分、合并与化简",
+  "definition": "分式的加减是在分母不为0的前提下，先通分把异分母化为同分母，再把分子相加减、分母保留，最后约分化简。",
+  "key_points": [
+    "同分母相加减：分母不变，分子相加减。",
+    "异分母先通分：找最简公分母，再补齐分子。",
+    "找公分母前先分解因式，取各因式最高次幂。",
+    "括号前是减号时，括号内各项都要变号。",
+    "结果要约分，并保留原式分母不为0的限制。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨清题型",
+      "detail": "先判断题型：分母相同就直接合并分子；分母不同就进入通分流程。看到多项式分母时，先把它看成可分解的式子。",
+      "visual": "flow",
+      "id": "step_sxp-math-cdb0ee01a422_01"
+    },
+    {
+      "step": "确定最简公分母",
+      "detail": "把各分母分解因式，最简公分母取所有不同因式，每个因式取出现的最高次幂，避免把公因式重复相乘。",
+      "visual": "formula",
+      "id": "step_sxp-math-cdb0ee01a422_02"
+    },
+    {
+      "step": "补齐各分式分子",
+      "detail": "用最简公分母分别除以原来的分母，得到各自的补因式；每个分式的分子和分母都乘同一个补因式，值不变。",
+      "visual": "formula",
+      "id": "step_sxp-math-cdb0ee01a422_03"
+    },
+    {
+      "step": "合并分子",
+      "detail": "通分后分母相同，保留这个分母，把分子按加减号合并。遇到减法，把后一个分子整体放进括号再变号。",
+      "visual": "formula",
+      "id": "step_sxp-math-cdb0ee01a422_04"
+    },
+    {
+      "step": "约分并写限制",
+      "detail": "合并后的分子若能分解因式，就与分母约去公因式；约分前先确保式子写成乘积形式，并写出原式分母限制。",
+      "visual": "flow",
+      "id": "step_sxp-math-cdb0ee01a422_05"
+    },
+    {
+      "step": "回查结果",
+      "detail": "回头检查三件事：是否漏乘补因式、减号后是否全变号、结果是否还能约分。可用一个简单数代回原式核对。",
+      "visual": "table",
+      "id": "step_sxp-math-cdb0ee01a422_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "1/x+1/y=2/(x+y)",
+      "why": "分母不同时不能直接把分子、分母分别相加，这样改变了分式的值。",
+      "fix": "先找公分母xy，化为(y+x)/(xy)，再合并。",
+      "id": "mistake_sxp-math-cdb0ee01a422_01"
+    },
+    {
+      "wrong": "3/(x-1)-(2x+1)/(x-1)=(3-2x+1)/(x-1)",
+      "why": "减去的是一个完整分子，括号里两项都要变号，不能只改第一项。",
+      "fix": "写成[3-(2x+1)]/(x-1)，得(2-2x)/(x-1)，再约成-2（x≠1）。",
+      "id": "mistake_sxp-math-cdb0ee01a422_02"
+    },
+    {
+      "wrong": "(x+2)/(x-1)+1/(1-x)=(x+3)/(x-1)",
+      "why": "1-x与x-1互为相反数，换分母时分子要跟着变号。",
+      "fix": "先把1/(1-x)写成-1/(x-1)，再按同分母合并。",
+      "id": "mistake_sxp-math-cdb0ee01a422_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看分母是否相同；相同直接合并，不同先通分。",
+    "方法：分母是多项式时先分解因式，再取各因式最高次幂作公分母。",
+    "关键步：补分子要分子分母同乘；相减时后一个分子整体变号。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：3/(2x)+(x+4)/(2x)，并写出取值限制。",
+      "answer": "(x+7)/(2x)，x≠0。",
+      "steps": [
+        "两个分母同为2x，按同分母分式加法，分母保持2x，分子相加：[3+(x+4)]/(2x)。",
+        "去括号并合并同类项：3+x+4=x+7。",
+        "所以原式=(x+7)/(2x)。分子与分母没有可约的公因式，原式要求2x≠0，即x≠0。"
+      ],
+      "check": "取x=1，原式=3/2+5/2=4，结果=(1+7)/(2·1)=4；取值限制x≠0与原分母一致。",
+      "variants": "计算(m-1)/(2m)+(m+5)/(2m)（答案：(m+2)/m，m≠0）",
+      "id": "example_sxp-math-cdb0ee01a422_01"
+    },
+    {
+      "question": "计算：(x+1)/(x^2-4)-2/(x-2)，并写出取值限制。",
+      "answer": "-(x+3)/[(x-2)(x+2)]，x≠2且x≠-2。",
+      "steps": [
+        "先分解第一个分母：x^2-4=(x-2)(x+2)，所以最简公分母是(x-2)(x+2)。",
+        "第一项分母已是公分母；第二项补因式是x+2，写成2(x+2)/[(x-2)(x+2)]。",
+        "相减时分子整体合并：[(x+1)-2(x+2)]/[(x-2)(x+2)]。",
+        "去括号：x+1-2x-4=-x-3=-(x+3)，得到结果。",
+        "原式分母不能为0，故x-2≠0且x+2≠0，即x≠2且x≠-2。"
+      ],
+      "check": "取x=1，原式=2/(-3)-2/(-1)=-2/3+2=4/3，结果=-(4)/[(-1)·3]=4/3；限制与两个原分母一致。",
+      "variants": "计算2/(y+3)-1/(y^2-9)（答案：(2y-7)/[(y-3)(y+3)]，y≠3且y≠-3）",
+      "id": "example_sxp-math-cdb0ee01a422_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据分式的加法和减法、义务教育教科书·数学八年级上册·第十五章 分式",
+  "id": "sxp-math-cdb0ee01a422",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第2章 分式 · 2.2 分式的加法和减法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-18 23:51:36",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_8a",
+        "book_title": "义务教育教科书·数学八年级上册",
+        "chapter_title": "第十五章 分式",
+        "section_id": "pep_math_8a:5.1",
+        "section_title": "第十五章 分式",
+        "pages": [
+          133,
+          170
+        ],
+        "score": 2.592,
+        "quote": "算法则．Ꮵ你还记得分数的乘除法法则吗？类比分数的乘除法法则，你能说出分式的乘除法法则吗？类似于分数，分式有：乘法法则：分式乘分式，用分子的积作为积的分子，分母的积作为积的分母．除法法则：分式除以分式，把除式的分子、分母颠倒位置后，与被除式相乘．上述法则可以用式子表示为（p.142）＝－２犫犱 ５犪犮．例２ 计算：（１）犪２－４犪＋４犪２－２犪＋１·犪－１犪２－４；（２）１４９－犿２÷犿２－７犿．１分子、分母是多项式时，通常先分解 解：（１） 犪２－４犪＋４犪２－２犪＋１·犪－１犪２－４＝（犪－２）２ 犪－１ 因式，…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同分母相加减：分母不变，分子相加减。",
+    "能在题目情境中运用：异分母先通分：找最简公分母，再补齐分子。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：3/(2x)+(x+4)/(2x)，并写出取值限制。",
+    "response_levels": {
+      "gap": "出现典型错误：1/x+1/y=2/(x+y)（原因：分母不同时不能直接把分子、分母分别相加，这样改变了分式的值。）",
+      "partial": "能复述部分结论（如：同分母相加减：分母不变，分子相加减。），但步骤不完整或缺少依据与检查。",
+      "full": "(x+7)/(2x)，x≠0。；并能说明依据：两个分母同为2x，按同分母分式加法，分母保持2x，分子相加：[3+(x+4)]/(2x)。；检查：取x=1，原式=3/2+5/2=4，结果=(1+7)/(2·1)=4；取值限制x≠0与原分母一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-cdb0ee01a422_01",
+        "pattern": "1/x+1/y=2/(x+y)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：1/x+1/y=2/(x+y)",
+        "next_move": "先找公分母xy，化为(y+x)/(xy)，再合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cdb0ee01a422_02",
+        "pattern": "3/(x-1)-(2x+1)/(x-1)=(3-2x+1)/(x-1)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：3/(x-1)-(2x+1)/(x-1)=(3-2x+1)/(x-1)",
+        "next_move": "写成[3-(2x+1)]/(x-1)，得(2-2x)/(x-1)，再约成-2（x≠1）。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-cdb0ee01a422_03",
+        "pattern": "(x+2)/(x-1)+1/(1-x)=(x+3)/(x-1)",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(x+2)/(x-1)+1/(1-x)=(x+3)/(x-1)",
+        "next_move": "先把1/(1-x)写成-1/(x-1)，再按同分母合并。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:5.1",
+      "page": 133,
+      "quote": "类似分数的加减法，分式的加减法法则是：同分母分式相加减，分母不变，把分子相加减；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.364
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_8a",
+      "section_id": "pep_math_8a:5.1",
+      "page": 133,
+      "quote": "类似分数的加减法，分式的加减法法则是：同分母分式相加减，分母不变，把分子相加减；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.486
+    }
+  ]
+}

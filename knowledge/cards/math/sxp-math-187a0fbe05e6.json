@@ -1,0 +1,242 @@
+{
+  "title": "两圆位置关系的圆心距判定：用圆心距和半径和差定位置",
+  "definition": "把两圆化为标准方程后，设较大半径为R、较小半径为r、圆心距为d，先排除重合，再比较d与R+r和R-r，就能判定外离、外切、相交、内切、内含。",
+  "key_points": [
+    "先配方读圆心与半径：标准式右端是半径平方。",
+    "统一令R≥r，边界只看R+r与R-r。",
+    "d>R+r外离，d=R+r外切，R-r<d<R+r相交。",
+    "d=R-r且d>0内切，d<R-r内含；d=0且R=r为重合。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读圆心和半径",
+      "detail": "先把两个圆的方程整理成标准式，读出圆心和半径；标准式右端若为r²，半径取正数r。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-187a0fbe05e6_01"
+    },
+    {
+      "step": "统一记号",
+      "detail": "记较大半径为R、较小半径为r，圆心距d用两点间距离公式计算；比较时只看长度。",
+      "visual": "formula",
+      "id": "step_sxp-math-187a0fbe05e6_02"
+    },
+    {
+      "step": "建立判定流程",
+      "detail": "判定流程：先算R+r与R-r，再比较d；大于和为外离，等于和为外切。",
+      "visual": "flow",
+      "id": "step_sxp-math-187a0fbe05e6_03"
+    },
+    {
+      "step": "细化内部关系",
+      "detail": "若R-r<d<R+r，则相交；若d=R-r且d>0，则内切；若d<R-r，则内含。",
+      "visual": "number-line",
+      "id": "step_sxp-math-187a0fbe05e6_04"
+    },
+    {
+      "step": "检查特殊情形",
+      "detail": "特殊检查：d=0且R=r时两圆重合；d=0且R>r时内含，不能把同心误判为内切。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-187a0fbe05e6_05"
+    },
+    {
+      "step": "处理根号比较",
+      "detail": "含根号的d与整数界值比较时，可比较平方：如d=√13与3，只比较13与9。",
+      "visual": "formula",
+      "id": "step_sxp-math-187a0fbe05e6_06"
+    },
+    {
+      "step": "形成解题顺序",
+      "detail": "解题固定顺序：配方、取圆心半径、算d、定R与r、比界值、下结论。",
+      "visual": "flow",
+      "id": "step_sxp-math-187a0fbe05e6_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把d<R+r直接判为相交",
+      "why": "这个条件只排除了外离和外切，内含、内切也可能满足，漏掉半径差这个下界。",
+      "fix": "先设R≥r，必须同时检查R-r<d<R+r才是相交。",
+      "id": "mistake_sxp-math-187a0fbe05e6_01"
+    },
+    {
+      "wrong": "半径差写成r1-r2，不管谁大谁小",
+      "why": "若r1<r2，r1-r2为负，内切和内含的界值会错。",
+      "fix": "用|r1-r2|，或先规定R≥r再写R-r。",
+      "id": "mistake_sxp-math-187a0fbe05e6_02"
+    },
+    {
+      "wrong": "一般方程中把常数项当作半径或从方程直接读圆心",
+      "why": "没有完成配方，x、y的一次项会改变圆心，常数项也不等于半径。",
+      "fix": "先配成(x-a)^2+(y-b)^2=r^2，再取圆心(a,b)和半径√r²。",
+      "id": "mistake_sxp-math-187a0fbe05e6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别凭图形猜，先把两个圆整理成能读出圆心与半径的形式。",
+    "方法：设较大半径为R、较小半径为r，算圆心距d，再拿d与R+r、R-r比较。",
+    "关键步：列清五个分界；遇到根号距离可平方比较，并单独检查同心同半径的情况。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断两圆C1：x^2+y^2-4x-2y+1=0与C2：x^2+y^2-10x-10y+41=0的位置关系。",
+      "answer": "外切",
+      "steps": [
+        "C1：x^2+y^2-4x-2y+1=0，配方得(x-2)^2-4+(y-1)^2-1+1=0，所以(x-2)^2+(y-1)^2=4。",
+        "C2：x^2+y^2-10x-10y+41=0，配方得(x-5)^2-25+(y-5)^2-25+41=0，所以(x-5)^2+(y-5)^2=9。",
+        "于是O1(2,1)，r1=2；O2(5,5)，r2=3。",
+        "圆心距d=√[(5-2)^2+(5-1)^2]=√(9+16)=5。",
+        "取R=3，r=2，则R+r=5，R-r=1；d=R+r，所以两圆外切。"
+      ],
+      "check": "复核：d^2=25，(R+r)^2=25，且d>0，符合外切的长度核对；半径均为正。",
+      "variants": [
+        "变式：若C2半径改为2且圆心不变，即(x-5)^2+(y-5)^2=4，则位置关系为（外离）。",
+        "变式：若C2半径改为4且圆心不变，即(x-5)^2+(y-5)^2=16，则位置关系为（相交）。"
+      ],
+      "id": "example_sxp-math-187a0fbe05e6_01"
+    },
+    {
+      "question": "判断C1：(x-1)^2+(y+2)^2=25与C2：(x-4)^2+(y+2)^2=4的位置关系。",
+      "answer": "内切",
+      "steps": [
+        "C1已是标准式，圆心O1(1,-2)，半径r1=5。",
+        "C2已是标准式，圆心O2(4,-2)，半径r2=2。",
+        "圆心距d=√[(4-1)^2+(-2+2)^2]=√9=3。",
+        "取R=5，r=2，则R-r=3，R+r=7；d=R-r且d>0，所以两圆内切。"
+      ],
+      "check": "复核：小圆半径2加圆心距3等于大圆半径5，说明小圆在大圆内且只有一个公共点；长度单位一致。",
+      "variants": [
+        "变式：若C2半径改为1，圆心不变，则位置关系为（内含）。",
+        "变式：若C2圆心改为(1,-2)、半径仍为2，则位置关系为（内含）。"
+      ],
+      "id": "example_sxp-math-187a0fbe05e6_02"
+    },
+    {
+      "question": "圆A圆心(0,0)、半径2；圆B圆心(t,0)、半径5。若两圆相交，求t的取值范围。",
+      "answer": "t∈(-7,-3)∪(3,7)",
+      "steps": [
+        "两圆半径已知，取R=5，r=2，所以R-r=3，R+r=7。",
+        "圆心距d=√[(t-0)^2+(0-0)^2]=√(t^2)=|t|。",
+        "相交的条件是R-r<d<R+r，代入得3<|t|<7。",
+        "由3<|t|得t<-3或t>3；由|t|<7得-7<t<7。",
+        "两部分取公共范围，得-7<t<-3或3<t<7，即t∈(-7,-3)∪(3,7)。"
+      ],
+      "check": "复核：取t=4时d=4，满足3<4<7；取t=3时d=3为内切，取t=7时d=7为外切，端点不能取。",
+      "variants": [
+        "变式：若改为外切，则t的值为（±7）。",
+        "变式：若改为内含，则t的范围为（-3<t<3）。"
+      ],
+      "id": "example_sxp-math-187a0fbe05e6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据圆与圆的位置关系、普通高中数学选择性必修第一册第二章直线和圆的方程",
+  "id": "sxp-math-187a0fbe05e6",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第2章 圆与方程 · 2.3 圆与圆的位置关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:02:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.5",
+        "section_title": "2.5 直线与圆、圆与圆的位置关系",
+        "pages": [
+          96,
+          109
+        ],
+        "score": 2.91,
+        "quote": "若相交，可以由方程组解得两交点坐标，利用两点间的距离公式求得弦长。我们还可以根据圆的方程求得圆心坐标与半径 r，从而求得圆心到直线的距离 d，通过比较 d 与 r 的大小，判断直线与圆的位置关系。若相交，则可利用勾股定理求得弦长。图2.5-1（p.97）前面我们运用直线的方程、圆的方程，研究了直线与圆的位置关系。现在我们类比上述研究方法，运用圆的方程，通过定量计算研究圆与圆的位置关系。我们知道，两个圆之间存在以下三种位置关系：(1) 两圆相交，有两个公共点；(2) 两圆相切，包括外切与内切，只有一个公共点；（p.1…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先配方读圆心与半径：标准式右端是半径平方。",
+    "能在题目情境中运用：统一令R≥r，边界只看R+r与R-r。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断两圆C1：x^2+y^2-4x-2y+1=0与C2：x^2+y^2-10x-10y+41=0的位置关系。",
+    "response_levels": {
+      "gap": "出现典型错误：把d<R+r直接判为相交（原因：这个条件只排除了外离和外切，内含、内切也可能满足，漏掉半径差这个下界。）",
+      "partial": "能复述部分结论（如：先配方读圆心与半径：标准式右端是半径平方。），但步骤不完整或缺少依据与检查。",
+      "full": "外切；并能说明依据：C1：x^2+y^2-4x-2y+1=0，配方得(x-2)^2-4+(y-1)^2-1+1=0，所以(x-2)^2+(y-1)^2=4。；检查：复核：d^2=25，(R+r)^2=25，且d>0，符合外切的长度核对；半径均为正。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-187a0fbe05e6_01",
+        "pattern": "把d<R+r直接判为相交",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：把d<R+r直接判为相交",
+        "next_move": "先设R≥r，必须同时检查R-r<d<R+r才是相交。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-187a0fbe05e6_02",
+        "pattern": "半径差写成r1-r2，不管谁大谁小",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：半径差写成r1-r2，不管谁大谁小",
+        "next_move": "用|r1-r2|，或先规定R≥r再写R-r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-187a0fbe05e6_03",
+        "pattern": "一般方程中把常数项当作半径或从方程直接读圆心",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：一般方程中把常数项当作半径或从方程直接读圆心",
+        "next_move": "先配成(x-a)^2+(y-b)^2=r^2，再取圆心(a,b)和半径√r²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.5",
+      "page": 96,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.5 直线与圆、圆与圆的位置关系",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.91,
+      "review": "mapped"
+    }
+  ]
+}

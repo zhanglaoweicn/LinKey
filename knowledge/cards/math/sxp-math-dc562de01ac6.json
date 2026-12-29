@@ -1,0 +1,209 @@
+{
+  "title": "由平均数和已知得分反求一次得分：先求总分再减去已知和",
+  "definition": "已知几次得分的平均数时，先用平均数乘次数还原总分，再减去其余已知得分的和，差就是要求的那一次得分。",
+  "key_points": [
+    "先数清总次数，平均数要乘的是全部次数。",
+    "总分=平均数×次数，这是还原总量的关键。",
+    "未知得分=总分-已知得分的和。",
+    "最后合起来求平均，检查是否回到原平均数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定位",
+      "detail": "先圈出总次数、平均数和要求的那一次。次数包含未知那次，漏数会导致总分算错。",
+      "visual": "flow",
+      "id": "step_sxp-math-dc562de01ac6_01"
+    },
+    {
+      "step": "还原总分",
+      "detail": "平均数表示把总分平均分给每一次，所以用平均数乘总次数，得到所有得分合起来的总分。",
+      "visual": "formula",
+      "id": "step_sxp-math-dc562de01ac6_02"
+    },
+    {
+      "step": "整理已知",
+      "detail": "把已经知道的得分相加，可以列式或用条形图摆出各项，核对没有漏加、重加。",
+      "visual": "chart",
+      "id": "step_sxp-math-dc562de01ac6_03"
+    },
+    {
+      "step": "反求一次",
+      "detail": "用总分减去已知得分和，差就是缺少的那一次得分。算式写成：未知得分=总分-已知和。",
+      "visual": "flow",
+      "id": "step_sxp-math-dc562de01ac6_04"
+    },
+    {
+      "step": "回代验算",
+      "detail": "把求出的得分与已知得分合起来，再除以总次数；若结果等于题中平均数，说明结果可信。",
+      "visual": "chart",
+      "id": "step_sxp-math-dc562de01ac6_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把平均数直接减去已知得分和，想求出缺少的那次。",
+      "why": "平均数是每次的代表的数，已知和是几次合起来的总数，两者不能直接相减。",
+      "fix": "先把平均数×总次数得到总分，再用总分减已知和。",
+      "id": "mistake_sxp-math-dc562de01ac6_01"
+    },
+    {
+      "wrong": "看到三个已知得分，就用平均数乘3求总分。",
+      "why": "题目若说四次平均，未知那次也占一个次数；乘3会把总分少算一次。",
+      "fix": "先数出包含未知次数的总次数，再乘平均数。",
+      "id": "mistake_sxp-math-dc562de01ac6_02"
+    },
+    {
+      "wrong": "算出差后不验算，直接抄答。",
+      "why": "加法、乘法中任一步出错，差也会错，单看结果不易发现。",
+      "fix": "把结果放回数据，求平均后与题目平均数比较。",
+      "id": "mistake_sxp-math-dc562de01ac6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先想平均数能先帮你求出哪个总量。",
+    "方法：用平均数乘总次数，得到全部得分的总和。",
+    "关键步：再把已知得分相加，用总和减它，最后求平均验一验。"
+  ],
+  "example_problems": [
+    {
+      "question": "小宁参加4次口算测试，平均成绩是92分。前三次成绩分别是90分、94分、89分，第四次成绩是多少分？",
+      "answer": "95分",
+      "steps": [
+        "总次数是4次，总分是92×4=368（分）。",
+        "已知三次得分和是90+94+89=273（分）。",
+        "第四次得分是368-273=95（分）。"
+      ],
+      "check": "验算：90+94+89+95=368，368÷4=92，与题中平均数相同；结果是分，单位正确。",
+      "variants": [
+        "小宁4次测试平均90分，前三次是88分、91分、89分，第四次是多少分？（92分）",
+        "小宁4次测试平均93分，前三次是95分、90分、94分，第四次是多少分？（93分）"
+      ],
+      "id": "example_sxp-math-dc562de01ac6_01"
+    },
+    {
+      "question": "班级跳绳打卡5次，平均每次得86分。前4次分别是83分、88分、85分、90分，第5次得多少分？",
+      "answer": "84分",
+      "steps": [
+        "总次数是5次，总分是86×5=430（分）。",
+        "已知四次得分和是83+88+85+90=346（分）。",
+        "第5次得分是430-346=84（分）。"
+      ],
+      "check": "验算：83+88+85+90+84=430，430÷5=86，与题中平均数相同；结果是分，单位正确。",
+      "variants": [
+        "5次平均88分，前4次是90分、87分、86分、89分，第5次是多少分？（88分）",
+        "5次平均85分，前4次是82分、88分、84分、86分，第5次是多少分？（85分）"
+      ],
+      "id": "example_sxp-math-dc562de01ac6_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chart",
+    "formula"
+  ],
+  "source": "自写讲义；依据平均数的意义与求法、义务教育教科书·数学四年级下册·8 平均数与条形统计图",
+  "id": "sxp-math-dc562de01ac6",
+  "subject": "math",
+  "grade": "四年级下",
+  "chapter": "一 平均数 · 平均数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 15:21:16",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_4b",
+        "book_title": "义务教育教科书·数学四年级下册",
+        "chapter_title": "8 平均数与条形统计图",
+        "section_id": "pep_math_4b:8.1",
+        "section_title": "8 平均数与条形统计图",
+        "pages": [
+          92,
+          103
+        ],
+        "score": 1.731,
+        "quote": "数的平均数。（14+12+11+15）÷ 4=52÷ 4=1387（p.92）人数不同怎么比呢？成绩来比较。男生队： 女生队：（19+15+16+20+15）÷ 5 （18+20+19+19）÷ 4=85÷ 5 =76÷ 4=17（个） =19（个）女生队的成绩更好。做一做名学生捐书的情况。下面是5姓名 杨 亮 王 波 刘 飞 张 丽 唐小东（p.93）3 下面是某市人均寿命统计表，请根据表中的数据完成统计图（单位：岁）。年份 1990 2000 2010 2020男性平均年龄 71 74 75 77女性平均年龄…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先数清总次数，平均数要乘的是全部次数。",
+    "能在题目情境中运用：总分=平均数×次数，这是还原总量的关键。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小宁参加4次口算测试，平均成绩是92分。前三次成绩分别是90分、94分、89分，第四次成绩是多少分？",
+    "response_levels": {
+      "gap": "出现典型错误：把平均数直接减去已知得分和，想求出缺少的那次。（原因：平均数是每次的代表的数，已知和是几次合起来的总数，两者不能直接相减。）",
+      "partial": "能复述部分结论（如：先数清总次数，平均数要乘的是全部次数。），但步骤不完整或缺少依据与检查。",
+      "full": "95分；并能说明依据：总次数是4次，总分是92×4=368（分）。；检查：验算：90+94+89+95=368，368÷4=92，与题中平均数相同；结果是分，单位正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dc562de01ac6_01",
+        "pattern": "把平均数直接减去已知得分和，想求出缺少的那次。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把平均数直接减去已知得分和，想求出缺少的那次。",
+        "next_move": "先把平均数×总次数得到总分，再用总分减已知和。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dc562de01ac6_02",
+        "pattern": "看到三个已知得分，就用平均数乘3求总分。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到三个已知得分，就用平均数乘3求总分。",
+        "next_move": "先数出包含未知次数的总次数，再乘平均数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dc562de01ac6_03",
+        "pattern": "算出差后不验算，直接抄答。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出差后不验算，直接抄答。",
+        "next_move": "把结果放回数据，求平均后与题目平均数比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_4b",
+      "section_id": "pep_math_4b:8.1",
+      "page": 92,
+      "book_title": "义务教育教科书·数学四年级下册",
+      "chapter_title": "8 平均数与条形统计图",
+      "section_title": "8 平均数与条形统计图",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.731,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "title": "实验：电池电动势和内阻的测量：U-I图像外推法测E与r",
+  "definition": "用电压表和电流表测多组路端电压与电流，由U=E-Ir作U-I图线，用纵截距和斜率求电动势与内阻。",
+  "key_points": [
+    "原理：闭合电路U=E-Ir，U-I图线纵截距为E，斜率绝对值为r。",
+    "电路：电流表串联、电压表并接电池两端，滑动变阻器限流保护。",
+    "数据：改变阻值取多组I、U，先换算为A、V再记录和计算。",
+    "图像：纵轴起点可不为零，斜率须用两点坐标差ΔU/ΔI计算。",
+    "安全：电池内阻小，宜用较小电流短时测量，避免发热影响结果。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "回顾闭合电路欧姆定律，写出U=E-Ir，指出E、r是待测量。",
+      "detail": "引导学生把路端电压U视为随电流I变化的量，明确E为I=0时的U，r反映U随I减小的快慢。",
+      "visual": "formula",
+      "id": "step_physics-s054_01"
+    },
+    {
+      "step": "设计测量电路：电池、开关、滑动变阻器、电流表串联，电压表并联电池两端。",
+      "detail": "强调电压表测路端电压而不是变阻器电压；电流表串联测通过电池的电流；先选合适量程并检查接线。",
+      "visual": "circuit",
+      "id": "step_physics-s054_02"
+    },
+    {
+      "step": "改变滑动变阻器阻值，采集多组I、U数据并填入表格。",
+      "detail": "每次读数后及时记录，单位统一为A和V；电流不宜过大、通电时间不宜过长，以减小电池发热带来的误差。",
+      "visual": "table",
+      "id": "step_physics-s054_03"
+    },
+    {
+      "step": "以I为横轴、U为纵轴描点连线，作出U-I图线。",
+      "detail": "让图线尽量通过多数点，偏离过大的点舍去；纵轴起点可以不为零，但读数时要按坐标轴实际数值读取。",
+      "visual": "plot",
+      "id": "step_physics-s054_04"
+    },
+    {
+      "step": "由图线纵截距读出E，由斜率绝对值求r，并讨论误差来源。",
+      "detail": "图线斜率k=-r，内阻取r=-k或|k|；电压表分流、读数误差、电池发热等会使结果略有偏差。",
+      "visual": "chart",
+      "id": "step_physics-s054_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电压表并联在滑动变阻器两端，读成路端电压。",
+      "why": "本实验要测电池的路端电压，电压表接在变阻器两端测的是变阻器电压。",
+      "fix": "电压表应并联在电池正负极两端，电流表串联在干路中。",
+      "id": "mistake_physics-s054_01"
+    },
+    {
+      "wrong": "由U-I图线求得斜率k=-1.0 Ω，直接把内阻写成r=-1.0 Ω。",
+      "why": "U=E-Ir中图线斜率k=-r，内阻应取正值；写成负内阻混淆了斜率与内阻的符号关系。",
+      "fix": "先写k=-r，再取r=-k=1.0 Ω；若已取斜率绝对值，则r=|k|，并核对单位Ω。",
+      "id": "mistake_physics-s054_02"
+    },
+    {
+      "wrong": "把U-I图线与横轴的交点当作电动势E。",
+      "why": "横轴交点对应U=0，是短路电流对应的电流值，不是I=0时的路端电压。",
+      "fix": "令I=0，读图线与纵轴的交点，即纵截距，才是电动势E。",
+      "id": "mistake_physics-s054_03"
+    }
+  ],
+  "hints_ladder": [
+    "先明确要测的是电池的路端电压U和通过电池的电流I，想一想闭合电路中U与I满足什么关系。",
+    "用滑动变阻器改变电流，多测几组U、I，作U-I图像，从图像的截距和斜率找E和r。",
+    "纵轴截距对应I=0时的U；斜率大小对应内阻，计算斜率要用两点的坐标差ΔU/ΔI，注意纵轴起点不一定为零。"
+  ],
+  "example_problems": [
+    {
+      "question": "某小组测量一节电池的电动势和内阻，记录三组数据：I=0.50 A时U=5.50 V；I=1.00 A时U=5.00 V；I=1.50 A时U=4.50 V。请用U-I关系求电动势E和内阻r。",
+      "answer": "E=6.0 V，r=1.0 Ω。",
+      "steps": [
+        "由闭合电路欧姆定律得U=E-Ir。",
+        "取前两组数据：5.50=E-0.50r，5.00=E-1.00r。",
+        "两式相减得0.50=0.50r，所以r=1.0 Ω。",
+        "代回5.00=E-1.00×1.0，得E=6.0 V。"
+      ],
+      "check": "代第三组：6.0-1.0×1.50=4.50 V，与记录一致；ΔU/ΔI的单位为V/A=Ω，量纲正确。",
+      "variants": "若电流为2.50 A，路端电压约为多少？（3.5 V）；若换用E=9.0 V、r=2.0 Ω的电池，I=3.00 A时U为多少？（3.0 V）",
+      "id": "example_physics-s054_01"
+    },
+    {
+      "question": "某U-I图线纵轴起点不为零，图线上两点坐标为(0.20 A, 5.80 V)和(1.20 A, 4.80 V)。求该电池的内阻r和电动势E。",
+      "answer": "r=1.0 Ω，E=6.0 V。",
+      "steps": [
+        "斜率k=ΔU/ΔI=(4.80-5.80)/(1.20-0.20)=-1.0 Ω。",
+        "由k=-r得r=1.0 Ω。",
+        "将I=0.20 A、U=5.80 V代入U=E-Ir，得5.80=E-0.20×1.0，所以E=6.0 V。"
+      ],
+      "check": "用另一点验证：6.0-1.0×1.20=4.80 V；内阻为正值，单位为Ω。",
+      "variants": "若图线斜率k=-2.0 Ω，则内阻为多少？（2.0 Ω）；若纵截距为4.5 V，则电动势为多少？（4.5 V）",
+      "id": "example_physics-s054_02"
+    }
+  ],
+  "visual_needs": [
+    "table",
+    "plot",
+    "circuit",
+    "formula"
+  ],
+  "source": "自写讲义；依据闭合电路欧姆定律与电学实验相关课标条目、人教版普通高中教科书物理必修第三册第十二章“电能 能量守恒定律”目录",
+  "id": "physics-s054",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "电能 能量守恒定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:59",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：原理：闭合电路U=E-Ir，U-I图线纵截距为E，斜率绝对值为r。",
+    "能在题目情境中运用：电路：电流表串联、电压表并接电池两端，滑动变阻器限流保护。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某小组测量一节电池的电动势和内阻，记录三组数据：I=0.50 A时U=5.50 V；I=1.00 A时U=5.00 V；I=1.50 A时U=4.50 V。请用U-I关系求电动势E和内阻r。",
+    "response_levels": {
+      "gap": "出现典型错误：把电压表并联在滑动变阻器两端，读成路端电压。（原因：本实验要测电池的路端电压，电压表接在变阻器两端测的是变阻器电压。）",
+      "partial": "能复述部分结论（如：原理：闭合电路U=E-Ir，U-I图线纵截距为E，斜率绝对值为r。），但步骤不完整或缺少依据与检查。",
+      "full": "E=6.0 V，r=1.0 Ω。；并能说明依据：由闭合电路欧姆定律得U=E-Ir。；检查：代第三组：6.0-1.0×1.50=4.50 V，与记录一致；ΔU/ΔI的单位为V/A=Ω，量纲正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s054_01",
+        "pattern": "把电压表并联在滑动变阻器两端，读成路端电压。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电压表并联在滑动变阻器两端，读成路端电压。",
+        "next_move": "电压表应并联在电池正负极两端，电流表串联在干路中。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s054_02",
+        "pattern": "由U-I图线求得斜率k=-1.0 Ω，直接把内阻写成r=-1.0 Ω。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：由U-I图线求得斜率k=-1.0 Ω，直接把内阻写成r=-1.0 Ω。",
+        "next_move": "先写k=-r，再取r=-k=1.0 Ω；若已取斜率绝对值，则r=|k|，并核对单位Ω。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s054_03",
+        "pattern": "把U-I图线与横轴的交点当作电动势E。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把U-I图线与横轴的交点当作电动势E。",
+        "next_move": "令I=0，读图线与纵轴的交点，即纵截距，才是电动势E。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:4.1",
+      "page": 83,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十二章 电能 能量守恒定律",
+      "section_title": "第十二章 电能 能量守恒定律",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.887,
+      "review": "mapped"
+    }
+  ]
+}

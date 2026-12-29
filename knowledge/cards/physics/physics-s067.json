@@ -1,0 +1,220 @@
+{
+  "title": "简谐运动：从回复力判据到x-t图像读参",
+  "definition": "简谐运动是物体在回复力大小与位移成正比、方向总指向平衡位置的作用下所做的周期运动，其位移随时间按正弦（或余弦）规律变化。",
+  "key_points": [
+    "回复力F=-kx：x从平衡位置量起，方向总指向平衡位置，k为正常数。",
+    "简谐运动的位移、速度、加速度均随时间按正弦规律变化。",
+    "x-t图像是正弦或余弦曲线；斜率表示速度，振幅、周期可直接读出。",
+    "平衡位置处位移和回复力为零、速度最大；最大位移处速度为零。",
+    "同一简谐运动系统的周期由m、k等系统参量决定，与振幅无关。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "创设情境",
+      "detail": "水平弹簧振子：小球在光滑水平面上沿弹簧方向来回运动。先标出平衡位置，规定正方向，把小球离开平衡位置的位移记为x。",
+      "visual": "illustration",
+      "id": "step_physics-s067_01"
+    },
+    {
+      "step": "受力分析",
+      "detail": "在任意位置对小球的水平方向受力分析，忽略摩擦时只有弹簧弹力。弹力方向总指向平衡位置，大小与形变量即|x|成正比，可写成F=-kx。",
+      "visual": "forces",
+      "id": "step_physics-s067_02"
+    },
+    {
+      "step": "建立x-t图像",
+      "detail": "用位移传感器或描点记录小球位置随时间的变化，得到x-t曲线。若曲线为正弦或余弦曲线，且受力满足F=-kx，则运动为简谐运动。",
+      "visual": "motion-graph",
+      "id": "step_physics-s067_03"
+    },
+    {
+      "step": "读图取参量",
+      "detail": "从x-t图像读出振幅A即最大位移和周期T即完成一次全振动的时间；由f=1/T求频率。图像上某点切线斜率表示该时刻速度。",
+      "visual": "plot",
+      "id": "step_physics-s067_04"
+    },
+    {
+      "step": "比较x、v、a",
+      "detail": "由a=F/m=-kx/m知加速度与位移反向、大小成正比；结合x-t图斜率判断速度方向。可列x、v、a随相位变化的对比表帮助理解。",
+      "visual": "chart",
+      "id": "step_physics-s067_05"
+    },
+    {
+      "step": "判据应用",
+      "detail": "判断是否简谐运动：先找平衡位置，再检验回复力能否写成F=-kx，其中x相对平衡位置。注意k是正常数，x不是路程。",
+      "visual": "formula",
+      "id": "step_physics-s067_06"
+    },
+    {
+      "step": "例题示范",
+      "detail": "按“定平衡位置→写回复力→由a=-kx/m→读x-t图取A、T”的流程完成一道图像与受力综合题，并核对单位与方向。",
+      "visual": "motion-graph",
+      "id": "step_physics-s067_07"
+    },
+    {
+      "step": "课堂小结",
+      "detail": "形成方法链：找平衡位置→验回复力→看x-t图像→读A、T、f→判断x、v、a的方向关系。",
+      "visual": "flow",
+      "id": "step_physics-s067_08"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把平衡位置当作速度为零的位置。",
+      "why": "位移为零与速度为零被混为一谈。",
+      "fix": "平衡位置位移为零、回复力为零，速度最大；最大位移处速度才为零。",
+      "id": "mistake_physics-s067_01"
+    },
+    {
+      "wrong": "写回复力时写成F=kx，漏掉负号。",
+      "why": "只算大小，忽略回复力总指向平衡位置。",
+      "fix": "先规定正方向，x为相对平衡位置的位移，回复力写成F=-kx。",
+      "id": "mistake_physics-s067_02"
+    },
+    {
+      "wrong": "认为振幅越大周期一定越大。",
+      "why": "把实际生活中阻尼或非线性现象当成简谐运动规律。",
+      "fix": "同一简谐运动系统周期由m、k等系统参量决定，与振幅无关。",
+      "id": "mistake_physics-s067_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把平衡位置定准，所有位移x都从平衡位置量起，不要拿总路程代替位移。",
+    "方法：判断简谐运动抓回复力与位移是否满足F=-kx；读x-t图先找振幅和周期。",
+    "关键步：在x-t图上用切线斜率判断速度方向，再由a=-kx/m判断加速度方向，比较三者关系。"
+  ],
+  "example_problems": [
+    {
+      "question": "水平光滑面上，质量m=0.2kg的小球与劲度系数k=20N/m的弹簧相连做简谐运动。当小球位于平衡位置右侧x=0.05m处且速度方向向左时，求回复力大小和方向、加速度大小和方向，并说明此时加速度与速度的方向关系。",
+      "answer": "回复力大小1.0N，方向向左；加速度大小5m/s²，方向向左；加速度与速度同向。",
+      "steps": [
+        "取向右为正，位移x=+0.05m；回复力F=-kx=-20×0.05=-1.0N，负号表示方向向左。",
+        "加速度a=F/m=-1.0/0.2=-5m/s²，方向向左。",
+        "此时速度方向也向左，故加速度与速度同向，小球向平衡位置加速。"
+      ],
+      "check": "量纲：k×x为(N/m)×m=N；F/m为N/kg=m/s²。方向：x向右而F、a向左，符合F=-kx。",
+      "variants": "变式：若同一振子位于平衡位置左侧x=0.02m处，求回复力和加速度的大小与方向。（F=0.4N向右，a=2m/s²向右）",
+      "id": "example_physics-s067_01"
+    },
+    {
+      "question": "某简谐运动的位移—时间图像为余弦曲线。t=0时位移为正向最大4cm；t=0.2s时第一次回到平衡位置；t=0.4s时第一次到达负向最大。求振幅、周期和频率；并判断t=0.1s时位移大小和速度方向。",
+      "answer": "振幅A=0.04m，周期T=0.8s，频率f=1.25Hz；t=0.1s时位移约0.028m即2.8cm，速度沿负方向。",
+      "steps": [
+        "由图像最大位移得A=4cm=0.04m。",
+        "从正向最大到第一次回平衡位置经历T/4，故T/4=0.2s，T=0.8s。",
+        "频率f=1/T=1/0.8=1.25Hz。",
+        "t=0.1s=T/8，x=Acos(2πt/T)=0.04cos(π/4)≈0.0283m；曲线在0至0.2s内由正向最大向零减小，速度沿负方向。"
+      ],
+      "check": "T/4=0.2s与题给时刻一致；cos(π/4)=√2/2≈0.707，0.04×0.707≈0.0283m；单位统一为m、s、Hz。",
+      "variants": "变式：若t=0时位移为负向最大，t=0.1s第一次回到平衡位置，求周期和频率。（T=0.4s，f=2.5Hz）",
+      "id": "example_physics-s067_02"
+    },
+    {
+      "question": "某物体沿直线振动，以平衡位置为原点，所受回复力满足F=-2x，其中x单位m、F单位N。物体质量m=0.5kg。判断该运动是否为简谐运动，并写出加速度a与位移x的关系式。",
+      "answer": "是简谐运动；a=-4x，其中a单位m/s²、x单位m。",
+      "steps": [
+        "回复力可写成F=-kx形式，这里k=2N/m，且x为相对平衡位置的位移，故满足简谐运动判据。",
+        "由牛顿第二定律a=F/m=-2x/0.5=-4x。",
+        "负号表示加速度方向与位移方向相反，大小与位移大小成正比。"
+      ],
+      "check": "量纲：k/m=(N/m)/kg=s^-2，故a=-4x中系数4的单位为s^-2，a的单位为m/s²。取x=0.1m，F=-0.2N，a=-0.4m/s²，与关系式一致。",
+      "variants": "变式：若F=-0.5x，m=0.1kg，写出a与x的关系并判断是否简谐运动。（a=-5x，是简谐运动）",
+      "id": "example_physics-s067_03"
+    }
+  ],
+  "visual_needs": [
+    "motion-graph",
+    "plot",
+    "forces",
+    "chart",
+    "flow"
+  ],
+  "source": "自写讲义；依据“机械振动与机械波”课标条目、人教版《物理》选择性必修第一册第二章“机械振动”目录",
+  "id": "physics-s067",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "机械振动",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：回复力F=-kx：x从平衡位置量起，方向总指向平衡位置，k为正常数。",
+    "能在题目情境中运用：简谐运动的位移、速度、加速度均随时间按正弦规律变化。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "水平光滑面上，质量m=0.2kg的小球与劲度系数k=20N/m的弹簧相连做简谐运动。当小球位于平衡位置右侧x=0.05m处且速度方向向左时，求回复力大小和方向、加速度大小和方向，并说明此时加速度与速度的方向关系。",
+    "response_levels": {
+      "gap": "出现典型错误：把平衡位置当作速度为零的位置。（原因：位移为零与速度为零被混为一谈。）",
+      "partial": "能复述部分结论（如：回复力F=-kx：x从平衡位置量起，方向总指向平衡位置，k为正常数。），但步骤不完整或缺少依据与检查。",
+      "full": "回复力大小1.0N，方向向左；加速度大小5m/s²，方向向左；加速度与速度同向。；并能说明依据：取向右为正，位移x=+0.05m；回复力F=-kx=-20×0.05=-1.0N，负号表示方向向左。；检查：量纲：k×x为(N/m)×m=N；F/m为N/kg=m/s²。方向：x向右而F、a向左，符合F=-kx。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s067_01",
+        "pattern": "把平衡位置当作速度为零的位置。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把平衡位置当作速度为零的位置。",
+        "next_move": "平衡位置位移为零、回复力为零，速度最大；最大位移处速度才为零。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s067_02",
+        "pattern": "写回复力时写成F=kx，漏掉负号。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：写回复力时写成F=kx，漏掉负号。",
+        "next_move": "先规定正方向，x为相对平衡位置的位移，回复力写成F=-kx。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s067_03",
+        "pattern": "认为振幅越大周期一定越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为振幅越大周期一定越大。",
+        "next_move": "同一简谐运动系统周期由m、k等系统参量决定，与振幅无关。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:1.1",
+      "page": 2,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第二章 机械振动",
+      "section_title": "第二章 机械振动",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.771,
+      "review": "mapped"
+    }
+  ]
+}

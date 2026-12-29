@@ -1,0 +1,223 @@
+{
+  "title": "电磁阀的结构与控制过程：按电流—磁性—受力—通断链条分析",
+  "definition": "电磁阀是用通电线圈产生磁性，吸引衔铁或阀芯改变阀门位置，从而用电信号控制流体通路开闭的装置。",
+  "key_points": [
+    "常见结构：线圈、铁芯、可动阀芯、复位弹簧、阀口。",
+    "通电后线圈和铁芯组成电磁铁，吸引阀芯移动。",
+    "断电后吸力明显减弱，弹簧让阀芯回到初始位置。",
+    "阀芯位置决定阀口开闭，线圈提供吸合动力。",
+    "分析顺序：电流通断→磁性强弱→受力方向→阀口状态。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认识结构",
+      "detail": "先让学生观察电磁阀示意结构，标出线圈、铁芯、可动阀芯、弹簧和阀口；强调线圈固定在电路侧，阀芯属于机械运动部分。",
+      "visual": "labeled",
+      "id": "step_sxp-physics-a74a1b72d9ce_01"
+    },
+    {
+      "step": "判定初始状态",
+      "detail": "看未通电状态：线圈无磁性，阀芯在弹簧作用下停在原位。只有明确初始位置，才能判断阀口是被堵住还是让开。",
+      "visual": "forces",
+      "id": "step_sxp-physics-a74a1b72d9ce_02"
+    },
+    {
+      "step": "画控制电路",
+      "detail": "画控制电路：电源、开关、线圈串联。开关闭合表示线圈有电流，开关断开表示线圈失去电流。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-a74a1b72d9ce_03"
+    },
+    {
+      "step": "分析吸合过程",
+      "detail": "闭合开关后，线圈周围出现磁场，铁芯被磁化并吸引阀芯；阀芯向电磁铁方向移动，同时改变弹簧形变。",
+      "visual": "forces",
+      "id": "step_sxp-physics-a74a1b72d9ce_04"
+    },
+    {
+      "step": "分析复位过程",
+      "detail": "断开开关后，线圈电流消失，吸力迅速减弱；弹簧把阀芯推回或拉回原位，阀口恢复初始状态。",
+      "visual": "flow",
+      "id": "step_sxp-physics-a74a1b72d9ce_05"
+    },
+    {
+      "step": "归纳控制链",
+      "detail": "把控制过程串成链条：控制信号使线圈通断，通断改变磁吸力，磁吸力与弹簧力比较，阀芯位移改变阀口。",
+      "visual": "flow",
+      "id": "step_sxp-physics-a74a1b72d9ce_06"
+    },
+    {
+      "step": "区分两类通路",
+      "detail": "最后区分两条通路：一条是线圈所在的电信号控制电路，另一条是被阀芯控制的水路或气路，二者不能画成同一条。",
+      "visual": "illustration",
+      "id": "step_sxp-physics-a74a1b72d9ce_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "线圈通电后，阀门一定打开。",
+      "why": "不同电磁阀的初始位置不同，通电只让阀芯换向；最终开闭要看阀口被堵住还是让开。",
+      "fix": "先画断电初始状态，再按吸合方向移动阀芯，最后看阀口。",
+      "id": "mistake_sxp-physics-a74a1b72d9ce_01"
+    },
+    {
+      "wrong": "阀芯离电磁铁很远时，只要通电就一定吸合。",
+      "why": "吸力还受电流、距离和结构影响，吸力不足时阀芯不能可靠换位。",
+      "fix": "比较吸合条件和弹簧阻力；条件不足时只说磁性增强，不说一定吸合。",
+      "id": "mistake_sxp-physics-a74a1b72d9ce_02"
+    },
+    {
+      "wrong": "电磁阀只能控制电，不能控制水或气。",
+      "why": "线圈由电路控制，阀芯是机械部件，移动后改变阀口。",
+      "fix": "画两条线：控制电路和被控流体通路。",
+      "id": "mistake_sxp-physics-a74a1b72d9ce_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先分清哪部分是电信号控制，哪部分是阀门通路，不要混在一条线里看。",
+    "方法提示：按“开关状态→线圈有无磁性→阀芯受力→阀口状态”画流程。",
+    "关键步提示：判断阀芯移动时，把电磁吸力和弹簧复位力的方向标在图上，再看谁占优势。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个常闭电磁阀未通电时阀芯堵住出水口；通电时电磁铁吸引阀芯上移，离开出水口。闭合开关后，出水状态怎样？断开开关后又怎样？",
+      "answer": "闭合开关后出水，断开开关后停水。",
+      "steps": [
+        "题设说明未通电时阀芯堵住出水口，这是初始状态。",
+        "闭合开关后，线圈有电流，电磁铁吸引阀芯上移。",
+        "阀芯离开出水口，水路打开，所以水流出。",
+        "断开开关后，吸力减弱，弹簧使阀芯复位，出水口再次被堵住。"
+      ],
+      "check": "核对：断电时阀口堵住、通电时阀口让开，与题设常闭结构一致。",
+      "variants": [
+        "若改为常开结构：未通电出水口打开，通电时阀芯被吸去堵口。闭合开关时停水，断开开关时出水。（闭合停水、断开出水）"
+      ],
+      "id": "example_sxp-physics-a74a1b72d9ce_01"
+    },
+    {
+      "question": "某电磁阀线圈电阻为30Ω，接在6V电源两端，导线电阻不计。吸合所需最小电流为0.25A。闭合开关后线圈中电流是多少？阀芯能否吸合？",
+      "answer": "线圈电流为0.20A，不能可靠吸合。",
+      "steps": [
+        "已知U=6V，R=30Ω，单位为国际单位制，可直接代入。",
+        "由欧姆定律得：I=U/R=6V÷30Ω=0.20A。",
+        "比较：0.20A<0.25A，电流未达到吸合所需最小值。",
+        "因此电磁吸力不足，阀芯不能可靠吸合。"
+      ],
+      "check": "量纲核对：V/Ω=A；数值核对：6÷30=0.20，比较结果与“不能可靠吸合”一致。",
+      "variants": [
+        "若电源改为9V，其他条件不变，线圈电流为0.30A，大于0.25A，能吸合。（0.30A，能吸合）"
+      ],
+      "id": "example_sxp-physics-a74a1b72d9ce_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "forces",
+    "labeled"
+  ],
+  "source": "自写讲义；依据<电磁铁和电磁继电器的应用>、<义务教育教科书·物理九年级全一册·第二十章 电与磁·第3节 电磁铁 电磁继电器>",
+  "id": "sxp-physics-a74a1b72d9ce",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十四章 电与磁 · 第四节 电磁铁及其应用",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 06:44:26",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第二十章 电与磁",
+        "section_id": "pep_physics_9:8.3",
+        "section_title": "第3节 电磁铁 电磁继电器",
+        "pages": [
+          136,
+          139
+        ],
+        "score": 1.552,
+        "quote": "在电动机、发电机、电铃和电磁继电器里也用到电磁铁。全自动洗衣机的进水、排水阀门，卫生间里感应式冲水器的阀门，也都是由电磁铁控制的。目前许多国家在研制高速磁浮列车，其上所用的磁体大多是通有强大电流的电磁铁。磁浮列车的车厢和铁轨上分别安放着磁体，磁极相对。（p.137）按钮只是继电器的开关继电器是利用低电压、弱电流电路的通断，来间接地控制高电压、强电流电路通断的装置。电磁继电器就是利用电磁铁来控制工作电路的一种开 ᠼᮦ AB关。ঘ ᅿ C电磁继电器的结构如图20.3-5 所示，由电磁 ᏿ ዤᮦ铁、衔铁、弹簧、触点组成。…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：常见结构：线圈、铁芯、可动阀芯、复位弹簧、阀口。",
+    "能在题目情境中运用：通电后线圈和铁芯组成电磁铁，吸引阀芯移动。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个常闭电磁阀未通电时阀芯堵住出水口；通电时电磁铁吸引阀芯上移，离开出水口。闭合开关后，出水状态怎样？断开开关后又怎样？",
+    "response_levels": {
+      "gap": "出现典型错误：线圈通电后，阀门一定打开。（原因：不同电磁阀的初始位置不同，通电只让阀芯换向；最终开闭要看阀口被堵住还是让开。）",
+      "partial": "能复述部分结论（如：常见结构：线圈、铁芯、可动阀芯、复位弹簧、阀口。），但步骤不完整或缺少依据与检查。",
+      "full": "闭合开关后出水，断开开关后停水。；并能说明依据：题设说明未通电时阀芯堵住出水口，这是初始状态。；检查：核对：断电时阀口堵住、通电时阀口让开，与题设常闭结构一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-a74a1b72d9ce_01",
+        "pattern": "线圈通电后，阀门一定打开。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：线圈通电后，阀门一定打开。",
+        "next_move": "先画断电初始状态，再按吸合方向移动阀芯，最后看阀口。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-a74a1b72d9ce_02",
+        "pattern": "阀芯离电磁铁很远时，只要通电就一定吸合。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：阀芯离电磁铁很远时，只要通电就一定吸合。",
+        "next_move": "比较吸合条件和弹簧阻力；条件不足时只说磁性增强，不说一定吸合。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-a74a1b72d9ce_03",
+        "pattern": "电磁阀只能控制电，不能控制水或气。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：电磁阀只能控制电，不能控制水或气。",
+        "next_move": "画两条线：控制电路和被控流体通路。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:8.3",
+      "page": 136,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第二十章 电与磁",
+      "section_title": "第3节 电磁铁 电磁继电器",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.552,
+      "review": "mapped"
+    }
+  ]
+}

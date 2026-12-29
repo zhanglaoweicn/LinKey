@@ -1,0 +1,239 @@
+{
+  "title": "串、并联电路中电流的规律：逐点测流—比较归纳—列式求流",
+  "definition": "串联电路中电流处处相等；并联电路中干路电流等于各支路电流之和，可用电流表逐点测量并比较归纳得到。",
+  "key_points": [
+    "串联电路：I=I1=I2=…，各处电流相等，与灯泡位置和规格无关。",
+    "并联电路：I干=I1+I2+…，干路电流等于各支路电流之和。",
+    "测量时电流表串联接入待测位置，注意量程、正负接线柱，避免短路。",
+    "换用不同规格灯泡重复实验，排除偶然因素，归纳普遍规律。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "画图定位",
+      "detail": "先画出串联电路，标出电源、开关、两只灯泡和三个测量点A、B、C，明确电流表要串联接入待测位置。",
+      "visual": "circuit",
+      "id": "step_physics-057_01"
+    },
+    {
+      "step": "测串联电流",
+      "detail": "闭合开关，用同一电流表依次测A、B、C三处电流，读数后及时断开开关，把数据记录到表格中。",
+      "visual": "circuit",
+      "id": "step_physics-057_02"
+    },
+    {
+      "step": "归纳串联规律",
+      "detail": "比较A、B、C三处数据，发现数值相同，归纳为串联电路中电流处处相等。",
+      "visual": "formula",
+      "id": "step_physics-057_03"
+    },
+    {
+      "step": "画并联电路",
+      "detail": "再画出并联电路，标出干路点D和两条支路点E、F，明确干路与支路的位置区别。",
+      "visual": "circuit",
+      "id": "step_physics-057_04"
+    },
+    {
+      "step": "测并联电流",
+      "detail": "用电流表分别测干路D和支路E、F的电流，每次改接后检查量程与接线柱，记录数据。",
+      "visual": "circuit",
+      "id": "step_physics-057_05"
+    },
+    {
+      "step": "归纳并联规律",
+      "detail": "比较干路与两支路读数，发现干路电流等于两支路电流之和；换不同灯泡重复实验，结论仍成立。",
+      "visual": "table",
+      "id": "step_physics-057_06"
+    },
+    {
+      "step": "应用规律",
+      "detail": "用I=I1+I2或串联等流关系，在已知部分电流时求未知电流，并口头说明所用依据。",
+      "visual": "formula",
+      "id": "step_physics-057_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "并联电路中各支路电流一定相等。",
+      "why": "把串联“电流相等”的结论误用到并联；支路电流由该支路电阻和电压决定，灯泡规格不同时会不同。",
+      "fix": "先判断电路是串联还是并联，再按并联干路等于各支路之和列式，不要凭灯泡位置判断电流。",
+      "id": "mistake_physics-057_01"
+    },
+    {
+      "wrong": "串联电路中越靠近电源正极的电流越大。",
+      "why": "误认为电流会被灯泡逐渐消耗；电流表示单位时间通过的电荷量，串联各处相同。",
+      "fix": "用电流表逐点测量验证，串联电路各测量点读数相等。",
+      "id": "mistake_physics-057_02"
+    },
+    {
+      "wrong": "测支路电流时把电流表并联在灯泡两端。",
+      "why": "电流表内阻很小，并联会造成短路，可能损坏电流表或电源。",
+      "fix": "电流表必须串联在待测支路中，正接线柱进、负接线柱出。",
+      "id": "mistake_physics-057_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断要研究的是串联还是并联，再确定待测电流的位置是干路还是支路。",
+    "方法：把电流表串联接入待测位置，先选大量程试触，读数时看清分度值。",
+    "关键步：记录各点数据后，串联比“各点是否相同”，并联比“干路与各支路之和是否相等”。"
+  ],
+  "example_problems": [
+    {
+      "question": "串联电路中电源、开关、L1、L2依次连接。用电流表测得靠近电源正极处电流为0.30 A，求通过L1、L2的电流以及L2与开关之间那一点的电流。",
+      "answer": "通过L1、L2及L2与开关之间的电流均为0.30 A。",
+      "steps": [
+        "识别电路：L1、L2依次连接，为串联电路。",
+        "串联电路中电流处处相等，所以各测量点电流都等于已知点电流。",
+        "因此I_L1=I_L2=I_开关前=0.30 A。"
+      ],
+      "check": "单位均为A；0.30 A与0.30 A相等，符合串联等流规律。",
+      "variants": [
+        "若串联电路中测得通过L1的电流为0.20 A，则通过L2的电流是多少？（0.20 A）",
+        "若把L2换成规格不同的灯泡，串联电路各点电流是否仍相等？（仍相等）"
+      ],
+      "id": "example_physics-057_01"
+    },
+    {
+      "question": "并联电路中，干路电流为0.80 A，通过L1的支路电流为0.30 A。求通过L2的支路电流。",
+      "answer": "0.50 A",
+      "steps": [
+        "识别电路：L1、L2并联，干路电流等于两支路电流之和。",
+        "列式：I干=I1+I2。",
+        "代入：I2=I干-I1=0.80 A-0.30 A=0.50 A。"
+      ],
+      "check": "0.30 A+0.50 A=0.80 A，与干路电流一致；单位均为A。",
+      "variants": [
+        "若干路电流为0.90 A，通过L1支路电流为0.40 A，则通过L2支路电流是多少？（0.50 A）",
+        "若两条支路电流分别为0.20 A和0.50 A，干路电流是多少？（0.70 A）"
+      ],
+      "id": "example_physics-057_02"
+    },
+    {
+      "question": "两只灯泡并联，通过L1的电流为0.25 A，通过L2的电流为0.35 A。求干路电流；若再并联一只电流为0.10 A的灯泡L3，求新的干路电流。",
+      "answer": "原来干路电流0.60 A；再并联L3后干路电流0.70 A。",
+      "steps": [
+        "原并联电路：I干=I1+I2=0.25 A+0.35 A=0.60 A。",
+        "再并联L3后，三条支路电流都汇入干路：I干'=I1+I2+I3。",
+        "代入：I干'=0.25 A+0.35 A+0.10 A=0.70 A。"
+      ],
+      "check": "0.25+0.35=0.60 A；0.60+0.10=0.70 A，均符合并联干路求和关系。",
+      "variants": [
+        "两条并联支路电流为0.20 A和0.50 A，干路电流是多少？（0.70 A）",
+        "干路电流0.75 A，一条支路0.30 A，另一条支路是多少？（0.45 A）"
+      ],
+      "id": "example_physics-057_03"
+    }
+  ],
+  "visual_needs": [
+    "circuit",
+    "table",
+    "formula",
+    "labeled"
+  ],
+  "source": "自写讲义；依据义务教育物理课程标准“电流和电路”条目、九年级上册“电流和电路”章目录",
+  "id": "physics-057",
+  "subject": "physics",
+  "grade": "九年级上",
+  "chapter": "电流和电路",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "key_points[1]",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:3.5",
+      "page": 56,
+      "quote": "并联电路干路中的电流等于各支路中的电流之和。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.615
+    },
+    {
+      "field": "definition",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:3.5",
+      "page": 56,
+      "quote": "并联电路干路中的电流等于各支路中的电流之和。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.491
+    }
+  ],
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：串联电路：I=I1=I2=…，各处电流相等，与灯泡位置和规格无关。",
+    "能在题目情境中运用：并联电路：I干=I1+I2+…，干路电流等于各支路电流之和。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "串联电路中电源、开关、L1、L2依次连接。用电流表测得靠近电源正极处电流为0.30 A，求通过L1、L2的电流以及L2与开关之间那一点的电流。",
+    "response_levels": {
+      "gap": "出现典型错误：并联电路中各支路电流一定相等。（原因：把串联“电流相等”的结论误用到并联；支路电流由该支路电阻和电压决定，灯泡规格不同时会不同。）",
+      "partial": "能复述部分结论（如：串联电路：I=I1=I2=…，各处电流相等，与灯泡位置和规格无关。），但步骤不完整或缺少依据与检查。",
+      "full": "通过L1、L2及L2与开关之间的电流均为0.30 A。；并能说明依据：识别电路：L1、L2依次连接，为串联电路。；检查：单位均为A；0.30 A与0.30 A相等，符合串联等流规律。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-057_01",
+        "pattern": "并联电路中各支路电流一定相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：并联电路中各支路电流一定相等。",
+        "next_move": "先判断电路是串联还是并联，再按并联干路等于各支路之和列式，不要凭灯泡位置判断电流。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-057_02",
+        "pattern": "串联电路中越靠近电源正极的电流越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：串联电路中越靠近电源正极的电流越大。",
+        "next_move": "用电流表逐点测量验证，串联电路各测量点读数相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-057_03",
+        "pattern": "测支路电流时把电流表并联在灯泡两端。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：测支路电流时把电流表并联在灯泡两端。",
+        "next_move": "电流表必须串联在待测支路中，正接线柱进、负接线柱出。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_physics-057_01",
+      "claim": "支撑 key_points[1]",
+      "source": "pep_physics_9 pep_physics_9:3.5",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:3.5",
+      "page": 56,
+      "quote": "并联电路干路中的电流等于各支路中的电流之和。",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

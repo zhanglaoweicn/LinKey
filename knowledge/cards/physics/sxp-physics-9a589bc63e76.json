@@ -1,0 +1,212 @@
+{
+  "title": "雷达测距与回波时间：往返计时折半求距离",
+  "definition": "雷达测距是发射电磁波脉冲并接收目标反射回波，利用往返时间差乘以光速再除以二求出目标距离的方法。",
+  "key_points": [
+    "雷达发出短脉冲，目标反射后形成回波。",
+    "测得的时间差是往返时间，单程时间取其一半。",
+    "空气中常取电磁波速c=3.0×10^8 m/s。",
+    "先统一成米、秒，再用s=cΔt/2。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "建立测距流程",
+      "detail": "把一次测距看成发射脉冲、电磁波传播、目标反射、回波接收、读出延迟、计算距离六个环节，先画出先后顺序。",
+      "visual": "flow",
+      "id": "step_sxp-physics-9a589bc63e76_01"
+    },
+    {
+      "step": "画出往返路径",
+      "detail": "用射线图从雷达向目标画去程，再从目标向雷达画回波，两条路径对应同一段空间距离，所以计时差包含两次这段路程。",
+      "visual": "ray",
+      "id": "step_sxp-physics-9a589bc63e76_02"
+    },
+    {
+      "step": "辨析传播条件",
+      "detail": "用相反方向箭头表示信号传播方向，不表示物体受力；电磁波传播不依赖介质，空气中测距通常把速度取为光速c。",
+      "visual": "forces",
+      "id": "step_sxp-physics-9a589bc63e76_03"
+    },
+    {
+      "step": "推导核心公式",
+      "detail": "设目标距离为s、延迟为Δt，去程加返程总路程为2s；由速度关系得2s=cΔt，整理得到s=cΔt/2。",
+      "visual": "formula",
+      "id": "step_sxp-physics-9a589bc63e76_04"
+    },
+    {
+      "step": "统一单位再代入",
+      "detail": "题目若给微秒或千米，先换成秒和米：1微秒=10^-6秒，1千米=10^3米；统一后再代入，避免数量级错误。",
+      "visual": "table",
+      "id": "step_sxp-physics-9a589bc63e76_05"
+    },
+    {
+      "step": "进行结果核对",
+      "detail": "检查答案数量级：延迟为微秒到毫秒时，距离应与cΔt同量级但小于未折半值；若忘记折半，结果会变成真实距离的两倍。",
+      "visual": "bars",
+      "id": "step_sxp-physics-9a589bc63e76_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把Δt当单程时间，直接用s=cΔt。",
+      "why": "回波经历去程和返程，计时器记录的是往返总时间。",
+      "fix": "先取单程时间Δt/2，再算距离。",
+      "id": "mistake_sxp-physics-9a589bc63e76_01"
+    },
+    {
+      "wrong": "把120微秒直接写成120秒代入。",
+      "why": "单位没有换成国际单位制，数值会放大10^6倍。",
+      "fix": "先换1微秒=10^-6秒，再代入公式。",
+      "id": "mistake_sxp-physics-9a589bc63e76_02"
+    },
+    {
+      "wrong": "认为雷达波必须靠空气传播。",
+      "why": "电磁波传播不依赖介质，这和机械波不同。",
+      "fix": "真空中速度取c，空气中近似取c。",
+      "id": "mistake_sxp-physics-9a589bc63e76_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断题目给出的时间对应去程、返程，还是两段路程合起来的总时间。",
+    "把长度换成米、时间换成秒，再选用速度、路程、时间之间的关系。",
+    "代入前核对计时差是否包含返回过程，并据此处理代入的时间量。"
+  ],
+  "example_problems": [
+    {
+      "question": "一部雷达发出脉冲后，经过2.0×10^-4 s收到同一目标反射的回波。取c=3.0×10^8 m/s，求目标到雷达的距离。",
+      "answer": "3.0×10^4 m，即30 km。",
+      "steps": [
+        "时间已是秒，无需换算。",
+        "Δt是往返时间，单程时间为1.0×10^-4 s。",
+        "s=cΔt/2=3.0×10^8×2.0×10^-4÷2=3.0×10^4 m=30 km。"
+      ],
+      "check": "量纲为(m/s)·s=m；若不折半会得到60 km，正好是实际距离的两倍，说明折半合理。",
+      "variants": "若延迟改为1.0×10^-4 s，其他条件不变，则距离为15 km。",
+      "id": "example_sxp-physics-9a589bc63e76_01"
+    },
+    {
+      "question": "雷达屏幕显示某回波延迟120 μs，取空气电磁波速为3.0×10^8 m/s，求目标距离多少千米？",
+      "answer": "18 km。",
+      "steps": [
+        "先把120 μs换成秒：120×10^-6 s=1.20×10^-4 s。",
+        "回波时间为往返时间，单程时间为6.0×10^-5 s。",
+        "s=cΔt/2=3.0×10^8×1.20×10^-4÷2=1.8×10^4 m。",
+        "1.8×10^4 m=18 km。"
+      ],
+      "check": "长度换算成米、时间换算成秒后代入，单位为米；18 km小于未折半时的36 km，符合往返关系。",
+      "variants": "若延迟为240 μs，其他条件不变，则距离为36 km。",
+      "id": "example_sxp-physics-9a589bc63e76_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "forces",
+    "ray",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据电磁振荡与电磁波、普通高中教科书·物理选择性必修第二册·第四章 电磁振荡与电磁波",
+  "id": "sxp-physics-9a589bc63e76",
+  "subject": "physics",
+  "grade": "选择性必修第二册",
+  "chapter": "第四章  电磁振荡与电磁波",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:24:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_xb2",
+        "book_title": "普通高中教科书·物理选择性必修第二册",
+        "chapter_title": "第四章 电磁振荡与电磁波",
+        "section_id": "pep_physics_xb2:4.1",
+        "section_title": "第四章 电磁振荡与电磁波",
+        "pages": [
+          75,
+          94
+        ],
+        "score": 2.401,
+        "quote": "而在电磁波相互“感应”，而不是靠介质的机械传递。中，电场强度E 和磁感应麦克斯韦从理论上预见，电磁波在真空中的传播速度 强度B 这两个物理量随时等于光速c，由此，麦克斯韦预言了光是电磁波！他说： 间和空间做周期性变化。“我们有充分的理由断定，光本身是……按电磁波规律传播（p.82）在以后的一系列实验中，赫兹观察到了电磁波的反射、折射、干涉、偏振和衍射等现象。他还测得电磁波在真空中的速度等于光速c，证明了电磁波与光的统一性。这样，赫兹证实了麦克斯韦的电磁场理论。赫兹的实验为无线电技术的发展开拓了道路，后人为了纪念他，…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：雷达发出短脉冲，目标反射后形成回波。",
+    "能在题目情境中运用：测得的时间差是往返时间，单程时间取其一半。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一部雷达发出脉冲后，经过2.0×10^-4 s收到同一目标反射的回波。取c=3.0×10^8 m/s，求目标到雷达的距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把Δt当单程时间，直接用s=cΔt。（原因：回波经历去程和返程，计时器记录的是往返总时间。）",
+      "partial": "能复述部分结论（如：雷达发出短脉冲，目标反射后形成回波。），但步骤不完整或缺少依据与检查。",
+      "full": "3.0×10^4 m，即30 km。；并能说明依据：时间已是秒，无需换算。；检查：量纲为(m/s)·s=m；若不折半会得到60 km，正好是实际距离的两倍，说明折半合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-9a589bc63e76_01",
+        "pattern": "把Δt当单程时间，直接用s=cΔt。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把Δt当单程时间，直接用s=cΔt。",
+        "next_move": "先取单程时间Δt/2，再算距离。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-9a589bc63e76_02",
+        "pattern": "把120微秒直接写成120秒代入。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把120微秒直接写成120秒代入。",
+        "next_move": "先换1微秒=10^-6秒，再代入公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-9a589bc63e76_03",
+        "pattern": "认为雷达波必须靠空气传播。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：认为雷达波必须靠空气传播。",
+        "next_move": "真空中速度取c，空气中近似取c。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb2",
+      "section_id": "pep_physics_xb2:4.1",
+      "page": 75,
+      "book_title": "普通高中教科书·物理选择性必修第二册",
+      "chapter_title": "第四章 电磁振荡与电磁波",
+      "section_title": "第四章 电磁振荡与电磁波",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.401,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "title": "角平分线的性质：到两边等距：作垂线、证全等、用等量",
+  "definition": "角平分线上的任一点，到这个角两边的垂直距离相等；这里的距离指从该点向两边所作垂线段的长度。",
+  "key_points": [
+    "点必须在角平分线上，距离要量到角的两边。",
+    "距离必须从该点作垂线，垂线段长度才是距离。",
+    "推理主线：构造两个直角三角形，再用全等得到线段相等。",
+    "常用于求线段长、证明相等，关键是先标出垂直关系。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨认对象",
+      "detail": "给出∠AOB和平分线OC，在OC上取点P；明确角的两边是射线OA、OB。",
+      "visual": "angle",
+      "id": "step_sxp-math-1941ff2a5632_01"
+    },
+    {
+      "step": "作出距离",
+      "detail": "从P分别向OA、OB作垂线，垂足为D、E，得到PD、PE；强调距离不是斜线段。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-1941ff2a5632_02"
+    },
+    {
+      "step": "寻找全等",
+      "detail": "∠PDO=∠PEO=90°，∠DOP=∠POE，OP=OP，两个直角三角形可证全等。",
+      "visual": "formula",
+      "id": "step_sxp-math-1941ff2a5632_03"
+    },
+    {
+      "step": "归纳性质",
+      "detail": "由全等得PD=PE，归纳为角平分线上的点到角两边距离相等，简记为PD=PE。",
+      "visual": "formula",
+      "id": "step_sxp-math-1941ff2a5632_04"
+    },
+    {
+      "step": "应用解题",
+      "detail": "遇求某点到其中一边距离，先确认该点在平分线上，再作另一边垂线，把未知量转为相等量。",
+      "visual": "flow",
+      "id": "step_sxp-math-1941ff2a5632_05"
+    },
+    {
+      "step": "检查条件",
+      "detail": "若点不在平分线上或所作线段不垂直，不能直接用性质；先补垂线或证明平分。",
+      "visual": "flow",
+      "id": "step_sxp-math-1941ff2a5632_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "学生把点到边上任意一点的连线当成距离，直接用性质求相等。",
+      "why": "距离必须是垂线段长度，斜线段会随取点变化。",
+      "fix": "先作垂足，标出直角符号，再使用等距结论。",
+      "id": "mistake_sxp-math-1941ff2a5632_01"
+    },
+    {
+      "wrong": "学生看到点在角内就用角平分线性质，没有核对点是否在角平分线上。",
+      "why": "性质条件含两层：点在平分线上，距离量到角的两边。",
+      "fix": "先写出该点在角平分线上，再推出两条垂线段相等。",
+      "id": "mistake_sxp-math-1941ff2a5632_02"
+    },
+    {
+      "wrong": "学生把角平分线上的点到顶点距离与到两边距离混为一谈。",
+      "why": "连接顶点的线段与两条垂线段作用不同，一般不相等。",
+      "fix": "用字母分清OP、PD、PE，并在图上标出垂足。",
+      "id": "mistake_sxp-math-1941ff2a5632_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找角平分线和角两边，确认所求线段是不是垂直距离。",
+    "方法：从该点向两边作垂线，观察形成的两个直角三角形。",
+    "关键步：利用平分得到的相等角、公共斜边和直角，先证明两个三角形全等。"
+  ],
+  "example_problems": [
+    {
+      "question": "设∠AOB的平分线为OC，点P在OC上。PD⊥OA，PE⊥OB，垂足分别为D、E。已知PD=3.6 cm，求PE的长。",
+      "answer": "PE=3.6 cm。",
+      "steps": [
+        "确认P在∠AOB的平分线OC上，PD、PE分别垂直于角的两边，所以它们都是P到两边的距离。",
+        "由角平分线性质，角平分线上的点到角两边距离相等，得PE=PD。",
+        "代入PD=3.6 cm，得PE=3.6 cm。"
+      ],
+      "check": "PD、PE都以cm计，且都是垂线段；把PE=3.6 cm代回，与PD相等，符合性质。",
+      "variants": [
+        "变式：若PE=5.2 cm，则PD=？ （5.2 cm）",
+        "变式：若把PE改成从P到OB的一条斜线段，能否用性质直接求？ （不能，必须是垂线段）"
+      ],
+      "id": "example_sxp-math-1941ff2a5632_01"
+    },
+    {
+      "question": "在∠MON中，OQ平分∠MON，点A在OQ上。AB⊥OM，AC⊥ON，垂足为B、C。已知AB=2x-3，AC=x+4，求x及AB、AC的长。",
+      "answer": "x=7，AB=AC=11。",
+      "steps": [
+        "因为A在角平分线OQ上，且AB⊥OM、AC⊥ON，所以AB、AC是A到角两边的距离。",
+        "由角平分线性质得AB=AC，于是2x-3=x+4。",
+        "移项：把含x的项移到左边，常数项移到右边，得2x-x=4+3。",
+        "合并同类项：得1·x=7。",
+        "化系数为1：得x=7。",
+        "代入原式：AB=2×7-3=11，AC=7+4=11。"
+      ],
+      "check": "把x=7代回，AB=11、AC=11，二者相等，符合角平分线等距；AB、AC都是长度表达式，单位一致。",
+      "variants": [
+        "变式：若AB=3x-2，AC=x+6，求x。 （x=4）",
+        "变式：若AB=5y+1，AC=2y+10，求y。 （y=3）"
+      ],
+      "id": "example_sxp-math-1941ff2a5632_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据角的平分线性质及应用、八年级上册第5章直角三角形目录",
+  "id": "sxp-math-1941ff2a5632",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第5章 直角三角形 · 5.4 角平分线的性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:09:04",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：点必须在角平分线上，距离要量到角的两边。",
+    "能在题目情境中运用：距离必须从该点作垂线，垂线段长度才是距离。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设∠AOB的平分线为OC，点P在OC上。PD⊥OA，PE⊥OB，垂足分别为D、E。已知PD=3.6 cm，求PE的长。",
+    "response_levels": {
+      "gap": "出现典型错误：学生把点到边上任意一点的连线当成距离，直接用性质求相等。（原因：距离必须是垂线段长度，斜线段会随取点变化。）",
+      "partial": "能复述部分结论（如：点必须在角平分线上，距离要量到角的两边。），但步骤不完整或缺少依据与检查。",
+      "full": "PE=3.6 cm。；并能说明依据：确认P在∠AOB的平分线OC上，PD、PE分别垂直于角的两边，所以它们都是P到两边的距离。；检查：PD、PE都以cm计，且都是垂线段；把PE=3.6 cm代回，与PD相等，符合性质。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-1941ff2a5632_01",
+        "pattern": "学生把点到边上任意一点的连线当成距离，直接用性质求相等。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：学生把点到边上任意一点的连线当成距离，直接用性质求相等。",
+        "next_move": "先作垂足，标出直角符号，再使用等距结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1941ff2a5632_02",
+        "pattern": "学生看到点在角内就用角平分线性质，没有核对点是否在角平分线上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：学生看到点在角内就用角平分线性质，没有核对点是否在角平分线上。",
+        "next_move": "先写出该点在角平分线上，再推出两条垂线段相等。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-1941ff2a5632_03",
+        "pattern": "学生把角平分线上的点到顶点距离与到两边距离混为一谈。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：学生把角平分线上的点到顶点距离与到两边距离混为一谈。",
+        "next_move": "用字母分清OP、PD、PE，并在图上标出垂足。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

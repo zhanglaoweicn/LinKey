@@ -1,0 +1,246 @@
+{
+  "title": "空集及集合的规模分类：先判元素，再数规模",
+  "definition": "空集是不含任何元素的集合，记作∅或{}；按元素个数，集合可分为有限集和无限集，有限集的元素个数记为card(A)。",
+  "key_points": [
+    "空集没有元素；{}与∅表示同一集合，但{∅}含一个元素。",
+    "方程无实根时，其解集为空集；别把“0”当作空集元素。",
+    "有限集元素个数有限，可用card(A)计数；无限集元素不能数尽。",
+    "判断规模先看元素是否可逐个列尽，再决定有限或无限。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别空集",
+      "detail": "先问集合中是否有元素。若条件永远不能满足，如x²+1=0在实数范围内无解，解集就是空集，记作∅。",
+      "visual": "flow",
+      "id": "step_sxp-math-c3d289920236_01"
+    },
+    {
+      "step": "区分符号",
+      "detail": "∅表示没有元素；{∅}把一个集合当作元素，因此不是空集；{0}含数字0，也不是空集。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-c3d289920236_02"
+    },
+    {
+      "step": "建立规模分类",
+      "detail": "看元素个数：能数完的集合叫有限集，数不完的集合叫无限集；空集属于有限集，元素个数为0。",
+      "visual": "flow",
+      "id": "step_sxp-math-c3d289920236_03"
+    },
+    {
+      "step": "学会计数记号",
+      "detail": "若A是有限集，用card(A)表示A中元素个数；如A={2,4,6}，逐个列元素得card(A)=3。",
+      "visual": "formula",
+      "id": "step_sxp-math-c3d289920236_04"
+    },
+    {
+      "step": "处理方程解集",
+      "detail": "解方程后先把根写成集合，再判空或计数；无根写∅，有一个根写单元素集，有两个根写两元素集。",
+      "visual": "formula",
+      "id": "step_sxp-math-c3d289920236_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把∅写成{0}",
+      "why": "0是一个数，写进花括号就成了一个元素，集合不再为空。",
+      "fix": "无元素时写∅或{}；含数字0时写{0}。",
+      "id": "mistake_sxp-math-c3d289920236_01"
+    },
+    {
+      "wrong": "把{∅}看成空集",
+      "why": "花括号内有元素，这个元素就是∅，所以它含1个元素。",
+      "fix": "数最外层花括号里的元素个数，{∅}的规模为1。",
+      "id": "mistake_sxp-math-c3d289920236_02"
+    },
+    {
+      "wrong": "方程x²+1=0的实数解集写成{无}",
+      "why": "“无”不是实数解，不能作为集合元素。",
+      "fix": "先说明实数范围无解，再把解集记作∅。",
+      "id": "mistake_sxp-math-c3d289920236_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先区分“集合本身”与“集合的元素”，再看条件能否产生元素。",
+    "方法：解方程时先移项、合并、化系数，再把根逐个放进集合；没有根就回到空集判定。",
+    "关键步：数最外层花括号里的元素；遇到∅作元素时，也要把它算作一个元素。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程2x-6=0的实数解集A，并判断A是否为空集；若A为有限集，求card(A)。",
+      "answer": "A={3}，A不是空集，card(A)=1",
+      "steps": [
+        "移项：由2x-6=0得2x=6。",
+        "合并：本式没有同类项可再合并，仍为2x=6。",
+        "化系数：两边同除以2，得x=3。",
+        "写成解集：A={3}，只有元素3，所以A非空且card(A)=1。"
+      ],
+      "check": "代回：2×3-6=0成立；集合A中最外层花括号里只有3，计数为1。",
+      "variants": [
+        "解方程5x-10=0的实数解集B，并求card(B)。（B={2}，card(B)=1）",
+        "解方程x+7=7的实数解集C，并判断C是否为空集。（C={0}，C不是空集）"
+      ],
+      "id": "example_sxp-math-c3d289920236_01"
+    },
+    {
+      "question": "判断D={x∈R | x²+1=0}是否为空集；若是有限集，求card(D)。",
+      "answer": "D=∅，D是有限集，card(D)=0",
+      "steps": [
+        "移项：由x²+1=0得x²=-1。",
+        "合并：两边没有同类项可再合并，仍为x²=-1。",
+        "化系数：x²的系数已是1；在实数范围内x²≥0，不可能等于-1。",
+        "因此没有实数满足描述条件，D=∅；空集含0个元素，card(D)=0。"
+      ],
+      "check": "任取实数x都有x²≥0，不能使x²=-1；空集计数为0。",
+      "variants": [
+        "判断{x∈R | x²+9=0}并求元素个数。（∅，元素个数为0）",
+        "判断{x∈R | x²=0}是否为空集。（{0}，不是空集）"
+      ],
+      "id": "example_sxp-math-c3d289920236_02"
+    },
+    {
+      "question": "设E={∅}，F={0}，分别判断E、F是否为空集；若为有限集，求card(E)、card(F)。",
+      "answer": "E={∅}不是空集，card(E)=1；F={0}不是空集，card(F)=1。",
+      "steps": [
+        "看E的最外层花括号：其中有元素∅，所以E不是空集。",
+        "∅作为一个整体只算一个元素，因此card(E)=1。",
+        "看F的最外层花括号：其中有元素0，0是数字，所以F不是空集。",
+        "F中只有元素0，因此card(F)=1。"
+      ],
+      "check": "E的计数框中装着∅这一个元素，F的计数框中装着0这一个元素，均与空集不同。",
+      "variants": [
+        "判断H={}是否为空集，并求card(H)。（H=∅，card(H)=0）",
+        "求K={∅,0}的元素个数。（card(K)=2）"
+      ],
+      "id": "example_sxp-math-c3d289920236_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "cell-diagram"
+  ],
+  "source": "自写讲义；依据集合的概念与表示及集合的基本运算、普通高中教科书·数学必修第一册·第一章集合与常用逻辑用语",
+  "id": "sxp-math-c3d289920236",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 00:57:49",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.1",
+        "section_title": "1.1 集合的概念",
+        "pages": [
+          9,
+          13
+        ],
+        "score": 3.023,
+        "quote": "像这样把集合的所有元素一一列举出来，并用花括号“{ }”括起来表示集合的方法叫做列举法.例 1 用列举法表示下列集合:(1) 小于 10 的所有自然数组成的集合;(2) 方程  $ x^{2}=x $  的所有实数根组成的集合.解：（1）设小于10的所有自然数组成的集合为 $A$ ，那么（p.10）思考举例说明，用自然语言、列举法和描述法表示集合时各自的特点.练习1. 判断下列元素的全体是否组成集合，并说明理由：(1) A, B 是平面  $ \\alpha $  内的定点，在平面  $ \\alpha $  内与 A…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.3",
+        "section_title": "1.3 集合的基本运算",
+        "pages": [
+          17,
+          23
+        ],
+        "score": 2.929,
+        "quote": "在上述两个问题中，集合 $C$ 是由所有既属于集合 $A$ 又属于集合 $B$ 的元素组成的.一般地，由所有属于集合 $A$ 且属于集合 $B$ 的元素组成的集合，称为集合 $A$ 与 $B$ 的交集（intersection set），记作 $A \\cap B$ （读作“$A$ 交 $B$”），即（p.18）集合中元素的个数在研究集合时，经常遇到有关集合中元素的个数问题。我们把含有限个元素的集合 A 叫做有限集，用 card（A）来表示有限集合 A 中元素的个数。例如，$A=\\{a,b,c\\}$，则 card(A…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：空集没有元素；{}与∅表示同一集合，但{∅}含一个元素。",
+    "能在题目情境中运用：方程无实根时，其解集为空集；别把“0”当作空集元素。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程2x-6=0的实数解集A，并判断A是否为空集；若A为有限集，求card(A)。",
+    "response_levels": {
+      "gap": "出现典型错误：把∅写成{0}（原因：0是一个数，写进花括号就成了一个元素，集合不再为空。）",
+      "partial": "能复述部分结论（如：空集没有元素；{}与∅表示同一集合，但{∅}含一个元素。），但步骤不完整或缺少依据与检查。",
+      "full": "A={3}，A不是空集，card(A)=1；并能说明依据：移项：由2x-6=0得2x=6。；检查：代回：2×3-6=0成立；集合A中最外层花括号里只有3，计数为1。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-c3d289920236_01",
+        "pattern": "把∅写成{0}",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把∅写成{0}",
+        "next_move": "无元素时写∅或{}；含数字0时写{0}。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c3d289920236_02",
+        "pattern": "把{∅}看成空集",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把{∅}看成空集",
+        "next_move": "数最外层花括号里的元素个数，{∅}的规模为1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-c3d289920236_03",
+        "pattern": "方程x²+1=0的实数解集写成{无}",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：方程x²+1=0的实数解集写成{无}",
+        "next_move": "先说明实数范围无解，再把解集记作∅。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.3",
+      "page": 17,
+      "quote": "我们把含有限个元素的集合 A 叫做有限集，用 card（A）来表示有限集合 A 中元素的个数。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.31
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.3",
+      "page": 17,
+      "quote": "我们把含有限个元素的集合 A 叫做有限集，用 card（A）来表示有限集合 A 中元素的个数。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.346
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "title": "圆周长及面积：半径定大小，周长面积分清",
+  "definition": "圆的周长是绕圆一周的边线长度，面积是圆面占平面的大小；知道半径r或直径d后，可用固定倍数π计算C=πd=2πr、S=πr×r。",
+  "key_points": [
+    "半径r决定圆的大小，直径d=2r，先统一成半径更稳。",
+    "周长算围一圈的长度，用C=πd或C=2πr，单位是长度。",
+    "面积算圆面大小，用S=πr×r，结果是平方单位。",
+    "半圆面积取整圆一半，半圆周长还要加上一条直径。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "认准半径和直径",
+      "detail": "先看圆的中心点：从圆心到圆边是半径r，穿过圆心且两端在圆上是直径d；同一个圆里d=2r，后续都先化成半径最稳。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8e7e7723e16c_01"
+    },
+    {
+      "step": "理解周长的来源",
+      "detail": "周长指沿圆边围一圈的长度。用绳子围、滚动圆片等方法会发现：圆的周长总是直径的约3.14倍，这个固定倍数记作π，计算常取3.14。",
+      "visual": "flow",
+      "id": "step_sxp-math-8e7e7723e16c_02"
+    },
+    {
+      "step": "掌握周长公式",
+      "detail": "因为周长=π×直径，而直径=2×半径，所以C=πd=2πr。求周长时看清给的是半径还是直径，结果写厘米、米等长度单位。",
+      "visual": "formula",
+      "id": "step_sxp-math-8e7e7723e16c_03"
+    },
+    {
+      "step": "推导面积公式",
+      "detail": "把圆平均分成许多小份后交错拼合，形状越来越像长方形：长近似为圆周长的一半，即πr，宽为r，所以面积S=πr×r。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-8e7e7723e16c_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按四步走：圈已知量；若给直径先求半径；判断求一圈长度还是圆面大小；代入公式并写单位。流程清楚能少犯混用公式的错。",
+      "visual": "flow",
+      "id": "step_sxp-math-8e7e7723e16c_05"
+    },
+    {
+      "step": "辨清单位和半圆",
+      "detail": "面积表示圆面占平面大小，用平方厘米、平方米；周长表示边界长度，不能带平方。遇到半圆，面积取整圆一半，周长还要加上一条直径。",
+      "visual": "labeled",
+      "id": "step_sxp-math-8e7e7723e16c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到直径6 cm，直接写S=3.14×6×6=113.04 cm²。",
+      "why": "直径不是半径，面积公式用的是半径。",
+      "fix": "先求r=d÷2=3 cm，再算S=3.14×3×3=28.26 cm²。",
+      "id": "mistake_sxp-math-8e7e7723e16c_01"
+    },
+    {
+      "wrong": "求半圆周长时只算圆周长的一半：3.14×r。",
+      "why": "把半圆周长漏成了一段弯边，忘记还要加直径。",
+      "fix": "半圆周长=圆周长的一半+直径，即πr+2r。",
+      "id": "mistake_sxp-math-8e7e7723e16c_02"
+    },
+    {
+      "wrong": "把圆的周长写成18.84 cm²。",
+      "why": "周长是一圈边线的长度，不该用平方单位。",
+      "fix": "周长用cm、m等长度单位；面积才用cm²、m²。",
+      "id": "mistake_sxp-math-8e7e7723e16c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题求的是围一圈的长度，还是圆面占平面的大小。",
+    "方法：圈出已知量；给直径先除以2得半径，再选C=πd=2πr或S=πr×r。",
+    "关键步：把半径或直径代入对应公式，最后核对单位：周长用长度，面积用平方单位。"
+  ],
+  "example_problems": [
+    {
+      "question": "一个圆形花坛的半径是4 m，求它的周长和面积（π取3.14）。",
+      "answer": "周长25.12 m，面积50.24 m²。",
+      "steps": [
+        "半径r=4 m，求周长用C=2πr。",
+        "C=2×3.14×4=6.28×4=25.12（m）。",
+        "求面积用S=πr×r。",
+        "S=3.14×4×4=12.56×4=50.24（m²）。"
+      ],
+      "check": "直径d=8 m，用C=πd验算：3.14×8=25.12 m，与周长一致；周长单位是m，面积单位是m²。",
+      "variants": [
+        "直径8 m的圆形花坛，求周长和面积（周长25.12 m，面积50.24 m²）。"
+      ],
+      "id": "example_sxp-math-8e7e7723e16c_01"
+    },
+    {
+      "question": "一张圆形桌布的直径是6 dm，求它的周长和面积（π取3.14）。",
+      "answer": "周长18.84 dm，面积28.26 dm²。",
+      "steps": [
+        "直径d=6 dm，先求半径：r=6÷2=3（dm）。",
+        "周长用C=πd：C=3.14×6=18.84（dm）。",
+        "面积用S=πr×r：S=3.14×3×3=28.26（dm²）。"
+      ],
+      "check": "用半径算周长：2×3.14×3=18.84 dm，和上式一致；dm是长度单位，dm²是面积单位。",
+      "variants": [
+        "半径6 dm的圆形桌布，求周长和面积（周长37.68 dm，面积113.04 dm²）。"
+      ],
+      "id": "example_sxp-math-8e7e7723e16c_02"
+    },
+    {
+      "question": "一个半圆形小花园的直径是10 m，求它的周长和面积（π取3.14）。",
+      "answer": "周长25.7 m，面积39.25 m²。",
+      "steps": [
+        "直径d=10 m，半径r=10÷2=5（m）。",
+        "圆周长的一半：2×3.14×5÷2=15.7（m）。",
+        "半圆周长还要加直径：15.7+10=25.7（m）。",
+        "半圆面积是整圆面积的一半：3.14×5×5÷2=78.5÷2=39.25（m²）。"
+      ],
+      "check": "整圆周长为3.14×10=31.4 m，一半是15.7 m；再加直径10 m得25.7 m。面积单位为m²，周长单位为m。",
+      "variants": [
+        "半径5 m的半圆形小花园，求周长和面积（周长25.7 m，面积39.25 m²）。"
+      ],
+      "id": "example_sxp-math-8e7e7723e16c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据圆的周长与面积、五年级下册数学第一单元 完美的图形——圆",
+  "id": "sxp-math-8e7e7723e16c",
+  "subject": "math",
+  "grade": "五年级下",
+  "chapter": "一 完美的图形——圆 · 圆周长及面积",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 10:05:15",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：半径r决定圆的大小，直径d=2r，先统一成半径更稳。",
+    "能在题目情境中运用：周长算围一圈的长度，用C=πd或C=2πr，单位是长度。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一个圆形花坛的半径是4 m，求它的周长和面积（π取3.14）。",
+    "response_levels": {
+      "gap": "出现典型错误：看到直径6 cm，直接写S=3.14×6×6=113.04 cm²。（原因：直径不是半径，面积公式用的是半径。）",
+      "partial": "能复述部分结论（如：半径r决定圆的大小，直径d=2r，先统一成半径更稳。），但步骤不完整或缺少依据与检查。",
+      "full": "周长25.12 m，面积50.24 m²。；并能说明依据：半径r=4 m，求周长用C=2πr。；检查：直径d=8 m，用C=πd验算：3.14×8=25.12 m，与周长一致；周长单位是m，面积单位是m²。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-8e7e7723e16c_01",
+        "pattern": "看到直径6 cm，直接写S=3.14×6×6=113.04 cm²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到直径6 cm，直接写S=3.14×6×6=113.04 cm²。",
+        "next_move": "先求r=d÷2=3 cm，再算S=3.14×3×3=28.26 cm²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8e7e7723e16c_02",
+        "pattern": "求半圆周长时只算圆周长的一半：3.14×r。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求半圆周长时只算圆周长的一半：3.14×r。",
+        "next_move": "半圆周长=圆周长的一半+直径，即πr+2r。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-8e7e7723e16c_03",
+        "pattern": "把圆的周长写成18.84 cm²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把圆的周长写成18.84 cm²。",
+        "next_move": "周长用cm、m等长度单位；面积才用cm²、m²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

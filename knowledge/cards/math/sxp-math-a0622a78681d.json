@@ -1,0 +1,196 @@
+{
+  "title": "解一元一次不等式组（不等式组及其解集、不等式组的解法）：逐个求解再找公共解集",
+  "definition": "一元一次不等式组是把几个含同一未知数的一次不等式放在一起同时考虑，它的解集是各成员解集的重合部分，解题时逐个求出再找重合部分。",
+  "key_points": [
+    "每个不等式独立求解，按移项、合并、化系数顺序推进。",
+    "乘或除以负数时，不等号方向必须反向。",
+    "都向右取更靠右的起点，都向左取更靠左的终点。",
+    "两条件方向相反时，先看数轴是否重合；不重合就无解。",
+    "答案写成同时满足的最简不等式，如a<x≤b或x≤b。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别任务",
+      "detail": "先判断题目是不是要求同一未知数同时满足多个一次不等式；是，就把它作为不等式组处理。",
+      "visual": "flow",
+      "id": "step_sxp-math-a0622a78681d_01"
+    },
+    {
+      "step": "明确解集含义",
+      "detail": "把每个不等式先看作一个限制条件，整个组的解必须让所有限制同时成立，可在数轴上找重叠段。",
+      "visual": "formula",
+      "id": "step_sxp-math-a0622a78681d_02"
+    },
+    {
+      "step": "逐个解不等式",
+      "detail": "对每一项分别去括号、移项、合并同类项、化系数为1；乘除负数时立即反向，不要等到最后。",
+      "visual": "formula",
+      "id": "step_sxp-math-a0622a78681d_03"
+    },
+    {
+      "step": "表示各自解集",
+      "detail": "把解出的边界点标在数轴上，严格不等号画空心点，含等号的画实心点，并画出方向。",
+      "visual": "number-line",
+      "id": "step_sxp-math-a0622a78681d_04"
+    },
+    {
+      "step": "取公共部分",
+      "detail": "比较两条方向线：都向右取更靠右起点，都向左取更靠左终点，一头向一头反向时只看是否相交。",
+      "visual": "number-line",
+      "id": "step_sxp-math-a0622a78681d_05"
+    },
+    {
+      "step": "回写并检验",
+      "detail": "把重合段写成最简不等式或判断无解，再取一个段内数和边界点代入原不等式组核对。",
+      "visual": "flow",
+      "id": "step_sxp-math-a0622a78681d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "解 -2x>4 时写成 x>-2。",
+      "why": "除以负数时没有改变不等号方向。",
+      "fix": "除以 -2 后改为 x<-2，并把边界点 4÷(-2)=-2 算准。",
+      "id": "mistake_sxp-math-a0622a78681d_01"
+    },
+    {
+      "wrong": "分别解出 x>1 和 x<5 后只写 x>1。",
+      "why": "漏掉另一个条件，没有取公共部分。",
+      "fix": "画数轴重叠，公共段是 1<x<5。",
+      "id": "mistake_sxp-math-a0622a78681d_02"
+    },
+    {
+      "wrong": "遇到 x≤3 与 x>3 时写成 3<x≤3。",
+      "why": "把矛盾边界硬写成解集，忽略没有数能同时满足。",
+      "fix": "看端点能否同时满足，矛盾则写无解。",
+      "id": "mistake_sxp-math-a0622a78681d_03"
+    }
+  ],
+  "hints_ladder": [
+    "先把它看成几个条件同时成立，不要急着合并成一个式子。",
+    "逐个解不等式，过程按去括号、移项、合并、化系数走。",
+    "重点检查乘除负数是否变号，再把各解集在数轴上找重合处。"
+  ],
+  "example_problems": [
+    {
+      "question": "求不等式组 {2x-1≤7，3x+2>-4} 的解集。",
+      "answer": "-2<x≤4",
+      "steps": [
+        "解①：2x-1≤7，移项得2x≤8，化系数为1得x≤4。",
+        "解②：3x+2>-4，移项得3x>-6，化系数为1得x>-2。",
+        "把x≤4与x>-2在数轴上取重合部分，得到-2<x≤4。"
+      ],
+      "check": "取x=0：-1≤7且2>-4，成立；x=-2使②为-4>-4不成立，x=4使①等号成立且②成立，端点处理正确。",
+      "variants": [
+        "求 {2x-1<7，3x+2≥-4} 的解集（答案：-2≤x<4）。"
+      ],
+      "id": "example_sxp-math-a0622a78681d_01"
+    },
+    {
+      "question": "求不等式组 {5-2x≥1，x+3>2x-1} 的解集。",
+      "answer": "x≤2",
+      "steps": [
+        "解①：5-2x≥1，移项得-2x≥-4，除以-2并反向得x≤2。",
+        "解②：x+3>2x-1，移项得x-2x>-1-3，合并得-x>-4，除以-1并反向得x<4。",
+        "取x≤2与x<4的重合部分，因x≤2已包含在x<4内，所以解集为x≤2。"
+      ],
+      "check": "取x=2：①为1≥1，②为5>3，成立；取x=3：②成立但①为-1≥1不成立，说明上界不能到3。",
+      "variants": [
+        "若①改为5-2x<1，②不变，求新解集（答案：2<x<4）。"
+      ],
+      "id": "example_sxp-math-a0622a78681d_02"
+    },
+    {
+      "question": "求不等式组 {x+2≥5，2x-1≤3} 的解集。",
+      "answer": "无解",
+      "steps": [
+        "解①：x+2≥5，移项得x≥3。",
+        "解②：2x-1≤3，移项得2x≤4，化系数为1得x≤2。",
+        "要求同时x≥3和x≤2，数轴上没有重合点，所以该组无解。"
+      ],
+      "check": "若存在解，应有3≤x≤2，这不可能；代入边界也不能同时成立，因此无解判断可靠。",
+      "variants": [
+        "若②改为2x-1≤9，求新解集（答案：3≤x≤5）。"
+      ],
+      "id": "example_sxp-math-a0622a78681d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据第三学段数与代数中不等式与不等式组条目、八年级上册第3章一元一次不等式目录",
+  "id": "sxp-math-a0622a78681d",
+  "subject": "math",
+  "grade": "八年级上",
+  "chapter": "第3章 一元一次不等式 · 3.5 一元一次不等式组",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:12:18",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：每个不等式独立求解，按移项、合并、化系数顺序推进。",
+    "能在题目情境中运用：乘或除以负数时，不等号方向必须反向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求不等式组 {2x-1≤7，3x+2>-4} 的解集。",
+    "response_levels": {
+      "gap": "出现典型错误：解 -2x>4 时写成 x>-2。（原因：除以负数时没有改变不等号方向。）",
+      "partial": "能复述部分结论（如：每个不等式独立求解，按移项、合并、化系数顺序推进。），但步骤不完整或缺少依据与检查。",
+      "full": "-2<x≤4；并能说明依据：解①：2x-1≤7，移项得2x≤8，化系数为1得x≤4。；检查：取x=0：-1≤7且2>-4，成立；x=-2使②为-4>-4不成立，x=4使①等号成立且②成立，端点处理正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a0622a78681d_01",
+        "pattern": "解 -2x>4 时写成 x>-2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 -2x>4 时写成 x>-2。",
+        "next_move": "除以 -2 后改为 x<-2，并把边界点 4÷(-2)=-2 算准。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a0622a78681d_02",
+        "pattern": "分别解出 x>1 和 x<5 后只写 x>1。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：分别解出 x>1 和 x<5 后只写 x>1。",
+        "next_move": "画数轴重叠，公共段是 1<x<5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a0622a78681d_03",
+        "pattern": "遇到 x≤3 与 x>3 时写成 3<x≤3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：遇到 x≤3 与 x>3 时写成 3<x≤3。",
+        "next_move": "看端点能否同时满足，矛盾则写无解。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

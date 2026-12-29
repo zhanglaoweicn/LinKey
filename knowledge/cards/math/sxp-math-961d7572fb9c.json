@@ -1,0 +1,235 @@
+{
+  "title": "正弦型函数区间最值：换元定角，端点与峰谷同查",
+  "definition": "在给定 x 区间上，令 u=ωx+φ 求出 u 的范围，比较 sin u 在该范围的端点值与可取的 ±1 值，再按 A 的正负映射回 y=Asin u+b。",
+  "key_points": [
+    "先换元：u=ωx+φ，把 x 区间转成 u 区间。",
+    "ω<0 时端点交换；ω>0 时端点同向。",
+    "候选值来自 u 区间端点与区间内 π/2+kπ 型峰谷点。",
+    "列候选表比较 sin u，再乘 A 加 b 得函数最值。",
+    "检验峰谷对应的 x 是否落在原区间，别漏端点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "第1步：识别结构",
+      "detail": "把函数写成 y=A sin u+b，u=ωx+φ；先固定 A、ω、φ、b 和题目给的 x 区间。",
+      "visual": "formula",
+      "id": "step_sxp-math-961d7572fb9c_01"
+    },
+    {
+      "step": "第2步：换元定角区间",
+      "detail": "把 x 区间两端代入 u=ωx+φ。若 ω>0，得到同向区间；若 ω<0，端点顺序要对调。",
+      "visual": "flow",
+      "id": "step_sxp-math-961d7572fb9c_02"
+    },
+    {
+      "step": "第3步：标出候选点",
+      "detail": "在 u 区间上画正弦简图或数轴，标出两端点，再检查 π/2+kπ 型峰谷点是否落入其中。",
+      "visual": "plot",
+      "id": "step_sxp-math-961d7572fb9c_03"
+    },
+    {
+      "step": "第4步：比较正弦值",
+      "detail": "计算所有候选点的 sin u：端点值、落入区间的峰值 1 或谷值 -1；比较得到 sin u 的最大最小。",
+      "visual": "table",
+      "id": "step_sxp-math-961d7572fb9c_04"
+    },
+    {
+      "step": "第5步：映射回原函数",
+      "detail": "把候选的 sin u 代入 y=A sin u+b；若 A<0，大小顺序会反转，最后写出最大最小值及对应 x。",
+      "visual": "formula",
+      "id": "step_sxp-math-961d7572fb9c_05"
+    },
+    {
+      "step": "第6步：回代检查",
+      "detail": "回看原 x 区间：端点是否取到、峰谷对应的 x 是否属于区间；用代入结果复核。",
+      "visual": "flow",
+      "id": "step_sxp-math-961d7572fb9c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "令 u=ωx+φ 后，仍拿原来的 x 区间去判断 sin 的峰谷。",
+      "why": "sin 的自变量是 u，不是 x；区间对象换了。",
+      "fix": "先把两端 x 变成两端 u，再在 u 区间内找峰谷。",
+      "id": "mistake_sxp-math-961d7572fb9c_01"
+    },
+    {
+      "wrong": "看到 sin 就写最大值 1、最小值 -1，不看给定区间。",
+      "why": "闭区间可能只包含正弦曲线的一段，未必覆盖峰谷。",
+      "fix": "列端点与落入区间的峰谷点，逐一代入比较。",
+      "id": "mistake_sxp-math-961d7572fb9c_02"
+    },
+    {
+      "wrong": "ω<0 时仍按原端点顺序写成较小区间到较大区间。",
+      "why": "乘以负数会改变不等号方向。",
+      "fix": "分别代入两端，再按数值大小重新排列 u 区间。",
+      "id": "mistake_sxp-math-961d7572fb9c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先别急着求 y，确定内层角 u=ωx+φ 在给定 x 区间上扫过哪一段。",
+    "方法：在这段 u 上找正弦的端点和峰谷点，峰谷点用 π/2+kπ 判断是否在区间内。",
+    "关键步：把候选点列成表，先比较 sin u，再按 y=A sin u+b 换算；最后回代确认 x 没出界。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知 f(x)=3sin(2x+π/6)+1，x∈[0,π/2]。求 f(x) 的最大值和最小值，并写出取得时的 x。",
+      "answer": "最大值 4，在 x=π/6 时取得；最小值 -1/2，在 x=π/2 时取得。",
+      "steps": [
+        "令 u=2x+π/6。x=0 时 u=π/6；x=π/2 时 u=2·π/2+π/6=7π/6，所以 u∈[π/6,7π/6]。",
+        "在 [π/6,7π/6] 内，π/2 属于区间，sin(π/2)=1；3π/2 不属于区间，不能取谷值 -1。",
+        "端点值：sin(π/6)=1/2，sin(7π/6)=-1/2。候选正弦值为 1、1/2、-1/2。",
+        "比较得 sin u 最大为 1，最小为 -1/2。代入 y=3sin u+1：最大值 3×1+1=4，最小值 3×(-1/2)+1=-1/2。",
+        "解峰点对应 x：2x+π/6=π/2，移项得 2x=π/3，化系数得 x=π/6；端点 u=7π/6 对应 x=π/2。"
+      ],
+      "check": "代入核对：f(π/6)=3sin(π/2)+1=4；f(0)=5/2；f(π/2)=3sin(7π/6)+1=-1/2。三者比较与答案一致，且两个取最值的 x 均在 [0,π/2] 内。",
+      "variants": [
+        "若 f(x)=3sin(2x+π/6)+1，x∈[0,π/3]，求最大值（最大值 4）",
+        "若区间改为 [π/3,π/2]，求最小值（最小值 -1/2）"
+      ],
+      "id": "example_sxp-math-961d7572fb9c_01"
+    },
+    {
+      "question": "已知 g(x)=2sin(π/3-x)+1，x∈[-π/6,2π/3]。求 g(x) 的最大值和最小值，并写出取得时的 x。",
+      "answer": "最大值 3，在 x=-π/6 时取得；最小值 1-√3，在 x=2π/3 时取得。",
+      "steps": [
+        "令 u=π/3-x。x=-π/6 时 u=π/3+π/6=π/2；x=2π/3 时 u=π/3-2π/3=-π/3，所以 u∈[-π/3,π/2]。",
+        "在 [-π/3,π/2] 内，π/2 属于区间且是峰点；-π/2 不属于区间，不能取谷值 -1。",
+        "端点值：sin(-π/3)=-√3/2，sin(π/2)=1。候选正弦值为 -√3/2、1。",
+        "比较得 sin u 最大为 1，最小为 -√3/2。代入 y=2sin u+1：最大值 2×1+1=3，最小值 2×(-√3/2)+1=1-√3。",
+        "峰点对应 π/3-x=π/2，移项得 -x=π/6，化系数得 x=-π/6；左端最小值对应 u=-π/3，即 x=2π/3。"
+      ],
+      "check": "代入核对：g(-π/6)=3；g(2π/3)=2sin(-π/3)+1=1-√3；区间内没有谷点，候选比较完整。",
+      "variants": [
+        "若 x∈[-π/6,0]，求最大值（最大值 3）",
+        "若 x∈[0,2π/3]，求最小值（最小值 1-√3）"
+      ],
+      "id": "example_sxp-math-961d7572fb9c_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "plot",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据三角函数的图象与性质、普通高中教科书数学必修第一册第五章三角函数",
+  "id": "sxp-math-961d7572fb9c",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第5章 三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:15:25",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.7",
+        "section_title": "5.7 三角函数的应用",
+        "pages": [
+          249,
+          270
+        ],
+        "score": 2.208,
+        "quote": "$$\\sin \\frac {5 \\pi}{3 1} x = 0. 2.$$由计算器可得科学计算器上，有 $ \\sin^{-1} $ 、 $ \\cos^{-1} $ 、 $ \\tan^{-1} $ 三个键，在已知一个三角函数值时，可以利用它们求出对应的角.（p.254）以 $t$ 为横坐标，$h$ 为纵坐标，画出这个函数在一个周期的闭区间上的图象，并回答下列问题：(第2题)(1) 小球在开始振动（即 t=0）时的位置在哪里？(2) 小球的最高点和最低点与平衡位置的距离分别是多少?(3) 经过多少时间小球往复运动一次?…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第五章 三角函数",
+        "section_id": "pep_math_bx1:5.2",
+        "section_title": "5.2 三角函数的概念",
+        "pages": [
+          184,
+          194
+        ],
+        "score": 2.131,
+        "quote": "图5.2-1在弧度制下，我们已经将角的范围扩展到全体实数。下面借助这些知识研究上一节开头提出的问题。不失一般性，先研究单位圆上点的运动。现在的任务是：如图 5.2-1，单位圆  $ \\odot O $  上的点 P 以 A 为起点做逆时针方向旋转，建立一个数学模型，刻画点 P 的位置变化情况.（p.184）学习了三角函数的定义，接下来研究它们的一些性质.探究根据任意角的三角函数定义，先将正弦、余弦、正切函数在弧度制下的定义域填入表5.2-1，再将这三种函数的值在各象限的符号填入图5.2-6中的括号.表5.2-1<t…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先换元：u=ωx+φ，把 x 区间转成 u 区间。",
+    "能在题目情境中运用：ω<0 时端点交换；ω>0 时端点同向。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知 f(x)=3sin(2x+π/6)+1，x∈[0,π/2]。求 f(x) 的最大值和最小值，并写出取得时的 x。",
+    "response_levels": {
+      "gap": "出现典型错误：令 u=ωx+φ 后，仍拿原来的 x 区间去判断 sin 的峰谷。（原因：sin 的自变量是 u，不是 x；区间对象换了。）",
+      "partial": "能复述部分结论（如：先换元：u=ωx+φ，把 x 区间转成 u 区间。），但步骤不完整或缺少依据与检查。",
+      "full": "最大值 4，在 x=π/6 时取得；最小值 -1/2，在 x=π/2 时取得。；并能说明依据：令 u=2x+π/6。x=0 时 u=π/6；x=π/2 时 u=2·π/2+π/6=7π/6，所以 u∈[π/6,7π/6]。；检查：代入核对：f(π/6)=3sin(π/2)+1=4；f(0)=5/2；f(π/2)=3sin(7π/6)+1=-1/2。三者比较与答案一致，且两个取最值的 x 均在 [0,π/2] 内。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-961d7572fb9c_01",
+        "pattern": "令 u=ωx+φ 后，仍拿原来的 x 区间去判断 sin 的峰谷。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：令 u=ωx+φ 后，仍拿原来的 x 区间去判断 sin 的峰谷。",
+        "next_move": "先把两端 x 变成两端 u，再在 u 区间内找峰谷。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-961d7572fb9c_02",
+        "pattern": "看到 sin 就写最大值 1、最小值 -1，不看给定区间。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到 sin 就写最大值 1、最小值 -1，不看给定区间。",
+        "next_move": "列端点与落入区间的峰谷点，逐一代入比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-961d7572fb9c_03",
+        "pattern": "ω<0 时仍按原端点顺序写成较小区间到较大区间。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：ω<0 时仍按原端点顺序写成较小区间到较大区间。",
+        "next_move": "分别代入两端，再按数值大小重新排列 u 区间。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.7",
+      "page": 249,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第五章 三角函数",
+      "section_title": "5.7 三角函数的应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.208,
+      "review": "mapped"
+    }
+  ]
+}

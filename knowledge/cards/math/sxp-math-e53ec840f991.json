@@ -1,0 +1,202 @@
+{
+  "title": "线段的中点（线段的中点，中点模型的应用）：用等长关系找中点、建模型",
+  "definition": "线段中点是在线段上且把它分成两条相等线段的点；若M是AB的中点，则AM=BM，且AM=BM=AB的一半。",
+  "key_points": [
+    "中点必须在线段上，且把原线段分成相等两段。",
+    "若M是AB中点：AM=BM=AB的一半，AB=2AM=2BM。",
+    "已知总长求半长用除以2；已知半长求总长用乘2。",
+    "用计算机作图时，先取两端点，再作等分定位并标中点。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "观察一条线段AB：两端固定后，中间位置看起来唯一。让学生猜想：什么条件能保证一个点正好在中间？",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e53ec840f991_01"
+    },
+    {
+      "step": 2,
+      "detail": "在线段AB上取点M，只有同时满足M在线段上、AM与BM等长，才称M为AB中点。强调“在线段上”和“等长”缺一不可。",
+      "visual": "labeled",
+      "id": "step_sxp-math-e53ec840f991_02"
+    },
+    {
+      "step": 3,
+      "detail": "把关系写成符号：M是AB中点，则AM=BM，AM=BM=AB的一半，AB=2AM=2BM；读图时先找准整条线段。",
+      "visual": "formula",
+      "id": "step_sxp-math-e53ec840f991_03"
+    },
+    {
+      "step": 4,
+      "detail": "梳理计算机操作流程：选定线段→调用等分定位或构造等长点→标出中点→测量两段→确认两段长度相等。",
+      "visual": "flow",
+      "id": "step_sxp-math-e53ec840f991_04"
+    },
+    {
+      "step": 5,
+      "detail": "总长求半长：若AB=18 cm，M为中点，则AM和BM都是AB的一半，用18÷2得到每段长度。",
+      "visual": "bars",
+      "id": "step_sxp-math-e53ec840f991_05"
+    },
+    {
+      "step": 6,
+      "detail": "半长求总长：若AM=7 cm且M为中点，则AB由AM、MB两段等长部分组成，用7×2求整长。",
+      "visual": "bars",
+      "id": "step_sxp-math-e53ec840f991_06"
+    },
+    {
+      "step": 7,
+      "detail": "归纳解题路线：圈中点→写出两段相等关系→判断已知整长还是半长→选择除以2或乘2→验算。",
+      "visual": "flow",
+      "id": "step_sxp-math-e53ec840f991_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到M是AB中点，就写AM=AB。",
+      "why": "把中点分出的一段误认成整条线段。",
+      "fix": "先画线段图，标出AB=AM+MB且AM=MB，再写关系式。",
+      "id": "mistake_sxp-math-e53ec840f991_01"
+    },
+    {
+      "wrong": "点M在线段AB外，却因两段看起来差不多长就说它是中点。",
+      "why": "只凭图形感觉，漏掉中点必须在线段上且两段等长。",
+      "fix": "先查M是否在线段AB上，再用长度相等判断，不靠眼睛估。",
+      "id": "mistake_sxp-math-e53ec840f991_02"
+    },
+    {
+      "wrong": "已知AM是半长时，仍用AM÷2求AB。",
+      "why": "混淆了整长和半长的方向。",
+      "fix": "画两段等长的条形图：整长=半长×2，整长求半长才÷2。",
+      "id": "mistake_sxp-math-e53ec840f991_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目给的是整条线段的长度，还是中点分出的一段长度。",
+    "画线段图并标中点，把整长写成两段相等部分相加。",
+    "写出AM=BM和AB=2AM；代入已知量后，只求题目问的那一段或整段。"
+  ],
+  "example_problems": [
+    {
+      "question": "线段AB长18 cm，点M是AB的中点，求AM和BM的长。",
+      "answer": "AM=9 cm，BM=9 cm。",
+      "steps": [
+        "由M是AB的中点，得到AM=BM，且AM=BM=AB÷2。",
+        "AB=18 cm，所以18÷2=9（cm）。",
+        "因此AM=9 cm，BM=9 cm。"
+      ],
+      "check": "9+9=18，且两段相等，长度单位仍为cm。",
+      "variants": [
+        "线段CD长24 cm，N是CD的中点，求CN和ND。（CN=12 cm，ND=12 cm）"
+      ],
+      "id": "example_sxp-math-e53ec840f991_01"
+    },
+    {
+      "question": "P是线段EF的中点，EP=7 cm，求EF的长。",
+      "answer": "EF=14 cm。",
+      "steps": [
+        "由P是EF的中点，得到EP=PF，EF=EP+PF=2EP。",
+        "EP=7 cm，所以EF=2×7=14（cm）。"
+      ],
+      "check": "EF的一半是14÷2=7 cm，等于EP，单位核对为cm。",
+      "variants": [
+        "Q是线段GH的中点，GQ=9 cm，求GH。（GH=18 cm）"
+      ],
+      "id": "example_sxp-math-e53ec840f991_02"
+    },
+    {
+      "question": "线段AB上有一点C，AC=10 cm，CB=6 cm，M是AB的中点，求AM和CM的长。",
+      "answer": "AM=8 cm，CM=2 cm。",
+      "steps": [
+        "先求整条线段：AB=AC+CB=10+6=16（cm）。",
+        "M是AB的中点，所以AM=AB÷2=16÷2=8（cm）。",
+        "因为AM=8 cm小于AC=10 cm，M在A与C之间，所以CM=AC-AM=10-8=2（cm）。"
+      ],
+      "check": "MB=AB-AM=16-8=8 cm，等于AM；AM+CM=8+2=10 cm，等于AC。",
+      "variants": [
+        "AC=12 cm，CB=4 cm，M是AB的中点，求AM和CM。（AM=8 cm，CM=4 cm）"
+      ],
+      "id": "example_sxp-math-e53ec840f991_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "labeled",
+    "formula",
+    "bars"
+  ],
+  "source": "自写讲义；依据<图形的认识与测量>、<七年级上册第4章图形的认识目录>",
+  "id": "sxp-math-e53ec840f991",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第4章 图形的认识 · 现代技术应用：用计算机画线段的中点",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 04:47:26",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：中点必须在线段上，且把原线段分成相等两段。",
+    "能在题目情境中运用：若M是AB中点：AM=BM=AB的一半，AB=2AM=2BM。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "线段AB长18 cm，点M是AB的中点，求AM和BM的长。",
+    "response_levels": {
+      "gap": "出现典型错误：看到M是AB中点，就写AM=AB。（原因：把中点分出的一段误认成整条线段。）",
+      "partial": "能复述部分结论（如：中点必须在线段上，且把原线段分成相等两段。），但步骤不完整或缺少依据与检查。",
+      "full": "AM=9 cm，BM=9 cm。；并能说明依据：由M是AB的中点，得到AM=BM，且AM=BM=AB÷2。；检查：9+9=18，且两段相等，长度单位仍为cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e53ec840f991_01",
+        "pattern": "看到M是AB中点，就写AM=AB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到M是AB中点，就写AM=AB。",
+        "next_move": "先画线段图，标出AB=AM+MB且AM=MB，再写关系式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e53ec840f991_02",
+        "pattern": "点M在线段AB外，却因两段看起来差不多长就说它是中点。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：点M在线段AB外，却因两段看起来差不多长就说它是中点。",
+        "next_move": "先查M是否在线段AB上，再用长度相等判断，不靠眼睛估。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e53ec840f991_03",
+        "pattern": "已知AM是半长时，仍用AM÷2求AB。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：已知AM是半长时，仍用AM÷2求AB。",
+        "next_move": "画两段等长的条形图：整长=半长×2，整长求半长才÷2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

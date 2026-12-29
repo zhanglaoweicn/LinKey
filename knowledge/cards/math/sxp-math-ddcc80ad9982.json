@@ -1,0 +1,247 @@
+{
+  "title": "给定指数表达式的值域：先定指数范围，再判单调映射",
+  "definition": "给定指数表达式的值域，就是先确定指数部分的取值范围，再用底数大于1递增或小于1递减，把指数范围映成幂的整体范围。",
+  "key_points": [
+    "先认结构：写成 a^u 或 m·a^u+n。",
+    "先求指数 u 的范围，不要直接猜幂的范围。",
+    "a>1 同向，0<a<1 反向，端点开闭要保留。",
+    "外层有系数时，先定 a^u 范围，再伸缩平移。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别结构",
+      "detail": "观察式子能否整理成 y=a^u 或 y=m·a^u+n；圈出底数 a、指数部分 u 和外层加减常数。",
+      "visual": "flow",
+      "id": "step_sxp-math-ddcc80ad9982_01"
+    },
+    {
+      "step": "求指数范围",
+      "detail": "把 u 看成一个整体，用配方、区间运算或已知函数范围求出 u 的取值集合。",
+      "visual": "formula",
+      "id": "step_sxp-math-ddcc80ad9982_02"
+    },
+    {
+      "step": "判断底数效应",
+      "detail": "判断底数：a>1 时幂随 u 增大而增大；0<a<1 时幂随 u 增大而减小。",
+      "visual": "table",
+      "id": "step_sxp-math-ddcc80ad9982_03"
+    },
+    {
+      "step": "映射端点",
+      "detail": "把 u 的端点代入 a^u；底数小于1时交换大小顺序，同时保留端点能否取到。",
+      "visual": "number-line",
+      "id": "step_sxp-math-ddcc80ad9982_04"
+    },
+    {
+      "step": "处理外层",
+      "detail": "若式子是 m·a^u+n，m>0 按原顺序伸缩平移，m<0 反序后再整体加 n。",
+      "visual": "formula",
+      "id": "step_sxp-math-ddcc80ad9982_05"
+    },
+    {
+      "step": "回代核对",
+      "detail": "用特殊值回代核对：可取端点是否真能取到，开区间端点是否被误写成闭端点。",
+      "visual": "flow",
+      "id": "step_sxp-math-ddcc80ad9982_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "x∈R 时，2^x 的值域是 R。",
+      "why": "把指数的取值范围和幂的取值范围混在一起，忽略了指数函数值恒正。",
+      "fix": "先记住 a^u>0；再看 u 的范围，2^u 的值域由 u 映射得到。",
+      "id": "mistake_sxp-math-ddcc80ad9982_01"
+    },
+    {
+      "wrong": "(1/2)^x 和 2^x 一样，x 越大值越大。",
+      "why": "只看到底数为正，没有区分底数大于1与小于1时单调方向相反。",
+      "fix": "先比较底数与1：底数大于1递增，底数在0和1之间递减。",
+      "id": "mistake_sxp-math-ddcc80ad9982_02"
+    },
+    {
+      "wrong": "求 3^{x^2} 的值域时，算完 x^2≥0 就写 [0,+∞)。",
+      "why": "只求出了指数部分的范围，没有把它继续映射到外层指数式。",
+      "fix": "由 x^2≥0 得 3^{x^2}≥3^0=1，最终值域应写 [1,+∞)。",
+      "id": "mistake_sxp-math-ddcc80ad9982_03"
+    }
+  ],
+  "hints_ladder": [
+    "先别急着算整个式子，先看指数位置上是谁。",
+    "把指数部分设成 u，求 u 的范围；再看底数在 1 的哪一侧。",
+    "端点代入时要盯住开闭和不等号方向；若有外层系数，最后再处理伸缩平移。"
+  ],
+  "example_problems": [
+    {
+      "question": "求函数 y=2^{x^2-2x}（x∈R）的值域。",
+      "answer": "[1/2,+∞)",
+      "steps": [
+        "指数 u=x^2-2x=(x-1)^2-1。",
+        "因为 (x-1)^2≥0，所以 u≥-1，且当 x=1 时 u=-1 可取。",
+        "底数 2>1，2^u 随 u 增大而增大，所以 y≥2^{-1}=1/2。",
+        "u 可任意大，2^u 也随之增大，因此上方无界，值域为 [1/2,+∞)。"
+      ],
+      "check": "取 x=1 得 y=2^{-1}=1/2；取 x=3 得 y=2^3=8，与上方无界一致；指数函数恒正且最小值可取，核对无误。",
+      "variants": [
+        "求 y=2^{x^2+2x}（x∈R）的值域（[1/2,+∞)）。",
+        "求 y=3^{x^2-2x}（x∈R）的值域（[1/3,+∞)）。"
+      ],
+      "id": "example_sxp-math-ddcc80ad9982_01"
+    },
+    {
+      "question": "求函数 y=(1/3)^{x+2} 在 x∈[-1,2] 上的值域。",
+      "answer": "[1/81,1/3]",
+      "steps": [
+        "令 u=x+2。由 x∈[-1,2]，得 u∈[1,4]。",
+        "底数 1/3 在 (0,1) 内，函数 (1/3)^u 随 u 增大而减小。",
+        "所以最大值在 u=1 处：(1/3)^1=1/3；最小值在 u=4 处：(1/3)^4=1/81。",
+        "端点都可取，按从小到大写作 [1/81,1/3]。"
+      ],
+      "check": "x=-1 时 y=1/3；x=2 时 y=1/81；中间因单调递减不超过 1/3 且不低于 1/81，验算通过。",
+      "variants": [
+        "求 y=(1/2)^{x+1} 在 x∈[0,3] 上的值域（[1/16,1/2]）。",
+        "求 y=(1/4)^{x-1} 在 x∈[1,3] 上的值域（[1/16,1]）。"
+      ],
+      "id": "example_sxp-math-ddcc80ad9982_02"
+    },
+    {
+      "question": "求函数 y=2·3^{-x^2}-1（x∈R）的值域。",
+      "answer": "(-1,1]",
+      "steps": [
+        "令 u=-x^2。因为 x^2≥0，所以 u≤0，且 u=0 可取。",
+        "底数 3>1，3^u≤3^0=1；又指数函数值恒正，所以 0<3^u≤1。",
+        "乘以正数 2 得 0<2·3^u≤2；再减 1 得 -1<y≤1。",
+        "y=1 在 x=0 时取到；y=-1 需 3^u=0，不可能，故值域为 (-1,1]。"
+      ],
+      "check": "x=0 得 y=2·1-1=1；任意 x 都有 3^{-x^2}>0，故 y>-1，端点开闭与步骤一致。",
+      "variants": [
+        "求 y=3·2^{-x^2}-2（x∈R）的值域（(-2,1]）。",
+        "求 y=2·5^{-x^2}+1（x∈R）的值域（(1,3]）。"
+      ],
+      "id": "example_sxp-math-ddcc80ad9982_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line",
+    "plot"
+  ],
+  "source": "自写讲义；依据指数函数的图象和性质、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数·4.1 指数",
+  "id": "sxp-math-ddcc80ad9982",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:22:20",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.1",
+        "section_title": "4.1 指数",
+        "pages": [
+          111,
+          128
+        ],
+        "score": 2.654,
+        "quote": "探究选取底数 $a(a > 0$，且 $a \\neq 1)$ 的若干个不同的值，在同一直角坐标系内画出相应的指数函数的图象。观察这些图象的位置、公共点和变化趋势，它们有哪些共性？由此你能概括出指数函数 $y = a^x (a > 0$，且 $a \\neq 1)$ 的值域和性质吗？（p.124）例 3 比较下列各题中两个值的大小:(1) $ 1.7^{2.5} $, $ 1.7^{3} $;(2) $0.8^{-\\sqrt{2}}, 0.8^{-\\sqrt{3}};$(3) $1.7^{0.3}, 0.9^{3.1}…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 2.055,
+        "quote": "探究对于指数函数  $ y=2^{x} $ ，你能利用指数与对数间的关系，得到与之对应的对数函数吗？它们的定义域、值域之间有什么关系？它们也互为反函数吗？一般地，指数函数  $ y=a^{x}(a>0 $ ，且  $ a\\neq1) $  与对数函数  $ y=\\log_{a}x(a>0 $ ，且  $ a\\neq1) $  互为反函数，它们的定义域与值域正好互换.（p.142）探究选取适当的指数函数与一次函数，探索它们在区间 $[0, +\\infty)$ 上的增长差异，你能描述一下指数函数增长的特点吗？不妨以函数…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先认结构：写成 a^u 或 m·a^u+n。",
+    "能在题目情境中运用：先求指数 u 的范围，不要直接猜幂的范围。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "求函数 y=2^{x^2-2x}（x∈R）的值域。",
+    "response_levels": {
+      "gap": "出现典型错误：x∈R 时，2^x 的值域是 R。（原因：把指数的取值范围和幂的取值范围混在一起，忽略了指数函数值恒正。）",
+      "partial": "能复述部分结论（如：先认结构：写成 a^u 或 m·a^u+n。），但步骤不完整或缺少依据与检查。",
+      "full": "[1/2,+∞)；并能说明依据：指数 u=x^2-2x=(x-1)^2-1。；检查：取 x=1 得 y=2^{-1}=1/2；取 x=3 得 y=2^3=8，与上方无界一致；指数函数恒正且最小值可取，核对无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ddcc80ad9982_01",
+        "pattern": "x∈R 时，2^x 的值域是 R。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：x∈R 时，2^x 的值域是 R。",
+        "next_move": "先记住 a^u>0；再看 u 的范围，2^u 的值域由 u 映射得到。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ddcc80ad9982_02",
+        "pattern": "(1/2)^x 和 2^x 一样，x 越大值越大。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：(1/2)^x 和 2^x 一样，x 越大值越大。",
+        "next_move": "先比较底数与1：底数大于1递增，底数在0和1之间递减。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ddcc80ad9982_03",
+        "pattern": "求 3^{x^2} 的值域时，算完 x^2≥0 就写 [0,+∞)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求 3^{x^2} 的值域时，算完 x^2≥0 就写 [0,+∞)。",
+        "next_move": "由 x^2≥0 得 3^{x^2}≥3^0=1，最终值域应写 [1,+∞)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.1",
+      "page": 111,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.1 指数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.654,
+      "review": "mapped"
+    }
+  ]
+}

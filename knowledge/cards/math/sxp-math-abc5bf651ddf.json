@@ -1,0 +1,203 @@
+{
+  "title": "非线性模型的线性化：换元与取对数把曲线变直线",
+  "definition": "非线性模型的线性化，就是按曲线形状选变量变换，把原关系改写成新变量间的一次关系，再用线性回归求参数并回代。",
+  "key_points": [
+    "先看散点图形状，判断更适合指数、幂函数或反比例模型。",
+    "指数型取常用对数：lg y=lg a+xlg b。",
+    "幂函数型取常用对数：lg y=lg a+b lg x。",
+    "反比例型令 u=1/x：y=a+bu。",
+    "线性式求好后要回代原变量，并核对量纲和适用范围。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "先画原变量散点图：若点列明显弯曲，就不要强行用 y=a+bx；让学生说出弯曲方向，为选变换找依据。",
+      "visual": "chart",
+      "id": "step_sxp-math-abc5bf651ddf_01"
+    },
+    {
+      "step": "2",
+      "detail": "给出三类常见形状：增长越来越快可试指数型 y=ab^x；幂次变化可试 y=ax^b；随 x 增大趋稳可试 y=a+b/x。",
+      "visual": "flow",
+      "id": "step_sxp-math-abc5bf651ddf_02"
+    },
+    {
+      "step": "3",
+      "detail": "示范变换：指数型两边取常用对数，幂函数型两边取常用对数，反比例型令 u=1/x，目标都是得到一次式。",
+      "visual": "formula",
+      "id": "step_sxp-math-abc5bf651ddf_03"
+    },
+    {
+      "step": "4",
+      "detail": "把变换后的数据列成新表，用已学的线性回归方法求截距和斜率，再写出新变量之间的线性方程。",
+      "visual": "table",
+      "id": "step_sxp-math-abc5bf651ddf_04"
+    },
+    {
+      "step": "5",
+      "detail": "回代时逐项对应：截距常对应 lg a 或 a，斜率常对应 lg b 或 b；需要用 10 的幂还原时不要漏算。",
+      "visual": "flow",
+      "id": "step_sxp-math-abc5bf651ddf_05"
+    },
+    {
+      "step": "6",
+      "detail": "在原变量图中比较模型曲线与散点，检查预测值正负、单位是否一致，并提醒只在数据附近使用模型。",
+      "visual": "chart",
+      "id": "step_sxp-math-abc5bf651ddf_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到散点弯曲，就随便把 x 换成 x^2，仍按原来的 y=a+bx 解释。",
+      "why": "换元要看模型形状，随意换变量会改变参数含义。",
+      "fix": "先分清指数、幂函数、反比例形状，再选对应变换并回代。",
+      "id": "mistake_sxp-math-abc5bf651ddf_01"
+    },
+    {
+      "wrong": "把 lg y=lg a+xlg b 中的 lg b 直接当成原模型中的 b。",
+      "why": "取对数后的斜率是对数值，不是原指数模型的底数。",
+      "fix": "先由 lg b=k 求 b=10^k，再写回原模型。",
+      "id": "mistake_sxp-math-abc5bf651ddf_02"
+    },
+    {
+      "wrong": "只在变换后的变量上拟合，不再回到原变量检查。",
+      "why": "最终问题通常问原变量关系，变换后拟合好不等于回代后合理。",
+      "fix": "把线性式回代为原模型，并用原变量图或量纲核对。",
+      "id": "mistake_sxp-math-abc5bf651ddf_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先看散点图像弯向哪类函数，不要急着套线性回归。",
+    "方法：指数型对因变量取对数，幂函数型对两变量取对数，反比例型常令新变量为1/x。",
+    "关键步：把变换后的截距、斜率分别对应回原参数，再按题目要求还原模型。"
+  ],
+  "example_problems": [
+    {
+      "question": "某种实验菌数量 y 随时间 x 变化，设模型为 y=ab^x。将 y 取常用对数后，得到 lg y 关于 x 的线性回归方程为 lg y=1+0.2x。求原模型，并估计 x=5 时的 y。",
+      "answer": "原模型为 y=10(10^0.2)^x；x=5 时 y=100。",
+      "steps": [
+        "对 y=ab^x 两边取常用对数，得 lg y=lg a+xlg b。",
+        "与 lg y=1+0.2x 对比，得 lg a=1，lg b=0.2。",
+        "由 lg a=1 得 a=10；由 lg b=0.2 得 b=10^0.2。",
+        "所以原模型为 y=10(10^0.2)^x。",
+        "当 x=5 时，lg y=1+0.2×5=2，所以 y=10^2=100。"
+      ],
+      "check": "代回原模型：10(10^0.2)^5=10×10=100；与线性式一致，且 y 为正数量。",
+      "variants": [
+        "若回归式为 lg y=0.8+0.1x，求原模型并求 x=2 时 y（原模型 y=10^0.8(10^0.1)^x；x=2 时 y=10）。"
+      ],
+      "id": "example_sxp-math-abc5bf651ddf_01"
+    },
+    {
+      "question": "某车间统计单件成本 y 与批量 x，设模型为 y=a+b/x。令 u=1/x 后，得到 y 关于 u 的线性回归方程为 y=3+2u。求原模型；当 y=5 时求 x。",
+      "answer": "原模型为 y=3+2/x；当 y=5 时 x=1。",
+      "steps": [
+        "由 u=1/x，原模型 y=a+b/x 化为 y=a+bu。",
+        "与 y=3+2u 对比，得 a=3，b=2。",
+        "所以原模型为 y=3+2/x。",
+        "令 y=5，得 5=3+2/x；移项得 2=2/x。",
+        "两边乘 x 得 2x=2；化系数得 x=1。"
+      ],
+      "check": "把 x=1 代回：y=3+2=5；x>0，成本单位仍为原来的单位。",
+      "variants": [
+        "若变换后回归式为 y=4+6u，且 u=1/x，求 y=7 时 x（x=2）。"
+      ],
+      "id": "example_sxp-math-abc5bf651ddf_02"
+    },
+    {
+      "question": "某薄片质量 y 与边长 x 满足幂函数型模型 y=ax^b。对两变量取常用对数后，回归式为 lg y=1+2lg x。求原模型，并求 x=10 时 y。",
+      "answer": "原模型为 y=10x^2；x=10 时 y=1000。",
+      "steps": [
+        "对 y=ax^b 取常用对数，得 lg y=lg a+b lg x。",
+        "与 lg y=1+2lg x 对比，得 lg a=1，b=2。",
+        "由 lg a=1 得 a=10。",
+        "所以原模型为 y=10x^2。",
+        "当 x=10 时，y=10×10^2=1000。"
+      ],
+      "check": "取对数回看：lg1000=3，而 1+2lg10=1+2=3；质量单位为原单位。",
+      "variants": [
+        "若回归式为 lg y=0.6+3lg x，求原模型（y=10^0.6 x^3）。"
+      ],
+      "id": "example_sxp-math-abc5bf651ddf_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "chart",
+    "table",
+    "formula"
+  ],
+  "source": "自写讲义；依据线性回归分析、选择性必修第二册第9章统计目录",
+  "id": "sxp-math-abc5bf651ddf",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第9章 统计 · 9.1 线性回归分析",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:04:48",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先看散点图形状，判断更适合指数、幂函数或反比例模型。",
+    "能在题目情境中运用：指数型取常用对数：lg y=lg a+xlg b。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某种实验菌数量 y 随时间 x 变化，设模型为 y=ab^x。将 y 取常用对数后，得到 lg y 关于 x 的线性回归方程为 lg y=1+0.2x。求原模型，并估计 x=5 时的 y。",
+    "response_levels": {
+      "gap": "出现典型错误：看到散点弯曲，就随便把 x 换成 x^2，仍按原来的 y=a+bx 解释。（原因：换元要看模型形状，随意换变量会改变参数含义。）",
+      "partial": "能复述部分结论（如：先看散点图形状，判断更适合指数、幂函数或反比例模型。），但步骤不完整或缺少依据与检查。",
+      "full": "原模型为 y=10(10^0.2)^x；x=5 时 y=100。；并能说明依据：对 y=ab^x 两边取常用对数，得 lg y=lg a+xlg b。；检查：代回原模型：10(10^0.2)^5=10×10=100；与线性式一致，且 y 为正数量。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-abc5bf651ddf_01",
+        "pattern": "看到散点弯曲，就随便把 x 换成 x^2，仍按原来的 y=a+bx 解释。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到散点弯曲，就随便把 x 换成 x^2，仍按原来的 y=a+bx 解释。",
+        "next_move": "先分清指数、幂函数、反比例形状，再选对应变换并回代。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-abc5bf651ddf_02",
+        "pattern": "把 lg y=lg a+xlg b 中的 lg b 直接当成原模型中的 b。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 lg y=lg a+xlg b 中的 lg b 直接当成原模型中的 b。",
+        "next_move": "先由 lg b=k 求 b=10^k，再写回原模型。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-abc5bf651ddf_03",
+        "pattern": "只在变换后的变量上拟合，不再回到原变量检查。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只在变换后的变量上拟合，不再回到原变量检查。",
+        "next_move": "把线性式回代为原模型，并用原变量图或量纲核对。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

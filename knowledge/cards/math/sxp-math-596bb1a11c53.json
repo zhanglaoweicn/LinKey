@@ -1,0 +1,197 @@
+{
+  "title": "黄金分割的比例关系：先辨长短再列比例",
+  "definition": "在线段上取一点，若较长段与全线段的比等于较短段与较长段的比，则该点叫黄金分割点，较长段与全线段的比叫黄金比，约为0.618。",
+  "key_points": [
+    "先判长短：黄金分割点把线段分成一长一短两段。",
+    "核心比例：长段/全段=短段/长段，等价于长段²=全段×短段。",
+    "长段≈0.618×全段，短段≈0.382×全段。",
+    "给全段用乘法求长段；给长段用除法求全段。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "画一条线段，先标出全段、较长段、较短段。若题目没说哪段长，可先比较两段长度或用图形位置判断。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-596bb1a11c53_01"
+    },
+    {
+      "step": 2,
+      "detail": "把关系写成同一组顺序：较长段/全段=较短段/较长段。交叉相乘可得到较长段²=全段×较短段。",
+      "visual": "formula",
+      "id": "step_sxp-math-596bb1a11c53_02"
+    },
+    {
+      "step": 3,
+      "detail": "常用近似来自这个比例：较长段约占全段的0.618，较短段约占全段的0.382，两段合起来仍是全段。",
+      "visual": "formula",
+      "id": "step_sxp-math-596bb1a11c53_03"
+    },
+    {
+      "step": 4,
+      "detail": "解题流程：读题定全段→判断已知的是全段还是长段→选乘法或除法→求另一段→回到比例检查。",
+      "visual": "flow",
+      "id": "step_sxp-math-596bb1a11c53_04"
+    },
+    {
+      "step": 5,
+      "detail": "若设全段为x，已知长段为a，则先写0.618x=a；两边同除以0.618，化系数后再求短段。",
+      "visual": "flow",
+      "id": "step_sxp-math-596bb1a11c53_05"
+    },
+    {
+      "step": 6,
+      "detail": "验算看三点：两段相加是否等于全段；较长比值是否接近0.618；单位是否统一、结果是否符合长短关系。",
+      "visual": "table",
+      "id": "step_sxp-math-596bb1a11c53_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把短段/全段当作0.618。",
+      "why": "0.618表示较长段与全线段的比，短段约占全段的0.382。",
+      "fix": "先标出较长段，再按“长段/全段=0.618”列式。",
+      "id": "mistake_sxp-math-596bb1a11c53_01"
+    },
+    {
+      "wrong": "列成“长段/短段=短段/全段”。",
+      "why": "比例顺序颠倒，左边大于1而右边小于1，不可能相等。",
+      "fix": "记成“长全=短长”，交叉相乘后检查乘积关系。",
+      "id": "mistake_sxp-math-596bb1a11c53_02"
+    },
+    {
+      "wrong": "用0.618×全段算出短段。",
+      "why": "0.618对应较长段，直接用它会把长短两段颠倒。",
+      "fix": "先算较长段；短段用全段减较长段，或直接用0.382×全段。",
+      "id": "mistake_sxp-math-596bb1a11c53_03"
+    }
+  ],
+  "hints_ladder": [
+    "先读清哪一段较长，并把全段、长段、短段分别标出来。",
+    "求长段用乘法，求全段用除法；遇到未知量时设字母列式。",
+    "列式后先看已知量对应比例中的哪一项，再用两段之和核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "线段MN长25 cm，点P是它的黄金分割点，MP为较长段。求MP和PN的长度（结果保留两位小数）。",
+      "answer": "MP≈15.45 cm，PN≈9.55 cm。",
+      "steps": [
+        "黄金分割中较长段≈0.618×全段，所以 MP≈0.618×MN。",
+        "代入MN=25：MP≈0.618×25=15.45（cm）。",
+        "PN=MN-MP≈25-15.45=9.55（cm）。"
+      ],
+      "check": "比值核对：MP/MN≈15.45/25=0.618，PN/MP≈9.55/15.45≈0.618；两段相加为25 cm。",
+      "variants": [
+        "若MN长40 cm且MP为较长段，求两段。（MP≈24.72 cm，PN≈15.28 cm）",
+        "若NP为较长段且MN=25 cm，求NP。（NP≈15.45 cm）"
+      ],
+      "id": "example_sxp-math-596bb1a11c53_01"
+    },
+    {
+      "question": "线段AB上点C是黄金分割点，AC为较长段，AC=12.36 cm。求AB和BC。",
+      "answer": "AB=20 cm，BC=7.64 cm。",
+      "steps": [
+        "设AB=x cm。较长段满足AC≈0.618×AB，所以0.618x=12.36。",
+        "方程两边同除以0.618，化系数得x=12.36÷0.618=20，即AB=20 cm。",
+        "BC=AB-AC=20-12.36=7.64（cm）。"
+      ],
+      "check": "AB与AC单位是cm；12.36/20=0.618，7.64/12.36≈0.618，符合黄金分割比例。",
+      "variants": [
+        "若较长段为18.54 cm，求全段。（30 cm）",
+        "若较长段为6.18 cm，求短段。（3.82 cm）"
+      ],
+      "id": "example_sxp-math-596bb1a11c53_02"
+    },
+    {
+      "question": "一根彩带长30 cm，要按黄金分割剪成两段，较长段给手工组，较短段给展示组。两组各得多少厘米？",
+      "answer": "较长段≈18.54 cm，较短段≈11.46 cm。",
+      "steps": [
+        "较长段≈0.618×全段，所以较长段≈0.618×30=18.54（cm）。",
+        "较短段=全段-较长段≈30-18.54=11.46（cm）。"
+      ],
+      "check": "18.54+11.46=30；18.54/30=0.618，11.46/18.54≈0.618。",
+      "variants": [
+        "若彩带长50 cm，较长段约是多少？（30.90 cm）",
+        "若较长段为24.72 cm，全段约是多少？（40 cm）"
+      ],
+      "id": "example_sxp-math-596bb1a11c53_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据图形的相似、八年级下册数学第九章目录",
+  "id": "sxp-math-596bb1a11c53",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第九章 图形的相似 · 6 黄金分割",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 22:36:51",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先判长短：黄金分割点把线段分成一长一短两段。",
+    "能在题目情境中运用：核心比例：长段/全段=短段/长段，等价于长段²=全段×短段。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "线段MN长25 cm，点P是它的黄金分割点，MP为较长段。求MP和PN的长度（结果保留两位小数）。",
+    "response_levels": {
+      "gap": "出现典型错误：把短段/全段当作0.618。（原因：0.618表示较长段与全线段的比，短段约占全段的0.382。）",
+      "partial": "能复述部分结论（如：先判长短：黄金分割点把线段分成一长一短两段。），但步骤不完整或缺少依据与检查。",
+      "full": "MP≈15.45 cm，PN≈9.55 cm。；并能说明依据：黄金分割中较长段≈0.618×全段，所以 MP≈0.618×MN。；检查：比值核对：MP/MN≈15.45/25=0.618，PN/MP≈9.55/15.45≈0.618；两段相加为25 cm。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-596bb1a11c53_01",
+        "pattern": "把短段/全段当作0.618。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把短段/全段当作0.618。",
+        "next_move": "先标出较长段，再按“长段/全段=0.618”列式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-596bb1a11c53_02",
+        "pattern": "列成“长段/短段=短段/全段”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列成“长段/短段=短段/全段”。",
+        "next_move": "记成“长全=短长”，交叉相乘后检查乘积关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-596bb1a11c53_03",
+        "pattern": "用0.618×全段算出短段。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用0.618×全段算出短段。",
+        "next_move": "先算较长段；短段用全段减较长段，或直接用0.382×全段。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "title": "含绝对值不等式的分类求解：按零点拆段再合并",
+  "definition": "把绝对值里的式子按零点分成非负和负两段，分别去掉绝对值符号解不等式，再把各段解集与段内条件取交集并合并。",
+  "key_points": [
+    "先令绝对值内部等于0，找分段点。",
+    "内部非负直接去绝对值；内部为负添负号。",
+    "每段解集必须和该段条件取交集。",
+    "系数除以负数时，不等号方向改变。",
+    "右侧含未知数时，先检查它是否允许为负。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "先识别形如|ax+b|与常数或代数式比较的问题。令ax+b=0求分界点，它把数轴切成内部非负和内部为负两段。",
+      "visual": "flow",
+      "id": "step_sxp-math-15736d259615_01"
+    },
+    {
+      "step": 2,
+      "detail": "在内部非负的一段，|ax+b|写成ax+b；在内部为负的一段，|ax+b|写成-(ax+b)。每段都要保留原来的范围条件。",
+      "visual": "formula",
+      "id": "step_sxp-math-15736d259615_02"
+    },
+    {
+      "step": 3,
+      "detail": "对拆开后的不等式按移项、合并同类项、化系数顺序求解。若两边同除以负数，不等号方向必须改变。",
+      "visual": "formula",
+      "id": "step_sxp-math-15736d259615_03"
+    },
+    {
+      "step": 4,
+      "detail": "把每段求得的解集与该段范围条件取交集，再依据≤、≥、<、>决定端点是否包含，最后合并成总解集。",
+      "visual": "number-line",
+      "id": "step_sxp-math-15736d259615_04"
+    },
+    {
+      "step": 5,
+      "detail": "若右侧含未知数，≤情形要先保证右侧非负，≥情形要留意右侧为负时是否自动成立。用数轴抽查边界和空隙。",
+      "visual": "flow",
+      "id": "step_sxp-math-15736d259615_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到|2x-3|≤5，只写2x-3≤5，漏掉另一种情况。",
+      "why": "只考虑了绝对值内部非负的情形，负数内部也会被绝对值变成正数。",
+      "fix": "先按2x-3的正负分段，或写成-5≤2x-3≤5。",
+      "id": "mistake_sxp-math-15736d259615_01"
+    },
+    {
+      "wrong": "解-2x≤2时写成x≤-1。",
+      "why": "两边除以负数时没有改变不等号方向。",
+      "fix": "除以-2时把≤改成≥，得到x≥-1。",
+      "id": "mistake_sxp-math-15736d259615_02"
+    },
+    {
+      "wrong": "解|x+2|>3时把x=-5和x=1写进答案。",
+      "why": "严格大于不包含等于3的情形。",
+      "fix": "端点处左边等于3，应排除，答案写成开区间或用不含端点的不等式。",
+      "id": "mistake_sxp-math-15736d259615_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找绝对值内部为0的点，它决定分类边界。",
+    "方法：每段去绝对值后，按移项、合并、化系数求解。",
+    "关键步：每段解集要和段内条件取交集，遇到除负数要变号。"
+  ],
+  "example_problems": [
+    {
+      "question": "解不等式|2x-3|≤5。",
+      "answer": "-1≤x≤4",
+      "steps": [
+        "令2x-3=0，得分界点x=3/2。",
+        "当x≥3/2时，2x-3≥0，原式化为2x-3≤5；移项得2x≤8，化系数得x≤4；与x≥3/2交集为3/2≤x≤4。",
+        "当x<3/2时，2x-3<0，原式化为-(2x-3)≤5，即-2x+3≤5；移项得-2x≤2，除以-2变号得x≥-1；与x<3/2交集为-1≤x<3/2。",
+        "两段合并得-1≤x≤4。"
+      ],
+      "check": "x=-1、4时左边均为5；x=0、2时左边不大于5；取x=-2或5时左边为7，超过5，故边界和范围吻合。",
+      "variants": [
+        "解|2x-3|<5。（答案：-1<x<4）",
+        "解|2x-3|≥5。（答案：x≤-1或x≥4）"
+      ],
+      "id": "example_sxp-math-15736d259615_01"
+    },
+    {
+      "question": "解不等式|x+2|>3。",
+      "answer": "x<-5或x>1",
+      "steps": [
+        "令x+2=0，得分界点x=-2。",
+        "当x≥-2时，原式化为x+2>3；移项得x>1；与x≥-2交集为x>1。",
+        "当x<-2时，原式化为-(x+2)>3，即-x-2>3；移项得-x>5，除以-1变号得x<-5；与x<-2交集为x<-5。",
+        "合并得x<-5或x>1。"
+      ],
+      "check": "x=-5、1时左边都等于3，不满足大于3；x=-6、x=2时左边均为4，满足；x=0不满足。",
+      "variants": [
+        "解|x+2|≥3。（答案：x≤-5或x≥1）",
+        "解|x+2|≤3。（答案：-5≤x≤1）"
+      ],
+      "id": "example_sxp-math-15736d259615_02"
+    },
+    {
+      "question": "解不等式|2x-1|≤x+3。",
+      "answer": "-2/3≤x≤4",
+      "steps": [
+        "因左边非负，若x+3<0则不可能，所以先有x≥-3。",
+        "令2x-1=0，得分界点x=1/2。",
+        "当x≥1/2时，原式化为2x-1≤x+3；移项得x≤4；与x≥1/2交集为1/2≤x≤4。",
+        "当x<1/2时，原式化为-(2x-1)≤x+3，即-2x+1≤x+3；移项得-3x≤2，除以-3变号得x≥-2/3；与x<1/2、x≥-3交集为-2/3≤x<1/2。",
+        "合并得-2/3≤x≤4。"
+      ],
+      "check": "x=-2/3时左边与右边同为7/3；x=4时两边同为7；x=0时左边1、右边3，成立；取x=-1时左边3、右边2，不成立。",
+      "variants": [
+        "解|2x-1|<x+3。（答案：-2/3<x<4）",
+        "解|2x-1|≥x+3。（答案：x≤-2/3或x≥4）"
+      ],
+      "id": "example_sxp-math-15736d259615_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据一元二次函数、方程和不等式、普通高中教科书·数学必修第一册·第二章 一元二次函数、方程和不等式",
+  "id": "sxp-math-15736d259615",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第2章 等式与不等式 · 2.2 不等式的求解",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:06:49",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.2",
+        "section_title": "2.2 基本不等式",
+        "pages": [
+          51,
+          56
+        ],
+        "score": 2.034,
+        "quote": "基本不等式表明：两个正数的算术平均数不小于它们的几何平均数.上面通过考察 $a^2 + b^2 \\geqslant 2ab$ 的特殊情形获得了基本不等式. 能否直接利用不等式的性质推导出基本不等式呢？下面我们来分析一下.要证$$\\sqrt {a b} \\leqslant \\frac {a + b}{2}, \\tag {①}（p.51）只要把上述过程倒过来，就能直接推出基本不等式了.探究在图 2.2-1 中，AB 是圆的直径，点 C 是 AB 上一点，AC=a，BC=b。过点 C 作垂直于 AB 的弦 DE，连接 A…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第二章 一元二次函数、方程和不等式",
+        "section_id": "pep_math_bx1:2.1",
+        "section_title": "2.1 等式性质与不等式性质",
+        "pages": [
+          44,
+          50
+        ],
+        "score": 1.541,
+        "quote": "\\left(8 - \\frac {x - 2 . 5}{0 . 1} \\times 0. 2\\right) x \\geqslant 2 0. \\tag {①}$$求出不等式①的解集，就能知道满足条件的杂志的定价范围.如何解不等式①呢？与解方程要用等式的性质一样，解不等式要用不等式的性质。（p.45）为此，我们需要先研究不等式的性质。实际上，在初中我们已经通过具体实例归纳出了一些不等式的性质。那么，这些性质为什么是正确的？还有其他不等式的性质吗？回答这些问题要用到关于两个实数大小关系的基本事实。由于数轴上的点与实数一…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先令绝对值内部等于0，找分段点。",
+    "能在题目情境中运用：内部非负直接去绝对值；内部为负添负号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解不等式|2x-3|≤5。",
+    "response_levels": {
+      "gap": "出现典型错误：看到|2x-3|≤5，只写2x-3≤5，漏掉另一种情况。（原因：只考虑了绝对值内部非负的情形，负数内部也会被绝对值变成正数。）",
+      "partial": "能复述部分结论（如：先令绝对值内部等于0，找分段点。），但步骤不完整或缺少依据与检查。",
+      "full": "-1≤x≤4；并能说明依据：令2x-3=0，得分界点x=3/2。；检查：x=-1、4时左边均为5；x=0、2时左边不大于5；取x=-2或5时左边为7，超过5，故边界和范围吻合。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-15736d259615_01",
+        "pattern": "看到|2x-3|≤5，只写2x-3≤5，漏掉另一种情况。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：看到|2x-3|≤5，只写2x-3≤5，漏掉另一种情况。",
+        "next_move": "先按2x-3的正负分段，或写成-5≤2x-3≤5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-15736d259615_02",
+        "pattern": "解-2x≤2时写成x≤-1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解-2x≤2时写成x≤-1。",
+        "next_move": "除以-2时把≤改成≥，得到x≥-1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-15736d259615_03",
+        "pattern": "解|x+2|>3时把x=-5和x=1写进答案。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解|x+2|>3时把x=-5和x=1写进答案。",
+        "next_move": "端点处左边等于3，应排除，答案写成开区间或用不含端点的不等式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:2.2",
+      "page": 51,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第二章 一元二次函数、方程和不等式",
+      "section_title": "2.2 基本不等式",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.034,
+      "review": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "title": "用字母论证三个连续自然数的和为3的倍数：设最小数、列和式、看共同因数3",
+  "definition": "把三个连续自然数写成a、a+1、a+2，其和整理为3(a+1)；由于a+1是自然数，所以这个和一定是3的倍数。",
+  "key_points": [
+    "设最小数为a，三个数依次是a、a+1、a+2。",
+    "求和时写成a+(a+1)+(a+2)，再整理成3a+3。",
+    "3a+3可写成3(a+1)，表示3的若干倍。",
+    "a+1是自然数，所以原和一定是3的倍数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境引入",
+      "detail": "先用座号或页码作情境：看到连续三个数，不急着试算。按“设最小数→写出另外两个数→列和式→判断是不是3的倍数”推进。",
+      "visual": "flow",
+      "id": "step_sxp-math-dd9036481a93_01"
+    },
+    {
+      "step": "用字母表示三个数",
+      "detail": "在数轴上标出相邻三个点。若最小点为a，向右一格是a+1，再向右一格是a+2，相邻两数都只差1。",
+      "visual": "number-line",
+      "id": "step_sxp-math-dd9036481a93_02"
+    },
+    {
+      "step": "列和并整理",
+      "detail": "列出和式：a+(a+1)+(a+2)。去括号后按“字母部分”和“数值部分”分别整理，得到a+a+a+1+2=3a+3。",
+      "visual": "formula",
+      "id": "step_sxp-math-dd9036481a93_03"
+    },
+    {
+      "step": "判断3的倍数",
+      "detail": "把3a+3看成3×a加3×1，用乘法分配律反推：3a+3=3(a+1)。括号里的a+1是自然数，因此符合3的倍数的样子。",
+      "visual": "formula",
+      "id": "step_sxp-math-dd9036481a93_04"
+    },
+    {
+      "step": "回看论证链",
+      "detail": "检查证明链：设数是否表示所有情况、求和是否没有漏项、整理后是否明确写成3乘一个自然数。三步都通过，论证才完整。",
+      "visual": "flow",
+      "id": "step_sxp-math-dd9036481a93_05"
+    },
+    {
+      "step": "迁移到求数",
+      "detail": "若已知和是60，可设中间数为n，得到(n-1)+n+(n+1)=60，先合并成3n=60，再求n。",
+      "visual": "formula",
+      "id": "step_sxp-math-dd9036481a93_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把三个数写成a、a+1、a+3。",
+      "why": "连续自然数每相邻两个差1，第三个数应是a+2，不是a+3。",
+      "fix": "从最小数起写a、a+1、a+2。",
+      "id": "mistake_sxp-math-dd9036481a93_01"
+    },
+    {
+      "wrong": "列式为a+(a+1)+(a+2)=3a+2。",
+      "why": "把常数1和2相加时漏了，1+2应为3。",
+      "fix": "整理成a+a+a+1+2=3a+3。",
+      "id": "mistake_sxp-math-dd9036481a93_02"
+    },
+    {
+      "wrong": "看到3a+3就说和是a的倍数。",
+      "why": "式子中确定的共同乘数是3，a不一定能作为固定的倍数因数。",
+      "fix": "写成3(a+1)，判断它是3的倍数。",
+      "id": "mistake_sxp-math-dd9036481a93_03"
+    }
+  ],
+  "hints_ladder": [
+    "先不要试很多组数，选一个字母表示最小的那个自然数。",
+    "利用相邻自然数相差1，把另外两个数也用这个字母表示出来。",
+    "把三个数相加后，观察所得式子能不能整理成“3×某个自然数”的形式。"
+  ],
+  "example_problems": [
+    {
+      "question": "不逐项硬算，说明24、25、26的和一定是3的倍数，并求和。",
+      "answer": "是3的倍数，和为75。",
+      "steps": [
+        "设最小数为24，三个数可写成24、24+1、24+2。",
+        "和=24+(24+1)+(24+2)=3×24+3。",
+        "3×24+3=3×(24+1)=3×25=75。"
+      ],
+      "check": "逐项相加：24+25+26=75；75÷3=25，没有余数。",
+      "variants": [
+        "变式：8、9、10的和是3的倍数吗？是多少？（是，27）",
+        "变式：100、101、102的和是3的倍数吗？是多少？（是，303）"
+      ],
+      "id": "example_sxp-math-dd9036481a93_01"
+    },
+    {
+      "question": "三个连续自然数的和是60，求这三个数。",
+      "answer": "19、20、21。",
+      "steps": [
+        "设中间数为n，三个连续自然数为n-1、n、n+1。",
+        "(n-1)+n+(n+1)=60，先合并：3n=60。",
+        "把3n=60两边同除以3，得n=20，所以三个数是19、20、21。"
+      ],
+      "check": "19+20+21=60；中间数20×3=60，与原和一致。",
+      "variants": [
+        "变式：三个连续自然数的和是45，求这三个数。（14、15、16）",
+        "变式：三个连续自然数的和是72，求这三个数。（23、24、25）"
+      ],
+      "id": "example_sxp-math-dd9036481a93_02"
+    },
+    {
+      "question": "说明37、38、39的和为什么是3的倍数，并求和。",
+      "answer": "是3的倍数，和为114。",
+      "steps": [
+        "设最小数为37，另外两个数是37+1、37+2。",
+        "和=37+(37+1)+(37+2)=3×37+3。",
+        "3×37+3=3×(37+1)=3×38=114。"
+      ],
+      "check": "37+38+39=114；114÷3=38，说明判断正确。",
+      "variants": [
+        "变式：判断63、64、65的和是否为3的倍数，并求和。（是，192）",
+        "变式：判断200、201、202的和是否为3的倍数，并求和。（是，603）"
+      ],
+      "id": "example_sxp-math-dd9036481a93_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据数量关系的字母化表达、六年级下册第三单元目录",
+  "id": "sxp-math-dd9036481a93",
+  "subject": "math",
+  "grade": "六年级下",
+  "chapter": "三 用字母表示数量关系（二） · 用字母表示数量关系（二）",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 14:23:16",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：设最小数为a，三个数依次是a、a+1、a+2。",
+    "能在题目情境中运用：求和时写成a+(a+1)+(a+2)，再整理成3a+3。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "不逐项硬算，说明24、25、26的和一定是3的倍数，并求和。",
+    "response_levels": {
+      "gap": "出现典型错误：把三个数写成a、a+1、a+3。（原因：连续自然数每相邻两个差1，第三个数应是a+2，不是a+3。）",
+      "partial": "能复述部分结论（如：设最小数为a，三个数依次是a、a+1、a+2。），但步骤不完整或缺少依据与检查。",
+      "full": "是3的倍数，和为75。；并能说明依据：设最小数为24，三个数可写成24、24+1、24+2。；检查：逐项相加：24+25+26=75；75÷3=25，没有余数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dd9036481a93_01",
+        "pattern": "把三个数写成a、a+1、a+3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把三个数写成a、a+1、a+3。",
+        "next_move": "从最小数起写a、a+1、a+2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dd9036481a93_02",
+        "pattern": "列式为a+(a+1)+(a+2)=3a+2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列式为a+(a+1)+(a+2)=3a+2。",
+        "next_move": "整理成a+a+a+1+2=3a+3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dd9036481a93_03",
+        "pattern": "看到3a+3就说和是a的倍数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到3a+3就说和是a的倍数。",
+        "next_move": "写成3(a+1)，判断它是3的倍数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

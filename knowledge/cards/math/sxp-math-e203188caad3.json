@@ -1,0 +1,193 @@
+{
+  "title": "余切的定义与基本关系：邻对比、比值与倒数",
+  "definition": "在锐角α中余切cotα是邻边与对边之比，一般角用cotα=cosα/sinα描述且必须sinα≠0。",
+  "key_points": [
+    "直角三角形：cotA=∠A的邻直角边/对直角边。",
+    "坐标定义：cotα=cosα/sinα，所以sinα=0时无定义。",
+    "tanα存在且不为0时，cotα=1/tanα，二者乘积为1。",
+    "cot的正负看cos与sin同号或异号，与坐标象限一致。",
+    "求值时先标角、定边或定x、y，再代入分式化简。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识图定边",
+      "detail": "画出直角三角形ABC，令∠C=90°，选定∠A；从∠A看，AC是邻直角边，BC是对直角边，AB只作斜边不参与余切比值。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e203188caad3_01"
+    },
+    {
+      "step": "给出定义",
+      "detail": "把∠A的邻边记为b、对边记为a，则cotA=b/a；一般角沿用比值思想，写成cotα=cosα/sinα，分母sinα不能为0。",
+      "visual": "formula",
+      "id": "step_sxp-math-e203188caad3_02"
+    },
+    {
+      "step": "联系正切",
+      "detail": "用流程记忆：先写tanα=sinα/cosα=对边/邻边，再把分子分母对调得到cotα；对调只在tanα存在且不为0时合法。",
+      "visual": "flow",
+      "id": "step_sxp-math-e203188caad3_03"
+    },
+    {
+      "step": "辨析定义域",
+      "detail": "不要只记倒数：当cosα=0且sinα≠0时，cotα=0有定义，而tanα无定义；当sinα=0时，cotα无定义。",
+      "visual": "formula",
+      "id": "step_sxp-math-e203188caad3_04"
+    },
+    {
+      "step": "求值路线",
+      "detail": "题目给边长就用邻边/对边；给正切值就用倒数；给终边点P(x,y)且y≠0，就用cotα=x/y，最后检查符号。",
+      "visual": "flow",
+      "id": "step_sxp-math-e203188caad3_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把cotA写成对边/邻边。",
+      "why": "把它和tanA的比值颠倒，角A对应边确认不清。",
+      "fix": "先圈出角A，写下tanA=对边/邻边，再取倒数得cotA=邻边/对边。",
+      "id": "mistake_sxp-math-e203188caad3_01"
+    },
+    {
+      "wrong": "看到tanα不存在，就判定cotα也不存在。",
+      "why": "cosα=0、sinα≠0时，cotα=0，只有sinα=0时cot无定义。",
+      "fix": "先用cotα=cosα/sinα查分母，再决定能否使用倒数关系。",
+      "id": "mistake_sxp-math-e203188caad3_02"
+    },
+    {
+      "wrong": "终边点P(-3,4)时把cotα算成正数。",
+      "why": "只看了线段长度，忽略x为负导致cos为负。",
+      "fix": "按cotα=x/y代入有符号坐标，得到负值后再检查象限。",
+      "id": "mistake_sxp-math-e203188caad3_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先判断题中给的是边长、正弦余弦，还是正切值，锁定用哪种表达式。",
+    "方法：若给直角三角形两边，标出相对角的邻边和对边；若给tan，先想倒数关系及成立条件。",
+    "关键步：写出分式前先查分母是否为0；用倒数时再查tan是否存在且不为0，然后只做化简。"
+  ],
+  "example_problems": [
+    {
+      "question": "在直角三角形ABC中，∠C=90°，AC=6，BC=8，求cotA。",
+      "answer": "3/4",
+      "steps": [
+        "以∠A为观察角，邻直角边是AC=6，对直角边是BC=8。",
+        "代入cotA=邻边/对边=AC/BC=6/8。",
+        "约分得cotA=3/4。"
+      ],
+      "check": "边长同单位，比值无量纲；tanA=BC/AC=8/6=4/3，cotA·tanA=1。",
+      "variants": [
+        "若只把∠A改为∠B，求cotB。（4/3）",
+        "若AC=9，BC=12，求cotA。（3/4）"
+      ],
+      "id": "example_sxp-math-e203188caad3_01"
+    },
+    {
+      "question": "锐角α满足tanα=5/2，求cotα。",
+      "answer": "2/5",
+      "steps": [
+        "锐角α中sinα、cosα均大于0，倒数关系可用。",
+        "由tanα·cotα=1，代入得(5/2)·cotα=1。",
+        "化系数为1，得cotα=2/5。"
+      ],
+      "check": "回乘：(5/2)×(2/5)=1；锐角余切为正，结果符号正确。",
+      "variants": [
+        "若tanα=7/3，求cotα。（3/7）",
+        "若cotα=4，求tanα。（1/4）"
+      ],
+      "id": "example_sxp-math-e203188caad3_02"
+    },
+    {
+      "question": "角α终边上一点P(-3,4)，求cotα。",
+      "answer": "-3/4",
+      "steps": [
+        "记P的横坐标为x=-3，纵坐标为y=4；这里y≠0，cotα有定义。",
+        "由sinα=y/r、cosα=x/r，得cotα=cosα/sinα=(x/r)/(y/r)=x/y。",
+        "代入x=-3、y=4，得cotα=-3/4。"
+      ],
+      "check": "P在第二象限，sinα>0、cosα<0，所以cotα应为负；r=5时cosα=-3/5、sinα=4/5，比值为-3/4。",
+      "variants": [
+        "终边点P(5,-12)，求cotα。（-5/12）",
+        "终边点P(6,8)，求cotα。（3/4）"
+      ],
+      "id": "example_sxp-math-e203188caad3_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据锐角三角函数及其关系、必修第二册第6章三角",
+  "id": "sxp-math-e203188caad3",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第6章 三角 · 6.1 正弦、余弦、正切、余切",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:36:28",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：直角三角形：cotA=∠A的邻直角边/对直角边。",
+    "能在题目情境中运用：坐标定义：cotα=cosα/sinα，所以sinα=0时无定义。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在直角三角形ABC中，∠C=90°，AC=6，BC=8，求cotA。",
+    "response_levels": {
+      "gap": "出现典型错误：把cotA写成对边/邻边。（原因：把它和tanA的比值颠倒，角A对应边确认不清。）",
+      "partial": "能复述部分结论（如：直角三角形：cotA=∠A的邻直角边/对直角边。），但步骤不完整或缺少依据与检查。",
+      "full": "3/4；并能说明依据：以∠A为观察角，邻直角边是AC=6，对直角边是BC=8。；检查：边长同单位，比值无量纲；tanA=BC/AC=8/6=4/3，cotA·tanA=1。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e203188caad3_01",
+        "pattern": "把cotA写成对边/邻边。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把cotA写成对边/邻边。",
+        "next_move": "先圈出角A，写下tanA=对边/邻边，再取倒数得cotA=邻边/对边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e203188caad3_02",
+        "pattern": "看到tanα不存在，就判定cotα也不存在。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到tanα不存在，就判定cotα也不存在。",
+        "next_move": "先用cotα=cosα/sinα查分母，再决定能否使用倒数关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e203188caad3_03",
+        "pattern": "终边点P(-3,4)时把cotα算成正数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：终边点P(-3,4)时把cotα算成正数。",
+        "next_move": "按cotα=x/y代入有符号坐标，得到负值后再检查象限。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "title": "持续电流的形成与电流定义：三条件判形成，q/t求大小",
+  "definition": "持续电流要有可移动电荷、闭合通路和电源维持电压；电流等于通过截面的电荷量与所用时间之比，方向按正电荷定向移动方向规定。",
+  "key_points": [
+    "形成条件：有自由电荷、电路闭合、两端有持续电压。",
+    "定义式 I=q/t；q 是通过截面的电荷量，t 是对应时间。",
+    "国际单位：q 用库仑，t 用秒，I 用安培；1 A=1 C/s。",
+    "方向规定：正电荷移动方向为电流方向；金属中电子反向。",
+    "并联干路电流等于各支路电流之和，恒定电流可直接相加。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "用流动图景引入",
+      "detail": "把持续电流想成一列不断补位的队伍：单个电荷移动很快会离开，但后续电荷不断补充，截面上才会持续有电荷通过。",
+      "visual": "flow",
+      "id": "step_sxp-physics-97a4ac9fe10c_01"
+    },
+    {
+      "step": "建立形成条件",
+      "detail": "画电源、开关、导线和用电器，逐项检查：有可移动电荷、电路闭合、电源让两端保持电压，三项缺一项都不能形成持续电流。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-97a4ac9fe10c_02"
+    },
+    {
+      "step": "观察导体内微观过程",
+      "detail": "自由电荷在电压作用下有定向移动趋势，运动中会与导体内部粒子碰撞，碰撞使定向效果受限，平均状态稳定。",
+      "visual": "forces",
+      "id": "step_sxp-physics-97a4ac9fe10c_03"
+    },
+    {
+      "step": "从计数到定义式",
+      "detail": "选定一个横截面，只看时间 t 内穿过该截面的电荷量 q；用单位时间内通过的电荷量描述电流强弱，得到 I=q/t。",
+      "visual": "formula",
+      "id": "step_sxp-physics-97a4ac9fe10c_04"
+    },
+    {
+      "step": "规范单位换算",
+      "detail": "代入前先统一国际单位：分钟化秒，毫安化安，微安化安。这样 q 用 C、t 用 s，算出的 I 才是 A。",
+      "visual": "table",
+      "id": "step_sxp-physics-97a4ac9fe10c_05"
+    },
+    {
+      "step": "判断方向与分流",
+      "detail": "外电路中电流方向按正电荷移动方向规定；金属导线内电子反向。并联分支处电荷不长期堆积，干路电流等于各支路电流之和。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-97a4ac9fe10c_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "我把电流方向和电子移动方向写成同一个方向。",
+      "why": "电流方向是按规定正电荷定向移动方向确定的，金属导线中实际移动的电子带负电。",
+      "fix": "先看清载流子；金属中电子方向反向，外电路电流从电源正极指向负极。",
+      "id": "mistake_sxp-physics-97a4ac9fe10c_01"
+    },
+    {
+      "wrong": "计算时我把 0.50 min 直接当成 0.50 s。",
+      "why": "定义式中时间单位是秒，分钟未换成秒会使 q/t 的结果错误。",
+      "fix": "先把分钟乘 60 化为秒，再代入 I=q/t。",
+      "id": "mistake_sxp-physics-97a4ac9fe10c_02"
+    },
+    {
+      "wrong": "并联时我认为干路电流等于其中任一支路电流。",
+      "why": "分支点处电荷会分流，干路截面通过的电荷量等于各支路通过电荷量之和。",
+      "fix": "画出分支点，用 I干=I1+I2 检查数值关系。",
+      "id": "mistake_sxp-physics-97a4ac9fe10c_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先问“电流能否持续”，从电源、闭合通路、可移动电荷三处查起。",
+    "方法：求电流时选定一个截面，只数这段时间内穿过该截面的电荷量。",
+    "关键步：代入前把时间换成秒、电荷量换成库仑，并核对 A、C、s 是否相配。"
+  ],
+  "example_problems": [
+    {
+      "question": "一段导线某横截面在 0.50 min 内通过 9.0 C 电荷量，求电流；若电流保持不变，10 s 内通过多少电荷量？",
+      "answer": "0.30 A；3.0 C",
+      "steps": [
+        "先换算时间：0.50 min=0.50×60 s=30 s。",
+        "代入定义式：I=q/t=9.0 C÷30 s=0.30 A。",
+        "保持电流不变时：q'=It=0.30 A×10 s=3.0 C。"
+      ],
+      "check": "A=C/s，9.0÷30=0.30；0.30×10=3.0，第二问单位为 C，数值与定义式一致。",
+      "variants": [
+        "变式：若 2.0 min 内通过 18 C 电荷量，求电流。（0.15 A）",
+        "变式：若电流为 250 mA，10 s 内通过多少电荷量？（先换算为 0.250 A，答案 2.5 C）"
+      ],
+      "id": "example_sxp-physics-97a4ac9fe10c_01"
+    },
+    {
+      "question": "甲、乙两支路并联，4.0 s 内甲支路通过 12 C 电荷量，3.0 s 内乙支路通过 4.5 C 电荷量。默认各支路电流恒定，求两支路电流和干路电流。",
+      "answer": "I甲=3.0 A，I乙=1.5 A，I干=4.5 A",
+      "steps": [
+        "甲支路：I甲=q甲/t甲=12 C÷4.0 s=3.0 A。",
+        "乙支路：I乙=q乙/t乙=4.5 C÷3.0 s=1.5 A。",
+        "并联分支处电荷不持续堆积，I干=I甲+I乙=3.0 A+1.5 A=4.5 A。"
+      ],
+      "check": "两支路计算单位均为 C/s，即 A；3.0 A+1.5 A=4.5 A，且干路电流大于任一支路电流，符合分流关系。",
+      "variants": [
+        "变式：甲支路 3.0 s 通过 9.0 C，乙支路 4.0 s 通过 8.0 C，干路电流是多少？（5.0 A）",
+        "变式：干路电流为 5.0 A，甲支路电流为 3.0 A，乙支路电流是多少？（2.0 A）"
+      ],
+      "id": "example_sxp-physics-97a4ac9fe10c_02"
+    },
+    {
+      "question": "判断三种情况能否形成持续电流：甲为干电池、开关、导线和小灯泡组成的闭合电路；乙与甲相同但开关断开；丙只有导线和小灯泡组成的闭合环，没有电源。若甲中外电路电流从电池正极流向负极，电子方向如何？",
+      "answer": "甲能；乙不能；丙不能持续；甲中电子从负极向正极运动，与外电路电流方向相反。",
+      "steps": [
+        "甲同时具备可移动电荷、闭合通路和电源维持电压，能形成持续电流。",
+        "乙有电源但开关断开，通路不闭合，不能形成持续电流。",
+        "丙导线和小灯泡闭合，却没有电源持续维持电压，不能获得持续电流。",
+        "甲中金属导线的载流子是电子，电子方向与规定的电流方向相反。"
+      ],
+      "check": "三条件逐项核对无遗漏；方向判断使用正电荷定向移动方向，与金属电子移动方向相反。",
+      "variants": [
+        "变式：把乙中的开关闭合后，能否形成持续电流？（能，三条件齐全）",
+        "变式：若丙中接入电源并保持闭合，外电路电流方向如何规定？（按正电荷移动方向，从电源正极到负极）"
+      ],
+      "id": "example_sxp-physics-97a4ac9fe10c_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "forces",
+    "particle",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据电路及其应用、普通高中教科书·物理必修第三册·第十一章 电路及其应用",
+  "id": "sxp-physics-97a4ac9fe10c",
+  "subject": "physics",
+  "grade": "必修第三册",
+  "chapter": "第十章 电路及其应用 · 第一节 简单串联、并联组合电路",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 17:38:32",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-20 17:38",
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_bx3",
+        "book_title": "普通高中教科书·物理必修第三册",
+        "chapter_title": "第十一章 电路及其应用",
+        "section_id": "pep_physics_bx3:3.1",
+        "section_title": "第十一章 电路及其应用",
+        "pages": [
+          57,
+          82
+        ],
+        "score": 1.487,
+        "quote": "尽管这些电荷也强度都不随时间变化，所 在运动，但有的流走了，另外的又来补充，电荷的分布是以它的基本性质与静电场 稳定的，不随时间变化，电场的分布也不会随时间变化。相同。在静电场中所讲的 这种由稳定分布的电荷所产生的稳定的电场，叫作恒定电电势、电势差及其与电场 场（steady electric ﬁeld）。（p.59）强度的关系等，在恒定电 在恒定电场的作用下，导体中的自由电荷做定向运动，场中同样适用。在运动过程中与导体内不动的粒子不断碰撞，碰撞阻碍了自由电荷的定向运动，结果是大量自由电荷定向运动的平均速率不随时间…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：形成条件：有自由电荷、电路闭合、两端有持续电压。",
+    "能在题目情境中运用：定义式 I=q/t；q 是通过截面的电荷量，t 是对应时间。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "一段导线某横截面在 0.50 min 内通过 9.0 C 电荷量，求电流；若电流保持不变，10 s 内通过多少电荷量？",
+    "response_levels": {
+      "gap": "出现典型错误：我把电流方向和电子移动方向写成同一个方向。（原因：电流方向是按规定正电荷定向移动方向确定的，金属导线中实际移动的电子带负电。）",
+      "partial": "能复述部分结论（如：形成条件：有自由电荷、电路闭合、两端有持续电压。），但步骤不完整或缺少依据与检查。",
+      "full": "0.30 A；3.0 C；并能说明依据：先换算时间：0.50 min=0.50×60 s=30 s。；检查：A=C/s，9.0÷30=0.30；0.30×10=3.0，第二问单位为 C，数值与定义式一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-97a4ac9fe10c_01",
+        "pattern": "我把电流方向和电子移动方向写成同一个方向。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：我把电流方向和电子移动方向写成同一个方向。",
+        "next_move": "先看清载流子；金属中电子方向反向，外电路电流从电源正极指向负极。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-97a4ac9fe10c_02",
+        "pattern": "计算时我把 0.50 min 直接当成 0.50 s。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：计算时我把 0.50 min 直接当成 0.50 s。",
+        "next_move": "先把分钟乘 60 化为秒，再代入 I=q/t。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-97a4ac9fe10c_03",
+        "pattern": "并联时我认为干路电流等于其中任一支路电流。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：并联时我认为干路电流等于其中任一支路电流。",
+        "next_move": "画出分支点，用 I干=I1+I2 检查数值关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_bx3",
+      "section_id": "pep_physics_bx3:3.1",
+      "page": 57,
+      "book_title": "普通高中教科书·物理必修第三册",
+      "chapter_title": "第十一章 电路及其应用",
+      "section_title": "第十一章 电路及其应用",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 1.487,
+      "review": "mapped"
+    }
+  ]
+}

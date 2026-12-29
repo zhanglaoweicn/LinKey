@@ -1,0 +1,185 @@
+{
+  "title": "二项式定理与通项位置：用下标锁定目标项",
+  "definition": "二项式定理把(a+b)^n展开为按b的幂次递增的组合数加权和，第r+1项为T_(r+1)=C(n,r)a^(n-r)b^r，关键是先定r再定项。",
+  "key_points": [
+    "第 r+1 项对应通项下标 r，r 从 0 取到 n。",
+    "求指定幂次时，让该字母的指数等于目标值解 r。",
+    "项的系数要并入常数与符号，二项式系数只是其中一部分。",
+    "项序等于 r+1，不是 r；求出 r 后要回代验幂。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨结构",
+      "detail": "先看括号内能写成两项和或差，幂指数 n 是多少；若含减号，把后一项看成带负号的项，避免漏掉符号。",
+      "visual": "flow",
+      "id": "step_sxp-math-a78c858bd0fb_01"
+    },
+    {
+      "step": "建模板",
+      "detail": "写出(a+b)^n的展开模板：第 r+1 项为 C(n,r)a^(n-r)b^r，r=0,1,...,n；把“位置”和“下标”分开记录。",
+      "visual": "formula",
+      "id": "step_sxp-math-a78c858bd0fb_02"
+    },
+    {
+      "step": "定通项",
+      "detail": "按题目给出的 a、b 代入通项，先不急着算组合数，保留 x 的指数表达式，方便后续定位。",
+      "visual": "formula",
+      "id": "step_sxp-math-a78c858bd0fb_03"
+    },
+    {
+      "step": "解下标",
+      "detail": "求第 k 项时令 r=k-1；求某幂次项时令 x 的指数等于目标幂，先移项、合并、化系数，再得 r。",
+      "visual": "flow",
+      "id": "step_sxp-math-a78c858bd0fb_04"
+    },
+    {
+      "step": "回代计算",
+      "detail": "把 r 代回通项，计算 C(n,r)、常数幂和符号；若问系数，只保留数字因子，若问项，则连同字母幂一起写。",
+      "visual": "formula",
+      "id": "step_sxp-math-a78c858bd0fb_05"
+    },
+    {
+      "step": "验位置",
+      "detail": "检查 r 是否在 0 到 n 内，项序是否为 r+1，字母幂是否回到目标；这一步能排除差一项和符号错误。",
+      "visual": "flow",
+      "id": "step_sxp-math-a78c858bd0fb_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把第3项直接令r=3。",
+      "why": "通项下标从0开始，第3项对应r=2。",
+      "fix": "看到“第k项”先写r=k-1。",
+      "id": "mistake_sxp-math-a78c858bd0fb_01"
+    },
+    {
+      "wrong": "求x^2项时把x^2的系数当作整项。",
+      "why": "整项含x^2，系数只含常数因子。",
+      "fix": "先算通项，再分离数字因子和字母幂。",
+      "id": "mistake_sxp-math-a78c858bd0fb_02"
+    },
+    {
+      "wrong": "把二项式系数C(n,r)和项的系数混为一谈。",
+      "why": "若括号内有常数或符号，项的系数会改变。",
+      "fix": "先化简通项，最后读系数。",
+      "id": "mistake_sxp-math-a78c858bd0fb_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先确定题目要“第几项”还是“某种幂的项”，两者定位入口不同。",
+    "方法：写通项T_(r+1)=C(n,r)a^(n-r)b^r，把目标幂次转成关于r的方程。",
+    "关键步：解方程时先移项、合并、化系数；求r后回代检查项数和幂次，别把r当项序。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：求(2x-1/x)^6展开式中的第4项。",
+      "answer": "第4项为-160，是常数项。",
+      "steps": [
+        "第4项的通项下标为 r=3，因为第r+1项才对应第4项。",
+        "通项为 T_(r+1)=C(6,r)(2x)^(6-r)(-1/x)^r=C(6,r)2^(6-r)(-1)^r x^(6-2r)。",
+        "代入r=3：T_4=C(6,3)2^3(-1)^3x^0。",
+        "C(6,3)=20，2^3=8，所以T_4=20×8×(-1)=-160。"
+      ],
+      "check": "第4项对应r=3，x指数为6-2×3=0，确为常数项；符号为负且20×8=160，结果一致。",
+      "variants": [
+        "求第2项（答案：-192x^4）",
+        "求第5项（答案：60/x^2）"
+      ],
+      "id": "example_sxp-math-a78c858bd0fb_01"
+    },
+    {
+      "question": "自编题：求(x^2-2/x)^9展开式中x^3项的系数，并指出它是第几项。",
+      "answer": "x^3项的系数为-4032，对应第6项。",
+      "steps": [
+        "通项为 T_(r+1)=C(9,r)(x^2)^(9-r)(-2/x)^r=C(9,r)(-2)^r x^(18-3r)。",
+        "要找x^3项，令18-3r=3。",
+        "移项：18-3r=3，-3r=3-18=-15；化系数：r=5。",
+        "r=5对应第6项；代入得系数C(9,5)(-2)^5。",
+        "C(9,5)=126，(-2)^5=-32，所以系数=126×(-32)=-4032。"
+      ],
+      "check": "r=5时指数为18-3×5=3，回代确有x^3；符号为负且126×32=4032，结果一致。",
+      "variants": [
+        "求x^6项的系数（答案：2016）",
+        "求常数项（答案：5376）"
+      ],
+      "id": "example_sxp-math-a78c858bd0fb_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据计数原理与二项式定理、选择性必修第二册第7章计数原理",
+  "id": "sxp-math-a78c858bd0fb",
+  "subject": "math",
+  "grade": "选择性必修第二册",
+  "chapter": "第7章 计数原理 · 7.4 二项式定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:24:54",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：第 r+1 项对应通项下标 r，r 从 0 取到 n。",
+    "能在题目情境中运用：求指定幂次时，让该字母的指数等于目标值解 r。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：求(2x-1/x)^6展开式中的第4项。",
+    "response_levels": {
+      "gap": "出现典型错误：把第3项直接令r=3。（原因：通项下标从0开始，第3项对应r=2。）",
+      "partial": "能复述部分结论（如：第 r+1 项对应通项下标 r，r 从 0 取到 n。），但步骤不完整或缺少依据与检查。",
+      "full": "第4项为-160，是常数项。；并能说明依据：第4项的通项下标为 r=3，因为第r+1项才对应第4项。；检查：第4项对应r=3，x指数为6-2×3=0，确为常数项；符号为负且20×8=160，结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-a78c858bd0fb_01",
+        "pattern": "把第3项直接令r=3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把第3项直接令r=3。",
+        "next_move": "看到“第k项”先写r=k-1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a78c858bd0fb_02",
+        "pattern": "求x^2项时把x^2的系数当作整项。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求x^2项时把x^2的系数当作整项。",
+        "next_move": "先算通项，再分离数字因子和字母幂。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-a78c858bd0fb_03",
+        "pattern": "把二项式系数C(n,r)和项的系数混为一谈。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把二项式系数C(n,r)和项的系数混为一谈。",
+        "next_move": "先化简通项，最后读系数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

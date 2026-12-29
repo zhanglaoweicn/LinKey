@@ -1,0 +1,290 @@
+{
+  "title": "有理数混合运算顺序：先分级，再按序算",
+  "definition": "有理数混合运算按“先乘方，再乘除，后加减”分级进行；有括号先算括号内，同级运算从左到右。",
+  "key_points": [
+    "先乘方，再乘除，最后加减。",
+    "有括号先算括号内，先小括号后中括号。",
+    "同级运算从左到右依次进行。",
+    "乘方要看底数，负号在括号外时先乘方后取负。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "识别运算与括号",
+      "detail": "先浏览式子，标出乘方、乘除、加减和括号；确认没有省略的运算符号，并判断括号层级。",
+      "visual": "flow",
+      "id": "step_math-j3-c02-kp12_01"
+    },
+    {
+      "step": "先算乘方",
+      "detail": "把所有乘方算出来；特别注意负号位置：-(3^2)与(-3)^2不同，底数看括号。",
+      "visual": "formula",
+      "id": "step_math-j3-c02-kp12_02"
+    },
+    {
+      "step": "处理括号内部",
+      "detail": "若有括号，先算小括号内，再算中括号内；括号内仍按先乘方、再乘除、后加减、同级从左到右。",
+      "visual": "flow",
+      "id": "step_math-j3-c02-kp12_03"
+    },
+    {
+      "step": "算乘除",
+      "detail": "括号外或括号内剩余乘除按从左到右进行；除法可转化为乘以倒数，但本步只按顺序算。",
+      "visual": "flow",
+      "id": "step_math-j3-c02-kp12_04"
+    },
+    {
+      "step": "算加减",
+      "detail": "最后做加减，同级从左到右；把减法看成加上相反数，减少符号错误。",
+      "visual": "number-line",
+      "id": "step_math-j3-c02-kp12_05"
+    },
+    {
+      "step": "复核",
+      "detail": "按原式分层重算，检查乘方底数、括号层级和同级顺序；可用数轴核对加减结果。",
+      "visual": "table",
+      "id": "step_math-j3-c02-kp12_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 −3^2 算成 9（即 (-3)^2）",
+      "why": "误以为负号与3一起作底数，忽略乘方先于取负。",
+      "fix": "先看底数：−3^2 中底数是3，先算3^2=9，再取负得−9。",
+      "id": "mistake_math-j3-c02-kp12_01"
+    },
+    {
+      "wrong": "8÷2×2=8÷4=2",
+      "why": "同级运算从右往左算了。",
+      "fix": "同级从左到右：先8÷2=4，再4×2=8。",
+      "id": "mistake_math-j3-c02-kp12_02"
+    },
+    {
+      "wrong": "有括号却先算括号外乘法",
+      "why": "忽略括号优先。",
+      "fix": "括号优先，先算括号内；括号内再按分级顺序。",
+      "id": "mistake_math-j3-c02-kp12_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看题目里有哪些运算和括号，问自己“哪一级最高”。",
+    "按“乘方→乘除→加减”分层，括号内重复同一顺序。",
+    "先圈出乘方并确定底数，再在括号内按同级从左到右处理，最后做括号外加减。"
+  ],
+  "example_problems": [
+    {
+      "question": "计算：-3^2 + (-2)^3 ÷ (-4) - (-1)^4 × 5",
+      "answer": "-12",
+      "steps": [
+        "先算乘方：-3^2=-(3^2)=-9；(-2)^3=-8；(-1)^4=1。原式化为 -9 + (-8) ÷ (-4) - 1 × 5。",
+        "再算乘除：(-8)÷(-4)=2；1×5=5。原式化为 -9 + 2 - 5。",
+        "最后算加减，从左到右：-9+2=-7；-7-5=-12。"
+      ],
+      "check": "复核：乘方值分别为-9、-8、1；乘除得2和5；加减顺序得-9+2-5=-12。符号检查：(-8)÷(-4)为正2，(-1)^4为正1。",
+      "variants": [
+        "计算 -2^2 + (-3)^2 ÷ (-3) - (-2)^3（答案：1）",
+        "计算 12 ÷ (-3) - (-2)^2 + [(-5)+7]（答案：-6）"
+      ],
+      "id": "example_math-j3-c02-kp12_01"
+    }
+  ],
+  "visual_needs": [
+    "formula",
+    "flow",
+    "number-line",
+    "table"
+  ],
+  "source": "自写讲义；依据义务教育数学课程标准（2022年版）数与代数领域有理数运算要求、人教版七年级上册第一章有理数目录",
+  "id": "math-j3-c02-kp12",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "有理数的运算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-13 20:23",
+    "generator_version": 2,
+    "draft": true,
+    "unreviewed": true,
+    "source_index": "knowledge/k12/math_g7/index.json",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 50,
+      "quote": "做有理数的混合运算时，应注意以下运算顺序：１． 先乘方，再乘除，最后加减；",
+      "anchor_type": "textbook_span",
+      "alignment": "direct",
+      "score": 0.95
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 50,
+      "quote": "２． 同级运算，从左到右进行；",
+      "anchor_type": "textbook_span",
+      "alignment": "direct",
+      "score": 0.762
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 48,
+      "quote": "（４）（－５．６）３．做有理数的混合运算时，应注意以下运算顺序：１．先乘方，再乘除，最后加减；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "direct",
+      "score": 0.95
+    },
+    {
+      "field": "key_points[2]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 50,
+      "quote": "２．同级运算，从左到右进行；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.762
+    },
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": null,
+      "quote": "-- End of picture text -->做有理数的混合运算时，应注意以下运算顺序：１． 先乘方，再乘除，最后加减；",
+      "anchor_type": "textbook_span",
+      "alignment": "direct",
+      "score": 0.95
+    },
+    {
+      "field": "definition",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 48,
+      "quote": "（４）（－５．６）３．做有理数的混合运算时，应注意以下运算顺序：１．先乘方，再乘除，最后加减；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.364
+    }
+  ],
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先乘方，再乘除，最后加减。",
+    "能在题目情境中运用：有括号先算括号内，先小括号后中括号。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "计算：-3^2 + (-2)^3 ÷ (-4) - (-1)^4 × 5",
+    "response_levels": {
+      "gap": "出现典型错误：把 −3^2 算成 9（即 (-3)^2）（原因：误以为负号与3一起作底数，忽略乘方先于取负。）",
+      "partial": "能复述部分结论（如：先乘方，再乘除，最后加减。），但步骤不完整或缺少依据与检查。",
+      "full": "-12；并能说明依据：先算乘方：-3^2=-(3^2)=-9；(-2)^3=-8；(-1)^4=1。原式化为 -9 + (-8) ÷ (-4) - 1 × 5。；检查：复核：乘方值分别为-9、-8、1；乘除得2和5；加减顺序得-9+2-5=-12。符号检查：(-8)÷(-4)为正2，(-1)^4为正1。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-j3-c02-kp12_01",
+        "pattern": "把 −3^2 算成 9（即 (-3)^2）",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 −3^2 算成 9（即 (-3)^2）",
+        "next_move": "先看底数：−3^2 中底数是3，先算3^2=9，再取负得−9。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c02-kp12_02",
+        "pattern": "8÷2×2=8÷4=2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：8÷2×2=8÷4=2",
+        "next_move": "同级从左到右：先8÷2=4，再4×2=8。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-j3-c02-kp12_03",
+        "pattern": "有括号却先算括号外乘法",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：有括号却先算括号外乘法",
+        "next_move": "括号优先，先算括号内；括号内再按分级顺序。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "sources": [
+    {
+      "id": "ev_math-j3-c02-kp12_01",
+      "claim": "支撑 key_points[0]",
+      "source": "pep_math_7a_2024 pep_math_7a_2024:1.5",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 50,
+      "quote": "做有理数的混合运算时，应注意以下运算顺序：１． 先乘方，再乘除，最后加减；",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    },
+    {
+      "id": "ev_math-j3-c02-kp12_02",
+      "claim": "支撑 key_points[2]",
+      "source": "pep_math_7a_2024 pep_math_7a_2024:1.5",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 50,
+      "quote": "２． 同级运算，从左到右进行；",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    },
+    {
+      "id": "ev_math-j3-c02-kp12_03",
+      "claim": "支撑 key_points[0]",
+      "source": "pep_math_7a_2024 pep_math_7a_2024:1.5",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 48,
+      "quote": "（４）（－５．６）３．做有理数的混合运算时，应注意以下运算顺序：１．先乘方，再乘除，最后加减；",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    },
+    {
+      "id": "ev_math-j3-c02-kp12_04",
+      "claim": "支撑 key_points[2]",
+      "source": "pep_math_7a_2024 pep_math_7a_2024:1.5",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": 50,
+      "quote": "２．同级运算，从左到右进行；",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    },
+    {
+      "id": "ev_math-j3-c02-kp12_05",
+      "claim": "支撑 key_points[0]",
+      "source": "pep_math_7a_2024 pep_math_7a_2024:1.5",
+      "book_id": "pep_math_7a_2024",
+      "section_id": "pep_math_7a_2024:1.5",
+      "page": null,
+      "quote": "-- End of picture text -->做有理数的混合运算时，应注意以下运算顺序：１． 先乘方，再乘除，最后加减；",
+      "verified": false,
+      "note": "教材证据候选；verified=false 表示尚未逐条人工核对。"
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

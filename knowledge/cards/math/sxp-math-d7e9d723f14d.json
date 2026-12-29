@@ -1,0 +1,243 @@
+{
+  "title": "11~20的减法：先拆十再减个位",
+  "definition": "11~20的不退位减法，把十几看成1个十和几个一，把20看成2个十；个位够减时先减个位、十位不变，减10就去掉1个十，连减按顺序算。",
+  "key_points": [
+    "十几可分成1个十和几个一，先看清个位有几个一。",
+    "减数是一位数且个位够减时，只减个位，十位不变。",
+    "减10表示去掉1个十，剩下原来的几个一。",
+    "连减从左到右算，每算一步都写出中间结果。",
+    "检查时把减掉的部分添回去，看能否回到原数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "拆数看结构",
+      "detail": "把11到19摆成1个十和几个一，20摆成2个十；先说出个位有几个一，为后面决定从哪里减做准备。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-d7e9d723f14d_01"
+    },
+    {
+      "step": "判断减哪种数",
+      "detail": "如果减一位数，先看个位够不够；本课只做够减的情况。如果减10，就只去掉1个十。",
+      "visual": "flow",
+      "id": "step_sxp-math-d7e9d723f14d_02"
+    },
+    {
+      "step": "减一位数",
+      "detail": "个位够减时，十位不动，只把个位相减，再把1个十和剩下的几个一合起来。",
+      "visual": "formula",
+      "id": "step_sxp-math-d7e9d723f14d_03"
+    },
+    {
+      "step": "减整十",
+      "detail": "摆出十几，拿走整捆的十，剩下原来个位上的几；20减10时，还剩1个十。",
+      "visual": "bars",
+      "id": "step_sxp-math-d7e9d723f14d_04"
+    },
+    {
+      "step": "连减按顺序",
+      "detail": "遇到连续两次减法，先算前两个数，得到中间结果，再用中间结果继续减。",
+      "visual": "flow",
+      "id": "step_sxp-math-d7e9d723f14d_05"
+    },
+    {
+      "step": "回头检查",
+      "detail": "把减掉的数量添回去，看是否回到原数；同时看答案单位是否和问题一致。",
+      "visual": "formula",
+      "id": "step_sxp-math-d7e9d723f14d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "16-4=2",
+      "why": "只算了6-4，忘记把留下的1个十合回去。",
+      "fix": "先写16=10+6，再算6-4=2，最后10+2=12。",
+      "id": "mistake_sxp-math-d7e9d723f14d_01"
+    },
+    {
+      "wrong": "13-10=12",
+      "why": "把减10当成只减1，十位没有去掉。",
+      "fix": "把13看成1个十和3个一，去掉1个十，只剩3。",
+      "id": "mistake_sxp-math-d7e9d723f14d_02"
+    },
+    {
+      "wrong": "15-2-3=16",
+      "why": "把两个减号都看成了加号，连减方向错了。",
+      "fix": "按从左到右算：15-2=13，13-3=10。",
+      "id": "mistake_sxp-math-d7e9d723f14d_03"
+    }
+  ],
+  "hints_ladder": [
+    "先看清题目问的是拿走、用去还是剩下，再找被减数和减数。",
+    "把被减数摆成整十和个位两部分，判断要减的数从哪一部分拿走。",
+    "一位数从个位那部分拿，十位先留住；减10从十位拿，个位照原数写。"
+  ],
+  "example_problems": [
+    {
+      "question": "小明有16张贴纸，送给同桌4张，还剩多少张？",
+      "answer": "12张",
+      "steps": [
+        "把16看成10和6。",
+        "先算个位：6-4=2。",
+        "再把留下的1个十和2个一合起来：10+2=12。",
+        "所以还剩12张。"
+      ],
+      "check": "把4张添回到12张，得到16张；单位都是张，结果表示剩下的贴纸数。",
+      "variants": [
+        "小芳有14张卡片，送出3张，还剩多少张？（11张）",
+        "盒里有18颗糖，吃掉5颗，还剩多少颗？（13颗）"
+      ],
+      "id": "example_sxp-math-d7e9d723f14d_01"
+    },
+    {
+      "question": "盒里有19块积木，拿走10块，还剩多少块？",
+      "answer": "9块",
+      "steps": [
+        "把19看成1个十和9个一。",
+        "拿走10就是拿走这1个十。",
+        "剩下9个一，所以19-10=9。",
+        "所以还剩9块。"
+      ],
+      "check": "把拿走的10块添回到9块，得到19块；单位都是块，结果表示剩下的积木数。",
+      "variants": [
+        "17根小棒拿走10根，还剩多少根？（7根）",
+        "20个珠子拿走10个，还剩多少个？（10个）"
+      ],
+      "id": "example_sxp-math-d7e9d723f14d_02"
+    },
+    {
+      "question": "树上挂15个灯笼，先摘下2个，再摘下3个，还剩多少个？",
+      "answer": "10个",
+      "steps": [
+        "先算第一步：15=10+5，5-2=3，10+3=13。",
+        "再算第二步：13=10+3，3-3=0，10+0=10。",
+        "所以还剩10个。"
+      ],
+      "check": "从10个添回3个得到13个，再添回2个得到15个；单位都是个，结果表示剩下的灯笼数。",
+      "variants": [
+        "16个苹果先拿走4个，再拿走2个，还剩多少个？（10个）",
+        "19只纸鹤先飞走6只，再飞走3只，还剩多少只？（10只）"
+      ],
+      "id": "example_sxp-math-d7e9d723f14d_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "bars",
+    "cell-diagram"
+  ],
+  "source": "自写讲义；依据数与运算、义务教育教科书·数学一年级上册目录",
+  "id": "sxp-math-d7e9d723f14d",
+  "subject": "math",
+  "grade": "一年级上",
+  "chapter": "第四单元 漂亮的粘贴画——11～20各数的认识 · 信息窗2 20以内不进位加法与不退位减法",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 06:18:16",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_1a",
+        "book_title": "义务教育教科书·数学一年级上册",
+        "chapter_title": "6 11~20各数的认识",
+        "section_id": "pep_math_1a:6.1",
+        "section_title": "6 11~20各数的认识",
+        "pages": [
+          78,
+          88
+        ],
+        "score": 3.165,
+        "quote": "3十位 个位 十位 个位 十位 个位1 1 1 7 2 0个十在 从右边起第一位是个位，第二位是十位。有1十位写1，有2 个十在十位写2。有几个一在个位写几。做一做1 写一写，读一读。十位 个位 十位 个位 十位 个位 十位 个位（ ） （ ） （ ） （ ）（p.80）练习十七1 只，再接着数。先圈出102 用 摆出下面的数。11 13 16 18 203 数一数共有多少只鞋。4 数一数共有多少根 。5 的顺序连线。按1~206 57 104 9 3 8 11 14 122 13 1 1520 1819 17 1…"
+      },
+      {
+        "book_id": "pep_math_1a",
+        "book_title": "义务教育教科书·数学一年级上册",
+        "chapter_title": "8 20以内的进位加法",
+        "section_id": "pep_math_1a:8.1",
+        "section_title": "8 20以内的进位加法",
+        "pages": [
+          93,
+          108
+        ],
+        "score": 1.678,
+        "quote": "6 + =15 8 + =11 7 + =1410 接着往下涂。在 里分别填上3、4、5、6、7，使每条线上的三个数2 相加都得12。94（p.99）要解决什么问题？用什么方法解答？= （个）解答正确吗？101101（p.106）17-7+3= 7+3-8= 15-2-3=102（p.107）"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：十几可分成1个十和几个一，先看清个位有几个一。",
+    "能在题目情境中运用：减数是一位数且个位够减时，只减个位，十位不变。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "小明有16张贴纸，送给同桌4张，还剩多少张？",
+    "response_levels": {
+      "gap": "出现典型错误：16-4=2（原因：只算了6-4，忘记把留下的1个十合回去。）",
+      "partial": "能复述部分结论（如：十几可分成1个十和几个一，先看清个位有几个一。），但步骤不完整或缺少依据与检查。",
+      "full": "12张；并能说明依据：把16看成10和6。；检查：把4张添回到12张，得到16张；单位都是张，结果表示剩下的贴纸数。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-d7e9d723f14d_01",
+        "pattern": "16-4=2",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：16-4=2",
+        "next_move": "先写16=10+6，再算6-4=2，最后10+2=12。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d7e9d723f14d_02",
+        "pattern": "13-10=12",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：13-10=12",
+        "next_move": "把13看成1个十和3个一，去掉1个十，只剩3。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-d7e9d723f14d_03",
+        "pattern": "15-2-3=16",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：15-2-3=16",
+        "next_move": "按从左到右算：15-2=13，13-3=10。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_1a",
+      "section_id": "pep_math_1a:6.1",
+      "page": 78,
+      "quote": "有几个一在个位写几。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.308
+    }
+  ]
+}

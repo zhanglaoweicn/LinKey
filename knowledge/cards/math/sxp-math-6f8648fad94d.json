@@ -1,0 +1,219 @@
+{
+  "title": "韦达关系求圆锥曲线弦长：联立方程与根差代入",
+  "definition": "把直线与椭圆联立成一元二次方程，借两根和与积求交点坐标差，再把坐标差按直线方向还原为弦长。",
+  "key_points": [
+    "先设直线方程，联立椭圆，化为关于一个坐标的二次方程。",
+    "判别式大于零表示相交于两点，等于零为切点，小于零无弦。",
+    "韦达关系给出两根和与积，根差由和的平方减四倍积求得。",
+    "斜率为k时，弦长等于根差乘根号一加k平方。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "看图形对象",
+      "detail": "空间图只帮助辨认：椭圆可看作平面截圆锥得到的曲线，截平面内的直线截出弦；计算仍在平面直角坐标系中完成。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-6f8648fad94d_01"
+    },
+    {
+      "step": "建立解题流程",
+      "detail": "把解法画成流程：设直线与交点—联立成二次方程—看判别式—用韦达—求根差—代弦长公式。",
+      "visual": "flow",
+      "id": "step_sxp-math-6f8648fad94d_02"
+    },
+    {
+      "step": "联立并整理",
+      "detail": "直线 y=kx+m 代入椭圆后，整理为 A x²+B x+C=0；两个交点的横坐标就是两根 x₁、x₂。",
+      "visual": "formula",
+      "id": "step_sxp-math-6f8648fad94d_03"
+    },
+    {
+      "step": "接入韦达关系",
+      "detail": "由韦达关系得 x₁+x₂=-B/A，x₁x₂=C/A；先算 Δ=B²-4AC，再用根差平方等于两根和平方减四倍积。",
+      "visual": "formula",
+      "id": "step_sxp-math-6f8648fad94d_04"
+    },
+    {
+      "step": "还原为弦长",
+      "detail": "因 y₁-y₂=k(x₁-x₂)，两点距离化成 AB=√(1+k²)·|x₁-x₂|。",
+      "visual": "formula",
+      "id": "step_sxp-math-6f8648fad94d_05"
+    },
+    {
+      "step": "处理特殊与检查",
+      "detail": "竖直线 x=t 时改用纵坐标作根；相切时判别式为零，弦长为0；代入前先化到标准二次式。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-6f8648fad94d_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "联立后不化简系数，直接把常数项当根差。",
+      "why": "常数项只参与两根积，且方程倍乘会改变系数。",
+      "fix": "先整理成 A x²+B x+C=0，再用根差公式。",
+      "id": "mistake_sxp-math-6f8648fad94d_01"
+    },
+    {
+      "wrong": "算出 |x₁-x₂| 后就当作弦长。",
+      "why": "那是水平方向的投影差，斜线还要计入纵向变化。",
+      "fix": "乘 √(1+k²)，或用两点距离公式复核。",
+      "id": "mistake_sxp-math-6f8648fad94d_02"
+    },
+    {
+      "wrong": "判别式小于零仍代韦达公式求弦长。",
+      "why": "没有实交点时不存在弦，根差也不能解释为距离。",
+      "fix": "先判 Δ，只在 Δ>0 时继续。",
+      "id": "mistake_sxp-math-6f8648fad94d_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把弦的两个端点看成直线与椭圆联立后的两个交点。",
+    "方法：选横坐标作根，把直线代入椭圆，整理成 A x²+B x+C=0。",
+    "关键：先由韦达关系求根差，再乘由斜率决定的长度因子。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：已知椭圆 x²/9+y²/4=1 与直线 y=x+1 相交于 A、B，求弦 AB 的长。",
+      "answer": "24√6/13",
+      "steps": [
+        "设交点 A(x₁,y₁)、B(x₂,y₂)，直线斜率 k=1。",
+        "把 y=x+1 代入椭圆，得 x²/9+(x+1)²/4=1。",
+        "两边同乘 36 并移项合并：4x²+9(x+1)²=36，即 13x²+18x-27=0。",
+        "判别式 Δ=18²-4·13·(-27)=1728>0，所以有两个交点。",
+        "由韦达关系，x₁+x₂=-18/13，x₁x₂=-27/13。",
+        "根差 |x₁-x₂|=√[(-18/13)²-4(-27/13)]=√1728/13=24√3/13。",
+        "AB=√(1+1²)·|x₁-x₂|=√2·24√3/13=24√6/13。"
+      ],
+      "check": "验算：Δ>0，根差为正；斜率为1时纵、横坐标差相等，距离因子√2合理；结果约4.52，小于椭圆长轴6，数量级合适。",
+      "variants": [
+        "变式1：椭圆 x²/9+y²/4=1 与直线 y=x-1 相交，求弦长（24√6/13）。",
+        "变式2：椭圆 x²/16+y²/9=1 与直线 y=2 相交，求弦长（8√5/3）。",
+        "变式3：椭圆 x²/9+y²/4=1 与直线 x=1 相交，求弦长（8√2/3）。"
+      ],
+      "id": "example_sxp-math-6f8648fad94d_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆锥曲线的方程、普通高中教科书·数学选择性必修第一册·第三章 圆锥曲线的方程·3.1 椭圆",
+  "id": "sxp-math-6f8648fad94d",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第3章 圆锥曲线与方程 · 3.1 椭圆",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:09:17",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.1",
+        "section_title": "3.1 椭圆",
+        "pages": [
+          110,
+          122
+        ],
+        "score": 2.748,
+        "quote": "这是解析几何中求点的轨迹方程常用的方法。利用信息技术，可以更方便地探究点 M 的轨迹的形状.思考由例 2 我们发现，可以由圆通过 “压缩” 得到椭圆。你能由圆通过 “拉伸” 得到椭圆吗？如何 “拉伸”？由此你能发现椭圆与圆之间的关系吗？例 3 如图 3.1-6，设 A, B 两点的坐标分别为  $ (-5, 0) $ ，(5, 0). 直线 AM, BM 相交于点 M，且它们的斜率之积是  $ -\\frac{4}{9} $ ，求点 M 的轨迹方程.（p.113）分析：设点 M 的坐标为  $ (x, y) $ ，那…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第三章 圆锥曲线的方程",
+        "section_id": "pep_math_xb1:3.2",
+        "section_title": "3.2 双曲线",
+        "pages": [
+          123,
+          134
+        ],
+        "score": 1.961,
+        "quote": "总之，点M与两个定点 $ F_{1} $ ， $ F_{2} $ 距离的差的绝对值 $ |AB| $ 是一个常数 $ (|AB|<|F_{1}F_{2}|) $ 。这时，两圆交点的轨迹是不同于椭圆的曲线，它分左右两支。（p.123）一般地, 我们把平面内与两个定点 $F_{1}, F_{2}$ 的距离的差的绝对值等于非零常数 (小于 $|F_{1}F_{2}|$) 的点的轨迹叫做双曲线 (hyperbola). 这两个定点叫做双曲线的焦点, 两焦点间的距离叫做双曲线的焦距.（p.124）$$从上述过程可以看到，双曲…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先设直线方程，联立椭圆，化为关于一个坐标的二次方程。",
+    "能在题目情境中运用：判别式大于零表示相交于两点，等于零为切点，小于零无弦。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：已知椭圆 x²/9+y²/4=1 与直线 y=x+1 相交于 A、B，求弦 AB 的长。",
+    "response_levels": {
+      "gap": "出现典型错误：联立后不化简系数，直接把常数项当根差。（原因：常数项只参与两根积，且方程倍乘会改变系数。）",
+      "partial": "能复述部分结论（如：先设直线方程，联立椭圆，化为关于一个坐标的二次方程。），但步骤不完整或缺少依据与检查。",
+      "full": "24√6/13；并能说明依据：设交点 A(x₁,y₁)、B(x₂,y₂)，直线斜率 k=1。；检查：验算：Δ>0，根差为正；斜率为1时纵、横坐标差相等，距离因子√2合理；结果约4.52，小于椭圆长轴6，数量级合适。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-6f8648fad94d_01",
+        "pattern": "联立后不化简系数，直接把常数项当根差。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：联立后不化简系数，直接把常数项当根差。",
+        "next_move": "先整理成 A x²+B x+C=0，再用根差公式。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6f8648fad94d_02",
+        "pattern": "算出 |x₁-x₂| 后就当作弦长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算出 |x₁-x₂| 后就当作弦长。",
+        "next_move": "乘 √(1+k²)，或用两点距离公式复核。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-6f8648fad94d_03",
+        "pattern": "判别式小于零仍代韦达公式求弦长。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：判别式小于零仍代韦达公式求弦长。",
+        "next_move": "先判 Δ，只在 Δ>0 时继续。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:3.1",
+      "page": 110,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第三章 圆锥曲线的方程",
+      "section_title": "3.1 椭圆",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.748,
+      "review": "mapped"
+    }
+  ]
+}

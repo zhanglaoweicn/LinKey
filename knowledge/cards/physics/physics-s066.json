@@ -1,0 +1,202 @@
+{
+  "title": "反冲现象 火箭：用动量守恒分析反向运动",
+  "definition": "反冲是系统内部一部分向某方向喷出时，另一部分受反作用而向相反方向运动的现象；在喷气等短暂过程中若外力冲量可忽略，系统动量守恒，火箭即靠高速喷气获得反冲速度。",
+  "key_points": [
+    "反冲的施力物体是系统内喷出的那部分物质，不是空气或地面。",
+    "喷气时间短、外力冲量远小于内力冲量时，可把系统近似为动量守恒。",
+    "列式先取正方向，喷出物与剩余部分速度方向相反，符号不能同号相加。",
+    "火箭剩余部分质量是总质量减去已喷出质量，不能仍用总质量。",
+    "火箭速度大小与喷气速度、喷出质量占总量比例有关；本段不研究连续变质量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "情境观察",
+      "detail": "演示气球放气、模型火箭喷气：喷出物向一个方向运动，容器或火箭向相反方向运动，引出反冲现象。",
+      "visual": "illustration",
+      "id": "step_physics-s066_01"
+    },
+    {
+      "step": "受力辨析",
+      "detail": "把火箭和燃气视为一个系统：燃气对火箭的作用力与火箭对燃气的作用力是内力，二者等大反向；空气阻力等外力在短时喷气中冲量很小。",
+      "visual": "forces",
+      "id": "step_physics-s066_02"
+    },
+    {
+      "step": "守恒条件",
+      "detail": "喷气前系统静止，总动量为零；喷气短暂，忽略重力和阻力冲量，系统动量近似守恒。强调守恒的是系统总动量，不是火箭单独动量。",
+      "visual": "formula",
+      "id": "step_physics-s066_03"
+    },
+    {
+      "step": "建式求解",
+      "detail": "取火箭前进方向为正，则燃气速度为负：0=m(-v气)+(M-m)v箭；解出v箭=m v气/(M-m)，方向与喷气方向相反。",
+      "visual": "formula",
+      "id": "step_physics-s066_04"
+    },
+    {
+      "step": "运动图像",
+      "detail": "以喷气开始为计时起点，火箭速度从零沿反方向增大；喷气结束后若不再受力，速度保持不变。v-t图呈阶跃式上升而非持续加速。",
+      "visual": "motion-graph",
+      "id": "step_physics-s066_05"
+    },
+    {
+      "step": "模型迁移",
+      "detail": "人船模型：系统初动量为零，人走船退，位移满足m x人=M x船且x人+x船=L，可求船退距离。",
+      "visual": "labeled",
+      "id": "step_physics-s066_06"
+    },
+    {
+      "step": "易错回扣",
+      "detail": "检查三点：系统选取是否包含喷出物、正方向是否统一、分离后质量是否更新；用系统总动量是否为零作验算。",
+      "visual": "table",
+      "id": "step_physics-s066_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "火箭能上升是因为喷出的气体把火箭推在空气上。",
+      "why": "误把空气当成施力物体，忽略喷出气体对火箭的反作用力。",
+      "fix": "明确反冲力来自系统内部喷出气体对火箭的反作用力。",
+      "id": "mistake_physics-s066_01"
+    },
+    {
+      "wrong": "列动量守恒时把火箭总质量M整个代入剩余部分速度。",
+      "why": "喷气后系统已分成燃气和剩余火箭，剩余部分质量不再是M。",
+      "fix": "分离后剩余火箭质量为M-m，燃气质量为m，分别写动量。",
+      "id": "mistake_physics-s066_02"
+    },
+    {
+      "wrong": "喷出气体速度取正，火箭速度也取正，直接相加。",
+      "why": "两者方向相反，同号相加会违背动量守恒。",
+      "fix": "先规定正方向，再按实际方向给两个速度赋正负号。",
+      "id": "mistake_physics-s066_03"
+    }
+  ],
+  "hints_ladder": [
+    "先判断研究对象：把火箭和喷出的燃气看成一个系统，还是只看火箭？",
+    "若系统所受外力冲量可忽略，优先用动量守恒，并规定一个正方向。",
+    "列式时把喷气前后质量分开：燃气质量m，剩余火箭质量M-m，速度带符号。"
+  ],
+  "example_problems": [
+    {
+      "question": "某模型火箭总质量M=2.5 kg（含燃料），静止在光滑水平轨道上。点火后短时间内喷出质量m=0.5 kg的燃气，燃气相对地面速度大小为300 m/s，方向向后。忽略摩擦和空气阻力，求喷气结束时火箭剩余部分的速度大小和方向。",
+      "answer": "75 m/s，方向与燃气方向相反，即向前。",
+      "steps": [
+        "取火箭前进方向为正方向，则燃气速度为-300 m/s。",
+        "喷气前后系统动量守恒：0=m(-300)+(M-m)v。",
+        "代入数据：0=0.5×(-300)+(2.5-0.5)v，即0=-150+2.0v，解得v=75 m/s。"
+      ],
+      "check": "系统总动量：0.5×(-300)+2.0×75=-150+150=0 kg·m/s；速度大小75 m/s，方向向前。",
+      "variants": "若燃气相对地面速度改为240 m/s，其他不变，剩余火箭速度大小是多少？（60 m/s）",
+      "id": "example_physics-s066_01"
+    },
+    {
+      "question": "长L=4 m、质量M=150 kg的小船静止在水面上，质量m=50 kg的人从船尾走到船头。忽略水阻力，求船相对水面移动的距离和方向。",
+      "answer": "船向人运动的反方向移动1 m。",
+      "steps": [
+        "取人前进方向为正。设船后退距离为d，则船位移为-d，人相对水面位移为L-d=4-d。",
+        "系统初动量为零，忽略水阻力，人船系统动量守恒；用平均速度表示：m(4-d)/t+M(-d)/t=0。",
+        "化简得m(4-d)=M d，代入50(4-d)=150d，即200=200d，解得d=1 m。"
+      ],
+      "check": "m(4-d)=50×3=150 kg·m，M d=150×1=150 kg·m；两者大小相等、方向相反，总动量为零。",
+      "variants": "若船质量改为250 kg，其他不变，船移动距离是多少？（2/3 m，方向仍与人相反）",
+      "id": "example_physics-s066_02"
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "motion-graph",
+    "formula",
+    "labeled",
+    "table",
+    "illustration"
+  ],
+  "source": "自写讲义；依据动量守恒定律、选择性必修第一册目录",
+  "id": "physics-s066",
+  "subject": "physics",
+  "grade": "选择性必修第一册",
+  "chapter": "动量守恒定律",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 2,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：反冲的施力物体是系统内喷出的那部分物质，不是空气或地面。",
+    "能在题目情境中运用：喷气时间短、外力冲量远小于内力冲量时，可把系统近似为动量守恒。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某模型火箭总质量M=2.5 kg（含燃料），静止在光滑水平轨道上。点火后短时间内喷出质量m=0.5 kg的燃气，燃气相对地面速度大小为300 m/s，方向向后。忽略摩擦和空气阻力，求喷气结束时火箭剩余部分的速度大小和方向。",
+    "response_levels": {
+      "gap": "出现典型错误：火箭能上升是因为喷出的气体把火箭推在空气上。（原因：误把空气当成施力物体，忽略喷出气体对火箭的反作用力。）",
+      "partial": "能复述部分结论（如：反冲的施力物体是系统内喷出的那部分物质，不是空气或地面。），但步骤不完整或缺少依据与检查。",
+      "full": "75 m/s，方向与燃气方向相反，即向前。；并能说明依据：取火箭前进方向为正方向，则燃气速度为-300 m/s。；检查：系统总动量：0.5×(-300)+2.0×75=-150+150=0 kg·m/s；速度大小75 m/s，方向向前。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-s066_01",
+        "pattern": "火箭能上升是因为喷出的气体把火箭推在空气上。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：火箭能上升是因为喷出的气体把火箭推在空气上。",
+        "next_move": "明确反冲力来自系统内部喷出气体对火箭的反作用力。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s066_02",
+        "pattern": "列动量守恒时把火箭总质量M整个代入剩余部分速度。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：列动量守恒时把火箭总质量M整个代入剩余部分速度。",
+        "next_move": "分离后剩余火箭质量为M-m，燃气质量为m，分别写动量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-s066_03",
+        "pattern": "喷出气体速度取正，火箭速度也取正，直接相加。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：喷出气体速度取正，火箭速度也取正，直接相加。",
+        "next_move": "先规定正方向，再按实际方向给两个速度赋正负号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_xb1",
+      "section_id": "pep_physics_xb1:2.1",
+      "page": 17,
+      "book_title": "普通高中教科书·物理选择性必修第一册",
+      "chapter_title": "第一章 动量守恒定律",
+      "section_title": "第一节中我们通过分析一辆运动的小车碰撞",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 3.336,
+      "review": "mapped"
+    }
+  ]
+}

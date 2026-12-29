@@ -1,0 +1,197 @@
+{
+  "title": "三角函数的图象与性质：单位圆与整体代换读图法",
+  "definition": "三角函数的图象与性质指借助单位圆和描点法作出正弦、余弦、正切曲线，并由图象读出定义域、值域、周期、奇偶性与单调区间。",
+  "key_points": [
+    "五点法作正弦曲线：取0、π/2、π、3π/2、2π，对应0、1、0、-1、0，描点连线。",
+    "周期公式：sin与cos为T=2π/|ω|，tan为T=π/|ω|；周期通常指最小正周期。",
+    "值域：sin、cos为[-1,1]；tan为R，且在cos x=0处无定义。",
+    "奇偶与单调：sin奇、cos偶、tan奇；单调区间要加周期整数倍。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "在单位圆中，角x的终边与单位圆交于P；P的纵坐标是sin x，横坐标是cos x，由此把角与函数值对应起来。",
+      "visual": "angle",
+      "id": "step_math-s021_01"
+    },
+    {
+      "step": "2",
+      "detail": "五点法列表：x取0、π/2、π、3π/2、2π，sin x取0、1、0、-1、0；描点后用平滑曲线连接，注意最高最低点。",
+      "visual": "plot",
+      "id": "step_math-s021_02"
+    },
+    {
+      "step": "3",
+      "detail": "由正弦曲线读性质：定义域R，值域[-1,1]，最小正周期2π；关于原点对称，故为奇函数。",
+      "visual": "plot",
+      "id": "step_math-s021_03"
+    },
+    {
+      "step": "4",
+      "detail": "余弦曲线可由正弦曲线向左平移π/2得到；cos x=sin(x+π/2)，因此周期、值域与正弦相同，但为偶函数。",
+      "visual": "plot",
+      "id": "step_math-s021_04"
+    },
+    {
+      "step": "5",
+      "detail": "正切曲线由tan x=sin x/cos x产生；cos x=0处无定义，图象有垂直渐近线x=π/2+kπ，周期为π。",
+      "visual": "plot",
+      "id": "step_math-s021_05"
+    },
+    {
+      "step": "6",
+      "detail": "含参数y=A sin(ωx+φ)+B：先定A、B得振幅与上下平移，再算T=2π/|ω|；求单调区间时把ωx+φ整体代入标准区间。",
+      "visual": "plot",
+      "id": "step_math-s021_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "函数y=sin(2x)的最小正周期是4π。",
+      "why": "把ω与周期相乘，混淆了T=2π/ω。",
+      "fix": "先写T=2π/|ω|，ω=2时T=π。",
+      "id": "mistake_math-s021_01"
+    },
+    {
+      "wrong": "求y=sin(2x+π/6)的增区间时，直接令-π/2≤x≤π/2。",
+      "why": "没有把2x+π/6当作整体角。",
+      "fix": "令整体角落在[-π/2+2kπ, π/2+2kπ]，再解出x。",
+      "id": "mistake_math-s021_02"
+    },
+    {
+      "wrong": "tan x的定义域是全体实数。",
+      "why": "忽略了cos x=0时分母为零。",
+      "fix": "定义域写x≠π/2+kπ，k∈Z。",
+      "id": "mistake_math-s021_03"
+    }
+  ],
+  "hints_ladder": [
+    "先明确研究对象：正弦、余弦还是正切，图象由单位圆哪个坐标生成。",
+    "遇到y=A sin(ωx+φ)+B，先把ωx+φ看成一个整体角，再用标准正弦性质。",
+    "求周期先算T=2π/|ω|；求单调区间令整体角落入相应标准区间，再解出x并保留k∈Z。"
+  ],
+  "example_problems": [
+    {
+      "question": "已知f(x)=2sin(2x-π/3)+1，求最小正周期、最大值及取得最大值时x的集合。",
+      "answer": "T=π；最大值为3；取得最大值时x=5π/12+kπ，k∈Z。",
+      "steps": [
+        "读出参数：A=2，ω=2，φ=-π/3，B=1。",
+        "最小正周期T=2π/|ω|=2π/2=π。",
+        "因为sin(2x-π/3)最大为1，所以f最大值=2×1+1=3。",
+        "令2x-π/3=π/2+2kπ，k∈Z。",
+        "移项得2x=5π/6+2kπ，再化系数得x=5π/12+kπ，k∈Z。"
+      ],
+      "check": "取k=0，x=5π/12，代入整体角=π/2，sin=1，f=3，与答案一致。",
+      "variants": [
+        "变式：求f(x)=3sin(1/2x+π/4)-2的最小正周期与最大值。（T=4π，最大值=1）"
+      ],
+      "id": "example_math-s021_01"
+    },
+    {
+      "question": "求y=sin(2x+π/6)的单调递增区间。",
+      "answer": "[kπ-π/3, kπ+π/6]，k∈Z。",
+      "steps": [
+        "把2x+π/6视为整体角u。",
+        "正弦y=sin u的单调递增区间为[-π/2+2kπ, π/2+2kπ]，k∈Z。",
+        "令-π/2+2kπ≤2x+π/6≤π/2+2kπ。",
+        "各项减π/6：-2π/3+2kπ≤2x≤π/3+2kπ。",
+        "各项除以2：-π/3+kπ≤x≤π/6+kπ，k∈Z，所以增区间为[kπ-π/3, kπ+π/6]。"
+      ],
+      "check": "取k=0，x=0在区间内，整体角π/6在[-π/2,π/2]内，sin递增，符合。",
+      "variants": [
+        "变式：求y=cos(2x-π/4)的单调递减区间。（[kπ+π/8, kπ+5π/8]，k∈Z）"
+      ],
+      "id": "example_math-s021_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "angle",
+    "formula",
+    "table"
+  ],
+  "source": "自写讲义；依据《普通高中数学课程标准》三角函数主题、人教A版《数学》必修第一册第五章三角函数目录",
+  "id": "math-s021",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "三角函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：五点法作正弦曲线：取0、π/2、π、3π/2、2π，对应0、1、0、-1、0，描点连线。",
+    "能在题目情境中运用：周期公式：sin与cos为T=2π/|ω|，tan为T=π/|ω|；周期通常指最小正周期。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "已知f(x)=2sin(2x-π/3)+1，求最小正周期、最大值及取得最大值时x的集合。",
+    "response_levels": {
+      "gap": "出现典型错误：函数y=sin(2x)的最小正周期是4π。（原因：把ω与周期相乘，混淆了T=2π/ω。）",
+      "partial": "能复述部分结论（如：五点法作正弦曲线：取0、π/2、π、3π/2、2π，对应0、1、0、-1、0，描点连线。），但步骤不完整或缺少依据与检查。",
+      "full": "T=π；最大值为3；取得最大值时x=5π/12+kπ，k∈Z。；并能说明依据：读出参数：A=2，ω=2，φ=-π/3，B=1。；检查：取k=0，x=5π/12，代入整体角=π/2，sin=1，f=3，与答案一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s021_01",
+        "pattern": "函数y=sin(2x)的最小正周期是4π。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：函数y=sin(2x)的最小正周期是4π。",
+        "next_move": "先写T=2π/|ω|，ω=2时T=π。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s021_02",
+        "pattern": "求y=sin(2x+π/6)的增区间时，直接令-π/2≤x≤π/2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求y=sin(2x+π/6)的增区间时，直接令-π/2≤x≤π/2。",
+        "next_move": "令整体角落在[-π/2+2kπ, π/2+2kπ]，再解出x。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s021_03",
+        "pattern": "tan x的定义域是全体实数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：tan x的定义域是全体实数。",
+        "next_move": "定义域写x≠π/2+kπ，k∈Z。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:5.7",
+      "page": 249,
+      "quote": "你能借助单位圆，自己归纳一下研究三角函数的图象与性质的过程与方法吗？",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.325
+    }
+  ]
+}

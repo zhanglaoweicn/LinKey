@@ -1,0 +1,209 @@
+{
+  "title": "证明三种三角形相似判定定理（选学）：构造辅助三角形完成判定证明",
+  "definition": "本卡用“先造平行线得到相似小三角形，再用全等或比例把小三角形替换为待证三角形”的思路，证明两角、两边夹角、三边三类相似判定。",
+  "key_points": [
+    "基础引理：平行截两边，角关系加线段比例给出同形小三角形。",
+    "两角判定：补第三角相等，再借平行截得的辅助三角形完成证明。",
+    "两边夹角判定：截取等长边作平行，用比例锁定另一边，再全等替换。",
+    "三边判定：截取等长边作平行，用比例锁定另外两边，再全等替换。",
+    "全程盯住对应顺序：边比、角和最终顶点顺序必须一致。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "统一对应关系",
+      "detail": "先给两个三角形标出待对应顶点，如△ABC与△DEF按A↔D、B↔E、C↔F书写；相似比只用同序边相比，角也按同序对应。",
+      "visual": "formula",
+      "id": "step_sxp-math-68ff6a23fbd6_01"
+    },
+    {
+      "step": "准备基础引理",
+      "detail": "在△ABC中取D在AB射线、E在AC射线，使DE∥BC。由平行线角关系、截线比例和补作平行线，可得AD/AB=AE/AC=DE/BC，称为基础引理。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-68ff6a23fbd6_02"
+    },
+    {
+      "step": "证明两角判定",
+      "detail": "若∠A=∠D、∠B=∠E，在AB射线取AP=DE，过P作PQ∥BC。由引理△APQ∽△ABC；又两角及夹边对应相等，△APQ≌△DEF。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-68ff6a23fbd6_03"
+    },
+    {
+      "step": "证明两边夹角判定",
+      "detail": "若AB/DE=AC/DF且∠A=∠D，取AP=DE并作PQ∥BC。由引理AQ/AC=AP/AB=DE/AB=DF/AC，故AQ=DF，再用边角边全等替换。",
+      "visual": "formula",
+      "id": "step_sxp-math-68ff6a23fbd6_04"
+    },
+    {
+      "step": "证明三边判定",
+      "detail": "若AB/DE=AC/DF=BC/EF，取AP=DE并作PQ∥BC。由引理得AP/AB=AQ/AC=PQ/BC；由已知取倒数得DE/AB=DF/AC=EF/BC，故AQ=DF、PQ=EF，再用三边全等替换。",
+      "visual": "formula",
+      "id": "step_sxp-math-68ff6a23fbd6_05"
+    },
+    {
+      "step": "整理证明流程",
+      "detail": "证明顺序固定为：标对应→在一条边上截取等长线段→过截点作平行线→用引理得比例→用全等把辅助三角形换成目标三角形。",
+      "visual": "flow",
+      "id": "step_sxp-math-68ff6a23fbd6_06"
+    },
+    {
+      "step": "迁移到解题",
+      "detail": "做题时先数条件：两角相等走角判定；两边成比例要看夹角；三边成比例只需比值一致。写结论时顶点顺序必须与对应边一致。",
+      "visual": "table",
+      "id": "step_sxp-math-68ff6a23fbd6_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到两组边成比例，就直接判相似。",
+      "why": "若相等角不是这两组边的夹角，形状仍可能不同。",
+      "fix": "先圈出夹角；无夹角时改查两角或三边。",
+      "id": "mistake_sxp-math-68ff6a23fbd6_01"
+    },
+    {
+      "wrong": "把AB:DE=AC:DF写成△ABC∽△DEF后，却让B对应F。",
+      "why": "比例式的端点顺序和结论顺序不一致，后续边角都会错配。",
+      "fix": "先标共同顶点：AB对DE、AC对DF，所以A对D、B对E、C对F。",
+      "id": "mistake_sxp-math-68ff6a23fbd6_02"
+    },
+    {
+      "wrong": "SAS证明中作平行线后直接写△APQ∽△ABC∽△DEF。",
+      "why": "中间跳步可能把待证结论当理由，形成循环。",
+      "fix": "先由引理得辅助三角形与△ABC相似，再用全等说明它与△DEF的对应关系。",
+      "id": "mistake_sxp-math-68ff6a23fbd6_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先把两个三角形的顶点按同一顺序配对，再判断已知的是角、夹角还是三边比。",
+    "方法：遇到边比条件，先在一条边的射线上截取与对应边等长的线段，再过截点作平行线。",
+    "关键步：比较辅助三角形得到的比例和题目给出的比例，核对能否凑出全等所需的边或角条件。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编：△ABC中∠A=52°，∠B=61°；△DEF中∠D=52°，∠E=61°。判断两三角形是否相似，并写出对应顺序。",
+      "answer": "相似，△ABC∽△DEF，对应A↔D、B↔E、C↔F。",
+      "steps": [
+        "由三角形内角和，∠C=180°−52°−61°=67°。",
+        "同理，∠F=180°−52°−61°=67°。",
+        "∠A=∠D、∠B=∠E，满足两角判定；按相等角配顶点，A↔D、B↔E、C↔F。"
+      ],
+      "check": "52°+61°+67°=180°，两组角分别相等；结论顺序与对应角一致。",
+      "variants": [
+        "变式：△GHI中∠G=40°、∠H=75°，△JKL中∠J=40°、∠K=75°，是否相似？（相似，△GHI∽△JKL）",
+        "变式：若两个三角形只有一组角相等，能否直接判定相似？（不能，还需另一组角或其他判定条件）"
+      ],
+      "id": "example_sxp-math-68ff6a23fbd6_01"
+    },
+    {
+      "question": "自编：△ABC与△DEF中，AB=6，AC=8，∠A=48°；DE=9，DF=12，∠D=48°。判断相似并说明比值。",
+      "answer": "相似，△ABC∽△DEF，相似比为AB:DE=AC:DF=2:3。",
+      "steps": [
+        "确定∠A与∠D都是所给两边的夹角。",
+        "AB:DE=6:9=2:3。",
+        "AC:DF=8:12=2:3。",
+        "两组夹边比相等且夹角相等，按两边夹角判定可得相似。"
+      ],
+      "check": "6×3=18，9×2=18；8×3=24，12×2=24，两个比都化为2:3；比值为同类边长比，无单位。",
+      "variants": [
+        "变式：AB=5，AC=7，DE=10，DF=14，∠A=∠D，是否相似？（相似，相似比1:2）",
+        "变式：AB=6，AC=8，DE=9，DF=16，∠A=∠D，是否相似？（不能，两组夹边比2:3与1:2不等）"
+      ],
+      "id": "example_sxp-math-68ff6a23fbd6_02"
+    },
+    {
+      "question": "自编证明题：已知△ABC与△DEF中，AB:DE=2:3，AC:DF=2:3，∠A=∠D。请不用“两边夹角判定”作结论，而用截取、平行、全等说明证明思路。",
+      "answer": "在射线AB取AP=DE，过P作PQ∥BC交射线AC于Q；可推出AQ=DF且∠PAQ=∠D，故辅助三角形与△DEF全等，从而得到所需结论。",
+      "steps": [
+        "由AB:DE=2:3得DE:AB=3:2；由AC:DF=2:3得DF:AC=3:2。",
+        "在射线AB取AP=DE，过P作PQ∥BC交射线AC于Q；由基础引理，AP:AB=AQ:AC。",
+        "AP=DE，所以AP:AB=DE:AB=3:2，故AQ:AC=3:2。",
+        "又DF:AC=3:2，故AQ=DF；且AP=DE、∠PAQ=∠A=∠D。",
+        "辅助三角形与△DEF具备两边及夹角相等，可用全等替换，完成证明。"
+      ],
+      "check": "截取给出AP=DE；平行给出角相等；两条比均为3:2，所以全等条件不是猜出的，证明链条闭合。",
+      "variants": [
+        "变式：把2:3改成4:7，其他条件不变，比例链条应如何改？（DE:AB=DF:AC=7:4）",
+        "变式：若截取的是AC边而不是AB边，应保持哪一角相等？（A角与D角）"
+      ],
+      "id": "example_sxp-math-68ff6a23fbd6_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "table"
+  ],
+  "source": "自写讲义；依据<相似三角形的判定>、<八年级下册数学教材目录>",
+  "id": "sxp-math-68ff6a23fbd6",
+  "subject": "math",
+  "grade": "八年级下",
+  "chapter": "第九章 图形的相似 · 5 相似三角形判定定理的证明",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 05:23:12",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：基础引理：平行截两边，角关系加线段比例给出同形小三角形。",
+    "能在题目情境中运用：两角判定：补第三角相等，再借平行截得的辅助三角形完成证明。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编：△ABC中∠A=52°，∠B=61°；△DEF中∠D=52°，∠E=61°。判断两三角形是否相似，并写出对应顺序。",
+    "response_levels": {
+      "gap": "出现典型错误：看到两组边成比例，就直接判相似。（原因：若相等角不是这两组边的夹角，形状仍可能不同。）",
+      "partial": "能复述部分结论（如：基础引理：平行截两边，角关系加线段比例给出同形小三角形。），但步骤不完整或缺少依据与检查。",
+      "full": "相似，△ABC∽△DEF，对应A↔D、B↔E、C↔F。；并能说明依据：由三角形内角和，∠C=180°−52°−61°=67°。；检查：52°+61°+67°=180°，两组角分别相等；结论顺序与对应角一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-68ff6a23fbd6_01",
+        "pattern": "看到两组边成比例，就直接判相似。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到两组边成比例，就直接判相似。",
+        "next_move": "先圈出夹角；无夹角时改查两角或三边。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-68ff6a23fbd6_02",
+        "pattern": "把AB:DE=AC:DF写成△ABC∽△DEF后，却让B对应F。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把AB:DE=AC:DF写成△ABC∽△DEF后，却让B对应F。",
+        "next_move": "先标共同顶点：AB对DE、AC对DF，所以A对D、B对E、C对F。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-68ff6a23fbd6_03",
+        "pattern": "SAS证明中作平行线后直接写△APQ∽△ABC∽△DEF。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：SAS证明中作平行线后直接写△APQ∽△ABC∽△DEF。",
+        "next_move": "先由引理得辅助三角形与△ABC相似，再用全等说明它与△DEF的对应关系。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

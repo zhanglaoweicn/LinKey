@@ -1,0 +1,173 @@
+{
+  "title": "固定容量，用导数优化圆柱易拉罐的表面积：建模、消元与求导判最小",
+  "definition": "在容积固定时，把圆柱半径作为自变量，借助体积关系消去高，建立表面积函数并用导数找最小值的建模方法。",
+  "key_points": [
+    "建模假设：封闭圆柱，忽略厚度接缝，材料均匀。",
+    "固定容积 V0：V0=πr²h，故 h=V0/(πr²)。",
+    "目标函数：S=2πr²+2πrh=2πr²+2V0/r，r>0。",
+    "最优条件：S'=4πr-2V0/r²，驻点满足 2πr³=V0。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确建模任务",
+      "detail": "先读题：容量是固定约束，半径和高可调整，目标是封闭圆柱表面积最小。假设材料均匀、厚度和接缝忽略。",
+      "visual": "flow",
+      "id": "step_sxp-math-dc714b0203f2_01"
+    },
+    {
+      "step": "画出模型并写公式",
+      "detail": "画出封闭圆柱，标出半径 r、高 h。写出 V=πr²h 与 S=2πr²+2πrh，确认上下底各一个、侧面一个。",
+      "visual": "solid-3d",
+      "id": "step_sxp-math-dc714b0203f2_02"
+    },
+    {
+      "step": "利用容量消元",
+      "detail": "把容量记为 V0。由 V0=πr²h 得 h=V0/(πr²)，代入表面积：S(r)=2πr²+2V0/r，且 r>0。",
+      "visual": "formula",
+      "id": "step_sxp-math-dc714b0203f2_03"
+    },
+    {
+      "step": "求导寻找驻点",
+      "detail": "对 S(r) 求导：S'=4πr-2V0/r²。令 S'=0，化为 2πr³=V0，解出可能的极值半径。",
+      "visual": "formula",
+      "id": "step_sxp-math-dc714b0203f2_04"
+    },
+    {
+      "step": "判断最小值",
+      "detail": "因分母 r²>0，S' 的符号由 4πr³-2V0 决定；驻点前为负、后为正，所以该点对应最小值。",
+      "visual": "plot",
+      "id": "step_sxp-math-dc714b0203f2_05"
+    },
+    {
+      "step": "回代并形成结论",
+      "detail": "把最优半径回代体积式求高，再算最小表面积。最后按建模报告写清假设、变量、函数、结论与检验。",
+      "visual": "flow",
+      "id": "step_sxp-math-dc714b0203f2_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把固定容积写成 V=2πrh，用侧面积公式代替体积公式。",
+      "why": "体积表示柱体占据空间，侧面积只表示侧面材料，二者含义不同。",
+      "fix": "先画圆柱，确认 V=πr²h，S=2πr²+2πrh。",
+      "id": "mistake_sxp-math-dc714b0203f2_01"
+    },
+    {
+      "wrong": "把 h 当作固定常数，只对 2πr² 求导。",
+      "why": "容量固定约束的是 πr²h，r 改变时 h 必须随之改变。",
+      "fix": "先用 h=V0/(πr²) 消元，再对 S(r) 求导。",
+      "id": "mistake_sxp-math-dc714b0203f2_02"
+    },
+    {
+      "wrong": "导数为零求出 r 后直接交卷，不判断是否最小。",
+      "why": "驻点不一定给出最小点，而且半径还有 r>0 的定义域限制。",
+      "fix": "用导数符号由负变正确认该点是最小值点。",
+      "id": "mistake_sxp-math-dc714b0203f2_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先区分容量约束、可改尺寸和要优化的材料面积，别急着求导。",
+    "方法：用体积等式把高写成半径的函数，得到只含一个变量的表面积函数。",
+    "关键步：把导数等于零后的方程化成半径的幂式，回代求高，再用导数变化确认最小。"
+  ],
+  "example_problems": [
+    {
+      "question": "某封闭易拉罐近似看成圆柱，容积固定为 54π cm³。假设上下底和侧面用料相同，忽略接缝与厚度，求使表面积最小时的半径、高和最小表面积。",
+      "answer": "半径 3 cm，高 6 cm，最小表面积 54π cm²。",
+      "steps": [
+        "设半径为 r cm、高为 h cm，r>0，h>0。容积约束为 πr²h=54π。",
+        "封闭圆柱表面积由上下底和侧面组成：S=2πr²+2πrh。",
+        "由 πr²h=54π 得 h=54/r²，代入得 S=2πr²+2πr·54/r²=2πr²+108π/r，r>0。",
+        "求导：S'=4πr-108π/r²。令 S'=0，得 4πr-108π/r²=0。",
+        "两边乘 r²：4πr³-108π=0，移项得 4πr³=108π，化系数得 r³=27，所以 r=3。",
+        "因 r>0，S' 的符号由 4πr³-108π 决定；r<3 时 S'<0，r>3 时 S'>0，故 r=3 时 S 最小。",
+        "回代 h=54/r²=54/9=6；S=2π·3²+2π·3·6=18π+36π=54π。"
+      ],
+      "check": "体积核对：π·3²·6=54π；量纲核对：r、h 的单位为 cm，S 的单位为 cm²；导数核对：r=3 两侧 S' 由负变正，确为最小。",
+      "variants": [
+        "若容积改为 16π cm³，其他条件不变，求最小用料尺寸。（答案：半径 2 cm，高 4 cm，最小表面积 24π cm²）",
+        "若只保留一个底面，容积仍为 54π cm³，模型中的表面积公式怎样改？（答案：S=πr²+2πrh；此时最优关系为 h=r）"
+      ],
+      "id": "example_sxp-math-dc714b0203f2_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "solid-3d",
+    "plot"
+  ],
+  "source": "自写讲义；依据数学建模活动、选择性必修第三册附录目录",
+  "id": "sxp-math-dc714b0203f2",
+  "subject": "math",
+  "grade": "选择性必修第三册",
+  "chapter": "附录 · 数学建模活动报告的写作与样例",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 19:25:26",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：建模假设：封闭圆柱，忽略厚度接缝，材料均匀。",
+    "能在题目情境中运用：固定容积 V0：V0=πr²h，故 h=V0/(πr²)。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某封闭易拉罐近似看成圆柱，容积固定为 54π cm³。假设上下底和侧面用料相同，忽略接缝与厚度，求使表面积最小时的半径、高和最小表面积。",
+    "response_levels": {
+      "gap": "出现典型错误：把固定容积写成 V=2πrh，用侧面积公式代替体积公式。（原因：体积表示柱体占据空间，侧面积只表示侧面材料，二者含义不同。）",
+      "partial": "能复述部分结论（如：建模假设：封闭圆柱，忽略厚度接缝，材料均匀。），但步骤不完整或缺少依据与检查。",
+      "full": "半径 3 cm，高 6 cm，最小表面积 54π cm²。；并能说明依据：设半径为 r cm、高为 h cm，r>0，h>0。容积约束为 πr²h=54π。；检查：体积核对：π·3²·6=54π；量纲核对：r、h 的单位为 cm，S 的单位为 cm²；导数核对：r=3 两侧 S' 由负变正，确为最小。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-dc714b0203f2_01",
+        "pattern": "把固定容积写成 V=2πrh，用侧面积公式代替体积公式。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把固定容积写成 V=2πrh，用侧面积公式代替体积公式。",
+        "next_move": "先画圆柱，确认 V=πr²h，S=2πr²+2πrh。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dc714b0203f2_02",
+        "pattern": "把 h 当作固定常数，只对 2πr² 求导。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 h 当作固定常数，只对 2πr² 求导。",
+        "next_move": "先用 h=V0/(πr²) 消元，再对 S(r) 求导。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-dc714b0203f2_03",
+        "pattern": "导数为零求出 r 后直接交卷，不判断是否最小。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：导数为零求出 r 后直接交卷，不判断是否最小。",
+        "next_move": "用导数符号由负变正确认该点是最小值点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "title": "充分条件与必要条件：箭头方向与集合包含判断法",
+  "definition": "若“p成立”能推出“q成立”，则p是q的充分条件、q是p的必要条件；判断关键是检验箭头方向并会用反例否定。",
+  "key_points": [
+    "p⇒q为真时，p充分、q必要；p⇏q时，p不充分。",
+    "q⇒p为真时，q充分、p必要；两个方向都真才是充要条件。",
+    "用集合看：小范围推出大范围，A⊆B时“x∈A”是“x∈B”的充分条件。",
+    "证明充分性要一般推理，否定充分性只需举一个反例。",
+    "先固定条件p和结论q，再分别检验p⇒q与q⇒p，避免箭头颠倒。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "把自然语言改写成“若p则q”",
+      "detail": "先圈出条件和结论，写成箭头形式；例如“x>2”是条件p，“x>1”是结论q，得到p⇒q的待检验命题。",
+      "visual": "illustration",
+      "id": "step_math-s004_01"
+    },
+    {
+      "step": "检验p⇒q是否恒成立",
+      "detail": "能由p的一般推理推出q，则p是q的充分条件；若找到一个满足p但不满足q的例子，则p不充分。",
+      "visual": "flow",
+      "id": "step_math-s004_02"
+    },
+    {
+      "step": "交换箭头检验q⇒p",
+      "detail": "把q放在箭头左侧、p放在右侧再判断；反向成立说明p是q的必要条件，反向不成立说明p不必要。",
+      "visual": "flow",
+      "id": "step_math-s004_03"
+    },
+    {
+      "step": "用集合包含关系解释",
+      "detail": "把满足p的对象组成集合A，满足q的对象组成集合B；A⊆B表示p⇒q，B⊆A表示q⇒p，双向包含即充要。",
+      "visual": "venn",
+      "id": "step_math-s004_04"
+    },
+    {
+      "step": "对照四类条件名称下结论",
+      "detail": "两个方向都真为充要；仅p⇒q真为充分不必要；仅q⇒p真为必要不充分；两个方向都假为既不充分也不必要。",
+      "visual": "table",
+      "id": "step_math-s004_05"
+    },
+    {
+      "step": "规范写出理由与反例",
+      "detail": "正向成立写推理依据，反向不成立写具体反例并检验它满足一侧而不满足另一侧，最后用准确名称作答。",
+      "visual": "formula",
+      "id": "step_math-s004_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "看到p⇒q为真，就说p是q的必要条件。",
+      "why": "把箭头方向和条件名称对应反了，误以为箭头左侧总是必要条件。",
+      "fix": "记住p⇒q为真时，p充分、q必要；必要条件在箭头右侧。",
+      "id": "mistake_math-s004_01"
+    },
+    {
+      "wrong": "只举几个满足p也满足q的例子，就断定p⇒q恒成立。",
+      "why": "正例只能说明可能成立，不能排除反例，缺少一般推理或反例检验。",
+      "fix": "要证明就做一般推理；要否定就举一个满足p但不满足q的反例。",
+      "id": "mistake_math-s004_02"
+    },
+    {
+      "wrong": "把“p是q的充分条件”和“q是p的充分条件”混为一谈。",
+      "why": "没有先固定p、q，导致两个检验方向颠倒。",
+      "fix": "先写清p、q各指什么，再分别检验p⇒q与q⇒p，逐项对照结论。",
+      "id": "mistake_math-s004_03"
+    }
+  ],
+  "hints_ladder": [
+    "先把题干改写成“若p则q”，明确谁是条件、谁是结论。",
+    "分别检验p⇒q和q⇒p：真则尝试一般推理，假则寻找一个反例。",
+    "把满足p与满足q的对象看成两个集合，比较包含关系后再对照四类名称。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断“x>2”是“x>1”的什么条件，并说明理由。",
+      "answer": "充分不必要条件。",
+      "steps": [
+        "设p：x>2，q：x>1。",
+        "检验p⇒q：任意x>2都必有x>1，故p⇒q为真。",
+        "检验q⇒p：取x=1.5，满足x>1但不满足x>2，故q⇒p为假。",
+        "结论：p是q的充分不必要条件。"
+      ],
+      "check": "反例x=1.5验证了q⇒p不成立；p⇒q由不等式大小关系保证。",
+      "variants": "变式1：“x>1”是“x>2”的什么条件？（必要不充分） 变式2：“x=1”是“x²=1”的什么条件？（充分不必要）",
+      "id": "example_math-s004_01"
+    },
+    {
+      "question": "已知a，b为实数，判断“a=0”是“ab=0”的什么条件。",
+      "answer": "充分不必要条件。",
+      "steps": [
+        "设p：a=0，q：ab=0。",
+        "若a=0，则ab=0×b=0，故p⇒q为真。",
+        "若ab=0，则a=0或b=0；取a=1，b=0，此时ab=0但a≠0，故q⇒p为假。",
+        "结论：a=0是ab=0的充分不必要条件。"
+      ],
+      "check": "取a=1，b=0得ab=0而a≠0，说明反向不成立；正向由乘0性质保证。",
+      "variants": "变式：判断“ab=0”是“a=0”的什么条件？（必要不充分）",
+      "id": "example_math-s004_02"
+    }
+  ],
+  "visual_needs": [
+    "illustration",
+    "flow",
+    "venn",
+    "table"
+  ],
+  "source": "自写讲义；依据充分条件与必要条件课标条目、必修第一册集合与常用逻辑用语目录",
+  "id": "math-s004",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：p⇒q为真时，p充分、q必要；p⇏q时，p不充分。",
+    "能在题目情境中运用：q⇒p为真时，q充分、p必要；两个方向都真才是充要条件。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断“x>2”是“x>1”的什么条件，并说明理由。",
+    "response_levels": {
+      "gap": "出现典型错误：看到p⇒q为真，就说p是q的必要条件。（原因：把箭头方向和条件名称对应反了，误以为箭头左侧总是必要条件。）",
+      "partial": "能复述部分结论（如：p⇒q为真时，p充分、q必要；p⇏q时，p不充分。），但步骤不完整或缺少依据与检查。",
+      "full": "充分不必要条件。；并能说明依据：设p：x>2，q：x>1。；检查：反例x=1.5验证了q⇒p不成立；p⇒q由不等式大小关系保证。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s004_01",
+        "pattern": "看到p⇒q为真，就说p是q的必要条件。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：看到p⇒q为真，就说p是q的必要条件。",
+        "next_move": "记住p⇒q为真时，p充分、q必要；必要条件在箭头右侧。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s004_02",
+        "pattern": "只举几个满足p也满足q的例子，就断定p⇒q恒成立。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只举几个满足p也满足q的例子，就断定p⇒q恒成立。",
+        "next_move": "要证明就做一般推理；要否定就举一个满足p但不满足q的反例。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s004_03",
+        "pattern": "把“p是q的充分条件”和“q是p的充分条件”混为一谈。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把“p是q的充分条件”和“q是p的充分条件”混为一谈。",
+        "next_move": "先写清p、q各指什么，再分别检验p⇒q与q⇒p，逐项对照结论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "definition",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.4",
+      "page": 24,
+      "quote": "此时，我们就说 p 不是 q 的充分条件，q 不是 p 的必要条件。",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.381
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "math-gap-001",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "直线和圆的方程",
+  "title": "直线的截距式方程：x/a+y/b=1 的适用与限制",
+  "definition": "直线在 x 轴、y 轴上的截距分别为 a、b（a、b 均不为 0）时，方程可写成 x/a+y/b=1；截距不是距离，可正可负。",
+  "key_points": [
+    "截距式 x/a+y/b=1 中 a 是横截距、b 是纵截距，a、b≠0。",
+    "直线过 (a,0) 与 (0,b) 两点时可直接写截距式。",
+    "截距式不能表示过原点或平行于坐标轴的直线。",
+    "已知截距关系求直线时，注意截距为 0 的情况需单独讨论。"
+  ],
+  "prerequisites": [
+    "math-s048"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_math-gap-001_01",
+      "step": "读截距",
+      "detail": "从条件中找出直线与 x 轴、y 轴的交点坐标 (a,0)、(0,b)，确认 a、b 不为 0。",
+      "visual": "plot"
+    },
+    {
+      "id": "step_math-gap-001_02",
+      "step": "写截距式",
+      "detail": "代入 x/a+y/b=1，或用两点式化简。",
+      "visual": "formula"
+    },
+    {
+      "id": "step_math-gap-001_03",
+      "step": "化为一般式",
+      "detail": "根据题目要求化为 Ax+By+C=0，并检查 x、y 系数和常数项。",
+      "visual": "formula"
+    },
+    {
+      "id": "step_math-gap-001_04",
+      "step": "检查特殊情况",
+      "detail": "若直线过原点或与坐标轴平行，不能用截距式，要回到点斜式或一般式。",
+      "visual": "flow"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_math-gap-001_01",
+      "wrong": "把截距当成距离，认为截距只能为正。",
+      "why": "混淆“截距”与“距离”的概念。",
+      "fix": "截距是坐标值，可为负；距离才是非负数。"
+    },
+    {
+      "id": "mistake_math-gap-001_02",
+      "wrong": "直线过原点时仍写 x/a+y/b=1。",
+      "why": "忽略截距式要求 a、b 均不为 0。",
+      "fix": "过原点时设 y=kx 或一般式，单独讨论。"
+    }
+  ],
+  "hints_ladder": [
+    "截距是距离吗？可以为负吗？",
+    "直线过 (2,0)、(0,3) 时，a、b 分别是多少？",
+    "截距式不能表示哪些特殊直线？"
+  ],
+  "example_problems": [
+    {
+      "id": "example_math-gap-001_01",
+      "question": "求经过点 (2,0) 和 (0,3) 的直线方程，并化为一般式。",
+      "answer": "x/2+y/3=1，即 3x+2y−6=0。",
+      "steps": [
+        "直线与 x 轴交于 (2,0)，横截距 a=2；与 y 轴交于 (0,3)，纵截距 b=3。",
+        "代入截距式：x/2+y/3=1。",
+        "两边乘 6 得 3x+2y−6=0。"
+      ],
+      "check": "代入 (2,0)：3×2−6=0；代入 (0,3)：2×3−6=0，两点均满足。",
+      "variants": [
+        "求过 (1,0)、(0,-2) 的直线方程（x/1+y/(-2)=1，即 2x−y−2=0）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "formula",
+    "flow"
+  ],
+  "source": "自写讲义；依据人教A版普通高中数学选择性必修第一册“直线和圆的方程”；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能准确区分截距与距离并写出截距式",
+    "能把截距式化为一般式并检验",
+    "能在截距为 0 或平行坐标轴时改用其他形式"
+  ],
+  "diagnostic": {
+    "prompt": "求经过点 (2,0) 和 (0,3) 的直线方程，并化为一般式。",
+    "response_levels": {
+      "gap": "出现典型错误：把截距当成距离，认为截距只能为正。（原因：混淆“截距”与“距离”的概念。）",
+      "partial": "能复述部分结论（如：截距式 x/a+y/b=1 中 a 是横截距、b 是纵截距，a、b≠0。），但步骤不完整或缺少依据与检查。",
+      "full": "x/2+y/3=1，即 3x+2y−6=0。；并能说明依据：直线与 x 轴交于 (2,0)，横截距 a=2；与 y 轴交于 (0,3)，纵截距 b=3。；检查：代入 (2,0)：3×2−6=0；代入 (0,3)：2×3−6=0，两点均满足。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-gap-001_01",
+        "pattern": "把截距当成距离，认为截距只能为正。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：把截距当成距离，认为截距只能为正。",
+        "next_move": "截距是坐标值，可为负；距离才是非负数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-gap-001_02",
+        "pattern": "直线过原点时仍写 x/a+y/b=1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：直线过原点时仍写 x/a+y/b=1。",
+        "next_move": "过原点时设 y=kx 或一般式，单独讨论。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "math-s048",
+      "strength": "hard",
+      "reason": "截距式是直线方程的一种特殊形式，需先掌握点斜式与一般式。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "截距式是直线方程的一种特殊形式，需先掌握点斜式与一般式。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "截距式",
+    "直线截距式",
+    "横截距",
+    "纵截距",
+    "x/a+y/b=1",
+    "截距不是距离",
+    "直线方程"
+  ]
+}

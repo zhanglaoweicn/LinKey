@@ -1,0 +1,222 @@
+{
+  "title": "水的电离和溶液的pH：用Kw与c(H⁺)统一判断酸碱性与稀释",
+  "definition": "水自身电离出等量H⁺和OH⁻，25℃时Kw=1.0×10⁻¹⁴；用c(H⁺)及其负对数pH统一表示溶液的酸碱性。",
+  "key_points": [
+    "水是极弱电解质：H₂O⇌H⁺+OH⁻，25℃纯水中c(H⁺)=c(OH⁻)=1.0×10⁻⁷ mol/L。",
+    "Kw=c(H⁺)·c(OH⁻)，只随温度改变；25℃为1.0×10⁻¹⁴，升温增大。",
+    "pH=-lg c(H⁺)；25℃时pH<7酸性、=7中性、>7碱性，其他温度不能只看7。",
+    "强酸强碱抑制水电离，可水解的盐促进；水电离的c(H⁺)=c(OH⁻)，酸中其值等于c(OH⁻)。",
+    "25℃时稀释强酸或强碱，pH趋近7；其他温度趋近该温度下的中性pH，不会越过。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "引入水的自电离",
+      "detail": "由纯水极难导电设问：水分子能否电离？写出H₂O⇌H⁺+OH⁻，强调可逆、极弱，并用粒子图标出H⁺、OH⁻和H₂O。",
+      "visual": "molecule-3d",
+      "id": "step_chemistry-s032_01"
+    },
+    {
+      "step": "建立水的离子积Kw",
+      "detail": "25℃时纯水中c(H⁺)=c(OH⁻)=1.0×10⁻⁷ mol/L，定义Kw=c(H⁺)·c(OH⁻)=1.0×10⁻¹⁴；用表格呈现不同温度Kw，强调Kw只随温度变。",
+      "visual": "table",
+      "id": "step_chemistry-s032_02"
+    },
+    {
+      "step": "引入pH并练习换算",
+      "detail": "由c(H⁺)数量级跨越大引入pH=-lg c(H⁺)，用plot展示c(H⁺)每变10倍pH变1；练习pH与c(H⁺)互换。",
+      "visual": "plot",
+      "id": "step_chemistry-s032_03"
+    },
+    {
+      "step": "判断溶液酸碱性",
+      "detail": "用数轴图示判断酸碱性：25℃看pH与7的关系，其他温度先算Kw与中性pH；强调c(H⁺)与c(OH⁻)的乘积关系。",
+      "visual": "number-line",
+      "id": "step_chemistry-s032_04"
+    },
+    {
+      "step": "强酸强碱稀释规律",
+      "detail": "先算稀释后c(H⁺)或c(OH⁻)，再求pH；25℃接近中性时考虑水电离，pH趋近7；其他温度趋近该温度中性pH。",
+      "visual": "illustration",
+      "id": "step_chemistry-s032_05"
+    },
+    {
+      "step": "计算水电离提供的离子浓度",
+      "detail": "酸中c(OH⁻)=Kw/c(H⁺)=水电离的c(H⁺)，碱中c(H⁺)=Kw/c(OH⁻)=水电离的c(OH⁻)；用粒子图与表格对照。",
+      "visual": "particle",
+      "id": "step_chemistry-s032_06"
+    },
+    {
+      "step": "酸碱混合后pH计算",
+      "detail": "按n(H⁺)与n(OH⁻)判断过量，求混合后c(H⁺)或c(OH⁻)，再换算pH；强酸强碱等量中和时25℃pH=7。",
+      "visual": "chem-eq",
+      "id": "step_chemistry-s032_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "pH=7的溶液一定是中性。",
+      "why": "未限定温度；Kw随温度变化，中性溶液的pH也随之改变。",
+      "fix": "先看温度，再比较c(H⁺)与c(OH⁻)，或与该温度下的中性pH比较。",
+      "id": "mistake_chemistry-s032_01"
+    },
+    {
+      "wrong": "酸溶液中水电离出的c(H⁺)等于溶液中的c(H⁺)。",
+      "why": "酸抑制水电离，溶液中的H⁺主要来自酸；水电离的c(H⁺)=c(OH⁻)=Kw/c(H⁺)。",
+      "fix": "酸中先求c(OH⁻)，水电离提供的c(H⁺)等于该c(OH⁻)。",
+      "id": "mistake_chemistry-s032_02"
+    },
+    {
+      "wrong": "强酸稀释时pH按倍数直接加lg稀释倍数，可以越过7。",
+      "why": "稀释后溶液仍为酸性，25℃时pH只能趋近7；接近中性时不能忽略水电离。",
+      "fix": "用稀释后c(H⁺)算pH；极稀时结合Kw核对，25℃不会越过7。",
+      "id": "mistake_chemistry-s032_03"
+    }
+  ],
+  "hints_ladder": [
+    "先确认温度，找出该温度下的Kw和中性pH。",
+    "把酸碱性判断统一到c(H⁺)与c(OH⁻)的乘积或比值，不要只记pH=7。",
+    "遇到稀释或混合，先算剩余H⁺或OH⁻的物质的量，再除以混合后体积；接近中性时用水电离平衡核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "25℃时，0.005 mol/L HCl溶液的pH约为多少？",
+      "answer": "pH≈2.30",
+      "steps": [
+        "HCl是强酸，完全电离，c(H⁺)=0.005 mol/L=5×10⁻³ mol/L。",
+        "pH=-lg(5×10⁻³)=3-lg5≈3-0.699=2.301。",
+        "保留两位小数，pH≈2.30。"
+      ],
+      "check": "10⁻²·³⁰¹≈0.00500 mol/L，与给定浓度一致；pH无单位。",
+      "variants": [
+        "25℃时0.002 mol/L HNO₃溶液的pH约为多少？（2.70）",
+        "25℃时0.010 mol/L HCl溶液的pH是多少？（2.00）"
+      ],
+      "id": "example_chemistry-s032_01"
+    },
+    {
+      "question": "25℃时pH=4的HCl溶液中，c(OH⁻)和水电离出的c(H⁺)各为多少？",
+      "answer": "c(OH⁻)=1.0×10⁻¹⁰ mol/L；水电离出的c(H⁺)=1.0×10⁻¹⁰ mol/L",
+      "steps": [
+        "pH=4，则c(H⁺)=1.0×10⁻⁴ mol/L。",
+        "由Kw=c(H⁺)·c(OH⁻)=1.0×10⁻¹⁴，得c(OH⁻)=1.0×10⁻¹⁴/1.0×10⁻⁴=1.0×10⁻¹⁰ mol/L。",
+        "酸中OH⁻只来自水电离，水电离的c(H⁺)=c(OH⁻)=1.0×10⁻¹⁰ mol/L。"
+      ],
+      "check": "Kw=c(H⁺)·c(OH⁻)=1.0×10⁻⁴×1.0×10⁻¹⁰=1.0×10⁻¹⁴；水电离的c(H⁺)=1.0×10⁻¹⁰ mol/L，远小于1.0×10⁻⁷ mol/L，说明酸抑制水电离。",
+      "variants": [
+        "25℃时pH=12的NaOH溶液稀释100倍后pH为多少？（10.00）",
+        "25℃时pH=3的HCl溶液稀释10倍后pH为多少？（4.00）"
+      ],
+      "id": "example_chemistry-s032_02"
+    },
+    {
+      "question": "25℃时，等体积pH=2的HCl溶液与pH=12的NaOH溶液混合，混合后溶液的pH为多少？",
+      "answer": "pH=7.00",
+      "steps": [
+        "pH=2的HCl中c(H⁺)=1.0×10⁻² mol/L；pH=12的NaOH中c(OH⁻)=1.0×10⁻² mol/L。",
+        "设各取体积V L，则n(H⁺)=1.0×10⁻²V mol，n(OH⁻)=1.0×10⁻²V mol，二者恰好完全中和。",
+        "25℃时恰好中和的强酸强碱溶液呈中性，pH=7.00。"
+      ],
+      "check": "若各取1 L，n(H⁺)=0.010 mol，n(OH⁻)=0.010 mol，物质的量相等；25℃中性pH=7.00。",
+      "variants": [
+        "同温同体积pH=2的HCl与pH=11的NaOH混合后pH约为多少？（2.35）",
+        "同温同体积pH=3的HCl与pH=11的NaOH混合后pH为多少？（7.00）"
+      ],
+      "id": "example_chemistry-s032_03"
+    }
+  ],
+  "visual_needs": [
+    "particle",
+    "molecule-3d",
+    "plot",
+    "illustration",
+    "table",
+    "formula",
+    "number-line",
+    "chem-eq"
+  ],
+  "source": "自写讲义；依据“水溶液中的离子反应与平衡”课标条目、人教版选择性必修1《化学反应原理》目录",
+  "id": "chemistry-s032",
+  "subject": "chemistry",
+  "grade": "选择性必修1",
+  "chapter": "水溶液中的离子反应与平衡",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-05",
+    "generator_version": 2,
+    "fix_for_review": "2026-12-05 05:17",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：水是极弱电解质：H₂O⇌H⁺+OH⁻，25℃纯水中c(H⁺)=c(OH⁻)=1.0×10⁻⁷ mol/L。",
+    "能在题目情境中运用：Kw=c(H⁺)·c(OH⁻)，只随温度改变；25℃为1.0×10⁻¹⁴，升温增大。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "25℃时，0.005 mol/L HCl溶液的pH约为多少？",
+    "response_levels": {
+      "gap": "出现典型错误：pH=7的溶液一定是中性。（原因：未限定温度；Kw随温度变化，中性溶液的pH也随之改变。）",
+      "partial": "能复述部分结论（如：水是极弱电解质：H₂O⇌H⁺+OH⁻，25℃纯水中c(H⁺)=c(OH⁻)=1.0×10⁻⁷ mol/L。），但步骤不完整或缺少依据与检查。",
+      "full": "pH≈2.30；并能说明依据：HCl是强酸，完全电离，c(H⁺)=0.005 mol/L=5×10⁻³ mol/L。；检查：10⁻²·³⁰¹≈0.00500 mol/L，与给定浓度一致；pH无单位。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_chemistry-s032_01",
+        "pattern": "pH=7的溶液一定是中性。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：pH=7的溶液一定是中性。",
+        "next_move": "先看温度，再比较c(H⁺)与c(OH⁻)，或与该温度下的中性pH比较。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s032_02",
+        "pattern": "酸溶液中水电离出的c(H⁺)等于溶液中的c(H⁺)。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：酸溶液中水电离出的c(H⁺)等于溶液中的c(H⁺)。",
+        "next_move": "酸中先求c(OH⁻)，水电离提供的c(H⁺)等于该c(OH⁻)。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_chemistry-s032_03",
+        "pattern": "强酸稀释时pH按倍数直接加lg稀释倍数，可以越过7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：强酸稀释时pH按倍数直接加lg稀释倍数，可以越过7。",
+        "next_move": "用稀释后c(H⁺)算pH；极稀时结合Kw核对，25℃不会越过7。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_chem_xb1",
+      "section_id": "pep_chem_xb1:4.2",
+      "page": 68,
+      "quote": "中性溶液，c(H +)=c(OH -)=1×10-7 mol/L；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.441
+    }
+  ]
+}

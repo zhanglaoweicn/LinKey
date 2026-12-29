@@ -1,0 +1,163 @@
+{
+  "title": "轻核聚变与能量释放：质量亏损计算流程",
+  "definition": "轻核聚变是两个轻原子核结合成较重原子核并放出能量的过程，其能量来自反应前后总质量的微小减少，可用ΔE=Δmc²定量联系。",
+  "key_points": [
+    "反应对象：氘、氚等轻核结合，产物为较重核并可能放出中子。",
+    "能量来源：反应后总质量略小于反应前，差值叫质量亏损。",
+    "定量关系：ΔE=Δmc²，c取3.0×10^8 m/s，质量先换成kg。",
+    "发生条件：极高温度使轻核接近；恒星内部可持续释放能量。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "设疑引入",
+      "detail": "从恒星发光设疑：能量从哪来？用流程图串起轻核结合、质量减少、能量释放、恒星持续发光。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6ff0e1408071_01"
+    },
+    {
+      "step": "抓反应特征",
+      "detail": "只看总质量变化，不展开复杂反应式：轻核聚变后生成较重核，反应前后质量差是解题入口。",
+      "visual": "particle",
+      "id": "step_sxp-physics-6ff0e1408071_02"
+    },
+    {
+      "step": "建立能量观",
+      "detail": "建立守恒观：反应并非凭空产生能量，减少的质量按质能关系转化为能量，总能量仍守恒。",
+      "visual": "bars",
+      "id": "step_sxp-physics-6ff0e1408071_03"
+    },
+    {
+      "step": "归纳计算",
+      "detail": "计算时三步走：先算Δm=m前-m后，把Δm写成kg；再代入ΔE=Δmc²；最后写单位J。",
+      "visual": "formula",
+      "id": "step_sxp-physics-6ff0e1408071_04"
+    },
+    {
+      "step": "辨析条件",
+      "detail": "辨析条件：轻核都带正电，彼此排斥；只有极高温等环境让聚变更容易发生，恒星就是典型场景。",
+      "visual": "flow",
+      "id": "step_sxp-physics-6ff0e1408071_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "质量守恒，所以聚变前后总质量相等，释放能量只是说法。",
+      "why": "把化学反应中质量近似不变套到核反应，忽略微小但关键的质量亏损。",
+      "fix": "先写Δm=m前-m后，若Δm>0就用ΔE=Δmc²求释放能量。",
+      "id": "mistake_sxp-physics-6ff0e1408071_01"
+    },
+    {
+      "wrong": "算能量时直接用克或毫克代入ΔE=Δmc²。",
+      "why": "公式中质量单位要用kg，和J的单位体系配套。",
+      "fix": "先把质量统一换成kg，再代入c=3.0×10^8 m/s。",
+      "id": "mistake_sxp-physics-6ff0e1408071_02"
+    },
+    {
+      "wrong": "任何两个轻核常温下放在一起都会放出巨大能量。",
+      "why": "忽略同种正电核之间的排斥和所需高温条件。",
+      "fix": "回答时补上高温、恒星内部等条件，再说明能量来自质量亏损。",
+      "id": "mistake_sxp-physics-6ff0e1408071_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先判断这是核反应中的哪类变化，再看反应前后总质量是否完全相同。",
+    "方法提示：若质量减少，用质能关系把减少的质量换成释放的能量，注意单位换成kg。",
+    "关键步提示：先算Δm=m前-m后，写成科学记数法，再代入ΔE=Δmc²；最后检查数量级。"
+  ],
+  "example_problems": [
+    {
+      "question": "某自编聚变模型中，反应前各粒子总质量为4.030×10^-27 kg，反应后各粒子总质量为4.020×10^-27 kg。已知真空中光速c=3.0×10^8 m/s，求释放的能量。",
+      "answer": "9.0×10^-13 J",
+      "steps": [
+        "先求质量亏损：Δm=4.030×10^-27 kg-4.020×10^-27 kg=1.0×10^-29 kg。",
+        "代入质能关系：ΔE=Δmc²=(1.0×10^-29 kg)×(3.0×10^8 m/s)²。",
+        "先算c²=9.0×10^16 m²/s²，得ΔE=9.0×10^-13 kg·m²/s²=9.0×10^-13 J。"
+      ],
+      "check": "量纲核对：kg·m²/s²就是J；数量级核对：质量亏损约10^-29 kg，乘约10^17后约为10^-12 J，结果9.0×10^-13 J合理。",
+      "variants": [
+        "反应后总质量改为4.025×10^-27 kg，其他不变，释放能量是多少？（4.5×10^-13 J）",
+        "若质量亏损为2.0×10^-29 kg，释放能量是多少？（1.8×10^-12 J）"
+      ],
+      "id": "example_sxp-physics-6ff0e1408071_01"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "bars",
+    "formula",
+    "particle"
+  ],
+  "source": "自写讲义；依据相对论初步与质能关系主题、高中物理必修第二册第八章目录",
+  "id": "sxp-physics-6ff0e1408071",
+  "subject": "physics",
+  "grade": "必修第二册",
+  "chapter": "第八章 牛顿力学的局限性与相对论初步 · 第三节 宇宙的起源与演化",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 11:12:23",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：反应对象：氘、氚等轻核结合，产物为较重核并可能放出中子。",
+    "能在题目情境中运用：能量来源：反应后总质量略小于反应前，差值叫质量亏损。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "某自编聚变模型中，反应前各粒子总质量为4.030×10^-27 kg，反应后各粒子总质量为4.020×10^-27 kg。已知真空中光速c=3.0×10^8 m/s，求释放的能量。",
+    "response_levels": {
+      "gap": "出现典型错误：质量守恒，所以聚变前后总质量相等，释放能量只是说法。（原因：把化学反应中质量近似不变套到核反应，忽略微小但关键的质量亏损。）",
+      "partial": "能复述部分结论（如：反应对象：氘、氚等轻核结合，产物为较重核并可能放出中子。），但步骤不完整或缺少依据与检查。",
+      "full": "9.0×10^-13 J；并能说明依据：先求质量亏损：Δm=4.030×10^-27 kg-4.020×10^-27 kg=1.0×10^-29 kg。；检查：量纲核对：kg·m²/s²就是J；数量级核对：质量亏损约10^-29 kg，乘约10^17后约为10^-12 J，结果9.0×10^-13 J合理。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-6ff0e1408071_01",
+        "pattern": "质量守恒，所以聚变前后总质量相等，释放能量只是说法。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：质量守恒，所以聚变前后总质量相等，释放能量只是说法。",
+        "next_move": "先写Δm=m前-m后，若Δm>0就用ΔE=Δmc²求释放能量。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6ff0e1408071_02",
+        "pattern": "算能量时直接用克或毫克代入ΔE=Δmc²。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算能量时直接用克或毫克代入ΔE=Δmc²。",
+        "next_move": "先把质量统一换成kg，再代入c=3.0×10^8 m/s。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-6ff0e1408071_03",
+        "pattern": "任何两个轻核常温下放在一起都会放出巨大能量。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：任何两个轻核常温下放在一起都会放出巨大能量。",
+        "next_move": "回答时补上高温、恒星内部等条件，再说明能量来自质量亏损。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

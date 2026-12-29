@@ -1,0 +1,183 @@
+{
+  "title": "平行线分线段成比例与相似：用平行线搭比例桥",
+  "definition": "三条平行线截两条直线，所得对应线段成比例；三角形中两端在两边上的线段若平行第三边，截得的小三角形与原三角形相似，边长按同一比缩放。",
+  "key_points": [
+    "三条平行线截两条直线，对应线段成比例。",
+    "写比例时按同一方向配对，避免上下或左右错配。",
+    "平行于一边的截线可截出与原三角形相似的三角形。",
+    "相似比先由一组已知对应边确定，再用于求未知边。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "辨图定位",
+      "detail": "先辨认三条平行线和两条被截线，再按交点顺序给线段命名；把同一条被截线上的相邻段配成一组。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-48477a537203_01"
+    },
+    {
+      "step": "写出比例",
+      "detail": "若 l1∥l2∥l3 截两条直线于 A、B、C 和 D、E、F，则 AB/BC=DE/EF，也可写成 AB/AC=DE/DF。",
+      "visual": "formula",
+      "id": "step_sxp-math-48477a537203_02"
+    },
+    {
+      "step": "迁移到三角形",
+      "detail": "在三角形中，若 D、E 分别在 AB、AC 上且 DE∥BC，则 △ADE∽△ABC，按 A、D、E 对 A、B、C 记对应。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-48477a537203_03"
+    },
+    {
+      "step": "建立相似比",
+      "detail": "由相似写比例 AD/AB=AE/AC=DE/BC。求未知量时，先确定相似比，再把已知长度代入。",
+      "visual": "formula",
+      "id": "step_sxp-math-48477a537203_04"
+    },
+    {
+      "step": "形成解题流程",
+      "detail": "解题按流程走：找平行关系→标对应点→写比例式→代入数值→解比例→检查长度是否为正且位置合理。",
+      "visual": "flow",
+      "id": "step_sxp-math-48477a537203_05"
+    },
+    {
+      "step": "回看易错点",
+      "detail": "同一组比例要么都用相邻段，要么都用部分与整体；左右两侧的线段方向必须一致。",
+      "visual": "labeled",
+      "id": "step_sxp-math-48477a537203_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把 DE∥BC 写成 DE/BC=AD/DB。",
+      "why": "DB 是截出的差段，不是小三角形与大三角形的对应边。",
+      "fix": "先写 △ADE∽△ABC，再取 AD/AB=AE/AC=DE/BC。",
+      "id": "mistake_sxp-math-48477a537203_01"
+    },
+    {
+      "wrong": "三条平行线截线时写成 AB/BC=EF/DE。",
+      "why": "右边截线的顺序反了，导致上段与下段交叉错配。",
+      "fix": "固定同一方向：上段/下段=上段/下段，并同步标注对应点。",
+      "id": "mistake_sxp-math-48477a537203_02"
+    },
+    {
+      "wrong": "解出未知线段为负数仍直接作答。",
+      "why": "几何线段长度不能为负，且部分线段不能大于所在整体。",
+      "fix": "把结果代回比例，检查正值、大小和单位是否一致。",
+      "id": "mistake_sxp-math-48477a537203_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先分清哪几条线平行，哪两条线被截，别把截线和平行线混在一起。",
+    "方法：按同一顺序标出两组对应线段，写比例时让“上段/下段”或“部分/整体”左右同向。",
+    "关键步：遇到三角形截线，先写相似三角形顶点对应，再用同一组对应边列比例并检验结果。"
+  ],
+  "example_problems": [
+    {
+      "question": "三条互相平行的直线分别交射线 OA 于 A、B、C，交射线 OD 于 D、E、F。已知 AB=4 cm，BC=6 cm，DE=10 cm，求 EF。",
+      "answer": "EF=15 cm",
+      "steps": [
+        "由平行线分线段成比例，AB/BC=DE/EF。",
+        "代入 AB=4，BC=6，DE=10，得 4/6=10/EF。",
+        "交叉相乘：4×EF=6×10=60。",
+        "两边同除以4，EF=15 cm。"
+      ],
+      "check": "代回：DE/EF=10/15=2/3，AB/BC=4/6=2/3；结果单位为 cm，表示线段长度。",
+      "variants": "若 AB=5 cm、BC=8 cm、DE=12.5 cm，求 EF（答案：20 cm）。",
+      "id": "example_sxp-math-48477a537203_01"
+    },
+    {
+      "question": "在 △ABC 中，D 在 AB 上，E 在 AC 上，DE∥BC。已知 AD=6 cm，DB=3 cm，AE=8 cm，求 EC 和 DE/BC。",
+      "answer": "EC=4 cm，DE/BC=2/3",
+      "steps": [
+        "AB=AD+DB=6+3=9 cm。",
+        "因 DE∥BC，△ADE∽△ABC，所以 AD/AB=AE/AC=DE/BC。",
+        "先求相似比：AD/AB=6/9=2/3。",
+        "由 AE/AC=2/3，代入 AE=8，得 8/AC=2/3。",
+        "交叉相乘：8×3=2×AC，即24=2AC。",
+        "两边同除以2，AC=12 cm。",
+        "EC=AC-AE=12-8=4 cm；DE/BC=AD/AB=2/3。"
+      ],
+      "check": "AD/AB=6/9=2/3，AE/AC=8/12=2/3，DE/BC 同为2/3；EC=4 cm 为正且小于 AC=12 cm，长度单位一致。",
+      "variants": "若 AD=4 cm、DB=6 cm、AE=10 cm，求 EC（答案：15 cm）。",
+      "id": "example_sxp-math-48477a537203_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "labeled"
+  ],
+  "source": "自写讲义；依据<图形的相似>、<九年级上册数学第28章 相似三角形目录>",
+  "id": "sxp-math-48477a537203",
+  "subject": "math",
+  "grade": "九年级上",
+  "chapter": "第28章 相似三角形 · 28.1 成比例的线段",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 01:43:06",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：三条平行线截两条直线，对应线段成比例。",
+    "能在题目情境中运用：写比例时按同一方向配对，避免上下或左右错配。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "三条互相平行的直线分别交射线 OA 于 A、B、C，交射线 OD 于 D、E、F。已知 AB=4 cm，BC=6 cm，DE=10 cm，求 EF。",
+    "response_levels": {
+      "gap": "出现典型错误：把 DE∥BC 写成 DE/BC=AD/DB。（原因：DB 是截出的差段，不是小三角形与大三角形的对应边。）",
+      "partial": "能复述部分结论（如：三条平行线截两条直线，对应线段成比例。），但步骤不完整或缺少依据与检查。",
+      "full": "EF=15 cm；并能说明依据：由平行线分线段成比例，AB/BC=DE/EF。；检查：代回：DE/EF=10/15=2/3，AB/BC=4/6=2/3；结果单位为 cm，表示线段长度。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-48477a537203_01",
+        "pattern": "把 DE∥BC 写成 DE/BC=AD/DB。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把 DE∥BC 写成 DE/BC=AD/DB。",
+        "next_move": "先写 △ADE∽△ABC，再取 AD/AB=AE/AC=DE/BC。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-48477a537203_02",
+        "pattern": "三条平行线截线时写成 AB/BC=EF/DE。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：三条平行线截线时写成 AB/BC=EF/DE。",
+        "next_move": "固定同一方向：上段/下段=上段/下段，并同步标注对应点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-48477a537203_03",
+        "pattern": "解出未知线段为负数仍直接作答。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出未知线段为负数仍直接作答。",
+        "next_move": "把结果代回比例，检查正值、大小和单位是否一致。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

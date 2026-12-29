@@ -1,0 +1,188 @@
+{
+  "title": "日历中的数与数量关系：定位、列式、检验",
+  "definition": "日历中的数与数量关系，是把日历看作按周排列的数表，用字母表示某一天，再依据横向相邻差1、纵向相差7的规律写出其他日期并解决简单方程问题。",
+  "key_points": [
+    "同一行从左到右依次加1，从右到左依次减1。",
+    "同一列相邻两周相差7，向下加7、向上减7。",
+    "九宫格以中心数为x，四角和四边可写成x加减固定数。",
+    "列方程前先确定未知数所指日期，解后检查是否为1到31的整数。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": 1,
+      "detail": "把日历看成7列网格。横向走到下一天或上一天，日期相差1；向下走到下一周同一星期，日期加7。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-e3e4aff44a43_01"
+    },
+    {
+      "step": 2,
+      "detail": "设选定格为x。右格是x+1，左格是x-1，下格是x+7，上格是x-7；移动方向决定加减。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-e3e4aff44a43_02"
+    },
+    {
+      "step": 3,
+      "detail": "画完整3×3块并以中心为x：上行x-8、x-7、x-6；中行x-1、x、x+1；下行x+6、x+7、x+8。",
+      "visual": "grid",
+      "id": "step_sxp-math-e3e4aff44a43_03"
+    },
+    {
+      "step": 4,
+      "detail": "观察相反位置：左上x-8与右下x+8相加为2x，其他相对位置也一样，所以九格和可用9x表示。",
+      "visual": "formula",
+      "id": "step_sxp-math-e3e4aff44a43_04"
+    },
+    {
+      "step": 5,
+      "detail": "解题按五步走：读题定位、设未知日期、写周围日期、按条件列等式、回代检查日期和位置。",
+      "visual": "flow",
+      "id": "step_sxp-math-e3e4aff44a43_05"
+    },
+    {
+      "step": 6,
+      "detail": "例如2×2四格和为84：设左上x，四格为x、x+1、x+7、x+8；合并得4x+16=84，移项得4x=68，化系数得x=17。",
+      "visual": "table",
+      "id": "step_sxp-math-e3e4aff44a43_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把同一列相邻两格写成相差1。",
+      "why": "只有在同一行相邻日期才差1；换到下一周要跨7天。",
+      "fix": "先判断移动方向：横向看±1，纵向看±7。",
+      "id": "mistake_sxp-math-e3e4aff44a43_01"
+    },
+    {
+      "wrong": "设中心为x后，把左上角写成x-7。",
+      "why": "左上既向左一列又向上一行，应在x基础上减1再减7。",
+      "fix": "按路径分步移动，左上为x-8，右下为x+8。",
+      "id": "mistake_sxp-math-e3e4aff44a43_02"
+    },
+    {
+      "wrong": "解出x=35后不检查就当作日历日期。",
+      "why": "日历日期只取1到31，并且方块位置要完整存在。",
+      "fix": "把x代回原图和条件，检查日期范围与位置是否成立。",
+      "id": "mistake_sxp-math-e3e4aff44a43_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找题目给出的方块或位置，把要求的那天设为x。",
+    "方法：从x出发按方向走，横走一格差1，竖走一格差7，斜走分两步。",
+    "关键步：把所有日期写成含x的式子，按题目中的总和列等式，解后再回图核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "同月日历中，一个完整2×2方块的四个日期和是84。求左上角日期和这四个日期。",
+      "answer": "左上角是17日；四格是17日、18日、24日、25日。",
+      "steps": [
+        "设左上角为x，则右上角为x+1，左下角为x+7，右下角为x+8。",
+        "按和为84列式：x+(x+1)+(x+7)+(x+8)=84。",
+        "把含x的数和常数分别合并，得4x+16=84。",
+        "移项，得4x=84-16=68。",
+        "化系数，得x=17，所以四格依次为17、18、24、25。"
+      ],
+      "check": "代回：17+18+24+25=84；横向差1、纵向差7，四个日期都在1到31内，符合完整2×2方块。",
+      "variants": [
+        "若四格和是100，左上角是多少？（21日）",
+        "若右下角是30日，左上角是多少？（22日）"
+      ],
+      "id": "example_sxp-math-e3e4aff44a43_01"
+    },
+    {
+      "question": "同月日历中，一个完整3×3方块九个日期的和是135。求中心日期及九宫格日期。",
+      "answer": "中心是15日；九格为7、8、9、14、15、16、21、22、23日。",
+      "steps": [
+        "设中心为x，按位置写出九格：x-8、x-7、x-6、x-1、x、x+1、x+6、x+7、x+8。",
+        "把九个数相加，常数偏移量正负抵消，合并得9x=135。",
+        "化系数，得x=15。",
+        "代回九格：15-8=7，15-7=8，15-6=9，15-1=14，15+1=16，15+6=21，15+7=22，15+8=23。"
+      ],
+      "check": "求和：7+8+9+14+15+16+21+22+23=135；同行相邻差1、同列相邻差7，日期均在1到31内。",
+      "variants": [
+        "若九格和是117，中心日期是多少？（13日）",
+        "若中心日期是20日，九格和是多少？（180）"
+      ],
+      "id": "example_sxp-math-e3e4aff44a43_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "cell-diagram",
+    "grid",
+    "formula"
+  ],
+  "source": "自写讲义；依据<式与方程>、<六年级上册第三单元目录>",
+  "id": "sxp-math-e3e4aff44a43",
+  "subject": "math",
+  "grade": "六年级上",
+  "chapter": "第三单元 用字母表示（二） · 日历中的数量关系",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 12:49:59",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：同一行从左到右依次加1，从右到左依次减1。",
+    "能在题目情境中运用：同一列相邻两周相差7，向下加7、向上减7。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "同月日历中，一个完整2×2方块的四个日期和是84。求左上角日期和这四个日期。",
+    "response_levels": {
+      "gap": "出现典型错误：把同一列相邻两格写成相差1。（原因：只有在同一行相邻日期才差1；换到下一周要跨7天。）",
+      "partial": "能复述部分结论（如：同一行从左到右依次加1，从右到左依次减1。），但步骤不完整或缺少依据与检查。",
+      "full": "左上角是17日；四格是17日、18日、24日、25日。；并能说明依据：设左上角为x，则右上角为x+1，左下角为x+7，右下角为x+8。；检查：代回：17+18+24+25=84；横向差1、纵向差7，四个日期都在1到31内，符合完整2×2方块。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-e3e4aff44a43_01",
+        "pattern": "把同一列相邻两格写成相差1。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把同一列相邻两格写成相差1。",
+        "next_move": "先判断移动方向：横向看±1，纵向看±7。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e3e4aff44a43_02",
+        "pattern": "设中心为x后，把左上角写成x-7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：设中心为x后，把左上角写成x-7。",
+        "next_move": "按路径分步移动，左上为x-8，右下为x+8。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-e3e4aff44a43_03",
+        "pattern": "解出x=35后不检查就当作日历日期。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解出x=35后不检查就当作日历日期。",
+        "next_move": "把x代回原图和条件，检查日期范围与位置是否成立。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

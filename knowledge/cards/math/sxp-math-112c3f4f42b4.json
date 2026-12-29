@@ -1,0 +1,230 @@
+{
+  "title": "直径端点确定圆方程：中点定圆心、半距定半径",
+  "definition": "已知一条直径的两个端点时，先取两端点中点作圆心，再取直径长的一半作半径，代入圆的标准方程即可确定唯一的圆。",
+  "key_points": [
+    "圆心是直径端点连线的中点，横纵坐标分别求平均。",
+    "半径等于直径长的一半，可用两点距离公式求。",
+    "半径平方可写成四分之一乘横、纵坐标差的平方和。",
+    "求出圆心和半径后再代入标准方程，最后按需整理。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定位",
+      "detail": "先圈出直径的两个端点，设为 A(x1,y1)、B(x2,y2)，明确目标是求以 AB 为直径的圆方程。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-112c3f4f42b4_01"
+    },
+    {
+      "step": "画图标量",
+      "detail": "在坐标系中描出 A、B，连接成线段 AB；直径的中点就是圆心，半径从圆心连到任一端点。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-112c3f4f42b4_02"
+    },
+    {
+      "step": "求圆心",
+      "detail": "用中点公式求圆心 O：横坐标为 (x1+x2)/2，纵坐标为 (y1+y2)/2；分数先保留，避免过早取近似。",
+      "visual": "formula",
+      "id": "step_sxp-math-112c3f4f42b4_03"
+    },
+    {
+      "step": "求半径平方",
+      "detail": "用两点距离公式求直径长 d，半径 r=d/2；更直接地写 r^2=[(x2-x1)^2+(y2-y1)^2]/4。",
+      "visual": "formula",
+      "id": "step_sxp-math-112c3f4f42b4_04"
+    },
+    {
+      "step": "代入标准式",
+      "detail": "把圆心 (a,b) 和 r^2 代入标准式 (x-a)^2+(y-b)^2=r^2，得到方程。",
+      "visual": "flow",
+      "id": "step_sxp-math-112c3f4f42b4_05"
+    },
+    {
+      "step": "检验整理",
+      "detail": "把两个端点分别代入检验，均满足方程；若题目要求一般式，再展开并合并同类项。",
+      "visual": "flow",
+      "id": "step_sxp-math-112c3f4f42b4_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把直径端点之一直接当作圆心来写方程。",
+      "why": "端点在圆上，圆心在直径中间。",
+      "fix": "把两个端点的横、纵坐标分别求平均。",
+      "id": "mistake_sxp-math-112c3f4f42b4_01"
+    },
+    {
+      "wrong": "把两端点距离 d 直接当半径写进方程。",
+      "why": "两端点距离是直径，半径是 d/2。",
+      "fix": "先算 d 再除以 2，或把 r^2 写成距离平方的四分之一。",
+      "id": "mistake_sxp-math-112c3f4f42b4_02"
+    },
+    {
+      "wrong": "算 r^2 时只用一个坐标差，如只算 (x2-x1)^2/4。",
+      "why": "平面距离要同时考虑横、纵方向的变化。",
+      "fix": "写成 r^2=[(x2-x1)^2+(y2-y1)^2]/4。",
+      "id": "mistake_sxp-math-112c3f4f42b4_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：把已知直径端点转化为圆心与半径两个量。",
+    "方法：圆心用中点坐标公式，半径用两点距离的一半。",
+    "关键步：先分别求圆心坐标和半径平方，再代入标准方程整理。"
+  ],
+  "example_problems": [
+    {
+      "question": "自编题：已知圆的一条直径端点为 A(1,2)、B(7,6)，求这个圆的标准方程。",
+      "answer": "(x-4)^2+(y-4)^2=13。",
+      "steps": [
+        "圆心为 AB 中点：O((1+7)/2,(2+6)/2)=(4,4)。",
+        "直径长平方：(7-1)^2+(6-2)^2=36+16=52。",
+        "半径平方为直径长平方的四分之一：r^2=52/4=13。",
+        "代入 (x-a)^2+(y-b)^2=r^2，得 (x-4)^2+(y-4)^2=13。"
+      ],
+      "check": "验算：A 到 O 的距离平方为 (1-4)^2+(2-4)^2=13，B 到 O 的距离平方为 9+4=13；两端点同在圆上，且 O 是 AB 中点，结果一致。",
+      "variants": [
+        "直径端点 A(-1,3)、B(5,3)，求圆方程（(x-2)^2+(y-3)^2=9）。",
+        "直径端点 A(0,-2)、B(4,4)，求圆方程（(x-2)^2+(y-1)^2=13）。"
+      ],
+      "id": "example_sxp-math-112c3f4f42b4_01"
+    },
+    {
+      "question": "自编题：已知圆的一条直径端点为 P(2,-5)、Q(-4,3)，求这个圆的标准方程。",
+      "answer": "(x+1)^2+(y+1)^2=25。",
+      "steps": [
+        "圆心为 PQ 中点：O((2+(-4))/2,(-5+3)/2)=(-1,-1)。",
+        "直径长平方：(-4-2)^2+(3-(-5))^2=36+64=100。",
+        "半径平方为 100/4=25。",
+        "圆心 (-1,-1) 对应 x-(-1)、y-(-1)，所以方程为 (x+1)^2+(y+1)^2=25。"
+      ],
+      "check": "验算：P 到 O 的距离平方为 3^2+(-4)^2=25，Q 到 O 的距离平方为 (-3)^2+4^2=25；长度平方与半径平方一致。",
+      "variants": [
+        "直径端点 P(0,0)、Q(6,8)，求圆方程（(x-3)^2+(y-4)^2=25）。",
+        "直径端点 P(5,-1)、Q(-3,-1)，求圆方程（(x-1)^2+(y+1)^2=16）。"
+      ],
+      "id": "example_sxp-math-112c3f4f42b4_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据圆的标准方程、普通高中教科书数学选择性必修第一册第二章直线和圆的方程2.4圆的方程",
+  "id": "sxp-math-112c3f4f42b4",
+  "subject": "math",
+  "grade": "选择性必修第一册",
+  "chapter": "第2章 圆与方程 · 2.1 圆的方程",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 12:16:28",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.4",
+        "section_title": "2.4 圆的方程",
+        "pages": [
+          87,
+          95
+        ],
+        "score": 2.306,
+        "quote": "例 1 求圆心为 A(2, -3)，半径为 5 的圆的标准方程，并判断点  $ M_{1}(5, -7) $ ， $ M_{2}(-2, -1) $  是否在这个圆上.分析：根据点的坐标与圆的方程的关系，只要判断一个点的坐标是否满足圆的方程，就可以得到这个点是否在圆上.（p.88）$$由前面的讨论可知，所求圆的圆心坐标是（4，-3），半径 $ r=\\frac{1}{2}\\sqrt{D^{2}+E^{2}-4F}=5. $与例 2 的方法比较，你有什么体会？求圆的方程常用待定系数法，其大致步骤是：(1) 根据题意,…"
+      },
+      {
+        "book_id": "pep_math_xb1",
+        "book_title": "普通高中教科书·数学选择性必修第一册",
+        "chapter_title": "第二章 直线和圆的方程",
+        "section_id": "pep_math_xb1:2.2",
+        "section_title": "2.2 直线的方程",
+        "pages": [
+          64,
+          74
+        ],
+        "score": 1.585,
+        "quote": "思考已知直线 l 经过两点  $ P_{1}(x_{1}, y_{1}) $ ， $ P_{2}(x_{2}, y_{2}) $ （其中  $ x_{1} \\neq x_{2} $ ， $ y_{1} \\neq y_{2} $ ），因为两点确定一条直线，所以直线 l 是唯一确定的。（p.67）例 3 如图 2.2-5，已知直线 l 与 x 轴的交点为 A(a, 0)，与 y 轴的交点为 B(0, b)，其中  $ a \\neq 0 $ ， $ b \\neq 0 $ 。求直线 l 的方程。解：将两点 $A(a,0),…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：圆心是直径端点连线的中点，横纵坐标分别求平均。",
+    "能在题目情境中运用：半径等于直径长的一半，可用两点距离公式求。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "自编题：已知圆的一条直径端点为 A(1,2)、B(7,6)，求这个圆的标准方程。",
+    "response_levels": {
+      "gap": "出现典型错误：把直径端点之一直接当作圆心来写方程。（原因：端点在圆上，圆心在直径中间。）",
+      "partial": "能复述部分结论（如：圆心是直径端点连线的中点，横纵坐标分别求平均。），但步骤不完整或缺少依据与检查。",
+      "full": "(x-4)^2+(y-4)^2=13。；并能说明依据：圆心为 AB 中点：O((1+7)/2,(2+6)/2)=(4,4)。；检查：验算：A 到 O 的距离平方为 (1-4)^2+(2-4)^2=13，B 到 O 的距离平方为 9+4=13；两端点同在圆上，且 O 是 AB 中点，结果一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-112c3f4f42b4_01",
+        "pattern": "把直径端点之一直接当作圆心来写方程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把直径端点之一直接当作圆心来写方程。",
+        "next_move": "把两个端点的横、纵坐标分别求平均。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-112c3f4f42b4_02",
+        "pattern": "把两端点距离 d 直接当半径写进方程。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把两端点距离 d 直接当半径写进方程。",
+        "next_move": "先算 d 再除以 2，或把 r^2 写成距离平方的四分之一。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-112c3f4f42b4_03",
+        "pattern": "算 r^2 时只用一个坐标差，如只算 (x2-x1)^2/4。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：算 r^2 时只用一个坐标差，如只算 (x2-x1)^2/4。",
+        "next_move": "写成 r^2=[(x2-x1)^2+(y2-y1)^2]/4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_xb1",
+      "section_id": "pep_math_xb1:2.4",
+      "page": 87,
+      "book_title": "普通高中教科书·数学选择性必修第一册",
+      "chapter_title": "第二章 直线和圆的方程",
+      "section_title": "2.4 圆的方程",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.306,
+      "review": "mapped"
+    }
+  ]
+}

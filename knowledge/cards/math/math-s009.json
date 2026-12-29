@@ -1,0 +1,190 @@
+{
+  "title": "函数的概念及其表示：抓住唯一对应与三要素",
+  "definition": "函数是把非空数集A中每个x按确定对应关系映射到数集B中唯一y的对应，记作y=f(x)，核心是“每个x有且仅有一个y”。",
+  "key_points": [
+    "三要素是定义域、对应关系、值域；判断两函数相同看定义域与对应关系是否一致。",
+    "定义域是使解析式有意义的x的集合，先确定定义域再研究对应。",
+    "表示法有解析式、表格、图象；同一函数可用不同形式表示。",
+    "判断是否函数，关键看任一x是否只对应唯一y。",
+    "分段函数按x所在范围选对应表达式，定义域取各段并集。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "从对应关系引入",
+      "detail": "给出“输入一个x，按规则输出一个y”的情境，让学生先用自己的话描述“每个x只得到一个y”，再引出函数记号。",
+      "visual": "flow",
+      "id": "step_math-s009_01"
+    },
+    {
+      "step": "明确函数三要素",
+      "detail": "结合y=2x+1说明定义域为R、对应关系为“乘2再加1”、值域为R；强调三要素中定义域和对应关系决定函数。",
+      "visual": "formula",
+      "id": "step_math-s009_02"
+    },
+    {
+      "step": "用表格表示对应",
+      "detail": "取x=0,1,2，逐一代入得y=1,3,5，列成两行表；观察表中每个x只出现一次对应值。",
+      "visual": "table",
+      "id": "step_math-s009_03"
+    },
+    {
+      "step": "用图象表示对应",
+      "detail": "把表格中的点(0,1),(1,3),(2,5)描在坐标平面上并连线，说明图象是函数关系的直观表示。",
+      "visual": "plot",
+      "id": "step_math-s009_04"
+    },
+    {
+      "step": "辨析“函数”与“非函数”",
+      "detail": "对比“一个x对应两个y”的反例，归纳判断标准：先看定义域内每个x是否都有且仅有一个y。",
+      "visual": "plot",
+      "id": "step_math-s009_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "在y=x²中，x=2和x=-2都对应y=4，所以它不是函数。",
+      "why": "把“不同x对应同一个y”误认为“一个x对应多个y”，混淆了多对一与一对多。",
+      "fix": "记住不同x可以对应同一y，但只要每个x只对应一个y就是函数。",
+      "id": "mistake_math-s009_01"
+    },
+    {
+      "wrong": "求定义域时只看分母不为0，忽略偶次根号下非负。",
+      "why": "没有全面检查解析式有意义的条件，导致定义域漏掉限制。",
+      "fix": "逐项检查分母、偶次根号、实际问题背景等限制，再取交集。",
+      "id": "mistake_math-s009_02"
+    },
+    {
+      "wrong": "f(x)=x²与g(t)=t²因为字母不同，所以是两个不同函数。",
+      "why": "只盯住变量字母，未比较定义域和对应关系是否一致。",
+      "fix": "判断两函数是否相同，看定义域与对应关系，字母只是记号。",
+      "id": "mistake_math-s009_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先不要急着化简，先找每个x对应的y有几个。",
+    "方法：从解析式、表格或图象中抽查同一个x，看它是否只落到一个y。",
+    "关键步：列几个x值逐一代入，若出现一个x对应两个不同y，就说明不是函数。"
+  ],
+  "example_problems": [
+    {
+      "question": "判断f(x)=2x+1在x∈{0,1,2}时，y是否为x的函数，并求f(2)，列出对应表。",
+      "answer": "是函数；f(2)=5；对应表为x=0,1,2时y=1,3,5。",
+      "steps": [
+        "定义域取{0,1,2}，逐一代入f(x)=2x+1。",
+        "f(0)=2×0+1=1。",
+        "f(1)=2×1+1=3。",
+        "f(2)=2×2+1=5；每个x都只对应一个y。",
+        "所以是函数，对应表为x:0,1,2；y:1,3,5。"
+      ],
+      "check": "由f(2)=5反推(5-1)/2=2，代入无误。",
+      "variants": [
+        "若f(x)=3x-2，求f(4)（答案10）",
+        "若f(x)=2x+1，求f(0)（答案1）"
+      ],
+      "id": "example_math-s009_01"
+    },
+    {
+      "question": "判断方程y²=x是否表示y是x的函数。",
+      "answer": "不是函数；如x=4时y=2或y=-2，同一个x对应两个y，不唯一。",
+      "steps": [
+        "取x=4，由y²=4解得y=2或y=-2。",
+        "同一个x=4对应两个y值，不满足“唯一对应”。",
+        "因此y不是x的函数。"
+      ],
+      "check": "再用x=1验证，y=1或y=-1，仍不唯一。",
+      "variants": [
+        "判断y=x²中y是否为x的函数（是函数，每个x唯一对应x²）",
+        "判断x=y²中y是否为x的函数（不是函数，如x=9时y=±3）"
+      ],
+      "id": "example_math-s009_02"
+    }
+  ],
+  "visual_needs": [
+    "plot",
+    "table"
+  ],
+  "source": "自写讲义；依据函数概念课标条目、教材必修第一册函数的概念与性质目录",
+  "id": "math-s009",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "函数的概念与性质",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "llm:deepseek-v4.1-flash",
+    "generated_at": "2026-12-03",
+    "generator_version": 1,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：三要素是定义域、对应关系、值域；判断两函数相同看定义域与对应关系是否一致。",
+    "能在题目情境中运用：定义域是使解析式有意义的x的集合，先确定定义域再研究对应。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "判断f(x)=2x+1在x∈{0,1,2}时，y是否为x的函数，并求f(2)，列出对应表。",
+    "response_levels": {
+      "gap": "出现典型错误：在y=x²中，x=2和x=-2都对应y=4，所以它不是函数。（原因：把“不同x对应同一个y”误认为“一个x对应多个y”，混淆了多对一与一对多。）",
+      "partial": "能复述部分结论（如：三要素是定义域、对应关系、值域；判断两函数相同看定义域与对应关系是否一致。），但步骤不完整或缺少依据与检查。",
+      "full": "是函数；f(2)=5；对应表为x=0,1,2时y=1,3,5。；并能说明依据：定义域取{0,1,2}，逐一代入f(x)=2x+1。；检查：由f(2)=5反推(5-1)/2=2，代入无误。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_math-s009_01",
+        "pattern": "在y=x²中，x=2和x=-2都对应y=4，所以它不是函数。",
+        "kind": "interference",
+        "revealed_by": "学生答案或解释中出现：在y=x²中，x=2和x=-2都对应y=4，所以它不是函数。",
+        "next_move": "记住不同x可以对应同一y，但只要每个x只对应一个y就是函数。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s009_02",
+        "pattern": "求定义域时只看分母不为0，忽略偶次根号下非负。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求定义域时只看分母不为0，忽略偶次根号下非负。",
+        "next_move": "逐项检查分母、偶次根号、实际问题背景等限制，再取交集。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_math-s009_03",
+        "pattern": "f(x)=x²与g(t)=t²因为字母不同，所以是两个不同函数。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：f(x)=x²与g(t)=t²因为字母不同，所以是两个不同函数。",
+        "next_move": "判断两函数是否相同，看定义域与对应关系，字母只是记号。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "key_points[0]",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:3.4",
+      "page": 100,
+      "quote": "明确了函数的三个构成要素：定义域、对应关系和值域；",
+      "anchor_type": "textbook_quote_index",
+      "alignment": "paraphrase",
+      "score": 0.375
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "title": "全集与补集的运算：先定全集，再取剩余",
+  "definition": "在已确定的全集U内，集合A的补集由U中不属于A的元素组成，记作∁_U A，就是从全集中剔除A后剩下的部分。",
+  "key_points": [
+    "补集相对全集而定，U改变，结果可能改变。",
+    "元素需同时满足：属于U，且不属于A。",
+    "A∪∁_U A=U，A∩∁_U A=∅，∁_U(∁_U A)=A。",
+    "描述法求补集时，要把原条件取否定，并留意等号。",
+    "列举法求补集时，逐个元素筛查，既不漏也不添。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "定范围",
+      "detail": "先问研究对象是谁，把全集U框定清楚；补集只讨论U内元素，U外的元素不能写进补集。",
+      "visual": "venn",
+      "id": "step_sxp-math-f2e1464f21d9_01"
+    },
+    {
+      "step": "识符号",
+      "detail": "∁_U A读作A相对于U的补集，表示U中所有不属于A的元素；符号中的U不能省略，否则范围不明。",
+      "visual": "formula",
+      "id": "step_sxp-math-f2e1464f21d9_02"
+    },
+    {
+      "step": "画流程",
+      "detail": "操作顺序：确定U→圈出A→从U中划去A→写出剩余元素或条件。用流程图可避免漏掉边界。",
+      "visual": "flow",
+      "id": "step_sxp-math-f2e1464f21d9_03"
+    },
+    {
+      "step": "用性质验算",
+      "detail": "检查A与补集是否合成整个U、是否没有公共元素；再补一次应回到A，这能快速发现多写少写。",
+      "visual": "formula",
+      "id": "step_sxp-math-f2e1464f21d9_04"
+    },
+    {
+      "step": "列举集合",
+      "detail": "U和A为有限集时，把U中元素逐个打勾：在A中划去，不在A中留下，留下的就是∁_U A。",
+      "visual": "table",
+      "id": "step_sxp-math-f2e1464f21d9_05"
+    },
+    {
+      "step": "描述集合",
+      "detail": "U为实数集且A由不等式给出时，逐个否定条件；大于变小于等于，小于变大于等于，并保留边界判断。",
+      "visual": "number-line",
+      "id": "step_sxp-math-f2e1464f21d9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "未确定U，就写“A以外的所有元素都是补集”。",
+      "why": "补集必须相对于某个全集，U外元素不在讨论范围内。",
+      "fix": "先写出U，再只从U中删除A的元素。",
+      "id": "mistake_sxp-math-f2e1464f21d9_01"
+    },
+    {
+      "wrong": "把{x|x>3}在R中的补集写成{x|x<3}。",
+      "why": "遗漏了x=3；大于的否定是小于等于。",
+      "fix": "在实数全集中改写为{x|x≤3}，并在数轴上核对端点。",
+      "id": "mistake_sxp-math-f2e1464f21d9_02"
+    },
+    {
+      "wrong": "求∁_U(A∩B)时，只把A∩B抄一遍。",
+      "why": "补集要取U中不属于A∩B的元素，不能把原集合照搬。",
+      "fix": "先求A∩B，再从U中删去这些共同元素。",
+      "id": "mistake_sxp-math-f2e1464f21d9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找全集U，把讨论范围框定，再考虑A。",
+    "方法：有限集逐个元素筛查；描述集把条件取否定，并保留端点。",
+    "关键步：特别检查等号、边界数和只属于U不属于A的元素，逐项核对后再写答案。"
+  ],
+  "example_problems": [
+    {
+      "question": "设U={1,2,3,4,5,6,7}，A={2,4,7}，B={1,4,5}，求∁_U A和∁_U(A∩B)。",
+      "answer": "∁_U A={1,3,5,6}；∁_U(A∩B)={1,2,3,5,6,7}。",
+      "steps": [
+        "从U中划去A的元素2、4、7，剩下1、3、5、6，得∁_U A={1,3,5,6}。",
+        "求A∩B：A={2,4,7}与B={1,4,5}的共同元素只有4，所以A∩B={4}。",
+        "从U中划去4，剩下1、2、3、5、6、7，得∁_U(A∩B)={1,2,3,5,6,7}。"
+      ],
+      "check": "核对：A∪∁_U A=U且A∩∁_U A=∅；{4}∪∁_U(A∩B)=U且两者无公共元素，结果自洽。",
+      "variants": [
+        "若U={a,b,c,d,e}，A={a,c,e}，则∁_U A=（{b,d}）。",
+        "若U={0,1,2,3,4}，B={0,3}，则∁_U B=（{1,2,4}）。"
+      ],
+      "id": "example_sxp-math-f2e1464f21d9_01"
+    },
+    {
+      "question": "设U=R，A={x|x≤-1或x>3}，B={x|-2<x≤3}，求∁_U A和∁_U B。",
+      "answer": "∁_U A={x|-1<x≤3}；∁_U B={x|x≤-2或x>3}。",
+      "steps": [
+        "全集为实数集，补集就是不满足原集合条件的实数。",
+        "对A：条件“x≤-1或x>3”的否定是“x>-1且x≤3”，所以∁_U A={x|-1<x≤3}。",
+        "对B：条件“-2<x≤3”的否定是“x≤-2或x>3”，所以∁_U B={x|x≤-2或x>3}。"
+      ],
+      "check": "数轴核对：-1属于A、3不属于A，所以补集不含-1而含3；-2不属于B、3属于B，故-2在∁_U B中而3不在，端点正确。",
+      "variants": [
+        "U=R，C={x|x<1}，则∁_U C=（{x|x≥1}）。",
+        "U=R，D={x|0≤x<5}，则∁_U D=（{x|x<0或x≥5}）。"
+      ],
+      "id": "example_sxp-math-f2e1464f21d9_02"
+    },
+    {
+      "question": "设U={1,2,3,4,5,6}，A={x∈U|x+1≤m}。若∁_U A={4,5,6}，求m的取值范围。",
+      "answer": "4≤m<5。",
+      "steps": [
+        "由∁_U A={4,5,6}，从U中去掉4、5、6，得到A={1,2,3}。",
+        "要使3∈A，需3+1≤m，即4≤m。",
+        "要使4∉A，需4+1≤m不成立，即5>m，也就是m<5。",
+        "合并4≤m与m<5，得4≤m<5。"
+      ],
+      "check": "取m=4.5检验，1、2、3满足x+1≤4.5，4、5、6不满足，补集正是{4,5,6}；m=4时3仍满足、4不满足，m<5保证4不进入A，范围自洽。",
+      "variants": [
+        "U={1,2,3,4,5}，A={x∈U|x+2≤k}，且∁_U A={4,5}，则k的取值范围为（5≤k<6）。",
+        "U={1,2,3,4,5,6}，A={x∈U|2x≤t}，且∁_U A={5,6}，则t的取值范围为（8≤t<10）。"
+      ],
+      "id": "example_sxp-math-f2e1464f21d9_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "venn",
+    "table",
+    "number-line"
+  ],
+  "source": "自写讲义；依据集合的基本运算、普通高中教科书·数学必修第一册·第一章 集合与常用逻辑用语·1.3 集合的基本运算",
+  "id": "sxp-math-f2e1464f21d9",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第1章 集合与常用逻辑用语",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:41:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.3",
+        "section_title": "1.3 集合的基本运算",
+        "pages": [
+          17,
+          23
+        ],
+        "score": 2.475,
+        "quote": "例 4 设平面内直线  $ l_{1} $  上点的集合为  $ L_{1} $ ，直线  $ l_{2} $  上点的集合为  $ L_{2} $ ，试用集合的运算表示  $ l_{1} $ ， $ l_{2} $  的位置关系.解：平面内直线  $ l_{1} $ ， $ l_{2} $  可能有三种位置关系，即相交于一点、平行或重合.（p.19）对于一个集合 A，由全集 U 中不属于集合 A 的所有元素组成的集合称为集合 A 相对于全集 U 的补集（complementary set），简称为集合 A 的补集…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第一章 集合与常用逻辑用语",
+        "section_id": "pep_math_bx1:1.4",
+        "section_title": "1.4 充分条件与必要条件",
+        "pages": [
+          24,
+          32
+        ],
+        "score": 1.952,
+        "quote": "①此时，如果 $q$ 不成立，则 $p$ 一定不成立。所以，$q$ 对于 $p$ 成立而言是必要的。请举例说明。（p.24）将命题 “若 p，则 q” 中的条件 p 和结论 q 互换，就得到一个新的命题 “若 q，则 p”，称这个命题为原命题的逆命题.（p.27）几何命题与充分条件、必要条件通过前面的学习我们发现，对于一种几何图形或几何图形之间的关系，可以通过充要条件给出它的等价定义，通过充分条件给出它的判定定理，通过必要条件给出它的性质定理。利用充分条件、必要条件梳理已学的几何命题，可以促进我们更深入地理解几何图…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "conceptual",
+  "mastery_evidence": [
+    "能用自己的话准确说明：补集相对全集而定，U改变，结果可能改变。",
+    "能在题目情境中运用：元素需同时满足：属于U，且不属于A。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "设U={1,2,3,4,5,6,7}，A={2,4,7}，B={1,4,5}，求∁_U A和∁_U(A∩B)。",
+    "response_levels": {
+      "gap": "出现典型错误：未确定U，就写“A以外的所有元素都是补集”。（原因：补集必须相对于某个全集，U外元素不在讨论范围内。）",
+      "partial": "能复述部分结论（如：补集相对全集而定，U改变，结果可能改变。），但步骤不完整或缺少依据与检查。",
+      "full": "∁_U A={1,3,5,6}；∁_U(A∩B)={1,2,3,5,6,7}。；并能说明依据：从U中划去A的元素2、4、7，剩下1、3、5、6，得∁_U A={1,3,5,6}。；检查：核对：A∪∁_U A=U且A∩∁_U A=∅；{4}∪∁_U(A∩B)=U且两者无公共元素，结果自洽。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-f2e1464f21d9_01",
+        "pattern": "未确定U，就写“A以外的所有元素都是补集”。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：未确定U，就写“A以外的所有元素都是补集”。",
+        "next_move": "先写出U，再只从U中删除A的元素。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f2e1464f21d9_02",
+        "pattern": "把{x|x>3}在R中的补集写成{x|x<3}。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把{x|x>3}在R中的补集写成{x|x<3}。",
+        "next_move": "在实数全集中改写为{x|x≤3}，并在数轴上核对端点。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-f2e1464f21d9_03",
+        "pattern": "求∁_U(A∩B)时，只把A∩B抄一遍。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求∁_U(A∩B)时，只把A∩B抄一遍。",
+        "next_move": "先求A∩B，再从U中删去这些共同元素。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:1.3",
+      "page": 17,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第一章 集合与常用逻辑用语",
+      "section_title": "1.3 集合的基本运算",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.475,
+      "review": "mapped"
+    }
+  ]
+}

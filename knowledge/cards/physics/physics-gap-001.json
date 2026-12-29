@@ -1,0 +1,191 @@
+{
+  "id": "physics-gap-001",
+  "subject": "physics",
+  "grade": "必修第一册",
+  "chapter": "运动和力的关系",
+  "title": "连接体问题：整体法求加速度，隔离法求内力",
+  "definition": "加速度相同的多个物体可视为连接体：先用整体法由外力求共同加速度，再隔离受力较少的物体求内力。",
+  "key_points": [
+    "整体法只列系统外力，不能把系统内力算进合力。",
+    "隔离法选受力少、方向清楚的物体，逐一标出重力和接触力。",
+    "连接体各物体加速度大小相等、方向按运动关系确定。",
+    "临界问题先找恰好分离或恰好相对滑动的条件，再列方程。"
+  ],
+  "prerequisites": [
+    "physics-s016",
+    "physics-s018"
+  ],
+  "teaching_steps": [
+    {
+      "id": "step_physics-gap-001_01",
+      "step": "确定系统与阶段",
+      "detail": "看清哪些物体一起运动、是否有相对滑动，画出整体与关键物体的受力图。",
+      "visual": "forces"
+    },
+    {
+      "id": "step_physics-gap-001_02",
+      "step": "整体法求加速度",
+      "detail": "把系统看成一个整体，只列外力，沿运动方向写 F合=Ma，求出共同加速度 a。",
+      "visual": "formula"
+    },
+    {
+      "id": "step_physics-gap-001_03",
+      "step": "隔离法求内力",
+      "detail": "选取受力较少的物体隔离，列 m物a=其合外力，解出绳张力或接触力。",
+      "visual": "flow"
+    },
+    {
+      "id": "step_physics-gap-001_04",
+      "step": "临界与检验",
+      "detail": "若题目有“恰好脱离/恰好滑动”，令支持力或静摩擦力取临界值，检查结果是否与整体加速度一致。",
+      "visual": "flow"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "id": "mistake_physics-gap-001_01",
+      "wrong": "用整体法列式时把绳子拉力或物体间弹力也写进外力。",
+      "why": "没有分清系统内力和外力。",
+      "fix": "画系统边界，只保留边界外的力；内力留给隔离法求。"
+    },
+    {
+      "id": "mistake_physics-gap-001_02",
+      "wrong": "隔离物体后漏画重力、支持力，或加速度方向与整体相反。",
+      "why": "受力图不完整、方向约定不统一。",
+      "fix": "先规定正方向，隔离体逐一核对重力、弹力、摩擦力与加速度方向。"
+    }
+  ],
+  "hints_ladder": [
+    "先问：这些物体能不能看成加速度相同的一个整体？",
+    "整体只列外力求 a，再隔离受力少的物体列方程求内力。",
+    "如果是“恰好分离/滑动”，先令支持力或摩擦力达到临界值，再代回检查。"
+  ],
+  "example_problems": [
+    {
+      "id": "example_physics-gap-001_01",
+      "question": "光滑水平面上有 m1=2 kg、m2=3 kg 两物块紧靠，水平推力 F=10 N 作用在 m1 左侧，求系统加速度和 m1 对 m2 的作用力。",
+      "answer": "a=2 m/s²；m1 对 m2 的作用力为 6 N。",
+      "steps": [
+        "整体法：水平面光滑，整体合外力 F=10 N，总质量 M=5 kg，所以 a=F/M=2 m/s²。",
+        "隔离 m2：水平方向只受 m1 的推力 N，由 N=m2a 得 N=3×2=6 N。",
+        "方向：m1 对 m2 向右；由牛顿第三定律，m2 对 m1 向左，大小也为 6 N。"
+      ],
+      "check": "整体加速度 2 m/s²；隔离 m1 得 F−N=10−6=4 N=2×2 N，与 m1a 一致。",
+      "variants": [
+        "若地面粗糙、动摩擦因数为 0.1，整体加速度和 m1 对 m2 的作用力如何变化？（a=1 m/s²，N=3 N）"
+      ]
+    }
+  ],
+  "visual_needs": [
+    "forces",
+    "flow",
+    "formula"
+  ],
+  "source": "自写讲义；依据普通高中物理必修第一册“运动和力的关系”与牛顿运动定律应用；2026-12-21 补齐",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "curated-authored-v1",
+    "created_at": "2026-12-21",
+    "review": "seed",
+    "source_method": "curated_gap_fill",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能正确划分系统内外力，并用整体法求出共同加速度",
+    "能隔离合适物体求出绳张力或接触力",
+    "能识别并列出恰好分离、相对滑动的临界条件"
+  ],
+  "diagnostic": {
+    "prompt": "光滑水平面上有 m1=2 kg、m2=3 kg 两物块紧靠，水平推力 F=10 N 作用在 m1 左侧，求系统加速度和 m1 对 m2 的作用力。",
+    "response_levels": {
+      "gap": "出现典型错误：用整体法列式时把绳子拉力或物体间弹力也写进外力。（原因：没有分清系统内力和外力。）",
+      "partial": "能复述部分结论（如：整体法只列系统外力，不能把系统内力算进合力。），但步骤不完整或缺少依据与检查。",
+      "full": "a=2 m/s²；m1 对 m2 的作用力为 6 N。；并能说明依据：整体法：水平面光滑，整体合外力 F=10 N，总质量 M=5 kg，所以 a=F/M=2 m/s²。；检查：整体加速度 2 m/s²；隔离 m1 得 F−N=10−6=4 N=2×2 N，与 m1a 一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_physics-gap-001_01",
+        "pattern": "用整体法列式时把绳子拉力或物体间弹力也写进外力。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：用整体法列式时把绳子拉力或物体间弹力也写进外力。",
+        "next_move": "画系统边界，只保留边界外的力；内力留给隔离法求。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_physics-gap-001_02",
+        "pattern": "隔离物体后漏画重力、支持力，或加速度方向与整体相反。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：隔离物体后漏画重力、支持力，或加速度方向与整体相反。",
+        "next_move": "先规定正方向，隔离体逐一核对重力、弹力、摩擦力与加速度方向。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "prerequisite_edges": [
+    {
+      "id": "physics-s016",
+      "strength": "hard",
+      "reason": "连接体整体法与隔离法都以牛顿第二定律 F合=ma 为基础。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "连接体整体法与隔离法都以牛顿第二定律 F合=ma 为基础。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "physics-s018",
+      "strength": "soft",
+      "reason": "需要先会根据受力分析判断加速度与运动状态的对应关系。",
+      "review": "ai_reviewed",
+      "confidence": 0.9,
+      "source_method": "curated_gap_fill",
+      "evidence": [
+        {
+          "source": "review_decision",
+          "review": "ai_reviewed",
+          "reason": "需要先会根据受力分析判断加速度与运动状态的对应关系。",
+          "source_method": "card.prerequisites",
+          "batch": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "2026-12-21 补齐批：自写知识卡 + 先修边，待教研复核。"
+  },
+  "aliases": [
+    "连接体",
+    "连接体问题",
+    "整体法",
+    "隔离法",
+    "轻绳",
+    "绳中张力",
+    "求张力",
+    "光滑水平面",
+    "水平拉力",
+    "共同加速度"
+  ]
+}

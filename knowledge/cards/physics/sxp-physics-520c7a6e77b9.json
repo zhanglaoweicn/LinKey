@@ -1,0 +1,237 @@
+{
+  "title": "伏安法测电阻：测U和I再求阻值",
+  "definition": "伏安法测电阻是用电压表测导体两端电压、用电流表测通过导体的电流，再依据R=U/I算出导体阻值的方法。",
+  "key_points": [
+    "原理：由R=U/I求阻值，U、I、R单位分别为V、A、Ω。",
+    "连接：电流表串联，电压表并联在待测电阻两端。",
+    "保护：滑动变阻器串联，闭合前调到接入阻值最大。",
+    "取值：定值电阻多测几组，分别算阻值后取平均。",
+    "读数：先认量程和分度值，再记录同一状态的U、I。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "明确测量任务",
+      "detail": "从现象切入：同一电源接不同导体，电流不同；只说电流大小不便比较阻碍程度，需要算出统一的阻值。",
+      "visual": "flow",
+      "id": "step_sxp-physics-520c7a6e77b9_01"
+    },
+    {
+      "step": "建立测量原理",
+      "detail": "由已学的欧姆定律可知，温度基本不变时U与I有确定关系；把关系式变形为R=U/I，测出U和I即可求阻值。",
+      "visual": "formula",
+      "id": "step_sxp-physics-520c7a6e77b9_02"
+    },
+    {
+      "step": "设计电路",
+      "detail": "画电路：电源、开关、滑动变阻器、电流表、待测电阻组成主电路，电压表跨接在待测电阻两端。",
+      "visual": "circuit",
+      "id": "step_sxp-physics-520c7a6e77b9_03"
+    },
+    {
+      "step": "规范连接",
+      "detail": "连接流程：断开开关接线；让电流从电表正接线柱流入；滑变一上一下；闭合前调到最大接入阻值，再试触。",
+      "visual": "flow",
+      "id": "step_sxp-physics-520c7a6e77b9_04"
+    },
+    {
+      "step": "采集数据",
+      "detail": "测量记录：移动滑片改变待测电阻两端电压，示数稳定后读出同一状态的U和I，填入表格，尽量取多组。",
+      "visual": "table",
+      "id": "step_sxp-physics-520c7a6e77b9_05"
+    },
+    {
+      "step": "处理数据",
+      "detail": "数据处理：定值电阻逐组算R后取平均，减小读数误差；小灯泡因灯丝温度变化，各次阻值通常不能直接平均。",
+      "visual": "chart",
+      "id": "step_sxp-physics-520c7a6e77b9_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把电压表串联、电流表并联在待测电阻两端。",
+      "why": "电压表串联会使电路电流很小，电流表并联会把待测电阻近似短接。",
+      "fix": "电流表串联，电压表只跨接待测电阻两端。",
+      "id": "mistake_sxp-physics-520c7a6e77b9_01"
+    },
+    {
+      "wrong": "闭合开关前没有把滑动变阻器调到最大阻值。",
+      "why": "初始电流可能过大，容易使电表超量程或元件发热。",
+      "fix": "闭合前根据接入的接线柱判断，使滑片处在接入阻值最大的位置。",
+      "id": "mistake_sxp-physics-520c7a6e77b9_02"
+    },
+    {
+      "wrong": "测小灯泡时把各次电阻求平均作为灯的电阻。",
+      "why": "灯丝温度随电压改变，电阻也随状态改变，平均值不代表某一状态。",
+      "fix": "分别写出各电压下的阻值并描述变化；定值电阻才适合多次平均。",
+      "id": "mistake_sxp-physics-520c7a6e77b9_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先想清楚目标量由哪两个可测量决定。",
+    "方法：画电路时，让电流表与待测电阻通过同一电流，电压表接在待测电阻两端。",
+    "关键步：操作时先断电接线，闭合前调大变阻器阻值，读数时先认量程和分度值，再用同一组数据计算。"
+  ],
+  "example_problems": [
+    {
+      "question": "用伏安法测某定值电阻，电压表为0～3 V量程，示数2.4 V；电流表为0～0.6 A量程，示数0.30 A。求该电阻。",
+      "answer": "8 Ω",
+      "steps": [
+        "U=2.4 V，I=0.30 A，二者已是国际单位，无需换算。",
+        "由R=U/I，代入得R=2.4÷0.30=8 Ω。",
+        "写出结论：该电阻为8 Ω。"
+      ],
+      "check": "量纲核对：V÷A=Ω；代回I=U/R=2.4 V÷8 Ω=0.30 A，与读数一致。",
+      "variants": "变式：若U=3.0 V、I=0.40 A，则电阻为（7.5 Ω）。",
+      "id": "example_sxp-physics-520c7a6e77b9_01"
+    },
+    {
+      "question": "测某定值电阻得三组数据：1.6 V、0.20 A；2.4 V、0.30 A；3.2 V、0.40 A。求电阻并说明为什么可这样处理。",
+      "answer": "各组阻值均为8 Ω，平均值为8 Ω。",
+      "steps": [
+        "三组数据中的U用V、I用A，均为国际单位。",
+        "R1=1.6÷0.20=8 Ω，R2=2.4÷0.30=8 Ω，R3=3.2÷0.40=8 Ω。",
+        "定值电阻阻值应基本不变，取平均：R=(8+8+8)/3=8 Ω。"
+      ],
+      "check": "量纲核对：V÷A=Ω；任取一组，8 Ω×0.30 A=2.4 V，与对应电压一致。",
+      "variants": "变式：若三次算得7.9 Ω、8.1 Ω、8.0 Ω，平均值为（8.0 Ω）。",
+      "id": "example_sxp-physics-520c7a6e77b9_02"
+    },
+    {
+      "question": "测小灯泡，两次数据为1.5 V、0.20 A和2.5 V、0.24 A。分别算电阻，并判断能否取平均作为灯泡固定电阻。",
+      "answer": "两次阻值约为7.5 Ω和10.4 Ω，不能简单平均作为固定电阻。",
+      "steps": [
+        "U用V、I用A，已是国际单位。",
+        "R1=1.5÷0.20=7.5 Ω；R2=2.5÷0.24≈10.4 Ω。",
+        "两次电压不同，灯丝温度不同，阻值随状态变化，不能用一个平均值代表固定阻值。"
+      ],
+      "check": "代回核对：7.5 Ω×0.20 A=1.5 V；10.4 Ω×0.24 A≈2.50 V，和记录相符。",
+      "variants": "变式：若灯丝温度升高，其阻值通常会（变大）。",
+      "id": "example_sxp-physics-520c7a6e77b9_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "circuit",
+    "formula",
+    "table",
+    "chart"
+  ],
+  "source": "自写讲义；依据测量导体的电阻、义务教育教科书·物理九年级全一册·第十七章 欧姆定律·第3节 电阻的测量",
+  "id": "sxp-physics-520c7a6e77b9",
+  "subject": "physics",
+  "grade": "九年级全一册",
+  "chapter": "第十二章 欧姆定律 · 第五节 测量导体的电阻",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 02:36:16",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十七章 欧姆定律",
+        "section_id": "pep_physics_9:5.3",
+        "section_title": "第3节 电阻的测量",
+        "pages": [
+          87,
+          93
+        ],
+        "score": 2.647,
+        "quote": "如果想多测安法”测电阻。几组电流和电压为了减小误差，实际测量中要改变待测电阻两的数值，应该怎端的电压，多次测量电压及电流的值，根据每次电样做？压及电流的值算出电阻，最后求出电阻的平均值。在伏安法测电阻中，常采用图17.3-1所示的电路，用滑动变阻器来改变待测电阻两端的电压。（p.87）A（2）读出图17.3-5所示电流表和电压表的示数；V（3）算出被测电阻本次的测量值。PR图17.3-3图17.3-4 图17.3-54. 在测量标有电压为2.5 V的某小灯泡电阻的实验中，第一次测量时的电压等于2.5 V，小灯泡正常…"
+      },
+      {
+        "book_id": "pep_physics_9",
+        "book_title": "义务教育教科书·物理九年级全一册",
+        "chapter_title": "第十六章 电压 电阻",
+        "section_id": "pep_physics_9:4.3",
+        "section_title": "第3节 电阻",
+        "pages": [
+          70,
+          74
+        ],
+        "score": 1.564,
+        "quote": "灯泡的亮度。图16.3-1电阻如果在上述实验电路中接入电流表，可以看到：当把铜丝接入电路时，电流表的示数较大，小灯泡较明亮；当把镍铬合金丝接入电路时，电流表的示数较小，小灯泡较暗。由此可知，在相同的电压下，通过铜丝的电流比通过镍铬合金丝的电流（p.70）大。那么，为什么会有这种差别呢?原来，导体虽然容易导电，但是对电流也有一定的阻碍作用。在相同的电压下，通过铜丝的电流较大，表明铜丝对电流的阻碍作用较小；通过镍铬合金丝的电流较小，表明镍铬合金丝对电流的阻碍作用较大。在物理学中，用电阻（resistance）来表示导体…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：原理：由R=U/I求阻值，U、I、R单位分别为V、A、Ω。",
+    "能在题目情境中运用：连接：电流表串联，电压表并联在待测电阻两端。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "用伏安法测某定值电阻，电压表为0～3 V量程，示数2.4 V；电流表为0～0.6 A量程，示数0.30 A。求该电阻。",
+    "response_levels": {
+      "gap": "出现典型错误：把电压表串联、电流表并联在待测电阻两端。（原因：电压表串联会使电路电流很小，电流表并联会把待测电阻近似短接。）",
+      "partial": "能复述部分结论（如：原理：由R=U/I求阻值，U、I、R单位分别为V、A、Ω。），但步骤不完整或缺少依据与检查。",
+      "full": "8 Ω；并能说明依据：U=2.4 V，I=0.30 A，二者已是国际单位，无需换算。；检查：量纲核对：V÷A=Ω；代回I=U/R=2.4 V÷8 Ω=0.30 A，与读数一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-physics-520c7a6e77b9_01",
+        "pattern": "把电压表串联、电流表并联在待测电阻两端。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把电压表串联、电流表并联在待测电阻两端。",
+        "next_move": "电流表串联，电压表只跨接待测电阻两端。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-520c7a6e77b9_02",
+        "pattern": "闭合开关前没有把滑动变阻器调到最大阻值。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：闭合开关前没有把滑动变阻器调到最大阻值。",
+        "next_move": "闭合前根据接入的接线柱判断，使滑片处在接入阻值最大的位置。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-physics-520c7a6e77b9_03",
+        "pattern": "测小灯泡时把各次电阻求平均作为灯的电阻。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：测小灯泡时把各次电阻求平均作为灯的电阻。",
+        "next_move": "分别写出各电压下的阻值并描述变化；定值电阻才适合多次平均。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_physics_9",
+      "section_id": "pep_physics_9:5.3",
+      "page": 87,
+      "book_title": "义务教育教科书·物理九年级全一册",
+      "chapter_title": "第十七章 欧姆定律",
+      "section_title": "第3节 电阻的测量",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.647,
+      "review": "mapped"
+    }
+  ]
+}

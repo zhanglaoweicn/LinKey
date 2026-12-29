@@ -1,0 +1,196 @@
+{
+  "title": "余弦定理的求解：边角互求的三步建模",
+  "definition": "余弦定理把三角形一边的平方表示为另两边平方和减去这两边与夹角余弦乘积的二倍，可用于两边及夹角求第三边，或三边求角。",
+  "key_points": [
+    "统一记号：角A、B、C的对边分别为a、b、c。",
+    "求边用平方式：c²=a²+b²-2ab cos C，另两边循环替换。",
+    "求角先移项化系数：cos C=(a²+b²-c²)/(2ab)。",
+    "边取正值；角要在三角形内角范围内确定。",
+    "已知两边及夹角求第三边；已知三边求角，先判可否成三角形。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "标图定边角",
+      "detail": "画△ABC并标出a、b、c；确认要求的边或角对应的夹角，避免把非夹角代入公式。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0824bd8f852b_01"
+    },
+    {
+      "step": "选准余弦定理形式",
+      "detail": "建立基本式c²=a²+b²-2ab cos C；交换字母可得a²=b²+c²-2bc cos A、b²=c²+a²-2ca cos B。",
+      "visual": "formula",
+      "id": "step_sxp-math-0824bd8f852b_02"
+    },
+    {
+      "step": "求边流程",
+      "detail": "已知两边及夹角→选对应平方式→代入数值→算平方和和乘积项→开正平方取正根。",
+      "visual": "flow",
+      "id": "step_sxp-math-0824bd8f852b_03"
+    },
+    {
+      "step": "求角流程",
+      "detail": "从平方式出发，先移项得2ab cos C=a²+b²-c²，再化系数得cos C=(a²+b²-c²)/(2ab)，最后定角。",
+      "visual": "flow",
+      "id": "step_sxp-math-0824bd8f852b_04"
+    },
+    {
+      "step": "结果验算",
+      "detail": "检查|两边差|<第三边<两边和；最大边对最大角；遇直角或特殊余弦值可用熟悉结论复核。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-0824bd8f852b_05"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "求c时写成c²=a²+b²+2ab cos C。",
+      "why": "把余弦定理记成加法，忽略了夹角所对边应减去邻边夹角修正项。",
+      "fix": "把夹角C的两邻边a、b代入c²=a²+b²-2ab cos C。",
+      "id": "mistake_sxp-math-0824bd8f852b_01"
+    },
+    {
+      "wrong": "已知三边求角时，分子写成a²+b²+c²。",
+      "why": "移项时漏掉负号或忘记把目标角的对边单独放到减项。",
+      "fix": "先写c²=a²+b²-2ab cos C，再移项：2ab cos C=a²+b²-c²。",
+      "id": "mistake_sxp-math-0824bd8f852b_02"
+    },
+    {
+      "wrong": "开方后写c=±7。",
+      "why": "把边长当作普通方程未知数，忽略了长度不能为负。",
+      "fix": "只取正根c=7；若算出根式，也只保留正值。",
+      "id": "mistake_sxp-math-0824bd8f852b_03"
+    }
+  ],
+  "hints_ladder": [
+    "先分清已知的是两边及夹角，还是三边，确定目标是求边还是求角。",
+    "求边选平方形式；求角先把平方式整理成目标角余弦值的形式。",
+    "代入时先圈出夹角的两邻边，算完只保留符合边长正性与内角范围的结论。"
+  ],
+  "example_problems": [
+    {
+      "question": "在△ABC中，a=5，b=8，C=60°，求边c。",
+      "answer": "c=7",
+      "steps": [
+        "C是a、b的夹角，选c²=a²+b²-2ab cos C。",
+        "代入：c²=5²+8²-2×5×8×cos60°。",
+        "cos60°=1/2，所以c²=25+64-40=49。",
+        "边长取正值，c=7。"
+      ],
+      "check": "量纲仍为长度；且|8-5|=3<7<13=8+5，满足三角形边长条件。",
+      "variants": [
+        "a=6，b=10，C=60°，求c（c=2√19）",
+        "a=4，b=7，C=120°，求c（c=√93）"
+      ],
+      "id": "example_sxp-math-0824bd8f852b_01"
+    },
+    {
+      "question": "在△ABC中，a=5，b=8，c=7，求角C。",
+      "answer": "C=60°",
+      "steps": [
+        "目标角C的两邻边是a、b，对边是c，写c²=a²+b²-2ab cos C。",
+        "移项：2ab cos C=a²+b²-c²。",
+        "化系数：cos C=(a²+b²-c²)/(2ab)=(25+64-49)/(2×5×8)=40/80=1/2。",
+        "C为三角形内角，且cos C=1/2，所以C=60°。"
+      ],
+      "check": "代回：25+64-2×5×8×1/2=49=7²，与c=7一致。",
+      "variants": [
+        "a=6，b=10，c=2√19，求C（C=60°）",
+        "a=4，b=7，c=√93，求C（C=120°）"
+      ],
+      "id": "example_sxp-math-0824bd8f852b_02"
+    },
+    {
+      "question": "从点O出发，两条小路OP、OQ夹角60°；OP=12米，OQ=9米，求P、Q两点的直线距离。",
+      "answer": "PQ=3√13米",
+      "steps": [
+        "把△OPQ看作三角形，夹角O的两邻边为12米、9米，对边为PQ。",
+        "由余弦定理：PQ²=12²+9²-2×12×9×cos60°。",
+        "cos60°=1/2，所以PQ²=144+81-108=117。",
+        "开正平方：PQ=√117=3√13米。"
+      ],
+      "check": "单位为米；3√13约10.8，介于|12-9|=3与12+9=21之间，结果合理。",
+      "variants": [
+        "夹角改为120°，OP=5米，OQ=8米，求PQ（PQ=√129米）",
+        "夹角60°，OP=10米，OQ=14米，求PQ（PQ=2√39米）"
+      ],
+      "id": "example_sxp-math-0824bd8f852b_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d"
+  ],
+  "source": "自写讲义；依据解三角形、必修第二册第11章解三角形目录",
+  "id": "sxp-math-0824bd8f852b",
+  "subject": "math",
+  "grade": "必修第二册",
+  "chapter": "第11章 解三角形 · 11.1 余弦定理",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 18:36:46",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：统一记号：角A、B、C的对边分别为a、b、c。",
+    "能在题目情境中运用：求边用平方式：c²=a²+b²-2ab cos C，另两边循环替换。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在△ABC中，a=5，b=8，C=60°，求边c。",
+    "response_levels": {
+      "gap": "出现典型错误：求c时写成c²=a²+b²+2ab cos C。（原因：把余弦定理记成加法，忽略了夹角所对边应减去邻边夹角修正项。）",
+      "partial": "能复述部分结论（如：统一记号：角A、B、C的对边分别为a、b、c。），但步骤不完整或缺少依据与检查。",
+      "full": "c=7；并能说明依据：C是a、b的夹角，选c²=a²+b²-2ab cos C。；检查：量纲仍为长度；且|8-5|=3<7<13=8+5，满足三角形边长条件。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-0824bd8f852b_01",
+        "pattern": "求c时写成c²=a²+b²+2ab cos C。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：求c时写成c²=a²+b²+2ab cos C。",
+        "next_move": "把夹角C的两邻边a、b代入c²=a²+b²-2ab cos C。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0824bd8f852b_02",
+        "pattern": "已知三边求角时，分子写成a²+b²+c²。",
+        "kind": "performance",
+        "revealed_by": "学生答案或解释中出现：已知三边求角时，分子写成a²+b²+c²。",
+        "next_move": "先写c²=a²+b²-2ab cos C，再移项：2ab cos C=a²+b²-c²。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-0824bd8f852b_03",
+        "pattern": "开方后写c=±7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：开方后写c=±7。",
+        "next_move": "只取正根c=7；若算出根式，也只保留正值。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

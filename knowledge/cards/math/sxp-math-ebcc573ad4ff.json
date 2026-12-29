@@ -1,0 +1,247 @@
+{
+  "title": "简单对数方程与不等式：定义域先行与单调转化",
+  "definition": "简单对数方程与不等式是先保证真数为正、底数合法，再用对数定义或同底函数单调性，把对数关系转化为熟悉的代数关系求解。",
+  "key_points": [
+    "先验定义域：真数>0，底数>0且不等于1。",
+    "同底相等可去log：log_a M=log_a N 化为 M=N。",
+    "对数等于数可化指数式：log_a M=N 化为 M=a^N。",
+    "同底比较看单调性：a>1同向，0<a<1反向。",
+    "解出后回代或取交集，舍去不合定义域的值。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "先审题定域",
+      "detail": "先标出每个对数的底数和真数；若有参数底数，写下a>0且a≠1；若有真数，写下真数>0。",
+      "visual": "flow",
+      "id": "step_sxp-math-ebcc573ad4ff_01"
+    },
+    {
+      "step": "方程分型转化",
+      "detail": "方程分两类：log_a M=N 用定义写成M=a^N；log_a M=log_a N 在同底且合法时写成M=N。",
+      "visual": "formula",
+      "id": "step_sxp-math-ebcc573ad4ff_02"
+    },
+    {
+      "step": "解代数方程",
+      "detail": "转成代数方程后，先移项、合并同类项、化系数，再写出解，不把对数符号当普通因数。",
+      "visual": "formula",
+      "id": "step_sxp-math-ebcc573ad4ff_03"
+    },
+    {
+      "step": "不等式看底数",
+      "detail": "同底不等式先看底数：a>1时真数不等式同向；0<a<1时反向，再解普通不等式。",
+      "visual": "flow",
+      "id": "step_sxp-math-ebcc573ad4ff_04"
+    },
+    {
+      "step": "检验与取交集",
+      "detail": "方程把候选解代回定义域；不等式把代数解与定义域取交集，必要时用数轴表示。",
+      "visual": "number-line",
+      "id": "step_sxp-math-ebcc573ad4ff_05"
+    },
+    {
+      "step": "课堂小结",
+      "detail": "课堂口诀：定域、转化、求解、检验。任何一步跳过定域，都可能把无意义的值算进答案。",
+      "visual": "flow",
+      "id": "step_sxp-math-ebcc573ad4ff_06"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "解 log_2(x-1)=3 时，直接写成 x-1=3。",
+      "why": "把对数符号当成普通系数，忽略对数定义中的指数关系。",
+      "fix": "先写成 x-1=2^3=8，再移项得 x=9。",
+      "id": "mistake_sxp-math-ebcc573ad4ff_01"
+    },
+    {
+      "wrong": "解 log_{1/2}(x+2)>log_{1/2}(3x) 时，直接写 x+2>3x。",
+      "why": "底数1/2在0到1之间，对数函数递减，去log时不等号要反向。",
+      "fix": "先定域得x>0，再反向写x+2<3x，解得x>1。",
+      "id": "mistake_sxp-math-ebcc573ad4ff_02"
+    },
+    {
+      "wrong": "由 log_2(x-1)+log_2(x-3)=3 解出 x=5 或 -1 后，两个都保留。",
+      "why": "合并对数前没有先要求每个真数为正，x=-1使原式中两个真数为负。",
+      "fix": "先定域x>3；合并后解得x=5或-1，只保留x>3的x=5。",
+      "id": "mistake_sxp-math-ebcc573ad4ff_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先圈出底数、真数和等号或不等号，判断是方程还是不等式。",
+    "方法：方程用对数定义或同底去log；不等式优先按底数大于1或小于1分类。",
+    "关键步：先写定义域限制，再解代数式，最后把结果代回或与定义域取交集。"
+  ],
+  "example_problems": [
+    {
+      "question": "解方程：log_2(x-1)=3。",
+      "answer": "x=9",
+      "steps": [
+        "定义域：x-1>0，所以x>1。",
+        "由对数定义，x-1=2^3=8。",
+        "移项得x=8+1=9。",
+        "9满足x>1，所以候选解保留。"
+      ],
+      "check": "代回：log_2(9-1)=log_2 8=3，且真数8>0。",
+      "variants": [
+        "解方程：log_3(x+2)=2（答案：x=7）。",
+        "解方程：log_5(2x-1)=1（答案：x=3）。"
+      ],
+      "id": "example_sxp-math-ebcc573ad4ff_01"
+    },
+    {
+      "question": "解方程：log_4(x+1)=log_4(2x-5)。",
+      "answer": "x=6",
+      "steps": [
+        "定义域：x+1>0且2x-5>0，所以x>5/2。",
+        "两边同底且底数4>0、4≠1，去log得x+1=2x-5。",
+        "移项合并：x-2x=-5-1，即-x=-6。",
+        "化系数得x=6；6>5/2，保留。"
+      ],
+      "check": "代回：两边真数分别为7和7，log_4 7=log_4 7，成立。",
+      "variants": [
+        "解方程：log_2(3x-1)=log_2(x+5)（答案：x=3）。",
+        "解方程：log_6(x-2)=log_6(10-x)（答案：x=6）。"
+      ],
+      "id": "example_sxp-math-ebcc573ad4ff_02"
+    },
+    {
+      "question": "解不等式：log_{1/2}(x+2)>log_{1/2}(3x)。",
+      "answer": "x>1",
+      "steps": [
+        "定义域：x+2>0且3x>0，所以x>-2且x>0，即x>0。",
+        "底数1/2满足0<1/2<1，对数函数递减，去log时不等号反向。",
+        "得到x+2<3x；移项合并：2<2x。",
+        "化系数得x>1；与定义域x>0取交集仍为x>1。"
+      ],
+      "check": "取x=2：log_{1/2}4>log_{1/2}6，因底数小于1且4<6，成立；x=0.5不满足反向后的x>1。",
+      "variants": [
+        "解不等式：log_{0.3}(2x)>log_{0.3}(x+4)（答案：0<x<4）。",
+        "解不等式：log_3(x-1)<log_3(2x+1)（答案：x>1）。"
+      ],
+      "id": "example_sxp-math-ebcc573ad4ff_03"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "number-line"
+  ],
+  "source": "自写讲义；依据对数与对数函数、普通高中教科书·数学必修第一册·第四章 指数函数与对数函数",
+  "id": "sxp-math-ebcc573ad4ff",
+  "subject": "math",
+  "grade": "必修第一册",
+  "chapter": "第4章 指数函数与对数函数",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-20 01:11:11",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "textbook_refs": [
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.3",
+        "section_title": "4.4 对数函数",
+        "pages": [
+          137,
+          148
+        ],
+        "score": 2.469,
+        "quote": "图4.4-2思考我们知道，底数互为倒数的两个指数函数的图象关于 $y$ 轴对称。对于底数互为倒数的两个对数函数，比如 $y = \\log_2 x$ 和 $y = \\log_{\\frac{1}{2}} x$ ，它们的图象是否也有某种对称关系呢？（p.139）$$\\log_ {0. 3} 1. 8 > \\log_ {0. 3} 2. 7.$$(3) $\\log_a 5.1$ 和 $\\log_a 5.9$ 可看作函数 $y = \\log_a x$ 的两个函数值。对数函数的单调性取决于底数 $a$ 是大于 1 还是小于 1…"
+      },
+      {
+        "book_id": "pep_math_bx1",
+        "book_title": "普通高中教科书·数学必修第一册",
+        "chapter_title": "第四章 指数函数与对数函数",
+        "section_id": "pep_math_bx1:4.2",
+        "section_title": "4.3 对数",
+        "pages": [
+          129,
+          136
+        ],
+        "score": 2.442,
+        "quote": "$$x = \\log_ {a} N,$$其中 $a$ 叫做对数的底数，$N$ 叫做真数.例如，由于 $2 = 1.11^{x}$，所以 $x$ 就是以1.11为底2的对数，记作 $x = \\log_{1.11}2$；再如，由于 $4^{2} = 16$，所以以4为底16的对数是2，记作 $\\log_416 = 2$.（p.129）通常，我们将以10为底的对数叫做常用对数（common logarithm），并把 $\\log_{10}N$ 记为 $\\lg N$。另外，在科技、经济以及社会生活中经常使用以无理数 $e…"
+      }
+    ],
+    "textbook_grounded": true,
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：先验定义域：真数>0，底数>0且不等于1。",
+    "能在题目情境中运用：同底相等可去log：log_a M=log_a N 化为 M=N。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "解方程：log_2(x-1)=3。",
+    "response_levels": {
+      "gap": "出现典型错误：解 log_2(x-1)=3 时，直接写成 x-1=3。（原因：把对数符号当成普通系数，忽略对数定义中的指数关系。）",
+      "partial": "能复述部分结论（如：先验定义域：真数>0，底数>0且不等于1。），但步骤不完整或缺少依据与检查。",
+      "full": "x=9；并能说明依据：定义域：x-1>0，所以x>1。；检查：代回：log_2(9-1)=log_2 8=3，且真数8>0。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ebcc573ad4ff_01",
+        "pattern": "解 log_2(x-1)=3 时，直接写成 x-1=3。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 log_2(x-1)=3 时，直接写成 x-1=3。",
+        "next_move": "先写成 x-1=2^3=8，再移项得 x=9。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ebcc573ad4ff_02",
+        "pattern": "解 log_{1/2}(x+2)>log_{1/2}(3x) 时，直接写 x+2>3x。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：解 log_{1/2}(x+2)>log_{1/2}(3x) 时，直接写 x+2>3x。",
+        "next_move": "先定域得x>0，再反向写x+2<3x，解得x>1。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ebcc573ad4ff_03",
+        "pattern": "由 log_2(x-1)+log_2(x-3)=3 解出 x=5 或 -1 后，两个都保留。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：由 log_2(x-1)+log_2(x-3)=3 解出 x=5 或 -1 后，两个都保留。",
+        "next_move": "先定域x>3；合并后解得x=5或-1，只保留x>3的x=5。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  },
+  "evidence": [
+    {
+      "field": "textbook_mapping",
+      "book_id": "pep_math_bx1",
+      "section_id": "pep_math_bx1:4.3",
+      "page": 137,
+      "book_title": "普通高中教科书·数学必修第一册",
+      "chapter_title": "第四章 指数函数与对数函数",
+      "section_title": "4.4 对数函数",
+      "quote": "",
+      "anchor_type": "textbook_section_mapping",
+      "alignment": "section_mapping",
+      "score": 2.469,
+      "review": "mapped"
+    }
+  ]
+}

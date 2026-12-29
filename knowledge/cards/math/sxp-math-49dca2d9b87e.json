@@ -1,0 +1,192 @@
+{
+  "title": "用方向角作图并按比例尺求两地间的实际距离：定方向、作射线、算图上长再换算",
+  "definition": "先以观测点为顶点按方向角画出两条射线，再按比例尺确定图上长度，连接两地求出图上距离后换算为实际距离。",
+  "key_points": [
+    "方向角从南北线起读，如北偏东35°。",
+    "比例尺1:n表示图上1份对应实际n份，单位先统一。",
+    "先定观测点和基准线，再画射线并截取图上长度。",
+    "连接目标点后，用直角、等腰或等边关系求图上距离。",
+    "实际距离=图上距离×比例尺后项，最后核对单位与数量级。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "读题定基准",
+      "detail": "读题圈出观测点、南北基准线和两个方向角，先在草稿图上标出北、南、东、西，避免把偏转起点看错。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-49dca2d9b87e_01"
+    },
+    {
+      "step": "画方向射线",
+      "detail": "把方向角转成两条射线：北偏东从北向东转，南偏东从南向东转；必要时标出它们与南北线的夹角。",
+      "visual": "angle",
+      "id": "step_sxp-math-49dca2d9b87e_02"
+    },
+    {
+      "step": "明确比例尺",
+      "detail": "确定比例尺含义：若比例尺为1:n，图上1 cm代表实际n cm；先把要用的长度统一成厘米或米。",
+      "visual": "formula",
+      "id": "step_sxp-math-49dca2d9b87e_03"
+    },
+    {
+      "step": "截取并连线",
+      "detail": "按给定图上长度在两条射线上截取点，连接两点成三角形，并在图上标注边角数据和比例尺。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-49dca2d9b87e_04"
+    },
+    {
+      "step": "求图上距离",
+      "detail": "求两点间图上距离：优先用直角、等腰、等边等已学关系；若只能量图，要说明结果是近似值。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-49dca2d9b87e_05"
+    },
+    {
+      "step": "换算实际距离",
+      "detail": "用实际距离=图上距离×比例尺后项换算，再按1 m=100 cm化单位，并检查答案是否符合实际大小。",
+      "visual": "formula",
+      "id": "step_sxp-math-49dca2d9b87e_06"
+    },
+    {
+      "step": "整理解题链",
+      "detail": "把作图、计算、单位三行写清，形成“方向角—图上距离—实际距离”的完整解题链。",
+      "visual": "flow",
+      "id": "step_sxp-math-49dca2d9b87e_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把北偏东40°画成从正东向北偏40°。",
+      "why": "方向角的起始边读错，射线位置改变，夹角也会跟着错。",
+      "fix": "先画南北线，再按“从北或南向东、西偏转”确定射线。",
+      "id": "mistake_sxp-math-49dca2d9b87e_01"
+    },
+    {
+      "wrong": "把比例尺1:10000理解成图上1 cm等于实际10000 m。",
+      "why": "前后单位未统一，比例尺后项只表示同单位份数。",
+      "fix": "先统一单位，1 cm对应10000 cm，也就是100 m。",
+      "id": "mistake_sxp-math-49dca2d9b87e_02"
+    },
+    {
+      "wrong": "作完图后直接把尺量长度当作实际距离。",
+      "why": "尺量所得是图上距离，还要经过比例尺放大。",
+      "fix": "量得或算得图上距离后乘比例尺后项，再换算成合适单位。",
+      "id": "mistake_sxp-math-49dca2d9b87e_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向：先找观测点，看清每个方向角是从正北还是正南开始偏转。",
+    "方法：按比例尺画出两条射线，在射线上截取图上长度，再连接两个目标点。",
+    "关键步：先求两条射线夹角，再用直角、等腰或等边关系求图上距离，最后按比例尺换算。"
+  ],
+  "example_problems": [
+    {
+      "question": "在码头O观测两艘小船A、B：A在北偏东40°方向，B在南偏东50°方向。按1:10000比例尺作图，图上量得OA=4 cm、OB=3 cm。求A、B两船的实际距离。",
+      "answer": "500 m",
+      "steps": [
+        "北偏东40°表示从正北向东转40°；南偏东50°表示从正南向东转50°，所以从正北到OB为180°-50°=130°。",
+        "∠AOB=130°-40°=90°，图上△AOB是直角三角形。",
+        "由勾股定理，AB²=OA²+OB²=4²+3²=25，所以AB=5 cm。",
+        "比例尺1:10000中，图上1 cm对应实际10000 cm=100 m，故实际AB=5×100=500 m。"
+      ],
+      "check": "图上三边为3 cm、4 cm、5 cm，满足3²+4²=5²；5 cm×10000=50000 cm=500 m，量与单位均正确。",
+      "variants": [
+        "变式：若比例尺改为1:5000，图上OA=4 cm、OB=3 cm且夹角仍为90°，实际AB为（250 m）。",
+        "变式：若图上OA=6 cm、OB=8 cm且夹角仍为90°，比例尺1:10000，实际AB为（1000 m）。"
+      ],
+      "id": "example_sxp-math-49dca2d9b87e_01"
+    },
+    {
+      "question": "在观测台P看两座信号塔M、N：M在北偏东30°方向，N在正东方向。按1:5000比例尺作图，图上PM=PN=6 cm，求MN的实际距离。",
+      "answer": "300 m",
+      "steps": [
+        "正东方向相当于从正北向东转90°，所以∠MPN=90°-30°=60°。",
+        "PM=PN=6 cm，△PMN是等腰三角形，两个底角各为(180°-60°)÷2=60°。",
+        "三个角都是60°，所以△PMN为等边三角形，图上MN=6 cm。",
+        "比例尺1:5000中，图上1 cm对应5000 cm=50 m，故实际MN=6×50=300 m。"
+      ],
+      "check": "等腰三角形顶角60°时底角也为60°，故图上MN=6 cm合理；6×5000 cm=30000 cm=300 m。",
+      "variants": [
+        "变式：若图上PM=PN=8 cm，比例尺仍为1:5000，方向角不变，实际MN为（400 m）。"
+      ],
+      "id": "example_sxp-math-49dca2d9b87e_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "geometry-2d",
+    "angle",
+    "formula"
+  ],
+  "source": "自写讲义；依据<图形的相似>、<九年级下册数学目录>",
+  "id": "sxp-math-49dca2d9b87e",
+  "subject": "math",
+  "grade": "九年级下",
+  "chapter": "第6章 图形的相似 · 数学活动 测量两地间的距离",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 21:57:57",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "representational",
+  "mastery_evidence": [
+    "能用自己的话准确说明：方向角从南北线起读，如北偏东35°。",
+    "能在题目情境中运用：比例尺1:n表示图上1份对应实际n份，单位先统一。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "在码头O观测两艘小船A、B：A在北偏东40°方向，B在南偏东50°方向。按1:10000比例尺作图，图上量得OA=4 cm、OB=3 cm。求A、B两船的实际距离。",
+    "response_levels": {
+      "gap": "出现典型错误：把北偏东40°画成从正东向北偏40°。（原因：方向角的起始边读错，射线位置改变，夹角也会跟着错。）",
+      "partial": "能复述部分结论（如：方向角从南北线起读，如北偏东35°。），但步骤不完整或缺少依据与检查。",
+      "full": "500 m；并能说明依据：北偏东40°表示从正北向东转40°；南偏东50°表示从正南向东转50°，所以从正北到OB为180°-50°=130°。；检查：图上三边为3 cm、4 cm、5 cm，满足3²+4²=5²；5 cm×10000=50000 cm=500 m，量与单位均正确。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-49dca2d9b87e_01",
+        "pattern": "把北偏东40°画成从正东向北偏40°。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把北偏东40°画成从正东向北偏40°。",
+        "next_move": "先画南北线，再按“从北或南向东、西偏转”确定射线。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-49dca2d9b87e_02",
+        "pattern": "把比例尺1:10000理解成图上1 cm等于实际10000 m。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把比例尺1:10000理解成图上1 cm等于实际10000 m。",
+        "next_move": "先统一单位，1 cm对应10000 cm，也就是100 m。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-49dca2d9b87e_03",
+        "pattern": "作完图后直接把尺量长度当作实际距离。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：作完图后直接把尺量长度当作实际距离。",
+        "next_move": "量得或算得图上距离后乘比例尺后项，再换算成合适单位。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

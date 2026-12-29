@@ -1,0 +1,194 @@
+{
+  "title": "用电子表格批量计算代数式的值：变量入列、公式填充、逐行核验",
+  "definition": "用电子表格批量计算代数式的值，就是把变量的多个取值逐行输入单元格，再用带等号的数字式表示代数式，通过向下填充让每一行自动算出对应结果。",
+  "key_points": [
+    "变量值放同一列，结果放相邻列，先写标题再录入数据。",
+    "公式以等号开头，乘号用*，除号用/，乘方用^。",
+    "A2表示当前行变量，向下填充后会自动变成A3、A4等。",
+    "固定数不变时直接写数，随变量变化的量才写单元格地址。",
+    "先算首行，再抽查另一个值，核对运算顺序和单位。"
+  ],
+  "prerequisites": [],
+  "teaching_steps": [
+    {
+      "step": "1",
+      "detail": "同一个代数式要对许多个数求值时，可让电子表格逐行完成：输入变量值、写公式、填充结果，省去重复手算。",
+      "visual": "flow",
+      "id": "step_sxp-math-ccd057eb5873_01"
+    },
+    {
+      "step": "2",
+      "detail": "在A列写“x的值”，从A2开始逐行填数；在B列写“结果”，留出与A列同一行的位置。",
+      "visual": "table",
+      "id": "step_sxp-math-ccd057eb5873_02"
+    },
+    {
+      "step": "3",
+      "detail": "把代数式翻译成表格公式：乘号写成*，除号写成/，乘方写成^；如3x+7写成=3*A2+7。",
+      "visual": "formula",
+      "id": "step_sxp-math-ccd057eb5873_03"
+    },
+    {
+      "step": "4",
+      "detail": "在B2输入第一个公式，等号不能漏；A2只代表本行变量，不要把所有行都写成A2后手动改数。",
+      "visual": "cell-diagram",
+      "id": "step_sxp-math-ccd057eb5873_04"
+    },
+    {
+      "step": "5",
+      "detail": "选中B2，用填充柄向下拖到需要行。复制后公式会按行号变化，A2变为A3、A4等。",
+      "visual": "flow",
+      "id": "step_sxp-math-ccd057eb5873_05"
+    },
+    {
+      "step": "6",
+      "detail": "遇到图形题，先画二维草图标出边长，再把周长或面积的代数式放进表格，避免式子和图形脱节。",
+      "visual": "geometry-2d",
+      "id": "step_sxp-math-ccd057eb5873_06"
+    },
+    {
+      "step": "7",
+      "detail": "抽查一个结果：把该行x值代回原式，按运算顺序算一遍，同时检查单位、正负号和变化是否合理。",
+      "visual": "flow",
+      "id": "step_sxp-math-ccd057eb5873_07"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "把3x+7输入成=3A2+7。",
+      "why": "表格不会自动补出乘号，软件可能把3A2当作名称或报错，结果不可用。",
+      "fix": "写成=3*A2+7，乘法一律用*。",
+      "id": "mistake_sxp-math-ccd057eb5873_01"
+    },
+    {
+      "wrong": "只在B2算一个结果，后面几行手动照抄。",
+      "why": "照抄会让公式不再引用对应变量，修改数据时结果不会跟着变。",
+      "fix": "从B2向下填充，保证B3引用A3、B4引用A4。",
+      "id": "mistake_sxp-math-ccd057eb5873_02"
+    },
+    {
+      "wrong": "周长题中把2x+2(x+2)输成=2*A2+2*A2+2。",
+      "why": "括号表示x+2整体作为另一边长度，漏括号会改变运算顺序。",
+      "fix": "输入=2*A2+2*(A2+2)，先算括号再乘2。",
+      "id": "mistake_sxp-math-ccd057eb5873_03"
+    }
+  ],
+  "hints_ladder": [
+    "方向提示：先分清题目中的固定数与随x变化的数。",
+    "方法提示：把变量值放A列，从A2开始；在B2输入带等号的表格公式。",
+    "关键步提示：先算出B2，再向下填充；抽查任一行时，按原式运算顺序核对。"
+  ],
+  "example_problems": [
+    {
+      "question": "买3本同一种笔记本，每本x元，另加包装费7元，总价为3x+7。若x依次为4、5、6、7、8元，用表格计算总价。请写出B2公式和B2:B6结果。",
+      "answer": "B2公式为=3*A2+7；B2:B6结果依次为19元、22元、25元、28元、31元。",
+      "steps": [
+        "把4、5、6、7、8依次输入A2:A6。",
+        "在B1输入“总价/元”，在B2输入=3*A2+7。",
+        "由B2得3×4+7=19。",
+        "向下填充到B6，依次算得3×5+7=22，3×6+7=25，3×7+7=28，3×8+7=31。"
+      ],
+      "check": "单价每增加1元，3本总价应增加3元；19、22、25、28、31相邻差都是3，且3×(8-4)=12与首末差31-19=12一致。",
+      "variants": [
+        "若改为买5本，包装费仍为7元，单价6元，公式和结果是什么？（=5*A2+7；37元）",
+        "若B2公式为=3*A2+5，A2=7，结果是多少？（26）"
+      ],
+      "id": "example_sxp-math-ccd057eb5873_01"
+    },
+    {
+      "question": "一个长方形的一边为x cm，另一边比它长2 cm。周长C=2x+2(x+2)。若x取1、2、3、4，用表格求周长，写出B2公式与结果。",
+      "answer": "B2公式为=2*A2+2*(A2+2)；B2:B5结果依次为8 cm、12 cm、16 cm、20 cm。",
+      "steps": [
+        "画长方形草图，标出两边为x和x+2，确认周长式是2x+2(x+2)。",
+        "把1、2、3、4输入A2:A5，B1输入“周长/cm”。",
+        "在B2输入=2*A2+2*(A2+2)，先由x=1得2×1+2×3=8。",
+        "向下填充到B5；x=2时12，x=3时16，x=4时20。"
+      ],
+      "check": "另一边始终多2 cm，x每增1，周长增4 cm；8、12、16、20相邻差都是4，单位为cm。",
+      "variants": [
+        "若另一边改为x+3，x=2时周长是多少？（14 cm）",
+        "若x=6，仍用=2*A2+2*(A2+2)，结果是多少？（28）"
+      ],
+      "id": "example_sxp-math-ccd057eb5873_02"
+    }
+  ],
+  "visual_needs": [
+    "flow",
+    "formula",
+    "geometry-2d",
+    "cell-diagram",
+    "table"
+  ],
+  "source": "自写讲义；依据数与式中的代数式求值、七年级上册第2章代数式目录",
+  "id": "sxp-math-ccd057eb5873",
+  "subject": "math",
+  "grade": "七年级上",
+  "chapter": "第2章 代数式 · 现代技术应用：用计算机做批量计算",
+  "schema_version": 3,
+  "review": "seed",
+  "meta": {
+    "generated_by": "cloudbase:hy4-flash",
+    "generated_at": "2026-12-19 03:47:35",
+    "generator_version": 2,
+    "generated_via": "cloud-factory-auto",
+    "v3_upgrade": {
+      "script": "scripts/upgrade_cards_v3.py",
+      "version": 1,
+      "source_method": "derived_from_existing_card_fields",
+      "review": "seed"
+    }
+  },
+  "knowledge_type": "procedural",
+  "mastery_evidence": [
+    "能用自己的话准确说明：变量值放同一列，结果放相邻列，先写标题再录入数据。",
+    "能在题目情境中运用：公式以等号开头，乘号用*，除号用/，乘方用^。",
+    "能独立完成本卡例题与变式，并说明关键步骤的依据与检查方法"
+  ],
+  "diagnostic": {
+    "prompt": "买3本同一种笔记本，每本x元，另加包装费7元，总价为3x+7。若x依次为4、5、6、7、8元，用表格计算总价。请写出B2公式和B2:B6结果。",
+    "response_levels": {
+      "gap": "出现典型错误：把3x+7输入成=3A2+7。（原因：表格不会自动补出乘号，软件可能把3A2当作名称或报错，结果不可用。）",
+      "partial": "能复述部分结论（如：变量值放同一列，结果放相邻列，先写标题再录入数据。），但步骤不完整或缺少依据与检查。",
+      "full": "B2公式为=3*A2+7；B2:B6结果依次为19元、22元、25元、28元、31元。；并能说明依据：把4、5、6、7、8依次输入A2:A6。；检查：单价每增加1元，3本总价应增加3元；19、22、25、28、31相邻差都是3，且3×(8-4)=12与首末差31-19=12一致。"
+    },
+    "error_patterns": [
+      {
+        "id": "diag_sxp-math-ccd057eb5873_01",
+        "pattern": "把3x+7输入成=3A2+7。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：把3x+7输入成=3A2+7。",
+        "next_move": "写成=3*A2+7，乘法一律用*。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ccd057eb5873_02",
+        "pattern": "只在B2算一个结果，后面几行手动照抄。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：只在B2算一个结果，后面几行手动照抄。",
+        "next_move": "从B2向下填充，保证B3引用A3、B4引用A4。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      },
+      {
+        "id": "diag_sxp-math-ccd057eb5873_03",
+        "pattern": "周长题中把2x+2(x+2)输成=2*A2+2*A2+2。",
+        "kind": "misconception",
+        "revealed_by": "学生答案或解释中出现：周长题中把2x+2(x+2)输成=2*A2+2*A2+2。",
+        "next_move": "输入=2*A2+2*(A2+2)，先算括号再乘2。",
+        "distractor": null,
+        "reteach_prerequisite_id": null
+      }
+    ],
+    "probe_deeper": [
+      "你能不看答案，把关键步骤重新讲一遍，并说明每一步用了哪个条件吗？",
+      "如果把题目中的一个已知条件改掉，结论会怎样变化？"
+    ],
+    "poe_task": null
+  },
+  "review_meta": {
+    "status": "seed",
+    "confidence": "medium",
+    "note": "v3 规则从现有卡片字段抽取的候选诊断与掌握证据，待教研复核。"
+  }
+}

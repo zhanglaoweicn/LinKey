@@ -1,3 +1,5 @@
+[0.3.106 RC3 试用指南](docs/rc3.md) · [预发行下载](https://github.com/zhanglaoweicn/linkey-release/releases/tag/v0.3.106-rc3)
+
 [0.3.106 RC2 试用指南](docs/rc2.md) · [预发行下载](https://github.com/zhanglaoweicn/linkey-release/releases/tag/v0.3.106-rc2)
 
 [0.3.106 迭代与验收计划](docs/iteration-106.md)

@@ -313,29 +313,31 @@ fn local_layer(app: &AppHandle) -> Option<String> {
     value.get("layer")?.as_str().map(|s| s.to_string())
 }
 
+// A reachable mirror can still be stale. Compare only valid stable versions,
+// independent of mirror order. The first copy wins ties.
+fn newest_manifest(current: &semver::Version, bodies: impl Iterator<Item = String>) -> Option<UpdateInfo> {
+    let mut best = current.clone();
+    let mut result = None;
+    for body in bodies {
+        let Some(info) = parse_manifest(&body) else { continue };
+        let Ok(remote) = semver::Version::parse(&info.version) else { continue };
+        if !remote.pre.is_empty() || remote.cmp_precedence(&best).is_le()
+            || info.url.trim().is_empty() || info.signature.trim().is_empty()
+        {
+            continue;
+        }
+        best = remote;
+        result = Some(info);
+    }
+    result
+}
+
 fn check_for_update() -> Option<UpdateInfo> {
     let current = semver::Version::parse(env!("CARGO_PKG_VERSION")).ok()?;
-    for ep in latest_json_candidates() {
-        match http_get(&ep, Duration::from_secs(15)) {
-            Ok(resp) => match resp.text() {
-                Ok(body) => match parse_manifest(&body) {
-                    Some(info) => {
-                        let remote = semver::Version::parse(&info.version).ok()?;
-                        if remote > current {
-                            return Some(info);
-                        }
-                        return None; // 通道可达且无更新
-                    }
-                    None => continue, // 清单格式异常，试下一个镜像
-                },
-                Err(_) => continue,
-            },
-            Err(_) => continue,
-        }
-    }
-    // 所有通道都不可达：当作「暂时没有更新」，不打扰用户——检查是后台静默做的，
-    // 报错弹窗只会制造焦虑。下载阶段的失败才会明确告知（那时用户在等）。
-    None
+    let bodies = latest_json_candidates().into_iter().filter_map(|ep| {
+        http_get(&ep, Duration::from_secs(15)).ok()?.text().ok()
+    });
+    newest_manifest(&current, bodies)
 }
 
 fn create_update_window(app: &AppHandle) {
@@ -1112,6 +1114,30 @@ pub fn spawn_check(app: AppHandle) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    fn select_versions(versions: &[&str]) -> Option<String> {
+        let bodies = versions.iter().map(|version| serde_json::json!({
+            "version": version,
+            "platforms": {"windows-x86_64": {"url":"https://example.invalid/update", "signature":"test"}}
+        }).to_string());
+        newest_manifest(&semver::Version::new(0, 3, 105), bodies).map(|v| v.version)
+    }
+
+    #[test]
+    fn stale_mirror_does_not_hide_newer_manifest() {
+        for versions in [
+            ["0.3.105", "bad", "0.3.106", "0.3.107"],
+            ["0.3.107", "0.3.106", "bad", "0.3.104"],
+        ] {
+            assert_eq!(select_versions(&versions).as_deref(), Some("0.3.107"));
+        }
+    }
+
+    #[test]
+    fn stable_update_rejects_preview_downgrade_and_build_only_change() {
+        assert!(select_versions(&["0.3.106-rc.1", "0.3.104", "0.3.105+build", "bad"]).is_none());
+    }
+
 
     /// 更新弹窗只展示一行摘要：不再把整篇 Markdown 更新日志塞进 MessageBox。
     #[test]

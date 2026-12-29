@@ -366,13 +366,47 @@ Section "Uninstall"
   Sleep 600
   ; 删安装目录（含 runtime）——用户数据在 %APPDATA%\app.linkey.desktop，保留
   ; 仅卸载应用管理的目录和文件，保留安装目录中其他文件。
+  ; A just-finished export or scanner may still hold FFmpeg. Try this file
+  ; before removing anything else, without killing unrelated media processes.
+  SetOutPath "$TEMP"
+  StrCpy $R0 20
+un_media_retry:
+  IfFileExists "$INSTDIR\runtime\ffmpeg\ffmpeg.exe" 0 un_media_ready
+  Delete "$INSTDIR\runtime\ffmpeg\ffmpeg.exe"
+  IfFileExists "$INSTDIR\runtime\ffmpeg\ffmpeg.exe" 0 un_media_ready
+  IntOp $R0 $R0 - 1
+  StrCmp $R0 0 un_busy
+  Sleep 500
+  Goto un_media_retry
+un_media_ready:
+  StrCpy $R0 12
+un_files_retry:
   RMDir /r "$INSTDIR\runtime"
   RMDir /r "$INSTDIR\knowledge"
   RMDir /r "$INSTDIR\licenses"
   Delete "$INSTDIR\${EXE}"
   Delete "$INSTDIR\WebView2Loader.dll"
   Delete "$INSTDIR\README.txt"
+  IfFileExists "$INSTDIR\runtime" un_files_pending
+  IfFileExists "$INSTDIR\knowledge" un_files_pending
+  IfFileExists "$INSTDIR\licenses" un_files_pending
+  IfFileExists "$INSTDIR\${EXE}" un_files_pending
+  IfFileExists "$INSTDIR\WebView2Loader.dll" un_files_pending
+  IfFileExists "$INSTDIR\README.txt" un_files_pending
+  Goto un_files_done
+un_files_pending:
+  IntOp $R0 $R0 - 1
+  StrCmp $R0 0 un_busy
+  Sleep 500
+  Goto un_files_retry
+un_busy:
+  MessageBox MB_ICONSTOP "部分程序文件仍在使用或无法删除。请等待导出结束，关闭应用后重新运行卸载程序。已保留卸载入口。" /SD IDOK
+  SetErrorLevel 32
+  Abort
+un_files_done:
+  ClearErrors
   Delete "$INSTDIR\Uninstall LinKey.exe"
+  IfFileExists "$INSTDIR\Uninstall LinKey.exe" un_busy
   RMDir "$INSTDIR"
   Delete "$SMPROGRAMS\${APPNAME}\${APPNAME}.lnk"
   Delete "$DESKTOP\${APPNAME}.lnk"

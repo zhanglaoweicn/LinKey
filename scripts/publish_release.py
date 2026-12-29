@@ -569,6 +569,21 @@ def verify_release_dir(folder: Path, version: str) -> None:
             raise SystemExit("SHA256 mismatch: " + name)
     if manifest["full_size"] <= manifest["base_size"]:
         raise SystemExit("公开安装包缺少内置环境")
+    import zipfile
+    if __package__:
+        from .make_installer import verify_base_archive
+    else:
+        from make_installer import verify_base_archive
+    try:
+        actual, _ = verify_base_archive(folder / "LinKey-runtime.zip")
+        with zipfile.ZipFile(folder / "LinKey-app.zip") as app:
+            if app.namelist().count("base.json") != 1:
+                raise ValueError("Missing or duplicate app layer")
+            expected = json.loads(app.read("base.json"))["layer"]
+        if actual != expected or actual != manifest["layer"]:
+            raise ValueError("Layer identifiers differ")
+    except (ValueError, KeyError, TypeError, zipfile.BadZipFile) as exc:
+        raise SystemExit("运行时内容与发行层号不匹配") from exc
 
 
 def main() -> None:

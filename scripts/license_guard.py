@@ -39,14 +39,14 @@ def verify_installers(folder: Path, version: str) -> None:
         raise SystemExit("需要 7-Zip 核对安装包许可")
     for exe in ("LinKey-Setup.exe", "LinKey-Update.exe"):
         with tempfile.TemporaryDirectory() as temp:
-            subprocess.run([tool, "x", folder / exe, "runtime/.lk-new/licenses/*",
+            subprocess.run([tool, "x", folder / exe, ".lk-txn/new/licenses/*",
                             "-o" + temp, "-y", "-bd"], check=True, stdout=subprocess.DEVNULL)
-            directory = Path(temp) / "runtime/.lk-new/licenses"
+            directory = Path(temp) / ".lk-txn/new/licenses"
             verify(directory, version)
             for name, expected in redistribution_files(version).items():
                 if (directory / "redistribution" / name).read_bytes() != expected:
                     raise SystemExit(f"内嵌补充许可不匹配 {name}")
-            for base in ("runtime/.lk-new", "$PLUGINSDIR"):
+            for base in (".lk-txn/new", "$PLUGINSDIR"):
                 loader = subprocess.check_output(
                     [tool, "e", "-so", folder / exe, base + "/WebView2Loader.dll"]
                 )

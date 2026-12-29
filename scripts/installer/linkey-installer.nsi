@@ -85,6 +85,14 @@ Var TarPath
 !insertmacro MUI_LANGUAGE "SimpChinese"
 
 Function .onInit
+  System::Call 'kernel32::CreateMutexW(p 0, i 0, w "Global\LinKeyInstaller106") p .r0 ?e'
+  Pop $1
+  StrCmp $0 0 busy
+  StrCmp $1 183 busy ready
+busy:
+  SetErrorLevel 26
+  Abort
+ready:
   ${Unless} ${RunningX64}
     MessageBox MB_ICONSTOP "LinKey 需要 64 位 Windows。" /SD IDOK
     Abort
@@ -102,6 +110,7 @@ tar_ready:
   File "{{SHELL_DIR}}\WebView2Loader.dll"
   File "{{OUT_DIR}}\LinKeyWebViewCheck.exe"
   File "{{OUT_DIR}}\LinKeyLegacyMedia.exe"
+  File "{{OUT_DIR}}\LinKeyTxn.exe"
   nsExec::ExecToStack '"$PLUGINSDIR\LinKeyWebViewCheck.exe"'
   Pop $0
   Pop $1
@@ -139,7 +148,12 @@ WVReady:
 !endif
   ${EndIf}
 
+  ${If} $0 != ""
+    IfFileExists "$0\.lk-txn\LinKey-install-v1" 0 +2
+      StrCpy $INSTDIR "$0"
+  ${EndIf}
 !ifndef EMBED_RUNTIME
+  IfFileExists "$INSTDIR\.lk-txn\LinKey-install-v1" runtime_ok
   ; An update must remain in the existing installation directory.
   IfFileExists "$INSTDIR\${EXE}" 0 need_setup
   IfFileExists "$INSTDIR\Uninstall LinKey.exe" 0 need_setup
@@ -175,6 +189,16 @@ Function CloseRunningApp
 FunctionEnd
 
 Section "Install"
+  IfFileExists "$INSTDIR\.lk-txn" 0 recovered
+  Call CloseRunningApp
+  nsExec::ExecToLog '"$PLUGINSDIR\LinKeyTxn.exe" recover "$INSTDIR"'
+  Pop $0
+  StrCmp $0 0 0 interrupted
+recovered:
+!ifndef EMBED_RUNTIME
+  IfFileExists "$INSTDIR\${EXE}" 0 interrupted
+  IfFileExists "$INSTDIR\Uninstall LinKey.exe" 0 interrupted
+!endif
   ; 在用户确认安装位置后才关闭旧版。新安装不能占用已有文件的目录。
   IfFileExists "$INSTDIR\*.*" 0 install_ready
   IfFileExists "$INSTDIR\${EXE}" 0 inspect_folder
@@ -196,6 +220,22 @@ inspect_done:
 install_ready:
   ${GetRoot} "$INSTDIR" $R0
   ${DriveSpace} "$R0\" "/D=F /S=M" $R1
+  ${GetRoot} "$TEMP" $R5
+  ${DriveSpace} "$R5\" "/D=F /S=M" $R6
+  StrCpy $R7 400
+!ifdef EMBED_RUNTIME
+  nsExec::ExecToStack '"$PLUGINSDIR\LinKeyWebViewCheck.exe"'
+  Pop $0
+  Pop $1
+  StrCmp $0 "0" +2
+    StrCpy $R7 3900
+!endif
+  ${If} $R6 != ""
+  ${AndIf} $R6 < $R7
+    MessageBox MB_ICONSTOP "临时目录可用空间不足，请至少预留 $R7 MB。" /SD IDOK
+    SetErrorLevel 27
+    Abort
+  ${EndIf}
   StrCpy $R2 512
 !ifdef EMBED_RUNTIME
   StrCpy $R2 3900
@@ -234,241 +274,69 @@ install_ready:
 HaveWebView:
 !endif
   Call CloseRunningApp
-  SetOutPath "$INSTDIR"
-  ; 上一轮改名兜底留下的旧壳：那时它还在跑，现在应该已经退了。
-  Delete "$INSTDIR\${EXE}.old"
-
-  ; ── 1a. 运行时（python/latex/ffmpeg/node）──
-  ; zip 内是 runtime/ 的内容（无 runtime/ 前缀）——sidecar 按 resource_dir()
-  ; 下的 runtime 子目录找 python/node/web，必须解进 $INSTDIR\runtime
-  ; （注释行尾不能留反斜杠：makensis 当作续行，会把下一行 DetailPrint 吞掉）
-  CreateDirectory "$INSTDIR\runtime"
-
+  SetOutPath "$PLUGINSDIR"
+  nsExec::ExecToLog '"$PLUGINSDIR\LinKeyTxn.exe" begin "$INSTDIR"'
+  Pop $0
+  StrCmp $0 0 0 interrupted
+  StrCpy $R4 "app"
+  SetOutPath "$INSTDIR\.lk-txn\new"
+  ClearErrors
 !ifdef EMBED_RUNTIME
-  ; 完整包：运行时就在安装包里。先释放到安装目录而不是 $PLUGINSDIR，
-  ; 这样临时 zip 占的是用户选的盘，不会把系统盘塞满；解压完立刻删掉。
-  ; 峰值 = 973MB(zip) + 2.6GB(解压结果) ≈ 3.6GB。
-  DetailPrint "正在释放内置运行环境…"
-  Delete "$INSTDIR\linkey-runtime.tmp.zip"
-  SetOutPath "$INSTDIR"
-  ; 这个 zip 已经 DEFLATE 过，再压一遍是纯浪费时间（1GB 大约多 10 分钟）。
+  DetailPrint "正在暂存内置运行环境…"
   SetCompress off
   File "/oname=linkey-runtime.tmp.zip" "{{RUNTIME_ZIP}}"
   SetCompress auto
-  DetailPrint "正在解压运行时（需要几分钟，请勿关闭窗口）…"
-  SetOutPath "$INSTDIR\runtime"
-  nsExec::ExecToLog '"$TarPath" -xf "$INSTDIR\linkey-runtime.tmp.zip" -C "$INSTDIR\runtime"'
-  Pop $0
-  Delete "$INSTDIR\linkey-runtime.tmp.zip"
-  StrCmp $0 0 skip_base base_fail
 !else
-  ; 无同目录 runtime zip 时直接跳过基础层解压：onInit 已保证本机装过
-  ; （更新场景），全新安装无 runtime 的情况已在 onInit 拦截。
-  StrCpy $R2 "$EXEDIR\${RUNTIME_ZIP}"
-  IfFileExists "$R2" base_extract skip_base
-
-base_extract:
-  DetailPrint "正在解压运行时（需要几分钟）…"
-  nsExec::ExecToLog '"$TarPath" -xf "$R2" -C "$INSTDIR\runtime"'
-  Pop $0
-  StrCmp $0 0 skip_base base_fail
+  IfFileExists "$EXEDIR\${RUNTIME_ZIP}" 0 stage_app
+  CopyFiles /SILENT /FILESONLY "$EXEDIR\${RUNTIME_ZIP}" "$INSTDIR\.lk-txn\new"
+  IfErrors stage_fail
+  Rename "$INSTDIR\.lk-txn\new\${RUNTIME_ZIP}" "$INSTDIR\.lk-txn\new\linkey-runtime.tmp.zip"
 !endif
-
-base_fail:
-  MessageBox MB_ICONSTOP "运行时解压失败（tar.exe 退出码 $0）。$\n磁盘空间不足或安装包损坏都可能导致。清理后重试。"
-  Abort
-skip_base:
-  IfFileExists "$INSTDIR\runtime\python\python.exe" 0 missing_runtime
-  IfFileExists "$INSTDIR\runtime\ffmpeg\ffmpeg.exe" 0 missing_runtime
-  IfFileExists "$INSTDIR\runtime\ffmpeg\ffprobe.exe" 0 missing_runtime
-  IfFileExists "$INSTDIR\runtime\framehost\LinKeyFrameHost.exe" 0 missing_runtime
-  IfFileExists "$INSTDIR\runtime\remotion\node_modules\esbuild\package.json" 0 missing_runtime
-  IfFileExists "$INSTDIR\runtime\node\node.exe" runtime_ready missing_runtime
-missing_runtime:
-  MessageBox MB_ICONSTOP "运行环境不完整。请使用完整安装包 LinKey-Setup.exe 重新安装。" /SD IDOK
-  Abort
-runtime_ready:
-  ; ── 1b. 业务层（内置于安装包，每次安装都整体刷新）──
-  ; 暂存、替换并在失败时恢复上一版。
-  DetailPrint "正在更新业务层（前端与内核）…"
-  InitPluginsDir
+  IfErrors stage_fail
+  StrCpy $R4 "base"
+  DetailPrint "正在校验并解压运行环境，原版本将保留至提交成功…"
+  nsExec::ExecToLog '"$PLUGINSDIR\LinKeyTxn.exe" verify "$INSTDIR" "{{BASE_SHA}}"'
+  Pop $0
+  StrCmp $0 0 0 stage_fail
+  nsExec::ExecToLog '"$TarPath" -xf "$INSTDIR\.lk-txn\new\linkey-runtime.tmp.zip" -C "$INSTDIR\.lk-txn\new\runtime"'
+  Pop $0
+  StrCmp $0 0 0 stage_fail
+  Delete "$INSTDIR\.lk-txn\new\linkey-runtime.tmp.zip"
+!ifndef EMBED_RUNTIME
+stage_app:
+!endif
+  DetailPrint "正在暂存应用、课程和许可文件…"
   SetOutPath "$PLUGINSDIR"
   File "/oname=${APP_ZIP}" "{{APP_ZIP}}"
-  IfFileExists "$INSTDIR\runtime\.lk-prev" interrupted
-  IfFileExists "$INSTDIR\runtime\.lk-new" interrupted
-  ClearErrors
-  CreateDirectory "$INSTDIR\runtime\.lk-new"
-  IfErrors interrupted
-  nsExec::ExecToLog '"$TarPath" -xf "$PLUGINSDIR\${APP_ZIP}" -C "$INSTDIR\runtime\.lk-new"'
+  nsExec::ExecToLog '"$TarPath" -xf "$PLUGINSDIR\${APP_ZIP}" -C "$INSTDIR\.lk-txn\new\runtime"'
   Pop $0
-  SetOutPath "$INSTDIR"
-  StrCmp $0 0 0 app_fail
-  IfFileExists "$INSTDIR\runtime\.lk-new\web\server.js" 0 app_fail
-  IfFileExists "$INSTDIR\runtime\.lk-new\python\Lib\site-packages\deeptutor\__init__.py" 0 app_fail
-  IfFileExists "$INSTDIR\runtime\.lk-new\base.json" 0 app_fail
-  ; Stage all application files before switching any live component.
+  StrCmp $0 0 0 stage_fail
   ClearErrors
-  SetOutPath "$INSTDIR\runtime\.lk-new"
+  SetOutPath "$INSTDIR\.lk-txn\new"
   File "/oname=${EXE}" "{{SHELL_EXE}}"
   File "/oname=WebView2Loader.dll" "{{SHELL_DIR}}\WebView2Loader.dll"
   File "/oname=README.txt" "{{README}}"
-  SetOutPath "$INSTDIR\runtime\.lk-new\knowledge"
+  WriteUninstaller "$INSTDIR\.lk-txn\new\Uninstall LinKey.exe"
+  SetOutPath "$INSTDIR\.lk-txn\new\knowledge"
   File /r "{{KNOWLEDGE_DIR}}\*.*"
-  SetOutPath "$INSTDIR\runtime\.lk-new\licenses"
+  SetOutPath "$INSTDIR\.lk-txn\new\licenses"
   File /r "{{SHELL_DIR}}\licenses\*.*"
-  SetOutPath "$INSTDIR"
-  IfErrors app_fail
-  IfFileExists "$INSTDIR\runtime\.lk-new\knowledge\index.json" 0 app_fail
-  IfFileExists "$INSTDIR\runtime\.lk-new\${EXE}" 0 app_fail
-  ClearErrors
-  CreateDirectory "$INSTDIR\runtime\.lk-prev"
-  IfErrors app_fail
-  ; RC92 swap begin
-  IfFileExists "$INSTDIR\runtime\web" 0 saved0
-  ClearErrors
-  Rename "$INSTDIR\runtime\web" "$INSTDIR\runtime\.lk-prev\0"
-  IfErrors rollback
-saved0:
-  IfFileExists "$INSTDIR\runtime\python\Lib\site-packages\deeptutor" 0 saved1
-  ClearErrors
-  Rename "$INSTDIR\runtime\python\Lib\site-packages\deeptutor" "$INSTDIR\runtime\.lk-prev\1"
-  IfErrors rollback
-saved1:
-  IfFileExists "$INSTDIR\runtime\base.json" 0 saved2
-  ClearErrors
-  Rename "$INSTDIR\runtime\base.json" "$INSTDIR\runtime\.lk-prev\2"
-  IfErrors rollback
-saved2:
-  IfFileExists "$INSTDIR\${EXE}" 0 saved3
-  ClearErrors
-  Rename "$INSTDIR\${EXE}" "$INSTDIR\runtime\.lk-prev\3"
-  IfErrors rollback
-saved3:
-  IfFileExists "$INSTDIR\WebView2Loader.dll" 0 saved4
-  ClearErrors
-  Rename "$INSTDIR\WebView2Loader.dll" "$INSTDIR\runtime\.lk-prev\4"
-  IfErrors rollback
-saved4:
-  IfFileExists "$INSTDIR\README.txt" 0 saved5
-  ClearErrors
-  Rename "$INSTDIR\README.txt" "$INSTDIR\runtime\.lk-prev\5"
-  IfErrors rollback
-saved5:
-  IfFileExists "$INSTDIR\knowledge" 0 saved6
-  ClearErrors
-  Rename "$INSTDIR\knowledge" "$INSTDIR\runtime\.lk-prev\6"
-  IfErrors rollback
-saved6:
-  IfFileExists "$INSTDIR\licenses" 0 saved7
-  ClearErrors
-  Rename "$INSTDIR\licenses" "$INSTDIR\runtime\.lk-prev\7"
-  IfErrors rollback
-saved7:
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-new\web" "$INSTDIR\runtime\web"
-  IfErrors undo0
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-new\python\Lib\site-packages\deeptutor" "$INSTDIR\runtime\python\Lib\site-packages\deeptutor"
-  IfErrors undo1
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-new\base.json" "$INSTDIR\runtime\base.json"
-  IfErrors undo2
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-new\${EXE}" "$INSTDIR\${EXE}"
-  IfErrors undo3
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-new\WebView2Loader.dll" "$INSTDIR\WebView2Loader.dll"
-  IfErrors undo4
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-new\README.txt" "$INSTDIR\README.txt"
-  IfErrors undo5
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-new\knowledge" "$INSTDIR\knowledge"
-  IfErrors undo6
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-new\licenses" "$INSTDIR\licenses"
-  IfErrors undo7
-  RMDir /r "$INSTDIR\runtime\.lk-prev"
-  RMDir /r "$INSTDIR\runtime\.lk-new"
-  Goto app_ok
-undo7:
-  ClearErrors
-  Rename "$INSTDIR\knowledge" "$INSTDIR\runtime\.lk-new\knowledge"
-  IfErrors interrupted
-undo6:
-  ClearErrors
-  Rename "$INSTDIR\README.txt" "$INSTDIR\runtime\.lk-new\README.txt"
-  IfErrors interrupted
-undo5:
-  ClearErrors
-  Rename "$INSTDIR\WebView2Loader.dll" "$INSTDIR\runtime\.lk-new\WebView2Loader.dll"
-  IfErrors interrupted
-undo4:
-  ClearErrors
-  Rename "$INSTDIR\${EXE}" "$INSTDIR\runtime\.lk-new\${EXE}"
-  IfErrors interrupted
-undo3:
-  ClearErrors
-  Rename "$INSTDIR\runtime\base.json" "$INSTDIR\runtime\.lk-new\base.json"
-  IfErrors interrupted
-undo2:
-  ClearErrors
-  Rename "$INSTDIR\runtime\python\Lib\site-packages\deeptutor" "$INSTDIR\runtime\.lk-new\python\Lib\site-packages\deeptutor"
-  IfErrors interrupted
-undo1:
-  ClearErrors
-  Rename "$INSTDIR\runtime\web" "$INSTDIR\runtime\.lk-new\web"
-  IfErrors interrupted
-undo0:
-rollback:
-  IfFileExists "$INSTDIR\runtime\.lk-prev\0" 0 restored0
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-prev\0" "$INSTDIR\runtime\web"
-  IfErrors interrupted
-restored0:
-  IfFileExists "$INSTDIR\runtime\.lk-prev\1" 0 restored1
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-prev\1" "$INSTDIR\runtime\python\Lib\site-packages\deeptutor"
-  IfErrors interrupted
-restored1:
-  IfFileExists "$INSTDIR\runtime\.lk-prev\2" 0 restored2
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-prev\2" "$INSTDIR\runtime\base.json"
-  IfErrors interrupted
-restored2:
-  IfFileExists "$INSTDIR\runtime\.lk-prev\3" 0 restored3
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-prev\3" "$INSTDIR\${EXE}"
-  IfErrors interrupted
-restored3:
-  IfFileExists "$INSTDIR\runtime\.lk-prev\4" 0 restored4
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-prev\4" "$INSTDIR\WebView2Loader.dll"
-  IfErrors interrupted
-restored4:
-  IfFileExists "$INSTDIR\runtime\.lk-prev\5" 0 restored5
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-prev\5" "$INSTDIR\README.txt"
-  IfErrors interrupted
-restored5:
-  IfFileExists "$INSTDIR\runtime\.lk-prev\6" 0 restored6
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-prev\6" "$INSTDIR\knowledge"
-  IfErrors interrupted
-restored6:
-  IfFileExists "$INSTDIR\runtime\.lk-prev\7" 0 restored7
-  ClearErrors
-  Rename "$INSTDIR\runtime\.lk-prev\7" "$INSTDIR\licenses"
-  IfErrors interrupted
-restored7:
-  RMDir "$INSTDIR\runtime\.lk-prev"
-  Goto app_fail
-interrupted:
-  MessageBox MB_ICONSTOP "更新未完成，请保留安装目录中的 .lk-prev 与 .lk-new，关闭程序后联系维护人员检查。" /SD IDOK
+  IfErrors stage_fail
+  SetOutPath "$PLUGINSDIR"
+  nsExec::ExecToLog '"$PLUGINSDIR\LinKeyTxn.exe" $R4 "$INSTDIR" "{{LAYER}}"'
+  Pop $0
+  StrCmp $0 0 app_ok
+stage_fail:
+  SetOutPath "$PLUGINSDIR"
+  nsExec::ExecToLog '"$PLUGINSDIR\LinKeyTxn.exe" recover "$INSTDIR"'
+  Pop $0
+  StrCmp $0 0 0 interrupted
+  MessageBox MB_ICONSTOP "安装失败，未切换至新版本。请检查文件占用、运行包版本和磁盘空间后重试。" /SD IDOK
+  SetErrorLevel 24
   Abort
-app_fail:
-  RMDir /r "$INSTDIR\runtime\.lk-new"
-  MessageBox MB_ICONSTOP "未能完成文件替换。请退出 LinKey、确认磁盘空间后重试。" /SD IDOK
+interrupted:
+  MessageBox MB_ICONSTOP "安装中断，请关闭应用后重新运行安装器。请勿手动删除安装目录中的事务文件。" /SD IDOK
+  SetErrorLevel 25
   Abort
 app_ok:
 
@@ -476,7 +344,7 @@ app_ok:
   CreateDirectory "$SMPROGRAMS\${APPNAME}"
   CreateShortCut "$SMPROGRAMS\${APPNAME}\${APPNAME}.lnk" "$INSTDIR\${EXE}"
   CreateShortCut "$DESKTOP\${APPNAME}.lnk" "$INSTDIR\${EXE}"
-  WriteUninstaller "$INSTDIR\Uninstall LinKey.exe"
+
   WriteRegStr HKLM "${UNINST_KEY}" "DisplayName" "${APPNAME} ${VERSION}"
   WriteRegStr HKLM "${UNINST_KEY}" "UninstallString" "$INSTDIR\Uninstall LinKey.exe"
   WriteRegStr HKLM "${UNINST_KEY}" "InstallLocation" "$INSTDIR"

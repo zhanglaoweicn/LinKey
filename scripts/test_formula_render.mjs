@@ -14,14 +14,14 @@
  * 用法原理：把 web/lib 的 TS 编译到临时目录，走与生产一致的
  * normalizeMathMarkup + remarkMath + guard + rehypeKatex 全管线。
  */
-import { readFileSync, mkdirSync, copyFileSync } from "node:fs";
+import { readFileSync, mkdtempSync, rmSync, copyFileSync } from "node:fs";
 import { execSync } from "node:child_process";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const WEB = join(HERE, "..", "vendor", "DeepTutor", "web");
-const TMP = join(WEB, ".formula-regression");
+const TMP = mkdtempSync(join(WEB, ".formula-regression-"));
 
 // ── 损坏样本（全部为 2026-11-20/21 实测形态）──────────────────────────
 const BROKEN = [
@@ -44,12 +44,12 @@ const LEGAL = [
 ];
 
 // ── 组装临时测试环境 ─────────────────────────────────────────────────
-mkdirSync(TMP, { recursive: true });
+process.once("exit", () => rmSync(TMP, { recursive: true, force: true }));
 for (const f of ["latex.ts", "latex-normalize.ts", "latex-commands.ts", "markdown-display.ts"]) {
   copyFileSync(join(WEB, "lib", f), join(TMP, f.replace(/\.ts$/, ".ts")));
 }
 execSync(
-  `node ${join(WEB, "node_modules", "typescript", "bin", "tsc")} latex.ts latex-normalize.ts latex-commands.ts markdown-display.ts --module esnext --target es2022 --moduleResolution node`,
+  `node "${join(WEB, "node_modules", "typescript", "bin", "tsc")}" latex.ts latex-normalize.ts latex-commands.ts markdown-display.ts --module esnext --target es2022 --moduleResolution node --types node`,
   { cwd: TMP, stdio: "pipe" },
 );
 // ESM 需要显式后缀：修编译产物的相对 import
@@ -107,7 +107,7 @@ writeFileSync(
 );
 
 // ── 执行并判定 ───────────────────────────────────────────────────────
-const raw = execSync(`node ${join(TMP, "runner.mjs")} 2>&1`, { cwd: WEB, encoding: "utf8" });
+const raw = execSync(`node "${join(TMP, "runner.mjs")}" 2>&1`, { cwd: WEB, encoding: "utf8" });
 const results = JSON.parse(raw.split("\n").filter((l) => l.startsWith("[")).join("\n").replace(/\n/g, ""));
 
 let fail = 0;
@@ -124,6 +124,6 @@ for (const r of results) {
 }
 console.log(fail === 0 ? "\n✅ 公式渲染回归：全部通过" : `\n❌ ${fail} 项失败`);
 
-// 清理临时目录
-execSync(`rmdir /s /q "${TMP}"`, { stdio: "ignore", shell: "cmd.exe" });
+// 退出时由已注册的处理函数清理本次测试目录。
+
 process.exit(fail === 0 ? 0 : 1);

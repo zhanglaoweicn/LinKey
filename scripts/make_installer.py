@@ -1,30 +1,21 @@
 # -*- coding: utf-8 -*-
-"""分层安装版打包（2026-12-09）：绕开 makensis 2GB 压缩上限，并让日常更新只下 58MB。
+"""构建 Windows 完整安装包、更新包及分层归档。
 
-runtime 有两个变化频率完全不同的部分，混在一起打会让每次改一行文案都要用户
-重下 1GB：
-
-    基础层  python/latex/ffmpeg/node/remotion   约 2.6GB   几乎不变
-    业务层  web/（前端）+ deeptutor/（内核）      约 163MB  每次发版都变
-
-所以：
-
-    LinKey-Setup.exe       ← 壳 + 知识库 + 业务层（内置），约 58MB
-    LinKey-runtime.zip     ← 仅基础层（DEFLATE 约 1.0GB），旁载，解压用系统 tar.exe
-
-首次安装：两个文件放同一目录运行 Setup。
-增量更新：只要 Setup.exe —— 基础层原样保留，只替换业务层。
-基础层指纹写进 zip 内的 base.json，客户端据此判断要不要下那 1GB。
+LinKey-Setup.exe 包含基础运行时、业务层和离线 WebView2 安装资源。
+LinKey-Update.exe 在同层时保留基础运行时。跨层更新时需要同目录的
+LinKey-runtime.zip。安装器先校验归档，再暂存、切换并清理备份。
+基础层身份按相对路径与逐文件 SHA-256 计算。复用 0.3.105 层时请在
+输出目录保留原始 LinKey-runtime.zip，不能用重压缩文件冒充原包。
 
 用法：
-    python scripts/make_installer.py                 # 完整产物
-    python scripts/make_installer.py --skip-zip      # 只重编 NSIS（两个 zip 已在位）
-
-产物 → out/installer/{LinKey-Setup.exe, LinKey-runtime.zip, LinKey-app.zip, layers.json}
+    python scripts/make_installer.py
+    python scripts/make_installer.py --skip-zip
 """
 from __future__ import annotations
 
 import argparse
+import stat
+from pathlib import PureWindowsPath
 import os
 import shutil
 import hashlib
@@ -203,57 +194,100 @@ def _omit_base(rel: str) -> bool:
             or rel.startswith("python/Scripts/") or "/__pycache__/" in rel)
 
 
-def base_fingerprint(src: Path) -> str:
-    """基础层内容指纹：只对 (相对路径, 文件大小) 排序后哈希。
+# New layers are keyed by file contents. Only the exact published archive may
+# retain the pre-106 identifier. Avoid changing update URLs for unchanged files.
+LEGACY_LAYER = "1eaa5d65a473"
+LEGACY_ZIP = "5b1d68b955eb52085dcf4197942cdea375802ee70f31cc41087caad5467407c0"
+LEGACY_CONTENT = "9f80d60e718a985dc628030126cd3bd40eca864bd3a4cc447d5526608d0ce763"
 
-    不读文件内容——2.6G 全量 sha256 要几分钟。路径+大小足以捕捉增删文件
-    和替换文件，捕捉不到"大小恰好相同的内容变更"（升级三方包时极少发生）。
-    这个指纹写进 zip 内的 base.json，客户端拿它跟清单比对，决定要不要重下基础层。
-    """
+
+def _fingerprint(entries):
     h = hashlib.sha256()
-    for p in sorted(src.rglob("*")):
-        if not p.is_file():
-            continue
+    for name, digest in sorted(entries):
+        h.update(name.encode("utf-8") + b"\0" + digest)
+    return h.hexdigest()
+
+
+def _base_files(src):
+    for p in src.rglob("*"):
         rel = p.relative_to(src).as_posix()
-        if _omit_base(rel):
-            continue
-        h.update(f"{rel}|{p.stat().st_size}\n".encode())
-    return h.hexdigest()[:12]
+        if p.is_file() and not _omit_base(rel):
+            yield rel, p
 
 
-def build_runtime_zip(src: Path, dst: Path, compression: str = "deflate") -> None:
-    """runtime 的**基础层** → zip：python/latex/ffmpeg/node/remotion，排除 web 与 deeptutor。
+def _digest(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").digest()
 
-    这两个被排除的目录属于业务层，每次发版都变，单独打 LinKey-app.zip。
-    叠成一层的话，一个常量显示改动也要用户重下 1GB。
-    """
-    if dst.exists():
-        dst.unlink()
-    layer = base_fingerprint(src)
-    store = compression == "store"
-    method = zipfile.ZIP_STORED if store else zipfile.ZIP_DEFLATED
-    n = 0
-    with zipfile.ZipFile(
-        dst, "w", allowZip64=True, compression=method, compresslevel=None if store else 9
-    ) as zf:
-        for p in src.rglob("*"):
-            if not p.is_file():
+
+def base_fingerprint(src: Path) -> str:
+    return _fingerprint((rel, _digest(path)) for rel, path in _base_files(src))
+
+
+def _reserved_name(name: str) -> bool:
+    if hasattr(os.path, "isreserved") and os.name == "nt":
+        return os.path.isreserved(name)
+    return PureWindowsPath(name).is_reserved()
+
+
+def verify_base_archive(path: Path) -> tuple[str, str]:
+    with zipfile.ZipFile(path) as archive:
+        seen = set()
+        entries = []
+        for info in archive.infolist():
+            name = info.filename
+            # Windows normalizes aliases during extraction. Only accept regular files.
+            kind = stat.S_IFMT(info.external_attr >> 16)
+            if (info.orig_filename != name or kind not in (0, stat.S_IFREG) or
+                    info.external_attr & 0x410 or
+                    any(c in '<>"|?*' or ord(c) < 32 for c in name) or
+                    any(part.endswith((" ", ".")) or _reserved_name(part)
+                        for part in name.split("/"))):
+                raise ValueError(f"Invalid base entry: {name}")
+            if (name.casefold() in seen or "\\" in name or ":" in name or
+                    any(x in ("", ".", "..") for x in name.split("/"))):
+                raise ValueError(f"Invalid base entry: {name}")
+            seen.add(name.casefold())
+            if name == "base.json":
                 continue
-            rel = p.relative_to(src).as_posix()
-            if _omit_base(rel):
-                continue
-            zf.write(p, rel)
-            n += 1
-        # 指纹随包下发：客户端比对清单里的 layer，判断基础层是否过期。
-        zf.writestr("base.json", json.dumps({"layer": layer}, ensure_ascii=False))
-    # 同步落到磁盘，本地开发/便携目录也要能读到自己的层号。
-    (src / "base.json").write_text(
-        json.dumps({"layer": layer}, ensure_ascii=False), encoding="utf-8"
-    )
-    print(
-        f"runtime.zip（基础层 {layer}）完成：{dst}（{n} 个文件，"
-        f"{dst.stat().st_size / 1e9:.2f} GB，{compression}）"
-    )
+            if _omit_base(name):
+                raise ValueError(f"Unexpected base entry: {name}")
+            with archive.open(info) as stream:
+                entries.append((name, hashlib.file_digest(stream, "sha256").digest()))
+        layer = json.loads(archive.read("base.json"))["layer"]
+    content = _fingerprint(entries)
+    if layer == LEGACY_LAYER:
+        if content != LEGACY_CONTENT or _digest(path).hex() != LEGACY_ZIP:
+            raise ValueError("Published runtime identity mismatch")
+    elif not entries or layer != content:
+        raise ValueError("Runtime content mismatch")
+    return layer, content
+
+
+def build_runtime_zip(src: Path, dst: Path, compression: str = "deflate") -> str:
+    import tempfile
+    content = base_fingerprint(src)
+    if content == LEGACY_CONTENT:
+        if not dst.is_file() or _digest(dst).hex() != LEGACY_ZIP:
+            raise ValueError("Reuse the original 0.3.105 LinKey-runtime.zip for this content")
+        layer = LEGACY_LAYER
+    else:
+        layer = content
+        method = zipfile.ZIP_STORED if compression == "store" else zipfile.ZIP_DEFLATED
+        with tempfile.TemporaryDirectory(dir=dst.parent) as tmp:
+            candidate = Path(tmp) / dst.name
+            with zipfile.ZipFile(candidate, "w", compression=method, compresslevel=None) as archive:
+                for rel, path in sorted(_base_files(src)):
+                    info = zipfile.ZipInfo(rel)
+                    info.compress_type = method
+                    with path.open("rb") as source, archive.open(info, "w") as target:
+                        shutil.copyfileobj(source, target)
+                archive.writestr(zipfile.ZipInfo("base.json"), json.dumps({"layer": layer}))
+            verify_base_archive(candidate)
+            if dst.exists() and verify_base_archive(dst)[0] == layer and _digest(dst) != _digest(candidate):
+                raise ValueError("Layer already exists with different archive bytes")
+            candidate.replace(dst)
+    (src / "base.json").write_text(json.dumps({"layer": layer}), encoding="utf-8")
     return layer
 
 
@@ -298,25 +332,8 @@ def build_app_zip(src: Path, dst: Path, layer: str | None = None) -> int:
 
 
 def _resolve_layer(src: Path, zip_path: Path) -> str:
-    """层号：本地 base.json 优先，没有就从基础层 zip 里读回来。
-
-    曾经踩过：robocopy /MIR 从源头镜像 runtime 时会删掉目标里多出来的文件，
-    base.json 因此消失，层号退化成 "unknown"，latest.json 于是指向
-    LinKey-runtime-unknown.zip —— 用户点更新永远 404，且没人会想到去查层号。
-    """
-    local = src / "base.json"
-    if local.is_file():
-        try:
-            return json.loads(local.read_text(encoding="utf-8"))["layer"]
-        except (ValueError, KeyError):
-            pass
-    if zip_path.is_file():
-        with zipfile.ZipFile(zip_path) as zf:
-            try:
-                return json.loads(zf.read("base.json").decode("utf-8"))["layer"]
-            except (KeyError, ValueError):
-                pass
-    return "unknown"
+    # Never trust a stale metadata file from a development tree.
+    return verify_base_archive(zip_path)[0]
 
 
 def build_legacy_cleanup(out_dir: Path) -> Path:
@@ -365,11 +382,23 @@ def write_nsi(
         if hashlib.sha256(offline.read_bytes()).hexdigest() != "3676000d661ef2532b384d985c4e508862f3f7c0426a9e7c66895c28d9f0c8ac":
             raise SystemExit("Unverified WebView2 installer")
     build_legacy_cleanup(out_dir)
+    csc = Path(os.environ["SystemRoot"]) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"
+    subprocess.run([csc, "/nologo", "/platform:x64", "/optimize+",
+                    f"/out:{out_dir / 'LinKeyTxn.exe'}", nsi_path.with_name("InstallTransaction.cs")],
+                   check=True)
+    with zipfile.ZipFile(app_zip) as app:
+        layer = json.loads(app.read("base.json"))["layer"]
+    if not runtime_zip or not runtime_zip.is_file():
+        raise ValueError("A verified runtime archive is required even for the update installer")
+    if verify_base_archive(runtime_zip)[0] != layer:
+        raise ValueError("Wrong installer runtime")
     tpl = nsi_path.read_text(encoding="utf-8")
     with zipfile.ZipFile(app_zip) as layer_zip:
         if "python/Lib/site-packages/deeptutor/__init__.pyc" in layer_zip.namelist():
             tpl = tpl.replace(r"deeptutor\__init__.py" + '"', r"deeptutor\__init__.pyc" + '"')
     out = (tpl
+           .replace("{{LAYER}}", layer)
+           .replace("{{BASE_SHA}}", _digest(runtime_zip).hex())
            .replace("{{SHELL_EXE}}", str(shell_exe))
            .replace("{{SHELL_DIR}}", str(shell_exe.parent))
            .replace("{{KNOWLEDGE_DIR}}", str(knowledge))
@@ -493,7 +522,9 @@ def main() -> None:
             if not zip_path.is_file():
                 raise SystemExit(f"--skip-base 但基础层包不存在：{zip_path}")
             print("[1/3] 沿用现有 runtime.zip（--skip-base）")
-            layer = _resolve_layer(runtime, zip_path)
+            layer, cached = verify_base_archive(zip_path)
+            if base_fingerprint(runtime) != cached:
+                raise SystemExit("--skip-base 检测到基础层文件已变化，请重新构建")
         else:
             print(f"[1/3] 打包 runtime.zip 基础层（{args.compress}，约 5-8 分钟）…")
             layer = build_runtime_zip(runtime, zip_path, compression=args.compress)
@@ -501,6 +532,11 @@ def main() -> None:
         # 用户装完还是旧代码，是最难察觉的一类发布事故。
         print("[2/3] 打包 app.zip 业务层…")
         build_app_zip(runtime, app_zip, layer=layer)
+    if zip_path.is_file():
+        checked, content = verify_base_archive(zip_path)
+        with zipfile.ZipFile(app_zip) as app:
+            if checked != layer or json.loads(app.read("base.json"))["layer"] != checked:
+                raise ValueError("Application and runtime layers differ")
     # Also scan reused ZIPs. A clean source tree says nothing about cached archives.
     for archive in (app_zip, zip_path):
         if archive.exists():

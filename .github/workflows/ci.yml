@@ -47,6 +47,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/test_legacy_media.py
+      - run: python scripts/test_transaction.py
       - run: npm ci
       - name: 准备桌面单元测试资源目录
         shell: pwsh

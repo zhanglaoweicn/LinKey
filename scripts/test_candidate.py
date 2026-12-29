@@ -7,19 +7,32 @@ from scripts.publish_release import verify_release_dir, verify_windows_signature
 
 
 def test_candidate_integrity(tmp_path):
-    meta = {"version": "1", "layer": "abc", "sha256": {}}
+    import zipfile
+    from scripts.make_installer import build_runtime_zip
+    runtime = tmp_path / "runtime"
+    runtime.mkdir()
+    (runtime / "lib.dll").write_bytes(b"synthetic")
+    layer = build_runtime_zip(runtime, tmp_path / "LinKey-runtime.zip")
+    with zipfile.ZipFile(tmp_path / "LinKey-app.zip", "w") as archive:
+        archive.writestr("base.json", json.dumps({"layer":layer}))
+    meta = {"version": "1", "layer": layer, "sha256": {}}
     for name, field in [("Setup.exe","full"), ("Update.exe","update"),
                         ("runtime.zip","base"), ("app.zip","app")]:
         path = tmp_path / ("LinKey-" + name)
-        data = b"abc" if field == "full" else b"a"
-        path.write_bytes(data)
+        if not path.exists():
+            path.write_bytes(b"a" * (4096 if field == "full" else 1))
+        data = path.read_bytes()
         meta[field + "_size"] = len(data)
         meta["sha256"][path.name] = hashlib.sha256(data).hexdigest()
     (tmp_path / "layers.json").write_text(json.dumps(meta))
     verify_release_dir(tmp_path, "1")
     with pytest.raises(SystemExit):
         verify_release_dir(tmp_path, "2")
-    path.write_bytes(b"b")
+    (tmp_path / "layers.json").write_text(json.dumps(dict(meta, layer="stale")))
+    with pytest.raises(SystemExit, match="层号"):
+        verify_release_dir(tmp_path, "1")
+    (tmp_path / "layers.json").write_text(json.dumps(meta))
+    path.write_bytes(b"b" * path.stat().st_size)
     with pytest.raises(SystemExit, match="SHA256"):
         verify_release_dir(tmp_path, "1")
 

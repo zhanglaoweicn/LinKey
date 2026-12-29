@@ -330,7 +330,7 @@ def test_camera_crop_unification() -> None:
         "聊天单图附件走识别",
         "setUploadedImage({ dataUrl, name: file.name })" in composer
         and "setCameraOpen(true)" in composer
-        and "picked.length === 1 && picked[0].type.startsWith(\"image/\")" in composer,
+        and "picked.length === 1 && classifyFile(picked[0]) === \"image\"" in composer and "await normalizeImageFile(file)" in composer,
     )
     courseware = pages["courseware"].read_text(encoding="utf-8")
     check(
@@ -455,7 +455,7 @@ def test_canvas_first() -> None:
     modal = (web / "components" / "camera" / "CameraCaptureModal.tsx").read_text(encoding="utf-8")
     check(
         "问一道题整页直进画布",
-        "if (!box && sid && probs.length > 1)" in modal
+        "if (!box && sid && probs.length > 1 && !missingNumbers(probs).length && probs.every(p => bbox1000(p.bbox)))" in modal
         and "/tutor/canvas?sid=" in modal,
     )
     canvas = (web / "app" / "tutor" / "canvas" / "page.tsx").read_text(encoding="utf-8")
@@ -561,7 +561,7 @@ def test_formula_rendering() -> None:
         "hasMarkdownMath(visibleContent)" in message_list and "RichInlineMarkdown content={visibleContent}" in message_list and 'msg.content.includes("$")' not in message_list,
     )
     checks = {
-        "家长页待确认题": (web / "app" / "tutor" / "parent" / "page.tsx", "RichInlineMarkdown content={m.question_text}"),
+        "家长页待确认题": (web / "app" / "tutor" / "parent" / "page.tsx", "RichInlineMarkdown content={item.question_text}"),
         "错题正确答案": (web / "app" / "tutor" / "mistakes" / "page.tsx", "RichInlineMarkdown content={m.correct_answer}"),
         "练习卷选项": (web / "app" / "tutor" / "worksheet" / "page.tsx", "RichInlineMarkdown content={body}"),
         "原卷作答批注": (web / "app" / "tutor" / "paper" / "page.tsx", "RichInlineMarkdown content={p.answer_text}"),

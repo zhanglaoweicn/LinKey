@@ -37,15 +37,15 @@ def test_missing_or_corrupt(notices, name):
 
 def test_redistribution_archive(tmp_path):
     import zipfile
-    output = guard.build_notices(tmp_path, "0.3.105")
+    output = guard.build_notices(tmp_path, "0.3.106")
     original = output.read_bytes()
     with zipfile.ZipFile(output) as archive:
         assert archive.read("WebView2-LICENSE.txt").startswith(b"Copyright")
         assert "WebView2-NOTICE.txt" in archive.namelist()
         assert "BSD-2-Clause-terms.txt" in archive.namelist()
-    assert guard.build_notices(tmp_path, "0.3.105").read_bytes() == original
+    assert guard.build_notices(tmp_path, "0.3.106").read_bytes() == original
     with pytest.raises(SystemExit):
-        guard.build_notices(tmp_path, "0.3.106")
+        guard.build_notices(tmp_path, "0.3.107")
     assert output.read_bytes() == original
 
 
@@ -55,7 +55,7 @@ def test_reject_modified_notice(tmp_path, monkeypatch):
     (folder / "WebView2-LICENSE.txt").write_bytes(b"modified")
     monkeypatch.setattr(guard, "__file__", str(tmp_path / "license_guard.py"))
     with pytest.raises(SystemExit):
-        guard.build_notices(tmp_path, "0.3.105")
+        guard.build_notices(tmp_path, "0.3.106")
 
 
 def test_sdk_identity():

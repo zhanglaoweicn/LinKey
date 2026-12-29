@@ -101,6 +101,7 @@ tar_ready:
   SetOutPath "$PLUGINSDIR"
   File "{{SHELL_DIR}}\WebView2Loader.dll"
   File "{{OUT_DIR}}\LinKeyWebViewCheck.exe"
+  File "{{OUT_DIR}}\LinKeyLegacyMedia.exe"
   nsExec::ExecToStack '"$PLUGINSDIR\LinKeyWebViewCheck.exe"'
   Pop $0
   Pop $1
@@ -482,6 +483,12 @@ app_ok:
   WriteRegStr HKLM "${UNINST_KEY}" "DisplayIcon" "$INSTDIR\${EXE}"
   WriteRegStr HKLM "${UNINST_KEY}" "Publisher" "${COMPANY}"
   WriteRegDWORD HKLM "${UNINST_KEY}" "EstimatedSize" 3000000
+  ; Post-commit only. Never remove the shared compiler or roll back a working app.
+  nsExec::ExecToLog '"$PLUGINSDIR\LinKeyLegacyMedia.exe" "$INSTDIR"'
+  Pop $0
+  StrCmp $0 "0" legacy_done
+  DetailPrint "旧版媒体组件清理未完成。已跳过异常或占用的文件，下次安装可重试。"
+legacy_done:
 SectionEnd
 
 Section "Uninstall"

@@ -1,3 +1,5 @@
+[0.3.106 迭代与验收计划](docs/iteration-106.md)
+
 > **LinKey 0.3.105** · [自有代码 AGPL-3.0-only 与上游许可说明](DISTRIBUTION.md)
 
 # LinKey

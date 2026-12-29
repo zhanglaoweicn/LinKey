@@ -25,6 +25,7 @@ runtime 有两个变化频率完全不同的部分，混在一起打会让每次
 from __future__ import annotations
 
 import argparse
+import os
 import shutil
 import hashlib
 import json
@@ -318,6 +319,22 @@ def _resolve_layer(src: Path, zip_path: Path) -> str:
     return "unknown"
 
 
+def build_legacy_cleanup(out_dir: Path) -> Path:
+    source = ROOT / "scripts" / "installer"
+    hashes = source / "legacy-media.sha256"
+    # ZIP layer 046d42fe53d8; also verified against the 0.3.100 installer.
+    if hashlib.sha256(hashes.read_bytes().replace(b"\r\n", b"\n")).hexdigest() != (
+        "8e7e0f8b1e15c485d49f96ae16712d1a9db44942ee16fd0b40d2d85185f74e7e"
+    ):
+        raise SystemExit("Unreviewed legacy file list")
+    csc = Path(os.environ["SystemRoot"]) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"
+    out = out_dir / "LinKeyLegacyMedia.exe"
+    subprocess.run([csc, "/nologo", "/target:exe", "/platform:x64", "/optimize+",
+                    f"/resource:{hashes},legacy", f"/out:{out}", source / "LegacyMedia.cs"],
+                   check=True)
+    return out
+
+
 def write_nsi(
     shell_exe: Path,
     version: str,
@@ -347,6 +364,7 @@ def write_nsi(
             offline.write_bytes(payload)
         if hashlib.sha256(offline.read_bytes()).hexdigest() != "3676000d661ef2532b384d985c4e508862f3f7c0426a9e7c66895c28d9f0c8ac":
             raise SystemExit("Unverified WebView2 installer")
+    build_legacy_cleanup(out_dir)
     tpl = nsi_path.read_text(encoding="utf-8")
     with zipfile.ZipFile(app_zip) as layer_zip:
         if "python/Lib/site-packages/deeptutor/__init__.pyc" in layer_zip.namelist():

@@ -57,8 +57,8 @@ def redistribution_files(version: str) -> dict[str, bytes]:
     """Validated offline notices shared by portable, source and release builds."""
     directory = Path(__file__).with_name("redistribution")
     manifest = (directory / "SHA256.json").read_bytes()
-    if version != "0.3.105" or hashlib.sha256(manifest).hexdigest() != (
-        "74ae31aade46eb03f0248f743da367512bfd925ec33dad88b250d303681f3839"
+    if version != "0.3.106" or hashlib.sha256(manifest).hexdigest() != (
+        "81ebf1e216bc8f8a612f9d416fafaf9b6940dbf5a1457a73c6e8b5ec7480795b"
     ):
         raise SystemExit("发行版本或版权材料已变化，需要复核")
     result = {"SHA256.json": manifest}
@@ -94,7 +94,7 @@ def verify_loader(data: bytes) -> None:
         raise SystemExit("WebView2Loader.dll 已变化，请重新核对 SDK 分发条款")
 
 def verify_media_boundary(folder: Path) -> None:
-    expected = json.loads(redistribution_files("0.3.105")["MEDIA-SHA256.json"])
+    expected = json.loads(redistribution_files("0.3.106")["MEDIA-SHA256.json"])
     for layer in ("LinKey-runtime.zip", "LinKey-app.zip"):
         required = expected[layer].copy()
         with zipfile.ZipFile(folder / layer) as archive:

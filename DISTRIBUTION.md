@@ -1,4 +1,4 @@
-# LinKey 0.3.105 组合发行说明
+# LinKey 0.3.106 组合发行说明
 
 LinKey 权利人有权许可的自有代码和修改按 [AGPL-3.0-only](LICENSE) 提供，包含相关修改与 PyMuPDF 的组合程序适用 GNU AGPL 第 3 版。原有权利人的许可、版权、专利与商标条款保留。上游 [HKUDS/DeepTutor v1.7.2](https://github.com/HKUDS/DeepTutor/tree/v1.7.2) 原代码仍按 [Apache-2.0](LICENSES/Apache-2.0.txt) 提供。已在其他条款下取得的权利不受影响。项目按现状提供，不作担保。
 

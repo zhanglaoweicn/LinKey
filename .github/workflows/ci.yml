@@ -56,3 +56,19 @@ jobs:
           Set-Content src-tauri/runtime/ci-only.txt 'Unit tests only. Never distribute.'
       - run: cargo test --locked --release --manifest-path src-tauri/Cargo.toml
       - run: python scripts/test_resume_local.py
+
+  stable-upgrade:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/rc/0.3.106-rc5'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2022, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the pinned public stable upgrade
+        shell: pwsh
+        run: ./scripts/qa/check-stable-105.ps1

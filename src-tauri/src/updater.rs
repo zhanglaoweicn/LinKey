@@ -805,6 +805,11 @@ fn verify_signature(installer: &PathBuf, signature: &str) -> Result<(), String> 
         .map_err(|_| "签名验证失败：下载内容与发布者不一致，已取消安装".to_string())
 }
 
+// cmd expands %NAME% even inside double quotes. Keep UTF-8 paths literal.
+fn batch_path(path: &std::path::Path) -> String {
+    path.to_string_lossy().replace('%', "%%")
+}
+
 /// 安装并重启。**这一步是 0.3.11 更新失败三次的真凶**：
 ///
 /// 安装包声明了 `RequestExecutionLevel admin`，旧代码用 `cmd /C xxx.bat` 去调它。
@@ -831,7 +836,7 @@ fn install_and_relaunch(installer: &PathBuf) -> Result<(), String> {
         &bat,
         format!(
             "@echo off\r\n\
-setlocal\r\n\
+setlocal DisableDelayedExpansion\r\nchcp 65001 >nul\r\n\
 set /a n=0\r\n\
 :wait\r\n\
 tasklist /fi \"imagename eq LinKey.exe\" 2>nul | find /i \"LinKey.exe\" >nul\r\n\
@@ -848,10 +853,10 @@ echo EXIT=%errorlevel% >> \"{}\"\r\n\
 timeout /t 2 /nobreak >nul\r\n\
 if exist \"{}\" start \"\" \"{}\"\r\n\
 exit\r\n",
-            installer.display(),
-            exit_log.display(),
-            app_exe.display(),
-            app_exe.display()
+            batch_path(installer),
+            batch_path(&exit_log),
+            batch_path(&app_exe),
+            batch_path(&app_exe)
         ),
     )
     .map_err(|e| format!("写安装脚本失败: {e}"))?;
@@ -1113,6 +1118,13 @@ pub fn spawn_check(app: AppHandle) {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn batch_paths_preserve_unicode_and_literal_percent() {
+        let path = std::path::Path::new(r"C:\LinKey 验收\%TEMP%!\LinKey.exe");
+        assert_eq!(super::batch_path(path), r"C:\LinKey 验收\%%TEMP%%!\LinKey.exe");
+    }
+
+
     use super::*;
 
     fn select_versions(versions: &[&str]) -> Option<String> {

@@ -4,6 +4,12 @@ on:
     branches: [main, camera-3d, linktutor]
   pull_request:
   workflow_dispatch:
+    inputs:
+      verify_rc5:
+        description: Check RC5 using its public release URL after publication
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -73,8 +79,8 @@ jobs:
         shell: pwsh
         run: ./scripts/qa/check-stable-105.ps1
 
-  staged-upgrade:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/rc/0.3.106-rc5'
+  public-rc5-upgrade:
+    if: inputs.verify_rc5 && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/rc/0.3.106-rc5'
     strategy:
       fail-fast: false
       matrix:
@@ -87,6 +93,4 @@ jobs:
           persist-credentials: false
       - name: Exercise the candidate using the GitHub CDN
         shell: pwsh
-        env:
-          QA_TOKEN: ${{ github.token }}
         run: ./scripts/qa/check-candidate-106.ps1

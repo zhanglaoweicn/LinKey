@@ -3,20 +3,6 @@
 $ErrorActionPreference='Stop'
 if ($env:GITHUB_ACTIONS -ne 'true' -or $env:RUNNER_ENVIRONMENT -ne 'github-hosted' -or $env:RUNNER_OS -ne 'Windows') {throw 'Hosted Windows runner required'}
 
-# Exchange a read-only token for a short-lived URL. Never pass the token to the app.
-$handler=[System.Net.Http.HttpClientHandler]::new()
-$handler.AllowAutoRedirect=$false
-$http=[System.Net.Http.HttpClient]::new($handler)
-try {
- $http.DefaultRequestHeaders.UserAgent.ParseAdd('LinKey-QA/1.0')
- $http.DefaultRequestHeaders.Authorization=[System.Net.Http.Headers.AuthenticationHeaderValue]::new('Bearer',$env:QA_TOKEN)
- $http.DefaultRequestHeaders.Accept.ParseAdd('application/octet-stream')
- $response=$http.GetAsync('https://api.github.com/repos/zhanglaoweicn/LinKey/releases/assets/970048307',[System.Net.Http.HttpCompletionOption]::ResponseHeadersRead).GetAwaiter().GetResult()
- if([int]$response.StatusCode -ne 302){throw "Staging URL unavailable: $([int]$response.StatusCode)"}
- $cdn=$response.Headers.Location
- if($cdn.Scheme -ne 'https' -or $cdn.Host -ne 'release-assets.githubusercontent.com'){throw 'Unexpected CDN'}
- Write-Output "::add-mask::$($cdn.AbsoluteUri)"
-}finally{$env:QA_TOKEN=$null;$http.Dispose()}
 $base='https://github.com/zhanglaoweicn/linkey-release/releases'
 $root=Join-Path $env:RUNNER_TEMP 'LinKey 验收'
 if(Test-Path $root){throw 'Use a fresh machine'}
@@ -33,7 +19,7 @@ $proc=Start-Process $old -ArgumentList "/S /D=$root" -Wait -WindowStyle Hidden -
 if($proc.ExitCode -or (Get-Item $target).VersionInfo.FileVersion -ne '0.3.105'){throw 'Baseline installation failed'}
 Write-Output 'Verified and installed the public 0.3.105 installer'
 
-$platform.url=$cdn.AbsoluteUri
+$platform.url="$base/download/v0.3.106-rc5/LinKey-Update.exe"
 $platform.signature='dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdTdkU3FiV1NuZFIxNHZGdUgzbkMrYzI5RjB0NVRJUVhJUEc5OXp3UldYOUFpdWZVemZtYjlsSDFMeHU1T3NoMGY2YVpzdVNkWStoYUFXdkV5TFJGb2ozUEc4VW1jVmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE0MDA1CWZpbGU6TGluS2V5LVVwZGF0ZS5leGUKUERldHRUU2h2dExPMVlDYXh5a0IzOGpiR25nbEFRVGNsUU5HakUxZTFxOG41SEN3OGNBRjliVEpRcTBhdGh5VmFRdGJHeWhMREpCTjhHSkJOUE5mQXc9PQo='
 $manifest.version='0.3.106'
 $manifest.notes='RC5 staging acceptance'

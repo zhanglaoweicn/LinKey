@@ -357,6 +357,18 @@ app_ok:
   StrCmp $0 "0" legacy_done
   DetailPrint "旧版媒体组件清理未完成。已跳过异常或占用的文件，下次安装可重试。"
 legacy_done:
+  ; 0.3.105 writes UTF-8 restart paths into a private elevated cmd batch.
+  ; Only its silent auto-update copy needs the console page synchronized.
+  ; Do not launch the app here or change any persistent system settings.
+  IfSilent 0 restart_done
+  StrCmp $EXEFILE "LinKey_{{VERSION}}_x64-setup.exe" 0 restart_done
+  IfFileExists "$EXEDIR\linkey-install.bat" 0 restart_done
+  System::Call 'kernel32::AttachConsole(i -1) i .r0'
+  StrCmp $0 0 restart_done
+  System::Call 'kernel32::SetConsoleCP(i 65001)'
+  System::Call 'kernel32::SetConsoleOutputCP(i 65001)'
+  System::Call 'kernel32::FreeConsole()'
+  restart_done:
 SectionEnd
 
 Section "Uninstall"

@@ -72,3 +72,21 @@ jobs:
       - name: Verify the pinned public stable upgrade
         shell: pwsh
         run: ./scripts/qa/check-stable-105.ps1
+
+  staged-upgrade:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/rc/0.3.106-rc5'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2022, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Exercise the candidate using the GitHub CDN
+        shell: pwsh
+        env:
+          QA_TOKEN: ${{ github.token }}
+        run: ./scripts/qa/check-candidate-106.ps1
